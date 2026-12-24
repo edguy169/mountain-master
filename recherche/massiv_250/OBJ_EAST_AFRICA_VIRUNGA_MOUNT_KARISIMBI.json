@@ -1,0 +1,483 @@
+{
+ "ziel": "OBJ_EAST_AFRICA_VIRUNGA_MOUNT_KARISIMBI",
+ "name": "Mount Karisimbi",
+ "hoehe": 4507,
+ "lat": -1.50615,
+ "lon": 29.45036,
+ "gestein": [
+  {
+   "was": "Vulkankegel",
+   "gestein": "Basanit bis Trachyt, Waldboden und Geröll",
+   "fest": "mittel",
+   "quelle": "https://www.volcanodiscovery.com/karisimbi.html?refresh"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Karisimbi",
+   "lat": -1.50615,
+   "lon": 29.45036,
+   "z": 4507,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/virunga-volcanoes/837683"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Fuß des Kegels",
+   "lat": -1.49395,
+   "lon": 29.46566,
+   "z": 3525,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+  },
+  {
+   "art": "ort",
+   "name": "Ausgangsdorf am Parkrand",
+   "lat": -1.45425,
+   "lon": 29.5128,
+   "z": 2605,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_KARISIMBI_KARISIMBI_SUMMIT_TRAIL_NORTHERN_APPROACH",
+   "name": "Gipfelweg von Norden über den Sattel am Bisoke",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1903,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "R.P. Barthélemy"
+   ],
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Bergwanderung in zwei Tagen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ausgangsdorf am Parkrand",
+     "lat": -1.45425,
+     "lon": 29.5128,
+     "z": 2605,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Bisoke und Karisimbi",
+     "lat": -1.474,
+     "lon": 29.487,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Fuß des Kegels",
+     "lat": -1.49395,
+     "lon": 29.46566,
+     "z": 3525,
+     "genau": "belegt"
+    },
+    {
+     "name": "Waldgrenze am Kegel",
+     "lat": -1.4995,
+     "lon": 29.4585,
+     "z": 3884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offener Gipfelhang",
+     "lat": -1.503,
+     "lon": 29.4545,
+     "z": 4187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karisimbi",
+     "lat": -1.50615,
+     "lon": 29.45036,
+     "z": 4507,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felder und Bergwald an den Hängen des Bisoke",
+     "von_z": 2605,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    },
+    {
+     "name": "Sanfter Anstieg zum Lager",
+     "von_z": 3080,
+     "bis_z": 3525,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    },
+    {
+     "name": "Steiler, schlammiger Pfad durch den Wald",
+     "von_z": 3525,
+     "bis_z": 3884,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    },
+    {
+     "name": "Offener Hang fast gerade hinauf",
+     "von_z": 3884,
+     "bis_z": 4507,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html",
+    "https://summitpost.org/virunga-volcanoes/837683",
+    "https://stevensong.com/mount-karisimbi"
+   ],
+   "gesucht": [
+    "Karisimbi climb route from Bisoke side summit trail campsite two days description",
+    "Karisimbi first ascent 1903 history route Branca crater south ascent from Congo Goma side",
+    "Kirschstein 1908 Karisimbi Besteigung Branca-Krater Route Träger Hagelsturm Aufstieg von Süden",
+    "Seite geöffnet https://summitpost.org/virunga-volcanoes/837683 (keine Linie)"
+   ],
+   "offen": "Der heutige Weg ist beschrieben. Dass die erste Besteigung 1903 diesen Weg nahm, ist nur wahrscheinlich. 1908 stieg eine Expedition unter Egon von Kirschstein am Branca-Krater ab und verlor 20 Träger im Hagelsturm, ihr Weg ist nicht beschrieben.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_KARISIMBI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (von Norden)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1903,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "R.P. Barthélemy"
+   ],
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Bergwanderung in zwei Tagen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ausgangsdorf am Parkrand",
+     "lat": -1.45425,
+     "lon": 29.5128,
+     "z": 2605,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Bisoke und Karisimbi",
+     "lat": -1.474,
+     "lon": 29.487,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Fuß des Kegels",
+     "lat": -1.49395,
+     "lon": 29.46566,
+     "z": 3525,
+     "genau": "belegt"
+    },
+    {
+     "name": "Waldgrenze am Kegel",
+     "lat": -1.4995,
+     "lon": 29.4585,
+     "z": 3884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offener Gipfelhang",
+     "lat": -1.503,
+     "lon": 29.4545,
+     "z": 4187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karisimbi",
+     "lat": -1.50615,
+     "lon": 29.45036,
+     "z": 4507,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felder und Bergwald an den Hängen des Bisoke",
+     "von_z": 2605,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    },
+    {
+     "name": "Sanfter Anstieg zum Lager",
+     "von_z": 3080,
+     "bis_z": 3525,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    },
+    {
+     "name": "Steiler, schlammiger Pfad durch den Wald",
+     "von_z": 3525,
+     "bis_z": 3884,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    },
+    {
+     "name": "Offener Hang fast gerade hinauf",
+     "von_z": 3884,
+     "bis_z": 4507,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html",
+    "https://summitpost.org/virunga-volcanoes/837683",
+    "https://stevensong.com/mount-karisimbi"
+   ],
+   "gesucht": [
+    "Karisimbi climb route from Bisoke side summit trail campsite two days description",
+    "Karisimbi first ascent 1903 history route Branca crater south ascent from Congo Goma side",
+    "Kirschstein 1908 Karisimbi Besteigung Branca-Krater Route Träger Hagelsturm Aufstieg von Süden",
+    "Seite geöffnet https://summitpost.org/virunga-volcanoes/837683 (keine Linie)"
+   ],
+   "offen": "Gleiche Linie wie der übliche Gipfelweg.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_KARISIMBI_KARISIMBI_SUMMIT_TRAIL_NORTHERN_APPROACH"
+  },
+  {
+   "id": "MM_NEU_MOUNT_KARISIMBI_ABSTIEG",
+   "name": "Üblicher Abstieg (nach Norden zurück)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1903,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "R.P. Barthélemy"
+   ],
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Bergwanderung in zwei Tagen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ausgangsdorf am Parkrand",
+     "lat": -1.45425,
+     "lon": 29.5128,
+     "z": 2605,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Bisoke und Karisimbi",
+     "lat": -1.474,
+     "lon": 29.487,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Fuß des Kegels",
+     "lat": -1.49395,
+     "lon": 29.46566,
+     "z": 3525,
+     "genau": "belegt"
+    },
+    {
+     "name": "Waldgrenze am Kegel",
+     "lat": -1.4995,
+     "lon": 29.4585,
+     "z": 3884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offener Gipfelhang",
+     "lat": -1.503,
+     "lon": 29.4545,
+     "z": 4187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karisimbi",
+     "lat": -1.50615,
+     "lon": 29.45036,
+     "z": 4507,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felder und Bergwald an den Hängen des Bisoke",
+     "von_z": 2605,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    },
+    {
+     "name": "Sanfter Anstieg zum Lager",
+     "von_z": 3080,
+     "bis_z": 3525,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    },
+    {
+     "name": "Steiler, schlammiger Pfad durch den Wald",
+     "von_z": 3525,
+     "bis_z": 3884,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    },
+    {
+     "name": "Offener Hang fast gerade hinauf",
+     "von_z": 3884,
+     "bis_z": 4507,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html",
+    "https://summitpost.org/virunga-volcanoes/837683",
+    "https://stevensong.com/mount-karisimbi"
+   ],
+   "gesucht": [
+    "Karisimbi climb route from Bisoke side summit trail campsite two days description",
+    "Karisimbi first ascent 1903 history route Branca crater south ascent from Congo Goma side",
+    "Kirschstein 1908 Karisimbi Besteigung Branca-Krater Route Träger Hagelsturm Aufstieg von Süden",
+    "Seite geöffnet https://summitpost.org/virunga-volcanoes/837683 (keine Linie)"
+   ],
+   "offen": "Gleiche Linie, abwärts.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_KARISIMBI_KARISIMBI_SUMMIT_TRAIL_NORTHERN_APPROACH"
+  }
+ ]
+}

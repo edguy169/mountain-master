@@ -953,7 +953,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 303.1 Virunga (1 Ziele, 1 Einträge)
 
-- [ ] Mount Karisimbi (4507 m), 1, `recherche/massiv_250/OBJ_EAST_AFRICA_VIRUNGA_MOUNT_KARISIMBI.json`
+- [x] Mount Karisimbi (4507 m), 1, `recherche/massiv_250/OBJ_EAST_AFRICA_VIRUNGA_MOUNT_KARISIMBI.json`
 
 ### Stück 237.1 Rwenzori (7 Ziele, 13 Einträge)
 
