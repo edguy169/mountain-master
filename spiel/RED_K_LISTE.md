@@ -5,8 +5,8 @@ Geprüfter Stand `b8935ad`. Vom Konzept v448 aus gelesen, von vorn bis hinten. D
 | Ergebnis | Zahl |
 |---|---|
 | Stimmt | 396 |
-| Kommt noch | 174 |
-| Offen | 40 |
+| Kommt noch | 173 |
+| Offen | 41 |
 | Vergessen | 11 |
 | Halb | 11 |
 | Falsch | 8 |
@@ -119,7 +119,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K073 | P89 | 1938 | Hobbykletterer am Seil schaffen höchstens Stufe 6 (nur Karriere, Kunden) | Kommt noch | Karriere, nicht im Prototyp |
 | K074 | §66 | 2865 | Auf- und Abstieg getrennt planen, vorgeschlagen wird der sicherste bekannte Rückweg | Kommt noch | S4.3 |
 | K075 | §20 | 3169 | Fünf getrennte Wahlen: Organisation, Stil, Seil und Partner, Tempo, Frei | Halb | B. Auf den Seiten vor der Tour wählt man nur den Stil. Seil, Tempo und Frei fehlen (`ZielSeite`) |
-| K076 | P126 | 3184 | Allein ohne Seil: derselbe Zuschlag wie allein und nicht mehr; kein Partner, nichts hält einen Sturz | Kommt noch | S4.5 |
+| K076 | P126 | 3184 | Allein ohne Seil: derselbe Zuschlag wie allein und nicht mehr; kein Partner, nichts hält einen Sturz | Offen | Nur gelesen, dabei kein Fehler gesehen |
 | K077 | P71 | 3187 | Schnell gehen: wer knapp gut genug ist, macht mehr Fehler, wer viel Reserve hat, ist schneller aus der Gefahr | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, mit K270 |
 | K078 | P29 | 3194-3218 | Sechs Arten mit Größe: allein 1/0, allein ohne Seil 1/0, Alpinstil 2 bis 4/bis 2, selbstständig 1 bis 6/0, unterstützt 2 bis 8/1 bis 12, Belagerung 8 bis 20/13 bis 40. Nur Plan, kein Verbot | Kommt noch | S4.2 |
 | K079 | P126 | 3220 | Schalter Frei: an heißt nie am Haken hochziehen; Haken zum Sichern immer erlaubt | Kommt noch | S4.1 |

@@ -11,8 +11,8 @@ A heißt Absturz oder klar falsches Ergebnis, B heißt eine Regel fehlt oder rec
 | Ergebnis | Regeln |
 |---|---|
 | Stimmt | 396 |
-| Kommt noch | 174 |
-| Offen | 40 |
+| Kommt noch | 173 |
+| Offen | 41 |
 | Vergessen | 11 |
 | Halb | 11 |
 | Falsch | 8 |
@@ -74,4 +74,4 @@ A heißt Absturz oder klar falsches Ergebnis, B heißt eine Regel fehlt oder rec
 
 ## Womit geprüft wurde
 
-Eigene kleine Programme gegen den Kern, sie liegen außerhalb des Projekts und werden nicht hochgeladen. Damit man die Funde nachmachen kann, steht bei jedem die Stelle im Code und die Lage. Die eigenen Prüfungen des Projekts liefen auch. 202 waren in Ordnung, zwei waren rot. Eine davon war allein gestartet wieder grün, die andere (`Gefragt_und_gewuerfelt_passen_zusammen`) brauchte auch allein 6 statt 5 Sekunden, während ein zweiter Prüfer auf demselben Rechner lief. Die Proben gegen die Python Vorlagen waren alle gleich.
+Eigene kleine Programme gegen den Kern, sie liegen außerhalb des Projekts und werden nicht hochgeladen. Damit man die Funde nachmachen kann, steht bei jedem die Stelle im Code und die Lage. Die eigenen Prüfungen des Projekts liefen auch. 202 waren in Ordnung, zwei waren rot. Beide nur wegen der Zeit. Eine war beim zweiten Lauf grün, die andere (`Gefragt_und_gewuerfelt_passen_zusammen`) brauchte zweimal rund 6 statt 5 Sekunden, während ein zweiter Prüfer auf demselben Rechner lief. Die Proben gegen die Python Vorlagen waren alle gleich.
