@@ -104,7 +104,7 @@
    "frei_bis_1962": null,
    "grad_original": "kein Zahlengrad im Bericht, AAJ 2025: Längen bis UIAA V",
    "grad_uiaa": "Fels V, Eis bis 50 Grad",
-   "wert_fels": 5,
+   "wert_fels": 7,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "grat",
@@ -161,23 +161,23 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und Alm vom Basislager zum Hochlager",
+     "name": "Moräne und Alm vom Basislager zum Lager an der Schneegrenze (15000 Fuß)",
      "von_z": 4000,
      "bis_z": 4570,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 28,
-     "griffe": 1,
-     "haken": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973"
+     "quelle": "https://himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973/"
     },
     {
-     "name": "Gletscher und Schnee bis an den Fuß des Grats",
+     "name": "Gletscher und Schnee zum Sturmlager (17500 Fuß) am Fuß des Grats",
      "von_z": 4570,
      "bis_z": 5330,
      "baustein": "Flacher Gletscher",
@@ -190,86 +190,119 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973"
+     "quelle": "https://himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973/"
     },
     {
-     "name": "Steiler Schneehang und messerscharfer Felsgrat mit dünner Schneekruste über Eis, Schneekuppen mit Wechten",
+     "name": "Steiler Schneehang, dünner Schnee auf hartem Eis, bis an die messerscharfe Felsschneide",
      "von_z": 5330,
-     "bis_z": 5700,
-     "baustein": "Firngrat",
-     "fels": 3,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 2,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/31/29/the-kishtwar-himalaya-expedition-1971/"
-    },
-    {
-     "name": "Gebrochener Fels und vier Gendarmen mit losem Blockwerk, letzter Turm glatt",
-     "von_z": 5700,
-     "bis_z": 5900,
-     "baustein": "Felsgrat",
-     "fels": 5,
-     "eis": 3,
-     "steil_grad": 70,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "sehr brüchig",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973"
-    },
-    {
-     "name": "Querung und zwei Felslängen zurück auf die Gratschneide",
-     "von_z": 5900,
-     "bis_z": 6100,
-     "baustein": "Felsgrat",
-     "fels": 4,
-     "eis": 3,
-     "steil_grad": 60,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973"
-    },
-    {
-     "name": "Steiler Gipfelkegel aus Schnee auf Eis, mindestens 300 m",
-     "von_z": 6100,
-     "bis_z": 6416,
+     "bis_z": 5500,
      "baustein": "Firnhang",
      "fels": 0,
-     "eis": 4,
+     "eis": 3,
      "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973"
+     "quelle": "https://himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973/"
+    },
+    {
+     "name": "Scharfer Felsgrat, rund 300 m Höhe beim zweiten Aufstieg, bis zum Fuß der Gendarmen (19000 Fuß)",
+     "von_z": 5500,
+     "bis_z": 5790,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/23/brammah-i/"
+    },
+    {
+     "name": "Vier senkrechte Gratürme: die ersten zwei rechts umgehen, den dritten links durch steiles Mixed mit losem Fels",
+     "von_z": 5790,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/23/brammah-i/"
+    },
+    {
+     "name": "Letzter, glatter und höchster Turm, am Seil hinaufgestiegen",
+     "von_z": 5900,
+     "bis_z": 6000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/23/brammah-i/"
+    },
+    {
+     "name": "Querung (1973 Hoffnungsquergang) und zwei Felslängen zurück auf die Gratschneide",
+     "von_z": 6000,
+     "bis_z": 6100,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973/"
+    },
+    {
+     "name": "Gipfelschneefeld, 300 bis 450 m, oben steiler, fauler Schnee ohne Sicherungsmöglichkeit",
+     "von_z": 6100,
+     "bis_z": 6416,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/23/brammah-i/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://www.himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973",
     "https://publications.americanalpineclub.org/articles/12197421503",
     "https://publications.americanalpineclub.org/articles/13201217108",
     "https://en.wikipedia.org/wiki/Brammah",
-    "https://www.himalayanclub.org/hj/36/23/brammah-i/"
+    "https://www.himalayanclub.org/hj/36/23/brammah-i/",
+    "https://himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973/"
    ],
-   "offen": "Jahr, Datum, Erstbegeher, Lagerhöhen 15000 und 17500 Fuß, Gendarmen auf 19000 Fuß belegt. 1971 (Clarke) Versuch auf derselben Linie bis rund 100 m unter den Gipfel, 1978 zweite Besteigung durch Briten von Norden über den Südsattel und denselben Grat (zwei Tote im Abstieg). 2023 erreichte ein indisches Team aus Sonarpur am 18. Juli den Gipfel, die Linie nennt die Meldung nicht. Lage der Punkte geschätzt.",
+   "offen": "1973 und beim zweiten Aufstieg 1978 berichtet. Höhe des letzten Turms nennen die Berichte verschieden (90 oder 150 m). Höhen der Abschnitte geschätzt.",
    "gesucht": [
+    "Brammah I first ascent 1973 Bonington Estcourt southeast ridge gendarmes summit route description",
     "Brammah I 6416 m climbing history first ascent 1973 Bonington southeast ridge repeats new routes",
-    "Brammah I north ridge OR northwest ridge ascent 1980 French 1986 Kishtwar expedition",
-    "Brammah I south face 2024 Indian expedition couloir"
+    "Brammah I north ridge OR northwest ridge ascent 1980 French 1986 Kishtwar expedition"
    ]
   },
   {
@@ -417,13 +450,12 @@
    "stufe": "B",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201217108",
-    "https://en.wikipedia.org/wiki/Brammah"
+    "https://en.wikipedia.org/wiki/Brammah",
+    "https://americanalpineclub.org/publications/aaj/brammah-i-south-face/"
    ],
-   "offen": "Jahr, Verlauf und Lagerhöhen 4150 und 4950 m belegt (AAJ 2025), Grad nicht genannt und geschätzt. Der AAJ hält die Linie für möglicherweise leichter als den Südostgrat.",
+   "offen": "Die Quelle nennt Rinne rechts in der Südwand, schwere Felsstufe unter Lager 1 (4950 m), rund 4000 m Fixseil und den Ausstieg auf den oberen Südostgrat oberhalb der Schwierigkeiten. Höhe von Lager 2 und Seillängen nennt keine Quelle.",
    "gesucht": [
-    "Brammah I 6416 m climbing history first ascent 1973 Bonington southeast ridge repeats new routes",
-    "Brammah I north ridge OR northwest ridge ascent 1980 French 1986 Kishtwar expedition",
-    "Brammah I south face 2024 Indian expedition couloir"
+    "Brammah I 2024 south face couloir Kolkata expedition Rudra Prasad Halder camp 1 camp 2 rope fixing route"
    ]
   },
   {
@@ -438,7 +470,7 @@
    "frei_bis_1962": null,
    "grad_original": "kein Zahlengrad im Bericht, AAJ 2025: Längen bis UIAA V",
    "grad_uiaa": "Fels V, Eis bis 50 Grad",
-   "wert_fels": 5,
+   "wert_fels": 7,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "grat",
@@ -495,23 +527,23 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und Alm vom Basislager zum Hochlager",
+     "name": "Moräne und Alm vom Basislager zum Lager an der Schneegrenze (15000 Fuß)",
      "von_z": 4000,
      "bis_z": 4570,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 28,
-     "griffe": 1,
-     "haken": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973"
+     "quelle": "https://himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973/"
     },
     {
-     "name": "Gletscher und Schnee bis an den Fuß des Grats",
+     "name": "Gletscher und Schnee zum Sturmlager (17500 Fuß) am Fuß des Grats",
      "von_z": 4570,
      "bis_z": 5330,
      "baustein": "Flacher Gletscher",
@@ -524,71 +556,103 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973"
+     "quelle": "https://himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973/"
     },
     {
-     "name": "Steiler Schneehang und messerscharfer Felsgrat mit dünner Schneekruste über Eis, Schneekuppen mit Wechten",
+     "name": "Steiler Schneehang, dünner Schnee auf hartem Eis, bis an die messerscharfe Felsschneide",
      "von_z": 5330,
-     "bis_z": 5700,
-     "baustein": "Firngrat",
-     "fels": 3,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 2,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/31/29/the-kishtwar-himalaya-expedition-1971/"
-    },
-    {
-     "name": "Gebrochener Fels und vier Gendarmen mit losem Blockwerk, letzter Turm glatt",
-     "von_z": 5700,
-     "bis_z": 5900,
-     "baustein": "Felsgrat",
-     "fels": 5,
-     "eis": 3,
-     "steil_grad": 70,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "sehr brüchig",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973"
-    },
-    {
-     "name": "Querung und zwei Felslängen zurück auf die Gratschneide",
-     "von_z": 5900,
-     "bis_z": 6100,
-     "baustein": "Felsgrat",
-     "fels": 4,
-     "eis": 3,
-     "steil_grad": 60,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973"
-    },
-    {
-     "name": "Steiler Gipfelkegel aus Schnee auf Eis, mindestens 300 m",
-     "von_z": 6100,
-     "bis_z": 6416,
+     "bis_z": 5500,
      "baustein": "Firnhang",
      "fels": 0,
-     "eis": 4,
+     "eis": 3,
      "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973"
+     "quelle": "https://himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973/"
+    },
+    {
+     "name": "Scharfer Felsgrat, rund 300 m Höhe beim zweiten Aufstieg, bis zum Fuß der Gendarmen (19000 Fuß)",
+     "von_z": 5500,
+     "bis_z": 5790,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/23/brammah-i/"
+    },
+    {
+     "name": "Vier senkrechte Gratürme: die ersten zwei rechts umgehen, den dritten links durch steiles Mixed mit losem Fels",
+     "von_z": 5790,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/23/brammah-i/"
+    },
+    {
+     "name": "Letzter, glatter und höchster Turm, am Seil hinaufgestiegen",
+     "von_z": 5900,
+     "bis_z": 6000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/23/brammah-i/"
+    },
+    {
+     "name": "Querung (1973 Hoffnungsquergang) und zwei Felslängen zurück auf die Gratschneide",
+     "von_z": 6000,
+     "bis_z": 6100,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973/"
+    },
+    {
+     "name": "Gipfelschneefeld, 300 bis 450 m, oben steiler, fauler Schnee ohne Sicherungsmöglichkeit",
+     "von_z": 6100,
+     "bis_z": 6416,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/23/brammah-i/"
     }
    ],
    "stufe": "B",
@@ -597,14 +661,15 @@
     "https://publications.americanalpineclub.org/articles/12197421503",
     "https://publications.americanalpineclub.org/articles/13201217108",
     "https://en.wikipedia.org/wiki/Brammah",
-    "https://www.himalayanclub.org/hj/36/23/brammah-i/"
+    "https://www.himalayanclub.org/hj/36/23/brammah-i/",
+    "https://himalayanclub.org/hj/33/24/the-first-ascent-of-brammah-1973/"
    ],
    "offen": "Üblicher und mehrfach begangener Weg. Die Rinne in der Südwand von 2024 ist vielleicht leichter, wurde aber nur mit sehr viel Fixseil begangen.",
    "gleich_wie": "ROUTE_MX_BRAMMAH_I_FIRST_ASCENT_ROUTE",
    "gesucht": [
+    "Brammah I first ascent 1973 Bonington Estcourt southeast ridge gendarmes summit route description",
     "Brammah I 6416 m climbing history first ascent 1973 Bonington southeast ridge repeats new routes",
-    "Brammah I north ridge OR northwest ridge ascent 1980 French 1986 Kishtwar expedition",
-    "Brammah I south face 2024 Indian expedition couloir"
+    "Brammah I north ridge OR northwest ridge ascent 1980 French 1986 Kishtwar expedition"
    ]
   },
   {
@@ -765,9 +830,9 @@
    ],
    "offen": "Abseilstrecke geschätzt, der Bericht nennt nur das Biwak auf rund 20000 Fuß und die Ankunft im Basislager am nächsten Morgen.",
    "gesucht": [
+    "Brammah I first ascent 1973 Bonington Estcourt southeast ridge gendarmes summit route description",
     "Brammah I 6416 m climbing history first ascent 1973 Bonington southeast ridge repeats new routes",
-    "Brammah I north ridge OR northwest ridge ascent 1980 French 1986 Kishtwar expedition",
-    "Brammah I south face 2024 Indian expedition couloir"
+    "Brammah I north ridge OR northwest ridge ascent 1980 French 1986 Kishtwar expedition"
    ]
   }
  ]
