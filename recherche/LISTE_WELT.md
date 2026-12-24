@@ -1182,7 +1182,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 239.1 Western Kokshaal-Too (3 Ziele, 9 Einträge)
 
-- [ ] Dankova Peak (5982 m), 3, `recherche/massiv_193/OBJ_TIEN_SHAN_WESTERN_KOKSHAAL_TOO_DANKOVA_PEAK.json`
+- [x] Dankova Peak (5982 m), 3, `recherche/massiv_193/OBJ_TIEN_SHAN_WESTERN_KOKSHAAL_TOO_DANKOVA_PEAK.json`
 - [ ] Kyzyl Asker (5842 m), 3, `recherche/massiv_193/OBJ_TIEN_SHAN_WESTERN_KOKSHAAL_TOO_KYZYL_ASKER.json`
 - [ ] Pik Sabor (4850 m), 3, `recherche/massiv_193/OBJ_TIEN_SHAN_WESTERN_KOKSHAAL_TOO_PIK_SABOR.json`
 

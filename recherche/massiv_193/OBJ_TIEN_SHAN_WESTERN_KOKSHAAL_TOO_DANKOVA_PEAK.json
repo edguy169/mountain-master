@@ -1,0 +1,1793 @@
+{
+ "ziel": "OBJ_TIEN_SHAN_WESTERN_KOKSHAAL_TOO_DANKOVA_PEAK",
+ "name": "Dankova Peak",
+ "hoehe": 5982,
+ "lat": 41.05944,
+ "lon": 77.68389,
+ "gestein": [
+  {
+   "was": "Berge am oberen Dschurek-Fluss mit Dankova",
+   "gestein": "Schwach verwitterter marmorisierter Kalk mit Kalzit",
+   "fest": "normal",
+   "quelle": "https://summitx.info/en/articles/64779091"
+  },
+  {
+   "was": "Südseite, untere Felswand",
+   "gestein": "Sehr brüchiger Fels",
+   "fest": "sehr brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 1972 über der Endmoräne des Grigorjew-Gletschers",
+   "lat": 41.075,
+   "lon": 77.646,
+   "z": 3780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64779091"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager 2014 auf dem Grigorjew-Gletscher",
+   "lat": 41.047,
+   "lon": 77.6595,
+   "z": 4100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2014 auf dem Hängegletscher",
+   "lat": 41.0572,
+   "lon": 77.6735,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Dankova",
+   "lat": 41.05944,
+   "lon": 77.68389,
+   "z": 5982,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/pik-kosmos-first-ascent-by-the-north-face/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_DANKOVA_PEAK_WEST_RIDGE_NORMAL_ROUTE",
+   "name": "Westgrat, vollständig vom Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Sowjetische Bergsteiger, Namen nicht überliefert",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad für den ganzen Grat veröffentlicht",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westgrats am Grigorjew-Gletscher",
+     "lat": 41.05917,
+     "lon": 77.65389,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Gratabsatz",
+     "lat": 41.05917,
+     "lon": 77.65972,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat im mittleren Teil",
+     "lat": 41.05722,
+     "lon": 77.66583,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat auf Höhe des Hängegletschers",
+     "lat": 41.05694,
+     "lon": 77.67361,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter unter dem Gipfelaufbau",
+     "lat": 41.05833,
+     "lon": 77.67972,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dankova",
+     "lat": 41.05944,
+     "lon": 77.68389,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grataufschwung aus Schutt und Fels",
+     "von_z": 4100,
+     "bis_z": 4500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Grat mit Schnee und Felsstufen",
+     "von_z": 4500,
+     "bis_z": 4950,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Firn und Fels am Grat",
+     "von_z": 4950,
+     "bis_z": 5300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Firngrat zur Schulter",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Gipfelaufbau mit Felsband und Schnee",
+     "von_z": 5700,
+     "bis_z": 5982,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/",
+    "https://summitx.info/en/objects/peaks/12754471/materials"
+   ],
+   "offen": "Belegt ist nur, dass der Westgrat zu Sowjetzeiten ganz begangen wurde (Anmerkung der Redaktion im American Alpine Journal zum Bericht von 2014). Jahr und Mannschaft sind unbekannt, das Jahr 1974 aus dem alten Stand ließ sich nicht belegen. Linie, Abschnitte und Grade sind geschätzt.",
+   "gesucht": [
+    "Pik Dankova west ridge ascent expedition climbed summit Kizil Asker glacier history AAJ 1997 Kokshaal Dankova 1969",
+    "Pik Dankova west ridge normal route guided climb Kyrgyzstan expedition 5982 camps",
+    "Dankov Peak Wikipedia highest Kakshaal Too first ascent 1972 west ridge traverse Cherepinsky",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/ (Westgrat)",
+    "пик Данкова первое восхождение 1969 года по западному гребню команда альпинистов Кокшаал-Тау"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_DANKOVA_PEAK_NORTH_FACE",
+   "name": "Nordwestwand, nach Norden gewandt (1972)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1972,
+   "erstbegeher": "Mannschaft der Streitkräfte (SAVO): Juri Popenko (Kapitän), Leonid Kiselew, Jewgeni Belowol, Michail Akimenkow, Wladimir Polow, Wladimir Afanasjew, August 1972",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Hochalpine technische Klasse; 2000 m Höhe, 540 m mit 70 Grad, 190 Felshaken, 35 Eishaken, 9 Bohrhaken",
+   "grad_uiaa": "VI, A1 (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": "M5 (geschätzt)",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfußlager im Becken nordwestlich des Gipfels",
+     "lat": 41.06861,
+     "lon": 77.66389,
+     "z": 3980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Nordwestwand",
+     "lat": 41.06722,
+     "lon": 77.67472,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Rand der steilen Wandzone",
+     "lat": 41.06472,
+     "lon": 77.6775,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Rand der steilen Wandzone",
+     "lat": 41.06167,
+     "lon": 77.68139,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dankova",
+     "lat": 41.05944,
+     "lon": 77.68389,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 3980,
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779089"
+    },
+    {
+     "name": "Unterer Wandteil, Eis und Fels",
+     "von_z": 4500,
+     "bis_z": 4950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779089"
+    },
+    {
+     "name": "Steile Wandzone, 540 m mit im Mittel 70 Grad",
+     "von_z": 4950,
+     "bis_z": 5480,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779089"
+    },
+    {
+     "name": "Oberer Wandteil bis zum Gipfel",
+     "von_z": 5480,
+     "bis_z": 5982,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779089"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64779089",
+    "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/",
+    "https://summitx.info/en/objects/peaks/12754471/materials"
+   ],
+   "offen": "Der alte Eintrag Nordwand (1974) ist hier auf die belegte Nordwestwand mit Azimut 340 Grad von 1972 bezogen; eine eigene Nordwand von 1974 ließ sich nicht belegen. Belegt sind Höhenunterschied, Steilheit, Hakenzahl, 91 Kletterstunden, 9 Nächte und die Mannschaft. Abschnittshöhen, Linie und freie Grade sind geschätzt.",
+   "gesucht": [
+    "Dankova Peak 5982 first ascent route Western Kokshaal-Too",
+    "Seite geöffnet https://summitx.info/en/articles/64779089 (Nordwestwand)",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12754471/materials (Nordwestwand)",
+    "Pik Dankova west ridge normal route guided climb Kyrgyzstan expedition 5982 camps",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/ (Nordwestwand)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DANKOVA_PEAK_SOUTH_FACE_DIRECT_PROJECT",
+   "name": "Südwand direkt (Projekt, nicht begangen)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Unbegangen, kein Grad",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": 41.04611,
+     "lon": 77.6825,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Südwand",
+     "lat": 41.05139,
+     "lon": 77.68583,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwand",
+     "lat": 41.05583,
+     "lon": 77.68472,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südwandrand",
+     "lat": 41.05861,
+     "lon": 77.68444,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dankova",
+     "lat": 41.05944,
+     "lon": 77.68389,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Unterer Teil der Südwand",
+     "von_z": 4900,
+     "bis_z": 5350,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Oberer Teil der Südwand",
+     "von_z": 5350,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 5750,
+     "bis_z": 5982,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/",
+    "https://summitx.info/en/objects/peaks/12754471/materials"
+   ],
+   "offen": "Nur der Name ist belegt. Weder ein Versuch von 2001 noch eine Begehung ließ sich finden; der Quellenlink im alten Stand (AAJ West Komorova Gletscher) erwähnt Dankova nicht. Linie, Abschnitte und Werte sind geschätzt.",
+   "gesucht": [
+    "Pik Dankova south face attempt 2001 OR new route AAJ Dankova ascent British expedition",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-commonwealth-of-independent-states-kyrgyzstan-western-kokshaal-too-west-komorova-glacier-new-routes/ (Südwandprojekt, kein Treffer)",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12754471/materials (Südwand)"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_DANKOVA_PEAK_SUEDWESTWAND_1969",
+   "name": "Südwestwand, wahrscheinliche Erstbesteigung (1969)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "erstbegeher": "Seilschaft um N. Strikitsa (Schreibweise nach dem American Alpine Journal)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 5B",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscherlager südwestlich",
+     "lat": 41.04306,
+     "lon": 77.66056,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 41.04917,
+     "lon": 77.67139,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand Mitte",
+     "lat": 41.055,
+     "lon": 77.67611,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg unter dem Gipfelgrat",
+     "lat": 41.05861,
+     "lon": 77.68056,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dankova",
+     "lat": 41.05944,
+     "lon": 77.68389,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Gletscher und Schnee",
+     "von_z": 4050,
+     "bis_z": 4650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Unterer Teil der Südwestwand",
+     "von_z": 4650,
+     "bis_z": 5200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Oberer Teil der Südwestwand",
+     "von_z": 5200,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5750,
+     "bis_z": 5982,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+   ],
+   "offen": "Laut Redaktion des American Alpine Journal wahrscheinlich die erste Besteigung des Bergs; Jahr, Leiter und Grad 5B von dort. Ein Originalbericht wurde nicht gefunden. Verlauf und Abschnitte geschätzt. Der Bericht von 1972 nennt seine eigene Südwestwandroute Erstbegehung der Wand.",
+   "gesucht": [
+    "пик Данкова первое восхождение 1969 года по западному гребню команда альпинистов Кокшаал-Тау",
+    "Dankov Peak Wikipedia highest Kakshaal Too first ascent 1972 west ridge traverse Cherepinsky",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/ (Südwestwand 1969)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_DANKOVA_PEAK_GRATUEBERSCHREITUNG_1970",
+   "name": "Gratüberschreitung Tschontura, Dankow, GOELRO (1970)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "Enbek (Karaganda): Juri Tscherepinski (Leiter), M. Akimenkow, G. Gulnew, L. Kiselew, J. Popenko, J. Juschakow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 5B (Traverse)",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Becken östlich des Gipfels",
+     "lat": 41.04861,
+     "lon": 77.71333,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Ostgrat",
+     "lat": 41.055,
+     "lon": 77.70278,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat mittlerer Aufschwung",
+     "lat": 41.05861,
+     "lon": 77.69389,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel im Ostgrat",
+     "lat": 41.05917,
+     "lon": 77.68722,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dankova",
+     "lat": 41.05944,
+     "lon": 77.68389,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg auf den Grat",
+     "von_z": 4500,
+     "bis_z": 5100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/dankov-peak"
+    },
+    {
+     "name": "Gratstück mit Fels und Eis",
+     "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/dankov-peak"
+    },
+    {
+     "name": "Gratstück mit Wechten",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/dankov-peak"
+    },
+    {
+     "name": "Schlussgrat zum Gipfel",
+     "von_z": 5750,
+     "bis_z": 5982,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/dankov-peak"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://silkadv.com/en/content/dankov-peak",
+    "https://summitx.info/en/articles/64779091"
+   ],
+   "offen": "Jahr, Mannschaft und Gipfelfolge belegt, Grad 5B. Richtung der Überschreitung, Zustieg und Gratabschnitte sind unbekannt und geschätzt. Manche Quellen (hier silkadv) nennen dies die erste Besteigung, das American Alpine Journal hält 1969 für früher.",
+   "gesucht": [
+    "Черепинский 1970 траверс пика Данкова первенство СССР Енбек Кокшаал",
+    "Seite geöffnet https://silkadv.com/en/content/dankov-peak (Überschreitung 1970)",
+    "Seite geöffnet https://summitx.info/en/articles/64779091 (Überschreitung 1970)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DANKOVA_PEAK_SUEDWESTWAND_1972",
+   "name": "Südwestwand der SKA SAVO (1972)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "SKA SAVO (Alma-Ata): A. Iljinski, B. Gulnew, R. Kuramschin, W. Kapanin sowie E. Joachim, Mitrochin, Michin, D. Kiselew, Schilenko; Gipfel 1. August 1972",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisches Protokoll ohne Gesamtgrad: 2380 m, 700 m schwierig, im Mittel 60 Grad",
+   "grad_uiaa": "VI, A1 (geschätzt), Eis bis 70 Grad",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": "M5 (geschätzt)",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager an der Endmoräne des Grigorjew-Gletschers",
+     "lat": 41.04333,
+     "lon": 77.64611,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel über dem ersten Eishang",
+     "lat": 41.04528,
+     "lon": 77.66778,
+     "z": 4280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang über dem unteren Eisbruch",
+     "lat": 41.05111,
+     "lon": 77.67472,
+     "z": 4740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Fixseile",
+     "lat": 41.05444,
+     "lon": 77.675,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Grat",
+     "lat": 41.05583,
+     "lon": 77.6775,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Vorgipfelturms",
+     "lat": 41.05833,
+     "lon": 77.68222,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dankova",
+     "lat": 41.05944,
+     "lon": 77.68389,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "R1, Schnee und Eis 55 bis 60 Grad (600 m) zum Sattel",
+     "von_z": 3780,
+     "bis_z": 4280,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 57,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R2, Fels in Schnee und Eis 55 bis 65 Grad (160 m), Fixseil",
+     "von_z": 4280,
+     "bis_z": 4420,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R3, Eis mit Schnee 60 Grad (120 m), Eishaken",
+     "von_z": 4420,
+     "bis_z": 4525,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R4, sehr schwere Felswand 85 Grad (60 m), mit Trittleiter",
+     "von_z": 4525,
+     "bis_z": 4585,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R5, schmales Band (120 m) unter überhängendem Fels",
+     "von_z": 4585,
+     "bis_z": 4605,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R6, Eis mit Schnee 65 bis 70 Grad (150 m), darüber Biwak",
+     "von_z": 4605,
+     "bis_z": 4740,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 68,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R7, einfacher Schnee 40 Grad (200 m)",
+     "von_z": 4740,
+     "bis_z": 4870,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R8, schweres Eis 50 Grad (300 m), Fixseile",
+     "von_z": 4870,
+     "bis_z": 5100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R9, Fels mit Eis 45 bis 50 Grad (400 m)",
+     "von_z": 5100,
+     "bis_z": 5395,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R10, Eishang (200 m)",
+     "von_z": 5395,
+     "bis_z": 5545,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R11, schweres Eis 50 Grad (200 m)",
+     "von_z": 5545,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R12, sehr schwerer Fels 75 bis 80 Grad (120 m), oft Trittleitern",
+     "von_z": 5700,
+     "bis_z": 5815,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R13, Eisrinne 60 Grad (90 m), Stufen geschlagen",
+     "von_z": 5815,
+     "bis_z": 5890,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    },
+    {
+     "name": "R14, Schnee und Wechten 30 bis 40 Grad (160 m) zum Gipfel",
+     "von_z": 5890,
+     "bis_z": 5982,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779091"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64779091",
+    "https://summitx.info/en/objects/peaks/12754471/materials"
+   ],
+   "offen": "Abschnittslängen und Neigungen stammen aus dem Protokoll (maschinell übersetzt), die Höhenmarken sind daraus gerechnet. Kletternoten sind aus den Beschreibungen geschätzt. Linie auf dem Höhenraster geschätzt. Bei R10 widersprechen sich Tabelle und Text.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64779091 (Südwestwand 1972, ganzer Verlauf)",
+    "Dankova Peak 5982 first ascent route Western Kokshaal-Too",
+    "пик Данкова первое восхождение 1969 года по западному гребню команда альпинистов Кокшаал-Тау"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DANKOVA_PEAK_NNOSTGRAT_1998",
+   "name": "Nordnordostgrat (1998)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "W. W. Boiko (Kapitän), M. W. Lebedew, E. W. Lebedewa, A. W. Smirnow, I. A. Schimochin; Gipfel 5. August 1998",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 5B; 1650 Höhenmeter, 2200 m Länge, 580 m in 5B, Hauptteil im Mittel 62 Grad",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": "M4 (geschätzt)",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Beginn der Seraczone",
+     "lat": 41.07556,
+     "lon": 77.71194,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter der Felsbastion",
+     "lat": 41.07306,
+     "lon": 77.70778,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat erreicht",
+     "lat": 41.07056,
+     "lon": 77.69,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat mit zweitem Biwak",
+     "lat": 41.06417,
+     "lon": 77.68944,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Gipfelgrats",
+     "lat": 41.06083,
+     "lon": 77.68639,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dankova",
+     "lat": 41.05944,
+     "lon": 77.68389,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seraczone mit drei Stufen und vielen Spalten",
+     "von_z": 4100,
+     "bis_z": 4330,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779095"
+    },
+    {
+     "name": "Linke Umgehung der Bastion, dreieckige vereiste Wand auf Frontzacken",
+     "von_z": 4330,
+     "bis_z": 4750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779095"
+    },
+    {
+     "name": "Fels-Eis-Grat mit Stein- und Eisschlag, tiefer Schnee auf Gleiteis",
+     "von_z": 4750,
+     "bis_z": 5200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779095"
+    },
+    {
+     "name": "Flacher ausgeprägter Eisgrat mit Spalten und vereistem Fels",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779095"
+    },
+    {
+     "name": "Scharfer Gipfelgrat mit großen Wechten",
+     "von_z": 5700,
+     "bis_z": 5982,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779095"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64779095",
+    "http://www.mountain.ru/article/article_display1.php?article_id=899",
+    "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+   ],
+   "offen": "Verlauf in Worten belegt, Höhen und Koordinaten geschätzt. Das American Alpine Journal (Anmerkung 2014) beschreibt Boikos Route als Südwestwand, der Originalbericht als Nordnordostgrat; hier gilt der Originalbericht.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64779095 (Nordnordostgrat, ganzer Verlauf)",
+    "Seite geöffnet http://www.mountain.ru/article/article_display1.php?article_id=899 (Route Boiko)",
+    "Dankova Peak 5982 first ascent route Western Kokshaal-Too"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DANKOVA_PEAK_WESTGRAT_SUEDVARIANTE_2014",
+   "name": "Westgrat mit Einstieg durch die Südseite (2014)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "Arjan de Leeuw, Maarten Altena (Niederlande), 14. und 15. September 2014",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+, Fels UIAA III",
+   "grad_uiaa": "III, Eis bis 50 Grad",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager auf dem Grigorjew-Gletscher",
+     "lat": 41.04722,
+     "lon": 77.65889,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der 70-m-Wand auf der Südseite",
+     "lat": 41.0525,
+     "lon": 77.66667,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat über dem zweiten Felsriegel",
+     "lat": 41.05556,
+     "lon": 77.66861,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher mit Lager",
+     "lat": 41.05694,
+     "lon": 77.67194,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Ende des oberen Felsbands",
+     "lat": 41.05889,
+     "lon": 77.68111,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dankova",
+     "lat": 41.05944,
+     "lon": 77.68389,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Schutt zum Fuß der Südseite, zwei überhängende Stufen rechts durch eine Schlucht umgangen",
+     "von_z": 4100,
+     "bis_z": 4560,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "70-m-Wand, sehr brüchiger Fels UIAA III",
+     "von_z": 4560,
+     "bis_z": 4640,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Heikler Linksquergang auf dünnem Schnee über losem Geröll",
+     "von_z": 4640,
+     "bis_z": 4850,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Zweiter Felsriegel durch schneegefüllte Risse (II) auf den Westgrat",
+     "von_z": 4850,
+     "bis_z": 4950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Eiswulst auf den Hängegletscher",
+     "von_z": 4950,
+     "bis_z": 5200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Firn 40 bis 50 Grad bis unter das obere Felsband",
+     "von_z": 5200,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Brüchige Rinne, Ausweichen in die Nordwestwand (alter Haken) und zurück",
+     "von_z": 5800,
+     "bis_z": 5900,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Rund 30 m leichter werdendes Gelände und 70 m tiefer Schnee zum Gipfel",
+     "von_z": 5900,
+     "bis_z": 5982,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+   ],
+   "offen": "Verlauf und Grad aus dem Bericht; Koordinaten und Zwischenhöhen bis auf 4100, 5200 und 5800 m geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/ (Westgrat 2014, ganzer Verlauf)",
+    "Dankov Peak Wikipedia highest Kakshaal Too first ascent 1972 west ridge traverse Cherepinsky",
+    "Pik Dankova west ridge normal route guided climb Kyrgyzstan expedition 5982 camps"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DANKOVA_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat über die Südseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "wie Westgrat 2014",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+, UIAA III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager auf dem Grigorjew-Gletscher",
+     "lat": 41.04722,
+     "lon": 77.65889,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der 70-m-Wand auf der Südseite",
+     "lat": 41.0525,
+     "lon": 77.66667,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat über dem zweiten Felsriegel",
+     "lat": 41.05556,
+     "lon": 77.66861,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher mit Lager",
+     "lat": 41.05694,
+     "lon": 77.67194,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Ende des oberen Felsbands",
+     "lat": 41.05889,
+     "lon": 77.68111,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dankova",
+     "lat": 41.05944,
+     "lon": 77.68389,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Schutt zum Fuß der Südseite, zwei überhängende Stufen rechts durch eine Schlucht umgangen",
+     "von_z": 4100,
+     "bis_z": 4560,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "70-m-Wand, sehr brüchiger Fels UIAA III",
+     "von_z": 4560,
+     "bis_z": 4640,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Heikler Linksquergang auf dünnem Schnee über losem Geröll",
+     "von_z": 4640,
+     "bis_z": 4850,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Zweiter Felsriegel durch schneegefüllte Risse (II) auf den Westgrat",
+     "von_z": 4850,
+     "bis_z": 4950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Eiswulst auf den Hängegletscher",
+     "von_z": 4950,
+     "bis_z": 5200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Firn 40 bis 50 Grad bis unter das obere Felsband",
+     "von_z": 5200,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Brüchige Rinne, Ausweichen in die Nordwestwand (alter Haken) und zurück",
+     "von_z": 5800,
+     "bis_z": 5900,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Rund 30 m leichter werdendes Gelände und 70 m tiefer Schnee zum Gipfel",
+     "von_z": 5900,
+     "bis_z": 5982,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+   ],
+   "offen": "Leichteste belegte Linie, gleich wie die Route von 2014.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/ (leichtester Weg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_DANKOVA_PEAK_WESTGRAT_SUEDVARIANTE_2014"
+  },
+  {
+   "id": "MM_NEU_DANKOVA_PEAK_ABSTIEG",
+   "name": "Abstieg: Abseilen entlang der Westgratvariante",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "erstbegeher": "Arjan de Leeuw, Maarten Altena",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen, keine festen Stände zurückgelassen",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager auf dem Grigorjew-Gletscher",
+     "lat": 41.04722,
+     "lon": 77.65889,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der 70-m-Wand auf der Südseite",
+     "lat": 41.0525,
+     "lon": 77.66667,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat über dem zweiten Felsriegel",
+     "lat": 41.05556,
+     "lon": 77.66861,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher mit Lager",
+     "lat": 41.05694,
+     "lon": 77.67194,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Ende des oberen Felsbands",
+     "lat": 41.05889,
+     "lon": 77.68111,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dankova",
+     "lat": 41.05944,
+     "lon": 77.68389,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Schutt am Wandfuß",
+     "von_z": 4100,
+     "bis_z": 4560,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Abseilen über die beiden Felsriegel",
+     "von_z": 4560,
+     "bis_z": 4950,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/",
+     "abseilen": true,
+     "hoehe_m": 390
+    },
+    {
+     "name": "Abseilen über den Eiswulst",
+     "von_z": 4950,
+     "bis_z": 5200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/",
+     "abseilen": true,
+     "hoehe_m": 250
+    },
+    {
+     "name": "Firnhang im Abstieg",
+     "von_z": 5200,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    },
+    {
+     "name": "Abseilen durch die Gipfelrinne",
+     "von_z": 5800,
+     "bis_z": 5900,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/",
+     "abseilen": true,
+     "hoehe_m": 100
+    },
+    {
+     "name": "Gipfelschnee",
+     "von_z": 5900,
+     "bis_z": 5982,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
+   ],
+   "offen": "Belegt ist das Abseilen ohne zurückgelassene Fixpunkte; die Aufteilung ist geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/ (Abstieg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
