@@ -8,7 +8,7 @@ from scipy import ndimage as ndi
 from skimage.segmentation import watershed
 from skimage import measure
 from scipy.spatial import ConvexHull,Delaunay
-H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(H,'..','werkzeug'))
+H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(H,'..','..','..','werkzeug'))
 PROM=600
 def selbstaendig(z,prom):
     """Gipfel mit mindestens prom Metern Schartenhöhe, auf einem Raster. Zellen von oben nach unten vereinigen."""
@@ -31,8 +31,8 @@ def selbstaendig(z,prom):
 def stueck(nr,rand_km=2.0):
     import daten as d
     from pyproj import Transformer
-    A=os.path.expanduser('~/mm_arbeit/%02d/'%nr);K=json.load(open(os.path.join(H,'..','daten','karten.json')));ML=json.load(open(os.path.join(H,'..','daten','massivliste.json')))
-    S={s['nr']:s for g in K['gebiete'] for s in g['stuecke']};ich=next(s for s in S.values() if nr in s['massivliste'] and s['nr']==KARTE[nr])
+    A=os.path.expanduser('~/mm_arbeit/%02d/'%nr);K=json.load(open(os.path.join(H,'..','..','..','daten','karten.json')));ML=json.load(open(os.path.join(H,'..','..','..','daten','massivliste.json')))
+    S={s['nr']:s for g in K['gebiete'] for s in g['stuecke']};ich=S[json.load(open(os.path.join(H,'..','..','konfig','massiv_%02d.json'%nr)))['stueck']]
     def ziele(s):return json.loads(s['ziele']) if isinstance(s['ziele'],str) else s['ziele']
     pos={}
     def sammle(o):
@@ -41,7 +41,7 @@ def stueck(nr,rand_km=2.0):
             for v in o.values():sammle(v)
         elif isinstance(o,list):
             for v in o:sammle(v)
-    sammle(ML);G=json.load(open(A+'grob.json'));z=np.load(A+'grob.npy');z=np.where(np.isfinite(z),z,0);x0,y1,res=G['ziel'][2],G['ziel'][5],G['ziel'][0];EP=json.load(open(os.path.join(H,'konfig','massiv_%02d.json'%nr)))['epsg'];T=Transformer.from_crs(4326,EP,always_xy=True)
+    sammle(ML);pos.update({g['id']:(g['lat'],g['lon'],g['z']) for g in json.load(open(os.path.join(H,'..','..','konfig','massiv_%02d.json'%nr)))['gipfel']});G=json.load(open(A+'grob.json'));z=np.load(A+'grob.npy');z=np.where(np.isfinite(z),z,0);x0,y1,res=G['ziel'][2],G['ziel'][5],G['ziel'][0];EP=json.load(open(os.path.join(H,'..','..','konfig','massiv_%02d.json'%nr)))['epsg'];T=Transformer.from_crs(4326,EP,always_xy=True)
     def rc(la,lo):
         x,y=T.transform(lo,la);return int((y1-y)/res),int((x-x0)/res)
     zs=ndi.gaussian_filter(z,2);k=3;zk=ndi.maximum_filter(zs,k)[k//2::k,k//2::k];P=selbstaendig(zk,PROM)
@@ -63,5 +63,4 @@ def stueck(nr,rand_km=2.0):
     rr,cc=np.nonzero(st);la0,lo0=Ti.transform(x0+cc.min()*res,y1-rr.max()*res)[::-1];la1,lo1=Ti.transform(x0+cc.max()*res,y1-rr.min()*res)[::-1]
     print('Stück',ich['nr'],'km²',round(km2),'Kasten',round(la0,3),round(lo0,3),round(la1,3),round(lo1,3),'Rand höchster Punkt',int(hz.max()),'tiefster',int(hz.min()),'selbständige Berge',len(P),'innen',sum(1 for x in info if x[2]));print(sorted(info,reverse=True)[:60])
     return st
-KARTE={6:'3.2',9:'5.1'}
 if __name__=='__main__':stueck(int(sys.argv[1]))

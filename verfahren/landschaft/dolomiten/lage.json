@@ -1,0 +1,2184 @@
+{
+"waende": {
+"zinnen_nord": {
+"links": [
+46.6226,
+12.3096
+],
+"rechts": [
+46.6199,
+12.2948
+],
+"tief": 420
+},
+"zinnen_sued": {
+"links": [
+46.6152,
+12.294
+],
+"rechts": [
+46.6183,
+12.3108
+],
+"tief": 520
+},
+"grande_west": {
+"links": [
+46.6201,
+12.2999
+],
+"rechts": [
+46.6179,
+12.3005
+],
+"tief": 230
+},
+"civetta_nw": {
+"links": [
+46.3885,
+12.0475
+],
+"rechts": [
+46.3765,
+12.04
+],
+"tief": 1300
+},
+"rozes_sued": {
+"links": [
+46.529,
+12.0395
+],
+"rechts": [
+46.535,
+12.064
+],
+"tief": 1100
+},
+"mezzo_ost": {
+"links": [
+46.548,
+12.079
+],
+"rechts": [
+46.556,
+12.076
+],
+"tief": 1100
+},
+"mezzo_west": {
+"links": [
+46.555,
+12.0585
+],
+"rechts": [
+46.548,
+12.059
+],
+"tief": 700
+},
+"scotoni_sw": {
+"links": [
+46.556,
+12.004
+],
+"rechts": [
+46.55,
+12.01
+],
+"tief": 600
+},
+"pelmo_nord": {
+"links": [
+46.429,
+12.14
+],
+"rechts": [
+46.424,
+12.118
+],
+"tief": 1100
+},
+"pelmo_sw": {
+"links": [
+46.42,
+12.126
+],
+"rechts": [
+46.411,
+12.137
+],
+"tief": 700
+},
+"trieste_sued": {
+"links": [
+46.3568,
+12.0385
+],
+"rechts": [
+46.3548,
+12.0485
+],
+"tief": 420
+},
+"torri_sued": {
+"links": [
+46.5072,
+12.049
+],
+"rechts": [
+46.5076,
+12.0545
+],
+"tief": 420
+},
+"torri_ost": {
+"links": [
+46.5075,
+12.0537
+],
+"rechts": [
+46.511,
+12.0535
+],
+"tief": 330
+},
+"torri_nw": {
+"links": [
+46.5113,
+12.053
+],
+"rechts": [
+46.5085,
+12.049
+],
+"tief": 350
+},
+"sorapiss_nord": {
+"links": [
+46.515,
+12.223
+],
+"rechts": [
+46.513,
+12.201
+],
+"tief": 1100
+},
+"trieste_west": {
+"links": [
+46.3608,
+12.04
+],
+"rechts": [
+46.3563,
+12.0397
+],
+"tief": 420
+}
+},
+"routen": {
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_COMICI_DIMAI": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+640
+],
+[
+0.45,
+648
+],
+[
+0.75,
+625
+],
+[
+1,
+606
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_DIBONA_EDGE": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+352
+],
+[
+0.35,
+412
+],
+[
+0.6,
+470
+],
+[
+0.8,
+515
+],
+[
+1,
+600
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_HASSE_BRANDLER": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+560
+],
+[
+0.5,
+572
+],
+[
+0.8,
+590
+],
+[
+1,
+606
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_CAMILLOTTO_PELLISSIER": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+520
+],
+[
+0.5,
+532
+],
+[
+0.8,
+560
+],
+[
+1,
+604
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_VIA_DEGLI_SPAGNOLI": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+455
+],
+[
+0.45,
+470
+],
+[
+0.75,
+520
+],
+[
+1,
+602
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_DAS_PHANTOM_DER_ZINNE": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+490
+],
+[
+0.5,
+502
+],
+[
+0.8,
+545
+],
+[
+1,
+603
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_ISO_2000": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+600
+],
+[
+0.5,
+608
+],
+[
+0.8,
+608
+],
+[
+1,
+606
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CLAUDIO_BARBIER_MEMORIAL_ROUTE": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+645
+],
+[
+0.3,
+655
+],
+[
+0.55,
+675
+],
+[
+0.8,
+650
+],
+[
+1,
+608
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_FOREVER_YOUNG_MAROS_CERVIENKA_MEMORIAL_ROUTE": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+690
+],
+[
+0.5,
+694
+],
+[
+0.78,
+680
+],
+[
+1,
+610
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_VRATA_MODROSTI": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+425
+],
+[
+0.4,
+440
+],
+[
+0.7,
+505
+],
+[
+1,
+601
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_LE_VOCI_DEL_CORO": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+395
+],
+[
+0.4,
+430
+],
+[
+0.7,
+498
+],
+[
+1,
+600
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_MOC_MISLI": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+725
+],
+[
+0.5,
+722
+],
+[
+0.76,
+705
+],
+[
+1,
+612
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_NORTH_FACE_CASSIN_RATTI": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+1125
+],
+[
+0.17,
+1118
+],
+[
+0.35,
+1050
+],
+[
+0.72,
+1022
+],
+[
+1,
+1015
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_SPIGOLO_DEGLI_SCOIATTOLI": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+1130
+],
+[
+0.2,
+1138
+],
+[
+0.6,
+1120
+],
+[
+0.8,
+1075
+],
+[
+1,
+1018
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_VIA_DEGLI_SVIZZERI": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+945
+],
+[
+0.35,
+952
+],
+[
+0.7,
+985
+],
+[
+1,
+1012
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_VIA_DEGLI_ITALIANI": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+1090
+],
+[
+0.35,
+1085
+],
+[
+0.7,
+1055
+],
+[
+1,
+1018
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_BELLAVISTA": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+965
+],
+[
+0.4,
+972
+],
+[
+0.7,
+995
+],
+[
+1,
+1013
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_PAN_AROMA": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+985
+],
+[
+0.45,
+992
+],
+[
+0.7,
+1004
+],
+[
+1,
+1014
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_AKUT": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+1022
+],
+[
+0.45,
+1030
+],
+[
+0.7,
+1026
+],
+[
+1,
+1016
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_ALPENLIEBE": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+925
+],
+[
+0.35,
+935
+],
+[
+0.7,
+978
+],
+[
+1,
+1012
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_SPACE_VERTIGO": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+905
+],
+[
+0.35,
+920
+],
+[
+0.7,
+972
+],
+[
+1,
+1011
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_COUZY_ROUTE": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+885
+],
+[
+0.35,
+905
+],
+[
+0.7,
+965
+],
+[
+1,
+1010
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_BAUR_ROOF": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+1012
+],
+[
+0.45,
+1014
+],
+[
+0.7,
+1012
+],
+[
+1,
+1015
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_PROJECT_FEAR": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+1000
+],
+[
+0.45,
+1003
+],
+[
+0.7,
+1008
+],
+[
+1,
+1014
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_YELLOWSTONE": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+1060
+],
+[
+0.45,
+1062
+],
+[
+0.75,
+1040
+],
+[
+1,
+1017
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_SPECCHIO_DI_MONICA": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+140
+],
+[
+0.6,
+136
+],
+[
+1,
+130
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLISSIMA_PREUSS_ROUTE": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+108
+],
+[
+0.6,
+116
+],
+[
+1,
+128
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLISSIMA_CASSIN_ROUTE": {
+"wand": "zinnen_sued",
+"s": [
+[
+0,
+1228
+],
+[
+0.6,
+1234
+],
+[
+1,
+1240
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLA_YELLOW_EDGE": {
+"wand": "zinnen_sued",
+"s": [
+[
+0,
+1068
+],
+[
+0.5,
+1062
+],
+[
+1,
+1052
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLA_GUIDES_ROUTE": {
+"wand": "zinnen_sued",
+"s": [
+[
+0,
+985
+],
+[
+0.5,
+1005
+],
+[
+1,
+1035
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_ROBINSON_CRUSOE": {
+"wand": "zinnen_sued",
+"s": [
+[
+0,
+1040
+],
+[
+0.5,
+1040
+],
+[
+1,
+1037
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORMAL_ROUTE": {
+"wand": "zinnen_sued",
+"s": [
+[
+0,
+925
+],
+[
+0.2,
+880
+],
+[
+0.43,
+850
+],
+[
+0.65,
+790
+],
+[
+0.77,
+775
+],
+[
+1,
+765
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_D_LFER_ROUTE": {
+"wand": "grande_west",
+"s": [
+[
+0,
+95
+],
+[
+0.6,
+85
+],
+[
+1,
+80
+]
+]
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_AU_MILIEU_DE_NULLE_PART": {
+"wand": "zinnen_sued",
+"s": [
+[
+0,
+700
+],
+[
+0.5,
+715
+],
+[
+0.8,
+735
+],
+[
+1,
+760
+]
+]
+},
+"ATTEMPT_TRE_CIME_DI_LAVAREDO_1932_014": {
+"wand": "zinnen_nord",
+"s": [
+[
+0,
+632
+],
+[
+1,
+640
+]
+],
+"ende": "wand"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_ANDRICH_FA": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+95
+],
+[
+0.6,
+120
+],
+[
+1,
+163
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_PUNTA_CIVETTA_ASTE_SUSATTI": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+145
+],
+[
+0.6,
+150
+],
+[
+1,
+165
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_PUNTA_CIVETTA_CAPITANI_DI_VENTURA": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+168
+],
+[
+0.6,
+170
+],
+[
+1,
+167
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_G_NTHER_MESSNER_GED_CHTNISWEG": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+200
+],
+[
+0.6,
+195
+],
+[
+1,
+168
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_CAPTAIN_SKYHOOK": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+240
+],
+[
+0.6,
+238
+],
+[
+1,
+232
+]
+],
+"ende": "kante"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_DIRECT_MARTINI_LEONI_TRANQUILLINI": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+300
+],
+[
+0.2,
+284
+],
+[
+0.6,
+288
+],
+[
+1,
+326
+]
+],
+"ende": "kante"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_PIUSSI_SORGATO_MAZEAUD": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+338
+],
+[
+0.5,
+340
+],
+[
+1,
+332
+]
+],
+"ende": "kante"
+},
+"ROUTE_MONTE_CIVETTA_PUNTA_TISSI_KEIN_REST_VON_SEHNSUCHT": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+314
+],
+[
+0.6,
+312
+],
+[
+1,
+328
+]
+],
+"ende": "kante"
+},
+"ROUTE_MONTE_CIVETTA_PUNTA_TISSI_COLONNE_DERCOLE": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+302
+],
+[
+0.25,
+300
+],
+[
+0.5,
+306
+],
+[
+0.7,
+330
+],
+[
+1,
+330
+]
+],
+"ende": "kante"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_PHILIPP_FLAMM": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+374
+],
+[
+0.5,
+368
+],
+[
+0.85,
+350
+],
+[
+1,
+334
+]
+],
+"ende": "kante"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_COMICI_BENEDETTI": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+455
+],
+[
+0.4,
+480
+],
+[
+0.8,
+570
+],
+[
+1,
+680
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_SOLLEDER_LETTENBAUER": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+525
+],
+[
+0.3,
+545
+],
+[
+0.6,
+605
+],
+[
+1,
+687
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_WEG_DER_FREUNDE": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+620
+],
+[
+0.5,
+655
+],
+[
+1,
+690
+]
+]
+},
+"ATTEMPT_MONTE_CIVETTA_1924_015": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+535
+],
+[
+1,
+552
+]
+],
+"ende": "wand"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEI_TEDESCHI_HAUPT_LOMPEL": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+985
+],
+[
+0.5,
+1010
+],
+[
+1,
+1019
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_PICCOLA_CIVETTA_NORTH_FACE_ARGENTO_VIVO": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+900
+],
+[
+0.25,
+930
+],
+[
+0.6,
+960
+],
+[
+1,
+1012
+]
+]
+},
+"ROUTE_TORRE_TRIESTE_CARLESSOSANDRI_SOUTH_FACE": {
+"wand": "trieste_sued",
+"s": [
+[
+0,
+455
+],
+[
+0.35,
+450
+],
+[
+0.65,
+428
+],
+[
+1,
+395
+]
+]
+},
+"ROUTE_TORRE_TRIESTE_TISSIANDRICH_SOUTH_FACE": {
+"wand": "trieste_sued",
+"s": [
+[
+0,
+475
+],
+[
+0.4,
+462
+],
+[
+1,
+398
+]
+]
+},
+"ROUTE_TORRE_TRIESTE_PIUSSIREDAELLI_DIRETTISSIMA": {
+"wand": "trieste_sued",
+"s": [
+[
+0,
+430
+],
+[
+0.4,
+432
+],
+[
+0.75,
+415
+],
+[
+1,
+392
+]
+]
+},
+"ROUTE_TORRE_TRIESTE_EAST_FACE_DONNAFUGATA": {
+"wand": "trieste_sued",
+"s": [
+[
+0,
+500
+],
+[
+0.35,
+482
+],
+[
+0.65,
+446
+],
+[
+1,
+400
+]
+]
+},
+"ROUTE_TORRE_TRIESTE_CASSINRATTI_SOUTHEAST_EDGE": {
+"wand": "trieste_sued",
+"s": [
+[
+0,
+545
+],
+[
+0.4,
+505
+],
+[
+0.55,
+470
+],
+[
+0.8,
+435
+],
+[
+1,
+402
+]
+]
+},
+"ROUTE_TORRE_TRIESTE_SOUTHWEST_FACE_PATRICK_BERHAULT": {
+"wand": "trieste_sued",
+"s": [
+[
+0,
+428
+],
+[
+0.25,
+420
+],
+[
+0.6,
+398
+],
+[
+1,
+388
+]
+]
+},
+"ROUTE_TORRE_TRIESTE_DELLOROGIUDICILONGONI": {
+"wand": "trieste_sued",
+"s": [
+[
+0,
+398
+],
+[
+0.4,
+385
+],
+[
+1,
+386
+]
+]
+},
+"ROUTE_TORRE_TRIESTE_TISSIANDRICH_SOUTHWEST_EDGE": {
+"wand": "trieste_sued",
+"s": [
+[
+0,
+335
+],
+[
+0.4,
+338
+],
+[
+0.7,
+348
+],
+[
+1,
+380
+]
+]
+},
+"ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_DIMAI_EOETVOES": {
+"wand": "rozes_sued",
+"s": [
+[
+0,
+1290
+],
+[
+0.2,
+1268
+],
+[
+0.35,
+1235
+],
+[
+0.5,
+1190
+],
+[
+0.62,
+1285
+],
+[
+0.72,
+1300
+],
+[
+0.85,
+1245
+],
+[
+1,
+1138
+]
+]
+},
+"ROUTE_TOFANA_DI_ROZES_EY_DE_NET": {
+"wand": "rozes_sued",
+"s": [
+[
+0,
+1030
+],
+[
+0.55,
+1030
+],
+[
+0.75,
+1085
+],
+[
+1,
+1136
+]
+]
+},
+"ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_LA_LUX": {
+"wand": "rozes_sued",
+"s": [
+[
+0,
+905
+],
+[
+0.5,
+965
+],
+[
+0.85,
+1080
+],
+[
+1,
+1134
+]
+]
+},
+"ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_COMPAGNI_DI_MERENDA": {
+"wand": "rozes_sued",
+"s": [
+[
+0,
+1562
+],
+[
+1,
+1560
+]
+],
+"oben_z": 2730
+},
+"ROUTE_TOFANA_DI_ROZES_COSTANTINI_APOLLONIO": {
+"wand": "rozes_sued",
+"s": [
+[
+0,
+1690
+],
+[
+0.85,
+1688
+],
+[
+1,
+1672
+]
+],
+"ende": "kante"
+},
+"ROUTE_TOFANA_DI_ROZES_COSTANTINI_GHEDINA": {
+"wand": "rozes_sued",
+"s": [
+[
+0,
+1625
+],
+[
+0.4,
+1618
+],
+[
+0.6,
+1612
+],
+[
+1,
+1668
+]
+],
+"ende": "kante"
+},
+"ROUTE_TOFANA_DI_ROZES_PAOLO_VI": {
+"wand": "rozes_sued",
+"s": [
+[
+0,
+1720
+],
+[
+0.85,
+1716
+],
+[
+1,
+1706
+]
+],
+"ende": "kante"
+},
+"ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_A_40_ANNI_DELLA_CIMA": {
+"wand": "rozes_sued",
+"s": [
+[
+0,
+1740
+],
+[
+0.85,
+1734
+],
+[
+1,
+1714
+]
+],
+"ende": "kante"
+},
+"ROUTE_TOFANA_DI_ROZES_NEVER_GIVE_UP": {
+"wand": "rozes_sued",
+"s": [
+[
+0,
+1758
+],
+[
+0.85,
+1750
+],
+[
+1,
+1722
+]
+],
+"ende": "kante"
+},
+"ROUTE_TOFANA_DI_ROZES_PRIMO_SPIGOLO": {
+"wand": "rozes_sued",
+"s": [
+[
+0,
+1862
+],
+[
+0.6,
+1856
+],
+[
+1,
+1850
+]
+],
+"oben_z": 2640
+},
+"ROUTE_TOFANA_DI_MEZZO_VIA_DEGLI_SCOIATTOLI_EAST_FACE": {
+"wand": "mezzo_ost",
+"s": [
+[
+0,
+530
+],
+[
+1,
+522
+]
+],
+"ende": "kante"
+},
+"ROUTE_TOFANA_DI_MEZZO_LA_STORIA_E_FINITA_EAST_FACE": {
+"wand": "mezzo_ost",
+"s": [
+[
+0,
+560
+],
+[
+1,
+545
+]
+],
+"ende": "kante"
+},
+"ROUTE_TOFANA_DI_MEZZO_FALCONE_E_BORSELLINO_EAST_FACE": {
+"wand": "mezzo_ost",
+"s": [
+[
+0,
+495
+],
+[
+1,
+503
+]
+],
+"ende": "kante"
+},
+"ROUTE_TOFANA_DI_MEZZO_DIBONA_DIRETTISSIMA": {
+"wand": "mezzo_west",
+"s": [
+[
+0,
+430
+],
+[
+0.5,
+420
+],
+[
+1,
+445
+]
+]
+},
+"ROUTE_MONTE_PELMO_NORTH_FACE_NORTH_SPUR_SIMON_ROSSI": {
+"wand": "pelmo_nord",
+"s": [
+[
+0,
+760
+],
+[
+0.4,
+742
+],
+[
+0.75,
+705
+],
+[
+1,
+694
+]
+]
+},
+"ROUTE_MONTE_PELMO_NORTHWEST_RIDGE_CASARA_VISENTIN": {
+"wand": "pelmo_nord",
+"s": [
+[
+0,
+925
+],
+[
+0.5,
+872
+],
+[
+0.8,
+835
+],
+[
+1,
+700
+]
+]
+},
+"ROUTE_MONTE_PELMO_NORTH_FACE_PELMOON": {
+"wand": "pelmo_nord",
+"s": [
+[
+0,
+470
+],
+[
+0.4,
+515
+],
+[
+1,
+640
+]
+],
+"oben_z": 2770
+},
+"ROUTE_MONTE_PELMO_SOUTHWEST_FACE_DIRETTA_SUD_OVEST": {
+"wand": "pelmo_sw",
+"s": [
+[
+0,
+985
+],
+[
+0.8,
+1010
+],
+[
+0.9,
+760
+],
+[
+1,
+436
+]
+]
+},
+"ROUTE_CINQUE_TORRI_CINQUE_TORRI_CLASSIC_TOWER_CLIMBING_CIRCUIT": {
+"wand": "torri_sued",
+"s": [
+[
+0,
+217
+],
+[
+1,
+228
+]
+]
+},
+"MM_NEU_CINQUE_TORRI_VIA_DELLE_GUIDE_1930": {
+"wand": "torri_sued",
+"s": [
+[
+0,
+200
+],
+[
+1,
+210
+]
+]
+},
+"MM_NEU_CINQUE_TORRI_VIA_MIRIAM_1927": {
+"wand": "torri_sued",
+"s": [
+[
+0,
+240
+],
+[
+0.5,
+234
+],
+[
+1,
+240
+]
+]
+},
+"MM_NEU_CINQUE_TORRI_VIA_FINLANDIA_1959": {
+"wand": "torri_ost",
+"s": [
+[
+0,
+187
+],
+[
+1,
+188
+]
+]
+},
+"MM_NEU_CINQUE_TORRI_BARANCIO_NORDWESTKANTE_1934": {
+"wand": "torri_nw",
+"s": [
+[
+0,
+166
+],
+[
+1,
+183
+]
+]
+},
+"MM_NEU_CINQUE_TORRI_LEICHTESTER_WEG": {
+"wand": "torri_nw",
+"s": [
+[
+0,
+268
+],
+[
+0.5,
+262
+],
+[
+1,
+250
+]
+]
+},
+"ROUTE_SORAPISS_MUELLER_ROUTE": {
+"wand": "sorapiss_nord",
+"s": [
+[
+0,
+790
+],
+[
+0.4,
+820
+],
+[
+0.8,
+930
+],
+[
+1,
+985
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_PUNTA_CIVETTA_BEBAK_FERENSKI_KOWALEWSKI": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+122
+],
+[
+0.6,
+136
+],
+[
+1,
+164
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEGLI_INGLESI": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+840
+],
+[
+0.3,
+810
+],
+[
+0.5,
+770
+],
+[
+0.7,
+745
+],
+[
+1,
+700
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEGLI_AGORDINI": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+745
+],
+[
+0.5,
+755
+],
+[
+1,
+695
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_STEWART": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+795
+],
+[
+0.4,
+835
+],
+[
+0.7,
+790
+],
+[
+1,
+698
+]
+]
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEGLI_ITALIANI": {
+"wand": "civetta_nw",
+"s": [
+[
+0,
+700
+],
+[
+0.5,
+728
+],
+[
+1,
+692
+]
+]
+}
+},
+"orte": {
+"Rifugio Auronzo (Auronzohütte)": [
+46.6122,
+12.2961
+],
+"Rifugio Lavaredo (Lavaredohütte)": [
+46.61833,
+12.31209
+],
+"Rifugio Locatelli (Drei-Zinnen-Hütte)": [
+46.63692,
+12.31049
+],
+"Forcella Lavaredo (Paternsattel)": [
+46.6225,
+12.31145
+],
+"Rifugio Coldai (Sonino al Coldai)": [
+46.39939,
+12.0689
+],
+"Rifugio Tissi": [
+46.38809,
+12.03325
+],
+"Rifugio Torrani (Pian della Tenda)": [
+46.3786,
+12.05667
+],
+"Rifugio Mario Vazzoler": [
+46.35413,
+12.03103
+],
+"Capanna Trieste": [
+46.34406,
+12.03177
+],
+"Forcella Cozzi": [
+46.3587,
+12.04441,
+2373
+],
+"Rifugio Dibona": [
+46.5324,
+12.06991
+],
+"Rifugio Giussani": [
+46.54466,
+12.06081
+],
+"Rifugio Vandelli": [
+46.52167,
+12.22662
+],
+"Bivacco Slataper": [
+46.50011,
+12.21632
+],
+"Rifugio San Marco": [
+46.47664,
+12.22799
+],
+"Rifugio Scotter": [
+46.47213,
+12.23587
+],
+"Rifugio Galassi": [
+46.47069,
+12.26193
+],
+"Passo Tre Croci": [
+46.55702,
+12.20185,
+1809
+],
+"Passo del Cristallo": [
+46.57579,
+12.20459,
+2805
+],
+"Rifugio Cinque Torri": [
+46.50822,
+12.05475
+],
+"Rifugio Scoiattoli": [
+46.50809,
+12.04677
+],
+"Rifugio Scotoni": [
+46.5531,
+11.9984
+],
+"Lago Lagazuoi": [
+46.55169,
+12.00532,
+2182
+]
+},
+"gipfel": {
+"Cima Grande (Große Zinne)": [
+46.61944,
+12.30254,
+2999
+],
+"Cima Ovest (Westliche Zinne)": [
+46.61877,
+12.29723,
+2973
+],
+"Cima Piccola (Kleine Zinne)": [
+46.61939,
+12.30613,
+2857
+],
+"Punta di Frida": [
+46.62037,
+12.30769,
+2792
+],
+"Cima Piccolissima (Kleinste Zinne)": [
+46.62076,
+12.30838,
+2700
+],
+"Monte Civetta": [
+46.37998,
+12.05336,
+3220
+],
+"Punta Civetta": [
+46.3844,
+12.05598,
+2920
+],
+"Piccola Civetta (Kleine Civetta)": [
+46.37768,
+12.05027,
+3207
+],
+"Torre Trieste": [
+46.35785,
+12.04423,
+2458
+],
+"Cima Scotoni": [
+46.55288,
+12.01001,
+2874
+],
+"Torre Grande Cima Sud": [
+46.5089,
+12.05175,
+2361
+],
+"Torre Grande Cima Nord": [
+46.50914,
+12.05172,
+2350
+],
+"Torre Grande Cima Ovest": [
+46.50904,
+12.05143,
+2340
+],
+"Torre Barancio": [
+46.50965,
+12.05205,
+2307
+],
+"Punta Sorapiss": [
+46.50694,
+12.21167,
+3205
+],
+"Monte Cristallo": [
+46.57545,
+12.20054,
+3221
+],
+"Tofana di Dentro": [
+46.5572,
+12.06437,
+3238
+],
+"Monte Pelmo": [
+46.41998,
+12.13473,
+3168
+],
+"Antelao": [
+46.45189,
+12.2618,
+3264
+],
+"Tofana di Mezzo": [
+46.55123,
+12.06554,
+3244
+],
+"Tofana di Rozes": [
+46.53694,
+12.05111,
+3225
+]
+},
+"punkte": {
+"Gipfel Cima Grande": [
+46.61944,
+12.30254,
+2999
+],
+"Gipfel Cima Ovest": [
+46.61877,
+12.29723,
+2973
+],
+"Gipfel Cima Piccola": [
+46.61939,
+12.30613,
+2857
+],
+"Gipfel Cima Piccolissima": [
+46.62076,
+12.30838,
+2700
+],
+"Vorgipfel der Cima Piccola": [
+46.61893,
+12.30681,
+2819
+],
+"Gipfel Monte Civetta": [
+46.37998,
+12.05336,
+3220
+],
+"Gipfel Punta Civetta": [
+46.3844,
+12.05598,
+2920
+],
+"Gipfel Piccola Civetta": [
+46.37768,
+12.05027,
+3207
+],
+"Rifugio Coldai": [
+46.39939,
+12.0689,
+2132
+],
+"Forcella Cozzi (Ende der Route)": [
+46.3587,
+12.04441,
+2373
+],
+"Rifugio Giussani (Forcella Fontananegra)": [
+46.54466,
+12.06081,
+2561
+]
+}
+}

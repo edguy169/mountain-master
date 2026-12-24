@@ -1,0 +1,201 @@
+{
+ "nr": 8,
+ "name": "Dolomiten, Tre Cime di Lavaredo",
+ "ordner": "massiv_08_tre_cime",
+ "stueck": "4.2",
+ "recherche": "massiv_08",
+ "art": "Massiv",
+ "welle": 1,
+ "grenzen": null,
+ "epsg": 32632,
+ "res": 5,
+ "hoehen": "dolomiten",
+ "hoehen_name": "Laserhöhen Südtirol 2,5 m, Laserhöhen Venetien 5 m, Lücken aus HR-DTM-5m (5 m), gerechnet auf 5 m",
+ "hoehen_hinweise": [
+  "Höhen Südtirol: Autonome Provinz Bozen (CC0)",
+  "Höhen Venetien: Regione del Veneto, DTM 5 m da voli LiDAR (IODL 2.0)",
+  "Höhen, Lücken: HR-DTM-5m, Panza und andere, CNR IRPI (CC BY 4.0)"
+ ],
+ "rgi": 11,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 300,
+ "baumgrenze": 2000,
+ "schneegrenze": 2900,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Dolomit",
+  "fest": 1,
+  "flaechen": [
+   {
+    "name": "Gelbe Wände",
+    "gestein": "Dolomit, gelb und glatt",
+    "fest": 2
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Antelao",
+   "lat": 46.4525,
+   "lon": 12.26056,
+   "z": 3263,
+   "id": "OBJ_ALPS_DOLOMITES_ANTELAO"
+  },
+  {
+   "name": "Tofana di Mezzo",
+   "lat": 46.55123,
+   "lon": 12.06554,
+   "z": 3244,
+   "id": "OBJ_ALPS_DOLOMITES_TOFANA_DI_MEZZO"
+  },
+  {
+   "name": "Tofana di Rozes",
+   "lat": 46.53694,
+   "lon": 12.05111,
+   "z": 3225,
+   "id": "OBJ_ALPS_DOLOMITES_TOFANA_DI_ROZES"
+  },
+  {
+   "name": "Monte Cristallo",
+   "lat": 46.57517,
+   "lon": 12.20037,
+   "z": 3221,
+   "id": "OBJ_ALPS_DOLOMITES_MONTE_CRISTALLO"
+  },
+  {
+   "name": "Monte Civetta",
+   "lat": 46.38,
+   "lon": 12.05333,
+   "z": 3220,
+   "id": "OBJ_ALPS_DOLOMITES_MONTE_CIVETTA"
+  },
+  {
+   "name": "Sorapiss",
+   "lat": 46.50658,
+   "lon": 12.20792,
+   "z": 3205,
+   "id": "OBJ_ALPS_DOLOMITES_SORAPISS"
+  },
+  {
+   "name": "Monte Pelmo",
+   "lat": 46.4202,
+   "lon": 12.1332,
+   "z": 3168,
+   "id": "OBJ_ALPS_DOLOMITES_MONTE_PELMO"
+  },
+  {
+   "name": "Tre Cime di Lavaredo",
+   "lat": 46.61861,
+   "lon": 12.30556,
+   "z": 2999,
+   "id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO"
+  },
+  {
+   "name": "Cima Scotoni",
+   "lat": 46.5539,
+   "lon": 12.01,
+   "z": 2874,
+   "id": "OBJ_ALPS_DOLOMITES_CIMA_SCOTONI"
+  },
+  {
+   "name": "Torre Trieste",
+   "lat": 46.35778,
+   "lon": 12.045,
+   "z": 2458,
+   "id": "OBJ_ALPS_DOLOMITES_TORRE_TRIESTE"
+  },
+  {
+   "name": "Cinque Torri",
+   "lat": 46.50925,
+   "lon": 12.05397,
+   "z": 2361,
+   "id": "OBJ_ALPS_DOLOMITES_CINQUE_TORRI"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {},
+ "leichteste_frei_grund": {},
+ "dolomit": true,
+ "zonen": [
+  {
+   "name": "Große Zinne, gelbe Nordwand",
+   "wand": "zinnen_nord",
+   "s": [
+    430,
+    745
+   ],
+   "z": [
+    2490,
+    2700
+   ],
+   "steil": 95,
+   "griffe": [
+    3,
+    4
+   ],
+   "grund": "Die unteren rund 220 m hängen über (Recherche: überhängende gelbe Wände, Schlüssellängen dort)"
+  },
+  {
+   "name": "Westliche Zinne, großes Dach",
+   "wand": "zinnen_nord",
+   "s": [
+    925,
+    1065
+   ],
+   "z": [
+    2530,
+    2710
+   ],
+   "steil": 110,
+   "griffe": [
+    3,
+    5
+   ],
+   "grund": "großes Dach in der Mitte der Nordwand (Bauer, Bellavista, Pan Aroma)"
+  },
+  {
+   "name": "Westliche Zinne, Nordwand seitlich und darüber",
+   "wand": "zinnen_nord",
+   "s": [
+    880,
+    1110
+   ],
+   "z": [
+    2480,
+    2760
+   ],
+   "steil": 92,
+   "griffe": [
+    3,
+    4
+   ],
+   "grund": "überhängend neben und über dem Dach"
+  },
+  {
+   "name": "Kleine Zinne, Gelbe Kante",
+   "wand": "zinnen_sued",
+   "s": [
+    1040,
+    1080
+   ],
+   "z": [
+    2540,
+    2760
+   ],
+   "steil": 90,
+   "griffe": [
+    2,
+    4
+   ],
+   "grund": "gelber senkrechter Fels an der Kante"
+  }
+ ]
+}

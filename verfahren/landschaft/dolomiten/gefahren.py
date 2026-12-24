@@ -4,7 +4,7 @@ Gerechnet wird auf 25 m (Lawinen, Eisschlag, Wechtenfall, so sind die Zahlen in 
 Ergebnis in ~/mm_arbeit/NN/gefahr.npz, die Felder lesen dort ab (bau.py, statistik)."""
 import sys,os,json,math,ctypes,numpy as np
 from scipy import ndimage as ndi
-H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);sys.path.insert(0,os.path.join(H,'..','werkzeug'))
+H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);sys.path.insert(0,os.path.join(H,'..','..','..','werkzeug'))
 from laden import konfig,arbeit
 C=25.;SEITE=280;NP=160
 MU=np.array([.42,.36,.31,.26],'f4');MD=np.array([250.,400,650,1000],'f4')      # Reibung und Widerstand je Lawinenstufe (referenz/rechnung/gelaende.py)

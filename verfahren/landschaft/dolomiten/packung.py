@@ -155,7 +155,7 @@ def stufen_bedarf(z,res,nst,grob,fein,mittel,toleranz=(1.0,2.0)):
     mehr als toleranz[1] m im groben Gelände macht es mittel, mehr als toleranz[0] m im mittleren macht es fein."""
     import cv2
     from scipy import ndimage as ndi
-    ny,nx=z.shape;need=np.full(z.shape,nst-1-grob,'u1');need[mittel]=nst-2;need[fein]=nst-1
+    ny,nx=z.shape;need=np.full(z.shape,max(nst-1-grob,0),'u1');need[mittel]=max(nst-2,0);need[fein]=nst-1
     for k,tol,ziel in ((grob,toleranz[1],nst-2),(1,toleranz[0],nst-1)):
         f=2**k;zf=cv2.blur(z,(f,f),borderType=cv2.BORDER_REPLICATE) if f>1 else z;c=zf[::f,::f]      # wie die Pyramide: Mittel über f mal f, jeder f-te Punkt
         # bilinear zurück auf das feine Gitter, Punkt (i,j) liegt bei (i/f, j/f)
@@ -163,6 +163,7 @@ def stufen_bedarf(z,res,nst,grob,fein,mittel,toleranz=(1.0,2.0)):
         for r0 in range(0,ny,1024):
             sl=slice(r0,min(ny,r0+1024));a=c[y0[sl]];b=c[y1[sl]];w_=wy[sl]
             up=(a[:,x0]*(1-wx)+a[:,x1]*wx)*(1-w_)+(b[:,x0]*(1-wx)+b[:,x1]*wx)*w_
+            if ziel<0:continue
             m=(np.abs(up-z[sl])>tol)&(need[sl]<ziel);need[sl][m]=ziel
     return need
 def stufen_masken(z,res,ids=None,F=None,maske=None,dom=None,punkte=(),linien=(),gletscher=None):

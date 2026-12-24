@@ -4,7 +4,7 @@ also wie die Grenze des Stücks in den Tälern und in der Mitte der Gletscher, d
 damit Steinschlag, Wandnetze und Kanten an der Grenze stimmen. Lawinen, Eisschlag, Spalten und Wechten kommen aus gefahren.py für das ganze Stück."""
 import sys,os,json,glob,pickle,math,numpy as np
 from scipy import ndimage as ndi
-H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);sys.path.insert(0,os.path.join(H,'..','werkzeug'))
+H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(H,'..','..'));sys.path.insert(0,H);sys.path.insert(0,os.path.join(H,'..','..','..','werkzeug'))
 from laden import konfig,arbeit
 def einheiten(nr,prom=250,klein=30.,gross=110.):
     import grenze
@@ -18,15 +18,21 @@ def einheiten(nr,prom=250,klein=30.,gross=110.):
     W=watershed(-zs,M,mask=st);fl=lambda:np.bincount(W.ravel(),minlength=n+1)*rg*rg/1e6
     # Einheit mit den recherchierten Bergen: alles, wo ein Wegpunkt oder Ort der Recherche liegt, ist eine Einheit
     T=Transformer.from_crs(4326,K['epsg'],always_xy=True);pk=[]
-    for f in sorted(glob.glob(os.path.join(H,'..','recherche','massiv_%02d'%int(nr),'*.json'))):
-        D=json.load(open(f,encoding='utf8'));pk+=[(o['lat'],o['lon']) for o in D.get('orte',[])]+[(p['lat'],p['lon']) for r in D.get('routen',[]) for p in r.get('wegpunkte',[])]
+    import laden as LA
+    for D in LA.recherche(nr):pk+=[(o['lat'],o['lon']) for o in D.get('orte',[])]+[(p['lat'],p['lon']) for r in D.get('routen',[]) for p in r.get('wegpunkte',[])]
     fest=set()
     for la,lo in pk:
         x,y=T.transform(lo,la);r,c=int((y1-y)/rg),int((x-x0)/rg)
         if 0<=r<z.shape[0] and 0<=c<z.shape[1] and W[r,c]>0:fest.add(int(W[r,c]))
-    if fest:
-        e=min(fest)
-        for q in fest:W[W==q]=e
+    if fest:      # die Ziele liegen über das ganze Stück verteilt: nur Einheiten verbinden, die aneinandergrenzen und zusammen nicht zu gross werden (aus G6). Routen über Grenzen verbindet routen_verbinden
+        for _ in range(300):
+            F=fl();h={}
+            for a,b in ((W[:,:-1],W[:,1:]),(W[:-1],W[1:])):
+                m=(a!=b)&np.isin(a,list(fest))&np.isin(b,list(fest))
+                for q_,c_ in zip(*np.unique(np.minimum(a[m],b[m]).astype(np.int64)*10000+np.maximum(a[m],b[m]),return_counts=True)):h[int(q_)]=h.get(int(q_),0)+int(c_)
+            h=[(c_,q_) for q_,c_ in h.items() if F[q_//10000]+F[q_%10000]<=gross]
+            if not h:break
+            q_=max(h)[1];W[W==q_%10000]=q_//10000;fest.discard(q_%10000)
     def grenzen():
         P_=[]
         for a,b in ((W[:,:-1],W[:,1:]),(W[:-1],W[1:])):
@@ -127,7 +133,7 @@ def wandwerte(nr):
     von unten bis oben durch eine Wand und ist leichter als der nach der Steilheit geschätzte Vergleichswert, ist sie nach REGELN Abschnitt 8 Punkt 10 der Vergleichswert.
     Er kommt mit Grund in die Konfig (leichteste_frei, dafür ist sie da). Rückgabe: Einheiten, deren Sperren danach neu gerechnet werden müssen"""
     import re
-    A=arbeit(nr);kf=os.path.join(H,'konfig','massiv_%02d.json'%int(nr));K=json.load(open(kf,encoding='utf8'));fr=K.setdefault('leichteste_frei',{});gr=K.setdefault('leichteste_frei_grund',{});netz=K.get('leichteste_frei_netz',{});alt=json.dumps(netz,sort_keys=True)
+    A=arbeit(nr);kf=os.path.join(H,'..','..','konfig','massiv_%02d.json'%int(nr));K=json.load(open(kf,encoding='utf8'));fr=K.setdefault('leichteste_frei',{});gr=K.setdefault('leichteste_frei_grund',{});netz=K.get('leichteste_frei_netz',{});alt=json.dumps(netz,sort_keys=True)
     neu={};namen={};offen=[]
     for e in range(1,len(json.load(open(A+'einheiten.json')))+1):
         E=pickle.load(open(A+'einheit_%02d.pkl'%e,'rb'));F=E['F'];Wg=np.maximum(F['fels'],F['eis']);namen_e={}
@@ -282,7 +288,7 @@ def zusammen(nr,nur=None):
     Nachbarn über die Grenzen der Einheiten; Nebengipfel (P215); Randlinie und Randfelder (P312); Kacheln nur dort, wo das Stück oder sein Streifen liegt."""
     import ausgabe as AU,bau as B,nebengipfel as NG,packung as PK,cv2,gzip,struct,shutil,re,time
     from pyproj import Transformer
-    t0=time.time();K=konfig(nr);A=arbeit(nr);res=float(K['res']);gi=json.load(open(A+'gitter.json'));aff=gi['ziel'];O=os.path.join(H,'..','massive',K['ordner'])+'/'
+    t0=time.time();K=konfig(nr);A=arbeit(nr);res=float(K['res']);gi=json.load(open(A+'gitter.json'));aff=gi['ziel'];O=os.path.join(H,'..','..','..','massive',K['ordner'])+'/'
     dom=np.load(A+'dom.npy');EI=np.load(A+'einheit.npy');inf=json.load(open(A+'einheiten.json'));ny,nx=dom.shape;NE=[e for e in range(1,len(inf)+1) if (nur is None or e in nur)]
     T=Transformer.from_crs(4326,K['epsg'],always_xy=True);TI=Transformer.from_crs(K['epsg'],4326,always_xy=True)
     lok=lambda la,lo:(lambda X,Y:(((X-aff[2])/aff[0]-.5)*res,((Y-aff[5])/aff[4]-.5)*res))(*T.transform(lo,la));welt=lambda x,y:TI.transform((x/res+.5)*aff[0]+aff[2],(y/res+.5)*aff[4]+aff[5])[::-1]
@@ -350,7 +356,7 @@ def zusammen(nr,nur=None):
     P=np.concatenate(PP+[Q]);Pl=np.concatenate(PL+[np.clip(np.sqrt(dq[0]**2+dq[1]**2+dq[2]**2),1,65535).astype('u2')]);Pdz=np.concatenate(PZ+[np.clip(np.round(dq[2]),-32768,32767).astype('i2')]);print('Paare ueber Grenzen der Einheiten',len(Q),flush=True)
     routen,raus,verschoben=routen_verbinden(routen,P,F,raus,verschoben);json.dump(dict(raus=raus,verschoben=verschoben),open(A+'routen_bericht.json','w'),ensure_ascii=False,indent=1)
     # 3. Rand des Stuecks (P312): Felder an der Grenze, das Nachbarstueck und (sobald es gebaut ist) das Nachbarfeld
-    st=str(K['stueck']);KA=json.load(open(os.path.join(H,'..','daten','karten.json')));SK={s['nr']:s for g_ in KA['gebiete'] for s in g_['stuecke']};nb=[n_['stueck'] for n_ in SK[st].get('nachbarn',[])]
+    st=str(K['stueck']);KA=json.load(open(os.path.join(H,'..','..','..','daten','karten.json')));SK={s['nr']:s for g_ in KA['gebiete'] for s in g_['stuecke']};nb=[n_['stueck'] for n_ in SK[st].get('nachbarn',[])]
     rf=[];drin=dom==1
     for sl_a,sl_b in (((slice(None),slice(None,-1)),(slice(None),slice(1,None))),((slice(None),slice(1,None)),(slice(None),slice(None,-1))),((slice(None,-1),slice(None)),(slice(1,None),slice(None))),((slice(1,None),slice(None)),(slice(None,-1),slice(None)))):
         s_=drin[sl_a]&~drin[sl_b]&(G[sl_a]>=0);ii,jj=np.nonzero(s_);oi=ii+(sl_b[0].start or 0)-(sl_a[0].start or 0);oj=jj+(sl_b[1].start or 0)-(sl_a[1].start or 0);rf.append(np.stack([G[sl_a][s_],oi+(sl_a[0].start or 0),oj+(sl_a[1].start or 0)],1))
@@ -400,10 +406,10 @@ def zusammen(nr,nur=None):
         maske='gelaende/maske.png',maske_ansicht='gelaende/maske_ansicht.png',felsfarbe=felsfarbe,stueck=dict(nr=st,gebiet='gelaende/gebiet.png',rand='rand.json',rand_felder='rand.bin',flaeche_km2=round(float(drin.sum())*res*res/1e6,1),einheiten=len(NE),nebengipfel=len(NGL)),
         wandnetze=[w['kurz'] for w in wk_alle],wandnetze_dateien=dateien,ansichten_dateien=adateien,ansichten_von=avon,wandnetze_liste=[dict(kurz=w['kurz'],datei=w['datei'],ort=w['ort'],felder_von=w['felder_von'],felder=w['felder']) for w in wk_alle],waende=wl,felder=int(NF),felder_gelaende=int(N0),routen=len(routen),
         bau=dict(sekunden=int(sek+time.time()-t0),speicher_mb=int(spmax),einheiten=[dict(nr=e,**zahl[e]) for e in NE]),
-        quellen=[dict(was='Höhen',name=K.get('hoehen_name','')),dict(was='Gletscher',name='Randolph Glacier Inventory 7'),dict(was='Bild',name='Sentinel-2 L2A (Copernicus)'),dict(was='Wege, Wasser, Namen',name='OpenStreetMap')],
-        hinweise=['Höhen: © swisstopo (swissALTI3D)','Bild: enthält veränderte Copernicus-Sentinel-Daten','Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende'])
+        quellen=[dict(was='Höhen',name=K.get('hoehen_name','')),dict(was='Gletscher',name='Randolph Glacier Inventory 6.2'),dict(was='Bild',name='Sentinel-2 L2A (Copernicus)'),dict(was='Wege, Wasser, Namen',name='OpenStreetMap')],
+        hinweise=K['hoehen_hinweise']+['Bild: enthält veränderte Copernicus-Sentinel-Daten','Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende'])
     json.dump(kopf,open(O+'massiv.json','w'),ensure_ascii=False,indent=1)
-    ixf=os.path.join(H,'..','massive','index.json');I=json.load(open(ixf)) if os.path.exists(ixf) else [];I=[e for e in I if e['nr']!=K['nr']]
+    ixf=os.path.join(H,'..','..','..','massive','index.json');I=json.load(open(ixf)) if os.path.exists(ixf) else [];I=[e for e in I if e['nr']!=K['nr']]
     I.append(dict(nr=K['nr'],ordner=K['ordner'],name=K['name'],art=K.get('art','Massiv'),welle=K.get('welle',1),felder=int(NF),routen=len(routen),mb=round(mb/1e6,1),version=1));I.sort(key=lambda e:e['nr']);json.dump(I,open(ixf,'w'),ensure_ascii=False,indent=1)
     print('geschrieben',O,'MB',round(mb/1e6,1),'Felder',NF,'davon Gelände',N0,'Paare',len(P),'Wandnetze',len(wk_alle),'Routen',len(routen),'Orte',len(orte),'Warnungen',warn,'Sekunden',round(time.time()-t0),flush=True)
 if __name__=='__main__':

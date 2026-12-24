@@ -1,15 +1,15 @@
 """Schritt 5: schreibt ein gebautes Massiv nach FORMAT.md in massive/massiv_NN_name/."""
-import os,json,gzip,struct,shutil,math,numpy as np,cv2
+import sys,os,json,gzip,struct,shutil,math,numpy as np,cv2
 from scipy import ndimage as ndi
 import bau,packung as PK
-H=os.path.dirname(os.path.abspath(__file__));KACHEL=512
+H=os.path.dirname(os.path.abspath(__file__));sys.path.append(os.path.join(H,'..','..'));KACHEL=512
 def mmk(hz,ids,z0,zs):
     n=hz.shape[0];q=np.round((hz-z0)/zs).astype(np.int64);d=q.copy();d[:,1:]=q[:,1:]-q[:,:-1];d[1:,0]=q[1:,0]-q[:-1,0]
     return gzip.compress(b'MMK1'+struct.pack('<HHff',n,0,z0,zs)+(d%65536).astype('<u2').tobytes()+ids.astype('<u4').tobytes(),6)
 def kacheln(a,X,Y):
     b=a[Y*KACHEL:Y*KACHEL+KACHEL+1,X*KACHEL:X*KACHEL+KACHEL+1];return np.pad(b,((0,KACHEL+1-b.shape[0]),(0,KACHEL+1-b.shape[1]))+((0,0),)*(a.ndim-2),mode='edge')
 def schreiben(M):
-    K=M.K;res=M.res;O=os.path.join(H,'..','massive',K['ordner'])+'/'
+    K=M.K;res=M.res;O=os.path.join(H,'..','..','..','massive',K['ordner'])+'/'
     for d in ('gelaende','waende'):
         shutil.rmtree(O+d,ignore_errors=True);os.makedirs(O+d)
     ids=np.where(M.maske,M.masken_feld,M.lab).astype(np.uint32);z=M.z;ny,nx=z.shape;z0=float(math.floor(z.min()/10)*10-10);zs=.1
@@ -62,8 +62,8 @@ def schreiben(M):
         pyramide=dict(kachel=KACHEL,format='MMK2',z0=z0,zschritt=zs,stufen=stufen,vorhanden=vorh,gelaende_stufen=dict(anteil=anteil,je_stufe=zahl)),bild=dict(res=10.0,bis_stufe=bis,quelle='Sentinel-2 L2A',datum=str(bi.get('datum',bi.get('zeit','')))[:80]) if img is not None else None,
         maske='gelaende/maske.png',felsfarbe=felsfarbe,wandnetze=[w['kurz'] for w in M.W],wandnetze_datei='waende/netze.mmw',ansichten_datei='waende/ansichten.mmw' if ak else None,waende=wl,felder=int(M.nf),felder_gelaende=int(M.n0),routen=len(M.routen_out),
         quellen=[dict(was='Höhen',name=K.get('hoehen_name','')),dict(was='Bild',name='Sentinel-2 L2A (Copernicus)'),dict(was='Wege und Wasser',name='OpenStreetMap')],
-        hinweise=['Höhen: U.S. Geological Survey, 3D Elevation Program','Bild: enthält veränderte Copernicus-Sentinel-Daten','Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende'])
+        hinweise=K['hoehen_hinweise']+['Bild: enthält veränderte Copernicus-Sentinel-Daten','Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende'])
     json.dump(kopf,open(O+'massiv.json','w'),ensure_ascii=False,indent=1)
-    ix=os.path.join(H,'..','massive','index.json');I=json.load(open(ix)) if os.path.exists(ix) else [];I=[e for e in I if e['nr']!=K['nr']]
+    ix=os.path.join(H,'..','..','..','massive','index.json');I=json.load(open(ix)) if os.path.exists(ix) else [];I=[e for e in I if e['nr']!=K['nr']]
     I.append(dict(nr=K['nr'],ordner=K['ordner'],name=K['name'],art=K.get('art','Massiv'),welle=K.get('welle',1),felder=int(M.nf),routen=len(M.routen_out),mb=round(mb/1e6,1),version=1));I.sort(key=lambda e:e['nr']);json.dump(I,open(ix,'w'),ensure_ascii=False,indent=1)
     print('geschrieben',O,'MB',round(mb/1e6,1),'Felder',M.nf,'Paare',len(o),'Reste angehaengt',M.reste,flush=True)
