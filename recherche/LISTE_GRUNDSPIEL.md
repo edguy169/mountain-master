@@ -36,10 +36,10 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 127.1 Manaslu Himal (4 Ziele, 14 Einträge)
 
-- [ ] Manaslu (8163 m), 7, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_MANASLU.json`
-- [ ] Himalchuli (7893 m), 3, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_HIMALCHULI.json`
-- [ ] Ngadi Chuli (7871 m), 2, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_NGADI_CHULI.json`
-- [ ] Baudha (6672 m), 2, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_BAUDHA.json`
+- [x] Manaslu (8163 m), 7, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_MANASLU.json`
+- [x] Himalchuli (7893 m), 3, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_HIMALCHULI.json`
+- [x] Ngadi Chuli (7871 m), 2, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_NGADI_CHULI.json`
+- [x] Baudha (6672 m), 2, `recherche/massiv_101/OBJ_HIMALAYA_MANASLU_HIMAL_BAUDHA.json`
 
 ## Stück 137.1 Langtang und Jugal (4 Ziele, 14 Einträge)
 

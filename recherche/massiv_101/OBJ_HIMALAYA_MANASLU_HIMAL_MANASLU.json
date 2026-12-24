@@ -1,0 +1,2549 @@
+{
+ "ziel": "OBJ_HIMALAYA_MANASLU_HIMAL_MANASLU",
+ "name": "Manaslu",
+ "hoehe": 8163,
+ "lat": 28.55,
+ "lon": 84.55972,
+ "gestein": [
+  {
+   "was": "Kasa-iwa im Westgrat",
+   "gestein": "Felsstufe, rund 250 m, teils überhängend",
+   "fest": "normal",
+   "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+  },
+  {
+   "was": "Pfeiler der Südwestseite",
+   "gestein": "Fels, schwere Kletterei",
+   "fest": "normal",
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Manaslu",
+   "lat": 28.55,
+   "lon": 84.55972,
+   "z": 8163,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Manaslu"
+  },
+  {
+   "art": "ort",
+   "name": "Sama (Samagaon)",
+   "lat": 28.59,
+   "lon": 84.635,
+   "z": 3500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1956 am Ende des Manaslugletschers",
+   "lat": 28.575,
+   "lon": 84.615,
+   "z": 3840,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 am Manaslugletscher",
+   "lat": 28.58667,
+   "lon": 84.60333,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-manaslu-northeast-face-2/"
+  },
+  {
+   "art": "scharte",
+   "name": "Naike-Col (Lager 2)",
+   "lat": 28.59111,
+   "lon": 84.57556,
+   "z": 5590,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 unter dem Nordcol",
+   "lat": 28.57028,
+   "lon": 84.56083,
+   "z": 6550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5",
+   "lat": 28.56083,
+   "lon": 84.56333,
+   "z": 7160,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 6 auf dem Gipfelplateau",
+   "lat": 28.555,
+   "lon": 84.56222,
+   "z": 7800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+  },
+  {
+   "art": "ort",
+   "name": "Basislager Bimthang",
+   "lat": 28.62222,
+   "lon": 84.47528,
+   "z": 3500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 über dem Eisbruch",
+   "lat": 28.595,
+   "lon": 84.5,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 auf dem breiten Schneefeld",
+   "lat": 28.57444,
+   "lon": 84.52278,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 auf der mittleren Stufe des Westgrats",
+   "lat": 28.56722,
+   "lon": 84.53639,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+  },
+  {
+   "art": "markant",
+   "name": "Kasa-iwa (Schirmfelsen)",
+   "lat": 28.56472,
+   "lon": 84.54222,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 über dem Schirmfelsen",
+   "lat": 28.56306,
+   "lon": 84.54278,
+   "z": 7100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5 auf dem Plateau",
+   "lat": 28.55083,
+   "lon": 84.54861,
+   "z": 7360,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager unter der Westwand",
+   "lat": 28.56,
+   "lon": 84.485,
+   "z": 3660,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198206900"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 unter dem Felsturm",
+   "lat": 28.55639,
+   "lon": 84.52139,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198206900"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 auf der Nebenrippe",
+   "lat": 28.55028,
+   "lon": 84.53889,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198206900"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak auf dem Plateau",
+   "lat": 28.55083,
+   "lon": 84.55111,
+   "z": 7500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198206900"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Thulagigletscher",
+   "lat": 28.50472,
+   "lon": 84.48861,
+   "z": 4250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Zwischenlager am Fuß des Pfeilers",
+   "lat": 28.50556,
+   "lon": 84.52333,
+   "z": 4700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 oben auf dem Pfeiler",
+   "lat": 28.51389,
+   "lon": 84.52694,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2",
+   "lat": 28.53,
+   "lon": 84.53694,
+   "z": 5850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 am Fuß der Südwestwand",
+   "lat": 28.53778,
+   "lon": 84.55,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 am Rand des Plateaus",
+   "lat": 28.54444,
+   "lon": 84.55694,
+   "z": 7400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter dem letzten Serac",
+   "lat": 28.525,
+   "lon": 84.53,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/manaslu-southwest-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Erstes Lager in der Wand",
+   "lat": 28.53361,
+   "lon": 84.54611,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/manaslu-southwest-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak in der Wand",
+   "lat": 28.53944,
+   "lon": 84.55472,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/manaslu-southwest-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Zeltplattform in der Wand",
+   "lat": 28.54444,
+   "lon": 84.55694,
+   "z": 7400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/manaslu-southwest-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Punggyengletscher",
+   "lat": 28.53583,
+   "lon": 84.61667,
+   "z": 4250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager am Punggyengletscher",
+   "lat": 28.52944,
+   "lon": 84.59972,
+   "z": 4850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 am Fuß der Rinne",
+   "lat": 28.52556,
+   "lon": 84.58083,
+   "z": 5650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zum Ngadi Chuli (Lager 2)",
+   "lat": 28.52611,
+   "lon": 84.56611,
+   "z": 6750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager bei 7.350 m am Südgrat",
+   "lat": 28.54083,
+   "lon": 84.55972,
+   "z": 7350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Südostwand",
+   "lat": 28.54611,
+   "lon": 84.56111,
+   "z": 7700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 der Ukrainer",
+   "lat": 28.538,
+   "lon": 84.595,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 der Ukrainer",
+   "lat": 28.542,
+   "lon": 84.588,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 in Schneehöhlen am Ostgrat",
+   "lat": 28.555,
+   "lon": 84.5775,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 am Ostgrat",
+   "lat": 28.55528,
+   "lon": 84.57333,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5 der Ukrainer",
+   "lat": 28.55389,
+   "lon": 84.56778,
+   "z": 7250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Zelt auf dem Plateau nördlich des Ostgipfels",
+   "lat": 28.55389,
+   "lon": 84.56583,
+   "z": 7500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak bei 6.300 m",
+   "lat": 28.56944,
+   "lon": 84.56667,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-manaslu-northeast-face-2/"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak bei 7.300 m",
+   "lat": 28.55889,
+   "lon": 84.56361,
+   "z": 7300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-manaslu-northeast-face-2/"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak bei 8.000 m",
+   "lat": 28.55194,
+   "lon": 84.55917,
+   "z": 8000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-manaslu-northeast-face-2/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MANASLU_NORTHEAST_FACE_JAPANESE_NORMAL_ROUTE",
+   "name": "Nordostseite, Normalweg der Japaner (1956)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Toshio Imanishi und Gyalzen Norbu am 9. Mai 1956 (Expedition Maki Yuko)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; mit Sauerstoff",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1956 am Ende des Manaslugletschers",
+     "lat": 28.575,
+     "lon": 84.615,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Manaslugletscher",
+     "lat": 28.58667,
+     "lon": 84.60333,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Naike-Col (Lager 2)",
+     "lat": 28.59111,
+     "lon": 84.57556,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 unter dem Nordcol",
+     "lat": 28.57028,
+     "lon": 84.56083,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5",
+     "lat": 28.56083,
+     "lon": 84.56333,
+     "z": 7160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 auf dem Gipfelplateau",
+     "lat": 28.555,
+     "lon": 84.56222,
+     "z": 7800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Manaslu",
+     "lat": 28.55,
+     "lon": 84.55972,
+     "z": 8163,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zu Lager 1",
+     "von_z": 3840,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Gletscher zum Naike-Col",
+     "von_z": 4800,
+     "bis_z": 5590,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Seracs zwischen Lager 3 und 4, nachmittags gesperrt",
+     "von_z": 5590,
+     "bis_z": 6550,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Steilhang unter dem Nordcol",
+     "von_z": 6550,
+     "bis_z": 7160,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Snow Apron zum Plateau, Pulverschnee und Blankeis",
+     "von_z": 7160,
+     "bis_z": 7800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Plateau, Felsrippe und Gipfelgrat mit Wechte",
+     "von_z": 7800,
+     "bis_z": 8163,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/",
+    "https://en.wikipedia.org/wiki/Manaslu"
+   ],
+   "offen": "Lagerhöhen aus den Fußangaben umgerechnet. Grade geschätzt.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MANASLU_NORTHWEST_FACE_WEST_ROUTE",
+   "name": "Westwand und Westgrat (Japaner 1971)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "erstbegeher": "Kazuharu Kohara und Motoyoshi Tanaka am 17. Mai 1971 (Leitung Akira Takahashi)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5 A2, Stellen 6; 13 km Seil beschafft",
+   "grad_uiaa": "VI, A2, Eis bis 90 Grad",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bimthang",
+     "lat": 28.62222,
+     "lon": 84.47528,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 über dem Eisbruch",
+     "lat": 28.595,
+     "lon": 84.5,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem breiten Schneefeld",
+     "lat": 28.57444,
+     "lon": 84.52278,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf der mittleren Stufe des Westgrats",
+     "lat": 28.56722,
+     "lon": 84.53639,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kasa-iwa (Schirmfelsen)",
+     "lat": 28.56472,
+     "lon": 84.54222,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 über dem Schirmfelsen",
+     "lat": 28.56306,
+     "lon": 84.54278,
+     "z": 7100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 auf dem Plateau",
+     "lat": 28.55083,
+     "lon": 84.54861,
+     "z": 7360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Manaslu",
+     "lat": 28.55,
+     "lon": 84.55972,
+     "z": 8163,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch mit vielen Spalten",
+     "von_z": 3500,
+     "bis_z": 4500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+    },
+    {
+     "name": "Breites Schneefeld",
+     "von_z": 4500,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+    },
+    {
+     "name": "Aufstieg auf den Westgrat",
+     "von_z": 5500,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+    },
+    {
+     "name": "Kasa-iwa, 250 m Felsstufe, 5 und A2, Stellen 6, mit Bohrhaken und Strickleiter",
+     "von_z": 6500,
+     "bis_z": 6900,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+    },
+    {
+     "name": "60 Grad Blankeis, Hängegletscher und Eisrinne zum Plateau",
+     "von_z": 6900,
+     "bis_z": 7360,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+    },
+    {
+     "name": "Gipfelplateau, 2,5 km",
+     "von_z": 7360,
+     "bis_z": 8163,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/",
+    "https://publications.americanalpineclub.org/articles/12197202600/Manaslu-from-the-West",
+    "https://publications.americanalpineclub.org/articles/12198206900"
+   ],
+   "offen": "Die Liste spricht von der Nordwestwand, die Japaner nennen es Westwand, andere Nordwestsporn.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://www.himalayanclub.org/hj/31/12/manaslu-west-wall-1971/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MANASLU_SOUTH_SOUTHWEST_FACE_TYROLEAN_ROUTE",
+   "name": "Südwestwand, Tiroler Route (1972)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Reinhold Messner am 25. April 1972 (Expedition Wolfgang Nairz)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fels bis VI, Fixseile",
+   "grad_uiaa": "VI, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Thulagigletscher",
+     "lat": 28.50472,
+     "lon": 84.48861,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenlager am Fuß des Pfeilers",
+     "lat": 28.50556,
+     "lon": 84.52333,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 oben auf dem Pfeiler",
+     "lat": 28.51389,
+     "lon": 84.52694,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 28.53,
+     "lon": 84.53694,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Fuß der Südwestwand",
+     "lat": 28.53778,
+     "lon": 84.55,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Rand des Plateaus",
+     "lat": 28.54444,
+     "lon": 84.55694,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Manaslu",
+     "lat": 28.55,
+     "lon": 84.55972,
+     "z": 8163,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Fuß des Pfeilers",
+     "von_z": 4250,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+    },
+    {
+     "name": "600 m Felspfeiler, teils überhängend, Kletterei bis VI mit Fixseilen und Lastenaufzug",
+     "von_z": 4700,
+     "bis_z": 5300,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+    },
+    {
+     "name": "Grat und Hang",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+    },
+    {
+     "name": "Becken unter der Südwestwand",
+     "von_z": 5850,
+     "bis_z": 6600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+    },
+    {
+     "name": "Steile Schneerinne links unter dem Gipfel",
+     "von_z": 6600,
+     "bis_z": 7400,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+    },
+    {
+     "name": "Plateau zum Gipfel",
+     "von_z": 7400,
+     "bis_z": 8163,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1987_files/AJ%201987%20100-103%20Oelz%20Messner.pdf",
+    "https://publications.americanalpineclub.org/articles/12197348402"
+   ],
+   "offen": "Auch Südwand genannt. Die Wand ist laut Bericht ohne den Pfeiler nicht erreichbar.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Manaslu%201972.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MANASLU_SOUTH_RIDGE_POLISH_ROUTE",
+   "name": "Südgrat und Südostwand (Polen 1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Aleksander Lwow und Krzysztof Wielicki am 20. Oktober 1984 (Leitung Janusz Kulis)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Punggyengletscher",
+     "lat": 28.53583,
+     "lon": 84.61667,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Punggyengletscher",
+     "lat": 28.52944,
+     "lon": 84.59972,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Fuß der Rinne",
+     "lat": 28.52556,
+     "lon": 84.58083,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Ngadi Chuli (Lager 2)",
+     "lat": 28.52611,
+     "lon": 84.56611,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager bei 7.350 m am Südgrat",
+     "lat": 28.54083,
+     "lon": 84.55972,
+     "z": 7350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostwand",
+     "lat": 28.54611,
+     "lon": 84.56111,
+     "z": 7700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Manaslu",
+     "lat": 28.55,
+     "lon": 84.55972,
+     "z": 8163,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4250,
+     "bis_z": 4850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+    },
+    {
+     "name": "Gletscher zum Fuß der Rinne",
+     "von_z": 4850,
+     "bis_z": 5650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+    },
+    {
+     "name": "Vereiste, lawinengefährdete Rinne, rund 1.100 Höhenmeter, nur nachts",
+     "von_z": 5650,
+     "bis_z": 6750,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+    },
+    {
+     "name": "Südgrat bis zu den Seracs",
+     "von_z": 6750,
+     "bis_z": 7350,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+    },
+    {
+     "name": "Ausweichen in die Südostwand",
+     "von_z": 7350,
+     "bis_z": 7700,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+    },
+    {
+     "name": "Zurück zum Südgrat und zum Gipfel",
+     "von_z": 7700,
+     "bis_z": 8163,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf",
+    "https://himalayan-database.climbing-history.org/expedition/MANA84301/1984"
+   ],
+   "offen": "Laut Himalayan Database verlief der Weg nur kurz am Südgrat und meist in der Südostwand.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ATTEMPT_MANASLU_1953_039",
+   "name": "Versuch 1953 auf der Nordostseite",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1953,
+   "erstbegeher": "Japaner unter Yukio Mita, drei Mann bis rund 7.750 m",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1956 am Ende des Manaslugletschers",
+     "lat": 28.575,
+     "lon": 84.615,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Manaslugletscher",
+     "lat": 28.58667,
+     "lon": 84.60333,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Naike-Col (Lager 2)",
+     "lat": 28.59111,
+     "lon": 84.57556,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 unter dem Nordcol",
+     "lat": 28.57028,
+     "lon": 84.56083,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5",
+     "lat": 28.56083,
+     "lon": 84.56333,
+     "z": 7160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 auf dem Gipfelplateau",
+     "lat": 28.555,
+     "lon": 84.56222,
+     "z": 7800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zu Lager 1",
+     "von_z": 3840,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Gletscher zum Naike-Col",
+     "von_z": 4800,
+     "bis_z": 5590,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Seracs zwischen Lager 3 und 4, nachmittags gesperrt",
+     "von_z": 5590,
+     "bis_z": 6550,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Steilhang unter dem Nordcol",
+     "von_z": 6550,
+     "bis_z": 7160,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Weg zum Plateaurand, Umkehr bei rund 7.750 m",
+     "von_z": 7160,
+     "bis_z": 7800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Manaslu"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Manaslu",
+    "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/",
+    "https://www.summitpost.org/manaslu/150687"
+   ],
+   "offen": "Der genaue Weg 1953 lief über den Nordcol, hier vereinfacht auf den Normalweg gelegt. Umkehr laut Bericht bei 7.750 m.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://en.wikipedia.org/wiki/Manaslu"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ATTEMPT_MANASLU_1954_040",
+   "name": "1954: Anmarsch abgebrochen",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1954,
+   "erstbegeher": "Japanische Expedition, Widerstand in Sama",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht geklettert",
+   "grad_uiaa": "keiner",
+   "wert_fels": 0,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Sama (Samagaon)",
+     "lat": 28.59,
+     "lon": 84.635,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager 1956 am Ende des Manaslugletschers",
+     "lat": 28.575,
+     "lon": 84.615,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Manaslugletscher",
+     "lat": 28.58667,
+     "lon": 84.60333,
+     "z": 4800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg von Sama zum Basislager",
+     "von_z": 3500,
+     "bis_z": 3840,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Geplanter Anmarsch zum Gletscher",
+     "von_z": 3840,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Manaslu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Manaslu",
+    "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+   ],
+   "offen": "Die Gruppe kam laut Bericht wegen Feindseligkeit im Dorf nicht an den Berg. Die Linie zeigt nur den geplanten Zugang.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://en.wikipedia.org/wiki/Manaslu",
+    "Abruf https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MANASLU_NORTHEAST_FACE_DIRECT_POLISH_PROJECT_1980",
+   "name": "Polnischer Versuch 1980 (in der Liste als direkte Nordostwand)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": "Polnische Expedition unter Janusz Ferenski, bis rund 6.300 m",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Punggyengletscher",
+     "lat": 28.53583,
+     "lon": 84.61667,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Punggyengletscher",
+     "lat": 28.52944,
+     "lon": 84.59972,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Fuß der Rinne",
+     "lat": 28.52556,
+     "lon": 84.58083,
+     "z": 5650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher auf der Punggyenseite",
+     "von_z": 4250,
+     "bis_z": 4850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+    },
+    {
+     "name": "Gletscher zum Fuß der Rinne",
+     "von_z": 4850,
+     "bis_z": 5650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf",
+    "https://himalayan-database.climbing-history.org/expedition/MANA80102/1980"
+   ],
+   "offen": "Eine direkte Nordostwand 1980 ist nicht belegt. Belegt ist ein polnischer Versuch 1980 auf der Punggyenseite am Südgrat.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Manaslu%201984.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MANASLU_WESTWAND_1981",
+   "name": "Westwand (Franzosen 1981)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "Pierre Béghin und Bernard Muller am 7. Oktober 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis und Mixed über 70 Grad",
+   "grad_uiaa": "V, Eis bis 80 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Westwand",
+     "lat": 28.56,
+     "lon": 84.485,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter dem Felsturm",
+     "lat": 28.55639,
+     "lon": 84.52139,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf der Nebenrippe",
+     "lat": 28.55028,
+     "lon": 84.53889,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf dem Plateau",
+     "lat": 28.55083,
+     "lon": 84.55111,
+     "z": 7500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Manaslu",
+     "lat": 28.55,
+     "lon": 84.55972,
+     "z": 8163,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsriegel und lawinengefegter Schnee",
+     "von_z": 3660,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198206900"
+    },
+    {
+     "name": "Fast senkrechte Verschneidung mit Steinschlag, Platten mit dünnem Eis, Stufen über 70 Grad",
+     "von_z": 5700,
+     "bis_z": 6700,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198206900"
+    },
+    {
+     "name": "Steile Rinne und Seracgürtel zum Plateau",
+     "von_z": 6700,
+     "bis_z": 7500,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198206900"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 7500,
+     "bis_z": 8163,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198206900"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198206900",
+    "https://himalayan-database.climbing-history.org/expedition/MANA81301/1981"
+   ],
+   "offen": "Fels- und Eisgrade aus der Beschreibung geschätzt.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://publications.americanalpineclub.org/articles/12198206900"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MANASLU_NORDOSTWAND_1986",
+   "name": "Nordostwand im Alpinstil (Polen 1986)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Jerzy Kukuczka und Artur Hajzer am 10. November 1986",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "schwere Mixedstellen, kein Grad",
+   "grad_uiaa": "IV, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1956 am Ende des Manaslugletschers",
+     "lat": 28.575,
+     "lon": 84.615,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Manaslugletscher",
+     "lat": 28.58667,
+     "lon": 84.60333,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak bei 6.300 m",
+     "lat": 28.56944,
+     "lon": 84.56667,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak bei 7.300 m",
+     "lat": 28.55889,
+     "lon": 84.56361,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak bei 8.000 m",
+     "lat": 28.55194,
+     "lon": 84.55917,
+     "z": 8000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Manaslu",
+     "lat": 28.55,
+     "lon": 84.55972,
+     "z": 8163,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3840,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-manaslu-northeast-face-2/"
+    },
+    {
+     "name": "Gletscher und erste Wandstufe",
+     "von_z": 4800,
+     "bis_z": 6300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-manaslu-northeast-face-2/"
+    },
+    {
+     "name": "Nordostwand",
+     "von_z": 6300,
+     "bis_z": 7300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-manaslu-northeast-face-2/"
+    },
+    {
+     "name": "Mehrere schwere Mixed-Seillängen zwischen 7.300 und 7.500 m, dann Plateau",
+     "von_z": 7300,
+     "bis_z": 8000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-manaslu-northeast-face-2/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 8000,
+     "bis_z": 8163,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-manaslu-northeast-face-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-nepal-manaslu-northeast-face-2/",
+    "https://en.wikipedia.org/wiki/Manaslu"
+   ],
+   "offen": "Vorher kletterten sie am Ostgrat und auf den Ostgipfel. Die Quellen beschreiben die neue Linie verschieden.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-nepal-manaslu-northeast-face-2/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MANASLU_SUEDOSTGRAT_2001",
+   "name": "Südostsporn und Ostgrat (Ukraine 2001)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Terzyul, Leontiev und Kovalev am 22. Mai 2001 (Leitung laut Database Mstislav Gorbenko)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Punggyengletscher",
+     "lat": 28.53583,
+     "lon": 84.61667,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Punggyengletscher",
+     "lat": 28.52944,
+     "lon": 84.59972,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 der Ukrainer",
+     "lat": 28.538,
+     "lon": 84.595,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 der Ukrainer",
+     "lat": 28.542,
+     "lon": 84.588,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 in Schneehöhlen am Ostgrat",
+     "lat": 28.555,
+     "lon": 84.5775,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Ostgrat",
+     "lat": 28.55528,
+     "lon": 84.57333,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 der Ukrainer",
+     "lat": 28.55389,
+     "lon": 84.56778,
+     "z": 7250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zelt auf dem Plateau nördlich des Ostgipfels",
+     "lat": 28.55389,
+     "lon": 84.56583,
+     "z": 7500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Manaslu",
+     "lat": 28.55,
+     "lon": 84.55972,
+     "z": 8163,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher auf der Punggyenseite",
+     "von_z": 4250,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+    },
+    {
+     "name": "Südostsporn zum Ostgrat",
+     "von_z": 5500,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6400,
+     "bis_z": 7250,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+    },
+    {
+     "name": "Querung nördlich am Ostgipfel zum Plateau",
+     "von_z": 7250,
+     "bis_z": 7500,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+    },
+    {
+     "name": "Plateau zum Gipfel",
+     "von_z": 7500,
+     "bis_z": 8163,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf",
+    "https://himalayan-database.climbing-history.org/expedition/MANA01103/2001",
+    "https://en.wikipedia.org/wiki/Manaslu"
+   ],
+   "offen": "Abstieg über den Normalweg. Die Quellen nennen verschiedene Leiter.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Manaslu%202001.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MANASLU_SUEDWESTWAND_2025",
+   "name": "Südwestwand, neue russische Linie (2025)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2025,
+   "erstbegeher": "Andrei Wassiljew, Sergei Kondraschkin, Witali Schipilow, Kirill Eizeman und Natalia Beljankina am 22. Oktober 2025",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "30 bis 60 Grad, Mixed",
+   "grad_uiaa": "IV, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Thulagigletscher",
+     "lat": 28.50472,
+     "lon": 84.48861,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem letzten Serac",
+     "lat": 28.525,
+     "lon": 84.53,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Lager in der Wand",
+     "lat": 28.53361,
+     "lon": 84.54611,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in der Wand",
+     "lat": 28.53944,
+     "lon": 84.55472,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeltplattform in der Wand",
+     "lat": 28.54444,
+     "lon": 84.55694,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Manaslu",
+     "lat": 28.55,
+     "lon": 84.55972,
+     "z": 8163,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum letzten Serac",
+     "von_z": 4250,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/manaslu-southwest-face/"
+    },
+    {
+     "name": "Schneehänge 30 bis 55 Grad",
+     "von_z": 5300,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/manaslu-southwest-face/"
+    },
+    {
+     "name": "Wand mit 60 Grad Schnee",
+     "von_z": 6300,
+     "bis_z": 7400,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/manaslu-southwest-face/"
+    },
+    {
+     "name": "Mixedstellen zwischen 7.500 und 7.700 m, dann Plateau",
+     "von_z": 7400,
+     "bis_z": 8163,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/manaslu-southwest-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/manaslu-southwest-face/",
+    "https://publications.americanalpineclub.org/articles/13201217405"
+   ],
+   "offen": "Abstieg über die Tiroler Route. Der zweite Bericht ließ sich nur im Suchergebnis lesen.",
+   "gesucht": [
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://explorersweb.com/manaslu-southwest-face/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MANASLU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordostseite (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Toshio Imanishi und Gyalzen Norbu am 9. Mai 1956 (Expedition Maki Yuko)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; mit Sauerstoff",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1956 am Ende des Manaslugletschers",
+     "lat": 28.575,
+     "lon": 84.615,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Manaslugletscher",
+     "lat": 28.58667,
+     "lon": 84.60333,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Naike-Col (Lager 2)",
+     "lat": 28.59111,
+     "lon": 84.57556,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 unter dem Nordcol",
+     "lat": 28.57028,
+     "lon": 84.56083,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5",
+     "lat": 28.56083,
+     "lon": 84.56333,
+     "z": 7160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 auf dem Gipfelplateau",
+     "lat": 28.555,
+     "lon": 84.56222,
+     "z": 7800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Manaslu",
+     "lat": 28.55,
+     "lon": 84.55972,
+     "z": 8163,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zu Lager 1",
+     "von_z": 3840,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Gletscher zum Naike-Col",
+     "von_z": 4800,
+     "bis_z": 5590,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Seracs zwischen Lager 3 und 4, nachmittags gesperrt",
+     "von_z": 5590,
+     "bis_z": 6550,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Steilhang unter dem Nordcol",
+     "von_z": 6550,
+     "bis_z": 7160,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Snow Apron zum Plateau, Pulverschnee und Blankeis",
+     "von_z": 7160,
+     "bis_z": 7800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Plateau, Felsrippe und Gipfelgrat mit Wechte",
+     "von_z": 7800,
+     "bis_z": 8163,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/",
+    "https://en.wikipedia.org/wiki/Manaslu"
+   ],
+   "offen": "Laut Wikipedia der leichteste Weg.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MANASLU_NORTHEAST_FACE_JAPANESE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MANASLU_ABSTIEG",
+   "name": "Abstieg: Nordostseite (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Toshio Imanishi und Gyalzen Norbu am 9. Mai 1956 (Expedition Maki Yuko)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; mit Sauerstoff",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1956 am Ende des Manaslugletschers",
+     "lat": 28.575,
+     "lon": 84.615,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Manaslugletscher",
+     "lat": 28.58667,
+     "lon": 84.60333,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Naike-Col (Lager 2)",
+     "lat": 28.59111,
+     "lon": 84.57556,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 unter dem Nordcol",
+     "lat": 28.57028,
+     "lon": 84.56083,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5",
+     "lat": 28.56083,
+     "lon": 84.56333,
+     "z": 7160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 auf dem Gipfelplateau",
+     "lat": 28.555,
+     "lon": 84.56222,
+     "z": 7800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Manaslu",
+     "lat": 28.55,
+     "lon": 84.55972,
+     "z": 8163,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zu Lager 1",
+     "von_z": 3840,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Gletscher zum Naike-Col",
+     "von_z": 4800,
+     "bis_z": 5590,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Seracs zwischen Lager 3 und 4, nachmittags gesperrt",
+     "von_z": 5590,
+     "bis_z": 6550,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Steilhang unter dem Nordcol",
+     "von_z": 6550,
+     "bis_z": 7160,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Snow Apron zum Plateau, Pulverschnee und Blankeis",
+     "von_z": 7160,
+     "bis_z": 7800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    },
+    {
+     "name": "Plateau, Felsrippe und Gipfelgrat mit Wechte",
+     "von_z": 7800,
+     "bis_z": 8163,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/",
+    "https://en.wikipedia.org/wiki/Manaslu"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg.",
+   "gesucht": [
+    "Manaslu climbing routes history Japanese 1971 west spur, French 1981 west face, Kukuczka 1986 northeast face, Yugoslav 1984 south face",
+    "Manaslu 1972 Messner south face Tyrolean expedition camps altitude butterfly valley route",
+    "Manaslu 1984 Yugoslav south face Bozic Groselj route; 1984 Polish south ridge Wielicki Lwow southeast face Kurtyka",
+    "Manaslu 2001 Ukrainian southeast face Gorbenko new route; Manaslu 1980 Polish northeast face attempt Himalayan Database",
+    "Abruf https://www.himalayanclub.org/hj/20/2/the-ascent-of-manaslu/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MANASLU_NORTHEAST_FACE_JAPANESE_NORMAL_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur die Gipfel haben feste Koordinaten. Baujahre gibt es nicht, es sind Lagerplätze.",
+ "bemerkung_fehlend": "Fehlt: Lagerhöhen mehrerer neuer Wege. Ältere Gipfelerfolge endeten zum Teil auf dem Vorgipfel, das ist hier nicht getrennt. Ein Bericht zur Südostroute 2001 ließ sich nicht öffnen."
+}

@@ -1,0 +1,755 @@
+{
+ "ziel": "OBJ_HIMALAYA_MANASLU_HIMAL_BAUDHA",
+ "name": "Baudha",
+ "hoehe": 6672,
+ "lat": 28.37446,
+ "lon": 84.6776,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Fels unter Eis, Gestein nicht genannt",
+   "fest": "normal",
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Baudha",
+   "lat": 28.37446,
+   "lon": 84.6776,
+   "z": 6672,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/BAUD"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1970",
+   "lat": 28.39,
+   "lon": 84.73,
+   "z": 3800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 (Lage geschätzt)",
+   "lat": 28.38417,
+   "lon": 84.70417,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 (Lage geschätzt)",
+   "lat": 28.37833,
+   "lon": 84.6975,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3",
+   "lat": 28.375,
+   "lon": 84.68556,
+   "z": 6150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager unter dem Südostgrat",
+   "lat": 28.34639,
+   "lon": 84.73083,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/BAUD/route/SE%20Ridge"
+  },
+  {
+   "art": "markant",
+   "name": "Südostgrat, unterer Teil",
+   "lat": 28.35556,
+   "lon": 84.70056,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/BAUD/route/SE%20Ridge"
+  },
+  {
+   "art": "markant",
+   "name": "Südostgrat, oberer Teil",
+   "lat": 28.36528,
+   "lon": 84.68667,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/BAUD/route/SE%20Ridge"
+  },
+  {
+   "art": "lager",
+   "name": "Zugang unter der Westwand",
+   "lat": 28.37556,
+   "lon": 84.64861,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/BAUD"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westwand",
+   "lat": 28.37583,
+   "lon": 84.65583,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/BAUD"
+  },
+  {
+   "art": "markant",
+   "name": "Westwand",
+   "lat": 28.37528,
+   "lon": 84.67083,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/BAUD"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_BAUDHA_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Ostwand, erste Besteigung (1970; in der Liste als Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Yoshiyuki Kobayashi und Kiyoyasu Shibata am 2. Mai 1970 (Keio-Universität, Leitung Yasuhiko Iso)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad, ohne Fixseile",
+   "grad_uiaa": "III, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1970",
+     "lat": 28.39,
+     "lon": 84.73,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (Lage geschätzt)",
+     "lat": 28.38417,
+     "lon": 84.70417,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (Lage geschätzt)",
+     "lat": 28.37833,
+     "lon": 84.6975,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 28.375,
+     "lon": 84.68556,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Baudha",
+     "lat": 28.37446,
+     "lon": 84.6776,
+     "z": 6672,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang von Osten",
+     "von_z": 3800,
+     "bis_z": 4600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    },
+    {
+     "name": "Ostwand",
+     "von_z": 5300,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6150,
+     "bis_z": 6672,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970",
+    "https://himalayan-database.climbing-history.org/peak/BAUD",
+    "https://www.himalayanclub.org/hj/30/38/expedition-notes/"
+   ],
+   "offen": "Die Himalayan Database nennt für 1970 die Ostwand. Beim Versuch stürzte die Gruppe am 23. April, ein Mann starb.",
+   "gesucht": [
+    "Ngadi Chuli Peak 29 first ascent 1979 Japanese route 1970 Watanabe claim; Baudha Himal first ascent 1970 route",
+    "Baudha Peak 6672 first ascent 1970 Keio University Japanese route ridge camps",
+    "Baudha Peak 1971 southeast ridge Japanese Nakai first ascent southeast ridge camps",
+    "Baudha Himal west face climb 1965",
+    "Bauddha Peak Nepal west face expedition Dordi Khola attempt history",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BAUDHA_SUEDOSTGRAT_1971",
+   "name": "Südostgrat (Japaner 1971)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Expedition Y. Nakai, Gipfel am 12. und 13. April 1971",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "III, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter dem Südostgrat",
+     "lat": 28.34639,
+     "lon": 84.73083,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, unterer Teil",
+     "lat": 28.35556,
+     "lon": 84.70056,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, oberer Teil",
+     "lat": 28.36528,
+     "lon": 84.68667,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Baudha",
+     "lat": 28.37446,
+     "lon": 84.6776,
+     "z": 6672,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Südostgrat",
+     "von_z": 4000,
+     "bis_z": 5200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/BAUD/route/SE%20Ridge"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%20245-249%20Lawford%20Asia.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5900,
+     "bis_z": 6672,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%20245-249%20Lawford%20Asia.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/BAUD/route/SE%20Ridge",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%20245-249%20Lawford%20Asia.pdf",
+    "https://himalayan-database.climbing-history.org/expedition/BAUD75101/1975"
+   ],
+   "offen": "Linie geschätzt. 1975 wollte eine Gruppe denselben Grat gehen, fand zu viel Schnee und wich in die Ostwand aus.",
+   "gesucht": [
+    "Ngadi Chuli Peak 29 first ascent 1979 Japanese route 1970 Watanabe claim; Baudha Himal first ascent 1970 route",
+    "Baudha Peak 6672 first ascent 1970 Keio University Japanese route ridge camps",
+    "Baudha Peak 1971 southeast ridge Japanese Nakai first ascent southeast ridge camps",
+    "Baudha Himal west face climb 1965",
+    "Bauddha Peak Nepal west face expedition Dordi Khola attempt history",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/BAUD75101/1975"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BAUDHA_WEST_FACE",
+   "name": "Westwand (keine Begehung bekannt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "niemand bekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keiner",
+   "grad_uiaa": "Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Zugang unter der Westwand",
+     "lat": 28.37556,
+     "lon": 84.64861,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 28.37583,
+     "lon": 84.65583,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand",
+     "lat": 28.37528,
+     "lon": 84.67083,
+     "z": 5900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 4600,
+     "bis_z": 5200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/BAUD"
+    },
+    {
+     "name": "Westwand",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/BAUD"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/BAUD",
+    "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+   ],
+   "offen": "Die Liste nennt eine Begehung von 1965. Vor 1970 gab es laut Database keine Besteigung, eine Westwandlinie ist nirgends belegt. Reine Schätzung.",
+   "gesucht": [
+    "Ngadi Chuli Peak 29 first ascent 1979 Japanese route 1970 Watanabe claim; Baudha Himal first ascent 1970 route",
+    "Baudha Peak 6672 first ascent 1970 Keio University Japanese route ridge camps",
+    "Baudha Peak 1971 southeast ridge Japanese Nakai first ascent southeast ridge camps",
+    "Baudha Himal west face climb 1965",
+    "Bauddha Peak Nepal west face expedition Dordi Khola attempt history",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_BAUDHA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Ostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Yoshiyuki Kobayashi und Kiyoyasu Shibata am 2. Mai 1970 (Keio-Universität, Leitung Yasuhiko Iso)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad, ohne Fixseile",
+   "grad_uiaa": "III, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1970",
+     "lat": 28.39,
+     "lon": 84.73,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (Lage geschätzt)",
+     "lat": 28.38417,
+     "lon": 84.70417,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (Lage geschätzt)",
+     "lat": 28.37833,
+     "lon": 84.6975,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 28.375,
+     "lon": 84.68556,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Baudha",
+     "lat": 28.37446,
+     "lon": 84.6776,
+     "z": 6672,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang von Osten",
+     "von_z": 3800,
+     "bis_z": 4600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    },
+    {
+     "name": "Ostwand",
+     "von_z": 5300,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6150,
+     "bis_z": 6672,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970",
+    "https://himalayan-database.climbing-history.org/peak/BAUD",
+    "https://www.himalayanclub.org/hj/30/38/expedition-notes/"
+   ],
+   "offen": "Weg der ersten Besteigung, auch 1975 genutzt. Dass er der leichteste ist, ist eine Einschätzung.",
+   "gesucht": [
+    "Ngadi Chuli Peak 29 first ascent 1979 Japanese route 1970 Watanabe claim; Baudha Himal first ascent 1970 route",
+    "Baudha Peak 6672 first ascent 1970 Keio University Japanese route ridge camps",
+    "Baudha Peak 1971 southeast ridge Japanese Nakai first ascent southeast ridge camps",
+    "Baudha Himal west face climb 1965",
+    "Bauddha Peak Nepal west face expedition Dordi Khola attempt history",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_BAUDHA_SOUTH_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_BAUDHA_ABSTIEG",
+   "name": "Abstieg: Ostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Yoshiyuki Kobayashi und Kiyoyasu Shibata am 2. Mai 1970 (Keio-Universität, Leitung Yasuhiko Iso)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad, ohne Fixseile",
+   "grad_uiaa": "III, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1970",
+     "lat": 28.39,
+     "lon": 84.73,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (Lage geschätzt)",
+     "lat": 28.38417,
+     "lon": 84.70417,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (Lage geschätzt)",
+     "lat": 28.37833,
+     "lon": 84.6975,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 28.375,
+     "lon": 84.68556,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Baudha",
+     "lat": 28.37446,
+     "lon": 84.6776,
+     "z": 6672,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang von Osten",
+     "von_z": 3800,
+     "bis_z": 4600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    },
+    {
+     "name": "Ostwand",
+     "von_z": 5300,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6150,
+     "bis_z": 6672,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970",
+    "https://himalayan-database.climbing-history.org/peak/BAUD",
+    "https://www.himalayanclub.org/hj/30/38/expedition-notes/"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg.",
+   "gesucht": [
+    "Ngadi Chuli Peak 29 first ascent 1979 Japanese route 1970 Watanabe claim; Baudha Himal first ascent 1970 route",
+    "Baudha Peak 6672 first ascent 1970 Keio University Japanese route ridge camps",
+    "Baudha Peak 1971 southeast ridge Japanese Nakai first ascent southeast ridge camps",
+    "Baudha Himal west face climb 1965",
+    "Bauddha Peak Nepal west face expedition Dordi Khola attempt history",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_BAUDHA_SOUTH_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur die Gipfel haben feste Koordinaten. Baujahre gibt es nicht, es sind Lagerplätze.",
+ "bemerkung_fehlend": "Fehlt: Lagerhöhen außer Basislager und Lager 3 von 1970. Für die Westwand gibt es keinen Beleg."
+}

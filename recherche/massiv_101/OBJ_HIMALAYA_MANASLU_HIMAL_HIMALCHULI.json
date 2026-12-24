@@ -1,0 +1,1609 @@
+{
+ "ziel": "OBJ_HIMALAYA_MANASLU_HIMAL_HIMALCHULI",
+ "name": "Himalchuli",
+ "hoehe": 7893,
+ "lat": 28.43611,
+ "lon": 84.63944,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Felsstufe und Eiswand, Gestein nicht genannt",
+   "fest": "normal",
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Himalchuli",
+   "lat": 28.43611,
+   "lon": 84.63944,
+   "z": 7893,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Himalchuli"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1960 am Südwestgrat",
+   "lat": 28.38556,
+   "lon": 84.59583,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 (1960)",
+   "lat": 28.41028,
+   "lon": 84.60861,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 (1960)",
+   "lat": 28.41833,
+   "lon": 84.61167,
+   "z": 5770,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 (1960)",
+   "lat": 28.42472,
+   "lon": 84.61667,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 (1960)",
+   "lat": 28.42583,
+   "lon": 84.62056,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5 westlich am Westgipfel",
+   "lat": 28.43056,
+   "lon": 84.62556,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen West- und Hauptgipfel",
+   "lat": 28.43556,
+   "lon": 84.63139,
+   "z": 7300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1978 unter der Südwand",
+   "lat": 28.37389,
+   "lon": 84.63972,
+   "z": 3870,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 (1978)",
+   "lat": 28.39306,
+   "lon": 84.64333,
+   "z": 4950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 (1978)",
+   "lat": 28.40944,
+   "lon": 84.63917,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 (1978)",
+   "lat": 28.42167,
+   "lon": 84.63472,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager auf der Nordostseite",
+   "lat": 28.48111,
+   "lon": 84.67722,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 (1959) am Nordostgrat",
+   "lat": 28.44833,
+   "lon": 84.67,
+   "z": 5790,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+  },
+  {
+   "art": "markant",
+   "name": "Umkehrpunkt 1959 am Nordostgrat",
+   "lat": 28.43861,
+   "lon": 84.64278,
+   "z": 7400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 auf dem Gletscherplateau (2007)",
+   "lat": 28.45833,
+   "lon": 84.65167,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 in der Nordostwand (2007)",
+   "lat": 28.44667,
+   "lon": 84.64333,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+  },
+  {
+   "art": "markant",
+   "name": "Nordwestgrat",
+   "lat": 28.44083,
+   "lon": 84.63778,
+   "z": 7500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager auf der Südostseite",
+   "lat": 28.4,
+   "lon": 84.68,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+  },
+  {
+   "art": "markant",
+   "name": "Südostgrat",
+   "lat": 28.42333,
+   "lon": 84.65167,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+  },
+  {
+   "art": "markant",
+   "name": "Südostwand unter dem Gipfel",
+   "lat": 28.43278,
+   "lon": 84.64278,
+   "z": 7400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_HIMALCHULI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Sichelgrat von Südwesten (1960)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Hisashi Tanabe und Masahiro Harada am 24. Mai 1960 (Keio-Universität, Leitung Jiro Yamada)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; mit Sauerstoff",
+   "grad_uiaa": "III, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1960 am Südwestgrat",
+     "lat": 28.38556,
+     "lon": 84.59583,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1960)",
+     "lat": 28.41028,
+     "lon": 84.60861,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (1960)",
+     "lat": 28.41833,
+     "lon": 84.61167,
+     "z": 5770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1960)",
+     "lat": 28.42472,
+     "lon": 84.61667,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (1960)",
+     "lat": 28.42583,
+     "lon": 84.62056,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 westlich am Westgipfel",
+     "lat": 28.43056,
+     "lon": 84.62556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen West- und Hauptgipfel",
+     "lat": 28.43556,
+     "lon": 84.63139,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Himalchuli",
+     "lat": 28.43611,
+     "lon": 84.63944,
+     "z": 7893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Grat zu Lager 1",
+     "von_z": 4200,
+     "bis_z": 5200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Erste Steilstufe",
+     "von_z": 5200,
+     "bis_z": 5770,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Breiter, mäßig steiler Grat",
+     "von_z": 5770,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Am Westgipfel vorbei in den Sattel",
+     "von_z": 7000,
+     "bis_z": 7300,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Kurze Felswand, Eiswand mit Stufen und Wechtengipfel",
+     "von_z": 7300,
+     "bis_z": 7893,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf",
+    "https://en.wikipedia.org/wiki/Himalchuli",
+    "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+   ],
+   "offen": "Die Liste nennt 1963 und Robert Morel, das ist falsch.",
+   "gesucht": [
+    "Himalchuli first ascent 1960 Japanese Tanabe Harada route camps; later new routes 1978 1984 south ridge",
+    "Himalchuli northeast ridge 1984 ascent; Himalchuli southeast ridge 1985 Korean route",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HIMALCHULI_NORTHEAST_RIDGE",
+   "name": "Nordostgrat, Versuch 1959",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "Japanese Alpine Club unter Junjiro Muraki, bis rund 7.400 m",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "III, Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Nordostseite",
+     "lat": 28.48111,
+     "lon": 84.67722,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (1959) am Nordostgrat",
+     "lat": 28.44833,
+     "lon": 84.67,
+     "z": 5790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 1959 am Nordostgrat",
+     "lat": 28.43861,
+     "lon": 84.64278,
+     "z": 7400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Grataufschwung",
+     "von_z": 4500,
+     "bis_z": 5790,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+    },
+    {
+     "name": "Langer Nordostgrat",
+     "von_z": 5790,
+     "bis_z": 7400,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/forgotten-7000ers-himalchuli/",
+    "https://publications.americanalpineclub.org/articles/12200839100"
+   ],
+   "offen": "Die Liste führt den Grat als Route von 1984. Eine Begehung des Nordostgrats ist nicht belegt, 2007 ging man über Nordostwand und Nordwestgrat.",
+   "gesucht": [
+    "Himalchuli first ascent 1960 Japanese Tanabe Harada route camps; later new routes 1978 1984 south ridge",
+    "Himalchuli northeast ridge 1984 ascent; Himalchuli southeast ridge 1985 Korean route",
+    "Abruf https://explorersweb.com/forgotten-7000ers-himalchuli/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_HIMALCHULI_SOUTHWEST_RIDGE_1984_AMERICAN_ROUTE",
+   "name": "Südwestgrat vollständig (Amerikaner 1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Expedition Mike Yager, Gipfel am 22. Oktober 1984",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "III, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1960 am Südwestgrat",
+     "lat": 28.38556,
+     "lon": 84.59583,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1960)",
+     "lat": 28.41028,
+     "lon": 84.60861,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (1960)",
+     "lat": 28.41833,
+     "lon": 84.61167,
+     "z": 5770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1960)",
+     "lat": 28.42472,
+     "lon": 84.61667,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (1960)",
+     "lat": 28.42583,
+     "lon": 84.62056,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 westlich am Westgipfel",
+     "lat": 28.43056,
+     "lon": 84.62556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen West- und Hauptgipfel",
+     "lat": 28.43556,
+     "lon": 84.63139,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Himalchuli",
+     "lat": 28.43611,
+     "lon": 84.63944,
+     "z": 7893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang zum Südwestgrat",
+     "von_z": 4200,
+     "bis_z": 4950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+    },
+    {
+     "name": "Südwestgrat in ganzer Länge",
+     "von_z": 4950,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+    },
+    {
+     "name": "Grat unter dem Westgipfel",
+     "von_z": 6600,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+    },
+    {
+     "name": "Querung der Südflanke des Westgipfels",
+     "von_z": 7000,
+     "bis_z": 7300,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+    },
+    {
+     "name": "Oberer Teil der japanischen Route",
+     "von_z": 7300,
+     "bis_z": 7893,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200839100",
+    "https://himalayan-database.climbing-history.org/expedition/HIME84301/1984",
+    "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+   ],
+   "offen": "Verlauf im Unterteil wie 1960 gezeichnet. Ein Bericht nennt den 16. September statt den 22. Oktober.",
+   "gesucht": [
+    "Himalchuli first ascent 1960 Japanese Tanabe Harada route camps; later new routes 1978 1984 south ridge",
+    "Himalchuli northeast ridge 1984 ascent; Himalchuli southeast ridge 1985 Korean route",
+    "Abruf https://publications.americanalpineclub.org/articles/12200839100"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HIMALCHULI_SUEDWAND_1978",
+   "name": "Südwand zum Südwestgrat (Japaner 1978)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": "Expedition Yoshio Ogata, Gipfel am 6. Mai 1978",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad, 3.000 m Fixseil",
+   "grad_uiaa": "IV, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1978 unter der Südwand",
+     "lat": 28.37389,
+     "lon": 84.63972,
+     "z": 3870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1978)",
+     "lat": 28.39306,
+     "lon": 84.64333,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (1978)",
+     "lat": 28.40944,
+     "lon": 84.63917,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1978)",
+     "lat": 28.42167,
+     "lon": 84.63472,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 westlich am Westgipfel",
+     "lat": 28.43056,
+     "lon": 84.62556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen West- und Hauptgipfel",
+     "lat": 28.43556,
+     "lon": 84.63139,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Himalchuli",
+     "lat": 28.43611,
+     "lon": 84.63944,
+     "z": 7893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Fuß der Südwand",
+     "von_z": 3870,
+     "bis_z": 4950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Südwand",
+     "von_z": 4950,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/HIME78101/1978"
+    },
+    {
+     "name": "Südwand, insgesamt 3.000 m Fixseil bis 6.500 m",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/HIME78101/1978"
+    },
+    {
+     "name": "Auf den Südwestgrat",
+     "von_z": 6200,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 7000,
+     "bis_z": 7300,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 7300,
+     "bis_z": 7893,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf",
+    "https://himalayan-database.climbing-history.org/expedition/HIME78101/1978"
+   ],
+   "offen": "Grade geschätzt.",
+   "gesucht": [
+    "Himalchuli first ascent 1960 Japanese Tanabe Harada route camps; later new routes 1978 1984 south ridge",
+    "Himalchuli northeast ridge 1984 ascent; Himalchuli southeast ridge 1985 Korean route",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HIMALCHULI_SUEDOSTGRAT_1985",
+   "name": "Südostgrat und Südostwand (1985)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "erstbegeher": "Name in den gelesenen Berichten nicht genannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "III, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Südostseite",
+     "lat": 28.4,
+     "lon": 84.68,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 28.42333,
+     "lon": 84.65167,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostwand unter dem Gipfel",
+     "lat": 28.43278,
+     "lon": 84.64278,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Himalchuli",
+     "lat": 28.43611,
+     "lon": 84.63944,
+     "z": 7893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang von Südosten",
+     "von_z": 4500,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 5500,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+    },
+    {
+     "name": "Südostwand",
+     "von_z": 6500,
+     "bis_z": 7400,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 7400,
+     "bis_z": 7893,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+   ],
+   "offen": "Nur Jahr und Seite belegt, Linie geschätzt.",
+   "gesucht": [
+    "Himalchuli first ascent 1960 Japanese Tanabe Harada route camps; later new routes 1978 1984 south ridge",
+    "Himalchuli northeast ridge 1984 ascent; Himalchuli southeast ridge 1985 Korean route",
+    "Abruf https://explorersweb.com/forgotten-7000ers-himalchuli/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HIMALCHULI_SUEDGRAT_1986",
+   "name": "Südgrat und Südwestwand (1986)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "erstbegeher": "Name in den gelesenen Berichten nicht genannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "III, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1978 unter der Südwand",
+     "lat": 28.37389,
+     "lon": 84.63972,
+     "z": 3870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1978)",
+     "lat": 28.39306,
+     "lon": 84.64333,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1978)",
+     "lat": 28.42167,
+     "lon": 84.63472,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen West- und Hauptgipfel",
+     "lat": 28.43556,
+     "lon": 84.63139,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Himalchuli",
+     "lat": 28.43611,
+     "lon": 84.63944,
+     "z": 7893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang",
+     "von_z": 3870,
+     "bis_z": 4950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 4950,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+    },
+    {
+     "name": "Südwestwand",
+     "von_z": 6200,
+     "bis_z": 7300,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 7300,
+     "bis_z": 7893,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+   ],
+   "offen": "Nur Jahr und Seite belegt, Linie geschätzt.",
+   "gesucht": [
+    "Himalchuli first ascent 1960 Japanese Tanabe Harada route camps; later new routes 1978 1984 south ridge",
+    "Himalchuli northeast ridge 1984 ascent; Himalchuli southeast ridge 1985 Korean route",
+    "Abruf https://explorersweb.com/forgotten-7000ers-himalchuli/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HIMALCHULI_NORDOSTWAND_2007",
+   "name": "Nordostwand und Nordwestgrat (Ukraine 2007)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2007,
+   "erstbegeher": "Ukrainer unter Mstislav Gorbenko, sechs Mann am 19. Mai 2007",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "21 km Weg, kein Grad",
+   "grad_uiaa": "III, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Nordostseite",
+     "lat": 28.48111,
+     "lon": 84.67722,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (1959) am Nordostgrat",
+     "lat": 28.44833,
+     "lon": 84.67,
+     "z": 5790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf dem Gletscherplateau (2007)",
+     "lat": 28.45833,
+     "lon": 84.65167,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 in der Nordostwand (2007)",
+     "lat": 28.44667,
+     "lon": 84.64333,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat",
+     "lat": 28.44083,
+     "lon": 84.63778,
+     "z": 7500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Himalchuli",
+     "lat": 28.43611,
+     "lon": 84.63944,
+     "z": 7893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lidandagletscher",
+     "von_z": 4500,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+    },
+    {
+     "name": "Gletscherplateau",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+    },
+    {
+     "name": "Nordostwand",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+    },
+    {
+     "name": "Auf den Nordwestgrat",
+     "von_z": 6800,
+     "bis_z": 7500,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+    },
+    {
+     "name": "Nordwestgrat zum Gipfel",
+     "von_z": 7500,
+     "bis_z": 7893,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200839100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200839100",
+    "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+   ],
+   "offen": "Erste Besteigung von Norden.",
+   "gesucht": [
+    "Himalchuli first ascent 1960 Japanese Tanabe Harada route camps; later new routes 1978 1984 south ridge",
+    "Himalchuli northeast ridge 1984 ascent; Himalchuli southeast ridge 1985 Korean route",
+    "Abruf https://explorersweb.com/forgotten-7000ers-himalchuli/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HIMALCHULI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Sichelgrat von Südwesten",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Hisashi Tanabe und Masahiro Harada am 24. Mai 1960 (Keio-Universität, Leitung Jiro Yamada)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; mit Sauerstoff",
+   "grad_uiaa": "III, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1960 am Südwestgrat",
+     "lat": 28.38556,
+     "lon": 84.59583,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1960)",
+     "lat": 28.41028,
+     "lon": 84.60861,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (1960)",
+     "lat": 28.41833,
+     "lon": 84.61167,
+     "z": 5770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1960)",
+     "lat": 28.42472,
+     "lon": 84.61667,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (1960)",
+     "lat": 28.42583,
+     "lon": 84.62056,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 westlich am Westgipfel",
+     "lat": 28.43056,
+     "lon": 84.62556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen West- und Hauptgipfel",
+     "lat": 28.43556,
+     "lon": 84.63139,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Himalchuli",
+     "lat": 28.43611,
+     "lon": 84.63944,
+     "z": 7893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Grat zu Lager 1",
+     "von_z": 4200,
+     "bis_z": 5200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Erste Steilstufe",
+     "von_z": 5200,
+     "bis_z": 5770,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Breiter, mäßig steiler Grat",
+     "von_z": 5770,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Am Westgipfel vorbei in den Sattel",
+     "von_z": 7000,
+     "bis_z": 7300,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Kurze Felswand, Eiswand mit Stufen und Wechtengipfel",
+     "von_z": 7300,
+     "bis_z": 7893,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf",
+    "https://en.wikipedia.org/wiki/Himalchuli",
+    "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+   ],
+   "offen": "Ein Bericht von 1974 nennt den Südwesthang lang, aber leichter.",
+   "gesucht": [
+    "Himalchuli first ascent 1960 Japanese Tanabe Harada route camps; later new routes 1978 1984 south ridge",
+    "Himalchuli northeast ridge 1984 ascent; Himalchuli southeast ridge 1985 Korean route",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_HIMALCHULI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_HIMALCHULI_ABSTIEG",
+   "name": "Abstieg: Sichelgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Hisashi Tanabe und Masahiro Harada am 24. Mai 1960 (Keio-Universität, Leitung Jiro Yamada)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; mit Sauerstoff",
+   "grad_uiaa": "III, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1960 am Südwestgrat",
+     "lat": 28.38556,
+     "lon": 84.59583,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1960)",
+     "lat": 28.41028,
+     "lon": 84.60861,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (1960)",
+     "lat": 28.41833,
+     "lon": 84.61167,
+     "z": 5770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1960)",
+     "lat": 28.42472,
+     "lon": 84.61667,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (1960)",
+     "lat": 28.42583,
+     "lon": 84.62056,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 westlich am Westgipfel",
+     "lat": 28.43056,
+     "lon": 84.62556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen West- und Hauptgipfel",
+     "lat": 28.43556,
+     "lon": 84.63139,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Himalchuli",
+     "lat": 28.43611,
+     "lon": 84.63944,
+     "z": 7893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Grat zu Lager 1",
+     "von_z": 4200,
+     "bis_z": 5200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Erste Steilstufe",
+     "von_z": 5200,
+     "bis_z": 5770,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Breiter, mäßig steiler Grat",
+     "von_z": 5770,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Am Westgipfel vorbei in den Sattel",
+     "von_z": 7000,
+     "bis_z": 7300,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    },
+    {
+     "name": "Kurze Felswand, Eiswand mit Stufen und Wechtengipfel",
+     "von_z": 7300,
+     "bis_z": 7893,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf",
+    "https://en.wikipedia.org/wiki/Himalchuli",
+    "https://explorersweb.com/forgotten-7000ers-himalchuli/"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg.",
+   "gesucht": [
+    "Himalchuli first ascent 1960 Japanese Tanabe Harada route camps; later new routes 1978 1984 south ridge",
+    "Himalchuli northeast ridge 1984 ascent; Himalchuli southeast ridge 1985 Korean route",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Himalchuli.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_HIMALCHULI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur die Gipfel haben feste Koordinaten. Baujahre gibt es nicht, es sind Lagerplätze.",
+ "bemerkung_fehlend": "Fehlt: Lager und Grade für 1984, 1985 und 1986."
+}

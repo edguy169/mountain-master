@@ -1,0 +1,898 @@
+{
+ "ziel": "OBJ_HIMALAYA_MANASLU_HIMAL_NGADI_CHULI",
+ "name": "Ngadi Chuli",
+ "hoehe": 7871,
+ "lat": 28.50333,
+ "lon": 84.56861,
+ "gestein": [
+  {
+   "was": "Gipfelfels",
+   "gestein": "Fels, Kletterstelle V",
+   "fest": "normal",
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "was": "Westpfeiler",
+   "gestein": "Felspfeiler",
+   "fest": "normal",
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Ngadi Chuli",
+   "lat": 28.50333,
+   "lon": 84.56861,
+   "z": 7871,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ngadi_Chuli"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Thulagigletscher",
+   "lat": 28.50722,
+   "lon": 84.48083,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager am Fuß des Felspfeilers",
+   "lat": 28.50333,
+   "lon": 84.52361,
+   "z": 4700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 (1979)",
+   "lat": 28.50417,
+   "lon": 84.54333,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 (1979)",
+   "lat": 28.50444,
+   "lon": 84.54972,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 (1979)",
+   "lat": 28.50361,
+   "lon": 84.56083,
+   "z": 7100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Punggyengletscher",
+   "lat": 28.53194,
+   "lon": 84.61444,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 am Ostgrat",
+   "lat": 28.50917,
+   "lon": 84.6,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Lager 3 im Sattel unter der Ostflanke",
+   "lat": 28.50444,
+   "lon": 84.585,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 am Fuß der Eiswand",
+   "lat": 28.50528,
+   "lon": 84.57667,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5 am Bergschrund",
+   "lat": 28.50639,
+   "lon": 84.57,
+   "z": 7500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager unter der Südwestflanke",
+   "lat": 28.47917,
+   "lon": 84.51528,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Südwestflanke",
+   "lat": 28.48278,
+   "lon": 84.53222,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Südwestflanke, Höhepunkt 1978",
+   "lat": 28.49417,
+   "lon": 84.55167,
+   "z": 5940,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NGADI_CHULI_WEST_SOUTHWEST_RIDGE_FIRST_ASCENT_LINE",
+   "name": "Westgrat, erste sichere Besteigung (Polen 1979)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Ryszard Gajewski und Maciej Pawlikowski am 8. Mai 1979 (Leitung Ryszard Szafirski)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gipfelfels V",
+   "grad_uiaa": "V, Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Thulagigletscher",
+     "lat": 28.50722,
+     "lon": 84.48083,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Fuß des Felspfeilers",
+     "lat": 28.50333,
+     "lon": 84.52361,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1979)",
+     "lat": 28.50417,
+     "lon": 84.54333,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (1979)",
+     "lat": 28.50444,
+     "lon": 84.54972,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1979)",
+     "lat": 28.50361,
+     "lon": 84.56083,
+     "z": 7100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ngadi Chuli",
+     "lat": 28.50333,
+     "lon": 84.56861,
+     "z": 7871,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pfeiler",
+     "von_z": 4000,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Felspfeiler mit 600 m Fixseil, links der Schneide schweres Eis",
+     "von_z": 4700,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Grat",
+     "von_z": 5600,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Grat",
+     "von_z": 6300,
+     "bis_z": 7100,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "100 m Steilwand, Eisfelder und Gipfelfels V",
+     "von_z": 7100,
+     "bis_z": 7871,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf",
+    "https://himalayan-database.climbing-history.org/peak/PK29",
+    "https://en.wikipedia.org/wiki/Ngadi_Chuli"
+   ],
+   "offen": "Die Liste nennt 1984, richtig ist 1979.",
+   "gesucht": [
+    "Ngadi Chuli Peak 29 first ascent 1979 Japanese route 1970 Watanabe claim; Baudha Himal first ascent 1970 route",
+    "Ngadi Chuli 1979 Polish expedition Gajewski Pawlikowski west ridge Szafirski",
+    "Peak 29 Japanese expedition 1978 avalanche southwest face Ngadi Chuli attempt",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NGADI_CHULI_1970_JAPANESE_ATTEMPT_CLAIMED_ASCENT_LINE",
+   "name": "Ostgrat (Japaner 1970, Gipfel ungeklärt)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "Hiroshi Watanabe und Lhakpa Tsering, zuletzt auf rund 7.800 m gesehen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "glashartes Eis, Fixseile",
+   "grad_uiaa": "Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Punggyengletscher",
+     "lat": 28.53194,
+     "lon": 84.61444,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Ostgrat",
+     "lat": 28.50917,
+     "lon": 84.6,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 im Sattel unter der Ostflanke",
+     "lat": 28.50444,
+     "lon": 84.585,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Fuß der Eiswand",
+     "lat": 28.50528,
+     "lon": 84.57667,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 am Bergschrund",
+     "lat": 28.50639,
+     "lon": 84.57,
+     "z": 7500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ngadi Chuli",
+     "lat": 28.50333,
+     "lon": 84.56861,
+     "z": 7871,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Ostgrat",
+     "von_z": 4400,
+     "bis_z": 5500,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Grat zum Sattel",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Ostflanke",
+     "von_z": 6200,
+     "bis_z": 6900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Glashartes Eis, steile Flanken",
+     "von_z": 6900,
+     "bis_z": 7500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Gipfelhang, Besteigung ungeklärt",
+     "von_z": 7500,
+     "bis_z": 7871,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf",
+    "https://en.wikipedia.org/wiki/Ngadi_Chuli"
+   ],
+   "offen": "Beide stürzten beim Abstieg ab, ob sie oben waren, ist offen. Darum als Versuch geführt.",
+   "gesucht": [
+    "Ngadi Chuli Peak 29 first ascent 1979 Japanese route 1970 Watanabe claim; Baudha Himal first ascent 1970 route",
+    "Ngadi Chuli 1979 Polish expedition Gajewski Pawlikowski west ridge Szafirski",
+    "Peak 29 Japanese expedition 1978 avalanche southwest face Ngadi Chuli attempt",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NGADI_CHULI_SUEDWESTFLANKE_VERSUCH_1978",
+   "name": "Südwestflanke, Versuche 1974 bis 1982",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1978,
+   "erstbegeher": "Japaner 1974 und 1978 (bis 5.940 m), Briten 1982",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwestflanke",
+     "lat": 28.47917,
+     "lon": 84.51528,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestflanke",
+     "lat": 28.48278,
+     "lon": 84.53222,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke, Höhepunkt 1978",
+     "lat": 28.49417,
+     "lon": 84.55167,
+     "z": 5940,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang",
+     "von_z": 4200,
+     "bis_z": 5000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Lawinengefährdete Südwestflanke",
+     "von_z": 5000,
+     "bis_z": 5940,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf",
+    "https://himalayan-database.climbing-history.org/expedition/PK2978301/1978"
+   ],
+   "offen": "Im Herbst 1978 starben drei Japaner in einer Lawine. Linie geschätzt.",
+   "gesucht": [
+    "Ngadi Chuli Peak 29 first ascent 1979 Japanese route 1970 Watanabe claim; Baudha Himal first ascent 1970 route",
+    "Ngadi Chuli 1979 Polish expedition Gajewski Pawlikowski west ridge Szafirski",
+    "Peak 29 Japanese expedition 1978 avalanche southwest face Ngadi Chuli attempt",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_NGADI_CHULI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Ryszard Gajewski und Maciej Pawlikowski am 8. Mai 1979 (Leitung Ryszard Szafirski)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gipfelfels V",
+   "grad_uiaa": "V, Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Thulagigletscher",
+     "lat": 28.50722,
+     "lon": 84.48083,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Fuß des Felspfeilers",
+     "lat": 28.50333,
+     "lon": 84.52361,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1979)",
+     "lat": 28.50417,
+     "lon": 84.54333,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (1979)",
+     "lat": 28.50444,
+     "lon": 84.54972,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1979)",
+     "lat": 28.50361,
+     "lon": 84.56083,
+     "z": 7100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ngadi Chuli",
+     "lat": 28.50333,
+     "lon": 84.56861,
+     "z": 7871,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pfeiler",
+     "von_z": 4000,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Felspfeiler mit 600 m Fixseil, links der Schneide schweres Eis",
+     "von_z": 4700,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Grat",
+     "von_z": 5600,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Grat",
+     "von_z": 6300,
+     "bis_z": 7100,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "100 m Steilwand, Eisfelder und Gipfelfels V",
+     "von_z": 7100,
+     "bis_z": 7871,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf",
+    "https://himalayan-database.climbing-history.org/peak/PK29",
+    "https://en.wikipedia.org/wiki/Ngadi_Chuli"
+   ],
+   "offen": "Einzige sicher vollendete Route.",
+   "gesucht": [
+    "Ngadi Chuli Peak 29 first ascent 1979 Japanese route 1970 Watanabe claim; Baudha Himal first ascent 1970 route",
+    "Ngadi Chuli 1979 Polish expedition Gajewski Pawlikowski west ridge Szafirski",
+    "Peak 29 Japanese expedition 1978 avalanche southwest face Ngadi Chuli attempt",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NGADI_CHULI_WEST_SOUTHWEST_RIDGE_FIRST_ASCENT_LINE"
+  },
+  {
+   "id": "MM_NEU_NGADI_CHULI_ABSTIEG",
+   "name": "Abstieg: Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Ryszard Gajewski und Maciej Pawlikowski am 8. Mai 1979 (Leitung Ryszard Szafirski)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gipfelfels V",
+   "grad_uiaa": "V, Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Thulagigletscher",
+     "lat": 28.50722,
+     "lon": 84.48083,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Fuß des Felspfeilers",
+     "lat": 28.50333,
+     "lon": 84.52361,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1979)",
+     "lat": 28.50417,
+     "lon": 84.54333,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (1979)",
+     "lat": 28.50444,
+     "lon": 84.54972,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1979)",
+     "lat": 28.50361,
+     "lon": 84.56083,
+     "z": 7100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ngadi Chuli",
+     "lat": 28.50333,
+     "lon": 84.56861,
+     "z": 7871,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pfeiler",
+     "von_z": 4000,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Felspfeiler mit 600 m Fixseil, links der Schneide schweres Eis",
+     "von_z": 4700,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Grat",
+     "von_z": 5600,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "Grat",
+     "von_z": 6300,
+     "bis_z": 7100,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    },
+    {
+     "name": "100 m Steilwand, Eisfelder und Gipfelfels V",
+     "von_z": 7100,
+     "bis_z": 7871,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf",
+    "https://himalayan-database.climbing-history.org/peak/PK29",
+    "https://en.wikipedia.org/wiki/Ngadi_Chuli"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg.",
+   "gesucht": [
+    "Ngadi Chuli Peak 29 first ascent 1979 Japanese route 1970 Watanabe claim; Baudha Himal first ascent 1970 route",
+    "Ngadi Chuli 1979 Polish expedition Gajewski Pawlikowski west ridge Szafirski",
+    "Peak 29 Japanese expedition 1978 avalanche southwest face Ngadi Chuli attempt",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Ngadi%20Chuli.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NGADI_CHULI_WEST_SOUTHWEST_RIDGE_FIRST_ASCENT_LINE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur die Gipfel haben feste Koordinaten. Baujahre gibt es nicht, es sind Lagerplätze.",
+ "bemerkung_fehlend": "Fehlt: Höhen der unteren Lager am Ostgrat 1970."
+}
