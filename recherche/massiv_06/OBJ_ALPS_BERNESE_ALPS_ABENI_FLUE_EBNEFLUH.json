@@ -1,0 +1,1232 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_ABENI_FLUE_EBNEFLUH",
+ "name": "Äbeni Flue / Ebnefluh",
+ "hoehe": 3961,
+ "lat": 46.50806,
+ "lon": 7.95306,
+ "gestein": [
+  {
+   "was": "Roti Flue Grat (Nordwestgrat)",
+   "gestein": "Fels, Art nicht genannt",
+   "fest": "brüchig",
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/route-portal/646/alpine_tour/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Ebnefluh (Äbeni Flue)",
+   "lat": 46.50806,
+   "lon": 7.95306,
+   "z": 3961,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ebnefluh"
+  },
+  {
+   "art": "huette",
+   "name": "Hollandiahütte (SAC Bern)",
+   "lat": 46.4775,
+   "lon": 7.9618,
+   "z": 3240,
+   "genau": "geschätzt",
+   "baujahr": 1907,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Hollandia_Hut"
+  },
+  {
+   "art": "huette",
+   "name": "Konkordiahütte (SAC)",
+   "lat": 46.503,
+   "lon": 8.005,
+   "z": 2850,
+   "genau": "geschätzt",
+   "baujahr": 1877,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/h/konkordiahuette"
+  },
+  {
+   "art": "huette",
+   "name": "Rottalhütte (SAC)",
+   "lat": 46.51859,
+   "lon": 7.94846,
+   "z": 2755,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/h/hollandiahuette"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Gletscherhorn und Ebnefluh",
+   "lat": 46.51,
+   "lon": 7.9584,
+   "z": 3760,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ebnefluh"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen P. 3946 und dem Hauptgipfel",
+   "lat": 46.507,
+   "lon": 7.9552,
+   "z": 3922,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+  }
+ ],
+ "bemerkung_orte": "Orte. Gipfel nach Wikipedia und Massivliste (46,50806 / 7,95306), Höhe 3961 m (SAC und SummitPost nennen 3962 m, SummitPost gibt 46,50855 / 7,95170 an). Hollandiahütte 3238 bis 3240 m (SAC), Lage und Baujahr 1907 aus anderen Dateien übernommen, nicht selbst gelesen. Konkordiahütte 2850 m, Hütte seit 1877 am heutigen Standort, Lage und Baujahr aus anderen Dateien übernommen. Rottalhütte 2755 m (SummitPost), Lage aus anderen Dateien übernommen, Baujahr nicht gefunden. Sattel zwischen Gletscherhorn und Ebnefluh rund 3760 m (Wikipedia, Schartenhöhe 201 m unter 3961 m) nach dem Raster in der Lücke bei 46,510 / 7,958 gesetzt; Bergsteigen.com nennt rund 3750 m. Der Sattel zwischen P. 3946 und dem Hauptgipfel hat in keiner Quelle eine Höhe, 3922 m ist nach dem Raster geschätzt. Zum Gestein steht nur, dass der Roti Flue Grat aus brüchigem Fels besteht (SAC), die Gesteinsart steht nicht dabei.",
+ "bemerkung_fehlend": "Nicht eingetragen sind der Roti Flue Grat oder Nordwestgrat (SS III im Jahr 2010, TD nach SummitPost), der Nordgrat (S bzw. D), die Nordwand des Westgipfels (SS), der Nordostgrat (PD 2002, WS 2010, ZS 2013), der Ostsüdostgrat (WS+), der Südsüdostgrat bis P. 3716, der Südwest- und Westgrat (WS) und die Nordostwand, weil keine gelesene Quelle eine Linie oder ein Jahr nennt. Offen sind das Jahr der ersten Begehung der Nordostflanke von der Konkordiahütte, die genaue Linie der Nordwestwand von 1895 (SummitPost verweist auf ein Topo) und ob die Nordwand von Welzenbach, Feuz oder anderen vor 1963 auf einer anderen Linie begangen wurde (Wikiwand nennt für die Lauterbrunnen-Wand nur allgemein die 1930er Jahre). Die SAC-Seite zum Nordwestgrat und das Alpine Journal von 1923 kamen nur als Suchtreffer, nicht als gelesene Seite.",
+ "routen": [
+  {
+   "id": "ROUTE_BENI_FLUE_EBNEFLUH_FROM_KONKORDIAH_TTE_SOUTH_SIDE",
+   "name": "Nordostflanke von der Konkordiahütte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (Bergsteigen.com); PD (Alpes bernoises 2002, Nordostgrat); ZS (Auswahlführer 2013, Nordostgrat)",
+   "grad_uiaa": "III",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Konkordiahütte",
+     "lat": 46.503,
+     "lon": 8.005,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aletschgletscher nach den Leitern",
+     "lat": 46.4985,
+     "lon": 8.004,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Konkordiaplatz",
+     "lat": 46.4985,
+     "lon": 7.999,
+     "z": 2912,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosser Aletschfirn, linker Rand",
+     "lat": 46.4985,
+     "lon": 7.996,
+     "z": 2942,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aletschfirn nach Westen",
+     "lat": 46.499,
+     "lon": 7.99,
+     "z": 2951,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kranzbergfirn, Beginn",
+     "lat": 46.501,
+     "lon": 7.984,
+     "z": 3046,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kranzbergfirn",
+     "lat": 46.504,
+     "lon": 7.978,
+     "z": 3269,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kranzbergfirn, oberer Teil",
+     "lat": 46.507,
+     "lon": 7.975,
+     "z": 3443,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn unter dem Sattel",
+     "lat": 46.51,
+     "lon": 7.969,
+     "z": 3652,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn zum Sattel",
+     "lat": 46.51,
+     "lon": 7.964,
+     "z": 3729,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Gletscherhorn und Ebnefluh",
+     "lat": 46.51,
+     "lon": 7.9584,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke, Randkluft",
+     "lat": 46.5092,
+     "lon": 7.957,
+     "z": 3770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke",
+     "lat": 46.5085,
+     "lon": 7.9556,
+     "z": 3827,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke, oberer Teil",
+     "lat": 46.5082,
+     "lon": 7.9545,
+     "z": 3898,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vor dem Gipfel",
+     "lat": 46.5081,
+     "lon": 7.9538,
+     "z": 3927,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ebnefluh",
+     "lat": 46.50806,
+     "lon": 7.95306,
+     "z": 3961,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leitern und Weg zum Gletscher",
+     "von_z": 2850,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/aebeni-flue-ebnefluh-nordostflanke/"
+    },
+    {
+     "name": "Konkordiaplatz und Aletschfirn",
+     "von_z": 2800,
+     "bis_z": 3046,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/aebeni-flue-ebnefluh-nordostflanke/"
+    },
+    {
+     "name": "Kranzbergfirn mit Spalten",
+     "von_z": 3046,
+     "bis_z": 3652,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/aebeni-flue-ebnefluh-nordostflanke/"
+    },
+    {
+     "name": "Firn zum Sattel",
+     "von_z": 3652,
+     "bis_z": 3760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/aebeni-flue-ebnefluh-nordostflanke/"
+    },
+    {
+     "name": "Kurze steile Nordostflanke mit Randkluft",
+     "von_z": 3760,
+     "bis_z": 3898,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/aebeni-flue-ebnefluh-nordostflanke/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3898,
+     "bis_z": 3961,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/aebeni-flue-ebnefluh-nordostflanke/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/hochtour/aebeni-flue-ebnefluh-nordostflanke/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
+    "https://www.summitpost.org/view_object.php?object_id=150648"
+   ],
+   "offen": "Belegt sind Verlauf und Grad einer Linie von der Konkordiahütte, aber nur von Bergsteigen.com (Stand 13.04.2022, als Skitour beschrieben). Von der Hütte (2850 m) etwa 150 m über Stahlleitern zum Gletscher, über den Konkordiaplatz nach Westen, am linken Rand des Großen Aletschfirns entlang, dort wo der Kranzbergfirn einmündet steil nach Nordwesten bis zum Sattel zwischen Gletscherhorn und Ebnefluh (rund 3750 m, Spalten), dann die kurze steile Nordostflanke zum Grat und noch ein Stück zum Gipfel; PD+, die Schwierigkeit liegt in der kurzen Flanke (Skidepot an der Randkluft), 1500 m Aufstieg, etwa 5 Stunden. Der Name in daten/routen.json lautet „From Konkordiahütte / South Side“ mit Jahr 1868, „Charles Blanc“, „gewürfelt“; das ist ein Platzhalter und nicht belegt. Die Quellen führen keine Südseite von der Konkordiahütte; ich ordne den Namen der einzigen sicher beschriebenen Linie von der Konkordiahütte zu, die Nordostflanke. Das SAC-Archiv führt außerdem „direkter Aufstieg vom Konkordiaplatz her“ (WS, 2010) ohne Linie; diese Variante ist nicht gezeichnet. Das Jahr der ersten Begehung dieser Linie steht in keiner gelesenen Quelle. Der Weg geht zwischendurch runter (Leitern zum Gletscher). Die Linie ist nach dem Raster geschätzt, der Weg über den Kranzbergfirn ist eine Annahme, weil kein Wegbild gelesen wurde. Neigungen und Anteile und der Grad III sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 8 m zu niedrig (Raster 3953 m gegen 3961 m). Die Quellen nennen den Berg 3961 m (Wikipedia, Bergsteigen.com) und 3962 m (SAC, SummitPost), ich nehme 3961 m wie die Massivliste.",
+   "gesucht": [
+    "Äbeni Flue Ebnefluh 3962 Erstbesteigung Normalweg Hollandiahütte Ebnefluhfirn Route Schwierigkeit",
+    "Ebnefluh Nordwand Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung Route Welzenbach Feuz",
+    "sac-cas.ch sac-route-portal Äbeni Flue Ebnefluh alpinism Nordwestgrat Hollandiahütte Normalroute",
+    "Ebnefluh north face first ascent 1895 Macdonald Jossi Bernet Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung",
+    "Abruf https://www.bergsteigen.com/touren/hochtour/aebeni-flue-ebnefluh-nordostflanke/",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150648"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_BENI_FLUE_EBNEFLUH_NORTH_FACE",
+   "name": "Nordwestwand (Macdonald, Jossi, Bernet, von der Rottalhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1895,
+   "erstbegeher": "Claude A. Macdonald mit Christian Jossi und Peter Bernet (2. August 1895)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD- (SummitPost und Alpes bernoises 2002, Paroi nord); D+ (UKClimbing); SS (Berner Alpen 4, 2010); SS- (Auswahlführer 2013)",
+   "grad_uiaa": "IV",
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rottalhütte",
+     "lat": 46.51859,
+     "lon": 7.94846,
+     "z": 2755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rottalgletscher",
+     "lat": 46.5175,
+     "lon": 7.9505,
+     "z": 2885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß, Gletscher",
+     "lat": 46.516,
+     "lon": 7.9496,
+     "z": 3073,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft am Wandfuß",
+     "lat": 46.5145,
+     "lon": 7.9488,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang",
+     "lat": 46.513,
+     "lon": 7.9492,
+     "z": 3376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand unten",
+     "lat": 46.512,
+     "lon": 7.9494,
+     "z": 3464,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand Mitte",
+     "lat": 46.511,
+     "lon": 7.9496,
+     "z": 3557,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Eiswand",
+     "lat": 46.51,
+     "lon": 7.95,
+     "z": 3709,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand oben",
+     "lat": 46.5092,
+     "lon": 7.951,
+     "z": 3852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelhang",
+     "lat": 46.5086,
+     "lon": 7.9517,
+     "z": 3911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ebnefluh",
+     "lat": 46.50806,
+     "lon": 7.95306,
+     "z": 3961,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte",
+     "von_z": 2755,
+     "bis_z": 2885,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/northwest-face/156048"
+    },
+    {
+     "name": "Rottalgletscher zum Wandfuß",
+     "von_z": 2885,
+     "bis_z": 3073,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/northwest-face/156048"
+    },
+    {
+     "name": "Randkluft und Eishang",
+     "von_z": 3073,
+     "bis_z": 3200,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=150648"
+    },
+    {
+     "name": "Eisflanke",
+     "von_z": 3200,
+     "bis_z": 3464,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/northwest-face/156048"
+    },
+    {
+     "name": "Steile Eiswand",
+     "von_z": 3464,
+     "bis_z": 3709,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/northwest-face/156048"
+    },
+    {
+     "name": "Obere Eiswand",
+     "von_z": 3709,
+     "bis_z": 3911,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/northwest-face/156048"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3911,
+     "bis_z": 3961,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/northwest-face/156048"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/northwest-face/156048",
+    "https://www.ukclimbing.com/logbook/crags/ebnefluh-12033/north_face-153268",
+    "https://www.summitpost.org/view_object.php?object_id=150648",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
+    "https://extension.wikiwand.com/en/Lauterbrunnen_Wall"
+   ],
+   "offen": "Belegt sind Jahr, Begeher, Grad und Wandhöhe. SummitPost führt die Nordwestwand mit Erstbegehung am 2. August 1895 durch Claude A. Macdonald, Christian Jossi und Peter Bernet, 750 m, durchschnittlich 55 Grad Eis, 4 bis 6 Stunden, 1,5 Stunden von der Rottalhütte zum Wandfuß, Grad TD-; UKClimbing nennt dieselbe Erstbegehung (mit „C Macdonald, P Bernet, C Jossi snr“) und D+ und beschreibt eine Linie in der Wandmitte als leichteste, die auch als Abstieg dient. Das SAC-Archiv führt „Nordwand“ mit TD- (2002), SS (2010) und SS- (2013). Die genaue Linie steht in keiner gelesenen Quelle (SummitPost verweist auf ein Topo). Der Platzhalter in daten/routen.json lautet „North Face“ mit Jahr 1905, „Christian Brunet“, „gewürfelt“ und erste Begehung 1930; das stimmt nicht mit den Quellen, ich setze 1895 und Macdonald. Die Lauterbrunnen-Wand ist nach Wikiwand seit den 1930er Jahren ein Eiskletterziel. Nach dem Raster steigt die Wand vom Wandfuß auf rund 3200 m bis zum Gipfel um 760 m, das passt zu den 750 m der Quelle; die Linie ist als gerade Fallinie angenommen, die Rottalhütte als Ausgangspunkt (SummitPost), Neigungen, Eisanteile und der Grad IV geschätzt; Rang 4 ist angenommen (Gruppe mit zwei Führern), nicht belegt. Die Rottalhütte weicht vom Raster um 50 m ab (Hüttenhöhe 2755 m gegen 2805 m im Raster). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 8 m zu niedrig (Raster 3953 m gegen 3961 m). Die Quellen nennen den Berg 3961 m (Wikipedia, Bergsteigen.com) und 3962 m (SAC, SummitPost), ich nehme 3961 m wie die Massivliste.",
+   "gesucht": [
+    "Äbeni Flue Ebnefluh 3962 Erstbesteigung Normalweg Hollandiahütte Ebnefluhfirn Route Schwierigkeit",
+    "Ebnefluh Nordwand Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung Route Welzenbach Feuz",
+    "sac-cas.ch sac-route-portal Äbeni Flue Ebnefluh alpinism Nordwestgrat Hollandiahütte Normalroute",
+    "Ebnefluh north face first ascent 1895 Macdonald Jossi Bernet Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung",
+    "Abruf https://Summitpost.org/northwest-face/156048",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150648",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
+    "Treffer https://www.ukclimbing.com/logbook/crags/ebnefluh-12033/north_face-153268",
+    "Treffer https://extension.wikiwand.com/en/Lauterbrunnen_Wall"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ABENI_FLUE_EBNEFLUH_SW_FLANKE_HOLLANDIA",
+   "name": "Südwestflanke und Südostgrat (Normalweg von der Hollandiahütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "erstbegeher": "Thomas Lloyd Murray Browne mit den Führern Peter Bohren und Peter Schlegel (27. August 1868, Erstbesteigung des Berges)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F (SAC Routenportal, Normalweg); F (Alpes bernoises 2002); WS (Berner Alpen 4, 2010); L (Berner Alpen Auswahlführer 2013)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hollandiahütte",
+     "lat": 46.4775,
+     "lon": 7.9618,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Äbeni Flue Firn, Beginn",
+     "lat": 46.484,
+     "lon": 7.964,
+     "z": 3160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Äbeni Flue Firn",
+     "lat": 46.488,
+     "lon": 7.966,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn, Bogen nach Osten",
+     "lat": 46.492,
+     "lon": 7.968,
+     "z": 3321,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn, oberer Teil",
+     "lat": 46.4955,
+     "lon": 7.964,
+     "z": 3465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang",
+     "lat": 46.498,
+     "lon": 7.964,
+     "z": 3626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Mitte",
+     "lat": 46.5005,
+     "lon": 7.9624,
+     "z": 3655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Firnhang unter dem Gipfel",
+     "lat": 46.503,
+     "lon": 7.9608,
+     "z": 3822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang beim Sattel",
+     "lat": 46.5055,
+     "lon": 7.9592,
+     "z": 3908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter vor dem Sattel",
+     "lat": 46.5068,
+     "lon": 7.9565,
+     "z": 3915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen P. 3946 und dem Hauptgipfel",
+     "lat": 46.507,
+     "lon": 7.9552,
+     "z": 3922,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ebnefluh",
+     "lat": 46.50806,
+     "lon": 7.95306,
+     "z": 3961,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf den Firn",
+     "von_z": 3240,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Äbeni Flue Firn mit großen Spalten",
+     "von_z": 3200,
+     "bis_z": 3465,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Firnhang nach Osten ausholend",
+     "von_z": 3465,
+     "bis_z": 3655,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Firnhang unter dem Gipfel",
+     "von_z": 3655,
+     "bis_z": 3908,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Firnhang zum Sattel",
+     "von_z": 3908,
+     "bis_z": 3922,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Flacher Schneegrat zum Gipfel",
+     "von_z": 3922,
+     "bis_z": 3961,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
+    "https://www.summitpost.org/view_object.php?object_id=150648",
+    "https://fatmap.com/routeid/1155451",
+    "https://en.wikipedia.org/wiki/Ebnefluh"
+   ],
+   "offen": "Belegt sind Verlauf und Grad. Das SAC-Portal beschreibt die Route ab der Hollandiahütte (3240 m) mit Grad F, 2:30 bis 3:30 Stunden und 730 m Aufstieg. Man quert den anfangs zerklüfteten, später harmlosen Äbeni Flue Firn nach oben, geht in einem weiten Bogen nach rechts (Osten) um die steilsten Stellen und erreicht den Sattel zwischen P. 3946 und dem Hauptgipfel, dann über den flachen Schneegrat zum Gipfel. Kurz nach der Hütte und noch einmal unter dem Gipfelhang sind große Spalten zu umgehen. Abstieg wie Aufstieg. Die Seite nennt als Geschichte die Erstbesteigung des Berges am 27. August 1868 durch Thomas Lloyd Murray Browne mit Peter Bohren und Peter Schlegel; welche Linie das war, steht nicht dabei, und die Hollandiahütte gab es 1868 nicht (Baujahr 1907). Das Jahr steht deshalb als wahrscheinlich und gilt hier für die Erstbesteigung des Berges, nicht sicher für diese Linie. Der Platzhalter in daten/routen.json für die Konkordiahütte nennt dasselbe Jahr 1868 mit „Charles Blanc“ („gewürfelt“); der Name ist nicht belegt. Die Linie ist nach dem Raster geschätzt, die ersten Punkte nach der Hütte liegen im Raster etwa 80 m tiefer (die Hütte sitzt auf einem Felssockel), deshalb der Weg geht zwischendurch runter. Der Sattel liegt nach dem Raster bei etwa 3910 m, SAC nennt keine Höhe. Neigungen und Anteile sind geschätzt. Weitere Quellen mit demselben Verlauf sind FATMAP (Skitour) und SummitPost. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 8 m zu niedrig (Raster 3953 m gegen 3961 m). Die Quellen nennen den Berg 3961 m (Wikipedia, Bergsteigen.com) und 3962 m (SAC, SummitPost), ich nehme 3961 m wie die Massivliste.",
+   "gesucht": [
+    "Äbeni Flue Ebnefluh 3962 Erstbesteigung Normalweg Hollandiahütte Ebnefluhfirn Route Schwierigkeit",
+    "Ebnefluh Nordwand Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung Route Welzenbach Feuz",
+    "sac-cas.ch sac-route-portal Äbeni Flue Ebnefluh alpinism Nordwestgrat Hollandiahütte Normalroute",
+    "Ebnefluh north face first ascent 1895 Macdonald Jossi Bernet Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150648",
+    "Treffer https://fatmap.com/routeid/1155451",
+    "Treffer https://en.wikipedia.org/wiki/Ebnefluh"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_ABENI_FLUE_EBNEFLUH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwestflanke von der Hollandiahütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "erstbegeher": "Thomas Lloyd Murray Browne mit den Führern Peter Bohren und Peter Schlegel (27. August 1868, Erstbesteigung des Berges)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F (SAC Routenportal, Normalweg); F (Alpes bernoises 2002); WS (Berner Alpen 4, 2010); L (Berner Alpen Auswahlführer 2013)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hollandiahütte",
+     "lat": 46.4775,
+     "lon": 7.9618,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Äbeni Flue Firn, Beginn",
+     "lat": 46.484,
+     "lon": 7.964,
+     "z": 3160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Äbeni Flue Firn",
+     "lat": 46.488,
+     "lon": 7.966,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn, Bogen nach Osten",
+     "lat": 46.492,
+     "lon": 7.968,
+     "z": 3321,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn, oberer Teil",
+     "lat": 46.4955,
+     "lon": 7.964,
+     "z": 3465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang",
+     "lat": 46.498,
+     "lon": 7.964,
+     "z": 3626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Mitte",
+     "lat": 46.5005,
+     "lon": 7.9624,
+     "z": 3655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Firnhang unter dem Gipfel",
+     "lat": 46.503,
+     "lon": 7.9608,
+     "z": 3822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang beim Sattel",
+     "lat": 46.5055,
+     "lon": 7.9592,
+     "z": 3908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter vor dem Sattel",
+     "lat": 46.5068,
+     "lon": 7.9565,
+     "z": 3915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen P. 3946 und dem Hauptgipfel",
+     "lat": 46.507,
+     "lon": 7.9552,
+     "z": 3922,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ebnefluh",
+     "lat": 46.50806,
+     "lon": 7.95306,
+     "z": 3961,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf den Firn",
+     "von_z": 3240,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Äbeni Flue Firn mit großen Spalten",
+     "von_z": 3200,
+     "bis_z": 3465,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Firnhang nach Osten ausholend",
+     "von_z": 3465,
+     "bis_z": 3655,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Firnhang unter dem Gipfel",
+     "von_z": 3655,
+     "bis_z": 3908,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Firnhang zum Sattel",
+     "von_z": 3908,
+     "bis_z": 3922,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Flacher Schneegrat zum Gipfel",
+     "von_z": 3922,
+     "bis_z": 3961,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
+    "https://www.summitpost.org/view_object.php?object_id=150648",
+    "https://fatmap.com/routeid/1155451",
+    "https://en.wikipedia.org/wiki/Ebnefluh"
+   ],
+   "offen": "Der leichteste Weg ist die Südwestflanke mit Südostgrat von der Hollandiahütte (F, SAC Normalweg). Wegpunkte und Abschnitte sind dieselben wie bei der Normalroute. Belegt sind Verlauf und Grad. Das SAC-Portal beschreibt die Route ab der Hollandiahütte (3240 m) mit Grad F, 2:30 bis 3:30 Stunden und 730 m Aufstieg. Man quert den anfangs zerklüfteten, später harmlosen Äbeni Flue Firn nach oben, geht in einem weiten Bogen nach rechts (Osten) um die steilsten Stellen und erreicht den Sattel zwischen P. 3946 und dem Hauptgipfel, dann über den flachen Schneegrat zum Gipfel. Kurz nach der Hütte und noch einmal unter dem Gipfelhang sind große Spalten zu umgehen. Abstieg wie Aufstieg. Die Seite nennt als Geschichte die Erstbesteigung des Berges am 27. August 1868 durch Thomas Lloyd Murray Browne mit Peter Bohren und Peter Schlegel; welche Linie das war, steht nicht dabei, und die Hollandiahütte gab es 1868 nicht (Baujahr 1907). Das Jahr steht deshalb als wahrscheinlich und gilt hier für die Erstbesteigung des Berges, nicht sicher für diese Linie. Der Platzhalter in daten/routen.json für die Konkordiahütte nennt dasselbe Jahr 1868 mit „Charles Blanc“ („gewürfelt“); der Name ist nicht belegt. Die Linie ist nach dem Raster geschätzt, die ersten Punkte nach der Hütte liegen im Raster etwa 80 m tiefer (die Hütte sitzt auf einem Felssockel), deshalb der Weg geht zwischendurch runter. Der Sattel liegt nach dem Raster bei etwa 3910 m, SAC nennt keine Höhe. Neigungen und Anteile sind geschätzt. Weitere Quellen mit demselben Verlauf sind FATMAP (Skitour) und SummitPost. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 8 m zu niedrig (Raster 3953 m gegen 3961 m). Die Quellen nennen den Berg 3961 m (Wikipedia, Bergsteigen.com) und 3962 m (SAC, SummitPost), ich nehme 3961 m wie die Massivliste.",
+   "gesucht": [
+    "Äbeni Flue Ebnefluh 3962 Erstbesteigung Normalweg Hollandiahütte Ebnefluhfirn Route Schwierigkeit",
+    "Ebnefluh Nordwand Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung Route Welzenbach Feuz",
+    "sac-cas.ch sac-route-portal Äbeni Flue Ebnefluh alpinism Nordwestgrat Hollandiahütte Normalroute",
+    "Ebnefluh north face first ascent 1895 Macdonald Jossi Bernet Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150648",
+    "Treffer https://fatmap.com/routeid/1155451",
+    "Treffer https://en.wikipedia.org/wiki/Ebnefluh"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_ABENI_FLUE_EBNEFLUH_SW_FLANKE_HOLLANDIA"
+  },
+  {
+   "id": "MM_NEU_ABENI_FLUE_EBNEFLUH_ABSTIEG",
+   "name": "Üblicher Abstieg (Normalweg zurück zur Hollandiahütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "erstbegeher": "Thomas Lloyd Murray Browne mit den Führern Peter Bohren und Peter Schlegel (27. August 1868, Erstbesteigung des Berges)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F (SAC Routenportal, Normalweg); F (Alpes bernoises 2002); WS (Berner Alpen 4, 2010); L (Berner Alpen Auswahlführer 2013)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hollandiahütte",
+     "lat": 46.4775,
+     "lon": 7.9618,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Äbeni Flue Firn, Beginn",
+     "lat": 46.484,
+     "lon": 7.964,
+     "z": 3160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Äbeni Flue Firn",
+     "lat": 46.488,
+     "lon": 7.966,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn, Bogen nach Osten",
+     "lat": 46.492,
+     "lon": 7.968,
+     "z": 3321,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn, oberer Teil",
+     "lat": 46.4955,
+     "lon": 7.964,
+     "z": 3465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang",
+     "lat": 46.498,
+     "lon": 7.964,
+     "z": 3626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, Mitte",
+     "lat": 46.5005,
+     "lon": 7.9624,
+     "z": 3655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Firnhang unter dem Gipfel",
+     "lat": 46.503,
+     "lon": 7.9608,
+     "z": 3822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang beim Sattel",
+     "lat": 46.5055,
+     "lon": 7.9592,
+     "z": 3908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter vor dem Sattel",
+     "lat": 46.5068,
+     "lon": 7.9565,
+     "z": 3915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen P. 3946 und dem Hauptgipfel",
+     "lat": 46.507,
+     "lon": 7.9552,
+     "z": 3922,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ebnefluh",
+     "lat": 46.50806,
+     "lon": 7.95306,
+     "z": 3961,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf den Firn",
+     "von_z": 3240,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Äbeni Flue Firn mit großen Spalten",
+     "von_z": 3200,
+     "bis_z": 3465,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Firnhang nach Osten ausholend",
+     "von_z": 3465,
+     "bis_z": 3655,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Firnhang unter dem Gipfel",
+     "von_z": 3655,
+     "bis_z": 3908,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Firnhang zum Sattel",
+     "von_z": 3908,
+     "bis_z": 3922,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    },
+    {
+     "name": "Flacher Schneegrat zum Gipfel",
+     "von_z": 3922,
+     "bis_z": 3961,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
+    "https://www.summitpost.org/view_object.php?object_id=150648",
+    "https://fatmap.com/routeid/1155451",
+    "https://en.wikipedia.org/wiki/Ebnefluh"
+   ],
+   "offen": "Als Abstieg gilt laut SAC der Weg des Aufstiegs (Skitourengeher fahren über denselben Hang ab, einzelne Gruppen gehen über den Sattel zum Gletscherhorn und weiter zur Konkordiahütte, nach SummitPost). Die Abschnitte gelten in Gegenrichtung. Belegt sind Verlauf und Grad. Das SAC-Portal beschreibt die Route ab der Hollandiahütte (3240 m) mit Grad F, 2:30 bis 3:30 Stunden und 730 m Aufstieg. Man quert den anfangs zerklüfteten, später harmlosen Äbeni Flue Firn nach oben, geht in einem weiten Bogen nach rechts (Osten) um die steilsten Stellen und erreicht den Sattel zwischen P. 3946 und dem Hauptgipfel, dann über den flachen Schneegrat zum Gipfel. Kurz nach der Hütte und noch einmal unter dem Gipfelhang sind große Spalten zu umgehen. Abstieg wie Aufstieg. Die Seite nennt als Geschichte die Erstbesteigung des Berges am 27. August 1868 durch Thomas Lloyd Murray Browne mit Peter Bohren und Peter Schlegel; welche Linie das war, steht nicht dabei, und die Hollandiahütte gab es 1868 nicht (Baujahr 1907). Das Jahr steht deshalb als wahrscheinlich und gilt hier für die Erstbesteigung des Berges, nicht sicher für diese Linie. Der Platzhalter in daten/routen.json für die Konkordiahütte nennt dasselbe Jahr 1868 mit „Charles Blanc“ („gewürfelt“); der Name ist nicht belegt. Die Linie ist nach dem Raster geschätzt, die ersten Punkte nach der Hütte liegen im Raster etwa 80 m tiefer (die Hütte sitzt auf einem Felssockel), deshalb der Weg geht zwischendurch runter. Der Sattel liegt nach dem Raster bei etwa 3910 m, SAC nennt keine Höhe. Neigungen und Anteile sind geschätzt. Weitere Quellen mit demselben Verlauf sind FATMAP (Skitour) und SummitPost. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 8 m zu niedrig (Raster 3953 m gegen 3961 m). Die Quellen nennen den Berg 3961 m (Wikipedia, Bergsteigen.com) und 3962 m (SAC, SummitPost), ich nehme 3961 m wie die Massivliste.",
+   "gesucht": [
+    "Äbeni Flue Ebnefluh 3962 Erstbesteigung Normalweg Hollandiahütte Ebnefluhfirn Route Schwierigkeit",
+    "Ebnefluh Nordwand Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung Route Welzenbach Feuz",
+    "sac-cas.ch sac-route-portal Äbeni Flue Ebnefluh alpinism Nordwestgrat Hollandiahütte Normalroute",
+    "Ebnefluh north face first ascent 1895 Macdonald Jossi Bernet Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aebeni-flue-646/alpinism/southwest-flank-and-south-east-ridge-118",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150648",
+    "Treffer https://fatmap.com/routeid/1155451",
+    "Treffer https://en.wikipedia.org/wiki/Ebnefluh"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_ABENI_FLUE_EBNEFLUH_LEICHTESTER_WEG"
+  }
+ ]
+}

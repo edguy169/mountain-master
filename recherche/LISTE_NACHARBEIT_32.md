@@ -25,7 +25,7 @@ Alle Einträge aus `daten/routen.json`, dazu leichtester Weg und Abstieg und all
 - [x] Gletscherhorn (3982 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GLETSCHERHORN.json`
 - [x] Hinteres Fiescherhorn (4025 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_HINTERES_FIESCHERHORN.json`
 - [x] Rosenhorn (3689 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ROSENHORN.json`
-- [ ] Äbeni Flue / Ebnefluh (3961 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ABENI_FLUE_EBNEFLUH.json`
+- [x] Äbeni Flue / Ebnefluh (3961 m), 2, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ABENI_FLUE_EBNEFLUH.json`
 
 ## Teil 2, Nachbesserungen an Eiger, Mönch und Jungfrau
 
