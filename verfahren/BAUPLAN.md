@@ -238,3 +238,11 @@ Nur den Steinschlag neu rechnen: `python3 verfahren/stueck.py NN steine`, danach
 - **Eigene Linie.** Hat eine Route genau dieselben Felder wie eine andere am selben Berg, oder findet ihre schwerste Stelle keinen Platz, bekommt die schlechter belegte in ihren schweren Abschnitten eine Linie daneben (höchstens 60, 120, dann 250 m, ähnliche Länge und Steilheit). Geht das nicht, fällt sie aus der Karte. Was verschoben oder entfernt wurde, steht in `routen_bericht.json` bei den Arbeitsdaten und in `offen.md` des Massivs.
 - **Wandwerte.** `stueck.py NN wandwerte` trägt für Wände, durch die eine echte Route führt, deren Wert mit Grund in die Konfig ein (`leichteste_frei`), wenn die Prüfung sie sonst nicht als Route in der Wand zählt.
 - **Nur Routen neu.** `python3 verfahren/stueck.py NN routen`, danach `alle` und `zusammen`. Die Felder bleiben, das dauert wenige Minuten.
+
+## Nachtragen ohne Neubau (Schritt 4d)
+
+- **Routen.** `python3 verfahren/routen_nachtragen.py NN` vergleicht die Recherche mit `recherche_stand.json` und setzt nur ein, was neu, geändert oder weggefallen ist. Mit `--probe` schreibt es nichts. Es prüft vor dem Schreiben, bei einem Fehler bleibt die Karte, wie sie ist. Hat eine Karte noch keine `recherche_stand.json`, einmal `--stand GITSTAND` aufrufen, mit dem Stand, aus dem sie gebaut ist. Ein voller Bau legt die Datei selbst an.
+- **Eigene Stelle.** Liegt die schwerste Stelle einer Route nur auf Feldern leichterer Routen, wird ein Feld zwischen den Linien geteilt. Geht das nicht, bekommt die Route eine Linie 12 bis 120 m daneben, mit Vermerk.
+- **Haken.** Mit `--haken` gilt auf allen Feldern mit mehreren Routen der beste genannte Riss.
+- **Wechten.** `python3 verfahren/wechten_nachtragen.py NN` rechnet nur neu, was unter Wechten liegt. Nötig für Karten, deren Gefahren vor dem 24.12.2026 14:10 Uhr gerechnet sind. Braucht die Arbeitsdaten des Baus.
+- **Danach** einmal `pruefen.py` und `widerspruch.py`.

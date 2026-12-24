@@ -66,5 +66,13 @@ Geändert sind nur `orte.json` (15 neue Gipfel), `massiv.json` (Eintrag `stueck`
 - **Lawinen** werden jetzt auch hier gerechnet (vorher gar nicht). 55 Hänge über 2.600 m, 99,2 % der Felder ohne Stufe, 0,7 % Stufe 1, 0,1 % Stufe 2, keins Stufe 3.
 - **Steinschlag** nach der Festigkeit des Felses (P103). Der Granit im Tal ist fest, im Mittel sind es 0,0018 statt 0,035 % je Stunde, an der Nose 0,0012 statt 0,024 %. 97,1 % der Felder haben keine Stufe (vorher 63,3 %), 2,4 % Stufe 1, 0,4 % Stufe 2, fast keins Stufe 3. Mehr fällt nur unter dem brüchigen Diorit der North America Wall. Alle anderen Werte sind Feld für Feld gleich geblieben.
 - **Gleiche Routen (P336).** Im Tal gab es keine zwei mit denselben Feldern.
-- **El Capitan.** Gebaut mit dem Recherchestand vor der Nachrecherche der großen Routen, damit der blinde Test aus Schritt 4b blind bleibt. Wer das Tal vor diesem Test neu baut, muss das wieder so machen.
+- **El Capitan.** Gebaut mit dem Recherchestand vor der Nachrecherche, damit der Test aus Schritt 4b blind blieb. Der Test ist gemacht, die neuen Routen sind in Schritt 4d nachgetragen (unten).
 - **Speicher.** 21,5 MB statt 36,8 MB. Gelände in Stufen: 50 % der Fläche fein (4 m), 28 % mittel (8 m), 22 % grob (16 m). Im Tal bleibt viel fein, weil Straßen und Wege dicht liegen.
+
+## Routen nachgetragen in Schritt 4d (24.12.2026)
+
+- **53 neue Routen am El Capitan**, eingesetzt mit `verfahren/routen_nachtragen.py 9` in 11 Sekunden, ohne Neubau. Jetzt 124 Routen, 70.619 Felder und 205.656 Nachbarpaare. 50 Felder sind neu (ab Nummer 70.569), alle alten Nummern gelten weiter. An 500 alten Feldern haben sich Werte geändert, alle liegen auf den neuen Routen oder sind geteilte Felder.
+- **Eine Route versetzt.** PreMuir hatte keinen eigenen Platz und verläuft 12 m daneben. Alle Linien sind geschätzt.
+- **45 weitere Routen sind nur dem Namen nach bekannt.** Sie stehen in der Recherche (`bemerkung_fehlend`), nicht in der Karte.
+- **Geteilte Felder.** Führen mehrere Routen über ein Feld, zählt die leichteste, bei den Haken die mit den besten Rissen. The Nose hat keine Stelle mit kaum Rissen mehr. An der Dawn Wall gelten dadurch 8 Felder als 7 statt 8 oder 9, weil dort New Dawn läuft. Die schwerste Stelle bleibt 9.
+- **Zweiter Test (P319).** Die 73 vorher gespeicherten Linien haben nach der strengen Regel keine der 53 neuen Routen gefunden. 8 liegen direkt daneben. Dieselben Linien, zur Probe 60 bis 120 m seitlich verschoben, treffen im Schnitt 6. Das ist also kaum besser als Zufall. Einzelheiten in `recherche/massiv_09/blindprobe_el_capitan_vergleich.json`.

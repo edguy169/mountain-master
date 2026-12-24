@@ -98,3 +98,11 @@ Oben standen 15 Felder hintereinander mit III auf 60 bis 80 Grad steilem Geländ
 ## Blindprobe
 
 Die 151 Linien der Suche sind mit den 105 echten Routen der 20 Berge verglichen. Nach der strengen Regel (unter 30 % andere Felder) ist keine wiedergefunden. Zählt eine Linie bis 60 m daneben noch als dieselbe, sind es 14, darunter der Normalweg an 3 von 20 Bergen (Gross Fiescherhorn, Grünhorn, Gross Wannenhorn). Die Suche geht also meist andere Wege als die echten Routen. Je Berg in `recherche/massiv_06/blindprobe_vergleich.json`.
+
+## Nachgetragen in Schritt 4d (24.12.2026)
+
+- **Heckmair-Route, Eis 6 statt 5.** Die Stelle liegt im Wasserfallkamin der Rampe. Quellen sind bergsteigen.com (M6, WI5) und Mountain Project (Eiskamin in der Rampe M6). Dafür ist ein Feld geteilt (neu Nummer 753.494), denn auf den alten laufen dort auch leichtere Routen.
+- **Mittellegigrat, Eis 2 statt 3.** Zusammen mit der Heckmair-Route 25 alte Felder mit neuen Werten.
+- **Harlin-Direttissima bleibt.** Auf der Karte aus 4c weicht sie 166 m ab, erlaubt sind 170 m. Sie zählt also als Direttissima. Keine Quelle zeigt eine geradere Linie.
+- **Wechten, Abbruch auf der richtigen Seite.** Neu gerechnet mit `verfahren/wechten_nachtragen.py 6`. 129.187 von 753.495 Feldern haben andere Werte, 13.580 liegen neu unter einer Wechte, 16.922 nicht mehr. Alle 166 Routen haben geänderte Felder. Neu unter Wechten liegen zwei Routen am Rotbrätt (Fätze und Bitze, Silberrücken). Zur Kontrolle sind die alten Werte nachgerechnet, sie stimmten auf jedem Feld mit der Karte überein.
+- **Zwei falsche Zähler** vom Zusammensetzen der Karte berichtigt (Felder 291.822 und 291.823, 5 statt 6 Routen).

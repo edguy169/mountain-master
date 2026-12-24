@@ -228,3 +228,9 @@ Der Ordner liegt neben den Massiven. In `index.json` steht `"art":"Abenteuer"`, 
 - `stellen`, einzelne belegte Stellen mit eigener Gefahr innerhalb der Abschnitte, mit Quelle.
 - `stationen` mit `baujahr`, `abriss` (wie bei Hütten), `km` und `abstand_m` zur Linie, `an_der_route`. `orte` sind Namen für die Karte (`berg`, `gebirge`, `bucht`, `eis`, `landschaft`).
 - `erste` (wer das Abenteuer zuerst geschafft hat, egal auf welcher Linie), `rekorde`, `jahreszeit`, `stand_1963`, `anreise`, `varianten`, `quellen` aus der Recherche.
+
+## Nachgetragene Routen (Schritt 4d)
+
+- **Neue Felder stehen immer am Ende.** Alte Nummern bleiben. Zu welchem Wandnetz ein Feld gehört, sagt nur die Spalte `wand`. `felder_von` und `felder` im Kopf eines Netzes nennen nur die Felder vom Bau. `massiv.json` nennt sie unter `felder_beim_bau`.
+- **`recherche_stand.json`** merkt sich je Route, welcher Stand der Recherche eingebaut ist (Kennzahlen für Linie, Werte und übrige Angaben). Das Spiel braucht die Datei nicht.
+- **`wechten_nachtrag.json`** zählt, was sich beim Nachtragen der Wechten geändert hat. Das Spiel braucht auch sie nicht.
