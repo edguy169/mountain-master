@@ -359,14 +359,16 @@
     "https://www.myswitzerland.com/en/accommodations/cabane-des-audannes/",
     "https://en.wikipedia.org/wiki/Wildhorn"
    ],
-   "offen": "Jahr und Erstbegeher fanden mehrere Suchen nicht. Die Hütte wurde erst 1993 gebaut (mountain-forecast), die Angabe der alten Liste (1930) war gewürfelt und wird nicht übernommen. Beschreibung und Höhen (Hütte 2508 m, Col des Eaux Froides 2648 m, Gletschereinstieg bei etwa 2900 m) stammen aus einem Tourenbericht von 2012 (walkhighlands), die Dauer von etwa 4 Stunden aus einem Bericht von 2011 (peakery). Ein Grad ist nirgends genannt, I ist aus dem Wort einfach und der Beschreibung geschätzt. Die Scharte zwischen den Gipfeln hat keine Höhenangabe, 3200 m und die Lage sind aus dem Höhengitter geschätzt, ebenso die Neigungen. Die Lage der Hütte stammt aus der Adresse von refuges.info und passt zur Höhe. Abstieg wie beim Normalweg (Tungelgletscher zur Wildhornhütte, walkhighlands) oder zurück. vor_1963 ist offen.",
+   "offen": "Jahr und Erstbegeher fanden mehrere Suchen nicht. Die Hütte wurde erst 1993 gebaut (mountain-forecast), die Angabe der alten Liste (1930) war gewürfelt und wird nicht übernommen. Beschreibung und Höhen (Hütte 2508 m, Col des Eaux Froides 2648 m, Gletschereinstieg bei etwa 2900 m) stammen aus einem Tourenbericht von 2012 (walkhighlands), die Dauer von etwa 4 Stunden aus einem Bericht von 2011 (peakery). Ein Grad ist nirgends genannt, I ist aus dem Wort einfach und der Beschreibung geschätzt. Die Scharte zwischen den Gipfeln hat keine Höhenangabe, 3200 m und die Lage sind aus dem Höhengitter geschätzt, ebenso die Neigungen. Die Lage der Hütte stammt aus der Adresse von refuges.info und passt zur Höhe. Abstieg wie beim Normalweg (Tungelgletscher zur Wildhornhütte, walkhighlands) oder zurück. vor_1963 ist offen. Nachtrag 1963. vor_1963 bleibt offen. Die Hütte steht erst seit 1993, keine gelesene Quelle sagt, ob der Weg von Süden über den Col des Eaux Froides schon vor 1963 begangen wurde, auch nicht zur Erstbesteigung 1843.",
    "gesucht": [
     "Wildhorn Cabane des Audannes Route Wildhorn Glacier de Wildhorn Col des Audannes SAC Routenportal",
     "Wildhorn depuis la cabane des Audannes ascension itinéraire Wildhorn glacier du Wildhorn arête sud",
     "Cabane des Audannes refuges.info coordonnées 2508 m Lac des Audannes",
     "Abruf https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=380019",
     "Abruf https://peakery.com/wildhorn-switzerland-3248m/",
-    "Abruf https://www.refuges.info/point/2324/refuge-garde/cabane-des-Audannes/"
+    "Abruf https://www.refuges.info/point/2324/refuge-garde/cabane-des-Audannes/",
+    "cabane des Audannes histoire Wildhorn première ascension depuis le sud glacier de Téné col des Eaux Froides 19e siècle guides d'Ayent",
+    "Gottlieb Studer Wildhorn 1843 Besteigung von Lauenen Gelten Brotschgletscher Aufstiegsroute Erstbesteiger Weg"
    ],
    "vor_1963": null
   },
@@ -680,8 +682,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD+ (SAC), 4,5 Stunden, 1270 m Aufstieg",
    "grad_uiaa": "III (geschätzt)",
    "wert_fels": 3,
@@ -842,16 +844,19 @@
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-the-geltenhuette-sac-via-the-col-du-brochet-30",
     "https://www.altituderando.com/Wildhorn-3248m-%E2%80%92-3246m-par-le",
     "https://www.refuges.info/point/4312/refuge-garde/Geltenhtte/de/geo:46.36957,7.3391",
-    "https://en.wikipedia.org/wiki/Wildhorn"
+    "https://en.wikipedia.org/wiki/Wildhorn",
+    "https://de.wikipedia.org/wiki/Geltenh%C3%BCtte"
    ],
-   "offen": "Jahr und Erstbegeher nennt die SAC-Seite nicht, mehrere Suchen fanden sie nicht. Der SAC nennt die Route anspruchsvoller als den Normalweg und weit weniger begangen und empfiehlt den Abstieg über den Normalweg zur Wildhornhütte. Wegpunkte mit Höhe stehen im SAC-Text (Geltenhütte 2004 m im Text und 2002 m am Start, Punkt 2425, Punkt 2579, Col du Brochet 2757,4 m, Felsband bei etwa 3080 m). Die Spuren zwischen Col und Felsband (Höhe 3100 m, Steinmänner) sind einem Bericht auf altituderando entnommen. Die Höhe des großen Steinmanns am Südgrat (3200 m), die Lagen und die Neigungen sind geschätzt, der UIAA-Wert III ist aus PD+, der 2 m hohen Stufe und der Rinne geschätzt. Die Lage der Geltenhütte stammt aus der Adresse von refuges.info. vor_1963 ist offen.",
+   "offen": "Jahr und Erstbegeher nennt die SAC-Seite nicht, mehrere Suchen fanden sie nicht. Der SAC nennt die Route anspruchsvoller als den Normalweg und weit weniger begangen und empfiehlt den Abstieg über den Normalweg zur Wildhornhütte. Wegpunkte mit Höhe stehen im SAC-Text (Geltenhütte 2004 m im Text und 2002 m am Start, Punkt 2425, Punkt 2579, Col du Brochet 2757,4 m, Felsband bei etwa 3080 m). Die Spuren zwischen Col und Felsband (Höhe 3100 m, Steinmänner) sind einem Bericht auf altituderando entnommen. Die Höhe des großen Steinmanns am Südgrat (3200 m), die Lagen und die Neigungen sind geschätzt, der UIAA-Wert III ist aus PD+, der 2 m hohen Stufe und der Rinne geschätzt. Die Lage der Geltenhütte stammt aus der Adresse von refuges.info. Nachtrag 1963. vor_1963 true, weil die Geltenhütte seit 1926 steht und dies der Weg von dieser Hütte auf den Gipfel ist. Das ist ein Schluss, Jahr und Begeher bleiben offen.",
    "gesucht": [
     "Wildhorn Normalroute Wildhornhütte Gletscher Erstbesteigung 1843 SAC Routenportal",
     "Geltenhütte SAC Koordinaten 2002 m Gelten Lauenen Wikipedia Hütte",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildhorn-2215/alpinism/from-the-geltenhuette-sac-via-the-col-du-brochet-30",
-    "Abruf https://www.altituderando.com/Wildhorn-3248m-%E2%80%92-3246m-par-le"
+    "Abruf https://www.altituderando.com/Wildhorn-3248m-%E2%80%92-3246m-par-le",
+    "Geltenhütte erbaut SAC Sektion Oldenhorn Baujahr Geschichte Wildhorn Aufstieg über Gältelücke",
+    "Gottlieb Studer Wildhorn 1843 Besteigung von Lauenen Gelten Brotschgletscher Aufstiegsroute Erstbesteiger Weg"
    ],
-   "vor_1963": null
+   "vor_1963": true
   }
  ]
 }
