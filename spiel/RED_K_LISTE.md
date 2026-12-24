@@ -224,10 +224,10 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K178 | P179 | 5894-5925 | Jeder entscheidet auf eigener Karte mit letztem bekanntem Stand; Älteres überschreibt nie Neueres; Irrtum bleibt gleich, bis er mehr weiß | Stimmt | Gelesen in `spiel/kern/Welt` und die Probe Karte und Wissen gibt mit der Vorlage dasselbe |
 | K179 | P179 | 5924 | Wo etwas abging, kommt es gefährlicher vor: Lawine 2 Stufen fünf Tage, Steinschlag 2 zwei Wochen, Serac 3 und Spalte 2 für immer; nur wer davon weiß | Stimmt | Nachgerechnet mit eigenem Programm, Teil Welt, `spiel/kern/Welt` |
 | K180 | P178, P179 | 5932-5943 | Vermisste finden in vier Stunden: 84, 80, 34, 4, 3 % | Stimmt | S4c: 84, 80 und 3 % nachgerechnet, bei der Richtung hängt es an der Zahl der Felder, `Notfallregeln.Findet` |
-| K181 | P167, P1 | 5955-6050 | Szenen nur mit Grund; Warnung, wenn jemand die Gefahr erkennt, einen erreicht und es eine andere Möglichkeit gibt | Kommt noch | S5.1 |
-| K182 | P38 | 5961 | Gerechnet in Minuten, gezeigt volle Stunden | Kommt noch | S5.1 |
-| K183 | P36 | 6022-6053 | Drei Arten zu spielen: selbst, fragen bei Gefahr, ganz überspringen, gleiche Regeln; umschalten jederzeit; Voreinstellung | Kommt noch | S5.1 |
-| K184 | P39 | 6054-6121 | Ereignisse aus der Lage, höchstens vier Sätze, nur was der Kletterer bemerkt, kein Satz kurz hintereinander zweimal | Kommt noch | S5.1 |
+| K181 | P167, P1 | 5955-6050 | Szenen nur mit Grund; Warnung, wenn jemand die Gefahr erkennt, einen erreicht und es eine andere Möglichkeit gibt | Halb | `kern/Szenen/Szenenfolge.cs`, Szenen nur mit Grund. Erkennt jemand aus der Gruppe eine Gefahr, steht es im Text, die anderen Möglichkeiten stehen auf den Knöpfen. Andere Teams rufen (S4d). Über Funk aus dem Lager warnt noch niemand |
+| K182 | P38 | 5961 | Gerechnet in Minuten, gezeigt volle Stunden | Stimmt | `Erzaehler.Uhr`, Prüfung `Namen_Orte_und_Uhrzeiten_stimmen` |
+| K183 | P36 | 6022-6053 | Drei Arten zu spielen: selbst, fragen bei Gefahr, ganz überspringen, gleiche Regeln; umschalten jederzeit; Voreinstellung | Stimmt | `Szenenfolge.Spielweise`, `Voreinstellung`, Prüfungen `Frag_mich_…` und `Das_Erzaehlen_aendert_nichts_an_der_Tour` |
+| K184 | P39 | 6054-6121 | Ereignisse aus der Lage, höchstens vier Sätze, nur was der Kletterer bemerkt, kein Satz kurz hintereinander zweimal | Stimmt | `Beobachter.cs`, `Erzaehler.cs`, Prüfung `Ganze_Touren_laufen_als_Text_durch` |
 | K185 | P54 | 6131 | Verfassung 0 bis 100; Nerven 1 trifft 1,6-fach, 5 normal, 10 0,2-fach; Erschöpfte bis 1,75-mal | Kommt noch | S4.1 |
 | K186 | P54 | 6137 | Unter 20 Verfassung klettert man einen Punkt schlechter | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K187 | P170 | 6141-6158 | Uneinigkeit im Team, wer nicht will, Teilung oder Umkehr | Kommt noch | S4.1 |
@@ -408,7 +408,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K362 | P129 | 8476-8546 | Schreck 15 Minuten, Schock, Panik mit Dauer, Auslösern und Chancen | Kommt noch | S4.1 |
 | K363 | P7 | 8548 | Keine Zielwerte für Gipfel und Todesfälle im Code | Stimmt | Alle Texte und der ganze Kern durchsucht, 932 Texte in zwei Sprachen, nichts gefunden |
 | K364 | §13 | 8590-8600 | Nur was da ist, kann passieren; Gefahren auch ohne Zuschauer; wer zusammen dort ist, erlebt dasselbe; jede Stunde zählt, auch beim Tragen und Bauen | Halb | B. Gefahren gibt es nur, wo Leute sind. Ein leeres Lager trifft nie eine Lawine, `Lagerbuch.Zerstoere` ruft im Spiel niemand auf |
-| K365 | §13.2 | 8612 | Im Modus mit Laden bleibt ein entstandenes Ereignis nach dem Laden bestehen | Kommt noch | S5.1 |
+| K365 | §13.2 | 8612 | Im Modus mit Laden bleibt ein entstandenes Ereignis nach dem Laden bestehen | Stimmt | Prüfung `Gespeichert_und_geladen_erzaehlt_es_genauso_weiter` |
 | K366 | P101 | 8634 | Neuschnee der letzten Tage, bei Wind auf der Leeseite 1,6-mal, Luv 0,6-mal; halbiert sich in rund anderthalb Tagen, bei Kälte langsamer | Stimmt | Nachgerechnet mit eigenem Programm, Teil Welt, `spiel/kern/Welt` |
 | K367 | P101 | 8641-8651 | Stufen unter 10, 10 bis 30, 30 bis 60, über 60 cm; je Querung 1 zu 20.000, 5.000, 1.000, 200; von selbst je Tag und Hang 1 zu 100.000, 10.000, 1.000, 100 | Stimmt | Nachgerechnet mit eigenem Programm, Teil Gefahren, `spiel/kern/Gefahren` |
 | K368 | P101 | 8653-8663 | Steilheit selbst ausgelöst: unter 30 nie, 30 bis 35 ein Viertel, 35 bis 40 1, 40 bis 50 doppelt, steiler halb | Stimmt | Nachgerechnet mit eigenem Programm, Teil Gefahren, `spiel/kern/Gefahren` |
@@ -632,13 +632,13 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K586 | P303 | 19653 | Andere Leute sieht man mit Fernglas bis 5 km, ohne bis 1 km, nachts und bei schlechter Sicht bis 300 m, wenn kein Grat im Weg ist | Kommt noch | S6.3 |
 | K587 | P336 | 19815-19823 | Keine zwei gleichen Routen; leichtester Weg und Abstieg verweisen und bringen keine eigenen Rekorde | Kommt noch | Speicherauftrag Punkt 9 (`verfahren/AUFTRAG_SPEICHER.md`), zwei Paare am Eiger haben genau dieselben Felder |
 | K588 | P329, P135 | 19857-19868 | Prototyp: Yosemite, Eiger mit 23 Bergen, Everest-Gegend; einzelne Touren | Kommt noch | Karte Everest fehlt noch |
-| K589 | P323 | 19909-19915 | Tour beginnt am Ausgangspunkt (Basislager, Hütte, Zeltplatz), alles davor fällt weg | Kommt noch | S5.1 |
+| K589 | P323 | 19909-19915 | Tour beginnt am Ausgangspunkt (Basislager, Hütte, Zeltplatz), alles davor fällt weg | Stimmt | `Tourverlauf.Ausgangspunkt`, die erste Szene ist das Losgehen |
 | K590 | P323 | 19917 | Jahr frei von 1963 bis 2020 mit Ausrüstung, Hochträgern, Wissen und Routen dieses Jahres | Stimmt | Nachgerechnet mit eigenem Programm, Teil Welt, `spiel/kern/Welt`, mit K512 |
 | K591 | P323 | 19932 | Angepasst ist man an die Höhe des Ausgangspunkts wie nach normalem Anmarsch | Vergessen | B. Jeder beginnt angepasst auf 2.500 m statt auf die Höhe des Ausgangspunkts (`Koerperregeln.BeginneTour`) |
 | K592 | P323 | 19933 | Vorlagen Amateur 4, guter 5, sehr gut 6, Land vorn 7, Elite 8; Schwerpunkt auf der Stufe, andere 2 darunter, mindestens 1; Talent und Charakter gewürfelt | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K593 | P334 | 19936-19946 | Gewürfeltes Team passt zur Route, niedrigste Stufe zum Wohlfühlen, höchstens 7, sonst genau einer Elite; Schwerpunkt zur Route; Spielerfigur zählt nicht; Stufe umstellbar; große Wände 300 m ab 5, 600 m ab 6 (S2.6) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K594 | P334 | 19946 | Alter 20 bis 40, Elite ab 25; Allrounder überall 1 unter der Stufe | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
-| K595 | P323 | 19949 | Tour endet, wenn alle am Ausgangspunkt oder tot sind, dann Bericht | Kommt noch | S5.1 |
+| K595 | P323 | 19949 | Tour endet, wenn alle am Ausgangspunkt oder tot sind, dann Bericht | Halb | Die Tour endet, wenn alle unten, gerettet oder tot sind, dann kommt der Bericht. Unten ist der Fuß des Abstiegs, nicht immer der Ausgangspunkt (Frage 1 in `BERICHT_S5a.md`) |
 | K596 | P328 | 19951-19957 | Hobbygruppen nach Andrang, eigene weitere Teams anlegbar | Kommt noch | S4.6 |
 | K597 | P136 | 19958-19984 | Neue Linien: realistisch, Blindprobe | Kommt noch | S4.3 |
 | K598 | P304 | 20499-20640 | Vier Hauptseiten, Expedition und Am Berg; Wichtiges höchstens drei Dinge; Aufbau der Seiten | Stimmt | Seiten im Kern gelesen, Texte gezählt, Fotos von Expedition und Am Berg angesehen, bisher nur Beispielwerte |
@@ -661,8 +661,8 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K615 | P324 | 20839 | Klick 0,2 s, Szene 1 s, Kopf 0,5 s, Gegend 5 s, Spielstand 10 s | Offen | Nicht geprüft. Braucht Windows oder alle Seiten |
 | K616 | P325 | 20845 | Feste Liste je Seite, der Kern liefert je Feld Wissensstufe, Spanne, erkannte Gefahren, Schnee; Oberfläche rechnet nichts | Kommt noch | S6.3 |
 | K617 | P325 | 20850 | Schaffst du: höchstens gleich „schaffst du“, 1 bis 2 darüber „schwer für dich“, mehr „noch zu schwer“; mit Haken der Hakenwert | Kommt noch | Karriere, nicht im Prototyp |
-| K618 | P325 | 20858 | Tagebuch je Szene eine Zeile | Kommt noch | S5.1 |
-| K619 | P325 | 20864 | Bericht: Linie, Ausgang, Dauer, Gipfel, Verletzungen, Neues, Nachlesen, Neue Tour | Kommt noch | S5.1 |
+| K618 | P325 | 20858 | Tagebuch je Szene eine Zeile | Stimmt | `Szenenfolge.Tagebuch`, `Zeile`, Prüfung `Tagebuch_und_Heute` |
+| K619 | P325 | 20864 | Bericht: Linie, Ausgang, Dauer, Gipfel, Verletzungen, Neues, Nachlesen, Neue Tour | Stimmt | `Szenenfolge.Bericht`, die gegangene Linie steht im `Tourverlauf`. Die Seite mit den Knöpfen Nachlesen und Neue Tour gehört zu S6 |
 | K620 | P325 | 20867 | Packliste eine Spalte je Person, Gewicht oben | Stimmt | Seiten im Kern gelesen, Texte gezählt, Fotos von Expedition und Am Berg angesehen, bisher nur Beispielwerte |
 | K621 | P325 | 20870 | Neuer Kletterer im Prototyp in vier Schritten: Heimat, Aussehen, Talent mit Können (P186), Charakter; Beruf und Geld fallen weg | Stimmt | Seiten im Kern gelesen, Texte gezählt, Fotos von Expedition und Am Berg angesehen, bisher nur Beispielwerte |
 | K622 | P325 | 20874-20882 | 7 Aussehen mal 2 mal 30 Gesichter; Miene einmal beim Entstehen; Köpfe in löschbarer Datei | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |

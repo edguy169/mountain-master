@@ -24,6 +24,7 @@ Was nach dem Programmieren an Zahlen eingestellt werden muss. Jeder Chat ergänz
 | T2 | An der Eiger-Westflanke gehen mit Können 4 von 1.000 Teams 559 gar nicht erst los, 344 kommen hinauf, 11 Leute sterben (A5). Das ist der leichteste Weg auf den Eiger | Zusammen mit A5 an den Stürzen am leichten Gelände drehen, dann noch einmal messen | S4.1 |
 | T3 | Am Everest dauert der Aufbau Tag für Tag länger als im Plan des Leiters, 46 bis 54 statt 41 Tage mit 12 Kletterern und 20 Hochträgern. Zu viert schafft es fast nie jemand, das Konzept nennt 84 Tage. Die Leute sind oben schneller müde, als der Planer rechnet | An der echten Karte messen. Dann entweder die Tage im Planer um ein Fünftel strecken (`daten/expedition.json`, `aufbauen`) oder oben etwas weniger Energie verlangen | S4.2 |
 | T4 | Der grobe Plan ist zu viert am Everest zu schnell, 67 statt 84 Tage | Zusammen mit T3 | S4.2 |
+| Z1 | Schwächere Teams schätzen die Nordwand zwischendurch auf 40, dann auf 90 und mehr Stunden bis oben. Das kommt von den Nächten, die der Kletterer dazurechnet, wenn die Kraft nicht reicht | Nächte einzeln nennen (Frage 2 in `spiel/BERICHT_S5a.md`), danach die Erholung in der Wand noch einmal ansehen | S5a |
 
 Erledigt:
 

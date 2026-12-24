@@ -207,7 +207,7 @@ public static class SzenenTests
         for (int i = 0; i < 4; i++)
             foreach (bool verletzt in new[] { false, true })
             {
-                using var k = Szenentouren.Kern(Szenentouren.Alle[2], 700 + i, Spielweise.BeiGefahr, 2, 8); var f = k.Szenen!; var g = k.Bergtour!.Gruppen[0]; bool schon = false; if (verletzt) k.Bergtour.Nachgesehen += _ => { if (!schon && g.Stelle > 2) { schon = true; k.Koerperregeln.Verletze(g.Leute[1].Koerper, Zustandsart.Handgelenk, Stufe.Leicht); } };
+                using var k = Szenentouren.Kern(Szenentouren.Alle[2], 700 + i, Spielweise.BeiGefahr, 2, 8); var f = k.Szenen!; var g = k.Bergtour!.Gruppen[0]; bool schon = false; if (verletzt) k.Bergtour.Nachgesehen += _ => { if (!schon && g.Stelle > 2) { schon = true; k.Koerperregeln.Verletze(g.Leute[1].Koerper, Zustandsart.Prellung, Stufe.Leicht); } };
                 while (f.Weiter() is { } s) { if (s.Wahlen.Count == 0) continue; if (k.Bergtour.Frage is { Lage: Lagenart.Koerper, Rat.Art: Wunschart.Gern }) { if (verletzt) gefragt++; else ohne++; } f.Waehle(Szenentouren.Rat(s)); }
             }
         Console.WriteLine($"       {gefragt} Fragen, weil sich jemand verletzt hat, {ohne} ohne Verletzung"); Ist.Wahr(gefragt >= 2 && ohne == 0, "nach einer Verletzung wird gefragt, auch wenn sich der Kletterer wohlfühlt");
