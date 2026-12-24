@@ -250,10 +250,10 @@ public sealed partial class Expedition
         }
         // Seile prüfen, Flicken, Fernglas
         if (!pause && NaechstesLager > 1 && WetterReicht(1) && Enumerable.Range(1, NaechstesLager - 1).FirstOrDefault(i => L.SeilePruefen(Lager[i].SeileSeit) && Hoch(i) == false) is > 0 and var pr)
-        { var zwei = Da.Where(t => Frei(t) && KannArbeiten(t) && t.Wo == pr - 1).OrderByDescending(t => t.M.Koerper.Koennen(Faehigkeit.Risiko)).Take(2).ToArray(); if (zwei.Length == 2) { gruppe++; foreach (var t in zwei) Gib(t, Tagwerk.SeilePruefen, pr, gruppe); } }
+        { var zwei = Da.Where(t => Frei(t) && KannArbeiten(t) && t.Wo == pr - 1).OrderByDescending(t => t.Nummer == Rolle(Teamrolle.Seilchef)).ThenByDescending(t => t.M.Koerper.Koennen(Faehigkeit.Risiko)).Take(2).ToArray(); if (zwei.Length == 2) { gruppe++; foreach (var t in zwei) Gib(t, Tagwerk.SeilePruefen, pr, gruppe); } }
         // Geflickt wird, was die nächste Gruppe braucht. Bei allem anderen flicken die, die frei haben
         int kaputt = Da.Sum(t => t.M.Geher.Ausstattung.Alle.Count(a => a.Geraet.Angeschlagen && Abnutzung?.ZuAlt(a.Teil, a.Geraet, Jahr) != true)); bool eilig = kaputt > 0 && Da.Any(t => Angeschlagenes(t) is not null && (r.TryGetValue(t.Nummer, out var a) && a.Nach > a.Von || Angriff?.Leute.Contains(t.Nummer) == true || t.Rolle == Bergaufgabe.WegVorbereiten));
-        if (eilig && Da.Where(t => Frei(t) && t.Wo == 0 && Fragbar(t)).MaxBy(t => t.M.Koerper.Koennen(Faehigkeit.Ueberleben)) is { } flickt) { Gib(flickt, Tagwerk.Flicken, 0); kaputt--; }
+        if (eilig && Da.Where(t => Frei(t) && t.Wo == 0 && Fragbar(t)).MaxBy(t => t.M.Koerper.Koennen(Faehigkeit.Ueberleben) + (t.Nummer == Rolle(Teamrolle.Materialchef) ? 100 : 0)) is { } flickt) { Gib(flickt, Tagwerk.Flicken, 0); kaputt--; }
         Spaehen(unten, Frei, r, ref gruppe);
         // Alle anderen haben frei
         foreach (var t in Da.Where(Frei).ToArray()) r[t.Nummer] = Freizeit(t, ref kaputt);

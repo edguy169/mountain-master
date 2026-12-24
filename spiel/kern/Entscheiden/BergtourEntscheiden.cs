@@ -246,7 +246,8 @@ public sealed partial class Bergtour
         Person? fuehrer = null; for (int k = 0; k < mit.Length; k++) if (ReferenceEquals(b.Leute[mit[k]], g.Fuehrer)) fuehrer = ps[k];
         (Person, int)? sp = null; if (spieler is int nr) for (int k = 0; k < mit.Length; k++) if (b.Leute[mit[k]].Spieler) sp = (ps[k], nr);
         bool eis = _g.Eis[g.Feld] > _g.Fels[g.Feld]; var vorab = b.Vorab is null ? null : mit.Select(i => b.Vorab[i]).ToArray();
-        Beschluss Einige() => E.Einigen(ps, ms, gr, b.Lage, fuehrer, g.Art, null, wissen, g.Auftrag, eis, g.Abwaerts, sp, vorab: vorab);
+        Person? passt = Rolle?.Invoke(g, b.Lage) is int ro ? ps.FirstOrDefault(p => p.Nummer == ro) : null;
+        Beschluss Einige() => E.Einigen(ps, ms, gr, b.Lage, fuehrer, g.Art, passt, wissen, g.Auftrag, eis, g.Abwaerts, sp, vorab: vorab);
         var e = Einige();
         // Will einer weiter, während die anderen umkehren, schaut er sich an, wie es allein aussähe
         if (n > 1 && !g.Abwaerts && !ms[0][e.Plan].ZumZiel && Enumerable.Range(0, mit.Length).Any(k => ms[k][e.Wuensche[k].Nr].ZumZiel && !ps[k].Wesen.Hat(Wesen.Teamspieler | Wesen.Treu | Wesen.NieAllein)))

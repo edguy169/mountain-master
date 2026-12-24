@@ -41,6 +41,8 @@ public sealed partial class Bergtour
     public Action<Berggruppe>? TagZusammen { get; set; }
     /// <summary>Was zwischen den Leuten auf dieser Tour schon war.</summary>
     public Zusammenhalt Zusammenhalt { get; } = new();
+    /// <summary>Wessen Rolle zu dieser Lage passt (P171), dessen Wort zählt mehr (P170). null, wenn es keine Rollen gibt.</summary>
+    public Func<Berggruppe, Lagenart, int?>? Rolle { get; set; }
     /// <summary>Ein Rivale ist am selben Berg, oder jemand schaut zu (P170).</summary>
     public bool Rivale { get; set; }
     public bool Zuschauer { get; set; }

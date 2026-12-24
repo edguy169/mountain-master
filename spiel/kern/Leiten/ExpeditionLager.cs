@@ -58,8 +58,6 @@ public sealed partial class Expedition
 
     // ---- Der Arzt (P120) ------------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>Wen der Leiter fürs Versorgen bestimmt hat. Ohne macht es, wer es am besten kann.</summary>
-    public int? ArztNummer { get; set; }
     public double Heilkunst(Expeditionsteilnehmer x) => K.Heilkunst(x.M.Koerper, x.ArztVonBeruf);
     /// <summary>Der Arzt für jemanden, nie er selbst.</summary>
     private Expeditionsteilnehmer? Arzt(Expeditionsteilnehmer ausser)
