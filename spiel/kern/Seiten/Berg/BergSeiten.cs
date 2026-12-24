@@ -73,7 +73,7 @@ public sealed class LinieSeite : BergplanSeite
         new Angabe("meinung", Typ.Text, "was die Figur dazu sagt"),
         new Angabe("feld", Typ.Objekt, "das zuletzt berührte Feld mit quelle und zeilen, sonst leer"),
         new Angabe("stelle", Typ.Objekt, "die angeklickte Stelle mit titel und umwege (je nr und text), sonst leer"),
-        new Angabe("vorschlaege", Typ.Liste, "je nr, text und an"),
+        new Angabe("vorschlaege", Typ.Liste, "je nr, text (schwerste Stelle), art und an"),
         new Angabe("kann_zurueck", Typ.Wahrheit, "ja, wenn es etwas zurückzunehmen gibt"),
         new Angabe("kann_fertig", Typ.Wahrheit, "ja, wenn die Figur die Linie zu Ende suchen kann"),
         new Angabe("oben", Typ.Wahrheit, "ja, wenn die Linie oben ankommt"),

@@ -305,7 +305,7 @@ function orte(){const w=cv.clientWidth,h=cv.clientHeight,frei=[],v=new THREE.Vec
  for(const a of ortEl.slice().sort((a,b)=>(a.o.wichtig?-1:a.p)-(b.o.wichtig?-1:b.p)||a.v.distanceTo(kam.position)-b.v.distanceTo(kam.position))){let x,y,ok;const bw=a.o.name.length*7+26;
   if(S.vorn){const p=a.o.feld>=0?wandPunkt(a.o.feld):null;ok=!!p;if(p)[x,y]=p}
   else{const d=a.v.distanceTo(kam.position);v.copy(a.v).project(kam);ok=v.z<1&&(a.p===0||d<(a.o.weit||3500))&&!(U.uSicht.value.y>0&&!a.o.wichtig&&a.v.distanceTo(U.uIch.value)>U.uSicht.value.y)&&(a.o.wichtig||!verdeckt(a.v.x,a.v.y+(a.p===0?50:12),a.v.z));x=(v.x*.5+.5)*w;y=(-v.y*.5+.5)*h}
-  const mx=a.p?x+14+bw/2:x;ok=ok&&x>4&&y>16+(S.obenFrei||0)&&mx+bw/2<w-2&&mx-bw/2>2&&y<h-6;if(ok&&frei.some(f=>Math.abs(f[0]-mx)<(f[2]+bw)/2&&Math.abs(f[1]-y)<24))ok=false;if(ok){frei.push([mx,y,bw]);a.e.style.display='block';a.e.style.left=x+'px';a.e.style.top=y+'px'}else a.e.style.display='none'}}
+  const mx=a.p?x+14+bw/2:x;ok=ok&&x>4&&y>(a.p?16:44)+(S.obenFrei||0)&&mx+bw/2<w-2&&mx-bw/2>2&&y<h-6;if(ok&&frei.some(f=>Math.abs(f[0]-mx)<(f[2]+bw)/2&&Math.abs(f[1]-y)<24))ok=false;if(ok){frei.push([mx,y,bw]);a.e.style.display='block';a.e.style.left=x+'px';a.e.style.top=y+'px'}else a.e.style.display='none'}}
 // ---------- Linien, eigener Punkt, Ringe, Marken, andere Leute: gezeichnet auf einer eigenen Ebene ueber dem Bild ----------
 const vk=new THREE.Vector3(),fp=f=>[S.F.x[f],S.F.z[f],S.F.y[f]];
 function schirm(p){vk.set(p[0],p[1],p[2]).project(kam);return vk.z>1||vk.z<-1?null:[(vk.x*.5+.5)*cv.clientWidth,(-vk.y*.5+.5)*cv.clientHeight,verdeckt(p[0],p[1],p[2])]}

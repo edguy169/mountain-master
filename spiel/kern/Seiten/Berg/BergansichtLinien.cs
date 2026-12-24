@@ -256,14 +256,31 @@ public sealed partial class Bergansicht
     public void SchlageVor(Bergfrage q)
     {
         BeginneNeu(q);
-        var routen = Routen(q);
-        var fuss = routen.Select(r => r.Felder[0]).ToHashSet();
-        string wand = Wandkennung(Bergfelder(q));
-        if (wand.Length > 0 && G.WandNachKurz(wand) is { } netz) foreach (int f in Planer.Rand(netz.Nr).Unten) fuss.Add(f);
-        // Nur über Kletterfelder, sonst schlägt er den Wanderweg von hinten vor
-        _vorschlaege = Planer.Vorschlaege(Karte(q), q.Kopf, fuss.ToArray(), Oben(q).ToArray(), q.Wer);
+        var gewaehlt = GezeigteRoute(q)?.Felder ?? Bergfelder(q);
+        string wand = Wandkennung(gewaehlt);
+        if (wand.Length > 0 && G.WandNachKurz(wand) is { } netz)
+        {
+            // Es geht um die Wand, die er vor sich hat (P225). Unten einsteigen, oben hinaus, sonst kommt er auf dem Wanderweg von hinten
+            var (unten, oben) = Planer.Rand(netz.Nr);
+            // Am liebsten dort, wo man bis an den Fels gehen kann
+            var zuFuss = unten.Where(f => { foreach (int n in G.Nachbarn(f)) if (G.Z[n] < G.Z[f] && G.Art[n] <= Gelaende.Gehgelaende) return true; return false; }).ToArray();
+            if (zuFuss.Length > 0) unten = zuFuss;
+            double kante = oben.Length == 0 ? 0 : oben.Min(f => G.Z[f]);
+            _vorschlaege = Planer.Vorschlaege(Karte(q), q.Kopf, unten, Oben(q).ToArray(), q.Wer, darf: f => G.Wand[f] == netz.Nr + 1 || G.Z[f] >= kante);
+        }
+        // Ohne Wand geht es von unten nach oben, wo er einen Weg sieht
+        if (_vorschlaege.Count == 0) _vorschlaege = Planer.Vorschlaege(Karte(q), q.Kopf, Fuesse(q, gewaehlt), Oben(q).ToArray(), q.Wer);
         _keiner = _vorschlaege.Count == 0;
         if (!_keiner) NimmVorschlag(q, 0);
+    }
+
+    /// <summary>Wo die bekannten Routen losgehen, die unterhalb der gewählten Stelle anfangen, sonst nähme er den Einstieg, der schon oben liegt.</summary>
+    private int[] Fuesse(Bergfrage q, IReadOnlyList<int> gewaehlt)
+    {
+        var alle = Routen(q).Select(r => r.Felder[0]).Distinct().ToArray();
+        if (alle.Length == 0 || gewaehlt.Count == 0) return alle;
+        double mitte = (gewaehlt.Min(f => G.Z[f]) + gewaehlt.Max(f => G.Z[f])) / 2;
+        return alle.Where(f => G.Z[f] < mitte).ToArray();
     }
 
     public void NimmVorschlag(Bergfrage q, int nr)
@@ -364,7 +381,7 @@ public sealed partial class Bergansicht
         {
             ["felder"] = l is null ? "" : T(l.Anzahl == 1 ? "seite.linie_ein_feld" : "seite.linie_felder", ("zahl", l.Anzahl)),
             ["zeilen"] = zeilen, ["wert"] = wert, ["meinung"] = meinung, ["feld"] = _feld >= 0 ? Feld(q, _feld) : new JsonObject(), ["stelle"] = stelle,
-            ["vorschlaege"] = new JsonArray(_vorschlaege.Select((v, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["an"] = i == _gewaehlt, ["text"] = string.Join(' ', v.Meinung.Saetze.Take(2).Select(_kern.Texte.Hole)) }).ToArray()),
+            ["vorschlaege"] = new JsonArray(_vorschlaege.Select((v, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["an"] = i == _gewaehlt, ["text"] = Schwerste(q, v.Linie), ["art"] = TrautArt[(int)v.Meinung.Zutrauen] == "ok" ? "" : "achtung" }).ToArray()),
             ["kann_zurueck"] = l is not null && l.Anzahl > Math.Max(1, _fest) || _start >= 0, ["kann_fertig"] = l is not null && !oben, ["oben"] = oben, ["grund"] = grund,
             ["fertig"] = T("seite.linie_fertig", ("name", q.Name)), ["umplanen"] = _fest > 0,
         };

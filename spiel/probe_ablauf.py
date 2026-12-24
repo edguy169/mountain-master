@@ -182,7 +182,8 @@ async def spielstand(neu,ok,ordner):
             await s.klick(merk='wahl0',nach='berg');await s.klick(merk='wahl0',nach='bericht');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start');await s.g.close()
 
 async def tempo_tour(neu,ok,ordner):
-    s=await neu(1600,900);F='.fuss .haupt';M=lambda m:f'[data-merk="{m}"]'
+    s=await neu(1600,900);await s.g.evaluate('Berg3D.ansicht.R.render=()=>{}')      # hier gibt es keine Grafikkarte, gemessen wird alles außer dem Malen des Bergs
+    F='.fuss .haupt';M=lambda m:f'[data-merk="{m}"]'
     for runde in range(3):
         for c,n in(('.start .haupt','ziel'),(F,'team'),(F,'packliste'),(F,'berg'),('.seil .weiter','packliste'),(F,'berg'),('.heute .weiter','blatt'),('.kreuz','berg'),(M('navplanung'),'planung'),(M('zurueck'),'berg'),(M('wahl0'),'berg'),(M('wahl0'),'bericht'),(F,'ziel')):
             await s.miss(c,n)

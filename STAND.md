@@ -42,7 +42,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | FIX-1 | Funde der Prüfungen beheben, Bewegen, Gefahren, Schnee. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026). Alle acht Annahmen im Bericht gelten |
 | FIX-2 | Funde der Prüfungen beheben, Körper, Lager, Leute. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026) |
 | FIX-3 | Funde der Prüfungen beheben, Spielstand, Seiten, Oberfläche. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026) |
-| S6 | Programmieren, Oberfläche: alle Seiten mit Beispielwerten, danach die 3D-Ansicht. Auftrag `spiel/AUFTRAG_S6.md` | S6.0 bis S6.2 angenommen. S6.3 (3D-Ansicht im Spiel) freigegeben am 24.12.2026, siehe Nachtrag im Auftrag. Offen ist der Lauf unter Windows |
+| S6 | Programmieren, Oberfläche: alle Seiten mit Beispielwerten, danach die 3D-Ansicht. Auftrag `spiel/AUFTRAG_S6.md` | S6.0 bis S6.2 angenommen. S6.3 (3D-Ansicht im Spiel) fertig am 24.12.2026, alle sieben Punkte, Bericht in `spiel/BERICHT_S6.md`. Offen sind die Abnahme, der Lauf unter Windows und das Tempo mit echter Grafikkarte |
 | 6 | Danach immer ein Massiv auf einmal, erst alle Routen recherchieren, dann bauen. Fertig ist ein Massiv erst mit allen Routen | wartet auf Freigabe |
 
 Die Schritte 3 bis 5 sind die drei Gebiete für den Prototyp (P135).
@@ -104,7 +104,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 - Gelände ist ein Netz von oben. Jede Wand ab rund 70 Grad und 80 m Höhe bekommt zusätzlich ein Wandnetz von vorn. Das Verfahren findet diese Wände selbst, eine Fußlinie von Hand in der Konfig brauchen nur Wände mit recherchierten Routen. Felder, Routen und die Wand von vorn in der Ansicht benutzen dasselbe Wandnetz.
 - `ansicht/` ist die gemeinsame Ansicht (siehe `ansicht/LIESMICH.md`). Sie kann Anschauen, Route malen (am Berg und in der Wand von vorn), Routenliste, Farbe nach Schwierigkeit oder Gefahr, frei oder mit Haken, Wissen, Tageszeit, Neuschnee, zweite Farbreihe.
 - Das private Artifact mit der Ansicht hat die Kennung `bfb36060-3187-4733-95f1-e59002ab7020`. Für ein neues Massiv `python3 ansicht/packen.py` laufen lassen und dasselbe Artifact um die neuen Dateien ergänzen, dann bleibt es bei einem Link.
-- Bauliste der Ansicht für den Prototyp (Konzept v431, P325): Muster für Spalten und Wechten (kommen mit dem Everest), eigener Punkt durchgezogen und gestrichelt, Kamera geht mit, Sicht bei Nebel und Nacht, andere Leute, verirrt mit Fragezeichen, Schnee nur wo es geschneit hat, Ring um die nächsten Felder beim Malen, Planen erst ab oben, Tageszeit rund um die Uhr (heute nur 6 bis 19 Uhr), Lager und Depots als Schild, Fixseil dünn gelb, Spur dünn grau, Werte beim Klick nur in Worten, Texte auf Englisch, three.js mitliefern, Werte je Feld vom Kern statt eigener Rechnung (Funktion spanne in ansicht/app.js fällt weg).
+- Bauliste der Ansicht für den Prototyp (Konzept v431, P325): **erledigt mit S6.3 am 24.12.2026**, bis auf die Muster für Spalten und Wechten, die kommen mit der Karte vom Everest. Es gibt nur noch ein Programm, `ansicht/berg.js`, für die eigenständige Seite und für das Spiel.
 
 ## Schritt 3, Yosemite-Tal fertig (17.12.2026)
 

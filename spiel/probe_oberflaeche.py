@@ -66,7 +66,7 @@ class Seite:
         """Zeit vom Klick, bis die nächste Seite steht, in der Seite selbst gemessen (P324, 0,2 s)."""
         await s.berg()      # das Betreten einer Gegend hat seine eigene Grenze
         ms=await s.g.evaluate("""([c,n])=>new Promise(f=>{const b=[...document.querySelectorAll(c)].pop(),a=performance.now();document.body.removeAttribute('data-steht');const o=new MutationObserver(()=>{if(document.body.getAttribute('data-steht')===n){o.disconnect();document.body.offsetHeight;f(performance.now()-a)}});o.observe(document.body,{attributes:true});b.click()})""",[css,nach])
-        zeiten.append((ms/1000,nach))
+        zeiten.append((ms/1000,nach,css))
     async def koepfe(s):await s.g.wait_for_function('[...document.querySelectorAll(".gesicht")].every(e=>e.querySelector("img"))',timeout=120000)
     async def text(s,css):return (await s.g.locator(css).first.inner_text()).strip()
     async def pruefe(s,was):
@@ -96,12 +96,16 @@ async def main():
             if NUR and not any(n in name for n in NUR):continue
             print('\n== '+name,flush=True);ordner=os.path.join(tmp,name);kern=Kern();await kern.start(ordner);a=time.time()
             try:await f(functools.partial(neu,kern),ok,ordner)
-            except Exception as e:traceback.print_exc();ok(False,f"{name} bricht ab, {type(e).__name__}: {str(e)[:600]}")
+            except Exception as e:
+                for g in kern.seiten[-1:]:
+                    try:await g.screenshot(path=os.path.join(tempfile.gettempdir(),f'abbruch_{name}.jpg'),type='jpeg')      # so sieht man, wo er stand
+                    except Exception:pass
+                traceback.print_exc();ok(False,f"{name} bricht ab, {type(e).__name__}: {str(e)[:600]}")
             await kern.ende();print(f'     {time.time()-a:.1f} s')
             for g in list(b.contexts):await g.close()
         ok(not fremd,'nichts kommt aus dem Internet '+' '.join(fremd[:3]));await b.close()
     shutil.rmtree(tmp,ignore_errors=True)
     if zeiten:
-        l=max(zeiten);ok(l[0]<.2,f'{len(zeiten)} Seitenwechsel gemessen, Mitte {sorted(zeiten)[len(zeiten)//2][0]*1000:.0f} ms, längster {l[0]*1000:.0f} ms ({l[1]}), Grenze 200 ms')
+        l=max(zeiten);ok(l[0]<.2,f'{len(zeiten)} Seitenwechsel gemessen, Mitte {sorted(zeiten)[len(zeiten)//2][0]*1000:.0f} ms, längster {l[0]*1000:.0f} ms, Grenze 200 ms, die drei langsamsten '+', '.join(f'{z[1]} nach {z[2]} {z[0]*1000:.0f}' for z in sorted(zeiten)[:-4:-1]))
     print(f'\n{"ALLES IN ORDNUNG" if not rot else str(len(rot))+" ROT"}');sys.exit(1 if rot else 0)
 if __name__=='__main__':asyncio.run(main())

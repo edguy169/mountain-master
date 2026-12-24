@@ -86,6 +86,7 @@ public static class BergansichtTests
         using var b = new Betrachter(); b.Zeile("jahr", -12); b.Sende("ziel", "in_3d"); b.Oeffne("route"); var alle = b.Hole("route", "werte")!["routen"]!.AsArray();
         Ist.Wahr(alle.All(r => r!["jahr"]!.GetValue<string>() is "" || int.Parse(r["jahr"]!.GetValue<string>()) <= 1963) && alle.Any(r => r!["name"]!.GetValue<string>() == "Salathé Wall"), "1963 gibt es nur, was bis dahin geklettert war, mit den echten Namen");
         b.Sende("route", "vorschlagen"); b.Oeffne("linie"); var v = b.Hole("linie", "werte") ?? throw new Exception("keine Werte"); Ist.Wahr(v["vorschlaege"]!.AsArray().Count is >= 1 and <= 3, "er schlägt bis zu drei Linien vor"); Ist.Wahr(v["oben"]!.GetValue<bool>(), "sie kommen oben an");
+        var linie = Felder(b.Hole("berg3d", "bild")!["linien"]!.AsArray().First(x => x!["art"]!.GetValue<string>() == "weg")!["felder"]!); var wo = b.Kern.Gelaende!; double hoch = wo.Z[linie[^1]] - wo.Z[linie[0]]; Console.WriteLine($"       Vorschlag durch die Wand, {linie.Length} Felder, {hoch:0} m hoch"); Ist.Wahr(hoch > 200 && linie.Count(f => wo.WandVon(f) is not null) * 2 > linie.Length, "der Vorschlag geht durch die Wand, nicht auf dem Wanderweg von hinten");
         if (v["vorschlaege"]!.AsArray().Count > 1) { b.Sende("linie", "vorschlag", new() { ["nr"] = 1 }); Ist.Wahr(b.Hole("linie", "werte")!["vorschlaege"]![1]!["an"]!.GetValue<bool>(), "ein Klick nimmt eine andere"); }
     }
 

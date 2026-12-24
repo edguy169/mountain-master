@@ -38,7 +38,7 @@ async def berg3d_klicken(neu,ok,ordner):
     await s.klick(merk='loeschen');await s.berg();ok(await g.locator('.werte .paar').count()==0 or 'field' not in await s.text('.werte .kastenkopf .leise >> nth=-1'),'Löschen')
     await ziehe(s,[(.5,.8),(.5,.55),(.52,.35)]);ok(await wie_viele(s)>5,'in der Wand von vorn gezogen');await s.klick(merk='fertig');await s.berg()
     await s.klick(merk='merken',nach='route');await s.berg();ok(await g.locator('.gemerkt > div').count()==1,'gemerkte Linie steht neben den Routen');await s.pruefe('Routen mit gemerkter Linie')
-    await s.klick(merk='vorschlagen',nach='linie');await s.berg();v=await g.locator('.route.hoch').count();ok(1<=v<=3,f'{v} Vorschläge');await s.pruefe('Vorschläge')
+    await s.klick(merk='vorschlagen',nach='linie');await s.berg();v=await g.locator('#vorschlaege .route').count();ok(1<=v<=3,f'{v} Vorschläge');await s.pruefe('Vorschläge')
     await s.klick(merk='planen',nach='ziel');ok('Your line' in await s.text('.unterschrift h2'),'die eigene Linie ist geplant')
     await s.klick(merk='gebiet1');await s.klick(merk='gebiet1');ok(await g.locator('[data-merk="in_3d"]').count()==0,'ohne Karte gibt es den Knopf nicht')
     ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
@@ -46,7 +46,7 @@ async def berg3d_klicken(neu,ok,ordner):
 async def fotos_berg3d(neu,ok,ordner):
     for deutsch in(False,True):
         for w,h in((1920,1080),(1280,720)):
-            haupt=not deutsch and w==1920;s=await neu(w,h,0 if haupt else .6);g=s.g;wie=f'{"de" if deutsch else "en"} {w}'
+            haupt=not deutsch and w==1920;s=await neu(w,h,0 if haupt else .5);g=s.g;wie=f'{"de" if deutsch else "en"} {w}'
             from probe_ablauf import sprache
             await sprache(s,deutsch)
             async def seite(n):
@@ -59,8 +59,9 @@ async def fotos_berg3d(neu,ok,ordner):
             await s.klick(merk='in_3d',nach='route');await seite('route_eiger')
             await s.klick(css='.steuer .knopfreihe >> nth=1 >> button >> nth=1');await s.klick(merk='zeichnen',nach='linie');await seite('linie_eiger_gefahr')
             # Am Berg umplanen
-            await s.klick(merk='zurueck',nach='route');await s.klick(merk='zurueck',nach='ziel');await s.klick(css=F,nach='team');await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='berg');await s.berg()
+            await s.klick(merk='zurueck',nach='route');await s.klick(merk='zurueck',nach='ziel');await s.klick(merk='gebiet1');await s.klick(merk='gebiet1');await s.klick(css=F,nach='team');await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='berg');await s.berg()
             await s.klick(merk='umplanen',nach='linie');await seite('umplanen')
+            await s.klick(merk='zurueck',nach='berg');await s.klick(merk='wahl0',nach='berg');await s.klick(merk='wahl0',nach='bericht')      # die Tour ist zu Ende, sonst fragt das Spiel vor der nächsten
             ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]));await g.close()
 
 async def fotos_bauliste(neu,ok,ordner):

@@ -400,17 +400,19 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .werte.kasten { gap: 4px; padding: 10px 18px 12px; }
 .werte .paar { line-height: 1.3; }
 .werte .kastenkopf { align-items: center; padding-bottom: 7px; margin-bottom: 3px; }
+.werte .kastenkopf { gap: 8px; white-space: nowrap; }
 .werte .kastenkopf h2 { margin-right: auto; }
-.werte .klein { height: 30px; padding: 0 10px; font-size: 14px; }
+.werte .klein { height: 30px; padding: 0 8px; font-size: 14px; }
+.rechtespalte .werte { flex: none; }
+.rechtespalte .werte:first-child:not(:only-child) { flex: 0 1 auto; min-height: 52px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; }
 .routen { flex: 1; min-height: 0; }
+#vorschlaege { display: flex; flex-direction: column; gap: 4px; }
 .routen .liste { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 4px; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; }
 .route { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex: none; min-height: 44px; padding: 5px 12px; border-radius: 4px; border: 1px solid transparent; background: none; text-align: left; font-size: 16px; line-height: 1.2; }
 .route[aria-pressed="true"] { background: var(--gewaehlt); border-color: var(--blau); }
 .route:focus-visible { outline-offset: -2px; }
 .route .leise { margin-left: 8px; }
 .route .kann { font-size: 15px; font-weight: 500; white-space: nowrap; }
-.route.hoch { flex-direction: column; align-items: flex-start; gap: 2px; padding: 8px 12px; }
-.route.hoch span { font-size: 15px; color: var(--hell); }
 .angaben { flex: none; display: flex; flex-direction: column; gap: 5px; padding-top: 10px; border-top: 1px solid var(--kastenrand); }
 .gross.blau { background: var(--gewaehlt); border-color: var(--blau); height: 48px; flex: none; }
 .kurz { overflow: hidden; text-overflow: ellipsis; }
@@ -419,7 +421,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .neueroute h2 { font-size: 26px; line-height: 1; font-weight: 700; }
 .meinung h3 { font-size: 20px; font-weight: 700; }
 .meinung .fragekopf { align-items: flex-start; }
-.meinung .hand { font-size: 17px; line-height: 1.4; }
+.meinung .hand { font-size: 17px; line-height: 1.3; }
 .zweiknoepfe { display: flex; gap: 10px; }
 .zweiknoepfe > button { flex: 1; min-width: 0; padding: 0 8px; }
 .gemerkt { display: flex; flex-direction: column; gap: 6px; max-height: 96px; overflow-y: auto; border-top: 1px solid #A59C88; padding-top: 10px; scrollbar-width: thin; }

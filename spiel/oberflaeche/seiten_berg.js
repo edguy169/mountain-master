@@ -53,7 +53,7 @@
     return rahmen(l, d, aufTour ? t('seite.alle_nav_berg') : d.titel, t(d.umplanen ? 'seite.alle_umplanen' : 'seite.linie_titel'), t('seite.linie_hilfe'), [
       d.feld.zeilen && d.feld.feld >= 0 && !vorschlaege ? h('section', '.kasten.werte', null, [kastenkopf(t('seite.alle_3d_feld'), d.feld.quelle), d.feld.zeilen.map(paar)]) : null,
       vorschlaege ? h('section', '.kasten.werte', null, [kastenkopf(t('seite.linie_vorschlaege')), h('div', '.liste', { id: 'vorschlaege' }, d.vorschlaege.map(function (v) {
-        return h('button', '.route.hoch', { bei: s(l, 'vorschlag', { nr: v.nr }), an: v.an, merk: 'vorschlag' + v.nr }, [h('strong', '', null, t('seite.linie_vorschlag_nr', { nr: v.nr + 1 })), h('span', '', null, v.text)]);
+        return h('button', '.route', { bei: s(l, 'vorschlag', { nr: v.nr }), an: v.an, merk: 'vorschlag' + v.nr }, [h('strong', '', null, t('seite.linie_vorschlag_nr', { nr: v.nr + 1 })), h('span', '.kann.art-' + (v.art || 'ohne'), null, v.text)]);
       }))]) : null,
       h('section', '.kasten.werte', null, [
         h('div', '.kastenkopf', null, [h('h2', '', null, t('seite.linie_deine')), h('span', '.leise', null, d.felder),
