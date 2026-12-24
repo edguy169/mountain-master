@@ -1,0 +1,4185 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA",
+ "name": "Yerupajá",
+ "hoehe": 6635,
+ "lat": -10.2672,
+ "lon": -76.9057,
+ "gestein": [
+  {
+   "was": "Ostwand",
+   "gestein": "Kalk, steinschlägig",
+   "fest": "brüchig",
+   "quelle": "https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/"
+  },
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "morscher Fels",
+   "fest": "sehr brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/12197016303"
+  },
+  {
+   "was": "Westwand",
+   "gestein": "Eis mit Seraks",
+   "fest": "brüchig",
+   "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Yerupajá",
+   "lat": -10.2672,
+   "lon": -76.9057,
+   "z": 6635,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pioletsdor.net/index.php/en/home/2026-awarded-ascents/192-yerupaja-grande-6-634m-peruvian-andes"
+  },
+  {
+   "art": "gipfel",
+   "name": "Yerupajá Sur",
+   "lat": -10.2747,
+   "lon": -76.9073,
+   "z": 6515,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Yerupajá Norte",
+   "lat": -10.265,
+   "lon": -76.9063,
+   "z": 6430,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel Yerupajá Rasac",
+   "lat": -10.2765,
+   "lon": -76.915,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Jahuacocha",
+   "lat": -10.245,
+   "lon": -76.935,
+   "z": 4070,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 0,
+   "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager Westplateau",
+   "lat": -10.265,
+   "lon": -76.915,
+   "z": 5512,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter der Ostwand",
+   "lat": -10.262,
+   "lon": -76.894,
+   "z": 5109,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_YERUPAJ_WEST_FACE_NORMAL_WEST_SIDE_LINE",
+   "name": "Westwand und Südsüdwestgrat (Harrah/Maxwell)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": [
+    "David Harrah",
+    "James C. Maxwell"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "MD sup bis ED",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher unter dem Sattel",
+     "lat": -10.2745,
+     "lon": -76.9185,
+     "z": 5567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Yerupajá Rasac",
+     "lat": -10.2765,
+     "lon": -76.915,
+     "z": 5700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Eisabbrüche über dem Sattel",
+     "lat": -10.2745,
+     "lon": -76.9115,
+     "z": 5935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager unter Eisüberhang",
+     "lat": -10.2725,
+     "lon": -76.9095,
+     "z": 6013,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat beim Südgipfel",
+     "lat": -10.2727,
+     "lon": -76.9067,
+     "z": 6355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke im Hauptgrat",
+     "lat": -10.2705,
+     "lon": -76.9064,
+     "z": 6325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sattel",
+     "von_z": 5567,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    },
+    {
+     "name": "Eisabbrüche und Schründe",
+     "von_z": 5700,
+     "bis_z": 5935,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    },
+    {
+     "name": "Querungen in der Westwand",
+     "von_z": 5935,
+     "bis_z": 6013,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Eishänge zum Grat",
+     "von_z": 6013,
+     "bis_z": 6355,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Verwechteter Grat",
+     "von_z": 6355,
+     "bis_z": 6325,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    },
+    {
+     "name": "Gipfelpyramide mit 90 Meter Verschneidung",
+     "von_z": 6325,
+     "bis_z": 6635,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195102200 Normalroute 1950 Harrah Maxwell",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Normalroute 7",
+    "Seite geöffnet https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/ first ascent 1950",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195102200",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf",
+    "https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/"
+   ],
+   "offen": "Verlauf nach dem Bericht der Erstbesteiger (Sattel zum Rasac, Westwand, Gipfelgrat). Explorersweb schreibt dagegen Südostflanke, dem Erstbericht wurde gefolgt. Datum 31.07.1950, andere Quellen 03.08. Vom Grat beim Südgipfel geht es kurz runter in eine Senke. Höhen der Wegpunkte aus dem Geländemodell, das oben bis etwa 170 m zu tief liegt. Die West- und Südwestgrat Seite gilt heute wegen Eisschlag als sehr gefährlich."
+  },
+  {
+   "id": "ROUTE_YERUPAJ_WEST_FACE_DIRECT",
+   "name": "Direkte Westwand mit Südsüdwestgrat (Patterson/Peterek)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": [
+    "Leif Patterson",
+    "Jorge Peterek"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD sup bis ED",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westplateau unter der Wand",
+     "lat": -10.265,
+     "lon": -76.915,
+     "z": 5512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Bergschrund",
+     "lat": -10.267,
+     "lon": -76.9115,
+     "z": 5684,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand fast senkrecht unter dem Gipfel",
+     "lat": -10.2671,
+     "lon": -76.908,
+     "z": 6208,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 und Querung nach rechts",
+     "lat": -10.2685,
+     "lon": -76.9072,
+     "z": 6330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und erster Schrund",
+     "von_z": 5512,
+     "bis_z": 5684,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Steiles Eis unter dem Gipfel",
+     "von_z": 5684,
+     "bis_z": 6208,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/"
+    },
+    {
+     "name": "Dritter Schrund bis Lager 3",
+     "von_z": 6208,
+     "bis_z": 6330,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Querung zum Südsüdwestgrat und Gipfel",
+     "von_z": 6330,
+     "bis_z": 6635,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/ 1966 direct west face",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 6 Peterek Patterson",
+    "Yerupajá west face direct 1966 first ascent new route Americans summit"
+   ],
+   "quellen": [
+    "https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Zweite Besteigung des Berges am 12.07.1966, 13 Tage im Steileis. Der genaue Verlauf zwischen den drei Schründen ist geschätzt, ebenso die Lage von Lager 3."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_DIREKTE_WESTWAND_1977",
+   "name": "Westwand Direttissima (Eberhard/Götz)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": [
+    "Ulrich Eberhard",
+    "Hans Martin Götz"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD sup bis EX",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westplateau unter der Wand",
+     "lat": -10.265,
+     "lon": -76.915,
+     "z": 5512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängender Schrund",
+     "lat": -10.2668,
+     "lon": -76.9118,
+     "z": 5660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serakzone der Westwand",
+     "lat": -10.2672,
+     "lon": -76.9095,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelrinne",
+     "lat": -10.2672,
+     "lon": -76.907,
+     "z": 6398,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Schrund",
+     "von_z": 5512,
+     "bis_z": 5660,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Zehn Meter überhängender Schrund",
+     "von_z": 5660,
+     "bis_z": 5700,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1979/PDF/AAJ_1979_22_1_239d.pdf"
+    },
+    {
+     "name": "Durch die Serake",
+     "von_z": 5700,
+     "bis_z": 6398,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Rinne direkt zum Gipfel",
+     "von_z": 6398,
+     "bis_z": 6635,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/documents/aaj/1979/PDF/AAJ_1979_22_1_239d.pdf West Face Direct 1977",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 5 Direkte Westwand",
+    "Yerupajá 1977 French expedition west face Yerupaja arista oeste cara sur ruta primera ascensión",
+    "Yerupaja 1979 west face Pulaski Conley American ascent AAJ 1980"
+   ],
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1979/PDF/AAJ_1979_22_1_239d.pdf",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Erste direkte Durchsteigung am 28.06.1977, zwei Wochen vor einer französischen Seilschaft. Lage von Schrund und Rinne geschätzt."
+  },
+  {
+   "id": "ROUTE_YERUPAJ_NORTHEAST_FACE_JONES_DIX_AMAZON_FACE",
+   "name": "Nordostwand Amazon Face (Dix/Jones)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": [
+    "Chris Jones",
+    "Paul Dix"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED sup",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Ostwand",
+     "lat": -10.262,
+     "lon": -76.894,
+     "z": 5109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund der Ostwand",
+     "lat": -10.2638,
+     "lon": -76.8985,
+     "z": 5557,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung mit Steinschlag",
+     "lat": -10.2648,
+     "lon": -76.901,
+     "z": 5859,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serake in Wandmitte",
+     "lat": -10.2652,
+     "lon": -76.903,
+     "z": 6038,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Eisrinne am Nordgrat",
+     "lat": -10.2655,
+     "lon": -76.906,
+     "z": 6420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Schrund",
+     "von_z": 5109,
+     "bis_z": 5557,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196927100"
+    },
+    {
+     "name": "Fels neben dem Schrund und Felssporn",
+     "von_z": 5557,
+     "bis_z": 5859,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196927100"
+    },
+    {
+     "name": "Serake und Steilstufe",
+     "von_z": 5859,
+     "bis_z": 6038,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1969_files/AJ%201969%2015-22%20Jones%20Yerupaja.pdf"
+    },
+    {
+     "name": "Eisrinne zum Gipfelgrat",
+     "von_z": 6038,
+     "bis_z": 6420,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196927100"
+    },
+    {
+     "name": "Verwechteter Nordgrat zum Gipfel",
+     "von_z": 6420,
+     "bis_z": 6635,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196927100 Amazon Face Jones Dix",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1969_files/AJ%201969%2015-22%20Jones%20Yerupaja.pdf North-east face route",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 14 Amazon Face",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196927100",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1969_files/AJ%201969%2015-22%20Jones%20Yerupaja.pdf",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Erste Durchsteigung der Ostwand 27. bis 31.07.1968 im Alpinstil, Abstieg durch Abseilen über Grat und Wand. Die Lage der Wegpunkte in der Wand ist geschätzt."
+  },
+  {
+   "id": "ROUTE_YERUPAJ_SOUTHEAST_RIDGE",
+   "name": "Südostgrat (geplant 2010)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2010,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel Yerupajá Sur Siula",
+     "lat": -10.281,
+     "lon": -76.903,
+     "z": 5830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufschwung im Südostgrat",
+     "lat": -10.2778,
+     "lon": -76.9048,
+     "z": 6045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Südgipfel",
+     "lat": -10.276,
+     "lon": -76.906,
+     "z": 6169,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yerupajá Sur",
+     "lat": -10.2747,
+     "lon": -76.9073,
+     "z": 6515,
+     "genau": "belegt"
+    },
+    {
+     "name": "Senke im Hauptgrat",
+     "lat": -10.2705,
+     "lon": -76.9064,
+     "z": 6325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gratbeginn",
+     "von_z": 5830,
+     "bis_z": 6045,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineclub.org.nz/sites/default/files/2022-11/Expedition%20Fund%20online%2012042021.pdf"
+    },
+    {
+     "name": "Aufschwung",
+     "von_z": 6045,
+     "bis_z": 6169,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpineclub.org.nz/sites/default/files/2022-11/Expedition%20Fund%20online%2012042021.pdf"
+    },
+    {
+     "name": "Südostgrat zum Südgipfel",
+     "von_z": 6169,
+     "bis_z": 6515,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineclub.org.nz/sites/default/files/2022-11/Expedition%20Fund%20online%2012042021.pdf"
+    },
+    {
+     "name": "Übergang zum Hauptgipfel",
+     "von_z": 6515,
+     "bis_z": 6325,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pioletsdor.net/index.php/en/home/2026-awarded-ascents/192-yerupaja-grande-6-634m-peruvian-andes"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 6325,
+     "bis_z": 6635,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pioletsdor.net/index.php/en/home/2026-awarded-ascents/192-yerupaja-grande-6-634m-peruvian-andes"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://alpineclub.org.nz/sites/default/files/2022-11/Expedition%20Fund%20online%2012042021.pdf southeast ridge Yerupaja 2010 grant",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Südost-Grat",
+    "Yerupaja south face first ascent Rouse Carrington OR Yerupaja southeast ridge Frimer Piggott 2010 expedition",
+    "Jeremy Frimer Jay Piggott 2010 Yerupaja southeast ridge attempt result Huayhuash",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash"
+   ],
+   "quellen": [
+    "https://alpineclub.org.nz/sites/default/files/2022-11/Expedition%20Fund%20online%2012042021.pdf",
+    "https://pioletsdor.net/index.php/en/home/2026-awarded-ascents/192-yerupaja-grande-6-634m-peruvian-andes"
+   ],
+   "offen": "Belegt ist nur ein Zuschuss des neuseeländischen Alpenvereins für eine geplante Erstbegehung (Piggott, Lange, J. und S. Frimer). Kein Ergebnis gefunden, deshalb als Versuch geführt. Der ganze Verlauf ist geschätzt. Am Übergang geht es vom Südgipfel runter."
+  },
+  {
+   "id": "ROUTE_YERUPAJA_SOUTHWEST_FACE_RIDGE_NEW_LINE",
+   "name": "Südwestflanke und Grat, neue Linie (Versuch Elías)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2010,
+   "erstbegeher": [
+    "Martín Elías",
+    "Simón Elías"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südwestlicher Gletscher",
+     "lat": -10.2815,
+     "lon": -76.917,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestflanke",
+     "lat": -10.2775,
+     "lon": -76.91,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr in 6200 m",
+     "lat": -10.2752,
+     "lon": -76.9082,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gefährlicher Gletscherzustieg",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mituraju-west-face-and-other-activity/"
+    },
+    {
+     "name": "Südwestflanke und Grat",
+     "von_z": 5850,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mituraju-west-face-and-other-activity/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mituraju-west-face-and-other-activity/ southwest face ridge Elias",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf 2010 SW Grat bis 6200",
+    "Yerupajá 1977 French expedition west face Yerupaja arista oeste cara sur ruta primera ascensión",
+    "Yerupaja south face first ascent Rouse Carrington OR Yerupaja southeast ridge Frimer Piggott 2010 expedition",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mituraju-west-face-and-other-activity/",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Versuch bis 6200 m bei sehr trockenen Verhältnissen. Genauer Verlauf nicht veröffentlicht, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_NORDWESTGRAT",
+   "name": "Nordwestgrat über den Nordgipfel (Bates/Dingle, Wilkinson/Renshaw)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": [
+    "Dave Wilkinson",
+    "Dick Renshaw"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westplateau unter der Wand",
+     "lat": -10.265,
+     "lon": -76.915,
+     "z": 5512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke unter dem Nordgipfel",
+     "lat": -10.263,
+     "lon": -76.91,
+     "z": 5771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneide des Nordwestgrats",
+     "lat": -10.264,
+     "lon": -76.908,
+     "z": 6063,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yerupajá Norte",
+     "lat": -10.265,
+     "lon": -76.9063,
+     "z": 6430,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Westflanke",
+     "von_z": 5512,
+     "bis_z": 5771,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Flanke und Sporn",
+     "von_z": 5771,
+     "bis_z": 6063,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Steiles Drittel zur Wächte des Nordgipfels",
+     "von_z": 6063,
+     "bis_z": 6430,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 6430,
+     "bis_z": 6635,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-nevado-yerupaja-grande/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-nevado-yerupaja-grande/ Northwest Ridge route",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 2 Nordnordwestgrat",
+    "Yerupaja north ridge OR Yerupaja Norte first ascent Wilkinson Renshaw north summit ridge to main summit",
+    "Wilkinson Renshaw 1979 Yerupaja northwest ridge account Peru AAJ OR Alpine Journal"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-nevado-yerupaja-grande/",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf",
+    "https://www.mef.org.uk/expeditions/british-peruvian-andes-1979"
+   ],
+   "offen": "Roger Bates und Graeme Dingle erreichten auf dieser Linie 1968 den Nordgipfel (21.06.1968), Wilkinson und Renshaw vollendeten sie 1979 bis zum Hauptgipfel. Santiago Quintero wiederholte sie am 04.07.2001 solo in 17 Stunden auf veränderter Spur. Lage der Flanke geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_NORDGRAT_JAPANER",
+   "name": "Nordnordostgrat (japanische Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": [
+    "Kondo",
+    "Hayashi"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED sup",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher im Nordwesten",
+     "lat": -10.258,
+     "lon": -76.915,
+     "z": 5322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Nordgrat",
+     "lat": -10.2578,
+     "lon": -76.906,
+     "z": 5685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken östlich der Scharte",
+     "lat": -10.2595,
+     "lon": -76.9045,
+     "z": 5535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir zum Nordgipfel",
+     "lat": -10.2625,
+     "lon": -76.9055,
+     "z": 5851,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yerupajá Norte",
+     "lat": -10.265,
+     "lon": -76.9063,
+     "z": 6430,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westflanke über den Gletscher",
+     "von_z": 5322,
+     "bis_z": 5685,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Abstieg hinter der Scharte",
+     "von_z": 5685,
+     "bis_z": 5535,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Ostseite zum Couloir",
+     "von_z": 5535,
+     "bis_z": 5851,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Couloir zum Nordgipfel",
+     "von_z": 5851,
+     "bis_z": 6430,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Brüchiger Grat zum Hauptgipfel",
+     "von_z": 6430,
+     "bis_z": 6635,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf NNE ridge Kakimoto 1976",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 1 Nordgrat japanisch",
+    "Yerupaja north ridge Japanese expedition 1976 Kondo Hayashi Yoshino ascent AAJ",
+    "Kakimoto 1976 Japanese expedition Yerupaja north ridge AAJ 1977 Huayhuash"
+   ],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Japanische Expedition unter Ikuo Kakimoto, Gipfel am 21.08.1976 nach drei Wochen mit vier Lagern. Hinter der Scharte geht es 150 m runter. Lage von Scharte und Couloir geschätzt. Vornamen nicht gefunden."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SLOWENISCHE_NORDOSTWAND",
+   "name": "Slowenische Route durch die Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": [
+    "Dowzan",
+    "Manfreda"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED sup",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Ostwand",
+     "lat": -10.262,
+     "lon": -76.894,
+     "z": 5109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Couloir rechts",
+     "lat": -10.2622,
+     "lon": -76.9,
+     "z": 5519,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der 70 Grad Rinne",
+     "lat": -10.2628,
+     "lon": -76.9035,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordgrat",
+     "lat": -10.264,
+     "lon": -76.9062,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yerupajá Norte",
+     "lat": -10.265,
+     "lon": -76.9063,
+     "z": 6430,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Couloir",
+     "von_z": 5109,
+     "bis_z": 5519,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Couloir zwischen Seraken",
+     "von_z": 5519,
+     "bis_z": 6000,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Eisrippe zum Grat",
+     "von_z": 6000,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Schneehang am Nordgrat",
+     "von_z": 6200,
+     "bis_z": 6430,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Querung zum Hauptgipfel",
+     "von_z": 6430,
+     "bis_z": 6635,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 16 Slowenische Route",
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/limitless-madness-on-mt-yerupaja-peru.html face last climbed in 1977",
+    "Yerupajá 1977 Slovene Yugoslav expedition northeast face Dovžan Manfreda Jeruphaja severovzhodna stena",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash",
+    "Messner Habeler 1969 Yerupaja Grande east face first ascent Peru expedition Yerupaja Chico Ostwand"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf",
+    "https://www.planetmountain.com/en/news/alpinism/limitless-madness-on-mt-yerupaja-peru.html"
+   ],
+   "offen": "Juni 1977. Linie rechts der Amazon Face nach der Übersicht von estiloandino, Wegpunkte geschätzt. Namen wie in der Quelle (vermutlich Dovžan und Manfreda), Vornamen nicht gesichert."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_OSTSPORN_1969",
+   "name": "Ostsporn (Wurm/Majerl)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Egon Wurm",
+    "Sepp Majerl"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED sup",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Ostwand",
+     "lat": -10.262,
+     "lon": -76.894,
+     "z": 5109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diagonales Couloir zum Sporn",
+     "lat": -10.268,
+     "lon": -76.898,
+     "z": 5630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneide des Ostsporns",
+     "lat": -10.2672,
+     "lon": -76.901,
+     "z": 6042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelaufbaus",
+     "lat": -10.2672,
+     "lon": -76.9035,
+     "z": 6270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Spornfuß",
+     "von_z": 5109,
+     "bis_z": 5630,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Schräges Couloir",
+     "von_z": 5630,
+     "bis_z": 6042,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Grat und Eishänge",
+     "von_z": 6042,
+     "bis_z": 6270,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Gemischter Gipfelaufbau",
+     "von_z": 6270,
+     "bis_z": 6635,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197016303 Northeast Face and East Spur 1969",
+    "Seite geöffnet https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/ 1969 east spur Wurm Majerl",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 13 Espolón Este",
+    "Messner Habeler 1969 Yerupaja Grande east face first ascent Peru expedition Yerupaja Chico Ostwand"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197016303",
+    "https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Tiroler Expedition, Gipfel am 24.06.1969 nach zwei Biwaks, Abstieg durch die Nordostwand. Wegpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_MESSNER_HABELER_1969",
+   "name": "Nordostwand und Ostsporn (Variante Messner/Habeler)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Reinhold Messner",
+    "Peter Habeler"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Ostwand",
+     "lat": -10.262,
+     "lon": -76.894,
+     "z": 5109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund der Ostwand",
+     "lat": -10.2638,
+     "lon": -76.8985,
+     "z": 5557,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verlassen der Wand nach links",
+     "lat": -10.2655,
+     "lon": -76.901,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneide des Ostsporns",
+     "lat": -10.2672,
+     "lon": -76.901,
+     "z": 6042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr 20 m unter dem Gipfel",
+     "lat": -10.2672,
+     "lon": -76.9053,
+     "z": 6615,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Ostwand",
+     "von_z": 5109,
+     "bis_z": 5557,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197016303"
+    },
+    {
+     "name": "Wandpartie der Amazon Face",
+     "von_z": 5557,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197016303"
+    },
+    {
+     "name": "Querung zum Sporn",
+     "von_z": 5900,
+     "bis_z": 6042,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197016303"
+    },
+    {
+     "name": "Ostsporn bis zum brüchigen Gipfelaufbau",
+     "von_z": 6042,
+     "bis_z": 6615,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197016303"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197016303 Messner Habeler June 18 east spur",
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/huge-alpine-style-traverse-yerupaja-completed-peru-bru-busom-ruben-sanmartin-marc-toralles.html 1969 east face turn back",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Variante 14.1",
+    "Messner Habeler 1969 Yerupaja Grande east face first ascent Peru expedition Yerupaja Chico Ostwand"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197016303",
+    "https://www.planetmountain.com/en/news/alpinism/huge-alpine-style-traverse-yerupaja-completed-peru-bru-busom-ruben-sanmartin-marc-toralles.html"
+   ],
+   "offen": "Am 18.06.1969 kurz unter dem Gipfel wegen morschem Fels umgekehrt. Manche Seiten behaupten eine Besteigung des Gipfels, der Expeditionsbericht widerspricht. Wegpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_LIMITLESS_MADNESS",
+   "name": "Nordostwand Limitless Madness",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": [
+    "Matevž Kramer",
+    "Matej Mejovšek",
+    "Tadej Zorman"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, WI6, 5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf 5500 m unter der Wand",
+     "lat": -10.2625,
+     "lon": -76.899,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seraks links der Amazon Face",
+     "lat": -10.2655,
+     "lon": -76.9005,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufen zum Ostsporn",
+     "lat": -10.2668,
+     "lon": -76.9025,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende auf dem Ostsporn",
+     "lat": -10.2672,
+     "lon": -76.9045,
+     "z": 6550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemischter Einstieg 300 m",
+     "von_z": 5500,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Eis bis WI6 an den Seraks",
+     "von_z": 5850,
+     "bis_z": 6150,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 8,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/limitless-madness-on-mt-yerupaja-peru.html"
+    },
+    {
+     "name": "Fels bis 5c zum Sporn",
+     "von_z": 6150,
+     "bis_z": 6550,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/limitless-madness-on-mt-yerupaja-peru.html"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/limitless-madness-on-mt-yerupaja-peru.html Limitless Madness",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 15 Locura sin límite",
+    "Seite geöffnet https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/ 2003 northeast face 6550",
+    "Yerupajá 1977 Slovene Yugoslav expedition northeast face Dovžan Manfreda Jeruphaja severovzhodna stena"
+   ],
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/limitless-madness-on-mt-yerupaja-peru.html",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf",
+    "https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/"
+   ],
+   "offen": "Ende Juli 2003. Planetmountain spricht vom Gipfel, explorersweb und estiloandino geben 6550 m ohne Gipfel an, dem wurde gefolgt. Länge laut Quelle 1900 m. Wegpunkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_ESSENCIA_DEL_COMPROMIS",
+   "name": "Ostsporn und Ostgrat L'essència del compromís",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2025,
+   "erstbegeher": [
+    "Bru Busom",
+    "Rubén Sanmartín",
+    "Marc Toralles"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c+ M6+ 95°",
+   "grad_uiaa": 8,
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": "M6+",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher am Fuß des Ostsporns",
+     "lat": -10.269,
+     "lon": -76.897,
+     "z": 5320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "600 m Felswand links",
+     "lat": -10.2692,
+     "lon": -76.8988,
+     "z": 5620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak am Ostgrat",
+     "lat": -10.2678,
+     "lon": -76.901,
+     "z": 6030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneepilze im Ostgrat",
+     "lat": -10.2672,
+     "lon": -76.9035,
+     "z": 6270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 5320,
+     "bis_z": 5620,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pioletsdor.net/index.php/en/home/2026-awarded-ascents/192-yerupaja-grande-6-634m-peruvian-andes"
+    },
+    {
+     "name": "Kalkwand bis 6c+ und vier Längen M6+",
+     "von_z": 5620,
+     "bis_z": 6030,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pioletsdor.net/index.php/en/home/2026-awarded-ascents/192-yerupaja-grande-6-634m-peruvian-andes"
+    },
+    {
+     "name": "Hängegletscher und Eispilze",
+     "von_z": 6030,
+     "bis_z": 6270,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 8,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pioletsdor.net/index.php/en/home/2026-awarded-ascents/192-yerupaja-grande-6-634m-peruvian-andes"
+    },
+    {
+     "name": "Überwächteter Ostgrat bis 95 Grad",
+     "von_z": 6270,
+     "bis_z": 6635,
+     "baustein": "Dach und Überhang",
+     "fels": 0,
+     "eis": 8,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://pioletsdor.net/index.php/en/home/2026-awarded-ascents/192-yerupaja-grande-6-634m-peruvian-andes The Essence of Commitment",
+    "Seite geöffnet https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/ L'essencia del compromis",
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/huge-alpine-style-traverse-yerupaja-completed-peru-bru-busom-ruben-sanmartin-marc-toralles.html L'essencia del compromis",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash"
+   ],
+   "quellen": [
+    "https://pioletsdor.net/index.php/en/home/2026-awarded-ascents/192-yerupaja-grande-6-634m-peruvian-andes",
+    "https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/",
+    "https://www.planetmountain.com/en/news/alpinism/huge-alpine-style-traverse-yerupaja-completed-peru-bru-busom-ruben-sanmartin-marc-toralles.html"
+   ],
+   "offen": "Erste vollständige Begehung von Ostsporn und Ostgrat, 4. bis 8. oder 9.08.2025, danach Überschreitung zum Südgipfel und Abseilen über die Südostwand. Lage von Biwak und Stufen geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_WESTWAND_PULASKI_CONLEY",
+   "name": "Westwand (Pulaski/Conley)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": [
+    "Pulaski",
+    "Conley"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD bis EX",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westplateau Einstieg der Rampen",
+     "lat": -10.2695,
+     "lon": -76.914,
+     "z": 5589,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Eisrampen",
+     "lat": -10.2692,
+     "lon": -76.91,
+     "z": 5958,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kanäle unter dem Gipfelgrat",
+     "lat": -10.2688,
+     "lon": -76.9065,
+     "z": 6347,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrampen bis 60 Grad",
+     "von_z": 5589,
+     "bis_z": 5958,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Mittlere Westwand",
+     "von_z": 5958,
+     "bis_z": 6347,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Ausstiegskanäle bis 70 Grad",
+     "von_z": 6347,
+     "bis_z": 6635,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 4 Westwand Pulaski Conley",
+    "Yerupaja 1979 west face Pulaski Conley American ascent AAJ 1980",
+    "Yerupajá 1977 French expedition west face Yerupaja arista oeste cara sur ruta primera ascensión",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash",
+    "Wilkinson Renshaw 1979 Yerupaja northwest ridge account Peru AAJ OR Alpine Journal",
+    "Yerupaja north ridge OR Yerupaja Norte first ascent Wilkinson Renshaw north summit ridge to main summit"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Juli 1979, nur in der Übersicht von estiloandino gefunden. Linie geschätzt, Vornamen nicht gefunden.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_POLNISCHE_WESTWAND",
+   "name": "Polnische Route durch die Westwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1982,
+   "erstbegeher": [
+    "Kiszela",
+    "Pawlikowski",
+    "Probulski"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD bis EX",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westplateau unter der Wand",
+     "lat": -10.265,
+     "lon": -76.915,
+     "z": 5512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der polnischen Linie",
+     "lat": -10.2655,
+     "lon": -76.912,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Randkluft bei 6400 m",
+     "lat": -10.2652,
+     "lon": -76.9072,
+     "z": 6330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yerupajá Norte",
+     "lat": -10.265,
+     "lon": -76.9063,
+     "z": 6430,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plateau zur ersten Kluft",
+     "von_z": 5512,
+     "bis_z": 5640,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Gleichmäßige Eiswand",
+     "von_z": 5640,
+     "bis_z": 6330,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Kluft und Gratzugang",
+     "von_z": 6330,
+     "bis_z": 6430,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Gipfelgrat von Norden",
+     "von_z": 6430,
+     "bis_z": 6635,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 3 Polnische Route",
+    "Yerupaja 1982 Polish route west face Kiszela Pawlikowski Probulski zachodnia ściana Yerupaja Andy",
+    "Yerupajá 1977 French expedition west face Yerupaja arista oeste cara sur ruta primera ascensión",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash",
+    "Yerupaja 1979 west face Pulaski Conley American ascent AAJ 1980",
+    "Yerupajá west face direct 1966 first ascent new route Americans summit"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Nur in der Übersicht von estiloandino gefunden. Linie geschätzt. Heute laut Quelle ein Serakchaos. Vornamen nicht gesichert.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_WESTWAND_LINKS_1982",
+   "name": "Westwand linker Teil (Krajčík/Kulhavý/Porvazník)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1982,
+   "erstbegeher": [
+    "Ján Krajčík",
+    "Ján Kulhavý",
+    "Ján Porvazník"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westplateau linker Wandteil",
+     "lat": -10.2635,
+     "lon": -76.9135,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Westwand Mitte",
+     "lat": -10.2645,
+     "lon": -76.9095,
+     "z": 5980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Ausstieg zum Grat",
+     "lat": -10.265,
+     "lon": -76.9068,
+     "z": 6340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yerupajá Norte",
+     "lat": -10.265,
+     "lon": -76.9063,
+     "z": 6430,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel links",
+     "von_z": 5560,
+     "bis_z": 5980,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/"
+    },
+    {
+     "name": "Steiles Eis links",
+     "von_z": 5980,
+     "bis_z": 6340,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/"
+    },
+    {
+     "name": "Zum Nordgipfel",
+     "von_z": 6340,
+     "bis_z": 6430,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/"
+    },
+    {
+     "name": "Gratübergang",
+     "von_z": 6430,
+     "bis_z": 6635,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/ Yerupaja West Face 1982",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Übersicht Routen Hauptgipfel",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash",
+    "Yerupaja 1982 Polish route west face Kiszela Pawlikowski Probulski zachodnia ściana Yerupaja Andy",
+    "Yerupajá 1977 French expedition west face Yerupaja arista oeste cara sur ruta primera ascensión"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Am 20. und 21.06.1982. Belegt ist nur linke Seite der Westwand, der Verlauf ist geschätzt, auch ob bis zum Hauptgipfel über den Nordgipfel."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Route der Erstbesteiger)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1950,
+   "erstbegeher": [
+    "David Harrah",
+    "James C. Maxwell"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "MD sup bis ED",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher unter dem Sattel",
+     "lat": -10.2745,
+     "lon": -76.9185,
+     "z": 5567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Yerupajá Rasac",
+     "lat": -10.2765,
+     "lon": -76.915,
+     "z": 5700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Eisabbrüche über dem Sattel",
+     "lat": -10.2745,
+     "lon": -76.9115,
+     "z": 5935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager unter Eisüberhang",
+     "lat": -10.2725,
+     "lon": -76.9095,
+     "z": 6013,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat beim Südgipfel",
+     "lat": -10.2727,
+     "lon": -76.9067,
+     "z": 6355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke im Hauptgrat",
+     "lat": -10.2705,
+     "lon": -76.9064,
+     "z": 6325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sattel",
+     "von_z": 5567,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    },
+    {
+     "name": "Eisabbrüche und Schründe",
+     "von_z": 5700,
+     "bis_z": 5935,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    },
+    {
+     "name": "Querungen in der Westwand",
+     "von_z": 5935,
+     "bis_z": 6013,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Eishänge zum Grat",
+     "von_z": 6013,
+     "bis_z": 6355,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Verwechteter Grat",
+     "von_z": 6355,
+     "bis_z": 6325,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    },
+    {
+     "name": "Gipfelpyramide mit 90 Meter Verschneidung",
+     "von_z": 6325,
+     "bis_z": 6635,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Normalroute Schwierigkeit",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195102200 route of first ascent",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash",
+    "Yerupajá 1977 French expedition west face Yerupaja arista oeste cara sur ruta primera ascensión"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195102200",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Kein Weg am Berg ist leicht. Als Normalroute gilt die Linie von 1950, die West Seite ist aber heute wegen Eisschlag sehr gefährlich. Vom Grat beim Südgipfel kurz runter.",
+   "gleich_wie": "ROUTE_YERUPAJ_WEST_FACE_NORMAL_WEST_SIDE_LINE"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_ABSTIEG",
+   "name": "Abstieg über die Route der Erstbesteiger",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1950,
+   "erstbegeher": [
+    "David Harrah",
+    "James C. Maxwell"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "MD sup bis ED",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher unter dem Sattel",
+     "lat": -10.2745,
+     "lon": -76.9185,
+     "z": 5567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Yerupajá Rasac",
+     "lat": -10.2765,
+     "lon": -76.915,
+     "z": 5700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Eisabbrüche über dem Sattel",
+     "lat": -10.2745,
+     "lon": -76.9115,
+     "z": 5935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager unter Eisüberhang",
+     "lat": -10.2725,
+     "lon": -76.9095,
+     "z": 6013,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat beim Südgipfel",
+     "lat": -10.2727,
+     "lon": -76.9067,
+     "z": 6355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke im Hauptgrat",
+     "lat": -10.2705,
+     "lon": -76.9064,
+     "z": 6325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yerupajá",
+     "lat": -10.2672,
+     "lon": -76.9057,
+     "z": 6635,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sattel",
+     "von_z": 5567,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    },
+    {
+     "name": "Eisabbrüche und Schründe",
+     "von_z": 5700,
+     "bis_z": 5935,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    },
+    {
+     "name": "Querungen in der Westwand",
+     "von_z": 5935,
+     "bis_z": 6013,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Eishänge zum Grat",
+     "von_z": 6013,
+     "bis_z": 6355,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Verwechteter Grat",
+     "von_z": 6355,
+     "bis_z": 6325,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    },
+    {
+     "name": "Gipfelpyramide mit 90 Meter Verschneidung",
+     "von_z": 6325,
+     "bis_z": 6635,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195102200"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-yerupaja-sur-south-face-rondoy-west-face-rasac-and-ancocancha/ descent reversing the normal route on the west face",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195102200 descent 1950",
+    "Alan Rouse Rab Carrington 1977 Peru Yerupaja Sur south face Rasac first ascent year",
+    "Yerupaja south face first ascent Rouse Carrington OR Yerupaja southeast ridge Frimer Piggott 2010 expedition"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195102200",
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-yerupaja-sur-south-face-rondoy-west-face-rasac-and-ancocancha/"
+   ],
+   "offen": "Abstieg über die Normalroute in der Westwand (so auch Rouse und Carrington nach der Südwand). Die Spanier stiegen 2025 über die Südostwand ab. Wird vom Gipfel runter in umgekehrter Richtung begangen.",
+   "gleich_wie": "ROUTE_YERUPAJ_WEST_FACE_NORMAL_WEST_SIDE_LINE"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWESTGRAT",
+   "name": "Südwestgrat zum Yerupajá Sur",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "erstbegeher": [
+    "Ulises Vitale",
+    "Humberto Vasalla"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "MD sup",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher unter dem Sattel",
+     "lat": -10.2745,
+     "lon": -76.9185,
+     "z": 5567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Yerupajá Rasac",
+     "lat": -10.2765,
+     "lon": -76.915,
+     "z": 5700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Erster Turm im Südwestgrat",
+     "lat": -10.2745,
+     "lon": -76.9117,
+     "z": 5934,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wächtenstufe im Südwestgrat",
+     "lat": -10.2756,
+     "lon": -76.9103,
+     "z": 6062,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Südwestgrat",
+     "lat": -10.2746,
+     "lon": -76.9077,
+     "z": 6317,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yerupajá Sur",
+     "lat": -10.2747,
+     "lon": -76.9073,
+     "z": 6515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sattel",
+     "von_z": 5567,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195932202/South-America-Peru-Yerapaj-South-Cordillera-Huayhuash"
+    },
+    {
+     "name": "Grat mit Stufen",
+     "von_z": 5700,
+     "bis_z": 6062,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Verwechtete Gratstrecke",
+     "von_z": 6062,
+     "bis_z": 6317,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Eiswand unter dem Südgipfel",
+     "von_z": 6317,
+     "bis_z": 6515,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 10 SW Grat Vitale Vasalla",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-perlilla-and-yerupaja-cordillera-huayhuash/ southwest ridge fourth ascent 1967",
+    "Yerupajá Sur first ascent 1958 Argentine Vitale Vasalla southwest ridge; Fonrouge Comesaña 1965 southeast face",
+    "1968 New Zealand Andean Expedition Yerupaja traverse south-west ridge north-west spur Dingle Adcock Bates first ascent"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195932202/South-America-Peru-Yerapaj-South-Cordillera-Huayhuash",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf",
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-perlilla-and-yerupaja-cordillera-huayhuash/"
+   ],
+   "offen": "Erstbesteigung des Südgipfels am 03.08.1958 (auch 29.07.) mit drei Lagern. 1967 gingen Japaner (Shibaura Universität) über diesen Grat weiter zum Hauptgipfel. Die Neuseeländer überschritten 1968 vom Südwestgrat her den ganzen Gipfelgrat. Wegpunkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWAND_CARRINGTON_ROUSE",
+   "name": "Südwand zum Yerupajá Sur (Carrington/Rouse)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "erstbegeher": [
+    "Rab Carrington",
+    "Alan Rouse"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südgletscher unter der Wand",
+     "lat": -10.2815,
+     "lon": -76.9085,
+     "z": 5370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemischte Zone der Südwand",
+     "lat": -10.2785,
+     "lon": -76.908,
+     "z": 5731,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband der Südwand",
+     "lat": -10.2772,
+     "lon": -76.9072,
+     "z": 5983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Südostgrat",
+     "lat": -10.276,
+     "lon": -76.906,
+     "z": 6169,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yerupajá Sur",
+     "lat": -10.2747,
+     "lon": -76.9073,
+     "z": 6515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Eishänge",
+     "von_z": 5370,
+     "bis_z": 5731,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-yerupaja-sur-south-face-rondoy-west-face-rasac-and-ancocancha/"
+    },
+    {
+     "name": "Gemischtes Gelände",
+     "von_z": 5731,
+     "bis_z": 5983,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Querung im Felsband",
+     "von_z": 5983,
+     "bis_z": 6169,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-yerupaja-sur-south-face-rondoy-west-face-rasac-and-ancocancha/"
+    },
+    {
+     "name": "Südostgrat zum Südgipfel",
+     "von_z": 6169,
+     "bis_z": 6515,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-yerupaja-sur-south-face-rondoy-west-face-rasac-and-ancocancha/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-yerupaja-sur-south-face-rondoy-west-face-rasac-and-ancocancha/ Yerupaja Sur South Face",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf Carrington Rouse S face",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 20 Südwand",
+    "Alan Rouse Rab Carrington 1977 Peru Yerupaja Sur south face Rasac first ascent year"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-yerupaja-sur-south-face-rondoy-west-face-rasac-and-ancocancha/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Jahr 1977 nach estiloandino, das Alpine Journal schreibt Sommer 1976. Alpinstil mit zwei Biwaks. Wegpunkte geschätzt.",
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_FURIEUX_MAIS_ROMANTIQUES",
+   "name": "Südwand Yerupajá Sur Furieux mais romantiques",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2005,
+   "erstbegeher": [
+    "Julien Laurent",
+    "Benoît Montfort",
+    "François Nadal",
+    "Labre"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kurze Rinne zum Hängegletscher",
+     "lat": -10.282,
+     "lon": -76.9095,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak oben am Hängegletscher",
+     "lat": -10.279,
+     "lon": -76.9095,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung der Südwand",
+     "lat": -10.2768,
+     "lon": -76.909,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Westgrat",
+     "lat": -10.2752,
+     "lon": -76.9085,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yerupajá Sur",
+     "lat": -10.2747,
+     "lon": -76.9073,
+     "z": 6515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Technische Rinne und Hängegletscher",
+     "von_z": 5350,
+     "bis_z": 5600,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-yerupaja-sur-furieux-mais-romantiques/"
+    },
+    {
+     "name": "Endlose Eishänge mit Steilstufen",
+     "von_z": 5600,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Querung bis 70 Grad",
+     "von_z": 6000,
+     "bis_z": 6250,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Eisgrate durch die Riffel",
+     "von_z": 6250,
+     "bis_z": 6515,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-yerupaja-sur-furieux-mais-romantiques/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-yerupaja-sur-furieux-mais-romantiques/ Furieux Mais Romantiques",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 19 Furioso pero Romántico",
+    "Yerupaja south face first ascent Rouse Carrington OR Yerupaja southeast ridge Frimer Piggott 2010 expedition",
+    "Yerupajá Sur ruta italiana 1981 1978 Vidoni Zagni Arcari parete sud Yerupaja spedizione italiana"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-yerupaja-sur-furieux-mais-romantiques/",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "August 2005. Abstieg durch Abseilen auf anderer Linie, Haken blieben zurück. Vorname von Labre nicht gefunden. Wegpunkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDOSTWAND_1965",
+   "name": "Südostwand zum Yerupajá Sur (Fonrouge/Comesaña)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": [
+    "José Luis Fonrouge",
+    "Carlos Comesaña"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südlicher Ostgletscher",
+     "lat": -10.285,
+     "lon": -76.896,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Yerupajá Sur Siula",
+     "lat": -10.281,
+     "lon": -76.903,
+     "z": 5830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf 6200 m",
+     "lat": -10.2772,
+     "lon": -76.905,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr knapp unter dem Südgipfel",
+     "lat": -10.2752,
+     "lon": -76.907,
+     "z": 6505,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sattel",
+     "von_z": 5350,
+     "bis_z": 5830,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Gleichmäßige Eiswand 68 Grad",
+     "von_z": 5830,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 68,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Oberer Südosthang",
+     "von_z": 6200,
+     "bis_z": 6505,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 68,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 12 Argentinische Route 1965",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196927100 Fonrouge reconnaissance",
+    "Yerupajá Sur first ascent 1958 Argentine Vitale Vasalla southwest ridge; Fonrouge Comesaña 1965 southeast face",
+    "Yerupajá Sur ruta italiana 1981 1978 Vidoni Zagni Arcari parete sud Yerupaja spedizione italiana"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf",
+    "https://publications.americanalpineclub.org/articles/12196927100"
+   ],
+   "offen": "Juli 1965, Umkehr 5 bis 15 m unter dem Südgipfel. Über diese Wand seilten die Spanier 2025 ab. Wegpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_ITALIENER_1978",
+   "name": "Italienische Route 1978 zum Yerupajá Sur (Vidoni/Zagni)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "erstbegeher": [
+    "Vidoni",
+    "Zagni"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher unter dem Sattel",
+     "lat": -10.2745,
+     "lon": -76.9185,
+     "z": 5567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn südlich des Südwestgrats",
+     "lat": -10.279,
+     "lon": -76.913,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsquerung im Sporn",
+     "lat": -10.2772,
+     "lon": -76.911,
+     "z": 5880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Südwestgrat",
+     "lat": -10.2758,
+     "lon": -76.9095,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yerupajá Sur",
+     "lat": -10.2747,
+     "lon": -76.9073,
+     "z": 6515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sporn mit Eishang",
+     "von_z": 5567,
+     "bis_z": 5650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Rinne im Eishang",
+     "von_z": 5650,
+     "bis_z": 5880,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Felsquerung und Schrund",
+     "von_z": 5880,
+     "bis_z": 6100,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Südwestgrat zum Gipfel",
+     "von_z": 6100,
+     "bis_z": 6515,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 18 Italienische Route 1978",
+    "Yerupajá Sur ruta italiana 1981 1978 Vidoni Zagni Arcari parete sud Yerupaja spedizione italiana",
+    "Yerupajá Sur first ascent 1958 Argentine Vitale Vasalla southwest ridge; Fonrouge Comesaña 1965 southeast face",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash",
+    "Yerupajá 1977 French expedition west face Yerupaja arista oeste cara sur ruta primera ascensión",
+    "Yerupaja south face first ascent Rouse Carrington OR Yerupaja southeast ridge Frimer Piggott 2010 expedition"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Nur in der Übersicht von estiloandino gefunden, Linie geschätzt. Vornamen nicht gefunden.",
+   "endet_unter_gipfel": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_ITALIENER_1981",
+   "name": "Italienische Route 1981 zum Yerupajá Sur (Südwand und Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": [
+    "Arcari"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD sup",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher unter dem Sattel",
+     "lat": -10.2745,
+     "lon": -76.9185,
+     "z": 5567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zur Südwand",
+     "lat": -10.2795,
+     "lon": -76.912,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeband zwischen den Felsen",
+     "lat": -10.2775,
+     "lon": -76.9095,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat oberhalb des Bandes",
+     "lat": -10.2756,
+     "lon": -76.9085,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yerupajá Sur",
+     "lat": -10.2747,
+     "lon": -76.9073,
+     "z": 6515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Sattel und Schrund",
+     "von_z": 5567,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Schneeband",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Kombiniert zum Grat",
+     "von_z": 5900,
+     "bis_z": 6150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Gratstrecke mit Seraks",
+     "von_z": 6150,
+     "bis_z": 6515,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 17 Italienische Route 1981",
+    "Yerupajá Sur ruta italiana 1981 1978 Vidoni Zagni Arcari parete sud Yerupaja spedizione italiana",
+    "Yerupaja south face first ascent Rouse Carrington OR Yerupaja southeast ridge Frimer Piggott 2010 expedition",
+    "Yerupajá Sur first ascent 1958 Argentine Vitale Vasalla southwest ridge; Fonrouge Comesaña 1965 southeast face",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash",
+    "Alan Rouse Rab Carrington 1977 Peru Yerupaja Sur south face Rasac first ascent year"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Nur in der Übersicht von estiloandino gefunden, Linie geschätzt. Abstieg über die Westseite. Das Jahrbuch CAI Bergamo erwähnt außerdem eine Expedition aus Clusone an der Südwand ohne Gipfel, Jahr und Linie ungeklärt.",
+   "endet_unter_gipfel": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWESTWAND_NAAR",
+   "name": "Südwestwand zum Yerupajá Sur solo (Naar)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": [
+    "Naar"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD inf",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher unter dem Sattel",
+     "lat": -10.2745,
+     "lon": -76.9185,
+     "z": 5567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Schrund der Südwestwand",
+     "lat": -10.278,
+     "lon": -76.9125,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe in der Südwestwand",
+     "lat": -10.2766,
+     "lon": -76.9105,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wechte unter dem Südgipfel",
+     "lat": -10.275,
+     "lon": -76.9078,
+     "z": 6480,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 5567,
+     "bis_z": 5700,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198122601/South-America-PeruCordillera-Huayhuash-Rasac-Este-and-Yerupaj-Sur"
+    },
+    {
+     "name": "Eis 55 bis 60 Grad",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Rampe und Grat",
+     "von_z": 6000,
+     "bis_z": 6480,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 9 SW Wand Naar",
+    "Alan Rouse Rab Carrington 1977 Peru Yerupaja Sur south face Rasac first ascent year",
+    "Yerupajá Sur ruta italiana 1981 1978 Vidoni Zagni Arcari parete sud Yerupaja spedizione italiana",
+    "Yerupajá Sur first ascent 1958 Argentine Vitale Vasalla southwest ridge; Fonrouge Comesaña 1965 southeast face"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198122601/South-America-PeruCordillera-Huayhuash-Rasac-Este-and-Yerupaj-Sur",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "30.06.1980 im Alleingang bis an die Gipfelwechte. Linie geschätzt. Vorname nicht gesichert."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_TWO_TOOLS",
+   "name": "Südwand Two Tools DigIt (Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1996,
+   "erstbegeher": [
+    "Glick",
+    "McClannan",
+    "Donahue",
+    "Hall"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basis der Südwand Ost",
+     "lat": -10.2815,
+     "lon": -76.906,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Direktlinie",
+     "lat": -10.279,
+     "lon": -76.9055,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende auf 5950 m am Südostgrat",
+     "lat": -10.2778,
+     "lon": -76.9048,
+     "z": 5950,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Direkte Linie unten",
+     "von_z": 5200,
+     "bis_z": 5650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    },
+    {
+     "name": "Direkte Linie oben",
+     "von_z": 5650,
+     "bis_z": 5950,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 21 Two Tools",
+    "Alan Rouse Rab Carrington 1977 Peru Yerupaja Sur south face Rasac first ascent year",
+    "Yerupaja south face first ascent Rouse Carrington OR Yerupaja southeast ridge Frimer Piggott 2010 expedition",
+    "Yerupajá Sur ruta italiana 1981 1978 Vidoni Zagni Arcari parete sud Yerupaja spedizione italiana",
+    "Yerupajá Sur first ascent 1958 Argentine Vitale Vasalla southwest ridge; Fonrouge Comesaña 1965 southeast face",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Versuch bis 5950 m. Nur in der Übersicht von estiloandino, Linie geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_1936",
+   "name": "Versuche 1936 über Süd- und Westgrat (Alpenvereinsexpedition)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1936,
+   "erstbegeher": [
+    "Erwin Schneider",
+    "Arnold Awerzger"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südlicher Zustieg 1936",
+     "lat": -10.286,
+     "lon": -76.916,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel auf 5600 m",
+     "lat": -10.279,
+     "lon": -76.917,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Yerupajá Rasac",
+     "lat": -10.2765,
+     "lon": -76.915,
+     "z": 5700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schulter im Grat 1936",
+     "lat": -10.2756,
+     "lon": -76.9103,
+     "z": 6062,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Sattel",
+     "von_z": 5150,
+     "bis_z": 5600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf"
+    },
+    {
+     "name": "Westgrat zum Rasacsattel",
+     "von_z": 5600,
+     "bis_z": 5700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf"
+    },
+    {
+     "name": "Grat bis zur Schulter",
+     "von_z": 5700,
+     "bis_z": 6062,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf 1936 DÖAV Versuch Südwestgrat",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash",
+    "Yerupajá 1977 French expedition west face Yerupaja arista oeste cara sur ruta primera ascensión",
+    "Yerupajá Sur first ascent 1958 Argentine Vitale Vasalla southwest ridge; Fonrouge Comesaña 1965 southeast face"
+   ],
+   "quellen": [
+    "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Versuch, Umkehr an einer Schulter im Grat. Linie und Höhen geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_1948",
+   "name": "Österreichischer Versuch Südwestflanke",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1948,
+   "erstbegeher": [
+    "Karl Schmidbauer"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basis der Südwestflanke 1948",
+     "lat": -10.2805,
+     "lon": -76.915,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Südwestflanke",
+     "lat": -10.279,
+     "lon": -76.9125,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr in der Südwestflanke",
+     "lat": -10.2775,
+     "lon": -76.9105,
+     "z": 5900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwestflanke",
+     "von_z": 5500,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/ 1948 Austrian expedition southwest face",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash",
+    "Yerupajá 1977 French expedition west face Yerupaja arista oeste cara sur ruta primera ascensión",
+    "Yerupaja south face first ascent Rouse Carrington OR Yerupaja southeast ridge Frimer Piggott 2010 expedition",
+    "Yerupajá Sur first ascent 1958 Argentine Vitale Vasalla southwest ridge; Fonrouge Comesaña 1965 southeast face",
+    "1968 New Zealand Andean Expedition Yerupaja traverse south-west ridge north-west spur Dingle Adcock Bates first ascent"
+   ],
+   "quellen": [
+    "https://explorersweb.com/first-traverse-of-second-highest-peak-in-peru/"
+   ],
+   "offen": "Wegen Wetter und Gelände gescheitert. Höhe und Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_NORDWESTFLANKE_1963",
+   "name": "Versuch Nordwestflanke (Patterson/Wood/Smith)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1963,
+   "erstbegeher": [
+    "Leif Patterson",
+    "Geoffrey S. Wood",
+    "Christopher J. Smith"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Geistersattel Camp II",
+     "lat": -10.2545,
+     "lon": -76.9095,
+     "z": 5375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle unter Hängeeis",
+     "lat": -10.2628,
+     "lon": -76.9095,
+     "z": 5944,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund unter den Riffeln",
+     "lat": -10.2645,
+     "lon": -76.9074,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneegrat in die Flanke",
+     "von_z": 5375,
+     "bis_z": 5650,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196421000/South-America-Peru-Attempt-on-Yerupaj-Cordillera-Huayhuash"
+    },
+    {
+     "name": "Hartes Wassereis",
+     "von_z": 5650,
+     "bis_z": 5944,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196421000/South-America-Peru-Attempt-on-Yerupaj-Cordillera-Huayhuash"
+    },
+    {
+     "name": "Gebrochenes Eis bis zur Kluft",
+     "von_z": 5944,
+     "bis_z": 6250,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196421000/South-America-Peru-Attempt-on-Yerupaj-Cordillera-Huayhuash"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196421000/South-America-Peru-Attempt-on-Yerupaj-Cordillera-Huayhuash Attempt on Yerupaja northwest flank",
+    "Yerupaja north ridge OR Yerupaja Norte first ascent Wilkinson Renshaw north summit ridge to main summit",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash",
+    "Yerupajá west face direct 1966 first ascent new route Americans summit"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196421000/South-America-Peru-Attempt-on-Yerupaj-Cordillera-Huayhuash",
+    "https://americanalpineclub.org/publications/aaj/sirijuani-and-chainopuerto-cordillera-urubamba-and-attempts-onyerupaja-cordillera-huayhuash/"
+   ],
+   "offen": "Höchster Punkt im Bergschrund auf etwa 6250 m am 9. Juli. Jahr 1963 aus dem Jahrbuch 1964 erschlossen. Linie geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_WESTWAND_1964",
+   "name": "Versuch Westwand zur Senke (Peterek/Weber)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": [
+    "Jorge Peterek",
+    "Anselmo Weber"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schneehöhle am Gletscher",
+     "lat": -10.27,
+     "lon": -76.914,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in der Westwand",
+     "lat": -10.2698,
+     "lon": -76.9095,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordende der Senke im Grat",
+     "lat": -10.2698,
+     "lon": -76.9064,
+     "z": 6445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereiste Felswand im Hauptgrat",
+     "lat": -10.269,
+     "lon": -76.9062,
+     "z": 6475,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westwand unten",
+     "von_z": 5600,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196544700"
+    },
+    {
+     "name": "Westwand zum Grat",
+     "von_z": 6000,
+     "bis_z": 6445,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196544700"
+    },
+    {
+     "name": "Verglaste Felswand",
+     "von_z": 6445,
+     "bis_z": 6475,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196544700"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196544700 Second Argentine Expedition west face",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf Route 8 Argentinische Route 1964",
+    "Yerupajá west face direct 1966 first ascent new route Americans summit",
+    "Yerupajá Sur first ascent 1958 Argentine Vitale Vasalla southwest ridge; Fonrouge Comesaña 1965 southeast face"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196544700",
+    "https://estiloandino.com/_files/ugd/711a69_da56a814eb764c0e842d981a8574a8a3.pdf"
+   ],
+   "offen": "Juni 1964, Umkehr an einer vereisten Felswand etwas höher als der Südgipfel. Linie geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_SCHOTTEN_OST",
+   "name": "Schottische Versuche von Osten (Slesser)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1964,
+   "erstbegeher": [
+    "Malcolm Slesser"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Camp II am Nordostpfeiler",
+     "lat": -10.2645,
+     "lon": -76.8965,
+     "z": 5392,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlicher Sporn zum Gipfel 5660",
+     "lat": -10.2655,
+     "lon": -76.897,
+     "z": 5396,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang am östlichen Sporn",
+     "lat": -10.266,
+     "lon": -76.8975,
+     "z": 5400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felssporn mit 6 Meter Überhang",
+     "von_z": 5392,
+     "bis_z": 5400,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/sirijuani-and-chainopuerto-cordillera-urubamba-and-attempts-onyerupaja-cordillera-huayhuash/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/sirijuani-and-chainopuerto-cordillera-urubamba-and-attempts-onyerupaja-cordillera-huayhuash/ Scottish attempts on Yerupaja",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1969_files/AJ%201969%2015-22%20Jones%20Yerupaja.pdf Slesser east ridge attempts",
+    "Yerupajá climbing history all routes west face northeast face south ridge first ascents AAJ Huayhuash",
+    "Messner Habeler 1969 Yerupaja Grande east face first ascent Peru expedition Yerupaja Chico Ostwand",
+    "1968 New Zealand Andean Expedition Yerupaja traverse south-west ridge north-west spur Dingle Adcock Bates first ascent"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/sirijuani-and-chainopuerto-cordillera-urubamba-and-attempts-onyerupaja-cordillera-huayhuash/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1969_files/AJ%201969%2015-22%20Jones%20Yerupaja.pdf"
+   ],
+   "offen": "Direkter Nordostpfeiler und östlicher Sporn, etwa 5400 m erreicht. Jahr aus dem Jahrbuch 1965 erschlossen, Lage geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  }
+ ]
+}
