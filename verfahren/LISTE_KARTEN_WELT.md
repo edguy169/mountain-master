@@ -88,7 +88,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 296.1 Tibesti, Toussidé | 1 | 113 | Copernicus 30 m |
 | [ ] | 274.1 Ross Island, Mount Erebus | 1 | 113 | REMA 2 m |
 | [ ] | 275.1 Ross Island, Mount Terror | 1 | 113 | REMA 2 m |
-| [ ] | 277.1 Vatnajökull / Öræfi | 1 | 113 | Copernicus 30 m |
+| [x] | 277.1 Vatnajökull / Öræfi | 1 | 113 | Copernicus 30 m |
 
 ## W3 Hohe Anden
 
