@@ -1,0 +1,200 @@
+{
+ "ziel": "ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_SOURCE_TO_SEA_EXPEDITION",
+ "name": "Amazon Source-to-Sea Expedition",
+ "start": {
+  "name": "Quelle am Nevado Mismi (Carhuasanta)",
+  "lat": -15.52,
+  "lon": -71.69
+ },
+ "ende": {
+  "name": "Atlantik bei Belém",
+  "lat": -0.7,
+  "lon": -48.0
+ },
+ "laenge_km": 6400.0,
+ "wegpunkte": [
+  {
+   "name": "Quelle am Nevado Mismi (Carhuasanta)",
+   "lat": -15.52,
+   "lon": -71.69,
+   "z": 5150,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Oberer Apurímac",
+   "lat": -14.5,
+   "lon": -71.45,
+   "z": 3800,
+   "km": 200.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "San Francisco am Apurímac",
+   "lat": -12.63,
+   "lon": -73.79,
+   "z": 600,
+   "km": 750.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Atalaya, Beginn des Ucayali",
+   "lat": -10.73,
+   "lon": -73.75,
+   "z": 220,
+   "km": 1300.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Pucallpa",
+   "lat": -8.38,
+   "lon": -74.53,
+   "z": 150,
+   "km": 1700.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Nauta, Zusammenfluss mit dem Marañón",
+   "lat": -4.51,
+   "lon": -73.58,
+   "z": 100,
+   "km": 2700.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Leticia",
+   "lat": -4.21,
+   "lon": -69.94,
+   "z": 80,
+   "km": 3200.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Manaus",
+   "lat": -3.1,
+   "lon": -60.02,
+   "z": 30,
+   "km": 4800.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Atlantik bei Belém",
+   "lat": -0.7,
+   "lon": -48.0,
+   "z": 0,
+   "km": 6400.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Von der Quelle zu Fuß",
+   "von_km": 0.0,
+   "bis_km": 200.0,
+   "boden": "Geröll",
+   "hoehe_von": 5150,
+   "hoehe_bis": 3800,
+   "gefahren": [
+    "Höhe",
+    "Kälte"
+   ]
+  },
+  {
+   "name": "Schluchten des Apurímac",
+   "von_km": 200.0,
+   "bis_km": 750.0,
+   "boden": "Wasser",
+   "hoehe_von": 3800,
+   "hoehe_bis": 600,
+   "gefahren": [
+    "Wildwasser",
+    "Wasserfälle",
+    "Steinschlag",
+    "bewaffnete Gruppen"
+   ]
+  },
+  {
+   "name": "Ene und Tambo",
+   "von_km": 750.0,
+   "bis_km": 1300.0,
+   "boden": "Wasser",
+   "hoehe_von": 600,
+   "hoehe_bis": 220,
+   "gefahren": [
+    "Stromschnellen",
+    "Treibholz",
+    "bewaffnete Gruppen"
+   ]
+  },
+  {
+   "name": "Ucayali",
+   "von_km": 1300.0,
+   "bis_km": 2700.0,
+   "boden": "Wasser",
+   "hoehe_von": 220,
+   "hoehe_bis": 100,
+   "gefahren": [
+    "Treibholz",
+    "Hitze",
+    "Krankheiten"
+   ]
+  },
+  {
+   "name": "Amazonas bis Manaus",
+   "von_km": 2700.0,
+   "bis_km": 4800.0,
+   "boden": "Wasser",
+   "hoehe_von": 100,
+   "hoehe_bis": 30,
+   "gefahren": [
+    "Stürme",
+    "Schiffsverkehr",
+    "Piraten"
+   ]
+  },
+  {
+   "name": "Unterlauf zum Atlantik",
+   "von_km": 4800.0,
+   "bis_km": 6400.0,
+   "boden": "Wasser",
+   "hoehe_von": 30,
+   "hoehe_bis": 0,
+   "gefahren": [
+    "Gezeitenwelle",
+    "Gegenwind",
+    "hohe Wellen"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "Start August, Dauer rund sechs Monate",
+  "temperatur": "geschätzt, an der Quelle unter null, im Tiefland 22 bis 33 Grad",
+  "wind": "im Hochland kräftig, am Unterlauf starker Gegenwind aus Ost (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1986,
+   "wer": "Piotr Chmielinski mit Kajak und Floß die ganze Strecke, Joe Kane den größten Teil, Expedition 1985/86",
+   "quelle": "https://explorersweb.com/Piotr-Chmielinski-Godfather-of-Amazon-exploration-Interview-Part-1-of-3-2015-12-04-5791/"
+  }
+ ],
+ "stand_1963": "Nicht gemacht. Orellana fuhr 1541/42 von der Andenseite bis zum Meer, aber nicht von der fernsten Quelle.",
+ "anreise": {
+  "wie": "Flug nach Lima, Bus nach Arequipa und ins Colca Gebiet, zu Fuß zur Quelle (geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Peru, Kolumbien und Brasilien, Visa (nicht nachgeprüft)"
+ },
+ "stationen": [],
+ "varianten": "Zu Fuß entlang des Flusses (Stafford 2008 bis 2010). Andere Quelle am Mantaro. Spätere Befahrung mit Floß durch Angus, Kozel und Borthwick.",
+ "quellen": [
+  "https://explorersweb.com/Piotr-Chmielinski-Godfather-of-Amazon-exploration-Interview-Part-1-of-3-2015-12-04-5791/",
+  "https://www.outsideonline.com/1913741/fastest-atlantic-wins",
+  "https://stanwody.org/en/wyprawa-chmielinski-amazonka",
+  "https://en.wikipedia.org/wiki/Carhuasanta",
+  "https://en.wikipedia.org/wiki/Colin_Angus_(explorer)",
+  "https://www.guinnessworldrecords.com/world-records/653334-first-to-kayak-raft-the-full-length-of-the-amazon-river-from-source-area-to-the",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Koordinaten, Höhen, Abschnitte, Klima geschätzt. Länge 6.400 km als Abstand Quelle zum Atlantik belegt. Guinness nennt als Ankunft 19.2.1985, die anderen Quellen 1985/86. Boden Wasser steht nicht in der Formatliste. Keine weiteren Rekorde."
+}
