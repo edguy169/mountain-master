@@ -1,0 +1,473 @@
+{
+ "ziel": "NEU|Écrins|Dôme de Neige des Écrins",
+ "name": "Dôme de Neige des Écrins",
+ "hoehe": 4015,
+ "lat": 44.92431,
+ "lon": 6.35354,
+ "gestein": [
+  {
+   "was": "Gneis und Granit, obenauf Firn",
+   "gestein": "Gneis",
+   "fest": "brüchig",
+   "quelle": "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Refuge des Écrins",
+   "lat": 44.9375,
+   "lon": 6.364,
+   "z": 3170,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_DOME_DE_NEIGE_DES_ECRINS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F+",
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge des Écrins",
+     "lat": 44.9375,
+     "lon": 6.364,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier Blanc unter der Nordwand",
+     "lat": 44.929,
+     "lon": 6.36,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Brèche Lory",
+     "lat": 44.9243,
+     "lon": 6.3562,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dôme de Neige des Écrins",
+     "lat": 44.92431,
+     "lon": 6.35354,
+     "z": 4015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Glacier Blanc",
+     "von_z": 3170,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Hang unter den Séracs",
+     "von_z": 3450,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3900,
+     "bis_z": 4015,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://fr.wikipedia.org/wiki/Barre_des_Ecrins",
+    "https://www.altituderando.com/Barre-des-Ecrins-4102m"
+   ],
+   "gesucht": [
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "montblanclines Glacier Noir Glacier Blanc route list Barre des Écrins Pilier Sud Arête Rouge Voie Gamma Coup de Barre first ascent"
+   ],
+   "offen": "Normalweg.",
+   "gleich_wie": "MM_NEU_DOME_DE_NEIGE_DES_ECRINS_VERSANT_NORD"
+  },
+  {
+   "id": "MM_NEU_DOME_DE_NEIGE_DES_ECRINS_ABSTIEG",
+   "name": "Abstieg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F+",
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge des Écrins",
+     "lat": 44.9375,
+     "lon": 6.364,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier Blanc unter der Nordwand",
+     "lat": 44.929,
+     "lon": 6.36,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Brèche Lory",
+     "lat": 44.9243,
+     "lon": 6.3562,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dôme de Neige des Écrins",
+     "lat": 44.92431,
+     "lon": 6.35354,
+     "z": 4015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Glacier Blanc",
+     "von_z": 3170,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Hang unter den Séracs",
+     "von_z": 3450,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3900,
+     "bis_z": 4015,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://fr.wikipedia.org/wiki/Barre_des_Ecrins",
+    "https://www.altituderando.com/Barre-des-Ecrins-4102m"
+   ],
+   "gesucht": [
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "montblanclines Glacier Noir Glacier Blanc route list Barre des Écrins Pilier Sud Arête Rouge Voie Gamma Coup de Barre first ascent"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "MM_NEU_DOME_DE_NEIGE_DES_ECRINS_VERSANT_NORD"
+  },
+  {
+   "id": "MM_NEU_DOME_DE_NEIGE_DES_ECRINS_VERSANT_NORD",
+   "name": "Nordseite über den Glacier Blanc",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F+",
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge des Écrins",
+     "lat": 44.9375,
+     "lon": 6.364,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier Blanc unter der Nordwand",
+     "lat": 44.929,
+     "lon": 6.36,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Brèche Lory",
+     "lat": 44.9243,
+     "lon": 6.3562,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dôme de Neige des Écrins",
+     "lat": 44.92431,
+     "lon": 6.35354,
+     "z": 4015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Glacier Blanc",
+     "von_z": 3170,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Hang unter den Séracs",
+     "von_z": 3450,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3900,
+     "bis_z": 4015,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://fr.wikipedia.org/wiki/Barre_des_Ecrins",
+    "https://www.altituderando.com/Barre-des-Ecrins-4102m"
+   ],
+   "gesucht": [
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "montblanclines Glacier Noir Glacier Blanc route list Barre des Écrins Pilier Sud Arête Rouge Voie Gamma Coup de Barre first ascent"
+   ],
+   "offen": "Normalweg."
+  },
+  {
+   "id": "MM_NEU_DOME_DE_NEIGE_DES_ECRINS_SUEDSEITE_BRECHE_LORY",
+   "name": "Kleine Überschreitung über die Südseite der Brèche Lory",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD+",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Temple Écrins",
+     "lat": 44.922,
+     "lon": 6.328,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südfuss der Brèche Lory",
+     "lat": 44.9198,
+     "lon": 6.35,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche Lory",
+     "lat": 44.9233,
+     "lon": 6.356,
+     "z": 3974,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dôme de Neige des Écrins",
+     "lat": 44.92431,
+     "lon": 6.35354,
+     "z": 4015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne und Firn",
+     "von_z": 2410,
+     "bis_z": 3600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Couloir zur Brèche Lory",
+     "von_z": 3600,
+     "bis_z": 3974,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Grat zum Dôme",
+     "von_z": 3974,
+     "bis_z": 4015,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://www.altituderando.com/Barre-des-Ecrins-4102m"
+   ],
+   "gesucht": [
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "montblanclines Glacier Noir Glacier Blanc route list Barre des Écrins Pilier Sud Arête Rouge Voie Gamma Coup de Barre first ascent"
+   ],
+   "offen": "Nur Name und Grad belegt."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Nebengipfel, nur zwei Routen."
+}
