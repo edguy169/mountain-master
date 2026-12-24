@@ -1254,7 +1254,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 267.1 Wrangell Mountains (2 Ziele, 4 Einträge)
 
 - [x] Mount Sanford (4949 m), 2, `recherche/massiv_216/OBJ_ALASKA_YUKON_WRANGELL_MOUNTAINS_MOUNT_SANFORD.json`
-- [ ] Mount Wrangell (4317 m), 2, `recherche/massiv_216/OBJ_ALASKA_YUKON_WRANGELL_MOUNTAINS_MOUNT_WRANGELL.json`
+- [x] Mount Wrangell (4317 m), 2, `recherche/massiv_216/OBJ_ALASKA_YUKON_WRANGELL_MOUNTAINS_MOUNT_WRANGELL.json`
 
 ### Stück 201.1 Saint Elias Mountains, Mount Fairweather (2 Ziele, 9 Einträge)
 

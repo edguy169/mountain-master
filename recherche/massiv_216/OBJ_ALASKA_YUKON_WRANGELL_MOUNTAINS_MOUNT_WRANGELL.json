@@ -1,0 +1,793 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_WRANGELL_MOUNTAINS_MOUNT_WRANGELL",
+ "name": "Mount Wrangell",
+ "hoehe": 4317,
+ "lat": 62.00583,
+ "lon": -144.01944,
+ "gestein": [
+  {
+   "was": "Aktiver Schildvulkan, fast ganz vergletschert",
+   "gestein": "Andesit",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Wrangell"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Wrangell",
+   "lat": 62.00583,
+   "lon": -144.01944,
+   "z": 4317,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Wrangell"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mount Zanetti",
+   "lat": 62.03854,
+   "lon": -144.11088,
+   "z": 3965,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+  },
+  {
+   "art": "huette",
+   "name": "Forschungshütte der US-Armee am Gipfelkrater",
+   "lat": 62.004,
+   "lon": -144.03,
+   "z": 4082,
+   "genau": "geschätzt",
+   "baujahr": 1954,
+   "lager": 3,
+   "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager auf 8.100 Fuß",
+   "lat": 62.1249,
+   "lon": -144.04042,
+   "z": 2469,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_WRANGELL_NORTHWEST_NABESNA_GLACIER_ROUTE",
+   "name": "Nordwestseite vom oberen Nabesna-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 2",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz auf dem Firnfeld zwischen Sanford und Wrangell (8.100 Fuß)",
+     "lat": 62.1249,
+     "lon": -144.04042,
+     "z": 2469,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordflanke unterhalb des Zanetti",
+     "lat": 62.06325,
+     "lon": -144.06338,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Zanetti und Wrangell",
+     "lat": 62.031,
+     "lon": -144.085,
+     "z": 3664,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Gipfelplateaus",
+     "lat": 62.01441,
+     "lon": -144.05658,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forschungshütte am Krater",
+     "lat": 62.004,
+     "lon": -144.03,
+     "z": 4082,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wrangell (Nordrand der Caldera)",
+     "lat": 62.00583,
+     "lon": -144.01944,
+     "z": 4317,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flaches Firnfeld zwischen Sanford und Wrangell",
+     "von_z": 2469,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Anstieg zum Sattel neben dem Zanetti",
+     "von_z": 3000,
+     "bis_z": 3664,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Hang auf das Gipfelplateau",
+     "von_z": 3664,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Weites Gipfelplateau mit Kratern",
+     "von_z": 3950,
+     "bis_z": 4082,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Gipfelkuppe am Nordrand der Caldera",
+     "von_z": 4082,
+     "bis_z": 4317,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf",
+    "https://en.wikipedia.org/wiki/Mount_Wrangell"
+   ],
+   "gesucht": [
+    "Mount Wrangell climb route American Alpine Journal Nabesna Glacier first ascent 1908 Dunn",
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf (Anstieg vom Basislager 8.100 Fuß)",
+    "Robert Dunn 1908 first ascent Mount Wrangell route Chestochina approach Kluna OR Sanford River glacier climbed from north"
+   ],
+   "offen": "Basislager, Sattel am Zanetti, Plateau und Hütte aus dem AAJ (Expedition 1967), Lage der Punkte geschätzt. Wer den höchsten Punkt zuerst erreichte, ist nach dem AAJ offen. Dunn und Soule standen am 30. Juli 1908 wahrscheinlich nur auf dem Crater Peak, und auf welcher Seite sie aufstiegen, ist nicht belegt. Jahr deshalb leer."
+  },
+  {
+   "id": "ROUTE_MOUNT_WRANGELL_SOUTHWEST_RIDGE",
+   "name": "Südwestrücken (Southwest Ridge)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 2 (geschätzt)",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Zunge zwischen Cheshnina- und Chetaslina-Gletscher",
+     "lat": 61.9505,
+     "lon": -144.195,
+     "z": 1803,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestrücken auf rund 3.000 m",
+     "lat": 61.966,
+     "lon": -144.142,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestrücken auf rund 3.600 m",
+     "lat": 61.97455,
+     "lon": -144.11208,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestlicher Rand des Gipfelplateaus",
+     "lat": 61.98318,
+     "lon": -144.0889,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wrangell (Nordrand der Caldera)",
+     "lat": 62.00583,
+     "lon": -144.01944,
+     "z": 4317,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Rücken aus Schutt und Firn",
+     "von_z": 1803,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Wrangell"
+    },
+    {
+     "name": "Vergletscherter Mittelrücken",
+     "von_z": 3000,
+     "bis_z": 3600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Wrangell"
+    },
+    {
+     "name": "Oberer Rücken zum Plateaurand",
+     "von_z": 3600,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Wrangell"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 4000,
+     "bis_z": 4317,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Wrangell"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Wrangell",
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+   ],
+   "gesucht": [
+    "Mount Wrangell ski climb route southwest ridge Chetaslina OR Long Glacier ascent trip report",
+    "Robert Dunn 1908 first ascent Mount Wrangell route Chestochina approach Kluna OR Sanford River glacier climbed from north",
+    "1908 Dunn Soule Wrangell ascent from Copper River glacier \"Chetaslina\" OR \"Nadina\" OR \"Chestaslina\" Dunn climbed Wrangell"
+   ],
+   "offen": "Nur der Name ist belegt. Keine Quelle beschreibt eine Begehung. Linie am Rücken zwischen Cheshnina- und Chetaslina-Gletscher geschätzt. Das Jahr 1945 aus dem alten Stand ist nicht belegt und leer gelassen."
+  },
+  {
+   "id": "MM_NEU_WRANGELL_LONG_GLACIER",
+   "name": "Long-Gletscher (von Süden aus dem Kotsina-Tal)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Martin Helkenn (erste Motorschlittenfahrt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 2",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Long-Gletscher oberhalb der Moräne",
+     "lat": 61.88115,
+     "lon": -144.0353,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe vom Eis auf den Berghang",
+     "lat": 61.92547,
+     "lon": -144.02707,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rücken mit Eisbruch auf beiden Seiten (rund 12.000 Fuß)",
+     "lat": 61.96055,
+     "lon": -144.02842,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rastplatz auf rund 13.000 Fuß",
+     "lat": 61.9705,
+     "lon": -144.03,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wrangell (Nordrand der Caldera)",
+     "lat": 62.00583,
+     "lon": -144.01944,
+     "z": 4317,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Long-Gletscher",
+     "von_z": 1700,
+     "bis_z": 2600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wolverine-tortoise-rff3.squarespace.com/tributaries/the-first-snowmachine-ascent-of-mount-wrangell?format=amp"
+    },
+    {
+     "name": "Hügel und Hang oberhalb des Gletschers",
+     "von_z": 2600,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wolverine-tortoise-rff3.squarespace.com/tributaries/the-first-snowmachine-ascent-of-mount-wrangell?format=amp"
+    },
+    {
+     "name": "Großer Rücken mit abgebrochenem Eis links und rechts und einer Spalte",
+     "von_z": 3650,
+     "bis_z": 3960,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://wolverine-tortoise-rff3.squarespace.com/tributaries/the-first-snowmachine-ascent-of-mount-wrangell?format=amp"
+    },
+    {
+     "name": "Glatte, harte Hänge zum Gipfel",
+     "von_z": 3960,
+     "bis_z": 4317,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wolverine-tortoise-rff3.squarespace.com/tributaries/the-first-snowmachine-ascent-of-mount-wrangell?format=amp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://wolverine-tortoise-rff3.squarespace.com/tributaries/the-first-snowmachine-ascent-of-mount-wrangell?format=amp"
+   ],
+   "gesucht": [
+    "Mount Wrangell ski climb route southwest ridge Chetaslina OR Long Glacier ascent trip report",
+    "Seite geöffnet https://wolverine-tortoise-rff3.squarespace.com/tributaries/the-first-snowmachine-ascent-of-mount-wrangell?format=amp (Long-Gletscher)",
+    "Robert Dunn 1908 first ascent Mount Wrangell route Chestochina approach Kluna OR Sanford River glacier climbed from north"
+   ],
+   "offen": "Belegt ist die Befahrung mit dem Motorschlitten am 6. April 1996. Ob der Weg vorher zu Fuß begangen wurde, ist nicht bekannt. Lage der Punkte am Höhenraster und am Gletscher aus OpenStreetMap geschätzt."
+  },
+  {
+   "id": "MM_NEU_WRANGELL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (vom oberen Nabesna-Gletscher)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 2",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz auf dem Firnfeld zwischen Sanford und Wrangell (8.100 Fuß)",
+     "lat": 62.1249,
+     "lon": -144.04042,
+     "z": 2469,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordflanke unterhalb des Zanetti",
+     "lat": 62.06325,
+     "lon": -144.06338,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Zanetti und Wrangell",
+     "lat": 62.031,
+     "lon": -144.085,
+     "z": 3664,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Gipfelplateaus",
+     "lat": 62.01441,
+     "lon": -144.05658,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forschungshütte am Krater",
+     "lat": 62.004,
+     "lon": -144.03,
+     "z": 4082,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wrangell (Nordrand der Caldera)",
+     "lat": 62.00583,
+     "lon": -144.01944,
+     "z": 4317,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flaches Firnfeld zwischen Sanford und Wrangell",
+     "von_z": 2469,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Anstieg zum Sattel neben dem Zanetti",
+     "von_z": 3000,
+     "bis_z": 3664,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Hang auf das Gipfelplateau",
+     "von_z": 3664,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Weites Gipfelplateau mit Kratern",
+     "von_z": 3950,
+     "bis_z": 4082,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Gipfelkuppe am Nordrand der Caldera",
+     "von_z": 4082,
+     "bis_z": 4317,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf",
+    "https://en.wikipedia.org/wiki/Mount_Wrangell"
+   ],
+   "gesucht": [
+    "Mount Wrangell climb route American Alpine Journal Nabesna Glacier first ascent 1908 Dunn",
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf (Anstieg vom Basislager 8.100 Fuß)",
+    "Robert Dunn 1908 first ascent Mount Wrangell route Chestochina approach Kluna OR Sanford River glacier climbed from north"
+   ],
+   "offen": "Dieselbe Linie wie die Nordwestseite. Meist mit Flugzeugabsetzung, das Plateau kann auch direkt mit Skiflugzeug erreicht werden.",
+   "gleich_wie": "ROUTE_MOUNT_WRANGELL_NORTHWEST_NABESNA_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_WRANGELL_ABSTIEG",
+   "name": "Abstieg zum Nabesna-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 2",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz auf dem Firnfeld zwischen Sanford und Wrangell (8.100 Fuß)",
+     "lat": 62.1249,
+     "lon": -144.04042,
+     "z": 2469,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordflanke unterhalb des Zanetti",
+     "lat": 62.06325,
+     "lon": -144.06338,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Zanetti und Wrangell",
+     "lat": 62.031,
+     "lon": -144.085,
+     "z": 3664,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Gipfelplateaus",
+     "lat": 62.01441,
+     "lon": -144.05658,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forschungshütte am Krater",
+     "lat": 62.004,
+     "lon": -144.03,
+     "z": 4082,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wrangell (Nordrand der Caldera)",
+     "lat": 62.00583,
+     "lon": -144.01944,
+     "z": 4317,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flaches Firnfeld zwischen Sanford und Wrangell",
+     "von_z": 2469,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Anstieg zum Sattel neben dem Zanetti",
+     "von_z": 3000,
+     "bis_z": 3664,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Hang auf das Gipfelplateau",
+     "von_z": 3664,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Weites Gipfelplateau mit Kratern",
+     "von_z": 3950,
+     "bis_z": 4082,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    },
+    {
+     "name": "Gipfelkuppe am Nordrand der Caldera",
+     "von_z": 4082,
+     "bis_z": 4317,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf",
+    "https://en.wikipedia.org/wiki/Mount_Wrangell"
+   ],
+   "gesucht": [
+    "Mount Wrangell climb route American Alpine Journal Nabesna Glacier first ascent 1908 Dunn",
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_126.pdf (Anstieg vom Basislager 8.100 Fuß)",
+    "Robert Dunn 1908 first ascent Mount Wrangell route Chestochina approach Kluna OR Sanford River glacier climbed from north"
+   ],
+   "offen": "Auf der Aufstiegslinie zurück, mit Ski oder Schneeschuhen.",
+   "gleich_wie": "ROUTE_MOUNT_WRANGELL_NORTHWEST_NABESNA_GLACIER_ROUTE"
+  }
+ ]
+}
