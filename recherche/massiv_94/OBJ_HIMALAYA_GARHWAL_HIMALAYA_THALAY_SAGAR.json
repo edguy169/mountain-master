@@ -1,0 +1,2712 @@
+{
+ "ziel": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_THALAY_SAGAR",
+ "name": "Thalay Sagar",
+ "hoehe": 6904,
+ "lat": 30.85806,
+ "lon": 78.99722,
+ "gestein": [
+  {
+   "was": "Wände und Pfeiler",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://himalayanclub.org/hj/42/8/thalay-sagar-northeast-pillar/"
+  },
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Schwarzer Schiefer",
+   "fest": "brüchig",
+   "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Thalay Sagar",
+   "lat": 30.85806,
+   "lon": 78.99722,
+   "z": 6904,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Thalay_Sagar"
+  },
+  {
+   "art": "lager",
+   "name": "Kedar Tal",
+   "lat": 30.884,
+   "lon": 78.965,
+   "z": 4750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Basislager",
+   "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager",
+   "lat": 30.86753,
+   "lon": 78.98256,
+   "z": 5330,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Vorgeschobenes Basislager",
+   "quelle": "https://himalayanclub.org/hj/42/8/thalay-sagar-northeast-pillar/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwestcouloir und Westgrat (Erstbesteigung 1979)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Roy Kligfield, John Thackray, Pete Thexton, 24. Juni 1979",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "60 Grad, 5.8 A1, etwa 1400 m",
+   "grad_uiaa": "Fels VI-, A1, Eis 60 Grad",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westcouloirs",
+     "lat": 30.86197,
+     "lon": 78.974,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Mitte",
+     "lat": 30.855,
+     "lon": 78.98339,
+     "z": 5720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 30.8552,
+     "lon": 78.989,
+     "z": 6120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Schieferband",
+     "lat": 30.8575,
+     "lon": 78.9935,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Gletscher um die Nordwand herum",
+     "von_z": 5330,
+     "bis_z": 5380,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Langes sprödes Eiscouloir",
+     "von_z": 5380,
+     "bis_z": 6120,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Westgrat mit Fels und Eis",
+     "von_z": 6120,
+     "bis_z": 6600,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6600,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/",
+    "https://en.wikipedia.org/wiki/Thalay_Sagar",
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+   ],
+   "offen": "Zwei Biwaks im Couloir. Abstieg 1979 westlich mit einer langen Abseilfahrt. Höhen am Gelände geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_THALAY_SAGAR_WEST_RIDGE",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Roy Kligfield, John Thackray, Pete Thexton, 24. Juni 1979",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "60 Grad, 5.8 A1, etwa 1400 m",
+   "grad_uiaa": "Fels VI-, A1, Eis 60 Grad",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westcouloirs",
+     "lat": 30.86197,
+     "lon": 78.974,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Mitte",
+     "lat": 30.855,
+     "lon": 78.98339,
+     "z": 5720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 30.8552,
+     "lon": 78.989,
+     "z": 6120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Schieferband",
+     "lat": 30.8575,
+     "lon": 78.9935,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Gletscher um die Nordwand herum",
+     "von_z": 5330,
+     "bis_z": 5380,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Langes sprödes Eiscouloir",
+     "von_z": 5380,
+     "bis_z": 6120,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Westgrat mit Fels und Eis",
+     "von_z": 6120,
+     "bis_z": 6600,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6600,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/",
+    "https://en.wikipedia.org/wiki/Thalay_Sagar",
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+   ],
+   "offen": "Dieselbe Linie wie die Erstbesteigung 1979, die Quelle führt sie als ursprüngliche Westgratroute. Der alte Stand nennt 1990 als erste Begehung im Alpinstil, nicht nachgeprüft.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_THALAY_SAGAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westcouloir und Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Roy Kligfield, John Thackray, Pete Thexton, 24. Juni 1979",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "60 Grad, 5.8 A1, etwa 1400 m",
+   "grad_uiaa": "Fels VI-, A1, Eis 60 Grad",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westcouloirs",
+     "lat": 30.86197,
+     "lon": 78.974,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Mitte",
+     "lat": 30.855,
+     "lon": 78.98339,
+     "z": 5720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 30.8552,
+     "lon": 78.989,
+     "z": 6120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Schieferband",
+     "lat": 30.8575,
+     "lon": 78.9935,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Gletscher um die Nordwand herum",
+     "von_z": 5330,
+     "bis_z": 5380,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Langes sprödes Eiscouloir",
+     "von_z": 5380,
+     "bis_z": 6120,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Westgrat mit Fels und Eis",
+     "von_z": 6120,
+     "bis_z": 6600,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6600,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/",
+    "https://en.wikipedia.org/wiki/Thalay_Sagar",
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+   ],
+   "offen": "Der übliche und leichteste Weg, trotzdem schwer und brüchig.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_THALAY_SAGAR_ABSTIEG",
+   "name": "Üblicher Abstieg: Westgrat und Westcouloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Roy Kligfield, John Thackray, Pete Thexton, 24. Juni 1979",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "60 Grad, 5.8 A1, etwa 1400 m",
+   "grad_uiaa": "Fels VI-, A1, Eis 60 Grad",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westcouloirs",
+     "lat": 30.86197,
+     "lon": 78.974,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Mitte",
+     "lat": 30.855,
+     "lon": 78.98339,
+     "z": 5720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 30.8552,
+     "lon": 78.989,
+     "z": 6120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Schieferband",
+     "lat": 30.8575,
+     "lon": 78.9935,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Gletscher um die Nordwand herum",
+     "von_z": 5330,
+     "bis_z": 5380,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Langes sprödes Eiscouloir",
+     "von_z": 5380,
+     "bis_z": 6120,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Westgrat mit Fels und Eis",
+     "von_z": 6120,
+     "bis_z": 6600,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6600,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://gripped.com/?p=19109",
+    "https://www.himalayanclub.org/hj/37/16/guerillas-in-the-garhwal/"
+   ],
+   "offen": "Die Russen stiegen 2016 über den Weg von 1979 ab. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://gripped.com/?p=19109"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "ROUTE_THALAY_SAGAR_NORTHEAST_RIDGE_CZOKDOESETHGUIDALNESHEIMSKOREK",
+   "name": "Nordostgrat, polnisch-norwegische Route (1983)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Czok, Doeseth, Guidal, Nesheim, Skorek, 1983",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, VI+, A1, 900 m",
+   "grad_uiaa": "Fels VI+, A1",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund am Nordostpfeiler",
+     "lat": 30.86642,
+     "lon": 79.0015,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängende Ecke",
+     "lat": 30.86281,
+     "lon": 78.9996,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stufe unter der Gipfelwand",
+     "lat": 30.86,
+     "lon": 79.00033,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/42/8/thalay-sagar-northeast-pillar/"
+    },
+    {
+     "name": "Hänge zum Bergschrund",
+     "von_z": 5330,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/42/8/thalay-sagar-northeast-pillar/"
+    },
+    {
+     "name": "Schnee, Eis und erster Fels",
+     "von_z": 6000,
+     "bis_z": 6250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/42/8/thalay-sagar-northeast-pillar/"
+    },
+    {
+     "name": "Fels und Mixed mit losem Kamin",
+     "von_z": 6250,
+     "bis_z": 6550,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/42/8/thalay-sagar-northeast-pillar/"
+    },
+    {
+     "name": "Gipfelwand und Schneefelder",
+     "von_z": 6550,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/42/8/thalay-sagar-northeast-pillar/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/42/8/thalay-sagar-northeast-pillar/",
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+   ],
+   "offen": "Ob die Erstbegeher ganz oben waren, sagt die Quelle nicht. Kennedy und Trover erreichten 1984 über diesen Pfeiler den Gipfel, mit Biwaks bei 6000, 6250 und 6550 m.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://himalayanclub.org/hj/42/8/thalay-sagar-northeast-pillar/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_THALAY_SAGAR_NORTH_FACE_AUSTRALIAN_ROUTE",
+   "name": "Nordwand Direkt, australische Route (1997)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "erstbegeher": "Andrew Lindblade, Athol Whimp, 1997",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII, 5.9, WI5, 1400 m",
+   "grad_uiaa": "Fels VI+, WI5",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": "",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Zentralcouloir",
+     "lat": 30.86642,
+     "lon": 78.9945,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Eisfeld",
+     "lat": 30.8645,
+     "lon": 78.994,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Schieferband",
+     "lat": 30.8605,
+     "lon": 78.9955,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Hang zum Einstieg",
+     "von_z": 5330,
+     "bis_z": 5850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Unteres Eisfeld",
+     "von_z": 5850,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Zentralcouloir",
+     "von_z": 6150,
+     "bis_z": 6600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6600,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Thalay_Sagar",
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "https://pioletsdor.net/index.php/en/1992-2021"
+   ],
+   "offen": "Erste direkte Linie durchs Schieferband. Die Quellen nennen 1400 oder 1200 m. Verlauf geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://en.wikipedia.org/wiki/Thalay_Sagar"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_THALAY_SAGAR_NORTH_FACE_DIRECT_LINDBLADEWHIMP",
+   "name": "Nordwand Direkt (Lindblade und Whimp)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "erstbegeher": "Andrew Lindblade, Athol Whimp, 1997",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII, 5.9, WI5, 1400 m",
+   "grad_uiaa": "Fels VI+, WI5",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": "",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Zentralcouloir",
+     "lat": 30.86642,
+     "lon": 78.9945,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Eisfeld",
+     "lat": 30.8645,
+     "lon": 78.994,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Schieferband",
+     "lat": 30.8605,
+     "lon": 78.9955,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Hang zum Einstieg",
+     "von_z": 5330,
+     "bis_z": 5850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Unteres Eisfeld",
+     "von_z": 5850,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Zentralcouloir",
+     "von_z": 6150,
+     "bis_z": 6600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6600,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Thalay_Sagar",
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "https://pioletsdor.net/index.php/en/1992-2021"
+   ],
+   "offen": "Im alten Stand doppelt: dieselbe Begehung wie die australische Route.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://en.wikipedia.org/wiki/Thalay_Sagar"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_THALAY_SAGAR_NORTH_FACE_AUSTRALIAN_ROUTE"
+  },
+  {
+   "id": "ROUTE_THALAY_SAGAR_NORTHEAST_FACE_TO_SOUTHEAST_RIDGE_DUTCH_ROUTE",
+   "name": "Nordostwand zum Südostgrat, niederländische Route (2003)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2003,
+   "erstbegeher": "Mike van Berkel, Cas van de Gevel, Melvin Redeker, 2003",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1/2, V+, A1, WI5, 800 m",
+   "grad_uiaa": "Fels V+, A1, WI5",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Ostgletscher",
+     "lat": 30.86197,
+     "lon": 79.01145,
+     "z": 5290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 30.85892,
+     "lon": 79.00645,
+     "z": 5870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 30.85753,
+     "lon": 79.002,
+     "z": 6410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher auf die Nordostseite",
+     "von_z": 4750,
+     "bis_z": 5290,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 308-318 India.pdf"
+    },
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 5290,
+     "bis_z": 5870,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 308-318 India.pdf"
+    },
+    {
+     "name": "Nordostwand",
+     "von_z": 5870,
+     "bis_z": 6410,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Südostgrat zum Gipfel",
+     "von_z": 6410,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 308-318 India.pdf",
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "https://en.wikipedia.org/wiki/Thalay_Sagar"
+   ],
+   "offen": "Elf Tage vom Basislager bis zum Gipfel. Verlauf geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://en.wikipedia.org/wiki/Thalay_Sagar"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_THALAY_SAGAR_NORTH_FACE_HIGH_TENSION",
+   "name": "Nordwand, High Tension (Russen 1999)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "erstbegeher": "Bolotow, Davy, Klenow, Perschin, 1999",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b, A3, 1200 m",
+   "grad_uiaa": "Fels VIII+, A3",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": "",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg High Tension",
+     "lat": 30.86642,
+     "lon": 78.993,
+     "z": 5830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Pfeiler",
+     "lat": 30.8642,
+     "lon": 78.9932,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopfwand",
+     "lat": 30.861,
+     "lon": 78.995,
+     "z": 6580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Hang zum Einstieg",
+     "von_z": 5330,
+     "bis_z": 5830,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Pfeiler mit Rissen",
+     "von_z": 5830,
+     "bis_z": 6150,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Obere Wand, technisch",
+     "von_z": 6150,
+     "bis_z": 6580,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6580,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "https://www.himalayanclub.org/hj/56/16/expeditions-and-notes/"
+   ],
+   "offen": "Direkte russische Linie. Verlauf geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://en.wikipedia.org/wiki/Thalay_Sagar"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_THALAY_SAGAR_NORTH_FACE_ONE_WAY_TICKET",
+   "name": "Nordwand, One Way Ticket (2003)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Benoist, Glairon-Rappaz, 2003",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI6, M6, 5b, 1200 m",
+   "grad_uiaa": "M6, WI6",
+   "wert_fels": 5,
+   "wert_eis": 8,
+   "mixed": "M6",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg One Way Ticket",
+     "lat": 30.8666,
+     "lon": 78.9965,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steileisstufe",
+     "lat": 30.864,
+     "lon": 78.9965,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsmixed",
+     "lat": 30.861,
+     "lon": 78.9968,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Hang zum Einstieg",
+     "von_z": 5330,
+     "bis_z": 5820,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Eisrinnen",
+     "von_z": 5820,
+     "bis_z": 6200,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Senkrechtes Eis und Mixed",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 8,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6600,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+   ],
+   "offen": "Eigene Linie in der Nordwand. Verlauf geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://en.wikipedia.org/wiki/Thalay_Sagar",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/russian-direttissima-up-thalay-sagar-north-face.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_THALAY_SAGAR_NORTH_BUTTRESS_MOVEABLE_FEAST",
+   "name": "Nordpfeiler, Moveable Feast (2016)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": "Dmitri Golowtschenko, Dmitri Grigorjew, Sergej Nilow, 17. September 2016",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED2 (6B), 5c, A3, WI5, M7, 1400 Klettermeter",
+   "grad_uiaa": "M7, A3, WI5",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": "M7",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Nordpfeiler",
+     "lat": 30.8675,
+     "lon": 78.9985,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der steilen Eishänge",
+     "lat": 30.8655,
+     "lon": 78.9985,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelriegel",
+     "lat": 30.861,
+     "lon": 78.9985,
+     "z": 6680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Steiler Schnee und Eis",
+     "von_z": 5330,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Mixedpfeiler",
+     "von_z": 6300,
+     "bis_z": 6680,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Überhängender Schieferriegel",
+     "von_z": 6680,
+     "bis_z": 6904,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 105,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "https://www.planetmountain.com/en/news/alpinism/russian-direttissima-up-thalay-sagar-north-face.html",
+    "https://gripped.com/?p=19109"
+   ],
+   "offen": "Ohne Wandzelt, ein kleines Zelt für drei. Zehn Tage. Verlauf geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/russian-direttissima-up-thalay-sagar-north-face.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THALAY_SAGAR_UNGARN_1991",
+   "name": "Nordwand, ungarische Erstdurchsteigung (1991)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Péter Dékány, Attila Ozsváth, 1991",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1/2, V+, 85 Grad",
+   "grad_uiaa": "Fels V+, Eis 85 Grad",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Ungarnroute",
+     "lat": 30.865,
+     "lon": 78.9905,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld rechts",
+     "lat": 30.8625,
+     "lon": 78.9925,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Schieferband rechts",
+     "lat": 30.8595,
+     "lon": 78.994,
+     "z": 6580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Hang zum Einstieg",
+     "von_z": 5330,
+     "bis_z": 5850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Eiswand",
+     "von_z": 5850,
+     "bis_z": 6250,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Steiles Eis und Fels",
+     "von_z": 6250,
+     "bis_z": 6580,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6580,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "https://pioletsdor.net/index.php/en/1992-2021"
+   ],
+   "offen": "Erste Durchsteigung der Nordwand. Verlauf geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://en.wikipedia.org/wiki/Thalay_Sagar"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_THALAY_SAGAR_SUEDROUTE_1992",
+   "name": "Route von Süden (Briten 1992)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "Zwei Mitglieder einer britischen Gruppe, 1992",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "Fels V, Eis 55 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Süd",
+     "lat": 30.83809,
+     "lon": 78.992,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": 30.84475,
+     "lon": 78.99672,
+     "z": 5320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke",
+     "lat": 30.851,
+     "lon": 78.997,
+     "z": 5970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelaufbau Süd",
+     "lat": 30.8555,
+     "lon": 78.996,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher von Süden",
+     "von_z": 4700,
+     "bis_z": 5320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/thalay-sagar-expedition"
+    },
+    {
+     "name": "Unterer Südhang",
+     "von_z": 5320,
+     "bis_z": 5970,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/thalay-sagar-expedition"
+    },
+    {
+     "name": "Südflanke",
+     "von_z": 5970,
+     "bis_z": 6500,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/thalay-sagar-expedition"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6500,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/thalay-sagar-expedition"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mef.org.uk/expeditions/thalay-sagar-expedition"
+   ],
+   "offen": "Belegt sind nur Jahr, neue Route von Süden und Gipfelerfolg. Namen und Verlauf nicht gefunden, alles Weitere geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://mef.org.uk/expeditions/thalay-sagar-expedition",
+    "Abruf https://en.wikipedia.org/wiki/Thalay_Sagar"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THALAY_SAGAR_BULGAREN_2003",
+   "name": "Nordwand, Between Light and Shadow (Bulgaren 2003)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Hristow, Levakow, 2003",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII-, A2, 1200 m",
+   "grad_uiaa": "Fels VII-, A2",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Bulgarenroute",
+     "lat": 30.864,
+     "lon": 78.989,
+     "z": 5830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bulgarenpfeiler",
+     "lat": 30.862,
+     "lon": 78.9915,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Bulgarenpfeiler",
+     "lat": 30.8595,
+     "lon": 78.9933,
+     "z": 6560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Hang zum Einstieg",
+     "von_z": 5330,
+     "bis_z": 5830,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 5830,
+     "bis_z": 6200,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 6200,
+     "bis_z": 6560,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6560,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+   ],
+   "offen": "Nur aus der Bildunterschrift bekannt. Verlauf geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://en.wikipedia.org/wiki/Thalay_Sagar",
+    "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 308-318 India.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THALAY_SAGAR_HARVEST_MOON",
+   "name": "Nordwestpfeiler, Harvest Moon (2004)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Denis Burdet, Thomas Senf, Stephan Siegrist, Ralph Weber, 2004",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 6a, A3, WI5, M5+, 1500 m",
+   "grad_uiaa": "Fels VII, A3, WI5",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": "M5+",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager vor dem ersten Pfeiler",
+     "lat": 30.86253,
+     "lon": 78.987,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestpfeiler Mitte",
+     "lat": 30.8605,
+     "lon": 78.989,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordwestpfeiler",
+     "lat": 30.85892,
+     "lon": 78.992,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57748"
+    },
+    {
+     "name": "Eisfeld zum Pfeiler",
+     "von_z": 5330,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57748"
+    },
+    {
+     "name": "Erster Pfeiler",
+     "von_z": 5800,
+     "bis_z": 6150,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57748"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 6150,
+     "bis_z": 6500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57748"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6500,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57748"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=57748",
+    "https://www.himalayanclub.org/hj/61/13/thalay-sagar-harvest-moon/",
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+   ],
+   "offen": "Die Spanier hatten den Pfeiler 1987 versucht. Verlauf geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://en.wikipedia.org/wiki/Thalay_Sagar"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THALAY_SAGAR_KOREA_2006",
+   "name": "Zentralcouloir mit neuem Ausstieg, Period for Friends (2006)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Gu Eun-su, Yu Sang-bum, 2006",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8, A3, M5, WI5",
+   "grad_uiaa": "A3, M5, WI5",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": "M5",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Zentralcouloir",
+     "lat": 30.86642,
+     "lon": 78.9945,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koreanerlager 2",
+     "lat": 30.865,
+     "lon": 78.9942,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Neuer Ausstieg",
+     "lat": 30.8605,
+     "lon": 78.9942,
+     "z": 6620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200736702"
+    },
+    {
+     "name": "Hang zum Einstieg",
+     "von_z": 5330,
+     "bis_z": 5850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200736702"
+    },
+    {
+     "name": "Unteres Eisfeld",
+     "von_z": 5850,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200736702"
+    },
+    {
+     "name": "Zentralcouloir",
+     "von_z": 6000,
+     "bis_z": 6620,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200736702"
+    },
+    {
+     "name": "Neuer Ausstieg durch den Schiefer",
+     "von_z": 6620,
+     "bis_z": 6904,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200736702",
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+   ],
+   "offen": "Variante zum Ausstieg der australischen Route. Verlauf geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://en.wikipedia.org/wiki/Thalay_Sagar"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THALAY_SAGAR_BATTITI_2015",
+   "name": "Nordwestgratpfeiler, Battiti di Libertà (2015)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2015,
+   "erstbegeher": "Criado, Legarra, Lizarraga, Maiz, Daniele Nardi, Alex Txikon, 2015",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M5/6, A3, WI4+, 1200 m",
+   "grad_uiaa": "A3, M6, WI4+",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": "M6",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kedar Tal",
+     "lat": 30.884,
+     "lon": 78.965,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwand",
+     "lat": 30.86753,
+     "lon": 78.98256,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gratpfeilers",
+     "lat": 30.861,
+     "lon": 78.983,
+     "z": 5620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratpfeiler Mitte",
+     "lat": 30.858,
+     "lon": 78.9865,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 30.8552,
+     "lon": 78.989,
+     "z": 6120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Schieferband",
+     "lat": 30.8575,
+     "lon": 78.9935,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thalay Sagar",
+     "lat": 30.85806,
+     "lon": 78.99722,
+     "z": 6904,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4750,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Eishang zum Gratpfeiler",
+     "von_z": 5330,
+     "bis_z": 5620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Unterer Gratpfeiler",
+     "von_z": 5620,
+     "bis_z": 5900,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Oberer Gratpfeiler",
+     "von_z": 5900,
+     "bis_z": 6120,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6120,
+     "bis_z": 6600,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    },
+    {
+     "name": "Schwarzes Schieferband unter dem Gipfel",
+     "von_z": 6600,
+     "bis_z": 6904,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "https://publications.americanalpineclub.org/articles/13201213829"
+   ],
+   "offen": "Endet an der Westgratroute. Ob die Gruppe bis zum Gipfel ging, ist nicht belegt. Verlauf geschätzt.",
+   "gesucht": [
+    "Thalay Sagar routes first ascent north face northeast pillar history",
+    "Thalay Sagar One Way Ticket 2003 High Tension 1999 west ridge Czok 1983",
+    "Abruf https://americanalpineclub.org/publications/aaj/thalay-sagar-north-face-movable-feast/",
+    "Abruf https://en.wikipedia.org/wiki/Thalay_Sagar"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
