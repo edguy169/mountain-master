@@ -1,0 +1,445 @@
+{
+ "waende": {
+  "Pison Sued": {
+   "links": [
+    42.35075,
+    -0.7304
+   ],
+   "rechts": [
+    42.3494,
+    -0.7281
+   ],
+   "tief": 350
+  },
+  "Pison Nord": {
+   "links": [
+    42.3511,
+    -0.727
+   ],
+   "rechts": [
+    42.3521,
+    -0.7288
+   ],
+   "tief": 300
+  },
+  "Puro": {
+   "links": [
+    42.3516,
+    -0.7298
+   ],
+   "rechts": [
+    42.3505,
+    -0.7298
+   ],
+   "tief": 200
+  },
+  "Fire Sued": {
+   "links": [
+    42.3527,
+    -0.7313
+   ],
+   "rechts": [
+    42.3527,
+    -0.7295
+   ],
+   "tief": 300
+  },
+  "Visera": {
+   "links": [
+    42.3493,
+    -0.7252
+   ],
+   "rechts": [
+    42.3493,
+    -0.7224
+   ],
+   "tief": 300
+  }
+ },
+ "gipfel": {
+  "Mallo Pisón": [
+   42.35068,
+   -0.72845
+  ],
+  "El Puro": [
+   42.3511,
+   -0.729
+  ]
+ },
+ "orte": {
+  "Dorf Riglos": [
+   42.34827,
+   -0.72673
+  ],
+  "Sattel unter dem Pisón-Gipfel": [
+   42.35076,
+   -0.72762
+  ]
+ },
+ "punkte": {
+  "Gipfel Mallo Pisón": [
+   42.35068,
+   -0.72845
+  ],
+  "Punta No Importa": [
+   42.35338,
+   -0.73042
+  ]
+ },
+ "routen": {
+  "ROUTE_MALLOS_DE_RIGLOS_PANYHAUS_DIRECTA_AL_MALLO_PISON": {
+   "wand": "Pison Sued",
+   "fuss": 0,
+   "s": [
+    [
+     0,
+     180
+    ],
+    [
+     1,
+     172
+    ]
+   ],
+   "grund": "Rechter Teil der Wand über dem Dorf, nach der Reihenfolge der Routen im Führer"
+  },
+  "ROUTE_MALLOS_DE_RIGLOS_SERONMILLAN": {
+   "wand": "Pison Sued",
+   "fuss": 0,
+   "s": [
+    [
+     0,
+     74
+    ],
+    [
+     0.3,
+     86
+    ],
+    [
+     0.65,
+     100
+    ],
+    [
+     1,
+     106
+    ]
+   ],
+   "grund": "Links in der Wand über dem Dorf, gleich rechts vom Puro"
+  },
+  "ROUTE_MALLOS_DE_RIGLOS_CARNAVALADA": {
+   "wand": "Pison Sued",
+   "fuss": 0,
+   "s": [
+    [
+     0,
+     114
+    ],
+    [
+     0.85,
+     118
+    ],
+    [
+     1,
+     130
+    ]
+   ],
+   "grund": "Mitte der Wand über dem Dorf"
+  },
+  "ROUTE_MALLOS_DE_RIGLOS_MURCIANA_VIA_ALBERTO_RABADA": {
+   "wand": "Pison Sued",
+   "fuss": 0,
+   "s": [
+    [
+     0,
+     148
+    ],
+    [
+     0.6,
+     143
+    ],
+    [
+     1,
+     140
+    ]
+   ],
+   "grund": "Rechts der Mitte, nach der Reihenfolge der Routen im Führer"
+  },
+  "ROUTE_MALLOS_DE_RIGLOS_EL_PURO_FIRST_ASCENT_ROUTE": {
+   "wand": "Puro",
+   "fuss": 0,
+   "s": [
+    [
+     0,
+     62
+    ],
+    [
+     0.5,
+     58
+    ],
+    [
+     1,
+     56
+    ]
+   ],
+   "oben_z": 888,
+   "grund": "Der Puro lehnt an der Westkante des Pisón (Landkarte). Im Höhenraster steht er nicht frei, die Route endet an seiner Stelle rund 40 m unter dem Pisón"
+  },
+  "ROUTE_MALLOS_DE_RIGLOS_URSI": {
+   "wand": "Pison Nord",
+   "fuss": 0,
+   "s": [
+    [
+     0,
+     95
+    ],
+    [
+     1,
+     100
+    ]
+   ],
+   "oben_z": 895,
+   "grund": "Nordwand des Pisón, Ende am Pegote Montaner unter dem Gipfel"
+  },
+  "ROUTE_MALLOS_DE_RIGLOS_ESPOLON_DEL_FIRE": {
+   "wand": "Fire Sued",
+   "fuss": 0,
+   "s": [
+    [
+     0,
+     74
+    ],
+    [
+     1,
+     74
+    ]
+   ],
+   "grund": "Der Firé steht westlich des Pisón (Landkarte, Führer), die Recherche hatte ihn östlich. Der Sporn ist seine Südkante"
+  },
+  "ROUTE_MALLOS_DE_RIGLOS_DIRECTA_A_LA_VISERA": {
+   "wand": "Visera",
+   "fuss": 0,
+   "s": [
+    [
+     0,
+     95
+    ],
+    [
+     1,
+     97
+    ]
+   ],
+   "grund": "Die Visera steht östlich des Pisón (Landkarte, Führer), die Recherche hatte sie westlich",
+   "oben_z": 940
+  },
+  "ROUTE_MALLOS_DE_RIGLOS_FIESTA_DE_LOS_BICEPS": {
+   "wand": "Visera",
+   "fuss": 0,
+   "s": [
+    [
+     0,
+     120
+    ],
+    [
+     1,
+     118
+    ]
+   ],
+   "grund": "Die Visera steht östlich des Pisón (Landkarte, Führer), die Recherche hatte sie westlich",
+   "oben_z": 940
+  },
+  "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALLOS_DE_RIGLOS_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     0,
+     42.34827,
+     -0.72673
+    ],
+    [
+     null,
+     42.34906,
+     -0.72663
+    ],
+    [
+     null,
+     42.3495,
+     -0.72716
+    ],
+    [
+     null,
+     42.34967,
+     -0.72776
+    ],
+    [
+     null,
+     42.35,
+     -0.72867
+    ],
+    [
+     null,
+     42.35027,
+     -0.72916
+    ],
+    [
+     null,
+     42.35047,
+     -0.72954
+    ],
+    [
+     null,
+     42.35074,
+     -0.72953
+    ],
+    [
+     null,
+     42.35102,
+     -0.72945
+    ],
+    [
+     null,
+     42.35134,
+     -0.72926
+    ],
+    [
+     1,
+     42.3515,
+     -0.729
+    ],
+    [
+     null,
+     42.35135,
+     -0.7285
+    ],
+    [
+     null,
+     42.35112,
+     -0.72812
+    ],
+    [
+     null,
+     42.351,
+     -0.728
+    ],
+    [
+     null,
+     42.3509,
+     -0.72797
+    ],
+    [
+     null,
+     42.35081,
+     -0.72788
+    ],
+    [
+     2,
+     42.35076,
+     -0.72762
+    ],
+    [
+     null,
+     42.35071,
+     -0.7279
+    ],
+    [
+     null,
+     42.35068,
+     -0.72808
+    ],
+    [
+     3,
+     42.35068,
+     -0.72845
+    ]
+   ],
+   "grund": "Vom Dorf auf dem Weg westlich um den Pisón, durch die Rinne der Rückseite in die Scharte zwischen Pisón und Macizo, von dort auf den Gipfel"
+  },
+  "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALLOS_DE_RIGLOS_ABSTIEG": {
+   "punkte": [
+    [
+     0,
+     42.34827,
+     -0.72673
+    ],
+    [
+     null,
+     42.34906,
+     -0.72663
+    ],
+    [
+     null,
+     42.34919,
+     -0.72692
+    ],
+    [
+     null,
+     42.34954,
+     -0.72717
+    ],
+    [
+     null,
+     42.34966,
+     -0.72703
+    ],
+    [
+     null,
+     42.34975,
+     -0.72688
+    ],
+    [
+     null,
+     42.34993,
+     -0.72679
+    ],
+    [
+     1,
+     42.35015,
+     -0.7269
+    ],
+    [
+     null,
+     42.3503,
+     -0.72695
+    ],
+    [
+     null,
+     42.3504,
+     -0.727
+    ],
+    [
+     null,
+     42.3505,
+     -0.7271
+    ],
+    [
+     null,
+     42.3506,
+     -0.7272
+    ],
+    [
+     null,
+     42.3507,
+     -0.72735
+    ],
+    [
+     2,
+     42.35076,
+     -0.72762
+    ],
+    [
+     null,
+     42.35071,
+     -0.7279
+    ],
+    [
+     null,
+     42.35068,
+     -0.72808
+    ],
+    [
+     3,
+     42.35068,
+     -0.72845
+    ]
+   ],
+   "grund": "Vom Dorf zum Fuß der Volaos, durch die Rinne der Dorfseite in die Scharte zwischen Pisón und Macizo"
+  }
+ }
+}
