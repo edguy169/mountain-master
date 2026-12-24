@@ -54,25 +54,36 @@
   },
   {
    "art": "lager",
-   "name": "Vorgeschobenes Lager auf dem Westgletscher",
-   "lat": 29.664,
-   "lon": 101.8215,
-   "z": 5100,
+   "name": "Vorgeschobenes Lager auf dem Longemain-Gletscher",
+   "lat": 29.66736,
+   "lon": 101.81069,
+   "z": 4700,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": 2,
-   "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+   "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
   },
   {
    "art": "lager",
-   "name": "Lager 1 am Westgrat",
-   "lat": 29.66931,
-   "lon": 101.831,
-   "z": 5900,
+   "name": "Lager 1 in offener Spalte am Westgrat",
+   "lat": 29.66945,
+   "lon": 101.824,
+   "z": 5470,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": 1,
-   "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+   "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 am Westgrat",
+   "lat": 29.66931,
+   "lon": 101.8303,
+   "z": 5870,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
   },
   {
    "art": "lager",
@@ -165,31 +176,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Vorgeschobenes Lager auf dem Gletscher",
-     "lat": 29.664,
-     "lon": 101.8215,
-     "z": 5100,
+     "name": "Vorgeschobenes Lager auf dem Longemain-Gletscher",
+     "lat": 29.66736,
+     "lon": 101.81069,
+     "z": 4700,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg aus der Rinne auf den Westgrat",
-     "lat": 29.66958,
-     "lon": 101.82764,
-     "z": 5700,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Lager 1 am Westgrat",
-     "lat": 29.66931,
-     "lon": 101.831,
-     "z": 5900,
+     "name": "Lager 1 in offener Spalte am Westgrat",
+     "lat": 29.66945,
+     "lon": 101.824,
+     "z": 5470,
      "genau": "geschätzt"
     },
     {
      "name": "Lager 2 am Westgrat",
-     "lat": 29.67069,
-     "lon": 101.8342,
-     "z": 6100,
+     "lat": 29.66931,
+     "lon": 101.8303,
+     "z": 5870,
      "genau": "geschätzt"
     },
     {
@@ -234,23 +238,23 @@
     {
      "name": "Gletscher hinauf zum vorgeschobenen Lager",
      "von_z": 4330,
-     "bis_z": 5100,
+     "bis_z": 4700,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 2,
-     "steil_grad": 25,
+     "eis": 1,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
      "name": "Lange brüchige Felsrinne mit losem Schnee",
-     "von_z": 5100,
-     "bis_z": 5700,
+     "von_z": 4700,
+     "bis_z": 5470,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 4,
@@ -265,8 +269,8 @@
     },
     {
      "name": "Unterer Westgrat mit weichem Schnee",
-     "von_z": 5700,
-     "bis_z": 6100,
+     "von_z": 5470,
+     "bis_z": 5870,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
@@ -277,11 +281,11 @@
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
      "name": "Grat auf die Schulter des Westgipfels",
-     "von_z": 6100,
+     "von_z": 5870,
      "bis_z": 6200,
      "baustein": "Firngrat",
      "fels": 0,
@@ -331,7 +335,7 @@
    "stufe": "B",
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/",
-    "https://www.thebmc.co.uk/modules/article.aspx?id=4286",
+    "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf",
     "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/"
    ],
    "gesucht": [
@@ -339,7 +343,7 @@
     "达多曼因峰 6380 登山 首登 路线 康定",
     "Daddomain West northwest face first ascent 2020 Good-bye Happiness"
    ],
-   "offen": "Belegt: brüchige Felsrinne auf den Westgrat, zwei Lager, Schulter am Westgipfel, Becken, Gipfel am 29. Oktober, Grad wie am Longemain. Höhen und Lagen aller Zwischenpunkte geschätzt. Vom Westgipfel ins Becken geht es rund 80 m runter. Die alte Kennung nennt Westnordwest, belegt ist der Westgrat",
+   "offen": "Belegt: brüchige Felsrinne auf den Westgrat, Lager 1 bei 5470 m und Lager 2 bei 5870 m, Schulter am Westgipfel, Becken, Gipfel am 29. Oktober, Grad wie am Longemain. Lagen und übrige Höhen geschätzt. Vom Westgipfel ins Becken geht es rund 80 m runter. Die alte Kennung nennt Westnordwest, belegt ist der Westgrat",
    "jahr_genau": "belegt"
   },
   {
@@ -725,31 +729,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Vorgeschobenes Lager auf dem Gletscher",
-     "lat": 29.664,
-     "lon": 101.8215,
-     "z": 5100,
+     "name": "Vorgeschobenes Lager auf dem Longemain-Gletscher",
+     "lat": 29.66736,
+     "lon": 101.81069,
+     "z": 4700,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg aus der Rinne auf den Westgrat",
-     "lat": 29.66958,
-     "lon": 101.82764,
-     "z": 5700,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Lager 1 am Westgrat",
-     "lat": 29.66931,
-     "lon": 101.831,
-     "z": 5900,
+     "name": "Lager 1 in offener Spalte am Westgrat",
+     "lat": 29.66945,
+     "lon": 101.824,
+     "z": 5470,
      "genau": "geschätzt"
     },
     {
      "name": "Lager 2 am Westgrat",
-     "lat": 29.67069,
-     "lon": 101.8342,
-     "z": 6100,
+     "lat": 29.66931,
+     "lon": 101.8303,
+     "z": 5870,
      "genau": "geschätzt"
     },
     {
@@ -794,23 +791,23 @@
     {
      "name": "Gletscher hinauf zum vorgeschobenen Lager",
      "von_z": 4330,
-     "bis_z": 5100,
+     "bis_z": 4700,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 2,
-     "steil_grad": 25,
+     "eis": 1,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
      "name": "Lange brüchige Felsrinne mit losem Schnee",
-     "von_z": 5100,
-     "bis_z": 5700,
+     "von_z": 4700,
+     "bis_z": 5470,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 4,
@@ -825,8 +822,8 @@
     },
     {
      "name": "Unterer Westgrat mit weichem Schnee",
-     "von_z": 5700,
-     "bis_z": 6100,
+     "von_z": 5470,
+     "bis_z": 5870,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
@@ -837,11 +834,11 @@
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
      "name": "Grat auf die Schulter des Westgipfels",
-     "von_z": 6100,
+     "von_z": 5870,
      "bis_z": 6200,
      "baustein": "Firngrat",
      "fels": 0,
@@ -891,6 +888,7 @@
    "stufe": "B",
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/",
+    "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf",
     "https://sichuanmountainguide.com/daxue-shan-range/mount-daddomain.html"
    ],
    "gesucht": [
@@ -935,31 +933,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Vorgeschobenes Lager auf dem Gletscher",
-     "lat": 29.664,
-     "lon": 101.8215,
-     "z": 5100,
+     "name": "Vorgeschobenes Lager auf dem Longemain-Gletscher",
+     "lat": 29.66736,
+     "lon": 101.81069,
+     "z": 4700,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg aus der Rinne auf den Westgrat",
-     "lat": 29.66958,
-     "lon": 101.82764,
-     "z": 5700,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Lager 1 am Westgrat",
-     "lat": 29.66931,
-     "lon": 101.831,
-     "z": 5900,
+     "name": "Lager 1 in offener Spalte am Westgrat",
+     "lat": 29.66945,
+     "lon": 101.824,
+     "z": 5470,
      "genau": "geschätzt"
     },
     {
      "name": "Lager 2 am Westgrat",
-     "lat": 29.67069,
-     "lon": 101.8342,
-     "z": 6100,
+     "lat": 29.66931,
+     "lon": 101.8303,
+     "z": 5870,
      "genau": "geschätzt"
     },
     {
@@ -1004,23 +995,23 @@
     {
      "name": "Gletscher hinauf zum vorgeschobenen Lager",
      "von_z": 4330,
-     "bis_z": 5100,
+     "bis_z": 4700,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 2,
-     "steil_grad": 25,
+     "eis": 1,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
      "name": "Lange brüchige Felsrinne mit losem Schnee",
-     "von_z": 5100,
-     "bis_z": 5700,
+     "von_z": 4700,
+     "bis_z": 5470,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 4,
@@ -1035,8 +1026,8 @@
     },
     {
      "name": "Unterer Westgrat mit weichem Schnee",
-     "von_z": 5700,
-     "bis_z": 6100,
+     "von_z": 5470,
+     "bis_z": 5870,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
@@ -1047,11 +1038,11 @@
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
      "name": "Grat auf die Schulter des Westgipfels",
-     "von_z": 6100,
+     "von_z": 5870,
      "bis_z": 6200,
      "baustein": "Firngrat",
      "fels": 0,
@@ -1101,6 +1092,7 @@
    "stufe": "B",
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/",
+    "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf",
     "https://sichuanmountainguide.com/daxue-shan-range/mount-daddomain.html"
    ],
    "gesucht": [
@@ -1108,7 +1100,7 @@
     "达多曼因峰 6380 登山 首登 路线 康定",
     "Daddomain West northwest face first ascent 2020 Good-bye Happiness"
    ],
-   "offen": "Der Abstieg 2004 ist nicht beschrieben, angenommen auf dem Aufstiegsweg. Punkte und Abschnitte in Aufstiegsrichtung. Ins Becken geht es im Aufstieg runter",
+   "offen": "2004 über den Grat zurück und durch ein großes Rinnensystem mit sehr losem Fels, Standplätze zum Abseilen schwer zu finden. Punkte und Abschnitte in Aufstiegsrichtung. Ins Becken geht es im Aufstieg runter",
    "gleich_wie": "ROUTE_MX_DADDOMAIN_WEST_NORTHWEST_FIRST_ASCENT_LINE",
    "verlauf": "gelaende",
    "jahr_genau": "belegt"
