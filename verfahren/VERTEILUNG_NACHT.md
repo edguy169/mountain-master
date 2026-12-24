@@ -153,7 +153,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 
 - [ ] 48.1 Neuseeländische Alpen, Aoraki / Mount Cook, 585 km²
 - [x] 49.1 Neuseeländische Alpen, Mount Aspiring, 113 km²
-- [ ] 50.1 Fiordland, 507 km², Gipfel weit weg: Sabre Peak 2,2 km
+- [x] 50.1 Fiordland, 507 km², Gipfel weit weg: Sabre Peak 2,2 km
 - [ ] 51.1 Neuseeländische Alpen, Mount Whitcombe, 155 km²
 - [ ] 52.1 Neuseeländische Alpen, Mount Earnslaw, 113 km²
 - [ ] 53.1 Arthur’s Pass, 160 km²
