@@ -1,0 +1,151 @@
+using System.Text.Json;
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Bewegung;
+
+namespace MountainMaster.Kern.Leiten;
+
+/// <summary>Die sechs Arten einer Expedition aus der Planung (Konzept, "Expedition und Stil"). Was daraus am Berg wirklich wurde, rechnet der Wert der Tour (P126).</summary>
+public enum Expeditionsart : byte { Belagerung, Unterstuetzt, Selbststaendig, Alpinstil, Allein, AlleinOhneSeil }
+
+/// <summary>Als was jemand dabei war (P189). Wer das Gipfelteam führte, steht bei <see cref="Gipfelgang.Chef"/>.</summary>
+public enum Tourrolle : byte { Teilnehmer, Leiter, Hochtraeger, Traeger, Gast }
+
+/// <summary>Womit man über ein Stück gekommen ist.</summary>
+public enum Fortbewegung : byte
+{
+    Gehen,
+    /// <summary>Mit den Händen geklettert, niemand hat sich an einem Haken hochgezogen. Haken zum Sichern sind erlaubt.</summary>
+    Frei,
+    /// <summary>An Haken oder Trittleitern hochgezogen, auch wenn es nur eine Stelle war.</summary>
+    MitHaken,
+    AmFixseil,
+    Abseilen,
+}
+
+/// <summary>Wer das Fixseil gelegt hat, an dem man hing.</summary>
+public enum Fixseilherkunft : byte { Keins, Eigenes, Fremdes }
+
+/// <summary>Jemand, der auf der Tour dabei war.</summary>
+/// <param name="Kletterer">Nummer in der Kartei.</param>
+public sealed record Tourteilnehmer(int Kletterer, Tourrolle Rolle);
+
+/// <summary>
+/// Ein Stück Weg, das eine Seilschaft wirklich zurückgelegt hat, eine Stelle von rund 100 m. Kam sie nicht durch, ist <see cref="Geschafft"/> falsch, dann zählen Haken und Höhe trotzdem.
+/// </summary>
+public sealed record Tourstueck
+{
+    /// <summary>Wer dabei war, der Vorsteiger zuerst.</summary>
+    public required int[] Leute { get; init; }
+    public required DateOnly Tag { get; init; }
+    /// <summary>Uhrzeit am Anfang, 0 bis unter 24.</summary>
+    public required double Uhr { get; init; }
+    /// <summary>Stunden samt Fehlversuchen, ohne Rast und Biwak.</summary>
+    public required double Stunden { get; init; }
+    /// <summary>Die Felder in der Reihenfolge, in der sie gegangen wurden.</summary>
+    public required int[] Felder { get; init; }
+    /// <summary>Kennung der Route oder der eigenen Linie, zu der das Stück gehört, sonst null.</summary>
+    public string? Linie { get; init; }
+    public bool Abwaerts { get; init; }
+    public required Fortbewegung Art { get; init; }
+    public Seilart Seil { get; init; }
+    /// <summary>Schwerster Feldwert darin, 0 bis 10.</summary>
+    public int Wert { get; init; }
+    /// <summary>Wer dabei Sauerstoff aus der Flasche nahm.</summary>
+    public int[] MitFlasche { get; init; } = Array.Empty<int>();
+    public Fixseilherkunft Fixseil { get; init; }
+    /// <summary>Neu gelegte Stücke Fixseil zu 50 m.</summary>
+    public int FixseilGelegt { get; init; }
+    /// <summary>Trugen Hochträger auf diesem Stück oder haben sie hier vorher Lasten hochgebracht?</summary>
+    public bool MitHochtraegern { get; init; }
+    /// <summary>Haken, die stecken blieben, ohne Bohrhaken.</summary>
+    public double Haken { get; init; }
+    /// <summary>Neu gesetzte Bohrhaken, die an den Ständen nicht mitgezählt (P193).</summary>
+    public double Bohrhaken { get; init; }
+    public double BohrhakenAmStand { get; init; }
+    public int Fehlversuche { get; init; }
+    public bool Geschafft { get; init; } = true;
+    /// <summary>Höchster Punkt in Metern, den sie auf diesem Stück erreicht haben.</summary>
+    public required double HoechsterPunkt { get; init; }
+}
+
+/// <summary>Jemand stand auf einem Gipfel.</summary>
+/// <param name="Ort">Nummer des Gipfels in <see cref="Welt.Gelaende"/>.Orte.</param>
+/// <param name="Leute">Wer oben war.</param>
+/// <param name="Chef">Wer das Gipfelteam geführt hat, null ohne Chef.</param>
+public sealed record Gipfelgang(int Ort, int Feld, DateOnly Tag, double Uhr, int[] Leute, int? Chef);
+
+/// <summary>Was einem Menschen zugestoßen ist.</summary>
+public enum Vorfallart : byte { Leicht, Mittel, Schwer, SehrSchwer, Erfroren, Tot, Vermisst, Gerettet }
+
+/// <param name="Ursache">Bei einem Toten, woran er starb.</param>
+public sealed record Tourvorfall(int Kletterer, Vorfallart Art, int Feld, DateOnly Tag, double Uhr, Todesursache Ursache = Todesursache.Keine);
+
+/// <summary>Wer in einem Lager, in der Hütte oder unten war, von wann bis wann. Wer zwischen zwei Gipfeln am Ausgangspunkt war, hat keine Überschreitung gemacht (P316).</summary>
+/// <param name="AmAusgangspunkt">Basislager, Hütte im Tal oder Zeltplatz, an dem die Tour begann.</param>
+public sealed record Tourrast(int[] Leute, int Feld, DateOnly Von, double VonUhr, DateOnly Bis, double BisUhr, bool AmAusgangspunkt, bool Biwak);
+
+/// <summary>
+/// Was auf einer Tour passiert ist, der Reihe nach (Auftrag S4). S4a schreibt mit, S4.5 rechnet daraus den Wert der Tour, der Bericht am Ende liest es auch.
+/// Es gibt ihn nur für die laufende Tour. Danach bleibt bei allen anderen nur das Ergebnis übrig (P145).
+/// </summary>
+public sealed class Tourverlauf
+{
+    /// <summary>Ordner der Gegend wie in massive/index.json.</summary>
+    public required string Gegend { get; init; }
+    public required DateOnly Beginn { get; init; }
+    /// <summary>Uhrzeit, zu der sie am Ausgangspunkt losgingen.</summary>
+    public double BeginnUhr { get; init; }
+    /// <summary>Feld, an dem sie losgehen (Basislager, Hütte, Zeltplatz).</summary>
+    public required int Ausgangspunkt { get; init; }
+    /// <summary>Was geplant war. Was wirklich passiert ist, steht in den Stücken.</summary>
+    public Expeditionsart Geplant { get; init; } = Expeditionsart.Alpinstil;
+    /// <summary>Stand der Schalter "Frei" beim Start auf an (P126)?</summary>
+    public bool FreiGeplant { get; init; }
+    /// <summary>Hat eine Expedition diese Tour ausgerichtet? Dann hat sie immer einen Leiter, auch zu zweit (P189).</summary>
+    public bool Expedition { get; init; }
+    /// <summary>Ziel laut Plan: Gipfel als Nummer in Orte und die Kennung von Route oder Linie, je null wenn egal.</summary>
+    public int? Zielgipfel { get; init; }
+    public string? Ziellinie { get; init; }
+
+    public List<Tourteilnehmer> Teilnehmer { get; } = new();
+    public List<Tourstueck> Stuecke { get; } = new();
+    public List<Gipfelgang> Gipfel { get; } = new();
+    public List<Tourvorfall> Vorfaelle { get; } = new();
+    public List<Tourrast> Rasten { get; } = new();
+
+    /// <summary>Wann alle wieder unten oder tot waren, null solange die Tour läuft.</summary>
+    public (DateOnly Tag, double Uhr)? Ende { get; set; }
+    public bool Fertig => Ende is not null;
+
+    // ---- Nachsehen --------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Stunden seit dem Losgehen.</summary>
+    public double Seit(DateOnly tag, double uhr) => (tag.DayNumber - Beginn.DayNumber) * 24 + uhr - BeginnUhr;
+    /// <summary>Der höchste Punkt, den jemand erreicht hat, null wenn er nicht losging.</summary>
+    public double? HoechsterPunkt(int kletterer) { double? h = null; foreach (var s in Stuecke) if (Array.IndexOf(s.Leute, kletterer) >= 0) h = Math.Max(h ?? double.MinValue, s.HoechsterPunkt); return h; }
+    public double? HoechsterPunkt() => Stuecke.Count == 0 ? null : Stuecke.Max(s => s.HoechsterPunkt);
+    /// <summary>Wer auf diesem Gipfel stand.</summary>
+    public IReadOnlyCollection<int> Oben(int ort) => Gipfel.Where(g => g.Ort == ort).SelectMany(g => g.Leute).ToHashSet();
+    public IEnumerable<int> Tote => Vorfaelle.Where(v => v.Art == Vorfallart.Tot).Select(v => v.Kletterer).Distinct();
+    public IEnumerable<int> Verletzte => Vorfaelle.Where(v => v.Art <= Vorfallart.Erfroren).Select(v => v.Kletterer).Distinct();
+    public int Hochtraeger => Teilnehmer.Count(t => t.Rolle == Tourrolle.Hochtraeger);
+    public int? Leiter => Teilnehmer.FirstOrDefault(t => t.Rolle == Tourrolle.Leiter)?.Kletterer;
+    /// <summary>Die Stücke, die jemand selbst gegangen ist, in der Reihenfolge der Zeit.</summary>
+    public IEnumerable<Tourstueck> Von(int kletterer) => Stuecke.Where(s => Array.IndexOf(s.Leute, kletterer) >= 0);
+
+    // ---- Spielstand -------------------------------------------------------------------------------------------------------------------------
+
+    private sealed record Abbild(string Gegend, DateOnly Beginn, double BeginnUhr, int Ausgangspunkt, Expeditionsart Geplant, bool FreiGeplant, bool Expedition, int? Zielgipfel, string? Ziellinie,
+        List<Tourteilnehmer> Teilnehmer, List<Tourstueck> Stuecke, List<Gipfelgang> Gipfel, List<Tourvorfall> Vorfaelle, List<Tourrast> Rasten, DateOnly? EndeTag, double EndeUhr);
+
+    public JsonObject Speichern() => JsonSerializer.SerializeToNode(new Abbild(Gegend, Beginn, BeginnUhr, Ausgangspunkt, Geplant, FreiGeplant, Expedition, Zielgipfel, Ziellinie, Teilnehmer, Stuecke, Gipfel, Vorfaelle, Rasten, Ende?.Tag, Ende?.Uhr ?? 0))!.AsObject();
+
+    public static Tourverlauf Laden(JsonObject o)
+    {
+        var a = o.Deserialize<Abbild>() ?? throw new InvalidDataException("Tourverlauf leer");
+        var t = new Tourverlauf { Gegend = a.Gegend, Beginn = a.Beginn, BeginnUhr = a.BeginnUhr, Ausgangspunkt = a.Ausgangspunkt, Geplant = a.Geplant, FreiGeplant = a.FreiGeplant, Expedition = a.Expedition, Zielgipfel = a.Zielgipfel, Ziellinie = a.Ziellinie };
+        t.Teilnehmer.AddRange(a.Teilnehmer); t.Stuecke.AddRange(a.Stuecke); t.Gipfel.AddRange(a.Gipfel); t.Vorfaelle.AddRange(a.Vorfaelle); t.Rasten.AddRange(a.Rasten);
+        if (a.EndeTag is { } e) t.Ende = (e, a.EndeUhr);
+        return t;
+    }
+}
