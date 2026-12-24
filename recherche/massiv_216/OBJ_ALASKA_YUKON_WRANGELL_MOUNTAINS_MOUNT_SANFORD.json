@@ -1,0 +1,1054 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_WRANGELL_MOUNTAINS_MOUNT_SANFORD",
+ "name": "Mount Sanford",
+ "hoehe": 4949,
+ "lat": 62.2139,
+ "lon": -144.1289,
+ "gestein": [
+  {
+   "was": "Schildvulkan, vor allem Andesit, fast ganz vergletschert",
+   "gestein": "Andesit",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Sanford_(Alaska)"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Sanford",
+   "lat": 62.2139,
+   "lon": -144.1289,
+   "z": 4949,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Sanford_(Alaska)"
+  },
+  {
+   "art": "lager",
+   "name": "Landeplatz und Basislager Sheep-Gletscher",
+   "lat": 62.3124,
+   "lon": -144.21245,
+   "z": 2286,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.mountainguides.com/alaskan-ascents-sanford.shtml"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager 1938 (10.000 Fuß)",
+   "lat": 62.2907,
+   "lon": -144.1926,
+   "z": 3048,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 9.000 Fuß auf einem Rücken",
+   "lat": 62.301,
+   "lon": -144.1997,
+   "z": 2743,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_SANFORD_NORTHWEST_RIDGE_SHEEP_GLACIER_ROUTE",
+   "name": "Sheep Glacier (North Ramp)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Terris Moore, Bradford Washburn",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Alaska Grade 2",
+   "grad_uiaa": "Eis 2",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz unterer Sheep-Gletscher (rund 7.500 Fuß)",
+     "lat": 62.3124,
+     "lon": -144.21245,
+     "z": 2286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf rund 9.000 Fuß",
+     "lat": 62.301,
+     "lon": -144.1997,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf rund 10.000 Fuß",
+     "lat": 62.2907,
+     "lon": -144.1926,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau oberhalb der Spalten",
+     "lat": 62.2675,
+     "lon": -144.1833,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelkegels (rund 13.000 Fuß)",
+     "lat": 62.2459,
+     "lon": -144.1651,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Spalte unter dem Gipfeldach (rund 16.000 Fuß)",
+     "lat": 62.2196,
+     "lon": -144.1364,
+     "z": 4877,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sanford",
+     "lat": 62.2139,
+     "lon": -144.1289,
+     "z": 4949,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltenzone im unteren Sheep-Gletscher",
+     "von_z": 2286,
+     "bis_z": 2743,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Gletscherrücken von 9.000 auf 10.000 Fuß",
+     "von_z": 2743,
+     "bis_z": 3048,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Spaltenfeld um 8.000 bis 11.000 Fuß, rechts umgangen",
+     "von_z": 3048,
+     "bis_z": 3410,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Weites Schneeplateau zum Gipfelkegel",
+     "von_z": 3410,
+     "bis_z": 3962,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+    },
+    {
+     "name": "Hänge des Gipfelkegels, windgepresst, höchstens 35 Grad",
+     "von_z": 3962,
+     "bis_z": 4877,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Gipfeldach hinter der großen Spalte",
+     "von_z": 4877,
+     "bis_z": 4949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Sanford_(Alaska)",
+    "https://www.14ers.com/php14ers/tripreport.php?trip=21606",
+    "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+   ],
+   "gesucht": [
+    "Mount Sanford Alaska routes Sheep Glacier climb camp elevations",
+    "Seite geöffnet https://www.14ers.com/php14ers/tripreport.php?trip=21606 (Sheep-Glacier-Route)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb (Erstbegehung 1938)",
+    "\"Sheep Glacier\" Alaska Wrangell GNIS coordinates Sanford"
+   ],
+   "offen": "Erstbegeher kamen laut eigenem Bericht unten über den Sunset-Gletscher, nicht über den Sheep-Gletscher, oben ist es derselbe Weg. Höhen der Lager aus einem Bericht von 2022, Lage der Punkte am Höhenraster geschätzt."
+  },
+  {
+   "id": "MM_NEU_SANFORD_SUNSET_GLACIER",
+   "name": "Sunset-Gletscher (Weg der Erstbegeher)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Terris Moore, Bradford Washburn",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Grad, Skibesteigung",
+   "grad_uiaa": "Eis 2",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Ende der Pferdestrecke neben dem Sunset-Gletscher (rund 6.000 Fuß)",
+     "lat": 62.319,
+     "lon": -144.24,
+     "z": 1829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II (rund 8.000 Fuß)",
+     "lat": 62.3089,
+     "lon": -144.2085,
+     "z": 2438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager (rund 10.000 Fuß)",
+     "lat": 62.2907,
+     "lon": -144.1926,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlittendepot (rund 12.500 Fuß)",
+     "lat": 62.2525,
+     "lon": -144.1722,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelkegels (rund 13.000 Fuß)",
+     "lat": 62.2459,
+     "lon": -144.1651,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt des ersten Versuchs (rund 14.500 Fuß)",
+     "lat": 62.233,
+     "lon": -144.1532,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sanford",
+     "lat": 62.2139,
+     "lon": -144.1289,
+     "z": 4949,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Trog neben der östlichen Seitenmoräne des Sunset-Gletschers",
+     "von_z": 1829,
+     "bis_z": 2438,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+    },
+    {
+     "name": "Skianstieg über den Sunset-Gletscher",
+     "von_z": 2438,
+     "bis_z": 3048,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+    },
+    {
+     "name": "Meilenweites Schneeplateau",
+     "von_z": 3048,
+     "bis_z": 3810,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+    },
+    {
+     "name": "Steiler werdender Hang ab rund 13.000 Fuß",
+     "von_z": 3810,
+     "bis_z": 3962,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+    },
+    {
+     "name": "Gipfelkegel mit Triebschnee",
+     "von_z": 3962,
+     "bis_z": 4949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20222-230%20Moore%20Mt%20Sanford%20Alaska.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb (Sunset-Gletscher, Lager 1938)",
+    "Mount Sanford American Alpine Journal new route south face OR Sanford Glacier first ascent",
+    "\"Sanford Glacier\" Mount Sanford climb south face unclimbed attempt route"
+   ],
+   "offen": "Verlauf und Lagerhöhen aus dem Bericht von Moore. Wo der Sunset-Gletscher genau liegt, ist nicht belegt, die unteren Punkte sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_SANFORD_SOUTHWEST_RIB",
+   "name": "Südwestrippe (Southwest Rib)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "erstbegeher": "Jeff Woods, Wes Krause",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels III, Eis 4 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwestrippe (6.000 Fuß)",
+     "lat": 62.18773,
+     "lon": -144.21654,
+     "z": 1910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufschwung der Rippe (8.000 Fuß)",
+     "lat": 62.20019,
+     "lon": -144.18444,
+     "z": 2438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe auf rund 11.000 Fuß",
+     "lat": 62.20612,
+     "lon": -144.16907,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstelle (14.000 Fuß)",
+     "lat": 62.211,
+     "lon": -144.1505,
+     "z": 4267,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf die Gipfelhänge",
+     "lat": 62.21264,
+     "lon": -144.1383,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sanford",
+     "lat": 62.2139,
+     "lon": -144.1289,
+     "z": 4949,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher unterer Teil der Rippe über dem Sanford-Gletscher",
+     "von_z": 1910,
+     "bis_z": 2438,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198116801"
+    },
+    {
+     "name": "Steil ansteigende Rippe zwischen Südkessel und Eisbrüchen",
+     "von_z": 2438,
+     "bis_z": 3353,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198116801"
+    },
+    {
+     "name": "Schlüsselstelle um 14.000 Fuß",
+     "von_z": 3353,
+     "bis_z": 4267,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198116801"
+    },
+    {
+     "name": "Obere Rippe",
+     "von_z": 4267,
+     "bis_z": 4600,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198116801"
+    },
+    {
+     "name": "Gipfelhänge",
+     "von_z": 4600,
+     "bis_z": 4949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198116801"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198116801",
+    "https://www.mountainproject.com/forum/message/110827674"
+   ],
+   "gesucht": [
+    "Mount Sanford American Alpine Journal new route south face OR Sanford Glacier first ascent",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198116801 (Southwest Rib)",
+    "\"Sanford Glacier\" Mount Sanford climb south face unclimbed attempt route"
+   ],
+   "offen": "Verlauf, Höhe des Fußes, des Aufschwungs und der Schlüsselstelle aus dem AAJ. Grad und Steilheit geschätzt. Das Jahr 1980 ist aus der Meldung im Climbing Januar 1981 geschlossen."
+  },
+  {
+   "id": "ROUTE_MOUNT_SANFORD_SANFORD_GLACIER_ROUTE",
+   "name": "Sanford Glacier Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels IV, Eis 5 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Unterer Sanford-Gletscher",
+     "lat": 62.152,
+     "lon": -144.262,
+     "z": 1645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sanford-Gletscher unter dem Südkessel",
+     "lat": 62.175,
+     "lon": -144.205,
+     "z": 1775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Südkessels",
+     "lat": 62.19,
+     "lon": -144.165,
+     "z": 2052,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand unter dem Gipfel",
+     "lat": 62.204,
+     "lon": -144.144,
+     "z": 3112,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sanford",
+     "lat": 62.2139,
+     "lon": -144.1289,
+     "z": 4949,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Sanford-Gletscher",
+     "von_z": 1645,
+     "bis_z": 1775,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Sanford_(Alaska)"
+    },
+    {
+     "name": "Oberer Sanford-Gletscher",
+     "von_z": 1775,
+     "bis_z": 2052,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Sanford_(Alaska)"
+    },
+    {
+     "name": "Steilflanke am Rand des Südkessels",
+     "von_z": 2052,
+     "bis_z": 3112,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Sanford_(Alaska)"
+    },
+    {
+     "name": "Oberste Wand aus Eis und brüchigem Vulkanfels",
+     "von_z": 3112,
+     "bis_z": 4949,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 58,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Sanford_(Alaska)"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Sanford_(Alaska)",
+    "https://avo.alaska.edu/volcano/Sanford"
+   ],
+   "gesucht": [
+    "\"Sanford Glacier\" Mount Sanford climb south face unclimbed attempt route",
+    "Mount Sanford American Alpine Journal new route south face OR Sanford Glacier first ascent",
+    "Mount Sanford Alaska routes Sheep Glacier climb camp elevations"
+   ],
+   "offen": "Nur der Name ist belegt. Keine Quelle nennt eine Begehung dieser Route, der Südkessel am Kopf des Sanford-Gletschers gilt als eine der steilsten Wände Nordamerikas. Linie, Grad und Steilheit sind reine Schätzung. Jahr aus dem alten Stand (1943) ist nicht belegt und leer gelassen. Ob die Route 1963 bestand, ist offen."
+  },
+  {
+   "id": "MM_NEU_SANFORD_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Sheep Glacier)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Terris Moore, Bradford Washburn",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Alaska Grade 2",
+   "grad_uiaa": "Eis 2",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz unterer Sheep-Gletscher (rund 7.500 Fuß)",
+     "lat": 62.3124,
+     "lon": -144.21245,
+     "z": 2286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf rund 9.000 Fuß",
+     "lat": 62.301,
+     "lon": -144.1997,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf rund 10.000 Fuß",
+     "lat": 62.2907,
+     "lon": -144.1926,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau oberhalb der Spalten",
+     "lat": 62.2675,
+     "lon": -144.1833,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelkegels (rund 13.000 Fuß)",
+     "lat": 62.2459,
+     "lon": -144.1651,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Spalte unter dem Gipfeldach (rund 16.000 Fuß)",
+     "lat": 62.2196,
+     "lon": -144.1364,
+     "z": 4877,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sanford",
+     "lat": 62.2139,
+     "lon": -144.1289,
+     "z": 4949,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltenzone im unteren Sheep-Gletscher",
+     "von_z": 2286,
+     "bis_z": 2743,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Gletscherrücken von 9.000 auf 10.000 Fuß",
+     "von_z": 2743,
+     "bis_z": 3048,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Spaltenfeld um 8.000 bis 11.000 Fuß, rechts umgangen",
+     "von_z": 3048,
+     "bis_z": 3410,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Weites Schneeplateau zum Gipfelkegel",
+     "von_z": 3410,
+     "bis_z": 3962,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+    },
+    {
+     "name": "Hänge des Gipfelkegels, windgepresst, höchstens 35 Grad",
+     "von_z": 3962,
+     "bis_z": 4877,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Gipfeldach hinter der großen Spalte",
+     "von_z": 4877,
+     "bis_z": 4949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Sanford_(Alaska)",
+    "https://www.14ers.com/php14ers/tripreport.php?trip=21606",
+    "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+   ],
+   "gesucht": [
+    "Mount Sanford Alaska routes Sheep Glacier climb camp elevations",
+    "Seite geöffnet https://www.14ers.com/php14ers/tripreport.php?trip=21606 (Sheep-Glacier-Route)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb (Erstbegehung 1938)",
+    "\"Sheep Glacier\" Alaska Wrangell GNIS coordinates Sanford"
+   ],
+   "offen": "Dieselbe Linie wie die Sheep-Glacier-Route.",
+   "gleich_wie": "ROUTE_MOUNT_SANFORD_NORTHWEST_RIDGE_SHEEP_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SANFORD_ABSTIEG",
+   "name": "Abstieg (Sheep Glacier)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Terris Moore, Bradford Washburn",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Alaska Grade 2",
+   "grad_uiaa": "Eis 2",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz unterer Sheep-Gletscher (rund 7.500 Fuß)",
+     "lat": 62.3124,
+     "lon": -144.21245,
+     "z": 2286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf rund 9.000 Fuß",
+     "lat": 62.301,
+     "lon": -144.1997,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf rund 10.000 Fuß",
+     "lat": 62.2907,
+     "lon": -144.1926,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau oberhalb der Spalten",
+     "lat": 62.2675,
+     "lon": -144.1833,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelkegels (rund 13.000 Fuß)",
+     "lat": 62.2459,
+     "lon": -144.1651,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Spalte unter dem Gipfeldach (rund 16.000 Fuß)",
+     "lat": 62.2196,
+     "lon": -144.1364,
+     "z": 4877,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sanford",
+     "lat": 62.2139,
+     "lon": -144.1289,
+     "z": 4949,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltenzone im unteren Sheep-Gletscher",
+     "von_z": 2286,
+     "bis_z": 2743,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Gletscherrücken von 9.000 auf 10.000 Fuß",
+     "von_z": 2743,
+     "bis_z": 3048,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Spaltenfeld um 8.000 bis 11.000 Fuß, rechts umgangen",
+     "von_z": 3048,
+     "bis_z": 3410,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Weites Schneeplateau zum Gipfelkegel",
+     "von_z": 3410,
+     "bis_z": 3962,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+    },
+    {
+     "name": "Hänge des Gipfelkegels, windgepresst, höchstens 35 Grad",
+     "von_z": 3962,
+     "bis_z": 4877,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    },
+    {
+     "name": "Gipfeldach hinter der großen Spalte",
+     "von_z": 4877,
+     "bis_z": 4949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/php14ers/tripreport.php?trip=21606"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Sanford_(Alaska)",
+    "https://www.14ers.com/php14ers/tripreport.php?trip=21606",
+    "https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb"
+   ],
+   "gesucht": [
+    "Mount Sanford Alaska routes Sheep Glacier climb camp elevations",
+    "Seite geöffnet https://www.14ers.com/php14ers/tripreport.php?trip=21606 (Sheep-Glacier-Route)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193926500/Mt-Stanford-A-Alaskan-Ski-Climb (Erstbegehung 1938)",
+    "\"Sheep Glacier\" Alaska Wrangell GNIS coordinates Sanford"
+   ],
+   "offen": "Üblicher Abstieg auf der Aufstiegslinie, oft mit Ski.",
+   "gleich_wie": "ROUTE_MOUNT_SANFORD_NORTHWEST_RIDGE_SHEEP_GLACIER_ROUTE"
+  }
+ ]
+}
