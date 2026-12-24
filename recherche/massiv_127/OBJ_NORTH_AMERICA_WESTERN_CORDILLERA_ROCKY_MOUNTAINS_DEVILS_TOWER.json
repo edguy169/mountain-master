@@ -1,0 +1,3464 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_DEVILS_TOWER",
+ "name": "Devils Tower",
+ "hoehe": 1559,
+ "lat": 44.59028,
+ "lon": -104.71528,
+ "offen": "Alle Linien sind geschätzt. Kurze Routen mit nur einer Seillänge fehlen. Nicht eingetragen, weil keine Quellenseite festgehalten: Bon Homme Variation (5.8), Pseudo Wiessner (5.8), Direct Southwest (5.11b). Sperrzeiten: im Juni freiwilliger Verzicht, zeitweise Sperren wegen brütender Greifvögel.",
+ "gestein": [
+  {
+   "was": "ganzer Turm",
+   "gestein": "Phonolith Porphyr",
+   "fest": "fest",
+   "quelle": "https://stephabegg.com/trip-reports/wyoming/devils-tower/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Meadows, Band unter dem Gipfel",
+   "lat": 44.59016,
+   "lon": -104.71519,
+   "z": 1525,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.mountainproject.com/area/105714267/devils-tower"
+  },
+  {
+   "art": "markant",
+   "name": "Teachers Lounge",
+   "lat": 44.59095,
+   "lon": -104.71472,
+   "z": 1500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.mountainproject.com/route/105715082/new-wave?print=1"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Devils Tower",
+   "lat": 44.5906,
+   "lon": -104.7153,
+   "z": 1559,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.nps.gov/deto/historyculture/firsttechnicalclimb.htm"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_DEVILS_TOWER_WIESSNER_ROUTE",
+   "name": "Wiessner Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": "Fritz Wiessner, William House, Lawrence Coveney",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wiessner Route, Einstieg",
+     "lat": 44.58974,
+     "lon": -104.71491,
+     "z": 1440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiessner Route, Kopf des Wiessner Risses",
+     "lat": 44.58988,
+     "lon": -104.71497,
+     "z": 1464,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiessner Route, Stand 2",
+     "lat": 44.59008,
+     "lon": -104.71506,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiessner Route, Meadows",
+     "lat": 44.59021,
+     "lon": -104.71512,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wiessner Riss, breiter Riss und Kamin, etwa 25 Meter",
+     "von_z": 1440,
+     "bis_z": 1464,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106147442/wiessner"
+    },
+    {
+     "name": "Weiter im Riss",
+     "von_z": 1464,
+     "bis_z": 1500,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106147442/wiessner"
+    },
+    {
+     "name": "Breiter Riss auf die Meadows, etwa 17 Meter",
+     "von_z": 1500,
+     "bis_z": 1525,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106147442/wiessner"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1525,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106147442/wiessner"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Wiessner Route 1937 crack description and Soler route 1951 line description pitches",
+    "Devils Tower Wiessner Route crack chimney pitches traverse to Meadows 1937 line",
+    "Wiessner House Coveney 1937 Devils Tower ascent account crack where they climbed pitons"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/106147442/wiessner",
+    "https://summitpost.org/wiessner-extended-wiessner-route/157780",
+    "https://www.nps.gov/deto/planyourvisit/climb-the-tower.htm",
+    "https://publications.americanalpineclub.org/articles/12193813000/Devils-Tower"
+   ],
+   "offen": "Erste freie Kletterei am Turm, 28. Juni 1937, mit nur einem Haken. Höhen der Stände geschätzt. Start am oberen Ende der untersten Abseilhaken, davor kann man eine Seillänge durch die Bowling Alley klettern. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_DURRANCE_ROUTE",
+   "name": "Durrance Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Jack Durrance, Harrison Butterworth",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Durrance Route, Einstieg",
+     "lat": 44.5897,
+     "lon": -104.71541,
+     "z": 1405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Kopf der Leaning Column",
+     "lat": 44.58979,
+     "lon": -104.7154,
+     "z": 1426,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Kopf des Durrance Risses",
+     "lat": 44.58988,
+     "lon": -104.71539,
+     "z": 1447,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Kopf des Cussin Risses",
+     "lat": 44.58991,
+     "lon": -104.71538,
+     "z": 1456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Schuppen",
+     "lat": 44.59004,
+     "lon": -104.71537,
+     "z": 1488,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Kopf des Chockstone Kamins",
+     "lat": 44.59016,
+     "lon": -104.71535,
+     "z": 1516,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Nach dem Sprungquergang",
+     "lat": 44.59016,
+     "lon": -104.71535,
+     "z": 1517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Meadows",
+     "lat": 44.59021,
+     "lon": -104.71535,
+     "z": 1528,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leaning Column, Riss und Kamin hinter der angelehnten Säule, 21 Meter",
+     "von_z": 1405,
+     "bis_z": 1426,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Durrance Crack, Doppelriss mit Klemmblock, 21 Meter",
+     "von_z": 1426,
+     "bis_z": 1447,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Cussin Crack, kurze breite Stelle, 9 Meter",
+     "von_z": 1447,
+     "bis_z": 1456,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Über Schuppen hinauf",
+     "von_z": 1456,
+     "bis_z": 1488,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Chockstone Crack, Kamin, 12 bis 15 Meter",
+     "von_z": 1488,
+     "bis_z": 1516,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Jump Traverse, etwa 5 Meter nach der Seite",
+     "von_z": 1516,
+     "bis_z": 1517,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Über die Meadows zum rechten Riss",
+     "von_z": 1517,
+     "bis_z": 1528,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Letzter Riss zum Gipfel, etwa 30 Meter",
+     "von_z": 1528,
+     "bis_z": 1559,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Durrance Route pitch by pitch description Leaning Column Durrance Crack Bowling Alley 1938",
+    "Devils Tower Durrance Route Cussing Crack Chockstone Chimney Jump Traverse Meadows pitches to summit",
+    "Devils Tower Durrance Route 1938 Jack Durrance Butterworth first ascent account American Alpine Journal"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/105714812/durrance",
+    "https://summitpost.org/durrance-route/155446",
+    "https://npshistory.com/publications/deto/brochures/climbing-2.pdf"
+   ],
+   "offen": "Meistbegangene Route, 8. September 1938. Höhen der Stände aus den Längen geschätzt. Variante Bailey Direct am Ende. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_SOLER",
+   "name": "Soler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": "Tony Soler, Art Lembeck, Herb Conn, Ray Moore, Chris Scordus",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Soler, Einstieg",
+     "lat": 44.59037,
+     "lon": -104.71408,
+     "z": 1445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Soler, Hängestand",
+     "lat": 44.59044,
+     "lon": -104.71447,
+     "z": 1491,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Soler, Band unter den Meadows",
+     "lat": 44.59049,
+     "lon": -104.71472,
+     "z": 1521,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Doppelter Fingerriss in einer nach rechts offenen Verschneidung, 45 Meter",
+     "von_z": 1445,
+     "bis_z": 1491,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714830/soler"
+    },
+    {
+     "name": "Riss zum Band am Fuß der Meadows, 30 Meter",
+     "von_z": 1491,
+     "bis_z": 1521,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714830/soler"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1521,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714830/soler"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Wiessner Route 1937 crack description and Soler route 1951 line description pitches",
+    "Devils Tower Soler route twin finger cracks dihedral pitch 1 pitch 2 ledge",
+    "Soler route Devils Tower 1951 Tony Soler first aid ascent history Herb Conn"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/105714830/soler",
+    "https://summitpost.org/soler/155452",
+    "https://files.patcms.org/upropes/1951/1951-17.pdf"
+   ],
+   "offen": "30. August 1951, damals technisch, als Rettungsweg. Erstmals frei am 2. Mai 1959 durch Layton Kor und Raymond Jacquot. Letztes Stück zum Gipfel ergänzt. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_ASSEMBLY_LINE",
+   "name": "Assembly Line",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Assembly Line, Einstieg",
+     "lat": 44.59129,
+     "lon": -104.71449,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Assembly Line, Stand 1",
+     "lat": 44.59111,
+     "lon": -104.7147,
+     "z": 1475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Assembly Line, Ende der Risse",
+     "lat": 44.59091,
+     "lon": -104.71494,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Handriss, erste Seillänge",
+     "von_z": 1430,
+     "bis_z": 1475,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.devilstowerlodge.com/Routes/Assembly-Line.html"
+    },
+    {
+     "name": "Handriss, zweite Seillänge",
+     "von_z": 1475,
+     "bis_z": 1525,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.devilstowerlodge.com/Routes/Assembly-Line.html"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1525,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.devilstowerlodge.com/Routes/Assembly-Line.html"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Assembly Line El Cracko Diablo Mr. Clean El Matador route descriptions first ascent Mountain Project",
+    "Devils Tower Assembly Line route pitches Frank Sanders first ascent; El Cracko Diablo route pitches first ascent",
+    "Devils Tower Assembly Line first ascent year, El Cracko Diablo first ascent year climbers"
+   ],
+   "quellen": [
+    "https://www.devilstowerlodge.com/Routes/Assembly-Line.html",
+    "https://www.mountainproject.com/route/105715166/broken-tree",
+    "https://www.mountainproject.com/area/105714267/devils-tower"
+   ],
+   "offen": "Jahr 1975 aus der alten Liste, in keiner gelesenen Quelle bestätigt, Erstbegeher nicht gelesen. Zustieg über das Band von Broken Tree. Länge der Seillängen geschätzt. Linie auf der Karte geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_WALT_BAILEY_MEMORIAL",
+   "name": "Walt Bailey Memorial",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Gary Cole, Raymond Jacquot, Charles Blackmon",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "vor_1963": true,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Walt Bailey Memorial, Einstieg",
+     "lat": 44.58984,
+     "lon": -104.71463,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walt Bailey Memorial, Kopf des Fingerrisses",
+     "lat": 44.58994,
+     "lon": -104.71472,
+     "z": 1445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walt Bailey Memorial, Ende der Route",
+     "lat": 44.59006,
+     "lon": -104.71482,
+     "z": 1475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walt Bailey Memorial, Meadows",
+     "lat": 44.59026,
+     "lon": -104.715,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fingerriss mit der schwersten Stelle früh",
+     "von_z": 1420,
+     "bis_z": 1445,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715550/walt-bailey-memorial"
+    },
+    {
+     "name": "Riss wird nach oben breiter",
+     "von_z": 1445,
+     "bis_z": 1475,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715550/walt-bailey-memorial"
+    },
+    {
+     "name": "Weiter zu den Meadows, Verlauf hier geschätzt",
+     "von_z": 1475,
+     "bis_z": 1525,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715550/walt-bailey-memorial"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1525,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715550/walt-bailey-memorial"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Walt Bailey Memorial, Hollywood and Vine, Belle Fourche Buttress, McCarthy West Face first ascent description American Alpine Journal",
+    "Devils Tower Walt Bailey Memorial pitch description crack flared chimney anchors",
+    "Walt Bailey Memorial Devils Tower 1959 Gary Cole Jacquot Blackmon first ascent history"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/105715550/walt-bailey-memorial",
+    "https://publications.americanalpineclub.org/articles/12196543001",
+    "https://publications.americanalpineclub.org/articles/12195928200",
+    "https://caspercollege.cvlcollections.org/items/show/10104"
+   ],
+   "offen": "Juli 1959 technisch, frei im Mai 1974 durch Jeff Overton und Scott Woodruff. Links neben Hollywood and Vine. Die Route selbst ist etwa 55 Meter lang, darüber ergänzt. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_EL_CRACKO_DIABLO",
+   "name": "El Cracko Diablo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1973,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "El Cracko Diablo, Einstieg",
+     "lat": 44.59057,
+     "lon": -104.71404,
+     "z": 1442,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Cracko Diablo, Stand 1",
+     "lat": 44.59058,
+     "lon": -104.71436,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Cracko Diablo, Meadows",
+     "lat": 44.59059,
+     "lon": -104.71473,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Faustriss",
+     "von_z": 1442,
+     "bis_z": 1480,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715556/el-cracko-diablo"
+    },
+    {
+     "name": "Zweiter Faustriss mit Bauch nach zwei Dritteln, oben eng",
+     "von_z": 1480,
+     "bis_z": 1525,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715556/el-cracko-diablo"
+    },
+    {
+     "name": "Etwa 60 Meter leichtes Gelände",
+     "von_z": 1525,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715556/el-cracko-diablo"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Assembly Line El Cracko Diablo Mr. Clean El Matador route descriptions first ascent Mountain Project",
+    "Devils Tower Assembly Line route pitches Frank Sanders first ascent; El Cracko Diablo route pitches first ascent",
+    "Devils Tower Assembly Line first ascent year, El Cracko Diablo first ascent year climbers"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/105715556/el-cracko-diablo",
+    "https://gearjunkie.com/?p=555",
+    "https://www.devilstowerlodge.com/Routes/ElCrackoDiablo.html"
+   ],
+   "offen": "Jahr 1973 aus der alten Liste, in keiner gelesenen Quelle bestätigt, Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_MCCARTHY_WEST_FACE",
+   "name": "McCarthy West Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Jim McCarthy, John Rupley",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "vor_1963": true,
+   "grad_original": "5.11c",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "McCarthy West Face, Einstieg",
+     "lat": 44.59041,
+     "lon": -104.71653,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "McCarthy West Face, Unter dem Stand",
+     "lat": 44.59045,
+     "lon": -104.71631,
+     "z": 1455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "McCarthy West Face, Kopf der El Matador Säule",
+     "lat": 44.59048,
+     "lon": -104.71608,
+     "z": 1490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "McCarthy West Face, Meadows",
+     "lat": 44.59052,
+     "lon": -104.71586,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss und Gegendruck über ein Dach",
+     "von_z": 1420,
+     "bis_z": 1455,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715583/mccarthy-west-facehong"
+    },
+    {
+     "name": "Riss zum Kopf der Säule",
+     "von_z": 1455,
+     "bis_z": 1490,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715583/mccarthy-west-facehong"
+    },
+    {
+     "name": "Weitere Seillängen, lockerer Fels erst ganz oben",
+     "von_z": 1490,
+     "bis_z": 1525,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715583/mccarthy-west-facehong"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1525,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715583/mccarthy-west-facehong"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Walt Bailey Memorial, Hollywood and Vine, Belle Fourche Buttress, McCarthy West Face first ascent description American Alpine Journal",
+    "Devils Tower El Matador and McCarthy West Face route pitches stem box first ascent McCarthy Rupley 1955, El Matador 1967",
+    "McCarthy West Face Devils Tower 1955 Jim McCarthy John Rupley first ascent roof"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/105715583/mccarthy-west-facehong",
+    "https://www.mountainproject.com/v/mccarthy-west-face-variant/105715091",
+    "https://summitpost.org/mccarthy-west-face-free-variation/155496",
+    "https://summitpost.org/new-yorker-in-the-mountains-life-and-climbs-of-jim-mccarthy/1074923"
+   ],
+   "offen": "Juli 1955 technisch, frei 1979 (Hong, Budding). Grad gilt für die freie Begehung. Oberer Teil geschätzt. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_EL_MATADOR",
+   "name": "El Matador",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "erstbegeher": "Fred Beckey, Eric Bjornstad",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10d",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "El Matador, Einstieg",
+     "lat": 44.59026,
+     "lon": -104.71647,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Matador, Stand 1",
+     "lat": 44.59031,
+     "lon": -104.71631,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Matador, Kopf der Spreizbox",
+     "lat": 44.59037,
+     "lon": -104.71611,
+     "z": 1470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Matador, Stand 3",
+     "lat": 44.59039,
+     "lon": -104.71603,
+     "z": 1485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Matador, Kamin unter dem Ende",
+     "lat": 44.59045,
+     "lon": -104.71583,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Matador, Ende des Kamins",
+     "lat": 44.59048,
+     "lon": -104.71572,
+     "z": 1546,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss, 30 Meter",
+     "von_z": 1400,
+     "bis_z": 1430,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/el-matador/155796"
+    },
+    {
+     "name": "Spreizen zwischen zwei Säulen, 40 Meter",
+     "von_z": 1430,
+     "bis_z": 1470,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/el-matador/155796"
+    },
+    {
+     "name": "Gemeinsam mit McCarthy West Face, 15 Meter",
+     "von_z": 1470,
+     "bis_z": 1485,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/el-matador/155796"
+    },
+    {
+     "name": "Über zwei Dächer in einen Kamin, 49 Meter",
+     "von_z": 1485,
+     "bis_z": 1525,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/el-matador/155796"
+    },
+    {
+     "name": "Kamin bis zum Ende, 21 Meter",
+     "von_z": 1525,
+     "bis_z": 1546,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/el-matador/155796"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1546,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/el-matador/155796"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Assembly Line El Cracko Diablo Mr. Clean El Matador route descriptions first ascent Mountain Project",
+    "Devils Tower El Matador and McCarthy West Face route pitches stem box first ascent McCarthy Rupley 1955, El Matador 1967",
+    "El Matador Devils Tower Beckey Bjornstad 1967 first ascent stem box story"
+   ],
+   "quellen": [
+    "https://summitpost.org/el-matador/155796",
+    "https://www.mountainproject.com/route/105714944/el-matador",
+    "https://publications.americanalpineclub.org/articles/12196940303"
+   ],
+   "offen": "24. September 1967 technisch, frei am 6. August 1978 durch Bob Yoho und Chick Holtkamp. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_HOLLYWOOD_VINE",
+   "name": "Hollywood & Vine",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Gary Cole, Raymond Jacquot",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "vor_1963": true,
+   "grad_original": "5.10c",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hollywood & Vine, Einstieg",
+     "lat": 44.58991,
+     "lon": -104.71449,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hollywood & Vine, Kopf der Spreizbox",
+     "lat": 44.59002,
+     "lon": -104.71462,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hollywood & Vine, Ende der Route",
+     "lat": 44.59015,
+     "lon": -104.71477,
+     "z": 1485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hollywood & Vine, Meadows",
+     "lat": 44.59029,
+     "lon": -104.71494,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin und Verschneidung mit Spreizbox genau an der Südostecke",
+     "von_z": 1420,
+     "bis_z": 1450,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hollywood-and-vine/155480"
+    },
+    {
+     "name": "Zweite Seillänge",
+     "von_z": 1450,
+     "bis_z": 1485,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hollywood-and-vine/155480"
+    },
+    {
+     "name": "Weiter zu den Meadows, Verlauf hier geschätzt",
+     "von_z": 1485,
+     "bis_z": 1525,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hollywood-and-vine/155480"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1525,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hollywood-and-vine/155480"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Walt Bailey Memorial, Hollywood and Vine, Belle Fourche Buttress, McCarthy West Face first ascent description American Alpine Journal",
+    "Devils Tower Belle Fourche Buttress and Hollywood and Vine route pitch description first ascent Ryan Cole Kor 1959 1961",
+    "Devils Tower Hollywood and Vine first ascent 1959 aid Jacquot Cole south east corner"
+   ],
+   "quellen": [
+    "https://summitpost.org/hollywood-and-vine/155480",
+    "https://open-tacos-bvohlxdg5-openbeta-dev.vercel.app/climb/9f85d7d7-c8c0-5968-84cd-cb98cc5f30f1/hollywood-and-vine",
+    "https://publications.americanalpineclub.org/articles/12196543001"
+   ],
+   "offen": "Zuerst technisch (A1), frei 1974 durch Woodruff und Overton. Oberhalb der zwei Seillängen ergänzt. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_TULGEY_WOOD",
+   "name": "Tulgey Wood",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Mark Hesse, Dan McClure",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Tulgey Wood, Einstieg",
+     "lat": 44.59052,
+     "lon": -104.71656,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tulgey Wood, Kopf der Säule",
+     "lat": 44.59053,
+     "lon": -104.71636,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tulgey Wood, Stand 2",
+     "lat": 44.59054,
+     "lon": -104.71623,
+     "z": 1470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tulgey Wood, Kopf des breiten Risses",
+     "lat": 44.59056,
+     "lon": -104.7159,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nach links offene Verschneidung, Fingerriss und Gegendruck",
+     "von_z": 1420,
+     "bis_z": 1450,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714953/tulgey-wood"
+    },
+    {
+     "name": "Kurze Verschneidung",
+     "von_z": 1450,
+     "bis_z": 1470,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714953/tulgey-wood"
+    },
+    {
+     "name": "Breiter Riss, über 48 Meter",
+     "von_z": 1470,
+     "bis_z": 1520,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714953/tulgey-wood"
+    },
+    {
+     "name": "Über die letzten Längen der McCarthy Route",
+     "von_z": 1520,
+     "bis_z": 1559,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714953/tulgey-wood"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Tulgey Wood, New Wave, Carol's Crack route description first ascent",
+    "Devils Tower Tulgey Wood pitch by pitch left facing corner offwidth summit",
+    "Devils Tower west face Tulgey Wood Carol's Crack 1972 Hesse McClure 1978 first free ascents history"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/105714953/tulgey-wood",
+    "https://summitpost.org/tulgey-wood/155494",
+    "https://stephabegg.com/trip-reports/wyoming/devils-tower/"
+   ],
+   "offen": "Links von McCarthy West Face, rechts von Mr. Clean. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_NEW_WAVE",
+   "name": "New Wave",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": "Larsen, Dennis Horning",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "New Wave, Einstieg",
+     "lat": 44.59114,
+     "lon": -104.71429,
+     "z": 1435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "New Wave, Stand 1",
+     "lat": 44.59104,
+     "lon": -104.71448,
+     "z": 1465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "New Wave, Teachers Lounge",
+     "lat": 44.59093,
+     "lon": -104.71469,
+     "z": 1500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nach links ziehender Riss",
+     "von_z": 1435,
+     "bis_z": 1465,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715082/new-wave?print=1"
+    },
+    {
+     "name": "Steiler dünner Riss mit einem Bohrhaken, oben Handriss",
+     "von_z": 1465,
+     "bis_z": 1500,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715082/new-wave?print=1"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Tulgey Wood, New Wave, Carol's Crack route description first ascent",
+    "Devils Tower New Wave route first ascent year 5.10a two pitches Teacher's Lounge",
+    "Devils Tower northeast face New Wave and Belle Fourche Buttress climbing report pitches"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/105715082/new-wave?print=1",
+    "https://www.mountainproject.com/route/105715166/broken-tree",
+    "https://www.mountainproject.com/area/105714267/devils-tower",
+    "https://summitpost.org/broken-tree/622986"
+   ],
+   "offen": "Etwa 67 Meter, endet auf dem Band Teachers Lounge unter dem Gipfel. Vorname von Larsen nicht gelesen. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_CAROL_S_CRACK",
+   "name": "Carol's Crack",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Bob Yoho, Carol Black, Chick Holtkamp, Jeff Baird",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.11a",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Carol's Crack, Einstieg",
+     "lat": 44.59105,
+     "lon": -104.71639,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Carol's Crack, Stand 1",
+     "lat": 44.59099,
+     "lon": -104.71625,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Carol's Crack, Stand 2",
+     "lat": 44.59089,
+     "lon": -104.71601,
+     "z": 1479,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Carol's Crack, Stand 3",
+     "lat": 44.59085,
+     "lon": -104.7159,
+     "z": 1502,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nach rechts offene Verschneidung, 30 Meter",
+     "von_z": 1400,
+     "bis_z": 1430,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/carol-s-crack/157652"
+    },
+    {
+     "name": "Dünner Riss, 48 Meter",
+     "von_z": 1430,
+     "bis_z": 1479,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/carol-s-crack/157652"
+    },
+    {
+     "name": "Breiter Riss, 20 bis 25 Meter",
+     "von_z": 1479,
+     "bis_z": 1502,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/carol-s-crack/157652"
+    },
+    {
+     "name": "Kamine zum Gipfel, etwa 45 Meter",
+     "von_z": 1502,
+     "bis_z": 1559,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/carol-s-crack/157652"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Tulgey Wood, New Wave, Carol's Crack route description first ascent",
+    "Devils Tower Carol's Crack pitches right facing corner description Yoho Black 1978",
+    "Devils Tower west face Tulgey Wood Carol's Crack 1972 Hesse McClure 1978 first free ascents history"
+   ],
+   "quellen": [
+    "https://summitpost.org/carol-s-crack/157652",
+    "https://www.mountainproject.com/route/105715181/carols-crack",
+    "https://www.montblanclines.com/products/devils-tower-west-face"
+   ],
+   "offen": "Erste freie Begehung am 19. August 1978, Nordende der Westwand. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_MR_CLEAN",
+   "name": "Mr. Clean",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Curt Haire, Dennis Horning",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.11a",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mr. Clean, Einstieg",
+     "lat": 44.59063,
+     "lon": -104.71656,
+     "z": 1415,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mr. Clean, Haken unter dem Dach",
+     "lat": 44.59063,
+     "lon": -104.71648,
+     "z": 1427,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mr. Clean, Stand 2",
+     "lat": 44.59062,
+     "lon": -104.71617,
+     "z": 1477,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mr. Clean, Stand 3",
+     "lat": 44.59062,
+     "lon": -104.71599,
+     "z": 1505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurzer Vorbau bis unter das gelbe Dach",
+     "von_z": 1415,
+     "bis_z": 1427,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715574/mr-clean"
+    },
+    {
+     "name": "Kleines gelbes Dach, dann Finger und dünner Handriss, etwa 50 Meter",
+     "von_z": 1427,
+     "bis_z": 1477,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715574/mr-clean"
+    },
+    {
+     "name": "Riss",
+     "von_z": 1477,
+     "bis_z": 1505,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715574/mr-clean"
+    },
+    {
+     "name": "Über die letzten zwei breiten Längen der McCarthy Route",
+     "von_z": 1505,
+     "bis_z": 1559,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715574/mr-clean"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Assembly Line El Cracko Diablo Mr. Clean El Matador route descriptions first ascent Mountain Project",
+    "Devils Tower Mr. Clean route yellow roof pitches finger crack Haire Horning",
+    "Mr. Clean 5.11a Devils Tower west face first free ascent Henry Barber 1977"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/105715574/mr-clean",
+    "https://summitpost.org/mr-clean/155476",
+    "https://www.climbing.com/travel/dirty-dingus-mcgee-and-the-reese-mountain-gang/"
+   ],
+   "offen": "Juli 1976 technisch, frei im August 1977 durch Henry Barber und Chip Lee. Die alte Liste nennt 1977, das ist das Jahr der freien Begehung. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DEVILS_TOWER_BELLE_FOURCHE_BUTTRESS",
+   "name": "Belle Fourche Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Don Ryan, Gary Cole",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "vor_1963": true,
+   "grad_original": "5.10b",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Belle Fourche Buttress, Einstieg",
+     "lat": 44.59091,
+     "lon": -104.71412,
+     "z": 1435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Belle Fourche Buttress, Kleiner Block",
+     "lat": 44.59089,
+     "lon": -104.71418,
+     "z": 1444,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Belle Fourche Buttress, Band am Ende",
+     "lat": 44.5908,
+     "lon": -104.71452,
+     "z": 1491,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurz links von einem kleinen Block, etwa 9 Meter",
+     "von_z": 1435,
+     "bis_z": 1444,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105715499"
+    },
+    {
+     "name": "Finger bis Handriss, 47 Meter",
+     "von_z": 1444,
+     "bis_z": 1491,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105715499"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower Walt Bailey Memorial, Hollywood and Vine, Belle Fourche Buttress, McCarthy West Face first ascent description American Alpine Journal",
+    "Devils Tower Belle Fourche Buttress and Hollywood and Vine route pitch description first ascent Ryan Cole Kor 1959 1961",
+    "Devils Tower northeast face New Wave and Belle Fourche Buttress climbing report pitches"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/v/105715499",
+    "https://publications.americanalpineclub.org/articles/12196543001",
+    "https://www.mountainproject.com/area/105714267/devils-tower"
+   ],
+   "offen": "Mai 1961 technisch, frei im Oktober 1977 durch Dennis Horning und Dennis Rasmussen. Die alte Liste nennt 1964, das passt nicht zur Quelle. Rechte Seite der gelben Säulen, endet auf einem Band. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_ONE_WAY_SUNSET",
+   "name": "One Way Sunset",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Dennis Horning, B. Slichter",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10c",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "One Way Sunset, Einstieg",
+     "lat": 44.59094,
+     "lon": -104.71647,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "One Way Sunset, Stand 1",
+     "lat": 44.59087,
+     "lon": -104.71623,
+     "z": 1446,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "One Way Sunset, Stand 2",
+     "lat": 44.59083,
+     "lon": -104.71609,
+     "z": 1474,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "One Way Sunset, Stand 3",
+     "lat": 44.5908,
+     "lon": -104.71598,
+     "z": 1495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "One Way Sunset, Stand 4",
+     "lat": 44.59076,
+     "lon": -104.71585,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Doppeltes hängendes Dach, 45 Meter",
+     "von_z": 1400,
+     "bis_z": 1446,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715184/one-way-sunset"
+    },
+    {
+     "name": "Handriss zum Klemmen",
+     "von_z": 1446,
+     "bis_z": 1474,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715184/one-way-sunset"
+    },
+    {
+     "name": "Weiter im Riss, 21 Meter",
+     "von_z": 1474,
+     "bis_z": 1495,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715184/one-way-sunset"
+    },
+    {
+     "name": "Überhängender Kamin, 24 Meter",
+     "von_z": 1495,
+     "bis_z": 1520,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715184/one-way-sunset"
+    },
+    {
+     "name": "Letzte Länge zum Gipfel",
+     "von_z": 1520,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715184/one-way-sunset"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Devils Tower One Way Sunset route pitches Horning Slichter 1977"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/105715184/one-way-sunset",
+    "https://summitpost.org/one-way-sunset/157654",
+    "https://stephabegg.com/trip-reports/wyoming/devils-tower/"
+   ],
+   "offen": "Begangen 1977, frei am 15. Juni 1977. Die Quellen nennen 4 oder 5 Seillängen. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_MCCARTHY_NORTH_FACE",
+   "name": "McCarthy North Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1957,
+   "erstbegeher": "Jim McCarthy, John Rupley",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "vor_1963": true,
+   "grad_original": "5.11a",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "McCarthy North Face, Einstieg",
+     "lat": 44.59149,
+     "lon": -104.71552,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "McCarthy North Face, Unter dem Dach",
+     "lat": 44.59121,
+     "lon": -104.71545,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "McCarthy North Face, Ende der Route",
+     "lat": 44.59106,
+     "lon": -104.71541,
+     "z": 1511,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Große nach links offene Verschneidung, etwa 60 Meter",
+     "von_z": 1420,
+     "bis_z": 1480,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105716114"
+    },
+    {
+     "name": "Dach und oberer Teil",
+     "von_z": 1480,
+     "bis_z": 1511,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105716114"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1511,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105716114"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/v/105716114",
+    "https://www.mountainproject.com/area/105714267/devils-tower"
+   ],
+   "offen": "August 1957 technisch, frei im Mai 1978 durch Horning und Sanders. Grad gilt frei. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_TAD",
+   "name": "TAD",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "TAD, Einstieg",
+     "lat": 44.59047,
+     "lon": -104.71405,
+     "z": 1444,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "TAD, Stand 1",
+     "lat": 44.59052,
+     "lon": -104.71448,
+     "z": 1494,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "TAD, Band unter den Meadows",
+     "lat": 44.59054,
+     "lon": -104.71471,
+     "z": 1522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Riss, 50 Meter",
+     "von_z": 1444,
+     "bis_z": 1494,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714794/tad"
+    },
+    {
+     "name": "Zweite Seillänge",
+     "von_z": 1494,
+     "bis_z": 1522,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714794/tad"
+    },
+    {
+     "name": "Leichtes Gelände",
+     "von_z": 1522,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714794/tad"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/105714794/tad",
+    "https://www.mountainproject.com/area/105714267/devils-tower"
+   ],
+   "offen": "Rechts neben Soler. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt."
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_PATENT_PENDING",
+   "name": "Patent Pending",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "5.8+",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Patent Pending, Einstieg",
+     "lat": 44.59134,
+     "lon": -104.71458,
+     "z": 1370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Patent Pending, Stand 1",
+     "lat": 44.59123,
+     "lon": -104.71468,
+     "z": 1410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Patent Pending, Stand 2",
+     "lat": 44.59111,
+     "lon": -104.71479,
+     "z": 1455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Patent Pending, Stand 3",
+     "lat": 44.591,
+     "lon": -104.71491,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Riss unterhalb der Teachers Lounge",
+     "von_z": 1370,
+     "bis_z": 1410,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/patent-pending/105714821"
+    },
+    {
+     "name": "Breiter Riss",
+     "von_z": 1410,
+     "bis_z": 1455,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/patent-pending/105714821"
+    },
+    {
+     "name": "Überhänge, schwerste Stelle",
+     "von_z": 1455,
+     "bis_z": 1500,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/patent-pending/105714821"
+    },
+    {
+     "name": "Gestufter Fels zum Gipfel",
+     "von_z": 1500,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/patent-pending/105714821"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/v/patent-pending/105714821"
+   ],
+   "offen": "Etwa 195 Meter, Zustieg von Nordosten. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt."
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_BROKEN_TREE",
+   "name": "Broken Tree",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "5.10b",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Broken Tree, Einstieg",
+     "lat": 44.59121,
+     "lon": -104.71438,
+     "z": 1432,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Broken Tree, Stand 1",
+     "lat": 44.59109,
+     "lon": -104.71456,
+     "z": 1466,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Broken Tree, Teachers Lounge",
+     "lat": 44.59097,
+     "lon": -104.71475,
+     "z": 1500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Große Verschneidung",
+     "von_z": 1432,
+     "bis_z": 1466,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/broken-tree/622986"
+    },
+    {
+     "name": "Verschneidung zum Band",
+     "von_z": 1466,
+     "bis_z": 1500,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/broken-tree/622986"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/broken-tree/622986",
+    "https://www.mountainproject.com/route/105715166/broken-tree"
+   ],
+   "offen": "Rechts von New Wave, endet auf der Teachers Lounge. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_CASPER_COLLEGE",
+   "name": "Casper College",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1956,
+   "erstbegeher": "Dud McReynolds, Walt Bailey, David Sturdevant, Bruce Smith",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Casper College, Einstieg",
+     "lat": 44.59145,
+     "lon": -104.71487,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Casper College, Stand 1",
+     "lat": 44.59122,
+     "lon": -104.71498,
+     "z": 1470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Casper College, Meadows",
+     "lat": 44.59098,
+     "lon": -104.71511,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 1420,
+     "bis_z": 1470,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715508/casper-college?print=1"
+    },
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 1470,
+     "bis_z": 1525,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715508/casper-college?print=1"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1525,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105715508/casper-college?print=1"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/105715508/casper-college?print=1"
+   ],
+   "offen": "Juni 1956, frei 1979 (Beyer, Horning). Grad und Verlauf nicht gelesen, Wandseite, Bausteine und Schwierigkeit sind nur geschätzt. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_CAVE",
+   "name": "Cave Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1965,
+   "erstbegeher": "Pete Oslund, Dave Ingalls",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Cave Route, Einstieg",
+     "lat": 44.59018,
+     "lon": -104.71419,
+     "z": 1425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cave Route, Stand 1",
+     "lat": 44.59029,
+     "lon": -104.71449,
+     "z": 1475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cave Route, Meadows",
+     "lat": 44.59041,
+     "lon": -104.7148,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Seillänge, Verlauf nicht gelesen",
+     "von_z": 1425,
+     "bis_z": 1475,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106397694/cave"
+    },
+    {
+     "name": "Zweite Seillänge zu den Meadows",
+     "von_z": 1475,
+     "bis_z": 1525,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106397694/cave"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1525,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106397694/cave"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/106397694/cave"
+   ],
+   "offen": "August 1965, frei September 1976. Zwei Seillängen bis zu den Meadows. Grad nicht gelesen, Wandseite und Schwierigkeit geschätzt. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_WINDOW",
+   "name": "The Window",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1964,
+   "erstbegeher": "Royal Robbins",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "A4",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "The Window, Einstieg",
+     "lat": 44.59066,
+     "lon": -104.71404,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Window, Fenster",
+     "lat": 44.59064,
+     "lon": -104.71444,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Window, Meadows",
+     "lat": 44.59063,
+     "lon": -104.71473,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Technische Kletterei an der Ostwand, A4",
+     "von_z": 1420,
+     "bis_z": 1480,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-window-on-devils-tower-wyoming/367566/c-150309"
+    },
+    {
+     "name": "Weiter an der Ostwand",
+     "von_z": 1480,
+     "bis_z": 1525,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-window-on-devils-tower-wyoming/367566/c-150309"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1525,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-window-on-devils-tower-wyoming/367566/c-150309"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.summitpost.org/the-window-on-devils-tower-wyoming/367566/c-150309"
+   ],
+   "offen": "Erstbegeher Royal Robbins, 20. August 1964. Verlauf nur grob bekannt (Ostwand), Partner nicht gelesen. Die Schwierigkeit in Feldern steht für technisches Klettern. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_DEVILS_DELIGHT_DIRECT",
+   "name": "Devil's Delight Direct",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Devil's Delight Direct, Einstieg",
+     "lat": 44.58977,
+     "lon": -104.71481,
+     "z": 1440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Devil's Delight Direct, Stand 1",
+     "lat": 44.58991,
+     "lon": -104.71489,
+     "z": 1465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Devil's Delight Direct, Stand 2",
+     "lat": 44.59004,
+     "lon": -104.71497,
+     "z": 1490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Devil's Delight Direct, Stand 3",
+     "lat": 44.59015,
+     "lon": -104.71503,
+     "z": 1510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Devil's Delight Direct, Meadows",
+     "lat": 44.59023,
+     "lon": -104.71508,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechts vom Wiessner Riss",
+     "von_z": 1440,
+     "bis_z": 1465,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126158744/devils-delight-direct"
+    },
+    {
+     "name": "Zweite Seillänge",
+     "von_z": 1465,
+     "bis_z": 1490,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126158744/devils-delight-direct"
+    },
+    {
+     "name": "Dritte Seillänge",
+     "von_z": 1490,
+     "bis_z": 1510,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126158744/devils-delight-direct"
+    },
+    {
+     "name": "Vierte Seillänge",
+     "von_z": 1510,
+     "bis_z": 1525,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126158744/devils-delight-direct"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1525,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126158744/devils-delight-direct"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/126158744/devils-delight-direct"
+   ],
+   "offen": "Vier Seillängen rechts vom Wiessner Riss. Jahr und Erstbegeher nicht gelesen, Höhen und Bausteine geschätzt. Linie auf der Karte geschätzt."
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_ADVENTUROUS_DAZE",
+   "name": "Adventurous Daze",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": "Chris Engle, Frank Sanders",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Adventurous Daze, Einstieg",
+     "lat": 44.59026,
+     "lon": -104.71413,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Adventurous Daze, Stand 1",
+     "lat": 44.59036,
+     "lon": -104.71447,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Adventurous Daze, Meadows",
+     "lat": 44.59045,
+     "lon": -104.71477,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 1430,
+     "bis_z": 1480,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/adventurous-daze/155502"
+    },
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 1480,
+     "bis_z": 1525,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/adventurous-daze/155502"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1525,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/adventurous-daze/155502"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/adventurous-daze/155502"
+   ],
+   "offen": "Grad und Verlauf nicht gelesen, Linie, Wandseite und Schwierigkeit nur geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_STAKE_LADDER",
+   "name": "Holzpflockleiter 1893",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1893,
+   "erstbegeher": "William Rogers, Willard Ripley",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": false,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Holzpflockleiter 1893, Einstieg",
+     "lat": 44.58979,
+     "lon": -104.71475,
+     "z": 1440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Holzpflockleiter 1893, Ende der Leiter",
+     "lat": 44.59031,
+     "lon": -104.7151,
+     "z": 1540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Holzpflöcke in einem Riss zwischen zwei Säulen, etwa 105 Meter",
+     "von_z": 1440,
+     "bis_z": 1540,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.nps.gov/deto/learn/historyculture/first-fifty-years-stake-ladder.htm"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1540,
+     "bis_z": 1559,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.nps.gov/deto/learn/historyculture/first-fifty-years-stake-ladder.htm"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.nps.gov/deto/learn/historyculture/first-fifty-years-stake-ladder.htm",
+    "https://www.nps.gov/deto/historyculture/firsttechnicalclimb.htm"
+   ],
+   "offen": "Erste Besteigung am 4. Juli 1893 über eine Holzleiter an der Südostseite. 1972 teilweise wiederhergestellt, zuletzt 1927 benutzt. Heute kein Kletterweg. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Durrance Route, Einstieg",
+     "lat": 44.5897,
+     "lon": -104.71541,
+     "z": 1405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Kopf der Leaning Column",
+     "lat": 44.58979,
+     "lon": -104.7154,
+     "z": 1426,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Kopf des Durrance Risses",
+     "lat": 44.58988,
+     "lon": -104.71539,
+     "z": 1447,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Kopf des Cussin Risses",
+     "lat": 44.58991,
+     "lon": -104.71538,
+     "z": 1456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Schuppen",
+     "lat": 44.59004,
+     "lon": -104.71537,
+     "z": 1488,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Kopf des Chockstone Kamins",
+     "lat": 44.59016,
+     "lon": -104.71535,
+     "z": 1516,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Nach dem Sprungquergang",
+     "lat": 44.59016,
+     "lon": -104.71535,
+     "z": 1517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durrance Route, Meadows",
+     "lat": 44.59021,
+     "lon": -104.71535,
+     "z": 1528,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Devils Tower",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leaning Column, Riss und Kamin hinter der angelehnten Säule, 21 Meter",
+     "von_z": 1405,
+     "bis_z": 1426,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Durrance Crack, Doppelriss mit Klemmblock, 21 Meter",
+     "von_z": 1426,
+     "bis_z": 1447,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Cussin Crack, kurze breite Stelle, 9 Meter",
+     "von_z": 1447,
+     "bis_z": 1456,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Über Schuppen hinauf",
+     "von_z": 1456,
+     "bis_z": 1488,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Chockstone Crack, Kamin, 12 bis 15 Meter",
+     "von_z": 1488,
+     "bis_z": 1516,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Jump Traverse, etwa 5 Meter nach der Seite",
+     "von_z": 1516,
+     "bis_z": 1517,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Über die Meadows zum rechten Riss",
+     "von_z": 1517,
+     "bis_z": 1528,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    },
+    {
+     "name": "Letzter Riss zum Gipfel, etwa 30 Meter",
+     "von_z": 1528,
+     "bis_z": 1559,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105714812/durrance"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/105714812/durrance",
+    "https://summitpost.org/durrance-route/155446",
+    "https://npshistory.com/publications/deto/brochures/climbing-2.pdf"
+   ],
+   "offen": "Wie die Durrance Route.",
+   "gleich_wie": "ROUTE_DEVILS_TOWER_DURRANCE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_DEVILS_TOWER_ABSTIEG",
+   "name": "Abstieg über die Meadows",
+   "art": "ABSTIEG",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Start oben am höchsten Punkt",
+     "lat": 44.5906,
+     "lon": -104.7153,
+     "z": 1559,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg, Abseilhaken auf den Meadows",
+     "lat": 44.59016,
+     "lon": -104.71519,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg, Erster Stand",
+     "lat": 44.59005,
+     "lon": -104.71514,
+     "z": 1495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg, Zweiter Stand",
+     "lat": 44.58995,
+     "lon": -104.71507,
+     "z": 1465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg, Band am Fuß von Soler",
+     "lat": 44.59011,
+     "lon": -104.71432,
+     "z": 1435,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gipfel zu den Meadows absteigen",
+     "von_z": 1559,
+     "bis_z": 1525,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105714267/devils-tower"
+    },
+    {
+     "name": "Erstes Abseilen",
+     "von_z": 1525,
+     "bis_z": 1495,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105714267/devils-tower"
+    },
+    {
+     "name": "Zweites Abseilen",
+     "von_z": 1495,
+     "bis_z": 1465,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105714267/devils-tower"
+    },
+    {
+     "name": "Drittes Abseilen auf das bewaldete Band",
+     "von_z": 1465,
+     "bis_z": 1435,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105714267/devils-tower"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/area/105714267/devils-tower"
+   ],
+   "offen": "Es geht runter. Drei Mal Abseilen mit einem 70 Meter Seil, Lage der Stände geschätzt.",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
