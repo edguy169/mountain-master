@@ -1,6 +1,6 @@
 # Für jeden Chat, der hier arbeitet
 
-- Zuerst `REGELN.md` lesen, dann `STAND.md`. Bei Widerspruch gilt `konzept/`.
+- Zuerst `REGELN.md` lesen, dann `STAND.md`. **Ausnahme Kartenbau:** Agenten, die eine Karte bauen, lesen nur `verfahren/programm/ANLEITUNG.md` und ihre eigene Karte, sonst nichts. Bei Widerspruch gilt `konzept/`.
 - Antworten auf Deutsch, kurz, ohne Fachwörter. Der Auftraggeber programmiert nicht.
 - Keine Gedankenstriche in Texten, die er zu sehen bekommt.
 - Nach jedem fertigen Massiv speichern und hochladen, `STAND.md` mitpflegen.

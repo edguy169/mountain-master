@@ -31,6 +31,19 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 5. **M, N und O sind nur für die Asien-Chats**, deren Auftrag das ausdrücklich sagt. Die anderen nehmen A bis L.
 6. Ist keine passende Liste mehr frei, kurz melden und nichts bauen.
 
+## Sparsam bauen (gilt ab der jeweils nächsten Karte, 24.12.2026, 23:40 Uhr)
+
+Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. Teuer war, dass Agenten zu viel lesen und fast jede Linie von Hand neu legen.
+
+1. **Lesen.** Der Agent liest nur `verfahren/programm/ANLEITUNG.md` und die Konfig seiner Karte. Nicht `REGELN.md`, `STAND.md`, Berichte, Listen oder Beispielkarten. Der Chat gibt ihm Nummer, Name und den Hinweis aus der Liste mit.
+2. **Lagen rückt zuerst das Programm:** `lagen.py KARTE rechnen`. Von Hand angefasst wird danach nur, was die Prüfung als **FALSCH** meldet, dazu ein Gipfel am falschen Berg und ein Lager an einer unmöglichen Stelle. Ein paar hundert Meter daneben ist kein Fehler. Es bleibt als geschätzt stehen.
+3. **Genau gelegt** werden nur Routen mit Bekanntheit A, höchstens fünf je Karte.
+4. **Bilder.** Je Karte höchstens Übersicht und Hauptwand, beides am Ende. Keine Bilder einzelner Routen, außer eine ist als FALSCH gemeldet.
+5. **Kleine Karten** (bis 150 km², bis 15 Routen): Ein Agent baut drei nacheinander, dann muss nur einer lesen.
+6. **Kein Warten in kleinen Schritten.** Lange Läufe mit einem einzigen Befehl abwarten, nicht alle paar Sekunden nachsehen.
+7. **Rückmeldung** an den Chat höchstens fünf Zeilen, Bericht eine Zeile je Karte.
+8. **Reihenfolge.** Zuerst Karten des Grundspiels, dann berühmte Berge, unbekannte zuletzt.
+
 ## So wird gearbeitet
 
 1. **Nur mit `verfahren/programm/`** und seiner Anleitung, nicht mit der eigenen alten Kopie. Vorher beide Projekte frisch holen. Zwischendurch oft holen, Verbesserungen am Programm gelten für alle.
@@ -39,7 +52,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 4. **Reihenfolge:** wie in der Liste, Berühmtes zuerst. Große Karten (über 800 km²) nie zwei zugleich.
 5. **Hängt eine Karte** nach drei ernsthaften Versuchen, kommt sie mit Grund auf die Liste „Hängt“ im Bericht, und die nächste ist dran. Antwortet ein Dienst nicht, warten und eine andere Karte vorziehen.
 6. **Fehler im Programm:** kleine behebt der Chat (nicht der Agent), prüft mit einem Ausschnitt und lädt sofort hoch, damit alle ihn haben. Vorher holen, nur die eigene Stelle ändern. Größeres in `verfahren/berichte/PROGRAMM_FUNDE.md` schreiben und drumherum bauen.
-7. **Lagen aus der Recherche** sind geschätzt und oft falsch. Jede Route und jede Hütte prüfen. „Gipfel weit weg“ in der Liste heißt, Kartenliste und Recherche nennen verschiedene Stellen. Dann zuerst mit OpenStreetMap und den Höhen klären, welche stimmt, danach die Grenze der Karte passend setzen und `daten/massivliste.json` berichtigen. „Ohne Lage“ heißt, die Recherche hat dafür keine Datei mit Koordinaten unter dieser Kennung. In OpenStreetMap suchen und als geschätzt kennzeichnen.
+7. **Lagen aus der Recherche** sind geschätzt und oft falsch. Prüfen lässt man das Programm, von Hand nur, was es als FALSCH meldet (siehe „Sparsam bauen“). „Gipfel weit weg“ in der Liste heißt, Kartenliste und Recherche nennen verschiedene Stellen. Dann zuerst mit OpenStreetMap und den Höhen klären, welche stimmt, danach die Grenze der Karte passend setzen und `daten/massivliste.json` berichtigen. „Ohne Lage“ heißt, die Recherche hat dafür keine Datei mit Koordinaten unter dieser Kennung. In OpenStreetMap suchen und als geschätzt kennzeichnen.
    **Keine Webseiten öffnen und nicht im Netz suchen (gilt ab sofort, 24.12.2026, 23:20 Uhr).** WebFetch, WebSearch und der Browser sind beim Kartenbau verboten, auch für Agenten. Jede Seite muss der Auftraggeber von Hand erlauben, und nachts sitzt niemand da. Erlaubt ist nur, was das Bauprogramm selbst lädt (Höhen, Bilder, OpenStreetMap). Unklare Lagen klärt man mit Recherche, Namen und Höhen aus OpenStreetMap und dem Gelände. Bleibt es unklar, die beste Lage nehmen, in der Konfig als geschätzt kennzeichnen und in den Bericht unter „Später nachsehen“ schreiben. Nicht nachfragen, nicht warten.
 8. **Platz auf dem Rechner:** Rohdaten und Zwischenstände einer Karte löschen, sobald sie oben ist. Sparsame Klone wie in der Anleitung.
 9. **Am Ende,** wenn die Liste durch ist: die Funde in den alten Karten deiner Zeile berichtigen, egal wer sie gebaut hat (Tabelle in `verfahren/berichte/BP.md`) und dort nachsehen, ob Höhenkacheln fehlten (`PROBE.md`, Frage 1). Den Eiger macht Liste E.

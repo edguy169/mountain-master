@@ -44,6 +44,8 @@ Probe an einem Ausschnitt, ohne die Karte anzufassen: `ausschnitt.py KARTE p1 S�
 
 ## Lagen setzen
 
+**Zuerst immer `lagen.py KARTE rechnen` (seit 24.12.2026, 23:40 Uhr).** Das Programm legt alle Routen selbst. Von Hand (`setzen`) nur, was `lagepruefung.py` als FALSCH meldet, dazu höchstens fünf berühmte Routen (Bekanntheit A). Alles andere bleibt als geschätzt stehen. Die Erfahrung aus der Probe weiter unten, dass alles von Hand gelegt wurde, gilt nicht mehr.
+
 `lagen.py` ohne Angaben zeigt alle Befehle. Die Recherche wird nie geändert, alles steht in der Konfig oder in `konfig/lage_…json`, `konfig/wegpunkte_…json`. Reihenfolge: `liste` (was passt nicht?), `rechnen`, `karte` ansehen, einzelne Punkte mit `setzen`, für Wände `wand` und die Zeilen in `lage_…json` (siehe `lage.py`), Normalwege mit `wege`.
 
 **So sieht es aus**
