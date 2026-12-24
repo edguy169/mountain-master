@@ -1,6 +1,6 @@
 # RED-K, Liste aller Regeln im Prototyp
 
-Geprüfter Stand `b8935ad`. Vom Konzept v448 aus gelesen, von vorn bis hinten. Die Zeile meint `konzept/Konzept_v449.txt`, S3 meint die Entscheidungen vom 24.12.2026 in `spiel/AUFTRAG_S3.md`. Zahlenreihen stehen in der Reihenfolge der Tabelle im Konzept.
+Geprüfter Stand `b8935ad`. Vom Konzept v448 aus gelesen, von vorn bis hinten. Die Zeile meint `konzept/Konzept_v450.txt`, S3 meint die Entscheidungen vom 24.12.2026 in `spiel/AUFTRAG_S3.md`. Zahlenreihen stehen in der Reihenfolge der Tabelle im Konzept.
 
 | Ergebnis | Zahl |
 |---|---|

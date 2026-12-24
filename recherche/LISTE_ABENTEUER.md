@@ -1,6 +1,6 @@
 # Liste der Recherche für die Abenteuer (Block L)
 
-Erzeugt am 21.12.2026 aus `daten/massivliste.json` und `daten/routen.json`. 21 Abenteuer nach P46 und P331. Fram und Transglobe sind gestrichen. Die Varianten allein oder ohne Unterstützung am Süd- und Nordpol und quer durch die Antarktis stehen in der Massivliste mit `doppelt_von` und gehören zu ihrem Abenteuer. Die Zahl ist die Zahl der Einträge in `daten/routen.json`.
+Erzeugt am 21.12.2026 aus `daten/massivliste.json` und `daten/routen.json`. 20 Abenteuer nach P46 und P331. Fram und Transglobe sind gestrichen. Die Varianten allein oder ohne Unterstützung am Süd- und Nordpol und quer durch die Antarktis stehen in der Massivliste mit `doppelt_von` und gehören zu ihrem Abenteuer. Die Zahl ist die Zahl der Einträge in `daten/routen.json`.
 
 Jedes Abenteuer hat genau eine Route (P46). Stehen in `daten/routen.json` zwei Einträge, ist einer die Route und der andere eine Variante oder ein Stil. Dann die üblichste Strecke als Route nehmen und den Rest unter `varianten` vermerken. Was je Abenteuer recherchiert wird und wie die Datei aussieht, steht am Ende von `recherche/FORMAT_RECHERCHE.md` unter „Abenteuer (P331)“. Geprüft wird mit `python3 recherche/pruefen_abenteuer.py <datei>`.
 
