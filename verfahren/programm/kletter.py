@@ -4,7 +4,7 @@
   python3 kletter.py KARTE osm FELS [UMKREIS]                 Felsen, Gipfel, Kletterpunkte und Wege der Landkarte, Koordinaten in Metern vom Nullpunkt
   python3 kletter.py KARTE karte FELS aus.jpg [UMKREIS] [BILDPUNKTE_JE_METER] [X,Y]    Laserscan von oben mit Meternetz vom Nullpunkt, Höhenlinien, Landkarte, Wegpunkten der Recherche (gelb), Fußlinie (rot) und Oberkante (blau)
   python3 kletter.py KARTE netz FELS aus.jpg                  baut nur das Wandnetz und malt es von oben und von vorn mit Feldern. Säulen dürfen sich nicht kreuzen
-  python3 kletter.py KARTE wege NAME=LON,LAT|LON,LAT ...      sucht die Verbindungswege zwischen den Felsen (BRouter) und schreibt sie in die Wegedatei
+  python3 kletter.py KARTE wege NAME=LON,LAT|LON,LAT ...      sucht die Verbindungswege zwischen den Felsen (BRouter) und trägt sie ein. „wege auto“ verbindet alle Felsen selbst
   python3 kletter.py KARTE stoert                             nach dem Bauen: welche Felder sind zu schmal, welche Randpunkte der Netze liegen neben dem Gelände
   python3 kletter.py KARTE routen ORDNER                      nach dem Bauen: jede Wand von vorn mit Routen, dazu jede Route einzeln
   python3 kletter.py KARTE foto aus.jpg "ORT|zielX,zielY|vonX,vonY|vonHoehe|zielHoehe[|1]" ...     3D-Bilder als Blatt. ORT ist ein Gipfel der Karte, Meter nach Osten und Norden vom Ort, Höhen gegen den Ort, 1 zeigt die Schwierigkeit"""
@@ -38,6 +38,7 @@ def anlegen(st,zu={}):
         for r in D['routen']:
             sig=(r['name'],json.dumps((r.get('wegpunkte') or [None])[-1],sort_keys=True))
             if ('LEICHTESTER' in r['id'] or r['name'] in [q for q,_ in hier]) and any(q==r['name'] for q,_ in hier):K['linien'][r['id']]='folgt:'+next(v for (q,_),v in hier.items() if q==r['name'])
+            elif not r.get('wegpunkte') and not r['abschnitte']:K['linien'][r['id']]='ohne'
             else:hier[sig]=r['id'];K['linien'][r['id']]=dict(wand=k,bei=[])
             if len(r.get('wegpunkte') or [])-1!=len(r['abschnitte']) or r['wert_fels']!=max([a['fels'] for a in r['abschnitte']] or [0]):print('ansehen:',r['id'],'Wegpunkte',len(r.get('wegpunkte') or []),'Abschnitte',len(r['abschnitte']),'Wert',r['wert_fels'],[a['fels'] for a in r['abschnitte']])
     import importlib;K.update(zu);q=[importlib.import_module('quellen.'+n) for n in K['scan_quellen']];K['hoehen_name']=q[0].NAME;K['hinweise_hoehen']=['%s, %s'%(m.NAME,m.LIZENZ) for m in q]      # was die Karte am Ende nicht braucht, von Hand streichen
@@ -104,8 +105,33 @@ def netz(K,n,aus):
         for d,q in (((lab[:,1:]!=lab[:,:-1])&g[:,1:]&g[:,:-1],1),((lab[1:]!=lab[:-1])&g[1:]&g[:-1],0)):v,u=np.nonzero(d);b.plot(w['s0']+(u+q)*w['ds'],w['h0']+(v+1-q)*w['dh'],'k,')
         b.set_aspect('equal');b.set_title('von vorn: Steilheit, schwarz die Feldgrenzen');fig.tight_layout();fig.savefig('/tmp/_netz_%d.jpg'%os.getpid(),dpi=60);plt.close(fig);B.append(cv2.imread('/tmp/_netz_%d.jpg'%os.getpid()))
     h=max(b.shape[0] for b in B);cv2.imwrite(aus,np.hstack([cv2.copyMakeBorder(b,0,h-b.shape[0],0,0,cv2.BORDER_CONSTANT) for b in B]))
+def putzen(K,o):
+    """Wege, die doppelt laufen (hin und zurück, oder zwei auf demselben Pfad), nur einmal: sonst entstehen Hunderte zu kleine Felder"""
+    from scipy.spatial import cKDTree
+    T=Transformer.from_crs(4326,K['epsg'],always_xy=True);TI=Transformer.from_crs(K['epsg'],4326,always_xy=True);O={};alle=np.zeros((0,2))
+    for n in o:
+        c=np.array(o[n]);p=np.stack(T.transform(c[:,0],c[:,1]),1);d=np.r_[0,np.cumsum(np.hypot(*np.diff(p,axis=0).T))];k=np.r_[True,np.diff(d)>0];s=np.arange(0,d[-1],1.);q=np.stack([np.interp(s,d[k],p[k,0]),np.interp(s,d[k],p[k,1])],1);frei=np.ones(len(q),bool)
+        if len(q)<16:continue
+        if len(alle):frei&=cKDTree(alle).query(q)[0]>7
+        t=cKDTree(q)
+        for i in range(len(q)):
+            if frei[i] and any(j<i-25 and frei[j] for j in t.query_ball_point(q[i],5.)):frei[i]=False
+        l=np.flatnonzero(np.diff(np.r_[0,frei.astype(int),0]));z=0
+        for a,b in zip(l[::2],l[1::2]):
+            if b-a<15:continue
+            v=q[max(0,a-9):min(len(q),b+9)];v=np.concatenate([v[::4],v[-1:]]);lo,la=TI.transform(v[:,0],v[:,1]);z+=1;O[n if z==1 else n+'_%d'%z]=[[round(x,6),round(y,6)] for x,y in zip(lo,la)]
+        alle=np.concatenate([alle,q])
+    return O
+def paare_auto(K):
+    """jeder Fels mit dem nächsten verbunden, bis alle zusammenhängen. Felsen, deren Umkreise sich schon berühren, brauchen keinen Weg"""
+    TI=Transformer.from_crs(K['epsg'],4326,always_xy=True);F=[(q['kurz'],(np.array(q['fuss']).mean(0) if q.get('fuss') else np.zeros(2))+q['nullpunkt'],q.get('umkreis_m',90)) for q in K['felsen']];drin=[F[0]];rest=F[1:];o=[]
+    while rest:
+        d,a,b=min(((float(np.hypot(*(a[1]-b[1]))),a,b) for a in drin for b in rest),key=lambda v:v[0]);rest=[q for q in rest if q is not b];drin.append(b)
+        if d>(a[2]+b[2])*.8:o.append('weg_%s_%s=%.6f,%.6f|%.6f,%.6f'%(a[0],b[0],*TI.transform(*a[1]),*TI.transform(*b[1])))
+    return o
 def wege(K,L):
     import requests
+    if L==['auto']:L=paare_auto(K)
     f=os.path.join(V,'konfig','wege_%s.json'%K['_schluessel']);o=json.load(open(f)) if os.path.exists(f) else {}
     for a in L:
         n,q=a.split('=');ok=False
@@ -116,7 +142,7 @@ def wege(K,L):
             if ok:break
             time.sleep(15)
         if not ok:print(n,'nicht gefunden:',r.text[:120])
-    json.dump(o,open(f,'w'));print('In der Konfig unter wege_zwischen eintragen:',list(o))
+    o=putzen(K,o);json.dump(o,open(f,'w'));g=konfigdatei(K['_schluessel']);J=json.load(open(g,encoding='utf8'));J['wege_zwischen']=list(o);json.dump(J,open(g,'w',encoding='utf8'),ensure_ascii=False,indent=1);print('Eingetragen unter wege_zwischen:',list(o))
 def stoert(k):
     import pruefen_karte
     PR,K_=pruefen_karte.starten(k);D=PR.Daten(K_['nr']);F=D.F;os.environ['MM_DUMP']='/tmp/_dump_%d.npz'%os.getpid();subprocess.run([sys.executable,os.path.join(H,'pruefen_karte.py'),k,'pruefen'],stdout=subprocess.DEVNULL);d=np.load(os.environ['MM_DUMP']);O=[(o['name'],o['x'],o['y']) for o in D.orte]

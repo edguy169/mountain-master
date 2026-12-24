@@ -59,7 +59,7 @@ def werte(D,K,ein,setz):
     """Welcher Abschnitt den Wert eines Felds bestimmt: der leichteste, aber jede Route behält ihre schwerste Stelle. Nehmen leichtere Routen dasselbe Feld, bekommt ein Feld, das keine leichtere braucht, den Wert"""
     wahl={}
     for f,L in setz.items():L.sort(key=lambda q:(q[0],q[1]));wahl[f]=L[0]
-    for r in sorted(D['routen'],key=lambda r:r['wert_fels']):
+    for r in sorted(D['routen'],key=lambda r:r['wert_fels'] or 0):
         if r['id'] not in ein or not isinstance(K['linien'][r['id']],dict):continue
         k2=ein[r['id']][1];mein={f:q for f in k2 for q in setz.get(f,[]) if q[3] is r}
         if not mein or max(wahl[f][0] for f in mein)>=r['wert_fels']:continue

@@ -117,6 +117,9 @@ Was in der Konfig steht, geht vor. Zwei zugleich: `"landschaft": ["grob","vulkan
 
 Wie ein Schalter genau aussieht, steht am Anfang der Datei, die ihn liest: `grep -ln SCHALTER *.py`. Ein Beispiel findet `grep -l SCHALTER ../konfig/*.json`.
 
+## Klettergarten, der kurze Weg
+`python3 neu.py STUECK; python3 kletter.py KARTE rechnen; python3 kletter.py KARTE wege auto; python3 karte.py KARTE`. Route ohne Verlauf in der Recherche: unter `linien` der Wert `"ohne"`. Alles Weitere nur, wo etwas falsch ist.
+
 ## Klettergarten Schritt für Schritt
 Vorlagen mit Umrissen und Routen: `landschaft/g8/konfig/massiv_152.json` (Granit, einzeln stehende Türme) und `massiv_148.json` (Sandsteinwände). Erklärt sind alle Schalter in `klettergarten.py`.
 1. `python3 neu.py STUECK` legt die Konfig an: je Recherchedatei ein Fels mit Nullpunkt, alle Routen unter `linien`, dazu die feinste freie Höhenquelle unter `scan_quellen`. Alle Koordinaten sind Meter vom Nullpunkt (Ost, Nord).

@@ -367,7 +367,16 @@ def gelaende_stueckweise(O,z,ids,dom,res,bild=None,bild_bis=-1,bild_kb=10):
     return stufen,vorh,z0,zs,mb,zahl,dict(fein=1.,mittel=0.,grob=0.)
 def mass(w,lab=None):
     lab=w['lab'] if lab is None else lab;g=lab>=0;l=lab[g];n=int(l.max())+1;S,lo,hi=form.summen(l,w['X'][g],w['Y'][g],w['Z'][g],w['flaeche'][g],n);return form.masse(S,lo-DH/2,hi+DH/2)
-def recherche(s,W):return json.load(open(os.path.join(WURZEL,'recherche','massiv_%02d'%s.K['nr'],W['recherche']+'.json'),encoding='utf8'))
+def recherche(s,W):
+    """Recherche eines Felsens. Nennen mehrere Felsen dieselbe Datei, bekommt jeder nur seine Routen (linien, wand). Verweise gehen mit ihrem Ziel, Orte und Routen ohne Wand gehören zum ersten"""
+    D=json.load(open(os.path.join(WURZEL,'recherche','massiv_%02d'%s.K['nr'],W['recherche']+'.json'),encoding='utf8'));G=[q for q in s.K['felsen'] if q['recherche']==W['recherche']]
+    if len(G)<2:return D
+    N={k:i for i,q in enumerate(G) for k in [q['kurz']]+[x.get('kurz') for x in q.get('teile',[])]};ich=next(i for i,q in enumerate(G) if q['kurz']==W['kurz']);L=s.K['linien']
+    def zu(i,n=0):
+        l=L.get(i)
+        if isinstance(l,str) and l.startswith('folgt:') and n<5:return zu(l[6:],n+1)
+        return N.get(str(l.get('wand')).split(':')[0],0) if isinstance(l,dict) else 0
+    return dict(D,routen=[r for r in D['routen'] if zu(r['id'])==ich],orte=D['orte'] if ich==0 else [])
 def saeule_bei(s,w,xy):
     q=np.array(xy,float)+np.array(w['W']['nullpunkt'],float);u=int(np.argmin(np.hypot(*(w['B']-q).T)));return u
 def felder_teilen(s,w):
@@ -400,13 +409,13 @@ def felder_teilen(s,w):
         ek=np.array(ecken,float);ek[-1]=L+1;N=len(ek)-1;wob=np.stack([(bau_rausch(zz*DH/6.,np.full(nv,round(ek[k]*2)*.7),7+w['wi'])-.5)*1.2 for k in range(N+1)],1);wob[:,0]=wob[:,-1]=0      # keine schnurgeraden Grenzen
         lab=np.full(g.shape,-1,np.int32);sn=np.stack([np.clip(np.searchsorted(ek+wob[v],q,side='right')-1,0,N-1) for v in range(nv)]);num=0;S=[]
         for k in range(N):
-            uu=np.flatnonzero((sn==k).any(0));sl=slice(uu[0],uu[-1]+1) if len(uu) else slice(0,1);m=(sn[:,sl]==k)&g[:,sl];ho=hoch[sl];hm=float(np.median(ho[m.any(0)])) if m.any() else 0;nr=reihen[k] or (int(np.clip(round(hm/W['hoehe_m']),1,40)) if W.get('hoehe_m') else int(np.clip(hm//PMIN,1,5)));rl=rel[:,sl];gr_=[0.]
+            uu=np.flatnonzero((sn==k).any(0));sl=slice(uu[0],uu[-1]+1) if len(uu) else slice(0,1);m=(sn[:,sl]==k)&g[:,sl];ho=hoch[sl];hm=float(np.median(ho[m.any(0)])) if m.any() else 0;nr=len(W['reihen_z'])+1 if W.get('reihen_z') else reihen[k] or (int(np.clip(round(hm/W['hoehe_m']),1,40)) if W.get('hoehe_m') else int(np.clip(hm//PMIN,1,5)));rl=rel[:,sl];gr_=[0.]
             if nr>1:
                 fl=np.array([np.nanmean(a_) if np.isfinite(a_).any() else 90 for a_ in (np.where(m&(np.abs(rl-t_)<.04),st_[:,sl],np.nan) for t_ in np.linspace(0,1,21))])
                 for j in range(1,nr):      # Reihen trennen sich an einem Absatz, wenn einer in der Nähe ist
                     t_=j/nr;sp=max(0.,min(1/nr-PMIN/hm,.5/nr));kand=np.linspace(max(t_-sp/2,0),t_+sp/2,7);gr_.append(float(kand[int(np.argmin(np.interp(kand,np.linspace(0,1,21),fl)+np.abs(kand-t_)*20))]))
             we=(bau_rausch(np.arange(nu)[sl]*DS/5.,np.full(ho.shape,k*1.7),11)-.5)*1.2/np.maximum(ho,1);r_=np.zeros(m.shape,int)
-            for j in range(1,nr):r_+=(rl+we[None]>=gr_[j]-.25/max(hm,1))
+            for j in range(1,nr):r_+=(w['h0']+zz[:,None]*DH+1.5*we[None]>=W['reihen_z'][j-1]) if W.get('reihen_z') else (rl+we[None]>=gr_[j]-.25/max(hm,1))      # reihen_z: Grenzen in festen Höhen statt nach Anteil der Wandhöhe (schlanker Turm am Hang)
             la=lab[:,sl]
             for j in range(nr):la[m&(r_==j)]=num+j
             S.append(dict(name=name[k],von=num,zahl=nr,hoehe=hm,breite=float(min(ek[k+1],L)-ek[k]),mitte=float((ek[k]+min(ek[k+1],L))/2)));num+=nr
@@ -558,6 +567,7 @@ def routen(s):
     F['routen'][:]=0
     for r in D['routen']:
         L=K['linien'][r['id']];kopf=dict(id=r['id'],ziel=D['ziel'],name=r['name'],jahr=r.get('jahr'),erstbegeher=(', '.join(r['erstbegeher']) if isinstance(r.get('erstbegeher'),list) else r.get('erstbegeher')),art=r.get('art','ROUTE'),wichtig=r.get('wichtig'),grad_original=r.get('grad_original'),grad_uiaa=r.get('grad_uiaa'),wert_fels=r['wert_fels'],wert_eis=0,stufe=r.get('stufe'));rest={k:r[k] for k in ('vor_1963','jahr_genau','mixed','rang_bis_1962','frei_bis_1962','linie_art') if k in r}
+        if L=='ohne':s.routen_out.append(dict(kopf,wand=None,laenge_m=0,hoehenmeter=0,felder=[],wegpunkte=[],abschnitte=[],linie=[],linie_wand=[],quellen=r['quellen'],offen=r['offen'],ohne_linie=True,**rest));continue      # ohne Angaben zum Verlauf in der Recherche: nur der Name (FORMAT.md, ohne_linie)
         if isinstance(L,str) and L.startswith('folgt:'):s.routen_out.append(dict(kopf,wand=None,laenge_m=0,hoehenmeter=0,felder=[],wegpunkte=[],abschnitte=[],linie=[],linie_wand=[],quellen=r['quellen'],offen=r['offen'],folgt=L[6:],**rest));continue
         if isinstance(L,dict):
             _,k2,ai,pts=ein[r['id']];w,li,lw,ab,ii=SP.ausgabe(s,r,k2,ai,pts)
