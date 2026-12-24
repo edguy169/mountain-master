@@ -1,0 +1,2140 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ATHABASCA",
+ "name": "Mount Athabasca",
+ "hoehe": 3491,
+ "lat": 52.18115,
+ "lon": -117.19991,
+ "offen": "Noch zu lesen: eigene Seiten zu Nordgletscher und Nordgrat, die Routenliste bei theCrag (dort steht eine Mixedroute an einem Pfeiler am Nordwestgrat) und ein in Wikipedia erwähnter Kletterweg auf der Südseite des Silverhorn.",
+ "gestein": [
+  {
+   "was": "Nordseite",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://www.mountainproject.com/route/113317105/bypass"
+  }
+ ],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "AA-Sattel",
+   "lat": 52.17667,
+   "lon": -117.21333,
+   "z": 3050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+  },
+  {
+   "art": "markant",
+   "name": "Silverhorn",
+   "lat": 52.18155,
+   "lon": -117.2067,
+   "z": 3450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.summitpost.org/silverhorn/163942"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Athabasca",
+   "lat": 52.18115,
+   "lon": -117.19991,
+   "z": 3491,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Athabasca"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_ATHABASCA_NORTH_GLACIER_NORMAL_ROUTE",
+   "name": "Nordgletscher (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Snocoach-Straße",
+     "lat": 52.19487,
+     "lon": -117.23411,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne",
+     "lat": 52.18915,
+     "lon": -117.22983,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 52.1834,
+     "lon": -117.22285,
+     "z": 2844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den Seracs",
+     "lat": 52.18062,
+     "lon": -117.21742,
+     "z": 2976,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe des Nordgletschers",
+     "lat": 52.1815,
+     "lon": -117.21431,
+     "z": 3158,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "lat": 52.18105,
+     "lon": -117.20972,
+     "z": 3336,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Silverhorn",
+     "lat": 52.1814,
+     "lon": -117.20676,
+     "z": 3436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vor dem höchsten Punkt",
+     "lat": 52.18063,
+     "lon": -117.20214,
+     "z": 3466,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Athabasca",
+     "lat": 52.18115,
+     "lon": -117.19991,
+     "z": 3491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Moräne",
+     "von_z": 2299,
+     "bis_z": 2545,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Zum Gletscher",
+     "von_z": 2545,
+     "bis_z": 2844,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 2844,
+     "bis_z": 2976,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Steile Stufe unter Seracs",
+     "von_z": 2976,
+     "bis_z": 3158,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Zum oberen Gletscher",
+     "von_z": 3158,
+     "bis_z": 3336,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Hang rechts am Silverhorn",
+     "von_z": 3336,
+     "bis_z": 3436,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Hinter dem Silverhorn herum",
+     "von_z": 3436,
+     "bis_z": 3466,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    },
+    {
+     "name": "Letzter Anstieg",
+     "von_z": 3466,
+     "bis_z": 3491,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Mount Athabasca Columbia Icefield summitpost routes North Glacier AA Col Silverhorn North Ridge Hourglass east ridge",
+    "Seite geöffnet https://www.mountainproject.com/route/117371937/aa-col (Gipfel über den North Glacier)",
+    "Seite geöffnet https://summitpost.org/north-face/430710 (Zustieg und Abstieg über den North Glacier)"
+   ],
+   "quellen": [
+    "https://summitpost.org/north-face/430710",
+    "https://www.mountainproject.com/route/117371937/aa-col",
+    "https://en.wikipedia.org/wiki/Mount_Athabasca"
+   ],
+   "offen": "Linie folgt dem kartierten Weg, dort geht es kurz ein Stück runter. Das alte Jahr 1898 gehört laut SummitPost zum Nordgrat. Eine eigene Seite zum Nordgletscher ist noch nicht gelesen.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_ATHABASCA_SILVERHORN",
+   "name": "Silverhorn (Nordpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "erstbegeher": "E.R. Gibson, G.G. Macphee, N.E. Odell, F.S. Smythe",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "II, Eis 35 bis 55 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Snocoach-Straße",
+     "lat": 52.19487,
+     "lon": -117.23411,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne",
+     "lat": 52.18915,
+     "lon": -117.22983,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 52.1834,
+     "lon": -117.22285,
+     "z": 2844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Silverhorn-Pfeilers",
+     "lat": 52.1833,
+     "lon": -117.207,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers",
+     "lat": 52.1824,
+     "lon": -117.2069,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Silverhorn",
+     "lat": 52.18155,
+     "lon": -117.2067,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat hinter dem Silverhorn",
+     "lat": 52.1809,
+     "lon": -117.2043,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Athabasca",
+     "lat": 52.18115,
+     "lon": -117.19991,
+     "z": 3491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Moräne",
+     "von_z": 2299,
+     "bis_z": 2545,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/silverhorn/163942"
+    },
+    {
+     "name": "Zum Gletscher",
+     "von_z": 2545,
+     "bis_z": 2844,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/silverhorn/163942"
+    },
+    {
+     "name": "Über den Gletscher an den Pfeiler",
+     "von_z": 2844,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/silverhorn/163942"
+    },
+    {
+     "name": "Schneide des Pfeilers",
+     "von_z": 3200,
+     "bis_z": 3320,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/silverhorn/163942"
+    },
+    {
+     "name": "Oben steiler, oft Blankeis",
+     "von_z": 3320,
+     "bis_z": 3450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/silverhorn/163942"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3450,
+     "bis_z": 3420,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/silverhorn/163942"
+    },
+    {
+     "name": "Letzter Anstieg",
+     "von_z": 3420,
+     "bis_z": 3491,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/silverhorn/163942"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/silverhorn/163942 (Silverhorn)",
+    "Mount Athabasca Columbia Icefield summitpost routes North Glacier AA Col Silverhorn North Ridge Hourglass east ridge",
+    "Mount Athabasca Silverhorn first ascent year North Face first ascent 1971 history"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/silverhorn/163942",
+    "https://en.wikipedia.org/wiki/Mount_Athabasca"
+   ],
+   "offen": "1947 im August. Das alte Jahr 1930 ist falsch. Vom Silverhorn geht es ein Stück runter. Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_ATHABASCA_NORTH_FACE_REGULAR_ROUTE",
+   "name": "Nordwand (Regular Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "erstbegeher": "Phil Boche, John McHugh, Don Lashier",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "III 5.8 (auch AI3 M4/5)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Snocoach-Straße",
+     "lat": 52.19487,
+     "lon": -117.23411,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne",
+     "lat": 52.18915,
+     "lon": -117.22983,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 52.1834,
+     "lon": -117.22285,
+     "z": 2844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter der Nordwand",
+     "lat": 52.1835,
+     "lon": -117.203,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund der Nordwand",
+     "lat": 52.1826,
+     "lon": -117.203,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand unter dem Felsband",
+     "lat": 52.1821,
+     "lon": -117.2027,
+     "z": 3270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne im Felsband",
+     "lat": 52.18165,
+     "lon": -117.2023,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsrinne",
+     "lat": 52.1813,
+     "lon": -117.2013,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Athabasca",
+     "lat": 52.18115,
+     "lon": -117.19991,
+     "z": 3491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Moräne",
+     "von_z": 2299,
+     "bis_z": 2545,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Zum Gletscher",
+     "von_z": 2545,
+     "bis_z": 2844,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Ins Kar, weit weg von den Seracs",
+     "von_z": 2844,
+     "bis_z": 3120,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Bergschrund",
+     "von_z": 3120,
+     "bis_z": 3170,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Etwa fünf Seillängen Eis",
+     "von_z": 3170,
+     "bis_z": 3270,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Enge Rinne durch das Felsband",
+     "von_z": 3270,
+     "bis_z": 3350,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Zwei Längen Rinne",
+     "von_z": 3350,
+     "bis_z": 3440,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Gipfelschnee",
+     "von_z": 3440,
+     "bis_z": 3491,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/north-face/430710 (North Face)",
+    "Seite geöffnet https://www.summitpost.org/mount-athabasca/150332 (North Face)",
+    "Mount Athabasca Silverhorn first ascent year North Face first ascent 1971 history"
+   ],
+   "quellen": [
+    "https://summitpost.org/north-face/430710",
+    "https://lamountaineers.org/NAC/browserf/climbs/athabasc/beta.htm",
+    "https://en.wikipedia.org/wiki/Mount_Athabasca"
+   ],
+   "offen": "Juli 1967 nach SummitPost, dort 2025 von einem der Erstbegeher bestätigt. lamountaineers.org nennt D. Rau und D. Soper, August 1971. Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_NORDGRAT",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1898,
+   "erstbegeher": "J. Norman Collie, Herman Woolley",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "III 5.5",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": 52.19194,
+     "lon": -117.20042,
+     "z": 2789,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "lat": 52.18861,
+     "lon": -117.19958,
+     "z": 2944,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Nordgrat",
+     "lat": 52.18528,
+     "lon": -117.19792,
+     "z": 3176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": 52.18194,
+     "lon": -117.19875,
+     "z": 3398,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Athabasca",
+     "lat": 52.18115,
+     "lon": -117.19991,
+     "z": 3491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt auf den Grat",
+     "von_z": 2789,
+     "bis_z": 2944,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-athabasca/150332"
+    },
+    {
+     "name": "Gratstufen",
+     "von_z": 2944,
+     "bis_z": 3176,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Athabasca"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3176,
+     "bis_z": 3398,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Athabasca"
+    },
+    {
+     "name": "Gipfelschnee",
+     "von_z": 3398,
+     "bis_z": 3491,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Athabasca"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-athabasca/150332 (Geschichte, North Ridge)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-athabasca/150332",
+    "https://en.wikipedia.org/wiki/Mount_Athabasca"
+   ],
+   "offen": "SummitPost nennt den Nordgrat als Weg der ersten Besteigung 1898. Eine Beschreibung der Route ist noch nicht gelesen. Zustieg nicht eingezeichnet, Linie und Gelände geschätzt.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_AA_COL",
+   "name": "Über den AA-Sattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "II",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Snocoach-Straße",
+     "lat": 52.19487,
+     "lon": -117.23411,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne",
+     "lat": 52.18915,
+     "lon": -117.22983,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem AA-Sattel",
+     "lat": 52.1815,
+     "lon": -117.217,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "AA-Sattel",
+     "lat": 52.17667,
+     "lon": -117.21333,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang über dem AA-Sattel",
+     "lat": 52.1793,
+     "lon": -117.2135,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe des Nordgletschers",
+     "lat": 52.1815,
+     "lon": -117.21431,
+     "z": 3158,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "lat": 52.18105,
+     "lon": -117.20972,
+     "z": 3336,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Silverhorn",
+     "lat": 52.1814,
+     "lon": -117.20676,
+     "z": 3436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vor dem höchsten Punkt",
+     "lat": 52.18063,
+     "lon": -117.20214,
+     "z": 3466,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Athabasca",
+     "lat": 52.18115,
+     "lon": -117.19991,
+     "z": 3491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen mit Steinmännern",
+     "von_z": 2299,
+     "bis_z": 2545,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    },
+    {
+     "name": "Links am Eisbruch vorbei",
+     "von_z": 2545,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    },
+    {
+     "name": "Gletscher nach Süden und Steilhang",
+     "von_z": 3000,
+     "bis_z": 3050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    },
+    {
+     "name": "Vom Sattel aufwärts",
+     "von_z": 3050,
+     "bis_z": 3120,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    },
+    {
+     "name": "Zum Weg über den Nordgletscher",
+     "von_z": 3120,
+     "bis_z": 3158,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "von_z": 3158,
+     "bis_z": 3336,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    },
+    {
+     "name": "Hang rechts am Silverhorn",
+     "von_z": 3336,
+     "bis_z": 3436,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    },
+    {
+     "name": "Hinter dem Silverhorn herum",
+     "von_z": 3436,
+     "bis_z": 3466,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    },
+    {
+     "name": "Letzter Anstieg",
+     "von_z": 3466,
+     "bis_z": 3491,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/117371937/aa-col (AA Col)",
+    "Mount Athabasca Columbia Icefield summitpost routes North Glacier AA Col Silverhorn North Ridge Hourglass east ridge"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/117371937/aa-col",
+    "https://en.wikipedia.org/wiki/Mount_Athabasca"
+   ],
+   "offen": "Erstbegeher unbekannt. Kurz vor dem höchsten Punkt geht es ein Stück runter. Linie nach der Beschreibung geschätzt.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_BYPASS",
+   "name": "Bypass",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "III, 5.5, WI3",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Snocoach-Straße",
+     "lat": 52.19487,
+     "lon": -117.23411,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne",
+     "lat": 52.18915,
+     "lon": -117.22983,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 52.1834,
+     "lon": -117.22285,
+     "z": 2844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der linken Wandseite",
+     "lat": 52.1835,
+     "lon": -117.2008,
+     "z": 3118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerinne links in der Wand",
+     "lat": 52.1827,
+     "lon": -117.1999,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordgrat",
+     "lat": 52.1823,
+     "lon": -117.1986,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung in die Wand",
+     "lat": 52.1817,
+     "lon": -117.1996,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinne zurück zum Grat",
+     "lat": 52.18135,
+     "lon": -117.1993,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Athabasca",
+     "lat": 52.18115,
+     "lon": -117.19991,
+     "z": 3491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Moräne",
+     "von_z": 2299,
+     "bis_z": 2545,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113317105/bypass"
+    },
+    {
+     "name": "Zum Gletscher",
+     "von_z": 2545,
+     "bis_z": 2844,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113317105/bypass"
+    },
+    {
+     "name": "Unter dem Silverhorn durch",
+     "von_z": 2844,
+     "bis_z": 3118,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113317105/bypass"
+    },
+    {
+     "name": "Schneerinne",
+     "von_z": 3118,
+     "bis_z": 3240,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113317105/bypass"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 3240,
+     "bis_z": 3360,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113317105/bypass"
+    },
+    {
+     "name": "Querung nach rechts über Fels",
+     "von_z": 3360,
+     "bis_z": 3400,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113317105/bypass"
+    },
+    {
+     "name": "Eisrinne",
+     "von_z": 3400,
+     "bis_z": 3450,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113317105/bypass"
+    },
+    {
+     "name": "Fels und Grat",
+     "von_z": 3450,
+     "bis_z": 3491,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113317105/bypass"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/113317105/bypass (Bypass)"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/113317105/bypass"
+   ],
+   "offen": "Erstbegeher und Jahr unbekannt. Welche Rinne unten genommen wird, ist frei. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_HOURGLASS",
+   "name": "Nordwand, The Hourglass",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "III, AI3-4",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Snocoach-Straße",
+     "lat": 52.19487,
+     "lon": -117.23411,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne",
+     "lat": 52.18915,
+     "lon": -117.22983,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 52.1834,
+     "lon": -117.22285,
+     "z": 2844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Wandfuß",
+     "lat": 52.1834,
+     "lon": -117.2046,
+     "z": 3140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enge der Sanduhr",
+     "lat": 52.1824,
+     "lon": -117.2046,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Sanduhr",
+     "lat": 52.1815,
+     "lon": -117.2045,
+     "z": 3390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Athabasca",
+     "lat": 52.18115,
+     "lon": -117.19991,
+     "z": 3491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Moräne",
+     "von_z": 2299,
+     "bis_z": 2545,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119256084/the-hourglass"
+    },
+    {
+     "name": "Zum Gletscher",
+     "von_z": 2545,
+     "bis_z": 2844,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119256084/the-hourglass"
+    },
+    {
+     "name": "Ins Kar",
+     "von_z": 2844,
+     "bis_z": 3140,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119256084/the-hourglass"
+    },
+    {
+     "name": "Unteres Eis",
+     "von_z": 3140,
+     "bis_z": 3250,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119256084/the-hourglass"
+    },
+    {
+     "name": "Schmale Eisrinne, eine Seillänge sehr steil",
+     "von_z": 3250,
+     "bis_z": 3390,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119256084/the-hourglass"
+    },
+    {
+     "name": "Flacher zum höchsten Punkt",
+     "von_z": 3390,
+     "bis_z": 3491,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119256084/the-hourglass"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/119256084/the-hourglass (The Hourglass)"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/119256084/the-hourglass",
+    "https://en.wikipedia.org/wiki/Mount_Athabasca"
+   ],
+   "offen": "Erstbegeher und Jahr unbekannt. Linie geschätzt, rechte Seite der Nordwand."
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_NORDWAND_VARIANTE",
+   "name": "Nordwand, linker Ausstieg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "III, WI4 M4",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Snocoach-Straße",
+     "lat": 52.19487,
+     "lon": -117.23411,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne",
+     "lat": 52.18915,
+     "lon": -117.22983,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 52.1834,
+     "lon": -117.22285,
+     "z": 2844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter der Nordwand",
+     "lat": 52.1835,
+     "lon": -117.203,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund der Nordwand",
+     "lat": 52.1826,
+     "lon": -117.203,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig nach links in der Nordwand",
+     "lat": 52.182,
+     "lon": -117.2018,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisstufe der Variante",
+     "lat": 52.1816,
+     "lon": -117.2011,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über der Variante",
+     "lat": 52.18125,
+     "lon": -117.2006,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Athabasca",
+     "lat": 52.18115,
+     "lon": -117.19991,
+     "z": 3491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Moräne",
+     "von_z": 2299,
+     "bis_z": 2545,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111661981/north-face-var"
+    },
+    {
+     "name": "Zum Gletscher",
+     "von_z": 2545,
+     "bis_z": 2844,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111661981/north-face-var"
+    },
+    {
+     "name": "Ins Kar",
+     "von_z": 2844,
+     "bis_z": 3120,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111661981/north-face-var"
+    },
+    {
+     "name": "Bergschrund",
+     "von_z": 3120,
+     "bis_z": 3170,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111661981/north-face-var"
+    },
+    {
+     "name": "Steiles Eis durch Felsstufen",
+     "von_z": 3170,
+     "bis_z": 3290,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111661981/north-face-var"
+    },
+    {
+     "name": "Dünne Eis- und Mischlänge",
+     "von_z": 3290,
+     "bis_z": 3380,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111661981/north-face-var"
+    },
+    {
+     "name": "Eine Länge zum Grat",
+     "von_z": 3380,
+     "bis_z": 3450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111661981/north-face-var"
+    },
+    {
+     "name": "Grat",
+     "von_z": 3450,
+     "bis_z": 3491,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111661981/north-face-var"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/111661981/north-face-var (North Face Var)"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/111661981/north-face-var"
+   ],
+   "offen": "Bildet sich nur manchmal. Erstbegeher unsicher. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Snocoach-Straße",
+     "lat": 52.19487,
+     "lon": -117.23411,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne",
+     "lat": 52.18915,
+     "lon": -117.22983,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 52.1834,
+     "lon": -117.22285,
+     "z": 2844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den Seracs",
+     "lat": 52.18062,
+     "lon": -117.21742,
+     "z": 2976,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe des Nordgletschers",
+     "lat": 52.1815,
+     "lon": -117.21431,
+     "z": 3158,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "lat": 52.18105,
+     "lon": -117.20972,
+     "z": 3336,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Silverhorn",
+     "lat": 52.1814,
+     "lon": -117.20676,
+     "z": 3436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vor dem höchsten Punkt",
+     "lat": 52.18063,
+     "lon": -117.20214,
+     "z": 3466,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Athabasca",
+     "lat": 52.18115,
+     "lon": -117.19991,
+     "z": 3491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Moräne",
+     "von_z": 2299,
+     "bis_z": 2545,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Zum Gletscher",
+     "von_z": 2545,
+     "bis_z": 2844,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 2844,
+     "bis_z": 2976,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Steile Stufe unter Seracs",
+     "von_z": 2976,
+     "bis_z": 3158,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Zum oberen Gletscher",
+     "von_z": 3158,
+     "bis_z": 3336,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Hang rechts am Silverhorn",
+     "von_z": 3336,
+     "bis_z": 3436,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Hinter dem Silverhorn herum",
+     "von_z": 3436,
+     "bis_z": 3466,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    },
+    {
+     "name": "Letzter Anstieg",
+     "von_z": 3466,
+     "bis_z": 3491,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/north-face/430710",
+    "https://www.mountainproject.com/route/117371937/aa-col",
+    "https://en.wikipedia.org/wiki/Mount_Athabasca"
+   ],
+   "offen": "Wie der Weg über den Nordgletscher. Dort geht es kurz ein Stück runter.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_ATHABASCA_NORTH_GLACIER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_ABSTIEG",
+   "name": "Abstieg",
+   "art": "ABSTIEG",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Snocoach-Straße",
+     "lat": 52.19487,
+     "lon": -117.23411,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne",
+     "lat": 52.18915,
+     "lon": -117.22983,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 52.1834,
+     "lon": -117.22285,
+     "z": 2844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den Seracs",
+     "lat": 52.18062,
+     "lon": -117.21742,
+     "z": 2976,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe des Nordgletschers",
+     "lat": 52.1815,
+     "lon": -117.21431,
+     "z": 3158,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "lat": 52.18105,
+     "lon": -117.20972,
+     "z": 3336,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Silverhorn",
+     "lat": 52.1814,
+     "lon": -117.20676,
+     "z": 3436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vor dem höchsten Punkt",
+     "lat": 52.18063,
+     "lon": -117.20214,
+     "z": 3466,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Athabasca",
+     "lat": 52.18115,
+     "lon": -117.19991,
+     "z": 3491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Moräne",
+     "von_z": 2299,
+     "bis_z": 2545,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Zum Gletscher",
+     "von_z": 2545,
+     "bis_z": 2844,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 2844,
+     "bis_z": 2976,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Steile Stufe unter Seracs",
+     "von_z": 2976,
+     "bis_z": 3158,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Zum oberen Gletscher",
+     "von_z": 3158,
+     "bis_z": 3336,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Hang rechts am Silverhorn",
+     "von_z": 3336,
+     "bis_z": 3436,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face/430710"
+    },
+    {
+     "name": "Hinter dem Silverhorn herum",
+     "von_z": 3436,
+     "bis_z": 3466,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    },
+    {
+     "name": "Letzter Anstieg",
+     "von_z": 3466,
+     "bis_z": 3491,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/north-face/430710",
+    "https://www.mountainproject.com/route/117371937/aa-col",
+    "https://en.wikipedia.org/wiki/Mount_Athabasca"
+   ],
+   "offen": "Wie der Weg über den Nordgletscher. Dort geht es kurz ein Stück runter.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_ATHABASCA_NORTH_GLACIER_NORMAL_ROUTE"
+  }
+ ]
+}
