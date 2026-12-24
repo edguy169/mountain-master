@@ -1,0 +1,1236 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_JAPAN_TANIGAWA_DAKE",
+ "name": "Tanigawa-dake",
+ "hoehe": 1977,
+ "lat": 36.83722,
+ "lon": 138.92972,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oki no mimi",
+   "lat": 36.83722,
+   "lon": 138.92972,
+   "z": 1977,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+  },
+  {
+   "art": "gipfel",
+   "name": "Toma no mimi",
+   "lat": 36.835,
+   "lon": 138.9293,
+   "z": 1963,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+  },
+  {
+   "art": "huette",
+   "name": "Katanokoya",
+   "lat": 36.8333,
+   "lon": 138.9288,
+   "z": 1888,
+   "genau": "geschätzt",
+   "baujahr": 1941,
+   "lager": 3,
+   "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_TANIGAWA_DAKE_NISHIGURO",
+   "name": "Nishiguro Grat (西黒尾根)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Nishiguro Einstieg Nishiguro",
+     "lat": 36.8381,
+     "lon": 138.958,
+     "z": 957,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nishiguro Ruecken Nishiguro",
+     "lat": 36.83652,
+     "lon": 138.954,
+     "z": 1137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nishiguro Kettenstellen Nishiguro",
+     "lat": 36.83256,
+     "lon": 138.946,
+     "z": 1383,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nishiguro Sattel Rakuda",
+     "lat": 36.83145,
+     "lon": 138.942,
+     "z": 1502,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nishiguro Ueber den Ketten",
+     "lat": 36.83208,
+     "lon": 138.938,
+     "z": 1635,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nishiguro Felsblock Zange",
+     "lat": 36.83208,
+     "lon": 138.934,
+     "z": 1791,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nishiguro Gratvereinigung Nishiguro",
+     "lat": 36.83319,
+     "lon": 138.931,
+     "z": 1906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nishiguro Toma no mimi Nishiguro",
+     "lat": 36.835,
+     "lon": 138.9293,
+     "z": 1963,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.83722,
+     "lon": 138.92972,
+     "z": 1977,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Wald",
+     "von_z": 957,
+     "bis_z": 1137,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Rücken mit Felsblöcken",
+     "von_z": 1137,
+     "bis_z": 1383,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Kettenstellen und Kamelrücken",
+     "von_z": 1383,
+     "bis_z": 1502,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Zweite Kettengruppe",
+     "von_z": 1502,
+     "bis_z": 1635,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Grat zum Zange Felsen",
+     "von_z": 1635,
+     "bis_z": 1791,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Zum Hauptkamm",
+     "von_z": 1791,
+     "bis_z": 1906,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Zum ersten Gipfel",
+     "von_z": 1906,
+     "bis_z": 1963,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 1963,
+     "bis_z": 1977,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamahack.com/5814",
+    "https://ja.wikipedia.org/wiki/谷川岳"
+   ],
+   "offen": "Alter steiler Hauptweg, 1931 bis 1932 angelegt. Im Winter Lawinen und Wechten. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://yamahack.com/5814 (西黒尾根)",
+    "Seite geöffnet https://ja.wikipedia.org/wiki/谷川岳 (西黒尾根)",
+    "Websuche: 谷川岳 西黒尾根 巌剛新道 天神尾根 コース解説 歴史 開かれた"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_TANIGAWA_DAKE_GANKO",
+   "name": "Ganko Neuer Weg (巌剛新道)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ganko Einstieg Ganko",
+     "lat": 36.842,
+     "lon": 138.956,
+     "z": 830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ganko Machiga Hang unten",
+     "lat": 36.8385,
+     "lon": 138.95,
+     "z": 944,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ganko Machiga Hang oben",
+     "lat": 36.8345,
+     "lon": 138.945,
+     "z": 1252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ganko Sattel Rakuda Ganko",
+     "lat": 36.83145,
+     "lon": 138.942,
+     "z": 1502,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ganko Felsblock Zange Ganko",
+     "lat": 36.83208,
+     "lon": 138.934,
+     "z": 1791,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ganko Gratvereinigung Ganko",
+     "lat": 36.83319,
+     "lon": 138.931,
+     "z": 1906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.83722,
+     "lon": 138.92972,
+     "z": 1977,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Am Bach entlang",
+     "von_z": 830,
+     "bis_z": 944,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Steiler Hang mit Ketten und Leiter",
+     "von_z": 944,
+     "bis_z": 1252,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Hinauf zum Sattel",
+     "von_z": 1252,
+     "bis_z": 1502,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Kettenstellen am Grat",
+     "von_z": 1502,
+     "bis_z": 1791,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Zum Hauptkamm",
+     "von_z": 1791,
+     "bis_z": 1906,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1906,
+     "bis_z": 1977,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5814"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamahack.com/5814",
+    "https://ja.wikipedia.org/wiki/谷川岳"
+   ],
+   "offen": "1954 angelegt. Führt über der Machiga Schlucht auf den Nishiguro Grat. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://yamahack.com/5814 (巌剛新道)",
+    "Seite geöffnet https://ja.wikipedia.org/wiki/谷川岳 (巌剛新道 1954)",
+    "Websuche: 谷川岳 西黒尾根 巌剛新道 天神尾根 コース解説 歴史 開かれた"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_TANIGAWA_DAKE_TENJIN_RIDGE_NORMAL_ROUTE",
+   "name": "Tenjin Grat (天神尾根)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1920,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tenjin Tenjindaira",
+     "lat": 36.8197,
+     "lon": 138.9427,
+     "z": 1366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tenjin Huette Kumaana",
+     "lat": 36.826,
+     "lon": 138.934,
+     "z": 1594,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tenjin Ruecken Tenjin",
+     "lat": 36.829,
+     "lon": 138.9316,
+     "z": 1716,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tenjin Oberer Tenjin",
+     "lat": 36.832,
+     "lon": 138.9304,
+     "z": 1865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tenjin Gratvereinigung Tenjin",
+     "lat": 36.83319,
+     "lon": 138.931,
+     "z": 1906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tenjin Toma no mimi Tenjin",
+     "lat": 36.835,
+     "lon": 138.9293,
+     "z": 1963,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.83722,
+     "lon": 138.92972,
+     "z": 1977,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Kamm",
+     "von_z": 1366,
+     "bis_z": 1594,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Kammweg mit Felsen",
+     "von_z": 1594,
+     "bis_z": 1716,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Steiler Rücken mit Ketten",
+     "von_z": 1716,
+     "bis_z": 1865,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Zum Hauptkamm",
+     "von_z": 1865,
+     "bis_z": 1906,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Zum ersten Gipfel",
+     "von_z": 1906,
+     "bis_z": 1963,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 1963,
+     "bis_z": 1977,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/谷川岳",
+    "https://yamahack.com/5803",
+    "https://yamahack.com/5814"
+   ],
+   "offen": "Weg 1920 angelegt. Die Seilbahn zum Startpunkt gab es damals nicht, ihr Alter ist hier nicht belegt. Die alten Daten nannten 1955 ohne Beleg. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/谷川岳 (天神尾根 1920)",
+    "Treffer der Websuche https://yamahack.com/5803 (天神尾根 往復)",
+    "Websuche: 谷川岳 西黒尾根 巌剛新道 天神尾根 コース解説 歴史 開かれた"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_TANIGAWA_DAKE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Tenjin Grat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Leicht Tenjindaira",
+     "lat": 36.8197,
+     "lon": 138.9427,
+     "z": 1366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Huette Kumaana",
+     "lat": 36.826,
+     "lon": 138.934,
+     "z": 1594,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Ruecken Tenjin",
+     "lat": 36.829,
+     "lon": 138.9316,
+     "z": 1716,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Oberer Tenjin",
+     "lat": 36.832,
+     "lon": 138.9304,
+     "z": 1865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Gratvereinigung Tenjin",
+     "lat": 36.83319,
+     "lon": 138.931,
+     "z": 1906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Toma no mimi Tenjin",
+     "lat": 36.835,
+     "lon": 138.9293,
+     "z": 1963,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.83722,
+     "lon": 138.92972,
+     "z": 1977,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Kamm",
+     "von_z": 1366,
+     "bis_z": 1594,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    },
+    {
+     "name": "Kammweg mit Felsen",
+     "von_z": 1594,
+     "bis_z": 1716,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    },
+    {
+     "name": "Steiler Rücken mit Ketten",
+     "von_z": 1716,
+     "bis_z": 1865,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    },
+    {
+     "name": "Zum Hauptkamm",
+     "von_z": 1865,
+     "bis_z": 1906,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    },
+    {
+     "name": "Zum ersten Gipfel",
+     "von_z": 1906,
+     "bis_z": 1963,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 1963,
+     "bis_z": 1977,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamahack.com/5803",
+    "https://ja.wikipedia.org/wiki/谷川岳"
+   ],
+   "offen": "Gleiche Linie wie der Tenjin Grat.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/谷川岳 (天神尾根)",
+    "Treffer der Websuche https://yamahack.com/5803 (初級者向け)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_TANIGAWA_DAKE_TENJIN_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TANIGAWA_DAKE_ABSTIEG",
+   "name": "Abstieg über den Tenjin Grat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Tenjindaira",
+     "lat": 36.8197,
+     "lon": 138.9427,
+     "z": 1366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Huette Kumaana",
+     "lat": 36.826,
+     "lon": 138.934,
+     "z": 1594,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Ruecken Tenjin",
+     "lat": 36.829,
+     "lon": 138.9316,
+     "z": 1716,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Oberer Tenjin",
+     "lat": 36.832,
+     "lon": 138.9304,
+     "z": 1865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Gratvereinigung Tenjin",
+     "lat": 36.83319,
+     "lon": 138.931,
+     "z": 1906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Toma no mimi Tenjin",
+     "lat": 36.835,
+     "lon": 138.9293,
+     "z": 1963,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.83722,
+     "lon": 138.92972,
+     "z": 1977,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Kamm",
+     "von_z": 1366,
+     "bis_z": 1594,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    },
+    {
+     "name": "Kammweg mit Felsen",
+     "von_z": 1594,
+     "bis_z": 1716,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    },
+    {
+     "name": "Steiler Rücken mit Ketten",
+     "von_z": 1716,
+     "bis_z": 1865,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    },
+    {
+     "name": "Zum Hauptkamm",
+     "von_z": 1865,
+     "bis_z": 1906,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    },
+    {
+     "name": "Zum ersten Gipfel",
+     "von_z": 1906,
+     "bis_z": 1963,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 1963,
+     "bis_z": 1977,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/5803"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamahack.com/5803"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Treffer der Websuche https://yamahack.com/5803 (天神尾根 下り)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_TANIGAWA_DAKE_TENJIN_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_TANIGAWA_DAKE_ICHINOKURASAWA_NANRYO",
+   "name": "Südgrat in der Eboshi Wand (烏帽子沢奥壁南稜)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1933,
+   "erstbegeher": [
+    "小川登喜男"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "V (IV+ A0)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Nanryo Einstieg Nanryo",
+     "lat": 36.84805,
+     "lon": 138.9305,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nanryo Kamin Nanryo",
+     "lat": 36.84775,
+     "lon": 138.9301,
+     "z": 1594,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nanryo Grasband Nanryo",
+     "lat": 36.84745,
+     "lon": 138.9297,
+     "z": 1628,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nanryo Gratrippe Nanryo",
+     "lat": 36.8471,
+     "lon": 138.9292,
+     "z": 1687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nanryo Ausstieg Nanryo",
+     "lat": 36.84675,
+     "lon": 138.9285,
+     "z": 1763,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ansteigende Querung und Kamin",
+     "von_z": 1525,
+     "bis_z": 1594,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2009/02/route-name-south-ridge-nanryo-mountain.html"
+    },
+    {
+     "name": "Wandstufe und Grasband",
+     "von_z": 1594,
+     "bis_z": 1628,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2009/02/route-name-south-ridge-nanryo-mountain.html"
+    },
+    {
+     "name": "Ausgesetzter Gratrücken",
+     "von_z": 1628,
+     "bis_z": 1687,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2009/02/route-name-south-ridge-nanryo-mountain.html"
+    },
+    {
+     "name": "Riss und Schlusswand",
+     "von_z": 1687,
+     "bis_z": 1763,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2009/02/route-name-south-ridge-nanryo-mountain.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbjapan.blogspot.com/2009/02/route-name-south-ridge-nanryo-mountain.html",
+    "https://yamap.com/activities/32044060/article",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Erstmals am 28.10.1933 durch 小川登喜男. 6 bis 7 Seillängen, Schlüssel V oder IV mit Haken. Endet auf der Wandschulter, weiter geht es brüchig zum Kamm. Punkte geschätzt, die Geländedaten sind für die Wand zu grob.",
+   "gesucht": [
+    "Seite geöffnet https://climbjapan.blogspot.com/2009/02/route-name-south-ridge-nanryo-mountain.html (Nan-ryo 7 pitches)",
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (烏帽子奥壁南稜 1933)",
+    "Treffer der Websuche https://yamap.com/activities/32044060/article (烏帽子沢奥壁南稜)",
+    "Websuche: 一ノ倉沢 衝立岩中央稜 烏帽子奥壁南稜 ピッチ グレード テールリッジ 解説"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TANIGAWA_DAKE_ICHINOKURASAWA_CENTRAL_RIB",
+   "name": "Mittelrippe am Tsuitate (衝立岩中央稜)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1933,
+   "erstbegeher": [
+    "小川登喜男"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Chuoryo Einstieg Chuoryo",
+     "lat": 36.848,
+     "lon": 138.9322,
+     "z": 1341,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chuoryo Quergang Chuoryo",
+     "lat": 36.84775,
+     "lon": 138.932,
+     "z": 1364,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chuoryo Pfeiler Chuoryo",
+     "lat": 36.8472,
+     "lon": 138.9312,
+     "z": 1414,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chuoryo Kopf des Tsuitate",
+     "lat": 36.8469,
+     "lon": 138.9305,
+     "z": 1499,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Seillängen",
+     "von_z": 1341,
+     "bis_z": 1364,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Quergang",
+     "von_z": 1364,
+     "bis_z": 1414,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Rippe zum Kopf",
+     "von_z": 1414,
+     "bis_z": 1499,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm",
+    "https://www.yamareco.com/modules/yamareco/detail-8330719.html",
+    "https://yamap.com/activities/2422144"
+   ],
+   "offen": "1933 durch 小川登喜男. Zustieg über den Tail Grat. Von den Seillängen ist nur eine Querung in der zweiten belegt, der Rest ist geschätzt, auch Punkte und Höhen.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (衝立岩中央稜 1933)",
+    "Treffer der Websuche https://yamap.com/activities/2422144 (衝立岩中央稜)",
+    "Treffer der Websuche https://www.yamareco.com/modules/yamareco/detail-8330719.html (中央稜取り付き)",
+    "Websuche: 一ノ倉沢 衝立岩中央稜 烏帽子奥壁南稜 ピッチ グレード テールリッジ 解説"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Die Wandrouten im Ichinokurasawa stehen beim eigenen Ziel Ichinokurasawa. Gestein nicht belegt."
+}
