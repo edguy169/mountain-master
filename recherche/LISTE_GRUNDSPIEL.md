@@ -130,7 +130,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 - [x] Piz Badile (3308 m), 23, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_PIZ_BADILE.json`
 - [x] Piz Bernina (4048 m), 5, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_BERNINA.json`
-- [ ] Piz Palü (3899 m), 6, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_PALU.json`
+- [x] Piz Palü (3899 m), 6, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_PALU.json`
 - [ ] Piz Cengalo (3369 m), 5, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_PIZ_CENGALO.json`
 - [ ] Piz Scerscen (3971 m), 3, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_SCERSCEN.json`
 - [ ] Piz Roseg (3937 m), 3, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_ROSEG.json`

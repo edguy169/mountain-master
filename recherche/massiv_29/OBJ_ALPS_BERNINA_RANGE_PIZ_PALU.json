@@ -1,0 +1,1529 @@
+{
+ "ziel": "OBJ_ALPS_BERNINA_RANGE_PIZ_PALU",
+ "name": "Piz Palü",
+ "hoehe": 3899,
+ "lat": 46.37884,
+ "lon": 9.96015,
+ "gestein": [
+  {
+   "was": "Gneis und Fels an drei Nordpfeilern, dazwischen Hängegletscher",
+   "gestein": "Gneis",
+   "fest": "brüchig",
+   "quelle": "https://www.gulliver.it/?p=268744"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Berghaus Diavolezza",
+   "lat": 46.411,
+   "lon": 9.966,
+   "z": 2973,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Marco e Rosa",
+   "lat": 46.3756,
+   "lon": 9.9125,
+   "z": 3609,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PIZ_PALUE_SWISS_NORMAL_ROUTE_EAST_RIDGE",
+   "name": "Schweizer Normalweg über den Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1866,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Kenelm Edward Digby mit Peter Jenny und einem Träger",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, WS",
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Berghaus Diavolezza",
+     "lat": 46.411,
+     "lon": 9.966,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Persgletscher",
+     "lat": 46.395,
+     "lon": 9.97,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgratschulter",
+     "lat": 46.37889,
+     "lon": 9.97,
+     "z": 3714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel Piz Palü Orientale",
+     "lat": 46.37889,
+     "lon": 9.96472,
+     "z": 3882,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Palü",
+     "lat": 46.37884,
+     "lon": 9.96015,
+     "z": 3899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Berghaus über den Persgletscher",
+     "von_z": 2973,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+    },
+    {
+     "name": "Spaltenreicher Gletscher zur Ostgratschulter",
+     "von_z": 3300,
+     "bis_z": 3714,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+    },
+    {
+     "name": "Steile Schneide zum Ostgipfel",
+     "von_z": 3714,
+     "bis_z": 3882,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3882,
+     "bis_z": 3899,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC",
+    "https://summitpost.org/piz-pal/150820"
+   ],
+   "gesucht": [
+    "Piz Palü Kuffnerpfeiler Bumillerpfeiler Zippertpfeiler Erstbegehung Nordwand Routen",
+    "Piz Palü Nordwand Couloir zwischen Pfeilern Eiswand Route Erstbegehung; Spinaspfeiler Westgipfel 1899 Zippert",
+    "Piz Palù parete nord prima salita Corti Dell'Avo Soresini Zippert canalone via nuova",
+    "Piz Palü central couloir first ascent 1873 OR south face route; Piz Palü Kuffner SAC first ascent 1878"
+   ],
+   "offen": "1866 ist die erste Besteigung des Hauptgipfels. Der Ostgipfel wurde vermutlich schon 1835 erreicht. Bei Blankeis heikel."
+  },
+  {
+   "id": "MM_NEU_PIZ_PALU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1866,
+   "jahr_genau": "belegt",
+   "erstbegeher": "K. E. Digby und Gefährten",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Berghaus Diavolezza",
+     "lat": 46.411,
+     "lon": 9.966,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Persgletscher",
+     "lat": 46.395,
+     "lon": 9.97,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgratschulter",
+     "lat": 46.37889,
+     "lon": 9.97,
+     "z": 3714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel Piz Palü Orientale",
+     "lat": 46.37889,
+     "lon": 9.96472,
+     "z": 3882,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Palü",
+     "lat": 46.37884,
+     "lon": 9.96015,
+     "z": 3899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Berghaus über den Persgletscher",
+     "von_z": 2973,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+    },
+    {
+     "name": "Spaltenreicher Gletscher zur Ostgratschulter",
+     "von_z": 3300,
+     "bis_z": 3714,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+    },
+    {
+     "name": "Steile Schneide zum Ostgipfel",
+     "von_z": 3714,
+     "bis_z": 3882,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3882,
+     "bis_z": 3899,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC",
+    "https://summitpost.org/piz-pal/150820"
+   ],
+   "gesucht": [
+    "Piz Palü Kuffnerpfeiler Bumillerpfeiler Zippertpfeiler Erstbegehung Nordwand Routen",
+    "Piz Palü Nordwand Couloir zwischen Pfeilern Eiswand Route Erstbegehung; Spinaspfeiler Westgipfel 1899 Zippert",
+    "Piz Palù parete nord prima salita Corti Dell'Avo Soresini Zippert canalone via nuova",
+    "Piz Palü central couloir first ascent 1873 OR south face route; Piz Palü Kuffner SAC first ascent 1878"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_PIZ_PALUE_SWISS_NORMAL_ROUTE_EAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_PIZ_PALU_ABSTIEG",
+   "name": "Abstieg über den Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1866,
+   "jahr_genau": "belegt",
+   "erstbegeher": "K. E. Digby und Gefährten",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Berghaus Diavolezza",
+     "lat": 46.411,
+     "lon": 9.966,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Persgletscher",
+     "lat": 46.395,
+     "lon": 9.97,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgratschulter",
+     "lat": 46.37889,
+     "lon": 9.97,
+     "z": 3714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel Piz Palü Orientale",
+     "lat": 46.37889,
+     "lon": 9.96472,
+     "z": 3882,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Palü",
+     "lat": 46.37884,
+     "lon": 9.96015,
+     "z": 3899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Berghaus über den Persgletscher",
+     "von_z": 2973,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+    },
+    {
+     "name": "Spaltenreicher Gletscher zur Ostgratschulter",
+     "von_z": 3300,
+     "bis_z": 3714,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+    },
+    {
+     "name": "Steile Schneide zum Ostgipfel",
+     "von_z": 3714,
+     "bis_z": 3882,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3882,
+     "bis_z": 3899,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC",
+    "https://summitpost.org/piz-pal/150820"
+   ],
+   "gesucht": [
+    "Piz Palü Kuffnerpfeiler Bumillerpfeiler Zippertpfeiler Erstbegehung Nordwand Routen",
+    "Piz Palü Nordwand Couloir zwischen Pfeilern Eiswand Route Erstbegehung; Spinaspfeiler Westgipfel 1899 Zippert",
+    "Piz Palù parete nord prima salita Corti Dell'Avo Soresini Zippert canalone via nuova",
+    "Piz Palü central couloir first ascent 1873 OR south face route; Piz Palü Kuffner SAC first ascent 1878"
+   ],
+   "offen": "Gleiche Linie, in Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "ROUTE_PIZ_PALUE_SWISS_NORMAL_ROUTE_EAST_RIDGE"
+  },
+  {
+   "id": "ROUTE_PIZ_PALUE_THREE_SUMMIT_TRAVERSE",
+   "name": "Drei Gipfel Überschreitung",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Hans und Christian Grass mit Albert Wachtler, Wallner und Georg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, Fels bis II",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuorcla Bellavista",
+     "lat": 46.37778,
+     "lon": 9.94778,
+     "z": 3678,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel Piz Spinas",
+     "lat": 46.377,
+     "lon": 9.953,
+     "z": 3823,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Palü",
+     "lat": 46.37884,
+     "lon": 9.96015,
+     "z": 3899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherterrasse der Bellavista",
+     "von_z": 3609,
+     "bis_z": 3678,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    },
+    {
+     "name": "Fels und Firn zum Piz Spinas",
+     "von_z": 3678,
+     "bis_z": 3823,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+    },
+    {
+     "name": "Firngrat zum Hauptgipfel",
+     "von_z": 3823,
+     "bis_z": 3899,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC",
+    "https://summitpost.org/piz-pal/150820"
+   ],
+   "gesucht": [
+    "Piz Palü Kuffnerpfeiler Bumillerpfeiler Zippertpfeiler Erstbegehung Nordwand Routen",
+    "Piz Palü Nordwand Couloir zwischen Pfeilern Eiswand Route Erstbegehung; Spinaspfeiler Westgipfel 1899 Zippert",
+    "Piz Palù parete nord prima salita Corti Dell'Avo Soresini Zippert canalone via nuova",
+    "Piz Palü central couloir first ascent 1873 OR south face route; Piz Palü Kuffner SAC first ascent 1878"
+   ],
+   "offen": "22. Juli 1868. Gespeichert von Westen bis zum Hauptgipfel, geht weiter über den Ostgipfel. Ausgangspunkt hier angenommen.",
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "ROUTE_PIZ_PALUE_KUFFNER_EAST_PILLAR",
+   "name": "Ostpfeiler (Kuffnerpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1899,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Moriz von Kuffner mit Martin Schocher und Alexander Burgener",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D-, IV+, Stellen V-",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Berghaus Diavolezza",
+     "lat": 46.411,
+     "lon": 9.966,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerfuß Kuffner",
+     "lat": 46.38472,
+     "lon": 9.96444,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Gendarm",
+     "lat": 46.382,
+     "lon": 9.9646,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel Piz Palü Orientale",
+     "lat": 46.37889,
+     "lon": 9.96472,
+     "z": 3882,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Palü",
+     "lat": 46.37884,
+     "lon": 9.96015,
+     "z": 3899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über die Fuorcla Trovat zum Pfeilerfuß",
+     "von_z": 2973,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.faszination-hochtouren.de/piz-palue-ostpfeiler/"
+    },
+    {
+     "name": "Band und plattige Stelle zur Kante",
+     "von_z": 3300,
+     "bis_z": 3400,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.faszination-hochtouren.de/piz-palue-ostpfeiler/"
+    },
+    {
+     "name": "Pfeilerkante II bis III",
+     "von_z": 3400,
+     "bis_z": 3560,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.faszination-hochtouren.de/piz-palue-ostpfeiler/"
+    },
+    {
+     "name": "Umgehung des großen Gendarms",
+     "von_z": 3560,
+     "bis_z": 3640,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.faszination-hochtouren.de/piz-palue-ostpfeiler/"
+    },
+    {
+     "name": "Leichter Fels und Firngrat zum Ostgipfel",
+     "von_z": 3640,
+     "bis_z": 3882,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.faszination-hochtouren.de/piz-palue-ostpfeiler/"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3882,
+     "bis_z": 3899,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.faszination-hochtouren.de/piz-palue-ostpfeiler/",
+    "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+   ],
+   "gesucht": [
+    "Piz Palü Kuffnerpfeiler Bumillerpfeiler Zippertpfeiler Erstbegehung Nordwand Routen",
+    "Piz Palü Nordwand Couloir zwischen Pfeilern Eiswand Route Erstbegehung; Spinaspfeiler Westgipfel 1899 Zippert",
+    "Piz Palù parete nord prima salita Corti Dell'Avo Soresini Zippert canalone via nuova",
+    "Piz Palü central couloir first ascent 1873 OR south face route; Piz Palü Kuffner SAC first ascent 1878"
+   ],
+   "offen": "22. August 1899."
+  },
+  {
+   "id": "ROUTE_PIZ_PALUE_BUMILLER_CENTRAL_PILLAR",
+   "name": "Mittelpfeiler (Bumillerpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1887,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Theodor Bumiller mit Martin Schocher, Johann Gross und Christian Schnitzler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D+ bis TD-, V+",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Berghaus Diavolezza",
+     "lat": 46.411,
+     "lon": 9.966,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Mittelpfeilers",
+     "lat": 46.38472,
+     "lon": 9.95889,
+     "z": 3161,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnschneide in Pfeilermitte",
+     "lat": 46.38194,
+     "lon": 9.96028,
+     "z": 3506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eisnase",
+     "lat": 46.3803,
+     "lon": 9.9602,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Palü",
+     "lat": 46.37884,
+     "lon": 9.96015,
+     "z": 3899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Persgletscher zum Pfeilerfuß",
+     "von_z": 2973,
+     "bis_z": 3161,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bumillerpfeiler-bumiller-butress/156550"
+    },
+    {
+     "name": "Rinne rechts vom Sporn und Fels zur Firnschneide",
+     "von_z": 3161,
+     "bis_z": 3506,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=268744"
+    },
+    {
+     "name": "Graue Platten links vom Sporn",
+     "von_z": 3506,
+     "bis_z": 3650,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=268744"
+    },
+    {
+     "name": "Oberer Pfeiler, Fels und Firn",
+     "von_z": 3650,
+     "bis_z": 3750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bumillerpfeiler-bumiller-butress/156550"
+    },
+    {
+     "name": "Umgehung der Eisnase links",
+     "von_z": 3750,
+     "bis_z": 3830,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=268744"
+    },
+    {
+     "name": "Gipfelfirn um eine große Spalte",
+     "von_z": 3830,
+     "bis_z": 3899,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=268744"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC",
+    "https://www.gulliver.it/?p=268744",
+    "https://summitpost.org/bumillerpfeiler-bumiller-butress/156550",
+    "https://www.bergsteigen.com/news/neuigkeiten/3-pfeiler-wintertrilogie-piz-palue/"
+   ],
+   "gesucht": [
+    "Piz Palü Kuffnerpfeiler Bumillerpfeiler Zippertpfeiler Erstbegehung Nordwand Routen",
+    "Piz Palü Nordwand Couloir zwischen Pfeilern Eiswand Route Erstbegehung; Spinaspfeiler Westgipfel 1899 Zippert",
+    "Piz Palù parete nord prima salita Corti Dell'Avo Soresini Zippert canalone via nuova",
+    "Piz Palü central couloir first ascent 1873 OR south face route; Piz Palü Kuffner SAC first ascent 1878"
+   ],
+   "offen": "1. September 1887. Die Eisnase ist je nach Jahr 70 bis 90 Grad steil."
+  },
+  {
+   "id": "ROUTE_PIZ_PALUE_ZIPPERT_WEST_PILLAR",
+   "name": "Westpfeiler (Zippert, Spinaspfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1899,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. T. Burton-Alexander mit Christian Zippert und Florian Grass",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D, III, 60 Grad",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Berghaus Diavolezza",
+     "lat": 46.411,
+     "lon": 9.966,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Zippert",
+     "lat": 46.38444,
+     "lon": 9.95333,
+     "z": 3125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Mischabschnitt",
+     "lat": 46.38194,
+     "lon": 9.95389,
+     "z": 3456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel Piz Spinas",
+     "lat": 46.377,
+     "lon": 9.953,
+     "z": 3823,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Palü",
+     "lat": 46.37884,
+     "lon": 9.96015,
+     "z": 3899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Persgletscher zum Einstieg",
+     "von_z": 2973,
+     "bis_z": 3125,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=35"
+    },
+    {
+     "name": "Vereiste Rinne im unteren Teil",
+     "von_z": 3125,
+     "bis_z": 3420,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=35"
+    },
+    {
+     "name": "Mischgelände mit Fels III",
+     "von_z": 3420,
+     "bis_z": 3600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=35"
+    },
+    {
+     "name": "Firnschneide zum Westgipfel",
+     "von_z": 3600,
+     "bis_z": 3823,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=35"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3823,
+     "bis_z": 3899,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=35",
+    "https://de.wikipedia.org/wiki/Piz_Pal%C3%BC"
+   ],
+   "gesucht": [
+    "Piz Palü Kuffnerpfeiler Bumillerpfeiler Zippertpfeiler Erstbegehung Nordwand Routen",
+    "Piz Palü Nordwand Couloir zwischen Pfeilern Eiswand Route Erstbegehung; Spinaspfeiler Westgipfel 1899 Zippert",
+    "Piz Palù parete nord prima salita Corti Dell'Avo Soresini Zippert canalone via nuova",
+    "Piz Palü central couloir first ascent 1873 OR south face route; Piz Palü Kuffner SAC first ascent 1878"
+   ],
+   "offen": "31. Juli 1899. Die Liste führt 1878, das ist nicht belegt."
+  },
+  {
+   "id": "ROUTE_PIZ_PALUE_CENTRAL_COULOIR",
+   "name": "Mittleres Nordcouloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1939,
+   "jahr_genau": "belegt",
+   "erstbegeher": "P. Corti und Isacco Dell'Avo",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D, Seraks",
+   "grad_uiaa": 4,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Berghaus Diavolezza",
+     "lat": 46.411,
+     "lon": 9.966,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloirs",
+     "lat": 46.3842,
+     "lon": 9.9565,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloirmitte unter dem Hängegletscher",
+     "lat": 46.3815,
+     "lon": 9.9578,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Palü",
+     "lat": 46.37884,
+     "lon": 9.96015,
+     "z": 3899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Persgletscher zum Couloir",
+     "von_z": 2973,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    },
+    {
+     "name": "Couloir zwischen den Pfeilern",
+     "von_z": 3150,
+     "bis_z": 3600,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    },
+    {
+     "name": "Durch die Seraks",
+     "von_z": 3600,
+     "bis_z": 3750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 3750,
+     "bis_z": 3899,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/piz-pal/150820"
+   ],
+   "gesucht": [
+    "Piz Palü Kuffnerpfeiler Bumillerpfeiler Zippertpfeiler Erstbegehung Nordwand Routen",
+    "Piz Palü Nordwand Couloir zwischen Pfeilern Eiswand Route Erstbegehung; Spinaspfeiler Westgipfel 1899 Zippert",
+    "Piz Palù parete nord prima salita Corti Dell'Avo Soresini Zippert canalone via nuova",
+    "Piz Palü central couloir first ascent 1873 OR south face route; Piz Palü Kuffner SAC first ascent 1878",
+    "Piz Palù canalone nord centrale Corti 1939"
+   ],
+   "offen": "2. August 1939 laut SummitPost. 1873 in der Liste ist nicht belegt. Verlauf angenommen."
+  },
+  {
+   "id": "MM_NEU_PIZ_PALU_SORESINI",
+   "name": "Nordostwand des Ostgipfels (Via Soresini)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Attilio Bedetti, Riccardo Soresini und Marco Zappa",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD+, 55 Grad",
+   "grad_uiaa": 3,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Berghaus Diavolezza",
+     "lat": 46.411,
+     "lon": 9.966,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Soresini",
+     "lat": 46.385,
+     "lon": 9.96611,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand zwischen Kuffnergrat und Felssporn",
+     "lat": 46.382,
+     "lon": 9.966,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel Piz Palü Orientale",
+     "lat": 46.37889,
+     "lon": 9.96472,
+     "z": 3882,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Palü",
+     "lat": 46.37884,
+     "lon": 9.96015,
+     "z": 3899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Berghaus zum Wandfuß",
+     "von_z": 2973,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=62"
+    },
+    {
+     "name": "Eiswand, Seraks rechts umgangen",
+     "von_z": 3300,
+     "bis_z": 3780,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=62"
+    },
+    {
+     "name": "Letzte hundert Meter zum Ostgipfel",
+     "von_z": 3780,
+     "bis_z": 3882,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=62"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3882,
+     "bis_z": 3899,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=62",
+    "https://skialper.it/sulle-orme-di-heini-holzer/"
+   ],
+   "gesucht": [
+    "Piz Palü Kuffnerpfeiler Bumillerpfeiler Zippertpfeiler Erstbegehung Nordwand Routen",
+    "Piz Palü Nordwand Couloir zwischen Pfeilern Eiswand Route Erstbegehung; Spinaspfeiler Westgipfel 1899 Zippert",
+    "Piz Palù parete nord prima salita Corti Dell'Avo Soresini Zippert canalone via nuova",
+    "Piz Palü central couloir first ascent 1873 OR south face route; Piz Palü Kuffner SAC first ascent 1878"
+   ],
+   "offen": "29. September 1963."
+  },
+  {
+   "id": "MM_NEU_PIZ_PALU_NORDWESTWAND_CORTI",
+   "name": "Westwand des Piz Spinas (Corti)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D (Eis)",
+   "grad_uiaa": 4,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Berghaus Diavolezza",
+     "lat": 46.411,
+     "lon": 9.966,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 46.383,
+     "lon": 9.95,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eiswand",
+     "lat": 46.38,
+     "lon": 9.9515,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel Piz Spinas",
+     "lat": 46.377,
+     "lon": 9.953,
+     "z": 3823,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Palü",
+     "lat": 46.37884,
+     "lon": 9.96015,
+     "z": 3899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Persgletscher",
+     "von_z": 2973,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    },
+    {
+     "name": "Eiswand",
+     "von_z": 3200,
+     "bis_z": 3823,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3823,
+     "bis_z": 3899,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/piz-pal/150820"
+   ],
+   "gesucht": [
+    "Piz Palü Kuffnerpfeiler Bumillerpfeiler Zippertpfeiler Erstbegehung Nordwand Routen",
+    "Piz Palü Nordwand Couloir zwischen Pfeilern Eiswand Route Erstbegehung; Spinaspfeiler Westgipfel 1899 Zippert",
+    "Piz Palù parete nord prima salita Corti Dell'Avo Soresini Zippert canalone via nuova",
+    "Piz Palü central couloir first ascent 1873 OR south face route; Piz Palü Kuffner SAC first ascent 1878",
+    "Piz Palù canalone nord centrale Corti 1939"
+   ],
+   "offen": "Nur Name und Grad belegt. Jahr und Verlauf unbekannt."
+  },
+  {
+   "id": "MM_NEU_PIZ_PALU_COMINO",
+   "name": "Nordostwand des Piz Spinas (Comino)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Gianni Comino",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, Eis 60 bis 70 Grad",
+   "grad_uiaa": 5,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Berghaus Diavolezza",
+     "lat": 46.411,
+     "lon": 9.966,
+     "z": 2973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Comino Wand",
+     "lat": 46.3835,
+     "lon": 9.952,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstück",
+     "lat": 46.38,
+     "lon": 9.9528,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel Piz Spinas",
+     "lat": 46.377,
+     "lon": 9.953,
+     "z": 3823,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Palü",
+     "lat": 46.37884,
+     "lon": 9.96015,
+     "z": 3899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 2973,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    },
+    {
+     "name": "Steileis",
+     "von_z": 3200,
+     "bis_z": 3823,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3823,
+     "bis_z": 3899,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-pal/150820"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/piz-pal/150820"
+   ],
+   "gesucht": [
+    "Piz Palü Kuffnerpfeiler Bumillerpfeiler Zippertpfeiler Erstbegehung Nordwand Routen",
+    "Piz Palü Nordwand Couloir zwischen Pfeilern Eiswand Route Erstbegehung; Spinaspfeiler Westgipfel 1899 Zippert",
+    "Piz Palù parete nord prima salita Corti Dell'Avo Soresini Zippert canalone via nuova",
+    "Piz Palü central couloir first ascent 1873 OR south face route; Piz Palü Kuffner SAC first ascent 1878",
+    "Piz Palù canalone nord centrale Corti 1939"
+   ],
+   "offen": "Nur Name und Grad belegt. Jahr unbekannt, sicher nach 1963."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Südanstiege sind nirgends als Route beschrieben. Italienischer Normalweg und Westgrat vom Rifugio Marinelli nicht aufgenommen."
+}
