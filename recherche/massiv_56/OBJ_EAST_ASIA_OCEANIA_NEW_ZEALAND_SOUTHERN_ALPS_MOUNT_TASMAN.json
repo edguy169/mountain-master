@@ -1,0 +1,3278 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_TASMAN",
+ "name": "Mount Tasman",
+ "hoehe": 3497,
+ "lat": -43.56532,
+ "lon": 170.15725,
+ "gestein": [
+  {
+   "was": "Grate und Wände",
+   "gestein": "nicht benannt",
+   "fest": "normal",
+   "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Plateau Hut",
+   "lat": -43.575,
+   "lon": 170.175,
+   "z": 2200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mount-tasman/150454"
+  },
+  {
+   "art": "huette",
+   "name": "Pioneer Hut",
+   "lat": -43.519,
+   "lon": 170.153,
+   "z": 2400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpineguides.co.nz/mount-tasman"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mount Tasman",
+   "lat": -43.56532,
+   "lon": 170.15725,
+   "z": 3497,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_TASMAN_NORTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Silberhorn Arête (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1895,
+   "erstbegeher": "Jack Clarke, Edward FitzGerald, Mattias Zurbriggen",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 3+",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grand Plateau",
+     "lat": -43.576,
+     "lon": 170.172,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hänge zum Silberhorn",
+     "lat": -43.5735,
+     "lon": 170.1625,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Silberhorn",
+     "lat": -43.5708,
+     "lon": 170.1568,
+     "z": 3279,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Silberhorn und Tasman",
+     "lat": -43.5688,
+     "lon": 170.1568,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über das Plateau zu den Hängen",
+     "von_z": 2300,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Steiler Firn zum Silberhorn",
+     "von_z": 2800,
+     "bis_z": 3279,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Kurz hinab in den Sattel",
+     "von_z": 3279,
+     "bis_z": 3240,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Steile Eisschneide",
+     "von_z": 3240,
+     "bis_z": 3497,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454",
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+   ],
+   "offen": "Februar 1895. Die alte Liste nennt North Ridge, die Quellen nennen für die Erstbesteigung die Silberhorn Seite. Die Linie geht am Silberhorn kurz runter.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Tasman New Zealand climbnz Syme Ridge North Shoulder East Face Balfour Face first ascent routes",
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Silberhorn Arête)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman (first ascent 1895)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_TASMAN_SYME_RIDGE",
+   "name": "Syme Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Dan Bryant, Rod Syme",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3+, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Syme Ridge",
+     "lat": -43.5652,
+     "lon": 170.1725,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Schneide des Syme Ridge",
+     "lat": -43.5628,
+     "lon": 170.1665,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiterer Syme Ridge",
+     "lat": -43.562,
+     "lon": 170.1615,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North Shoulder",
+     "lat": -43.563,
+     "lon": 170.1575,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne oder Hänge auf den Grat",
+     "von_z": 2550,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-tasman/east-face/syme-ridge"
+    },
+    {
+     "name": "Schmale gewundene Schneide",
+     "von_z": 2900,
+     "bis_z": 3150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-tasman/east-face/syme-ridge"
+    },
+    {
+     "name": "Breiter Grat zur Schulter",
+     "von_z": 3150,
+     "bis_z": 3350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-tasman/east-face/syme-ridge"
+    },
+    {
+     "name": "Hauptkamm zum höchsten Punkt",
+     "von_z": 3350,
+     "bis_z": 3497,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-tasman/east-face/syme-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-tasman/east-face/syme-ridge",
+    "https://www.summitpost.org/mount-tasman/150454",
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+   ],
+   "offen": "1930. Erste Winterbegehung 1983 durch Bill McLeod.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Tasman New Zealand climbnz Syme Ridge North Shoulder East Face Balfour Face first ascent routes",
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Syme Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-tasman/east-face/syme-ridge (Syme Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_TASMAN_EAST_FACE",
+   "name": "East Face, Direct to the North Shoulder",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Hans Leitner, Eberhard von Terzi",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der East Face rechts",
+     "lat": -43.5672,
+     "lon": 170.169,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Face rechts, Wandmitte",
+     "lat": -43.5663,
+     "lon": 170.1645,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelaufbau",
+     "lat": -43.5656,
+     "lon": 170.1602,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Hänge",
+     "von_z": 2600,
+     "bis_z": 2950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-tasman-horokoau/direct-north-shoulder"
+    },
+    {
+     "name": "Obere Wand neben dem Syme Ridge",
+     "von_z": 2950,
+     "bis_z": 3280,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-tasman-horokoau/direct-north-shoulder"
+    },
+    {
+     "name": "Ausstieg zum höchsten Punkt",
+     "von_z": 3280,
+     "bis_z": 3497,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-tasman-horokoau/direct-north-shoulder"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-tasman-horokoau/direct-north-shoulder",
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Januar 1960. Schon im Dezember 1938 stiegen John Pascoe, Duncan Hall und David Hall den größten Teil ab.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Tasman New Zealand climbnz Syme Ridge North Shoulder East Face Balfour Face first ascent routes",
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (East Face right)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-tasman-horokoau/direct-north-shoulder (Direct to the North Shoulder)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_EAST_FACE_LEFT",
+   "name": "East Face, direkt zum Silberhorn Sattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "Kobi Bosshard, Fritz Schaumburg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4-",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß unter dem Silberhorn Sattel",
+     "lat": -43.5706,
+     "lon": 170.168,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Face links, Wandmitte",
+     "lat": -43.5698,
+     "lon": 170.1625,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Silberhorn und Tasman",
+     "lat": -43.5688,
+     "lon": 170.1568,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2600,
+     "bis_z": 2950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 46,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 2950,
+     "bis_z": 3240,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 54,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+    },
+    {
+     "name": "Eisschneide",
+     "von_z": 3240,
+     "bis_z": 3497,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman",
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Januar 1962.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman (col between Silberhorn)",
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (East Face left)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_NORTH_SHOULDER",
+   "name": "North Shoulder (über Engineer Col)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1927,
+   "erstbegeher": "Marcel Kurz, Harold Porter",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Engineer Col",
+     "lat": -43.5598,
+     "lon": 170.157,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinnen über dem Engineer Col",
+     "lat": -43.5615,
+     "lon": 170.1568,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North Shoulder",
+     "lat": -43.563,
+     "lon": 170.1575,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steilere Eisrinnen",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+    },
+    {
+     "name": "Zur North Shoulder",
+     "von_z": 3150,
+     "bis_z": 3350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 46,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+    },
+    {
+     "name": "Grat zum höchsten Punkt",
+     "von_z": 3350,
+     "bis_z": 3497,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman",
+    "https://alpineguides.co.nz/mount-tasman",
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Januar 1927 zuerst im Abstieg begangen. Heute der geführte Weg, Zustieg über den Mount Lendenfeld. Eisabbrüche können ihn sperren.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman (North Shoulder Engineer Col)",
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (North Shoulder)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_TORRES_TASMAN_ARETE",
+   "name": "West Ridge (Torres Tasman Arête)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "erstbegeher": "Les Cleveland, Neil Hamilton, John Lange",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Torres Tasman Col",
+     "lat": -43.5668,
+     "lon": 170.1495,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippen über dem Col",
+     "lat": -43.5663,
+     "lon": 170.1525,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Torres Tasman Arête",
+     "lat": -43.5658,
+     "lon": 170.155,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsrippen",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+    },
+    {
+     "name": "Firn und Fels",
+     "von_z": 3200,
+     "bis_z": 3380,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+    },
+    {
+     "name": "Schneide",
+     "von_z": 3380,
+     "bis_z": 3497,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 44,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman",
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Januar 1951 im Abstieg begangen, bei der ersten Überschreitung Tasman und Torres.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman (Torres Tasman arête)",
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (West Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_BALFOUR_ORIGINAL",
+   "name": "Balfour Face, Original Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Bill Denz, Bryan Pooley",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 6",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Balfour Face, Original Route, Wandfuß",
+     "lat": -43.57,
+     "lon": 170.1505,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balfour Face, Original Route, Wandmitte",
+     "lat": -43.56844,
+     "lon": 170.15275,
+     "z": 2965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balfour Face, Original Route, oberer Teil",
+     "lat": -43.56688,
+     "lon": 170.155,
+     "z": 3231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2700,
+     "bis_z": 2965,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2965,
+     "bis_z": 3231,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3231,
+     "bis_z": 3497,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Dezember 1971, erste Winterbegehung Juni 1975. Rund 800 m, Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Balfour Face, Original Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_RATTUS_BALFOURUS",
+   "name": "Rattus Balfourus",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Russell Braddock, Kim Logan",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 6",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rattus Balfourus, Wandfuß",
+     "lat": -43.5696,
+     "lon": 170.1509,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rattus Balfourus, Wandmitte",
+     "lat": -43.56804,
+     "lon": 170.15315,
+     "z": 2965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rattus Balfourus, oberer Teil",
+     "lat": -43.56648,
+     "lon": 170.1554,
+     "z": 3231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2700,
+     "bis_z": 2965,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2965,
+     "bis_z": 3231,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3231,
+     "bis_z": 3497,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Rattus Balfourus)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_LEFT_BUTTRESS",
+   "name": "Balfour Face, Left Buttress",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Marty Beare, John Entwisle",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 6",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Balfour Face, Left Buttress, Wandfuß",
+     "lat": -43.5705,
+     "lon": 170.15,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balfour Face, Left Buttress, Wandmitte",
+     "lat": -43.56894,
+     "lon": 170.15225,
+     "z": 2965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balfour Face, Left Buttress, oberer Teil",
+     "lat": -43.56738,
+     "lon": 170.1545,
+     "z": 3231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2700,
+     "bis_z": 2965,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2965,
+     "bis_z": 3231,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3231,
+     "bis_z": 3497,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Balfour Face, Left Buttress)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_MISTS_OF_AVALON",
+   "name": "Mists of Avalon",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "John Fantini, Tony Dignan",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 6",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mists of Avalon, Wandfuß",
+     "lat": -43.5692,
+     "lon": 170.1513,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mists of Avalon, Wandmitte",
+     "lat": -43.56764,
+     "lon": 170.15355,
+     "z": 2965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mists of Avalon, oberer Teil",
+     "lat": -43.56608,
+     "lon": 170.1558,
+     "z": 3231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2700,
+     "bis_z": 2965,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2965,
+     "bis_z": 3231,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3231,
+     "bis_z": 3497,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Mists of Avalon)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_WHIMP_LINDBLADE_1993",
+   "name": "Balfour Face, Route Whimp und Lindblade (ohne Namen)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1993,
+   "erstbegeher": "Athol Whimp, Andrew Lindblade",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 6-",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Balfour Face, Route Whimp und Lindblade (ohne Namen), Wandfuß",
+     "lat": -43.5709,
+     "lon": 170.1496,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balfour Face, Route Whimp und Lindblade (ohne Namen), Wandmitte",
+     "lat": -43.56934,
+     "lon": 170.15185,
+     "z": 2965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balfour Face, Route Whimp und Lindblade (ohne Namen), oberer Teil",
+     "lat": -43.56778,
+     "lon": 170.1541,
+     "z": 3231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2700,
+     "bis_z": 2965,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2965,
+     "bis_z": 3231,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3231,
+     "bis_z": 3497,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_MR_CURLY",
+   "name": "Mr Curlys Big Adventure",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1995,
+   "erstbegeher": "Jonathon Chapman, Joe Stock",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 5",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mr Curlys Big Adventure, Wandfuß",
+     "lat": -43.5688,
+     "lon": 170.1517,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mr Curlys Big Adventure, Wandmitte",
+     "lat": -43.56724,
+     "lon": 170.15395,
+     "z": 2965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mr Curlys Big Adventure, oberer Teil",
+     "lat": -43.56568,
+     "lon": 170.1562,
+     "z": 3231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2700,
+     "bis_z": 2965,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2965,
+     "bis_z": 3231,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3231,
+     "bis_z": 3497,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_SURREAL_INSOMNIA",
+   "name": "Surreal Insomnia",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Guy Cotter, Mark Sedon",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 6",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Surreal Insomnia, Wandfuß",
+     "lat": -43.5684,
+     "lon": 170.1521,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Surreal Insomnia, Wandmitte",
+     "lat": -43.56684,
+     "lon": 170.15435,
+     "z": 2965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Surreal Insomnia, oberer Teil",
+     "lat": -43.56528,
+     "lon": 170.1566,
+     "z": 3231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2700,
+     "bis_z": 2965,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2965,
+     "bis_z": 3231,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3231,
+     "bis_z": 3497,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_RIGHT_BUTTRESS_VARIANT",
+   "name": "Balfour Face, Right Buttress Variante",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1997,
+   "erstbegeher": "Jeff Sandifort, T. Vervoni",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Balfour Face, Right Buttress Variante, Wandfuß",
+     "lat": -43.5713,
+     "lon": 170.1492,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balfour Face, Right Buttress Variante, Wandmitte",
+     "lat": -43.56974,
+     "lon": 170.15145,
+     "z": 2965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balfour Face, Right Buttress Variante, oberer Teil",
+     "lat": -43.56818,
+     "lon": 170.1537,
+     "z": 3231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2700,
+     "bis_z": 2965,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2965,
+     "bis_z": 3231,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3231,
+     "bis_z": 3497,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_BALFOUR_RIB",
+   "name": "Balfour Rib",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "John Harrison, Brian Hearfield, Wally Romanes, Jim Wilson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Balfour Rib, Wandfuß",
+     "lat": -43.5635,
+     "lon": 170.1495,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balfour Rib, Wandmitte",
+     "lat": -43.56411,
+     "lon": 170.15208,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balfour Rib, oberer Teil",
+     "lat": -43.56471,
+     "lon": 170.15467,
+     "z": 3214,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2650,
+     "bis_z": 2932,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2932,
+     "bis_z": 3214,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3214,
+     "bis_z": 3497,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Hidden Face. Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Balfour Rib)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_SISSONS_BUTTRESS",
+   "name": "Sissons Buttress",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": "John Fantini, Noel Sissons",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 5",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sissons Buttress, Wandfuß",
+     "lat": -43.5629,
+     "lon": 170.1501,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sissons Buttress, Wandmitte",
+     "lat": -43.56351,
+     "lon": 170.15268,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sissons Buttress, oberer Teil",
+     "lat": -43.56411,
+     "lon": 170.15527,
+     "z": 3214,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2650,
+     "bis_z": 2932,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2932,
+     "bis_z": 3214,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3214,
+     "bis_z": 3497,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Hidden Face. Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Sissons Buttress)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_MORTIMER_SISSONS_GULLY",
+   "name": "Mortimer Sissons Gully",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Greg Mortimer, Noel Sissons",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 5+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mortimer Sissons Gully, Wandfuß",
+     "lat": -43.5642,
+     "lon": 170.1488,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mortimer Sissons Gully, Wandmitte",
+     "lat": -43.56481,
+     "lon": 170.15138,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mortimer Sissons Gully, oberer Teil",
+     "lat": -43.56541,
+     "lon": 170.15397,
+     "z": 3214,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2650,
+     "bis_z": 2932,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2932,
+     "bis_z": 3214,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3214,
+     "bis_z": 3497,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Hidden Face. Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Mortimer Sissons Gully)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_HIDDEN_DIRECT",
+   "name": "Hidden Face Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Guy Halliburton, Alan Woods",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 6",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hidden Face Direct, Wandfuß",
+     "lat": -43.5625,
+     "lon": 170.1505,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hidden Face Direct, Wandmitte",
+     "lat": -43.56311,
+     "lon": 170.15308,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hidden Face Direct, oberer Teil",
+     "lat": -43.56371,
+     "lon": 170.15567,
+     "z": 3214,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2650,
+     "bis_z": 2932,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2932,
+     "bis_z": 3214,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3214,
+     "bis_z": 3497,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Januar 1982, erste Winterbegehung Juli 2004. Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Hidden Face Direct)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_HIPPO",
+   "name": "Hippo Takes a Holiday",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1989,
+   "erstbegeher": "Brian Alder, Dave Vass",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 6",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hippo Takes a Holiday, Wandfuß",
+     "lat": -43.5647,
+     "lon": 170.1483,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hippo Takes a Holiday, Wandmitte",
+     "lat": -43.56531,
+     "lon": 170.15088,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hippo Takes a Holiday, oberer Teil",
+     "lat": -43.56591,
+     "lon": 170.15347,
+     "z": 3214,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2650,
+     "bis_z": 2932,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2932,
+     "bis_z": 3214,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3214,
+     "bis_z": 3497,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Hidden Face. Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_STEVENSON_DICK_COULOIR",
+   "name": "Stevenson Dick Couloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1941,
+   "erstbegeher": "Doug Dick, Harry Stevenson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 3+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Stevenson Dick Couloir, Wandfuß",
+     "lat": -43.5622,
+     "lon": 170.149,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stevenson Dick Couloir, Wandmitte",
+     "lat": -43.56324,
+     "lon": 170.15175,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stevenson Dick Couloir, oberer Teil",
+     "lat": -43.56428,
+     "lon": 170.1545,
+     "z": 3214,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2650,
+     "bis_z": 2932,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 64,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2932,
+     "bis_z": 3214,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3214,
+     "bis_z": 3497,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Dezember 1941 im Abstieg begangen. Linie frei geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Stevenson Dick Couloir)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_NORTH_BUTTRESS",
+   "name": "North Buttress",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": "Alan Berry, Neil Hamilton",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "North Buttress, Wandfuß",
+     "lat": -43.5605,
+     "lon": 170.15,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North Buttress, Wandmitte",
+     "lat": -43.56211,
+     "lon": 170.15242,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North Buttress, oberer Teil",
+     "lat": -43.56371,
+     "lon": 170.15483,
+     "z": 3214,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2650,
+     "bis_z": 2932,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2932,
+     "bis_z": 3214,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3214,
+     "bis_z": 3497,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Dezember 1955, erste Winterbegehung Juli 1998. Linie frei geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (North Buttress)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_HARRIS_JONES_RIB",
+   "name": "Harris Jones Rib",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "erstbegeher": "George Harris, Murray Jones",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Harris Jones Rib, Wandfuß",
+     "lat": -43.5612,
+     "lon": 170.1482,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Harris Jones Rib, Wandmitte",
+     "lat": -43.56257,
+     "lon": 170.15122,
+     "z": 2912,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Harris Jones Rib, oberer Teil",
+     "lat": -43.56395,
+     "lon": 170.15423,
+     "z": 3204,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2620,
+     "bis_z": 2912,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2912,
+     "bis_z": 3204,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3204,
+     "bis_z": 3497,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Fox Gletscher Seite. Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Harris Jones Rib)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_HEEMSKIRK_FACE",
+   "name": "Heemskirk Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Maurice Conway, Wayne McIlwraith",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 3+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Heemskirk Face, Wandfuß",
+     "lat": -43.559,
+     "lon": 170.1505,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Heemskirk Face, Wandmitte",
+     "lat": -43.56111,
+     "lon": 170.15275,
+     "z": 2899,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Heemskirk Face, oberer Teil",
+     "lat": -43.56321,
+     "lon": 170.155,
+     "z": 3198,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2600,
+     "bis_z": 2899,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2899,
+     "bis_z": 3198,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3198,
+     "bis_z": 3497,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Fox Gletscher Seite. Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Heemskirk Face)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_ABEL_JANSZOON_FACE",
+   "name": "Abel Janszoon Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Merv English, Murray Jones",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 5",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Abel Janszoon Face, Wandfuß",
+     "lat": -43.5645,
+     "lon": 170.147,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abel Janszoon Face, Wandmitte",
+     "lat": -43.56477,
+     "lon": 170.15042,
+     "z": 2932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abel Janszoon Face, oberer Teil",
+     "lat": -43.56505,
+     "lon": 170.15383,
+     "z": 3214,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2650,
+     "bis_z": 2932,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2932,
+     "bis_z": 3214,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3214,
+     "bis_z": 3497,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Fox Gletscher Seite. Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Abel Janszoon Face)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_NIPPLE_RIB",
+   "name": "Nipple Rib",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1982,
+   "erstbegeher": "Phil Grover, John Nankervis",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 5",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Nipple Rib, Wandfuß",
+     "lat": -43.56,
+     "lon": 170.1482,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nipple Rib, Wandmitte",
+     "lat": -43.56177,
+     "lon": 170.15122,
+     "z": 2925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nipple Rib, oberer Teil",
+     "lat": -43.56355,
+     "lon": 170.15423,
+     "z": 3211,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2640,
+     "bis_z": 2925,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2925,
+     "bis_z": 3211,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3211,
+     "bis_z": 3497,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Fox Gletscher Seite. Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_WHITE_JASMINE",
+   "name": "White Jasmine",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": "Dave Bamford, John Nankervis",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 5",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "White Jasmine, Wandfuß",
+     "lat": -43.5652,
+     "lon": 170.1462,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "White Jasmine, Wandmitte",
+     "lat": -43.56524,
+     "lon": 170.14988,
+     "z": 2919,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "White Jasmine, oberer Teil",
+     "lat": -43.56528,
+     "lon": 170.15357,
+     "z": 3208,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2630,
+     "bis_z": 2919,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2919,
+     "bis_z": 3208,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3208,
+     "bis_z": 3497,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Fox Gletscher Seite. Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_OH_ARAPILES",
+   "name": "oh Arapiles",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "erstbegeher": "M. Roberts, A. Slater",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "oh Arapiles, Wandfuß",
+     "lat": -43.566,
+     "lon": 170.1455,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "oh Arapiles, Wandmitte",
+     "lat": -43.56577,
+     "lon": 170.14942,
+     "z": 2952,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "oh Arapiles, oberer Teil",
+     "lat": -43.56555,
+     "lon": 170.15333,
+     "z": 3224,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2680,
+     "bis_z": 2952,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 64,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2952,
+     "bis_z": 3224,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3224,
+     "bis_z": 3497,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Fox Gletscher Seite. Nur Name, Jahr und Begeher belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_CENTURION",
+   "name": "Centurion",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "erstbegeher": "Dave Crow, Andy McFarlane, Jon Taylor",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 5",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Centurion, Wandfuß",
+     "lat": -43.5638,
+     "lon": 170.1455,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Centurion, Wandmitte",
+     "lat": -43.56431,
+     "lon": 170.14942,
+     "z": 2912,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Centurion, oberer Teil",
+     "lat": -43.56481,
+     "lon": 170.15333,
+     "z": 3204,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2620,
+     "bis_z": 2912,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2912,
+     "bis_z": 3204,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3204,
+     "bis_z": 3497,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-tasman/150454"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-tasman/150454"
+   ],
+   "offen": "Juni 1994 im Winter. Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (North Shoulder)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1927,
+   "erstbegeher": "Marcel Kurz, Harold Porter",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Engineer Col",
+     "lat": -43.5598,
+     "lon": 170.157,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinnen über dem Engineer Col",
+     "lat": -43.5615,
+     "lon": 170.1568,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North Shoulder",
+     "lat": -43.563,
+     "lon": 170.1575,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steilere Eisrinnen",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/mount-tasman"
+    },
+    {
+     "name": "Zur North Shoulder",
+     "von_z": 3150,
+     "bis_z": 3350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 46,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/mount-tasman"
+    },
+    {
+     "name": "Grat zum höchsten Punkt",
+     "von_z": 3350,
+     "bis_z": 3497,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/mount-tasman"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineguides.co.nz/mount-tasman",
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-tasman"
+   ],
+   "offen": "Der geführte Weg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Tasman New Zealand climbnz Syme Ridge North Shoulder East Face Balfour Face first ascent routes"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_MOUNT_TASMAN_NORTH_SHOULDER"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TASMAN_ABSTIEG",
+   "name": "Abstieg über die North Shoulder",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Engineer Col",
+     "lat": -43.5598,
+     "lon": 170.157,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinnen über dem Engineer Col",
+     "lat": -43.5615,
+     "lon": 170.1568,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North Shoulder",
+     "lat": -43.563,
+     "lon": 170.1575,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tasman",
+     "lat": -43.56532,
+     "lon": 170.15725,
+     "z": 3497,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steilere Eisrinnen",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/mount-tasman"
+    },
+    {
+     "name": "Zur North Shoulder",
+     "von_z": 3150,
+     "bis_z": 3350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 46,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/mount-tasman"
+    },
+    {
+     "name": "Grat zum höchsten Punkt",
+     "von_z": 3350,
+     "bis_z": 3497,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/mount-tasman"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineguides.co.nz/mount-tasman"
+   ],
+   "offen": "Üblicher Abstieg des geführten Wegs. Manche steigen über den Syme Ridge ab.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-tasman/150454 (Abstieg North Shoulder)"
+   ],
+   "gleich_wie": "MM_NEU_MOUNT_TASMAN_NORTH_SHOULDER"
+  }
+ ]
+}
