@@ -1,0 +1,3224 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_HOOKER",
+ "name": "Mount Hooker",
+ "hoehe": 3860,
+ "lat": 42.85245,
+ "lon": -109.3043,
+ "gestein": [
+  "Granit"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mount Hooker",
+   "lat": 42.85245,
+   "lon": -109.3043,
+   "z": 3860,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "see",
+   "name": "Baptiste Lake",
+   "lat": 42.8658,
+   "lon": -109.302,
+   "z": 3303,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/153515/mount-hooker.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Hailey Pass",
+   "lat": 42.84638,
+   "lon": -109.28888,
+   "z": 3409,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/153515/mount-hooker.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_MOUNT_HOOKER_FIRST_ASCENT_ROUTE_FROM_WASHAKIE_PASS",
+   "name": "Erstbesteigung vom Washakie Pass (East Ledge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "B. B. Gilman",
+    "Mrs. Gilman"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Washakie Pass",
+     "lat": 42.8352,
+     "lon": -109.2955,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Hang nach Norden",
+     "lat": 42.842,
+     "lon": -109.3,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band auf der Ostseite",
+     "lat": 42.8485,
+     "lon": -109.302,
+     "z": 3770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Pass über Schutt nach Norden",
+     "von_z": 3560,
+     "bis_z": 3640,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/"
+    },
+    {
+     "name": "Hang zum Band",
+     "von_z": 3640,
+     "bis_z": 3770,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/"
+    },
+    {
+     "name": "Band und Gipfelwiese",
+     "von_z": 3770,
+     "bis_z": 3860,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/",
+    "https://www.summitpost.org/mountain/rock/153515/mount-hooker.html"
+   ],
+   "gesucht": [
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Mount Hooker Wyoming north face first ascent 1964 Robbins McCracken Raymond routes",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/ (AAJ 1935)",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/153515/mount-hooker.html (Mount Hooker)",
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year"
+   ],
+   "offen": "Belegt: am 20. Juli vom Washakie Pass aus durch das Ehepaar Gilman, offenbar erstmals. Das Jahr 1934 ist aus dem Zusammenhang geschlossen. Dass dieser Weg dem East Ledge folgt, ist nicht sicher; Linie und Höhen geschätzt. W. O. Owen beanspruchte schon 1890 eine Besteigung, das gilt als unsicher. Die Spielliste nennt Kenneth Harris, das ist falsch. Gipfelhöhe aus der Spielliste, Quellen nennen 3.811 m."
+  },
+  {
+   "id": "ROUTE_MX_MOUNT_HOOKER_NORTH_FACE",
+   "name": "North Face (Robbins-Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Royal Robbins",
+    "Richard McCracken",
+    "Charles Raymond"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.9, A4",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Robbins",
+     "lat": 42.8558,
+     "lon": -109.3042,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Riss im offenen Buch (Robbins)",
+     "lat": 42.85551,
+     "lon": -109.30414,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große abgelöste Schuppe (Robbins)",
+     "lat": 42.85523,
+     "lon": -109.30407,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glatte Zone (Robbins)",
+     "lat": 42.85494,
+     "lon": -109.30401,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kaminsystem (Robbins)",
+     "lat": 42.85466,
+     "lon": -109.30394,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Der Minor Ledge (Robbins)",
+     "lat": 42.85437,
+     "lon": -109.30388,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Der Main Ledge (Robbins)",
+     "lat": 42.85409,
+     "lon": -109.30381,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Robbins",
+     "lat": 42.85366,
+     "lon": -109.3042,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil und Risse",
+     "von_z": 3260,
+     "bis_z": 3380,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196534700/Mount-Hookers-North-"
+    },
+    {
+     "name": "Technoriss im offenen Buch",
+     "von_z": 3380,
+     "bis_z": 3470,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196534700/Mount-Hookers-North-"
+    },
+    {
+     "name": "Schuppe an Haken",
+     "von_z": 3470,
+     "bis_z": 3550,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196534700/Mount-Hookers-North-"
+    },
+    {
+     "name": "Haarrisse durch die glatte Zone",
+     "von_z": 3550,
+     "bis_z": 3650,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196534700/Mount-Hookers-North-"
+    },
+    {
+     "name": "Brüchige Kamine und Überhang",
+     "von_z": 3650,
+     "bis_z": 3720,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196534700/Mount-Hookers-North-"
+    },
+    {
+     "name": "Nasser steiler Riss",
+     "von_z": 3720,
+     "bis_z": 3780,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196534700/Mount-Hookers-North-"
+    },
+    {
+     "name": "Ausstieg zum Band",
+     "von_z": 3780,
+     "bis_z": 3805,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196534700/Mount-Hookers-North-"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196534700/Mount-Hookers-North-"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196534700/Mount-Hookers-North-",
+    "https://www.summitpost.org/mountain/rock/153515/mount-hooker.html"
+   ],
+   "gesucht": [
+    "Mount Hooker Wyoming north face first ascent 1964 Robbins McCracken Raymond routes",
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196534700/Mount-Hookers-North- (AAJ 1965, Text von McCracken)",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/153515/mount-hooker.html (Mount Hooker)",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)"
+   ],
+   "offen": "Belegt: 22. bis 25. Juli 1964, etwa 550 m, 19 Seillängen, VI F9 A4, Ende nach rund 200 Schritten auf Der Main Ledge. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_JADED_LADY",
+   "name": "Jaded Lady",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1990,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Paul Piana",
+    "Galen Rowell",
+    "Todd Skinner",
+    "Tim Toula"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.12-",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Jaded Lady",
+     "lat": 42.8557,
+     "lon": -109.3037,
+     "z": 3265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bogen nach rechts (Jaded Lady)",
+     "lat": 42.85532,
+     "lon": -109.30366,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bogen nach links um die Nase (Jaded Lady)",
+     "lat": 42.85494,
+     "lon": -109.30362,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an die Robbins-Route (Jaded Lady)",
+     "lat": 42.85456,
+     "lon": -109.30358,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Risse oben (Jaded Lady)",
+     "lat": 42.85418,
+     "lon": -109.30354,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Jaded Lady",
+     "lat": 42.85364,
+     "lon": -109.30395,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Freikletterlängen",
+     "von_z": 3265,
+     "bis_z": 3400,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214606.pdf"
+    },
+    {
+     "name": "Zickzack um die Wandnase",
+     "von_z": 3400,
+     "bis_z": 3500,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214606.pdf"
+    },
+    {
+     "name": "Quergang zurück",
+     "von_z": 3500,
+     "bis_z": 3540,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214606.pdf"
+    },
+    {
+     "name": "Obere Verschneidungen",
+     "von_z": 3540,
+     "bis_z": 3680,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214606.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3680,
+     "bis_z": 3805,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214606.pdf"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214606.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214606.pdf",
+    "https://www.summitpost.org/mountain/rock/153515/mount-hooker.html"
+   ],
+   "gesucht": [
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Mount Hooker Wyoming north face first ascent 1964 Robbins McCracken Raymond routes",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-mount-hooker-north-face/ (AAJ 1991)",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/153515/mount-hooker.html (Mount Hooker)"
+   ],
+   "offen": "Belegt: 1990, erste freie Route durch die Wand, V 5.12-, etwa 550 m, weicht rechts und links um die mittlere Wandnase aus und trifft nach rund 240 m die Robbins-Route. Wochen vorher hatten Ritchie, Rolofson und Whitehouse an der Linie gearbeitet. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_ORIGINAL_SIN",
+   "name": "Original Sin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Maury Birdwell",
+    "Jesse Huey"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.12+",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Original Sin",
+     "lat": 42.85562,
+     "lon": -109.3032,
+     "z": 3270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bolzenleiter um die Wandnase (Original Sin)",
+     "lat": 42.85516,
+     "lon": -109.30321,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weite obere Ecken (Original Sin)",
+     "lat": 42.85471,
+     "lon": -109.30322,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Übergang zur Jaded Lady (Original Sin)",
+     "lat": 42.85426,
+     "lon": -109.30324,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Original Sin",
+     "lat": 42.85362,
+     "lon": -109.3037,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Die ersten viereinhalb Längen der alten Route",
+     "von_z": 3270,
+     "bis_z": 3410,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214606.pdf"
+    },
+    {
+     "name": "Haken um die Nase nach links",
+     "von_z": 3410,
+     "bis_z": 3520,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214606.pdf"
+    },
+    {
+     "name": "Steile Risse und Stemmecken",
+     "von_z": 3520,
+     "bis_z": 3640,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214606.pdf"
+    },
+    {
+     "name": "Oberer Teil wie Jaded Lady",
+     "von_z": 3640,
+     "bis_z": 3805,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214606.pdf"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214606.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214606.pdf",
+    "https://www.mountainproject.com/route/113538874/original-sin"
+   ],
+   "gesucht": [
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Mt. Hooker \"The Optimist\" Nolan Smythe memorial route first ascent; Brain Larceny Northern Light Red Light District Mount Hooker AAJ",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/153515/mount-hooker.html (Mount Hooker)",
+    "Seite geöffnet https://alpinist.com/?p=51921 (Alpinist)"
+   ],
+   "offen": "Belegt: August 2017, frei, V 5.12+, etwa 550 m, 14 Seillängen, folgt viereinhalb Längen der Route von 1964 und endet über Jaded Lady. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_SENDERO_LUMINOSO",
+   "name": "Sendero Luminoso",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Steve Quinlan"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.10, A4",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Sendero",
+     "lat": 42.8555,
+     "lon": -109.3027,
+     "z": 3275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sockel (Sendero)",
+     "lat": 42.85516,
+     "lon": -109.30276,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselriss (Sendero)",
+     "lat": 42.85482,
+     "lon": -109.30282,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haarrisse (Sendero)",
+     "lat": 42.85448,
+     "lon": -109.30288,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter Der Minor Ledge (Sendero)",
+     "lat": 42.85414,
+     "lon": -109.30294,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Sendero",
+     "lat": 42.8536,
+     "lon": -109.30345,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockelrisse",
+     "von_z": 3275,
+     "bis_z": 3380,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=51921"
+    },
+    {
+     "name": "Verschneidung",
+     "von_z": 3380,
+     "bis_z": 3480,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=51921"
+    },
+    {
+     "name": "Technostelle an feinen Schlagrissen",
+     "von_z": 3480,
+     "bis_z": 3590,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=51921"
+    },
+    {
+     "name": "Glatte Platten",
+     "von_z": 3590,
+     "bis_z": 3700,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=51921"
+    },
+    {
+     "name": "Ausstiegslängen",
+     "von_z": 3700,
+     "bis_z": 3805,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=51921"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=51921"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinist.com/?p=51921",
+    "https://www.patagonia.ca/story-94898.html"
+   ],
+   "gesucht": [
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Seite geöffnet https://alpinist.com/?p=51921 (Alpinist)",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/153515/mount-hooker.html (Mount Hooker)"
+   ],
+   "offen": "Belegt: 1980 solo, VI 5.10 A4; 2014 frei mit 5.13d in 13 Seillängen durch Allfrey, Berry und Earle. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_SHADY_LADY",
+   "name": "Shady Lady",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Dockery",
+    "Bradshaw"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.11, A4",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Shady Lady",
+     "lat": 42.8553,
+     "lon": -109.3022,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Bänder (Shady Lady)",
+     "lat": 42.85493,
+     "lon": -109.30234,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (Shady Lady)",
+     "lat": 42.85455,
+     "lon": -109.30248,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gürtel (Shady Lady)",
+     "lat": 42.85417,
+     "lon": -109.30261,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Shady Lady",
+     "lat": 42.85356,
+     "lon": -109.3032,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Risse",
+     "von_z": 3280,
+     "bis_z": 3400,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    },
+    {
+     "name": "Techno zur Mitte",
+     "von_z": 3400,
+     "bis_z": 3540,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    },
+    {
+     "name": "Steilstück",
+     "von_z": 3540,
+     "bis_z": 3660,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3660,
+     "bis_z": 3805,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bolderznwallz.blogspot.com/2010",
+    "https://alpinist.com/?p=51921"
+   ],
+   "gesucht": [
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)",
+    "Seite geöffnet https://alpinist.com/?p=51921 (Alpinist)",
+    "Mount Hooker Wyoming north face first ascent 1964 Robbins McCracken Raymond routes"
+   ],
+   "offen": "Belegt durch ein Routenbild: 1978, VI 5.11 A4, Dockery und Bradshaw; die Vornamen stehen nicht da. Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_BOISSONNEAULT_LARSON",
+   "name": "Boissonneault-Larson",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Boissonneault",
+    "Larson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.11, A4",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Boissonneault",
+     "lat": 42.85495,
+     "lon": -109.30125,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anfangsrisse (Boissonneault)",
+     "lat": 42.85472,
+     "lon": -109.30145,
+     "z": 3390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemeinsame Stelle mit Third Eye (Boissonneault)",
+     "lat": 42.85449,
+     "lon": -109.30166,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter Der Minor Ledge (Boissonneault)",
+     "lat": 42.85426,
+     "lon": -109.30186,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil (Boissonneault)",
+     "lat": 42.85403,
+     "lon": -109.30207,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Boissonneault",
+     "lat": 42.85349,
+     "lon": -109.30273,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen",
+     "von_z": 3290,
+     "bis_z": 3390,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker"
+    },
+    {
+     "name": "Technische Risse",
+     "von_z": 3390,
+     "bis_z": 3490,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker"
+    },
+    {
+     "name": "Feine Risse",
+     "von_z": 3490,
+     "bis_z": 3590,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker"
+    },
+    {
+     "name": "Verschneidungen oben",
+     "von_z": 3590,
+     "bis_z": 3700,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3700,
+     "bis_z": 3805,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker",
+    "https://bolderznwallz.blogspot.com/2010"
+   ],
+   "gesucht": [
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)",
+    "Seite geöffnet https://alpinist.com/?p=51921 (Alpinist)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-hooker-northeast-face-gambling-in-the-winds/ (Gambling in the Winds)"
+   ],
+   "offen": "Belegt: 1979, VI 5.11 A4 (ein Routenbild nennt 5.10+ A4 und das Jahr 1997). Vornamen stehen nicht da. Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_THIRD_EYE",
+   "name": "Third Eye",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1993,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Steve Quinlan",
+    "John Middendorf"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.10, A4",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Third Eye",
+     "lat": 42.8548,
+     "lon": -109.3008,
+     "z": 3295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil (Third Eye)",
+     "lat": 42.85455,
+     "lon": -109.30111,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Augenförmiges Dach (Third Eye)",
+     "lat": 42.8543,
+     "lon": -109.30142,
+     "z": 3630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem Dach (Third Eye)",
+     "lat": 42.85405,
+     "lon": -109.30174,
+     "z": 3710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Third Eye",
+     "lat": 42.85346,
+     "lon": -109.3025,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Risse",
+     "von_z": 3295,
+     "bis_z": 3400,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bigwalls.net/climb/Hooker.html"
+    },
+    {
+     "name": "Techno zum Auge",
+     "von_z": 3400,
+     "bis_z": 3630,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bigwalls.net/climb/Hooker.html"
+    },
+    {
+     "name": "Dach als Schlüsselstelle",
+     "von_z": 3630,
+     "bis_z": 3710,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bigwalls.net/climb/Hooker.html"
+    },
+    {
+     "name": "Freies Gelände darüber",
+     "von_z": 3710,
+     "bis_z": 3805,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bigwalls.net/climb/Hooker.html"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bigwalls.net/climb/Hooker.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://bigwalls.net/climb/Hooker.html",
+    "https://bolderznwallz.blogspot.com/2010"
+   ],
+   "gesucht": [
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Seite geöffnet https://bigwalls.net/climb/Hooker.html (Third Eye)",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)",
+    "Seite geöffnet https://alpinist.com/?p=51921 (Alpinist)"
+   ],
+   "offen": "Belegt: 1993, VI 5.10 A4, nach Versuchen 1991 und 1992; das Dach liegt auf etwa zwei Dritteln der Höhe. 2010 frei als Free Eye im unteren Teil durch Goodman, Miyamoto und Sharratt. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_HOOK_LINE_AND_SINKER",
+   "name": "Hook, Line, and Sinker",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2014,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Josh Wharton",
+    "Whit Magro"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.12",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Hook Line",
+     "lat": 42.85502,
+     "lon": -109.30142,
+     "z": 3292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sechste Seillänge (Hook Line)",
+     "lat": 42.85471,
+     "lon": -109.30165,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstellen (Hook Line)",
+     "lat": 42.85441,
+     "lon": -109.30189,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil (Hook Line)",
+     "lat": 42.85411,
+     "lon": -109.30212,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Hook Line",
+     "lat": 42.8535,
+     "lon": -109.30281,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geputzte erste sechs Längen",
+     "von_z": 3292,
+     "bis_z": 3430,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker"
+    },
+    {
+     "name": "Schwerste Längen wie Free Eye",
+     "von_z": 3430,
+     "bis_z": 3520,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker"
+    },
+    {
+     "name": "Neuland rechts der alten Linie",
+     "von_z": 3520,
+     "bis_z": 3660,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3660,
+     "bis_z": 3805,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212970/Mt-Hooker-northeast-face-Hook-Line-and-Sinker",
+    "https://alpinist.com/?p=51921"
+   ],
+   "gesucht": [
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Seite geöffnet https://alpinist.com/?p=51921 (Alpinist)",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-hooker-northeast-face-gambling-in-the-winds/ (Gambling in the Winds)"
+   ],
+   "offen": "Belegt: August 2014, freie Fassung der Boissonneault-Larson mit etwa einem Drittel Neuland, V 5.12, etwa 550 m, teilt die Längen 7 und 8 mit Free Eye. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_GAMBLING_IN_THE_WINDS",
+   "name": "Gambling in the Winds",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2015,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Whit Magro",
+    "Hayden Kennedy"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.12",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Gambling",
+     "lat": 42.85512,
+     "lon": -109.30182,
+     "z": 3288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skispur-Risse (Gambling)",
+     "lat": 42.85479,
+     "lon": -109.30201,
+     "z": 3390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Marmorplatten (Gambling)",
+     "lat": 42.85446,
+     "lon": -109.30219,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Der Minor Ledge rechts (Gambling)",
+     "lat": 42.85413,
+     "lon": -109.30237,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Gambling",
+     "lat": 42.85352,
+     "lon": -109.30301,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Skispur-Risse",
+     "von_z": 3288,
+     "bis_z": 3390,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northeast-face-gambling-in-the-winds/"
+    },
+    {
+     "name": "Zwei marmorierte Platten",
+     "von_z": 3390,
+     "bis_z": 3480,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northeast-face-gambling-in-the-winds/"
+    },
+    {
+     "name": "Querung zur alten Linie",
+     "von_z": 3480,
+     "bis_z": 3560,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northeast-face-gambling-in-the-winds/"
+    },
+    {
+     "name": "Oberer Teil wie Boissonneault-Larson",
+     "von_z": 3560,
+     "bis_z": 3805,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northeast-face-gambling-in-the-winds/"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northeast-face-gambling-in-the-winds/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-hooker-northeast-face-gambling-in-the-winds/",
+    "https://alpinist.com/?p=47924"
+   ],
+   "gesucht": [
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-hooker-northeast-face-gambling-in-the-winds/ (AAJ 2016)",
+    "Seite geöffnet https://alpinist.com/?p=47924 (Alpinist 2019)",
+    "Seite geöffnet https://alpinist.com/?p=51921 (Alpinist)",
+    "Mt. Hooker \"The Optimist\" Nolan Smythe memorial route first ascent; Brain Larceny Northern Light Red Light District Mount Hooker AAJ"
+   ],
+   "offen": "Belegt: August 2015, VI 5.12, rund 600 m, Start in den Skispur-Rissen, links von Hook, Line, and Sinker; 2019 führten Huey und Birdwell die neue Linie frei bis zum Gipfel (V 5.12+). Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_THE_LIVING_STONE",
+   "name": "The Living Stone",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2025,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Wilson Cutbirth",
+    "Jonny Schaffer"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.13 R",
+   "grad_uiaa": "9",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Living Stone",
+     "lat": 42.85521,
+     "lon": -109.3016,
+     "z": 3286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünfte Seillänge mit Dach (Living Stone)",
+     "lat": 42.85486,
+     "lon": -109.30181,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Das Herz (Living Stone)",
+     "lat": 42.85451,
+     "lon": -109.30202,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lange 70-Meter-Länge (Living Stone)",
+     "lat": 42.85415,
+     "lon": -109.30224,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Living Stone",
+     "lat": 42.85354,
+     "lon": -109.3029,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 3286,
+     "bis_z": 3420,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+    },
+    {
+     "name": "Dach",
+     "von_z": 3420,
+     "bis_z": 3540,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+    },
+    {
+     "name": "Herz und lange Länge",
+     "von_z": 3540,
+     "bis_z": 3660,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3660,
+     "bis_z": 3805,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+   ],
+   "gesucht": [
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/ (AAJ 2026)",
+    "Mt. Hooker \"The Optimist\" Nolan Smythe memorial route first ascent; Brain Larceny Northern Light Red Light District Mount Hooker AAJ",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-hooker-northeast-face-gambling-in-the-winds/ (Gambling in the Winds)",
+    "Seite geöffnet https://alpinist.com/?p=51921 (Alpinist)"
+   ],
+   "offen": "Belegt: 2025 (frei am 26. August), 10 Seillängen, etwa 550 m, 5.13 R, links von Gambling in the Winds. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_YEAR_OF_THE_HORSE",
+   "name": "Year of the Horse (Northern Lights)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1998,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Clay Wadman",
+    "Jeff Maus",
+    "Kevin Dunkak"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.10, A3",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Year of the Horse",
+     "lat": 42.85462,
+     "lon": -109.30045,
+     "z": 3305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Nischen links vom Third Eye (Year of the Horse)",
+     "lat": 42.85441,
+     "lon": -109.30081,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alter Umkehrpunkt (Year of the Horse)",
+     "lat": 42.85421,
+     "lon": -109.30116,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil (Year of the Horse)",
+     "lat": 42.85401,
+     "lon": -109.30152,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Year of the Horse",
+     "lat": 42.85342,
+     "lon": -109.30232,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nischen",
+     "von_z": 3305,
+     "bis_z": 3430,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-mt-hooker-year-of-the-horse/"
+    },
+    {
+     "name": "Technische Risse",
+     "von_z": 3430,
+     "bis_z": 3520,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-mt-hooker-year-of-the-horse/"
+    },
+    {
+     "name": "Verschneidungen",
+     "von_z": 3520,
+     "bis_z": 3660,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-mt-hooker-year-of-the-horse/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3660,
+     "bis_z": 3805,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-mt-hooker-year-of-the-horse/"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-mt-hooker-year-of-the-horse/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-mt-hooker-year-of-the-horse/",
+    "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+   ],
+   "gesucht": [
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Mt. Hooker \"The Optimist\" Nolan Smythe memorial route first ascent; Brain Larceny Northern Light Red Light District Mount Hooker AAJ",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-mt-hooker-year-of-the-horse/ (AAJ 1999)",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/ (AAJ 2026)"
+   ],
+   "offen": "Belegt: 13 Seillängen, VI 5.10 A3, durch große Nischen links vom Third Eye und rechts vom Red Light District; das Jahr 1998 nennt der AAJ 2026. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_BRAIN_LARCENY",
+   "name": "Brain Larceny",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Donahue",
+    "Harvey"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.12 R",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Brain Larceny",
+     "lat": 42.85448,
+     "lon": -109.30015,
+     "z": 3315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Nischen (Brain Larceny)",
+     "lat": 42.85431,
+     "lon": -109.30054,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (Brain Larceny)",
+     "lat": 42.85414,
+     "lon": -109.30094,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel (Brain Larceny)",
+     "lat": 42.85397,
+     "lon": -109.30133,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Brain Larceny",
+     "lat": 42.8534,
+     "lon": -109.30218,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anfang",
+     "von_z": 3315,
+     "bis_z": 3420,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    },
+    {
+     "name": "Weit gesicherte Wand",
+     "von_z": 3420,
+     "bis_z": 3560,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    },
+    {
+     "name": "Ecken",
+     "von_z": 3560,
+     "bis_z": 3680,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3680,
+     "bis_z": 3805,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bolderznwallz.blogspot.com/2010",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-mt-hooker-year-of-the-horse/"
+   ],
+   "gesucht": [
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Mt. Hooker \"The Optimist\" Nolan Smythe memorial route first ascent; Brain Larceny Northern Light Red Light District Mount Hooker AAJ",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-mt-hooker-year-of-the-horse/ (Year of the Horse)",
+    "Mount Hooker Wyoming north face first ascent 1964 Robbins McCracken Raymond routes"
+   ],
+   "offen": "Belegt durch ein Routenbild: 1994, V 5.12 R, Donahue und Harvey (ein anderer Text nennt 1995). Vornamen fehlen, Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_RED_LIGHT_DISTRICT",
+   "name": "Red Light District",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Toula",
+    "Lleuben"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.12-",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Red Light",
+     "lat": 42.8543,
+     "lon": -109.2998,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Risse (Red Light)",
+     "lat": 42.85413,
+     "lon": -109.30038,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter Der Major Ledge (Red Light)",
+     "lat": 42.85397,
+     "lon": -109.30097,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Red Light",
+     "lat": 42.85336,
+     "lon": -109.302,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 3330,
+     "bis_z": 3470,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3470,
+     "bis_z": 3650,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    },
+    {
+     "name": "Band und Ausstieg",
+     "von_z": 3650,
+     "bis_z": 3805,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolderznwallz.blogspot.com/2010"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bolderznwallz.blogspot.com/2010"
+   ],
+   "gesucht": [
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Mt. Hooker \"The Optimist\" Nolan Smythe memorial route first ascent; Brain Larceny Northern Light Red Light District Mount Hooker AAJ",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-mt-hooker-year-of-the-horse/ (Year of the Horse)",
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year"
+   ],
+   "offen": "Belegt durch ein Routenbild: 1992, IV 5.12-, Toula und Lleuben, links der Nordostwand. Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_CACHE_PIRATES",
+   "name": "Cache Pirates",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2019,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Paul Kimbrough",
+    "Nick Mestre"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.11+",
+   "grad_uiaa": "8",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Cache Pirates",
+     "lat": 42.85392,
+     "lon": -109.2993,
+     "z": 3345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe nach rechts (Cache Pirates)",
+     "lat": 42.85389,
+     "lon": -109.2998,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dachriss (Cache Pirates)",
+     "lat": 42.85386,
+     "lon": -109.3003,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Der Major Ledge (Cache Pirates)",
+     "lat": 42.85383,
+     "lon": -109.3008,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Cache Pirates",
+     "lat": 42.85328,
+     "lon": -109.30175,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräge Rampe",
+     "von_z": 3345,
+     "bis_z": 3430,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215326.pdf"
+    },
+    {
+     "name": "Breiter Dachriss",
+     "von_z": 3430,
+     "bis_z": 3520,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215326.pdf"
+    },
+    {
+     "name": "Risse und Diagonalriss",
+     "von_z": 3520,
+     "bis_z": 3700,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215326.pdf"
+    },
+    {
+     "name": "Verschneidung zum Band",
+     "von_z": 3700,
+     "bis_z": 3805,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215326.pdf"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215326.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215326.pdf"
+   ],
+   "gesucht": [
+    "Mt. Hooker \"The Optimist\" Nolan Smythe memorial route first ascent; Brain Larceny Northern Light Red Light District Mount Hooker AAJ",
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215326.pdf (AAJ 2020)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-hooker-the-optimist/ (The Optimist)",
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey"
+   ],
+   "offen": "Belegt: Sommer 2019 (Versuch 2018), 10 Seillängen, IV 5.11+, links in der Nordostwand bis Der Major Ledge. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_THE_OPTIMIST",
+   "name": "The Optimist",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2020,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Aaron Livingston",
+    "Jackson Marvell",
+    "Drew Smith"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.12",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Optimist",
+     "lat": 42.8538,
+     "lon": -109.29915,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gleiche Rampe wie Cache Pirates (Optimist)",
+     "lat": 42.8538,
+     "lon": -109.29957,
+     "z": 3425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rasiermesser-Dach (Optimist)",
+     "lat": 42.8538,
+     "lon": -109.29998,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Optimist-Platte (Optimist)",
+     "lat": 42.8538,
+     "lon": -109.30039,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direkter Ausstieg (Optimist)",
+     "lat": 42.8538,
+     "lon": -109.30081,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Optimist",
+     "lat": 42.85326,
+     "lon": -109.30168,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe",
+     "von_z": 3350,
+     "bis_z": 3425,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-the-optimist/"
+    },
+    {
+     "name": "Dach in der vierten Länge",
+     "von_z": 3425,
+     "bis_z": 3500,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-the-optimist/"
+    },
+    {
+     "name": "Platte in der sechsten Länge",
+     "von_z": 3500,
+     "bis_z": 3590,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-the-optimist/"
+    },
+    {
+     "name": "Risse",
+     "von_z": 3590,
+     "bis_z": 3720,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-the-optimist/"
+    },
+    {
+     "name": "Direkter Ausstieg",
+     "von_z": 3720,
+     "bis_z": 3805,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-the-optimist/"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-the-optimist/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-hooker-the-optimist/"
+   ],
+   "gesucht": [
+    "Mt. Hooker \"The Optimist\" Nolan Smythe memorial route first ascent; Brain Larceny Northern Light Red Light District Mount Hooker AAJ",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-hooker-the-optimist/ (AAJ 2021)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215326.pdf (Cache Pirates)",
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)"
+   ],
+   "offen": "Belegt: August 2020 (13. August Gipfel, 15. August ganz frei), 12 Seillängen, etwa 450 m, 5.12. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_NORTHWEST_PASSAGE",
+   "name": "Northwest Passage",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1998,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Hokanson",
+    "Spangler"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.9, A3",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Northwest Passage",
+     "lat": 42.85585,
+     "lon": -109.3065,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwestwand (Northwest Passage)",
+     "lat": 42.85534,
+     "lon": -109.3061,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwere Längen (Northwest Passage)",
+     "lat": 42.85482,
+     "lon": -109.3057,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere zwei Längen (Northwest Passage)",
+     "lat": 42.85431,
+     "lon": -109.3053,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Northwest Passage",
+     "lat": 42.85367,
+     "lon": -109.30535,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Direkte Risse",
+     "von_z": 3360,
+     "bis_z": 3450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+    },
+    {
+     "name": "Technische Schlüsselzone",
+     "von_z": 3450,
+     "bis_z": 3580,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+    },
+    {
+     "name": "Steile Wand",
+     "von_z": 3580,
+     "bis_z": 3720,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3720,
+     "bis_z": 3805,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+   ],
+   "gesucht": [
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/ (AAJ 2026)",
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/153515/mount-hooker.html (Mount Hooker)",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)"
+   ],
+   "offen": "Belegt: 1998, VI 5.9 A3, 12 Seillängen direkt durch die Nordwestseite; 2024 erstmals frei. Vornamen stehen nicht da. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_HOOTERS",
+   "name": "Hooters",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Hazel Findlay",
+    "Jen Olson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.9",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Hooters",
+     "lat": 42.85525,
+     "lon": -109.30725,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moosige Risse (Hooters)",
+     "lat": 42.85477,
+     "lon": -109.30659,
+     "z": 3530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasse Aufweitung (Hooters)",
+     "lat": 42.85428,
+     "lon": -109.30593,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Hooters",
+     "lat": 42.85355,
+     "lon": -109.30572,
+     "z": 3805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lose untere Risse",
+     "von_z": 3400,
+     "bis_z": 3530,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-hooters/"
+    },
+    {
+     "name": "Nasse brüchige Aufweitung",
+     "von_z": 3530,
+     "bis_z": 3660,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-hooters/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3660,
+     "bis_z": 3805,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-hooters/"
+    },
+    {
+     "name": "Flache Wiese zum Gipfel",
+     "von_z": 3805,
+     "bis_z": 3860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-hooker-hooters/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-hooker-hooters/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-hooker-hooters/ (AAJ 2018)",
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year",
+    "Mt. Hooker \"The Optimist\" Nolan Smythe memorial route first ascent; Brain Larceny Northern Light Red Light District Mount Hooker AAJ",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/153515/mount-hooker.html (Mount Hooker)",
+    "Seite geöffnet https://bolderznwallz.blogspot.com/2010 (Routenbild)"
+   ],
+   "offen": "Belegt: Juli 2017, etwa 500 m, III 5.9, an der Nordwestseite, leichter, aber loser und moosiger als die Nordostwand. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Gipfelhöhe stammt aus der Spielliste, die Quellen nennen 3.811 m. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (East Ledge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "B. B. Gilman",
+    "Mrs. Gilman"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Washakie Pass",
+     "lat": 42.8352,
+     "lon": -109.2955,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Hang nach Norden",
+     "lat": 42.842,
+     "lon": -109.3,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band auf der Ostseite",
+     "lat": 42.8485,
+     "lon": -109.302,
+     "z": 3770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Pass über Schutt nach Norden",
+     "von_z": 3560,
+     "bis_z": 3640,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/"
+    },
+    {
+     "name": "Hang zum Band",
+     "von_z": 3640,
+     "bis_z": 3770,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/"
+    },
+    {
+     "name": "Band und Gipfelwiese",
+     "von_z": 3770,
+     "bis_z": 3860,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/",
+    "https://www.summitpost.org/mountain/rock/153515/mount-hooker.html"
+   ],
+   "gesucht": [
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Mount Hooker Wyoming north face first ascent 1964 Robbins McCracken Raymond routes",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/ (AAJ 1935)",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/153515/mount-hooker.html (Mount Hooker)",
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year"
+   ],
+   "offen": "Der East Ledge ist der einzige genannte leichte Weg. Linie und Höhen geschätzt. Gipfelhöhe aus der Spielliste, Quellen nennen 3.811 m.",
+   "gleich_wie": "ROUTE_MX_MOUNT_HOOKER_FIRST_ASCENT_ROUTE_FROM_WASHAKIE_PASS"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOKER_ABSTIEG",
+   "name": "Üblicher Abstieg (East Ledge)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "B. B. Gilman",
+    "Mrs. Gilman"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Washakie Pass",
+     "lat": 42.8352,
+     "lon": -109.2955,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Hang nach Norden",
+     "lat": 42.842,
+     "lon": -109.3,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band auf der Ostseite",
+     "lat": 42.8485,
+     "lon": -109.302,
+     "z": 3770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hooker",
+     "lat": 42.85245,
+     "lon": -109.3043,
+     "z": 3860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Pass über Schutt nach Norden",
+     "von_z": 3560,
+     "bis_z": 3640,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/"
+    },
+    {
+     "name": "Hang zum Band",
+     "von_z": 3640,
+     "bis_z": 3770,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/"
+    },
+    {
+     "name": "Band und Gipfelwiese",
+     "von_z": 3770,
+     "bis_z": 3860,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/",
+    "https://www.summitpost.org/mountain/rock/153515/mount-hooker.html"
+   ],
+   "gesucht": [
+    "Mt. Hooker Wyoming first ascent 1934 Washakie Pass Gilman party AAJ; Boissonneault-Larson route; Third Eye Middendorf Quinlan; Shady Lady; Red Light District; Donahue-Harvey",
+    "Mount Hooker Wyoming north face first ascent 1964 Robbins McCracken Raymond routes",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wyoming-rockies-wind-river-range/ (AAJ 1935)",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/153515/mount-hooker.html (Mount Hooker)",
+    "Mount Hooker Wind River north face all routes Original Sin Jaded Lady Third Eye Hokanson-Spangler Sendero Luminoso first ascent year"
+   ],
+   "offen": "Angenommen: Nach den Wandrouten geht man zu Fuß über die Südostseite ab. Belegt ist das so nicht; Linie und Höhen geschätzt.",
+   "gleich_wie": "ROUTE_MX_MOUNT_HOOKER_FIRST_ASCENT_ROUTE_FROM_WASHAKIE_PASS"
+  }
+ ]
+}
