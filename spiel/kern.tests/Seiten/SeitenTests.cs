@@ -8,7 +8,7 @@ namespace MountainMaster.Tests;
 /// <summary>Die Seiten mit ihren Beispielwerten (S6): jede Auswahl wirkt, nichts bricht ab, keine Datei wird beim Klicken angefasst, Speichern und Laden ergibt dasselbe.</summary>
 public static class SeitenTests
 {
-    private sealed class Spieler : IDisposable
+    internal sealed class Spieler : IDisposable
     {
         public readonly Spielkern Kern;
         public readonly List<JsonObject> Antworten = new();
@@ -30,7 +30,7 @@ public static class SeitenTests
         public void Dispose() => Kern.Dispose();
     }
 
-    private static string NeuerOrdner() => Path.Combine(Path.GetTempPath(), "mm_seiten_" + Guid.NewGuid().ToString("N")[..8]);
+    internal static string NeuerOrdner() => Path.Combine(Path.GetTempPath(), "mm_seiten_" + Guid.NewGuid().ToString("N")[..8]);
 
     /// <summary>Denkt sich für eine Angabe etwas aus, das eine Oberfläche schicken könnte, manchmal auch Unsinn.</summary>
     private static JsonNode Wert(Angabe a, JsonObject werte, Random r) => a.Name switch

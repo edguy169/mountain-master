@@ -44,14 +44,23 @@ public sealed partial class Spielkern
 
     private void SpeichereSeiten(JsonObject stand)
     {
-        stand["seite"] = Ablauf.Seite;
+        stand["seite"] = Ablauf.OhneEinstellungen;
         stand["werte"] = Werte.Stand();
     }
 
     private void LadeSeiten(JsonObject stand)
     {
-        if (stand["werte"] is JsonObject w) Werte.Uebernehme(w);
-        if (stand["seite"] is JsonValue v && v.TryGetValue<string>(out var seite) && Bruecke.Seiten.Any(x => x.Name == seite)) Ablauf.Gezeigt(seite);
+        if (stand["werte"] is JsonNode w) Werte.Uebernehme(w.AsObject());
+        else Werte.NeueTour();      // ältere Spielstände haben noch keine, dann ist auch keine Tour begonnen
+        Ablauf.Geladen(SeiteNachDemLaden(stand["seite"]?.GetValue<string>() ?? ""));
+    }
+
+    /// <summary>Läuft eine Tour, geht es immer in der Tour weiter (P325). Ältere Spielstände nennen manchmal eine Seite, von der kein Weg dorthin führt.</summary>
+    private string SeiteNachDemLaden(string gespeichert)
+    {
+        if (Werte.TourLaeuft) return Seitennamen.AufTour.Contains(gespeichert) || gespeichert == Seitennamen.Packliste ? gespeichert : Werte.TourSeite;
+        bool vorDerTour = Bruecke.Seiten.OfType<WerteSeite>().Any(x => x.Name == gespeichert) && !Seitennamen.Ueber.Contains(gespeichert) && !Seitennamen.AufTour.Contains(gespeichert);
+        return vorDerTour && gespeichert != Seitennamen.Einstellungen ? gespeichert : Seitennamen.Start;
     }
 
     public bool Speichere()

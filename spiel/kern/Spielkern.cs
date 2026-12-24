@@ -79,7 +79,7 @@ public sealed partial class Spielkern : IDisposable
 
     private void Verlasse()
     {
-        Massiv?.Dispose();
+        if (!_laedt) Massiv?.Dispose();
         Massiv = null;
         Gelaende = null;
         Welt = null;
@@ -99,18 +99,40 @@ public sealed partial class Spielkern : IDisposable
         return Spielstand.Von(Wuerfel, stand);
     }
 
+    /// <summary>
+    /// Übernimmt einen Spielstand ganz oder gar nicht. Geht ein Teil nicht, läuft das alte Spiel unverändert weiter,
+    /// und es kommt immer eine <see cref="SpielstandException"/> mit einem Satz für den Spieler, egal was an der Datei kaputt ist.
+    /// </summary>
     public void Uebernehme(Spielstand s)
     {
-        var wuerfel = s.WuerfelWiederherstellen();
-        LadeWelt(s.Stand);
-        LadeBewegung(s.Stand);
-        LadeLager(s.Stand);
-        LadeLinien(s.Stand);
-        LadeKletterer(s.Stand);
-        LadeKoerper(s.Stand);
-        LadeSeiten(s.Stand);
-        Wuerfel = wuerfel;
+        var vorher = Abzug.Von(this, Werte);
+        var altesMassiv = Massiv;
+        _laedt = true;
+        try
+        {
+            var wuerfel = s.WuerfelWiederherstellen();
+            LadeWelt(s.Stand);
+            LadeBewegung(s.Stand);
+            LadeLager(s.Stand);
+            LadeLinien(s.Stand);
+            LadeKletterer(s.Stand);
+            LadeKoerper(s.Stand);
+            LadeSeiten(s.Stand);
+            Wuerfel = wuerfel;
+        }
+        catch (Exception e) when (e is not OutOfMemoryException)
+        {
+            var neuesMassiv = Massiv;
+            vorher.Zurueck();
+            if (!ReferenceEquals(neuesMassiv, altesMassiv)) neuesMassiv?.Dispose();
+            if (e is SpielstandException) throw;
+            throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message));
+        }
+        _laedt = false;
+        if (!ReferenceEquals(altesMassiv, Massiv)) altesMassiv?.Dispose();
     }
+    /// <summary>Solange geladen wird, bleibt die alte Gegend offen. Vielleicht wird sie noch gebraucht.</summary>
+    private bool _laedt;
 
     public void Dispose()
     {

@@ -10,6 +10,8 @@ public static class Seitennamen
         Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt";
 
     public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil, Morgen, Frage, Blatt };
+    /// <summary>Seiten, die es nur gibt, solange eine Tour läuft.</summary>
+    public static readonly IReadOnlySet<string> AufTour = new HashSet<string> { Expedition, Planung, AmBerg };
 }
 
 /// <summary>Was jede Seite gleich macht: ihre Texte schicken und sagen, welche Seite die Oberfläche zeigt.</summary>
@@ -118,4 +120,10 @@ public sealed class Ablauf
         if (seite == Seitennamen.Einstellungen && Seite != Seitennamen.Einstellungen) VorDenEinstellungen = Seite;
         Seite = seite;
     }
+
+    /// <summary>Wo man im Spiel ist. Die Einstellungen gehören nicht dazu, sonst käme man nach dem Laden nicht mehr in die Tour zurück.</summary>
+    public string OhneEinstellungen => Seite == Seitennamen.Einstellungen ? VorDenEinstellungen : Seite;
+
+    /// <summary>Ein Spielstand ist geladen, was vorher zu sehen war, gilt nicht mehr.</summary>
+    public void Geladen(string seite) => Seite = VorDenEinstellungen = seite;
 }

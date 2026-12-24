@@ -55,8 +55,26 @@ public sealed partial class Beispielwerte : ISeitenwerte
 
     public void Uebernehme(JsonObject stand)
     {
-        if (stand["vorher"]?.Deserialize<Zustand>() is Zustand z && z.Teams.Count > 0) _z = z;
-        if (stand["tour"]?.Deserialize<Tourstand>() is Tourstand t) _t = t;
+        var (z, t) = (_z, _t);
+        try
+        {
+            _z = stand["vorher"].Deserialize<Zustand>() ?? throw new FormatException("vorher");
+            _t = stand["tour"].Deserialize<Tourstand>() ?? new Tourstand();
+            if (_z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0) throw new FormatException("teams");
+            ZeigeAlles();
+        }
+        catch { (_z, _t) = (z, t); throw; }
+    }
+
+    /// <summary>Rechnet alle Seiten einmal durch. Passt eine Nummer im Spielstand nicht, fällt es hier beim Laden auf und nicht erst beim Klicken.</summary>
+    private void ZeigeAlles()
+    {
+        Ziel(); Team(); Packliste(); Profil();
+        if (_z.Neu is not null) { Heimat(); Aussehen(); Talent(); Charakter(); }
+        if (_t.Bericht.Length > 0) Bericht();
+        if (!_t.Laeuft) return;
+        Expedition(); Planung();
+        if (_t.Szene.Length > 0) AmBerg();
     }
 
     public void NeueTour()
