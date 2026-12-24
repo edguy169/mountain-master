@@ -1,0 +1,492 @@
+{
+ "ziel": "OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_TERROR",
+ "name": "Mount Terror",
+ "hoehe": 3262,
+ "lat": -77.51667,
+ "lon": 168.53333,
+ "offen": "",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "vulkanisch (Basalt), meist unter Schnee und Eis",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Terror",
+   "lat": -77.51045,
+   "lon": 168.57087,
+   "z": 3262,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_TERROR_FIRST_ASCENT_ROUTE",
+   "name": "Erstbesteigung (Weg nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Jim Wilson, Mike White, Bruce Alexander",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://grokipedia.com/page/Mount_Terror_(Antarctica)",
+    "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)",
+    "https://adam.antarcticanz.govt.nz/nodes/view/60054"
+   ],
+   "gesucht": [
+    "Mount Terror Ross Island first ascent 1959 New Zealand party climbed route",
+    "\"Mount Terror\" Ross Island ascent 1959 Ken Wise OR Heine climbers summit north ridge; 1985 winter Cape Evans trek route",
+    "\"1959\" first ascent of Mt Terror \"intrepid trio\" New Zealand names route Cape Crozier",
+    "Jim Wilson Mike White Bruce Alexander 1959 first ascent Mount Terror Antarctica",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica) New Zealand party 1959",
+    "Seite geöffnet https://grokipedia.com/page/Mount_Terror_(Antarctica) 18 January 1959 Namen"
+   ],
+   "offen": "18. Januar 1959, neuseeländische Vermesser und Geologen. Der Weg ist nirgends beschrieben. Die Namen stammen aus einem Lexikon aus KI-Hand, Alexander ist durch ein Vermessungsblatt vom Berg gestützt. Die Spieldaten nennen 1955 oder 1915, richtig ist 1959.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_TERROR_SUEDGRAT",
+   "name": "Südgrat von Cape MacKay (Versuch 1971)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "B. E. Jefferies, R. D. Parkinson, L. R. McGhie",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schelfeis bei Cape MacKay",
+     "lat": -77.665,
+     "lon": 168.4,
+     "z": 343,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südrücken",
+     "lat": -77.61,
+     "lon": 168.47,
+     "z": 1165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Südrücken",
+     "lat": -77.56,
+     "lon": 168.52,
+     "z": 2063,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 450 m unter dem Gipfel",
+     "lat": -77.53,
+     "lon": 168.558,
+     "z": 2800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Fuß mit Spalten",
+     "von_z": 343,
+     "bis_z": 1165,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 7,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/CHP19711230.2.7"
+    },
+    {
+     "name": "Langer Schneerücken",
+     "von_z": 1165,
+     "bis_z": 2063,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/CHP19711230.2.7"
+    },
+    {
+     "name": "Weicher Schnee unter dem Gipfel",
+     "von_z": 2063,
+     "bis_z": 2800,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 24,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/CHP19711230.2.7"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://paperspast.natlib.govt.nz/newspapers/CHP19711230.2.7"
+   ],
+   "gesucht": [
+    "Mount Terror Ross Island first ascent 1959 New Zealand party climbed route",
+    "Seite geöffnet https://paperspast.natlib.govt.nz/newspapers/CHP19711230.2.7 south ridge attempt 1971"
+   ],
+   "offen": "Im weichen Schnee umgekehrt. Linie nach Ausgangspunkt und Südrücken geschätzt."
+  },
+  {
+   "id": "MM_NEU_TERROR_WESTHANG",
+   "name": "Westhang vom Terror-Sattel (Vorschlag)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "normal",
+   "wegpunkte": [
+    {
+     "name": "Terror-Sattel",
+     "lat": -77.517,
+     "lon": 168.09,
+     "z": 1821,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weiter Westhang",
+     "lat": -77.515,
+     "lon": 168.28,
+     "z": 2223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter westlich des Gipfels",
+     "lat": -77.513,
+     "lon": 168.46,
+     "z": 2778,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Terror",
+     "lat": -77.51045,
+     "lon": 168.57087,
+     "z": 3262,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sattel und flacher Anstieg",
+     "von_z": 1821,
+     "bis_z": 2223,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+    },
+    {
+     "name": "Gleichmäßiger Schneehang",
+     "von_z": 2223,
+     "bis_z": 2778,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2778,
+     "bis_z": 3262,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+   ],
+   "gesucht": [
+    "\"Mount Terror\" Ross Island ascent 1959 Ken Wise OR Heine climbers summit north ridge; 1985 winter Cape Evans trek route",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica) snow/ice climb"
+   ],
+   "offen": "Kein Weg ist beschrieben. Vorschlag nur aus dem Höhenmodell, belegt ist nur: leichtester Weg ist Schnee und Eis."
+  },
+  {
+   "id": "MM_NEU_TERROR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Westhang",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "normal",
+   "wegpunkte": [
+    {
+     "name": "Terror-Sattel",
+     "lat": -77.517,
+     "lon": 168.09,
+     "z": 1821,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weiter Westhang",
+     "lat": -77.515,
+     "lon": 168.28,
+     "z": 2223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter westlich des Gipfels",
+     "lat": -77.513,
+     "lon": 168.46,
+     "z": 2778,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Terror",
+     "lat": -77.51045,
+     "lon": 168.57087,
+     "z": 3262,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sattel und flacher Anstieg",
+     "von_z": 1821,
+     "bis_z": 2223,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+    },
+    {
+     "name": "Gleichmäßiger Schneehang",
+     "von_z": 2223,
+     "bis_z": 2778,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2778,
+     "bis_z": 3262,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+   ],
+   "gesucht": [
+    "\"Mount Terror\" Ross Island ascent 1959 Ken Wise OR Heine climbers summit north ridge; 1985 winter Cape Evans trek route",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica) snow/ice climb"
+   ],
+   "offen": "Kein Weg ist beschrieben. Vorschlag nur aus dem Höhenmodell, belegt ist nur: leichtester Weg ist Schnee und Eis.",
+   "gleich_wie": "MM_NEU_TERROR_WESTHANG"
+  },
+  {
+   "id": "MM_NEU_TERROR_ABSTIEG",
+   "name": "Üblicher Abstieg über den Westhang",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "normal",
+   "wegpunkte": [
+    {
+     "name": "Terror-Sattel",
+     "lat": -77.517,
+     "lon": 168.09,
+     "z": 1821,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weiter Westhang",
+     "lat": -77.515,
+     "lon": 168.28,
+     "z": 2223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter westlich des Gipfels",
+     "lat": -77.513,
+     "lon": 168.46,
+     "z": 2778,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Terror",
+     "lat": -77.51045,
+     "lon": 168.57087,
+     "z": 3262,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sattel und flacher Anstieg",
+     "von_z": 1821,
+     "bis_z": 2223,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+    },
+    {
+     "name": "Gleichmäßiger Schneehang",
+     "von_z": 2223,
+     "bis_z": 2778,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2778,
+     "bis_z": 3262,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica)"
+   ],
+   "gesucht": [
+    "\"Mount Terror\" Ross Island ascent 1959 Ken Wise OR Heine climbers summit north ridge; 1985 winter Cape Evans trek route",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Terror_(Antarctica) snow/ice climb"
+   ],
+   "offen": "Kein Weg ist beschrieben. Vorschlag nur aus dem Höhenmodell, belegt ist nur: leichtester Weg ist Schnee und Eis.",
+   "gleich_wie": "MM_NEU_TERROR_WESTHANG"
+  }
+ ]
+}

@@ -1,0 +1,917 @@
+{
+ "ziel": "OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_EREBUS",
+ "name": "Mount Erebus",
+ "hoehe": 3794,
+ "lat": -77.53093,
+ "lon": 167.14755,
+ "offen": "",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "vulkanisch (Phonolith-Lava und Bimsstein)",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/erebus-mount/155227"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Erebus (Kraterrand)",
+   "lat": -77.52985,
+   "lon": 167.16634,
+   "z": 3794,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_EREBUS_HUT_POINT_NORMAL_ROUTE",
+   "name": "Westflanke von Cape Royds (Nimrod-Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1908,
+   "erstbegeher": "Edgeworth David, Douglas Mawson, Alistair Mackay, Jameson Adams, Eric Marshall",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 2,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "normal",
+   "wegpunkte": [
+    {
+     "name": "Hütte bei Cape Royds",
+     "lat": -77.55118,
+     "lon": 166.23863,
+     "z": 100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Lager am schwarzen Felsbuckel",
+     "lat": -77.5426,
+     "lon": 166.61151,
+     "z": 840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Lager (Schlittendepot)",
+     "lat": -77.53625,
+     "lon": 166.8878,
+     "z": 1716,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Lager",
+     "lat": -77.53337,
+     "lon": 167.01309,
+     "z": 2672,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Viertes Lager am alten Kraterrand",
+     "lat": -77.53149,
+     "lon": 167.09496,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Erebus (Kraterrand)",
+     "lat": -77.52985,
+     "lon": 167.16634,
+     "z": 3794,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscherhänge mit Spalten",
+     "von_z": 100,
+     "bis_z": 840,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 9,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Lange Schneehänge",
+     "von_z": 840,
+     "bis_z": 1716,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Steiler Schnee mit Stufen",
+     "von_z": 1716,
+     "bis_z": 2672,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Felsrippen und Schnee zum alten Kraterrand",
+     "von_z": 2672,
+     "bis_z": 3475,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 34,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Kraterboden und Aschehang des Gipfelkegels",
+     "von_z": 3475,
+     "bis_z": 3794,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html",
+    "https://digital.collections.slsa.sa.gov.au/nodes/view/2229",
+    "https://wikiwand.com/en/Main_Crater",
+    "https://paperspast.natlib.govt.nz/newspapers/TC19090401.2.55"
+   ],
+   "gesucht": [
+    "Mount Erebus 1908 first ascent route from Cape Royds David Mawson; 1912 second ascent; ski ascent; Fang ridge climbing history",
+    "Seite geöffnet https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html Lagerhöhen und Gelände 1908",
+    "Seite geöffnet https://antarcticsun.usap.gov/features/2791 Nimrod 1908"
+   ],
+   "offen": "Höhen der Lager aus dem Bericht, ihre genaue Lage ist auf der Linie von Cape Royds zum Gipfel geschätzt. Brocklehurst blieb mit Erfrierungen zurück. Der alte Name Hut Point stimmt nicht, der Weg begann bei Cape Royds."
+  },
+  {
+   "id": "ROUTE_MOUNT_EREBUS_FANG_RIDGE_NORTHERN_ROUTE",
+   "name": "Nordroute vom Fang-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 2,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "normal",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Fang-Gletscher",
+     "lat": -77.488,
+     "lon": 167.19,
+     "z": 2828,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Fang-Gletscher",
+     "lat": -77.497,
+     "lon": 167.175,
+     "z": 2946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe zur Hochfläche",
+     "lat": -77.505,
+     "lon": 167.163,
+     "z": 3351,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche bei der Erebushütte",
+     "lat": -77.5105,
+     "lon": 167.1497,
+     "z": 3401,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Erebus (Kraterrand)",
+     "lat": -77.52985,
+     "lon": 167.16634,
+     "z": 3794,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher hinter dem Fang-Grat",
+     "von_z": 2828,
+     "bis_z": 2946,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14363"
+    },
+    {
+     "name": "Steile Eisrinne (Fang Gully)",
+     "von_z": 2946,
+     "bis_z": 3351,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14363"
+    },
+    {
+     "name": "Hochfläche",
+     "von_z": 3351,
+     "bis_z": 3401,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14363"
+    },
+    {
+     "name": "Gipfelkegel aus Lava und Schnee",
+     "von_z": 3401,
+     "bis_z": 3794,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14363"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://adam.antarcticanz.govt.nz/nodes/view/14363",
+    "https://earthref.org/content/working-erebus-leh-and-skidoos",
+    "https://publications.americanalpineclub.org/articles/12198514300/Mountaineering-in-Antarctica"
+   ],
+   "gesucht": [
+    "third ascent of Mount Erebus 1959 New Zealand party route Fang Glacier; Erebus 1959 climbers Lyon Giggenbach",
+    "Fang Ridge Mount Erebus climbed traverse mountaineers",
+    "Erebus normal climbing route snow slopes from Fang Glacier; guided climb Mount Erebus from Cape Royds ski mountaineering route description",
+    "Seite geöffnet https://wikiwand.com/en/Main_Crater Fang Ridge nur als Gelände"
+   ],
+   "offen": "Weg der Forschergruppen: Eingewöhnung auf dem Fang-Gletscher, dann zu Fuß zum Gipfel (Fotos 1980/81). Wer ihn zuerst ging, ist nicht belegt. Die Spieldaten nennen 1955 und eine Begehung des Fang-Grats, beides ohne Beleg. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_EREBUS_PRIESTLEY_1912",
+   "name": "Zweite Besteigung über das Lager beim alten Krater",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "erstbegeher": "Raymond Priestley und Begleiter (zweite Besteigung)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 2,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "variante",
+   "wegpunkte": [
+    {
+     "name": "Hütte bei Cape Royds",
+     "lat": -77.55118,
+     "lon": 166.23863,
+     "z": 100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestliche Unterhänge",
+     "lat": -77.515,
+     "lon": 166.75,
+     "z": 1313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Debenham-Lager beim alten Krater (etwa 2700 m)",
+     "lat": -77.49,
+     "lon": 167.15,
+     "z": 2645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstes Lager zwischen zwei Rippen",
+     "lat": -77.512,
+     "lon": 167.14,
+     "z": 3404,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Erebus (Kraterrand)",
+     "lat": -77.52985,
+     "lon": 167.16634,
+     "z": 3794,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weite Gletscherhänge",
+     "von_z": 100,
+     "bis_z": 1313,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://antarcticsun.usap.gov/features/2791"
+    },
+    {
+     "name": "Aufstieg zum alten Kraterrand",
+     "von_z": 1313,
+     "bis_z": 2645,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://antarcticsun.usap.gov/features/2791"
+    },
+    {
+     "name": "Steilstufe zur Hochfläche",
+     "von_z": 2645,
+     "bis_z": 3404,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://antarcticsun.usap.gov/features/2791"
+    },
+    {
+     "name": "Gipfelkegel von Norden",
+     "von_z": 3404,
+     "bis_z": 3794,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://antarcticsun.usap.gov/features/2791"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://antarcticsun.usap.gov/features/2791",
+    "https://wikiwand.com/en/Main_Crater"
+   ],
+   "gesucht": [
+    "Mount Erebus 1908 first ascent route from Cape Royds David Mawson; 1912 second ascent; ski ascent; Fang ridge climbing history",
+    "Seite geöffnet https://antarcticsun.usap.gov/features/2791 1912 Lager und Gipfelgang"
+   ],
+   "offen": "Zwei Lager sind 2013 wiedergefunden worden, der Weg dazwischen ist geschätzt. Am 12. Dezember 1912 gipfelte die Gruppe."
+  },
+  {
+   "id": "MM_NEU_EREBUS_SUEDWESTFLANKE_CAPE_EVANS",
+   "name": "Von Cape Evans (Trek 1985, erste Wintersolo)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Roger Mear, Michael Stroud, Gareth Wood (März); Mear allein im Winter am 7. Juni",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 2,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "variante",
+   "wegpunkte": [
+    {
+     "name": "Hütte bei Cape Evans",
+     "lat": -77.63608,
+     "lon": 166.4167,
+     "z": 3,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Gletscherhang",
+     "lat": -77.58624,
+     "lon": 166.76847,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Hang",
+     "lat": -77.55806,
+     "lon": 166.96731,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke unter dem alten Kraterrand",
+     "lat": -77.54544,
+     "lon": 167.05633,
+     "z": 2701,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am alten Kraterrand",
+     "lat": -77.53875,
+     "lon": 167.10356,
+     "z": 3401,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Erebus (Kraterrand)",
+     "lat": -77.52985,
+     "lon": 167.16634,
+     "z": 3794,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Anmarsch über Gletscher",
+     "von_z": 3,
+     "bis_z": 900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/CHP19850402.2.75"
+    },
+    {
+     "name": "Schneehänge",
+     "von_z": 900,
+     "bis_z": 1800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/CHP19850402.2.75"
+    },
+    {
+     "name": "Steiler werdende Flanke",
+     "von_z": 1800,
+     "bis_z": 2701,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 27,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/CHP19850402.2.75"
+    },
+    {
+     "name": "Stufe zum Kraterrand",
+     "von_z": 2701,
+     "bis_z": 3401,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/CHP19850402.2.75"
+    },
+    {
+     "name": "Gipfelkegel von Westen",
+     "von_z": 3401,
+     "bis_z": 3794,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/CHP19850402.2.75"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://paperspast.natlib.govt.nz/newspapers/CHP19850402.2.75",
+    "https://wikiwand.com/en/Main_Crater"
+   ],
+   "gesucht": [
+    "Roger Mear solo winter ascent Erebus June 1985 route from Cape Evans up Fang Glacier side",
+    "Seite geöffnet https://wikiwand.com/en/Main_Crater Mear 7 June 1985"
+   ],
+   "offen": "Belegt sind Start in Cape Evans für den Trek im März und die Wintersolo im Juni. Welchen Hang sie nahmen, steht nicht da, die Linie ist geschätzt."
+  },
+  {
+   "id": "MM_NEU_EREBUS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Westflanke von Cape Royds",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1908,
+   "erstbegeher": "Edgeworth David, Douglas Mawson, Alistair Mackay, Jameson Adams, Eric Marshall",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 2,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "normal",
+   "wegpunkte": [
+    {
+     "name": "Hütte bei Cape Royds",
+     "lat": -77.55118,
+     "lon": 166.23863,
+     "z": 100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Lager am schwarzen Felsbuckel",
+     "lat": -77.5426,
+     "lon": 166.61151,
+     "z": 840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Lager (Schlittendepot)",
+     "lat": -77.53625,
+     "lon": 166.8878,
+     "z": 1716,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Lager",
+     "lat": -77.53337,
+     "lon": 167.01309,
+     "z": 2672,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Viertes Lager am alten Kraterrand",
+     "lat": -77.53149,
+     "lon": 167.09496,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Erebus (Kraterrand)",
+     "lat": -77.52985,
+     "lon": 167.16634,
+     "z": 3794,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscherhänge mit Spalten",
+     "von_z": 100,
+     "bis_z": 840,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 9,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Lange Schneehänge",
+     "von_z": 840,
+     "bis_z": 1716,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Steiler Schnee mit Stufen",
+     "von_z": 1716,
+     "bis_z": 2672,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Felsrippen und Schnee zum alten Kraterrand",
+     "von_z": 2672,
+     "bis_z": 3475,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 34,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Kraterboden und Aschehang des Gipfelkegels",
+     "von_z": 3475,
+     "bis_z": 3794,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html",
+    "https://digital.collections.slsa.sa.gov.au/nodes/view/2229",
+    "https://wikiwand.com/en/Main_Crater",
+    "https://paperspast.natlib.govt.nz/newspapers/TC19090401.2.55"
+   ],
+   "gesucht": [
+    "Mount Erebus 1908 first ascent route from Cape Royds David Mawson; 1912 second ascent; ski ascent; Fang ridge climbing history",
+    "Seite geöffnet https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html Lagerhöhen und Gelände 1908",
+    "Seite geöffnet https://antarcticsun.usap.gov/features/2791 Nimrod 1908"
+   ],
+   "offen": "Höhen der Lager aus dem Bericht, ihre genaue Lage ist auf der Linie von Cape Royds zum Gipfel geschätzt. Brocklehurst blieb mit Erfrierungen zurück. Der alte Name Hut Point stimmt nicht, der Weg begann bei Cape Royds.",
+   "gleich_wie": "ROUTE_MOUNT_EREBUS_HUT_POINT_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_EREBUS_ABSTIEG",
+   "name": "Üblicher Abstieg über die Westflanke nach Cape Royds",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1908,
+   "erstbegeher": "Edgeworth David, Douglas Mawson, Alistair Mackay, Jameson Adams, Eric Marshall",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 2,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "normal",
+   "wegpunkte": [
+    {
+     "name": "Hütte bei Cape Royds",
+     "lat": -77.55118,
+     "lon": 166.23863,
+     "z": 100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Lager am schwarzen Felsbuckel",
+     "lat": -77.5426,
+     "lon": 166.61151,
+     "z": 840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Lager (Schlittendepot)",
+     "lat": -77.53625,
+     "lon": 166.8878,
+     "z": 1716,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Lager",
+     "lat": -77.53337,
+     "lon": 167.01309,
+     "z": 2672,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Viertes Lager am alten Kraterrand",
+     "lat": -77.53149,
+     "lon": 167.09496,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Erebus (Kraterrand)",
+     "lat": -77.52985,
+     "lon": 167.16634,
+     "z": 3794,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscherhänge mit Spalten",
+     "von_z": 100,
+     "bis_z": 840,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 9,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Lange Schneehänge",
+     "von_z": 840,
+     "bis_z": 1716,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Steiler Schnee mit Stufen",
+     "von_z": 1716,
+     "bis_z": 2672,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Felsrippen und Schnee zum alten Kraterrand",
+     "von_z": 2672,
+     "bis_z": 3475,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 34,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    },
+    {
+     "name": "Kraterboden und Aschehang des Gipfelkegels",
+     "von_z": 3475,
+     "bis_z": 3794,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html",
+    "https://digital.collections.slsa.sa.gov.au/nodes/view/2229",
+    "https://wikiwand.com/en/Main_Crater",
+    "https://paperspast.natlib.govt.nz/newspapers/TC19090401.2.55"
+   ],
+   "gesucht": [
+    "Mount Erebus 1908 first ascent route from Cape Royds David Mawson; 1912 second ascent; ski ascent; Fang ridge climbing history",
+    "Seite geöffnet https://kellscraft.com/HeartofAntarctic/HeartoftheAntarcticCh09.html Lagerhöhen und Gelände 1908",
+    "Seite geöffnet https://antarcticsun.usap.gov/features/2791 Nimrod 1908"
+   ],
+   "offen": "Höhen der Lager aus dem Bericht, ihre genaue Lage ist auf der Linie von Cape Royds zum Gipfel geschätzt. Brocklehurst blieb mit Erfrierungen zurück. Der alte Name Hut Point stimmt nicht, der Weg begann bei Cape Royds.",
+   "gleich_wie": "ROUTE_MOUNT_EREBUS_HUT_POINT_NORMAL_ROUTE"
+  }
+ ]
+}

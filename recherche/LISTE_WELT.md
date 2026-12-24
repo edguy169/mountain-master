@@ -1028,7 +1028,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 274.1 Ross Island, Mount Erebus (1 Ziele, 2 Einträge)
 
-- [ ] Mount Erebus (3794 m), 2, `recherche/massiv_223/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_EREBUS.json`
+- [x] Mount Erebus (3794 m), 2, `recherche/massiv_223/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_EREBUS.json`
 
 ### Stück 294.1 Queen Alexandra Range, Mount Elizabeth (1 Ziele, 1 Einträge)
 
@@ -1036,7 +1036,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 275.1 Ross Island, Mount Terror (1 Ziele, 1 Einträge)
 
-- [ ] Mount Terror (3262 m), 1, `recherche/massiv_223/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_TERROR.json`
+- [x] Mount Terror (3262 m), 1, `recherche/massiv_223/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_TERROR.json`
 
 ### Stück 298.1 Admiralty Mountains (1 Ziele, 1 Einträge)
 
