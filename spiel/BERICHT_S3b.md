@@ -4,7 +4,7 @@ Stand 24.12.2026. Auftrag in `spiel/AUFTRAG_S3.md`, Konzept v448.
 
 ## Kurz gesagt
 
-Alle drei Pakete sind fertig, unter Linux geprüft und hochgeladen. Der eine Gesamtlauf am Ende (mit allem von S0, S1, S2, S3a und S6) dauerte 104 Sekunden, 181 Prüfungen und alle Proben ohne Fehler. Unter Windows ist nichts gelaufen.
+Alle drei Pakete sind fertig, unter Linux geprüft und hochgeladen. Der eine Gesamtlauf am Ende (mit allem von S0, S1, S2, S3a und S6) dauerte 104 Sekunden, 181 Prüfungen und alle Proben ohne Fehler. Danach kam noch dazu, dass Kraft und Ausdauer ab 46 Jahren nachlassen. Dafür liefen nur noch die eigenen Prüfungen und Proben, ohne Fehler. Unter Windows ist nichts gelaufen.
 
 | Paket | Stand | Geprüft mit |
 |---|---|---|
@@ -55,6 +55,7 @@ So ändert der Boden am Gipfeltag das Ergebnis (heil zurück, in Klammern das Ko
 | Dasselbe, Höhenhusten mit Höhe 5 und 8 | 51 und 24 % | fast jeder Zweite, gut jeder Fünfte |
 | Schwer erfroren, bestens versorgt, es bleibt etwas | 14 % | etwa 12 % |
 | Verlassene Zelte, 1 und 4 Wochen, normal und ausgesetzt | höchstens 5 Punkte daneben | zum Beispiel 32, 38 und 31 % nach 4 Wochen |
+| Dasselbe an einem geschützten Platz, 4 und 8 Wochen, noch gut | 70 und 48 % | 46 und 5 %. Das Konzept zählt dort Schnee auf dem Zelt mit, die Prüfung nicht. Im Spiel drückt der Schnee mit |
 
 **Die Tabelle „So oft wird man krank“ passt nicht zu der Formel darüber.** Unsere Rechnung ist genau die Formel und dieselbe wie in der Vorlage.
 
