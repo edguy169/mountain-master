@@ -1,0 +1,1264 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POSETS",
+ "name": "Posets",
+ "hoehe": 3375,
+ "lat": 42.65463,
+ "lon": 0.43523,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Schiefer und Granit, teils lose",
+   "fest": "brüchig",
+   "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Posets",
+   "lat": 42.65463,
+   "lon": 0.43523,
+   "z": 3375,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Collado del Diente de Llardana",
+   "lat": 42.64798,
+   "lon": 0.43576,
+   "z": 3017,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Collado de Eriste",
+   "lat": 42.63376,
+   "lon": 0.42759,
+   "z": 2852,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Collado de la Paúl",
+   "lat": 42.65799,
+   "lon": 0.442,
+   "z": 3034,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Ángel Orús",
+   "lat": 42.62745,
+   "lon": 0.4573,
+   "z": 2112,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio de Estós",
+   "lat": 42.67555,
+   "lon": 0.48525,
+   "z": 1890,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_POSETS_RUTA_REAL_CANAL_FONDA_NORMAL_ROUTE",
+   "name": "Ruta Real durch die Canal Fonda",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1856,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Henry Halkett mit Pierre Redonnet und Pierre Barrau",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F",
+   "grad_uiaa": "I+",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refugio Ángel Orús",
+     "lat": 42.62745,
+     "lon": 0.4573,
+     "z": 2112,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abzweig zum Eriste-Sattel",
+     "lat": 42.6333,
+     "lon": 0.451,
+     "z": 2357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Canal Fonda",
+     "lat": 42.6389,
+     "lon": 0.4401,
+     "z": 2624,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado del Diente de Llardana",
+     "lat": 42.64798,
+     "lon": 0.43576,
+     "z": 3017,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schulter des Posets",
+     "lat": 42.651,
+     "lon": 0.4356,
+     "z": 3127,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Posets",
+     "lat": 42.65463,
+     "lon": 0.43523,
+     "z": 3375,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Hütte",
+     "von_z": 2112,
+     "bis_z": 2357,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Geröll im Llardaneta-Tal",
+     "von_z": 2357,
+     "bis_z": 2624,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Canal Fonda, oft mit Schnee",
+     "von_z": 2624,
+     "bis_z": 3017,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Felsstufen zur Schulter",
+     "von_z": 3017,
+     "bis_z": 3127,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Breiter Grat zum Gipfel",
+     "von_z": 3127,
+     "bis_z": 3375,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf",
+    "https://summitpost.org/posets/151588",
+    "https://travesiapirenaica.com/en/conquest-of-the-posets/"
+   ],
+   "gesucht": [
+    "Posets Ruta Real Canal Fonda refugio Ángel Orús itinerario primera ascensión 1856 Halkett Pierre Redonnet",
+    "voie royale pic des Posets canal Fonda Dent de Llardana Halkett Redonnet Barrau 1856 itinéraire",
+    "Posets normal route Angel Orus Canal Fonda Halkett 1856 ascent description"
+   ],
+   "offen": "Erstbesteigung am 6.8.1856. Die Quellen widersprechen sich: summitpost nennt diesen Weg, eine andere Seite vermutet den Weg über Batisielles und den Collado de la Paúl. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_POSETS_ESPADASPOSETS_RIDGE_TRAVERSE",
+   "name": "Espadas-Grat (Überschreitung zum Posets)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+, III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Collado de Eriste",
+     "lat": 42.63376,
+     "lon": 0.42759,
+     "z": 2852,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tucón Royo (Pavots)",
+     "lat": 42.64081,
+     "lon": 0.42393,
+     "z": 3121,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pico Espadas",
+     "lat": 42.64984,
+     "lon": 0.42657,
+     "z": 3332,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tuca de Llardaneta",
+     "lat": 42.65253,
+     "lon": 0.43057,
+     "z": 3311,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tuqueta Roya",
+     "lat": 42.6531,
+     "lon": 0.43275,
+     "z": 3266,
+     "genau": "belegt"
+    },
+    {
+     "name": "Posets",
+     "lat": 42.65463,
+     "lon": 0.43523,
+     "z": 3375,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gratanfang zum Pavots",
+     "von_z": 2852,
+     "bis_z": 3121,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/cresta-de-espadas-al-posets/RUTAS-PIRINEOS-cresta-de-espadas-al-posets_es.pdf"
+    },
+    {
+     "name": "Grat zu den Espadas mit 4-m-Wand (III)",
+     "von_z": 3121,
+     "bis_z": 3332,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/cresta-de-espadas-al-posets/RUTAS-PIRINEOS-cresta-de-espadas-al-posets_es.pdf"
+    },
+    {
+     "name": "Abstieg mit dem Seiltänzer-Schritt",
+     "von_z": 3332,
+     "bis_z": 3290,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/espadas/816497"
+    },
+    {
+     "name": "Wand zur Tuca de Llardaneta (III)",
+     "von_z": 3290,
+     "bis_z": 3311,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/cresta-de-espadas-al-posets/RUTAS-PIRINEOS-cresta-de-espadas-al-posets_es.pdf"
+    },
+    {
+     "name": "Grat über die Tuqueta Roya",
+     "von_z": 3311,
+     "bis_z": 3266,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/cresta-de-espadas-al-posets/RUTAS-PIRINEOS-cresta-de-espadas-al-posets_es.pdf"
+    },
+    {
+     "name": "Schlussanstieg",
+     "von_z": 3266,
+     "bis_z": 3375,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/cresta-de-espadas-al-posets/RUTAS-PIRINEOS-cresta-de-espadas-al-posets_es.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.rutaspirineos.org/images/cresta-de-espadas-al-posets/RUTAS-PIRINEOS-cresta-de-espadas-al-posets_es.pdf",
+    "https://Summitpost.org/espadas/816497"
+   ],
+   "gesucht": [
+    "cresta de Espadas Posets travesía reseña grado primera ascensión Diente de Llardana tuca de las Espadas",
+    "arête des Espadas pic des Posets traversée pas du funambule première ascension historique",
+    "Espadas–Posets ridge traverse Pavots Tuca de Llardaneta first ascent Pyrenees history"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Zwischen den Gipfeln geht es mehrmals runter. Höhe der Scharte vor der Tuca de Llardaneta geschätzt."
+  },
+  {
+   "id": "ROUTE_POSETS_NORTH_RIDGE",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Auslauf des Nordgrats",
+     "lat": 42.6625,
+     "lon": 0.4345,
+     "z": 2998,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat nördlich des Gipfels",
+     "lat": 42.657,
+     "lon": 0.4355,
+     "z": 3271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Posets",
+     "lat": 42.65463,
+     "lon": 0.43523,
+     "z": 3375,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Nordgrat",
+     "von_z": 2998,
+     "bis_z": 3271,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/pic-de-posets"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3271,
+     "bis_z": 3375,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/viad-s-west-face/324564"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/pic-de-posets",
+    "https://summitpost.org/viad-s-west-face/324564"
+   ],
+   "gesucht": [
+    "Posets arista norte corredor Jean Arête reseña Pico Posets cara norte glaciar de Llardana primera ascensión",
+    "Posets arista norte integral desde collado de Paúl Tuca de la Paúl cresta norte dificultad primera ascensión",
+    "Posets \"cresta norte\" Tuca de la Paúl Posets escalada arista norte III primera invernal"
+   ],
+   "offen": "Nur der Name ist belegt, dazu der lange Kamm nach Norden. Jahr, Erstbegeher und Grad nicht gefunden. Linie ganz geschätzt."
+  },
+  {
+   "id": "ROUTE_POSETS_LLARDANA_WALL_RAVIERSOUVERAIN_ROUTE",
+   "name": "Llardana-Wand, Weg Ravier und Souverain",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/posets/151588"
+   ],
+   "gesucht": [
+    "Pared de Llardana Posets vía Ravier Souverain escalada reseña primera ascensión Ravier cara oeste Llardana",
+    "Ravier Souverain 1980 Llardana Posets pared vía escalada Jean Christian Ravier primera Posets muralla",
+    "pic des Posets paroi de Llardana voie Ravier 1980 escalade face sud-ouest Dent de Llardana Ravier Souverain",
+    "Rainier \"Munsch\" OR Souverain Posets escalada 1980 nueva vía Tuca de Llardana Ravier Pirineos cronología",
+    "Patrice de Bellefon Ravier Souverain Llardana wall climbing route Posets massif first ascent"
+   ],
+   "offen": "Nur der Name ist belegt. Keine Quelle gefunden, die Wandseite, Jahr, Grad oder Verlauf nennt. Deshalb ohne Linie.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_POSETS_VIADOS",
+   "name": "Westseite von Viadós (Nordgrat von Westen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F+, I+",
+   "grad_uiaa": "I+",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Granjas de Viadós",
+     "lat": 42.6626,
+     "lon": 0.395,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Llardana-Bach",
+     "lat": 42.658,
+     "lon": 0.406,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg unter der Arlaud-Rinne",
+     "lat": 42.6565,
+     "lon": 0.423,
+     "z": 2856,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": 42.6598,
+     "lon": 0.4385,
+     "z": 2991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 42.656,
+     "lon": 0.4352,
+     "z": 3345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Posets",
+     "lat": 42.65463,
+     "lon": 0.43523,
+     "z": 3375,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald und Wiesen",
+     "von_z": 1760,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/viad-s-west-face/324564"
+    },
+    {
+     "name": "Wegloses Blockgelände",
+     "von_z": 2200,
+     "bis_z": 2856,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/viad-s-west-face/324564"
+    },
+    {
+     "name": "Steinmänner zum Nordgrat",
+     "von_z": 2856,
+     "bis_z": 2991,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/viad-s-west-face/324564"
+    },
+    {
+     "name": "Unter der Westwand des Grats",
+     "von_z": 2991,
+     "bis_z": 3345,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/viad-s-west-face/324564"
+    },
+    {
+     "name": "Schmaler luftiger Schlussgrat",
+     "von_z": 3345,
+     "bis_z": 3375,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/viad-s-west-face/324564"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/viad-s-west-face/324564"
+   ],
+   "gesucht": [
+    "Posets arista norte corredor Jean Arête reseña Pico Posets cara norte glaciar de Llardana primera ascensión",
+    "corredor Jean Arlaud Posets 200 m AD Viadós glaciar de Llardana primera ascensión Arlaud reseña"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Linie nach der Beschreibung geschätzt.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_POSETS_JEAN_ARLAUD",
+   "name": "Jean-Arlaud-Rinne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Fuß des Gletschers",
+     "lat": 42.6556,
+     "lon": 0.4235,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Rinne",
+     "lat": 42.655,
+     "lon": 0.429,
+     "z": 2919,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rinne",
+     "lat": 42.65413,
+     "lon": 0.43258,
+     "z": 3196,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ausstieg am Grat",
+     "lat": 42.6537,
+     "lon": 0.434,
+     "z": 3278,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Posets",
+     "lat": 42.65463,
+     "lon": 0.43523,
+     "z": 3375,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee zum Einstieg",
+     "von_z": 2880,
+     "bis_z": 2919,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/posets/climbers-log/151588/d-7998"
+    },
+    {
+     "name": "Jean-Arlaud-Rinne, etwa 200 m",
+     "von_z": 2919,
+     "bis_z": 3278,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/posets/climbers-log/151588/d-7998"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3278,
+     "bis_z": 3375,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/posets/climbers-log/151588/d-7998"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/posets/climbers-log/151588/d-7998",
+    "https://www.loc.wiki/ice-climbing-trails/posets-por-el-corredor-jean-arlaud-6890333"
+   ],
+   "gesucht": [
+    "corredor Jean Arlaud Posets 200 m AD Viadós glaciar de Llardana primera ascensión Arlaud reseña",
+    "Posets arista norte corredor Jean Arête reseña Pico Posets cara norte glaciar de Llardana primera ascensión"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Die Länge der Rinne wird mit 200 bis 250 m angegeben. Nur mit Schnee lohnend. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_POSETS_ESTOS",
+   "name": "Nordseite von Estós über die beiden Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F+",
+   "grad_uiaa": "I+",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refugio de Estós",
+     "lat": 42.67555,
+     "lon": 0.48525,
+     "z": 1890,
+     "genau": "belegt"
+    },
+    {
+     "name": "Coma de la Paúl",
+     "lat": 42.6712,
+     "lon": 0.4554,
+     "z": 2493,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paúl-Gletscher",
+     "lat": 42.6625,
+     "lon": 0.443,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado de la Paúl",
+     "lat": 42.65799,
+     "lon": 0.442,
+     "z": 3034,
+     "genau": "belegt"
+    },
+    {
+     "name": "Posets-Gletscher",
+     "lat": 42.656,
+     "lon": 0.439,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Posets",
+     "lat": 42.65463,
+     "lon": 0.43523,
+     "z": 3375,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal hinauf in die Coma",
+     "von_z": 1890,
+     "bis_z": 2493,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/posets/151588"
+    },
+    {
+     "name": "Geröll und Firn",
+     "von_z": 2493,
+     "bis_z": 2850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/posets/151588"
+    },
+    {
+     "name": "Paúl-Gletscher zum Sattel",
+     "von_z": 2850,
+     "bis_z": 3034,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/posets/151588"
+    },
+    {
+     "name": "Posets-Gletscher",
+     "von_z": 3034,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/posets/151588"
+    },
+    {
+     "name": "Steiler Aufschwung zum Gipfel",
+     "von_z": 3100,
+     "bis_z": 3375,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/posets/151588"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/posets/151588",
+    "https://travesiapirenaica.com/en/conquest-of-the-posets/"
+   ],
+   "gesucht": [
+    "Posets desde refugio de Estós collado de la Paúl glaciar de la Paúl canal de la Jean Arête ruta normal cara norte itinerario",
+    "Posets Ruta Real Canal Fonda refugio Ángel Orús itinerario primera ascensión 1856 Halkett Pierre Redonnet"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Vermutlich nahe am Weg der ersten Besteigung. Linie ganz geschätzt."
+  },
+  {
+   "id": "MM_NEU_POSETS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ruta Real)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": "I+",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refugio Ángel Orús",
+     "lat": 42.62745,
+     "lon": 0.4573,
+     "z": 2112,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abzweig zum Eriste-Sattel",
+     "lat": 42.6333,
+     "lon": 0.451,
+     "z": 2357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Canal Fonda",
+     "lat": 42.6389,
+     "lon": 0.4401,
+     "z": 2624,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado del Diente de Llardana",
+     "lat": 42.64798,
+     "lon": 0.43576,
+     "z": 3017,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schulter des Posets",
+     "lat": 42.651,
+     "lon": 0.4356,
+     "z": 3127,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Posets",
+     "lat": 42.65463,
+     "lon": 0.43523,
+     "z": 3375,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Hütte",
+     "von_z": 2112,
+     "bis_z": 2357,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Geröll im Llardaneta-Tal",
+     "von_z": 2357,
+     "bis_z": 2624,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Canal Fonda, oft mit Schnee",
+     "von_z": 2624,
+     "bis_z": 3017,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Felsstufen zur Schulter",
+     "von_z": 3017,
+     "bis_z": 3127,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Breiter Grat zum Gipfel",
+     "von_z": 3127,
+     "bis_z": 3375,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf",
+    "https://summitpost.org/posets/151588"
+   ],
+   "gesucht": [
+    "Posets Ruta Real Canal Fonda refugio Ángel Orús itinerario primera ascensión 1856 Halkett Pierre Redonnet",
+    "Posets normal route Angel Orus Canal Fonda Halkett 1856 ascent description"
+   ],
+   "offen": "Gleiche Linie wie die Ruta Real.",
+   "gleich_wie": "ROUTE_POSETS_RUTA_REAL_CANAL_FONDA_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_POSETS_ABSTIEG",
+   "name": "Üblicher Abstieg (Canal Fonda)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": "I+",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refugio Ángel Orús",
+     "lat": 42.62745,
+     "lon": 0.4573,
+     "z": 2112,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abzweig zum Eriste-Sattel",
+     "lat": 42.6333,
+     "lon": 0.451,
+     "z": 2357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Canal Fonda",
+     "lat": 42.6389,
+     "lon": 0.4401,
+     "z": 2624,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado del Diente de Llardana",
+     "lat": 42.64798,
+     "lon": 0.43576,
+     "z": 3017,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schulter des Posets",
+     "lat": 42.651,
+     "lon": 0.4356,
+     "z": 3127,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Posets",
+     "lat": 42.65463,
+     "lon": 0.43523,
+     "z": 3375,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Hütte",
+     "von_z": 2112,
+     "bis_z": 2357,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Geröll im Llardaneta-Tal",
+     "von_z": 2357,
+     "bis_z": 2624,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Canal Fonda, oft mit Schnee",
+     "von_z": 2624,
+     "bis_z": 3017,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Felsstufen zur Schulter",
+     "von_z": 3017,
+     "bis_z": 3127,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    },
+    {
+     "name": "Breiter Grat zum Gipfel",
+     "von_z": 3127,
+     "bis_z": 3375,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.rutaspirineos.org/images/posets-por-refugio-angel-orus/RUTAS-PIRINEOS-posets-por-refugio-angel-orus_es.pdf",
+    "https://summitpost.org/posets/151588"
+   ],
+   "gesucht": [
+    "Posets Ruta Real Canal Fonda refugio Ángel Orús itinerario primera ascensión 1856 Halkett Pierre Redonnet",
+    "Posets normal route Angel Orus Canal Fonda Halkett 1856 ascent description"
+   ],
+   "offen": "Abstieg auf der Ruta Real, rückwärts eingetragen.",
+   "gleich_wie": "ROUTE_POSETS_RUTA_REAL_CANAL_FONDA_NORMAL_ROUTE"
+  }
+ ]
+}
