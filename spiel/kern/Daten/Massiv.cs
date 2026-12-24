@@ -227,18 +227,11 @@ public sealed class Massiv : IDisposable
         e.TryGetProperty("felder", out var ff) && ff.ValueKind == JsonValueKind.Array
             ? ff.EnumerateArray().Select(f => f.ValueKind == JsonValueKind.Number && f.TryGetInt32(out int x) ? x : -1).ToArray() : null;
 
-    /// <summary>
-    /// Woran man den leichtesten Weg und den üblichen Abstieg erkennt (P335): am Namen, oder, wo er einen eigenen Namen hat ("East Ledges"), an dem Satz,
-    /// mit dem die Recherche ihn so nennt. "Leichteste Route der Südwand" ist nicht gemeint.
-    /// </summary>
-    private static readonly System.Text.RegularExpressions.Regex LeichtImNamen = new(@"Normalweg|[Ll]eichteste[rn]? (Weg|Route)|[Üü]bliche[rn]? Abstieg", System.Text.RegularExpressions.RegexOptions.CultureInvariant);
-    private static readonly System.Text.RegularExpressions.Regex LeichtInDerBemerkung = new(@"(^|\. )(Leichteste Route|Leichtester Weg|Üblicher Abstieg)(?! (der|des|in|durch) )", System.Text.RegularExpressions.RegexOptions.CultureInvariant);
-
     private static Route LiesRoute(JsonElement e, int nr, string id, int[] felder) => new()
     {
         Nr = nr, Id = id, Felder = felder, Ziel = Text(e, "ziel") ?? "", Name = Text(e, "name_spiel") ?? Text(e, "name") ?? "",
         Jahr = Zahl(e, "jahr"), Vor1963 = JaNein(e, "vor_1963"), Erstbegeher = Text(e, "erstbegeher"), Versuch = Text(e, "art") == "ATTEMPT",
-        LeichtesterWeg = Text(e, "art") == "ROUTE" && (LeichtImNamen.IsMatch(Text(e, "name") ?? "") || LeichtInDerBemerkung.IsMatch(Text(e, "offen") ?? "")),
+        LeichtesterWeg = Route.IstLeichtesterWeg(Text(e, "art"), Text(e, "name"), Text(e, "offen")),
         Grad = Text(e, "grad_uiaa"), WertFels = Zahl(e, "wert_fels") ?? 0, WertEis = Zahl(e, "wert_eis") ?? 0, Stufe = Text(e, "stufe") ?? "C", Wand = Text(e, "wand"),
         LaengeM = Komma(e, "laenge_m") ?? 0, Hoehenmeter = Komma(e, "hoehenmeter") ?? 0, OhneLinie = JaNein(e, "ohne_linie") ?? felder.Length == 0, GleichWie = Text(e, "gleich_wie"),
         RangBis1962 = Zahl(e, "rang_bis_1962"), FreiBis1962 = JaNein(e, "frei_bis_1962"),

@@ -36,6 +36,14 @@ public sealed class Route
     public required Abschnitt[] Abschnitte { get; init; }
     /// <summary>Der genaue Weg, je Punkt x, y, z in Metern.</summary>
     public required (double X, double Y, double Z)[] Linie { get; init; }
+
+    /// <summary>
+    /// Woran man den leichtesten Weg und den üblichen Abstieg erkennt (P335): am Namen, oder, wo er einen eigenen Namen hat ("East Ledges"), an dem Satz,
+    /// mit dem die Recherche ihn so nennt. "Leichteste Route der Südwand" ist nicht gemeint.
+    /// </summary>
+    private static readonly System.Text.RegularExpressions.Regex LeichtImNamen = new(@"Normalweg|[Ll]eichteste[rn]? (Weg|Route)|[Üü]bliche[rn]? Abstieg", System.Text.RegularExpressions.RegexOptions.CultureInvariant);
+    private static readonly System.Text.RegularExpressions.Regex LeichtInDerBemerkung = new(@"(^|\. )(Leichteste Route|Leichtester Weg|Üblicher Abstieg)(?! (der|des|in|durch) )", System.Text.RegularExpressions.RegexOptions.CultureInvariant);
+    internal static bool IstLeichtesterWeg(string? art, string? name, string? bemerkung) => art == "ROUTE" && (LeichtImNamen.IsMatch(name ?? "") || LeichtInDerBemerkung.IsMatch(bemerkung ?? ""));
 }
 
 /// <summary>Gipfel, Scharte, Hütte, Lagerplatz, markante Stelle oder anderer Ort aus orte.json.</summary>
