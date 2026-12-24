@@ -134,7 +134,7 @@ R('WINGS_OF_STEEL','Wings of Steel',1982,'Richard Jensen, Mark Smith','VI 5.10+ 
   [S('Große Platte, fast nur Cliffs',1770,'Platte',8,70,5,3,markant=True,gefahr=None),S('Bathook Traverse und Anschluss an die Aquarian Wall',1900,'Quergang',8,80,5,3)],
   [W+'118007757/wings-of-steel',MB,SP],
   'Belegt sind die große Platte unten, der Bathook Traverse in Länge 12 und der Anschluss an die Aquarian Wall in Länge 13. Rein technisch, der Wert ist aus A4 abgeleitet.',
-  ['"Winds of Change" El Capitan Richard Jensen 1991 route King Swing slab'],stufe='B')
+  [],stufe='B')
 
 R('HORSE_CHUTE','Horse Chute',1974,'Charlie Porter, Hugh Burton','VI 5.8 A3, 22 Seillängen',"VI und A3",
   von('DIHEDRAL_WALL',bis='Untere Verschneidung')+[('Frog Spawn Bogen',-440,1720),('Dachquergang zur großen Verschneidung',-458,1800),('Die große Verschneidung',-462,1880),('Truck Stop Ledge',-458,1960),('Dächer rechts, zurück zur Dihedral Wall',-432,2030)]+von('DIHEDRAL_WALL',ab='Thanksgiving'),
@@ -179,7 +179,7 @@ R('TRIPLE_DIRECT','Triple Direct',1969,'Jim Bridwell, Kim Schmitz','VI 5.9 C2, 3
   [S('Muir Wall zu den Gray Ledges',1800,'Riss',7,85,3,1),S('Muir Wall bis unter das Shield Roof',1870,'Verschneidung',7,85,3,1),S('Drei Längen Quergang zum Camp IV',1895,'Quergang',7,85,3,1)],
   [W+'106141505/triple-direct','https://Summitpost.org/el-capitan-triple-direct-in-1980/433425',MB],
   'Verbindet Salathé (Längen 1 bis 10), Muir Wall und Nose. Das Jahr 1969 und die Erstbegeher sind belegt.',
-  [Q_HERZ],stufe='A')
+  [],stufe='A')
 
 R('EL_CORAZON','El Corazón',2001,'Alexander Huber, Thomas Huber','VI 5.13b frei, 35 Seillängen',"IX+",
   von('SALATH_WALL',bis='Heart Ledges')+von('SON_OF_HEART',ab='Rechte Seite',bis='Coffin Corner')+von('HEART_ROUTE',ab='Tower to the People'),
@@ -272,7 +272,7 @@ R('THE_PROPHET','The Prophet',2010,'Leo Houlding, Jason Pickles','VI 5.13d',"X",
   [('Einstieg mit Bad to the Bone',718,'F'),('Ende der fünf Längen mit Bad to the Bone',718,1610),("Devil's Dyno und Quergang",730,1770),('A1 Beauty',750,1830),("Obere Längen mit Eagle's Way",750,1890),('Ausstieg',750,'T')],
   [S('Lange gefährliche Längen',1770,'Steile Wand',8,88,5,0,gefahr=None),S('Seitsprung und Quergang',1830,'Quergang',8,90,5,0,markant=True),S('Feiner Riss A1 Beauty',1880,'Riss',8,92,4,2,markant=True),S("Letzte Längen mit Eagle's Way",'T','Riss',8,80,3,1)],
   ['https://climbing-history.org/climb/2309','https://www.planetmountain.com/en/news/interviews/leo-houlding-interview-after-the-prophet-on-el-capitan.html',MB],
-  "Belegt: Beginn mit Bad to the Bone, Quergang, A1 Beauty und Ende mit Eagle's Way. Seitliche Lage geschätzt.",['"The Prophet" El Capitan Houlding 2010 route description pitches start finish'],stufe='C')
+  "Belegt: Beginn mit Bad to the Bone, Quergang, A1 Beauty und Ende mit Eagle's Way. Seitliche Lage geschätzt.",[],stufe='C')
 
 F('Born Under a Bad Sign','VI 5.10 A5, Price und Washick 1979, 14 Seillängen','nur die Lage rechts der Lunar Eclipse ist genannt')
 F('Lunar Eclipse','VI 5.7 A4, Barbella und Schneider 1982, 18 Seillängen','Einstieg rund 60 m hinter dem Zodiac belegt, der Verlauf ist nicht beschrieben')
