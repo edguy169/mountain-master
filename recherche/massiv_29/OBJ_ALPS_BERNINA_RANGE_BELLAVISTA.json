@@ -1,0 +1,386 @@
+{
+ "ziel": "OBJ_ALPS_BERNINA_RANGE_BELLAVISTA",
+ "name": "Bellavista",
+ "hoehe": 3922,
+ "lat": 46.37371,
+ "lon": 9.93227,
+ "gestein": [
+  {
+   "was": "Firnkamm mit vier Gipfeln über großer Gletscherterrasse",
+   "gestein": "Gneis",
+   "fest": "brüchig",
+   "quelle": "https://www.lucalorenzetti.com/piz-bellavista/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Rifugio Marco e Rosa",
+   "lat": 46.3756,
+   "lon": 9.9125,
+   "z": 3609,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergtour-online.de/bergtouren/bergtourenalpin/hochtouren/schwere-hochtouren/piz-palue-ueberschreitung/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_BELLAVISTA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordostgrat über alle Gipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Emil Burckhardt mit Hans Grass",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F bis PD, II",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuorcla Bellavista",
+     "lat": 46.3755,
+     "lon": 9.9395,
+     "z": 3688,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgipfel",
+     "lat": 46.3752,
+     "lon": 9.9375,
+     "z": 3798,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 46.3744,
+     "lon": 9.935,
+     "z": 3885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bellavista",
+     "lat": 46.37371,
+     "lon": 9.93227,
+     "z": 3922,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnterrasse zur Fuorcla Bellavista",
+     "von_z": 3609,
+     "bis_z": 3688,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/bergtourenalpin/hochtouren/schwere-hochtouren/piz-palue-ueberschreitung/"
+    },
+    {
+     "name": "Aufschwung zum ersten Gipfel",
+     "von_z": 3688,
+     "bis_z": 3798,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/"
+    },
+    {
+     "name": "Schmaler Firngrat",
+     "von_z": 3798,
+     "bis_z": 3885,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/"
+    },
+    {
+     "name": "Felsgrat mit losem Gestein zum Hauptgipfel",
+     "von_z": 3885,
+     "bis_z": 3922,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lucalorenzetti.com/piz-bellavista/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Bellavista_(mountain)",
+    "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/",
+    "https://www.lucalorenzetti.com/piz-bellavista/"
+   ],
+   "gesucht": [
+    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868",
+    "Bellavista Bernina parete sud via; Nordwand Bellavista Erstbegehung; traversata Belleviste cresta difficoltà",
+    "Piz Zupò Freshfield 1871 cresta nord normale italiana Forcola Nord Marco e Rosa difficoltà"
+   ],
+   "offen": "10. September 1868 erste Überschreitung aller vier Gipfel."
+  },
+  {
+   "id": "MM_NEU_BELLAVISTA_ABSTIEG",
+   "name": "Abstieg über den Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Emil Burckhardt mit Hans Grass",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F bis PD, II",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuorcla Bellavista",
+     "lat": 46.3755,
+     "lon": 9.9395,
+     "z": 3688,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgipfel",
+     "lat": 46.3752,
+     "lon": 9.9375,
+     "z": 3798,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 46.3744,
+     "lon": 9.935,
+     "z": 3885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bellavista",
+     "lat": 46.37371,
+     "lon": 9.93227,
+     "z": 3922,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnterrasse zur Fuorcla Bellavista",
+     "von_z": 3609,
+     "bis_z": 3688,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/bergtourenalpin/hochtouren/schwere-hochtouren/piz-palue-ueberschreitung/"
+    },
+    {
+     "name": "Aufschwung zum ersten Gipfel",
+     "von_z": 3688,
+     "bis_z": 3798,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/"
+    },
+    {
+     "name": "Schmaler Firngrat",
+     "von_z": 3798,
+     "bis_z": 3885,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/"
+    },
+    {
+     "name": "Felsgrat mit losem Gestein zum Hauptgipfel",
+     "von_z": 3885,
+     "bis_z": 3922,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lucalorenzetti.com/piz-bellavista/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Bellavista_(mountain)",
+    "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/",
+    "https://www.lucalorenzetti.com/piz-bellavista/"
+   ],
+   "gesucht": [
+    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868",
+    "Bellavista Bernina parete sud via; Nordwand Bellavista Erstbegehung; traversata Belleviste cresta difficoltà",
+    "Piz Zupò Freshfield 1871 cresta nord normale italiana Forcola Nord Marco e Rosa difficoltà"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "MM_NEU_BELLAVISTA_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_BELLAVISTA_BELLAVISTA_TERRACE_TRAVERSE",
+   "name": "Querung der Bellavista Terrasse",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": 1,
+   "wert_fels": 0,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Terrasse",
+     "lat": 46.3742,
+     "lon": 9.926,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuorcla Bellavista",
+     "lat": 46.3755,
+     "lon": 9.9395,
+     "z": 3688,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westliche Terrasse",
+     "von_z": 3609,
+     "bis_z": 3650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/bergtourenalpin/hochtouren/schwere-hochtouren/piz-palue-ueberschreitung/"
+    },
+    {
+     "name": "Östliche Terrasse zur Fuorcla",
+     "von_z": 3650,
+     "bis_z": 3688,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/bergtourenalpin/hochtouren/schwere-hochtouren/piz-palue-ueberschreitung/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergtour-online.de/bergtouren/bergtourenalpin/hochtouren/schwere-hochtouren/piz-palue-ueberschreitung/",
+    "https://en.wikipedia.org/wiki/Bellavista_(mountain)"
+   ],
+   "gesucht": [
+    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868",
+    "Bellavista Bernina parete sud via; Nordwand Bellavista Erstbegehung; traversata Belleviste cresta difficoltà",
+    "Piz Zupò Freshfield 1871 cresta nord normale italiana Forcola Nord Marco e Rosa difficoltà"
+   ],
+   "offen": "Führt unter den Gipfeln durch und endet an der Fuorcla. Jahr 1930 aus der Liste, nicht bestätigt, die Linie wurde sicher früher begangen.",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Die kleine Nordwand ist niedriger als 300 m und nicht aufgenommen."
+}
