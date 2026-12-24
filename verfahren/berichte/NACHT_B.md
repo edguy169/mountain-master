@@ -5,6 +5,7 @@ Chat Südpol und Abenteuerkarten. Alle Karten nur mit `verfahren/programm/` geba
 | Karte | Felder | Routen | MB | Prüfungen | Falsche Lagen, Annahmen |
 |---|---|---|---|---|---|
 | 142.1 Mount Hood | 44.326 | 5, dazu 2 Verweise | 14,9 | ja, ja | Reid Glacier Headwall lag im Krater auf der falschen Seite, Yocum Ridge bis 60 m neben der Schneide, beide berichtigt. Gletscher auf das heutige Eis (5 km²) beschnitten |
+| 125.1 Mount Rainier | 147.334 | 18, dazu 2 Verweise | 46,3 | ja, ja | Cathedral Gap 430 m zu weit westlich, Gibraltar Ledges auf der falschen Seite des Gibraltar Rock, Camp Hazard, Success Cleaver und Tahoma Glacier berichtigt. 360 km² statt 113, weil sonst Zustiege fehlen |
 <!-- neue Zeile hier -->
 
 ## Hängt

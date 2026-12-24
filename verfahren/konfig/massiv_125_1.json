@@ -1,0 +1,110 @@
+{
+ "nr": 100,
+ "name": "Southern Washington Cascades, Mount Rainier",
+ "ordner": "massiv_100_southern_washington_cascades_mount_rainier",
+ "stueck": "125.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  100
+ ],
+ "landschaft": [
+  "sierra",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32610,
+ "hoehen": [
+  "usa",
+  "kanada",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2000,
+ "schneegrenze": 2200,
+ "hauptwind_grad": 265,
+ "res": 4,
+ "bild_res": 8,
+ "schattenseite": "Nord",
+ "spalten_geschaetzt": null,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ],
+  "gebiete": [
+   {
+    "name": "Morscher oberer Kegel",
+    "gestein": "Andesit",
+    "fest": 3,
+    "umkreis": [
+     46.8529,
+     -121.7604,
+     6000
+    ],
+    "z": [
+     2700,
+     4400
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Rainier",
+   "lat": 46.85167,
+   "lon": -121.76028,
+   "z": 4392,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_RAINIER",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grob_rand": [
+  0.1,
+  0.12,
+  0.1,
+  0.12
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Gestein: Der Kegel besteht aus Andesit, der an Graten, Rippen und Felsbändern lose und morsch ist (Recherche, https://www.summitpost.org/mt-rainier-mowich-headwall-face/297239). Brüchig als Grundwert und sehr brüchig oberhalb von 2700 m rund um den Gipfel sind geschätzt.",
+  "Baumgrenze 2000 m und Schneegrenze 2200 m sind geschätzt, eine Zahl aus der Literatur wurde nicht nachgeschlagen. Paradise auf 1650 m liegt noch in lichten Wiesen mit Bäumen, die Gletscher reichen bis unter 1500 m herab.",
+  "Gletscher: Umrisse aus dem Gletscherarchiv, nicht auf das heutige kleinere Eis beschnitten.",
+  "Größe: Das Stück ist 360 km² groß (Liste 113 km²), weil der Berg mit seinen Zustiegen von Paradise, Longmire, White River und Mowich Lake viel breiter ist als der Kasten der Liste.",
+  "Cathedral Gap: In der Recherche 430 m zu weit westlich. Jetzt nach der Route Disappointment Cleaver aus OpenStreetMap östlich von Camp Muir. Betrifft Ingraham Direct, Disappointment Cleaver, leichtesten Weg und Abstieg.",
+  "Gibraltar Ledges: Die Recherche hatte die Rinne auf der Ostseite des Gibraltar Rock (Seite des Ingraham Glacier). Bänder und Rinne liegen auf der Westseite über dem Nisqually Glacier, dort ist im Gelände die Rinne neben dem Felskopf zu sehen. Die genaue Höhe der Bänder in der Wand ist geschätzt.",
+  "Kautz Glacier: Camp Hazard auf den Kamm der Wapowety Cleaver gerückt, Höhe 3445 m wie in der Recherche (Parkverwaltung). OpenStreetMap zeichnet das Lager 230 m weiter oben auf 3546 m. Die Linie geht jetzt vom Lager kurz hinunter auf den Gletscher und durch die Eisrinne.",
+  "Success Cleaver: Höhe 6631 und der Sattel davor lagen in der Recherche 400 m zu weit nordöstlich im Hang. Jetzt auf der Kuppe nördlich des Pyramid Peak und im Sattel östlich davon, beides nach dem Gelände geschätzt. Indian Henrys liegt in der Landkarte 1,1 km südwestlich vom Punkt der Recherche, der Weg folgt dem Wonderland Trail.",
+  "Tahoma Glacier: Der Kraterrand lag in der Recherche auf der Ostseite, die Linie lief am Gipfel vorbei und zurück. Jetzt Westrand.",
+  "Wandrouten im Norden und Westen (Willis Wall, Liberty Wall, Curtis Ridge, Russell Cliffs, drei Routen der Mowich Face, Sunset Ridge, Ptarmigan Ridge): Die Punkte der Recherche passen in der Höhe genau zum Gelände und liegen auf den richtigen Rippen und Wandteilen, der genaue Verlauf in der Wand bleibt geschätzt. Bei der Sunset Ridge läuft die Linie in der Flanke südlich der Gratkante, das ist nicht belegt.",
+  "Zustiege: Alle Zustiege folgen den Wegen aus OpenStreetMap, die Routen Disappointment Cleaver, Emmons Glacier und Inter Glacier sind dort als Spur eingetragen. Auf den Gletschern sucht das Programm das günstigste Gelände zwischen den Punkten.",
+  "Lager: Camp Muir, Ingraham Flats und Camp Curtis stimmen mit OpenStreetMap überein. Camp Schurman steht nicht in der Landkarte, es liegt nach der Recherche am oberen Ende des Steamboat Prow auf 2900 m, das passt zum Gelände."
+ ]
+}
