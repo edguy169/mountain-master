@@ -1,0 +1,935 @@
+{
+ "ziel": "OBJ_ALPS_SILVRETTA_PIZ_BUIN",
+ "name": "Piz Buin",
+ "hoehe": 3312,
+ "lat": 46.84412,
+ "lon": 10.11889,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Granit und Augengneis",
+   "fest": "normal",
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+  },
+  {
+   "was": "Wiesbadener Grätle",
+   "gestein": "Verwitterter Fels",
+   "fest": "brüchig",
+   "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Piz Buin",
+   "lat": 46.84412,
+   "lon": 10.11889,
+   "z": 3312,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+  },
+  {
+   "art": "huette",
+   "name": "Wiesbadener Hütte",
+   "lat": 46.86,
+   "lon": 10.1185,
+   "z": 2443,
+   "genau": "belegt",
+   "baujahr": 1896,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+  },
+  {
+   "art": "huette",
+   "name": "Tuoihütte",
+   "lat": 46.827,
+   "lon": 10.133,
+   "z": 2250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+  },
+  {
+   "art": "scharte",
+   "name": "Buinlücke",
+   "lat": 46.844,
+   "lon": 10.1208,
+   "z": 3056,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Fuorcla dal Cunfin",
+   "lat": 46.841,
+   "lon": 10.113,
+   "z": 3043,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_PIZ_BUIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von der Wiesbadener Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "laut Projektliste 1865; die Erstbesteiger gingen laut Wikipedia östlich am Grätle vorbei (Specht, Weilenmann, Pfitscher, Pöll)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "WS, Stellen I bis III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Wiesbadener Hütte",
+     "lat": 46.86,
+     "lon": 10.1185,
+     "z": 2443,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grüne Kuppe",
+     "lat": 46.852,
+     "lon": 10.127,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ochsentaler Gletscher vor dem Silvrettahorn",
+     "lat": 46.8465,
+     "lon": 10.127,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnbecken nördlich Piz Buin Pitschen",
+     "lat": 46.847,
+     "lon": 10.1225,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Buinlücke",
+     "lat": 46.844,
+     "lon": 10.1208,
+     "z": 3056,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamin am Nordwestgrat",
+     "lat": 46.8446,
+     "lon": 10.1197,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Buin",
+     "lat": 46.84412,
+     "lon": 10.11889,
+     "z": 3312,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränensteig und Vermuntgletscherzunge",
+     "von_z": 2443,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Ochsentaler Gletscher im Linksbogen um die Spalten",
+     "von_z": 2700,
+     "bis_z": 3056,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Schutt und Blöcke zum Nordwestgrat",
+     "von_z": 3056,
+     "bis_z": 3170,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Kamin am Grat, I bis III",
+     "von_z": 3170,
+     "bis_z": 3220,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+    },
+    {
+     "name": "Westflanke in Kehren zum Gipfelkreuz",
+     "von_z": 3220,
+     "bis_z": 3312,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf",
+    "https://de.wikipedia.org/wiki/Piz_Buin",
+    "https://www.bergzeit.de/magazin/piz-buin-besteigung-normalweg-hochtour/"
+   ],
+   "offen": "Gleich dem Normalweg über den Ochsentaler Gletscher, den die Hütte heute empfiehlt.",
+   "gesucht": [
+    "Piz Buin Erstbesteigung 1865 Wiesbadener Grätle Nordwand Erstbegehung Klettern Routen",
+    "Piz Buin Nordwand Eistour Erstdurchsteigung; Piz Buin Westgrat Ostgrat Nordostwand Silvretta Führer Flaig",
+    "Piz Buin Nordwestwand Kletterroute; Wiesbadener Grätle erstmals begangen 1871"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_PIZ_BUIN_NORMAL_ROUTE_VIA_OCHSENTALER_GLACIER"
+  },
+  {
+   "id": "MM_NEU_PIZ_BUIN_ABSTIEG",
+   "name": "Abstieg über Buinlücke und Ochsentaler Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "laut Projektliste 1865; die Erstbesteiger gingen laut Wikipedia östlich am Grätle vorbei (Specht, Weilenmann, Pfitscher, Pöll)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "WS, Stellen I bis III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Wiesbadener Hütte",
+     "lat": 46.86,
+     "lon": 10.1185,
+     "z": 2443,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grüne Kuppe",
+     "lat": 46.852,
+     "lon": 10.127,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ochsentaler Gletscher vor dem Silvrettahorn",
+     "lat": 46.8465,
+     "lon": 10.127,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnbecken nördlich Piz Buin Pitschen",
+     "lat": 46.847,
+     "lon": 10.1225,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Buinlücke",
+     "lat": 46.844,
+     "lon": 10.1208,
+     "z": 3056,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamin am Nordwestgrat",
+     "lat": 46.8446,
+     "lon": 10.1197,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Buin",
+     "lat": 46.84412,
+     "lon": 10.11889,
+     "z": 3312,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränensteig und Vermuntgletscherzunge",
+     "von_z": 2443,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Ochsentaler Gletscher im Linksbogen um die Spalten",
+     "von_z": 2700,
+     "bis_z": 3056,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Schutt und Blöcke zum Nordwestgrat",
+     "von_z": 3056,
+     "bis_z": 3170,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Kamin am Grat, I bis III",
+     "von_z": 3170,
+     "bis_z": 3220,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+    },
+    {
+     "name": "Westflanke in Kehren zum Gipfelkreuz",
+     "von_z": 3220,
+     "bis_z": 3312,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf",
+    "https://de.wikipedia.org/wiki/Piz_Buin",
+    "https://www.bergzeit.de/magazin/piz-buin-besteigung-normalweg-hochtour/"
+   ],
+   "offen": "Laut Hüttenblatt auf demselben Weg, 3 bis 3,5 Stunden.",
+   "gesucht": [
+    "Piz Buin Erstbesteigung 1865 Wiesbadener Grätle Nordwand Erstbegehung Klettern Routen",
+    "Piz Buin Nordwand Eistour Erstdurchsteigung; Piz Buin Westgrat Ostgrat Nordostwand Silvretta Führer Flaig",
+    "Piz Buin Nordwestwand Kletterroute; Wiesbadener Grätle erstmals begangen 1871"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_PIZ_BUIN_NORMAL_ROUTE_VIA_OCHSENTALER_GLACIER"
+  },
+  {
+   "id": "ROUTE_PIZ_BUIN_NORMAL_ROUTE_VIA_OCHSENTALER_GLACIER",
+   "name": "Normalweg über den Ochsentaler Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "erstbegeher": "laut Projektliste 1865; die Erstbesteiger gingen laut Wikipedia östlich am Grätle vorbei (Specht, Weilenmann, Pfitscher, Pöll)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "WS, Stellen I bis III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Wiesbadener Hütte",
+     "lat": 46.86,
+     "lon": 10.1185,
+     "z": 2443,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grüne Kuppe",
+     "lat": 46.852,
+     "lon": 10.127,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ochsentaler Gletscher vor dem Silvrettahorn",
+     "lat": 46.8465,
+     "lon": 10.127,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnbecken nördlich Piz Buin Pitschen",
+     "lat": 46.847,
+     "lon": 10.1225,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Buinlücke",
+     "lat": 46.844,
+     "lon": 10.1208,
+     "z": 3056,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamin am Nordwestgrat",
+     "lat": 46.8446,
+     "lon": 10.1197,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Buin",
+     "lat": 46.84412,
+     "lon": 10.11889,
+     "z": 3312,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränensteig und Vermuntgletscherzunge",
+     "von_z": 2443,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Ochsentaler Gletscher im Linksbogen um die Spalten",
+     "von_z": 2700,
+     "bis_z": 3056,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Schutt und Blöcke zum Nordwestgrat",
+     "von_z": 3056,
+     "bis_z": 3170,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Kamin am Grat, I bis III",
+     "von_z": 3170,
+     "bis_z": 3220,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+    },
+    {
+     "name": "Westflanke in Kehren zum Gipfelkreuz",
+     "von_z": 3220,
+     "bis_z": 3312,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf",
+    "https://de.wikipedia.org/wiki/Piz_Buin",
+    "https://www.bergzeit.de/magazin/piz-buin-besteigung-normalweg-hochtour/"
+   ],
+   "offen": "Erstbesteigung 14. Juli 1865. Ob die Erstbesteiger über den Gletscher oder das Grätle gingen, sagen die Quellen verschieden. Heutiger Weg nördlich um die Grüne Kuppe.",
+   "gesucht": [
+    "Piz Buin Erstbesteigung 1865 Wiesbadener Grätle Nordwand Erstbegehung Klettern Routen",
+    "Piz Buin Nordwand Eistour Erstdurchsteigung; Piz Buin Westgrat Ostgrat Nordostwand Silvretta Führer Flaig",
+    "Piz Buin Nordwestwand Kletterroute; Wiesbadener Grätle erstmals begangen 1871"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_PIZ_BUIN_WIESBADENER_GRATLE",
+   "name": "Wiesbadener Grätle",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1871,
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "I bis II am Grätle, Kamin I bis III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Wiesbadener Hütte",
+     "lat": 46.86,
+     "lon": 10.1185,
+     "z": 2443,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnbecken unter dem Vermuntpass",
+     "lat": 46.85,
+     "lon": 10.132,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Wiesbadener Grätle",
+     "lat": 46.8482,
+     "lon": 10.1295,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratscharte im Grätle",
+     "lat": 46.8468,
+     "lon": 10.1223,
+     "z": 2945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Becken des Ochsentaler Gletschers",
+     "lat": 46.8458,
+     "lon": 10.1215,
+     "z": 2986,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Buinlücke",
+     "lat": 46.844,
+     "lon": 10.1208,
+     "z": 3056,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamin am Nordwestgrat",
+     "lat": 46.8446,
+     "lon": 10.1197,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Buin",
+     "lat": 46.84412,
+     "lon": 10.11889,
+     "z": 3312,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vermuntgletscher und Firnbecken zum Gratfuß",
+     "von_z": 2443,
+     "bis_z": 2860,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Gestufte Felswand und Gratscharte (I bis II)",
+     "von_z": 2860,
+     "bis_z": 2960,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Über den Ochsentaler Gletscher unter den Nordwestabstürzen zur Buinlücke",
+     "von_z": 2960,
+     "bis_z": 3056,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Schutt und Blöcke zum Nordwestgrat",
+     "von_z": 3056,
+     "bis_z": 3170,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Kamin am Grat, I bis III",
+     "von_z": 3170,
+     "bis_z": 3220,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+    },
+    {
+     "name": "Westflanke in Kehren zum Gipfelkreuz",
+     "von_z": 3220,
+     "bis_z": 3312,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf",
+    "https://de.wikipedia.org/wiki/Piz_Buin",
+    "https://www.summitpost.org/piz-buin-from-the-wiesbadener-h-tte/869279"
+   ],
+   "offen": "Jahr 1871 aus der Projektliste (Wikipedia), in den gelesenen Seiten nicht bestätigt. Bergwelten nennt das Grätle schon für 1865. Heute wegen Steinschlag nicht mehr empfohlen.",
+   "gesucht": [
+    "Piz Buin Erstbesteigung 1865 Wiesbadener Grätle Nordwand Erstbegehung Klettern Routen",
+    "Piz Buin Nordwand Eistour Erstdurchsteigung; Piz Buin Westgrat Ostgrat Nordostwand Silvretta Führer Flaig",
+    "Piz Buin Nordwestwand Kletterroute; Wiesbadener Grätle erstmals begangen 1871"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_PIZ_BUIN_TUOI_CUNFIN",
+   "name": "Von der Tuoihütte über die Fuorcla dal Cunfin",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WS, Stellen I bis III am Gipfel",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Tuoihütte",
+     "lat": 46.827,
+     "lon": 10.133,
+     "z": 2250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Val Tuoi unter dem Gletscher",
+     "lat": 46.8355,
+     "lon": 10.124,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuorcla dal Cunfin",
+     "lat": 46.841,
+     "lon": 10.113,
+     "z": 3043,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ochsentaler Gletscher an der Westseite",
+     "lat": 46.842,
+     "lon": 10.115,
+     "z": 3045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Buinlücke",
+     "lat": 46.844,
+     "lon": 10.1208,
+     "z": 3056,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamin am Nordwestgrat",
+     "lat": 46.8446,
+     "lon": 10.1197,
+     "z": 3190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Buin",
+     "lat": 46.84412,
+     "lon": 10.11889,
+     "z": 3312,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll durch die Val Tuoi",
+     "von_z": 2250,
+     "bis_z": 2850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+    },
+    {
+     "name": "Firn zur Fuorcla dal Cunfin",
+     "von_z": 2850,
+     "bis_z": 3043,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+    },
+    {
+     "name": "Gletscher um den Gipfelaufbau zur Buinlücke",
+     "von_z": 3043,
+     "bis_z": 3056,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+    },
+    {
+     "name": "Schutt und Blöcke zum Nordwestgrat",
+     "von_z": 3056,
+     "bis_z": 3170,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    },
+    {
+     "name": "Kamin am Grat, I bis III",
+     "von_z": 3170,
+     "bis_z": 3220,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Buin"
+    },
+    {
+     "name": "Westflanke in Kehren zum Gipfelkreuz",
+     "von_z": 3220,
+     "bis_z": 3312,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wiesbadener-huette.com/wp-content/uploads/2016/05/Grosser_Piz_Buin.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Buin",
+    "https://www.summitpost.org/piz-buin-grand/climbers-log/150337"
+   ],
+   "offen": "Jahr der ersten Begehung nicht gefunden. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Piz Buin Erstbesteigung 1865 Wiesbadener Grätle Nordwand Erstbegehung Klettern Routen",
+    "Piz Buin Nordwand Eistour Erstdurchsteigung; Piz Buin Westgrat Ostgrat Nordostwand Silvretta Führer Flaig",
+    "Piz Buin Nordwestwand Kletterroute; Wiesbadener Grätle erstmals begangen 1871"
+   ],
+   "vor_1963": null
+  }
+ ],
+ "bemerkung_orte": "Baujahr der Wiesbadener Hütte aus der Festschrift der Sektion Wiesbaden (Einweihung 1896).",
+ "bemerkung_fehlend": "Nicht eingetragen: Wandrouten in der Nordwest- und Nordwand, in den gelesenen Quellen nicht beschrieben. Der Alpenvereinsführer von Flaig ließ sich nicht laden."
+}

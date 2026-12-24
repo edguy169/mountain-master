@@ -69,7 +69,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 36.1 Silvretta (1 Ziele, 2 Einträge)
 
-- [ ] Piz Buin (3312 m), 2, `recherche/massiv_41/OBJ_ALPS_SILVRETTA_PIZ_BUIN.json`
+- [x] Piz Buin (3312 m), 2, `recherche/massiv_41/OBJ_ALPS_SILVRETTA_PIZ_BUIN.json`
 
 ### Stück 35.1 Rätikon (2 Ziele, 11 Einträge)
 
