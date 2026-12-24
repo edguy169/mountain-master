@@ -55,3 +55,11 @@ def dienst(name,url,crs,q,gueltig,epsg,ziel,form,res,da=None,n=700,faeden=6,rand
 def datei(f,epsg,ziel,form,art=Resampling.bilinear):
     with rasterio.open(f) as s:
         z=leer(form);reproject(rasterio.band(s,1),z,src_transform=s.transform,src_crs=s.crs,dst_transform=ziel,dst_crs='EPSG:%d'%epsg,src_nodata=s.nodata,dst_nodata=np.nan,resampling=art);return z
+def nullhoehe(z,B,epsg,ziel,form,name):
+    """ArcticDEM und REMA messen über dem Ellipsoid, das sind je nach Gegend 60 m zu tief bis 60 m zu hoch über dem Meer. Der Unterschied zu Copernicus (über dem Meer) wird über der ganzen Karte abgezogen (mittlerer Wert der flachen Stellen)"""
+    from quellen import copernicus
+    if not np.isfinite(z).any():return z
+    c=copernicus.roh(B,epsg,ziel,form);k=max(1,int(len(z)/1500));u=(z-c)[::k,::k];gy,gx=np.gradient(c[::k,::k],abs(ziel.e)*k);m=np.isfinite(u)&(np.hypot(gx,gy)<.36)
+    if m.sum()<500:m=np.isfinite(u)
+    if not m.any():print('!',name,'Nullhöhe nicht bestimmt',flush=True);return z
+    v=float(np.median(u[m]));print(name,'Nullhöhe um %.1f m berichtigt (Streuung %.1f m)'%(v,float(np.median(np.abs(u[m]-v)))),flush=True);return (z-v).astype('f4')
