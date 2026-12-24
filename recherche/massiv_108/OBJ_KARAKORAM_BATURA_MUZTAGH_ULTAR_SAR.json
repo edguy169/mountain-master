@@ -183,13 +183,15 @@
    "quellen": [
     "https://en.wikipedia.org/wiki/Ultar",
     "https://frankwalsh.substack.com/p/open-windows-on-ultar-sar",
-    "https://www.flickr.com/photos/67227577@N03/15758303388"
+    "https://www.flickr.com/photos/67227577@N03/15758303388",
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-ultar-sar-first-ascent/",
+    "https://www.summitpost.org/mountain/rock/182712/ultar-ii.html"
    ],
-   "offen": "Erstbesteigung im Alpinstil, meist nachts wegen Eis- und Steinschlag, rund 450 m Seil unten fest angebracht. Yamazaki starb nach dem Abstieg an Höhenkrankheit. Verlauf im Einzelnen geschätzt.",
+   "offen": "Quellen nennen nur: Ultar-Gletscher, rund 450 m eigenes Fixseil in der unteren Hälfte, alte Seile weiter oben, Klettern nachts wegen Steinschlag, acht Tage. Abschnitte und Grade nennt keine.",
    "gesucht": [
-    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa",
-    "Ultar 1996 Yamazaki Matsuoka southwest ridge route camps couloir AAJ; Takahashi second ascent south ridge 1996 Hunza",
-    "Ultar Shooting the Moon southeast pillar Berman Pelletti van Haeren bivouacs headwall altitude description"
+    "ウルタル峰 1996 山崎彰人 松岡清司 初登頂 南西壁 ルート キャンプ",
+    "Ultar Sar 1996 Yamazaki Matsuoka southwest face couloir camps account alpine style first ascent details",
+    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa"
    ]
   },
   {
@@ -338,13 +340,14 @@
    "quellen": [
     "https://www.summitpost.org/ultar-ii/182712",
     "https://www.flickr.com/photos/67227577@N03/15758303388",
-    "https://en.wikipedia.org/wiki/Ultar"
+    "https://en.wikipedia.org/wiki/Ultar",
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-ultar-sar-first-ascent/"
    ],
-   "offen": "Zweite Besteigung. Von 5200 bis 7300 m waren 4000 m Seil fest angebracht. Der alte Bestand nennt Südostgrat, die Quellen nennen den Südgrat.",
+   "offen": "Die Quelle nennt 4000 m Fixseil zwischen 5200 und 7300 m auf dem Südgrat. Einzelne Gratabschnitte beschreibt keine gelesene Quelle.",
    "gesucht": [
+    "ウルタルII峰 南稜 1996 東海支部 高橋堅 安藤昌之 登頂 キャンプ",
     "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa",
-    "Ultar 1996 Yamazaki Matsuoka southwest ridge route camps couloir AAJ; Takahashi second ascent south ridge 1996 Hunza",
-    "Ultar Shooting the Moon southeast pillar Berman Pelletti van Haeren bivouacs headwall altitude description"
+    "Ultar 1996 Yamazaki Matsuoka southwest ridge route camps couloir AAJ; Takahashi second ascent south ridge 1996 Hunza"
    ]
   },
   {
@@ -359,8 +362,8 @@
    "frei_bis_1962": null,
    "grad_original": "WI4 M5, 3100 m",
    "grad_uiaa": "Eis WI4, Fels M5",
-   "wert_fels": 5,
-   "wert_eis": 6,
+   "wert_fels": 7,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "pfeiler",
    "wegpunkte": [
@@ -425,47 +428,31 @@
      "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
     },
     {
-     "name": "Dünnes Eis im unteren Pfeiler",
+     "name": "Unterer Pfeiler mit dünnem Eis, nachts geklettert",
      "von_z": 5000,
-     "bis_z": 5900,
+     "bis_z": 5800,
      "baustein": "Steiles und dünnes Eis",
      "fels": 3,
      "eis": 5,
      "steil_grad": 70,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": null,
+     "gefahr": "steinschlag",
      "alle_tage": null,
      "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
     },
     {
-     "name": "Lange Eisflanke bis zum Pfeilerfuß",
-     "von_z": 5900,
+     "name": "Meist 70 Grad steiles Eis bis zum Fuß des Felspfeilers, erstes Biwak bei 6650 m",
+     "von_z": 5800,
      "bis_z": 6700,
      "baustein": "Eiswand",
      "fels": 1,
      "eis": 5,
      "steil_grad": 70,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
-    },
-    {
-     "name": "Felspfeiler mit Sperre",
-     "von_z": 6700,
-     "bis_z": 7200,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
-     "eis": 6,
-     "steil_grad": 75,
-     "griffe": 2,
-     "haken": 2,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": true,
      "gefahr": null,
@@ -473,18 +460,34 @@
      "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
     },
     {
-     "name": "Gipfelhang",
+     "name": "Felspfeiler mit Mixed bis M5, Hängemattenbiwak bei 7000 m",
+     "von_z": 6700,
+     "bis_z": 7200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
+    },
+    {
+     "name": "Letzte 200 m Schnee zum Gipfel",
      "von_z": 7200,
      "bis_z": 7388,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
     }
@@ -494,11 +497,9 @@
     "https://www.pioletsdor.net/index.php/en/home/2026-awarded-ascents/190-ultar-sar-7-388m-pakistan-karakoram",
     "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
    ],
-   "offen": "Sechs Tage hinauf, zwei hinunter. 2024 nur bis etwa 6000 m gekommen. Verlauf auf der Karte geschätzt.",
+   "offen": "Sechs Tage hinauf, zwei hinunter, über 70 Abseilstellen. Nach ExplorersWeb.",
    "gesucht": [
-    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa",
-    "Ultar 1996 Yamazaki Matsuoka southwest ridge route camps couloir AAJ; Takahashi second ascent south ridge 1996 Hunza",
-    "Ultar Shooting the Moon southeast pillar Berman Pelletti van Haeren bivouacs headwall altitude description"
+    "Ultar Sar southeast pillar Shooting the Moon Berman Pelletti van Haeren days WI4 M5 bivouacs account"
    ],
    "jahr_genau": "belegt"
   },
@@ -648,13 +649,15 @@
    "quellen": [
     "https://en.wikipedia.org/wiki/Ultar",
     "https://frankwalsh.substack.com/p/open-windows-on-ultar-sar",
-    "https://www.flickr.com/photos/67227577@N03/15758303388"
+    "https://www.flickr.com/photos/67227577@N03/15758303388",
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-ultar-sar-first-ascent/",
+    "https://www.summitpost.org/mountain/rock/182712/ultar-ii.html"
    ],
    "offen": "Einen leichten Weg gibt es nicht. Die deutsche Wikipedia nennt die Südwestroute als Normalweg.",
    "gesucht": [
-    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa",
-    "Ultar 1996 Yamazaki Matsuoka southwest ridge route camps couloir AAJ; Takahashi second ascent south ridge 1996 Hunza",
-    "Ultar Shooting the Moon southeast pillar Berman Pelletti van Haeren bivouacs headwall altitude description"
+    "ウルタル峰 1996 山崎彰人 松岡清司 初登頂 南西壁 ルート キャンプ",
+    "Ultar Sar 1996 Yamazaki Matsuoka southwest face couloir camps account alpine style first ascent details",
+    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa"
    ],
    "gleich_wie": "ROUTE_ULTAR_SAR_SOUTHWEST_RIDGE_SOUTH_FACE_FIRST_ASCENT_ROUTE"
   },
@@ -811,9 +814,9 @@
    ],
    "offen": "Abseilhöhen geschätzt.",
    "gesucht": [
-    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa",
-    "Ultar 1996 Yamazaki Matsuoka southwest ridge route camps couloir AAJ; Takahashi second ascent south ridge 1996 Hunza",
-    "Ultar Shooting the Moon southeast pillar Berman Pelletti van Haeren bivouacs headwall altitude description"
+    "ウルタル峰 1996 山崎彰人 松岡清司 初登頂 南西壁 ルート キャンプ",
+    "Ultar Sar 1996 Yamazaki Matsuoka southwest face couloir camps account alpine style first ascent details",
+    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa"
    ]
   }
  ]
