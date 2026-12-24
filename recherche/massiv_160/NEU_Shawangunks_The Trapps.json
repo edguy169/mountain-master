@@ -1,0 +1,1275 @@
+{
+ "ziel": "NEU_Shawangunks_The Trapps",
+ "name": "The Trapps",
+ "hoehe": 394,
+ "lat": 41.74474,
+ "lon": -74.17912,
+ "gestein": [
+  {
+   "was": "ganze Wand",
+   "gestein": "Quarzkonglomerat",
+   "fest": "fest",
+   "quelle": "allgemeines Wissen, nicht eigens belegt"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oberkante über der Arrow-Wand",
+   "lat": 41.74474,
+   "lon": -74.17912,
+   "z": 394,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.camptocamp.org/waypoints/42307/en",
+   "bemerkung": "Höhe aus dem 30-m-Höhenraster."
+  },
+  {
+   "art": "markant",
+   "name": "Fahrweg unter der Wand",
+   "lat": 41.7368,
+   "lon": -74.18945,
+   "z": 300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/105798818/the-trapps"
+  },
+  {
+   "art": "markant",
+   "name": "Uberfall (Einstiegsbereich)",
+   "lat": 41.73705,
+   "lon": -74.18935,
+   "z": 305,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/105798818/the-trapps"
+  },
+  {
+   "art": "markant",
+   "name": "Großes Band (GT Ledge) bei High Exposure",
+   "lat": 41.74598,
+   "lon": -74.17766,
+   "z": 358,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105798994/high-exposure"
+  }
+ ],
+ "bemerkung_orte": "Keine Hütten oder Lager in der Wand. Die Wand ist mehrere Kilometer lang.",
+ "bemerkung_fehlend": "Die Wand hat laut Mountain Project 547 Routen, erfasst sind 10 bekannte. Nicht erfasst sind zum Beispiel Betty, Moonlight, Limelight, Retribution und Ants' Line. Foops und Super Crack liegen am Sky Top, nicht an den Trapps.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_THE_TRAPPS_THREE_PINES",
+   "name": "Three Pines",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1941,
+   "erstbegeher": [
+    "Hans Kraus",
+    "Roger Wolcott",
+    "Del Wilde"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "5.3",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Three Pines",
+     "lat": 41.73925,
+     "lon": -74.1841,
+     "z": 322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Three Pines",
+     "lat": 41.73935,
+     "lon": -74.18425,
+     "z": 346,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Three Pines",
+     "lat": 41.73945,
+     "lon": -74.1844,
+     "z": 370,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linksverschneidung und Riss zum Absatz mit Kiefer",
+     "von_z": 322,
+     "bis_z": 341,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799108/three-pines"
+    },
+    {
+     "name": "Rechtsverschneidung mit breitem Riss zum Haken",
+     "von_z": 341,
+     "bis_z": 355,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799108/three-pines"
+    },
+    {
+     "name": "Blockige Verschneidung und Wand darüber",
+     "von_z": 355,
+     "bis_z": 370,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799108/three-pines"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105799108/three-pines"
+   ],
+   "offen": "Höhen und Lage geschätzt, Länge laut Quelle 48 m in 3 Seillängen.",
+   "gesucht": [
+    "Three Pines Gunks Trapps 5.3 first ascent pitches"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THE_TRAPPS_HORSEMAN",
+   "name": "Horseman",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1941,
+   "erstbegeher": [
+    "Hans Kraus",
+    "Fritz Wiessner"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "5.5",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Horseman",
+     "lat": 41.73711,
+     "lon": -74.18897,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Horseman",
+     "lat": 41.73721,
+     "lon": -74.18912,
+     "z": 318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Horseman",
+     "lat": 41.73731,
+     "lon": -74.18927,
+     "z": 336,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom rechten Rand des Überhangs gerade in die Verschneidung",
+     "von_z": 300,
+     "bis_z": 312,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799721/horseman"
+    },
+    {
+     "name": "Querung nach links",
+     "von_z": 312,
+     "bis_z": 318,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799721/horseman"
+    },
+    {
+     "name": "Riss und Wand zum Ausstieg",
+     "von_z": 318,
+     "bis_z": 336,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799721/horseman"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105799721/horseman"
+   ],
+   "offen": "Höhen geschätzt, Länge laut Quelle 36 m.",
+   "gesucht": [
+    "Horseman Gunks 5.5 Trapps first ascent 1941 Wiessner description"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THE_TRAPPS_HIGH_EXPOSURE",
+   "name": "High Exposure",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1941,
+   "erstbegeher": [
+    "Hans Kraus",
+    "Fritz Wiessner"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß High Exposure",
+     "lat": 41.74579,
+     "lon": -74.17738,
+     "z": 314,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte High Exposure",
+     "lat": 41.74589,
+     "lon": -74.17753,
+     "z": 352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende High Exposure",
+     "lat": 41.74599,
+     "lon": -74.17768,
+     "z": 390,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Verschneidung zum großen Band (GT Ledge)",
+     "von_z": 314,
+     "bis_z": 358,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798994/high-exposure"
+    },
+    {
+     "name": "Heraus unter dem Dach um die Kante, schwerste Stelle",
+     "von_z": 358,
+     "bis_z": 368,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798994/high-exposure"
+    },
+    {
+     "name": "Luftige steile Wand zum Ausstieg",
+     "von_z": 368,
+     "bis_z": 390,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798994/high-exposure"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105798994/high-exposure"
+   ],
+   "offen": "Höhen geschätzt, Länge laut Quelle 76 m in 2 Seillängen.",
+   "gesucht": [
+    "High Exposure Gunks first ascent 1941 Wiessner Kraus 5.6 pitches description"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THE_TRAPPS_MADAME_GS",
+   "name": "Madame Grunnebaum's Wulst",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1943,
+   "erstbegeher": [
+    "Hans Kraus",
+    "Harry Snyder"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Madame Grunnebaum's Wulst",
+     "lat": 41.7413,
+     "lon": -74.1819,
+     "z": 318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Madame Grunnebaum's Wulst",
+     "lat": 41.7414,
+     "lon": -74.18205,
+     "z": 350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Madame Grunnebaum's Wulst",
+     "lat": 41.7415,
+     "lon": -74.1822,
+     "z": 382,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dünner Riss zum Baum",
+     "von_z": 318,
+     "bis_z": 333,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107383517"
+    },
+    {
+     "name": "Querung nach rechts",
+     "von_z": 333,
+     "bis_z": 338,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107383517"
+    },
+    {
+     "name": "Steile Linksverschneidung mit großen Griffen",
+     "von_z": 338,
+     "bis_z": 357,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107383517"
+    },
+    {
+     "name": "Mehrere Überhänge an großen Griffen",
+     "von_z": 357,
+     "bis_z": 382,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107383517"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/v/107383517"
+   ],
+   "offen": "Höhen und Lage geschätzt, Länge laut Quelle 64 m in 3 Seillängen.",
+   "gesucht": [
+    "Madame Grunnebaum's Wulst Gunks first ascent Hans Kraus 5.6"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THE_TRAPPS_THE_CEILING",
+   "name": "The Ceiling (früher Shockley's Ceiling)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": [
+    "Bill Shockley",
+    "Doug Kerr"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß The Ceiling (früher Shockley's Ceiling)",
+     "lat": 41.73835,
+     "lon": -74.1858,
+     "z": 298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte The Ceiling (früher Shockley's Ceiling)",
+     "lat": 41.73845,
+     "lon": -74.18595,
+     "z": 338,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende The Ceiling (früher Shockley's Ceiling)",
+     "lat": 41.73855,
+     "lon": -74.1861,
+     "z": 378,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Große Rechtsverschneidung, Kamin, ungeschickter Schritt ums Dach",
+     "von_z": 298,
+     "bis_z": 312,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799687/the-ceiling"
+    },
+    {
+     "name": "Steile Verschneidung und flechtige Platte zum Band",
+     "von_z": 312,
+     "bis_z": 348,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799687/the-ceiling"
+    },
+    {
+     "name": "Handriss durch das Dach",
+     "von_z": 348,
+     "bis_z": 360,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799687/the-ceiling"
+    },
+    {
+     "name": "Zweites Dach und Risssystem zum Ausstieg",
+     "von_z": 360,
+     "bis_z": 378,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799687/the-ceiling"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105799687/the-ceiling"
+   ],
+   "offen": "Höhen und Lage geschätzt, Länge laut Quelle 83 m in 3 Seillängen.",
+   "gesucht": [
+    "Shockley's Ceiling Gunks first ascent 1953 William Shockley pitches"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THE_TRAPPS_BONNIES_ROOF",
+   "name": "Bonnie's Roof",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "erstbegeher": [
+    "Bonnie Prudden",
+    "Hans Kraus"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Bonnie's Roof",
+     "lat": 41.74605,
+     "lon": -74.17715,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Bonnie's Roof",
+     "lat": 41.74615,
+     "lon": -74.1773,
+     "z": 350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Bonnie's Roof",
+     "lat": 41.74625,
+     "lon": -74.17745,
+     "z": 388,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wülste in der Rechtsverschneidung bis unter das Dach",
+     "von_z": 312,
+     "bis_z": 352,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/v/bonnies-roof/105801433"
+    },
+    {
+     "name": "Das Dach (Direktvariante)",
+     "von_z": 352,
+     "bis_z": 364,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/v/bonnies-roof/105801433"
+    },
+    {
+     "name": "Wand zum Ausstieg, Verlauf nicht belegt",
+     "von_z": 364,
+     "bis_z": 388,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/v/bonnies-roof/105801433"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainproject.com/v/bonnies-roof/105801433"
+   ],
+   "offen": "Erstbegehung 1952, frei 1961 durch Dick Williams und Jim McCarthy. Das Dach ist als Direktvariante beschrieben. Höhen geschätzt.",
+   "gesucht": [
+    "Bonnie's Roof Gunks first ascent 1952 Prudden pitches description 5.9"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THE_TRAPPS_DIRECTISSIMA",
+   "name": "Directissima",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Hans Kraus",
+    "Stan Gross"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Directissima",
+     "lat": 41.74576,
+     "lon": -74.17735,
+     "z": 314,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Directissima",
+     "lat": 41.74586,
+     "lon": -74.1775,
+     "z": 332,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Directissima",
+     "lat": 41.74596,
+     "lon": -74.17765,
+     "z": 350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe nach rechts in eine Verschneidung zum kleinen Stand",
+     "von_z": 314,
+     "bis_z": 332,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799563/directissima"
+    },
+    {
+     "name": "Querung nach links zur Kante",
+     "von_z": 332,
+     "bis_z": 336,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799563/directissima"
+    },
+    {
+     "name": "Kante zum großen Band",
+     "von_z": 336,
+     "bis_z": 350,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799563/directissima"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105799563/directissima",
+    "https://stg.openbeta.io/climb/85ac3ad7-f285-574d-be75-ce7bd11d95f8/directissima"
+   ],
+   "offen": "Frei erst 1963 durch Jim McCarthy. Meist als Start zu High Exposure geklettert. Höhen geschätzt.",
+   "gesucht": [
+    "Directissima Gunks Trapps first ascent Kraus 5.9 pitches High Exposure buttress"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_TRAPPS_MF",
+   "name": "MF",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": [
+    "Jim McCarthy",
+    "Roman Sadowy",
+    "Claude Suhl"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß MF",
+     "lat": 41.7393,
+     "lon": -74.1837,
+     "z": 320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte MF",
+     "lat": 41.7394,
+     "lon": -74.18385,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende MF",
+     "lat": 41.7395,
+     "lon": -74.184,
+     "z": 370,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nach rechts um das bauchige Dach",
+     "von_z": 320,
+     "bis_z": 336,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799143/mf"
+    },
+    {
+     "name": "Steile Wand zum ersten Stand",
+     "von_z": 336,
+     "bis_z": 345,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799143/mf"
+    },
+    {
+     "name": "Querung durch die Kerbe im Dach und Rechtsverschneidung zum großen Band",
+     "von_z": 345,
+     "bis_z": 370,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799143/mf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105799143/mf"
+   ],
+   "offen": "Höhen geschätzt, Länge laut Quelle 55 m in 2 Seillängen. Ob schon die Erstbegehung frei war, ist nicht belegt.",
+   "gesucht": [
+    "MF Gunks 5.9 first ascent McCarthy 1960 pitches Trapps"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_TRAPPS_CCK",
+   "name": "Cascading Crystal Kaleidoscope (CCK)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": [
+    "Dick Williams",
+    "Dick DuMais"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8- (5.7+)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Cascading Crystal Kaleidoscope (CCK)",
+     "lat": 41.7443,
+     "lon": -74.1787,
+     "z": 316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Cascading Crystal Kaleidoscope (CCK)",
+     "lat": 41.7444,
+     "lon": -74.17885,
+     "z": 352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Cascading Crystal Kaleidoscope (CCK)",
+     "lat": 41.7445,
+     "lon": -74.179,
+     "z": 388,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil, Verlauf nicht belegt",
+     "von_z": 316,
+     "bis_z": 340,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105801065/cascading-crystal-kaleidoscope-cck"
+    },
+    {
+     "name": "Wand und Schlussriss zum großen Band",
+     "von_z": 340,
+     "bis_z": 362,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105801065/cascading-crystal-kaleidoscope-cck"
+    },
+    {
+     "name": "Luftige Querung zum Riss",
+     "von_z": 362,
+     "bis_z": 372,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105801065/cascading-crystal-kaleidoscope-cck"
+    },
+    {
+     "name": "Riss zum großen Dach und darüber",
+     "von_z": 372,
+     "bis_z": 388,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105801065/cascading-crystal-kaleidoscope-cck"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105801065/cascading-crystal-kaleidoscope-cck",
+    "https://stg.openbeta.io/climb/59515892-ba7a-560b-b400-3133f04ca52c/cascading-crystal-kaleidoscope-cck"
+   ],
+   "offen": "Höhen und Lage geschätzt, Länge laut Quelle 76 m in 3 Seillängen.",
+   "gesucht": [
+    "CCK Cascading Crystal Kaleidoscope Gunks first ascent pitches description Mountain Project"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THE_TRAPPS_THE_STAND",
+   "name": "The Stand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": [
+    "Russ Raffa",
+    "Rich Goldstone"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11-",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß The Stand",
+     "lat": 41.74908,
+     "lon": -74.1746,
+     "z": 318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte The Stand",
+     "lat": 41.74918,
+     "lon": -74.17475,
+     "z": 329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende The Stand",
+     "lat": 41.74928,
+     "lon": -74.1749,
+     "z": 341,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Guter Riss zur kurzen hängenden Verschneidung",
+     "von_z": 318,
+     "bis_z": 326,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106077540/the-stand"
+    },
+    {
+     "name": "Verschneidung hinauf und nach rechts zum Aufstehen, schwerste Stelle",
+     "von_z": 326,
+     "bis_z": 336,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106077540/the-stand"
+    },
+    {
+     "name": "Zurück nach links über die Wand zu den Bohrhaken",
+     "von_z": 336,
+     "bis_z": 341,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106077540/the-stand"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106077540/the-stand"
+   ],
+   "offen": "Höhen geschätzt, Länge laut Quelle 23 m.",
+   "gesucht": [
+    "The Stand 5.11 Gunks Trapps Slime Wall Raffa Goldstone 1981 route"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_TRAPPS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (zu Fuß über den Uberfall-Abstieg)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fahrweg am Uberfall",
+     "lat": 41.7368,
+     "lon": -74.18945,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Im Abstieg",
+     "lat": 41.7369,
+     "lon": -74.18958,
+     "z": 315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante",
+     "lat": 41.737,
+     "lon": -74.1897,
+     "z": 335,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gang und leichte Kraxelei vom Fahrweg zur Oberkante",
+     "von_z": 300,
+     "bis_z": 335,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799721/horseman"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/105799721/horseman",
+    "https://www.mountainproject.com/area/105798818/the-trapps"
+   ],
+   "offen": "Entspricht dem üblichen Abstieg im Aufstiegssinn. Lage geschätzt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_TRAPPS_ABSTIEG",
+   "name": "Abstieg zu Fuß am Uberfall oder Abseilen an festen Ständen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fahrweg am Uberfall",
+     "lat": 41.7368,
+     "lon": -74.18945,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Im Abstieg",
+     "lat": 41.7369,
+     "lon": -74.18958,
+     "z": 315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante",
+     "lat": 41.737,
+     "lon": -74.1897,
+     "z": 335,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gang und leichte Kraxelei vom Fahrweg zur Oberkante",
+     "von_z": 300,
+     "bis_z": 335,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105799721/horseman"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/105799721/horseman",
+    "https://www.mountainproject.com/area/105798818/the-trapps"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg. Viele Routen werden stattdessen über eingerichtete Abseilstellen verlassen.",
+   "gesucht": [],
+   "vor_1963": null,
+   "endet_unter_gipfel": true,
+   "gleich_wie": "MM_NEU_THE_TRAPPS_LEICHTESTER_WEG"
+  }
+ ]
+}
