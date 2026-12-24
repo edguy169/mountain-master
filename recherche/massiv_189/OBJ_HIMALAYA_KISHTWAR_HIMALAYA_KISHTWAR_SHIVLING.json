@@ -1,0 +1,738 @@
+{
+ "ziel": "OBJ_HIMALAYA_KISHTWAR_HIMALAYA_KISHTWAR_SHIVLING",
+ "name": "Kishtwar Shivling",
+ "hoehe": 5935,
+ "lat": 33.385,
+ "lon": 76.445,
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Kishtwar Shivling",
+   "lat": 33.385,
+   "lon": 76.445,
+   "z": 5935,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Ostgipfel Kishtwar Shivling 5895 m",
+   "lat": 33.3846,
+   "lon": 76.4468,
+   "z": 5895,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/shiepra-south-face-kharagosa-east-face-and-southeast-face-kishtwar-shivling-east-summit-east-pillar/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager rund 3500 m nahe der Zunge des Shivling-Gletschers",
+   "lat": 33.40861,
+   "lon": 76.45417,
+   "z": 3500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager am Sattel auf dem Sporn (rund 4600 m)",
+   "lat": 33.3975,
+   "lon": 76.44611,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+  },
+  {
+   "art": "lager",
+   "name": "Erstes Biwak auf Granitband (rund 5330 m)",
+   "lat": 33.38889,
+   "lon": 76.44556,
+   "z": 5330,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+  },
+  {
+   "art": "lager",
+   "name": "Erstes Biwak auf 4700 m",
+   "lat": 33.385,
+   "lon": 76.45694,
+   "z": 4700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/shiepra-south-face-kharagosa-east-face-and-southeast-face-kishtwar-shivling-east-summit-east-pillar/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel auf 5400 m",
+   "lat": 33.38194,
+   "lon": 76.44833,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/shiepra-south-face-kharagosa-east-face-and-southeast-face-kishtwar-shivling-east-summit-east-pillar/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_KISHTWAR_SHIVLING_NORTH_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwand über den Sporn (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Stephen Venables und Dick Renshaw (Großbritannien), Gipfel 10. September 1983",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Granit bis VS, Eis bis senkrecht, eine technische Stelle",
+   "grad_uiaa": "geschätzt V, Eis bis 90 Grad, etwas A1",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager rund 3500 m nahe der Zunge des Shivling-Gletschers",
+     "lat": 33.40861,
+     "lon": 76.45417,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Sattel auf dem Sporn (rund 4600 m)",
+     "lat": 33.3975,
+     "lon": 76.44611,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak auf Granitband (rund 5330 m)",
+     "lat": 33.38889,
+     "lon": 76.44556,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak über dem unteren Eisfeld",
+     "lat": 33.3875,
+     "lon": 76.445,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Fuß der Verschneidung",
+     "lat": 33.38667,
+     "lon": 76.445,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Gipfelgrat nahe dem Sattel",
+     "lat": 33.3862,
+     "lon": 76.4445,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kishtwar Shivling",
+     "lat": 33.385,
+     "lon": 76.445,
+     "z": 5935,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Sattel auf dem Sporn",
+     "von_z": 3500,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    },
+    {
+     "name": "Eisturm, Eisrampe, Firnschneide und Sporn mit vier Schneetürmen",
+     "von_z": 4600,
+     "bis_z": 5330,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    },
+    {
+     "name": "Senkrechte spröde Eisbrüche und steiles Eisfeld",
+     "von_z": 5330,
+     "bis_z": 5500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    },
+    {
+     "name": "Granit mit Verschneidung und dünn vereiste Rinne",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    },
+    {
+     "name": "Gipfelgrat mit kurzer technischer Stelle zum Sattel",
+     "von_z": 5750,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    },
+    {
+     "name": "Steiles Gipfeleisfeld mit brüchigen Schneerippen",
+     "von_z": 5850,
+     "bis_z": 5935,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 78,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/40/18/kishtwar-shivling/",
+    "https://mef.org.uk/expeditions/british-kishtwar-shivling-expedition",
+    "https://americanalpineclub.org/publications/aaj/shiepra-south-face-kharagosa-east-face-and-southeast-face-kishtwar-shivling-east-summit-east-pillar/"
+   ],
+   "offen": "Jahr, Datum, Namen, Basislager, Sattellager 15000 Fuß und erstes Biwak 17500 Fuß belegt, übrige Höhen und Lage geschätzt. Bisher einzige Besteigung des Hauptgipfels. Kartenwerk zeigt nur rund 5780 m.",
+   "gesucht": [
+    "Kishtwar Shivling 5935 m ascents north face 1983 Venables, south face 2019 North Vanpoulle Billon, other routes",
+    "Caro North Maud Vanpoulle Lise Billon Kishtwar Shivling 2019 new route south face",
+    "Kishtwar Shivling Siegrist Abegglen Senf 2014 Challo east summit"
+   ]
+  },
+  {
+   "id": "MM_NEU_KISHTWAR_SHIVLING_CHALLO",
+   "name": "Challo: Ostpfeiler zum Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "Stephan Siegrist, Andreas Abegglen und Thomas Senf (Schweiz), 1. Oktober 2014",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI5 M6",
+   "grad_uiaa": "WI5 M6",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter dem Ostpfeiler (2014)",
+     "lat": 33.3875,
+     "lon": 76.46889,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak auf 4700 m",
+     "lat": 33.385,
+     "lon": 76.45694,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel auf 5400 m",
+     "lat": 33.38194,
+     "lon": 76.44833,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Versteckte Rinne",
+     "lat": 33.38417,
+     "lon": 76.44694,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den großen Wechten",
+     "lat": 33.3842,
+     "lon": 76.4475,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel Kishtwar Shivling 5895 m",
+     "lat": 33.3846,
+     "lon": 76.4468,
+     "z": 5895,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Wandfuß",
+     "von_z": 4100,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/shiepra-south-face-kharagosa-east-face-and-southeast-face-kishtwar-shivling-east-summit-east-pillar/"
+    },
+    {
+     "name": "Firn- und Eisrampe in den Sattel",
+     "von_z": 4700,
+     "bis_z": 5400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/shiepra-south-face-kharagosa-east-face-and-southeast-face-kishtwar-shivling-east-summit-east-pillar/"
+    },
+    {
+     "name": "Versteckte Rinne mit zehn schweren Längen",
+     "von_z": 5400,
+     "bis_z": 5700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/shiepra-south-face-kharagosa-east-face-and-southeast-face-kishtwar-shivling-east-summit-east-pillar/"
+    },
+    {
+     "name": "Kombiniertes Gelände bis unter die Wechten",
+     "von_z": 5700,
+     "bis_z": 5820,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/shiepra-south-face-kharagosa-east-face-and-southeast-face-kishtwar-shivling-east-summit-east-pillar/"
+    },
+    {
+     "name": "Tunnel durch die Wechten zum Ostgipfel",
+     "von_z": 5820,
+     "bis_z": 5895,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/shiepra-south-face-kharagosa-east-face-and-southeast-face-kishtwar-shivling-east-summit-east-pillar/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/shiepra-south-face-kharagosa-east-face-and-southeast-face-kishtwar-shivling-east-summit-east-pillar/",
+    "https://www.ukclimbing.com/news/item.php?id=69305"
+   ],
+   "offen": "Endet auf dem Ostgipfel (5895 m), nicht auf dem Hauptgipfel. Jahr, Grad, Biwak 4700 m und Sattel 5400 m belegt, Basislagerhöhe nicht genannt, Lage geschätzt. Die Italiener um Tomas Franchini kletterten 2015 die Via dei Trentini nur bis auf den Kopf des Ostpfeilers, ohne Gipfel, nicht aufgenommen.",
+   "gesucht": [
+    "Kishtwar Shivling 5935 m ascents north face 1983 Venables, south face 2019 North Vanpoulle Billon, other routes",
+    "Caro North Maud Vanpoulle Lise Billon Kishtwar Shivling 2019 new route south face",
+    "Kishtwar Shivling Siegrist Abegglen Senf 2014 Challo east summit"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KISHTWAR_SHIVLING_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Stephen Venables und Dick Renshaw (Großbritannien), Gipfel 10. September 1983",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Granit bis VS, Eis bis senkrecht, eine technische Stelle",
+   "grad_uiaa": "geschätzt V, Eis bis 90 Grad, etwas A1",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager rund 3500 m nahe der Zunge des Shivling-Gletschers",
+     "lat": 33.40861,
+     "lon": 76.45417,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Sattel auf dem Sporn (rund 4600 m)",
+     "lat": 33.3975,
+     "lon": 76.44611,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak auf Granitband (rund 5330 m)",
+     "lat": 33.38889,
+     "lon": 76.44556,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak über dem unteren Eisfeld",
+     "lat": 33.3875,
+     "lon": 76.445,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Fuß der Verschneidung",
+     "lat": 33.38667,
+     "lon": 76.445,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Gipfelgrat nahe dem Sattel",
+     "lat": 33.3862,
+     "lon": 76.4445,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kishtwar Shivling",
+     "lat": 33.385,
+     "lon": 76.445,
+     "z": 5935,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Sattel auf dem Sporn",
+     "von_z": 3500,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    },
+    {
+     "name": "Eisturm, Eisrampe, Firnschneide und Sporn mit vier Schneetürmen",
+     "von_z": 4600,
+     "bis_z": 5330,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    },
+    {
+     "name": "Senkrechte spröde Eisbrüche und steiles Eisfeld",
+     "von_z": 5330,
+     "bis_z": 5500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    },
+    {
+     "name": "Granit mit Verschneidung und dünn vereiste Rinne",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    },
+    {
+     "name": "Gipfelgrat mit kurzer technischer Stelle zum Sattel",
+     "von_z": 5750,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    },
+    {
+     "name": "Steiles Gipfeleisfeld mit brüchigen Schneerippen",
+     "von_z": 5850,
+     "bis_z": 5935,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 78,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/40/18/kishtwar-shivling/",
+    "https://mef.org.uk/expeditions/british-kishtwar-shivling-expedition",
+    "https://americanalpineclub.org/publications/aaj/shiepra-south-face-kharagosa-east-face-and-southeast-face-kishtwar-shivling-east-summit-east-pillar/"
+   ],
+   "offen": "Einzige begangene Linie auf den Hauptgipfel. Versuche von Süden (2019 bis rund 5700 m) und Südpfeiler (1992) endeten unter dem Gipfel. Kartenwerk zeigt nur rund 5780 m.",
+   "gesucht": [
+    "Kishtwar Shivling 5935 m ascents north face 1983 Venables, south face 2019 North Vanpoulle Billon, other routes",
+    "Caro North Maud Vanpoulle Lise Billon Kishtwar Shivling 2019 new route south face",
+    "Kishtwar Shivling Siegrist Abegglen Senf 2014 Challo east summit"
+   ],
+   "gleich_wie": "ROUTE_MX_KISHTWAR_SHIVLING_NORTH_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KISHTWAR_SHIVLING_ABSTIEG",
+   "name": "Abstieg: Abseilen über die Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Venables und Renshaw 1983",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "25 Abseilstellen",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 2,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager rund 3500 m nahe der Zunge des Shivling-Gletschers",
+     "lat": 33.40861,
+     "lon": 76.45417,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Sattel auf dem Sporn (rund 4600 m)",
+     "lat": 33.3975,
+     "lon": 76.44611,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak auf Granitband (rund 5330 m)",
+     "lat": 33.38889,
+     "lon": 76.44556,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak über dem unteren Eisfeld",
+     "lat": 33.3875,
+     "lon": 76.445,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Fuß der Verschneidung",
+     "lat": 33.38667,
+     "lon": 76.445,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Gipfelgrat nahe dem Sattel",
+     "lat": 33.3862,
+     "lon": 76.4445,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kishtwar Shivling",
+     "lat": 33.385,
+     "lon": 76.445,
+     "z": 5935,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Moräne hinab",
+     "von_z": 3500,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    },
+    {
+     "name": "Abseilen und Abklettern über Sporn und Eisbrüche",
+     "von_z": 4600,
+     "bis_z": 5850,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/",
+     "abseilen": true,
+     "hoehe_m": 1100
+    },
+    {
+     "name": "Gipfeleisfeld hinab in den Sattel",
+     "von_z": 5850,
+     "bis_z": 5935,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 78,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/40/18/kishtwar-shivling/"
+   ],
+   "offen": "Rund 25 Abseilstellen belegt, Höhe der Abseilstrecke geschätzt.",
+   "gesucht": [
+    "Kishtwar Shivling 5935 m ascents north face 1983 Venables, south face 2019 North Vanpoulle Billon, other routes",
+    "Caro North Maud Vanpoulle Lise Billon Kishtwar Shivling 2019 new route south face",
+    "Kishtwar Shivling Siegrist Abegglen Senf 2014 Challo east summit"
+   ]
+  }
+ ]
+}
