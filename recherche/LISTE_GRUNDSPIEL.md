@@ -223,4 +223,4 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 187.1 Joshua Tree (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Hidden Valley und Saddle Rocks, 0, `recherche/massiv_152/NEU_Joshua Tree_Hidden Valley und Saddle Rocks.json`
+- [x] Hidden Valley und Saddle Rocks, 0, `recherche/massiv_152/NEU_Joshua Tree_Hidden Valley und Saddle Rocks.json`
