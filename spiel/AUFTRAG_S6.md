@@ -1,0 +1,56 @@
+# Auftrag S6: Oberfläche
+
+Stand 24.12.2026. Freigegeben vom Auftraggeber. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v5.md`) und das Konzept (`konzept/Konzept_v444.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
+
+## Regeln für diesen Chat
+
+- Zuerst `CLAUDE.md`, `REGELN.md`, `STAND.md` lesen, dann diesen Auftrag, den Coding-Plan mit dem Abschnitt „Tempo und Speicher von Anfang an“, `spiel/BERICHT_S0.md` und den vorhandenen Code in `spiel/`.
+- Antworten an den Auftraggeber auf Deutsch, kurz, ohne Fachwörter und ohne Gedankenstriche. Er programmiert nicht.
+- Gemacht wird nur dieser Strang. Darin nicht von sich aus anhalten, auch nicht wegen vollem Gesprächsspeicher: dann Zwischenstand in den Bericht und weiterarbeiten.
+- Paket für Paket: bauen, prüfen, hochladen, nächstes Paket.
+- Keine Regeln erfinden. Ist etwas im Konzept nicht geregelt, kommt es als Frage mit Vorschlag in den Bericht, und es geht mit einer markierten Annahme weiter.
+- Keine Unteragenten, keine GitHub Actions, keine Schlüssel im Repo. Kein Test über 20 Minuten. Nur die eigenen Proben laufen lassen, höchstens ein Gesamtlauf am Ende.
+- Die Python-Vorlagen in `verfahren/spiel/` bleiben unverändert. Findest du dort einen Fehler oder einen Widerspruch zum Konzept, kommt er in den Bericht.
+- Kein Text für den Spieler im Code, alles über `spiel/texte/en.json` und `de.json`.
+
+## Drei Stränge gleichzeitig
+
+S1, S2 und S6 laufen nebeneinander in eigenen Chats. Jeder arbeitet nur in seinen Ordnern:
+
+| Strang | Ordner |
+|---|---|
+| S1 Welt am Berg | `spiel/kern/Welt/`, `spiel/kern/Daten/`, Tests `spiel/kern.tests/Welt/` |
+| S2 Kletterer | `spiel/kern/Kletterer/`, Tests `spiel/kern.tests/Kletterer/` |
+| S6 Oberfläche | `spiel/oberflaeche/`, `spiel/fenster/`, `spiel/kern/Seiten/`, `spiel/BRUECKE.md` |
+
+Gemeinsame Dateien (`Spielkern.cs`, `Program.cs` der Tests, `texte/*.json`, `daten_pflicht.json`) nur mit kleinen Einfügungen ändern. Texte beginnen mit dem Namen des Strangs (`welt.`, `kletterer.`, `seite.`). Vor jedem Hochladen `git pull --rebase`, danach bauen und die eigenen Tests laufen lassen. Bei einem Konflikt beide Seiten erhalten.
+
+## Antworten auf die Fragen aus S0
+
+Würfel, Einstellungen, Texte für Entwickler und die Nachricht ohne Nummer bleiben, wie sie sind. Die verschobenen Zahlen der vier Proben sind geprüft und in Ordnung. Statt der fehlenden Datei von `erfolge_bis_1962` gilt das fertige Ergebnis `daten/erfolge_bis_1962.json`, die Probe selbst wird nicht übertragen.
+
+## Vorlagen
+
+Die Bilder in `oberflaeche/` zeigen, wie es aussehen soll, der Aufbau dazu liegt als HTML in `oberflaeche/entwurf_html/`. Bild und Konzept gehen vor. Personen und Zahlen darauf sind Beispiele. Alle Texte im Spiel sind Englisch, Deutsch wird mitgefüllt. Keine kleinen Unterzeilen, die nur wiederholen, was schon dasteht.
+
+## Die Pakete
+
+| Nr. | Paket | Konzept | Vorlage | Fertig heißt |
+|---|---|---|---|---|
+| S6.0 | Protokoll | Coding-Plan, Tempo | `spiel/fenster/Protokoll.cs` | Das Fensterprotokoll sammelt im Speicher und schreibt einmal beim Schließen, auch nach einem Absturz des Spiels |
+| S6.1 | Seiten vor der Tour | P323, P325, P330 | `prototype_start, climb, team, home, look, talent, character, packing, menu, settings .png` | Alle Seiten mit festen Beispielwerten, durchklickbar von Start bis zur Packliste. Menü oben rechts mit Speichern, Laden, Einstellungen, Beenden. Einstellungen für Sprache, Einheiten und Anzeige |
+| S6.2 | Seiten auf Tour | P303, P304, P325 | `expedition_basecamp, expedition_plan, expedition_tomorrow, on_the_mountain, emergency, question, prototype_report .png` | Expedition, Am Berg, Notfall und Bericht mit festen Beispielwerten. Der Platz für die 3D-Ansicht ist da, noch mit einem Standbild |
+| S6.3 | 3D-Ansicht im Spiel | P106, P107, P325, P333 | `ansicht/`, `new_route.png` | Erst anfangen, wenn S1.1 hochgeladen ist und Schritt 4c fertig ist. Ist es dann noch nicht so weit, S6.3 weglassen und nach S6.2 berichten |
+
+- Die Oberfläche rechnet keine Spielregeln. Jede Seite bekommt fertige Werte über die Brücke, die Beispielwerte liegen im Kern unter `spiel/kern/Seiten/Beispiel/`, damit später nur diese Stelle durch echte Werte ersetzt wird.
+- Köpfe zeichnet der Zeichner aus `oberflaeche/gesichter/live/`, höchstens 0,5 s je Kopf, ein gezeichneter Kopf wird behalten und nicht noch einmal gezeichnet. three.js, Schriften und Bilder liegen im Spiel, nichts kommt aus dem Internet.
+- Skaliert wird immer in 16:9 (`daten/oberflaeche.json`).
+- Prüf jede Seite selbst an einem Bildschirmfoto in 1920 mal 1080 und 1280 mal 720, auf Englisch und Deutsch, gegen die Vorlage. Nichts darf abgeschnitten sein oder sich überlappen. Die Fotos kommen in `spiel/fotos/`, je Seite eins.
+
+## Tempo, bei jedem Paket
+
+Dateien nur beim Start und beim Betreten einer Gegend lesen, geschrieben wird nur beim Speichern. Nachschlagen statt in Schleifen suchen. Jede Probe schreibt ihre Zeit mit, und ein Zähler prüft, dass während der Rechnung keine Datei gelesen oder geschrieben wird. Rot wird sofort umgebaut.
+
+## Bericht
+
+`spiel/BERICHT_S6.md`: je Paket fertig oder nicht, was geprüft wurde, Zeiten, Abweichungen von der Vorlage, Annahmen, Fragen mit Vorschlag. Dazu in `STAND.md` die eigene Zeile pflegen. Danach auf die nächste Freigabe warten.
