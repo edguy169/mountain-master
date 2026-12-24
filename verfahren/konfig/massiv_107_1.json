@@ -18,7 +18,7 @@
  "rgi": 15,
  "halbkugel": "N",
  "baumgrenze": 3800,
- "schneegrenze": 5250,
+ "schneegrenze": 5300,
  "hauptwind_grad": 270,
  "grenze_ring": {
   "kern_m": 1500,
@@ -27,17 +27,18 @@
  },
  "gestein": {
   "standard": "Gneis",
-  "fest": 1,
+  "fest": 2,
   "flaechen": []
  },
  "gipfel": [
   {
    "name": "Panchachuli II",
-   "lat": 30.21417,
-   "lon": 80.4275,
+   "lat": 30.214427,
+   "lon": 80.426593,
    "z": 6904,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_PANCHACHULI_II",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 94 m neben der Kartenliste"
   }
  ],
  "waende": [],
@@ -46,13 +47,85 @@
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
- ],
  "hma_kacheln": [
   572
  ],
- "luecke_glatt": []
+ "luecke_glatt": [],
+ "gras_bis": 4600,
+ "wegpunkte_berichtigt": {
+  "Lager am Fuß des Westsporns": [
+   30.214,
+   80.4164,
+   6120
+  ],
+  "Zeltplatz unter einem Serakriegel": [
+   30.214,
+   80.423,
+   6610
+  ],
+  "Lager unter der Gipfelkuppe": [
+   30.2136,
+   80.4239,
+   6730
+  ],
+  "Einmündung in den Südwestgrat rund 150 m unter dem Gipfel": [
+   30.2126,
+   80.4245,
+   6750
+  ],
+  "Ende der Fixseile der ersten Tage": [
+   30.2121,
+   80.4329,
+   6100
+  ],
+  "Ostgrat unter der Wechte": [
+   30.215,
+   80.428,
+   6750
+  ],
+  "Lager 1 auf Schutt südlich der Rippe": [
+   30.21065,
+   80.4705,
+   4570
+  ],
+  "Lager 1 unter dem Felsgrat zwischen Meola- und Sona-Gletscher": [
+   30.2269,
+   80.4707,
+   4650
+  ]
+ },
+ "wegpunkte_grund": "nach Satellitenbild, Höhen und Beschreibung der Recherche: Westsporn auf die Rippe der Westflanke, Ostgrat und Südostflanke auf die Meolaseite, Lager auf die genannte Höhe",
+ "zwischenpunkte": [
+  {
+   "von": "Basislager an der Zunge des Uttari-Balati-Gletschers",
+   "nach": "Gletscherlager",
+   "punkte": [
+    [
+     "Talboden unter der Gletscherzunge",
+     30.1953,
+     80.3501,
+     3400
+    ],
+    [
+     "Zunge des Uttari-Balati-Gletschers",
+     30.1996,
+     80.3482,
+     3480
+    ],
+    [
+     "Schuttbedeckter Gletscher im Talknick",
+     30.204,
+     80.3492,
+     3700
+    ],
+    [
+     "Schuttbedeckter Gletscher unter dem Gletscherlager",
+     30.2077,
+     80.3524,
+     3790
+    ]
+   ],
+   "grund": "Die gerade Linie liefe über den Bergsporn östlich des Tals, der Weg folgt dem Talboden und der schuttbedeckten Zunge (Satellitenbild)"
+  }
+ ]
 }

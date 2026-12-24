@@ -37,6 +37,13 @@ Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.0
 
 - Agenten laufen mit Fable 5.2, dem stärksten Modell, das hier zur Wahl steht.
 
+- 107.1: Lagen fertig, wartet auf die NASA-Höhen. 8 von rund 20 Punkten gesetzt (Lager 1 Meola lag 340 m daneben, Zustieg lief über einen Bergsporn). Fuß des Westsporns nur aus den Höhen abgelesen.
+
+## Fehler im Programm, behoben
+
+- `neu.py` trug im Himalaya weder NASA-Höhen noch Kacheln ein, die Karten wären still mit groben Höhen gebaut worden.
+- `werkzeug/daten.py`: Laden drei Karten zugleich dieselbe Datei, brach eine ab. Jetzt lädt eine, die anderen warten.
+
 ## Hängt
 
 Bisher nichts.
