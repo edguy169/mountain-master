@@ -1,0 +1,439 @@
+{
+ "ziel": "NEU|Sächsische Schweiz|Höllenhund",
+ "name": "Höllenhund",
+ "hoehe": 290,
+ "lat": 50.96602,
+ "lon": 14.0767,
+ "gestein": [
+  {
+   "was": "ganzer Fels",
+   "gestein": "Sandstein (Elbsandstein)",
+   "fest": "normal",
+   "quelle": "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/rathen/area/229019454/nodes"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Höllenhund",
+   "lat": 50.96602,
+   "lon": 14.0767,
+   "z": 290,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/rathen/area/229019454/nodes"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_HOELLENHUND_ALTERWEG",
+   "name": "Alter Weg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostseite",
+     "lat": 50.96602,
+     "lon": 14.07695,
+     "z": 255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz an der Ostkante",
+     "lat": 50.96602,
+     "lon": 14.07682,
+     "z": 275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Höllenhund",
+     "lat": 50.96602,
+     "lon": 14.0767,
+     "z": 290,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostkante bis zum Absatz",
+     "von_z": 255,
+     "bis_z": 275,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Vom Absatz zum Gipfel",
+     "von_z": 275,
+     "bis_z": 290,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/rathen/area/229019454/nodes",
+    "https://www.deutsche-digitale-bibliothek.de/item/PXTPBHT6FIAV754AFTKSJHO2A65ZHG3U?lang=en"
+   ],
+   "offen": "Belegt sind nur ein Absatz mit Nachholering an der Ostkante. Grad, Jahr und Erstbegeher nicht gefunden. Höhen, Schwierigkeit und Gipfelhöhe geschätzt.",
+   "gesucht": [
+    "thecrag Höllenhund Rathen \"Alter Weg\" \"Violette Verschneidung\" \"Falllinie\" \"Herrenpartie\"",
+    "Höllenhund Rathen Kletterfelsen Alter Weg Ostkante Herrenpartie Erstbesteigung"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_HOELLENHUND_VIOLETTE_VERSCHNEIDUNG",
+   "name": "Violette Verschneidung",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIIa",
+   "grad_uiaa": "VII-",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/rathen/area/229019454/nodes"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Kein Verlauf gefunden, deshalb ohne Linie.",
+   "gesucht": [
+    "thecrag Höllenhund Rathen \"Alter Weg\" \"Violette Verschneidung\" \"Falllinie\" \"Herrenpartie\"",
+    "Höllenhund Rathen Kletterfelsen Alter Weg Ostkante Herrenpartie Erstbesteigung"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_HOELLENHUND_HERRENPARTIE",
+   "name": "Herrenpartie",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "D. Rülker, Bernd Arnold",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIIb",
+   "grad_uiaa": "VII",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/rathen/area/229019454/nodes"
+   ],
+   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "gesucht": [
+    "thecrag Höllenhund Rathen \"Alter Weg\" \"Violette Verschneidung\" \"Falllinie\" \"Herrenpartie\"",
+    "Höllenhund Rathen Kletterfelsen Alter Weg Ostkante Herrenpartie Erstbesteigung"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_HOELLENHUND_LET_IT_BE",
+   "name": "Let it be",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IXa",
+   "grad_uiaa": "VIII-",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/rathen/area/229019454/nodes"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden, wegen des Grades als nach 1962 angenommen. Kein Verlauf gefunden, deshalb ohne Linie.",
+   "gesucht": [],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_HOELLENHUND_FALLLINIE",
+   "name": "Falllinie",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IXb",
+   "grad_uiaa": "VIII",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/rathen/area/229019454/nodes"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden, wegen des Grades als nach 1962 angenommen. Kein Verlauf gefunden, deshalb ohne Linie.",
+   "gesucht": [
+    "thecrag Höllenhund Rathen \"Alter Weg\" \"Violette Verschneidung\" \"Falllinie\" \"Herrenpartie\"",
+    "Höllenhund Rathen Kletterfelsen Alter Weg Ostkante Herrenpartie Erstbesteigung"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_HOELLENHUND_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Alter Weg)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostseite",
+     "lat": 50.96602,
+     "lon": 14.07695,
+     "z": 255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz an der Ostkante",
+     "lat": 50.96602,
+     "lon": 14.07682,
+     "z": 275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Höllenhund",
+     "lat": 50.96602,
+     "lon": 14.0767,
+     "z": 290,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostkante bis zum Absatz",
+     "von_z": 255,
+     "bis_z": 275,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Vom Absatz zum Gipfel",
+     "von_z": 275,
+     "bis_z": 290,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/rathen/area/229019454/nodes",
+    "https://www.deutsche-digitale-bibliothek.de/item/PXTPBHT6FIAV754AFTKSJHO2A65ZHG3U?lang=en"
+   ],
+   "offen": "Annahme, dass der Alte Weg der leichteste ist, keine gelesene Quelle sagt das.",
+   "gesucht": [
+    "thecrag Höllenhund Rathen \"Alter Weg\" \"Violette Verschneidung\" \"Falllinie\" \"Herrenpartie\"",
+    "Höllenhund Rathen Kletterfelsen Alter Weg Ostkante Herrenpartie Erstbesteigung"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "gleich_wie": "MM_NEU_HOELLENHUND_ALTERWEG"
+  },
+  {
+   "id": "MM_NEU_HOELLENHUND_ABSTIEG",
+   "name": "Abseilen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Abseilseite",
+     "lat": 50.96602,
+     "lon": 14.07705,
+     "z": 255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenabsatz beim Abseilen",
+     "lat": 50.96602,
+     "lon": 14.07688,
+     "z": 272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Höllenhund",
+     "lat": 50.96602,
+     "lon": 14.0767,
+     "z": 290,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Abseilstrecke",
+     "von_z": 255,
+     "bis_z": 272,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null,
+     "abseilen": true,
+     "hoehe_m": 17
+    },
+    {
+     "name": "Obere Abseilstrecke",
+     "von_z": 272,
+     "bis_z": 290,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null,
+     "abseilen": true,
+     "hoehe_m": 18
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/rathen/area/229019454/nodes"
+   ],
+   "offen": "Abstieg nicht belegt, ganz geschätzt. Wird von oben nach unten begangen.",
+   "gesucht": [],
+   "sicherung": "Abseilen an vorhandenen Abseilösen.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  }
+ ]
+}
