@@ -1,0 +1,1489 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_HOOD",
+ "name": "Mount Hood",
+ "hoehe": 3429,
+ "lat": 45.37347,
+ "lon": -121.69579,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau, Grate und Felsbänder",
+   "gestein": "Vulkangestein (Andesit und Dazit, Zuordnung geschätzt)",
+   "fest": "sehr brüchig",
+   "quelle": "https://oregonencyclopedia.org/articles/mt_hood"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Hood",
+   "lat": 45.37347,
+   "lon": -121.69579,
+   "z": 3429,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://Www.Wikipedia.org/wiki/Mount_Hood"
+  },
+  {
+   "art": "huette",
+   "name": "Timberline Lodge",
+   "lat": 45.33104,
+   "lon": -121.71113,
+   "z": 1811,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://oregonencyclopedia.org/articles/mt_hood"
+  },
+  {
+   "art": "huette",
+   "name": "Silcox Hut",
+   "lat": 45.34458,
+   "lon": -121.70965,
+   "z": 2109,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.mountainproject.com/route/105792904/south-side-route?print=1"
+  },
+  {
+   "art": "scharte",
+   "name": "Illumination Saddle",
+   "lat": 45.36823,
+   "lon": -121.70863,
+   "z": 2840,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.mountaineers.org/activities/routes-places/mount-hood-illumination-saddle-routes"
+  },
+  {
+   "art": "markant",
+   "name": "Crater Rock",
+   "lat": 45.36998,
+   "lon": -121.7003,
+   "z": 3210,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+  },
+  {
+   "art": "markant",
+   "name": "Tie-in Rock am Cooper Spur",
+   "lat": 45.376,
+   "lon": -121.6835,
+   "z": 2600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://Summitpost.org/cooper-spur/155414"
+  },
+  {
+   "art": "lager",
+   "name": "Cloud Cap Campground",
+   "lat": 45.40238,
+   "lon": -121.6551,
+   "z": 1784,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://Summitpost.org/eliot-glacier-sunshine-route/156630"
+  },
+  {
+   "art": "lager",
+   "name": "Tilly Jane Campground",
+   "lat": 45.39969,
+   "lon": -121.64786,
+   "z": 1746,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.hoodriverhistorymuseum.org/?p=7494"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_HOOD_SOUTH_SIDE_HOGSBACK_ROUTE",
+   "name": "Südseite über den Hogsback",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1857,
+   "erstbegeher": "Henry Pittock, L. J. Powell, William S. Buckley, W. Lyman Chittenden, James Deardorff (Angaben schwanken)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grade II, Schnee bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Timberline Lodge",
+     "lat": 45.33104,
+     "lon": -121.71113,
+     "z": 1811,
+     "genau": "belegt"
+    },
+    {
+     "name": "Silcox Hut",
+     "lat": 45.34458,
+     "lon": -121.70965,
+     "z": 2109,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Ende der Pistenlifte",
+     "lat": 45.356,
+     "lon": -121.705,
+     "z": 2489,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter Crater Rock",
+     "lat": 45.3675,
+     "lon": -121.6985,
+     "z": 3016,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Devils Kitchen östlich von Crater Rock",
+     "lat": 45.37,
+     "lon": -121.6976,
+     "z": 3138,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hogsback",
+     "lat": 45.3716,
+     "lon": -121.6972,
+     "z": 3231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund am Hogsback",
+     "lat": 45.3722,
+     "lon": -121.6968,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pearly Gates",
+     "lat": 45.3728,
+     "lon": -121.6964,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hood",
+     "lat": 45.37347,
+     "lon": -121.69579,
+     "z": 3429,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Skipisten und Firn von der Timberline Lodge bis Silcox Hut",
+     "von_z": 1811,
+     "bis_z": 2109,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Flanke entlang der Lifte",
+     "von_z": 2109,
+     "bis_z": 2489,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Firnhang bis unter Crater Rock",
+     "von_z": 2489,
+     "bis_z": 3016,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountaineers.org/activities/routes-places/mount-hood-south-side"
+    },
+    {
+     "name": "Rechts an Crater Rock vorbei durch die Devils Kitchen",
+     "von_z": 3016,
+     "bis_z": 3231,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Schneeschneide des Hogsback zum Bergschrund",
+     "von_z": 3231,
+     "bis_z": 3300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Schneerinne durch die Felstürme der Pearly Gates",
+     "von_z": 3300,
+     "bis_z": 3370,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3370,
+     "bis_z": 3429,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=155408",
+    "https://www.mountainproject.com/route/105792904/south-side-route?print=1",
+    "https://volcanoes.usgs.gov/observatories/cvo/Historical/first_ascent_hood_1854.shtml",
+    "https://Www.Wikipedia.org/wiki/Mount_Hood"
+   ],
+   "gesucht": [
+    "Mount Hood South Side Hogsback route first ascent 1857 Dryer elevations Palmer Crater Rock Pearly Gates",
+    "Mount Hood first ascent 1854 Dryer southeast side 1857 Pittock history",
+    "Mount Hood South Side route description Mountaineers Hogsback Old Chute Devils Kitchen"
+   ],
+   "offen": "Erstbesteigung umstritten. Dryer beansprucht 1854 von Südosten, als erste gesicherte gilt 1857, die Namen der Gruppe weichen je nach Quelle ab. Dass 1857 genau dieser Weg begangen wurde, ist nicht belegt. Punkte am Hang geschätzt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_MOUNT_HOOD_COOPER_SPUR",
+   "name": "Cooper Spur",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1891,
+   "erstbegeher": "Will Langille, Doug Langille",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grade III, Schnee und Fels bis 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cloud Cap",
+     "lat": 45.40238,
+     "lon": -121.6551,
+     "z": 1784,
+     "genau": "belegt"
+    },
+    {
+     "name": "Cooper Spur Weg auf der Moräne",
+     "lat": 45.38752,
+     "lon": -121.66472,
+     "z": 2130,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ende des Wanderwegs",
+     "lat": 45.37693,
+     "lon": -121.67474,
+     "z": 2589,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tie-in Rock",
+     "lat": 45.376,
+     "lon": -121.6835,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Sporn über dem Tie-in Rock",
+     "lat": 45.3752,
+     "lon": -121.688,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chimneys unter dem Gipfel",
+     "lat": 45.3742,
+     "lon": -121.693,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hood",
+     "lat": 45.37347,
+     "lon": -121.69579,
+     "z": 3429,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg und Moräne",
+     "von_z": 1784,
+     "bis_z": 2589,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/cooper-spur/155414"
+    },
+    {
+     "name": "Rücken des Cooper Spur bis Tie-in Rock",
+     "von_z": 2589,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/cooper-spur/155414"
+    },
+    {
+     "name": "Firnrücken über dem Tie-in Rock",
+     "von_z": 2600,
+     "bis_z": 2900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105796614/cooper-spur"
+    },
+    {
+     "name": "Steile Firnflanke über dem Eliot Headwall",
+     "von_z": 2900,
+     "bis_z": 3250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 47,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105796614/cooper-spur"
+    },
+    {
+     "name": "Kamine und Felsstufen zum Gipfelgrat",
+     "von_z": 3250,
+     "bis_z": 3429,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/cooper-spur/155414"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105796614/cooper-spur",
+    "https://Summitpost.org/cooper-spur/155414",
+    "https://www.hoodriverhistorymuseum.org/?p=7494"
+   ],
+   "gesucht": [
+    "Mount Hood Cooper Spur route first ascent 1891 description Tie-in Rock upper face",
+    "Cooper Spur Langille 1891 first ascent Cloud Cap history",
+    "Mount Hood Cooper Spur Chimneys tie-in rock slope angle route summitpost"
+   ],
+   "offen": "Verlauf belegt, Höhen über dem Tie-in Rock geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HOOD_LEUTHOLD_COULOIR",
+   "name": "Leuthold Couloir",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grade II bis III, AI1, Schnee bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Timberline Lodge",
+     "lat": 45.33104,
+     "lon": -121.71113,
+     "z": 1811,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triangle Moraine",
+     "lat": 45.359,
+     "lon": -121.7085,
+     "z": 2559,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Illumination Saddle",
+     "lat": 45.36823,
+     "lon": -121.70863,
+     "z": 2840,
+     "genau": "belegt"
+    },
+    {
+     "name": "Querung auf dem Reid Glacier",
+     "lat": 45.371,
+     "lon": -121.7085,
+     "z": 2843,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg ins Leuthold Couloir",
+     "lat": 45.37265,
+     "lon": -121.7068,
+     "z": 2845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hourglass",
+     "lat": 45.3736,
+     "lon": -121.7043,
+     "z": 3032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Couloirs",
+     "lat": 45.37435,
+     "lon": -121.70129,
+     "z": 3203,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat zum höchsten Punkt",
+     "lat": 45.374,
+     "lon": -121.6976,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hood",
+     "lat": 45.37347,
+     "lon": -121.69579,
+     "z": 3429,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn von der Lodge Richtung Illumination Rock",
+     "von_z": 1811,
+     "bis_z": 2559,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/leuthold-couloir/156300"
+    },
+    {
+     "name": "Schlusshang zum Illumination Saddle",
+     "von_z": 2559,
+     "bis_z": 2843,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/leuthold-couloir/156300"
+    },
+    {
+     "name": "Querung über den Reid Glacier nach Norden",
+     "von_z": 2843,
+     "bis_z": 2843,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/leuthold-couloir/156300"
+    },
+    {
+     "name": "Aufwärts an den Fuß des Yocum Ridge",
+     "von_z": 2843,
+     "bis_z": 2845,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-hood-illumination-saddle-routes"
+    },
+    {
+     "name": "Unterer Teil des Couloirs bis zur Engstelle",
+     "von_z": 2845,
+     "bis_z": 3032,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/leuthold-couloir/156300"
+    },
+    {
+     "name": "Über der Engstelle der Hourglass bis zum Ende der Rinne",
+     "von_z": 3032,
+     "bis_z": 3203,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13198305500/Avalanche-Climbing-Roped-Oregon-Mount-Hood"
+    },
+    {
+     "name": "Offene Hänge und Grat zum Gipfel",
+     "von_z": 3203,
+     "bis_z": 3429,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-hood-illumination-saddle-routes"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/leuthold-couloir/156300",
+    "https://www.mountaineers.org/activities/routes-places/mount-hood-illumination-saddle-routes",
+    "https://publications.americanalpineclub.org/articles/13198305500/Avalanche-Climbing-Roped-Oregon-Mount-Hood"
+   ],
+   "gesucht": [
+    "Mount Hood Leuthold Couloir first ascent year route description Illumination Saddle Hourglass",
+    "Leuthold Couloir named for Joe Leuthold first ascent 1943 OR 1946 OR 1955 Mount Hood history",
+    "Joseph R. Leuthold first ascents Mount Hood couloir AAJ obituary"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt, der alte Stand (1864) ist durch keine Quelle gedeckt. Verlauf belegt, Punkte geschätzt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HOOD_REID_GLACIER_HEADWALL",
+   "name": "Reid Glacier Headwall",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grade III, AI3, bis 60 Grad",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": "Schnee und Eis bis 60 Grad",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Timberline Lodge",
+     "lat": 45.33104,
+     "lon": -121.71113,
+     "z": 1811,
+     "genau": "belegt"
+    },
+    {
+     "name": "Illumination Saddle",
+     "lat": 45.36823,
+     "lon": -121.70863,
+     "z": 2840,
+     "genau": "belegt"
+    },
+    {
+     "name": "Reid Glacier unter der Wand",
+     "lat": 45.3708,
+     "lon": -121.7068,
+     "z": 2843,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund am Reid Glacier",
+     "lat": 45.3716,
+     "lon": -121.704,
+     "z": 3035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnen in der Wand",
+     "lat": 45.3722,
+     "lon": -121.701,
+     "z": 3233,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Kraterrand",
+     "lat": 45.3726,
+     "lon": -121.6985,
+     "z": 3298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hood",
+     "lat": 45.37347,
+     "lon": -121.69579,
+     "z": 3429,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Illumination Saddle",
+     "von_z": 1811,
+     "bis_z": 2843,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/reid-glacier-headwall/764768"
+    },
+    {
+     "name": "Querung auf den Reid Glacier",
+     "von_z": 2843,
+     "bis_z": 2843,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/reid-glacier-headwall/764768"
+    },
+    {
+     "name": "Gletscher bis zum Bergschrund",
+     "von_z": 2843,
+     "bis_z": 3035,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/reid-glacier-headwall/764768"
+    },
+    {
+     "name": "Schneerinnen und Eisstufen in der Wand",
+     "von_z": 3035,
+     "bis_z": 3233,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/reid-glacier-headwall/764768"
+    },
+    {
+     "name": "Obere Rinnen zum Kraterrand",
+     "von_z": 3233,
+     "bis_z": 3298,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/107987770/reid-glacier-headwall"
+    },
+    {
+     "name": "Gipfelgrat nach Osten",
+     "von_z": 3298,
+     "bis_z": 3429,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/reid-glacier-headwall/764768"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/reid-glacier-headwall/764768",
+    "https://mountainproject.com/route/107987770/reid-glacier-headwall",
+    "https://www.mountaineers.org/activities/routes-places/mount-hood-illumination-saddle-routes"
+   ],
+   "gesucht": [
+    "Mount Hood Reid Glacier Headwall first ascent route description Illumination Saddle",
+    "\"Reid Headwall\" Mount Hood first ascent 1938 OR 1957 history climbers Wy'east",
+    "Mount Hood Reid Glacier Headwall trip report bergschrund gullies 60 degrees"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Laut Quellen keine feste Linie, gezeichnet ist eine der Rinnen, Lage geschätzt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOD_YOCUM_RIDGE",
+   "name": "Yocum Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "Fred Beckey, Leo Scheiblehner",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Eis, 30 Fuß senkrechter Eiskamin, 12 Fuß Überhang",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": "Raueis, stellenweise senkrecht",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Timberline Lodge",
+     "lat": 45.33104,
+     "lon": -121.71113,
+     "z": 1811,
+     "genau": "belegt"
+    },
+    {
+     "name": "Illumination Saddle (Zelt 1959)",
+     "lat": 45.36823,
+     "lon": -121.70863,
+     "z": 2840,
+     "genau": "belegt"
+    },
+    {
+     "name": "Reid Glacier unter dem Grat",
+     "lat": 45.37319,
+     "lon": -121.71218,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf der Gratschneide",
+     "lat": 45.37505,
+     "lon": -121.71264,
+     "z": 2682,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Gratturm",
+     "lat": 45.3749,
+     "lon": -121.7095,
+     "z": 2895,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter und dritter Gratturm",
+     "lat": 45.3746,
+     "lon": -121.7065,
+     "z": 3110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 45.3744,
+     "lon": -121.703,
+     "z": 3270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter dem höchsten Punkt",
+     "lat": 45.374,
+     "lon": -121.698,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hood",
+     "lat": 45.37347,
+     "lon": -121.69579,
+     "z": 3429,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Illumination Saddle",
+     "von_z": 1811,
+     "bis_z": 2843,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196012205/North-America-United-States-Oregon-Mount-Hood-Yokum-Ridge"
+    },
+    {
+     "name": "Über den Reid Glacier hinab und hinüber zum Grat",
+     "von_z": 2843,
+     "bis_z": 2650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196012205/North-America-United-States-Oregon-Mount-Hood-Yokum-Ridge"
+    },
+    {
+     "name": "Steile Flanke auf die Gratschneide",
+     "von_z": 2650,
+     "bis_z": 2682,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196012205/North-America-United-States-Oregon-Mount-Hood-Yokum-Ridge"
+    },
+    {
+     "name": "Unterer Grat mit Raueis",
+     "von_z": 2682,
+     "bis_z": 2895,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196012205/North-America-United-States-Oregon-Mount-Hood-Yokum-Ridge"
+    },
+    {
+     "name": "Eistürme mit Umgehungen, Eiskamin und Überhang",
+     "von_z": 2895,
+     "bis_z": 3110,
+     "baustein": "Raueis und Eispilz",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196012205/North-America-United-States-Oregon-Mount-Hood-Yokum-Ridge"
+    },
+    {
+     "name": "Scharten und zickzackförmiger Eisgang am oberen Pfeiler",
+     "von_z": 3110,
+     "bis_z": 3270,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196012205/North-America-United-States-Oregon-Mount-Hood-Yokum-Ridge"
+    },
+    {
+     "name": "Breiter Ausstieg in die Gipfelhänge",
+     "von_z": 3270,
+     "bis_z": 3429,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196012205/North-America-United-States-Oregon-Mount-Hood-Yokum-Ridge"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196012205/North-America-United-States-Oregon-Mount-Hood-Yokum-Ridge",
+    "https://www.wikipedia.org/wiki/Fred_Beckey",
+    "https://cascadeclimbers.com/forum/topic/107794-tr-mount-hood-yocum-ridge-ai-3-2424"
+   ],
+   "gesucht": [
+    "Mount Hood Yocum Ridge first ascent 1959 Beckey description rime gendarmes route",
+    "Yocum Ridge trip report gendarmes traverse Illumination Saddle Reid Glacier pitches exit rime gullies",
+    "Yocum Ridge Mount Hood 1959 Fred Beckey Leo Scheiblehner April first ascent"
+   ],
+   "offen": "Am 9. April begangen. Der AAJ Bericht nennt kein Jahr, 1959 stammt aus Beckeys Liste. Höhen der Gratstücke geschätzt. runter auf den Gletscher zwischen Sattel und Grat",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOD_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südseite)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1857,
+   "erstbegeher": "Henry Pittock, L. J. Powell, William S. Buckley, W. Lyman Chittenden, James Deardorff (Angaben schwanken)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grade II, Schnee bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Timberline Lodge",
+     "lat": 45.33104,
+     "lon": -121.71113,
+     "z": 1811,
+     "genau": "belegt"
+    },
+    {
+     "name": "Silcox Hut",
+     "lat": 45.34458,
+     "lon": -121.70965,
+     "z": 2109,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Ende der Pistenlifte",
+     "lat": 45.356,
+     "lon": -121.705,
+     "z": 2489,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter Crater Rock",
+     "lat": 45.3675,
+     "lon": -121.6985,
+     "z": 3016,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Devils Kitchen östlich von Crater Rock",
+     "lat": 45.37,
+     "lon": -121.6976,
+     "z": 3138,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hogsback",
+     "lat": 45.3716,
+     "lon": -121.6972,
+     "z": 3231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund am Hogsback",
+     "lat": 45.3722,
+     "lon": -121.6968,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pearly Gates",
+     "lat": 45.3728,
+     "lon": -121.6964,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hood",
+     "lat": 45.37347,
+     "lon": -121.69579,
+     "z": 3429,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Skipisten und Firn von der Timberline Lodge bis Silcox Hut",
+     "von_z": 1811,
+     "bis_z": 2109,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Flanke entlang der Lifte",
+     "von_z": 2109,
+     "bis_z": 2489,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Firnhang bis unter Crater Rock",
+     "von_z": 2489,
+     "bis_z": 3016,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountaineers.org/activities/routes-places/mount-hood-south-side"
+    },
+    {
+     "name": "Rechts an Crater Rock vorbei durch die Devils Kitchen",
+     "von_z": 3016,
+     "bis_z": 3231,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Schneeschneide des Hogsback zum Bergschrund",
+     "von_z": 3231,
+     "bis_z": 3300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Schneerinne durch die Felstürme der Pearly Gates",
+     "von_z": 3300,
+     "bis_z": 3370,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3370,
+     "bis_z": 3429,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=155408",
+    "https://www.mountainproject.com/route/105792904/south-side-route?print=1",
+    "https://volcanoes.usgs.gov/observatories/cvo/Historical/first_ascent_hood_1854.shtml",
+    "https://Www.Wikipedia.org/wiki/Mount_Hood"
+   ],
+   "gesucht": [],
+   "offen": "Meistbegangener Weg, SummitPost nennt ihn Class 2 bis rund 35 Grad. Bei schlechten Pearly Gates wird die Old Chute genommen",
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_MOUNT_HOOD_SOUTH_SIDE_HOGSBACK_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HOOD_ABSTIEG",
+   "name": "Üblicher Abstieg (Südseite)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1857,
+   "erstbegeher": "Henry Pittock, L. J. Powell, William S. Buckley, W. Lyman Chittenden, James Deardorff (Angaben schwanken)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grade II, Schnee bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Timberline Lodge",
+     "lat": 45.33104,
+     "lon": -121.71113,
+     "z": 1811,
+     "genau": "belegt"
+    },
+    {
+     "name": "Silcox Hut",
+     "lat": 45.34458,
+     "lon": -121.70965,
+     "z": 2109,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Ende der Pistenlifte",
+     "lat": 45.356,
+     "lon": -121.705,
+     "z": 2489,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter Crater Rock",
+     "lat": 45.3675,
+     "lon": -121.6985,
+     "z": 3016,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Devils Kitchen östlich von Crater Rock",
+     "lat": 45.37,
+     "lon": -121.6976,
+     "z": 3138,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hogsback",
+     "lat": 45.3716,
+     "lon": -121.6972,
+     "z": 3231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund am Hogsback",
+     "lat": 45.3722,
+     "lon": -121.6968,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pearly Gates",
+     "lat": 45.3728,
+     "lon": -121.6964,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hood",
+     "lat": 45.37347,
+     "lon": -121.69579,
+     "z": 3429,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Skipisten und Firn von der Timberline Lodge bis Silcox Hut",
+     "von_z": 1811,
+     "bis_z": 2109,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Flanke entlang der Lifte",
+     "von_z": 2109,
+     "bis_z": 2489,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Firnhang bis unter Crater Rock",
+     "von_z": 2489,
+     "bis_z": 3016,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountaineers.org/activities/routes-places/mount-hood-south-side"
+    },
+    {
+     "name": "Rechts an Crater Rock vorbei durch die Devils Kitchen",
+     "von_z": 3016,
+     "bis_z": 3231,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Schneeschneide des Hogsback zum Bergschrund",
+     "von_z": 3231,
+     "bis_z": 3300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Schneerinne durch die Felstürme der Pearly Gates",
+     "von_z": 3300,
+     "bis_z": 3370,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3370,
+     "bis_z": 3429,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=155408"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=155408",
+    "https://www.mountainproject.com/route/105792904/south-side-route?print=1",
+    "https://volcanoes.usgs.gov/observatories/cvo/Historical/first_ascent_hood_1854.shtml",
+    "https://Www.Wikipedia.org/wiki/Mount_Hood"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg über den Hogsback links an Crater Rock vorbei zur Liftstation",
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_MOUNT_HOOD_SOUTH_SIDE_HOGSBACK_ROUTE"
+  }
+ ]
+}

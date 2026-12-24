@@ -611,7 +611,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 142.1 Oregon Cascades, Mount Hood (1 Ziele, 4 Einträge)
 
-- [ ] Mount Hood (3429 m), 4, `recherche/massiv_111/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_HOOD.json`
+- [x] Mount Hood (3429 m), 4, `recherche/massiv_111/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_HOOD.json`
 
 ### Stück 126.1 Southern Washington Cascades, Mount Adams (1 Ziele, 3 Einträge)
 
