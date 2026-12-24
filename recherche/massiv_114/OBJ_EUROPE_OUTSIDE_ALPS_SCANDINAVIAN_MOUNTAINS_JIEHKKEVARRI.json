@@ -1,0 +1,1313 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_JIEHKKEVARRI",
+ "name": "Jiehkkevárri",
+ "hoehe": 1834,
+ "lat": 69.4693,
+ "lon": 19.8776,
+ "gestein": [
+  {
+   "was": "Lyngenalpen mit Gipfelmassiv",
+   "gestein": "Gabbro",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Lyngen_Alps"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Jiehkkevárri",
+   "lat": 69.4693,
+   "lon": 19.8776,
+   "z": 1834,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Jiehkkev%C3%A1rri"
+  },
+  {
+   "art": "gipfel",
+   "name": "Holmbukttinden",
+   "lat": 69.4703,
+   "lon": 19.7967,
+   "z": 1666,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/holmbukttinden/631949"
+  },
+  {
+   "art": "gipfel",
+   "name": "Kveita",
+   "lat": 69.4836,
+   "lon": 19.9306,
+   "z": 1751,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+  },
+  {
+   "art": "ort",
+   "name": "Indre Holmbukta",
+   "lat": 69.4694,
+   "lon": 19.6968,
+   "z": 5,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+  },
+  {
+   "art": "ort",
+   "name": "Dalbotn im Lyngsdalen",
+   "lat": 69.458,
+   "lon": 20.04,
+   "z": 319,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ut.no/turforslag/117972"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_JIEHKKEVARRI_HOLMBUKTTINDEN_WEST_ROUTE",
+   "name": "Von Westen über den Holmbukttinden (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "YDS class 3 (ii.uib.no)",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Brücke über den Storelva in Indre Holmbukta",
+     "lat": 69.4694,
+     "lon": 19.6968,
+     "z": 5,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abzweig ins schmale Tal",
+     "lat": 69.466,
+     "lon": 19.747,
+     "z": 350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratpunkt über dem Tal",
+     "lat": 69.4761,
+     "lon": 19.8005,
+     "z": 1498,
+     "genau": "belegt"
+    },
+    {
+     "name": "Holmbukttinden",
+     "lat": 69.4703,
+     "lon": 19.7967,
+     "z": 1666,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel östlich des Holmbukttinden",
+     "lat": 69.47,
+     "lon": 19.83,
+     "z": 1478,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Schulter im Gipfelplateau",
+     "lat": 69.468,
+     "lon": 19.845,
+     "z": 1702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jiehkkevárri",
+     "lat": 69.4693,
+     "lon": 19.8776,
+     "z": 1834,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg am Bach",
+     "von_z": 5,
+     "bis_z": 350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Schmales Seitental und steiler Hang zum Grat",
+     "von_z": 350,
+     "bis_z": 1498,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Breiter Rücken zum Holmbukttinden",
+     "von_z": 1498,
+     "bis_z": 1666,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/holmbukttinden/631949"
+    },
+    {
+     "name": "Über den Ostgrat hinab zum Sattel",
+     "von_z": 1666,
+     "bis_z": 1478,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Gletscher hinauf aufs Plateau",
+     "von_z": 1478,
+     "bis_z": 1702,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Flacher Gipfeldom",
+     "von_z": 1702,
+     "bis_z": 1834,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://powderguide.com/en/magazine/tourentipps/tourentipp-jiekkev-rri"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/jiehkkevarri/631922",
+    "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html",
+    "https://summitpost.org/holmbukttinden/631949"
+   ],
+   "offen": "Gilt als üblichster und sicherster Weg. Vom Holmbukttinden geht es rund 200 m runter in den Sattel. Der Berg wurde am 30. August 1897 zum ersten Mal bestiegen (Geoffrey Hastings, Alpine Journal). Auf welchem Weg, sagt keine gefundene Quelle, deshalb hier ohne Jahr.",
+   "gesucht": [
+    "Jiehkkevárri summitpost routes Holmbukttinden Blåisen Fugledalsbreen Fornesbreen Lyngsdalen",
+    "Jiehkkevárri Holmbukttinden vestfra toppturrute 1899 førstebestigning Slingsby Hastings Lyngen",
+    "Holmbukttinden normalvei til Jiehkkevárri fra Indre Holmbukt renne nordryggen Salen Kveita beskrivelse"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_JIEHKKEVARRI_BLAISEN_DIRECT_GLACIER_ROUTE",
+   "name": "Direkt über den Blåisen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Brücke über den Storelva in Indre Holmbukta",
+     "lat": 69.4694,
+     "lon": 19.6968,
+     "z": 5,
+     "genau": "belegt"
+    },
+    {
+     "name": "Talboden vor dem Blåisen",
+     "lat": 69.4883,
+     "lon": 19.838,
+     "z": 429,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Bruch des Blåisen",
+     "lat": 69.479,
+     "lon": 19.855,
+     "z": 653,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des Bruchs",
+     "lat": 69.473,
+     "lon": 19.87,
+     "z": 1589,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jiehkkevárri",
+     "lat": 69.4693,
+     "lon": 19.8776,
+     "z": 1834,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langes Tal bis unter den Gletscher",
+     "von_z": 5,
+     "bis_z": 429,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/jiehkkevarri/631922"
+    },
+    {
+     "name": "Gletscherzunge",
+     "von_z": 429,
+     "bis_z": 653,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/jiehkkevarri/631922"
+    },
+    {
+     "name": "Steiler Gletscherbruch des Blåisen",
+     "von_z": 653,
+     "bis_z": 1589,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://powderguide.com/en/magazine/tourentipps/tourentipp-jiekkev-rri"
+    },
+    {
+     "name": "Plateau und Gipfeldom",
+     "von_z": 1589,
+     "bis_z": 1834,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://powderguide.com/en/magazine/tourentipps/tourentipp-jiekkev-rri"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/jiehkkevarri/631922",
+    "https://powderguide.com/en/magazine/tourentipps/tourentipp-jiekkev-rri"
+   ],
+   "offen": "Der direkteste Weg, der Bruch hat in den letzten Jahren größere Spalten. Linie und Höhen geschätzt. Der Berg wurde am 30. August 1897 zum ersten Mal bestiegen (Geoffrey Hastings, Alpine Journal). Auf welchem Weg, sagt keine gefundene Quelle, deshalb hier ohne Jahr.",
+   "gesucht": [
+    "Jiehkkevárri summitpost routes Holmbukttinden Blåisen Fugledalsbreen Fornesbreen Lyngsdalen",
+    "Jiehkkevárri Blåisen rute opp breen toppturbeskrivelse sprekker Lyngsdalen Holmbukt",
+    "Blåisen glacier direct route Jiehkkevarri Blue Ice Glacier crevasses ski ascent northwest"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_JIEHKKEVARRI_FUGLEDALSBREEN_ROUTE",
+   "name": "Über den Fugledalsbreen und die Kveita",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Zeltplatz an der Straße nördlich von Lakselvbukt",
+     "lat": 69.5199,
+     "lon": 19.7259,
+     "z": 8,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fugledalen am See vorbei",
+     "lat": 69.497,
+     "lon": 19.86,
+     "z": 605,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der steilen Rinne auf den Rücken",
+     "lat": 69.499,
+     "lon": 19.895,
+     "z": 1436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kveita",
+     "lat": 69.4836,
+     "lon": 19.9306,
+     "z": 1751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Kveita und Jiehkkevárri",
+     "lat": 69.477,
+     "lon": 19.9,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jiehkkevárri",
+     "lat": 69.4693,
+     "lon": 19.8776,
+     "z": 1834,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald, Tal und Moränen",
+     "von_z": 8,
+     "bis_z": 605,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kveita-via-fugledalsbreen/636071"
+    },
+    {
+     "name": "Steile Rinne auf den Rücken",
+     "von_z": 605,
+     "bis_z": 1436,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kveita-via-fugledalsbreen/636071"
+    },
+    {
+     "name": "Langer welliger Rücken zur Kveita",
+     "von_z": 1436,
+     "bis_z": 1751,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kveita-via-fugledalsbreen/636071"
+    },
+    {
+     "name": "Hinab in den Sattel",
+     "von_z": 1751,
+     "bis_z": 1420,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Schlussanstieg links an der Felswand vorbei",
+     "von_z": 1420,
+     "bis_z": 1834,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kveita-via-fugledalsbreen/636071"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/kveita-via-fugledalsbreen/636071",
+    "https://www.summitpost.org/jiehkkevarri/631922",
+    "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+   ],
+   "offen": "Zweithäufigster Aufstieg, öfter als Abfahrt genutzt. Nach der Kveita geht es runter in den Sattel. Linie nach dem Start und Höhen geschätzt. Der Berg wurde am 30. August 1897 zum ersten Mal bestiegen (Geoffrey Hastings, Alpine Journal). Auf welchem Weg, sagt keine gefundene Quelle, deshalb hier ohne Jahr.",
+   "gesucht": [
+    "Jiehkkevárri summitpost routes Holmbukttinden Blåisen Fugledalsbreen Fornesbreen Lyngsdalen",
+    "Fugledalsbreen Jiehkkevárri ascent from Fugledalen couloir to Holmbukttinden pass description",
+    "Fugledalsbreen Fugledalsskardet Jiehkkevárri rute Fugledalen nedkjøring Kveita"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_JIEHKKEVARRI_FORNESBREEN_ROUTE",
+   "name": "Von Norden über den Fornesbreen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Tal unter dem Fornesbreen",
+     "lat": 69.55,
+     "lon": 19.875,
+     "z": 324,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Fornesbreen",
+     "lat": 69.53,
+     "lon": 19.885,
+     "z": 827,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken",
+     "lat": 69.51,
+     "lon": 19.88,
+     "z": 1107,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fugledalsskardet",
+     "lat": 69.499,
+     "lon": 19.905,
+     "z": 1517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kveita",
+     "lat": 69.4836,
+     "lon": 19.9306,
+     "z": 1751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Kveita und Jiehkkevárri",
+     "lat": 69.477,
+     "lon": 19.9,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jiehkkevárri",
+     "lat": 69.4693,
+     "lon": 19.8776,
+     "z": 1834,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flaches Ende des Nordtals",
+     "von_z": 324,
+     "bis_z": 827,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/jiehkkevarri/631922"
+    },
+    {
+     "name": "Langer Gletscher talauf",
+     "von_z": 827,
+     "bis_z": 1107,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/jiehkkevarri/631922"
+    },
+    {
+     "name": "Steilstufe zur Scharte",
+     "von_z": 1107,
+     "bis_z": 1517,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Rücken zur Kveita",
+     "von_z": 1517,
+     "bis_z": 1751,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Sattel unter der Kveita",
+     "von_z": 1751,
+     "bis_z": 1420,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 1420,
+     "bis_z": 1834,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/jiehkkevarri/631922",
+    "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+   ],
+   "offen": "Als Aufstieg selten, meist Abfahrt. Nach der Kveita geht es runter in den Sattel. Start, Linie und Höhen geschätzt. Der Berg wurde am 30. August 1897 zum ersten Mal bestiegen (Geoffrey Hastings, Alpine Journal). Auf welchem Weg, sagt keine gefundene Quelle, deshalb hier ohne Jahr.",
+   "gesucht": [
+    "Jiehkkevárri summitpost routes Holmbukttinden Blåisen Fugledalsbreen Fornesbreen Lyngsdalen",
+    "Jiehkkevárri via Fornesbreen topptur ski rute fra Fornes beskrivelse",
+    "Fornesbreen Fornesdalen Jiehkkevarri glacier route north valley descent Fornes"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_JIEHKKEVARRI_LYNGSDALEN_EAST_ROUTE",
+   "name": "Von Osten aus dem Lyngsdalen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Talboden im Lyngsdalen (Dalbotn)",
+     "lat": 69.458,
+     "lon": 20.04,
+     "z": 319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne unter dem Gletscher",
+     "lat": 69.46,
+     "lon": 19.94,
+     "z": 665,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher am Fuß des Südostgrats",
+     "lat": 69.4615,
+     "lon": 19.899,
+     "z": 1133,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 69.465,
+     "lon": 19.898,
+     "z": 1654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jiehkkevárri",
+     "lat": 69.4693,
+     "lon": 19.8776,
+     "z": 1834,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langes Lyngsdalen",
+     "von_z": 319,
+     "bis_z": 665,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ut.no/turforslag/117972"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 665,
+     "bis_z": 1133,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/jiehkkevarri/631922"
+    },
+    {
+     "name": "Aufschwung zum Grat",
+     "von_z": 1133,
+     "bis_z": 1654,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/jiehkkevarri/631922"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 1654,
+     "bis_z": 1834,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/jiehkkevarri/631922"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/jiehkkevarri/631922",
+    "https://ut.no/turforslag/117972",
+    "https://summitpost.org/a-view-from-the-top/657403",
+    "https://americanalpineclub.org/publications/aaj/jiehkkevarri-southeast-face-first-ski-descent/"
+   ],
+   "offen": "Der einzige übliche Weg von Osten, direkt zum Gipfel, lang. Gletscher und Grat gelten als leicht. Welcher Grat gemeint ist, sagt keine Quelle. Geschätzt ist der Südostgrat, weil dort eine feste Route genannt wird. Der Berg wurde am 30. August 1897 zum ersten Mal bestiegen (Geoffrey Hastings, Alpine Journal). Auf welchem Weg, sagt keine gefundene Quelle, deshalb hier ohne Jahr.",
+   "gesucht": [
+    "Jiehkkevárri summitpost routes Holmbukttinden Blåisen Fugledalsbreen Fornesbreen Lyngsdalen",
+    "Jiehkkevárri fra Lyngsdalen østsiden rute førstebestigning 1899 Hastings Hogrenning fra øst",
+    "Lyngsdalen route Jiehkkevarri from the east direct to summit Lyngsdalen glacier ascent description",
+    "Lyngsdalen Dalbotn Jiehkkevárri bestigning fra øst bre rygg til toppen turrapport"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_JIEHKKEVARRI_SOUTHEAST_FACE",
+   "name": "Südostwand (Arctic Brenva)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Dave Nicholls (allein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "55°, M4",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": "M4",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher am Wandfuß der Südostwand",
+     "lat": 69.4555,
+     "lon": 19.887,
+     "z": 740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe über den Felsbändern",
+     "lat": 69.458,
+     "lon": 19.884,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den großen Wechten",
+     "lat": 69.462,
+     "lon": 19.881,
+     "z": 1608,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 69.466,
+     "lon": 19.88,
+     "z": 1706,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jiehkkevárri",
+     "lat": 69.4693,
+     "lon": 19.8776,
+     "z": 1834,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräge Rampe unter Eisbrüchen",
+     "von_z": 740,
+     "bis_z": 1220,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/jiehkkevarri-southeast-face-first-ski-descent/"
+    },
+    {
+     "name": "Steile Schnee- und Eiswand",
+     "von_z": 1220,
+     "bis_z": 1608,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/jiehkkevarri-southeast-face-first-ski-descent/"
+    },
+    {
+     "name": "Mixed-Seillänge am Wandausstieg",
+     "von_z": 1608,
+     "bis_z": 1706,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/jiehkkevarri-southeast-face-first-ski-descent/"
+    },
+    {
+     "name": "Sanfte Hänge zum Gipfel",
+     "von_z": 1706,
+     "bis_z": 1834,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/jiehkkevarri-southeast-face-first-ski-descent/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/jiehkkevarri-southeast-face-first-ski-descent/",
+    "https://rab.equipment/basecamp/the-white-giant"
+   ],
+   "offen": "Rund 1100 m Wand. Schwierigkeit nach dem Führer von Sjur Nesheim. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Dave Nicholls 1979 solo first ascent Jiehkkevarri southeast face Lyngen"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JIEHKKEVARRI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über den Holmbukttinden",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "YDS class 3 (ii.uib.no)",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Brücke über den Storelva in Indre Holmbukta",
+     "lat": 69.4694,
+     "lon": 19.6968,
+     "z": 5,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abzweig ins schmale Tal",
+     "lat": 69.466,
+     "lon": 19.747,
+     "z": 350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratpunkt über dem Tal",
+     "lat": 69.4761,
+     "lon": 19.8005,
+     "z": 1498,
+     "genau": "belegt"
+    },
+    {
+     "name": "Holmbukttinden",
+     "lat": 69.4703,
+     "lon": 19.7967,
+     "z": 1666,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel östlich des Holmbukttinden",
+     "lat": 69.47,
+     "lon": 19.83,
+     "z": 1478,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Schulter im Gipfelplateau",
+     "lat": 69.468,
+     "lon": 19.845,
+     "z": 1702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jiehkkevárri",
+     "lat": 69.4693,
+     "lon": 19.8776,
+     "z": 1834,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg am Bach",
+     "von_z": 5,
+     "bis_z": 350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Schmales Seitental und steiler Hang zum Grat",
+     "von_z": 350,
+     "bis_z": 1498,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Breiter Rücken zum Holmbukttinden",
+     "von_z": 1498,
+     "bis_z": 1666,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/holmbukttinden/631949"
+    },
+    {
+     "name": "Über den Ostgrat hinab zum Sattel",
+     "von_z": 1666,
+     "bis_z": 1478,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Gletscher hinauf aufs Plateau",
+     "von_z": 1478,
+     "bis_z": 1702,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Flacher Gipfeldom",
+     "von_z": 1702,
+     "bis_z": 1834,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://powderguide.com/en/magazine/tourentipps/tourentipp-jiekkev-rri"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/jiehkkevarri/631922",
+    "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html",
+    "https://summitpost.org/holmbukttinden/631949"
+   ],
+   "offen": "Gilt als üblichster und sicherster Weg. Vom Holmbukttinden geht es rund 200 m runter in den Sattel. Der Berg wurde am 30. August 1897 zum ersten Mal bestiegen (Geoffrey Hastings, Alpine Journal). Auf welchem Weg, sagt keine gefundene Quelle, deshalb hier ohne Jahr.",
+   "gesucht": [
+    "Jiehkkevárri summitpost routes Holmbukttinden Blåisen Fugledalsbreen Fornesbreen Lyngsdalen"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_JIEHKKEVARRI_HOLMBUKTTINDEN_WEST_ROUTE",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_JIEHKKEVARRI_ABSTIEG",
+   "name": "Abstieg über Kveita und Fugledalsbreen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Zeltplatz an der Straße nördlich von Lakselvbukt",
+     "lat": 69.5199,
+     "lon": 19.7259,
+     "z": 8,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fugledalen am See vorbei",
+     "lat": 69.497,
+     "lon": 19.86,
+     "z": 605,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der steilen Rinne auf den Rücken",
+     "lat": 69.499,
+     "lon": 19.895,
+     "z": 1436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kveita",
+     "lat": 69.4836,
+     "lon": 19.9306,
+     "z": 1751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Kveita und Jiehkkevárri",
+     "lat": 69.477,
+     "lon": 19.9,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jiehkkevárri",
+     "lat": 69.4693,
+     "lon": 19.8776,
+     "z": 1834,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald, Tal und Moränen",
+     "von_z": 8,
+     "bis_z": 605,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kveita-via-fugledalsbreen/636071"
+    },
+    {
+     "name": "Steile Rinne auf den Rücken",
+     "von_z": 605,
+     "bis_z": 1436,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kveita-via-fugledalsbreen/636071"
+    },
+    {
+     "name": "Langer welliger Rücken zur Kveita",
+     "von_z": 1436,
+     "bis_z": 1751,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kveita-via-fugledalsbreen/636071"
+    },
+    {
+     "name": "Hinab in den Sattel",
+     "von_z": 1751,
+     "bis_z": 1420,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+    },
+    {
+     "name": "Schlussanstieg links an der Felswand vorbei",
+     "von_z": 1420,
+     "bis_z": 1834,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kveita-via-fugledalsbreen/636071"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/kveita-via-fugledalsbreen/636071",
+    "https://www.summitpost.org/jiehkkevarri/631922",
+    "https://www.ii.uib.no/~petter/mountains/1500mtn/jiehkkevarri.html"
+   ],
+   "offen": "Oft als Abfahrt genutzt. Im Aufstiegssinn eingetragen, deshalb geht es nach der Kveita runter in den Sattel. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Jiehkkevárri summitpost routes Holmbukttinden Blåisen Fugledalsbreen Fornesbreen Lyngsdalen"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_JIEHKKEVARRI_FUGLEDALSBREEN_ROUTE",
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_fehlend": "Die Nordostrinne ist eine neuere Skiabfahrt mit Eisschlag von oben, ohne belegte Erstbegehung, deshalb nicht eingetragen. Der Südgrat wird laut AAC gelegentlich begangen, ein Verlauf ist nicht beschrieben. Das Jahr 1899 bei Wikipedia ist falsch, das Alpine Journal belegt 1897."
+}

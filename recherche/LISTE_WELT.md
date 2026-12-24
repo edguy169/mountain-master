@@ -401,7 +401,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 148.1 Lyngen Alps (1 Ziele, 5 Einträge)
 
-- [ ] Jiehkkevárri (1834 m), 5, `recherche/massiv_114/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_JIEHKKEVARRI.json`
+- [x] Jiehkkevárri (1834 m), 5, `recherche/massiv_114/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_JIEHKKEVARRI.json`
 
 ### Stück 158.1 Krimgebirge (1 Ziele, 0 Einträge)
 
