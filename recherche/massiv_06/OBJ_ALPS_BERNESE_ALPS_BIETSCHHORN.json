@@ -777,9 +777,9 @@
    "name": "Südostgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
+   "jahr": 1932,
+   "erstbegeher": "Walter Stösser und Fritz Kast",
+   "rang_bis_1962": 4,
    "frei_bis_1962": null,
    "grad_original": "V (SummitPost), „besonders schwierig“ (SAC), 15 oder mehr Stunden (SummitPost)",
    "grad_uiaa": "V",
@@ -926,9 +926,10 @@
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/178/archive/",
     "https://mail.alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%2087-92%20Farrar%20Bietschhorn.pdf",
     "https://www.alpinejournal.org.uk/Contents/Contents_1930_files/AJ42%201930%20236-241%20Lauper%20Bietschhorn.pdf",
-    "https://www.alpinejournal.org.uk/Contents/Contents_1897_files/AJ%201897%20Vol%2018%20474-478%20Farrar%20Bietschhorn.pdf"
+    "https://www.alpinejournal.org.uk/Contents/Contents_1897_files/AJ%201897%20Vol%2018%20474-478%20Farrar%20Bietschhorn.pdf",
+    "https://www.sac-cas.ch/de/die-alpen/bietschhorn-waechter-des-wallis-altar-der-alpinisten-17768/"
    ],
-   "offen": "Jahr und Erstbegeher des heutigen Südostgrats sind in keiner gelesenen Quelle genannt. Dent und Maund meldeten 1878 eine Besteigung über die „S.E. arete“, Lauper schreibt, das sei später als Ostsporn berichtigt worden. Farrar kletterte 1893 mit Daniel Maquignaz durch die Südwand und erreichte den Südostgrat hoch oben (56 Minuten bis zum Gipfel), der Südostgrat selbst wird dort als Grat zwischen Bietschhorn und Thieregghorn beschrieben. Der Platzhalter 1930 aus daten/routen.json ist nicht belegt, Jahr bleibt offen. SummitPost beginnt am Stockhornbiwak (2598 m, bei SummitPost auch 2783 m genannt), SAC führt den Südostgrat von der Baltschiederklause, hier die Klause. Linie und Höhen sind geschätzt, der Grat ist am Kamm des Rasters abgelesen. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfel liest dort 3884 statt 3934 m). Die Zwischenhöhen der Abschnitte sind gleichmäßig verteilt, wo keine Quelle Höhen nennt.",
+   "offen": "Dent und Maund meldeten 1878 eine Besteigung über die „S.E. arete“, Lauper schreibt, das sei später als Ostsporn berichtigt worden. Farrar kletterte 1893 mit Daniel Maquignaz durch die Südwand und erreichte den Südostgrat hoch oben (56 Minuten bis zum Gipfel), der Südostgrat selbst wird dort als Grat zwischen Bietschhorn und Thieregghorn beschrieben. SummitPost beginnt am Stockhornbiwak (2598 m, bei SummitPost auch 2783 m genannt), SAC führt den Südostgrat von der Baltschiederklause, hier die Klause. Linie und Höhen sind geschätzt, der Grat ist am Kamm des Rasters abgelesen. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfel liest dort 3884 statt 3934 m). Die Zwischenhöhen der Abschnitte sind gleichmäßig verteilt, wo keine Quelle Höhen nennt. Nachtrag 1963. Erste Begehung des Südostgrats 9. bis 11. August 1932 durch Stösser und Kast (SAC, Die Alpen).",
    "gesucht": [
     "Bietschhorn Westgrat Normalweg Baltschiederklause SAC Routenportal",
     "Bietschhorn Erstbesteigung 1859 Leslie Stephen Siegen Ostgrat Ostsporn Südostgrat Geschichte",
@@ -950,10 +951,11 @@
     "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%2087-92%20Farrar%20Bietschhorn.pdf",
     "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1930_files/AJ42%201930%20236-241%20Lauper%20Bietschhorn.pdf",
     "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1897_files/AJ%201897%20Vol%2018%20474-478%20Farrar%20Bietschhorn.pdf",
-    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000258/"
+    "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000258/",
+    "Bietschhorn Südostgrat Erstbegehung Jahr erste vollständige Begehung Südostgrat Bietschhorn 1930er"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_BIETSCHHORN_SOUTH_FACE_TISSI_RES_DE_RHAM",
