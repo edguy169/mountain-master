@@ -1,0 +1,744 @@
+{
+ "ziel": "NEU|Alpstein|Säntis",
+ "name": "Säntis",
+ "hoehe": 2502,
+ "lat": 47.24917,
+ "lon": 9.34333,
+ "gestein": [
+  {
+   "was": "Höchster Kalkberg im Alpstein",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://www.baechli-bergsport.ch/files/v250625063642/documents/shop/Products/37337_Aufalge_2012_1.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Berggasthaus Tierwis",
+   "lat": 47.2455,
+   "lon": 9.329,
+   "z": 2085,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.outdooractive.com/de/route/wanderung/switzerland/saentis-normalroute/107597853/"
+  },
+  {
+   "art": "huette",
+   "name": "Rotsteinpass",
+   "lat": 47.244,
+   "lon": 9.362,
+   "z": 2124,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.hoehenrausch.de/berge/saentis/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_SAENTIS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Tierwis)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "T3",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Schwägalp",
+     "lat": 47.256,
+     "lon": 9.32,
+     "z": 1352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Berggasthaus Tierwis",
+     "lat": 47.2455,
+     "lon": 9.329,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Girenspitz",
+     "lat": 47.247,
+     "lon": 9.337,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Säntis",
+     "lat": 47.24917,
+     "lon": 9.34333,
+     "z": 2502,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Weg durch die Wand zur Tierwis",
+     "von_z": 1352,
+     "bis_z": 2085,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/wanderung/switzerland/saentis-normalroute/107597853/"
+    },
+    {
+     "name": "Karrenfelder",
+     "von_z": 2085,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/wanderung/switzerland/saentis-normalroute/107597853/"
+    },
+    {
+     "name": "Flanke, Grat und Himmelsleiter mit Drahtseilen",
+     "von_z": 2300,
+     "bis_z": 2502,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/wanderung/switzerland/saentis-normalroute/107597853/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.outdooractive.com/de/route/wanderung/switzerland/saentis-normalroute/107597853/",
+    "https://www.outdooractive.com/en/route/hiking-trail/switzerland/saentis-normal-route/107597853/"
+   ],
+   "gesucht": [
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg",
+    "Säntis Klettern Nordwestwand Girenspitz Säntis Ostwand Route Erstbegehung Nasenlöcher Himmelsleiter Tierwis Normalweg",
+    "Alpstein historische Erstbegehung Säntis Nordwand Kletterroute Grauchopf Öhrli Girenspitz Nordostgrat Chammhalde Route"
+   ],
+   "offen": "Bergwanderweg, am Gipfelaufbau mit Drahtseilen."
+  },
+  {
+   "id": "MM_NEU_SAENTIS_ABSTIEG",
+   "name": "Abstieg über die Tierwis",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "T3",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Schwägalp",
+     "lat": 47.256,
+     "lon": 9.32,
+     "z": 1352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Berggasthaus Tierwis",
+     "lat": 47.2455,
+     "lon": 9.329,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Girenspitz",
+     "lat": 47.247,
+     "lon": 9.337,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Säntis",
+     "lat": 47.24917,
+     "lon": 9.34333,
+     "z": 2502,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Weg durch die Wand zur Tierwis",
+     "von_z": 1352,
+     "bis_z": 2085,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/wanderung/switzerland/saentis-normalroute/107597853/"
+    },
+    {
+     "name": "Karrenfelder",
+     "von_z": 2085,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/wanderung/switzerland/saentis-normalroute/107597853/"
+    },
+    {
+     "name": "Flanke, Grat und Himmelsleiter mit Drahtseilen",
+     "von_z": 2300,
+     "bis_z": 2502,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/wanderung/switzerland/saentis-normalroute/107597853/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.outdooractive.com/de/route/wanderung/switzerland/saentis-normalroute/107597853/",
+    "https://www.outdooractive.com/en/route/hiking-trail/switzerland/saentis-normal-route/107597853/"
+   ],
+   "gesucht": [
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg",
+    "Säntis Klettern Nordwestwand Girenspitz Säntis Ostwand Route Erstbegehung Nasenlöcher Himmelsleiter Tierwis Normalweg",
+    "Alpstein historische Erstbegehung Säntis Nordwand Kletterroute Grauchopf Öhrli Girenspitz Nordostgrat Chammhalde Route"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "MM_NEU_SAENTIS_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_SAENTIS_LISENGRAT",
+   "name": "Lisengrat vom Rotsteinpass",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1905,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Wegbau, Begeher unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "T3, A",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rotsteinpass",
+     "lat": 47.244,
+     "lon": 9.362,
+     "z": 2124,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Ostgipfel des Lisengrats",
+     "lat": 47.246,
+     "lon": 9.356,
+     "z": 2310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chalbersäntis",
+     "lat": 47.2475,
+     "lon": 9.3495,
+     "z": 2378,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Säntis",
+     "lat": 47.24917,
+     "lon": 9.34333,
+     "z": 2502,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gratbeginn",
+     "von_z": 2124,
+     "bis_z": 2310,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/saentis/"
+    },
+    {
+     "name": "Ausgesetzte Flanke mit Drahtseil",
+     "von_z": 2310,
+     "bis_z": 2378,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/saentis/"
+    },
+    {
+     "name": "Gipfelgrat zum Säntis",
+     "von_z": 2378,
+     "bis_z": 2502,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://bergwelt.me/2014/10/04/vom-santis-uber-den-lisengrat-zum-rotsteinpass-t3/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://bergwelt.me/2014/10/04/vom-santis-uber-den-lisengrat-zum-rotsteinpass-t3/",
+    "https://www.hoehenrausch.de/berge/saentis/"
+   ],
+   "gesucht": [
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg",
+    "Säntis Klettern Nordwestwand Girenspitz Säntis Ostwand Route Erstbegehung Nasenlöcher Himmelsleiter Tierwis Normalweg",
+    "Alpstein historische Erstbegehung Säntis Nordwand Kletterroute Grauchopf Öhrli Girenspitz Nordostgrat Chammhalde Route"
+   ],
+   "offen": "Der Weg wurde 1904/05 gebaut."
+  },
+  {
+   "id": "MM_NEU_SAENTIS_CHAMMHALDE",
+   "name": "Chammhaldenroute (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "AD, II, Stellen III",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Schwägalp",
+     "lat": 47.256,
+     "lon": 9.32,
+     "z": 1352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chammhalde Einstieg",
+     "lat": 47.2545,
+     "lon": 9.335,
+     "z": 1577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hüenerbergsattel",
+     "lat": 47.252,
+     "lon": 9.343,
+     "z": 2325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Säntis",
+     "lat": 47.24917,
+     "lon": 9.34333,
+     "z": 2502,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wiesen zur Chammhalde",
+     "von_z": 1352,
+     "bis_z": 1577,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post39853.html"
+    },
+    {
+     "name": "Rinnen und Stufen in der Nordflanke",
+     "von_z": 1577,
+     "bis_z": 2325,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post39853.html"
+    },
+    {
+     "name": "Blau Schnee und Himmelsleiter",
+     "von_z": 2325,
+     "bis_z": 2502,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.baechli-bergsport.ch/files/v250625063642/documents/shop/Products/37337_Aufalge_2012_1.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hikr.org/tour/post39853.html",
+    "https://www.baechli-bergsport.ch/files/v250625063642/documents/shop/Products/37337_Aufalge_2012_1.pdf"
+   ],
+   "gesucht": [
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg",
+    "Säntis Klettern Nordwestwand Girenspitz Säntis Ostwand Route Erstbegehung Nasenlöcher Himmelsleiter Tierwis Normalweg",
+    "Alpstein historische Erstbegehung Säntis Nordwand Kletterroute Grauchopf Öhrli Girenspitz Nordostgrat Chammhalde Route"
+   ],
+   "offen": "Jahr und Erstbegeher unbekannt, alter Alpinwanderweg."
+  },
+  {
+   "id": "MM_NEU_SAENTIS_GIRENSPITZ_NORDOSTGRAT",
+   "name": "Chammhalden und Girenspitz Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "T5, III",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Schwägalp",
+     "lat": 47.256,
+     "lon": 9.32,
+     "z": 1352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chammhalde Einstieg",
+     "lat": 47.2545,
+     "lon": 9.335,
+     "z": 1577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hüenerbergsattel",
+     "lat": 47.252,
+     "lon": 9.343,
+     "z": 2325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Girenspitz",
+     "lat": 47.2495,
+     "lon": 9.3395,
+     "z": 2446,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Säntis",
+     "lat": 47.24917,
+     "lon": 9.34333,
+     "z": 2502,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wiesen zum Wandfuss",
+     "von_z": 1352,
+     "bis_z": 1577,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post55584.html"
+    },
+    {
+     "name": "Nordflanke",
+     "von_z": 1577,
+     "bis_z": 2325,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post55584.html"
+    },
+    {
+     "name": "Nordostgrat auf den Girenspitz",
+     "von_z": 2325,
+     "bis_z": 2446,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post55584.html"
+    },
+    {
+     "name": "Über den Girensattel zur Himmelsleiter",
+     "von_z": 2446,
+     "bis_z": 2502,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/wanderung/switzerland/saentis-normalroute/107597853/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hikr.org/tour/post55584.html",
+    "https://www.hikr.org/tour/post68681.html"
+   ],
+   "gesucht": [
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg",
+    "Säntis Klettern Nordwestwand Girenspitz Säntis Ostwand Route Erstbegehung Nasenlöcher Himmelsleiter Tierwis Normalweg",
+    "Alpstein historische Erstbegehung Säntis Nordwand Kletterroute Grauchopf Öhrli Girenspitz Nordostgrat Chammhalde Route"
+   ],
+   "offen": "Zwischen Girenspitz und Säntis geht es kurz in den Girensattel hinab."
+  },
+  {
+   "id": "MM_NEU_SAENTIS_NASENLOECHER",
+   "name": "Nasenlöcherroute über das Öhrli",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "T4",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chüesitz",
+     "lat": 47.262,
+     "lon": 9.345,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasenlöcher",
+     "lat": 47.262,
+     "lon": 9.356,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höch Nideri",
+     "lat": 47.257,
+     "lon": 9.35,
+     "z": 2247,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hüenerbergsattel",
+     "lat": 47.252,
+     "lon": 9.343,
+     "z": 2325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Säntis",
+     "lat": 47.24917,
+     "lon": 9.34333,
+     "z": 2502,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Alpweiden",
+     "von_z": 1500,
+     "bis_z": 1900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post68681.html"
+    },
+    {
+     "name": "Gesicherte Felsstelle",
+     "von_z": 1900,
+     "bis_z": 2247,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post68681.html"
+    },
+    {
+     "name": "Hang zum Sattel",
+     "von_z": 2247,
+     "bis_z": 2325,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post68681.html"
+    },
+    {
+     "name": "Blau Schnee und Himmelsleiter",
+     "von_z": 2325,
+     "bis_z": 2502,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post68681.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hikr.org/tour/post68681.html",
+    "https://www.outdooractive.com/de/route/wanderung/switzerland/saentis-normalroute/107597853/"
+   ],
+   "gesucht": [
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg",
+    "Säntis Klettern Nordwestwand Girenspitz Säntis Ostwand Route Erstbegehung Nasenlöcher Himmelsleiter Tierwis Normalweg",
+    "Alpstein historische Erstbegehung Säntis Nordwand Kletterroute Grauchopf Öhrli Girenspitz Nordostgrat Chammhalde Route"
+   ],
+   "offen": "Jahr unbekannt. Höhe des Ausgangspunkts geschätzt."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Keine eigene Kletterführe durch die Gipfelwände beschrieben gefunden."
+}
