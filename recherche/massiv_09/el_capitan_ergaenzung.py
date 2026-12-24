@@ -534,3 +534,29 @@ F('Hamas Fights for Freedom','VI 5.9 A5+, Jim Beyer 2014','in den Routenlisten g
 F('Chinese Water Torture','VI 5.11 A4, McConachie und J. Smith 1981','nur als Nachbar von Dark Star ganz rechts genannt, Verlauf nicht beschrieben')
 F('Snake','Franek und Walace 1983','nur der Name in einer Routenliste')
 F('Iron-Son','Variante','nur als Verbindung von Iron Hawk und Native Son genannt')
+
+# Nachgetragene eigene Suchen (24.12.2026), nur wirklich ausgefuehrte Suchen
+SUCHEN_NACH = {
+  'Wings of Steel': ['Wings of Steel El Capitan pitches topo Great Slab'],
+  'Triple Direct': ['Triple Direct El Capitan pitches topo Salathe Muir Nose link'],
+  'Flight of the Albatross': ['Flight of the Albatross El Capitan pitches route description'],
+  'Grape Race': ['Grape Race El Capitan route pitches Tribal Rite approach Porter Johnson'],
+  'New Dawn': ['New Dawn El Capitan pitches topo trip report Porter'],
+  'South Seas': ['South Seas El Capitan Bridwell route pitches Great White Shark'],
+  'El Niño': ['El Niño El Capitan free route pitches topo North America Wall variation Huber'],
+  'Continental Drift': ['Continental Drift El Capitan route pitches description Footstool'],
+  'Atlantic Ocean Wall': ['Atlantic Ocean Wall El Capitan pitches topo trip report'],
+  'Aurora': ['Aurora El Capitan Mayfield Child route pitches trip report'],
+  'Lost in America': ['Lost in America El Capitan route pitches description'],
+  'The Shortest Straw': ['The Shortest Straw El Capitan route pitches trip report'],
+  'Genesis': ['Genesis El Capitan Englekirk Brand route topo pitches'],
+  'The Prophet': ['The Prophet El Capitan Houlding pitches description'],
+  'Hockey Night in Canada': ['Hockey Night in Canada El Capitan route pitches Zabrok'],
+  'Space': ['Space route El Capitan A4 pitches Dawn Wall description'],
+  'Son of Heart': ['Son of Heart El Capitan route pitches description'],
+  'Sunkist': ['Sunkist El Capitan route pitches trip report'],
+  'El Corazón': ['El Corazón El Capitan free route pitches topo Huber'],
+}
+for _r in NEU:
+    for _q in SUCHEN_NACH.get(_r['name'],[]):
+        if _q not in _r['gesucht']: _r['gesucht'].append(_q)
