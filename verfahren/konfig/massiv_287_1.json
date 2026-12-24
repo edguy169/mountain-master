@@ -1,0 +1,70 @@
+{
+ "nr": 233,
+ "name": "Jayawijaya Mountains, Puncak Trikora",
+ "ordner": "massiv_233_jayawijaya_mountains_puncak_trikora",
+ "stueck": "287.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  233
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32754,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "baumgrenze": 3700,
+ "schneegrenze": 9999,
+ "gras_bis": 4500,
+ "hauptwind_grad": 91,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Puncak Trikora",
+   "lat": -4.261889,
+   "lon": 138.681813,
+   "z": 4750,
+   "id": "OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_TRIKORA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 29 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "offen_punkte": [
+  "Kein Eis mehr. Wiese bis 4500 m und Baumgrenze 3700 m geschätzt. Höhen nur 30 m, Lager und Linien geschätzt."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
