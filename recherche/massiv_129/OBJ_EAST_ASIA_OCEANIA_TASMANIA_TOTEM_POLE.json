@@ -1,0 +1,811 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_TASMANIA_TOTEM_POLE",
+ "name": "Totem Pole",
+ "hoehe": 65,
+ "lat": -43.139412,
+ "lon": 148.005835,
+ "bemerkung": "Zugang durch Abseilen (60 m) vom Festland. Wanderfalken brüten von Juli bis Dezember.",
+ "gestein": [
+  {
+   "was": "Felsnadel im Meer",
+   "gestein": "Dolerit",
+   "fest": "normal",
+   "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Totem Pole",
+   "lat": -43.139412,
+   "lon": 148.005835,
+   "z": 65,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+  },
+  {
+   "art": "markant",
+   "name": "Abseilstelle am Festland",
+   "lat": -43.139412,
+   "lon": 148.005585,
+   "z": 65,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_TOTEM_POLE_ORIGINAL_AID_ROUTE",
+   "name": "Original Aid Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "jahr_genau": "belegt",
+   "erstbegeher": "John Ewbank, Allan Keller",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A3",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Original Aid Route",
+     "lat": -43.139372,
+     "lon": 148.005835,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Original Aid Route Stand 1",
+     "lat": -43.139372,
+     "lon": 148.005835,
+     "z": 20,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Original Aid Route Stand 2",
+     "lat": -43.139372,
+     "lon": 148.005835,
+     "z": 35,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Original Aid Route Gipfel",
+     "lat": -43.139372,
+     "lon": 148.005835,
+     "z": 65,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge technisch",
+     "von_z": 0,
+     "bis_z": 20,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    },
+    {
+     "name": "Zweite Länge technisch",
+     "von_z": 20,
+     "bis_z": 35,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    },
+    {
+     "name": "Dritte Länge technisch",
+     "von_z": 35,
+     "bis_z": 65,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole",
+    "https://en.wikipedia.org/wiki/Totem_Pole_(Tasmania)",
+    "https://gripped.com/?p=16409"
+   ],
+   "offen": "Belegt: erste Besteigung des Turms 1968, technisch (A3), 3 Seillängen (20, 15, 30 m). Seite am Turm und genauer Verlauf nicht beschrieben. Lage am Turm, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole (Original Aid Route)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Totem_Pole_(Tasmania) (Original Aid Route)",
+    "Totem Pole Tasmania 1968 first ascent Ewbank Keller aid route cracks which face pitches"
+   ],
+   "laenge_m": 65
+  },
+  {
+   "id": "ROUTE_TOTEM_POLE_THE_FREE_ROUTE",
+   "name": "The Free Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Steve Monks, Simon Mentz, Jane Wilkinson, Simon Carter",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "25 (Ewbank)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Free Route",
+     "lat": -43.139452,
+     "lon": 148.005835,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Free Route Stand 1",
+     "lat": -43.139452,
+     "lon": 148.005835,
+     "z": 25,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Free Route Gipfel",
+     "lat": -43.139452,
+     "lon": 148.005835,
+     "z": 65,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 0,
+     "bis_z": 25,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    },
+    {
+     "name": "Kante und Wand zum Gipfel",
+     "von_z": 25,
+     "bis_z": 65,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole",
+    "https://www.ukclimbing.com/logbook/crags/fortescue_bay-22799/the_free_route-383285",
+    "https://mountainproject.com/route/105962416/the-free-route"
+   ],
+   "offen": "Belegt: 2 Seillängen (25 und 40 m), Grad 25, zweite Länge an Haken über die Kante und Wand, die Route windet sich um den Turm. März 1995. Mountain Project nennt 1999. Lage am Turm, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole (The Free Route)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Totem_Pole_(Tasmania) (The Free Route)",
+    "\"The Free Route\" Totem Pole 1995 Steve Monks Simon Mentz arete pitch description",
+    "Totem Pole Cape Hauy routes guide Deep Play Sorcerer Free Route history thesarvo"
+   ],
+   "laenge_m": 65
+  },
+  {
+   "id": "ROUTE_TOTEM_POLE_DEEP_PLAY",
+   "name": "Deep Play",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1999,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Steve Monks, Enga Lokey",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "24 (Ewbank)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Deep Play",
+     "lat": -43.139457,
+     "lon": 148.005825,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Deep Play Stand 1",
+     "lat": -43.139457,
+     "lon": 148.005827,
+     "z": 12,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Deep Play Stand 2",
+     "lat": -43.139457,
+     "lon": 148.005829,
+     "z": 25,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linke Seite über den Standhaken",
+     "von_z": 0,
+     "bis_z": 12,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    },
+    {
+     "name": "Zum Band der Free Route",
+     "von_z": 12,
+     "bis_z": 25,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole",
+    "https://www.mountainproject.com/route/200258735/deep-play"
+   ],
+   "offen": "Belegt: andere erste Länge der Free Route, links über den Standhaken hinauf, endet auf demselben Band, 20 m. Mountain Project nennt eine frühere technische Begehung 1993 (Gallegos). Lage am Turm, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole (Deep Play)",
+    "\"Deep Play\" Totem Pole 1999 Monks Lokey first pitch variant",
+    "Totem Pole Cape Hauy routes guide Deep Play Sorcerer Free Route history thesarvo"
+   ],
+   "laenge_m": 20,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TOTEM_POLE_THE_FREED_ROUTE",
+   "name": "The FreeD Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Doug McConnell, Dean Rollins",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "25, 26, 27, 17 (Ewbank)",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The FreeD Route",
+     "lat": -43.139367,
+     "lon": 148.005845,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The FreeD Route Stand 1",
+     "lat": -43.139367,
+     "lon": 148.005842,
+     "z": 17,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The FreeD Route Stand 2",
+     "lat": -43.139367,
+     "lon": 148.00584,
+     "z": 33,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The FreeD Route Stand 3",
+     "lat": -43.139367,
+     "lon": 148.005837,
+     "z": 51,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The FreeD Route Gipfel",
+     "lat": -43.139367,
+     "lon": 148.005835,
+     "z": 65,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 0,
+     "bis_z": 17,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 17,
+     "bis_z": 33,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 33,
+     "bis_z": 51,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 51,
+     "bis_z": 65,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole",
+    "https://www.planetmountain.com/en/news/climbing/sonnie-trotter-free-climbs-the-totem-pole-ewbank-route.html",
+    "https://en.wikipedia.org/wiki/Totem_Pole_(Tasmania)"
+   ],
+   "offen": "Belegt: die Linie der Original Aid Route frei, 4 Seillängen (25, 26, 27, 17), 70 m. 2009 in einzelnen Längen an verschiedenen Tagen, 2016 am Stück durch Sonnie Trotter und Will Stanhope. Seite am Turm nicht beschrieben. Lage am Turm, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole (The FreeD Route)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Totem_Pole_(Tasmania) (The FreeD Route)",
+    "Totem Pole \"FreeD Route\" McConnell free ascent Ewbank original line 2009"
+   ],
+   "laenge_m": 70
+  },
+  {
+   "id": "ROUTE_TOTEM_POLE_THE_SORCERER",
+   "name": "The Sorcerer",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2015,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Garry Phillips, Chris Coppard",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "22, 25, 27 (Ewbank)",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Sorcerer",
+     "lat": -43.139442,
+     "lon": 148.005795,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Sorcerer Stand 1",
+     "lat": -43.139442,
+     "lon": 148.005801,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Sorcerer Stand 2",
+     "lat": -43.139442,
+     "lon": 148.00581,
+     "z": 25,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Sorcerer Gipfel",
+     "lat": -43.139442,
+     "lon": 148.005835,
+     "z": 65,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wie Deep Play bis zum ersten Haken",
+     "von_z": 0,
+     "bis_z": 10,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    },
+    {
+     "name": "Um die Kante und Wand zur rechten Kante",
+     "von_z": 10,
+     "bis_z": 25,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    },
+    {
+     "name": "Fingerriss zur linken Kante",
+     "von_z": 25,
+     "bis_z": 65,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole",
+    "https://www.onsight.com.au/?p=4740"
+   ],
+   "offen": "Belegt: erster Haken von Deep Play, links um die Kante, Wand, rechte Kante, Fingerriss zur linken Kante, oben wie die Free Route, 3 Seillängen. Lage am Turm, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole (The Sorcerer)",
+    "\"The Sorcerer\" Totem Pole 2015 Garry Phillips Chris Coppard new route arete",
+    "Totem Pole Cape Hauy routes guide Deep Play Sorcerer Free Route history thesarvo"
+   ],
+   "laenge_m": 65
+  },
+  {
+   "id": "MM_NEU_TOTEM_POLE_GALLEGOS",
+   "name": "Gallegos Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Gallegos Route",
+     "lat": -43.139412,
+     "lon": 148.005885,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gallegos Route Stand 1",
+     "lat": -43.139412,
+     "lon": 148.00586,
+     "z": 32,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gallegos Route Gipfel",
+     "lat": -43.139412,
+     "lon": 148.005835,
+     "z": 65,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil technisch",
+     "von_z": 0,
+     "bis_z": 32,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    },
+    {
+     "name": "Oberer Teil technisch",
+     "von_z": 32,
+     "bis_z": 65,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+   ],
+   "offen": "Nur der Name ist belegt. theCrag führt sie als technische Route mit 65 m. Linie, Jahr und Erstbegeher unbekannt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole (Gallegos Route)"
+   ],
+   "laenge_m": 65
+  },
+  {
+   "id": "MM_NEU_TOTEM_POLE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (The Free Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Steve Monks, Simon Mentz, Jane Wilkinson, Simon Carter",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "25 (Ewbank)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Free Route",
+     "lat": -43.139452,
+     "lon": 148.005835,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Free Route Stand 1",
+     "lat": -43.139452,
+     "lon": 148.005835,
+     "z": 25,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Free Route Gipfel",
+     "lat": -43.139452,
+     "lon": 148.005835,
+     "z": 65,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 0,
+     "bis_z": 25,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    },
+    {
+     "name": "Kante und Wand zum Gipfel",
+     "von_z": 25,
+     "bis_z": 65,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/fortescue-bay/totem-pole",
+    "https://www.ukclimbing.com/logbook/crags/fortescue_bay-22799/the_free_route-383285",
+    "https://mountainproject.com/route/105962416/the-free-route"
+   ],
+   "offen": "Gleiche Linie wie The Free Route. Die erste Länge geht auch über Deep Play.",
+   "gesucht": [],
+   "laenge_m": 65,
+   "gleich_wie": "ROUTE_TOTEM_POLE_THE_FREE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TOTEM_POLE_ABSTIEG",
+   "name": "Abstieg über die Seilbrücke",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Seilbrücke",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Festland gegenüber",
+     "lat": -43.139412,
+     "lon": 148.005585,
+     "z": 65,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem Wasser",
+     "lat": -43.139412,
+     "lon": 148.00571,
+     "z": 65,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totem Pole",
+     "lat": -43.139412,
+     "lon": 148.005835,
+     "z": 65,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seilbrücke am mitgezogenen Seil",
+     "von_z": 65,
+     "bis_z": 65,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 0,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105962416/the-free-route",
+     "abseilen": true,
+     "hoehe_m": 0
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainproject.com/route/105962416/the-free-route",
+    "https://en.wikipedia.org/wiki/Totem_Pole_(Tasmania)"
+   ],
+   "offen": "Belegt: vom Gipfel mit einer Seilbrücke zurück zum Festland. Lage der Punkte geschätzt.",
+   "gesucht": []
+  }
+ ]
+}

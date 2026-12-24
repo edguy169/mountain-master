@@ -597,7 +597,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 163.1 Tasman Peninsula (1 Ziele, 5 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Totem Pole (65 m), 5, `recherche/massiv_129/OBJ_EAST_ASIA_OCEANIA_TASMANIA_TOTEM_POLE.json`
+- [x] Totem Pole (65 m), 5, `recherche/massiv_129/OBJ_EAST_ASIA_OCEANIA_TASMANIA_TOTEM_POLE.json`
 
 ### Stück 170.1 Mount Piddington (1 Ziele, 6 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
