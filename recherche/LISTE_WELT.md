@@ -1004,8 +1004,8 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 269.1 Antarctic Peninsula (2 Ziele, 3 Einträge)
 
-- [ ] Mount Français (2760 m), 1, `recherche/massiv_218/OBJ_ANTARCTICA_ANTARCTIC_PENINSULA_MOUNT_FRANCAIS.json`
-- [ ] Mount William (1600 m), 2, `recherche/massiv_218/OBJ_ANTARCTICA_ANTARCTIC_PENINSULA_MOUNT_WILLIAM.json`
+- [x] Mount Français (2760 m), 1, `recherche/massiv_218/OBJ_ANTARCTICA_ANTARCTIC_PENINSULA_MOUNT_FRANCAIS.json`
+- [x] Mount William (1600 m), 2, `recherche/massiv_218/OBJ_ANTARCTICA_ANTARCTIC_PENINSULA_MOUNT_WILLIAM.json`
 
 ### Stück 247.1 Fenriskjeften (4 Ziele, 6 Einträge)
 

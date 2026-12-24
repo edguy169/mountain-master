@@ -1,0 +1,1226 @@
+{
+ "ziel": "OBJ_ANTARCTICA_ANTARCTIC_PENINSULA_MOUNT_FRANCAIS",
+ "name": "Mount Français",
+ "hoehe": 2760,
+ "lat": -64.624,
+ "lon": -63.438,
+ "offen": "Höhenangaben schwanken zwischen 2760 und 2900 m. Gipfel laut Höhenmodell bei -64.624, -63.438.",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Tiefengestein (Granit bis Gabbro) und Vulkangestein",
+   "fest": "normal",
+   "quelle": "https://nora.nerc.ac.uk/id/eprint/509471"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Français",
+   "lat": -64.624,
+   "lon": -63.438,
+   "z": 2760,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Fran%C3%A7ais"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_FRANAIS_WILLIAM_BRUCE_NORTHEAST_GLACIER_ROUTE",
+   "name": "Erstbesteigung 1955 (Weg nicht belegt)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": "Jim Rennie, Arthur Shewry, Bill Hindson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Fran%C3%A7ais",
+    "https://americanalpineclub.org/publications/aaj/cierva-cove-various-ascents/"
+   ],
+   "gesucht": [
+    "Mount Français Anvers Island first ascent 1955 route and later ascents new routes",
+    "Mont Français Anvers Green Spur Bull Ridge Zeus Ridge new route Antarctica Peninsula ascent history",
+    "Bull Ridge Anvers Island Mount Francais east ridge gazetteer coordinates; Mount Agamemnon Menelaus Ridge coordinates",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Fran%C3%A7ais first ascent 7 December 1955",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/cierva-cove-various-ascents/ möglicherweise über Agamemnon"
+   ],
+   "offen": "Am 7. Dezember 1955 durch drei Männer des britischen Vermessungsdienstes. Die Route steht nirgends. Der AAJ hält für möglich, dass sie über den Mount Agamemnon führte. Die Nordost Gletscherroute der Spieldaten ist nicht belegt. Ohne Linie.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_FRANCAIS_BULL_RIDGE",
+   "name": "Bull Ridge von Süden",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Greg Landreth, Vincent Scully, Rick Thomas, Marguerite Tierney",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Spaltiger Grat, oben steil mit Eisblöcken",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ufer der Börgen Bay",
+     "lat": -64.7,
+     "lon": -63.462,
+     "z": 54,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Bull Ridge",
+     "lat": -64.683,
+     "lon": -63.465,
+     "z": 228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bull Ridge, unten",
+     "lat": -64.668,
+     "lon": -63.445,
+     "z": 627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bull Ridge, Mitte",
+     "lat": -64.652,
+     "lon": -63.425,
+     "z": 1084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager bei 6000 Fuß",
+     "lat": -64.63,
+     "lon": -63.4,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostschulter unter der Gipfelwand",
+     "lat": -64.6225,
+     "lon": -63.418,
+     "z": 2554,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Français",
+     "lat": -64.624,
+     "lon": -63.438,
+     "z": 2760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über das flache Vorland",
+     "von_z": 54,
+     "bis_z": 228,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Auf den Grat",
+     "von_z": 228,
+     "bis_z": 627,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 627,
+     "bis_z": 1084,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 26,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Zum Lager",
+     "von_z": 1084,
+     "bis_z": 1830,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Steile Stufe unter Eisblöcken",
+     "von_z": 1830,
+     "bis_z": 2554,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Gipfelgrat mit Vorgipfeln",
+     "von_z": 2554,
+     "bis_z": 2760,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula",
+    "https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/"
+   ],
+   "gesucht": [
+    "Mount Français Anvers Island first ascent 1955 route and later ascents new routes",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula Bull Ridge January 26",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/ Bull Ridge 2003"
+   ],
+   "offen": "Gipfel am 26. Januar 1987, vierte Besteigung und erste Skiabfahrt. 1999 (David Adams, Duncan Thomas) wieder über den Grat. Drei Tage Anmarsch und Lager auf 6000 Fuß sind belegt, die Punkte sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_FRANCAIS_GREEN_SPUR",
+   "name": "Green Spur, Copper Col und Bull Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Kossart, Morgan, Morris, Olbery",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Sporn und Grat, mit Ski abgefahren",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorland unter dem Green Spur",
+     "lat": -64.69,
+     "lon": -63.41,
+     "z": 192,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Green Spur",
+     "lat": -64.672,
+     "lon": -63.395,
+     "z": 291,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Copper Col",
+     "lat": -64.645,
+     "lon": -63.39,
+     "z": 519,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager bei 6000 Fuß",
+     "lat": -64.63,
+     "lon": -63.4,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostschulter unter der Gipfelwand",
+     "lat": -64.6225,
+     "lon": -63.418,
+     "z": 2554,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Français",
+     "lat": -64.624,
+     "lon": -63.438,
+     "z": 2760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorland",
+     "von_z": 192,
+     "bis_z": 291,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/"
+    },
+    {
+     "name": "Green Spur",
+     "von_z": 291,
+     "bis_z": 519,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 36,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/"
+    },
+    {
+     "name": "Vom Col auf den Bull Ridge",
+     "von_z": 519,
+     "bis_z": 1830,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 34,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/"
+    },
+    {
+     "name": "Eisstufe",
+     "von_z": 1830,
+     "bis_z": 2554,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2554,
+     "bis_z": 2760,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/"
+   ],
+   "gesucht": [
+    "Mont Français Anvers Green Spur Bull Ridge Zeus Ridge new route Antarctica Peninsula ascent history",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/ Green Spur Copper Col",
+    "Mount Français Anvers Island first ascent 1955 route and later ascents new routes",
+    "Bull Ridge Anvers Island Mount Francais east ridge gazetteer coordinates; Mount Agamemnon Menelaus Ridge coordinates",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Fran%C3%A7ais Routen"
+   ],
+   "offen": "Belegt sind nur die Namen Green Spur, Copper Col und Bull Ridge, sechste Besteigung. Die Lage von Sporn und Col ist geschätzt."
+  },
+  {
+   "id": "MM_NEU_FRANCAIS_ZEUS_GRAT",
+   "name": "Zeus Grat von Nordwesten",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2019,
+   "erstbegeher": "Dave Goldie, Andrew Lock, Liam Silk, Pat Spiers",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "steiler spaltiger Eisgrat, fast ganz mit Ski",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Zeus Grat",
+     "lat": -64.575,
+     "lon": -63.58,
+     "z": 924,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeus Grat, unten",
+     "lat": -64.588,
+     "lon": -63.545,
+     "z": 1343,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeus Grat, Mitte",
+     "lat": -64.6,
+     "lon": -63.515,
+     "z": 2072,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeus Grat, Flachstück",
+     "lat": -64.608,
+     "lon": -63.485,
+     "z": 2126,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeus Grat, oben",
+     "lat": -64.614,
+     "lon": -63.462,
+     "z": 2459,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Français",
+     "lat": -64.624,
+     "lon": -63.438,
+     "z": 2760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Auf den Grat",
+     "von_z": 924,
+     "bis_z": 1343,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 26,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/"
+    },
+    {
+     "name": "Steiler Gratteil",
+     "von_z": 1343,
+     "bis_z": 2072,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/"
+    },
+    {
+     "name": "Flachstück",
+     "von_z": 2072,
+     "bis_z": 2126,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/"
+    },
+    {
+     "name": "Aufschwung",
+     "von_z": 2126,
+     "bis_z": 2459,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/"
+    },
+    {
+     "name": "Gipfelflanke",
+     "von_z": 2459,
+     "bis_z": 2760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/",
+    "https://en.wikipedia.org/wiki/Zeus_Ridge"
+   ],
+   "gesucht": [
+    "Mount Français Anvers Island first ascent 1955 route and later ascents new routes",
+    "Mont Français Anvers Green Spur Bull Ridge Zeus Ridge new route Antarctica Peninsula ascent history",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/ Zeus northwest ridge"
+   ],
+   "offen": "Februar 2019, Aufstieg der wahrscheinlich ersten Überschreitung. Punkte nach der Lage des Grats geschätzt."
+  },
+  {
+   "id": "MM_NEU_FRANCAIS_MENELAUS_AGAMEMNON",
+   "name": "Menelaus Grat über den Mount Agamemnon",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "erstbegeher": "Dave Goldie, Andrew Lock, Liam Silk, Pat Spiers",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "1370 Meter Schneegrat mit vier Gipfelchen, dann Agamemnon",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher westlich des Menelaus Grats",
+     "lat": -64.585,
+     "lon": -63.64,
+     "z": 996,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Menelaus Grat, Kuppen",
+     "lat": -64.598,
+     "lon": -63.6,
+     "z": 1051,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Menelaus Grat, oberes Ende",
+     "lat": -64.618,
+     "lon": -63.565,
+     "z": 1352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke des Agamemnon",
+     "lat": -64.635,
+     "lon": -63.53,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Agamemnon",
+     "lat": -64.638,
+     "lon": -63.5,
+     "z": 2288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verbindungsgrat zum Français",
+     "lat": -64.633,
+     "lon": -63.475,
+     "z": 2414,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Français",
+     "lat": -64.624,
+     "lon": -63.438,
+     "z": 2760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Auf den Grat",
+     "von_z": 996,
+     "bis_z": 1051,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/"
+    },
+    {
+     "name": "Kuppen des Grats",
+     "von_z": 1051,
+     "bis_z": 1352,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/"
+    },
+    {
+     "name": "45 Grad Hang zum Sporn",
+     "von_z": 1352,
+     "bis_z": 2132,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/"
+    },
+    {
+     "name": "Zum Agamemnon",
+     "von_z": 2132,
+     "bis_z": 2288,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/"
+    },
+    {
+     "name": "Verbindungsgrat",
+     "von_z": 2288,
+     "bis_z": 2414,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 2414,
+     "bis_z": 2760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/",
+    "https://americanalpineclub.org/publications/aaj/cierva-cove-various-ascents/"
+   ],
+   "gesucht": [
+    "Mont Français Anvers Green Spur Bull Ridge Zeus Ridge new route Antarctica Peninsula ascent history",
+    "Bull Ridge Anvers Island Mount Francais east ridge gazetteer coordinates; Mount Agamemnon Menelaus Ridge coordinates",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/anvers-island-mt-francais-traverse-mt-nestor-west-ridge-mt-achilles-north-face/ Menelaus Ridge descent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/cierva-cove-various-ascents/ Menelaus ridge Agamemnon 2012"
+   ],
+   "offen": "Die Gruppe stieg 2019 auf diesem Weg ab, hier in Aufstiegsrichtung. Bis zum Agamemnon wurde der Grat schon am 9. Januar 2012 begangen. Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_FRANCAIS_AGAMEMNON_SUEDOST_2005",
+   "name": "Südostwand des Agamemnon zum Südgrat (Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2005,
+   "erstbegeher": "Phil Wickens, Alan Geer, Nico Lhomme",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "neue Linie bis 1000 Meter, Abbruch wegen Lawinen",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager im Vorland südwestlich",
+     "lat": -64.675,
+     "lon": -63.53,
+     "z": 441,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostwand",
+     "lat": -64.66,
+     "lon": -63.515,
+     "z": 511,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand, unten",
+     "lat": -64.655,
+     "lon": -63.51,
+     "z": 678,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt bei 1000 Metern",
+     "lat": -64.652,
+     "lon": -63.507,
+     "z": 1000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch",
+     "von_z": 441,
+     "bis_z": 511,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf"
+    },
+    {
+     "name": "Einstieg zwischen Seraks",
+     "von_z": 511,
+     "bis_z": 678,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf"
+    },
+    {
+     "name": "Wandhang",
+     "von_z": 678,
+     "bis_z": 1000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": 30,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf"
+   ],
+   "gesucht": [
+    "Mount Français Anvers Island first ascent 1955 route and later ascents new routes",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf new line SE face",
+    "Mont Français Anvers Green Spur Bull Ridge Zeus Ridge new route Antarctica Peninsula ascent history",
+    "Bull Ridge Anvers Island Mount Francais east ridge gazetteer coordinates; Mount Agamemnon Menelaus Ridge coordinates",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf Mt Agamemnon 10-14 January 2005"
+   ],
+   "offen": "Januar 2005. Belegt sind Wand, erreichte Höhe und Abbruchgrund, die Linie ist geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_FRANCAIS_RENNIE_2005",
+   "name": "Über den Südostgrat des Mount Rennie (Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2005,
+   "erstbegeher": "Alun Hubbard, Colin Souness, Alan Geer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf"
+   ],
+   "gesucht": [
+    "Mount Français Anvers Island first ascent 1955 route and later ascents new routes",
+    "Mont Français Anvers Green Spur Bull Ridge Zeus Ridge new route Antarctica Peninsula ascent history",
+    "Bull Ridge Anvers Island Mount Francais east ridge gazetteer coordinates; Mount Agamemnon Menelaus Ridge coordinates",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf second attempt via Mt Rennie",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/anvers-island-various-ascents/ Mt Rennie"
+   ],
+   "offen": "Januar und Februar 2005, Abbruch wegen tiefem Schnee, Wechte und Sturm. Die Gruppe kam nicht über den Mount Rennie hinaus. Ohne Linie.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_FRANCAIS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Bull Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Greg Landreth, Vincent Scully, Rick Thomas, Marguerite Tierney",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Spaltiger Grat, oben steil mit Eisblöcken",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ufer der Börgen Bay",
+     "lat": -64.7,
+     "lon": -63.462,
+     "z": 54,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Bull Ridge",
+     "lat": -64.683,
+     "lon": -63.465,
+     "z": 228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bull Ridge, unten",
+     "lat": -64.668,
+     "lon": -63.445,
+     "z": 627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bull Ridge, Mitte",
+     "lat": -64.652,
+     "lon": -63.425,
+     "z": 1084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager bei 6000 Fuß",
+     "lat": -64.63,
+     "lon": -63.4,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostschulter unter der Gipfelwand",
+     "lat": -64.6225,
+     "lon": -63.418,
+     "z": 2554,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Français",
+     "lat": -64.624,
+     "lon": -63.438,
+     "z": 2760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über das flache Vorland",
+     "von_z": 54,
+     "bis_z": 228,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Auf den Grat",
+     "von_z": 228,
+     "bis_z": 627,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 627,
+     "bis_z": 1084,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 26,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Zum Lager",
+     "von_z": 1084,
+     "bis_z": 1830,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Steile Stufe unter Eisblöcken",
+     "von_z": 1830,
+     "bis_z": 2554,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Gipfelgrat mit Vorgipfeln",
+     "von_z": 2554,
+     "bis_z": 2760,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula",
+    "https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/"
+   ],
+   "gesucht": [
+    "Mount Français Anvers Island first ascent 1955 route and later ascents new routes",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula Bull Ridge January 26",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/ Bull Ridge 2003"
+   ],
+   "offen": "Gipfel am 26. Januar 1987, vierte Besteigung und erste Skiabfahrt. 1999 (David Adams, Duncan Thomas) wieder über den Grat. Drei Tage Anmarsch und Lager auf 6000 Fuß sind belegt, die Punkte sind geschätzt.",
+   "gleich_wie": "MM_NEU_FRANCAIS_BULL_RIDGE"
+  },
+  {
+   "id": "MM_NEU_FRANCAIS_ABSTIEG",
+   "name": "Üblicher Abstieg über den Bull Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Greg Landreth, Vincent Scully, Rick Thomas, Marguerite Tierney",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Spaltiger Grat, oben steil mit Eisblöcken",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ufer der Börgen Bay",
+     "lat": -64.7,
+     "lon": -63.462,
+     "z": 54,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Bull Ridge",
+     "lat": -64.683,
+     "lon": -63.465,
+     "z": 228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bull Ridge, unten",
+     "lat": -64.668,
+     "lon": -63.445,
+     "z": 627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bull Ridge, Mitte",
+     "lat": -64.652,
+     "lon": -63.425,
+     "z": 1084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager bei 6000 Fuß",
+     "lat": -64.63,
+     "lon": -63.4,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostschulter unter der Gipfelwand",
+     "lat": -64.6225,
+     "lon": -63.418,
+     "z": 2554,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Français",
+     "lat": -64.624,
+     "lon": -63.438,
+     "z": 2760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über das flache Vorland",
+     "von_z": 54,
+     "bis_z": 228,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Auf den Grat",
+     "von_z": 228,
+     "bis_z": 627,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 627,
+     "bis_z": 1084,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 26,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Zum Lager",
+     "von_z": 1084,
+     "bis_z": 1830,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Steile Stufe unter Eisblöcken",
+     "von_z": 1830,
+     "bis_z": 2554,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    },
+    {
+     "name": "Gipfelgrat mit Vorgipfeln",
+     "von_z": 2554,
+     "bis_z": 2760,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula",
+    "https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/"
+   ],
+   "gesucht": [
+    "Mount Français Anvers Island first ascent 1955 route and later ascents new routes",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198817802/Antarctica-Mont-Franais-Anvers-Island-Antarctic-Peninsula Bull Ridge January 26",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/ Bull Ridge 2003"
+   ],
+   "offen": "Gipfel am 26. Januar 1987, vierte Besteigung und erste Skiabfahrt. 1999 (David Adams, Duncan Thomas) wieder über den Grat. Drei Tage Anmarsch und Lager auf 6000 Fuß sind belegt, die Punkte sind geschätzt.",
+   "gleich_wie": "MM_NEU_FRANCAIS_BULL_RIDGE"
+  }
+ ]
+}

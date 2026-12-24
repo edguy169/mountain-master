@@ -1,0 +1,732 @@
+{
+ "ziel": "OBJ_ANTARCTICA_ANTARCTIC_PENINSULA_MOUNT_WILLIAM",
+ "name": "Mount William",
+ "hoehe": 1600,
+ "lat": -64.784,
+ "lon": -63.667,
+ "offen": "Höhenangaben 1515 bis 1600 m, Höhenmodell 1488 m.",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Tiefengestein (Granit bis Gabbro) und Vulkangestein",
+   "fest": "normal",
+   "quelle": "https://nora.nerc.ac.uk/id/eprint/509471"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount William",
+   "lat": -64.784,
+   "lon": -63.667,
+   "z": 1600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_William_(Antarctica)"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_WILLIAM_FIRST_ASCENT_SNOW_ICE_ROUTE_1956",
+   "name": "Erstbesteigung 1955 (Weg nicht belegt)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": "britischer Vermessungsdienst mit John Bull",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/"
+   ],
+   "gesucht": [
+    "Mount William Anvers Island first ascent 1956 route mountaineering",
+    "John Bull first ascent Mount William Anvers Island 1956 FIDS Arthur Harbour climbers route",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/ John Bull 1955 first ascent Mt William",
+    "Seite geöffnet https://www.frcc.co.uk/wp-content/uploads/2022/04/V19-3.pdf erster Teil, Mount William kommt nicht vor",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf Mt William background"
+   ],
+   "offen": "Der AAJ 2003 nennt eine Erstbesteigung 1955. Die Bergsteiger von 1994 und 2005 gingen dagegen davon aus, dass vorher niemand oben war. Die Route steht nirgends. Ohne Linie.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_WILLIAM_OSTWAND_1994",
+   "name": "Ostwand über die Rampe",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Julian Freeman-Attwood, Chantal Mauduit, Denis Ducroz, Doran Errel, Matt Dickinson, Frank McDermott, Novak",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Rampe, Gletscher, Ostwand, 24 Stunden",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ufer unter der Südostseite",
+     "lat": -64.793,
+     "lon": -63.62,
+     "z": 198,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Rampe durch die Eisklippe",
+     "lat": -64.792,
+     "lon": -63.64,
+     "z": 740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher über der Rampe",
+     "lat": -64.787,
+     "lon": -63.652,
+     "z": 1087,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelwand",
+     "lat": -64.785,
+     "lon": -63.66,
+     "z": 1281,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount William",
+     "lat": -64.784,
+     "lon": -63.667,
+     "z": 1600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe",
+     "von_z": 198,
+     "bis_z": 740,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 740,
+     "bis_z": 1087,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 1087,
+     "bis_z": 1281,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    },
+    {
+     "name": "Ostwand",
+     "von_z": 1281,
+     "bis_z": 1600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": 30,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pelagic.co.uk/climbing/climbhist3.htm",
+    "https://americanalpineclub.org/publications/aaj/antarctica-peaks-on-duchaylard-and-anvers-islands/"
+   ],
+   "gesucht": [
+    "Mount William Anvers Island first ascent 1956 route mountaineering",
+    "Seite geöffnet https://pelagic.co.uk/climbing/climbhist3.htm east face January 1994",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-peaks-on-duchaylard-and-anvers-islands/ east face 24 hours"
+   ],
+   "offen": "Januar 1994, nachts hinauf, bei Sonnenaufgang oben, beim Abstieg in eine Lawine geraten. Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_WILLIAM_NORDOSTHAENGE_2005",
+   "name": "Nordosthänge (Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2005,
+   "erstbegeher": "Phil Wickens, Nico Lhomme",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Gletscherrampe und Eisstufen, 100 Meter unter dem Gipfel gestoppt",
+   "grad_uiaa": "III+",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorland nordöstlich",
+     "lat": -64.768,
+     "lon": -63.6,
+     "z": 299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrampe",
+     "lat": -64.772,
+     "lon": -63.625,
+     "z": 473,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Gletscherstufen",
+     "lat": -64.775,
+     "lon": -63.645,
+     "z": 1073,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offene Mulde",
+     "lat": -64.779,
+     "lon": -63.656,
+     "z": 1251,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Spalte unter dem Gipfel",
+     "lat": -64.781,
+     "lon": -63.66,
+     "z": 1500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Rampe",
+     "von_z": 299,
+     "bis_z": 473,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf"
+    },
+    {
+     "name": "Rampe mit Eistrümmern",
+     "von_z": 473,
+     "bis_z": 1073,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf"
+    },
+    {
+     "name": "Steile Gletscherstufen",
+     "von_z": 1073,
+     "bis_z": 1251,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf"
+    },
+    {
+     "name": "Obere Hänge bis zur Spalte",
+     "von_z": 1251,
+     "bis_z": 1500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf"
+   ],
+   "gesucht": [
+    "Mount William Anvers Island first ascent 1956 route mountaineering",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf NE slopes 15 January 2005",
+    "John Bull first ascent Mount William Anvers Island 1956 FIDS Arthur Harbour climbers route",
+    "Mont Français Anvers Green Spur Bull Ridge Zeus Ridge new route Antarctica Peninsula ascent history",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/anvers-island-various-ascents/ Mt William nicht erwähnt"
+   ],
+   "offen": "Am 15. Januar 2005. Eine 15 Meter breite Spalte mit überhängender Wand quer durch die ganze Flanke. Punkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_WILLIAM_SUEDGRAT_2001",
+   "name": "Südgrat (Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Naar, Sotos, Serrano",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "stark verwechteter Grat",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorland südlich",
+     "lat": -64.815,
+     "lon": -63.655,
+     "z": 229,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats",
+     "lat": -64.8,
+     "lon": -63.665,
+     "z": 621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat, Mitte",
+     "lat": -64.794,
+     "lon": -63.668,
+     "z": 825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt auf dem Wechtengrat",
+     "lat": -64.789,
+     "lon": -63.668,
+     "z": 1152,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 229,
+     "bis_z": 621,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-overview-and-various-activity/"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 621,
+     "bis_z": 825,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-overview-and-various-activity/"
+    },
+    {
+     "name": "Wechtengrat",
+     "von_z": 825,
+     "bis_z": 1152,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-overview-and-various-activity/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-overview-and-various-activity/"
+   ],
+   "gesucht": [
+    "Mount William Anvers Island first ascent 1956 route mountaineering",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-overview-and-various-activity/ ridge south of Mt William",
+    "John Bull first ascent Mount William Anvers Island 1956 FIDS Arthur Harbour climbers route",
+    "Mont Français Anvers Green Spur Bull Ridge Zeus Ridge new route Antarctica Peninsula ascent history",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-antarctic-peninsula-summary-of-activities/ Castro Sotos"
+   ],
+   "offen": "Am 10. März 2001 bis zu einem Punkt auf dem Grat südlich des Gipfels. Punkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_WILLIAM_SOUTH_SOUTHWEST_FACE_ROUTE",
+   "name": "Südsüdwestwand (nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf"
+   ],
+   "gesucht": [
+    "Mount William Anvers Island first ascent 1956 route mountaineering",
+    "John Bull first ascent Mount William Anvers Island 1956 FIDS Arthur Harbour climbers route",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-05-11.pdf only previous ascent SE side",
+    "Seite geöffnet https://pelagic.co.uk/climbing/climbhist3.htm Mt William"
+   ],
+   "offen": "Die Spieldaten führen den Eintrag selbst als spekulativ. Keine Quelle nennt eine Route in dieser Wand. Ohne Linie.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_WILLIAM_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Julian Freeman-Attwood, Chantal Mauduit, Denis Ducroz, Doran Errel, Matt Dickinson, Frank McDermott, Novak",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Rampe, Gletscher, Ostwand, 24 Stunden",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ufer unter der Südostseite",
+     "lat": -64.793,
+     "lon": -63.62,
+     "z": 198,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Rampe durch die Eisklippe",
+     "lat": -64.792,
+     "lon": -63.64,
+     "z": 740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher über der Rampe",
+     "lat": -64.787,
+     "lon": -63.652,
+     "z": 1087,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelwand",
+     "lat": -64.785,
+     "lon": -63.66,
+     "z": 1281,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount William",
+     "lat": -64.784,
+     "lon": -63.667,
+     "z": 1600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe",
+     "von_z": 198,
+     "bis_z": 740,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 740,
+     "bis_z": 1087,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 1087,
+     "bis_z": 1281,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    },
+    {
+     "name": "Ostwand",
+     "von_z": 1281,
+     "bis_z": 1600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": 30,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pelagic.co.uk/climbing/climbhist3.htm",
+    "https://americanalpineclub.org/publications/aaj/antarctica-peaks-on-duchaylard-and-anvers-islands/"
+   ],
+   "gesucht": [
+    "Mount William Anvers Island first ascent 1956 route mountaineering",
+    "Seite geöffnet https://pelagic.co.uk/climbing/climbhist3.htm east face January 1994",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-peaks-on-duchaylard-and-anvers-islands/ east face 24 hours"
+   ],
+   "offen": "Januar 1994, nachts hinauf, bei Sonnenaufgang oben, beim Abstieg in eine Lawine geraten. Punkte geschätzt.",
+   "gleich_wie": "MM_NEU_WILLIAM_OSTWAND_1994"
+  },
+  {
+   "id": "MM_NEU_WILLIAM_ABSTIEG",
+   "name": "Üblicher Abstieg über die Ostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Julian Freeman-Attwood, Chantal Mauduit, Denis Ducroz, Doran Errel, Matt Dickinson, Frank McDermott, Novak",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Rampe, Gletscher, Ostwand, 24 Stunden",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ufer unter der Südostseite",
+     "lat": -64.793,
+     "lon": -63.62,
+     "z": 198,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Rampe durch die Eisklippe",
+     "lat": -64.792,
+     "lon": -63.64,
+     "z": 740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher über der Rampe",
+     "lat": -64.787,
+     "lon": -63.652,
+     "z": 1087,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelwand",
+     "lat": -64.785,
+     "lon": -63.66,
+     "z": 1281,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount William",
+     "lat": -64.784,
+     "lon": -63.667,
+     "z": 1600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe",
+     "von_z": 198,
+     "bis_z": 740,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 740,
+     "bis_z": 1087,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 1087,
+     "bis_z": 1281,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    },
+    {
+     "name": "Ostwand",
+     "von_z": 1281,
+     "bis_z": 1600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": 30,
+     "quelle": "https://pelagic.co.uk/climbing/climbhist3.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pelagic.co.uk/climbing/climbhist3.htm",
+    "https://americanalpineclub.org/publications/aaj/antarctica-peaks-on-duchaylard-and-anvers-islands/"
+   ],
+   "gesucht": [
+    "Mount William Anvers Island first ascent 1956 route mountaineering",
+    "Seite geöffnet https://pelagic.co.uk/climbing/climbhist3.htm east face January 1994",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-peaks-on-duchaylard-and-anvers-islands/ east face 24 hours"
+   ],
+   "offen": "Januar 1994, nachts hinauf, bei Sonnenaufgang oben, beim Abstieg in eine Lawine geraten. Punkte geschätzt.",
+   "gleich_wie": "MM_NEU_WILLIAM_OSTWAND_1994"
+  }
+ ]
+}
