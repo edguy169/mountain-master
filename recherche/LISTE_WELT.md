@@ -1219,7 +1219,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 254.1 Altai, Belukha (1 Ziele, 3 Einträge)
 
-- [ ] Belukha (4506 m), 3, `recherche/massiv_203/OBJ_CENTRAL_ASIA_ALTAI_BELUKHA.json`
+- [x] Belukha (4506 m), 3, `recherche/massiv_203/OBJ_CENTRAL_ASIA_ALTAI_BELUKHA.json`
 
 ### Stück 297.1 Yulong Snow Mountains (1 Ziele, 2 Einträge)
 

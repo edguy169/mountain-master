@@ -1,0 +1,1353 @@
+{
+ "ziel": "OBJ_CENTRAL_ASIA_ALTAI_BELUKHA",
+ "name": "Belucha",
+ "hoehe": 4506,
+ "lat": 49.8075,
+ "lon": 86.59,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Tomsker Biwak",
+   "lat": 49.846,
+   "lon": 86.589,
+   "z": 2990,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+  },
+  {
+   "art": "scharte",
+   "name": "Delone-Pass",
+   "lat": 49.825,
+   "lon": 86.6,
+   "z": 3400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+  },
+  {
+   "art": "lager",
+   "name": "Berel-Lager",
+   "lat": 49.802,
+   "lon": 86.618,
+   "z": 3500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+  },
+  {
+   "art": "gipfel",
+   "name": "Ost-Belucha",
+   "lat": 49.8075,
+   "lon": 86.59,
+   "z": 4506,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Belukha_Mountain"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_BELUKHA_SOUTH_ROUTE_AKKEM_GLACIER",
+   "name": "Normalweg: Delone-Pass, Berel-Sattel und Berel-Grat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1914,
+   "erstbegeher": "Boris und Michail Tronow (von Süden, oberer Teil)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3A/3B russisch, PD+",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tomsker Biwak (Hütte auf der linken Moräne)",
+     "lat": 49.846,
+     "lon": 86.589,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Delone-Pass",
+     "lat": 49.825,
+     "lon": 86.6,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mensu-Gletscher",
+     "lat": 49.815,
+     "lon": 86.622,
+     "z": 3202,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Berel-Lager auf breitem Sattel",
+     "lat": 49.802,
+     "lon": 86.618,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Berel-Felsgrats",
+     "lat": 49.8035,
+     "lon": 86.606,
+     "z": 3844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Schneeschulter",
+     "lat": 49.806,
+     "lon": 86.597,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ost-Belucha",
+     "lat": 49.8075,
+     "lon": 86.59,
+     "z": 4506,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eishang zum Delone-Pass, 40 Grad",
+     "von_z": 2990,
+     "bis_z": 3400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Abstieg auf den Mensu-Gletscher",
+     "von_z": 3400,
+     "bis_z": 3202,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Sanfter Schneehang",
+     "von_z": 3202,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Schräg rechts über den Hang",
+     "von_z": 3500,
+     "bis_z": 3844,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Berel-Grat, 10 bis 12 Seillängen vereister Fels",
+     "von_z": 3844,
+     "bis_z": 4100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Eishang 50 Grad und Gipfelgrat",
+     "von_z": 4100,
+     "bis_z": 4506,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/normal-east-belukha-from-russia/164804",
+    "https://www.summitpost.org/belukha-uch-sumer/153992",
+    "https://en.wikipedia.org/wiki/Belukha_Mountain"
+   ],
+   "offen": "Die Brüder Tronow kamen von Süden, der heutige Zugang von Akkem über den Delone-Pass trifft weiter oben auf ihren Weg. Vom Delone-Pass geht es zuerst runter. Datum je nach Kalender 25. oder 26. Juli oder 7. August. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/normal-east-belukha-from-russia/164804 (Normalweg)",
+    "Seite geöffnet https://www.summitpost.org/belukha-uch-sumer/153992 (Normalweg)",
+    "Belukha climbing routes south route Akkem glacier Berel saddle north face Tronov 1914 first ascent traverse categories 3A 5A"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BELUKHA_NORTH_FACE_BEREL_GLACIER",
+   "name": "Nordwand über den Sattel zwischen Ost- und Westgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A russisch",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Akkem-Gletscher unter der Wand",
+     "lat": 49.816,
+     "lon": 86.582,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 49.812,
+     "lon": 86.581,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 49.8095,
+     "lon": 86.581,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ost-Belucha",
+     "lat": 49.8075,
+     "lon": 86.59,
+     "z": 4506,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eiswand",
+     "von_z": 3240,
+     "bis_z": 3750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12542765/materials?page=2"
+    },
+    {
+     "name": "Eisausstieg zum Sattel",
+     "von_z": 3750,
+     "bis_z": 4000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12542765/materials?page=2"
+    },
+    {
+     "name": "Grat zum Ostgipfel",
+     "von_z": 4000,
+     "bis_z": 4506,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12542765/materials?page=2"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/objects/ranges/12542765/materials?page=2",
+    "https://summitx.info/en/articles/64798530"
+   ],
+   "offen": "Der Name in der Liste nennt den Berel-Gletscher, die Nordwand liegt aber auf der Akkem-Seite. Jahr 1924 in der alten Liste ist nicht belegt. Linie geschätzt.",
+   "gesucht": [
+    "Belukha climbing routes south route Akkem glacier Berel saddle north face Tronov 1914 first ascent traverse categories 3A 5A",
+    "Белуха классификатор маршрутов 3А Делоне Берельское седло 5А северная стена первопрохождение 1953 траверс Аккемская стена",
+    "summitx Белуха Восточная маршрут по СЗ стене ледопады первопрохождение, СВ ребру 3Б, ЮВ гребню, по северной стене Бутылка",
+    "Belukha \"Akkem wall\" first ascent 1953 north face Butylka route East Belukha ice climb; east-west traverse Belukha 1933 Abalakova",
+    "Seite geöffnet https://summitx.info/en/objects/ranges/12542765/materials?page=2 (Nordwand über den Sattel)",
+    "Seite geöffnet https://summitx.info/en/articles/64798530 (Akkem-Seite)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_BELUKHA_BELUKHA_EASTWEST_TRAVERSE",
+   "name": "Überschreitung West- und Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1937,
+   "erstbegeher": "Alexejew, Mesdrikow und Below",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westplateau",
+     "lat": 49.808,
+     "lon": 86.565,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West-Belucha",
+     "lat": 49.805,
+     "lon": 86.57167,
+     "z": 4435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 49.8095,
+     "lon": 86.581,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ost-Belucha",
+     "lat": 49.8075,
+     "lon": 86.59,
+     "z": 4506,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat zum Westgipfel",
+     "von_z": 4000,
+     "bis_z": 4435,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64798757"
+    },
+    {
+     "name": "Hinab zum Sattel",
+     "von_z": 4435,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64798757"
+    },
+    {
+     "name": "Grat zum Ostgipfel",
+     "von_z": 4000,
+     "bis_z": 4506,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64798757"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64798757"
+   ],
+   "offen": "Vom Westgipfel geht es runter in den Sattel. 1953 überschritt auch die Gruppe Kasakowa beide Gipfel. Jahr 1928 in der alten Liste ist nicht belegt. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64798757 (Überschreitungen)",
+    "Belukha \"Akkem wall\" first ascent 1953 north face Butylka route East Belukha ice climb; east-west traverse Belukha 1933 Abalakova",
+    "Белуха классификатор маршрутов 3А Делоне Берельское седло 5А северная стена первопрохождение 1953 траверс Аккемская стена",
+    "Belukha climbing routes south route Akkem glacier Berel saddle north face Tronov 1914 first ascent traverse categories 3A 5A",
+    "Алексеев Мездриков Белов 1937 траверс Западной и Восточной Белухи"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BELUKHA_NORTHEAST_RIDGE_1933",
+   "name": "Nordostgrat (Abalakow 1933)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1933,
+   "erstbegeher": "Gruppe um Abalakow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tomsker Biwak (Hütte auf der linken Moräne)",
+     "lat": 49.846,
+     "lon": 86.589,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Delone-Pass",
+     "lat": 49.825,
+     "lon": 86.6,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Delone-Gipfel",
+     "lat": 49.812,
+     "lon": 86.595,
+     "z": 3964,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ost-Belucha",
+     "lat": 49.8075,
+     "lon": 86.59,
+     "z": 4506,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pass",
+     "von_z": 2990,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Flanke zum Grat",
+     "von_z": 3400,
+     "bis_z": 3964,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64798757"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 3964,
+     "bis_z": 4506,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64798757"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64798757"
+   ],
+   "offen": "Abstieg damals zum Katun-Gletscher. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64798757 (1933)",
+    "summitx Белуха Восточная маршрут по СЗ стене ледопады первопрохождение, СВ ребру 3Б, ЮВ гребню, по северной стене Бутылка",
+    "Belukha \"Akkem wall\" first ascent 1953 north face Butylka route East Belukha ice climb; east-west traverse Belukha 1933 Abalakova"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BELUKHA_SOUTH_RIDGE_1963",
+   "name": "Südgrat vom TKT-Pass",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "erstbegeher": "Bergsteiger des Sportklubs Burewestnik Tomsk",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3B russisch",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Berel-Gletscher unter dem Pass",
+     "lat": 49.795,
+     "lon": 86.59,
+     "z": 3676,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "TKT-Pass im Südgrat",
+     "lat": 49.8,
+     "lon": 86.588,
+     "z": 4131,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "lat": 49.803,
+     "lon": 86.59,
+     "z": 4261,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ost-Belucha",
+     "lat": 49.8075,
+     "lon": 86.59,
+     "z": 4506,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Pass",
+     "von_z": 3676,
+     "bis_z": 4131,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12563241/materials?page=2"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 4131,
+     "bis_z": 4261,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12563241/materials?page=2"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4261,
+     "bis_z": 4506,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12563241/materials?page=2"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/objects/ranges/12563241/materials?page=2"
+   ],
+   "offen": "Ein Bericht nennt den Südostgrat. Lage des Passes geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/objects/ranges/12563241/materials?page=2 (Südgrat 1963)",
+    "summitx Белуха Восточная маршрут по СЗ стене ледопады первопрохождение, СВ ребру 3Б, ЮВ гребню, по северной стене Бутылка"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BELUKHA_CENTRAL_BUTTRESS_1984",
+   "name": "Nordwand, Mittelpfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "Gruppe um W. M. Loktionow, 2. bis 5. August",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B russisch",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Akkem-Gletscher unter dem Pfeiler",
+     "lat": 49.817,
+     "lon": 86.586,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelpfeiler",
+     "lat": 49.813,
+     "lon": 86.586,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Grat",
+     "lat": 49.809,
+     "lon": 86.586,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ost-Belucha",
+     "lat": 49.8075,
+     "lon": 86.59,
+     "z": 4506,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler aus Fels und Eis",
+     "von_z": 3300,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12563241/materials?page=2"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 3800,
+     "bis_z": 4250,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12563241/materials?page=2"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4250,
+     "bis_z": 4506,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12563241/materials?page=2"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/objects/ranges/12563241/materials?page=2",
+    "https://summitx.info/en/objects/ranges/12378774/materials?page=3"
+   ],
+   "offen": "Linie in der Wand geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/objects/ranges/12563241/materials?page=2 (Mittelpfeiler 1984)",
+    "Белуха классификатор маршрутов 3А Делоне Берельское седло 5А северная стена первопрохождение 1953 траверс Аккемская стена",
+    "Belukha \"Akkem wall\" first ascent 1953 north face Butylka route East Belukha ice climb; east-west traverse Belukha 1933 Abalakova"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BELUKHA_NORTHWEST_WALL_1986",
+   "name": "Nordwestwand durch die Eisbrüche",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "Mannschaft aus Sajanogorsk, Kapitän A. Below",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B russisch",
+   "grad_uiaa": "VI",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Randkluft am Wandfuß",
+     "lat": 49.817,
+     "lon": 86.592,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem ersten Eisbruch",
+     "lat": 49.814,
+     "lon": 86.592,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Am Grat bei 4200 m",
+     "lat": 49.811,
+     "lon": 86.593,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ost-Belucha",
+     "lat": 49.8075,
+     "lon": 86.59,
+     "z": 4506,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrinne, Kamin und vereiste Platten",
+     "von_z": 3450,
+     "bis_z": 3850,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64798530"
+    },
+    {
+     "name": "Zwei Eisbrüche bis 95 Grad",
+     "von_z": 3850,
+     "bis_z": 4200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64798530"
+    },
+    {
+     "name": "Gipfelgrat, 500 m",
+     "von_z": 4200,
+     "bis_z": 4506,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64798530"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64798530",
+    "https://summitx.info/en/objects/ranges/12542765/materials?page=2"
+   ],
+   "offen": "113 Haken und Schrauben, 13 Stunden. Lage der Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64798530 (Bericht 1986)",
+    "summitx Белуха Восточная маршрут по СЗ стене ледопады первопрохождение, СВ ребру 3Б, ЮВ гребню, по северной стене Бутылка"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BELUKHA_NORTH_DIRETTISSIMA_1996",
+   "name": "Nordwand Direttissima",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "erstbegeher": "Mannschaft des Altai-Sportkomitees (Trainer Plotnikow und Kusnezow)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B russisch",
+   "grad_uiaa": "VI",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß unter der Gipfellinie",
+     "lat": 49.817,
+     "lon": 86.59,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 49.813,
+     "lon": 86.59,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 49.81,
+     "lon": 86.59,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ost-Belucha",
+     "lat": 49.8075,
+     "lon": 86.59,
+     "z": 4506,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiles Eis",
+     "von_z": 3400,
+     "bis_z": 3900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 57,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12378774/materials?page=3"
+    },
+    {
+     "name": "Senkrechte Stellen in Fels und Eis",
+     "von_z": 3900,
+     "bis_z": 4250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12378774/materials?page=3"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 4250,
+     "bis_z": 4506,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12378774/materials?page=3"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/objects/ranges/12378774/materials?page=3",
+    "https://summitx.info/en/objects/peaks/12603786/materials"
+   ],
+   "offen": "Höhenunterschied etwa 1500 m und Steilheit 50 bis 57 Grad genannt, Zuordnung der Zahlen unsicher. Linie geschätzt.",
+   "gesucht": [
+    "Белуха классификатор маршрутов 3А Делоне Берельское седло 5А северная стена первопрохождение 1953 траверс Аккемская стена",
+    "summitx Белуха Восточная маршрут по СЗ стене ледопады первопрохождение, СВ ребру 3Б, ЮВ гребню, по северной стене Бутылка",
+    "Belukha \"Akkem wall\" first ascent 1953 north face Butylka route East Belukha ice climb; east-west traverse Belukha 1933 Abalakova"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BELUKHA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: über Delone-Pass und Berel-Sattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1914,
+   "erstbegeher": "Üblicher Weg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3A/3B russisch, PD+",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tomsker Biwak (Hütte auf der linken Moräne)",
+     "lat": 49.846,
+     "lon": 86.589,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Delone-Pass",
+     "lat": 49.825,
+     "lon": 86.6,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mensu-Gletscher",
+     "lat": 49.815,
+     "lon": 86.622,
+     "z": 3202,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Berel-Lager auf breitem Sattel",
+     "lat": 49.802,
+     "lon": 86.618,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Berel-Felsgrats",
+     "lat": 49.8035,
+     "lon": 86.606,
+     "z": 3844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Schneeschulter",
+     "lat": 49.806,
+     "lon": 86.597,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ost-Belucha",
+     "lat": 49.8075,
+     "lon": 86.59,
+     "z": 4506,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eishang zum Delone-Pass, 40 Grad",
+     "von_z": 2990,
+     "bis_z": 3400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Abstieg auf den Mensu-Gletscher",
+     "von_z": 3400,
+     "bis_z": 3202,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Sanfter Schneehang",
+     "von_z": 3202,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Schräg rechts über den Hang",
+     "von_z": 3500,
+     "bis_z": 3844,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Berel-Grat, 10 bis 12 Seillängen vereister Fels",
+     "von_z": 3844,
+     "bis_z": 4100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Eishang 50 Grad und Gipfelgrat",
+     "von_z": 4100,
+     "bis_z": 4506,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/normal-east-belukha-from-russia/164804",
+    "https://www.summitpost.org/belukha-uch-sumer/153992"
+   ],
+   "offen": "Vom Berel-Lager 6 bis 8 Stunden. Vom Delone-Pass geht es zuerst runter.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/normal-east-belukha-from-russia/164804 (üblicher Weg)",
+    "Belukha climbing routes south route Akkem glacier Berel saddle north face Tronov 1914 first ascent traverse categories 3A 5A"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_BELUKHA_SOUTH_ROUTE_AKKEM_GLACIER"
+  },
+  {
+   "id": "MM_NEU_BELUKHA_ABSTIEG",
+   "name": "Abstieg auf demselben Weg zum Tomsker Biwak",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Üblicher Rückweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tomsker Biwak (Hütte auf der linken Moräne)",
+     "lat": 49.846,
+     "lon": 86.589,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Delone-Pass",
+     "lat": 49.825,
+     "lon": 86.6,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mensu-Gletscher",
+     "lat": 49.815,
+     "lon": 86.622,
+     "z": 3202,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Berel-Lager auf breitem Sattel",
+     "lat": 49.802,
+     "lon": 86.618,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Berel-Felsgrats",
+     "lat": 49.8035,
+     "lon": 86.606,
+     "z": 3844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Schneeschulter",
+     "lat": 49.806,
+     "lon": 86.597,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ost-Belucha",
+     "lat": 49.8075,
+     "lon": 86.59,
+     "z": 4506,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Mensu-Gletscher zurück über den Delone-Pass",
+     "von_z": 2990,
+     "bis_z": 3400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804",
+     "abseilen": true,
+     "hoehe_m": 200
+    },
+    {
+     "name": "Gegenanstieg zum Pass",
+     "von_z": 3400,
+     "bis_z": 3202,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Schneehang zum Gletscher",
+     "von_z": 3202,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Unterer Hang",
+     "von_z": 3500,
+     "bis_z": 3844,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    },
+    {
+     "name": "Berel-Grat abklettern und abseilen",
+     "von_z": 3844,
+     "bis_z": 4100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804",
+     "abseilen": true,
+     "hoehe_m": 250
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4100,
+     "bis_z": 4506,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-east-belukha-from-russia/164804"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-east-belukha-from-russia/164804"
+   ],
+   "offen": "Abschnitte in Aufstiegsrichtung aufgeführt, vom Delone-Pass geht es auf dem Hinweg runter. Abseilhöhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/normal-east-belukha-from-russia/164804 (Abstieg)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
