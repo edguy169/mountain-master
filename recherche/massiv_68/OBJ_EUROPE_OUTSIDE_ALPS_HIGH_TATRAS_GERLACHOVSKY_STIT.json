@@ -1203,6 +1203,206 @@
    "jahr_genau": "belegt"
   },
   {
+   "id": "MM_NEU_GERLACHOVSKY_STIT_STANISLAWSKI_POSREDNI_GERLACH",
+   "name": "Stanisławski-Weg über die Gerlachovská veža",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "erstbegeher": "Wiesław Stanisławski, Jan Gnojek, Tadeusz Pawłowski",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV (drytooling.pl)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sliezsky dom",
+     "lat": 49.1575,
+     "lon": 20.1565,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg unter der Rippe im rechten Pfeiler",
+     "lat": 49.1652,
+     "lon": 20.1395,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Schuttterrasse",
+     "lat": 49.1649,
+     "lon": 20.1385,
+     "z": 2210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt-Terrasse in der Hauptrinne",
+     "lat": 49.1646,
+     "lon": 20.1375,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttkessel unter der Gipfelwand",
+     "lat": 49.164,
+     "lon": 20.136,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel Gerlachovská veža",
+     "lat": 49.1636,
+     "lon": 20.1347,
+     "z": 2642,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Batizovská priehyba",
+     "lat": 49.1638,
+     "lon": 20.1344,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gerlachovský štít",
+     "lat": 49.16403,
+     "lon": 20.13403,
+     "z": 2655,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch die Velická dolina zum Einstieg",
+     "von_z": 1670,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6803-stanislawski-posredni-gerlach"
+    },
+    {
+     "name": "Grasverschneidung, Rippe und Grasgelände zur Terrasse",
+     "von_z": 2100,
+     "bis_z": 2210,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6803-stanislawski-posredni-gerlach"
+    },
+    {
+     "name": "Platten und Kamin auf ein Türmchen, Rinnen und Rippe",
+     "von_z": 2210,
+     "bis_z": 2300,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6803-stanislawski-posredni-gerlach"
+    },
+    {
+     "name": "Wand unter der Schneide, Kaminriss und lange Hauptrinne",
+     "von_z": 2300,
+     "bis_z": 2540,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6803-stanislawski-posredni-gerlach"
+    },
+    {
+     "name": "Gipfelwand durch Blöcke mit Quergängen",
+     "von_z": 2540,
+     "bis_z": 2642,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6803-stanislawski-posredni-gerlach"
+    },
+    {
+     "name": "Hinab in die Batizovská priehyba",
+     "von_z": 2642,
+     "bis_z": 2610,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6803-stanislawski-posredni-gerlach"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 2610,
+     "bis_z": 2655,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6803-stanislawski-posredni-gerlach"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://drytooling.pl/baza/topo/tatry/6803-stanislawski-posredni-gerlach",
+    "https://www.climber.com.pl/?strona=post&id=410"
+   ],
+   "offen": "7. Juli 1930 am rechten Pfeiler der Nordostwand, rund 550 m Höhe. Vom Vorgipfel geht es kurz runter in die Scharte und dann zum Hauptgipfel. Erste Winterbegehung 1960. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Gerlach wschodnia ściana od Doliny Wielickiej droga pierwsze przejście Dorawski 1930 opis przebiegu",
+    "Droga Stanisławskiego prawym filarem Pośredniego Gerlacha 1930 Gnojek Pawłowski przebieg WHP 1688"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
    "id": "MM_NEU_GERLACHOVSKY_STIT_LEICHTESTER_WEG",
    "name": "Leichtester Weg durch den Batizovský žľab",
    "art": "ROUTE",
@@ -1495,5 +1695,5 @@
    "gleich_wie": "ROUTE_GERLACHOVSKY_STIT_BATIZOVSKA_PROBA_BATIZOVSKY_ZLAB"
   }
  ],
- "bemerkung_fehlend": "Noch zu suchen: Weg von Stanisławski, Gnojek und Pawłowski (1930, IV, 550 m) am Pośredni Gerlach. Nicht einzeln gesucht: Droga Kurczaba (1962), Brnenská cesta, Puškáš-Pfeiler, weitere Ostwandwege. Erstbesteigung des Gipfels vor 1874 ist nach Weg und Jahr umstritten (1834 Still, 1855, 1872)."
+ "bemerkung_fehlend": "Nicht einzeln gesucht: Droga Kurczaba (1962), Brnenská cesta, Puškáš-Pfeiler, weitere Ostwandwege. Erstbesteigung des Gipfels vor 1874 ist nach Weg und Jahr umstritten (1834 Still, 1855, 1872)."
 }
