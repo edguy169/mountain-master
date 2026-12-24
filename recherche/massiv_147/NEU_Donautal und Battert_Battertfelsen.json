@@ -1,0 +1,1235 @@
+{
+ "ziel": "NEU|Donautal und Battert|Battertfelsen",
+ "name": "Battertfelsen",
+ "hoehe": 540,
+ "lat": 48.77705,
+ "lon": 8.2548,
+ "bemerkung": "Felsen 15 bis 60 m hoch. Lage der einzelnen Felsen und alle Höhen am Fels geschätzt. Die Massivliste liegt rund 250 m neben der Falkenwand auf dem Kamm.",
+ "gestein": [
+  {
+   "was": "Battertfelsen",
+   "gestein": "verkieselte Sedimentgesteine des Oberrotliegend (das Klettermagazin nennt harten verkieselten Quarzporphyr)",
+   "fest": "fest",
+   "quelle": "https://de.wikipedia.org/wiki/Battert"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Falkenwand Ausstieg",
+   "lat": 48.77705,
+   "lon": 8.2548,
+   "z": 540,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251560509"
+  },
+  {
+   "art": "huette",
+   "name": "Bergwachthütte über der Falkenwand",
+   "lat": 48.77715,
+   "lon": 8.2546,
+   "z": 542,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/"
+  },
+  {
+   "art": "markant",
+   "name": "Falkenwand Wandfuß",
+   "lat": 48.77683,
+   "lon": 8.2548,
+   "z": 480,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251560509"
+  },
+  {
+   "art": "markant",
+   "name": "Badener Wand",
+   "lat": 48.7768,
+   "lon": 8.2525,
+   "z": 512,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251539938",
+   "bemerkung": "Zeitweise gesperrt (Wanderfalke)."
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_BATTERT_KUHKAMIN",
+   "name": "Kuhkamin",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1885,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 3- (E2, 1 Bohrhaken), Wikipedia III",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Sass Maor Fuß Kamin",
+     "lat": 48.77668,
+     "lon": 8.25352,
+     "z": 495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sass Maor Kaminmitte",
+     "lat": 48.77672,
+     "lon": 8.25351,
+     "z": 508,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sass Maor Kopf",
+     "lat": 48.77676,
+     "lon": 8.2535,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin, unterer Teil",
+     "von_z": 495,
+     "bis_z": 508,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf"
+    },
+    {
+     "name": "Kamin und Ausstieg zum Kopf des Sass Maor",
+     "von_z": 508,
+     "bis_z": 520,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Battert",
+    "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf",
+    "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251574645"
+   ],
+   "offen": "Belegt sind Fels (Sass Maor), Grad 3- (Wikipedia: III) und die Zeit um 1885. Verlauf, Höhen und Lage geschätzt, nur aus dem Namen als Kamin angenommen. Erstbegeher nicht genannt. Länge nicht bekannt.",
+   "gesucht": [
+    "Battert Kuhkamin Falkenwand Kletterroute III Verlauf",
+    "Battert Kuhkamin Sass Maor Kamin Klettern"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_BATTERT_BISMARCKGRAT",
+   "name": "Bismarckgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 3+ (E1)",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bismarckgrat Einstieg",
+     "lat": 48.77666,
+     "lon": 8.25612,
+     "z": 490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bismarckgrat 1. Stand",
+     "lat": 48.77671,
+     "lon": 8.25611,
+     "z": 502,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bismarckgrat 2. Stand",
+     "lat": 48.77675,
+     "lon": 8.2561,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bismarckgrat 3. Stand",
+     "lat": 48.7768,
+     "lon": 8.25609,
+     "z": 524,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bismarckmassiv Gipfel",
+     "lat": 48.77685,
+     "lon": 8.25608,
+     "z": 535,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "1. Seillänge, Sockel des Grats",
+     "von_z": 490,
+     "bis_z": 502,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/"
+    },
+    {
+     "name": "2. Seillänge, steiler Aufschwung",
+     "von_z": 502,
+     "bis_z": 513,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/"
+    },
+    {
+     "name": "3. Seillänge, luftige Gratschneide",
+     "von_z": 513,
+     "bis_z": 524,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/"
+    },
+    {
+     "name": "4. Seillänge zum Gipfel",
+     "von_z": 524,
+     "bis_z": 535,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/",
+    "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf"
+   ],
+   "offen": "Belegt sind 4 Seillängen, Grad 3+, fester Fels und dass es ein luftiger Grat am Bismarckmassiv ist. Die Aufteilung auf die Seillängen, Höhen und Lage sind geschätzt. Direkteinstieg 4+ ist eine Variante. Jahr, Erstbegeher und Länge nicht gefunden.",
+   "gesucht": [
+    "Bismarckgrat Battert 3+ Seillängen Verlauf Tour"
+   ],
+   "seillaengen": 4,
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_BATTERT_BOCKGRAT",
+   "name": "Bockgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1905,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bock",
+   "vor_1963": true,
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA 4+",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Falkenwand Fuß Bockgrat",
+     "lat": 48.77682,
+     "lon": 8.2545,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bockgrat Stand nach 40 m",
+     "lat": 48.77694,
+     "lon": 8.25452,
+     "z": 512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Falkenwand Ausstieg Bockgrat",
+     "lat": 48.77704,
+     "lon": 8.25455,
+     "z": 540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "1. Seillänge (40 m, Grad 4)",
+     "von_z": 480,
+     "bis_z": 512,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251560509"
+    },
+    {
+     "name": "2. Seillänge (35 m, Grad 4+) mit ausgesetzter Abschlusskante",
+     "von_z": 512,
+     "bis_z": 540,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251560509"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251560509",
+    "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/",
+    "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf",
+    "https://de.wikipedia.org/wiki/Battert",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Schwarzwald-Nord_Panico_2025_Leseprobe.pdf"
+   ],
+   "offen": "Länge 75 m, zwei Seillängen mit Grad und Erstbegehung 1905 durch Bock (allein, ohne Seil) sind belegt. Höhen und Lage am Grat geschätzt, die 75 m sind Kletterlänge auf rund 60 m Wand.",
+   "gesucht": [
+    "Battert Bockgrat Kletterroute Seillängen Verlauf 1905",
+    "Battert Bockgrat Falkenwand Klettern Seillängen Einstieg Turm Überhang 4+"
+   ],
+   "laenge_m": 75,
+   "seillaengen": 2
+  },
+  {
+   "id": "MM_NEU_BATTERT_HALLWEG",
+   "name": "Hallweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1926,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ludwig Hall",
+   "vor_1963": true,
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA 4+",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Falkenwand Fuß Hallweg",
+     "lat": 48.77683,
+     "lon": 8.2549,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hallweg 1. Stand",
+     "lat": 48.77689,
+     "lon": 8.25489,
+     "z": 498,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hallweg 2. Stand",
+     "lat": 48.77696,
+     "lon": 8.25491,
+     "z": 517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Falkenwand Ausstieg Hallweg",
+     "lat": 48.77706,
+     "lon": 8.2549,
+     "z": 540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "1. Seillänge (20 m, Grad 3+)",
+     "von_z": 480,
+     "bis_z": 498,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251560509"
+    },
+    {
+     "name": "2. Seillänge (20 m, Grad 4+)",
+     "von_z": 498,
+     "bis_z": 517,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251560509"
+    },
+    {
+     "name": "3. Seillänge (25 m, Grad 4+)",
+     "von_z": 517,
+     "bis_z": 540,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251560509"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251560509",
+    "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/",
+    "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf"
+   ],
+   "offen": "Länge 65 m, drei Seillängen mit Grad, Erstbegehung 1926 durch Ludwig Hall im Alleingang sind belegt. Was in den Seillängen ist (Wand, Riss) und wo genau die Linie läuft, ist geschätzt.",
+   "gesucht": [
+    "Battert Hallweg Falkenwand 1926 Ludwig Hall Route Verlauf"
+   ],
+   "laenge_m": 65,
+   "seillaengen": 3
+  },
+  {
+   "id": "MM_NEU_BATTERT_BLOCKGRAT",
+   "name": "Blockgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1918,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Otto Rinkel",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA 4+",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Blockgrat Einstieg",
+     "lat": 48.77672,
+     "lon": 8.25537,
+     "z": 482,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockgrat Köpfchen des Vorturms",
+     "lat": 48.7768,
+     "lon": 8.25538,
+     "z": 512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockgrat Ausstieg",
+     "lat": 48.77684,
+     "lon": 8.25539,
+     "z": 530,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "1. Seillänge (50 m, Grad 4-) auf den kleinen Turm",
+     "von_z": 482,
+     "bis_z": 512,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/germany/schwarzwald/route/251552127"
+    },
+    {
+     "name": "2. Seillänge (35 m, Grad 4+): Spreizschritt vom Turm zum Massiv, etwa 30 m Luft, dann zum Ausstieg",
+     "von_z": 512,
+     "bis_z": 530,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/111994973/blockgrat"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/germany/schwarzwald/route/251552127",
+    "https://www.mountainproject.com/area/111994973/blockgrat",
+    "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf"
+   ],
+   "offen": "Länge 85 m, zwei Seillängen mit Grad, Erstbegehung 1918 Otto Rinkel und der Spreizschritt vom Turm zur Hauptwand sind belegt. Höhen geschätzt. Der höchste Punkt des Blockgrats liegt unter dem der Falkenwand.",
+   "gesucht": [
+    "Battert Blockgrat Klassiker 4+ Spreizschritt Turm Seillängen Erstbegehung"
+   ],
+   "laenge_m": 85,
+   "seillaengen": 2
+  },
+  {
+   "id": "MM_NEU_BATTERT_WESPENKANTE",
+   "name": "Wespenkante",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "Walter Stößer, Fritz Kast",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fermeda Fuß Wespenkante",
+     "lat": 48.77668,
+     "lon": 8.25592,
+     "z": 485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fermeda Band nach dem Direkteinstieg",
+     "lat": 48.77672,
+     "lon": 8.25593,
+     "z": 497,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fermeda Kopf",
+     "lat": 48.77677,
+     "lon": 8.25595,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg bis zum Band",
+     "von_z": 485,
+     "bis_z": 497,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Schwarzwald-Nord_Panico_2025_Leseprobe.pdf"
+    },
+    {
+     "name": "Kante zum Kopf der Fermeda",
+     "von_z": 497,
+     "bis_z": 520,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Battert"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Battert",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Schwarzwald-Nord_Panico_2025_Leseprobe.pdf"
+   ],
+   "offen": "Grad V und Walter Stößer mit Fritz Kast vor 1929 sind belegt (Wikipedia). Fels Fermeda aus der Führerprobe erschlossen (eine Nachbarroute startet vom Band nach dem Direkteinstieg der Wespenkante). Verlauf und Höhen geschätzt, genaues Jahr offen.",
+   "gesucht": [
+    "Battert Kletterroute Wespenkante Stößer Verlauf Seillängen Falkenwand",
+    "Battert Wespenkante Stößer Kast Klettern Fermeda Verlauf"
+   ]
+  },
+  {
+   "id": "MM_NEU_BATTERT_FREUNDSCHAFT",
+   "name": "Freundschaft",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "jahr_genau": "belegt",
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5+ (auch 6-)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Falkenwand Fuß Freundschaft",
+     "lat": 48.77684,
+     "lon": 8.2547,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Freundschaft 1. Stand",
+     "lat": 48.77691,
+     "lon": 8.25471,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Freundschaft 2. Stand",
+     "lat": 48.77698,
+     "lon": 8.25472,
+     "z": 521,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Falkenwand Ausstieg Freundschaft",
+     "lat": 48.77706,
+     "lon": 8.25473,
+     "z": 540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "1. Seillänge im zentralen Wandteil",
+     "von_z": 480,
+     "bis_z": 500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/"
+    },
+    {
+     "name": "2. Seillänge",
+     "von_z": 500,
+     "bis_z": 521,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/"
+    },
+    {
+     "name": "3. Seillänge zum Ausstieg",
+     "von_z": 521,
+     "bis_z": 540,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/",
+    "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf",
+    "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251560509",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Schwarzwald-Nord_Panico_2025_Leseprobe.pdf"
+   ],
+   "offen": "Belegt: drei Seillängen durch den 60 m hohen Mittelteil der Falkenwand, Erstbegehung 1937, Grad 5+ (auch 6- genannt). Erstbegeher nicht gefunden. Aufteilung, Art der Seillängen und genaue Linie geschätzt.",
+   "gesucht": [
+    "Battert \"Freundschaft\" Falkenwand 1937 Kletterroute Seillängen Verlauf"
+   ],
+   "seillaengen": 3
+  },
+  {
+   "id": "MM_NEU_BATTERT_SUEDOSTVERSCHNEIDUNG",
+   "name": "Südostverschneidung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Kurt Jägel, Martin Schließler",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7- (E0/E1, 3 Bohrhaken, 2 Normalhaken)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Blockgrat Fuß Südostverschneidung",
+     "lat": 48.7767,
+     "lon": 8.25548,
+     "z": 485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostverschneidung Mitte",
+     "lat": 48.77674,
+     "lon": 8.25547,
+     "z": 506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockgrat Ausstieg Südostverschneidung",
+     "lat": 48.77682,
+     "lon": 8.25545,
+     "z": 529,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Verschneidung",
+     "von_z": 485,
+     "bis_z": 506,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf"
+    },
+    {
+     "name": "Oberer Teil und Ausstieg",
+     "von_z": 506,
+     "bis_z": 529,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf",
+    "https://de.wikipedia.org/wiki/Battert"
+   ],
+   "offen": "Grad 7- und Fels (Blockgrat) sind belegt, Erstbegeher Jägel und Schließler um 1960 aus Wikipedia. Verlauf, Höhen und Aufteilung geschätzt. Ob frei oder mit Haken erstbegangen, ist offen.",
+   "gesucht": [
+    "Battert Südostverschneidung Blockgrat Schließler Jägel 7-"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_BATTERT_NEUE_FALKENWAND",
+   "name": "Neue Falkenwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1945,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Martin Schließler",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "UIAA 7 (E1), Wikipedia VII-",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Falkenwand Fuß Neue Falkenwand",
+     "lat": 48.77685,
+     "lon": 8.2546,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Neue Falkenwand Stand",
+     "lat": 48.77695,
+     "lon": 8.25461,
+     "z": 509,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Falkenwand Ausstieg Neue Falkenwand",
+     "lat": 48.77706,
+     "lon": 8.25462,
+     "z": 540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "1. Seillänge (2 Bohrhaken)",
+     "von_z": 480,
+     "bis_z": 509,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf"
+    },
+    {
+     "name": "2. Seillänge (6 Bohrhaken), Schlüsselteil",
+     "von_z": 509,
+     "bis_z": 540,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf",
+    "https://de.wikipedia.org/wiki/Battert",
+    "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/"
+   ],
+   "offen": "Grad 7, zwei Seillängen (aus den Bohrhakenangaben), Schließler als Erstbegeher um 1945 und erste freie Begehung 1978 durch Bernd Kullmann im Nachstieg sind belegt. Verlauf, Höhen und welche Seillänge die schwerere ist, geschätzt.",
+   "gesucht": [
+    "Battert \"Neue Falkenwand\" Schließler Kullmann Route Seillängen"
+   ],
+   "seillaengen": 2
+  },
+  {
+   "id": "MM_NEU_BATTERT_KUEHNKANTE",
+   "name": "Kühnkante",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Hermann Kühn, Reinhard Karl",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 6+ (E1/2, 3 Bohrhaken)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Disgrazia Fuß Kühnkante",
+     "lat": 48.77671,
+     "lon": 8.25662,
+     "z": 495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kühnkante Mitte",
+     "lat": 48.77675,
+     "lon": 8.25661,
+     "z": 510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Disgrazia Kopf",
+     "lat": 48.77679,
+     "lon": 8.2566,
+     "z": 525,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Kante",
+     "von_z": 495,
+     "bis_z": 510,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf"
+    },
+    {
+     "name": "Obere Kante zum Kopf der Disgrazia",
+     "von_z": 510,
+     "bis_z": 525,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://battert.info/wiki/_media/dokumente/battert-e-bewertung.pdf",
+    "https://de.wikipedia.org/wiki/Battert",
+    "https://wikwiand-revamp.pages.dev/en/Battert"
+   ],
+   "offen": "Grad 6+ und Fels (Disgrazia) sind belegt, Jahr 1969 aus der deutschen Wikipedia. Widerspruch bei den Erstbegehern: deutsch Hermann Kühn und Reinhard Karl, englisch Reinhard Karl und Kurt Jägel. Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Battert Kühnkante Disgrazia Reinhard Karl 1969 Erstbegehung"
+   ]
+  },
+  {
+   "id": "MM_NEU_BATTERT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (zu Fuß über Felsentreppe und Oberen Felsenweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Unterer Felsenweg unter den Felsen",
+     "lat": 48.7756,
+     "lon": 8.2545,
+     "z": 465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsentreppe zum Kamm",
+     "lat": 48.7767,
+     "lon": 8.2572,
+     "z": 505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Felsenweg",
+     "lat": 48.77725,
+     "lon": 8.256,
+     "z": 532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Falkenwand Ausstieg",
+     "lat": 48.77705,
+     "lon": 8.2548,
+     "z": 540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad bis zur Felsentreppe",
+     "von_z": 465,
+     "bis_z": 505,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/rando11211"
+    },
+    {
+     "name": "Felsentreppe und Oberer Felsenweg",
+     "von_z": 505,
+     "bis_z": 532,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/rando11211"
+    },
+    {
+     "name": "Zum Aussichtskopf über der Falkenwand",
+     "von_z": 532,
+     "bis_z": 540,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/rando11211"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/rando11211",
+    "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/"
+   ],
+   "offen": "Der Gipfel der Falkenwand ist zu Fuß erreichbar. Wegpunkte geschätzt, die Wege selbst sind belegt.",
+   "gesucht": [],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_BATTERT_ABSTIEG",
+   "name": "Abstieg zu Fuß vom Ausstieg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Unterer Felsenweg unter den Felsen",
+     "lat": 48.7756,
+     "lon": 8.2545,
+     "z": 465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsentreppe zum Kamm",
+     "lat": 48.7767,
+     "lon": 8.2572,
+     "z": 505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Felsenweg",
+     "lat": 48.77725,
+     "lon": 8.256,
+     "z": 532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Falkenwand Ausstieg",
+     "lat": 48.77705,
+     "lon": 8.2548,
+     "z": 540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad bis zur Felsentreppe",
+     "von_z": 465,
+     "bis_z": 505,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/rando11211"
+    },
+    {
+     "name": "Felsentreppe und Oberer Felsenweg",
+     "von_z": 505,
+     "bis_z": 532,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/rando11211"
+    },
+    {
+     "name": "Zum Aussichtskopf über der Falkenwand",
+     "von_z": 532,
+     "bis_z": 540,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/rando11211"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/rando11211",
+    "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg, wird von oben nach unten begangen. Am Battert wird auch abgeseilt, Abseilstellen sind nicht belegt.",
+   "gesucht": [],
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_BATTERT_LEICHTESTER_WEG"
+  }
+ ]
+}
