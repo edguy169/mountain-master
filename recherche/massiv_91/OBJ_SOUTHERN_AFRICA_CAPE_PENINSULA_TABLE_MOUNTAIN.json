@@ -1,0 +1,2108 @@
+{
+ "ziel": "OBJ_SOUTHERN_AFRICA_CAPE_PENINSULA_TABLE_MOUNTAIN",
+ "name": "Table Mountain",
+ "hoehe": 1085,
+ "lat": -33.96216,
+ "lon": 18.41352,
+ "gestein": [
+  {
+   "was": "Gipfelwände (Peninsula-Formation)",
+   "gestein": "sehr harter quarzitischer Sandstein",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/table-mountain/150750"
+  },
+  {
+   "was": "Unterste Sandsteinschicht (Graafwater-Formation)",
+   "gestein": "rotbrauner Sandstein und Siltstein",
+   "fest": "normal",
+   "quelle": "https://gatewayguides.co.za/tablemountain.html"
+  },
+  {
+   "was": "Sockel",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Table_Mountain"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Maclear's Beacon",
+   "lat": -33.96694,
+   "lon": 18.42556,
+   "z": 1085,
+   "genau": "geschätzt",
+   "baujahr": 1865,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Table_Mountain"
+  },
+  {
+   "art": "ort",
+   "name": "Untere Seilbahnstation",
+   "lat": -33.9482,
+   "lon": 18.4029,
+   "z": 360,
+   "genau": "geschätzt",
+   "baujahr": 1929,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/Table_Mountain_Cableway"
+  },
+  {
+   "art": "ort",
+   "name": "Obere Seilbahnstation",
+   "lat": -33.95731,
+   "lon": 18.40311,
+   "z": 1067,
+   "genau": "belegt",
+   "baujahr": 1929,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/Table_Mountain_Cableway"
+  },
+  {
+   "art": "ort",
+   "name": "Parkplatz Platteklip am Tafelberg Road",
+   "lat": -33.9544,
+   "lon": 18.41515,
+   "z": 360,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.theoutbound.com/south-africa/hiking/hike-table-mountain-via-platteklip-gorge-trail"
+  },
+  {
+   "art": "markant",
+   "name": "Africa Ledge",
+   "lat": -33.95808,
+   "lon": 18.4052,
+   "z": 955,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/table-mountain/150750"
+  },
+  {
+   "art": "markant",
+   "name": "Fountain Ledge",
+   "lat": -33.9578,
+   "lon": 18.4024,
+   "z": 975,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/table-mountain/150750"
+  },
+  {
+   "art": "markant",
+   "name": "Woodhead-Damm am Back Table",
+   "lat": -33.97639,
+   "lon": 18.40222,
+   "z": 730,
+   "genau": "belegt",
+   "baujahr": 1897,
+   "lager": null,
+   "quelle": "https://wikipedia.com/wiki/Woodhead_Dam"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_TABLE_MOUNTAIN_PLATTEKLIP_GORGE",
+   "name": "Platteklip Gorge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1503,
+   "erstbegeher": [
+    "António de Saldanha"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg, Steinstufen, keine Klettergrade",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Tafelberg Road",
+     "lat": -33.9544,
+     "lon": 18.41515,
+     "z": 360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig vom Höhenweg in die Schlucht",
+     "lat": -33.95573,
+     "lon": 18.41477,
+     "z": 443,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Schlucht",
+     "lat": -33.95745,
+     "lon": 18.41425,
+     "z": 604,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlucht unter den Felswänden",
+     "lat": -33.95975,
+     "lon": 18.41355,
+     "z": 670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enger oberer Teil der Schlucht",
+     "lat": -33.9609,
+     "lon": 18.4132,
+     "z": 904,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf das Plateau",
+     "lat": -33.96148,
+     "lon": 18.41303,
+     "z": 1021,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel, Maclear's Beacon",
+     "lat": -33.96694,
+     "lon": 18.42556,
+     "z": 1085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stufenweg vom Parkplatz zum Höhenweg",
+     "von_z": 360,
+     "bis_z": 443,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    },
+    {
+     "name": "Untere Platteklip Gorge",
+     "von_z": 443,
+     "bis_z": 670,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    },
+    {
+     "name": "Steinstufen zwischen den Wänden",
+     "von_z": 670,
+     "bis_z": 1021,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    },
+    {
+     "name": "Plateauweg zu Maclear's Beacon",
+     "von_z": 1021,
+     "bis_z": 1085,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge",
+    "https://www.summitpost.org/table-mountain/150750",
+    "https://www.theoutbound.com/south-africa/hiking/hike-table-mountain-via-platteklip-gorge-trail",
+    "https://en.wikipedia.org/wiki/Table_Mountain"
+   ],
+   "offen": "Saldanhas Aufstieg 1503 durch die Schlucht ist der erste überlieferte Aufstieg auf den Berg, die Khoi waren vermutlich früher oben. Wegpunkte am Höhenraster geschätzt. Die Höhe des Schluchtkopfs nennt eine Quelle mit 1030 m.",
+   "gesucht": [
+    "Platteklip Gorge India Venster Kasteelspoort history",
+    "Platteklip Gorge trail start elevation Tafelberg Road summit height Kasteelspoort Venster Buttress scramble description sandstone granite contact",
+    "Table Mountain classic rock climbs first ascent history"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_TABLE_MOUNTAIN_INDIA_VENSTER",
+   "name": "India Venster",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Scrambling Grade B (Kapstädter Wanderskala), Ketten und Krampen",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Untere Seilbahnstation",
+     "lat": -33.9482,
+     "lon": 18.4029,
+     "z": 360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhenweg unter der Wand",
+     "lat": -33.95112,
+     "lon": 18.4031,
+     "z": 482,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offene Rinne mit dem Venster",
+     "lat": -33.95358,
+     "lon": 18.40333,
+     "z": 615,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz am Venster-Pfeiler",
+     "lat": -33.95504,
+     "lon": 18.40344,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kessel der India Ravine",
+     "lat": -33.95553,
+     "lon": 18.40348,
+     "z": 825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe mit Ketten unter dem Arrow-Pfeiler",
+     "lat": -33.95651,
+     "lon": 18.4036,
+     "z": 910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter dem Arrow Final",
+     "lat": -33.957,
+     "lon": 18.4036,
+     "z": 956,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fountain Ledges auf der Atlantikseite",
+     "lat": -33.9578,
+     "lon": 18.40265,
+     "z": 985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf das Plateau",
+     "lat": -33.95855,
+     "lon": 18.4032,
+     "z": 1045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Seilbahnstation",
+     "lat": -33.95731,
+     "lon": 18.40311,
+     "z": 1067,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad unter den Seilen zum Höhenweg",
+     "von_z": 360,
+     "bis_z": 482,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/india-venster-path-b"
+    },
+    {
+     "name": "Rinne zum Venster",
+     "von_z": 482,
+     "bis_z": 720,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/india-venster-path-b"
+    },
+    {
+     "name": "Querung im Kessel mit drei Felsstufen",
+     "von_z": 720,
+     "bis_z": 825,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/india-venster-path-b"
+    },
+    {
+     "name": "Kettenstufe, rund 60 m",
+     "von_z": 825,
+     "bis_z": 910,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/india-venster-path-b"
+    },
+    {
+     "name": "Grasabsatz und Band unter dem Arrow Final",
+     "von_z": 910,
+     "bis_z": 985,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/india-venster-path-b"
+    },
+    {
+     "name": "Letzte Felsstufe auf das Plateau",
+     "von_z": 985,
+     "bis_z": 1045,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/india-venster-path-b"
+    },
+    {
+     "name": "Plateau zur Seilbahn",
+     "von_z": 1045,
+     "bis_z": 1067,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/india-venster-path-b"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/india-venster-path-b",
+    "https://www.summitpost.org/table-mountain/150750",
+    "https://www.mcsacapetown.co.za/2026/01/kloof-corner-ridge-2/",
+    "https://www.thetablemountainfund.org.za/a-table-mountain-glossary-mysteries-behind-the-mountains-many-names/"
+   ],
+   "offen": "Keine Quelle mit Jahr oder Erstbegehern gefunden. Die Liste führt den Weg als vor 1963 bestehend, eine Quelle von vor 1963 dafür fehlt. Die Ketten wurden erst nach 2009 angebracht. Endet an der oberen Seilbahnstation, nicht am höchsten Punkt.",
+   "gesucht": [
+    "Platteklip Gorge India Venster Kasteelspoort history",
+    "India Venster route description scramble chains Kloof Corner ridge elevation",
+    "mountainmeanderswiki India-Venster B route description cable station contour path chains",
+    "India Venster route history who first climbed India ravine Table Mountain 1890s Mountain Club"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_TABLE_MOUNTAIN_KASTEELSPOORT",
+   "name": "Kasteelspoort",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg mit Felsstufen, keine Klettergrade",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Theresa Avenue über Camps Bay",
+     "lat": -33.965,
+     "lon": 18.3846,
+     "z": 218,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig vom Pipe Track",
+     "lat": -33.9672,
+     "lon": 18.3892,
+     "z": 343,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ecke unter dem Kasteels Buttress",
+     "lat": -33.9712,
+     "lon": 18.3888,
+     "z": 489,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz der alten Seilbahnstütze",
+     "lat": -33.973,
+     "lon": 18.39,
+     "z": 658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Kasteelspoort am Back Table",
+     "lat": -33.9744,
+     "lon": 18.3925,
+     "z": 747,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zufahrt zum Pipe Track",
+     "von_z": 218,
+     "bis_z": 343,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/atlantic-west/kasteelspoort"
+    },
+    {
+     "name": "Schräger Aufstieg über Valken Ravine",
+     "von_z": 343,
+     "bis_z": 658,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/atlantic-west/kasteelspoort"
+    },
+    {
+     "name": "Felsstufen in der Schlucht",
+     "von_z": 658,
+     "bis_z": 747,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/atlantic-west/kasteelspoort"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/atlantic-west/kasteelspoort",
+    "https://www.kbha.co.za/BULLETINS/17/files/basic-html/page80.html",
+    "https://www.timeout.com/cape-town/things-to-do/table-mountain-dams-history"
+   ],
+   "offen": "Alter Zugang zur Hochfläche, 1891 trugen Träger darüber das Material für den Woodhead-Damm, ab 1893 lief eine Lastenseilbahn hinauf. Ein Erstbegeher ist nicht bekannt. Endet am Back Table, nicht am höchsten Punkt des Tafelbergs. Lage der Wegpunkte geschätzt.",
+   "gesucht": [
+    "Platteklip Gorge India Venster Kasteelspoort history",
+    "Kasteelspoort history Woodhead dam 1890s aerial ropeway path up Twelve Apostles used before 1900",
+    "India Venster route description scramble chains Kloof Corner ridge elevation; Kasteelspoort 1963 path history Twelve Apostles"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg durch die Platteklip Gorge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1503,
+   "erstbegeher": [
+    "António de Saldanha"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg, Steinstufen, keine Klettergrade",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Tafelberg Road",
+     "lat": -33.9544,
+     "lon": 18.41515,
+     "z": 360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig vom Höhenweg in die Schlucht",
+     "lat": -33.95573,
+     "lon": 18.41477,
+     "z": 443,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Schlucht",
+     "lat": -33.95745,
+     "lon": 18.41425,
+     "z": 604,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlucht unter den Felswänden",
+     "lat": -33.95975,
+     "lon": 18.41355,
+     "z": 670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enger oberer Teil der Schlucht",
+     "lat": -33.9609,
+     "lon": 18.4132,
+     "z": 904,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf das Plateau",
+     "lat": -33.96148,
+     "lon": 18.41303,
+     "z": 1021,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel, Maclear's Beacon",
+     "lat": -33.96694,
+     "lon": 18.42556,
+     "z": 1085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stufenweg vom Parkplatz zum Höhenweg",
+     "von_z": 360,
+     "bis_z": 443,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    },
+    {
+     "name": "Untere Platteklip Gorge",
+     "von_z": 443,
+     "bis_z": 670,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    },
+    {
+     "name": "Steinstufen zwischen den Wänden",
+     "von_z": 670,
+     "bis_z": 1021,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    },
+    {
+     "name": "Plateauweg zu Maclear's Beacon",
+     "von_z": 1021,
+     "bis_z": 1085,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge",
+    "https://www.summitpost.org/table-mountain/150750",
+    "https://www.theoutbound.com/south-africa/hiking/hike-table-mountain-via-platteklip-gorge-trail",
+    "https://en.wikipedia.org/wiki/Table_Mountain"
+   ],
+   "offen": "Saldanhas Aufstieg 1503 durch die Schlucht ist der erste überlieferte Aufstieg auf den Berg, die Khoi waren vermutlich früher oben. Wegpunkte am Höhenraster geschätzt. Die Höhe des Schluchtkopfs nennt eine Quelle mit 1030 m.",
+   "gesucht": [
+    "Platteklip Gorge India Venster Kasteelspoort history",
+    "Platteklip Gorge trail start elevation Tafelberg Road summit height Kasteelspoort Venster Buttress scramble description sandstone granite contact",
+    "Table Mountain classic rock climbs first ascent history"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_TABLE_MOUNTAIN_PLATTEKLIP_GORGE"
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_ABSTIEG",
+   "name": "Abstieg durch die Platteklip Gorge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg, Steinstufen, keine Klettergrade",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Tafelberg Road",
+     "lat": -33.9544,
+     "lon": 18.41515,
+     "z": 360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig vom Höhenweg in die Schlucht",
+     "lat": -33.95573,
+     "lon": 18.41477,
+     "z": 443,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Schlucht",
+     "lat": -33.95745,
+     "lon": 18.41425,
+     "z": 604,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlucht unter den Felswänden",
+     "lat": -33.95975,
+     "lon": 18.41355,
+     "z": 670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enger oberer Teil der Schlucht",
+     "lat": -33.9609,
+     "lon": 18.4132,
+     "z": 904,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf das Plateau",
+     "lat": -33.96148,
+     "lon": 18.41303,
+     "z": 1021,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel, Maclear's Beacon",
+     "lat": -33.96694,
+     "lon": 18.42556,
+     "z": 1085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stufenweg vom Parkplatz zum Höhenweg",
+     "von_z": 360,
+     "bis_z": 443,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    },
+    {
+     "name": "Untere Platteklip Gorge",
+     "von_z": 443,
+     "bis_z": 670,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    },
+    {
+     "name": "Steinstufen zwischen den Wänden",
+     "von_z": 670,
+     "bis_z": 1021,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    },
+    {
+     "name": "Plateauweg zu Maclear's Beacon",
+     "von_z": 1021,
+     "bis_z": 1085,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/platteklip-gorge",
+    "https://www.summitpost.org/table-mountain/150750",
+    "https://www.theoutbound.com/south-africa/hiking/hike-table-mountain-via-platteklip-gorge-trail",
+    "https://en.wikipedia.org/wiki/Table_Mountain"
+   ],
+   "offen": "Üblicher Fußabstieg, viele fahren stattdessen mit der Seilbahn (seit 1929). Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Platteklip Gorge India Venster Kasteelspoort history",
+    "Platteklip Gorge trail start elevation Tafelberg Road summit height Kasteelspoort Venster Buttress scramble description sandstone granite contact",
+    "Table Mountain classic rock climbs first ascent history"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_TABLE_MOUNTAIN_PLATTEKLIP_GORGE"
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_KLOOF_CORNER_RIDGE",
+   "name": "Kloof Corner Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1892,
+   "erstbegeher": [
+    "H. Bishop",
+    "S.B. Morgenrood"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Scrambling Grade C, Ketten, Kamin",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kopf des Zickzackwegs am Höhenweg",
+     "lat": -33.951,
+     "lon": 18.4003,
+     "z": 574,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kettenstufe links der Ecke",
+     "lat": -33.9525,
+     "lon": 18.40093,
+     "z": 643,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Grat",
+     "lat": -33.954,
+     "lon": 18.40149,
+     "z": 728,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fenster zur Cairn Ravine",
+     "lat": -33.955,
+     "lon": 18.40186,
+     "z": 833,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter der Gipfelwand",
+     "lat": -33.9565,
+     "lon": 18.40241,
+     "z": 917,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erster Felsriegel mit Kette",
+     "von_z": 574,
+     "bis_z": 643,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mcsacapetown.co.za/2026/01/kloof-corner-ridge-2/"
+    },
+    {
+     "name": "Grasiger Grat",
+     "von_z": 643,
+     "bis_z": 728,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mcsacapetown.co.za/2026/01/kloof-corner-ridge-2/"
+    },
+    {
+     "name": "Rinne zum Fenster",
+     "von_z": 728,
+     "bis_z": 833,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mcsacapetown.co.za/2026/01/kloof-corner-ridge-2/"
+    },
+    {
+     "name": "Oberer Grat mit Kamin",
+     "von_z": 833,
+     "bis_z": 917,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mcsacapetown.co.za/2026/01/kloof-corner-ridge-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mcsacapetown.co.za/2026/01/kloof-corner-ridge-2/",
+    "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/kloof-corner",
+    "https://hiketablemountain.co.za/hike-table-mountain-kloof-corner/",
+    "http://www.samountain.co.za/online/67/files/basic-html/page9.html"
+   ],
+   "offen": "Endet am Fuß der Gipfelwand, rund 150 m unter dem Rand. SA Mountain nennt Morgenrood und Bishop 1892 als Erste an Kloof Corner. Höhen geschätzt.",
+   "gesucht": [
+    "India Venster route description scramble chains Kloof Corner ridge elevation",
+    "Table Mountain classic rock climbs first ascent history",
+    "India Venster route history who first climbed India ravine Table Mountain 1890s Mountain Club"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_ARROW_FINAL",
+   "name": "Arrow Final",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1893,
+   "erstbegeher": [
+    "T. Chignall"
+   ],
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "SA 11",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg auf dem Africa Ledge",
+     "lat": -33.95808,
+     "lon": 18.40468,
+     "z": 955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -33.95833,
+     "lon": 18.40458,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Western Table",
+     "lat": -33.95868,
+     "lon": 18.40448,
+     "z": 1042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Seilbahnstation",
+     "lat": -33.95731,
+     "lon": 18.40311,
+     "z": 1067,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 955,
+     "bis_z": 1000,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1000,
+     "bis_z": 1042,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    },
+    {
+     "name": "Plateau zur Seilbahn",
+     "von_z": 1042,
+     "bis_z": 1067,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/",
+    "https://www.summitpost.org/table-mountain/150750"
+   ],
+   "offen": "Africa Ledge, direkt unter der oberen Station. Allein eröffnet. Eine Zeitung nennt 1897. Sehr unfallträchtig. Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Table Mountain classic rock climbs first ascent history",
+    "Table Mountain \"Arrow Final\" \"Africa Crag\" \"Jacob's Ladder\" first ascent year climbers",
+    "thecrag Table Mountain \"Arrow Final\" \"Africa Crag\" \"Atlantic Crag\" \"Barrier Frontal\" \"Staircase\" length pitches first ascent"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_RIGHT_FACE_ARROW_TRAVERSE",
+   "name": "Right Face Arrow Traverse",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1899,
+   "erstbegeher": [
+    "G.F. Travers-Jackson",
+    "H. Wright"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "leichte alte Kletterei mit Höhlengängen",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Höhenweg unter der Union Ravine",
+     "lat": -33.9535,
+     "lon": 18.4072,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Union Ravine",
+     "lat": -33.9556,
+     "lon": 18.4068,
+     "z": 676,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yellowstone Gully",
+     "lat": -33.9564,
+     "lon": 18.4062,
+     "z": 691,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Luftige Querung zur India Venster",
+     "lat": -33.9569,
+     "lon": 18.4048,
+     "z": 916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der India Venster",
+     "lat": -33.957,
+     "lon": 18.4036,
+     "z": 956,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zur Union Ravine",
+     "von_z": 480,
+     "bis_z": 676,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/"
+    },
+    {
+     "name": "Rinnen bis Yellowstone Gully",
+     "von_z": 676,
+     "bis_z": 691,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/"
+    },
+    {
+     "name": "Steilstück zur Querung",
+     "von_z": 691,
+     "bis_z": 916,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/"
+    },
+    {
+     "name": "Querung durch enge Höhlengänge",
+     "von_z": 916,
+     "bis_z": 956,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/"
+   ],
+   "offen": "Verlauf nur in Stationen belegt, Linie und Höhen geschätzt. Grad geschätzt. Endet auf der India Venster unter dem Gipfelplateau.",
+   "gesucht": [
+    "India Venster route history who first climbed India ravine Table Mountain 1890s Mountain Club",
+    "Table Mountain classic rock climbs first ascent history",
+    "India Venster route description scramble chains Kloof Corner ridge elevation"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_STAIRCASE",
+   "name": "Staircase",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1922,
+   "erstbegeher": [
+    "J. Darrol",
+    "V. Jachens"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 13, rund 4 Seillängen, 90 m",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg auf dem Band",
+     "lat": -33.95808,
+     "lon": 18.40245,
+     "z": 975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -33.9581,
+     "lon": 18.402630000000002,
+     "z": 1005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Western Table",
+     "lat": -33.95855,
+     "lon": 18.4033,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Seilbahnstation",
+     "lat": -33.95731,
+     "lon": 18.40311,
+     "z": 1067,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 975,
+     "bis_z": 1005,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1005,
+     "bis_z": 1050,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    },
+    {
+     "name": "Plateau zur Seilbahn",
+     "von_z": 1050,
+     "bis_z": 1067,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/",
+    "https://www.mountainproject.com/route/116573902/staircase"
+   ],
+   "offen": "Fountain Ledge. Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Table Mountain classic rock climbs first ascent history",
+    "Table Mountain \"Arrow Final\" \"Africa Crag\" \"Jacob's Ladder\" first ascent year climbers",
+    "thecrag Table Mountain \"Arrow Final\" \"Africa Crag\" \"Atlantic Crag\" \"Barrier Frontal\" \"Staircase\" length pitches first ascent",
+    "India Venster route description scramble chains Kloof Corner ridge elevation"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_AFRICA_CRAG",
+   "name": "Africa Crag",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "erstbegeher": [
+    "die beiden Camerons",
+    "Grendon",
+    "Sluman",
+    "Smith",
+    "Breda"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 14 bis 15",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg auf dem Africa Ledge",
+     "lat": -33.95808,
+     "lon": 18.4054,
+     "z": 955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -33.95833,
+     "lon": 18.4053,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Western Table",
+     "lat": -33.95868,
+     "lon": 18.4052,
+     "z": 1042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Seilbahnstation",
+     "lat": -33.95731,
+     "lon": 18.40311,
+     "z": 1067,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 955,
+     "bis_z": 1000,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1000,
+     "bis_z": 1042,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    },
+    {
+     "name": "Plateau zur Seilbahn",
+     "von_z": 1042,
+     "bis_z": 1067,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/",
+    "https://www.summitpost.org/table-mountain/150750"
+   ],
+   "offen": "Africa Ledge. Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Table Mountain classic rock climbs first ascent history",
+    "Table Mountain \"Arrow Final\" \"Africa Crag\" \"Jacob's Ladder\" first ascent year climbers",
+    "thecrag Table Mountain \"Arrow Final\" \"Africa Crag\" \"Atlantic Crag\" \"Barrier Frontal\" \"Staircase\" length pitches first ascent"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_JACOBS_LADDER",
+   "name": "Jacob's Ladder",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1953,
+   "erstbegeher": [
+    "C.C. Butler",
+    "H. Davis",
+    "J.E. Henry",
+    "M.P. Mamacos",
+    "G.W. Rose"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 16, 3 Seillängen, 70 m",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg auf dem Band",
+     "lat": -33.95775,
+     "lon": 18.40238,
+     "z": 975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -33.95777,
+     "lon": 18.40256,
+     "z": 1005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Western Table",
+     "lat": -33.95855,
+     "lon": 18.4033,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Seilbahnstation",
+     "lat": -33.95731,
+     "lon": 18.40311,
+     "z": 1067,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 975,
+     "bis_z": 1005,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/wiki/Jacobs_Ladder"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1005,
+     "bis_z": 1050,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/wiki/Jacobs_Ladder"
+    },
+    {
+     "name": "Plateau zur Seilbahn",
+     "von_z": 1050,
+     "bis_z": 1067,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/wiki/Jacobs_Ladder"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbing.co.za/wiki/Jacobs_Ladder",
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+   ],
+   "offen": "Fountain Ledge, Westseite unter der Seilbahn. Lage und Wandhöhen geschätzt.",
+   "gesucht": [
+    "Table Mountain \"Arrow Final\" \"Africa Crag\" \"Jacob's Ladder\" first ascent year climbers",
+    "Table Mountain Jacob's Ladder Triple Indirect Touch and Go opened by 1960s Africa Ledge first ascent Mamacos",
+    "Table Mountain classic rock climbs first ascent history"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_ATLANTIC_CRAG",
+   "name": "Atlantic Crag",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1951,
+   "erstbegeher": [
+    "David Bell",
+    "Andersen",
+    "Mike Mamacos",
+    "O'Neill"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 14 bis 18, 6 Seillängen",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg auf dem Africa Ledge",
+     "lat": -33.95808,
+     "lon": 18.4051,
+     "z": 955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -33.95833,
+     "lon": 18.405,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Western Table",
+     "lat": -33.95868,
+     "lon": 18.4049,
+     "z": 1042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Seilbahnstation",
+     "lat": -33.95731,
+     "lon": 18.40311,
+     "z": 1067,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 955,
+     "bis_z": 1000,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1000,
+     "bis_z": 1042,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    },
+    {
+     "name": "Plateau zur Seilbahn",
+     "von_z": 1042,
+     "bis_z": 1067,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/",
+    "https://www.summitpost.org/table-mountain/150750"
+   ],
+   "offen": "Africa Ledge. Griffschwung unter einem Überhang nahe dem Ausstieg. Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Table Mountain classic rock climbs first ascent history",
+    "Table Mountain \"Arrow Final\" \"Africa Crag\" \"Jacob's Ladder\" first ascent year climbers",
+    "thecrag Table Mountain \"Arrow Final\" \"Africa Crag\" \"Atlantic Crag\" \"Barrier Frontal\" \"Staircase\" length pitches first ascent"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_TOUCH_AND_GO",
+   "name": "Touch and Go",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1961,
+   "erstbegeher": [
+    "Barry Fletcher",
+    "Rick Williams",
+    "Paul White"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 20, 4 Seillängen, 77 m",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg auf dem Band",
+     "lat": -33.95761,
+     "lon": 18.40247,
+     "z": 975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -33.95763,
+     "lon": 18.40265,
+     "z": 1005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Western Table",
+     "lat": -33.95855,
+     "lon": 18.4033,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Seilbahnstation",
+     "lat": -33.95731,
+     "lon": 18.40311,
+     "z": 1067,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 975,
+     "bis_z": 1005,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/table-mountain/route/668156568"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1005,
+     "bis_z": 1050,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/table-mountain/route/668156568"
+    },
+    {
+     "name": "Plateau zur Seilbahn",
+     "von_z": 1050,
+     "bis_z": 1067,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/table-mountain/route/668156568"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/south-africa/table-mountain/route/668156568",
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+   ],
+   "offen": "Fountain Ledge. Einstieg nach den Koordinaten bei theCrag, Höhen geschätzt. theCrag nennt P. Williams, Cheesmond Rick Williams.",
+   "gesucht": [
+    "Table Mountain \"Arrow Final\" \"Africa Crag\" \"Jacob's Ladder\" first ascent year climbers",
+    "Table Mountain Jacob's Ladder Triple Indirect Touch and Go opened by 1960s Africa Ledge first ascent Mamacos",
+    "Table Mountain classic rock climbs first ascent history"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_AFRICA_AMPHITHEATRE",
+   "name": "Africa Amphitheatre",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1967,
+   "erstbegeher": [
+    "Keith Fletcher",
+    "Don Hartley",
+    "Rick Williams"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "bis SA 20, 18 Seillängen",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß unter dem Amphitheater",
+     "lat": -33.9569,
+     "lon": 18.4063,
+     "z": 745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": -33.95763,
+     "lon": 18.40591,
+     "z": 842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Mittelteil",
+     "lat": -33.95811,
+     "lon": 18.40566,
+     "z": 967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf das Plateau",
+     "lat": -33.9586,
+     "lon": 18.4054,
+     "z": 1036,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Seilbahnstation",
+     "lat": -33.95731,
+     "lon": 18.40311,
+     "z": 1067,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil über Bänder",
+     "von_z": 745,
+     "bis_z": 842,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2018/09/africa-amphitheatre-an-historic-big-wall-on-table-mountain/"
+    },
+    {
+     "name": "Zentrum der Wand",
+     "von_z": 842,
+     "bis_z": 967,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2018/09/africa-amphitheatre-an-historic-big-wall-on-table-mountain/"
+    },
+    {
+     "name": "Obere Seillängen",
+     "von_z": 967,
+     "bis_z": 1036,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2018/09/africa-amphitheatre-an-historic-big-wall-on-table-mountain/"
+    },
+    {
+     "name": "Plateau zur Seilbahn",
+     "von_z": 1036,
+     "bis_z": 1067,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2018/09/africa-amphitheatre-an-historic-big-wall-on-table-mountain/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbing.co.za/2018/09/africa-amphitheatre-an-historic-big-wall-on-table-mountain/",
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+   ],
+   "offen": "Eine der größten Klettereien am Berg, erste direkte Begehung der Wandmitte, erste freie Begehung durch die Brüder Barley und Hartley. Verlauf in der Wand, Teillängen und Höhen geschätzt.",
+   "gesucht": [
+    "Table Mountain Jacob's Ladder Triple Indirect Touch and Go opened by 1960s Africa Ledge first ascent Mamacos",
+    "thecrag Table Mountain \"Arrow Final\" \"Africa Crag\" \"Atlantic Crag\" \"Barrier Frontal\" \"Staircase\" length pitches first ascent",
+    "Table Mountain classic rock climbs first ascent history"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TABLE_MOUNTAIN_TRIPLE_INDIRECT",
+   "name": "Triple Indirect",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "erstbegeher": [
+    "Charles Edelstein",
+    "K. Smith"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "SA 21, 4 Seillängen, 100 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg auf dem Band",
+     "lat": -33.95795,
+     "lon": 18.40236,
+     "z": 975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -33.957969999999996,
+     "lon": 18.402540000000002,
+     "z": 1005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Western Table",
+     "lat": -33.95855,
+     "lon": 18.4033,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Seilbahnstation",
+     "lat": -33.95731,
+     "lon": 18.40311,
+     "z": 1067,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 975,
+     "bis_z": 1005,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/table-mountain/route/4017174738"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1005,
+     "bis_z": 1050,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/table-mountain/route/4017174738"
+    },
+    {
+     "name": "Plateau zur Seilbahn",
+     "von_z": 1050,
+     "bis_z": 1067,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/table-mountain/route/4017174738"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/south-africa/table-mountain/route/4017174738",
+    "https://www.summitpost.org/table-mountain/150750"
+   ],
+   "offen": "Fountain Ledge. Lage geschätzt, Höhen geschätzt.",
+   "gesucht": [
+    "Table Mountain \"Arrow Final\" \"Africa Crag\" \"Jacob's Ladder\" first ascent year climbers",
+    "Table Mountain Jacob's Ladder Triple Indirect Touch and Go opened by 1960s Africa Ledge first ascent Mamacos",
+    "Table Mountain classic rock climbs first ascent history"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Aus der Vielzahl (über 800 Routen) nur zehn bekannte Klettereien. Nicht eingetragen sind unter anderem Barrier Frontal, Valken Edge, Fernwood Precipice und Roulette."
+}

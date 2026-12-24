@@ -115,7 +115,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 101.1 Tafelberg bei Kapstadt (1 Ziele, 3 Einträge)
 
-- [ ] Table Mountain (1085 m), 3, `recherche/massiv_91/OBJ_SOUTHERN_AFRICA_CAPE_PENINSULA_TABLE_MOUNTAIN.json`
+- [x] Table Mountain (1085 m), 3, `recherche/massiv_91/OBJ_SOUTHERN_AFRICA_CAPE_PENINSULA_TABLE_MOUNTAIN.json`
 
 ### Stück 103.1 Cederberg, Tafelberg (1 Ziele, 0 Einträge)
 
