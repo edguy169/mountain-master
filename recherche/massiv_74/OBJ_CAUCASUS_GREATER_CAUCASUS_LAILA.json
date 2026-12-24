@@ -1,0 +1,1140 @@
+{
+ "ziel": "OBJ_CAUCASUS_GREATER_CAUCASUS_LAILA",
+ "name": "Laila",
+ "hoehe": 4008,
+ "lat": 42.92056,
+ "lon": 42.55667,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Laila",
+   "lat": 42.92056,
+   "lon": 42.55588,
+   "z": 4008,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Laila_Peak_(Caucasus)"
+  },
+  {
+   "art": "gipfel",
+   "name": "Laila Nordgipfel",
+   "lat": 42.92545,
+   "lon": 42.55352,
+   "z": 3991,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://no.wikiloc.com/mountaineering-trails/laila-4008-m-climb-49407001"
+  },
+  {
+   "art": "ort",
+   "name": "Lager über Zchumari",
+   "lat": 42.952,
+   "lon": 42.548,
+   "z": 2800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://georgia.travel/climbing-laila"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LAILA_TSKHUMARI_LAILCHALA_GLACIER_CLASSIC_ROUTE",
+   "name": "Klassischer Weg von Zchumari",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "2A (russisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager über Zchumari",
+     "lat": 42.952,
+     "lon": 42.548,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pass nördlich der Laila",
+     "lat": 42.94281,
+     "lon": 42.54452,
+     "z": 3373,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firn unter dem Gipfelaufbau",
+     "lat": 42.93,
+     "lon": 42.553,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Laila",
+     "lat": 42.92056,
+     "lon": 42.55588,
+     "z": 4008,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weide und Geröll vom Lager zum Pass",
+     "von_z": 2800,
+     "bis_z": 3373,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/climbing-laila"
+    },
+    {
+     "name": "Firnhänge am Seil",
+     "von_z": 3373,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/climbing-laila"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3700,
+     "bis_z": 4008,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/climbing-laila"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://georgia.travel/climbing-laila",
+    "https://www.summitpost.org/view_object.php?object_id=646810",
+    "https://en.wikipedia.org/wiki/Laila_Peak_(Caucasus)"
+   ],
+   "offen": "2A (russisch). Wer diesen Weg zuerst ging, ist nicht belegt. Eine georgische Reiseseite nennt John Cockin 1887 als ersten Menschen auf der Laila, die Alpenjournale stützen das nicht. Drei Tage. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://georgia.travel/climbing-laila Classic route 2A",
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=646810 approach Zkhumari Layla Pass",
+    "Laila Svaneti 4008 m first ascent route north face couloir ridge climbing Laila peak Georgia alpinism history",
+    "Лайла вершина Сванетия 4008 м альпинистские маршруты перевал Чижди ледник Лайлчала 2Б 3А описание восхождения"
+   ]
+  },
+  {
+   "id": "MM_NEU_LAILA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: klassischer Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "2A (russisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager über Zchumari",
+     "lat": 42.952,
+     "lon": 42.548,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pass nördlich der Laila",
+     "lat": 42.94281,
+     "lon": 42.54452,
+     "z": 3373,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firn unter dem Gipfelaufbau",
+     "lat": 42.93,
+     "lon": 42.553,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Laila",
+     "lat": 42.92056,
+     "lon": 42.55588,
+     "z": 4008,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weide und Geröll vom Lager zum Pass",
+     "von_z": 2800,
+     "bis_z": 3373,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/climbing-laila"
+    },
+    {
+     "name": "Firnhänge am Seil",
+     "von_z": 3373,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/climbing-laila"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3700,
+     "bis_z": 4008,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/climbing-laila"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://georgia.travel/climbing-laila",
+    "https://www.summitpost.org/view_object.php?object_id=646810",
+    "https://en.wikipedia.org/wiki/Laila_Peak_(Caucasus)"
+   ],
+   "offen": "2A (russisch). Wer diesen Weg zuerst ging, ist nicht belegt. Eine georgische Reiseseite nennt John Cockin 1887 als ersten Menschen auf der Laila, die Alpenjournale stützen das nicht. Drei Tage. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://georgia.travel/climbing-laila Classic route 2A",
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=646810 approach Zkhumari Layla Pass",
+    "Laila Svaneti 4008 m first ascent route north face couloir ridge climbing Laila peak Georgia alpinism history",
+    "Лайла вершина Сванетия 4008 м альпинистские маршруты перевал Чижди ледник Лайлчала 2Б 3А описание восхождения"
+   ],
+   "gleich_wie": "ROUTE_LAILA_TSKHUMARI_LAILCHALA_GLACIER_CLASSIC_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LAILA_ABSTIEG",
+   "name": "Abstieg über den klassischen Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "2A (russisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager über Zchumari",
+     "lat": 42.952,
+     "lon": 42.548,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pass nördlich der Laila",
+     "lat": 42.94281,
+     "lon": 42.54452,
+     "z": 3373,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firn unter dem Gipfelaufbau",
+     "lat": 42.93,
+     "lon": 42.553,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Laila",
+     "lat": 42.92056,
+     "lon": 42.55588,
+     "z": 4008,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weide und Geröll vom Lager zum Pass",
+     "von_z": 2800,
+     "bis_z": 3373,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/climbing-laila"
+    },
+    {
+     "name": "Firnhänge am Seil",
+     "von_z": 3373,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/climbing-laila"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3700,
+     "bis_z": 4008,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/climbing-laila"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://georgia.travel/climbing-laila",
+    "https://www.summitpost.org/view_object.php?object_id=646810",
+    "https://en.wikipedia.org/wiki/Laila_Peak_(Caucasus)"
+   ],
+   "offen": "2A (russisch). Wer diesen Weg zuerst ging, ist nicht belegt. Eine georgische Reiseseite nennt John Cockin 1887 als ersten Menschen auf der Laila, die Alpenjournale stützen das nicht. Drei Tage. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://georgia.travel/climbing-laila Classic route 2A",
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=646810 approach Zkhumari Layla Pass",
+    "Laila Svaneti 4008 m first ascent route north face couloir ridge climbing Laila peak Georgia alpinism history",
+    "Лайла вершина Сванетия 4008 м альпинистские маршруты перевал Чижди ледник Лайлчала 2Б 3А описание восхождения"
+   ],
+   "gleich_wie": "ROUTE_LAILA_TSKHUMARI_LAILCHALA_GLACIER_CLASSIC_ROUTE"
+  },
+  {
+   "id": "ROUTE_LAILA_TVIBERI_CHIZHDI_PASS_ROUTE",
+   "name": "Von Twiberi über den Tschischdi-Pass",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hirtenhütten über Twiberi",
+     "lat": 42.975,
+     "lon": 42.52,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschischdi-Pass",
+     "lat": 42.96068,
+     "lon": 42.52202,
+     "z": 3100,
+     "genau": "belegt"
+    },
+    {
+     "name": "Laila-Basislager am Gletscherende",
+     "lat": 42.953,
+     "lon": 42.532,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher nördlich der Laila (Twiberi-Weg)",
+     "lat": 42.935,
+     "lon": 42.548,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Laila",
+     "lat": 42.92056,
+     "lon": 42.55588,
+     "z": 4008,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hirtenweg zum Tschischdi-Pass",
+     "von_z": 2200,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/mount-laila"
+    },
+    {
+     "name": "Abstieg zum Basislager",
+     "von_z": 3100,
+     "bis_z": 2850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://caucasus-trekking.com/treks/laila"
+    },
+    {
+     "name": "Nordgletscher aufwärts",
+     "von_z": 2850,
+     "bis_z": 3550,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/mount-laila"
+    },
+    {
+     "name": "Firn zum Gipfel",
+     "von_z": 3550,
+     "bis_z": 4008,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://georgia.travel/mount-laila"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://georgia.travel/mount-laila",
+    "https://caucasus-trekking.com/treks/laila",
+    "https://www.summitpost.org/mount-layla-laila/climbers-log/646810"
+   ],
+   "offen": "Die Quellen nennen Start, Hütten, Pass und Basislager, keinen Weg zum Gipfel. Alles oberhalb des Basislagers geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://georgia.travel/mount-laila route from Tviberi over Chizhdi Pass",
+    "Seite geöffnet https://www.summitpost.org/mount-layla-laila/climbers-log/646810 approach from Chizhdi Pass",
+    "Seite geöffnet https://caucasus-trekking.com/treks/laila approach Tviberi Chizhdi pass Laila base camp",
+    "перевал Чижди Лайла восхождение из долины Твибери маршрут на вершину Лайла с севера ледник"
+   ]
+  },
+  {
+   "id": "MM_NEU_LAILA_WEST_FACE",
+   "name": "Westflanke über den Südostgletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Steinhütte hinter dem Laila-Pass",
+     "lat": 42.94,
+     "lon": 42.525,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Geröllgrats",
+     "lat": 42.929,
+     "lon": 42.538,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft unter der Westflanke",
+     "lat": 42.922,
+     "lon": 42.55,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Laila",
+     "lat": 42.92056,
+     "lon": 42.55588,
+     "z": 4008,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und langer Geröllgrat",
+     "von_z": 2800,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/layla-west-face/649040"
+    },
+    {
+     "name": "Querung des großen Gletschers",
+     "von_z": 3450,
+     "bis_z": 3750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/layla-west-face/649040"
+    },
+    {
+     "name": "Große Randkluft und Firnflanke",
+     "von_z": 3750,
+     "bis_z": 4008,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/layla-west-face/649040"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/layla-west-face/649040",
+    "https://www.summitpost.org/mount-layla-laila/climbers-log/646810"
+   ],
+   "offen": "2010 von einer Gruppe als normaler Weg begangen. Erstbegeher unbekannt. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/layla-west-face/649040 Layla West Face PD",
+    "Seite geöffnet https://www.summitpost.org/mount-layla-laila/climbers-log/646810 West Face Normal Route 2010"
+   ]
+  },
+  {
+   "id": "MM_NEU_LAILA_WEST_RIDGE",
+   "name": "Westgrat vom Dschwari-Pass mit Südumgehung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Dschwari-Pass",
+     "lat": 42.92228,
+     "lon": 42.53405,
+     "z": 3427,
+     "genau": "belegt"
+    },
+    {
+     "name": "Westgrat der Laila",
+     "lat": 42.9215,
+     "lon": 42.5455,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilhang südlich des Grats",
+     "lat": 42.919,
+     "lon": 42.5515,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde zwischen Laila und Südgipfel",
+     "lat": 42.9178,
+     "lon": 42.5558,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Laila",
+     "lat": 42.92056,
+     "lon": 42.55588,
+     "z": 4008,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat vom Dschwari-Pass",
+     "von_z": 3427,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-layla-laila/climbers-log/646810"
+    },
+    {
+     "name": "Unterhalb des Gipfels nach Süden",
+     "von_z": 3600,
+     "bis_z": 3780,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-layla-laila/climbers-log/646810"
+    },
+    {
+     "name": "Steiler Schnee und Eis in die Mulde",
+     "von_z": 3780,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-layla-laila/climbers-log/646810"
+    },
+    {
+     "name": "Nach Norden zum Gipfel",
+     "von_z": 3850,
+     "bis_z": 4008,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-layla-laila/climbers-log/646810"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-layla-laila/climbers-log/646810"
+   ],
+   "offen": "Im August 2023 begangen und als neuerer Weg ohne die schlimmen Randklüfte beschrieben. Jahr der ersten Begehung unbekannt. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-layla-laila/climbers-log/646810 west ridge from Jvari Pass 2023"
+   ]
+  },
+  {
+   "id": "MM_NEU_LAILA_NORTH_SUMMIT_TRAVERSE",
+   "name": "Über den Nordgipfel zum Hauptgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Weg über Leschnira",
+     "lat": 42.956,
+     "lon": 42.538,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat zum Gletscher",
+     "lat": 42.944,
+     "lon": 42.542,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Nordgipfel",
+     "lat": 42.932,
+     "lon": 42.551,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Laila Nordgipfel",
+     "lat": 42.92545,
+     "lon": 42.55352,
+     "z": 3991,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Nord- und Hauptgipfel",
+     "lat": 42.9232,
+     "lon": 42.5545,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Laila",
+     "lat": 42.92056,
+     "lon": 42.55588,
+     "z": 4008,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Weg",
+     "von_z": 2600,
+     "bis_z": 3150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/laila-4008-m-climb-49407001"
+    },
+    {
+     "name": "Felsgrat direkt auf den Gletscher",
+     "von_z": 3150,
+     "bis_z": 3650,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/laila-4008-m-climb-49407001"
+    },
+    {
+     "name": "Firn zum Nordgipfel",
+     "von_z": 3650,
+     "bis_z": 3991,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/laila-4008-m-climb-49407001"
+    },
+    {
+     "name": "Hinunter in den Sattel",
+     "von_z": 3991,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/laila-4008-m-climb-49407001"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3900,
+     "bis_z": 4008,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/laila-4008-m-climb-49407001"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://no.wikiloc.com/mountaineering-trails/laila-4008-m-climb-49407001"
+   ],
+   "offen": "Hin und zurück etwa 40 Minuten zwischen den beiden Gipfeln. Kein Grad und kein Jahr genannt. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://no.wikiloc.com/mountaineering-trails/laila-4008-m-climb-49407001 North Laila traverse to Laila Main"
+   ]
+  },
+  {
+   "id": "MM_NEU_LAILA_SOUTH_APPROACH_ROLLESTON",
+   "name": "Von Süden über den Laila-Gletscherpass (Rolleston)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1903,
+   "erstbegeher": "L. W. Rolleston, T. G. Longstaff",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Anstieg auf der Südseite",
+     "lat": 42.903,
+     "lon": 42.568,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherpass der Laila-Route",
+     "lat": 42.915,
+     "lon": 42.562,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Laila",
+     "lat": 42.92056,
+     "lon": 42.55588,
+     "z": 4008,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südseite zum Pass",
+     "von_z": 2900,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1904_files/AJ%201904%20Vol%2022%2093-105%20Rolleston%20Suanetia.pdf"
+    },
+    {
+     "name": "Leichter Schneeanstieg zum höchsten Gipfel",
+     "von_z": 3600,
+     "bis_z": 4008,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1904_files/AJ%201904%20Vol%2022%2093-105%20Rolleston%20Suanetia.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_1904_files/AJ%201904%20Vol%2022%2093-105%20Rolleston%20Suanetia.pdf"
+   ],
+   "offen": "29. Juli 1903 beim Übergang nach Swanetien, der höchste der drei Gipfel als leichter Schneegang. Jahr aus dem Band und den Begehern erschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinejournal.org.uk/Contents/Contents_1904_files/AJ%201904%20Vol%2022%2093-105%20Rolleston%20Suanetia.pdf Rolleston Longstaff Leila route July 29"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_LAILA_NORTHWEST_PEAK_FRESHFIELD",
+   "name": "Nordwestgipfel (Freshfield und Powell)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1889,
+   "erstbegeher": "Douglas W. Freshfield, C. H. Powell mit Führer und Jägern",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hütte über der Betscho-Mündung",
+     "lat": 42.972,
+     "lon": 42.545,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Gletscher",
+     "lat": 42.948,
+     "lon": 42.548,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über Swanetien",
+     "lat": 42.937,
+     "lon": 42.55,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeplateau vor dem Nordwestgipfel",
+     "lat": 42.93,
+     "lon": 42.552,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Laila Nordgipfel",
+     "lat": 42.92545,
+     "lon": 42.55352,
+     "z": 3991,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte",
+     "von_z": 2200,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf"
+    },
+    {
+     "name": "Kleiner leichter Gletscher zum Grat",
+     "von_z": 3000,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf"
+    },
+    {
+     "name": "Grat und Schneeplateau",
+     "von_z": 3450,
+     "bis_z": 3750,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf"
+    },
+    {
+     "name": "Bank aus losem Schiefer zum Gipfel",
+     "von_z": 3750,
+     "bis_z": 3991,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=646810"
+   ],
+   "offen": "20. August 1889, etwa 6 Stunden ab Hütte, ohne jede Schwierigkeit. summitpost nennt 1888. Endet auf dem Nebengipfel. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf Freshfield Powell ascent of the Leila",
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=646810 North Layla 3976 Freshfield"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LAILA_SOUTH_PEAK_MERZBACHER",
+   "name": "Südgipfel (Merzbacher)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1891,
+   "erstbegeher": "Gottfried Merzbacher",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=646810"
+   ],
+   "offen": "Belegt sind nur Gipfel, Jahr und Name, der Weg ist unbekannt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=646810 South Layla 1891 Merzbacher"
+   ],
+   "ohne_linie": true,
+   "jahr_genau": "wahrscheinlich"
+  }
+ ]
+}
