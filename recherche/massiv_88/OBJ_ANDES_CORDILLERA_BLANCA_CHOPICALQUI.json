@@ -1,0 +1,1790 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_CHOPICALQUI",
+ "name": "Chopicalqui",
+ "hoehe": 6354,
+ "lat": -9.08699,
+ "lon": -77.57393,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Chopicalqui",
+   "lat": -9.08699,
+   "lon": -77.57393,
+   "z": 6354,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Chopicalqui",
+   "lat": -9.06987,
+   "lon": -77.5963,
+   "z": 4360,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Moränenlager",
+   "lat": -9.083,
+   "lon": -77.5915,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/south-west-ridge/341162"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager auf dem Plateau",
+   "lat": -9.093,
+   "lon": -77.5828,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://summitpost.org/south-west-ridge/341162"
+  },
+  {
+   "art": "scharte",
+   "name": "Portachuelo de Llanganuco",
+   "lat": -9.0511,
+   "lon": -77.59097,
+   "z": 4767,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel, Basislager und Pass nach OpenStreetMap, Lager nach der Routenbeschreibung geschätzt. Das Höhenraster zeigt den Gipfel deutlich zu niedrig.",
+ "bemerkung_fehlend": "Laut einem Jahrbuchtext gibt es zwei Routen in der Nordwestwand, die nicht beschrieben waren. Schnelle Alleinbegehungen und Skiabfahrten sind nicht aufgenommen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_CHOPICALQUI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": [
+    "Phillip Borchers",
+    "Erwin Hein",
+    "Hermann Hoerlin",
+    "Erwin Schneider"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ bis AD",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chopicalqui",
+     "lat": -9.06987,
+     "lon": -77.5963,
+     "z": 4360,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -9.083,
+     "lon": -77.5915,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Plateau",
+     "lat": -9.093,
+     "lon": -77.5828,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau vor der Schlüsselstelle",
+     "lat": -9.09,
+     "lon": -77.5775,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Gipfelplateau",
+     "lat": -9.0884,
+     "lon": -77.5755,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chopicalqui",
+     "lat": -9.08699,
+     "lon": -77.57393,
+     "z": 6354,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränenweg",
+     "von_z": 4360,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    },
+    {
+     "name": "Blockrinne und Gletscher",
+     "von_z": 4900,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    },
+    {
+     "name": "Auf den Südwestgrat",
+     "von_z": 5600,
+     "bis_z": 5950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    },
+    {
+     "name": "Grat links der Spalten",
+     "von_z": 5950,
+     "bis_z": 6150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    },
+    {
+     "name": "Am Gipfelpilz vorbei",
+     "von_z": 6150,
+     "bis_z": 6354,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/south-west-ridge/341162",
+    "https://mountainproject.com/route/112065814/chopicalqui-southwest-ridge",
+    "https://en.wikipedia.org/wiki/Chopicalqui"
+   ],
+   "offen": "3. August 1932. Ein älterer Text nennt den Weg Westgrat. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/south-west-ridge/341162 southwest ridge",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Chopicalqui standard route",
+    "Chopicalqui normal route southwest ridge camps description first ascent 1932"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CHOPICALQUI_WEST_RIDGE_NORMAL_ROUTE",
+   "name": "Westgrat (andere Bezeichnung des Normalwegs)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1932,
+   "erstbegeher": [
+    "Phillip Borchers",
+    "Erwin Hein",
+    "Hermann Hoerlin",
+    "Erwin Schneider"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Moränenlager",
+     "lat": -9.083,
+     "lon": -77.5915,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Plateau",
+     "lat": -9.093,
+     "lon": -77.5828,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau vor der Schlüsselstelle",
+     "lat": -9.09,
+     "lon": -77.5775,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Gipfelplateau",
+     "lat": -9.0884,
+     "lon": -77.5755,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chopicalqui",
+     "lat": -9.08699,
+     "lon": -77.57393,
+     "z": 6354,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockrinne und Gletscher",
+     "von_z": 4900,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf"
+    },
+    {
+     "name": "Auf den Südwestgrat",
+     "von_z": 5600,
+     "bis_z": 5950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf"
+    },
+    {
+     "name": "Grat links der Spalten",
+     "von_z": 5950,
+     "bis_z": 6150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf"
+    },
+    {
+     "name": "Am Gipfelpilz vorbei",
+     "von_z": 6150,
+     "bis_z": 6354,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf",
+    "https://summitpost.org/south-west-ridge/341162"
+   ],
+   "offen": "Der Westgrat der Erstbegeher ist der heutige Südwestgrat. Die alte Liste nennt 1950, nicht belegt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf West ridge",
+    "Chopicalqui normal route southwest ridge camps description first ascent 1932",
+    "Chopicalqui new route west face OR east ridge OR north ridge OR south face American Alpine Journal"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CHOPICALQUI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHOPICALQUI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": [
+    "Phillip Borchers",
+    "Erwin Hein",
+    "Hermann Hoerlin",
+    "Erwin Schneider"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ bis AD",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chopicalqui",
+     "lat": -9.06987,
+     "lon": -77.5963,
+     "z": 4360,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -9.083,
+     "lon": -77.5915,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Plateau",
+     "lat": -9.093,
+     "lon": -77.5828,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau vor der Schlüsselstelle",
+     "lat": -9.09,
+     "lon": -77.5775,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Gipfelplateau",
+     "lat": -9.0884,
+     "lon": -77.5755,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chopicalqui",
+     "lat": -9.08699,
+     "lon": -77.57393,
+     "z": 6354,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränenweg",
+     "von_z": 4360,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    },
+    {
+     "name": "Blockrinne und Gletscher",
+     "von_z": 4900,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    },
+    {
+     "name": "Auf den Südwestgrat",
+     "von_z": 5600,
+     "bis_z": 5950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    },
+    {
+     "name": "Grat links der Spalten",
+     "von_z": 5950,
+     "bis_z": 6150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    },
+    {
+     "name": "Am Gipfelpilz vorbei",
+     "von_z": 6150,
+     "bis_z": 6354,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/south-west-ridge/341162",
+    "https://en.wikipedia.org/wiki/Chopicalqui"
+   ],
+   "offen": "Gleich wie der Südwestgrat.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/south-west-ridge/341162 normal route",
+    "Seite geöffnet https://mountainproject.com/route/112065814/chopicalqui-southwest-ridge normal route",
+    "Chopicalqui normal route southwest ridge camps description first ascent 1932"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CHOPICALQUI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHOPICALQUI_ABSTIEG",
+   "name": "Abstieg über den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "mit Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chopicalqui",
+     "lat": -9.06987,
+     "lon": -77.5963,
+     "z": 4360,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -9.083,
+     "lon": -77.5915,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Plateau",
+     "lat": -9.093,
+     "lon": -77.5828,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chopicalqui",
+     "lat": -9.08699,
+     "lon": -77.57393,
+     "z": 6354,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück zum Basislager",
+     "von_z": 4360,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    },
+    {
+     "name": "Gletscher hinab",
+     "von_z": 4900,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162"
+    },
+    {
+     "name": "Abseilen am Gipfelaufbau und Grat",
+     "von_z": 5600,
+     "bis_z": 6354,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-west-ridge/341162",
+     "abseilen": true,
+     "hoehe_m": 200
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/south-west-ridge/341162"
+   ],
+   "offen": "Abseilhöhe geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/south-west-ridge/341162 descent"
+   ]
+  },
+  {
+   "id": "ROUTE_CHOPICALQUI_SOUTHEAST_RIDGE",
+   "name": "Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Malcolm Clarbrough",
+    "G. Wyatt"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ulta Tal",
+     "lat": -9.115,
+     "lon": -77.55,
+     "z": 4270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsbiwak an der Schneegrenze",
+     "lat": -9.102,
+     "lon": -77.561,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager in der Schneemulde",
+     "lat": -9.0975,
+     "lon": -77.5635,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Schneestufe",
+     "lat": -9.0935,
+     "lon": -77.5668,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsturm im Südostgrat",
+     "lat": -9.0908,
+     "lon": -77.57,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eislochbiwak",
+     "lat": -9.089,
+     "lon": -77.572,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chopicalqui",
+     "lat": -9.08699,
+     "lon": -77.57393,
+     "z": 6354,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg aus dem Tal",
+     "von_z": 4270,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf"
+    },
+    {
+     "name": "Lockere Felsstufe zur Mulde",
+     "von_z": 4900,
+     "bis_z": 5180,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf"
+    },
+    {
+     "name": "Scharfer Grat mit Wechten",
+     "von_z": 5180,
+     "bis_z": 5640,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf"
+    },
+    {
+     "name": "Steiler Schneegrat",
+     "von_z": 5640,
+     "bis_z": 5900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf"
+    },
+    {
+     "name": "Eisrippen um den Felsturm",
+     "von_z": 5900,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf"
+    },
+    {
+     "name": "Breiter Grat und Gipfelhang",
+     "von_z": 6100,
+     "bis_z": 6354,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf",
+    "https://mountainfieldguide.com/chopicalqui/"
+   ],
+   "offen": "Juni 1969, 19. bis 21. Abstieg über den Westgrat. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%2013-16%20Clarborough%20Chopicalqui.pdf South-east ridge",
+    "Seite geöffnet https://mountainfieldguide.com/chopicalqui/ Southeast Ridge",
+    "Chopicalqui new route west face OR east ridge OR north ridge OR south face American Alpine Journal"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CHOPICALQUI_EAST_FACE_DIRECT",
+   "name": "Ostwand direkt",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basis Ost",
+     "lat": -9.087,
+     "lon": -77.557,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Ost",
+     "lat": -9.0865,
+     "lon": -77.563,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand",
+     "lat": -9.0866,
+     "lon": -77.569,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chopicalqui",
+     "lat": -9.08699,
+     "lon": -77.57393,
+     "z": 6354,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 5200,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/chopicalqui/"
+    },
+    {
+     "name": "Untere Ostwand",
+     "von_z": 5400,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/chopicalqui/"
+    },
+    {
+     "name": "Obere Ostwand",
+     "von_z": 5750,
+     "bis_z": 6354,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/chopicalqui/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainfieldguide.com/chopicalqui/"
+   ],
+   "offen": "Nur der Name ist belegt. Die alte Liste nennt 1980, nicht belegt. Linie, Werte und Verlauf frei geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mountainfieldguide.com/chopicalqui/ East Face Direct",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Chopicalqui East Face Direct",
+    "Chopicalqui east face direct OR west face new route Kozjek OR Slovenians AAJ first ascent",
+    "Chopicalqui cara este primera ascensión ruta directa OR \"arista noroeste\" Chopicalqui",
+    "Chopicalqui East Face first ascent 1980s expedition climb Publication American Alpine Journal Chopicalqui northwest face"
+   ]
+  },
+  {
+   "id": "MM_NEU_CHOPICALQUI_NORDWESTGRAT_VORGIPFEL_1968",
+   "name": "Nordwestgrat bis zum Vorgipfel",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": [
+    "Alan Cooper",
+    "Jim Janney",
+    "Bill Phillips"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "50 bis 60 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Portachuelo de Llanganuco",
+     "lat": -9.0511,
+     "lon": -77.59097,
+     "z": 4767,
+     "genau": "belegt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Gletscher",
+     "lat": -9.066,
+     "lon": -77.588,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Nordwestgrat",
+     "lat": -9.0748,
+     "lon": -77.583,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Lager am Nordwestgrat",
+     "lat": -9.08,
+     "lon": -77.58,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfelturm",
+     "lat": -9.0843,
+     "lon": -77.5767,
+     "z": 6096,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Gletscher",
+     "von_z": 4767,
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/david-seidman-1946-1969-2/"
+    },
+    {
+     "name": "Aufstieg auf den Grat",
+     "von_z": 4950,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/david-seidman-1946-1969-2/"
+    },
+    {
+     "name": "Unstabiles Eis",
+     "von_z": 5200,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/david-seidman-1946-1969-2/"
+    },
+    {
+     "name": "Querung am Wechtenkamm",
+     "von_z": 5750,
+     "bis_z": 6096,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/david-seidman-1946-1969-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/david-seidman-1946-1969-2/",
+    "https://publications.americanalpineclub.org/articles/12198217701/South-America-Peru-Chopicalqui-Northwest-Ridge-1980"
+   ],
+   "offen": "12. Juli, Jahr 1968 wahrscheinlich. Ein vierter Teilnehmer ist im Text nicht namentlich klar. Ob der Hauptgipfel erreicht wurde, ist unklar. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/david-seidman-1946-1969-2/ north ridge 1968",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198217701/South-America-Peru-Chopicalqui-Northwest-Ridge-1980 foresummit 1968",
+    "Chopicalqui new route west face OR east ridge OR north ridge OR south face American Alpine Journal",
+    "Chopicalqui cara este primera ascensión ruta directa OR \"arista noroeste\" Chopicalqui"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHOPICALQUI_NORDWESTGRAT_1980",
+   "name": "Nordwestgrat ganz (Tschechoslowaken)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": [
+    "Igor Norak",
+    "Jakoslava Tallora",
+    "Sylva Talla",
+    "Zdenek Brebec",
+    "Josef Kada"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Portachuelo de Llanganuco",
+     "lat": -9.0511,
+     "lon": -77.59097,
+     "z": 4767,
+     "genau": "belegt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Gletscher",
+     "lat": -9.066,
+     "lon": -77.588,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Nordwestgrat",
+     "lat": -9.0748,
+     "lon": -77.583,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Lager am Nordwestgrat",
+     "lat": -9.08,
+     "lon": -77.58,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfelturm",
+     "lat": -9.0843,
+     "lon": -77.5767,
+     "z": 6096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chopicalqui",
+     "lat": -9.08699,
+     "lon": -77.57393,
+     "z": 6354,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Gletscher",
+     "von_z": 4767,
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217701/South-America-Peru-Chopicalqui-Northwest-Ridge-1980"
+    },
+    {
+     "name": "Aufstieg auf den Grat",
+     "von_z": 4950,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217701/South-America-Peru-Chopicalqui-Northwest-Ridge-1980"
+    },
+    {
+     "name": "Steiles Eis am Grat",
+     "von_z": 5200,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217701/South-America-Peru-Chopicalqui-Northwest-Ridge-1980"
+    },
+    {
+     "name": "Wechtenkamm zum Vorgipfel",
+     "von_z": 5750,
+     "bis_z": 6096,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217701/South-America-Peru-Chopicalqui-Northwest-Ridge-1980"
+    },
+    {
+     "name": "Schlussgrat zum Hauptgipfel",
+     "von_z": 6096,
+     "bis_z": 6354,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217701/South-America-Peru-Chopicalqui-Northwest-Ridge-1980"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198217701/South-America-Peru-Chopicalqui-Northwest-Ridge-1980",
+    "https://mountainproject.com/route/112065814/chopicalqui-southwest-ridge"
+   ],
+   "offen": "Juni 1980. Im August 1980 von Casarotto und Campanile begangen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198217701/South-America-Peru-Chopicalqui-Northwest-Ridge-1980 northwest ridge",
+    "Chopicalqui cara este primera ascensión ruta directa OR \"arista noroeste\" Chopicalqui",
+    "Chopicalqui East Face first ascent 1980s expedition climb Publication American Alpine Journal Chopicalqui northwest face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHOPICALQUI_WESTNORDWESTSPORN",
+   "name": "Westnordwestsporn",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": [
+    "Martine Rolland",
+    "Jean Jacques Rolland",
+    "Alan Roberts",
+    "Henri Sigayret"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr schwierig, 900 m Sporn",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chopicalqui",
+     "lat": -9.06987,
+     "lon": -77.5963,
+     "z": 4360,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bergschrund am Sporn",
+     "lat": -9.085,
+     "lon": -77.5868,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf dem Sporn",
+     "lat": -9.0846,
+     "lon": -77.5822,
+     "z": 5715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Biwak unter dem Grat",
+     "lat": -9.0836,
+     "lon": -77.5795,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chopicalqui",
+     "lat": -9.08699,
+     "lon": -77.57393,
+     "z": 6354,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockfeld und Gletscher",
+     "von_z": 4360,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chopicalqui-west-northwest-spur/"
+    },
+    {
+     "name": "Eis an der linken Spornkante",
+     "von_z": 5150,
+     "bis_z": 5715,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chopicalqui-west-northwest-spur/"
+    },
+    {
+     "name": "Gemischter Aufschwung und Schneehänge",
+     "von_z": 5715,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chopicalqui-west-northwest-spur/"
+    },
+    {
+     "name": "Nordwestgrat zum Gipfel",
+     "von_z": 6000,
+     "bis_z": 6354,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chopicalqui-west-northwest-spur/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-chopicalqui-west-northwest-spur/"
+   ],
+   "offen": "29. Juni bis 3. Juli. Jahr 1981 aus dem Erscheinungsjahr geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-chopicalqui-west-northwest-spur/ West-Northwest Spur",
+    "Chopicalqui new route west face OR east ridge OR north ridge OR south face American Alpine Journal",
+    "Chopicalqui east face direct OR west face new route Kozjek OR Slovenians AAJ first ascent",
+    "Chopicalqui cara este primera ascensión ruta directa OR \"arista noroeste\" Chopicalqui",
+    "Chopicalqui East Face first ascent 1980s expedition climb Publication American Alpine Journal Chopicalqui northwest face"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_CHOPICALQUI_SUEDWAND_1979",
+   "name": "Südwand, rechte Seite (Japaner)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": [
+    "Yasutsugu Uejima",
+    "H. Kamuro"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mátara Gletscher",
+     "lat": -9.108,
+     "lon": -77.574,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd",
+     "lat": -9.099,
+     "lon": -77.5728,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak an der Eisrinne",
+     "lat": -9.093,
+     "lon": -77.5722,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südostgrat",
+     "lat": -9.09,
+     "lon": -77.5724,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratvereinigung",
+     "lat": -9.0884,
+     "lon": -77.5743,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chopicalqui",
+     "lat": -9.08699,
+     "lon": -77.57393,
+     "z": 6354,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4900,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198057502/South-America-Peru-Cordillera-Blanca-Chopicalqui-South-Face"
+    },
+    {
+     "name": "Rechte Wandseite",
+     "von_z": 5200,
+     "bis_z": 5950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198057502/South-America-Peru-Cordillera-Blanca-Chopicalqui-South-Face"
+    },
+    {
+     "name": "Eisrinne",
+     "von_z": 5950,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198057502/South-America-Peru-Cordillera-Blanca-Chopicalqui-South-Face"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 6100,
+     "bis_z": 6250,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198057502/South-America-Peru-Cordillera-Blanca-Chopicalqui-South-Face"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6250,
+     "bis_z": 6354,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198057502/South-America-Peru-Cordillera-Blanca-Chopicalqui-South-Face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198057502/South-America-Peru-Cordillera-Blanca-Chopicalqui-South-Face"
+   ],
+   "offen": "Anfang August, Jahr 1979 aus dem Erscheinungsjahr geschlossen. Abstieg über den Südwestgrat. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198057502/South-America-Peru-Cordillera-Blanca-Chopicalqui-South-Face South Face",
+    "Chopicalqui new route west face OR east ridge OR north ridge OR south face American Alpine Journal",
+    "Chopicalqui east face direct OR west face new route Kozjek OR Slovenians AAJ first ascent",
+    "Chopicalqui cara este primera ascensión ruta directa OR \"arista noroeste\" Chopicalqui",
+    "Chopicalqui East Face first ascent 1980s expedition climb Publication American Alpine Journal Chopicalqui northwest face"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_CHOPICALQUI_MIRTON_NOVICE_EXTREME",
+   "name": "Mirton Novice Extreme (Nordwestwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": [
+    "Pavle Kozjek"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD/ED, 5+, 90 Grad, 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Portachuelo de Llanganuco",
+     "lat": -9.0511,
+     "lon": -77.59097,
+     "z": 4767,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem Nordwestgrat",
+     "lat": -9.07,
+     "lon": -77.5848,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte unten",
+     "lat": -9.0782,
+     "lon": -77.5818,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Rampe",
+     "lat": -9.0804,
+     "lon": -77.5796,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler zum Vorgipfel",
+     "lat": -9.0825,
+     "lon": -77.5779,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chopicalqui Norte",
+     "lat": -9.084,
+     "lon": -77.5769,
+     "z": 6050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung des Gletschers",
+     "von_z": 4767,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-chopicalqui-north-face-mirton-novice-extreme/"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-chopicalqui-north-face-mirton-novice-extreme/"
+    },
+    {
+     "name": "Wandmitte und Rampe",
+     "von_z": 5300,
+     "bis_z": 5650,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-chopicalqui-north-face-mirton-novice-extreme/"
+    },
+    {
+     "name": "Brüchiger Fels am Pfeiler",
+     "von_z": 5650,
+     "bis_z": 5850,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-chopicalqui-north-face-mirton-novice-extreme/"
+    },
+    {
+     "name": "Ausstieg mit Querung um die Seracs",
+     "von_z": 5850,
+     "bis_z": 6050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-chopicalqui-north-face-mirton-novice-extreme/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-chopicalqui-north-face-mirton-novice-extreme/"
+   ],
+   "offen": "20. Juli, allein. Jahr 1998 aus dem Erscheinungsjahr geschlossen. Endet am Nordgipfel. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-chopicalqui-north-face-mirton-novice-extreme/ Mirton Novice Extreme",
+    "Chopicalqui east face direct OR west face new route Kozjek OR Slovenians AAJ first ascent",
+    "Chopicalqui new route west face OR east ridge OR north ridge OR south face American Alpine Journal",
+    "Chopicalqui cara este primera ascensión ruta directa OR \"arista noroeste\" Chopicalqui",
+    "Chopicalqui East Face first ascent 1980s expedition climb Publication American Alpine Journal Chopicalqui northwest face"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHOPICALQUI_OSTGRAT_VERSUCH",
+   "name": "Ostgrat (Versuch der Neuseeländer)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basis Ost",
+     "lat": -9.087,
+     "lon": -77.557,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Ostgrats",
+     "lat": -9.0852,
+     "lon": -77.5622,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat der Schneepilze",
+     "lat": -9.0855,
+     "lon": -77.5662,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt am Ostgrat",
+     "lat": -9.0862,
+     "lon": -77.5703,
+     "z": 5940,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Grat",
+     "von_z": 5200,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197418000/South-America-Peru-Cordillera-Blanca-Chopicalqui-Ulta-Contrahierbas-Cayesh-San-Juan-Pucaraju"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "von_z": 5400,
+     "bis_z": 5650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197418000/South-America-Peru-Cordillera-Blanca-Chopicalqui-Ulta-Contrahierbas-Cayesh-San-Juan-Pucaraju"
+    },
+    {
+     "name": "Schneepilze",
+     "von_z": 5650,
+     "bis_z": 5940,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197418000/South-America-Peru-Cordillera-Blanca-Chopicalqui-Ulta-Contrahierbas-Cayesh-San-Juan-Pucaraju"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197418000/South-America-Peru-Cordillera-Blanca-Chopicalqui-Ulta-Contrahierbas-Cayesh-San-Juan-Pucaraju"
+   ],
+   "offen": "Nach drei Tagen auf etwa 5940 m abgebrochen. Jahr nicht gelesen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197418000/South-America-Peru-Cordillera-Blanca-Chopicalqui-Ulta-Contrahierbas-Cayesh-San-Juan-Pucaraju east ridge attempt",
+    "Chopicalqui new route west face OR east ridge OR north ridge OR south face American Alpine Journal",
+    "Chopicalqui East Face first ascent 1980s expedition climb Publication American Alpine Journal Chopicalqui northwest face"
+   ],
+   "endet_unter_gipfel": true
+  }
+ ]
+}
