@@ -1,0 +1,202 @@
+{
+ "ziel": "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_EAST_WEST_CROSSING",
+ "name": "Greenland East-West Crossing",
+ "start": {
+  "name": "Umivik, Ostküste",
+  "lat": 64.3,
+  "lon": -40.6
+ },
+ "ende": {
+  "name": "Nuuk (Godthåb)",
+  "lat": 64.18,
+  "lon": -51.72
+ },
+ "laenge_km": 560.0,
+ "wegpunkte": [
+  {
+   "name": "Umivik, Ostküste",
+   "lat": 64.3,
+   "lon": -40.6,
+   "z": 0,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Randeis oberhalb Umivik",
+   "lat": 64.35,
+   "lon": -41.3,
+   "z": 1000,
+   "km": 40.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Aufstieg zum Plateau",
+   "lat": 64.45,
+   "lon": -43.5,
+   "z": 2200,
+   "km": 145.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Scheitel des Inlandeises",
+   "lat": 64.55,
+   "lon": -45.5,
+   "z": 2720,
+   "km": 240.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Westliches Plateau",
+   "lat": 64.4,
+   "lon": -47.5,
+   "z": 2000,
+   "km": 335.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Westlicher Eisrand",
+   "lat": 64.2,
+   "lon": -49.75,
+   "z": 600,
+   "km": 445.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Austmannadalen, Fjordende Ameralik",
+   "lat": 64.18,
+   "lon": -50.25,
+   "z": 0,
+   "km": 480.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Nuuk (Godthåb)",
+   "lat": 64.18,
+   "lon": -51.72,
+   "z": 0,
+   "km": 560.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Eisbruch der Ostküste",
+   "von_km": 0.0,
+   "bis_km": 40.0,
+   "boden": "Gletscher",
+   "hoehe_von": 0,
+   "hoehe_bis": 1000,
+   "gefahren": [
+    "Spalten",
+    "Pressschnee",
+    "Fallwinde"
+   ]
+  },
+  {
+   "name": "Aufstieg zum Plateau",
+   "von_km": 40.0,
+   "bis_km": 145.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 1000,
+   "hoehe_bis": 2200,
+   "gefahren": [
+    "Spalten am Anfang",
+    "Sturm",
+    "Kälte"
+   ]
+  },
+  {
+   "name": "Hochplateau mit Scheitel",
+   "von_km": 145.0,
+   "bis_km": 335.0,
+   "boden": "Schnee",
+   "hoehe_von": 2200,
+   "hoehe_bis": 2000,
+   "gefahren": [
+    "strenge Kälte",
+    "Whiteout",
+    "Sturm",
+    "Höhe"
+   ]
+  },
+  {
+   "name": "Abstieg nach Westen",
+   "von_km": 335.0,
+   "bis_km": 445.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 2000,
+   "hoehe_bis": 600,
+   "gefahren": [
+    "Sastrugi",
+    "Spalten",
+    "Schmelzwasser"
+   ]
+  },
+  {
+   "name": "Austmannadalen",
+   "von_km": 445.0,
+   "bis_km": 480.0,
+   "boden": "Geröll",
+   "hoehe_von": 600,
+   "hoehe_bis": 0,
+   "gefahren": [
+    "Flüsse",
+    "Morast"
+   ]
+  },
+  {
+   "name": "Fjord nach Nuuk mit dem Boot",
+   "von_km": 480.0,
+   "bis_km": 560.0,
+   "boden": "Wasser",
+   "hoehe_von": 0,
+   "hoehe_bis": 0,
+   "gefahren": [
+    "Wellen",
+    "Kälte",
+    "Treibeis"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "August bis Anfang Oktober (Nansen 1888), heute auch April bis Juni",
+  "temperatur": "geschätzt, auf dem Plateau minus 15 bis minus 40 Grad, an der Küste minus 5 bis plus 8 Grad",
+  "wind": "Fallwinde an den Rändern, Stürme auf dem Plateau, Böen über 100 km/h (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1888,
+   "wer": "Fridtjof Nansen, Otto Sverdrup, Oluf Dietrichson, Kristian Kristiansen Trana, Samuel Balto und ein sechster Mann, Umivik bis Nuuk, 15.8. bis 3.10.",
+   "quelle": "https://americanalpineclub.org/publications/aaj/one-hundred-years-of-crossings-of-greenlands-inland-ice/"
+  },
+  {
+   "art": "winter",
+   "jahr": 1913,
+   "wer": "J. P. Koch, Lars Larsen, Alfred Wegener, Vigfus Sigurdsson, 1912 bis 1913 mit Überwinterung, weit im Norden und auf anderer Linie",
+   "quelle": "https://americanalpineclub.org/publications/aaj/one-hundred-years-of-crossings-of-greenlands-inland-ice/"
+  }
+ ],
+ "stand_1963": "Schon mehrfach gequert. Nansen 1888, de Quervain 1912, Koch und Wegener 1912/13, Høygaard und Mehren 1931, Lindsay 1934, Victor 1936, Staib und Reese 1962 (29 Tage).",
+ "anreise": {
+  "wie": "1888 mit dem Robbenfänger vor die Ostküste und mit kleinen Booten durchs Eis, um 1963 per Schiff oder Flug nach Angmagssalik (geschätzt), Rückweg ab Nuuk mit Schiff",
+  "ab_jahr": null,
+  "erlaubnis": "Grönland gehört zu Dänemark, Expeditionen ins Inlandeis brauchen heute eine Genehmigung der Regierung mit Versicherung (nicht nachgeprüft)"
+ },
+ "stationen": [
+  {
+   "name": "DYE-3 (US Radarstation, abseits südlich der Linie)",
+   "baujahr": 1960,
+   "lat": 65.18,
+   "lon": -43.82
+  }
+ ],
+ "varianten": "Die heute übliche Strecke von Ammassalik nach Kangerlussuaq (Søndre Strømfjord) über DYE-2, rund 550 bis 600 km. Nansens Linie mit Start weiter südlich und Vorbeiweg an DYE-3.",
+ "quellen": [
+  "https://americanalpineclub.org/publications/aaj/one-hundred-years-of-crossings-of-greenlands-inland-ice/",
+  "https://frammuseum.no/en/polar-history/expeditions/polar-history-expeditions-across-the-greenland-ice-1888-1889/",
+  "https://www.ousland.no/greenland-nansen",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Koordinaten, Länge, Höhen, Klima geschätzt. Schnellster und erster allein auf dieser Linie nicht gefunden. Baujahr DYE-3 aus Allgemeinwissen, nicht nachgeprüft. Boden Wasser beim Fjordstück steht nicht in der Formatliste."
+}
