@@ -43,6 +43,14 @@ Stand 24.12.2026. Freigegeben vom Auftraggeber. Von den 47 Karten des Grundspiel
 - **Entschieden.** Die Wege zwischen den Felsen bleiben. Zuerst wird nach einem Laserscan mit 1 m gesucht, nur ohne ihn wird nachgebaut (kommt in `REGELN.md`). Zehn Routen je Fels genügen. Die feine Höhenstufe im Spiel macht S4b.
 - **Danach** die vier Karten in den USA, dort zuerst nach Laserhöhen des Landesamts USGS mit 1 m suchen.
 
+## Himalaya und Karakorum (24.12.2026, baut der Betreuer)
+
+Reihenfolge 1.2 Rolwaling und Cho Oyu, 2.2 K2, 2.1 Broad Peak, 9.1 Nanga Parbat, 7.1 Annapurna, 8.1 Dhaulagiri, 127.1 Manaslu, 108.1 Kangchenjunga, 137.1 Shishapangma. Programm `verfahren/landschaft/khumbu/`. Entschieden nach der Everest-Karte: Eisbrüche sind überall auf ganzer Breite schwer, am Eiger wird das nachgesehen. Der Everest-Südostgrat gilt mit Fels 3 und Eis 4. Lawinen zählen in trockenen Klettermonaten in der Anzeige halb, bis geeicht ist. Lager am Rand der Karte sind Anmarsch.
+
+## G9, Alaska (24.12.2026)
+
+Als Erstes das Programm aus `verfahren/landschaft/khumbu/` nach `verfahren/landschaft/g9/` kopieren. Höhen vom Landesamt USGS (IfSAR 5 m), dazu nichts mit Anmeldung. Gewaltige Gletscher, lange Zustiege, Wechten, Kälte. Reihenfolge 10.1, 11.1, 12.1.
+
 ## Bericht
 
 `verfahren/berichte/<auftrag>.md`, je Karte Felder, Routen, MB, Bauzeit, Ergebnis beider Prüfungen, Annahmen, Fragen mit Vorschlag, dazu drei Bilder in `beispielbilder/<auftrag>/`.
