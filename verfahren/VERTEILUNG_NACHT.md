@@ -323,6 +323,11 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 28.1 Vercors und Chartreuse, Grand Veymont, 157 km²
 - [ ] 29.1 Vercors und Chartreuse, Dent de Crolles, 113 km²
 - [ ] 32.1 Grigna und Resegone, 255 km²
+
+Japan und Huangshan macht seit 00:45 Uhr Liste P (E-Chat), diese Karten hier nicht mehr bauen.
+
+## Liste P, Japan und Huangshan (E-Chat, seit 00:45 Uhr)
+
 - [ ] 40.1 Hida-Gebirge, Hotaka-dake, 204 km², Kita-Hotaka-dake mit Takidani ohne Lage, Byōbu-iwa am Hotaka ohne Lage
 - [ ] 41.1 Hida-Gebirge, Norden, 440 km²
 - [ ] 42.1 Tanigawa-Gebirge, 127 km²
