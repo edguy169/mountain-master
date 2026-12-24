@@ -1,0 +1,1048 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_MARCHECH",
+ "name": "Koh-i-Marchech",
+ "hoehe": 6200,
+ "lat": 35.87,
+ "lon": 71.068,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "Westsattel zum Shakh-i-Kabud",
+   "lat": 35.8655,
+   "lon": 71.056,
+   "z": 5490,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Moruisg Nordgipfel",
+   "lat": 35.878,
+   "lon": 71.069,
+   "z": 6060,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_KOH_I_MARCHECH_HISTORIC_FIRST_ASCENT_LINE",
+   "name": "Eisrinne zum Westgrat (Traunsteiner 1961)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Karl Brenner, Wagnerberger, Otto Huber, Fritz Winkler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Hochlager im Sharan-Tal",
+     "lat": 35.86845,
+     "lon": 71.04611,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eisrinne",
+     "lat": 35.86873,
+     "lon": 71.05009,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eisrinne",
+     "lat": 35.86918,
+     "lon": 71.05639,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Rinne auf den Westgrat",
+     "lat": 35.86948,
+     "lon": 71.0607,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat vor dem Gipfel",
+     "lat": 35.8695,
+     "lon": 71.0645,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Marchech",
+     "lat": 35.87,
+     "lon": 71.068,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherbecken Sharan",
+     "von_z": 4900,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Untere Eisrinne",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Obere Eisrinne",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Westgrat im Eis",
+     "von_z": 5750,
+     "bis_z": 6000,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Gipfelfirst Marchech",
+     "von_z": 6000,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/",
+    "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_087.1962-web.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/ Koh-i-Marchech 1961 ice couloir west ridge",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ Marchech Sharan 1961",
+    "Koh-i-Sisgeikh Hindu Kush ascent ridge 1967 Austrian expedition south-west summit Morusg Marchech Traunsteiner 1961 Eisrinne Westgrat"
+   ],
+   "offen": "Belegt: Eisrinne, die auf den Westgrat führt, Zugang aus dem Sharan-Tal, 1.9.1961. Lage der Rinne geschätzt. Höhenangaben schwanken stark (6060 bis 6450 m), Raster etwa 6080 m.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_I_MARCHECH_WESTGRAT_1970",
+   "name": "Westgrat vom Sattel (Amerikaner 1970)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Jeff Dozier, Carl Smith, Perry Mann, Glen Denny",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 5.6",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Shkurigal-Seite",
+     "lat": 35.85,
+     "lon": 71.08,
+     "z": 4570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Westsattel",
+     "lat": 35.8655,
+     "lon": 71.056,
+     "z": 5490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band-Lager im Westgrat",
+     "lat": 35.8668,
+     "lon": 71.06,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilpfeiler im Westgrat",
+     "lat": 35.8678,
+     "lon": 71.0625,
+     "z": 5790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Schneide",
+     "lat": 35.8688,
+     "lon": 71.065,
+     "z": 5960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Marchech",
+     "lat": 35.87,
+     "lon": 71.068,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Westsattel",
+     "von_z": 4570,
+     "bis_z": 5490,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Leichter Gratanfang",
+     "von_z": 5490,
+     "bis_z": 5640,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Steilpfeiler, Umgehung durch Couloir",
+     "von_z": 5640,
+     "bis_z": 5790,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Lange Messerschneide",
+     "von_z": 5790,
+     "bis_z": 5960,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Firn zum überwächteten Gipfel",
+     "von_z": 5960,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20210-233%20Asia.pdf",
+    "https://www.himalayanclub.org/hj/30/33/southwatershed-of-the-afghan-hindu-kush-1967-70/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/ Koh-i-Marchech West Ridge",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20210-233%20Asia.pdf Marchech west ridge 1970",
+    "Seite geöffnet https://www.himalayanclub.org/hj/30/33/southwatershed-of-the-afghan-hindu-kush-1967-70/ Marchech northwest ridge class V"
+   ],
+   "offen": "3.8.1970, nie schwerer als 5.6, viel Kletterei über 6000 m. Himalayan Journal nennt es Nordwestgrat. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_I_MARCHECH_MORUSG_1965",
+   "name": "Moruisg-Nordgipfel aus dem Sui-Gletscher (Schotten 1965)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "R. Fraser, P. Tranter",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee bis über 70 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Süd-Sui-Gletscher",
+     "lat": 35.877,
+     "lon": 71.085,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV im Sattel zu den Rum-Bergen",
+     "lat": 35.8835,
+     "lon": 71.074,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile erste Flanke",
+     "lat": 35.8815,
+     "lon": 71.0715,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung unter der Wechte",
+     "lat": 35.8798,
+     "lon": 71.07,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Moruisg (Nordgipfel)",
+     "lat": 35.878,
+     "lon": 71.069,
+     "z": 6060,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg in den Sattel",
+     "von_z": 4900,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Sehr steiler weicher Schnee auf Eis",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Querung unter brüchiger Wechte",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Firn zum Nordgipfel",
+     "von_z": 5900,
+     "bis_z": 6060,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/ Scottish Hindu Kush 1965 Moruisg north summit",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf Marchech north summit",
+    "Koh-i-Sisgeikh Hindu Kush ascent ridge 1967 Austrian expedition south-west summit Morusg Marchech Traunsteiner 1961 Eisrinne Westgrat"
+   ],
+   "offen": "31.8.1965 an einem Tag vom Lager IV. Stellen über 70 Grad. Endet am Nordgipfel (rund 6060 m), der Südgipfel blieb aus. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KOH_I_MARCHECH_MORUSG_NORDOSTGRAT",
+   "name": "Moruisg-Nordostgrat über Kotale Bardar (Polen)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Borowiec, Paulo, Jerzy Wala",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Suyengal",
+     "lat": 35.905,
+     "lon": 71.095,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager 5350 m",
+     "lat": 35.89,
+     "lon": 71.085,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kotale Bardar",
+     "lat": 35.886,
+     "lon": 71.077,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": 35.8818,
+     "lon": 71.0725,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Moruisg (Nordgipfel)",
+     "lat": 35.878,
+     "lon": 71.069,
+     "z": 6060,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletschertal zum Hochlager",
+     "von_z": 3960,
+     "bis_z": 5350,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-munjan-hindu-kush/"
+    },
+    {
+     "name": "Zum Sattel Bardar",
+     "von_z": 5350,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-munjan-hindu-kush/"
+    },
+    {
+     "name": "Nordostgrat unten",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-munjan-hindu-kush/"
+    },
+    {
+     "name": "Nordostgrat oben",
+     "von_z": 5800,
+     "bis_z": 6060,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-munjan-hindu-kush/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-munjan-hindu-kush/",
+    "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-munjan-hindu-kush/ Kohe Morusg northeast ridge Kotale Bardar",
+    "\"Tundy\" OR \"Toluksay\" (Treffer Polenbericht Morusg)"
+   ],
+   "offen": "Belegt: Kotale Bardar, Nordostgrat, Hochlager 5350 m, 23.7. Jahr aus dem Erscheinungsband erschlossen. Endet am Nordgipfel. Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KOH_I_MARCHECH_SUEDOSTPFEILER",
+   "name": "Südostpfeiler (Imperial College 1970)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "Imperial College Hindu Kush Expedition",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gletscher südöstlich",
+     "lat": 35.84429,
+     "lon": 71.08089,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostpfeilers",
+     "lat": 35.86302,
+     "lon": 71.0734,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler Mitte",
+     "lat": 35.86574,
+     "lon": 71.07142,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 35.86793,
+     "lon": 71.06983,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Marchech",
+     "lat": 35.87,
+     "lon": 71.068,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Pfeiler",
+     "von_z": 4900,
+     "bis_z": 5250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/46/expeditions-and-notes-31/"
+    },
+    {
+     "name": "Unterer Südostpfeiler",
+     "von_z": 5250,
+     "bis_z": 5550,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/46/expeditions-and-notes-31/"
+    },
+    {
+     "name": "Oberer Südostpfeiler",
+     "von_z": 5550,
+     "bis_z": 5850,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/46/expeditions-and-notes-31/"
+    },
+    {
+     "name": "Firn vom Pfeilerkopf",
+     "von_z": 5850,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/46/expeditions-and-notes-31/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/31/46/expeditions-and-notes-31/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20210-233%20Asia.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/31/46/expeditions-and-notes-31/ Koh-e-Marchech SE buttress 1970",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20210-233%20Asia.pdf Marchech 1970 Imperial College"
+   ],
+   "offen": "Die Tabelle im Himalayan Journal nennt 4. Besteigung am 13.9.1970 über den Südostpfeiler, die Zuordnung zum Marchech ist nicht ganz eindeutig. Verlauf und Grade geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_KOH_I_MARCHECH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Eisrinne zum Westgrat (Traunsteiner 1961))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "erstbegeher": "Karl Brenner, Wagnerberger, Otto Huber, Fritz Winkler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Hochlager im Sharan-Tal",
+     "lat": 35.86845,
+     "lon": 71.04611,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eisrinne",
+     "lat": 35.86873,
+     "lon": 71.05009,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eisrinne",
+     "lat": 35.86918,
+     "lon": 71.05639,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Rinne auf den Westgrat",
+     "lat": 35.86948,
+     "lon": 71.0607,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat vor dem Gipfel",
+     "lat": 35.8695,
+     "lon": 71.0645,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Marchech",
+     "lat": 35.87,
+     "lon": 71.068,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherbecken Sharan",
+     "von_z": 4900,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Untere Eisrinne",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Obere Eisrinne",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Westgrat im Eis",
+     "von_z": 5750,
+     "bis_z": 6000,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Gipfelfirst Marchech",
+     "von_z": 6000,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/",
+    "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_087.1962-web.pdf"
+   ],
+   "gesucht": [],
+   "offen": "Weg der Erstbesteiger über Eisrinne und Westgrat, Vergleich geschätzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_I_MARCHECH_HISTORIC_FIRST_ASCENT_LINE"
+  },
+  {
+   "id": "MM_NEU_KOH_I_MARCHECH_ABSTIEG",
+   "name": "Üblicher Abstieg (Eisrinne zum Westgrat (Traunsteiner 1961))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "erstbegeher": "Karl Brenner, Wagnerberger, Otto Huber, Fritz Winkler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Hochlager im Sharan-Tal",
+     "lat": 35.86845,
+     "lon": 71.04611,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eisrinne",
+     "lat": 35.86873,
+     "lon": 71.05009,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eisrinne",
+     "lat": 35.86918,
+     "lon": 71.05639,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Rinne auf den Westgrat",
+     "lat": 35.86948,
+     "lon": 71.0607,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat vor dem Gipfel",
+     "lat": 35.8695,
+     "lon": 71.0645,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Marchech",
+     "lat": 35.87,
+     "lon": 71.068,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherbecken Sharan",
+     "von_z": 4900,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Untere Eisrinne",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Obere Eisrinne",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Westgrat im Eis",
+     "von_z": 5750,
+     "bis_z": 6000,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    },
+    {
+     "name": "Gipfelfirst Marchech",
+     "von_z": 6000,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-koh-i-marakech-west-ridge-shkurigal-valley-hindu-kush/",
+    "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_087.1962-web.pdf"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf der Aufstiegslinie angenommen.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_I_MARCHECH_HISTORIC_FIRST_ASCENT_LINE"
+  }
+ ]
+}
