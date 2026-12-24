@@ -1,0 +1,1423 @@
+{
+ "ziel": "NEU|Steiner Alpen|Planjava",
+ "name": "Planjava",
+ "hoehe": 2394,
+ "lat": 46.35639,
+ "lon": 14.61004,
+ "gestein": [
+  {
+   "was": "Westwand",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://www.slovenskestene.si/vrh/planjava-2394-m/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Koča na Kamniškem sedlu",
+   "lat": 46.35955,
+   "lon": 14.59795,
+   "z": 1878,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Kamniško sedlo",
+   "lat": 46.35961,
+   "lon": 14.59799,
+   "z": 1870,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Srebrno sedlo",
+   "lat": 46.35332,
+   "lon": 14.62031,
+   "z": 2115,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Planjava Ostgipfel",
+   "lat": 46.35653,
+   "lon": 14.61372,
+   "z": 2392,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_PLANJAVA_KAMNISKO_SEDLO",
+   "name": "Westweg vom Kamniško sedlo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "markierter Weg, teils gesichert",
+   "grad_uiaa": "I+",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniško sedlo",
+     "lat": 46.35961,
+     "lon": 14.59799,
+     "z": 1870,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südwestwand am Weg",
+     "lat": 46.3576,
+     "lon": 14.605,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhänge unter dem Gipfel",
+     "lat": 46.3556,
+     "lon": 14.608,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Planjava",
+     "lat": 46.35639,
+     "lon": 14.61004,
+     "z": 2394,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuttfeld und gesicherter Teil durch die Südwestwand",
+     "von_z": 1870,
+     "bis_z": 2100,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    },
+    {
+     "name": "Über die Südseite hinauf",
+     "von_z": 2100,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    },
+    {
+     "name": "Zum Westgipfel",
+     "von_z": 2300,
+     "bis_z": 2394,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/planjava/154033",
+    "https://sl.wikipedia.org/wiki/Planjava"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/planjava/154033 (West approach)",
+    "Planjava 2394 pristopi Kamniško sedlo, Srebrno sedlo, vzhodni vrh, zahodna stena smeri prvi plezalci",
+    "Suchtreffer gelesen: https://sl.wikipedia.org/wiki/Planjava (od koče na Kamniškem sedlu 2h)"
+   ],
+   "offen": "Leichtester Weg, rund 2 Stunden ab der Hütte. Erster Tourist oben 1793: Franz Hohenwart mit Sprunk, ihr Weg ist nicht belegt. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PLANJAVA_SREBRNO_SEDLO",
+   "name": "Durch das Repov kot über Srebrno sedlo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unmarkiert, leicht bis II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniška Bistrica",
+     "lat": 46.33,
+     "lon": 14.585,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Repov kot",
+     "lat": 46.348,
+     "lon": 14.612,
+     "z": 1619,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Srebrno sedlo",
+     "lat": 46.35332,
+     "lon": 14.62031,
+     "z": 2115,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 46.3545,
+     "lon": 14.6165,
+     "z": 2263,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 46.35653,
+     "lon": 14.61372,
+     "z": 2392,
+     "genau": "belegt"
+    },
+    {
+     "name": "Planjava",
+     "lat": 46.35639,
+     "lon": 14.61004,
+     "z": 2394,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ins Repov kot",
+     "von_z": 660,
+     "bis_z": 1619,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.tejaoman.info/brezpotje_planjava.htm"
+    },
+    {
+     "name": "Steilstufen zum Sattel",
+     "von_z": 1619,
+     "bis_z": 2115,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.tejaoman.info/brezpotje_planjava.htm"
+    },
+    {
+     "name": "Südostgrat unten",
+     "von_z": 2115,
+     "bis_z": 2263,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    },
+    {
+     "name": "Südostgrat zum Ostgipfel",
+     "von_z": 2263,
+     "bis_z": 2392,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    },
+    {
+     "name": "Zum Westgipfel",
+     "von_z": 2392,
+     "bis_z": 2394,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://www.tejaoman.info/brezpotje_planjava.htm",
+    "https://summitpost.org/planjava/154033"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: http://www.tejaoman.info/brezpotje_planjava.htm (Planjava čez Srebrno sedlo)",
+    "Seite geöffnet: https://summitpost.org/planjava/154033 (SE ridge)",
+    "Planjava 2394 pristopi Kamniško sedlo, Srebrno sedlo, vzhodni vrh, zahodna stena smeri prvi plezalci"
+   ],
+   "offen": "3 Stunden 45, rund 1800 Höhenmeter. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PLANJAVA_SKOZI_OKNO",
+   "name": "Westwand: Skozi okno (durch das Fenster)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Vinko Modec, Karl Tarter",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV/II-III",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Kamniško sedlo",
+     "lat": 46.35961,
+     "lon": 14.59799,
+     "z": 1870,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mihokovićeva Gedenktafel",
+     "lat": 46.359,
+     "lon": 14.603,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Felsfenster",
+     "lat": 46.3579,
+     "lon": 14.606,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Westgipfel",
+     "lat": 46.357,
+     "lon": 14.6085,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Planjava",
+     "lat": 46.35639,
+     "lon": 14.61004,
+     "z": 2394,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Einstieg",
+     "von_z": 1870,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/skozi-okno/"
+    },
+    {
+     "name": "Brüchige Stufe und Rinne",
+     "von_z": 2000,
+     "bis_z": 2180,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/skozi-okno/"
+    },
+    {
+     "name": "Durch das Fenster und rechts in die nächste Rinne",
+     "von_z": 2180,
+     "bis_z": 2320,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/skozi-okno/"
+    },
+    {
+     "name": "Platten, Schutt und Grat zum Gipfel",
+     "von_z": 2320,
+     "bis_z": 2394,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/skozi-okno/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/skozi-okno/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/smer/skozi-okno/ (Skozi okno)",
+    "Planjava 2394 pristopi Kamniško sedlo, Srebrno sedlo, vzhodni vrh, zahodna stena smeri prvi plezalci",
+    "Planjava zahodna stena severna stena smeri Bela krava, Herle-Vršnik, Kopinškova, Modec prvi plezalci leto"
+   ],
+   "offen": "340 Meter, am 12. Mai 1946. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PLANJAVA_SKOZI_ROV_IN_OKNO",
+   "name": "Westwand: Skozi rov in okno (Stollen und Fenster)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "Vinko Modec",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II-III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "kamin",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniško sedlo",
+     "lat": 46.35961,
+     "lon": 14.59799,
+     "z": 1870,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Rdeči kup",
+     "lat": 46.3582,
+     "lon": 14.6035,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle mit Durchschlupf",
+     "lat": 46.3577,
+     "lon": 14.6059,
+     "z": 2160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Planjava",
+     "lat": 46.35639,
+     "lon": 14.61004,
+     "z": 2394,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Einstieg",
+     "von_z": 1870,
+     "bis_z": 2030,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/skozi-rov-okno/"
+    },
+    {
+     "name": "Rinne und Höhlenboden",
+     "von_z": 2030,
+     "bis_z": 2160,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/skozi-rov-okno/"
+    },
+    {
+     "name": "Durch den Stollen und das Fenster zum Westgipfel",
+     "von_z": 2160,
+     "bis_z": 2394,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/skozi-rov-okno/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/skozi-rov-okno/",
+    "https://summitpost.org/planjava/154033"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://www.slovenskestene.si/smer/skozi-rov-okno/ (Skozi rov in okno)",
+    "Seite geöffnet: https://summitpost.org/planjava/154033 (Smer skozi rov in okno)",
+    "Planjava 2394 pristopi Kamniško sedlo, Srebrno sedlo, vzhodni vrh, zahodna stena smeri prvi plezalci"
+   ],
+   "offen": "300 Meter. Jahr nicht gefunden. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PLANJAVA_STEBER_X",
+   "name": "Westwand: Steber Planjave (Smer X)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1939,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bine Benkovič, Pavle Kemperle, Janez Presl",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV, III, II",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Kamniško sedlo",
+     "lat": 46.35961,
+     "lon": 14.59799,
+     "z": 1870,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rinne mit Klemmblock",
+     "lat": 46.3573,
+     "lon": 14.6055,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter des Pfeilers",
+     "lat": 46.3574,
+     "lon": 14.6076,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat",
+     "lat": 46.3569,
+     "lon": 14.6089,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Planjava",
+     "lat": 46.35639,
+     "lon": 14.61004,
+     "z": 2394,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Einstieg",
+     "von_z": 1870,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/x-steber-planjave/"
+    },
+    {
+     "name": "Rinne, Riss und Grätchen zum Pfeilerfuß",
+     "von_z": 2150,
+     "bis_z": 2230,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/x-steber-planjave/"
+    },
+    {
+     "name": "Pfeiler gerade hinauf zur Schulter",
+     "von_z": 2230,
+     "bis_z": 2300,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/x-steber-planjave/"
+    },
+    {
+     "name": "Kamin und Rippe zum Nordwestgrat",
+     "von_z": 2300,
+     "bis_z": 2350,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/x-steber-planjave/"
+    },
+    {
+     "name": "Grat zum Westgipfel",
+     "von_z": 2350,
+     "bis_z": 2394,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/x-steber-planjave/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/x-steber-planjave/",
+    "https://summitpost.org/planjava/154033"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/smer/x-steber-planjave/ (X Steber Planjave)",
+    "Seite geöffnet: https://summitpost.org/planjava/154033 (Steber Planjave Smer X)",
+    "Planjava severna stena smer prvi plezali 1000 m Logarska dolina Jugozahodni steber Modec-Stupica opis leto"
+   ],
+   "offen": "Unterer Teil 1938, oberer Teil am 30. Juli 1939. Länge je nach Quelle 220 bis 510 Meter. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PLANJAVA_NORDWESTGRAT",
+   "name": "Nordwestgrat (Severozahodni greben)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II (III-IV)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniško sedlo",
+     "lat": 46.35961,
+     "lon": 14.59799,
+     "z": 1870,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": 46.3592,
+     "lon": 14.6042,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Nordwestgrats",
+     "lat": 46.3578,
+     "lon": 14.6075,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Planjava",
+     "lat": 46.35639,
+     "lon": 14.61004,
+     "z": 2394,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Einstieg",
+     "von_z": 1870,
+     "bis_z": 2030,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/x-steber-planjave/"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2030,
+     "bis_z": 2250,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/x-steber-planjave/"
+    },
+    {
+     "name": "Oberer Grat zum Westgipfel",
+     "von_z": 2250,
+     "bis_z": 2394,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/x-steber-planjave/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/x-steber-planjave/",
+    "https://www.slovenskestene.si/vrh/planjava-2394-m/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/smer/x-steber-planjave/ (Severozahodni greben 440 m in der Wandliste)",
+    "Seite geöffnet: https://www.slovenskestene.si/vrh/planjava-2394-m/ (Abstieg über den Severozahodni greben)",
+    "Planjava 2394 pristopi Kamniško sedlo, Srebrno sedlo, vzhodni vrh, zahodna stena smeri prvi plezalci"
+   ],
+   "offen": "440 Meter. Jahr und Erstbegeher nicht gefunden. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PLANJAVA_GRADISNIK_OGRIN",
+   "name": "Nordwand: Smer Gradišnik-Ogrin",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1937,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Dušan Gradišnik, Franc Ogrin",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V/II-IV",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Logarska dolina",
+     "lat": 46.375,
+     "lon": 14.612,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröll unter der Nordwand",
+     "lat": 46.362,
+     "lon": 14.6085,
+     "z": 1619,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter dem Turm",
+     "lat": 46.3598,
+     "lon": 14.6092,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandrand bei der Maričkina plošča",
+     "lat": 46.3575,
+     "lon": 14.61,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Planjava",
+     "lat": 46.35639,
+     "lon": 14.61004,
+     "z": 2394,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldsteig und Geröll zum Einstieg",
+     "von_z": 850,
+     "bis_z": 1619,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-gradisnik-ogrin/"
+    },
+    {
+     "name": "Kamin, große Schuppe und Verschneidung",
+     "von_z": 1619,
+     "bis_z": 1950,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-gradisnik-ogrin/"
+    },
+    {
+     "name": "Grat, Kamin und Turm",
+     "von_z": 1950,
+     "bis_z": 2150,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-gradisnik-ogrin/"
+    },
+    {
+     "name": "Gewaschene Stufen zum Wandrand",
+     "von_z": 2150,
+     "bis_z": 2300,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-gradisnik-ogrin/"
+    },
+    {
+     "name": "Zum Westgipfel",
+     "von_z": 2300,
+     "bis_z": 2394,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-gradisnik-ogrin/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/smer-gradisnik-ogrin/",
+    "https://summitpost.org/planjava/154033"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/smer/smer-gradisnik-ogrin/ (Smer Gradišnik-Ogrin)",
+    "Seite geöffnet: https://summitpost.org/planjava/154033 (Smer Gradisnik-Ogrin)",
+    "Planjava severna stena smer prvi plezali 1000 m Logarska dolina Jugozahodni steber Modec-Stupica opis leto"
+   ],
+   "offen": "700 bis 800 Meter, am 26. August 1937, 5 bis 8 Stunden. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PLANJAVA_CELJSKA",
+   "name": "Nordwand: Celjska smer",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1968,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ciril Debeljak, Dušan Gradišnik, Jože Kodre",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV/III",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Logarska dolina",
+     "lat": 46.375,
+     "lon": 14.612,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Celjska smer",
+     "lat": 46.3615,
+     "lon": 14.6105,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Celjska smer",
+     "lat": 46.359,
+     "lon": 14.6112,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Planjava",
+     "lat": 46.35639,
+     "lon": 14.61004,
+     "z": 2394,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldsteig und Geröll zum Einstieg",
+     "von_z": 850,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-gradisnik-ogrin/"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 1800,
+     "bis_z": 2100,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/celjska-smer/"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 2100,
+     "bis_z": 2394,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/celjska-smer/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/celjska-smer/"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://www.slovenskestene.si/smer/celjska-smer/ (Celjska smer)",
+    "Planjava severna stena smer prvi plezali 1000 m Logarska dolina Jugozahodni steber Modec-Stupica opis leto"
+   ],
+   "offen": "500 Meter. Verlauf nicht gefunden, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PLANJAVA_HUMAR_SKARJA",
+   "name": "Südostwand: Smer Humar-Škarja",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1972,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Metod Humar, Tone Škarja",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V-/IV",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Kamniška Bistrica",
+     "lat": 46.33,
+     "lon": 14.585,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Repov kot",
+     "lat": 46.348,
+     "lon": 14.612,
+     "z": 1619,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in der Südostwand",
+     "lat": 46.3538,
+     "lon": 14.6152,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandrand im Südosten",
+     "lat": 46.3553,
+     "lon": 14.6142,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Planjava",
+     "lat": 46.35639,
+     "lon": 14.61004,
+     "z": 2394,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ins Repov kot",
+     "von_z": 660,
+     "bis_z": 1619,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/stena/planjava-jugovzhodna-stena/"
+    },
+    {
+     "name": "Zum Einstieg",
+     "von_z": 1619,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/stena/planjava-jugovzhodna-stena/"
+    },
+    {
+     "name": "Südostwand",
+     "von_z": 2100,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    },
+    {
+     "name": "Grat zum Westgipfel",
+     "von_z": 2350,
+     "bis_z": 2394,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/stena/planjava-jugovzhodna-stena/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.slovenskestene.si/stena/planjava-jugovzhodna-stena/",
+    "https://summitpost.org/planjava/154033"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/planjava/154033 (Smer Humar-Škarja)",
+    "Suchtreffer gelesen: https://www.slovenskestene.si/stena/planjava-jugovzhodna-stena/ (erste Route der Südostwand)",
+    "Planjava 2394 pristopi Kamniško sedlo, Srebrno sedlo, vzhodni vrh, zahodna stena smeri prvi plezalci"
+   ],
+   "offen": "270 Meter, erste Route der Wand. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PLANJAVA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg vom Kamniško sedlo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "markierter Weg",
+   "grad_uiaa": "I+",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniško sedlo",
+     "lat": 46.35961,
+     "lon": 14.59799,
+     "z": 1870,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südwestwand am Weg",
+     "lat": 46.3576,
+     "lon": 14.605,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhänge unter dem Gipfel",
+     "lat": 46.3556,
+     "lon": 14.608,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Planjava",
+     "lat": 46.35639,
+     "lon": 14.61004,
+     "z": 2394,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuttfeld und gesicherter Teil durch die Südwestwand",
+     "von_z": 1870,
+     "bis_z": 2100,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    },
+    {
+     "name": "Über die Südseite hinauf",
+     "von_z": 2100,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    },
+    {
+     "name": "Zum Westgipfel",
+     "von_z": 2300,
+     "bis_z": 2394,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/planjava/154033"
+   ],
+   "gesucht": [],
+   "offen": "Gleich wie der Westweg.",
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_PLANJAVA_KAMNISKO_SEDLO"
+  },
+  {
+   "id": "MM_NEU_PLANJAVA_ABSTIEG",
+   "name": "Abstieg zum Kamniško sedlo",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniško sedlo",
+     "lat": 46.35961,
+     "lon": 14.59799,
+     "z": 1870,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südwestwand am Weg",
+     "lat": 46.3576,
+     "lon": 14.605,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhänge unter dem Gipfel",
+     "lat": 46.3556,
+     "lon": 14.608,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Planjava",
+     "lat": 46.35639,
+     "lon": 14.61004,
+     "z": 2394,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuttfeld und gesicherter Teil durch die Südwestwand",
+     "von_z": 1870,
+     "bis_z": 2100,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    },
+    {
+     "name": "Über die Südseite hinauf",
+     "von_z": 2100,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    },
+    {
+     "name": "Zum Westgipfel",
+     "von_z": 2300,
+     "bis_z": 2394,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/planjava/154033"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/planjava/154033"
+   ],
+   "gesucht": [],
+   "offen": "Üblicher Rückweg.",
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_PLANJAVA_KAMNISKO_SEDLO"
+  }
+ ]
+}
