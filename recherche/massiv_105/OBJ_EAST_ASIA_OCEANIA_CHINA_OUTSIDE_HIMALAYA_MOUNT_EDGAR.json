@@ -367,7 +367,8 @@
     "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/",
     "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
     "https://www.sohu.com/a/811081931_121124433",
-    "https://www.planetmountain.com/en/news/alpinism/mount-edgar-summit-and-new-italian-west-face-climb-in-china.html"
+    "https://www.planetmountain.com/en/news/alpinism/mount-edgar-summit-and-new-italian-west-face-climb-in-china.html",
+    "https://publications.americanalpineclub.org/articles/13201214625.pdf"
    ],
    "gesucht": [
     "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
@@ -376,7 +377,7 @@
     "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
     "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
    ],
-   "offen": "Die Quellen nennen Schnee- und Eissporn in der Westwand, Lager bis 5900 m und den Gipfel über einen Vorgipfel. Steilheit, Grad und genauer Verlauf sind geschätzt. Manche Seiten nennen 2002 statt 2001, ein Bildtext 2000. Anmarsch wie 2017, ob die Koreaner genau so gingen ist nicht belegt",
+   "offen": "Belegt: überwiegend Schnee- und Eissporn in der Westwand, drei Lager, das höchste bei 5900 m, Gipfel über einen Vorgipfel auf den verwechteten höchsten Punkt, Kim Jae-myung und Lee Yong-boo. Keine Quelle nennt Neigungen, Längen oder Fixseil, diese sind geschätzt. Manche Seiten nennen 2000 oder 2002. Anmarsch wie 2017, ob die Koreaner genau so gingen ist nicht belegt",
    "jahr_genau": "wahrscheinlich"
   },
   {
@@ -391,7 +392,7 @@
    "frei_bis_1962": null,
    "grad_original": "WI5 M6",
    "grad_uiaa": null,
-   "wert_fels": 5,
+   "wert_fels": 6,
    "wert_eis": 7,
    "mixed": "M6",
    "linie_art": "wand",
@@ -425,7 +426,14 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Sitzbiwak im steilen Schneefeld",
+     "name": "Oberes Ende der Verschneidung an der Eisrampe",
+     "lat": 29.7296,
+     "lon": 101.9196,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sitzbiwak auf zwei gehackten Leisten",
      "lat": 29.73011,
      "lon": 101.91765,
      "z": 5800,
@@ -455,14 +463,14 @@
    ],
    "abschnitte": [
     {
-     "name": "Schluchtwald, Blockhalden und Rinnen zum Anmarschlager",
+     "name": "Aus dem Tal durch Wald und unsichere Flusseinschnitte zum kleinen Gletscher",
      "von_z": 3365,
      "bis_z": 4100,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 1,
      "steil_grad": 30,
-     "griffe": 2,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
@@ -471,45 +479,13 @@
      "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
     },
     {
-     "name": "Zustieg über Schutt und Eis unter die Wand",
+     "name": "Durch die Anmarschrinne unter einem Serac zum Einstieg",
      "von_z": 4100,
      "bis_z": 4860,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 2,
      "steil_grad": 35,
-     "griffe": 2,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
-    },
-    {
-     "name": "Linke Begrenzung der Abflussrinne, flache Verschneidung",
-     "von_z": 4860,
-     "bis_z": 5500,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
-     "eis": 6,
-     "steil_grad": 65,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
-    },
-    {
-     "name": "Drei Seillängen dünnes Steileis",
-     "von_z": 5500,
-     "bis_z": 5800,
-     "baustein": "Steiles und dünnes Eis",
-     "fels": 0,
-     "eis": 7,
-     "steil_grad": 80,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -519,45 +495,93 @@
      "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
     },
     {
-     "name": "Flache Verschneidung unter einem Dach zum Sattel",
-     "von_z": 5800,
-     "bis_z": 6200,
-     "baustein": "Verschneidung",
+     "name": "Linke Wandseite, um die Abflussrinne und ihre fallenden Wechten zu meiden",
+     "von_z": 4860,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
-     "eis": 5,
+     "eis": 6,
      "steil_grad": 65,
-     "griffe": 3,
+     "griffe": 2,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+    },
+    {
+     "name": "Zwei Seillängen Eisrampe, zuerst eine flache Verschneidung mit M6",
+     "von_z": 5500,
+     "bis_z": 5600,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
     },
     {
-     "name": "Eisquerung an der Südseite und unter Seracs hindurch",
+     "name": "Drei Seillängen steiles dünnes Eis",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+    },
+    {
+     "name": "Dünnes, dann kein Eis mehr, Klettern mit Eisgeräten auf Platten zum Schneesattel",
+     "von_z": 5800,
+     "bis_z": 6200,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+    },
+    {
+     "name": "Lange Eisquerung",
      "von_z": 6200,
      "bis_z": 6441,
      "baustein": "Quergang",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
     },
     {
-     "name": "Runder Südgrat zum höchsten Punkt",
+     "name": "Südgrat mit schwierigen Stellen zum Gipfel",
      "von_z": 6441,
      "bis_z": 6618,
      "baustein": "Firngrat",
-     "fels": 0,
+     "fels": 1,
      "eis": 3,
-     "steil_grad": 35,
+     "steil_grad": 40,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -567,7 +591,7 @@
      "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
     }
    ],
-   "stufe": "A",
+   "stufe": "B",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land",
     "https://www.sohu.com/a/811081931_121124433",
@@ -580,7 +604,7 @@
     "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
     "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
    ],
-   "offen": "Lagerhöhen 4100, 5500, 6200 m belegt, Lagen und die Höhe des Sitzbiwaks geschätzt. M6 und WI5 nach Erstbegeher, die Verteilung auf die Abschnitte ist geschätzt. Start an der Straße im Tal geschätzt",
+   "offen": "Belegt: Lager 4100 m, Höhle am Fuß der Eisrampe 5500 m, zwei Längen Rampe mit M6, drei Längen dünnes Eis, Sitzbiwak um 5800 m, Sattel 6200 m, lange Eisquerung, Südgrat, Gipfel um 14.30 Uhr im Nebel, Abstieg über Südgrat und Südgletscher mit Biwak bei 5700 m. WI5 M6. Lagen und Zwischenhöhen geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -814,7 +838,7 @@
     "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
     "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
    ],
-   "offen": "Rund 1000 m Wandlinie, Grad belegt. Lage der Linie in der Westwand aus dem Höhengitter geschätzt. Dritte Besteigung des Gipfels, Abstieg über den Südwestgrat",
+   "offen": "Belegt: rund 1000 bis 1100 m, WI4+ M4+ mit dünnem Eis, Start kurz nach Mitternacht, Gipfel am 7. Oktober gegen 6.15 Uhr, Abstieg über den Südwestgrat der Koreaner. Keine Quelle nennt Seillängen oder Höhen in der Wand, die Lage der Linie ist aus dem Höhengitter geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -1064,7 +1088,7 @@
     "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
     "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
    ],
-   "offen": "Rund 600 m neue Linie bis zum Südwestgrat, Grad belegt. Lage der Linie und Höhe des Einstiegs geschätzt",
+   "offen": "Belegt: rund 600 m neue Linie in der rechten Westwand bis zum Südwestgrat, WI5 und 90 Grad, dann die Route der Koreaner, Gipfel am 25. Oktober um 13 Uhr zu dritt. Keine Quelle nennt Seillängen oder Höhen in der Wand, Lage und Einstieg geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -1379,7 +1403,7 @@
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 4,
-   "wert_eis": 5,
+   "wert_eis": 7,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -1421,13 +1445,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg zum vorgeschobenen Lager",
+     "name": "Vom Basislager zum vorgeschobenen Lager",
      "von_z": 3850,
      "bis_z": 4400,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 15,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -1437,50 +1461,50 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-6618m-north-face-attempt/"
     },
     {
-     "name": "Wandfuß mit Lawinenschnee",
+     "name": "Rund 500 m, dann wegen schlechtem Schnee und Staublawinen Richtungswechsel",
      "von_z": 4400,
      "bis_z": 5100,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-6618m-north-face-attempt/"
     },
     {
-     "name": "Rechte Wandlinie, ein senkrechtes Eisstück",
+     "name": "Eine Seillänge senkrechtes Eis",
      "von_z": 5100,
-     "bis_z": 5560,
-     "baustein": "Steiles und dünnes Eis",
-     "fels": 2,
-     "eis": 5,
-     "steil_grad": 75,
-     "griffe": 1,
+     "bis_z": 5140,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-6618m-north-face-attempt/"
     },
     {
-     "name": "Verschneiter Fels ohne Sicherungsmöglichkeit",
-     "von_z": 5560,
+     "name": "Verschneiter Fels ohne Sicherungsmöglichkeiten, keine guten Biwakplätze",
+     "von_z": 5140,
      "bis_z": 5900,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 1,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
      "haken": 0,
-     "fest": "brüchig",
-     "markant": false,
-     "gefahr": "lawine",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-6618m-north-face-attempt/"
     }
@@ -1497,7 +1521,7 @@
     "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
     "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
    ],
-   "offen": "Biwakhöhen und Umkehrpunkt belegt, Lagen geschätzt. Rückzug über die Westseite und den Sattel zum Jiazi. 2011 kehrten Russen in der Westwand erneut um, rund 400 m unter dem Gipfel, die Linie dazu ist nicht beschrieben",
+   "offen": "Belegt: vorgeschobenes Lager 4400 m, Biwaks bei 5100, 5560 und 5900 m, meist verschneiter Fels ohne Sicherung, eine Länge senkrechtes Eis, Rückzug über die linke Westwand und den Sattel zum Jiazi. Die Höhe der Eislänge, Grade im Fels und alle Lagen sind geschätzt. 2011 kehrten Russen in der Westwand erneut um, die Linie dazu ist nicht beschrieben",
    "jahr_genau": "belegt"
   },
   {
@@ -1827,6 +1851,8 @@
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/",
     "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
+    "https://www.sohu.com/a/811081931_121124433",
+    "https://www.planetmountain.com/en/news/alpinism/mount-edgar-summit-and-new-italian-west-face-climb-in-china.html",
     "https://publications.americanalpineclub.org/articles/13201214625.pdf"
    ],
    "gesucht": [
@@ -2079,6 +2105,8 @@
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/",
     "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
+    "https://www.sohu.com/a/811081931_121124433",
+    "https://www.planetmountain.com/en/news/alpinism/mount-edgar-summit-and-new-italian-west-face-climb-in-china.html",
     "https://publications.americanalpineclub.org/articles/13201214625.pdf"
    ],
    "gesucht": [
