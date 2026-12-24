@@ -211,11 +211,11 @@
    "name": "Couloir Sud (Couloir Armand Charlet) vom Gletscher de Talèfre",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "vor_1963": null,
-   "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1924,
+   "vor_1963": true,
+   "erstbegeher": "Armand Charlet, Georges Charlet und Georges Simond am 22. September 1924",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "steiler als der Whymper-Couloir (AD), kurze Goulotte 60 bis 70 Grad, sonst über 50 Grad, Schluss im Grad III (gulliver)",
    "grad_uiaa": "Fels III, Eis 65 Grad",
    "wert_fels": 3,
@@ -377,15 +377,21 @@
     "https://www.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet/2019/06/24/242503/",
     "https://www.gulliver.it/itinerari/jardin-aiguille-du-couloir-sud-o-couloir-armand-charlet/2022/05/29/272331/",
     "https://www.gulliver.it/?p=523731",
-    "https://www.refuges.info/point/143/"
+    "https://www.refuges.info/point/143/",
+    "https://www.sac-cas.ch/de/die-alpen/grosse-windgaelle-4166/",
+    "https://www.sac-cas.ch/de/die-alpen/aiguille-verte-grande-rocheuse-aiguille-du-jardin-4132/"
    ],
    "gesucht": [
     "Aiguille du Jardin 4035 first ascent Couloir Armand Charlet south couloir Couvercle route grade",
     "Grande Rocheuse 4102 Mont Blanc massif first ascent route Aiguille Verte Aiguille du Jardin Arête Rochefort Grande Rocheuse traverse",
     "Grande Rocheuse Grandes Rocheuses Aiguille du Jardin Courtes Argentière hut Whymper couloir Talèfre normal route description",
-    "refuges.info Refuge du Couvercle 2687 coordonnées Lon Lat Glacier de Talèfre Aiguille Verte Whymper couloir"
+    "refuges.info Refuge du Couvercle 2687 coordonnées Lon Lat Glacier de Talèfre Aiguille Verte Whymper couloir",
+    "Aiguille du Jardin couloir Armand Charlet première ascension versant sud Talèfre année",
+    "couloir Rocheuse-Jardin Col Armand Charlet première ascension 22 septembre 1924 Armand Charlet Georges Simond",
+    "Aiguille du Jardin arête est première ascension 1904 Fontaine Ravanel Grande Rocheuse arête du Jardin intégrale histoire"
    ],
-   "offen": "Erstbegeher und Jahr stehen in den gelesenen Quellen nicht, der Name nennt Armand Charlet, ein Beleg dafür fehlt. gulliver gibt 2,5 Stunden bis zum Fuß des Whymper-Couloirs, 3 bis 3,5 Stunden bis zum Sattel und etwa 1 Stunde vom Sattel zum Gipfel. Die Lagen der Zwischenpunkte und des Sattels sind aus dem Höhengitter geschätzt (es liest am Sattel rund 220 m zu tief), die Aufteilung der Abschnitte nach Höhe ist geschätzt (das Drittel mit der Goulotte). Der Weg über den Gendarm kostet etwa 30 m Höhe, die hier nicht gesondert eingetragen sind."
+   "offen": "gulliver gibt 2,5 Stunden bis zum Fuß des Whymper-Couloirs, 3 bis 3,5 Stunden bis zum Sattel und etwa 1 Stunde vom Sattel zum Gipfel. Die Lagen der Zwischenpunkte und des Sattels sind aus dem Höhengitter geschätzt (es liest am Sattel rund 220 m zu tief), die Aufteilung der Abschnitte nach Höhe ist geschätzt (das Drittel mit der Goulotte). Der Weg über den Gendarm kostet etwa 30 m Höhe, die hier nicht gesondert eingetragen sind. Nachtrag 1963. Erste Besteigung des Col Armand Charlet von der Südwestseite am 22. September 1924.",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_AIGUILLE_DU_JARDIN_LEICHTESTER_WEG",

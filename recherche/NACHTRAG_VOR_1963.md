@@ -35,7 +35,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Italienische Normalroute von der Gonella-Hütte über den Piton des Italiens (`MM_NEU_DOME_DU_GOUTER_ITALIENISCHE_NORMALROUTE`)
 - [x] Grande Rocheuse, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRANDE_ROCHEUSE.json`
   - Jardin-Grat (Ostgrat) über die Aiguille du Jardin zur Grande Rocheuse (`ROUTE_GRANDE_ROCHEUSE_AIGUILLE_VERTEGRANDE_ROCHEUSE_TRAVERSE`)
-- [ ] Aiguille du Jardin, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_JARDIN.json`
+- [x] Aiguille du Jardin, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_JARDIN.json`
   - Couloir Sud (Couloir Armand Charlet) vom Gletscher de Talèfre (`MM_NEU_AIGUILLE_DU_JARDIN_COULOIR_ARMAND_CHARLET`)
 - [ ] Combin de Valsorey, `recherche/massiv_07/NEU_Walliser Alpen_Combin de Valsorey.json`
   - Meitin-Grat (Westgrat) von der Cabane de Valsorey (`MM_NEU_COMBIN_DE_VALSOREY_MEITIN_GRAT`)
