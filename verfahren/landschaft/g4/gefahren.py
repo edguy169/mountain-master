@@ -44,6 +44,20 @@ def nachschub(z,s,eis,smin,ab):
         if S[i]>=smin:inn[i]=acc[i];continue
         if D_[i]:acc[i+D_[i]]+=acc[i]+(1 if Zr[i]>ab else 0)
     return inn.reshape(z.shape)
+def streifen(form,fkt,breit=2600,rand=300):
+    """Rechnet fkt(slice) auf senkrechten Streifen mit 3 km Rand und setzt die Raster wieder zusammen. Sehr breite Stücke passen auf 10 m sonst nicht in den Speicher"""
+    O={};w=form[1]
+    for a in range(0,w,breit):
+        b=min(a+breit,w)
+        if w-b<breit//3:b=w
+        c,d=max(a-rand,0),min(b+rand,w);r=fkt(slice(c,d))
+        for k,v in r.items():
+            if isinstance(v,np.ndarray) and v.shape==(form[0],d-c):
+                if k not in O:O[k]=np.zeros(form,v.dtype)
+                O[k][:,a:b]=v[:,a-c:b-c]
+            else:O[k]=v
+        if b==w:break
+    return O
 def rechnen(nr):
     import daten as d,spalten as sp,wind
     from rasterio.transform import from_origin
@@ -68,15 +82,16 @@ def rechnen(nr):
             kante=np.zeros(z.size,'f4');kante[zc3]=np.repeat(gew,np.diff(zs3));O['serac_kante']=kante.reshape(h,w);print('Seracs',ns,'größter Nachschub ha',round(float(ha.max())),'getroffen km²',round(float((S>0).sum())*C*C/1e6,1),flush=True)
     O['serac']=S
     # ---------- 10 m: Spalten und Wechten ----------
+    del s,asp,gy,gx,yy,xx,m,schnee
     k=int(round(10/res));z10=grob(z5,k).astype('f4');e10=(grob(e5,k)>.5) if e5 is not None else np.zeros(z10.shape,bool);x0,y1=G['ziel'][2],G['ziel'][5];z10l=from_origin(x0,y1,10,10);B=G.get('B') or K['grenzen'];O['k10']=np.array(k)
     if e10.any():
         try:
-            r=sp.spalten(z10,e10,z10l,K['epsg'],K['rgi'],B,res=10);O.update(spalten=r['stufe'],spalten_richtung=np.where(r['stufe']>0,np.round((90-r['winkel'])%180),255).astype('u1'),randkluft=r['kluft'].astype('u1'),spalten_quelle=r['quelle'])
+            r=streifen(z10.shape,lambda q:{k_:v_ for k_,v_ in sp.spalten(z10[:,q],e10[:,q],from_origin(x0+q.start*10,y1,10,10),K['epsg'],K['rgi'],B,res=10).items() if k_ in ('stufe','winkel','kluft','quelle')});O.update(spalten=r['stufe'],spalten_richtung=np.where(r['stufe']>0,np.round((90-r['winkel'])%180),255).astype('u1'),randkluft=r['kluft'].astype('u1'),spalten_quelle=r['quelle'])
             print('Spalten km² je Stufe',[round(float((r['stufe']==i).sum())/1e4,1) for i in (1,2,3)],'Randkluft km',round(float(r['kluft'].sum())*10/1e3),'gemessen',round(float((r['quelle']==1).sum())/max(1,int(e10.sum()))*100),'%',flush=True);del r
         except Exception as e:print('Spalten gehen nicht',repr(e)[:300],flush=True)
-    gy,gx=np.gradient(z10,10.);s10=np.degrees(np.arctan(np.hypot(gx,gy)));sch=e10|((z10>K.get('schneegrenze',2900))&(s10<55));la,lo=(B[0]+B[2])/2,(B[1]+B[3])/2
+    gy,gx=np.gradient(z10,10.);s10=np.degrees(np.arctan(np.hypot(gx,gy)));del gx,gy;sch=e10|((z10>K.get('schneegrenze',2900))&(s10<55));la,lo=(B[0]+B[2])/2,(B[1]+B[3])/2
     try:
-        r=wind.wechten(z10,sch,10,la,lo,hoehe=float(np.percentile(z10[z10>K.get('schneegrenze',2900)],50)) if (z10>K.get('schneegrenze',2900)).any() else None)
+        hw_=float(np.percentile(z10[z10>K.get('schneegrenze',2900)],50)) if (z10>K.get('schneegrenze',2900)).any() else None;r=streifen(z10.shape,lambda q:wind.wechten(z10[:,q],sch[:,q],10,la,lo,hoehe=hw_))
         O.update(wechte=r['stufe'],wechte_richtung=np.where(r['stufe']>0,np.round(r['nach']%360/2)%180,255).astype('u1'));O['wind']=np.array([r['woher'],r['staerke'],r['bestaendig']],'f4');print('Wechten km Grat je Stufe',[round(float((r['stufe']==i).sum())*10/60/1e3,1) for i in (1,2,3)],'Hauptwind aus',round(float(r['woher'])),'Grad',flush=True)
         # was unter mittleren und großen Wechten liegt: Abbruch fällt auf die Seite, zu der sie überhängt
         for st,name in ((2,'wechte_mittel'),(3,'wechte_gross')):

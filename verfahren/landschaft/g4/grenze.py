@@ -57,6 +57,10 @@ def stueck(nr,rand_km=2.0):
             P2=selbstaendig(zk,GK.get('fein_prom',90));M2=np.zeros(z.shape,np.int32)
             for n,((r,c),h_,p_) in enumerate(P2):M2[r*k+1,c*k+1]=n+1
             W2=watershed(-zs,M2);st&=~np.isin(W2,[int(W2[rc(*q)]) for q in GK['weg_fein']])
+        if GK.get('dazu_fein'):      # kleine Nebenberge, auf denen eine Hütte oder der Anfang einer Route liegt
+            P2=selbstaendig(zk,50);M2=np.zeros(z.shape,np.int32)
+            for n,((r,c),h_,p_) in enumerate(P2):M2[r*k+1,c*k+1]=n+1
+            W2=watershed(-zs,M2);st|=np.isin(W2,[int(W2[rc(*q[:2])]) for q in GK['dazu_fein']])
         if GK.get('nachbar_gebaut'):st&=~nachbar_maske(GK['nachbar_gebaut'],G,z.shape,EP)
         st=ndi.binary_opening(st,iterations=3);st=ndi.binary_fill_holes(st)
         if GK.get('nachbar_gebaut'):st&=~nachbar_maske(GK['nachbar_gebaut'],G,z.shape,EP)

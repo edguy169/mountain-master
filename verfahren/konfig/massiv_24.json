@@ -147,7 +147,25 @@
     12.7647
    ]
   ],
-  "grund": "Mit 600 m Schartenhöhe wären es 4.679 km². Dazu: Schrammacher, liegt zwischen Olperer und Hochfeiler und schließt am Brenner an Stück 18.1 an. Weg: Lasörlinggruppe (kein Ziel, das Virgental ist die tiefere Grenze) und der Rücken nördlich vom Hochtenn."
+  "grund": "Mit 600 m Schartenhöhe wären es 4.679 km². Dazu: Schrammacher, liegt zwischen Olperer und Hochfeiler und schließt am Brenner an Stück 18.1 an. Weg: Lasörlinggruppe (kein Ziel, das Virgental ist die tiefere Grenze) und der Rücken nördlich vom Hochtenn. Dazu fein: die Rücken mit Kürsingerhütte, Barmer Hütte, Kasseler Hütte und das Ufer des Nevessees, dort beginnen Routen.",
+  "dazu_fein": [
+   [
+    47.12276,
+    12.29991
+   ],
+   [
+    46.91716,
+    12.16892
+   ],
+   [
+    46.92911,
+    12.10312
+   ],
+   [
+    46.9529,
+    11.785
+   ]
+  ]
  },
  "wegpunkte_korrektur": [
   {
@@ -1276,5 +1294,6 @@
    }
   }
  ],
- "hauptwind_grad": 284
+ "hauptwind_grad": 284,
+ "einheit_je_berg": true
 }

@@ -15,4 +15,5 @@ Für G4, die Karten 18.2 (Großglockner und Zillertaler Alpen, Nr. 24) und 18.1 
 | `bau.py`, `gelaendelinie` | Schwere Abschnitte laufen auf dem echten Gelände, der Grat auf dem Grat, die Rinne in der Rinne. Neben einer Wand gilt das Gelände, wenn der Punkt genau darauf liegt | Die gerade Linie im Raum sprang in der Pallavicinirinne zwischen den Wänden links und rechts hin und her | ja, braucht genaue Höhen |
 | `bau.py`, `routen_korrektur` | Werte einer Route aus der Konfig, mit Grund | Stüdlgrat und Pallavicinirinne sollen die Werte der Vergleichstabelle im Konzept haben | ja |
 | `gefahren.py` | Wechten brechen zur richtigen Seite ab (Nord und Süd waren vertauscht) | Nachtrag vom 24.12.2026, 14:10 Uhr | ist im gemeinsamen Programm schon drin |
+| `gefahren.py`, `streifen` | Spalten und Wechten in Streifen mit 3 km Rand | 18.2 ist 106 km breit, das passte nicht in den Speicher | ja |
 | `packung.py`, `ausschnitt.py` | Sehr kleine Ausschnitte, Gestein im Ausschnitt | Probe an der Pallavicinirinne | ja |

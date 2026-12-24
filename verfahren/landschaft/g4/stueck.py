@@ -5,7 +5,7 @@ damit Steinschlag, Wandnetze und Kanten an der Grenze stimmen. Lawinen, Eisschla
 import sys,os,json,glob,pickle,math,numpy as np
 from scipy import ndimage as ndi
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);sys.path.insert(0,os.path.join(H,'..','..','..','werkzeug'))
-from laden import konfig,arbeit,recherche_dateien
+from laden import konfig,arbeit,recherche_dateien,nachbar
 def einheiten(nr,prom=250,klein=30.,gross=110.):
     import grenze
     from skimage.segmentation import watershed
@@ -18,12 +18,31 @@ def einheiten(nr,prom=250,klein=30.,gross=110.):
     W=watershed(-zs,M,mask=st);fl=lambda:np.bincount(W.ravel(),minlength=n+1)*rg*rg/1e6
     # Einheit mit den recherchierten Bergen: alles, wo ein Wegpunkt oder Ort der Recherche liegt, ist eine Einheit
     T=Transformer.from_crs(4326,K['epsg'],always_xy=True);pk=[]
+    je=[]
     for f in recherche_dateien(K):
-        D=json.load(open(f,encoding='utf8'));pk+=[(o['lat'],o['lon']) for o in D.get('orte',[])]+[(p['lat'],p['lon']) for r in D.get('routen',[]) for p in r.get('wegpunkte',[])]
+        D=json.load(open(f,encoding='utf8'));korr={(q['name'],q.get('z')):q for q in K.get('wegpunkte_korrektur',[])}
+        for p in D.get('orte',[])+[p for r_ in D.get('routen',[]) for p in r_.get('wegpunkte',[])]:
+            q=korr.get((p['name'],p['z']))
+            if q:p['lat'],p['lon']=q['lat'],q['lon']
+        je.append([(o['lat'],o['lon']) for o in D.get('orte',[])]+[(p['lat'],p['lon']) for r in D.get('routen',[]) for p in r.get('wegpunkte',[])]);pk+=[(o['lat'],o['lon']) for o in D.get('orte',[])]+[(p['lat'],p['lon']) for r in D.get('routen',[]) for p in r.get('wegpunkte',[])]
     fest=set()
     for la,lo in pk:
         x,y=T.transform(lo,la);r,c=int((y1-y)/rg),int((x-x0)/rg)
         if 0<=r<z.shape[0] and 0<=c<z.shape[1] and W[r,c]>0:fest.add(int(W[r,c]))
+    # Eine Einheit je recherchiertem Berg statt einer für alle: hier liegen die Berge bis 80 km auseinander. Was ein Berg braucht und aneinandergrenzt, kommt zusammen, bis höchstens 170 km².
+    # Routen über mehrere Einheiten setzt routen_verbinden zusammen
+    if fest and K.get('einheit_je_berg'):
+        for P_ in je:
+            w_=[]
+            for la,lo in P_:
+                x,y=T.transform(lo,la);r,c=int((y1-y)/rg),int((x-x0)/rg)
+                if 0<=r<z.shape[0] and 0<=c<z.shape[1] and W[r,c]>0:w_.append(int(W[r,c]))
+            if not w_:continue
+            e=max(set(w_),key=w_.count)
+            for q in sorted(set(w_)-{e},key=lambda v:-w_.count(v)):
+                F=fl();m=W==e;n_=W==q
+                if F[e]+F[q]<=170 and n_.any() and (ndi.binary_dilation(m)&n_).any():W[n_]=e
+        fest=set()
     if fest:
         e=min(fest)
         for q in fest:W[W==q]=e
@@ -56,20 +75,36 @@ def einheiten(nr,prom=250,klein=30.,gross=110.):
     E[dom!=1]=0;leer=(dom==1)&(E==0)
     if leer.any():      # Rand, an dem grobe und feine Grenze nicht genau aufeinanderliegen: zur nächsten Einheit
         q=4;kl=E[::q,::q];ix=ndi.distance_transform_edt(kl==0,return_distances=False,return_indices=True);i,j=np.nonzero(leer);E[i,j]=kl[ix[0][i//q,j//q],ix[1][i//q,j//q]]
-    E=zipfel(nr,klippen(nr,E));np.save(A+'einheit.npy',E);fa=np.bincount(E.ravel(),minlength=ne+1)*res*res/1e6;info=[]
+    del best,dom;E=am_nachbarn(nr,K,A,E,lambda E:zipfel(nr,klippen(nr,E)));dom=np.load(A+'dom.npy',mmap_mode='r');np.save(A+'einheit.npy',E);fa=np.bincount(E.ravel(),minlength=ne+1)*res*res/1e6;info=[]
     for e in range(1,ne+1):
         rr=np.flatnonzero((E==e).any(1));cc=np.flatnonzero((E==e).any(0));info.append(dict(nr=e,km2=round(float(fa[e]),1),zeilen=[int(rr[0]),int(rr[-1])+1],spalten=[int(cc[0]),int(cc[-1])+1]))
     json.dump(info,open(A+'einheiten.json','w'));print('Einheiten',ne,'km²',[x['km2'] for x in info],'ohne Einheit',int(((dom==1)&(E==0)).sum()),flush=True);return info
+def am_nachbarn(nr,K,A,E,f):
+    """Neben einem schon gebauten Nachbarstück darf sich die Grenze nicht mehr verschieben: dort bleibt sie, wie sie war"""
+    N=nachbar(K,A,'dom.npy')
+    if N is None:return f(E)
+    import cv2
+    N=N==1;nah=cv2.dilate(N.astype('u1'),np.ones((61,61),'u1'))>0;E0=E.copy();E=f(E);z=nah&((E0==0)!=(E==0));E[z]=E0[z];E[N]=0;print('Grenze zum gebauten Nachbarstück festgehalten:',int(z.sum()),'Punkte',flush=True)
+    E=inseln(E);dn=np.zeros(E.shape,'u1');dom=np.load(A+'dom.npy');dn[dom>0]=2;dn[E>0]=1;np.save(A+'dom_neu.npy',dn);os.replace(A+'dom_neu.npy',A+'dom.npy');return E
 def inseln(E):
     """jede Einheit ist ein einziges Stück (über Kanten verbunden): was abseits liegt, kommt zur Einheit daneben. Wiederholt, bis nichts mehr abseits liegt"""
     ny,nx=E.shape
     for lauf in range(6):
         klein=np.zeros((ny,nx),bool)
         for e in range(1,int(E.max())+1):
-            lab,n=ndi.label(E==e)
-            if n>1:gr_=np.bincount(lab.ravel());gr_[0]=0;klein|=(lab>0)&(lab!=int(gr_.argmax()))
+            m_=E==e;ii=np.flatnonzero(m_.any(1));jj=np.flatnonzero(m_.any(0))
+            if not len(ii):continue
+            sl=(slice(ii[0],ii[-1]+1),slice(jj[0],jj[-1]+1));lab,n=ndi.label(m_[sl]);del m_
+            if n>1:gr_=np.bincount(lab.ravel());gr_[0]=0;klein[sl]|=(lab>0)&(lab!=int(gr_.argmax()))
         if not klein.any():break
-        ix=ndi.distance_transform_edt(klein|(E==0),return_distances=False,return_indices=True);alt=E[klein].copy();E[klein]=E[ix[0][klein],ix[1][klein]];print('Inseln von Einheiten zur Einheit daneben gelegt:',int(klein.sum()),'Punkte',flush=True)
+        alt=E[klein].copy();E1=E.copy();lab,n=ndi.label(klein,np.ones((3,3)))      # nur im Umkreis jeder Insel gerechnet, ein großes Stück passt sonst nicht in den Speicher
+        for c,(si,sj) in enumerate(ndi.find_objects(lab),1):
+            for rd in (30,200,1500):
+                q=(slice(max(si.start-rd,0),si.stop+rd),slice(max(sj.start-rd,0),sj.stop+rd));da=(E[q]>0)&~klein[q]
+                if da.any():break
+            else:continue
+            ix=ndi.distance_transform_edt(~da,return_distances=False,return_indices=True);m_=lab[q]==c;E1[q][m_]=E[q][ix[0][m_],ix[1][m_]]
+        E[:]=E1;del E1,lab;print('Inseln von Einheiten zur Einheit daneben gelegt:',int(klein.sum()),'Punkte',flush=True)
         if (E[klein]==alt).all():      # liegt nur noch Gelaende ausserhalb des Stuecks dazwischen, gehoert die Insel nicht mehr zum Stueck
             E[klein]=0;print('Inseln hinter Gelände außerhalb des Stücks aus dem Stück genommen:',int(klein.sum()),'Punkte',flush=True)
     return E
@@ -93,7 +128,7 @@ def zipfel(nr,E,breit_m=25.,nah_m=30.):
         if not weg.any():continue
         ix=ndi.distance_transform_edt(~fremd,return_distances=False,return_indices=True);Es=E[sl];Es[weg]=Es[ix[0][weg],ix[1][weg]];zahl+=int(weg.sum())
     print('Schmale Streifen Land zwischen Wasser und einer Grenze zur anderen Seite gelegt:',zahl,'Punkte',flush=True);E=inseln(E)
-    neu=np.where(E>0,1,np.where(dom>0,2,0)).astype('u1')
+    neu=np.zeros(E.shape,'u1');neu[dom>0]=2;neu[E>0]=1
     if (neu!=dom).any():np.save(A+'dom_neu.npy',neu);os.replace(A+'dom_neu.npy',A+'dom.npy');print('Rand des Stücks dabei verlegt um',int((neu!=dom).sum()),'Punkte',flush=True)
     return E
 def klippen(nr,E,steil=60.,rand_m=30.,band_m=45.):
@@ -105,10 +140,12 @@ def klippen(nr,E,steil=60.,rand_m=30.,band_m=45.):
     A=arbeit(nr);K=konfig(nr);res=float(K['res']);z=np.load(A+'z.npy',mmap_mode='r');ny,nx=E.shape;st=np.zeros((ny,nx),bool);g=math.tan(math.radians(steil));dom=np.load(A+'dom.npy');E=E.copy()
     for r0 in range(0,ny,2000):
         a=max(r0-1,0);b=min(r0+2001,ny);gy,gx=np.gradient(np.asarray(z[a:b],'f4'),res);st[r0:min(r0+2000,ny)]=(np.hypot(gx,gy)>=g)[r0-a:r0-a+min(2000,ny-r0)]
-    st=ndi.binary_dilation(st,iterations=int(rand_m/res))&(dom>0);del gx,gy
+    import cv2      # cv2 braucht nur ein Byte je Punkt
+    kr_=cv2.getStructuringElement(cv2.MORPH_CROSS,(3,3));dehn=lambda a,n:cv2.dilate(a.astype('u1'),kr_,iterations=n)>0
+    st=dehn(st,int(rand_m/res))&(dom>0);del gx,gy
     for lauf in range(2):
         gr=np.zeros((ny,nx),bool);d=E[:,:-1]!=E[:,1:];gr[:,:-1]|=d;gr[:,1:]|=d;d=E[:-1]!=E[1:];gr[:-1]|=d;gr[1:]|=d;gr&=dom>0
-        band=ndi.binary_dilation(gr,iterations=int(band_m/res))&st;lab,n=ndi.label(band,np.ones((3,3)));gewechselt=0;zahl=0
+        band=dehn(gr,int(band_m/res))&st;del gr,d;lab,n=ndi.label(band,np.ones((3,3)));gewechselt=0;zahl=0
         if not n:break
         for c,sl in enumerate(ndi.find_objects(lab),1):
             m=lab[sl]==c;e=E[sl][m];h=np.bincount(e)
@@ -118,9 +155,22 @@ def klippen(nr,E,steil=60.,rand_m=30.,band_m=45.):
         if not gewechselt:break
     # keine Inseln: jede Einheit ist ein Stueck, was abseits liegt, kommt zur Einheit daneben
     E=inseln(E);E[dom==0]=0
-    neu=np.where(E>0,1,np.where(dom>0,2,0)).astype('u1');print('Rand des Stücks dabei verlegt um',int((neu!=dom).sum()),'Punkte',flush=True)
+    neu=np.zeros(E.shape,'u1');neu[dom>0]=2;neu[E>0]=1;print('Rand des Stücks dabei verlegt um',int((neu!=dom).sum()),'Punkte',flush=True)
     if (neu!=dom).any():np.save(A+'dom_neu.npy',neu);os.replace(A+'dom_neu.npy',A+'dom.npy')
     return E
+def nebeneinander(nr,was,L,speicher=6400):
+    """Baut mehrere Einheiten gleichzeitig, eine je Kern und nur so viele, wie in den Speicher passen (rund 215 MB je Million Punkte ihres Fensters)"""
+    import subprocess,time
+    A=arbeit(nr);rd=2*float(konfig(nr).get('kachel_rand_km',2))*1000/float(konfig(nr)['res']);km={q['nr']:(q['zeilen'][1]-q['zeilen'][0]+rd)*(q['spalten'][1]-q['spalten'][0]+rd)/1e6 for q in json.load(open(A+'einheiten.json'))};mb=lambda e:100+215*km[e];L=sorted(L,key=lambda e:-km[e]);laeuft={};gut=True
+    while L or laeuft:
+        for e,p in list(laeuft.items()):
+            if p.poll() is not None:print('Einheit',e,was if p.returncode==0 else 'FEHLER %d'%p.returncode,flush=True);gut&=p.returncode==0;del laeuft[e]
+        while L and len(laeuft)<(os.cpu_count() or 1):
+            e=next((e for e in L if not laeuft or sum(mb(x) for x in laeuft)+mb(e)<=speicher),None)
+            if e is None:break
+            L.remove(e);laeuft[e]=subprocess.Popen([sys.executable,os.path.abspath(__file__),str(nr),was,str(e)],stdout=open(A+'%s_%02d.log'%(was,e),'w'),stderr=subprocess.STDOUT,env=dict(os.environ,OMP_NUM_THREADS='1'))
+        time.sleep(1)
+    return gut
 AUTO=' (aus den echten Routen, stueck.py wandwerte)'
 def wandwerte(nr):
     """Seit Schritt 4c beginnen viele Routen an der Hütte, dann liegt weniger als die Hälfte ihrer Felder in der Wand, und die Prüfung zählt sie dort nicht als Route. Führt eine echte Route
@@ -172,7 +222,7 @@ def grenzreste(nr):
     if not zahl:return False
     E=inseln(E);d=E!=E0
     if not d.any():return False
-    neu=sorted((set(np.unique(E0[d]).tolist())|set(np.unique(E[d]).tolist()))-{0});dom=np.load(A+'dom.npy');dn=np.where(E>0,1,np.where(dom>0,2,0)).astype('u1')
+    neu=sorted((set(np.unique(E0[d]).tolist())|set(np.unique(E[d]).tolist()))-{0});dom=np.load(A+'dom.npy');dn=np.zeros(E.shape,'u1');dn[dom>0]=2;dn[E>0]=1
     if (dn!=dom).any():np.save(A+'dom_neu.npy',dn);os.replace(A+'dom_neu.npy',A+'dom.npy')
     np.save(A+'einheit_neu.npy',E);os.replace(A+'einheit_neu.npy',A+'einheit.npy')
     for q in inf:
@@ -354,14 +404,22 @@ def zusammen(nr,nur=None):
     rf=[];drin=dom==1
     for sl_a,sl_b in (((slice(None),slice(None,-1)),(slice(None),slice(1,None))),((slice(None),slice(1,None)),(slice(None),slice(None,-1))),((slice(None,-1),slice(None)),(slice(1,None),slice(None))),((slice(1,None),slice(None)),(slice(None,-1),slice(None)))):
         s_=drin[sl_a]&~drin[sl_b]&(G[sl_a]>=0);ii,jj=np.nonzero(s_);oi=ii+(sl_b[0].start or 0)-(sl_a[0].start or 0);oj=jj+(sl_b[1].start or 0)-(sl_a[1].start or 0);rf.append(np.stack([G[sl_a][s_],oi+(sl_a[0].start or 0),oj+(sl_a[1].start or 0)],1))
-    rf=np.concatenate(rf);_,ix=np.unique(rf[:,0],return_index=True);rf=rf[ix];la,lo=welt(rf[:,2]*res,rf[:,1]*res);wer=np.zeros(len(rf),np.int64)
+    rf=np.concatenate(rf);NG_=nachbar(K,A,'felder_raster.npy') if K.get('grenze',{}).get('nachbar_gebaut') else None
+    if NG_ is not None:      # Randfelder am gebauten Nachbarn zuerst, sie merken sich das Feld auf der anderen Seite
+        ND=nachbar(K,A,'dom.npy');nf_=np.where(ND[np.clip(rf[:,1],0,ny-1),np.clip(rf[:,2],0,nx-1)]==1,NG_[np.clip(rf[:,1],0,ny-1),np.clip(rf[:,2],0,nx-1)].astype(np.int64),-1);o_=np.argsort(nf_<0,kind='stable');rf=rf[o_];nf_=nf_[o_];del NG_,ND
+    else:nf_=np.full(len(rf),-1,np.int64)
+    _,ix=np.unique(rf[:,0],return_index=True);rf=rf[ix];nf_=nf_[ix];la,lo=welt(rf[:,2]*res,rf[:,1]*res);wer=np.zeros(len(rf),np.int64)
     for k,sn in enumerate(nb):      # welches Nachbarstueck liegt draussen: sein Kasten in daten/karten.json, bei mehreren das mit der naechsten Mitte
         g_=SK[sn]['grenzen'];inn=(la>=g_[0])&(la<=g_[2])&(lo>=g_[1])&(lo<=g_[3]);d=(la-(g_[0]+g_[2])/2)**2+((lo-(g_[1]+g_[3])/2)*.69)**2
         if k==0:best=np.full(len(rf),np.inf)
         s_=inn&(d<best);wer[s_]=k+1;best[s_]=d[s_]
-    rec=np.zeros(len(rf),dtype=[('feld','<u4'),('stueck','<u2'),('frei','<u2'),('nachbarfeld','<u4')]);rec['feld']=rf[:,0];rec['stueck']=wer;rec['nachbarfeld']=0xFFFFFFFF;open(O+'rand.bin','wb').write(rec.tobytes());mb+=rec.nbytes
-    gr=json.load(open(A+'grenze.json'));json.dump(dict(stueck=st,regel=gr.get('regel'),flaeche_km2=round(float(drin.sum())*res*res/1e6,1),flaeche_liste_km2=SK[st].get('km2'),streifen_km=2,linie=gr['linie'],nachbarn=[dict(stueck=sn,name=SK[sn]['name'],gebaut=False,felder=int((wer==k+1).sum())) for k,sn in enumerate(nb)],felder_ohne_nachbarstueck=int((wer==0).sum()),felder=len(rf),satz=12,hinweis='Solange ein Nachbarstück nicht gebaut ist, steht als Nachbarfeld 4294967295.'),open(O+'rand.json','w'),ensure_ascii=False)
+    rec=np.zeros(len(rf),dtype=[('feld','<u4'),('stueck','<u2'),('frei','<u2'),('nachbarfeld','<u4')]);rec['feld']=rf[:,0];rec['stueck']=wer;rec['nachbarfeld']=0xFFFFFFFF;gb_={}
+    if (nf_>=0).any():
+        k_=nb.index(str(konfig(K['grenze']['nachbar_gebaut'])['stueck']))+1;gb_[k_]=True;wer[wer==k_]=0;wer[nf_>=0]=k_;rec['stueck']=wer;rec['nachbarfeld'][nf_>=0]=nf_[nf_>=0]
+    open(O+'rand.bin','wb').write(rec.tobytes());mb+=rec.nbytes
+    gr=json.load(open(A+'grenze.json'));json.dump(dict(stueck=st,regel=gr.get('regel'),flaeche_km2=round(float(drin.sum())*res*res/1e6,1),flaeche_liste_km2=SK[st].get('km2'),streifen_km=2,linie=gr['linie'],nachbarn=[dict(stueck=sn,name=SK[sn]['name'],gebaut=bool(gb_.get(k+1)),felder=int((wer==k+1).sum())) for k,sn in enumerate(nb)],felder_ohne_nachbarstueck=int((wer==0).sum()),felder=len(rf),satz=12,hinweis='Solange ein Nachbarstück nicht gebaut ist, steht als Nachbarfeld 4294967295.'),open(O+'rand.json','w'),ensure_ascii=False)
     print('Randfelder',len(rf),'je Nachbarstueck',np.bincount(wer,minlength=len(nb)+1).tolist(),flush=True)
+    np.save(A+'felder_raster.npy',G)      # für ein Nachbarstück, das später hier anschließt
     # 4. Nebengipfel (P215)
     z=np.load(A+'z.npy');osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),p['name'],p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and p.get('name')];hp=[(*lok(q['lat'],q['lon']),q['id'],q['name']) for q in K['gipfel']];hp=[q for q in hp if 0<=q[0]<nx*res and 0<=q[1]<ny*res]
     NGL=NG.finden(z,res,drin&(G>=0),nam,hp);ng_out=[]
@@ -406,6 +464,18 @@ def zusammen(nr,nur=None):
     ixf=os.path.join(H,'..','..','..','massive','index.json');I=json.load(open(ixf)) if os.path.exists(ixf) else [];I=[e for e in I if e['nr']!=K['nr']]
     I.append(dict(nr=K['nr'],ordner=K['ordner'],name=K['name'],art=K.get('art','Massiv'),welle=K.get('welle',1),felder=int(NF),routen=len(routen),mb=round(mb/1e6,1),version=1));I.sort(key=lambda e:e['nr']);json.dump(I,open(ixf,'w'),ensure_ascii=False,indent=1)
     print('geschrieben',O,'MB',round(mb/1e6,1),'Felder',NF,'davon Gelände',N0,'Paare',len(P),'Wandnetze',len(wk_alle),'Routen',len(routen),'Orte',len(orte),'Warnungen',warn,'Sekunden',round(time.time()-t0),flush=True)
+def nachbar_eintragen(nr,nr2):
+    """Stück nr2 ist jetzt gebaut und schließt an nr an: in rand.json und rand.bin von nr stehen danach die Felder auf der anderen Seite. An den Feldern selbst ändert sich nichts"""
+    K,K2=konfig(nr),konfig(nr2);A,A2=arbeit(nr),arbeit(nr2);O=os.path.join(H,'..','..','..','massive',K['ordner'])+'/';rec=np.frombuffer(open(O+'rand.bin','rb').read(),[('feld','<u4'),('stueck','<u2'),('frei','<u2'),('nachbarfeld','<u4')]).copy();RJ=json.load(open(O+'rand.json'));k=next(i for i,q in enumerate(RJ['nachbarn']) if q['stueck']==K2['stueck'])+1
+    g=json.load(open(A+'gitter.json'));h=json.load(open(A2+'gitter.json'));r=g['ziel'][0];dj=int(round((h['ziel'][2]-g['ziel'][2])/r));di=int(round((g['ziel'][5]-h['ziel'][5])/r));G=np.load(A+'felder_raster.npy',mmap_mode='r');G2=np.load(A2+'felder_raster.npy',mmap_mode='r');ny,nx=G.shape;n2,m2=G2.shape;i0,i1,j0,j1=max(di-1,0),min(di+n2+1,ny),max(dj-1,0),min(dj+m2+1,nx);a=np.array(G[i0:i1,j0:j1]);b=np.full(a.shape,-1,np.int32);p0,p1,q0,q1=max(i0,di),min(i1,di+n2),max(j0,dj),min(j1,dj+m2);b[p0-i0:p1-i0,q0-j0:q1-j0]=G2[p0-di:p1-di,q0-dj:q1-dj];M={}
+    assert not ((a>=0)&(b>=0)).any(),'beide Stücke haben dieselben Zellen'
+    for x,y in ((a[:,:-1],b[:,1:]),(a[:,1:],b[:,:-1]),(a[:-1],b[1:]),(a[1:],b[:-1])):
+        m=(x>=0)&(y>=0)
+        for f,v in zip(x[m].tolist(),y[m].tolist()):M.setdefault(f,v)
+    rec['stueck'][rec['stueck']==k]=0;pos={int(f):i for i,f in enumerate(rec['feld'])};fehlt=[f for f in M if f not in pos]
+    for f,v in M.items():
+        if f in pos:rec['stueck'][pos[f]]=k;rec['nachbarfeld'][pos[f]]=v
+    open(O+'rand.bin','wb').write(rec.tobytes());RJ['nachbarn'][k-1].update(gebaut=True,felder=int((rec['stueck']==k).sum()));RJ['felder_ohne_nachbarstueck']=int((rec['stueck']==0).sum());json.dump(RJ,open(O+'rand.json','w'),ensure_ascii=False);print('Randfelder von',K['stueck'],'an',K2['stueck'],int((rec['stueck']==k).sum()),'ohne Eintrag am Rand',len(fehlt),flush=True)
 if __name__=='__main__':
     nr=int(sys.argv[1]);was=sys.argv[2] if len(sys.argv)>2 else 'alle'
     if was=='einheiten':einheiten(nr)
@@ -426,6 +496,7 @@ if __name__=='__main__':
         else:
             for e in range(1,len(json.load(open(arbeit(nr)+'einheiten.json')))+1):
                 q=subprocess.run([sys.executable,os.path.abspath(__file__),str(nr),'routen',str(e)],stdout=open(arbeit(nr)+'routen_%02d.log'%e,'w'),stderr=subprocess.STDOUT);print('Einheit',e,'Routen' if q.returncode==0 else 'FEHLER',flush=True)
+    if was=='nachbar':nachbar_eintragen(nr,int(sys.argv[3]))
     if was=='wandwerte':print('neu zu rechnen (routen):',wandwerte(nr))
     if was=='steine':      # nur der Steinschlag neu (Felder und Netze bleiben), danach 'routen' laufen lassen
         import bau as B
@@ -436,13 +507,10 @@ if __name__=='__main__':
         import subprocess
         neu='neu' in sys.argv
         for runde in range(6):      # Zipfel an den Grenzen wechseln die Einheit, dann werden nur die betroffenen noch einmal gebaut
-            for e in range(1,len(json.load(open(arbeit(nr)+'einheiten.json')))+1):
-                if os.path.exists(arbeit(nr)+'einheit_%02d.pkl'%e) and not neu:continue
-                r=subprocess.run([sys.executable,os.path.abspath(__file__),str(nr),'bau',str(e)],stdout=open(arbeit(nr)+'bau_%02d.log'%e,'w'),stderr=subprocess.STDOUT);print('Einheit',e,'gebaut' if r.returncode==0 else 'FEHLER %d'%r.returncode,flush=True)
-                if r.returncode:sys.exit(1)
+            if not nebeneinander(nr,'bau',[q['nr'] for q in json.load(open(arbeit(nr)+'einheiten.json')) if neu or not os.path.exists(arbeit(nr)+'einheit_%02d.pkl'%q['nr'])]):sys.exit(1)
             neu=False
             if not grenzreste(nr):break
         for runde in range(4):      # Wände, durch die eine echte Route führt, richten sich nach ihr
             ne=wandwerte(nr)
             if not ne:break
-            for e in ne:subprocess.run([sys.executable,os.path.abspath(__file__),str(nr),'routen',str(e)],stdout=open(arbeit(nr)+'routen_%02d.log'%e,'w'),stderr=subprocess.STDOUT,check=True)
+            if not nebeneinander(nr,'routen',ne):sys.exit(1)

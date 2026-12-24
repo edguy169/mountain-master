@@ -1,0 +1,1153 @@
+{
+ "nr": 43,
+ "name": "Wildspitze und Stubaier Alpen",
+ "ordner": "massiv_43_wildspitze_stubai",
+ "stueck": "18.1",
+ "recherche": [
+  21,
+  43
+ ],
+ "art": "Massiv",
+ "welle": 2,
+ "grenzen": null,
+ "epsg": 32632,
+ "res": 5,
+ "hoehen": "oesterreich_suedtirol",
+ "hoehen_name": "ALS-DTM 1 m (BEV, Österreich) und DGM 2,5 m (Autonome Provinz Bozen), gerechnet auf 5 m",
+ "hoehen_hinweis": "Höhen: © BEV, ALS DTM (CC BY 4.0) und © Autonome Provinz Bozen, Südtirol, DGM 2,5 m (CC0)",
+ "rgi": 11,
+ "gletscher_name": "Randolph Glacier Inventory 6.2",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "baumgrenze": 2100,
+ "schneegrenze": 2900,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "karte": "Macrostrat (gestein.py)",
+  "hand": [
+   {
+    "name": "Pflerscher Tribulaun",
+    "gestein": "Dolomit",
+    "fest": 2,
+    "umriss": [
+     [
+      46.975,
+      11.318
+     ],
+     [
+      46.998,
+      11.322
+     ],
+     [
+      47.004,
+      11.352
+     ],
+     [
+      46.992,
+      11.375
+     ],
+     [
+      46.975,
+      11.365
+     ]
+    ],
+    "quelle": "Recherche: Dolomit und Kalk, brüchig"
+   },
+   {
+    "name": "Kalkkögel",
+    "gestein": "Dolomit",
+    "fest": 2,
+    "umriss": [
+     [
+      47.128,
+      11.262
+     ],
+     [
+      47.15,
+      11.262
+     ],
+     [
+      47.172,
+      11.3
+     ],
+     [
+      47.165,
+      11.325
+     ],
+     [
+      47.135,
+      11.3
+     ]
+    ],
+    "quelle": "Recherche: Hauptdolomit, brüchig"
+   }
+  ]
+ },
+ "waende": [],
+ "markant": [],
+ "hauptwind_grad": 284,
+ "einheit_je_berg": true,
+ "gipfel": [
+  {
+   "name": "Wildspitze",
+   "lat": 46.88528,
+   "lon": 10.86722,
+   "z": 3768,
+   "id": "OBJ_ALPS_OTZTAL_ALPS_WILDSPITZE"
+  },
+  {
+   "name": "Weißkugel",
+   "lat": 46.79782,
+   "lon": 10.7261,
+   "z": 3738,
+   "id": "OBJ_ALPS_OTZTAL_ALPS_WEISSKUGEL"
+  },
+  {
+   "name": "Similaun",
+   "lat": 46.76361,
+   "lon": 10.88056,
+   "z": 3606,
+   "id": "OBJ_ALPS_OTZTAL_ALPS_SIMILAUN"
+  },
+  {
+   "name": "Zuckerhütl",
+   "lat": 46.96444,
+   "lon": 11.15361,
+   "z": 3507,
+   "id": "OBJ_ALPS_STUBAI_ALPS_ZUCKERHUTL"
+  },
+  {
+   "name": "Wilder Freiger",
+   "lat": 46.97056,
+   "lon": 11.18972,
+   "z": 3418,
+   "id": "NEU|Stubaier Alpen|Wilder Freiger"
+  },
+  {
+   "name": "Pflerscher Tribulaun",
+   "lat": 46.9853,
+   "lon": 11.3389,
+   "z": 3097,
+   "id": "NEU|Stubaier Alpen|Pflerscher Tribulaun"
+  },
+  {
+   "name": "Schlicker Seespitze",
+   "lat": 47.1456,
+   "lon": 11.2733,
+   "z": 2804,
+   "id": "NEU|Stubaier Alpen|Schlicker Seespitze"
+  }
+ ],
+ "grenze": {
+  "prom": 250,
+  "nachbar_gebaut": 24
+ },
+ "wegpunkte_korrektur": [
+  {
+   "name": "Wildspitze",
+   "z": 3768,
+   "lat": 46.88524,
+   "lon": 10.86728,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Wildspitze",
+   "z": 3768,
+   "lat": 46.88524,
+   "lon": 10.86728,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Breslauer Hütte",
+   "z": 2844,
+   "lat": 46.86817,
+   "lon": 10.87927,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Taschachhaus",
+   "z": 2432,
+   "lat": 46.90963,
+   "lon": 10.81756,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Mitterkarjoch",
+   "z": 3470,
+   "lat": 46.88486,
+   "lon": 10.85653,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Ötztaler Urkund",
+   "z": 3556,
+   "lat": 46.88076,
+   "lon": 10.87356,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Mitterkarferner",
+   "z": 3150,
+   "lat": 46.878718,
+   "lon": 10.856645,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Fuß der Rinne unter dem Mitterkarjoch",
+   "z": 3350,
+   "lat": 46.88363,
+   "lon": 10.856224,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Oberer Taschachferner",
+   "z": 3550,
+   "lat": 46.887091,
+   "lon": 10.861988,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Fuß des Südwestgrats",
+   "z": 3650,
+   "lat": 46.884697,
+   "lon": 10.865317,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Urkundholm",
+   "z": 3140,
+   "lat": 46.8738,
+   "lon": 10.87595,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Fuß des Südostgrats",
+   "z": 3250,
+   "lat": 46.877353,
+   "lon": 10.874184,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Urkundsattel",
+   "z": 3500,
+   "lat": 46.882971,
+   "lon": 10.869064,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Fuß der Gipfelfelsen",
+   "z": 3660,
+   "lat": 46.88456,
+   "lon": 10.8682,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Zunge des Taschachferners",
+   "z": 2600,
+   "lat": 46.904173,
+   "lon": 10.832313,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Taschachferner",
+   "z": 3150,
+   "lat": 46.897035,
+   "lon": 10.859247,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Einstieg der Nordwand",
+   "z": 3500,
+   "lat": 46.890283,
+   "lon": 10.86492,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Nordgipfel",
+   "z": 3757,
+   "lat": 46.88668,
+   "lon": 10.86766,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Sattel zwischen den Gipfeln",
+   "z": 3720,
+   "lat": 46.886057,
+   "lon": 10.867465,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Ebene über dem Gletscherbruch",
+   "z": 3350,
+   "lat": 46.89086,
+   "lon": 10.851551,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Erste Wand",
+   "z": 3500,
+   "lat": 46.888651,
+   "lon": 10.860138,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Unter der Nordwand",
+   "z": 3620,
+   "lat": 46.887865,
+   "lon": 10.86418,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Gletschersee am Rofenkarferner",
+   "z": 3000,
+   "lat": 46.876312,
+   "lon": 10.882744,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Fuß der Felsrippe",
+   "z": 3400,
+   "lat": 46.88818,
+   "lon": 10.877974,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Punkt 3552",
+   "z": 3552,
+   "lat": 46.889787,
+   "lon": 10.875995,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Taschachferner unter der Nordwand",
+   "z": 3620,
+   "lat": 46.890392,
+   "lon": 10.869256,
+   "grund": "OpenStreetMap",
+   "z_neu": 3482
+  },
+  {
+   "name": "Nordwestgrat",
+   "z": 3690,
+   "lat": 46.88729,
+   "lon": 10.866326,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Weißkugel",
+   "z": 3738,
+   "lat": 46.79783,
+   "lon": 10.72607,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Weißkugel",
+   "z": 3738,
+   "lat": 46.79783,
+   "lon": 10.72607,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Hochjoch-Hospiz",
+   "z": 2413,
+   "lat": 46.8252,
+   "lon": 10.83391,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Weißkugelhütte",
+   "z": 2544,
+   "lat": 46.82555,
+   "lon": 10.70505,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Weißkugelhütte",
+   "z": 2542,
+   "lat": 46.82555,
+   "lon": 10.70505,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Oberetteshütte",
+   "z": 2677,
+   "lat": 46.7648,
+   "lon": 10.71116,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Zunge des Hintereisferners",
+   "z": 2600,
+   "lat": 46.810158,
+   "lon": 10.782192,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Oberer Hintereisferner",
+   "z": 3100,
+   "lat": 46.790887,
+   "lon": 10.744999,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Hintereisjoch",
+   "z": 3460,
+   "lat": 46.791114,
+   "lon": 10.727121,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Hintereisjoch",
+   "z": 3469,
+   "lat": 46.791114,
+   "lon": 10.727121,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Fuß des Matscher Wandls",
+   "z": 3500,
+   "lat": 46.792011,
+   "lon": 10.727281,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Südrücken",
+   "z": 3600,
+   "lat": 46.793316,
+   "lon": 10.727257,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Vorgipfel",
+   "z": 3724,
+   "lat": 46.796344,
+   "lon": 10.726436,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Seelein über der Hütte",
+   "z": 3000,
+   "lat": 46.776664,
+   "lon": 10.712511,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Matscher Ferner",
+   "z": 2900,
+   "lat": 46.778732,
+   "lon": 10.712642,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Moräne am Langtauferer Ferner",
+   "z": 2800,
+   "lat": 46.816121,
+   "lon": 10.733755,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Bergschrund unter dem Grat",
+   "z": 3100,
+   "lat": 46.809722,
+   "lon": 10.731452,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Grat hinter dem ersten Turm",
+   "z": 3250,
+   "lat": 46.805903,
+   "lon": 10.731067,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Zweiter Gratturm",
+   "z": 3350,
+   "lat": 46.80384,
+   "lon": 10.730608,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Vorgipfel im Norden",
+   "z": 3700,
+   "lat": 46.798231,
+   "lon": 10.726562,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Unter dem Gratturm",
+   "z": 3200,
+   "lat": 46.806954,
+   "lon": 10.727038,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Scharte am Gratturm",
+   "z": 3420,
+   "lat": 46.803431,
+   "lon": 10.727908,
+   "grund": "Laserscan, Höhe aus der Recherche",
+   "z_neu": 3290
+  },
+  {
+   "name": "Bergschrund der Nordwestwand",
+   "z": 3400,
+   "lat": 46.801297,
+   "lon": 10.726202,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Felseck",
+   "z": 3600,
+   "lat": 46.799142,
+   "lon": 10.725831,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Austritt auf den Nordgrat",
+   "z": 3680,
+   "lat": 46.798642,
+   "lon": 10.726182,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Gletscher unter der Nordostwand",
+   "z": 3150,
+   "lat": 46.805458,
+   "lon": 10.736689,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Wandfuß Nordost",
+   "z": 3350,
+   "lat": 46.800572,
+   "lon": 10.732469,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Obere Nordostflanke",
+   "z": 3600,
+   "lat": 46.798433,
+   "lon": 10.728141,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Similaun",
+   "z": 3606,
+   "lat": 46.76368,
+   "lon": 10.88065,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Similaun",
+   "z": 3606,
+   "lat": 46.76368,
+   "lon": 10.88065,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Similaunhütte",
+   "z": 3019,
+   "lat": 46.77243,
+   "lon": 10.85461,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Martin-Busch-Hütte",
+   "z": 2501,
+   "lat": 46.80108,
+   "lon": 10.88694,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Felsaufschwung im Gletscher",
+   "z": 3200,
+   "lat": 46.768081,
+   "lon": 10.864364,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Nordseite des Kleinen Similaun",
+   "z": 3330,
+   "lat": 46.766344,
+   "lon": 10.871508,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Kamm des Westgrats",
+   "z": 3480,
+   "lat": 46.764616,
+   "lon": 10.878127,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Beginn des Marzellkamms",
+   "z": 2800,
+   "lat": 46.794782,
+   "lon": 10.882518,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Höchster Punkt des Marzellkamms",
+   "z": 3149,
+   "lat": 46.78087,
+   "lon": 10.87204,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Sattel zum Niederjochferner",
+   "z": 3120,
+   "lat": 46.778581,
+   "lon": 10.87167,
+   "grund": "OpenStreetMap",
+   "z_neu": 3055
+  },
+  {
+   "name": "Depot unter dem Gipfelaufbau",
+   "z": 3440,
+   "lat": 46.765049,
+   "lon": 10.876439,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Anstieg aus dem Schnalstal",
+   "z": 2600,
+   "lat": 46.74731,
+   "lon": 10.871569,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Kasererwartl",
+   "z": 3150,
+   "lat": 46.754358,
+   "lon": 10.878032,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Grafferner",
+   "z": 3400,
+   "lat": 46.761582,
+   "lon": 10.882016,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Marzellferner",
+   "z": 3050,
+   "lat": 46.771915,
+   "lon": 10.883031,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Einstieg der Nordwand",
+   "z": 3250,
+   "lat": 46.767094,
+   "lon": 10.880675,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Felsblöcke in der Wand",
+   "z": 3400,
+   "lat": 46.76611,
+   "lon": 10.88034,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Ende der Querung",
+   "z": 3450,
+   "lat": 46.765573,
+   "lon": 10.880125,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Zuckerhütl",
+   "z": 3507,
+   "lat": 46.96431,
+   "lon": 11.1538,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Zuckerhütl",
+   "z": 3507,
+   "lat": 46.96431,
+   "lon": 11.1538,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Pfaffensattel",
+   "z": 3344,
+   "lat": 46.96551,
+   "lon": 11.15972,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Pfaffenjoch",
+   "z": 3208,
+   "lat": 46.96963,
+   "lon": 11.14311,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Pfaffenjoch",
+   "z": 3207,
+   "lat": 46.96963,
+   "lon": 11.14311,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Hildesheimer Hütte",
+   "z": 2899,
+   "lat": 46.9661,
+   "lon": 11.119,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Sulzenauhütte",
+   "z": 2191,
+   "lat": 46.99587,
+   "lon": 11.1819,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Sulzenauferner unter der Nordwand",
+   "z": 3260,
+   "lat": 46.967833,
+   "lon": 11.150914,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Beginn der Felsen",
+   "z": 3420,
+   "lat": 46.964698,
+   "lon": 11.154929,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Südflanke",
+   "z": 3470,
+   "lat": 46.964488,
+   "lon": 11.154132,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Untere Gletscherzunge",
+   "z": 2750,
+   "lat": 46.981177,
+   "lon": 11.156775,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Oberer Sulzenauferner",
+   "z": 3200,
+   "lat": 46.970342,
+   "lon": 11.15864,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Ostgrat",
+   "z": 3430,
+   "lat": 46.964657,
+   "lon": 11.15473,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Gaisbach unter dem Gletscherschliff",
+   "z": 2850,
+   "lat": 46.96653,
+   "lon": 11.124307,
+   "grund": "OpenStreetMap",
+   "z_neu": 2755
+  },
+  {
+   "name": "Scharte südlich des Pfaffenkogels",
+   "z": 3375,
+   "lat": 46.964552,
+   "lon": 11.145919,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Pfaffenschneide",
+   "z": 3498,
+   "lat": 46.96395,
+   "lon": 11.14964,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Scharte vor dem Westgrat",
+   "z": 3420,
+   "lat": 46.964401,
+   "lon": 11.151565,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Sulzenauferner unter der Wand",
+   "z": 3240,
+   "lat": 46.967441,
+   "lon": 11.152607,
+   "grund": "Laserscan, Höhe aus der Recherche",
+   "z_neu": 3275
+  },
+  {
+   "name": "Einstieg der Nordwand",
+   "z": 3300,
+   "lat": 46.966397,
+   "lon": 11.153117,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Wandmitte",
+   "z": 3400,
+   "lat": 46.96513,
+   "lon": 11.1535,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Wilder Freiger",
+   "z": 3418,
+   "lat": 46.97052,
+   "lon": 11.18999,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Wilder Freiger",
+   "z": 3418,
+   "lat": 46.97052,
+   "lon": 11.18999,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Nürnberger Hütte",
+   "z": 2278,
+   "lat": 46.99369,
+   "lon": 11.21781,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Becherhaus",
+   "z": 3195,
+   "lat": 46.96094,
+   "lon": 11.1923,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Signalgipfel",
+   "z": 3392,
+   "lat": 46.96812,
+   "lon": 11.19297,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Signalgipfel",
+   "z": 3393,
+   "lat": 46.96812,
+   "lon": 11.19297,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Seescharte",
+   "z": 2762,
+   "lat": 46.98163,
+   "lon": 11.21088,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Kar unter dem Gamsspitzl",
+   "z": 2720,
+   "lat": 46.982921,
+   "lon": 11.211549,
+   "grund": "OpenStreetMap",
+   "z_neu": 2760
+  },
+  {
+   "name": "Gletschereinstieg am Nordostgrat",
+   "z": 3160,
+   "lat": 46.973761,
+   "lon": 11.198878,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gratrücken über dem Gletscher",
+   "z": 3340,
+   "lat": 46.969663,
+   "lon": 11.194371,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Ruine Zollhäusl",
+   "z": 3370,
+   "lat": 46.96903,
+   "lon": 11.19262,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Scharte unter dem Becherhaus",
+   "z": 3170,
+   "lat": 46.962972,
+   "lon": 11.191337,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Felsstufe unter dem Signalgipfel",
+   "z": 3350,
+   "lat": 46.967625,
+   "lon": 11.19271,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Freigerscharte",
+   "z": 3024,
+   "lat": 46.96422,
+   "lon": 11.20482,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gratkuppe",
+   "z": 3195,
+   "lat": 46.968104,
+   "lon": 11.202918,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Breites Firnfeld",
+   "z": 3300,
+   "lat": 46.969678,
+   "lon": 11.19595,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Anseilplatz an der Fernerstube",
+   "z": 2800,
+   "lat": 46.976611,
+   "lon": 11.169805,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Lübecker Scharte",
+   "z": 3146,
+   "lat": 46.9714,
+   "lon": 11.18252,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Oberer Südwestgrat",
+   "z": 3300,
+   "lat": 46.970112,
+   "lon": 11.187356,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Pflerscher Tribulaun",
+   "z": 3097,
+   "lat": 46.98529,
+   "lon": 11.33889,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Pflerscher Tribulaun",
+   "z": 3097,
+   "lat": 46.98529,
+   "lon": 11.33889,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Italienische Tribulaunhütte",
+   "z": 2368,
+   "lat": 46.98567,
+   "lon": 11.32556,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Italienische Tribulaunhütte",
+   "z": 2369,
+   "lat": 46.98567,
+   "lon": 11.32556,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Sandesjoch",
+   "z": 2599,
+   "lat": 46.987801,
+   "lon": 11.332938,
+   "grund": "Laserscan, Höhe aus der Recherche",
+   "z_neu": 2674
+  },
+  {
+   "name": "Einstieg der Schlucht",
+   "z": 2500,
+   "lat": 46.985917,
+   "lon": 11.331738,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Sandesjoch am Westgrat",
+   "z": 2750,
+   "lat": 46.987801,
+   "lon": 11.332938,
+   "grund": "Laserscan, Höhe aus der Recherche",
+   "z_neu": 2674
+  },
+  {
+   "name": "Schulter am Grat",
+   "z": 2830,
+   "lat": 46.985487,
+   "lon": 11.336059,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Fuß der Mittelwand",
+   "z": 2920,
+   "lat": 46.9852,
+   "lon": 11.336902,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Südgrat",
+   "z": 3040,
+   "lat": 46.984975,
+   "lon": 11.338233,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Einstieg Nordwestwand",
+   "z": 2550,
+   "lat": 46.987968,
+   "lon": 11.337943,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Wandmitte Nordwest",
+   "z": 2780,
+   "lat": 46.986082,
+   "lon": 11.33865,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Obere Nordwestwand",
+   "z": 2960,
+   "lat": 46.985864,
+   "lon": 11.338732,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Einstieg Südwand",
+   "z": 2220,
+   "lat": 46.979888,
+   "lon": 11.33788,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Unteres Eis",
+   "z": 2530,
+   "lat": 46.981932,
+   "lon": 11.338271,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Obere Südwand",
+   "z": 2850,
+   "lat": 46.983948,
+   "lon": 11.338688,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Schlicker Seespitze",
+   "z": 2804,
+   "lat": 47.14529,
+   "lon": 11.27297,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Schlicker Seespitze",
+   "z": 2804,
+   "lat": 47.14529,
+   "lon": 11.27297,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Adolf-Pichler-Hütte",
+   "z": 1977,
+   "lat": 47.16671,
+   "lon": 11.26794,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Seejöchl",
+   "z": 2518,
+   "lat": 47.14495,
+   "lon": 11.26763,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Fels der Nordwestflanke",
+   "z": 2600,
+   "lat": 47.146051,
+   "lon": 11.270278,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Nordgrat",
+   "z": 2740,
+   "lat": 47.146001,
+   "lon": 11.272782,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Seegrube",
+   "z": 2350,
+   "lat": 47.147263,
+   "lon": 11.281278,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Obere Seegrube",
+   "z": 2500,
+   "lat": 47.14676,
+   "lon": 11.278526,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Flanke unter dem höchsten Punkt",
+   "z": 2650,
+   "lat": 47.146234,
+   "lon": 11.275562,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Einstieg Südost",
+   "z": 2300,
+   "lat": 47.142749,
+   "lon": 11.280228,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Verschneidungen",
+   "z": 2400,
+   "lat": 47.142852,
+   "lon": 11.279572,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Schwarze Platte",
+   "z": 2500,
+   "lat": 47.142992,
+   "lon": 11.278391,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Ausstiegsband",
+   "z": 2600,
+   "lat": 47.143169,
+   "lon": 11.277212,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  }
+ ],
+ "routen_korrektur": [],
+ "abschnitt_korrektur": []
+}

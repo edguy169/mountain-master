@@ -959,22 +959,23 @@ class Massiv:
             if not weg.any():break
             # breit genug, aber zu lang (ein Streifen Land zwischen See und Weg): der Laenge nach in gleich lange Stuecke teilen, abgeben wuerde den Nachbarn nur selbst zu lang machen
             lang=weg&~hoch&(M_['W']>=form.BREIT+3)&(runde<runden-4);neu_nr=n;geteilt=0      # in den letzten Runden wird nicht mehr geteilt, nur noch abgegeben
+            fo=ndi.find_objects(lab+1);wo_=lambda f:(lambda q:(np.zeros(0,int),np.zeros(0,int)) if q is None else (lambda e:(e[0]+q[0].start,e[1]+q[1].start))(np.nonzero(lab[q]==f)))(fo[f] if f<len(fo) else None)      # nur im Kasten des Felds suchen, nicht im ganzen Raster
             for f in np.flatnonzero(lang):
-                ii,jj=np.nonzero(lab==f);k=int(math.ceil(M_['L'][f]/(1.4*M_['W'][f])))      # kurze Stuecke: kommt spaeter der Rest eines Nachbarstuecks dazu, bleibt es unter dem Dreifachen der Breite
+                ii,jj=wo_(f);k=int(math.ceil(M_['L'][f]/(1.4*M_['W'][f])))      # kurze Stuecke: kommt spaeter der Rest eines Nachbarstuecks dazu, bleibt es unter dem Dreifachen der Breite
                 if k<2 or len(ii)<2*k:continue
                 tt=(xx[ii,jj]-M_['m'][f,0])*M_['ax'][f,0]+(yy[ii,jj]-M_['m'][f,1])*M_['ax'][f,1]+(s.z[ii,jj]-M_['m'][f,2])*M_['ax'][f,2];b_=np.minimum((k*(tt-tt.min())/max(float(np.ptp(tt)),1e-6)).astype(int),k-1)
                 lab[ii[b_>0],jj[b_>0]]=neu_nr+b_[b_>0]-1;neu_nr+=k-1;weg[f]=False;geteilt+=1
             kl=np.where(F['art'][:n]==3,1,np.where(F['art'][:n]==0,2,0));ganz=0
             if runde>=runden-5:      # zum Schluss: ein Rest kommt als Ganzes zu einem Nachbarn, wenn das neue Feld alle Regeln einhaelt. Das dreht sich nicht mehr im Kreis
                 for f in np.flatnonzero(weg):
-                    m_=lab==f;ii,jj=np.nonzero(m_)
+                    ii,jj=wo_(f)
                     if not len(ii):continue
-                    sl=(slice(max(ii.min()-1,0),ii.max()+2),slice(max(jj.min()-1,0),jj.max()+2));mm_=m_[sl];rd=cv2.dilate(mm_.astype('u1'),cv2.getStructuringElement(cv2.MORPH_CROSS,(3,3))).astype(bool)&~mm_;u_,c_=np.unique(lab[sl][rd],return_counts=True);best=None
+                    sl=(slice(max(ii.min()-1,0),ii.max()+2),slice(max(jj.min()-1,0),jj.max()+2));mm_=lab[sl]==f;rd=cv2.dilate(mm_.astype('u1'),cv2.getStructuringElement(cv2.MORPH_CROSS,(3,3))).astype(bool)&~mm_;u_,c_=np.unique(lab[sl][rd],return_counts=True);best=None
                     for q,cq in zip(u_.tolist(),c_.tolist()):
                         if q<0 or q>=n or weg[q] or nurort[q] or kl[q]==1 or kl[f]==1:continue
                         Mz=form.masse((S[f]+S[q])[None,:],np.minimum(lo[f],lo[q])[None],np.maximum(hi[f],hi[q])[None]);gut=(fest[q] or kl[q]==2 or (Mz['W'][0]>=form.BREIT+.8 and Mz['L'][0]/Mz['W'][0]<=form.LANG-.15)) and Mz['H'][0]<=form.HOCH-1
                         if gut and (best is None or cq>best[1]):best=(q,cq)
-                    if best:q=best[0];lab[m_]=q;S[q]=S[q]+S[f];lo[q]=min(lo[q],lo[f]);hi[q]=max(hi[q],hi[f]);weg[f]=False;ganz+=1
+                    if best:q=best[0];lab[ii,jj]=q;S[q]=S[q]+S[f];lo[q]=min(lo[q],lo[f]);hi[q]=max(hi[q],hi[f]);weg[f]=False;ganz+=1
             offen=[tuple(p) for p in np.argwhere(g&(lab<n)&weg[np.clip(lab,0,n-1)])];alt={p:int(lab[p]) for p in offen};zahl=0
             for lauf in range(60):
                 rest=[]
@@ -1001,13 +1002,15 @@ class Massiv:
         n=s.n0;g=lab>=0;l=lab[g];S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);F=s.F;frei=(F['grat'][:n]==1)|(F['art'][:n]==3)|(F['art'][:n]==0);freih=F['art'][:n]==3
         ort=[o['feld'] for o in s.orte if o['art']!='gipfel' and o['feld']<n];frei[ort]=True;freih[ort]=True;eng,hoch=form.verstoss(form.masse(S,lo,hi),frei,freih)
         nass=0      # ein Rest Land, der fast ganz im Wasser liegt (Sandbank, Damm, Uferstreifen an der Grenze) und flach ist, zaehlt zum Wasser
+        fo=ndi.find_objects(lab+1)
         for f in np.flatnonzero(eng&~hoch):
-            m_=lab==f;ii,jj=np.nonzero(m_)
+            if f>=len(fo) or fo[f] is None:continue
+            ii,jj=np.nonzero(lab[fo[f]]==f);ii=ii+fo[f][0].start;jj=jj+fo[f][1].start
             if not len(ii) or F['steil'][f]>45 or f in ort:continue
-            sl=(slice(max(ii.min()-1,0),ii.max()+2),slice(max(jj.min()-1,0),jj.max()+2));mm_=m_[sl];rd=cv2.dilate(mm_.astype('u1'),cv2.getStructuringElement(cv2.MORPH_CROSS,(3,3))).astype(bool)&~mm_
+            sl=(slice(max(ii.min()-1,0),ii.max()+2),slice(max(jj.min()-1,0),jj.max()+2));mm_=lab[sl]==f;rd=cv2.dilate(mm_.astype('u1'),cv2.getStructuringElement(cv2.MORPH_CROSS,(3,3))).astype(bool)&~mm_
             if rd.any() and float(((s.boden[sl][rd]==7)|s.aus[sl][rd]).mean())>=.6 and (s.boden[sl][rd]==7).any():
                 wq=lab[sl][rd&(s.boden[sl]==7)];wq=wq[wq>=0]
-                if len(wq):s.boden[m_]=7;lab[m_]=int(np.bincount(wq).argmax());nass+=1
+                if len(wq):s.boden[ii,jj]=7;lab[ii,jj]=int(np.bincount(wq).argmax());nass+=1
         if nass:
             print('Form, Reste Land im Wasser zu Wasser gemacht:',nass,flush=True);etwas=True;s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
         lab=s.lab;n=s.n0;g=lab>=0;l=lab[g];S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);F=s.F;frei=(F['grat'][:n]==1)|(F['art'][:n]==3)|(F['art'][:n]==0);freih=F['art'][:n]==3

@@ -49,11 +49,11 @@ R=[dict(route='ROUTE_GROSSGLOCKNER_ST_DLGRAT',setze=dict(wert_fels=4,grad_uiaa='
 A=[dict(route='ROUTE_GROSSGLOCKNER_ST_DLGRAT',abschnitt='Große Stufe mit Platte',setze=dict(fels=4)),
    dict(route='ROUTE_GROSSGLOCKNER_PALLAVICINI_COULOIR',abschnitt='Oberes Drittel',setze=dict(eis=4)),
    dict(route='ROUTE_GROSSGLOCKNER_PALLAVICINI_COULOIR',abschnitt='Breiter werdende Rinne',setze=dict(eis=3))]
-def main(nr=24):
-    K=konfig(nr);G=json.load(open(arbeit(nr)+'gitter.json'));z=np.load(arbeit(nr)+'z.npy',mmap_mode='r');x0,y1=G['ziel'][2],G['ziel'][5];res=G['ziel'][0];T=Transformer.from_crs(4326,K['epsg'],always_xy=True);Ti=Transformer.from_crs(K['epsg'],4326,always_xy=True);O=[];weit=0
+def main(nr,P,R,A):
+    K=konfig(nr);G=json.load(open(arbeit(nr)+'gitter.json'));z=np.load(arbeit(nr)+('z.npy' if os.path.exists(arbeit(nr)+'z.npy') else 'z_vor.npy'),mmap_mode='r');x0,y1=G['ziel'][2],G['ziel'][5];res=G['ziel'][0];T=Transformer.from_crs(4326,K['epsg'],always_xy=True);Ti=Transformer.from_crs(K['epsg'],4326,always_xy=True);O=[];weit=0
     for n,zr,p,q,*neu in P:
         if p is None:continue
-        if p[1]<18.0 and p[0]>46.5 and p[0]<47.4:la,lo=p;x,y=T.transform(lo,la)
+        if p[1]<18.0 and p[0]>46.5 and p[0]<47.4 and (abs(p[0]*1e5-round(p[0]*1e5))<1e-4) and p[0]*100%1>1e-6:la,lo=p;x,y=T.transform(lo,la)
         else:
             x,y=x0+p[0]*1000,y1-p[1]*1000;lo,la=Ti.transform(x,y)
         h=float(z[int((y1-y)/res),int((x-x0)/res)]);zs=neu[0] if neu else zr
@@ -62,4 +62,4 @@ def main(nr=24):
         if neu:e['z_neu']=neu[0]
         O.append(e)
     f=os.path.join(H,'..','..','konfig','massiv_%02d.json'%nr);K=json.load(open(f,encoding='utf8'));K['wegpunkte_korrektur']=O;K['routen_korrektur']=R;K['abschnitt_korrektur']=A;json.dump(K,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1);print(len(O),'Punkte, davon nicht auf ihrer Höhe',weit)
-if __name__=='__main__':main()
+if __name__=='__main__':main(24,P,R,A)
