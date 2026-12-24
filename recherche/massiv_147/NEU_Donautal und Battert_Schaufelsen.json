@@ -1,0 +1,1214 @@
+{
+ "ziel": "NEU_Donautal und Battert_Schaufelsen",
+ "name": "Schaufelsen",
+ "hoehe": 768,
+ "lat": 48.08935,
+ "lon": 9.07035,
+ "gestein": [
+  {
+   "was": "Hauptwand",
+   "gestein": "Kalk, grau und kompakt, stellenweise speckig",
+   "fest": "fest",
+   "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249494217"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oberkante Schaufelsen",
+   "lat": 48.08935,
+   "lon": 9.07095,
+   "z": 768,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/climbing/germany/schwaebische-alb/donautal/area/249491673",
+   "bemerkung": "Betreten der Gipfel aus Naturschutz nicht erlaubt. Lage geschätzt."
+  },
+  {
+   "art": "markant",
+   "name": "Parkplatz",
+   "lat": 48.08905,
+   "lon": 9.06776,
+   "z": 645,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/climbing/germany/schwaebische-alb/donautal/area/249491673"
+  }
+ ],
+ "bemerkung_orte": "Zustieg zehn bis zwanzig Minuten. Teile der Wand sind zum Vogelschutz zeitweise oder ganz gesperrt.",
+ "bemerkung_fehlend": "Erfasst sind 10 Routen. Nicht erfasst sind zum Beispiel Walzkante (Fels nicht eindeutig), Herbstweg, Via Veterano und die neuen Sportrouten.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_SCHAUF_NORMALWEG",
+   "name": "Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": [
+    "Emil Blickle",
+    "Fritz Lorch"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5+ (DAV: V)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Normalweg",
+     "lat": 48.0887,
+     "lon": 9.0694,
+     "z": 668,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Normalweg",
+     "lat": 48.0887,
+     "lon": 9.0699,
+     "z": 710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Normalweg",
+     "lat": 48.0887,
+     "lon": 9.0704,
+     "z": 753,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge 4+",
+     "von_z": 668,
+     "bis_z": 698,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249494217"
+    },
+    {
+     "name": "Zweite Länge 5+",
+     "von_z": 698,
+     "bis_z": 723,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249494217"
+    },
+    {
+     "name": "Ausgesetzte dritte Länge",
+     "von_z": 723,
+     "bis_z": 753,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249494217"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249494217",
+    "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+   ],
+   "offen": "85 m, drei Längen, stellenweise speckig. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Schaufelsen Donautal Klassiker Routen Erstbegehung Kaiserweg Ebinger Turm Weg Schwierigkeit Seillängen",
+    "Seite geöffnet https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf Normalweg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SCHAUF_EBINGER_TURM",
+   "name": "Alter Ebinger Turm Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": [
+    "Häderle",
+    "Diener"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Alter Ebinger Turm Weg",
+     "lat": 48.08985,
+     "lon": 9.0694,
+     "z": 648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Alter Ebinger Turm Weg",
+     "lat": 48.08985,
+     "lon": 9.0699,
+     "z": 705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Alter Ebinger Turm Weg",
+     "lat": 48.08985,
+     "lon": 9.0704,
+     "z": 763,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 648,
+     "bis_z": 673,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249491841"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 673,
+     "bis_z": 699,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249491841"
+    },
+    {
+     "name": "Kurze dritte Länge",
+     "von_z": 699,
+     "bis_z": 714,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249491841"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 714,
+     "bis_z": 738,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249491841"
+    },
+    {
+     "name": "Letzte Länge zum Turm",
+     "von_z": 738,
+     "bis_z": 763,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249491841"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249491841"
+   ],
+   "offen": "115 bis 120 m, fünf Längen, 14 Haken. Zustieg über Klettersteig laut Quelle. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Schaufelsen Donautal Klassiker Routen Erstbegehung Kaiserweg Ebinger Turm Weg Schwierigkeit Seillängen",
+    "Seite geöffnet https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249491841 Alter Ebinger Turm Weg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SCHAUF_KAISERWEG",
+   "name": "Kaiserweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": [
+    "Günter Nothdurft",
+    "Walter Seeger"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Kaiserweg",
+     "lat": 48.08925,
+     "lon": 9.0694,
+     "z": 648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Kaiserweg",
+     "lat": 48.08931,
+     "lon": 9.0699,
+     "z": 705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Kaiserweg",
+     "lat": 48.08937,
+     "lon": 9.0704,
+     "z": 763,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 648,
+     "bis_z": 677,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    },
+    {
+     "name": "Kleiner Quergang",
+     "von_z": 677,
+     "bis_z": 706,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    },
+    {
+     "name": "Kurze Länge",
+     "von_z": 706,
+     "bis_z": 719,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    },
+    {
+     "name": "Großer Quergang",
+     "von_z": 719,
+     "bis_z": 748,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 748,
+     "bis_z": 763,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf",
+    "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/area/690917403"
+   ],
+   "offen": "Erstbegehung 24. Oktober 1954 laut DAV Panorama, theCrag nennt 1955. 120 m, fünf Längen. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Schaufelsen Donautal Klassiker Routen Erstbegehung Kaiserweg Ebinger Turm Weg Schwierigkeit Seillängen",
+    "Seite geöffnet https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf Kaiserweg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SCHAUF_DIRETTISSIMA",
+   "name": "Direttissima",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Günter Nothdurft"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "9 (heute frei)",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Direttissima",
+     "lat": 48.08916,
+     "lon": 9.0694,
+     "z": 648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Direttissima",
+     "lat": 48.08916,
+     "lon": 9.0699,
+     "z": 701,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Direttissima",
+     "lat": 48.08916,
+     "lon": 9.0704,
+     "z": 755,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockelwand",
+     "von_z": 648,
+     "bis_z": 680,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    },
+    {
+     "name": "Hakenleiter durch die Überhänge",
+     "von_z": 680,
+     "bis_z": 728,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 728,
+     "bis_z": 755,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf",
+    "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/area/690917403"
+   ],
+   "offen": "Bei der Erstbegehung technisch mit Haken. theCrag nennt Nothdurft und Pfäffle. Laut Quelle gesperrt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf Direttissima"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SCHAUF_WESTKANTE",
+   "name": "Schaufels-Westkante",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Emil Blickle"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Schaufels-Westkante",
+     "lat": 48.0889,
+     "lon": 9.0694,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Schaufels-Westkante",
+     "lat": 48.0889,
+     "lon": 9.0699,
+     "z": 702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Schaufels-Westkante",
+     "lat": 48.0889,
+     "lon": 9.0704,
+     "z": 745,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westkante",
+     "von_z": 660,
+     "bis_z": 711,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    },
+    {
+     "name": "Oberer Teil der Kante",
+     "von_z": 711,
+     "bis_z": 745,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+   ],
+   "offen": "Anfang der 1930er Jahre, genaues Jahr und Grad nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Schaufelsen Westkante Blickle Klettern Donautal Grad Seillängen",
+    "Seite geöffnet https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf Schaufels-Westkante"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SCHAUF_VAGABUNDENWEG",
+   "name": "Vagabundenweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1948,
+   "erstbegeher": [
+    "Karl Schrempp",
+    "Uli Kanz"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Vagabundenweg",
+     "lat": 48.08945,
+     "lon": 9.0694,
+     "z": 655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Vagabundenweg",
+     "lat": 48.0895,
+     "lon": 9.0699,
+     "z": 705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Vagabundenweg",
+     "lat": 48.08955,
+     "lon": 9.0704,
+     "z": 755,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 655,
+     "bis_z": 705,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    },
+    {
+     "name": "Querung am weitesten Vorbau",
+     "von_z": 705,
+     "bis_z": 755,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf",
+    "https://www.thecrag.com/climbing/germany/schwaebische-alb/donautal/area/249491673"
+   ],
+   "offen": "Quert die Wand dort, wo sie am weitesten ins Tal vorspringt. Heute gesperrt. Grad nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Schaufelsen Vagabundenweg 1948 Schrempp Kanz Schwierigkeit",
+    "Seite geöffnet https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf Vagabundenweg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SCHAUF_GELBER_RISS",
+   "name": "Gelber Riss (Mühlhammer-Riss)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1953,
+   "erstbegeher": [
+    "Helmut Neu",
+    "Charlie Langenbacher"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Gelber Riss (Mühlhammer-Riss)",
+     "lat": 48.08908,
+     "lon": 9.0694,
+     "z": 655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Gelber Riss (Mühlhammer-Riss)",
+     "lat": 48.08908,
+     "lon": 9.0699,
+     "z": 702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Gelber Riss (Mühlhammer-Riss)",
+     "lat": 48.08908,
+     "lon": 9.0704,
+     "z": 750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Riss",
+     "von_z": 655,
+     "bis_z": 703,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    },
+    {
+     "name": "Oberer Riss",
+     "von_z": 703,
+     "bis_z": 750,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+   ],
+   "offen": "Zwei lange Tage mit selbst gebautem Hammer. Grad nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Schaufelsen Gelber Riss Mühlhammer-Riss 1953 Neu Langenbacher Grad",
+    "Seite geöffnet https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf Gelber Riss"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SCHAUF_SCHURER",
+   "name": "Schurer-Gedächtnisweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Franz Mayer",
+    "Walter Schmid"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Schurer-Gedächtnisweg",
+     "lat": 48.08955,
+     "lon": 9.0694,
+     "z": 655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Schurer-Gedächtnisweg",
+     "lat": 48.08955,
+     "lon": 9.0699,
+     "z": 703,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Schurer-Gedächtnisweg",
+     "lat": 48.08955,
+     "lon": 9.0704,
+     "z": 752,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gedächtnisweg",
+     "von_z": 655,
+     "bis_z": 752,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+   ],
+   "offen": "Von hier 1957 ein Quergang zum Vagabundenweg. Grad nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Schaufelsen Schurer-Gedächtnisweg 1956 Franz Mayer Walter Schmid Schwierigkeit",
+    "Seite geöffnet https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf Schurer-Gedächtnisweg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SCHAUF_SCHOENER_RISS",
+   "name": "Schöner Riss",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Mayer",
+    "Arthur Oswald"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7-",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Schöner Riss",
+     "lat": 48.08933,
+     "lon": 9.0694,
+     "z": 650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Schöner Riss",
+     "lat": 48.08933,
+     "lon": 9.0699,
+     "z": 697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Schöner Riss",
+     "lat": 48.08933,
+     "lon": 9.0704,
+     "z": 745,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsame erste Länge mit dem Kaiserweg",
+     "von_z": 650,
+     "bis_z": 680,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/area/690917403"
+    },
+    {
+     "name": "Riss",
+     "von_z": 680,
+     "bis_z": 720,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/area/690917403"
+    },
+    {
+     "name": "Schlüssellänge",
+     "von_z": 720,
+     "bis_z": 745,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/area/690917403"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/area/690917403"
+   ],
+   "offen": "95 m, drei Längen. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Schaufelsen Donautal Klassiker Routen Erstbegehung Kaiserweg Ebinger Turm Weg Schwierigkeit Seillängen"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SCHAUF_GERADER_RISS",
+   "name": "Gerader Riss",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Gerader Riss",
+     "lat": 48.089,
+     "lon": 9.0694,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Gerader Riss",
+     "lat": 48.089,
+     "lon": 9.0699,
+     "z": 685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Gerader Riss",
+     "lat": 48.089,
+     "lon": 9.0704,
+     "z": 710,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gerader Riss, zwei Längen",
+     "von_z": 660,
+     "bis_z": 710,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/germany/schwaebische-alb/donautal/area/249491673/ascents"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/zh_hans/climbing/germany/schwaebische-alb/donautal/area/249491673/ascents"
+   ],
+   "offen": "Nur aus Begehungsliste, etwa 50 m. Jahr und Erstbegeher nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SCHAUF_LEICHTESTER_WEG",
+   "name": "Leichtester Weg durch die Wand (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1930,
+   "erstbegeher": [
+    "Emil Blickle",
+    "Fritz Lorch"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5+ (DAV: V)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Normalweg",
+     "lat": 48.0887,
+     "lon": 9.0694,
+     "z": 668,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Normalweg",
+     "lat": 48.0887,
+     "lon": 9.0699,
+     "z": 710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Normalweg",
+     "lat": 48.0887,
+     "lon": 9.0704,
+     "z": 753,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge 4+",
+     "von_z": 668,
+     "bis_z": 698,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249494217"
+    },
+    {
+     "name": "Zweite Länge 5+",
+     "von_z": 698,
+     "bis_z": 723,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249494217"
+    },
+    {
+     "name": "Ausgesetzte dritte Länge",
+     "von_z": 723,
+     "bis_z": 753,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249494217"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249494217",
+    "https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gesucht": [
+    "Schaufelsen Donautal Klassiker Routen Erstbegehung Kaiserweg Ebinger Turm Weg Schwierigkeit Seillängen",
+    "Seite geöffnet https://www.schaufelsen.de/de/blog/posts/panorama06-2002_Daeles-Saga.pdf Normalweg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true,
+   "gleich_wie": "MM_NEU_SCHAUF_NORMALWEG"
+  },
+  {
+   "id": "MM_NEU_SCHAUF_ABSTIEG",
+   "name": "Abstieg durch dreimal Abseilen am Ebinger Turm",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ebinger Turm",
+     "lat": 48.0899,
+     "lon": 9.0694,
+     "z": 648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Abseilstand",
+     "lat": 48.08988,
+     "lon": 9.0699,
+     "z": 693,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Stand",
+     "lat": 48.08985,
+     "lon": 9.0704,
+     "z": 748,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen 20 m und 45 m",
+     "von_z": 648,
+     "bis_z": 693,
+     "baustein": "Steile Wand",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249491841"
+    },
+    {
+     "name": "Abseilen 35 m",
+     "von_z": 693,
+     "bis_z": 748,
+     "baustein": "Steile Wand",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249491841"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249491841"
+   ],
+   "offen": "Nicht auf den Gipfel aussteigen (Naturschutz). Verlauf geschätzt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  }
+ ]
+}
