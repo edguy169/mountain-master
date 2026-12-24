@@ -1,0 +1,600 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_MNICH",
+ "name": "Mnich",
+ "hoehe": 2068,
+ "lat": 49.1925,
+ "lon": 20.0551,
+ "gestein": [
+  {
+   "was": "Gipfelturm und Ostwand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "http://turystyka.skibicki.pl/forum/viewtopic.php?f=1&t=595"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mnich",
+   "lat": 49.1925,
+   "lon": 20.0551,
+   "z": 2068,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pl.wikipedia.org/wiki/Mnich_(Tatry)"
+  },
+  {
+   "art": "huette",
+   "name": "Schronisko przy Morskim Oku",
+   "lat": 49.2014,
+   "lon": 20.0709,
+   "z": 1405,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tatrapeak.pl/pl/wejscie-na-mnicha"
+  },
+  {
+   "art": "scharte",
+   "name": "Mnichowa Przełączka Wyżnia",
+   "lat": 49.1922,
+   "lon": 20.055,
+   "z": 2045,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://drytooling.pl/baza/topo/tatry/6981-droga-przez-plyte-mnich"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_MNICH_DROGA_PRZEZ_PLYTE_HISTORIC_FIRST_ASCENT",
+   "name": "Droga przez Płytę, Weg der Erstbesteigung",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1879,
+   "erstbegeher": "Jan Gwalbert Pawlikowski, Maciej Sieczka",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "II (drytooling, portaltatrzanski)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schronisko przy Morskim Oku",
+     "lat": 49.2014,
+     "lon": 20.0709,
+     "z": 1405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dolinka za Mnichem",
+     "lat": 49.1945,
+     "lon": 20.0525,
+     "z": 1788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westseite unter der Rinne",
+     "lat": 49.1927,
+     "lon": 20.0542,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mnichowa Przełączka Wyżnia",
+     "lat": 49.1922,
+     "lon": 20.055,
+     "z": 2045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mnich",
+     "lat": 49.1925,
+     "lon": 20.0551,
+     "z": 2068,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gelber Weg und Pfad in die Dolinka za Mnichem",
+     "von_z": 1405,
+     "bis_z": 1788,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://portaltatrzanski.pl/aktywnosci/wspinaczka/wycieczka-na-mnicha-droga-przez-plyte-ii,932"
+    },
+    {
+     "name": "Pfad zum Fuß der Westseite",
+     "von_z": 1788,
+     "bis_z": 1960,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://portaltatrzanski.pl/aktywnosci/wspinaczka/wycieczka-na-mnicha-droga-przez-plyte-ii,932"
+    },
+    {
+     "name": "Grasig felsige Rinne und Bänder zur oberen Scharte",
+     "von_z": 1960,
+     "bis_z": 2045,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6981-droga-przez-plyte-mnich"
+    },
+    {
+     "name": "Von der Scharte an der Platte zum Gipfel",
+     "von_z": 2045,
+     "bis_z": 2068,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6981-droga-przez-plyte-mnich"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://drytooling.pl/baza/topo/tatry/6981-droga-przez-plyte-mnich",
+    "https://portaltatrzanski.pl/aktywnosci/wspinaczka/wycieczka-na-mnicha-droga-przez-plyte-ii,932",
+    "https://drytooling.pl/baza/gory/1853-mnich",
+    "https://summitpost.org/mnich-the-monk/150825",
+    "https://pl.wikipedia.org/wiki/Mnich_(Tatry)"
+   ],
+   "offen": "Erstbesteigung 1879 oder 1880, die Quellen lassen beides offen. Eingetragen ist 1879 als wahrscheinlich. Die genaue Linie von damals ist nicht bekannt, wahrscheinlich dieser Weg oder dicht daneben. Lage und Höhen der Stellen geschätzt.",
+   "gesucht": [
+    "Mnich Droga przez Płytę pierwsze wejście na Mnicha Pawlikowski Sieczka 1880 opis drogi",
+    "Mnich przez płytę opis drogi Dolinka za Mnichem Wyżnia Mnichowa Przełączka płyta na szczyt zjazd",
+    "Pawlikowski Sieczka 1880 wejście na Mnicha boso lina którędy zachodnia ściana historia"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_MX_MNICH_WARIANT_R",
+   "name": "Wariant R durch die Ostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Jan Długosz, Andrzej Pietsch",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "1955 technisch mit einigen Nieten, frei heute IX- (drytooling, climber.com.pl)",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schronisko przy Morskim Oku",
+     "lat": 49.2014,
+     "lon": 20.0709,
+     "z": 1405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter der Ostwand",
+     "lat": 49.1929,
+     "lon": 20.0562,
+     "z": 1810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dolne Półki Mnichowe",
+     "lat": 49.1927,
+     "lon": 20.0558,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dach in der Wandmitte",
+     "lat": 49.1926,
+     "lon": 20.0556,
+     "z": 1970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf die oberen Bänder",
+     "lat": 49.1924,
+     "lon": 20.0553,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mnich",
+     "lat": 49.1925,
+     "lon": 20.0551,
+     "z": 2068,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Morskie Oko unter die Ostwand",
+     "von_z": 1405,
+     "bis_z": 1810,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6393-wariant-r-mnich"
+    },
+    {
+     "name": "Schräge Grasrampe und Bänder zum Beginn der Schwierigkeiten",
+     "von_z": 1810,
+     "bis_z": 1925,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=700"
+    },
+    {
+     "name": "Breiter Riss und feiner Riss durch die große Platte",
+     "von_z": 1925,
+     "bis_z": 1960,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=700"
+    },
+    {
+     "name": "Waagrechtes Dach, die Schlüsselstelle",
+     "von_z": 1960,
+     "bis_z": 1975,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/1853-mnich"
+    },
+    {
+     "name": "Verschneidungen und Platten darüber",
+     "von_z": 1975,
+     "bis_z": 2040,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6393-wariant-r-mnich"
+    },
+    {
+     "name": "Von den oberen Bändern zum Gipfel",
+     "von_z": 2040,
+     "bis_z": 2068,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mnich-the-monk/150825"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://drytooling.pl/baza/topo/tatry/6393-wariant-r-mnich",
+    "https://www.climber.com.pl/?strona=post&id=700",
+    "https://drytooling.pl/baza/gory/1853-mnich",
+    "https://drytooling.pl/baza/ludzie/1078-jan-dlugosz",
+    "https://pl.wikipedia.org/wiki/Mnich_(Tatry)"
+   ],
+   "offen": "Technische Route von 1955 mit drei bis vier gebohrten Nieten, alter Technikgrad nicht gefunden. Feldwert 8 ist der heutige freie Grad. Für die Begehung 1955 nennt eine Quelle den 14. und 15. August, eine andere den 12. und 13. Oktober. Vorarbeit von Długosz, Momatiuk und Bilczewski mit hängengelassenem Seil. Frei erst 1991. Haken je Abschnitt, Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Mnich wariant R 1955 pierwsze przejście wschodnia ściana opis wyciągów trudności",
+    "Wariant R Mnich Długosz Pietsch 1955 nity historia przejścia wyciągi okap rysa",
+    "Wariant R Mnich schemat wyciągów długość metrów wycena Mnichowe Półki szczyt"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MNICH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Płyta von Westen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II (drytooling)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schronisko przy Morskim Oku",
+     "lat": 49.2014,
+     "lon": 20.0709,
+     "z": 1405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dolinka za Mnichem",
+     "lat": 49.1945,
+     "lon": 20.0525,
+     "z": 1788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westseite unter der Rinne",
+     "lat": 49.1927,
+     "lon": 20.0542,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mnichowa Przełączka Wyżnia",
+     "lat": 49.1922,
+     "lon": 20.055,
+     "z": 2045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mnich",
+     "lat": 49.1925,
+     "lon": 20.0551,
+     "z": 2068,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gelber Weg und Pfad in die Dolinka za Mnichem",
+     "von_z": 1405,
+     "bis_z": 1788,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://portaltatrzanski.pl/aktywnosci/wspinaczka/wycieczka-na-mnicha-droga-przez-plyte-ii,932"
+    },
+    {
+     "name": "Pfad zum Fuß der Westseite",
+     "von_z": 1788,
+     "bis_z": 1960,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://portaltatrzanski.pl/aktywnosci/wspinaczka/wycieczka-na-mnicha-droga-przez-plyte-ii,932"
+    },
+    {
+     "name": "Grasig felsige Rinne und Bänder zur oberen Scharte",
+     "von_z": 1960,
+     "bis_z": 2045,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6981-droga-przez-plyte-mnich"
+    },
+    {
+     "name": "Von der Scharte an der Platte zum Gipfel",
+     "von_z": 2045,
+     "bis_z": 2068,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6981-droga-przez-plyte-mnich"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://drytooling.pl/baza/topo/tatry/6981-droga-przez-plyte-mnich",
+    "https://portaltatrzanski.pl/aktywnosci/wspinaczka/wycieczka-na-mnicha-droga-przez-plyte-ii,932"
+   ],
+   "offen": "Gleiche Linie wie der Weg der Erstbesteigung.",
+   "gesucht": [
+    "Mnich przez płytę opis drogi Dolinka za Mnichem Wyżnia Mnichowa Przełączka płyta na szczyt zjazd"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MX_MNICH_DROGA_PRZEZ_PLYTE_HISTORIC_FIRST_ASCENT"
+  },
+  {
+   "id": "MM_NEU_MNICH_ABSTIEG",
+   "name": "Abstieg mit Abseilen nach Westen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schronisko przy Morskim Oku",
+     "lat": 49.2014,
+     "lon": 20.0709,
+     "z": 1405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dolinka za Mnichem",
+     "lat": 49.1945,
+     "lon": 20.0525,
+     "z": 1788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mnichowa Przełączka Wyżnia",
+     "lat": 49.1922,
+     "lon": 20.055,
+     "z": 2045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mnich",
+     "lat": 49.1925,
+     "lon": 20.0551,
+     "z": 2068,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gelber Weg zwischen Hütte und Tälchen",
+     "von_z": 1405,
+     "bis_z": 1788,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://portaltatrzanski.pl/aktywnosci/wspinaczka/wycieczka-na-mnicha-droga-przez-plyte-ii,932"
+    },
+    {
+     "name": "Rinne und Bänder unter der Scharte",
+     "von_z": 1788,
+     "bis_z": 2045,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6981-droga-przez-plyte-mnich"
+    },
+    {
+     "name": "Abseilen vom Gipfel zu den oberen Bändern und zur Scharte",
+     "von_z": 2045,
+     "bis_z": 2068,
+     "baustein": "Leichter Fels",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tatrapeak.pl/pl/wejscie-na-mnicha",
+     "abseilen": true,
+     "hoehe_m": 23
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.tatrapeak.pl/pl/wejscie-na-mnicha",
+    "https://drytooling.pl/baza/topo/tatry/6981-droga-przez-plyte-mnich"
+   ],
+   "offen": "Abseilen vom Gipfel zu den oberen Bändern und weiter zur Scharte, so beschreibt es ein Bergführerbüro. Abseilhöhe 23 m und Höhen geschätzt.",
+   "gesucht": [
+    "Mnich przez płytę opis drogi Dolinka za Mnichem Wyżnia Mnichowa Przełączka płyta na szczyt zjazd"
+   ],
+   "vor_1963": true
+  }
+ ],
+ "bemerkung_fehlend": "Viele weitere Routen an der Ost- und Nordwand (Łapiński und Paszucha, Stanisławski, Orłowski, Robakiewicz und andere). Die Wand ist rund 250 bis 260 m hoch, unter der Grenze von etwa 300 m, deshalb nicht einzeln gesucht."
+}
