@@ -1,0 +1,2771 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "MM_NEU_MOUNT_ROLLESTON_ROME_RIDGE": [
+   {
+    "name": "Start Coral Track",
+    "lat": -42.928132,
+    "lon": 171.557881,
+    "z": 800,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.927328,
+    "lon": 171.556649,
+    "z": 818,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.926703,
+    "lon": 171.555418,
+    "z": 841,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.925899,
+    "lon": 171.554062,
+    "z": 930,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.925904,
+    "lon": 171.553082,
+    "z": 980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.925099,
+    "lon": 171.551972,
+    "z": 1069,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.924739,
+    "lon": 171.551846,
+    "z": 1094,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.924203,
+    "lon": 171.550984,
+    "z": 1123,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.92421,
+    "lon": 171.549513,
+    "z": 1150,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.924754,
+    "lon": 171.548906,
+    "z": 1144,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Waldgrenze am Rome Ridge",
+    "lat": -42.925028,
+    "lon": 171.547928,
+    "z": 1150,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.924398,
+    "lon": 171.547922,
+    "z": 1201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.92386,
+    "lon": 171.547427,
+    "z": 1253,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.92359,
+    "lon": 171.547425,
+    "z": 1270,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.922425,
+    "lon": 171.546189,
+    "z": 1374,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.922523,
+    "lon": 171.544475,
+    "z": 1419,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.922532,
+    "lon": 171.542759,
+    "z": 1447,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.922177,
+    "lon": 171.541653,
+    "z": 1438,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.921912,
+    "lon": 171.540548,
+    "z": 1457,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.922008,
+    "lon": 171.539324,
+    "z": 1489,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Rome Ridge",
+    "lat": -42.922014,
+    "lon": 171.537976,
+    "z": 1520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.922196,
+    "lon": 171.53761,
+    "z": 1527,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.922112,
+    "lon": 171.536261,
+    "z": 1533,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.921037,
+    "lon": 171.535149,
+    "z": 1590,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.920952,
+    "lon": 171.534046,
+    "z": 1632,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.920773,
+    "lon": 171.533677,
+    "z": 1655,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.920781,
+    "lon": 171.532084,
+    "z": 1693,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.920247,
+    "lon": 171.530731,
+    "z": 1724,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.919893,
+    "lon": 171.529381,
+    "z": 1738,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.919807,
+    "lon": 171.528522,
+    "z": 1751,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.919811,
+    "lon": 171.527542,
+    "z": 1799,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.919096,
+    "lon": 171.526433,
+    "z": 1851,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.917927,
+    "lon": 171.525933,
+    "z": 1846,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.917121,
+    "lon": 171.525069,
+    "z": 1854,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.916311,
+    "lon": 171.524939,
+    "z": 1859,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.915953,
+    "lon": 171.524446,
+    "z": 1858,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.915955,
+    "lon": 171.523956,
+    "z": 1875,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.915508,
+    "lon": 171.52334,
+    "z": 1859,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.915515,
+    "lon": 171.52187,
+    "z": 1930,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "The Gap hinter dem Sharks Tooth",
+    "lat": -42.916059,
+    "lon": 171.521016,
+    "z": 1930,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.915256,
+    "lon": 171.519294,
+    "z": 2084,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Low Peak",
+    "lat": -42.914364,
+    "lon": 171.517449,
+    "z": 2212,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.913554,
+    "lon": 171.51732,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.912747,
+    "lon": 171.516578,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911942,
+    "lon": 171.515469,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Middle Peak",
+    "lat": -42.911854,
+    "lon": 171.514978,
+    "z": 2200,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.911231,
+    "lon": 171.51338,
+    "z": 2238,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911235,
+    "lon": 171.5124,
+    "z": 2268,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Rolleston",
+    "lat": -42.911239,
+    "lon": 171.51142,
+    "z": 2275,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_OTIRA_SLIDE": [
+   {
+    "name": "Kopf des Otira Tals",
+    "lat": -42.904899,
+    "lon": 171.519453,
+    "z": 1490,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.90562,
+    "lon": 171.519459,
+    "z": 1515,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.906431,
+    "lon": 171.519343,
+    "z": 1552,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.907065,
+    "lon": 171.518491,
+    "z": 1604,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.907963,
+    "lon": 171.518988,
+    "z": 1675,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Otira Slide",
+    "lat": -42.908862,
+    "lon": 171.519486,
+    "z": 1750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.909222,
+    "lon": 171.519489,
+    "z": 1775,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.90949,
+    "lon": 171.519859,
+    "z": 1794,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.910662,
+    "lon": 171.519623,
+    "z": 1855,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911387,
+    "lon": 171.518649,
+    "z": 1905,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.912198,
+    "lon": 171.518534,
+    "z": 1992,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Goldney Ridge oberhalb der Otira Slide",
+    "lat": -42.91265,
+    "lon": 171.518047,
+    "z": 2050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.913462,
+    "lon": 171.517809,
+    "z": 2143,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Low Peak",
+    "lat": -42.914364,
+    "lon": 171.517449,
+    "z": 2212,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.913554,
+    "lon": 171.51732,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.912747,
+    "lon": 171.516578,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911942,
+    "lon": 171.515469,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Middle Peak",
+    "lat": -42.911854,
+    "lon": 171.514978,
+    "z": 2200,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.911319,
+    "lon": 171.513626,
+    "z": 2218,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911324,
+    "lon": 171.512523,
+    "z": 2257,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Rolleston",
+    "lat": -42.911239,
+    "lon": 171.51142,
+    "z": 2275,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_CENTRAL_DIRECT": [
+   {
+    "name": "Firnfeld unter der Otira Face",
+    "lat": -42.905642,
+    "lon": 171.514559,
+    "z": 1600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.906182,
+    "lon": 171.514686,
+    "z": 1600,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.907357,
+    "lon": 171.513593,
+    "z": 1807,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Pfeiler der Central Direct",
+    "lat": -42.907716,
+    "lon": 171.513841,
+    "z": 1850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.908346,
+    "lon": 171.514091,
+    "z": 1933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.909064,
+    "lon": 171.514465,
+    "z": 1983,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pfeiler in der Otira Face",
+    "lat": -42.909695,
+    "lon": 171.51447,
+    "z": 2060,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.910148,
+    "lon": 171.513739,
+    "z": 2063,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.91015,
+    "lon": 171.513371,
+    "z": 2076,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Letzte 50 Meter",
+    "lat": -42.910784,
+    "lon": 171.512641,
+    "z": 2220,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.911237,
+    "lon": 171.512033,
+    "z": 2270,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Rolleston",
+    "lat": -42.911239,
+    "lon": 171.51142,
+    "z": 2275,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_GOLDNEY_RIDGE": [
+   {
+    "name": "Fuß des Goldney Ridge",
+    "lat": -42.908012,
+    "lon": 171.528054,
+    "z": 1650,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.909009,
+    "lon": 171.526715,
+    "z": 1650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.909459,
+    "lon": 171.526719,
+    "z": 1650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.90964,
+    "lon": 171.526475,
+    "z": 1670,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.909284,
+    "lon": 171.525615,
+    "z": 1740,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.909378,
+    "lon": 171.524758,
+    "z": 1792,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.909472,
+    "lon": 171.523779,
+    "z": 1862,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.910197,
+    "lon": 171.522927,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Felsiger Goldney Ridge",
+    "lat": -42.910467,
+    "lon": 171.522929,
+    "z": 1900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.91047,
+    "lon": 171.522317,
+    "z": 1929,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.910832,
+    "lon": 171.52183,
+    "z": 1941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.910836,
+    "lon": 171.520972,
+    "z": 1943,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911742,
+    "lon": 171.519877,
+    "z": 1973,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.912647,
+    "lon": 171.518782,
+    "z": 2032,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kopf der Otira Slide",
+    "lat": -42.913007,
+    "lon": 171.518786,
+    "z": 2070,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.913457,
+    "lon": 171.518789,
+    "z": 2100,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Low Peak",
+    "lat": -42.914364,
+    "lon": 171.517449,
+    "z": 2212,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_PHILISTINE_RIDGE": [
+   {
+    "name": "Mount Philistine",
+    "lat": -42.886589,
+    "lon": 171.526034,
+    "z": 1924,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.887313,
+    "lon": 171.525306,
+    "z": 1924,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.888035,
+    "lon": 171.524822,
+    "z": 1919,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.888851,
+    "lon": 171.523727,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.889661,
+    "lon": 171.523733,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.890657,
+    "lon": 171.522517,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.891653,
+    "lon": 171.521423,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.892109,
+    "lon": 171.520202,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.892834,
+    "lon": 171.519229,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.893194,
+    "lon": 171.519109,
+    "z": 1835,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.893919,
+    "lon": 171.518258,
+    "z": 1803,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.894189,
+    "lon": 171.51826,
+    "z": 1802,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.895457,
+    "lon": 171.516556,
+    "z": 1825,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.89555,
+    "lon": 171.515945,
+    "z": 1839,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.896458,
+    "lon": 171.51436,
+    "z": 1837,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.896732,
+    "lon": 171.513505,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.897365,
+    "lon": 171.512775,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.898176,
+    "lon": 171.512659,
+    "z": 1836,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.898992,
+    "lon": 171.511564,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.899807,
+    "lon": 171.510346,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.900707,
+    "lon": 171.510476,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.901792,
+    "lon": 171.509627,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.902242,
+    "lon": 171.509631,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.902601,
+    "lon": 171.510001,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.903502,
+    "lon": 171.509886,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.903681,
+    "lon": 171.510133,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ausgesetzter Philistine Grat",
+    "lat": -42.90485,
+    "lon": 171.51051,
+    "z": 1900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.90611,
+    "lon": 171.51052,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.906738,
+    "lon": 171.511138,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.906824,
+    "lon": 171.511996,
+    "z": 1908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Gipfelaufschwungs",
+    "lat": -42.907905,
+    "lon": 171.512005,
+    "z": 2030,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.908449,
+    "lon": 171.511029,
+    "z": 2038,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.909441,
+    "lon": 171.510915,
+    "z": 2059,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.910159,
+    "lon": 171.511411,
+    "z": 2139,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.910877,
+    "lon": 171.511785,
+    "z": 2223,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Rolleston",
+    "lat": -42.911239,
+    "lon": 171.51142,
+    "z": 2275,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_CROW_EAST_RIDGE": [
+   {
+    "name": "Crow Névé",
+    "lat": -42.916,
+    "lon": 171.5132,
+    "z": 2020,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.9142,
+    "lon": 171.5134,
+    "z": 2055,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.9127,
+    "lon": 171.5135,
+    "z": 2102,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte beim Middle Peak",
+    "lat": -42.911767,
+    "lon": 171.514242,
+    "z": 2190,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.911318,
+    "lon": 171.513993,
+    "z": 2197,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Erster Aufschwung, Südflanke",
+    "lat": -42.91132,
+    "lon": 171.513503,
+    "z": 2230,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.911234,
+    "lon": 171.512523,
+    "z": 2268,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Rolleston",
+    "lat": -42.911239,
+    "lon": 171.51142,
+    "z": 2275,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_CROW_DIRECT": [
+   {
+    "name": "Crow Névé",
+    "lat": -42.916004,
+    "lon": 171.513175,
+    "z": 2020,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.915105,
+    "lon": 171.5128,
+    "z": 2033,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.914205,
+    "lon": 171.512792,
+    "z": 2052,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.913215,
+    "lon": 171.512539,
+    "z": 2082,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bergschrund unter der Südwand",
+    "lat": -42.912226,
+    "lon": 171.512286,
+    "z": 2130,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schräge Rinne in der Südwand",
+    "lat": -42.911687,
+    "lon": 171.512036,
+    "z": 2210,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Rolleston",
+    "lat": -42.911239,
+    "lon": 171.51142,
+    "z": 2275,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_MIDDLE_DIRECT": [
+   {
+    "name": "Fuß der linken Arête",
+    "lat": -42.906977,
+    "lon": 171.518122,
+    "z": 1600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.90743,
+    "lon": 171.517391,
+    "z": 1600,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.907432,
+    "lon": 171.516901,
+    "z": 1609,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.907614,
+    "lon": 171.516658,
+    "z": 1634,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.908245,
+    "lon": 171.51654,
+    "z": 1738,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.908424,
+    "lon": 171.516787,
+    "z": 1767,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.908784,
+    "lon": 171.51679,
+    "z": 1814,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nase der Felsarête",
+    "lat": -42.909147,
+    "lon": 171.516058,
+    "z": 1920,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.909694,
+    "lon": 171.514715,
+    "z": 2064,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.910595,
+    "lon": 171.5146,
+    "z": 2160,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911496,
+    "lon": 171.514485,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Middle Peak",
+    "lat": -42.911854,
+    "lon": 171.514978,
+    "z": 2200,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_OTIRA_COULOIR": [
+   {
+    "name": "Firnfeld unter der Otira Face",
+    "lat": -42.905642,
+    "lon": 171.514559,
+    "z": 1600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.90645,
+    "lon": 171.515178,
+    "z": 1600,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.907351,
+    "lon": 171.515063,
+    "z": 1681,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.908252,
+    "lon": 171.514948,
+    "z": 1812,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mittlere Rinne der Otira Face",
+    "lat": -42.908969,
+    "lon": 171.515566,
+    "z": 1920,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.909786,
+    "lon": 171.514103,
+    "z": 2045,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.910058,
+    "lon": 171.51386,
+    "z": 2063,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen High und Middle Peak",
+    "lat": -42.910869,
+    "lon": 171.513745,
+    "z": 2190,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.911231,
+    "lon": 171.513258,
+    "z": 2239,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911235,
+    "lon": 171.5124,
+    "z": 2268,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Rolleston",
+    "lat": -42.911239,
+    "lon": 171.51142,
+    "z": 2275,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_HEADSTONE_GULLY": [
+   {
+    "name": "Geröll am Fuß der Headstone Gully",
+    "lat": -42.905824,
+    "lon": 171.514193,
+    "z": 1650,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.906007,
+    "lon": 171.513459,
+    "z": 1743,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.906279,
+    "lon": 171.513094,
+    "z": 1769,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Headstone Gully, unten",
+    "lat": -42.906549,
+    "lon": 171.513096,
+    "z": 1800,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.907092,
+    "lon": 171.512488,
+    "z": 1900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ausstieg der Headstone Gully",
+    "lat": -42.90772,
+    "lon": 171.513106,
+    "z": 1900,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_CROCODILE_ROCK": [
+   {
+    "name": "Geröllbänder rechts der Central Direct",
+    "lat": -42.905467,
+    "lon": 171.513332,
+    "z": 1700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.906192,
+    "lon": 171.512358,
+    "z": 1815,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Risse in Crocodile Rock",
+    "lat": -42.906916,
+    "lon": 171.511507,
+    "z": 1900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ausstieg auf den Philistine Grat",
+    "lat": -42.907458,
+    "lon": 171.511266,
+    "z": 2000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.908089,
+    "lon": 171.511149,
+    "z": 2073,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.908805,
+    "lon": 171.512012,
+    "z": 2116,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.909436,
+    "lon": 171.512018,
+    "z": 2141,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.909797,
+    "lon": 171.511776,
+    "z": 2150,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.910427,
+    "lon": 171.511903,
+    "z": 2181,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911147,
+    "lon": 171.511909,
+    "z": 2260,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Rolleston",
+    "lat": -42.911239,
+    "lon": 171.51142,
+    "z": 2275,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_WESTWEG": [
+   {
+    "name": "Fuß der Route Westweg",
+    "lat": -42.905554,
+    "lon": 171.514191,
+    "z": 1640,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Westweg, Wandmitte",
+    "lat": -42.906275,
+    "lon": 171.514074,
+    "z": 1700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Westweg, oberes Ende",
+    "lat": -42.906726,
+    "lon": 171.513833,
+    "z": 1760,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_CROW_FACE_LEFT_RIB": [
+   {
+    "name": "East Crow Glacier unter der Crow Face",
+    "lat": -42.916252,
+    "lon": 171.5182,
+    "z": 1960,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Rampe und große Rinne",
+    "lat": -42.915708,
+    "lon": 171.518931,
+    "z": 2040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.915167,
+    "lon": 171.519049,
+    "z": 2101,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.91472,
+    "lon": 171.518432,
+    "z": 2162,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Low Peak",
+    "lat": -42.914364,
+    "lon": 171.517449,
+    "z": 2212,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_SAMPSONS_COULOIR": [
+   {
+    "name": "Gletscher nördlich des Gipfels",
+    "lat": -42.921254,
+    "lon": 171.507214,
+    "z": 1800,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.920713,
+    "lon": 171.507332,
+    "z": 1800,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.919996,
+    "lon": 171.506591,
+    "z": 1871,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.919007,
+    "lon": 171.506093,
+    "z": 1947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.918471,
+    "lon": 171.505231,
+    "z": 2050,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.918385,
+    "lon": 171.50425,
+    "z": 1974,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.918027,
+    "lon": 171.503757,
+    "z": 1925,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.917667,
+    "lon": 171.503754,
+    "z": 1912,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.916764,
+    "lon": 171.50436,
+    "z": 1925,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.91622,
+    "lon": 171.50509,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.91577,
+    "lon": 171.505087,
+    "z": 1998,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.915322,
+    "lon": 171.50447,
+    "z": 1982,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Einstieg in die Rinne",
+    "lat": -42.914961,
+    "lon": 171.504835,
+    "z": 2050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.914236,
+    "lon": 171.505687,
+    "z": 2050,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.913422,
+    "lon": 171.506538,
+    "z": 2052,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.913421,
+    "lon": 171.506905,
+    "z": 2090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.913058,
+    "lon": 171.507392,
+    "z": 2121,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Southwest Ridge",
+    "lat": -42.913237,
+    "lon": 171.507639,
+    "z": 2170,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.912785,
+    "lon": 171.508002,
+    "z": 2188,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911878,
+    "lon": 171.509465,
+    "z": 2241,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911785,
+    "lon": 171.510199,
+    "z": 2248,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Rolleston",
+    "lat": -42.911239,
+    "lon": 171.51142,
+    "z": 2275,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_LEICHTESTER_WEG": [
+   {
+    "name": "Kopf des Otira Tals",
+    "lat": -42.904899,
+    "lon": 171.519453,
+    "z": 1490,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.90562,
+    "lon": 171.519459,
+    "z": 1515,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.906431,
+    "lon": 171.519343,
+    "z": 1552,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.907065,
+    "lon": 171.518491,
+    "z": 1604,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.907963,
+    "lon": 171.518988,
+    "z": 1675,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Otira Slide",
+    "lat": -42.908862,
+    "lon": 171.519486,
+    "z": 1750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.909222,
+    "lon": 171.519489,
+    "z": 1775,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.90949,
+    "lon": 171.519859,
+    "z": 1794,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.910662,
+    "lon": 171.519623,
+    "z": 1855,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911567,
+    "lon": 171.518651,
+    "z": 1918,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.912198,
+    "lon": 171.518534,
+    "z": 1992,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Goldney Ridge oberhalb der Otira Slide",
+    "lat": -42.91265,
+    "lon": 171.518047,
+    "z": 2050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.913462,
+    "lon": 171.517809,
+    "z": 2143,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Low Peak",
+    "lat": -42.914364,
+    "lon": 171.517449,
+    "z": 2212,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.913554,
+    "lon": 171.51732,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.912747,
+    "lon": 171.516578,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911942,
+    "lon": 171.515469,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Middle Peak",
+    "lat": -42.911854,
+    "lon": 171.514978,
+    "z": 2200,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.911319,
+    "lon": 171.513626,
+    "z": 2218,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911324,
+    "lon": 171.512523,
+    "z": 2257,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Rolleston",
+    "lat": -42.911239,
+    "lon": 171.51142,
+    "z": 2275,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_ROLLESTON_ABSTIEG": [
+   {
+    "name": "Kopf des Otira Tals",
+    "lat": -42.904899,
+    "lon": 171.519453,
+    "z": 1490,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.90562,
+    "lon": 171.519459,
+    "z": 1515,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.906431,
+    "lon": 171.519343,
+    "z": 1552,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.907065,
+    "lon": 171.518491,
+    "z": 1604,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.907963,
+    "lon": 171.518988,
+    "z": 1675,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Otira Slide",
+    "lat": -42.908862,
+    "lon": 171.519486,
+    "z": 1750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.909222,
+    "lon": 171.519489,
+    "z": 1775,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.90949,
+    "lon": 171.519859,
+    "z": 1794,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.910662,
+    "lon": 171.519623,
+    "z": 1855,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911567,
+    "lon": 171.518651,
+    "z": 1918,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.912198,
+    "lon": 171.518534,
+    "z": 1992,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Goldney Ridge oberhalb der Otira Slide",
+    "lat": -42.91265,
+    "lon": 171.518047,
+    "z": 2050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.913462,
+    "lon": 171.517809,
+    "z": 2143,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Low Peak",
+    "lat": -42.914364,
+    "lon": 171.517449,
+    "z": 2212,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.913554,
+    "lon": 171.51732,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.912747,
+    "lon": 171.516578,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911942,
+    "lon": 171.515469,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Middle Peak",
+    "lat": -42.911854,
+    "lon": 171.514978,
+    "z": 2200,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.911319,
+    "lon": 171.513626,
+    "z": 2218,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.911324,
+    "lon": 171.512523,
+    "z": 2257,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Rolleston",
+    "lat": -42.911239,
+    "lon": 171.51142,
+    "z": 2275,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_AVALANCHE_PEAK_TRACK": [
+   {
+    "name": "Start bei der Glasgow Brücke",
+    "lat": -42.941595,
+    "lon": 171.562507,
+    "z": 739,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.941641,
+    "lon": 171.562263,
+    "z": 738,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.940745,
+    "lon": 171.561274,
+    "z": 750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.940885,
+    "lon": 171.560356,
+    "z": 786,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.940532,
+    "lon": 171.558821,
+    "z": 857,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.9409,
+    "lon": 171.557292,
+    "z": 954,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.942799,
+    "lon": 171.555715,
+    "z": 1092,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.943208,
+    "lon": 171.554861,
+    "z": 1137,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.944381,
+    "lon": 171.55432,
+    "z": 1192,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Waldgrenze Avalanche Peak Track",
+    "lat": -42.94479,
+    "lon": 171.55365,
+    "z": 1240,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.945196,
+    "lon": 171.553469,
+    "z": 1270,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.945825,
+    "lon": 171.55372,
+    "z": 1283,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.946187,
+    "lon": 171.553294,
+    "z": 1293,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.945785,
+    "lon": 171.552678,
+    "z": 1330,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.94561,
+    "lon": 171.551634,
+    "z": 1374,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.945839,
+    "lon": 171.550901,
+    "z": 1406,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.945484,
+    "lon": 171.549795,
+    "z": 1443,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.945622,
+    "lon": 171.549183,
+    "z": 1460,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.945408,
+    "lon": 171.546852,
+    "z": 1537,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Markierungsstangen am Rücken",
+    "lat": -42.944829,
+    "lon": 171.545437,
+    "z": 1569,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.943677,
+    "lon": 171.541627,
+    "z": 1676,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.943639,
+    "lon": 171.539972,
+    "z": 1680,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.9431,
+    "lon": 171.539784,
+    "z": 1671,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.942383,
+    "lon": 171.539042,
+    "z": 1715,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.942476,
+    "lon": 171.53843,
+    "z": 1734,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.942207,
+    "lon": 171.538244,
+    "z": 1746,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.942435,
+    "lon": 171.53751,
+    "z": 1777,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.942077,
+    "lon": 171.537201,
+    "z": 1802,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.942799,
+    "lon": 171.536839,
+    "z": 1820,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Avalanche Peak",
+    "lat": -42.943117,
+    "lon": 171.536107,
+    "z": 1830,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_AVALANCHE_PEAK_SCOTTS": [
+   {
+    "name": "Start Scotts Track",
+    "lat": -42.934179,
+    "lon": 171.559682,
+    "z": 768,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.93373,
+    "lon": 171.559433,
+    "z": 783,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.933778,
+    "lon": 171.558882,
+    "z": 801,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.933373,
+    "lon": 171.558817,
+    "z": 812,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.933241,
+    "lon": 171.558264,
+    "z": 838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.931939,
+    "lon": 171.557395,
+    "z": 864,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.932034,
+    "lon": 171.556415,
+    "z": 892,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.931721,
+    "lon": 171.555922,
+    "z": 908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.931949,
+    "lon": 171.555434,
+    "z": 930,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.930919,
+    "lon": 171.554138,
+    "z": 964,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.930154,
+    "lon": 171.55407,
+    "z": 963,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.92953,
+    "lon": 171.5529,
+    "z": 985,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.929806,
+    "lon": 171.551677,
+    "z": 1014,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.931336,
+    "lon": 171.551752,
+    "z": 1072,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.931664,
+    "lon": 171.549059,
+    "z": 1165,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.932113,
+    "lon": 171.549492,
+    "z": 1185,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Waldgrenze Scotts Track",
+    "lat": -42.933916,
+    "lon": 171.549079,
+    "z": 1280,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.935719,
+    "lon": 171.548666,
+    "z": 1359,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.936397,
+    "lon": 171.54812,
+    "z": 1388,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.936764,
+    "lon": 171.546653,
+    "z": 1446,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.93717,
+    "lon": 171.54635,
+    "z": 1464,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.937264,
+    "lon": 171.545554,
+    "z": 1476,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.937807,
+    "lon": 171.545008,
+    "z": 1502,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.938084,
+    "lon": 171.543662,
+    "z": 1522,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.938537,
+    "lon": 171.543053,
+    "z": 1534,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.938857,
+    "lon": 171.542075,
+    "z": 1570,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Grasrücken Scotts Track",
+    "lat": -42.93967,
+    "lon": 171.541408,
+    "z": 1601,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.94035,
+    "lon": 171.540434,
+    "z": 1632,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.94058,
+    "lon": 171.539394,
+    "z": 1681,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.941216,
+    "lon": 171.538296,
+    "z": 1753,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.942122,
+    "lon": 171.53714,
+    "z": 1804,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.942799,
+    "lon": 171.536839,
+    "z": 1820,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Avalanche Peak",
+    "lat": -42.943117,
+    "lon": 171.536107,
+    "z": 1830,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_AVALANCHE_PEAK_CROW_SEITE": [
+   {
+    "name": "Crow Tal bei der Crow Hütte",
+    "lat": -42.943384,
+    "lon": 171.517171,
+    "z": 1016,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.942528,
+    "lon": 171.517409,
+    "z": 1025,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.941404,
+    "lon": 171.517032,
+    "z": 1048,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.940591,
+    "lon": 171.517516,
+    "z": 1043,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.939241,
+    "lon": 171.51732,
+    "z": 1057,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.938698,
+    "lon": 171.51799,
+    "z": 1057,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.936714,
+    "lon": 171.518709,
+    "z": 1071,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.935228,
+    "lon": 171.518574,
+    "z": 1085,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.934551,
+    "lon": 171.519058,
+    "z": 1095,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.933827,
+    "lon": 171.519726,
+    "z": 1134,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.933009,
+    "lon": 171.521496,
+    "z": 1223,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Großes Schuttfeld",
+    "lat": -42.932175,
+    "lon": 171.526514,
+    "z": 1501,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.93185,
+    "lon": 171.528656,
+    "z": 1625,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.933291,
+    "lon": 171.528607,
+    "z": 1654,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.934412,
+    "lon": 171.529658,
+    "z": 1638,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.935852,
+    "lon": 171.529916,
+    "z": 1675,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.936209,
+    "lon": 171.530531,
+    "z": 1678,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.938098,
+    "lon": 171.531099,
+    "z": 1714,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.938948,
+    "lon": 171.53221,
+    "z": 1680,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.940792,
+    "lon": 171.532655,
+    "z": 1694,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -42.941642,
+    "lon": 171.533888,
+    "z": 1731,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schuttkopf südlich des Gipfels",
+    "lat": -42.942494,
+    "lon": 171.534508,
+    "z": 1781,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -42.94357,
+    "lon": 171.535498,
+    "z": 1785,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Avalanche Peak",
+    "lat": -42.943117,
+    "lon": 171.536107,
+    "z": 1830,
+    "genau": "geschätzt"
+   }
+  ]
+ },
+ "orte": {
+  "Avalanche Peak|1833": [
+   -42.943095,
+   171.536076
+  ],
+  "Mount Rolleston High Peak|2275": [
+   -42.911326,
+   171.512278
+  ],
+  "Low Peak|2212": [
+   -42.914364,
+   171.517449
+  ],
+  "Middle Peak|2200": [
+   -42.911854,
+   171.514978
+  ]
+ }
+}

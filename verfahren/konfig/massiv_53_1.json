@@ -1,0 +1,139 @@
+{
+ "nr": 57,
+ "name": "Arthur’s Pass",
+ "ordner": "massiv_57_arthurs_pass",
+ "stueck": "53.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  57
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32759,
+ "hoehen": [
+  "neuseeland",
+  "neuseeland_8m",
+  "copernicus"
+ ],
+ "rgi": 18,
+ "halbkugel": "S",
+ "bild_monate": [
+  12,
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1250,
+ "schneegrenze": 1900,
+ "hauptwind_grad": 267,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Grauwacke",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Rolleston",
+   "lat": -42.911217,
+   "lon": 171.511451,
+   "z": 2275,
+   "id": "NEU|Arthur’s Pass|Mount Rolleston",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 96 m neben der Kartenliste"
+  },
+  {
+   "name": "Avalanche Peak",
+   "lat": -42.943162,
+   "lon": 171.536107,
+   "z": 1833,
+   "id": "NEU|Arthur’s Pass|Avalanche Peak",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 22 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "offen_punkte": [
+  "Geschätzt: Baumgrenze 1250 m, Schneegrenze 1900 m, Gestein Grauwacke, brüchig.",
+  "Der Weg von der Crow Seite auf den Avalanche Peak folgt dem Weg aus OpenStreetMap und kommt von Nordwesten, der Name nennt den Südgrat."
+ ],
+ "orte_dazu": [
+  {
+   "art": "huette",
+   "name": "Crow Hut",
+   "lat": -42.9434,
+   "lon": 171.5172,
+   "z": 1015,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "OpenStreetMap, Ende des Wegs zur Crow Hut"
+  }
+ ],
+ "wegpunkte_neu": {
+  "MM_NEU_MOUNT_ROLLESTON_CROW_WEST_RIDGE": {
+   "punkte": [
+    [
+     "Crow Tal",
+     -42.9242,
+     171.515,
+     1320
+    ],
+    [
+     "Westrand des Eisfalls",
+     -42.9212,
+     171.5083,
+     1737
+    ],
+    [
+     "Oberer Eisfall",
+     -42.9185,
+     171.5095,
+     1908
+    ],
+    [
+     "Crow Névé",
+     -42.9164,
+     171.512,
+     1991
+    ],
+    [
+     "Unter dem West Ridge",
+     -42.9138,
+     171.5122,
+     2066
+    ],
+    [
+     "West Ridge des High Peak",
+     -42.912,
+     171.511,
+     2175
+    ],
+    [
+     "Gipfel Mount Rolleston",
+     -42.911217,
+     171.511451,
+     2272
+    ]
+   ],
+   "enden": [
+    1737,
+    1991,
+    2175
+   ]
+  }
+ },
+ "wegpunkte_grund": "Laserhöhen und Tallauf des Crow River",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

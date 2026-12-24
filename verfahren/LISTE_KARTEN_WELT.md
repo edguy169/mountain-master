@@ -303,7 +303,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 50.1 Fiordland | 3 | 507 | LINZ Neuseeland 1 m, wo vorhanden |
 | [x] | 51.1 Neuseeländische Alpen, Mount Whitcombe | 2 | 155 | LINZ Neuseeland 1 m, wo vorhanden |
 | [x] | 52.1 Neuseeländische Alpen, Mount Earnslaw | 1 | 113 | LINZ Neuseeland 1 m, wo vorhanden |
-| [ ] | 53.1 Arthur’s Pass | 2 | 160 | LINZ Neuseeland 1 m, wo vorhanden |
+| [x] | 53.1 Arthur’s Pass | 2 | 160 | LINZ Neuseeland 1 m, wo vorhanden |
 | [x] | 104.1 Snowy Mountains | 1 | 113 | Copernicus 30 m |
 | [x] | 149.1 Victorian Alps | 1 | 113 | Copernicus 30 m |
 | [x] | 156.1 Eastern Arthur Range | 1 | 113 | Copernicus 30 m |
