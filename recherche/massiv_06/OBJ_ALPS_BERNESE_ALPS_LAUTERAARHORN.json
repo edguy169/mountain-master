@@ -169,8 +169,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ZS- (SAC-Führer nach Bielefeldt), AD+ (SummitPost), Rinne bis 48 bis 50 Grad",
    "grad_uiaa": "II+",
    "wert_fels": 2,
@@ -337,9 +337,10 @@
     "https://summitpost.org/routes-on-lauteraarhorn-and/6500",
     "https://myswitzerland.com/en-in/destinations/lauteraarhorn-4042m-asl",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
-    "https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/"
+    "https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/",
+    "https://de.wikipedia.org/wiki/Lauteraarhorn"
    ],
-   "offen": "Der Eintrag in daten/routen.json (1842, „Heinz Schmidt“, „gewürfelt“) ist ein Platzhalter. Jahr und Begeher gelten nicht für diese Linie, die Erstbesteigung von 1842 ging nach dem Alpine Journal 1862 vom Strahleck aus und wohl über den Südwestgrat (siehe dort). Wer die Rinne zuerst durchstieg, steht in keiner gelesenen Quelle. Belegt ist die heutige Standardroute: vom Aarbiwak (2731 m) über den Strahleggletscher zum Fuß der Südwand-Rinne, die Rinne (rund 900 m, nach Bielefeldt 40 Grad und oben steiler, nach SummitPost höchstens 48 bis 50 Grad) zum Südostgrat bei etwa 3900 m (Lauteraarjoch, Punkt 3915) und über den Grat (II bis II+, fester Fels) zum Gipfel. Bielefeldt 2001: Aufbruch 2.30 Uhr, Rinneneinstieg eine Stunde später auf 2960 m (Höhenmesser), steiler ab etwa 3020 m, Grat gegen 8 Uhr, Gipfel rund eine Stunde später, Abstieg auf derselben Linie (Rinne eine Stunde). Die Hütteneinstufung ZS- stammt aus dem SAC-Führer nach Bielefeldt, SummitPost gibt AD+. Gefahr: Lawinen, vor allem wenn man die Rinne zu spät am Morgen betritt; Bielefeldt berichtet von vier Toten in der Rinne zwei Wochen nach seiner Tour. Bei nicht tief gefrorenem Schnee rät SummitPost zum felsigen Westrand. Der Weg vom Aarbiwak zum Fuß der Rinne führt nach SummitPost über den Strahleggletscher nach Nordosten und quert unter den Südwestflanken des Klein Lauteraarhorns auf 3200 bis 3300 m, Bielefeldt steigt direkt zum Rinneneinstieg; die Zwischenpunkte sind aus dem Raster gelegt. Das Raster liest den Südostgrat 40 bis 60 m zu niedrig. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel, Aarbiwak und Schreckhornhütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 bis 110 m zu niedrig (Raster 3941 m gegen 4042 m am Hauptgipfel).",
+   "offen": "Der Eintrag in daten/routen.json (1842, „Heinz Schmidt“, „gewürfelt“) ist ein Platzhalter. Jahr und Begeher gelten nicht für diese Linie, die Erstbesteigung von 1842 ging nach dem Alpine Journal 1862 vom Strahleck aus und wohl über den Südwestgrat (siehe dort). Wer die Rinne zuerst durchstieg, steht in keiner gelesenen Quelle. Belegt ist die heutige Standardroute: vom Aarbiwak (2731 m) über den Strahleggletscher zum Fuß der Südwand-Rinne, die Rinne (rund 900 m, nach Bielefeldt 40 Grad und oben steiler, nach SummitPost höchstens 48 bis 50 Grad) zum Südostgrat bei etwa 3900 m (Lauteraarjoch, Punkt 3915) und über den Grat (II bis II+, fester Fels) zum Gipfel. Bielefeldt 2001: Aufbruch 2.30 Uhr, Rinneneinstieg eine Stunde später auf 2960 m (Höhenmesser), steiler ab etwa 3020 m, Grat gegen 8 Uhr, Gipfel rund eine Stunde später, Abstieg auf derselben Linie (Rinne eine Stunde). Die Hütteneinstufung ZS- stammt aus dem SAC-Führer nach Bielefeldt, SummitPost gibt AD+. Gefahr: Lawinen, vor allem wenn man die Rinne zu spät am Morgen betritt; Bielefeldt berichtet von vier Toten in der Rinne zwei Wochen nach seiner Tour. Bei nicht tief gefrorenem Schnee rät SummitPost zum felsigen Westrand. Der Weg vom Aarbiwak zum Fuß der Rinne führt nach SummitPost über den Strahleggletscher nach Nordosten und quert unter den Südwestflanken des Klein Lauteraarhorns auf 3200 bis 3300 m, Bielefeldt steigt direkt zum Rinneneinstieg; die Zwischenpunkte sind aus dem Raster gelegt. Das Raster liest den Südostgrat 40 bis 60 m zu niedrig. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel, Aarbiwak und Schreckhornhütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 bis 110 m zu niedrig (Raster 3941 m gegen 4042 m am Hauptgipfel). Nachtrag 1963. vor_1963 true, weil es der übliche Normalweg auf einen seit 1842 bestiegenen Viertausender ist. Wer die Rinne zuerst durchstieg und wann, bleibt offen. Das ist ein Schluss, kein Beleg.",
    "gesucht": [
     "Lauteraarhorn Erstbesteigung 1842 Desor Agassiz Südwestgrat Lauteraarhorn Geschichte",
     "Lauteraarhorn Nordwestgrat Lauteraargrat Westwand Südwestgrat Erstbegehung Lauteraarsattel Schreckhornhütte",
@@ -356,9 +357,11 @@
     "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500",
     "Treffer https://myswitzerland.com/en-in/destinations/lauteraarhorn-4042m-asl",
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
-    "Treffer https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/"
+    "Treffer https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/",
+    "Lauteraarhorn Erstbesteigung 1842 Desor Route Südwandcouloir Südostgrat Normalweg",
+    "Lauteraarhorn second ascent couloir 19th century Alpine Journal"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {
@@ -1274,7 +1277,7 @@
     "https://summitpost.org/lauteraarhorn/150939",
     "https://www.bielefeldt.de/lauteraar.htm"
    ],
-   "offen": "Neu eingetragen (P319: Südwand mit rund 900 m Höhe, Linie bekannt). Belegt ist nur, dass es neben der Rinne die losen Felsen an der Westseite gibt: SummitPost rät, bei nicht tief gefrorenem Schnee die Rinne zu meiden und die Felsen am Westrand zu benutzen, und nennt sie als Abstieg zum Aarbiwak; die Foto-Legende „Routes on Lauteraarhorn and Schreckhorn“ zeigt sie als rote Punkte am felsigen Westrand der Rinne. Jahr und Begeher sind nicht überliefert. Grad und Länge der Felsstrecke stehen in keiner Quelle, die Werte sind geschätzt; die Wegpunkte liegen im Raster rund 30 m westlich der Rinne. Nur die Lage am Westrand ist belegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel, Aarbiwak und Schreckhornhütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 bis 110 m zu niedrig (Raster 3941 m gegen 4042 m am Hauptgipfel).",
+   "offen": "Neu eingetragen (P319: Südwand mit rund 900 m Höhe, Linie bekannt). Belegt ist nur, dass es neben der Rinne die losen Felsen an der Westseite gibt: SummitPost rät, bei nicht tief gefrorenem Schnee die Rinne zu meiden und die Felsen am Westrand zu benutzen, und nennt sie als Abstieg zum Aarbiwak; die Foto-Legende „Routes on Lauteraarhorn and Schreckhorn“ zeigt sie als rote Punkte am felsigen Westrand der Rinne. Jahr und Begeher sind nicht überliefert. Grad und Länge der Felsstrecke stehen in keiner Quelle, die Werte sind geschätzt; die Wegpunkte liegen im Raster rund 30 m westlich der Rinne. Nur die Lage am Westrand ist belegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel, Aarbiwak und Schreckhornhütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 bis 110 m zu niedrig (Raster 3941 m gegen 4042 m am Hauptgipfel). Nachtrag 1963. vor_1963 bleibt offen. Zur Felsvariante neben der Rinne fand sich keine alte Begehung.",
    "gesucht": [
     "Lauteraarhorn Erstbesteigung 1842 Desor Agassiz Südwestgrat Lauteraarhorn Geschichte",
     "Lauteraarhorn Nordwestgrat Lauteraargrat Westwand Südwestgrat Erstbegehung Lauteraarsattel Schreckhornhütte",
@@ -1289,7 +1292,8 @@
     "Abruf https://summitpost.org/sw-ridge-via-the-band/156368",
     "Abruf https://summitpost.org/lauteraarhorn/150939",
     "Abruf https://www.bielefeldt.de/lauteraar.htm",
-    "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500"
+    "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "Lauteraarhorn Besteigung Couloir Felsen Strahleggfirn SAC Die Alpen Aufstieg Bericht"
    ],
    "vor_1963": null,
    "jahr_genau": "wahrscheinlich"

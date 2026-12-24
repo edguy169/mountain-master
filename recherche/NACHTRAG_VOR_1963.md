@@ -161,7 +161,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [x] Grünhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GRUNHORN.json`
   - Normalweg von der Konkordiahütte über das Grünegghorn und den Südwestgrat (`ROUTE_GRUNHORN_FROM_KONKORDIAHUTTE_SOUTHWEST_ROUTE`)
   - Südostgrat und Südostflanke von der Finsteraarhornhütte (Lage nur nach dem Raster) (`ROUTE_GRUNHORN_SOUTHEAST_RIDGE`)
-- [ ] Lauteraarhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN.json`
+- [x] Lauteraarhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN.json`
   - Südwand-Rinne und Südostgrat vom Aarbiwak (Normalweg) (`ROUTE_LAUTERAARHORN_SOUTH_FACE_COULOIR_AND_SOUTHEAST_SOUTH_RIDGE`)
   - Südwand, Felsen am Westrand der Rinne und Südostgrat (`MM_NEU_LAUTERAARHORN_SUEDWAND_FELSEN_WESTRAND_DER_RINNE`)
 - [ ] Mittelhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_MITTELHORN.json`
