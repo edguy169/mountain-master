@@ -1,0 +1,1451 @@
+{
+ "ziel": "OBJ_KARAKORAM_PANMAH_MUZTAGH_LATOK_I",
+ "name": "Latok I",
+ "hoehe": 7145,
+ "lat": 35.92861,
+ "lon": 75.82333,
+ "gestein": [
+  {
+   "was": "Nordgrat und Pfeiler",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://alpinist.com/?p=57400"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Latok I",
+   "lat": 35.92789,
+   "lon": 75.82211,
+   "z": 7145,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/Latok"
+  },
+  {
+   "art": "scharte",
+   "name": "Westscharte zwischen Latok I und II",
+   "lat": 35.928,
+   "lon": 75.8135,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201215273"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte zwischen Latok I und III",
+   "lat": 35.9263,
+   "lon": 75.832,
+   "z": 6390,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Baintha-Lukpar-Gletscher",
+   "lat": 35.897,
+   "lon": 75.815,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": 0,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Choktoi-Gletscher",
+   "lat": 35.95,
+   "lon": 75.815,
+   "z": 4725,
+   "genau": "geschätzt",
+   "baujahr": 1978,
+   "lager": 0,
+   "quelle": "https://americanalpineclub.org/publications/aaj/latok-1/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager II am Pfeiler 1979",
+   "lat": 35.9194,
+   "lon": 75.82791,
+   "z": 5790,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": 2,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LATOK_I_SOUTH_FACE_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südwandpfeiler links des Couloirs zwischen Latok I und III (Japaner 1979, Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Japanische Expedition unter Naoki Takada: Tsuneo Shigehiro, Sin'e Matsumi und Yu Watanabe (19. Juli), Hideo Muto, Jun'ichi Oku und Kota Endo (22. Juli)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt; steiler Felspfeiler mit viel Fixseil",
+   "grad_uiaa": "V+ und A1 (geschätzt), Eis um 60 Grad",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Baintha-Lukpar-Gletscher (15.100 ft)",
+     "lat": 35.897,
+     "lon": 75.815,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I auf dem Gletscher (16.575 ft)",
+     "lat": 35.91311,
+     "lon": 75.82739,
+     "z": 5052,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II, Ausstieg aus dem Couloir auf den Pfeiler (19.000 ft)",
+     "lat": 35.9194,
+     "lon": 75.82791,
+     "z": 5790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Fixseile (20.675 ft)",
+     "lat": 35.92247,
+     "lon": 75.82687,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak über dem Pfeiler (21.325 ft)",
+     "lat": 35.92366,
+     "lon": 75.82667,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat unter dem Gipfel",
+     "lat": 35.9269,
+     "lon": 75.8248,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Latok I",
+     "lat": 35.92789,
+     "lon": 75.82211,
+     "z": 7145,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Baintha-Lukpar-Gletscher bis Lager I",
+     "von_z": 4600,
+     "bis_z": 5052,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+    },
+    {
+     "name": "Unteres Couloir zwischen Latok I und III; das erste Lager I zerstörte eine Lawine",
+     "von_z": 5052,
+     "bis_z": 5790,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+    },
+    {
+     "name": "Steiler Felspfeiler links des Couloirs, acht Tage Fixseilarbeit",
+     "von_z": 5790,
+     "bis_z": 6300,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+    },
+    {
+     "name": "Mixedgelände ohne Zeltplatz bis zum Biwak",
+     "von_z": 6300,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+    },
+    {
+     "name": "Schneehänge und Flanke zum Ostgrat bei schlechtem Schnee",
+     "von_z": 6500,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+    },
+    {
+     "name": "Gipfelgrat von Osten",
+     "von_z": 7000,
+     "bis_z": 7145,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20289-292%20Pakistan%20Notes.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198064703",
+    "https://explorersweb.com/a-short-climbing-history-of-latok-i/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20289-292%20Pakistan%20Notes.pdf",
+    "https://en.wikipedia.com/wiki/Latok"
+   ],
+   "offen": "Keine Seillängengrade und keine Linie in Metern genannt; Lagerhöhen belegt, Lagen und Schwierigkeiten geschätzt. Das Alpine Journal beschreibt den Ausstieg über den Ostgrat.",
+   "gesucht": [
+    "Latok I climbing history north ridge south face routes Wikipedia",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198064703 (Südwand 1979)",
+    "Seite geöffnet https://explorersweb.com/a-short-climbing-history-of-latok-i/ (Erstbesteigung 1979)",
+    "Latok I south face attempts 1970s Italian British Japanese east ridge south side attempt Latok I Koreans north face 2011"
+   ]
+  },
+  {
+   "id": "ROUTE_LATOK_I_NORTH_RIDGE_1978_AMERICAN_ATTEMPT_LINE",
+   "name": "Nordgrat, amerikanischer Versuch 1978 (bis rund 7000 m)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": "Versuch: Jim Donini, Michael Kennedy, George Lowe, Jeff Lowe (26 Tage, Umkehr wegen Krankheit)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Über 100 Seillängen Fels und steiles Wassereis; im AAJ kein Grad",
+   "grad_uiaa": "VI und A1 (geschätzt), Eis bis um 85 Grad",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Choktoi-Gletscher (15.500 ft)",
+     "lat": 35.95,
+     "lon": 75.815,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordgrats über dem Choktoi-Gletscher",
+     "lat": 35.93913,
+     "lon": 75.81661,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "17.500 ft am unteren Pfeiler (Tag 2)",
+     "lat": 35.93681,
+     "lon": 75.81787,
+     "z": 5335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "18.500 ft, dreitägiger Sturm (Tag 4)",
+     "lat": 35.93531,
+     "lon": 75.817,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwaks auf Eisleisten über 21.000 ft",
+     "lat": 35.93127,
+     "lon": 75.81733,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhle (22.700 ft, Tag 19)",
+     "lat": 35.92884,
+     "lon": 75.81889,
+     "z": 6920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Nordgrat (rund 22.950 ft)",
+     "lat": 35.92869,
+     "lon": 75.81981,
+     "z": 6995,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Choktoi-Gletscher zum Grat",
+     "von_z": 4725,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/latok-1/"
+    },
+    {
+     "name": "Unterer Felspfeiler: Risse und Verschneidungen in Granit",
+     "von_z": 5100,
+     "bis_z": 5640,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/latok-1/"
+    },
+    {
+     "name": "Mittlerer Grat mit Eispilzen, Wassereis und Fels im Wechsel, von beiden Seiten Steinschlag",
+     "von_z": 5640,
+     "bis_z": 6400,
+     "baustein": "Raueis und Eispilz",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=54003"
+    },
+    {
+     "name": "Steiler oberer Teil zur Höhle, Wassereis und Mixed",
+     "von_z": 6400,
+     "bis_z": 6920,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=54003"
+    },
+    {
+     "name": "Zwei fixierte Seillängen und Weiterweg bis rund 300 ft unter den Gipfelgrat",
+     "von_z": 6920,
+     "bis_z": 6995,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/latok-1/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/latok-1/",
+    "https://alpinist.com/?p=54003",
+    "https://explorersweb.com/a-short-climbing-history-of-latok-i/"
+   ],
+   "offen": "Vier Tage Abseilen über denselben Grat. Die Quellen nennen als höchsten Punkt 22.950 ft (rund 7000 m), 150 m unter dem Gipfel. Grade geschätzt, Lagen nach Höhenraster.",
+   "gesucht": [
+    "1978 Latok I north ridge Lowe Donini Kennedy attempt high point 7000m capsule rock band ice mushrooms description",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/latok-1/ (Nordgrat 1978)",
+    "Seite geöffnet https://explorersweb.com/a-short-climbing-history-of-latok-i/ (Nordgrat 1978)",
+    "Latok I climbing history north ridge south face routes Wikipedia"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LATOK_I_NORTH_RIDGE_COMPLETE_ASCENT",
+   "name": "Nordgrat bis zum oberen Gratturm (Gukov und Glazunow 2018), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Versuch: Alexander Gukov und Sergey Glazunov (rund 7050 m, Gipfel nicht erreicht; Glazunov stürzte beim Abstieg tödlich)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt; harter Fels, fast senkrechter Schnee, eine Seillänge technisch",
+   "grad_uiaa": "VI und A1 (geschätzt), Schnee und Eis bis um 85 Grad",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Latok (Choktoi) 2018",
+     "lat": 35.95,
+     "lon": 75.813,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak am Grat (5360 m)",
+     "lat": 35.93781,
+     "lon": 75.81663,
+     "z": 5360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Serac (5640 m)",
+     "lat": 35.93484,
+     "lon": 75.81737,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak an der Schneeschulter (5875 m)",
+     "lat": 35.93401,
+     "lon": 75.8148,
+     "z": 5875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Flatiron (6800 m)",
+     "lat": 35.92971,
+     "lon": 75.81769,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Punkt des Nordgrats, Westschulter (rund 7050 m)",
+     "lat": 35.92827,
+     "lon": 75.82083,
+     "z": 7050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und unterer Grat",
+     "von_z": 4700,
+     "bis_z": 5360,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215272"
+    },
+    {
+     "name": "Gratstück mit Serac und Schneequerungen",
+     "von_z": 5360,
+     "bis_z": 5875,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215272"
+    },
+    {
+     "name": "Langer mittlerer Grat mit Eispilzen, seilgleiche Querungen",
+     "von_z": 5875,
+     "bis_z": 6800,
+     "baustein": "Raueis und Eispilz",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215272"
+    },
+    {
+     "name": "Flatiron: steiler Fels, eine Seillänge in Hakenkletterei",
+     "von_z": 6800,
+     "bis_z": 6980,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215272"
+    },
+    {
+     "name": "Senkrechter Schnee zum obersten Gratpunkt",
+     "von_z": 6980,
+     "bis_z": 7050,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215272"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215272",
+    "https://americanalpineclub.org/publications/aaj/latok-i-north-ridge-attempt/",
+    "https://explorersweb.com/a-short-climbing-history-of-latok-i/",
+    "https://en.wikipedia.com/wiki/Latok"
+   ],
+   "offen": "Die alte Liste nennt den Eintrag vollständige Begehung. Gukov selbst bezweifelt den Gipfel; der Hauptgipfel lag rund 360 m weiter. Vorher 2017 Gukov, Kashevnik, Shamalo bis 6700 m (Couloir links des unteren Pfeilers, dann rechte Flanke). Rettung aus rund 6300 m. Lagen und Grade geschätzt.",
+   "gesucht": [
+    "Gukov Glazunov 2018 Latok I north ridge top of ridge 7050 route description Russian pitches AAJ",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215272 (Nordgrat 2018)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/latok-i-north-ridge-attempt/ (Nordgrat 2017)",
+    "1978 Latok I north ridge Lowe Donini Kennedy attempt high point 7000m capsule rock band ice mushrooms description"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LATOK_I_NORTH_FACE_TO_NORTH_RIDGE_LIVINGSTONEESENSTRAAR",
+   "name": "Nordgrat, Querung zur Westscharte und Südflanke (Česen, Livingstone, Stražar 2018)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Aleš Česen, Tom Livingstone, Luka Stražar (Gipfel am 9. August 2018, erste Besteigung von Norden)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, rund 2400 m; einzelne steile hohle Eisstellen",
+   "grad_uiaa": "ED+, IV bis V, Eis um 75 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Choktoi 2018 (Briten und Slowenen)",
+     "lat": 35.951,
+     "lon": 75.817,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund rechts des Nordgrats",
+     "lat": 35.93921,
+     "lon": 75.81658,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in einer Gratscharte, 800 m höher",
+     "lat": 35.93447,
+     "lon": 75.8143,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf einem Schneepilz (rund 6000 m)",
+     "lat": 35.9328,
+     "lon": 75.81453,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig vom Grat in Richtung Westscharte (rund 6300 m)",
+     "lat": 35.93098,
+     "lon": 75.81526,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westscharte zwischen Latok I und II (über 6700 m)",
+     "lat": 35.928,
+     "lon": 75.8135,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Bergschrund auf der Südseite, 300 m unter dem Gipfel",
+     "lat": 35.92719,
+     "lon": 75.81839,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Latok I",
+     "lat": 35.92789,
+     "lon": 75.82211,
+     "z": 7145,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Bergschrund",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273"
+    },
+    {
+     "name": "Rechte Flanke des Nordgrats in die Gratscharte, seilfrei",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273"
+    },
+    {
+     "name": "Grat und Eisrinnen um die Schneepilze",
+     "von_z": 5700,
+     "bis_z": 6300,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273"
+    },
+    {
+     "name": "Lange Querung unter einem Serac zur Westscharte",
+     "von_z": 6300,
+     "bis_z": 6700,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273"
+    },
+    {
+     "name": "Leichte Schneehänge auf der Südseite",
+     "von_z": 6700,
+     "bis_z": 6850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273"
+    },
+    {
+     "name": "Südflanke zum Gipfel im Schneetreiben",
+     "von_z": 6850,
+     "bis_z": 7145,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215273",
+    "https://www.petzl.com/SE/en/Sport/News/2018-8-29/LATOK-I--7145-M--North-Ridge-Variation",
+    "https://explorersweb.com/a-short-climbing-history-of-latok-i/",
+    "https://en.wikipedia.com/wiki/Latok"
+   ],
+   "offen": "Nur ED+ als Gesamtgrad; die Einzelgrade sind geschätzt. Die obere Steilstufe des Grats wurde nach Westen umgangen. Abstieg über Westscharte und Grat mit Abseilen. Josh Wharton hatte 2008/2009 die untere Nordwestflanke bis rund 6000 m als Zustieg zum Grat erkundet.",
+   "gesucht": [
+    "Latok I 2018 north side ascent Česen Stražar Livingstone route description pitches",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215273 (Route 2018)",
+    "Seite geöffnet https://www.petzl.com/SE/en/Sport/News/2018-8-29/LATOK-I--7145-M--North-Ridge-Variation (Route 2018)",
+    "Latok I climbing history north ridge south face routes Wikipedia"
+   ]
+  },
+  {
+   "id": "ROUTE_LATOK_I_SOUTH_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Südwand, Route der Erstbesteigung (Doppeleintrag der Liste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Japaner 1979 unter Naoki Takada",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "wie die Erstbesteigung",
+   "grad_uiaa": "V+ und A1 (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198064703",
+    "https://en.wikipedia.com/wiki/Latok"
+   ],
+   "offen": "Doppeleintrag: dieselbe Begehung wie ROUTE_LATOK_I_SOUTH_FACE_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE. Ohne eigene Linie, nicht zu bauen.",
+   "gesucht": [
+    "Latok I climbing history north ridge south face routes Wikipedia",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198064703 (Südwand)",
+    "Latok I south face attempts 1970s Italian British Japanese east ridge south side attempt Latok I Koreans north face 2011"
+   ],
+   "ohne_linie": true,
+   "gleich_wie": "ROUTE_LATOK_I_SOUTH_FACE_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "ROUTE_LATOK_I_NORTH_RIDGE",
+   "name": "Nordgrat, spätere Versuche (unter anderem Wills und Murphy 1997)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1997,
+   "erstbegeher": "Versuch: Dave Wills und Brendan Murphy (drei Anläufe, bis 6200 m)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt",
+   "grad_uiaa": "VI (geschätzt), Eis um 80 Grad",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Choktoi 1997",
+     "lat": 35.948,
+     "lon": 75.811,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Pfeiler 1997",
+     "lat": 35.93656,
+     "lon": 75.81778,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1997 (6200 m)",
+     "lat": 35.93204,
+     "lon": 75.81717,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Einstieg",
+     "von_z": 4750,
+     "bis_z": 5350,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-baintha-brakk-southeast-ridge-and-latok-i-north-ridge-attempts/"
+    },
+    {
+     "name": "Grat mit Fels und Eispilzen bis zur Umkehr",
+     "von_z": 5350,
+     "bis_z": 6200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-baintha-brakk-southeast-ridge-and-latok-i-north-ridge-attempts/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-baintha-brakk-southeast-ridge-and-latok-i-north-ridge-attempts/",
+    "https://alpinist.com/?p=54003"
+   ],
+   "offen": "Doppelt zur Linie von 1978: über 25 Mannschaften haben den Grat versucht, unter anderem 1992 (Couloir östlich des unteren Pfeilers, 5350 m), 2006, 2007, 2009 und 2010. Als Linie hier nur der Versuch von 1997 mit geschätzten Punkten.",
+   "gesucht": [
+    "Latok I climbing history north ridge south face routes Wikipedia",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-pakistan-baintha-brakk-southeast-ridge-and-latok-i-north-ridge-attempts/ (Nordgrat 1997)",
+    "1978 Latok I north ridge Lowe Donini Kennedy attempt high point 7000m capsule rock band ice mushrooms description"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LATOK_I_COULOIR_I_III_1976",
+   "name": "Couloir zwischen Latok I und III (Japaner 1976), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Versuch: japanische Mannschaft unter Yoshifumi Itatani (bis 5700 m)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt",
+   "grad_uiaa": "Eis um 45 Grad",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Baintha-Lukpar-Gletscher (15.100 ft)",
+     "lat": 35.897,
+     "lon": 75.815,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg ins Couloir zwischen Latok I und III",
+     "lat": 35.91404,
+     "lon": 75.82967,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt im Couloir nach einem Serac-Sturz (5700 m)",
+     "lat": 35.91809,
+     "lon": 75.83231,
+     "z": 5700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Couloir",
+     "von_z": 4600,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-short-climbing-history-of-latok-i/"
+    },
+    {
+     "name": "Couloir unter Hängegletschern, Serac-Sturz",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-short-climbing-history-of-latok-i/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/a-short-climbing-history-of-latok-i/",
+    "https://explorersweb.com/?p=97502"
+   ],
+   "offen": "Nie begangen. 1975 kam eine japanische Gruppe wegen Lawinen und Steinschlag nicht zum Angriff; die Italiener 1977 hielten die Linie für zu gefährlich. Lagen geschätzt.",
+   "gesucht": [
+    "Latok I south face attempts 1970s Italian British Japanese east ridge south side attempt Latok I Koreans north face 2011",
+    "Seite geöffnet https://explorersweb.com/a-short-climbing-history-of-latok-i/ (Couloir 1976)",
+    "Latok I climbing history north ridge south face routes Wikipedia",
+    "Latok II climbing history southwest face 1977 Italian first ascent Bergamaschi route description"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LATOK_I_NORDWAND",
+   "name": "Nordwand vom Choktoi-Gletscher (Versuche, höchstens rund 5900 m)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "Versuche: Turgeon und Ménard 2006; Ichimura, Sato, Yokoyama 2010 (rund 5900 m); koreanische Gruppe (5800 m); Huber und Gefährten 2018 nur Erkundung",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt; Mixedrampe um 80 Grad und Wassereis um 90 Grad (Ménard)",
+   "grad_uiaa": "Eis bis um 90 Grad, M6 (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Choktoi 2010",
+     "lat": 35.95,
+     "lon": 75.82,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand",
+     "lat": 35.93631,
+     "lon": 75.82153,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der unteren Wand",
+     "lat": 35.93339,
+     "lon": 75.82144,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster bekannter Punkt in der Nordwand (rund 5900 m)",
+     "lat": 35.93186,
+     "lon": 75.82178,
+     "z": 5900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=54003"
+    },
+    {
+     "name": "Mixedrampe im unteren Wandteil",
+     "von_z": 5100,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57400"
+    },
+    {
+     "name": "Steile Eisader, fallender Schutt",
+     "von_z": 5500,
+     "bis_z": 5900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57400"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=54003",
+    "https://alpinist.com/?p=57400",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20289-292%20Pakistan%20Notes.pdf",
+    "https://explorersweb.com/huber-abandons-north-face-of-latok-i/",
+    "https://services.thebmc.co.uk/latok-defeats-giri-giri-boys"
+   ],
+   "offen": "Unbestiegen. Die genauen Linien der Versuche sind nirgends beschrieben; Punkte und Abschnitte geschätzt. Alpine Journal nennt die Koreaner 2010/2011 mit 5800 m.",
+   "gesucht": [
+    "Latok I north face attempt Huber Gietl 2019 OR Wharton northwest face 2009 OR Korean 2011 north face high point Latok",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20289-292%20Pakistan%20Notes.pdf (Nordwand Koreaner und Japaner)",
+    "Latok I 2008 2009 2010 north face attempt new line Japanese Giri Giri 2010 Turgeon north face high point; Latok I south side attempt Huber 2021 2022 2024 2025"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LATOK_I_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwandpfeiler und Ostgrat (Route von 1979)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Japanische Expedition unter Naoki Takada: Tsuneo Shigehiro, Sin'e Matsumi und Yu Watanabe (19. Juli), Hideo Muto, Jun'ichi Oku und Kota Endo (22. Juli)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt; steiler Felspfeiler mit viel Fixseil",
+   "grad_uiaa": "V+ und A1 (geschätzt), Eis um 60 Grad",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Baintha-Lukpar-Gletscher (15.100 ft)",
+     "lat": 35.897,
+     "lon": 75.815,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I auf dem Gletscher (16.575 ft)",
+     "lat": 35.91311,
+     "lon": 75.82739,
+     "z": 5052,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II, Ausstieg aus dem Couloir auf den Pfeiler (19.000 ft)",
+     "lat": 35.9194,
+     "lon": 75.82791,
+     "z": 5790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Fixseile (20.675 ft)",
+     "lat": 35.92247,
+     "lon": 75.82687,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak über dem Pfeiler (21.325 ft)",
+     "lat": 35.92366,
+     "lon": 75.82667,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat unter dem Gipfel",
+     "lat": 35.9269,
+     "lon": 75.8248,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Latok I",
+     "lat": 35.92789,
+     "lon": 75.82211,
+     "z": 7145,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Baintha-Lukpar-Gletscher bis Lager I",
+     "von_z": 4600,
+     "bis_z": 5052,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+    },
+    {
+     "name": "Unteres Couloir zwischen Latok I und III; das erste Lager I zerstörte eine Lawine",
+     "von_z": 5052,
+     "bis_z": 5790,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+    },
+    {
+     "name": "Steiler Felspfeiler links des Couloirs, acht Tage Fixseilarbeit",
+     "von_z": 5790,
+     "bis_z": 6300,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+    },
+    {
+     "name": "Mixedgelände ohne Zeltplatz bis zum Biwak",
+     "von_z": 6300,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+    },
+    {
+     "name": "Schneehänge und Flanke zum Ostgrat bei schlechtem Schnee",
+     "von_z": 6500,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198064703"
+    },
+    {
+     "name": "Gipfelgrat von Osten",
+     "von_z": 7000,
+     "bis_z": 7145,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20289-292%20Pakistan%20Notes.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198064703",
+    "https://explorersweb.com/a-short-climbing-history-of-latok-i/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20289-292%20Pakistan%20Notes.pdf",
+    "https://en.wikipedia.com/wiki/Latok"
+   ],
+   "offen": "Wikipedia führt den Ostgrat von Süden als leichtesten Weg; das ist die Linie der Erstbesteigung. Sie gilt als gefährlich (Seracs) und wurde nie wiederholt.",
+   "gleich_wie": "ROUTE_LATOK_I_SOUTH_FACE_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LATOK_I_ABSTIEG",
+   "name": "Üblicher Abstieg: Westscharte und Nordgrat (2018)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Česen, Livingstone, Stražar (Abstieg 10. und 11. August 2018)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen an Eissanduhren",
+   "grad_uiaa": "Abklettern, Eis um 50 Grad",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Choktoi 2018 (Briten und Slowenen)",
+     "lat": 35.951,
+     "lon": 75.817,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund rechts des Nordgrats",
+     "lat": 35.93921,
+     "lon": 75.81658,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in einer Gratscharte, 800 m höher",
+     "lat": 35.93447,
+     "lon": 75.8143,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf einem Schneepilz (rund 6000 m)",
+     "lat": 35.9328,
+     "lon": 75.81453,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig vom Grat in Richtung Westscharte (rund 6300 m)",
+     "lat": 35.93098,
+     "lon": 75.81526,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westscharte zwischen Latok I und II (über 6700 m)",
+     "lat": 35.928,
+     "lon": 75.8135,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Bergschrund auf der Südseite, 300 m unter dem Gipfel",
+     "lat": 35.92719,
+     "lon": 75.81839,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Latok I",
+     "lat": 35.92789,
+     "lon": 75.82211,
+     "z": 7145,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Bergschrund",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273"
+    },
+    {
+     "name": "Abseilen unter der Gratscharte bis zum Bergschrund",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273",
+     "abseilen": true,
+     "hoehe_m": 600
+    },
+    {
+     "name": "Abseilen am Grat von Eissanduhren",
+     "von_z": 5700,
+     "bis_z": 6300,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273",
+     "abseilen": true,
+     "hoehe_m": 600
+    },
+    {
+     "name": "Schräg von der Westscharte zurück zum Nordgrat",
+     "von_z": 6300,
+     "bis_z": 6700,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273"
+    },
+    {
+     "name": "Leichte Schneehänge auf der Südseite",
+     "von_z": 6700,
+     "bis_z": 6850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273"
+    },
+    {
+     "name": "Südflanke zum Gipfel im Schneetreiben",
+     "von_z": 6850,
+     "bis_z": 7145,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215273"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215273",
+    "https://www.petzl.com/SE/en/Sport/News/2018-8-29/LATOK-I--7145-M--North-Ridge-Variation",
+    "https://explorersweb.com/a-short-climbing-history-of-latok-i/",
+    "https://en.wikipedia.com/wiki/Latok"
+   ],
+   "offen": "Wegpunkte von unten nach oben: unten der Grat, oben die Südflanke. Abseilhöhen geschätzt. Die Japaner stiegen 1979 über ihre Aufstiegsroute ab."
+  }
+ ]
+}
