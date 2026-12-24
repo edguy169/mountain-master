@@ -76,7 +76,7 @@ def viele(auftraege,log=print):
                     p=subprocess.Popen(a['befehl'],stdout=open(a['log'],'w' if a['lauf']==0 else 'a'),stderr=subprocess.STDOUT,start_new_session=True,env=dict(os.environ,OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',PYTHONUNBUFFERED='1'));L.append(dict(pid=p.pid,kern=a.get('kern',1.),start=beginn(p.pid),mb=a['mb'],name=a['name'],zeit=time.time(),allein=a['allein']))
                     offen.remove(a);da[p.pid]=(p,a,time.time());a['spitze']=0;a['gekillt']=False;gestartet=True
                 L[:]=[e for e in L if not(e.get('wartet') and e['pid']==ich)]
-                if any(a.get('kern',1.)>=1 and a.get('nicht_vor',0)<=time.time() for a in offen):L.append(dict(pid=ich,start=beginn(ich),mb=0,name=offen[0]['name'],zeit=time.time() if gestartet else seit,wartet=True,allein=any(a['allein'] for a in offen)))
+                if any((a.get('kern',1.)>=1 or a['allein']) and a.get('nicht_vor',0)<=time.time() for a in offen):L.append(dict(pid=ich,start=beginn(ich),mb=0,name=offen[0]['name'],zeit=time.time() if gestartet else seit,wartet=True,allein=any(a['allein'] for a in offen)))
             if not da and time.time()-melde>300:log('wartet auf Platz:',', '.join(a['name'] for a in offen[:3]),flush=True);melde=time.time()
         time.sleep(1)
         for pid,(p,a,t) in list(da.items()):
