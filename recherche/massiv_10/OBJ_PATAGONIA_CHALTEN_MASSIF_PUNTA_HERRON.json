@@ -1,0 +1,1257 @@
+{
+ "ziel": "OBJ_PATAGONIA_CHALTEN_MASSIF_PUNTA_HERRON",
+ "name": "Punta Herron",
+ "hoehe": 2750,
+ "lat": -49.28853,
+ "lon": -73.0983,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Kreide), Gipfelaufbau mit Rauhreispilzen",
+   "fest": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Punta Herron",
+   "lat": -49.28853,
+   "lon": -73.0983,
+   "z": 2750,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron.html"
+  },
+  {
+   "art": "lager",
+   "name": "Niponino (Basislager im Torre-Tal)",
+   "lat": -49.2985,
+   "lon": -73.064,
+   "z": 1000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+  },
+  {
+   "art": "lager",
+   "name": "Noruegos (Lager am Glaciar Torre Superior)",
+   "lat": -49.2905,
+   "lon": -73.079,
+   "z": 1500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Standhardt",
+   "lat": -49.284,
+   "lon": -73.091,
+   "z": 2200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Tobogán am Gletscher",
+   "lat": -49.288,
+   "lon": -73.09,
+   "z": 1800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Col dei Sogni (Standhardt-Herron)",
+   "lat": -49.2874,
+   "lon": -73.0977,
+   "z": 2400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de Lux (Egger-Herron)",
+   "lat": -49.2897,
+   "lon": -73.0987,
+   "z": 2670,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/Sface.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westwand des Westpfeilers am Circo de los Altares",
+   "lat": -49.287,
+   "lon": -73.104,
+   "z": 1650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/gracias.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Col dei Falchetti (Scharte hinter dem Westpfeiler)",
+   "lat": -49.2883,
+   "lon": -73.101,
+   "z": 2450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/gracias.html"
+  }
+ ],
+ "bemerkung_orte": "Der Gipfel steht mit 2750 m in der Massivliste, Pataclimb nennt ca. 2750 m. Alle anderen Höhen sind aus den Routenlängen abgeleitet, die Koordinaten außer dem Gipfel sind geschätzt. Der Col dei Sogni liegt mit 2400 m auf den 350 m der Spigolo dei Bimbi, der Col dei Falchetti mit 2450 m rund 300 m unter dem Gipfel nach Pataclimb, der Fuß der Westwand ergibt sich aus den 800 m der beiden Westpfeiler Routen. Der Col de Lux liegt hier mit 2670 m auf den 80 m der Cara Sur, die Datei der Torre Egger setzt ihn auf 2540 m, die beiden Schätzungen passen nicht zusammen. Der Fuß der Tobogán liegt mit 1800 m auf den 600 m der Route bis zum Col dei Sogni. Niponino und Noruegos haben dieselben Höhen wie in den Dateien der Nachbarberge.",
+ "bemerkung_fehlend": "Seillängen und Einzelgrade stehen bei den meisten Routen nicht auf Pataclimb, die Abschnitte sind aus dem Gesamtgrad und den Angaben verteilt. Der Zustieg zu den beiden Routen am Westpfeiler (von Paso Marconi über den Circo de los Altares oder von Niponino über den Col Standhardt) ist nicht als Abschnitte aufgeführt. Zum Kamm vom Col dei Falchetti zum Gipfel gibt es keine Begehung. Wikipedia wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "MM_NEU_PUNTA_HERRON_TOBOGAN",
+   "name": "Tobogán (Ostwand zum Col dei Sogni)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "Rolando Garibotti (Argentinien) und Silvo Karo (Slowenien), 1999, nur bis zum Col dei Sogni, Rückzug nach einem Biwak ohne Schlafsack; Versuch Pepe Chaverri und Ermanno Salvaterra 1994 bis auf 300 m; Colin Haley und Jon Walsh 2012 frei; Peter Ortner und Toni Ponholzer (Österreich) 2015 als erste durchgehende Begehung bis zum Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "600 m, AI4 M6 (6a A1 70 Grad im Sommer) (Pataclimb); mit der Spigolo dei Bimbi 950 m, 6b AI4 M6 (AAJ 2015)",
+   "grad_uiaa": "AI4, M6",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Noruegos (Lager am Glaciar Torre Superior)",
+     "lat": -49.2905,
+     "lon": -73.079,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Tobogán am Gletscher",
+     "lat": -49.288,
+     "lon": -73.09,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Tobogán",
+     "lat": -49.2877,
+     "lon": -73.09385,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col dei Sogni (Standhardt-Herron)",
+     "lat": -49.2874,
+     "lon": -73.0977,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spigolo dei Bimbi, Kopf der Schlüssellänge",
+     "lat": -49.28743,
+     "lon": -73.09772,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rauhreispilze",
+     "lat": -49.28821,
+     "lon": -73.09813,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Herron",
+     "lat": -49.28853,
+     "lon": -73.0983,
+     "z": 2750,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Lager Noruegos",
+     "von_z": 1000,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+    },
+    {
+     "name": "Gletscher zum Fuß der Tobogán, zerklüftet",
+     "von_z": 1500,
+     "bis_z": 1800,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+    },
+    {
+     "name": "Untere Eisrinne der Tobogán",
+     "von_z": 1800,
+     "bis_z": 1950,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+    },
+    {
+     "name": "Mittlere Rinne",
+     "von_z": 1950,
+     "bis_z": 2150,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+    },
+    {
+     "name": "Obere Mischkletterei zum Col dei Sogni",
+     "von_z": 2150,
+     "bis_z": 2400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+    },
+    {
+     "name": "Erste fünf Meter über einem einzelnen Standbohrhaken, Schlüsselstelle 6b",
+     "von_z": 2400,
+     "bis_z": 2410,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+    },
+    {
+     "name": "Kante des Spigolo, nach oben leichter",
+     "von_z": 2410,
+     "bis_z": 2650,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+    },
+    {
+     "name": "Rauhreispilze am Gipfelaufbau",
+     "von_z": 2650,
+     "bis_z": 2750,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron.html",
+    "https://publications.americanalpineclub.org/articles/13201213175.pdf",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron.html",
+    "pataclimb Punta Herron Torre group routes Spigolo dei Bimbi",
+    "Punta Herron Tobogan Col dei Sogni Garibotti Karo 1999 Ortner Ponholzer 2015",
+    "Punta Herron new route first ascent Chaltén AAJ west pillar Gioconda Gracias a la Vida free ascent",
+    "Torre Traverse Garibotti Haley 2008 Punta Herron Spigolo dei Bimbi",
+    "Colin Haley solo Punta Herron Spigolo dei Bimbi 2016",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201213175.pdf"
+   ],
+   "offen": "Die Tobogán führt von Niponino über den Glaciar Torre Superior zum Col dei Sogni und ist nach der Seite schwieriger als sie aussieht und sehr zustandsabhängig. Der Eintrag zeigt die erste durchgehende Begehung mit der Spigolo dei Bimbi bis zum Gipfel von 2015 (die Besteiger verbanden sie dann mit der Huber-Schnarf an der Torre Egger und stiegen über die Titanic ab). Die Abschnitte der Tobogán sind nach dem Gesamtgrad verteilt, die Spigolo dei Bimbi übernimmt Wegpunkte und Abschnitte. Abstieg vom Col dei Sogni zurück durch die Tobogán, über den hängenden Gletscher zum Abseilen der Italienischen Route an der Torre Egger oder links unter dem Serac (am schnellsten und gefährlichsten). Pitons mitnehmen, weil Abseilstände oft fehlen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PUNTA_HERRON_SPIGOLO_DEI_BIMBI_NORTH_RIDGE",
+   "name": "Spigolo dei Bimbi (Nordkante)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Adriano Cavallaro, Ermanno Salvaterra und Ferruccio Vidi (Italien), 26. bis 29. November 1991, wahrscheinlich erste Besteigung des Berges; erste Alleinbegehung Colin Haley, Anfang 2016",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m, 6b, 90 Grad (Pataclimb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Noruegos (Lager am Glaciar Torre Superior)",
+     "lat": -49.2905,
+     "lon": -73.079,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Standhardt",
+     "lat": -49.284,
+     "lon": -73.091,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col dei Sogni (Standhardt-Herron)",
+     "lat": -49.2874,
+     "lon": -73.0977,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Schlüssellänge",
+     "lat": -49.28743,
+     "lon": -73.09772,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rauhreispilze",
+     "lat": -49.28821,
+     "lon": -73.09813,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Herron",
+     "lat": -49.28853,
+     "lon": -73.0983,
+     "z": 2750,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Lager Noruegos",
+     "von_z": 1000,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Gletscher und Rinne zum Col Standhardt, zerklüftet",
+     "von_z": 1500,
+     "bis_z": 2200,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Rampe der Ostwand der Standhardt, Quergang",
+     "von_z": 2200,
+     "bis_z": 2300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Zwei bis drei leichte Längen AI3 in der Tobogán zum Col dei Sogni",
+     "von_z": 2300,
+     "bis_z": 2400,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Erste fünf Meter über einem einzelnen Standbohrhaken, Schlüsselstelle 6b",
+     "von_z": 2400,
+     "bis_z": 2410,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Kante des Spigolo, nach oben leichter",
+     "von_z": 2410,
+     "bis_z": 2650,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Rauhreispilze am Gipfelaufbau",
+     "von_z": 2650,
+     "bis_z": 2750,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/torre/traverse.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron.html",
+    "pataclimb Punta Herron Torre group routes Spigolo dei Bimbi",
+    "Punta Herron Tobogan Col dei Sogni Garibotti Karo 1999 Ortner Ponholzer 2015",
+    "Punta Herron new route first ascent Chaltén AAJ west pillar Gioconda Gracias a la Vida free ascent",
+    "Torre Traverse Garibotti Haley 2008 Punta Herron Spigolo dei Bimbi",
+    "Colin Haley solo Punta Herron Spigolo dei Bimbi 2016",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+   ],
+   "offen": "Alle Stände haben einen Bohrhaken und einen Haken, Fortschrittshaken wurden bei der Erstbegehung nicht gesetzt, Thomas Huber setzte später einen. Zum Col dei Sogni führen zwei Wege, über die Standhardt und Abseilen ihres Südgrats (fünf bis sechs Abseilstellen) oder über die Rampe der Ostwand der Standhardt, Abseilen in die Tobogán und zwei bis drei leichte Längen AI3 zurück zum Col. Der Eintrag nimmt hier den zweiten Weg über die Rampe der Standhardt, das Abseilen von der Rampe in die Tobogán (Höhenverlust nicht angegeben) ist nicht als Abschnitt aufgeführt, der Höhengewinn ist zusammengefasst. Bei Frost auf der Nordseite kann man weiter östlich klettern, mehrere Varianten sind möglich. Die erste Begehung hatte als eigentliches Ziel die Traverse der Torres, kletterte die Standhardt über die Exocet und biwakierte unter dem Pilz, auf dem Col und darüber. Der Name erinnert an sieben Kinder, die bei einem Hagelsturm durch eine Schnee und Felslawine in der Nähe der Brentei Hütte starben. Abstieg zurück zum Col dei Sogni und weiter wie bei der Tobogán. Die Höhen und die Aufteilung sind angesetzt. Der alte Eintrag trug 1998, die Seite nennt 1991.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PUNTA_HERRON_TORRE_TRAVERSE_LINK",
+   "name": "Travesía del Torre, Teil an der Punta Herron",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Rolando Garibotti und Colin Haley, Januar 2008, rund vier Tage; erster Tagesversuch und zweite Begehung Colin Haley und Alex Honnold, Anfang 2016, rund 20 Stunden 40 Minuten ab dem Col Standhardt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gesamte Traverse 1600 m, 90 Grad, 6b+ C1 (Pataclimb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Noruegos (Lager am Glaciar Torre Superior)",
+     "lat": -49.2905,
+     "lon": -73.079,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Standhardt",
+     "lat": -49.284,
+     "lon": -73.091,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col dei Sogni (Standhardt-Herron)",
+     "lat": -49.2874,
+     "lon": -73.0977,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Schlüssellänge",
+     "lat": -49.28743,
+     "lon": -73.09772,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rauhreispilze",
+     "lat": -49.28821,
+     "lon": -73.09813,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Herron",
+     "lat": -49.28853,
+     "lon": -73.0983,
+     "z": 2750,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Lager Noruegos",
+     "von_z": 1000,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Gletscher und Rinne zum Col Standhardt, zerklüftet",
+     "von_z": 1500,
+     "bis_z": 2200,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Rampe der Ostwand der Standhardt, Quergang",
+     "von_z": 2200,
+     "bis_z": 2300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Zwei bis drei leichte Längen AI3 in der Tobogán zum Col dei Sogni",
+     "von_z": 2300,
+     "bis_z": 2400,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Erste fünf Meter über einem einzelnen Standbohrhaken, Schlüsselstelle 6b",
+     "von_z": 2400,
+     "bis_z": 2410,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Kante des Spigolo, nach oben leichter",
+     "von_z": 2410,
+     "bis_z": 2650,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    },
+    {
+     "name": "Rauhreispilze am Gipfelaufbau",
+     "von_z": 2650,
+     "bis_z": 2750,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/torre/traverse.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron.html",
+    "pataclimb Punta Herron Torre group routes Spigolo dei Bimbi",
+    "Punta Herron Tobogan Col dei Sogni Garibotti Karo 1999 Ortner Ponholzer 2015",
+    "Punta Herron new route first ascent Chaltén AAJ west pillar Gioconda Gracias a la Vida free ascent",
+    "Torre Traverse Garibotti Haley 2008 Punta Herron Spigolo dei Bimbi",
+    "Colin Haley solo Punta Herron Spigolo dei Bimbi 2016",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/torre/traverse.html"
+   ],
+   "offen": "Der Eintrag zeigt nur den Teil an der Punta Herron. Die Traverse läuft von der Aguja Standhardt (Exocet) über den Col dei Sogni und die Spigolo dei Bimbi auf die Punta Herron, dann abseilen zum Col de Lux, über die Huber-Schnarf auf die Torre Egger, die Arca de los Vientos und die Ragni Route auf den Cerro Torre, insgesamt 1600 m. Wegpunkte und Abschnitte sind die der Spigolo dei Bimbi, in der Traverse beginnt der Teil am Col dei Sogni nach dem Biwak am Fuß der Pilze. Der alte Eintrag trug 1998, die erste vollständige Traverse war 2008.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PUNTA_HERRON_SPIGOLO_DEI_BIMBI_NORTH_RIDGE"
+  },
+  {
+   "id": "MM_NEU_PUNTA_HERRON_GRACIAS_A_LA_VIDA",
+   "name": "Gracias a la Vida (Westpfeiler, Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Maurizio Giarolli, Andrea Sarchi und Odoardo Ravizza (Italien), 10. bis 12. November 1992, bis zum Col dei Falchetti; erster Versuch Paolo Crippa, Eliana De Zordo und Maurizio Maggi 1989",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "800 m, 6a A3 (Pataclimb)",
+   "grad_uiaa": "VII, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand des Westpfeilers am Circo de los Altares",
+     "lat": -49.287,
+     "lon": -73.104,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Fixseile am Westpfeiler",
+     "lat": -49.28741,
+     "lon": -73.10306,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": -49.28798,
+     "lon": -73.10175,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col dei Falchetti (Scharte hinter dem Westpfeiler)",
+     "lat": -49.2883,
+     "lon": -73.101,
+     "z": 2450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere 250 m, zwei Tage Fixseile",
+     "von_z": 1650,
+     "bis_z": 1900,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/gracias.html"
+    },
+    {
+     "name": "Auffälliges rechtsgerichtetes Dieder der Westwand, drei Tage mit Hakenhilfe",
+     "von_z": 1900,
+     "bis_z": 2300,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/gracias.html"
+    },
+    {
+     "name": "Obere Längen zum Col dei Falchetti",
+     "von_z": 2300,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/gracias.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/gracias.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron.html",
+    "pataclimb Punta Herron Torre group routes Spigolo dei Bimbi",
+    "Punta Herron Tobogan Col dei Sogni Garibotti Karo 1999 Ortner Ponholzer 2015",
+    "Punta Herron new route first ascent Chaltén AAJ west pillar Gioconda Gracias a la Vida free ascent",
+    "Torre Traverse Garibotti Haley 2008 Punta Herron Spigolo dei Bimbi",
+    "Colin Haley solo Punta Herron Spigolo dei Bimbi 2016",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/gracias.html"
+   ],
+   "offen": "Die Route endet am Col dei Falchetti, einer kleinen Scharte hinter dem Gipfel des Westpfeilers, rund 300 m unter dem Gipfel der Punta Herron, weil schlechtes Wetter die Besteiger zum Abstieg zwang. Der Kamm von dort zum Gipfel ist unbegangen. Crippa und De Zordo starben im Januar 1990 am Fuß der Wand. Der Name erinnert mit einem Lied von Violeta Parra an sie. Abstieg über dieselbe Route. Zustieg von Paso Marconi über den Circo de los Altares oder von Niponino über den Col Standhardt. Die Höhen und die Aufteilung sind angesetzt, die Seite nennt keinen Anteil der Hakenhilfe je Länge.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PUNTA_HERRON_LA_GIOCONDA",
+   "name": "La Gioconda (Westpfeiler, West und Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1998,
+   "erstbegeher": "Mauro Giovanazzi und Ermanno Salvaterra (Italien), 8. November 1998 laut Pataclimb (geschrieben als 8/11/1998), bis zum Col dei Falchetti",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "800 m, 6b A2 (Pataclimb)",
+   "grad_uiaa": "VII, A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand des Westpfeilers am Circo de los Altares",
+     "lat": -49.287,
+     "lon": -73.104,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Fixseile an der Gioconda",
+     "lat": -49.28749,
+     "lon": -73.10287,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand der Gioconda",
+     "lat": -49.28798,
+     "lon": -73.10175,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col dei Falchetti (Scharte hinter dem Westpfeiler)",
+     "lat": -49.2883,
+     "lon": -73.101,
+     "z": 2450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere 300 m, in fünf Tagen mit Fixseilen",
+     "von_z": 1650,
+     "bis_z": 1950,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/gioconda.html"
+    },
+    {
+     "name": "West und Nordwand des Westpfeilers, fünf Tage im Portaledge",
+     "von_z": 1950,
+     "bis_z": 2250,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/gioconda.html"
+    },
+    {
+     "name": "Obere Längen zum Col dei Falchetti",
+     "von_z": 2250,
+     "bis_z": 2450,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/gioconda.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/gioconda.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron.html",
+    "pataclimb Punta Herron Torre group routes Spigolo dei Bimbi",
+    "Punta Herron Tobogan Col dei Sogni Garibotti Karo 1999 Ortner Ponholzer 2015",
+    "Punta Herron new route first ascent Chaltén AAJ west pillar Gioconda Gracias a la Vida free ascent",
+    "Torre Traverse Garibotti Haley 2008 Punta Herron Spigolo dei Bimbi",
+    "Colin Haley solo Punta Herron Spigolo dei Bimbi 2016",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/gioconda.html"
+   ],
+   "offen": "Die Route endet am Col dei Falchetti, weil schlechtes Wetter zum Abstieg zwang, deshalb wurde der Großteil mit Hakenhilfe geklettert. Der Name bezieht sich auf die Mona Lisa, eine wahre Kunst. Die Seite sagt, die Linie ende im Nichts, der Kamm zum Gipfel sei unbegangen. Abstieg über dieselbe Route. Zustieg von Paso Marconi über den Circo de los Altares oder von Niponino über den Col Standhardt. Die Höhen und die Aufteilung sind angesetzt, die Seite nennt keine Längenzahl und keine Einzelgrade.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PUNTA_HERRON_CARA_SUR",
+   "name": "Cara Sur (Südwand vom Col de Lux)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Bruno De Donà und Giuliano Giongo (Italien) behaupten die Begehung im März 1980 beim Abstieg von einer behaupteten Besteigung der Torre Egger, die Seite zweifelt das an; erste bestätigte Begehung Thomas Huber (Deutschland), Andi Schnarf (Schweiz) und Rok Zalokar (Slowenien) 2005",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "80 m, 75 Grad, zwei Längen, gemischt mit Pilz (Pataclimb)",
+   "grad_uiaa": "AI3",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Col de Lux (Egger-Herron)",
+     "lat": -49.2897,
+     "lon": -73.0987,
+     "z": 2670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Cara Sur",
+     "lat": -49.28912,
+     "lon": -73.0985,
+     "z": 2710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Herron",
+     "lat": -49.28853,
+     "lon": -73.0983,
+     "z": 2750,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge, gemischtes Gelände",
+     "von_z": 2670,
+     "bis_z": 2710,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/Sface.html"
+    },
+    {
+     "name": "Zweite Länge durch den Gipfelpilz",
+     "von_z": 2710,
+     "bis_z": 2750,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/Sface.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/Sface.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/torre/traverse.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron.html",
+    "pataclimb Punta Herron Torre group routes Spigolo dei Bimbi",
+    "Punta Herron Tobogan Col dei Sogni Garibotti Karo 1999 Ortner Ponholzer 2015",
+    "Punta Herron new route first ascent Chaltén AAJ west pillar Gioconda Gracias a la Vida free ascent",
+    "Torre Traverse Garibotti Haley 2008 Punta Herron Spigolo dei Bimbi",
+    "Colin Haley solo Punta Herron Spigolo dei Bimbi 2016",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/Sface.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/torre/traverse.html"
+   ],
+   "offen": "Zustieg zum Col de Lux nach der Seite mit dem Hubschrauber, bei der bestätigten Begehung kamen die Besteiger über die Spigolo dei Bimbi und Abseilen. Abstieg auf dem Aufstiegsweg. Die Seite sagt nicht ausdrücklich, dass Huber, Schnarf und Zalokar die Cara Sur kletterten, nennt sie aber als erste bestätigte Begehung. Die Höhe des Col de Lux ist aus den 80 m abgeleitet und passt nicht zur Datei der Torre Egger. Die Aufteilung ist angesetzt. Quellen der Seite CAI Rivista Mensile 1981 Heft 5 bis 6 Seite 198 bis 205, Scandere 80 und AAJ 1981 Seite 239.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PUNTA_HERRON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Cara Sur vom Col de Lux",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Bruno De Donà und Giuliano Giongo (Italien) behaupten die Begehung im März 1980 beim Abstieg von einer behaupteten Besteigung der Torre Egger, die Seite zweifelt das an; erste bestätigte Begehung Thomas Huber (Deutschland), Andi Schnarf (Schweiz) und Rok Zalokar (Slowenien) 2005",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "80 m, 75 Grad, zwei Längen, gemischt mit Pilz (Pataclimb)",
+   "grad_uiaa": "AI3",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Col de Lux (Egger-Herron)",
+     "lat": -49.2897,
+     "lon": -73.0987,
+     "z": 2670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Cara Sur",
+     "lat": -49.28912,
+     "lon": -73.0985,
+     "z": 2710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Herron",
+     "lat": -49.28853,
+     "lon": -73.0983,
+     "z": 2750,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge, gemischtes Gelände",
+     "von_z": 2670,
+     "bis_z": 2710,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/Sface.html"
+    },
+    {
+     "name": "Zweite Länge durch den Gipfelpilz",
+     "von_z": 2710,
+     "bis_z": 2750,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/Sface.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/Sface.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron.html",
+    "pataclimb Punta Herron Torre group routes Spigolo dei Bimbi",
+    "Punta Herron Tobogan Col dei Sogni Garibotti Karo 1999 Ortner Ponholzer 2015",
+    "Punta Herron new route first ascent Chaltén AAJ west pillar Gioconda Gracias a la Vida free ascent",
+    "Torre Traverse Garibotti Haley 2008 Punta Herron Spigolo dei Bimbi",
+    "Colin Haley solo Punta Herron Spigolo dei Bimbi 2016",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/Sface.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html"
+   ],
+   "offen": "Die Cara Sur ist mit 80 m und 75 Grad die kürzeste und leichteste Linie auf den Gipfel, der Zugang zum Col de Lux ist dagegen lang. Eine Besteigung geschieht in der Praxis über die Spigolo dei Bimbi, die Tobogán ist die Zustiegsroute zum Col dei Sogni. Dass die Cara Sur der leichteste Weg ist, ist ein Vergleich der Seiten und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Cara Sur.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_PUNTA_HERRON_CARA_SUR"
+  },
+  {
+   "id": "MM_NEU_PUNTA_HERRON_ABSTIEG",
+   "name": "Üblicher Abstieg über die Spigolo dei Bimbi zum Col dei Sogni (Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Adriano Cavallaro, Ermanno Salvaterra und Ferruccio Vidi (Italien), 1991, bei der ersten Besteigung",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über die Spigolo dei Bimbi zum Col (Pataclimb)",
+   "grad_uiaa": "Fels",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Col dei Sogni (Standhardt-Herron)",
+     "lat": -49.2874,
+     "lon": -73.0977,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Spigolo dei Bimbi",
+     "lat": -49.28798,
+     "lon": -73.09801,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Punta Herron",
+     "lat": -49.28853,
+     "lon": -73.0983,
+     "z": 2750,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über die untere Spigolo dei Bimbi zum Col dei Sogni",
+     "von_z": 2400,
+     "bis_z": 2580,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html",
+     "abseilen": true,
+     "hoehe_m": 180
+    },
+    {
+     "name": "Abseilen über die obere Spigolo dei Bimbi vom Gipfel",
+     "von_z": 2580,
+     "bis_z": 2750,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html",
+     "abseilen": true,
+     "hoehe_m": 170
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/tobogan.html",
+    "https://pataclimb.com/climbingareas/chalten/torregroup/herron/Sface.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron.html",
+    "pataclimb Punta Herron Torre group routes Spigolo dei Bimbi",
+    "Punta Herron Tobogan Col dei Sogni Garibotti Karo 1999 Ortner Ponholzer 2015",
+    "Punta Herron new route first ascent Chaltén AAJ west pillar Gioconda Gracias a la Vida free ascent",
+    "Torre Traverse Garibotti Haley 2008 Punta Herron Spigolo dei Bimbi",
+    "Colin Haley solo Punta Herron Spigolo dei Bimbi 2016",
+    "Abruf https://pataclimb.com/climbingareas/chalten/torregroup/herron/spigolo.html"
+   ],
+   "offen": "Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Vom Col dei Sogni führen drei Möglichkeiten weiter, zurück durch die Tobogán (sicher, viel Querung), über den hängenden Gletscher zum Abseilen der Italienischen Route an der Torre Egger oder links unter dem Serac (am schnellsten und gefährlichsten). Die Zahl der Abseilstellen und die Längen stehen nicht auf der Seite, sie sind aus den Höhen gerechnet. Pitons mitnehmen, weil Abseilstände fehlen können. Der Weiterweg zum Wandfuß ist nicht aufgeführt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
