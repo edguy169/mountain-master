@@ -317,7 +317,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Sgùrr Dearg - Inaccessible Pinnacle (986 m), 3, `recherche/massiv_63/OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_SGURR_DEARG_INACCESSIBLE_PINNACLE.json`
 - [x] Sgùrr nan Gillean (964 m), 3, `recherche/massiv_63/OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_SGURR_NAN_GILLEAN.json`
-- [ ] Sgùrr Alasdair (992 m), 4, `recherche/massiv_63/OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_SGURR_ALASDAIR.json`
+- [x] Sgùrr Alasdair (992 m), 4, `recherche/massiv_63/OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_SGURR_ALASDAIR.json`
 
 ### Stück 167.1 Orkney (2 Ziele, 9 Einträge)
 

@@ -1,0 +1,896 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_SGURR_ALASDAIR",
+ "name": "Sgùrr Alasdair",
+ "hoehe": 992,
+ "lat": 57.2067,
+ "lon": -6.22374,
+ "gestein": [
+  {
+   "was": "Gipfel und Grate",
+   "gestein": "Gabbro",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair"
+  },
+  {
+   "was": "Great Stone Chute, loser Schutt",
+   "gestein": "Gabbroschutt",
+   "fest": "sehr brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Sgùrr Alasdair",
+   "lat": 57.2067,
+   "lon": -6.22374,
+   "z": 992,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair"
+  },
+  {
+   "art": "scharte",
+   "name": "Thearlaich Dubh Gap",
+   "lat": 57.20541,
+   "lon": -6.22065,
+   "z": 915,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "huette",
+   "name": "Glen Brittle Memorial Hut",
+   "lat": 57.21196,
+   "lon": -6.28862,
+   "z": 30,
+   "genau": "belegt",
+   "baujahr": 1965,
+   "lager": null,
+   "quelle": "https://thebmc.co.uk/glen-brittle-hut"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SGURR_ALASDAIR_GREAT_STONE_CHUTE_EAST_RIDGE",
+   "name": "Great Stone Chute / East Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Scramble Grade 2 (britisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zeltplatz Glenbrittle",
+     "lat": 57.2025,
+     "lon": -6.287,
+     "z": 5,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lochan in der Coire Lagan",
+     "lat": 57.207,
+     "lon": -6.234,
+     "z": 565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Great Stone Chute",
+     "lat": 57.20797,
+     "lon": -6.22879,
+     "z": 655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Ausstieg der Rinne",
+     "lat": 57.20674,
+     "lon": -6.22351,
+     "z": 950,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Sgùrr Alasdair",
+     "lat": 57.2067,
+     "lon": -6.22374,
+     "z": 992,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von Glenbrittle in die Coire Lagan bis zum Lochan",
+     "von_z": 5,
+     "bis_z": 565,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html"
+    },
+    {
+     "name": "Unterer Geröllfächer der Great Stone Chute",
+     "von_z": 565,
+     "bis_z": 655,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair"
+    },
+    {
+     "name": "Great Stone Chute, lange enge Schuttrinne",
+     "von_z": 655,
+     "bis_z": 950,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair"
+    },
+    {
+     "name": "Kurzer ausgesetzter Ostgrat auf den Gipfel",
+     "von_z": 950,
+     "bis_z": 992,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/916712"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair",
+    "https://summitpost.org/mountain/916712",
+    "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html",
+    "https://electricscotland.com/History/mountaineering/chap21.htm",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [
+    "Sgurr Alasdair Great Stone Chute first ascent Nicolson 1873 route taken Coire Lagan",
+    "Sgurr Alasdair south face gully climb Skye \"south face\" Sgurr Alasdair rock climb first ascent",
+    "Sgurr Alasdair south-west ridge scramble grade 3 first ascent chimney"
+   ],
+   "offen": "Der Gipfel wurde 1873 von Alexander Nicolson erstmals bestiegen (um 1873 laut Zeitgenossen). Dass er diesen Weg ging, ist nicht belegt. Die Rinne ist früh beschrieben (C. Pilkington)."
+  },
+  {
+   "id": "ROUTE_SGURR_ALASDAIR_SOUTHWEST_RIDGE",
+   "name": "Southwest Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Scramble Grade 3 (britisch)",
+   "grad_uiaa": "II+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zeltplatz Glenbrittle",
+     "lat": 57.2025,
+     "lon": -6.287,
+     "z": 5,
+     "genau": "belegt"
+    },
+    {
+     "name": "Coire a' Ghrunnda",
+     "lat": 57.20318,
+     "lon": -6.228,
+     "z": 700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Sgumain und Alasdair",
+     "lat": 57.2059,
+     "lon": -6.2249,
+     "z": 915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kratziger Kamin unter dem Grat",
+     "lat": 57.20608,
+     "lon": -6.2244,
+     "z": 935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": 57.2064,
+     "lon": -6.224,
+     "z": 970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sgùrr Alasdair",
+     "lat": 57.2067,
+     "lon": -6.22374,
+     "z": 992,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Glenbrittle durch die Coire a' Ghrunnda",
+     "von_z": 5,
+     "bis_z": 915,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html"
+    },
+    {
+     "name": "Zerkratzter, etwas polierter Kamin, rund 25 m (Schlüsselstelle)",
+     "von_z": 915,
+     "bis_z": 940,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html"
+    },
+    {
+     "name": "Steiler gebrochener Fels und Südwestgrat zum Gipfel",
+     "von_z": 940,
+     "bis_z": 992,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/916712"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/916712",
+    "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html",
+    "https://electricscotland.com/History/mountaineering/chap21.htm",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [
+    "Sgurr Alasdair south-west ridge scramble grade 3 first ascent chimney",
+    "Sgurr Sgumain south-west ridge Sgurr Alasdair first ascent 1890s Collie bad step",
+    "Sgurr Alasdair south west ridge bad step chimney Moderate SMC guide Sgumain approach topo"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Schon von C. Pilkington beschrieben, also vor 1963. Die schwierige Stufe (Bad Step) am Grat wird durch den Kamin umgangen. Höhen geschätzt."
+  },
+  {
+   "id": "ROUTE_SGURR_ALASDAIR_SOUTH_FACE_GULLY",
+   "name": "South Face Gully",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "etwas leichter als der Südwestgrat",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Zeltplatz Glenbrittle",
+     "lat": 57.2025,
+     "lon": -6.287,
+     "z": 5,
+     "genau": "belegt"
+    },
+    {
+     "name": "Coire a' Ghrunnda",
+     "lat": 57.20318,
+     "lon": -6.228,
+     "z": 700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter der Südflanke",
+     "lat": 57.20565,
+     "lon": -6.224,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Kamins",
+     "lat": 57.20608,
+     "lon": -6.2244,
+     "z": 935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Rinne in der Südflanke",
+     "lat": 57.2063,
+     "lon": -6.22375,
+     "z": 965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sgùrr Alasdair",
+     "lat": 57.2067,
+     "lon": -6.22374,
+     "z": 992,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Glenbrittle durch die Coire a' Ghrunnda auf das Band",
+     "von_z": 5,
+     "bis_z": 900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html"
+    },
+    {
+     "name": "Kamin vom Band aus",
+     "von_z": 900,
+     "bis_z": 935,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html"
+    },
+    {
+     "name": "Flache Rinne direkt durch die Südflanke",
+     "von_z": 935,
+     "bis_z": 992,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair",
+    "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html",
+    "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=251772",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [
+    "Sgurr Alasdair south face gully climb Skye \"south face\" Sgurr Alasdair rock climb first ascent",
+    "Sgurr Alasdair chimney \"south face\" shallow gully easier variant SW ridge scramble description",
+    "Sgurr Alasdair south west ridge bad step chimney Moderate SMC guide Sgumain approach topo"
+   ],
+   "offen": "Laut Wikipedia eine leichtere Variante vom oberen Ende des Kamins. Jahr und Erstbegeher nicht gefunden. Höhen geschätzt."
+  },
+  {
+   "id": "ROUTE_SGURR_ALASDAIR_CUILLIN_RIDGE_TRAVERSE_VIA_SGURR_ALASDAIR",
+   "name": "Cuillin Ridge Traverse via Sgùrr Alasdair",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1911,
+   "jahr_genau": "belegt",
+   "erstbegeher": "L. G. Shadbolt, A. C. McLaren",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Severe (britisch, Thearlaich Dubh Gap)",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zeltplatz Glenbrittle",
+     "lat": 57.2025,
+     "lon": -6.287,
+     "z": 5,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gars-bheinn",
+     "lat": 57.18897,
+     "lon": -6.19278,
+     "z": 894,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sgùrr nan Eag",
+     "lat": 57.1958,
+     "lon": -6.21103,
+     "z": 924,
+     "genau": "belegt"
+    },
+    {
+     "name": "Caisteal a' Garbh-choire",
+     "lat": 57.20189,
+     "lon": -6.21652,
+     "z": 830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sgùrr Dubh an Dà Bheinn",
+     "lat": 57.20398,
+     "lon": -6.21519,
+     "z": 938,
+     "genau": "belegt"
+    },
+    {
+     "name": "Thearlaich Dubh Gap",
+     "lat": 57.20541,
+     "lon": -6.22065,
+     "z": 915,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sgùrr Thearlaich",
+     "lat": 57.20655,
+     "lon": -6.22274,
+     "z": 967,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Sgùrr Alasdair",
+     "lat": 57.2067,
+     "lon": -6.22374,
+     "z": 992,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Schutthang von Glenbrittle auf den Gars-bheinn",
+     "von_z": 5,
+     "bis_z": 894,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/articles/destinations/the_cuillin_ridge_skye_hints_and_tips-1024"
+    },
+    {
+     "name": "Grat über Sgùrr nan Eag, Kraxeln",
+     "von_z": 894,
+     "bis_z": 924,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://UKClimbing.com/articles/series/scrambling/cuillin_traverse_taking_the_easier_route-12676"
+    },
+    {
+     "name": "Um den Caisteal a' Garbh-choire herum",
+     "von_z": 924,
+     "bis_z": 830,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://UKClimbing.com/articles/series/scrambling/cuillin_traverse_taking_the_easier_route-12676"
+    },
+    {
+     "name": "Auf den Sgùrr Dubh an Dà Bheinn",
+     "von_z": 830,
+     "bis_z": 938,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://UKClimbing.com/articles/series/scrambling/cuillin_traverse_taking_the_easier_route-12676"
+    },
+    {
+     "name": "Thearlaich Dubh Gap, rund 20 m, Abstieg in die Lücke und steil wieder hinaus",
+     "von_z": 938,
+     "bis_z": 935,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://UKClimbing.com/articles/series/scrambling/cuillin_traverse_taking_the_easier_route-12676"
+    },
+    {
+     "name": "Grat über Sgùrr Thearlaich und Abstecher zum Alasdair",
+     "von_z": 935,
+     "bis_z": 992,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/916712"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1944_files/AJ54%201944%20337-347%20Bicknell%20Skye.pdf",
+    "https://www.ukhillwalking.com/articles/destinations/the_cuillin_ridge_skye_hints_and_tips-1024",
+    "https://UKClimbing.com/articles/series/scrambling/cuillin_traverse_taking_the_easier_route-12676",
+    "https://summitpost.org/mountain/916712"
+   ],
+   "gesucht": [
+    "Cuillin Ridge first traverse 1911 Shadbolt McLaren Alasdair detour Thearlaich-Dubh gap route",
+    "TD Gap Sgurr Thearlaich grade Severe Cuillin traverse first climbed King's Chimney Shadbolt McLaren route Gars-bheinn",
+    "Sgurr Alasdair south-west ridge scramble grade 3 first ascent chimney"
+   ],
+   "offen": "Erste Überschreitung an einem Tag im Juni 1911. Unterwegs geht es mehrmals runter. Die Linie endet hier am Alasdair, die Überschreitung geht weiter bis zum Sgùrr nan Gillean. Ob die beiden den Abstecher zum Alasdair machten, ist nicht belegt."
+  },
+  {
+   "id": "MM_NEU_SGURR_ALASDAIR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Great Stone Chute)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Scramble Grade 2 (britisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zeltplatz Glenbrittle",
+     "lat": 57.2025,
+     "lon": -6.287,
+     "z": 5,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lochan in der Coire Lagan",
+     "lat": 57.207,
+     "lon": -6.234,
+     "z": 565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Great Stone Chute",
+     "lat": 57.20797,
+     "lon": -6.22879,
+     "z": 655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Ausstieg der Rinne",
+     "lat": 57.20674,
+     "lon": -6.22351,
+     "z": 950,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Sgùrr Alasdair",
+     "lat": 57.2067,
+     "lon": -6.22374,
+     "z": 992,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von Glenbrittle in die Coire Lagan bis zum Lochan",
+     "von_z": 5,
+     "bis_z": 565,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html"
+    },
+    {
+     "name": "Unterer Geröllfächer der Great Stone Chute",
+     "von_z": 565,
+     "bis_z": 655,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair"
+    },
+    {
+     "name": "Great Stone Chute, lange enge Schuttrinne",
+     "von_z": 655,
+     "bis_z": 950,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair"
+    },
+    {
+     "name": "Kurzer ausgesetzter Ostgrat auf den Gipfel",
+     "von_z": 950,
+     "bis_z": 992,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/916712"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair",
+    "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html"
+   ],
+   "gesucht": [
+    "Sgurr Alasdair Great Stone Chute first ascent Nicolson 1873 route taken Coire Lagan",
+    "Sgurr Alasdair south face gully climb Skye \"south face\" Sgurr Alasdair rock climb first ascent",
+    "Sgurr Alasdair south-west ridge scramble grade 3 first ascent chimney"
+   ],
+   "offen": "Gleiche Linie wie die Great Stone Chute.",
+   "gleich_wie": "ROUTE_SGURR_ALASDAIR_GREAT_STONE_CHUTE_EAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_SGURR_ALASDAIR_ABSTIEG",
+   "name": "Üblicher Abstieg (Great Stone Chute)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Scramble Grade 2 (britisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Zeltplatz Glenbrittle",
+     "lat": 57.2025,
+     "lon": -6.287,
+     "z": 5,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lochan in der Coire Lagan",
+     "lat": 57.207,
+     "lon": -6.234,
+     "z": 565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Great Stone Chute",
+     "lat": 57.20797,
+     "lon": -6.22879,
+     "z": 655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Ausstieg der Rinne",
+     "lat": 57.20674,
+     "lon": -6.22351,
+     "z": 950,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Sgùrr Alasdair",
+     "lat": 57.2067,
+     "lon": -6.22374,
+     "z": 992,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von Glenbrittle in die Coire Lagan bis zum Lochan",
+     "von_z": 5,
+     "bis_z": 565,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html"
+    },
+    {
+     "name": "Unterer Geröllfächer der Great Stone Chute",
+     "von_z": 565,
+     "bis_z": 655,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair"
+    },
+    {
+     "name": "Great Stone Chute, lange enge Schuttrinne",
+     "von_z": 655,
+     "bis_z": 950,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair"
+    },
+    {
+     "name": "Kurzer ausgesetzter Ostgrat auf den Gipfel",
+     "von_z": 950,
+     "bis_z": 992,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/916712"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair",
+    "https://www.stevenfallon.co.uk/sgurr-alasdair-from-glenbrittle.html"
+   ],
+   "gesucht": [
+    "Sgurr Alasdair Great Stone Chute first ascent Nicolson 1873 route taken Coire Lagan",
+    "Sgurr Alasdair south face gully climb Skye \"south face\" Sgurr Alasdair rock climb first ascent",
+    "Sgurr Alasdair south-west ridge scramble grade 3 first ascent chimney"
+   ],
+   "offen": "Gleiche Linie wie die Great Stone Chute.",
+   "gleich_wie": "ROUTE_SGURR_ALASDAIR_GREAT_STONE_CHUTE_EAST_RIDGE"
+  }
+ ]
+}
