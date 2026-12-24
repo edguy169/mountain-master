@@ -15,7 +15,7 @@ public static class Tourbericht
     public static IReadOnlyList<Berichtszeile> Zeilen(Personenwert p, Wertregeln regeln)
     {
         var z = new List<Berichtszeile>();
-        void Neu(string text, params (string, object)[] w) => z.Add(new("neu", TextRef.Von("wert.neu"), TextRef.Von(text, w)));
+        void Neu(string text, params (string, object)[] w) => z.Add(new("neu", TextRef.Von("wert.neues"), TextRef.Von(text, w)));
         static string Zahl(double x) => Math.Round(x, MidpointRounding.AwayFromZero).ToString("0", CultureInfo.InvariantCulture);
         if (p.Leistungen.Count > 0)
         {
