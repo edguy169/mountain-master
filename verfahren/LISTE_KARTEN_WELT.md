@@ -98,7 +98,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 96.1 Cordillera Blanca, Ranrapalca | 4 | 245 | Copernicus 30 m |
 | [ ] | 197.1 Cordillera Huayhuash | 3 | 172 | Copernicus 30 m |
 | [ ] | 117.1 Cordillera Real, Illimani | 1 | 113 | Copernicus 30 m |
-| [ ] | 118.1 Cordillera Real, Huayna Potosí | 3 | 280 | Copernicus 30 m |
+| [x] | 118.1 Cordillera Real, Huayna Potosí | 3 | 280 | Copernicus 30 m |
 | [ ] | 119.1 Cordillera Real, Illampu | 2 | 162 | Copernicus 30 m |
 | [ ] | 120.1 Principal Cordillera, Aconcagua | 1 | 113 | Copernicus 30 m |
 | [ ] | 121.1 Principal Cordillera, Cerro Tupungato | 1 | 113 | Copernicus 30 m |

@@ -52,6 +52,11 @@ def blick(nr,art,aus,zx,zy,zz,grad,weit,breite,hoch=None,W=1600,HB=1100):
     if art!='vorn':x0,x1,y0,y1=min(x0,zx+v[0]*fern*.7-ra),max(x1,zx+v[0]*fern*.7+ra),min(y0,zy+v[1]*fern*.7-ra),max(y1,zy+v[1]*fern*.7+ra)
     else:x0,x1,y0,y1=zx-ra*1.3,zx+ra*1.3,zy-ra*1.3,zy+ra*1.3
     R=D.kopf['raster'];x0,y0=max(0,x0),max(0,y0);x1,y1=min(R['nx']*R['res'],x1),min(R['ny']*R['res'],y1);Z,Fd,res,(i0,j0)=D.fenster(st,x0,y0,x1,y1);Z=np.where(np.isfinite(Z)&(Z>0),Z,-500).astype('f4')
+    if art=='vorn':      # steht der Betrachter in einem Berg davor oder verdeckt der die Wand, hebt er sich, sonst wird das Bild leer und grau
+        for _ in range(int(weit*1.2/50)):
+            t=np.linspace(max(20,ent-ra*1.3),ent*.8,60);p_=o+m*t[:,None];i_=((p_[:,1])/res-i0).astype(int);j_=((p_[:,0])/res-j0).astype(int);g_=(i_>=0)&(j_>=0)&(i_<Z.shape[0])&(j_<Z.shape[1])
+            if not (Z[i_[g_],j_[g_]]>p_[g_,2]-20).any():break
+            o[2]+=50;m=z-o;ent=np.linalg.norm(m);m/=ent;up=np.cross(re,m);up*=np.sign(up[2]);fern=ent+breite
     so='/tmp/strahl.so'
     if not os.path.exists(so):subprocess.check_call(['gcc','-O3','-march=native','-ffast-math','-fno-finite-math-only','-fopenmp','-shared','-fPIC',os.path.join(H,'strahl.c'),'-o',so,'-lm'])
     L=ctypes.CDLL(so);off=np.array([j0*res,i0*res,0.]);A=np.zeros((HB,W,4),'f4');f8=lambda a:np.ascontiguousarray(a,'f8').ctypes.data_as(ctypes.c_void_p);fx=breite/ent/W;Z=np.ascontiguousarray(Z)
