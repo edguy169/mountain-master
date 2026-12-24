@@ -4,7 +4,7 @@ namespace MountainMaster.Kern.Welt;
 
 /// <summary>
 /// Die Welt einer Tour (S1): Gelände, Jahr, Wetter und die eigene Karte jedes Kletterers. Einmal gebaut, danach liest und schreibt sie keine Datei.
-/// Gespeichert werden nur Gegend, Jahr, Saat und was jemand über das Wissen der Szene hinaus weiß, alles andere ergibt sich daraus.
+/// Gespeichert werden nur Gegend, Jahr, Saat was jemand über das Wissen der Szene hinaus weiß, Spuren und abgegangene Hänge, alles andere ergibt sich daraus.
 /// </summary>
 public sealed class WeltAmBerg
 {
@@ -17,6 +17,9 @@ public sealed class WeltAmBerg
     public Vorhersage Vorhersage { get; }
     /// <summary>Wetterzone der Gegend.</summary>
     public string Zone { get; }
+    /// <summary>Wie viel Schnee wo liegt, wie weich er ist und was davon für Lawinen zählt (S1.5).</summary>
+    public Schnee Schnee { get; }
+    public Spuren Spuren { get; }
     public Wissensregeln Regeln { get; }
     public Szenewissen Szene { get; }
     public Feldschaetzung Feldschaetzung { get; }
@@ -38,6 +41,8 @@ public sealed class WeltAmBerg
         Wetter = new Wetter(daten["wetter"], saat);
         Vorhersage = new Vorhersage(Wetter, daten["werte_nach_jahr"]);
         Zone = Wetter.ZoneVon(gelaende) ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
+        Schnee = new Schnee(gelaende, Wetter, Zone, daten["schnee"]);
+        Spuren = new Spuren(Schnee);
         Regeln = new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]);
         Szene = new Szenewissen(gelaende, Jahr);
         Feldschaetzung = new Feldschaetzung(gelaende, Regeln);
@@ -63,6 +68,7 @@ public sealed class WeltAmBerg
 
     public JsonObject Speichern() => new()
     {
+        ["spuren"] = Spuren.Speichern(), ["abgegangen"] = new JsonObject(Schnee.AbgegangeneHaenge.OrderBy(p => p.Key).Select(p => KeyValuePair.Create(p.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)p.Value))),
         ["gegend"] = Gelaende.Ordner, ["felder"] = Gelaende.N, ["jahr"] = Jahr.Jahr, ["saat"] = Wetter.Saat,
         ["karten"] = new JsonObject(_karten.OrderBy(p => p.Key).Select(p => KeyValuePair.Create(p.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)p.Value.Speichern()))),
     };
@@ -75,6 +81,9 @@ public sealed class WeltAmBerg
         var w = new WeltAmBerg(daten, gelaende, o["jahr"]!.GetValue<int>(), o["saat"]!.GetValue<long>());
         foreach (var (nr, k) in o["karten"]!.AsObject())
             w._karten[int.Parse(nr, System.Globalization.CultureInfo.InvariantCulture)] = EigeneKarte.Laden(k!.AsObject(), gelaende.Berg, w.Szene);
+        // Spielstände von vor S1.5 haben noch keine Spuren
+        if (o["spuren"] is JsonValue s) w.Spuren.Laden(s.GetValue<string>());
+        if (o["abgegangen"] is JsonObject a) foreach (var (hang, m) in a) w.Schnee.SetzeAbgegangen(uint.Parse(hang, System.Globalization.CultureInfo.InvariantCulture), m!.GetValue<int>());
         return w;
     }
 }

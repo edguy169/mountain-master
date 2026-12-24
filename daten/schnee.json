@@ -1,0 +1,23 @@
+{
+ "stand": "v446, P58, P101, P335. Was unter annahme steht, hat keine Zahl im Konzept und ist im Bericht zu S1.5 als Frage genannt",
+ "klassen": {"hoehenstufe_m": 300, "steil_mittel_ab_grad": 30, "steil_ab_grad": 50},
+ "setzen": {"halbwert_tage": 1.5, "kaelte_unter_grad": -20, "kaelte_halbwert_tage": 3},
+ "tauen_cm_am_tag": {"ueber_null": 3, "regen": 6},
+ "liegen_bleibt_in_steilen_feldern": 0.25,
+ "wind": {"ab_windstufe": 2, "zur_abgewandten_seite_mal": 1.6, "zur_windseite_mal": 0.6, "wandert_je_windtag": 0.5},
+ "tiefe_ab_cm": {"knoecheltief": 10, "knietief": 30, "huefttief": 70, "brusttief": 110},
+ "lawinenstufe_ab_cm": {"maessig": 10, "gross": 30, "sehr_gross": 60},
+ "weich": {
+  "_": "Uhrzeit, ab der ein Hang weich ist, von Nord im Uhrzeigersinn, zuletzt ohne Richtung. Auf der Südhalbkugel sind Nord und Süd vertauscht",
+  "ab_uhr": [16, 16, 9, 10.5, 12, 13.5, 15, 16, 12],
+  "hart_nach_stunden_frost": 2
+ },
+ "spur": {
+  "_": "Was je Tag in die Spur kommt, je Windstufe ohne Schneefall. Bei Schneefall zählt der ganze Neuschnee",
+  "wind_cm_am_tag": [0, 1, 5, 15, 15],
+  "zu_ahnen_ab_cm": 10, "weg_ab_cm": 30, "weg_nach_tagen": 42
+ },
+ "bruechiger_fels": {"von_monat": 3, "bis_vor_monat": 9},
+ "rueckblick": {"_": "Gerechnet wird in Blöcken von so vielen Tagen, jeder beginnt so viele Tage früher ohne Schnee. Davon ist dann nichts mehr zu merken", "block_tage": 30, "vorlauf_tage": 45},
+ "annahme": ["klassen.steil_mittel_ab_grad", "klassen.steil_ab_grad", "setzen.kaelte_unter_grad", "setzen.kaelte_halbwert_tage", "wind.ab_windstufe", "weich.ab_uhr für Nordost, Südost, Südwest, Nordwest, Nord und ohne Richtung", "bruechiger_fels"]
+}
