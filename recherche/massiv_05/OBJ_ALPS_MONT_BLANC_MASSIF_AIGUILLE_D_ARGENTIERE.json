@@ -1,0 +1,917 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_D_ARGENTIERE",
+ "name": "Aiguille d'Argentière",
+ "hoehe": 3900,
+ "lat": 45.95976,
+ "lon": 7.02032,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/archive/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Aiguille d'Argentière",
+   "lat": 45.95976,
+   "lon": 7.02032,
+   "z": 3900,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge d'Argentière",
+   "lat": 45.95653,
+   "lon": 6.99653,
+   "z": 2771,
+   "genau": "geschätzt",
+   "baujahr": 1933,
+   "lager": "CAMP_ALPS_ARGENTIERE",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "markant",
+   "name": "Gendarm La Vierge, P. 3306",
+   "lat": 45.95597,
+   "lon": 7.00986,
+   "z": 3306,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 3.900 m und Koordinate aus daten/massivliste.json (im Höhengitter 3.874 m, die Spitze ist geglättet, das SAC-Portal nennt 3.897 und 3.898 m). Die Argentière-Hütte (2.771 m, 1933) kommt aus der Hüttenliste und SummitPost, ihre Lage aus einem Gitterpunkt gleicher Höhe. Der Gendarm La Vierge (P. 3306) kommt aus dem SAC-Portal, die Lage ist ein Gitterpunkt gleicher Höhe. Alle Zwischenpunkte der Routen sind Gitterpunkte der gewollten Höhe, ihre Lage ist nur grob.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Verlauf und Länge des Ostsüdostgrates (SummitPost-Seite nur als Suchergebnis gelesen, Abruf scheiterte), Verlauf des Zustiegs und die Winkel der Nordwestgrat-Route, Länge des Couloirs Y. Unklar bleibt, welche Linie die Erstbesteigung 1864 nahm (Westflanke und Nordwestgrat) und wie sie zu den beiden Routen der Daten passt. Erstbegeher aus daten/routen.json (Joachim Wagner, Wolfgang Vogel, Domenico Villa, Jean-Pierre Gérard) stimmen mit den gelesenen Quellen nicht überein oder sind nicht belegt. Nicht aufgenommen: Nordwand (nur Name auf SummitPost, kein Verlauf gelesen), Couloir Barbey (nur Name im SAC-Portal), Südwestgrat.",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_D_ARGENTI_RE_GLACIER_DU_MILIEU_WSW_FLANK_NORMAL_ROUTE",
+   "name": "Normalweg über den Glacier du Milieu, Westsüdwestflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Edward Whymper und A. Adams Reilly mit Michel Croz, Michel Payot und Henri Charlet, 15. Juli 1864 (Westflanke und Nordwestgrat)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SAC)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge d'Argentière (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.95653,
+     "lon": 6.99653,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier du Milieu, unterer Teil (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.95347,
+     "lon": 7.00375,
+     "z": 3025,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm La Vierge, P. 3306 (Höhe nach SAC, Lage aus dem Gitter)",
+     "lat": 45.95597,
+     "lon": 7.00986,
+     "z": 3306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Ende der Firnflanke, 3623 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.95903,
+     "lon": 7.01347,
+     "z": 3623,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat unter dem Gipfel, 3778 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.95931,
+     "lon": 7.01875,
+     "z": 3778,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille d'Argentière (Höhe und Lage nach Massivliste)",
+     "lat": 45.95976,
+     "lon": 7.02032,
+     "z": 3900,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad unter dem Südwestgrat zum Glacier du Milieu (Teilhöhen geschätzt)",
+     "von_z": 2771,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Ablationszone und Glacier du Milieu, ansteigend links am Gendarm La Vierge vorbei, rund zwei Stunden (Teilhöhen geschätzt)",
+     "von_z": 2900,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Randkluftähnliche Spalte am Fuß des Gendarms (Höhe geschätzt)",
+     "von_z": 3300,
+     "bis_z": 3350,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Zuerst flache, dann steiler werdende Firnflanke zur Scharte (Teilhöhen geschätzt)",
+     "von_z": 3350,
+     "bis_z": 3620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Schneegrat von der Scharte zum höchsten Punkt (Teilhöhen geschätzt)",
+     "von_z": 3620,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/archive/",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/575",
+    "https://summitpost.org/mountain/150684",
+    "https://www.summitpost.org/aiguille-d-argenti-re/climbers-log/150684",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille d'Argentière routes Couloir Y Arête du Jardin Chardonnet northwest ridge Glacier du Milieu normal route grade first ascent 1864 Argentière hut",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/",
+    "Abruf https://www.mountainproject.com/route/119333272/aiguille-dargentiere-couloir-en-y"
+   ],
+   "offen": "Das SAC-Routenportal nennt PD+, vier bis fünf Stunden, 1143 m Aufstieg von der Argentière-Hütte (2771 m): Pfad Richtung NNW unter dem Südwestgrat, Ablationszone, dem Glacier du Milieu aufwärts folgen, zuerst links (Norden) am Gendarm La Vierge (P. 3306) vorbei, rund zwei Stunden, nahe dem Gendarm eine Spalte wie eine Randkluft, dann eine zuerst flache, dann steiler werdende Firnflanke zur Scharte und von dort ein Schneegrat nach Süden zum höchsten Punkt (3897 m nach SAC), Abstieg auf demselben Weg. Winkel nennt die Seite nicht, die Winkel sind geschätzt. Das SAC-Archiv nennt als Erstbesteigung am 15. Juli 1864 Whymper und Adams Reilly mit Croz, Payot und Charlet über die Westflanke und den Nordwestgrat, die Geschichte der Route über den Glacier du Milieu nennt Dècle und Hutchinson mit Imseng und Lanier am 14. August 1880 im Abstieg. Ob die Linie von 1864 mit dieser Route zusammenfällt, steht nicht in den Quellen. In daten/routen.json steht Joachim Wagner (1864), das ist nicht belegt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_D_ARGENTI_RE_NORTHWEST_RIDGE_FROM_COL_DU_CHARDONNET",
+   "name": "Nordwestgrat vom Col du Chardonnet (Whymper-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Edward Whymper und A. Adams Reilly mit Michel Croz, Michel Payot und Henri Charlet, 15. Juli 1864",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "III (Rockfax), PD+/AD- (UKC)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge d'Argentière (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.95653,
+     "lon": 6.99653,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Argentière-Gletscher unter dem Chardonnet-Gletscher (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.96264,
+     "lon": 6.99958,
+     "z": 3029,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, 3309 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.965,
+     "lon": 7.02,
+     "z": 3309,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, 3557 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.963,
+     "lon": 7.02,
+     "z": 3557,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille d'Argentière (Höhe und Lage nach Massivliste)",
+     "lat": 45.95976,
+     "lon": 7.02032,
+     "z": 3900,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneehänge oder Moräne und Geröll zum Gletscher, je nach Verhältnissen (Teilhöhen geschätzt)",
+     "von_z": 2771,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_dargentiere-2123/whymper_route-95557"
+    },
+    {
+     "name": "Chardonnet-Gletscher bis zum Couloir unter dem Nordwestgrat (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_dargentiere-2123/whymper_route-95557"
+    },
+    {
+     "name": "Couloir von rund 100 m, flaches gemischtes Gelände zum Grat (Teilhöhen geschätzt)",
+     "von_z": 3330,
+     "bis_z": 3480,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_dargentiere-2123/whymper_route-95557"
+    },
+    {
+     "name": "Grat über Schnee mit gelegentlichen kurzen Felsstufen zum Gipfel (Teilhöhen geschätzt)",
+     "von_z": 3480,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_dargentiere-2123/whymper_route-95557"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/aiguille_dargentiere-2123/whymper_route-95557",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/archive/",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/575",
+    "https://summitpost.org/mountain/150684",
+    "https://www.summitpost.org/aiguille-d-argenti-re/climbers-log/150684",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille d'Argentière routes Couloir Y Arête du Jardin Chardonnet northwest ridge Glacier du Milieu normal route grade first ascent 1864 Argentière hut",
+    "Abruf https://www.ukclimbing.com/logbook/crags/aiguille_dargentiere-2123/whymper_route-95557",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+   ],
+   "offen": "Rockfax (UKC) nennt III, 1350 m, ein Tag, von der Argentière-Hütte auf den Gletscher und am rechten Ufer abwärts bis unter und rechts vom Chardonnet-Gletscher, Schneehänge oder Moräne zum Gletscher, ein Couloir von 100 m (flaches Mixed) zum Nordwestgrat, dann der Grat über Schnee mit kurzen Felsstufen. UKC führt PD+/AD-. Das Logbuch nennt sie den Originalweg, das SAC-Archiv nennt Westflanke und Nordwestgrat als Linie der Erstbesteigung am 15. Juli 1864 (Whymper, Adams Reilly, Croz, Payot, Charlet). In daten/routen.json stehen 1905 und Wolfgang Vogel, das ist nicht belegt. Der genaue Verlauf des Zustiegs ist nicht beschrieben, die Zwischenpunkte und Winkel sind geschätzt (Zwischenpunkte liegen auf Gitterpunkten der gewollten Höhe)."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_D_ARGENTI_RE_AR_TE_DU_JARDIN_SOUTHEAST_RIDGE",
+   "name": "Arête du Jardin, Ostsüdostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1905, Domenico Villa)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge d'Argentière (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.95653,
+     "lon": 6.99653,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke, 3217 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.953,
+     "lon": 7.023,
+     "z": 3217,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke, 3515 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.956,
+     "lon": 7.023,
+     "z": 3515,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille d'Argentière (Höhe und Lage nach Massivliste)",
+     "lat": 45.95976,
+     "lon": 7.02032,
+     "z": 3900,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Argentière-Gletscher zum Fuß des Grates (Teilhöhen geschätzt)",
+     "von_z": 2771,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/575"
+    },
+    {
+     "name": "Grat in gemischtem Fels und Eis, Eis bis 50 Grad, meist leichter, III (Teilhöhen geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3750,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/575"
+    },
+    {
+     "name": "Gipfelaufbau (Teilhöhen geschätzt)",
+     "von_z": 3750,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/575"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/575",
+    "https://summitpost.org/mountain/150684",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/archive/",
+    "https://www.mountainproject.com/area/113297433/aiguille-dargentiere",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille d'Argentière routes Couloir Y Arête du Jardin Chardonnet northwest ridge Glacier du Milieu normal route grade first ascent 1864 Argentière hut",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/",
+    "Abruf https://www.ukclimbing.com/logbook/crags/aiguille_dargentiere-2123/whymper_route-95557"
+   ],
+   "offen": "SummitPost (Aufstieg von der Argentière-Hütte über den Ostsüdostgrat) nennt III, meist leichter, Eis bis 50 Grad, AD, 1000 m Länge, 350 Höhenmeter, 5,5 Stunden (nach Eberlein, S. 415, nur als Suchergebnis gelesen, die Seite selbst ließ sich nicht abrufen). Das SAC-Portal beschreibt die Arête du Jardin als Tour der Südseite. Dass der Ostsüdostgrat und der Südostgrat der Daten dieselbe Linie sind, geht aus den Quellen nicht hervor. Erstbegeher und Jahr sind nicht belegt (Daten: 1905, Domenico Villa, ohne Quelle). Der Verlauf ist nicht beschrieben, die Abschnitte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_D_ARGENTI_RE_COULOIR_Y",
+   "name": "Couloir Y (Couloir en Y), Südseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1922,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Henri Cameré, Juli 1922",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "WI2, III (Mountain Project)",
+   "grad_uiaa": "III",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge d'Argentière (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.95653,
+     "lon": 6.99653,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke, 3196 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.952,
+     "lon": 7.02,
+     "z": 3196,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke, 3379 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.955,
+     "lon": 7.02,
+     "z": 3379,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke, 3672 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.957,
+     "lon": 7.02,
+     "z": 3672,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille d'Argentière (Höhe und Lage nach Massivliste)",
+     "lat": 45.95976,
+     "lon": 7.02032,
+     "z": 3900,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Richtung Col du Tour Noir, Gletscher bis zum Beginn des Couloirs (Teilhöhen geschätzt)",
+     "von_z": 2771,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119333272/aiguille-dargentiere-couloir-en-y"
+    },
+    {
+     "name": "Randkluft und unterer Teil des Couloirs, steiler Schnee (Teilhöhen geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3350,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119333272/aiguille-dargentiere-couloir-en-y"
+    },
+    {
+     "name": "Couloir, bis 55 Grad, eine Länge mäßig steiles Eis, WI2, Ausstieg links oder rechts (Teilhöhen geschätzt)",
+     "von_z": 3350,
+     "bis_z": 3800,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119333272/aiguille-dargentiere-couloir-en-y"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 3800,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aiguille-d-argenti-re/climbers-log/150684"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/119333272/aiguille-dargentiere-couloir-en-y",
+    "https://summitpost.org/mountain/150684",
+    "https://www.summitpost.org/aiguille-d-argenti-re/climbers-log/150684",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/archive/",
+    "https://www.mountainproject.com/area/113297433/aiguille-dargentiere",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille d'Argentière routes Couloir Y Arête du Jardin Chardonnet northwest ridge Glacier du Milieu normal route grade first ascent 1864 Argentière hut",
+    "Abruf https://www.mountainproject.com/route/119333272/aiguille-dargentiere-couloir-en-y",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+   ],
+   "offen": "Mountain Project nennt WI2 steiler Schnee, III, zwei Längen, bis 55 Grad, eine Länge mäßig steiles Eis, vom Argentière-Hütte Richtung Col du Tour Noir, der Beginn des Couloirs liegt auf der linken Seite, Ausstieg links oder rechts, drei Eisschrauben, Abstieg gleich oder über den Glacier du Milieu, Erstbegehung Juli 1922 durch Henri Cameré. Das SAC-Portal nennt das charakteristische Y-Couloir in der Südflanke. Die Koordinate von Mountain Project (45,94785 Nord, 6,99318 Ost) liegt weit vom Gipfel und passt nicht zu den Angaben, die Lage der Zwischenpunkte ist deshalb geschätzt. In daten/routen.json stehen 1905 und Jean-Pierre Gérard, das ist nicht belegt, es gilt 1922. Die Länge bis zum Gipfel steht in keiner Quelle, die Abschnitte oberhalb des Couloirs sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_D_ARGENTIERE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg über den Glacier du Milieu",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Edward Whymper und A. Adams Reilly mit Michel Croz, Michel Payot und Henri Charlet, 15. Juli 1864 (Westflanke und Nordwestgrat)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SAC)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge d'Argentière (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.95653,
+     "lon": 6.99653,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier du Milieu, unterer Teil (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.95347,
+     "lon": 7.00375,
+     "z": 3025,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm La Vierge, P. 3306 (Höhe nach SAC, Lage aus dem Gitter)",
+     "lat": 45.95597,
+     "lon": 7.00986,
+     "z": 3306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Ende der Firnflanke, 3623 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.95903,
+     "lon": 7.01347,
+     "z": 3623,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat unter dem Gipfel, 3778 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.95931,
+     "lon": 7.01875,
+     "z": 3778,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille d'Argentière (Höhe und Lage nach Massivliste)",
+     "lat": 45.95976,
+     "lon": 7.02032,
+     "z": 3900,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad unter dem Südwestgrat zum Glacier du Milieu (Teilhöhen geschätzt)",
+     "von_z": 2771,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Ablationszone und Glacier du Milieu, ansteigend links am Gendarm La Vierge vorbei, rund zwei Stunden (Teilhöhen geschätzt)",
+     "von_z": 2900,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Randkluftähnliche Spalte am Fuß des Gendarms (Höhe geschätzt)",
+     "von_z": 3300,
+     "bis_z": 3350,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Zuerst flache, dann steiler werdende Firnflanke zur Scharte (Teilhöhen geschätzt)",
+     "von_z": 3350,
+     "bis_z": 3620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Schneegrat von der Scharte zum höchsten Punkt (Teilhöhen geschätzt)",
+     "von_z": 3620,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/archive/",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/575",
+    "https://summitpost.org/mountain/150684",
+    "https://www.summitpost.org/aiguille-d-argenti-re/climbers-log/150684",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille d'Argentière routes Couloir Y Arête du Jardin Chardonnet northwest ridge Glacier du Milieu normal route grade first ascent 1864 Argentière hut",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/",
+    "Abruf https://www.mountainproject.com/route/119333272/aiguille-dargentiere-couloir-en-y"
+   ],
+   "offen": "Das SAC-Routenportal nennt PD+, vier bis fünf Stunden, 1143 m Aufstieg von der Argentière-Hütte (2771 m): Pfad Richtung NNW unter dem Südwestgrat, Ablationszone, dem Glacier du Milieu aufwärts folgen, zuerst links (Norden) am Gendarm La Vierge (P. 3306) vorbei, rund zwei Stunden, nahe dem Gendarm eine Spalte wie eine Randkluft, dann eine zuerst flache, dann steiler werdende Firnflanke zur Scharte und von dort ein Schneegrat nach Süden zum höchsten Punkt (3897 m nach SAC), Abstieg auf demselben Weg. Winkel nennt die Seite nicht, die Winkel sind geschätzt. Das SAC-Archiv nennt als Erstbesteigung am 15. Juli 1864 Whymper und Adams Reilly mit Croz, Payot und Charlet über die Westflanke und den Nordwestgrat, die Geschichte der Route über den Glacier du Milieu nennt Dècle und Hutchinson mit Imseng und Lanier am 14. August 1880 im Abstieg. Ob die Linie von 1864 mit dieser Route zusammenfällt, steht nicht in den Quellen. In daten/routen.json steht Joachim Wagner (1864), das ist nicht belegt.",
+   "gleich_wie": "ROUTE_AIGUILLE_D_ARGENTI_RE_GLACIER_DU_MILIEU_WSW_FLANK_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_D_ARGENTIERE_ABSTIEG",
+   "name": "Üblicher Abstieg, über den Glacier du Milieu zur Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "wie Normalweg",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SAC)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge d'Argentière (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.95653,
+     "lon": 6.99653,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier du Milieu, unterer Teil (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.95347,
+     "lon": 7.00375,
+     "z": 3025,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm La Vierge, P. 3306 (Höhe nach SAC, Lage aus dem Gitter)",
+     "lat": 45.95597,
+     "lon": 7.00986,
+     "z": 3306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Ende der Firnflanke, 3623 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.95903,
+     "lon": 7.01347,
+     "z": 3623,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat unter dem Gipfel, 3778 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.95931,
+     "lon": 7.01875,
+     "z": 3778,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille d'Argentière (Höhe und Lage nach Massivliste)",
+     "lat": 45.95976,
+     "lon": 7.02032,
+     "z": 3900,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad unter dem Südwestgrat zum Glacier du Milieu (Teilhöhen geschätzt)",
+     "von_z": 2771,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Ablationszone und Glacier du Milieu, ansteigend links am Gendarm La Vierge vorbei, rund zwei Stunden (Teilhöhen geschätzt)",
+     "von_z": 2900,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Randkluftähnliche Spalte am Fuß des Gendarms (Höhe geschätzt)",
+     "von_z": 3300,
+     "bis_z": 3350,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Zuerst flache, dann steiler werdende Firnflanke zur Scharte (Teilhöhen geschätzt)",
+     "von_z": 3350,
+     "bis_z": 3620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    },
+    {
+     "name": "Schneegrat von der Scharte zum höchsten Punkt (Teilhöhen geschätzt)",
+     "von_z": 3620,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/archive/",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/575",
+    "https://summitpost.org/mountain/150684",
+    "https://www.summitpost.org/aiguille-d-argenti-re/climbers-log/150684",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille d'Argentière routes Couloir Y Arête du Jardin Chardonnet northwest ridge Glacier du Milieu normal route grade first ascent 1864 Argentière hut",
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/75/alpine_tour/570/",
+    "Abruf https://www.mountainproject.com/route/119333272/aiguille-dargentiere-couloir-en-y"
+   ],
+   "offen": "Der Abstieg folgt nach dem SAC-Portal dem Aufstiegsweg über den Glacier du Milieu zurück zur Argentière-Hütte. Das SAC-Routenportal nennt PD+, vier bis fünf Stunden, 1143 m Aufstieg von der Argentière-Hütte (2771 m): Pfad Richtung NNW unter dem Südwestgrat, Ablationszone, dem Glacier du Milieu aufwärts folgen, zuerst links (Norden) am Gendarm La Vierge (P. 3306) vorbei, rund zwei Stunden, nahe dem Gendarm eine Spalte wie eine Randkluft, dann eine zuerst flache, dann steiler werdende Firnflanke zur Scharte und von dort ein Schneegrat nach Süden zum höchsten Punkt (3897 m nach SAC), Abstieg auf demselben Weg. Winkel nennt die Seite nicht, die Winkel sind geschätzt. Das SAC-Archiv nennt als Erstbesteigung am 15. Juli 1864 Whymper und Adams Reilly mit Croz, Payot und Charlet über die Westflanke und den Nordwestgrat, die Geschichte der Route über den Glacier du Milieu nennt Dècle und Hutchinson mit Imseng und Lanier am 14. August 1880 im Abstieg. Ob die Linie von 1864 mit dieser Route zusammenfällt, steht nicht in den Quellen. In daten/routen.json steht Joachim Wagner (1864), das ist nicht belegt.",
+   "gleich_wie": "ROUTE_AIGUILLE_D_ARGENTI_RE_GLACIER_DU_MILIEU_WSW_FLANK_NORMAL_ROUTE"
+  }
+ ]
+}
