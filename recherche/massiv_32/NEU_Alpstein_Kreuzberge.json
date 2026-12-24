@@ -787,7 +787,8 @@
     "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217686"
    ],
    "gesucht": [
-    "IV. Kreuzberg Weckertweg Nordwand und VIII. Kreuzberg Westroute Alpstein Kletterbericht Überschreitung Kreuzberge"
+    "IV. Kreuzberg Weckertweg Nordwand und VIII. Kreuzberg Westroute Alpstein Kletterbericht Überschreitung Kreuzberge",
+    "IV. Kreuzberg Weckertdriss Kletterroute Riss Seillängen Alpstein"
    ],
    "offen": "Keine gelesene Quelle nennt den Verlauf. 29. Juni 1930. Höhen geschätzt."
   },
@@ -803,7 +804,7 @@
    "frei_bis_1962": true,
    "grad_original": "2b",
    "grad_uiaa": 2,
-   "wert_fels": 2,
+   "wert_fels": 4,
    "wert_eis": 0,
    "mixed": false,
    "linie_art": "grat",
@@ -833,40 +834,57 @@
    ],
    "abschnitte": [
     {
-     "name": "Felsenfenster und unterer Grat",
+     "name": "Aus der Scharte zwischen VI. und V. Kreuzberg durch das grosse Felsenfenster, zwei Seillängen, sehr ausgesetzt, Schlüssel",
      "von_z": 1930,
-     "bis_z": 1992,
-     "baustein": "Felsgrat",
-     "fels": 2,
+     "bis_z": 1980,
+     "baustein": "Quergang",
+     "fels": 4,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 60,
      "griffe": 2,
-     "haken": 2,
-     "fest": "fest",
+     "haken": 0,
+     "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217758"
+     "quelle": "https://summitpost.org/w-ridge-of-k5/157492"
     },
     {
-     "name": "Oberer Grat",
-     "von_z": 1992,
-     "bis_z": 2054,
-     "baustein": "Leichter Fels",
-     "fels": 2,
+     "name": "Leichterer Grat bis zu einer Kerbe, dann Gratschneide oder Band südlich davon, zwei Seillängen bis zum Sattel",
+     "von_z": 1980,
+     "bis_z": 2035,
+     "baustein": "Felsgrat",
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 2,
-     "fest": "fest",
+     "haken": 0,
+     "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217758"
+     "quelle": "https://summitpost.org/w-ridge-of-k5/157492"
+    },
+    {
+     "name": "Letzte Stufe durch einen leichten Kamin zum Gipfel",
+     "von_z": 2035,
+     "bis_z": 2054,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/w-ridge-of-k5/157492"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/w-ridge-of-k5/157492",
     "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217758",
     "https://www.sac-cas.ch/de/die-alpen/aus-der-alpinen-erschliessungsgeschichte-der-kreuzberge-1-5529/",
     "https://www.morchel.org/ziele-geschichten/kreuzberge-juli-2012/",
@@ -875,7 +893,7 @@
    "gesucht": [
     "V. Kreuzberg Westgrat Felsenfenster vier Seillängen Alpstein Bericht"
    ],
-   "offen": "Keine gelesene Quelle nennt den Verlauf. 140 m, vier Seillängen. 12. September 1905. Höhen geschätzt."
+   "offen": "140 m, vier Seillängen. 12. September 1905. Höhen geschätzt. Summitpost nennt II."
   },
   {
    "id": "MM_NEU_KREUZBERGE_VIII_WEST",
@@ -957,7 +975,7 @@
     "https://www.morchel.org/ziele-geschichten/kreuzberge-juli-2012/"
    ],
    "gesucht": [
-    "IV. Kreuzberg Weckertweg Nordwand und VIII. Kreuzberg Westroute Alpstein Kletterbericht Überschreitung Kreuzberge"
+    "VIII. Kreuzberg Westroute 1944 Kletterei sechs Seillängen Bericht"
    ],
    "offen": "Keine gelesene Quelle nennt den Verlauf. 190 m, sechs Seillängen. Höhen geschätzt."
   },
