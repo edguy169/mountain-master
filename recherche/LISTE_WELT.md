@@ -1060,7 +1060,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 222.1 Central Hindu Kush, Koh-e Bandaka (1 Ziele, 3 Einträge)
 
-- [ ] Koh-e Bandaka (6843 m), 3, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_BANDAKA.json`
+- [x] Koh-e Bandaka (6843 m), 3, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_BANDAKA.json`
 
 ### Stück 199.1 Pamir-Alai (2 Ziele, 23 Einträge)
 
