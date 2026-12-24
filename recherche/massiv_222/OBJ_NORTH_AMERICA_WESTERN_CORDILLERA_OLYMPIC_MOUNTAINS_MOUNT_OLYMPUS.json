@@ -1,0 +1,1836 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_OLYMPIC_MOUNTAINS_MOUNT_OLYMPUS",
+ "name": "Mount Olympus",
+ "hoehe": 2429,
+ "lat": 47.80122,
+ "lon": -123.71091,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Sandstein und Schiefer",
+   "fest": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mount Olympus West Peak",
+   "lat": 47.80122,
+   "lon": -123.71091,
+   "z": 2430,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)"
+  },
+  {
+   "art": "gipfel",
+   "name": "Middle Peak",
+   "lat": 47.79668,
+   "lon": -123.70076,
+   "z": 2389,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://npshistory.com/publications/olym/m-v1n3-1907-2.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "East Peak",
+   "lat": 47.79674,
+   "lon": -123.69381,
+   "z": 2324,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mount-olympus/150427"
+  },
+  {
+   "art": "lager",
+   "name": "Glacier Meadows",
+   "lat": 47.83235,
+   "lon": -123.69144,
+   "z": 1280,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+  },
+  {
+   "art": "lager",
+   "name": "Snow Dome",
+   "lat": 47.8165,
+   "lon": -123.7055,
+   "z": 2012,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+  },
+  {
+   "art": "lager",
+   "name": "Camp Pan",
+   "lat": 47.7885,
+   "lon": -123.67,
+   "z": 1900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011"
+  },
+  {
+   "art": "scharte",
+   "name": "Blizzard Pass",
+   "lat": 47.788,
+   "lon": -123.667,
+   "z": 2045,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011"
+  },
+  {
+   "art": "scharte",
+   "name": "Crystal Pass",
+   "lat": 47.8045,
+   "lon": -123.704,
+   "z": 2178,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/blue-glacier-standard-route/155624"
+  },
+  {
+   "art": "scharte",
+   "name": "Glacier Pass",
+   "lat": 47.805,
+   "lon": -123.694,
+   "z": 2000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/blue-glacier-standard-route/155624"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_OLYMPUS_BLUE_GLACIER_HOH_RIVER_NORMAL_ROUTE",
+   "name": "Blue Glacier über Snow Dome und Crystal Pass",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, Klasse 4 mit einer Stelle Klasse 5 am Gipfelblock",
+   "grad_uiaa": "3",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Glacier Meadows",
+     "lat": 47.83235,
+     "lon": -123.69144,
+     "z": 1280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne am Blue Glacier",
+     "lat": 47.8205,
+     "lon": -123.6915,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blue Glacier unter dem Snow Dome",
+     "lat": 47.815,
+     "lon": -123.6975,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snow Dome",
+     "lat": 47.8165,
+     "lon": -123.7055,
+     "z": 2012,
+     "genau": "belegt"
+    },
+    {
+     "name": "Crystal Pass",
+     "lat": 47.8045,
+     "lon": -123.704,
+     "z": 2178,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Vorgipfel",
+     "lat": 47.8017,
+     "lon": -123.7098,
+     "z": 2355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelfelsens",
+     "lat": 47.8014,
+     "lon": -123.7106,
+     "z": 2405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Olympus (Westgipfel)",
+     "lat": 47.80122,
+     "lon": -123.71091,
+     "z": 2430,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Seitenmoräne",
+     "von_z": 1280,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Querung des Blue Glacier",
+     "von_z": 1550,
+     "bis_z": 1850,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Osthang des Snow Dome",
+     "von_z": 1850,
+     "bis_z": 2012,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Vom Snow Dome zum Crystal Pass",
+     "von_z": 2012,
+     "bis_z": 2178,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Hinter den Five Fingers zum Vorgipfel",
+     "von_z": 2178,
+     "bis_z": 2355,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Steiler Schneehang zum Gipfelblock",
+     "von_z": 2355,
+     "bis_z": 2405,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Rampen am Gipfelblock",
+     "von_z": 2405,
+     "bis_z": 2430,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier",
+    "https://www.summitpost.org/blue-glacier-standard-route/155624",
+    "https://www.summitpost.org/mount-olympus/150427",
+    "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)"
+   ],
+   "gesucht": [
+    "SummitPost Mount Olympus Washington climbing routes Blue Glacier Snow Dome Crystal Pass East Peak first ascent",
+    "Mount Olympus traverse West Middle East peaks climb report Five Fingers Humes Glacier Elwha approach route",
+    "Mount Olympus Washington Blue Glacier route first ascent year first climbed via Blue Glacier Snow Dome history",
+    "Seite geöffnet https://www.summitpost.org/blue-glacier-standard-route/155624 (Blue Glacier)",
+    "Seite geöffnet https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier (Blue Glacier)",
+    "Seite geöffnet https://www.summitpost.org/mount-olympus/150427 (Blue Glacier)"
+   ],
+   "offen": "Heutiger Normalweg. Wer ihn zuerst ging, fand sich in keiner Quelle, deshalb kein Jahr. Der in der Spielliste genannte Eric Lee mit 1907 ist nicht belegt; 1907 wurde der Berg von der anderen Seite erstiegen. Höhen von Glacier Meadows und Snow Dome belegt, die übrigen Punkte und die Steilheit geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_OLYMPUS_NORTH_RIDGE_FACE",
+   "name": "Nordgrat und Nordwand des Gipfelblocks (Autobahn)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.4 (SummitPost)",
+   "grad_uiaa": "4",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Glacier Meadows",
+     "lat": 47.83235,
+     "lon": -123.69144,
+     "z": 1280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne am Blue Glacier",
+     "lat": 47.8205,
+     "lon": -123.6915,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blue Glacier unter dem Snow Dome",
+     "lat": 47.815,
+     "lon": -123.6975,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snow Dome",
+     "lat": 47.8165,
+     "lon": -123.7055,
+     "z": 2012,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Gipfelfelsens",
+     "lat": 47.8014,
+     "lon": -123.7106,
+     "z": 2405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Olympus (Westgipfel)",
+     "lat": 47.80122,
+     "lon": -123.71091,
+     "z": 2430,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Seitenmoräne",
+     "von_z": 1280,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/205013"
+    },
+    {
+     "name": "Querung des Blue Glacier",
+     "von_z": 1550,
+     "bis_z": 1850,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/205013"
+    },
+    {
+     "name": "Osthang des Snow Dome",
+     "von_z": 1850,
+     "bis_z": 2012,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/205013"
+    },
+    {
+     "name": "Gerade über den Nordgrat zum Gipfelblock",
+     "von_z": 2012,
+     "bis_z": 2405,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/205013"
+    },
+    {
+     "name": "Nordwand des Gipfelblocks, eine Seillänge",
+     "von_z": 2405,
+     "bis_z": 2430,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/205013"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/north-ridge/205013",
+    "https://www.summitpost.org/blue-glacier-standard-route/155624",
+    "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+   ],
+   "gesucht": [
+    "SummitPost Mount Olympus Washington climbing routes Blue Glacier Snow Dome Crystal Pass East Peak first ascent",
+    "Mount Olympus Washington new route north face OR south face first ascent American Alpine Journal Olympics",
+    "Mount Olympus Washington summit block north face first ascent year first climbed 5.4 pitch history",
+    "Seite geöffnet https://www.summitpost.org/north-ridge/205013 (Nordgrat)",
+    "Seite geöffnet https://www.summitpost.org/blue-glacier-standard-route/155624 (Autobahn)",
+    "Seite geöffnet https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier (Nordwand)"
+   ],
+   "offen": "Frühsommervariante des Normalwegs mit etwa 25 Meter hoher Felsseillänge. Erstbegeher und Jahr in keiner Quelle gefunden. Steilheit und Zwischenpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_OLYMPUS_FIRST_ASCENT_1907",
+   "name": "Erstbesteigung 1907 über Humes und Hoh Glacier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1907,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Lorenz A. Nelson",
+    "Anna Hubert",
+    "W. Montelius Price",
+    "Henry Landes"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee und Fels bis etwa 40 Grad",
+   "grad_uiaa": "2",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Zunge des Humes Glacier",
+     "lat": 47.793,
+     "lon": -123.638,
+     "z": 1531,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blizzard Pass",
+     "lat": 47.788,
+     "lon": -123.667,
+     "z": 2045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Hoh Glacier",
+     "lat": 47.793,
+     "lon": -123.682,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": 47.79668,
+     "lon": -123.70076,
+     "z": 2389,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel westlich des Middle Peak",
+     "lat": 47.799,
+     "lon": -123.706,
+     "z": 2303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Olympus (Westgipfel)",
+     "lat": 47.80122,
+     "lon": -123.71091,
+     "z": 2430,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Humes Glacier mit Spalten bis Blizzard Pass",
+     "von_z": 1531,
+     "bis_z": 2045,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://npshistory.com/publications/olym/m-v1n3-1907-2.pdf"
+    },
+    {
+     "name": "Abstieg zum Kopf des Hoh Glacier",
+     "von_z": 2045,
+     "bis_z": 1830,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://npshistory.com/publications/olym/m-v1n3-1907-2.pdf"
+    },
+    {
+     "name": "Schneehang und Fels zum Middle Peak",
+     "von_z": 1830,
+     "bis_z": 2389,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://npshistory.com/publications/olym/m-v1n3-1907-2.pdf"
+    },
+    {
+     "name": "Westseite des Middle Peak hinab",
+     "von_z": 2389,
+     "bis_z": 2303,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://npshistory.com/publications/olym/m-v1n3-1907-2.pdf"
+    },
+    {
+     "name": "Nordseite des Westgipfels",
+     "von_z": 2303,
+     "bis_z": 2430,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://npshistory.com/publications/olym/m-v1n3-1907-2.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://npshistory.com/publications/olym/m-v1n3-1907-2.pdf",
+    "https://publications.americanalpineclub.org/articles/12196142202",
+    "https://www.summitpost.org/mount-olympus/150427",
+    "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)"
+   ],
+   "gesucht": [
+    "Mount Olympus Washington first ascent 1907 Mountaineers Explorers Peak West Peak Middle Peak East Peak history",
+    "1907 Mount Olympus first ascent East Peak Middle Peak West Peak L.A. Nelson H.C. Stevens J.A. Best August 13 1907 Mountaineers",
+    "Mount Olympus traverse West Middle East peaks climb report Five Fingers Humes Glacier Elwha approach route",
+    "Seite geöffnet https://npshistory.com/publications/olym/m-v1n3-1907-2.pdf (Erstbesteigung 1907)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196142202 (1907)",
+    "Seite geöffnet https://www.summitpost.org/mount-olympus/150427 (Erstbesteigung)"
+   ],
+   "offen": "Erstbesteigung des höchsten Gipfels am 13.8.1907 durch elf Personen unter L. A. Nelson; hier vier der Namen. Der Bericht geht über Middle Peak zum Westgipfel. Die Felspunkte am Ende sind geschätzt, der Weg führte nach dem Middle Peak kurz hinunter (runter)."
+  },
+  {
+   "id": "MM_NEU_MOUNT_OLYMPUS_BROWNE_1907",
+   "name": "Browne und Parker 1907 bis zum Middle Peak",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1907,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Belmore Browne",
+    "Herschel C. Parker",
+    "Walter G. Clarke",
+    "Will Humes",
+    "Dewey Sisson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Unterhalb des Humes Glacier",
+     "lat": 47.796,
+     "lon": -123.63,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zunge des Humes Glacier",
+     "lat": 47.793,
+     "lon": -123.638,
+     "z": 1531,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blizzard Pass",
+     "lat": 47.788,
+     "lon": -123.667,
+     "z": 2045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Hoh Glacier",
+     "lat": 47.793,
+     "lon": -123.682,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": 47.79668,
+     "lon": -123.70076,
+     "z": 2389,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Elwhatal zur Gletscherzunge",
+     "von_z": 1300,
+     "bis_z": 1531,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-olympus/150427"
+    },
+    {
+     "name": "Humes Glacier bis zum Pass",
+     "von_z": 1531,
+     "bis_z": 2045,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-olympus/150427"
+    },
+    {
+     "name": "Hinab zum Hoh Glacier",
+     "von_z": 2045,
+     "bis_z": 1830,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-olympus/150427"
+    },
+    {
+     "name": "Firn und Fels zum Middle Peak",
+     "von_z": 1830,
+     "bis_z": 2389,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-olympus/150427"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-olympus/150427",
+    "https://publications.americanalpineclub.org/articles/12196142202"
+   ],
+   "gesucht": [
+    "Mount Olympus Washington first ascent 1907 Mountaineers Explorers Peak West Peak Middle Peak East Peak history",
+    "1907 Mount Olympus first ascent East Peak Middle Peak West Peak L.A. Nelson H.C. Stevens J.A. Best August 13 1907 Mountaineers",
+    "Mount Olympus traverse West Middle East peaks climb report Five Fingers Humes Glacier Elwha approach route",
+    "Seite geöffnet https://www.summitpost.org/mount-olympus/150427 (Middle Peak 1907)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196142202 (Browne 1907)"
+   ],
+   "offen": "Am 17.7.1907 erreicht, die Gruppe hielt den Middle Peak für den höchsten. Belegt sind nur Datum, Namen und der Anmarsch durch das Elwhatal zum Humes Glacier; der Verlauf darüber ist geschätzt, mit Abstieg zum Hoh Glacier (runter).",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_OLYMPUS_EAST_PEAK_TRAVERSE",
+   "name": "Drei-Gipfel-Überschreitung über Glacier Pass",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3 und 4, am Westgipfel unterer fünfter Grad",
+   "grad_uiaa": "3",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Glacier Meadows",
+     "lat": 47.83235,
+     "lon": -123.69144,
+     "z": 1280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne am Blue Glacier",
+     "lat": 47.8205,
+     "lon": -123.6915,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blue Glacier unter dem Snow Dome",
+     "lat": 47.815,
+     "lon": -123.6975,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier Pass",
+     "lat": 47.805,
+     "lon": -123.694,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Hoh Glacier",
+     "lat": 47.797,
+     "lon": -123.688,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Peak",
+     "lat": 47.79674,
+     "lon": -123.69381,
+     "z": 2324,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zum Middle Peak",
+     "lat": 47.797,
+     "lon": -123.6975,
+     "z": 2324,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": 47.79668,
+     "lon": -123.70076,
+     "z": 2389,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zum Westgipfel",
+     "lat": 47.799,
+     "lon": -123.706,
+     "z": 2389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Olympus (Westgipfel)",
+     "lat": 47.80122,
+     "lon": -123.71091,
+     "z": 2430,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Seitenmoräne",
+     "von_z": 1280,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/blue-glacier-standard-route/155624"
+    },
+    {
+     "name": "Über den Blue Glacier",
+     "von_z": 1550,
+     "bis_z": 1850,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/blue-glacier-standard-route/155624"
+    },
+    {
+     "name": "Hang zum Glacier Pass",
+     "von_z": 1850,
+     "bis_z": 2000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/blue-glacier-standard-route/155624"
+    },
+    {
+     "name": "Oberer Hoh Glacier",
+     "von_z": 2000,
+     "bis_z": 2050,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/blue-glacier-standard-route/155624"
+    },
+    {
+     "name": "Firn und leichter Fels zum East Peak",
+     "von_z": 2050,
+     "bis_z": 2324,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/blue-glacier-standard-route/155624"
+    },
+    {
+     "name": "Übergang zum Middle Peak",
+     "von_z": 2324,
+     "bis_z": 2324,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/blue-glacier-standard-route/155624"
+    },
+    {
+     "name": "Brüchiger Fels am Middle Peak",
+     "von_z": 2324,
+     "bis_z": 2389,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/blue-glacier-standard-route/155624"
+    },
+    {
+     "name": "Übergang zum Westgipfel",
+     "von_z": 2389,
+     "bis_z": 2389,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/blue-glacier-standard-route/155624"
+    },
+    {
+     "name": "Nordwestseite des Westgipfels, etwa 15 Meter",
+     "von_z": 2389,
+     "bis_z": 2430,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/blue-glacier-standard-route/155624"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/blue-glacier-standard-route/155624",
+    "https://www.summitpost.org/mount-olympus/150427",
+    "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011"
+   ],
+   "gesucht": [
+    "SummitPost Mount Olympus Washington climbing routes Blue Glacier Snow Dome Crystal Pass East Peak first ascent",
+    "Mount Olympus East Peak Washington first ascent 1899 McGlone climbing route from Hoh Glacier",
+    "Mount Olympus traverse West Middle East peaks climb report Five Fingers Humes Glacier Elwha approach route",
+    "Bailey Range Traverse Mount Olympus first traverse history Humes Glacier climbers",
+    "Seite geöffnet https://www.summitpost.org/blue-glacier-standard-route/155624 (Glacier Pass)",
+    "Seite geöffnet https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011 (Überschreitung der drei Gipfel)",
+    "Seite geöffnet https://www.summitpost.org/mount-olympus/150427 (Drei Gipfel)"
+   ],
+   "offen": "Lange Überschreitung von East, Middle und West Peak. Wer sie zuerst vollständig machte, ist nicht belegt; 1907 wurden alle drei Gipfel von der Gruppe Nelson an verschiedenen Tagen betreten. Roger Phillips 1935 aus der Spielliste fand sich nirgends. Kletterstellen Klasse 3 bis 5, Zwischenpunkte geschätzt. Die kleinen Senken zwischen den Gipfeln sind nicht als eigene Höhen belegt."
+  },
+  {
+   "id": "ROUTE_MOUNT_OLYMPUS_BAILEY_RANGE_APPROACH_TRAVERSE",
+   "name": "Anmarsch über die Bailey Range und Humes Glacier",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gletscher und Klettern bis unterer fünfter Grad am Gipfel",
+   "grad_uiaa": "3",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Catwalk am High Divide",
+     "lat": 47.8915,
+     "lon": -123.6727,
+     "z": 1536,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cream Lake",
+     "lat": 47.8611,
+     "lon": -123.6019,
+     "z": 1293,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bear Pass",
+     "lat": 47.7988,
+     "lon": -123.5866,
+     "z": 1701,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Queets Basin",
+     "lat": 47.782,
+     "lon": -123.615,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zunge des Humes Glacier",
+     "lat": 47.793,
+     "lon": -123.638,
+     "z": 1531,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blizzard Pass",
+     "lat": 47.788,
+     "lon": -123.667,
+     "z": 2045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Hoh Glacier",
+     "lat": 47.793,
+     "lon": -123.682,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel westlich des Middle Peak",
+     "lat": 47.799,
+     "lon": -123.706,
+     "z": 2303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Olympus (Westgipfel)",
+     "lat": 47.80122,
+     "lon": -123.71091,
+     "z": 2430,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom High Divide in die Becken der Bailey Range",
+     "von_z": 1536,
+     "bis_z": 1293,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011"
+    },
+    {
+     "name": "Höhenweg über Mount Ferry zum Bear Pass",
+     "von_z": 1293,
+     "bis_z": 1701,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011"
+    },
+    {
+     "name": "Abstieg ins Queets Basin",
+     "von_z": 1701,
+     "bis_z": 1280,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011"
+    },
+    {
+     "name": "Gestrüpp und Stufen zum Humes Glacier",
+     "von_z": 1280,
+     "bis_z": 1531,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011"
+    },
+    {
+     "name": "Humes Glacier mit steiler Firnzunge zum Blizzard Pass",
+     "von_z": 1531,
+     "bis_z": 2045,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011"
+    },
+    {
+     "name": "Hinab zum Hoh Glacier",
+     "von_z": 2045,
+     "bis_z": 1830,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011"
+    },
+    {
+     "name": "Über den oberen Gletscher zum Sattel",
+     "von_z": 1830,
+     "bis_z": 2303,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2303,
+     "bis_z": 2430,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011",
+    "https://stephabegg.com/?p=8923"
+   ],
+   "gesucht": [
+    "Mount Olympus traverse West Middle East peaks climb report Five Fingers Humes Glacier Elwha approach route",
+    "Bailey Range Traverse Mount Olympus first traverse history Humes Glacier climbers",
+    "stephabegg Mount Olympus Washington Hubert Glacier route summit trip report Bailey Range approach Humes Glacier Blizzard Pass",
+    "Seite geöffnet https://cascadeclimbers.com/forum/topic/82970-tr-bailey-range-with-mount-olympus-8202011 (Bailey Range mit Olympus)",
+    "Seite geöffnet https://stephabegg.com/?p=8923 (Bailey Range)"
+   ],
+   "offen": "Mehrtägiger Anmarsch mit Gipfelbesteigung. Wann die Bailey Range erstmals so begangen wurde, ist nicht belegt; John Matthews 1910 aus der Spielliste fand sich nirgends. Der Weg geht zwischendurch mehrfach runter. Höhen an Bear Pass und Seen aus der Geländekarte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_OLYMPUS_HUBERT_GLACIER",
+   "name": "Von Süden über den Hubert Glacier",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 2 und eine Seillänge 5.4",
+   "grad_uiaa": "4",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Hubert Glacier",
+     "lat": 47.779,
+     "lon": -123.705,
+     "z": 1838,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Hubert Glacier",
+     "lat": 47.787,
+     "lon": -123.704,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Mount Tom",
+     "lat": 47.7945,
+     "lon": -123.712,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippe östlich des Westgipfels",
+     "lat": 47.7992,
+     "lon": -123.7085,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelfelsens",
+     "lat": 47.8014,
+     "lon": -123.7106,
+     "z": 2405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Olympus (Westgipfel)",
+     "lat": 47.80122,
+     "lon": -123.71091,
+     "z": 2430,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hubert Glacier",
+     "von_z": 1838,
+     "bis_z": 1900,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/?p=8923"
+    },
+    {
+     "name": "Firnfelder zum Grat zum Mount Tom",
+     "von_z": 1900,
+     "bis_z": 2000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/?p=8923"
+    },
+    {
+     "name": "Über die Firnfelder zur Felsrippe",
+     "von_z": 2000,
+     "bis_z": 2300,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/?p=8923"
+    },
+    {
+     "name": "Steiler Firn zum Gipfelblock",
+     "von_z": 2300,
+     "bis_z": 2405,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/?p=8923"
+    },
+    {
+     "name": "Kurze Felsseillänge auf der Nordseite",
+     "von_z": 2405,
+     "bis_z": 2430,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/?p=8923"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stephabegg.com/?p=8923"
+   ],
+   "gesucht": [
+    "stephabegg Mount Olympus Washington Hubert Glacier route summit trip report Bailey Range approach Humes Glacier Blizzard Pass",
+    "Mount Olympus Washington Hubert Glacier OR Jeffers Glacier OR White Glacier route first ascent Olympics climbers guide",
+    "Mount Olympus Washington new route north face OR south face first ascent American Alpine Journal Olympics",
+    "SummitPost Mount Olympus Washington climbing routes Blue Glacier Snow Dome Crystal Pass East Peak first ascent",
+    "Seite geöffnet https://stephabegg.com/?p=8923 (Hubert Glacier)"
+   ],
+   "offen": "Selten begangener Südzugang, beschrieben für Juli 2007. Erstbegeher und Jahr nicht gefunden. Zwischenpunkte und Steilheit geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_OLYMPUS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Blue Glacier)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, Klasse 4 mit einer Stelle Klasse 5 am Gipfelblock",
+   "grad_uiaa": "3",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Glacier Meadows",
+     "lat": 47.83235,
+     "lon": -123.69144,
+     "z": 1280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne am Blue Glacier",
+     "lat": 47.8205,
+     "lon": -123.6915,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blue Glacier unter dem Snow Dome",
+     "lat": 47.815,
+     "lon": -123.6975,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snow Dome",
+     "lat": 47.8165,
+     "lon": -123.7055,
+     "z": 2012,
+     "genau": "belegt"
+    },
+    {
+     "name": "Crystal Pass",
+     "lat": 47.8045,
+     "lon": -123.704,
+     "z": 2178,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Vorgipfel",
+     "lat": 47.8017,
+     "lon": -123.7098,
+     "z": 2355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelfelsens",
+     "lat": 47.8014,
+     "lon": -123.7106,
+     "z": 2405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Olympus (Westgipfel)",
+     "lat": 47.80122,
+     "lon": -123.71091,
+     "z": 2430,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Seitenmoräne",
+     "von_z": 1280,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Querung des Blue Glacier",
+     "von_z": 1550,
+     "bis_z": 1850,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Osthang des Snow Dome",
+     "von_z": 1850,
+     "bis_z": 2012,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Vom Snow Dome zum Crystal Pass",
+     "von_z": 2012,
+     "bis_z": 2178,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Hinter den Five Fingers zum Vorgipfel",
+     "von_z": 2178,
+     "bis_z": 2355,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Steiler Schneehang zum Gipfelblock",
+     "von_z": 2355,
+     "bis_z": 2405,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Rampen am Gipfelblock",
+     "von_z": 2405,
+     "bis_z": 2430,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier",
+    "https://www.summitpost.org/blue-glacier-standard-route/155624",
+    "https://www.summitpost.org/mount-olympus/150427",
+    "https://en.wikipedia.org/wiki/Mount_Olympus_(Washington)"
+   ],
+   "gesucht": [
+    "SummitPost Mount Olympus Washington climbing routes Blue Glacier Snow Dome Crystal Pass East Peak first ascent",
+    "Mount Olympus traverse West Middle East peaks climb report Five Fingers Humes Glacier Elwha approach route",
+    "Mount Olympus Washington Blue Glacier route first ascent year first climbed via Blue Glacier Snow Dome history",
+    "Seite geöffnet https://www.summitpost.org/blue-glacier-standard-route/155624 (Blue Glacier)",
+    "Seite geöffnet https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier (Blue Glacier)",
+    "Seite geöffnet https://www.summitpost.org/mount-olympus/150427 (Blue Glacier)"
+   ],
+   "offen": "Der leichteste Weg ist der Blue Glacier; Angaben wie dort.",
+   "gleich_wie": "ROUTE_MOUNT_OLYMPUS_BLUE_GLACIER_HOH_RIVER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_OLYMPUS_ABSTIEG",
+   "name": "Abstieg über den Blue Glacier mit Abseilen am Gipfelblock",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, Klasse 4 mit einer Stelle Klasse 5 am Gipfelblock",
+   "grad_uiaa": "3",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Glacier Meadows",
+     "lat": 47.83235,
+     "lon": -123.69144,
+     "z": 1280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne am Blue Glacier",
+     "lat": 47.8205,
+     "lon": -123.6915,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blue Glacier unter dem Snow Dome",
+     "lat": 47.815,
+     "lon": -123.6975,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snow Dome",
+     "lat": 47.8165,
+     "lon": -123.7055,
+     "z": 2012,
+     "genau": "belegt"
+    },
+    {
+     "name": "Crystal Pass",
+     "lat": 47.8045,
+     "lon": -123.704,
+     "z": 2178,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Vorgipfel",
+     "lat": 47.8017,
+     "lon": -123.7098,
+     "z": 2355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelfelsens",
+     "lat": 47.8014,
+     "lon": -123.7106,
+     "z": 2405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Olympus (Westgipfel)",
+     "lat": 47.80122,
+     "lon": -123.71091,
+     "z": 2430,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Seitenmoräne",
+     "von_z": 1280,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Querung des Blue Glacier",
+     "von_z": 1550,
+     "bis_z": 1850,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Osthang des Snow Dome",
+     "von_z": 1850,
+     "bis_z": 2012,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Vom Snow Dome zum Crystal Pass",
+     "von_z": 2012,
+     "bis_z": 2178,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Hinter den Five Fingers zum Vorgipfel",
+     "von_z": 2178,
+     "bis_z": 2355,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Steiler Schneehang zum Gipfelblock",
+     "von_z": 2355,
+     "bis_z": 2405,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier"
+    },
+    {
+     "name": "Abseilen vom Gipfelblock",
+     "von_z": 2405,
+     "bis_z": 2430,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier",
+     "abseilen": true,
+     "hoehe_m": 25
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier",
+    "https://www.summitpost.org/blue-glacier-standard-route/155624",
+    "https://www.summitpost.org/north-ridge/205013"
+   ],
+   "gesucht": [
+    "SummitPost Mount Olympus Washington climbing routes Blue Glacier Snow Dome Crystal Pass East Peak first ascent",
+    "Mount Olympus Washington summit block north face first ascent year first climbed 5.4 pitch history",
+    "Seite geöffnet https://www.mountaineers.org/explore/routes-places/mt-olympus-blue-glacier (Abstieg)",
+    "Seite geöffnet https://www.summitpost.org/north-ridge/205013 (Abseilen)",
+    "Seite geöffnet https://www.summitpost.org/blue-glacier-standard-route/155624 (Rückweg)"
+   ],
+   "offen": "Üblicher Abstieg auf dem Aufstiegsweg; vom Gipfelblock wird abgeseilt."
+  }
+ ]
+}

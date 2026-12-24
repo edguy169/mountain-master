@@ -1294,7 +1294,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 273.1 Olympic Mountains (1 Ziele, 3 Einträge)
 
-- [ ] Mount Olympus (2429 m), 3, `recherche/massiv_222/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_OLYMPIC_MOUNTAINS_MOUNT_OLYMPUS.json`
+- [x] Mount Olympus (2429 m), 3, `recherche/massiv_222/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_OLYMPIC_MOUNTAINS_MOUNT_OLYMPUS.json`
 
 ### Stück 226.1 Waddington Range (4 Ziele, 17 Einträge)
 
