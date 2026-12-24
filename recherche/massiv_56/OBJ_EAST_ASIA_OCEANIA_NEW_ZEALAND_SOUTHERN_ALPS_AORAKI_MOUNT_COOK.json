@@ -1,0 +1,6180 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_AORAKI_MOUNT_COOK",
+ "name": "Aoraki / Mount Cook",
+ "hoehe": 3724,
+ "lat": -43.595,
+ "lon": 170.1419,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau und Südwand",
+   "gestein": "nicht benannt, Fels am Südgrat meist lose",
+   "fest": "lose",
+   "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Plateau Hut",
+   "lat": -43.575,
+   "lon": 170.175,
+   "z": 2200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+  },
+  {
+   "art": "huette",
+   "name": "Gardiner Hut",
+   "lat": -43.612,
+   "lon": 170.123,
+   "z": 1750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+  },
+  {
+   "art": "gipfel",
+   "name": "Aoraki / Mount Cook",
+   "lat": -43.595,
+   "lon": 170.1419,
+   "z": 3724,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_AORAKI_MOUNT_COOK_LINDA_GLACIER_NORMAL_ROUTE",
+   "name": "Linda Glacier (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "erstbegeher": "Hugh Chambers, Jack Clarke, Jim Murphy, Hugh Wright",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3, 3",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Grand Plateau beim Linda Gletscher",
+     "lat": -43.579,
+     "lon": 170.1605,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Teichelmanns Corner",
+     "lat": -43.5795,
+     "lon": 170.1488,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Linda Gletscher",
+     "lat": -43.5855,
+     "lon": 170.1388,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linda Shelf",
+     "lat": -43.59,
+     "lon": 170.1395,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Summit Rocks",
+     "lat": -43.5917,
+     "lon": 170.1422,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Summit Rocks",
+     "lat": -43.5928,
+     "lon": 170.142,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordschneide",
+     "lat": -43.594,
+     "lon": 170.1417,
+     "z": 3690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Linda Gletscher",
+     "von_z": 2300,
+     "bis_z": 2700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Unter Eiswänden aufwärts",
+     "von_z": 2700,
+     "bis_z": 3150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Linda Shelf unter der Eiskappe",
+     "von_z": 3150,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Querung nach links zum Zurbriggen Grat",
+     "von_z": 3400,
+     "bis_z": 3500,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Felsdreieck, rund 180 m",
+     "von_z": 3500,
+     "bis_z": 3620,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Eiskappe",
+     "von_z": 3620,
+     "bis_z": 3690,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat",
+     "von_z": 3690,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier",
+    "https://www.summitpost.org/aoraki-cook/150306",
+    "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook"
+   ],
+   "offen": "Februar 1912. Viel Eis und Steinschlag. Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Aoraki Mount Cook climbnz routes Linda Glacier Zurbriggen Ridge East Ridge Caroline Face Bowie Ridge first ascent",
+    "Seite geöffnet: https://www.summitpost.org/aoraki-cook/150306 (Linda Glacier)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier (Linda Glacier)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_AORAKI_MOUNT_COOK_ZURBRIGGEN_RIDGE",
+   "name": "Zurbriggen Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1895,
+   "erstbegeher": "Mattias Zurbriggen",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grand Plateau unter der Ostwand",
+     "lat": -43.5855,
+     "lon": 170.158,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stufe aus schlechtem Fels",
+     "lat": -43.5872,
+     "lon": 170.154,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat 400 m über dem Plateau",
+     "lat": -43.5885,
+     "lon": 170.1505,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Summit Rocks",
+     "lat": -43.5917,
+     "lon": 170.1422,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiskappe",
+     "lat": -43.5935,
+     "lon": 170.1418,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhänge am Rand der Ostwand",
+     "von_z": 2350,
+     "bis_z": 2650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face/zurbriggen-ridge"
+    },
+    {
+     "name": "Brüchige Stufe auf den Grat",
+     "von_z": 2650,
+     "bis_z": 2850,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face/zurbriggen-ridge"
+    },
+    {
+     "name": "Felsgrat mit Firnstücken",
+     "von_z": 2850,
+     "bis_z": 3500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face/zurbriggen-ridge"
+    },
+    {
+     "name": "Summit Rocks",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face/zurbriggen-ridge"
+    },
+    {
+     "name": "Nordostschneide zum höchsten Punkt",
+     "von_z": 3650,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face/zurbriggen-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face/zurbriggen-ridge",
+    "https://www.summitpost.org/aoraki-cook/150306",
+    "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook"
+   ],
+   "offen": "März 1895, erste Alleinbegehung des Berges, Adamson bis 3200 m mit. Heute bleibt man meist im Firn neben dem Grat.",
+   "vor_1963": true,
+   "gesucht": [
+    "Aoraki Mount Cook climbnz routes Linda Glacier Zurbriggen Ridge East Ridge Caroline Face Bowie Ridge first ascent",
+    "Seite geöffnet: https://www.summitpost.org/aoraki-cook/150306 (Zurbriggen Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face/zurbriggen-ridge (Zurbriggen Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_AORAKI_MOUNT_COOK_EAST_RIDGE",
+   "name": "East Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Dan Bryant, Lud Mahan",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cinerama Col",
+     "lat": -43.6025,
+     "lon": 170.1545,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ansatz des East Ridge",
+     "lat": -43.6018,
+     "lon": 170.1505,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Felsstufe des East Ridge",
+     "lat": -43.6012,
+     "lon": 170.1475,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flat Spot",
+     "lat": -43.601,
+     "lon": 170.146,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scheitelgrat südlich des Middle Peak",
+     "lat": -43.6008,
+     "lon": 170.1425,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Middle Peak",
+     "lat": -43.5995,
+     "lon": 170.1418,
+     "z": 3717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhänge auf den Grat",
+     "von_z": 2550,
+     "bis_z": 2900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-middle-pk/east-ridge"
+    },
+    {
+     "name": "Grat bis zur Stufe",
+     "von_z": 2900,
+     "bis_z": 3100,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-middle-pk/east-ridge"
+    },
+    {
+     "name": "Felsstufe oder Schneerinne",
+     "von_z": 3100,
+     "bis_z": 3250,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-middle-pk/east-ridge"
+    },
+    {
+     "name": "Gewundene Schneide in die obere Caroline Face",
+     "von_z": 3250,
+     "bis_z": 3640,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-middle-pk/east-ridge"
+    },
+    {
+     "name": "Zum Middle Peak",
+     "von_z": 3640,
+     "bis_z": 3717,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-middle-pk/east-ridge"
+    },
+    {
+     "name": "Grat zum High Peak",
+     "von_z": 3717,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-middle-pk/east-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-middle-pk/east-ridge",
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "Januar 1938. Sehr ausgesetzt, oft hartes Eis. Es geht kurz runter. Zwischen Middle und High Peak geht es kurz bergab.",
+   "vor_1963": true,
+   "gesucht": [
+    "Aoraki Mount Cook climbnz routes Linda Glacier Zurbriggen Ridge East Ridge Caroline Face Bowie Ridge first ascent",
+    "Seite geöffnet: https://www.summitpost.org/aoraki-cook/150306 (East Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-middle-pk/east-ridge (East Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_AORAKI_MOUNT_COOK_GRAND_TRAVERSE",
+   "name": "Grand Traverse (Low, Middle, High Peak)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Freda du Faur, Peter Graham, Darby Thomson",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberer West Ridge",
+     "lat": -43.6062,
+     "lon": 170.1385,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Low Peak",
+     "lat": -43.6042,
+     "lon": 170.1402,
+     "z": 3593,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Porter Col",
+     "lat": -43.6018,
+     "lon": 170.1412,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Middle Peak",
+     "lat": -43.5995,
+     "lon": 170.1418,
+     "z": 3717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor dem High Peak",
+     "lat": -43.597,
+     "lon": 170.1419,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Low Peak",
+     "von_z": 3350,
+     "bis_z": 3593,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Abstieg ins Porter Col, etwas Fels",
+     "von_z": 3593,
+     "bis_z": 3540,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Eisschneide zum Middle Peak",
+     "von_z": 3540,
+     "bis_z": 3717,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Abstieg auf der Schneide",
+     "von_z": 3717,
+     "bis_z": 3640,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Schneide zum High Peak",
+     "von_z": 3640,
+     "bis_z": 3724,
+     "baustein": "Raueis und Eispilz",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook",
+    "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Januar 1913. Kann in beiden Richtungen gegangen werden. Die Linie geht zweimal kurz runter. Wikipedia nennt als Führer Alec und Peter Graham.",
+   "vor_1963": true,
+   "gesucht": [
+    "Aoraki Mount Cook climbnz routes Linda Glacier Zurbriggen Ridge East Ridge Caroline Face Bowie Ridge first ascent",
+    "Mount Cook Grand Traverse three peaks route Hillary Ridge South Ridge Low Peak 1948 description",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook (Grand Traverse)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook (Grand Traverse)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_AORAKI_MOUNT_COOK_CAROLINE_FACE_CLIT_ROUTE",
+   "name": "Caroline Face, Clit Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "John Glasgow, Peter Gough",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 4, 5",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Caroline Gletscher",
+     "lat": -43.6085,
+     "lon": 170.161,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lawinenkegel",
+     "lat": -43.6062,
+     "lon": 170.154,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe rechts des Eisbruchs",
+     "lat": -43.6045,
+     "lon": 170.149,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisabbrüche quer durch die Wand",
+     "lat": -43.6032,
+     "lon": 170.1465,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Rippe",
+     "lat": -43.6018,
+     "lon": 170.144,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zwischen Porter Col und Middle Peak",
+     "lat": -43.601,
+     "lon": 170.1422,
+     "z": 3630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Middle Peak",
+     "lat": -43.5995,
+     "lon": 170.1418,
+     "z": 3717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lawinenkegel",
+     "von_z": 2150,
+     "bis_z": 2550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/caroline-face/clit-route"
+    },
+    {
+     "name": "Rippe aus Fels und Schnee",
+     "von_z": 2550,
+     "bis_z": 3000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/caroline-face/clit-route"
+    },
+    {
+     "name": "Große Eisabbrüche",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/caroline-face/clit-route"
+    },
+    {
+     "name": "Breite Rippe",
+     "von_z": 3200,
+     "bis_z": 3450,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/caroline-face/clit-route"
+    },
+    {
+     "name": "Gipfeleisfelder, etwa 45 Grad",
+     "von_z": 3450,
+     "bis_z": 3630,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/caroline-face/clit-route"
+    },
+    {
+     "name": "Zum Middle Peak",
+     "von_z": 3630,
+     "bis_z": 3717,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/caroline-face/clit-route"
+    },
+    {
+     "name": "Schneide zum High Peak",
+     "von_z": 3717,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 36,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/caroline-face/clit-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/caroline-face/clit-route",
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "November 1970. Es geht kurz runter. zwischen Middle und High Peak kurz bergab.",
+   "vor_1963": false,
+   "gesucht": [
+    "Aoraki Mount Cook climbnz routes Linda Glacier Zurbriggen Ridge East Ridge Caroline Face Bowie Ridge first ascent",
+    "Seite geöffnet: https://www.summitpost.org/aoraki-cook/150306 (Caroline Face)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/caroline-face/clit-route (Clit Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_AORAKI_MOUNT_COOK_EAST_FACE",
+   "name": "East Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Don Cowie, Peter Farrell, Lynn Crawford, Vic Walsh",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ostschelf unter der Ostwand",
+     "lat": -43.5948,
+     "lon": 170.1545,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand unten",
+     "lat": -43.595,
+     "lon": 170.15,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand oben",
+     "lat": -43.5952,
+     "lon": 170.1455,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat über der Ostwand",
+     "lat": -43.5955,
+     "lon": 170.1425,
+     "z": 3690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Felsgürtel",
+     "von_z": 2550,
+     "bis_z": 2950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20262-267%20Croll%20Mt.Cook.pdf"
+    },
+    {
+     "name": "Eisfelder und brüchiger Fels",
+     "von_z": 2950,
+     "bis_z": 3400,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20262-267%20Croll%20Mt.Cook.pdf"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 3400,
+     "bis_z": 3690,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20262-267%20Croll%20Mt.Cook.pdf"
+    },
+    {
+     "name": "Grat zum höchsten Punkt",
+     "von_z": 3690,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 44,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20262-267%20Croll%20Mt.Cook.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20262-267%20Croll%20Mt.Cook.pdf",
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face",
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "November 1961, rund 1500 m Eis und brüchiger Fels. 1991 brach der obere Teil der Wand ab, die alte Linie oben gibt es so nicht mehr.",
+   "vor_1963": true,
+   "gesucht": [
+    "Aoraki Mount Cook climbnz routes Linda Glacier Zurbriggen Ridge East Ridge Caroline Face Bowie Ridge first ascent",
+    "Mount Cook East Face 1961 Cowie Crawford Farrell Walsh Great Gully 1979 route description",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face (East Face)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_AORAKI_MOUNT_COOK_GREAT_GULLY",
+   "name": "East Face, Great Gully",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4, 5",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld unter der Great Gully",
+     "lat": -43.5992,
+     "lon": 170.154,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eingang der Great Gully",
+     "lat": -43.5994,
+     "lon": 170.1505,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Engstelle der Great Gully",
+     "lat": -43.5995,
+     "lon": 170.146,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Great Gully",
+     "lat": -43.5996,
+     "lon": 170.1432,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Middle Peak",
+     "lat": -43.5995,
+     "lon": 170.1418,
+     "z": 3717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nach rechts unter dem Felspfeiler",
+     "von_z": 2550,
+     "bis_z": 2850,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Steile Rinne",
+     "von_z": 2850,
+     "bis_z": 3300,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 3300,
+     "bis_z": 3600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Zum Middle Peak",
+     "von_z": 3600,
+     "bis_z": 3717,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Schneide zum High Peak",
+     "von_z": 3717,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face",
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "Jahr nach SummitPost. ClimbNZ nennt als Erstbegeher Slavko Miroslav Sveticic im März 1990. Widerspruch offen. Es geht kurz runter. zwischen Middle und High Peak kurz bergab.",
+   "vor_1963": false,
+   "gesucht": [
+    "Aoraki Mount Cook climbnz routes Linda Glacier Zurbriggen Ridge East Ridge Caroline Face Bowie Ridge first ascent",
+    "Mount Cook East Face 1961 Cowie Crawford Farrell Walsh Great Gully 1979 route description",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face (Great Gully)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_AORAKI_MOUNT_COOK_BOWIE_RIDGE",
+   "name": "Bowie Ridge (vollständig)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Patrick Conaghan, Ron Cox",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4, 14",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Bowie Ridge",
+     "lat": -43.5768,
+     "lon": 170.154,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Teil des Bowie Ridge",
+     "lat": -43.5815,
+     "lon": 170.15,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des oberen Bowie Pfeilers",
+     "lat": -43.586,
+     "lon": 170.1465,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Summit Rocks",
+     "lat": -43.5917,
+     "lon": 170.1422,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiskappe",
+     "lat": -43.5935,
+     "lon": 170.1418,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2400,
+     "bis_z": 2750,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/bowie-ridge"
+    },
+    {
+     "name": "Oberer Pfeiler, guter Fels",
+     "von_z": 2750,
+     "bis_z": 3150,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 68,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/bowie-ridge"
+    },
+    {
+     "name": "Grat mit Türmen zum Zurbriggen Grat",
+     "von_z": 3150,
+     "bis_z": 3500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/bowie-ridge"
+    },
+    {
+     "name": "Summit Rocks",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 56,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/bowie-ridge"
+    },
+    {
+     "name": "Schneide zum höchsten Punkt",
+     "von_z": 3650,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 41,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/bowie-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/bowie-ridge",
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook",
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "Februar 1962. Oberer Pfeiler schon Februar 1956 (Dick Irwin, Hamish MacInnes, Peter Robinson). Als Gipfelweg nur mit Biwak.",
+   "vor_1963": true,
+   "gesucht": [
+    "Aoraki Mount Cook climbnz routes Linda Glacier Zurbriggen Ridge East Ridge Caroline Face Bowie Ridge first ascent",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook (Bowie Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/bowie-ridge (Bowie Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_AORAKI_MOUNT_COOK_HILLARY_RIDGE",
+   "name": "South (Hillary) Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": "Edmund Hillary, Ruth Adams, Harry Ayres, Mick Sullivan",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3, 4-",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Noeline Gletscher",
+     "lat": -43.618,
+     "lon": 170.136,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Endeavour Col",
+     "lat": -43.613,
+     "lon": 170.1385,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Stufe am Südgrat",
+     "lat": -43.6095,
+     "lon": 170.1392,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierte Stufe am Südgrat",
+     "lat": -43.607,
+     "lon": 170.1398,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Low Peak",
+     "lat": -43.6042,
+     "lon": 170.1402,
+     "z": 3593,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg ins Endeavour Col",
+     "von_z": 2350,
+     "bis_z": 2900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+    },
+    {
+     "name": "Erste Felsstufen",
+     "von_z": 2900,
+     "bis_z": 3150,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+    },
+    {
+     "name": "Weitere Felsstufen",
+     "von_z": 3150,
+     "bis_z": 3350,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+    },
+    {
+     "name": "Schneide zum Low Peak",
+     "von_z": 3350,
+     "bis_z": 3593,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk",
+    "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook",
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "Anfang 1948, die Quellen nennen Januar oder Februar. Endet am Low Peak. Fels meist lose, Felssturz 2014. Die Routen am Nebengipfel Nazomi sind nicht eingetragen.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Cook Grand Traverse three peaks route Hillary Ridge South Ridge Low Peak 1948 description",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk (Hillary Ridge)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook (South Ridge)"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_NORTH_RIDGE",
+   "name": "North Ridge (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1894,
+   "erstbegeher": "Tom Fyfe, Jack Clarke, George Graham",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberer Sheila Gletscher",
+     "lat": -43.595,
+     "lon": 170.127,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe links von Fyfes Gut",
+     "lat": -43.5915,
+     "lon": 170.1345,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Green Saddle",
+     "lat": -43.5898,
+     "lon": 170.14,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beare Step",
+     "lat": -43.5925,
+     "lon": 170.1415,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rippe links der Rinne",
+     "von_z": 2500,
+     "bis_z": 2950,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Ausstieg zum Sattel",
+     "von_z": 2950,
+     "bis_z": 3300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Drei Stufen am Nordgrat",
+     "von_z": 3300,
+     "bis_z": 3550,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Schneide zum höchsten Punkt",
+     "von_z": 3550,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook",
+    "https://www.summitpost.org/aoraki-cook/150306",
+    "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook"
+   ],
+   "offen": "25. Dezember 1894.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook (North Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AORAKI_PORTER_COL",
+   "name": "Porter Col Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1894,
+   "erstbegeher": "Tom Fyfe, George Graham",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 3",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Hooker Gletscher unter Porter Col",
+     "lat": -43.607,
+     "lon": 170.127,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Porter Col",
+     "lat": -43.6045,
+     "lon": 170.133,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Porter Col",
+     "lat": -43.6018,
+     "lon": 170.1412,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Middle Peak",
+     "lat": -43.5995,
+     "lon": 170.1418,
+     "z": 3717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2200,
+     "bis_z": 2750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Steile Flanke ins Col",
+     "von_z": 2750,
+     "bis_z": 3540,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Zum Middle Peak",
+     "von_z": 3540,
+     "bis_z": 3717,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 47,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Schneide zum High Peak",
+     "von_z": 3717,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 34,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aoraki-cook/150306",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20262-267%20Croll%20Mt.Cook.pdf"
+   ],
+   "offen": "Dezember 1894 bis zum Middle Peak. Linie geschätzt. Es geht kurz runter. zwischen Middle und High Peak kurz bergab.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/aoraki-cook/150306 (Porter Col Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AORAKI_WEST_RIDGE",
+   "name": "West Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "erstbegeher": "Peter Graham, Henrik Sillem",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gardiner Hut Gebiet",
+     "lat": -43.612,
+     "lon": 170.123,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pudding Rock",
+     "lat": -43.61,
+     "lon": 170.1285,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Stelle des West Ridge",
+     "lat": -43.6078,
+     "lon": 170.135,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Low Peak",
+     "lat": -43.6042,
+     "lon": 170.1402,
+     "z": 3593,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1750,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+    },
+    {
+     "name": "Lange Felskletterei",
+     "von_z": 2300,
+     "bis_z": 3200,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+    },
+    {
+     "name": "Schneide zum Low Peak",
+     "von_z": 3200,
+     "bis_z": 3593,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face",
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "März 1906. Endet am Low Peak.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk (West Ridge)"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_NORTH_WEST_COULOIR",
+   "name": "North West Couloir",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Unteres Empress Schelf",
+     "lat": -43.6045,
+     "lon": 170.13,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler der Nordwestflanke",
+     "lat": -43.6062,
+     "lon": 170.1345,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Stelle des West Ridge",
+     "lat": -43.6078,
+     "lon": 170.135,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Low Peak",
+     "lat": -43.6042,
+     "lon": 170.1402,
+     "z": 3593,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breites oder schmales Couloir",
+     "von_z": 2400,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 46,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+    },
+    {
+     "name": "Rinne oder Felsen zum Grat",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+    },
+    {
+     "name": "West Ridge",
+     "von_z": 3200,
+     "bis_z": 3593,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 39,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook-low-pk"
+   ],
+   "offen": "Oft als Abstieg benutzt, Steinschlag unten. Endet am Low Peak.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_EARLE_RIDGE",
+   "name": "Earle Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1909,
+   "erstbegeher": "Jack Clarke, Laurence Earle, Alec Graham, Peter Graham",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Earles Gap",
+     "lat": -43.599,
+     "lon": 170.124,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Teil des Earle Ridge",
+     "lat": -43.5975,
+     "lon": 170.134,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlusswand des Earle Ridge",
+     "lat": -43.5958,
+     "lon": 170.1395,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Grat mit schlechtem Fels",
+     "von_z": 2450,
+     "bis_z": 3200,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 46,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Zur Gipfelwand",
+     "von_z": 3200,
+     "bis_z": 3550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 3550,
+     "bis_z": 3724,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "März 1909. Rund 900 m.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook (Earle Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AORAKI_HOOKER_FACE",
+   "name": "Hooker Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": "P. Barcham, D. Herron, G. McCallum, R. Tornquist",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hooker Seite unter der Wand",
+     "lat": -43.5975,
+     "lon": 170.126,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Hooker Face",
+     "lat": -43.5968,
+     "lon": 170.132,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Hooker Face",
+     "lat": -43.596,
+     "lon": 170.138,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2350,
+     "bis_z": 2850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 2850,
+     "bis_z": 3400,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 3400,
+     "bis_z": 3724,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face",
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "Dezember 1956. Linie geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/aoraki-cook/150306 (Hooker Face)",
+    "Seite geöffnet: https://www.montblanclines.com/products/aoraki-mount-cook-south-face (Original Route 1956)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AORAKI_BOWIE_COULOIR",
+   "name": "Bowie Couloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld unter dem Bowie Couloir",
+     "lat": -43.584,
+     "lon": 170.156,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Bowie Couloir",
+     "lat": -43.5875,
+     "lon": 170.15,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Summit Rocks",
+     "lat": -43.5917,
+     "lon": 170.1422,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiskappe",
+     "lat": -43.5935,
+     "lon": 170.1418,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Rinne",
+     "von_z": 2450,
+     "bis_z": 3000,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Rechte Variante zum Zurbriggen Grat",
+     "von_z": 3000,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Summit Rocks",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 54,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Schneide",
+     "von_z": 3650,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 39,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+   ],
+   "offen": "Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook (Bowie Couloir)"
+   ]
+  },
+  {
+   "id": "MM_NEU_AORAKI_BOWIE_LOWER_BUTTRESS",
+   "name": "Bowie Ridge, unterer Pfeiler",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1962,
+   "erstbegeher": "Kobi Bosshard, Fritz Schaumburg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3+, 11",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Bowie Ridge",
+     "lat": -43.5768,
+     "lon": 170.154,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des unteren Bowie Pfeilers",
+     "lat": -43.5792,
+     "lon": 170.152,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Teil des Bowie Ridge",
+     "lat": -43.5815,
+     "lon": 170.15,
+     "z": 2750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen",
+     "von_z": 2400,
+     "bis_z": 2580,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 58,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Obere Längen",
+     "von_z": 2580,
+     "bis_z": 2750,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 52,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+   ],
+   "offen": "Januar 1962. Endet auf dem Grat, nicht am Gipfel.",
+   "vor_1963": true,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_BOWIE_FACE",
+   "name": "Bowie Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 5+, 18",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Bowie Face",
+     "lat": -43.585,
+     "lon": 170.15,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin der Bowie Face",
+     "lat": -43.5858,
+     "lon": 170.1482,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des oberen Bowie Pfeilers",
+     "lat": -43.5862,
+     "lon": 170.1466,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Summit Rocks",
+     "lat": -43.5917,
+     "lon": 170.1422,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linke Wandmitte",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Schmaler vereister Kamin",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Türme zum Zurbriggen Grat",
+     "von_z": 3150,
+     "bis_z": 3500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 44,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Summit Rocks und Eiskappe",
+     "von_z": 3500,
+     "bis_z": 3724,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+   ],
+   "offen": "Zehn Seillängen, rund 500 m. Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook (Bowie Face)"
+   ]
+  },
+  {
+   "id": "MM_NEU_AORAKI_GUNBARRELS_LEFT",
+   "name": "Gunbarrels (links)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "Tony Dignan, John Fantini",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gunbarrels (links), Einstieg",
+     "lat": -43.588,
+     "lon": 170.14,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gunbarrels (links), Mitte",
+     "lat": -43.5915,
+     "lon": 170.1402,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abkürzung vom Linda Gletscher",
+     "von_z": 3280,
+     "bis_z": 3520,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 3520,
+     "bis_z": 3724,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 47,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+   ],
+   "offen": "Januar 1987, als Begehung genannt. Ob das die erste war, ist offen.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_AORAKI_GUNBARRELS_RIGHT",
+   "name": "Gunbarrels (rechts)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1997,
+   "erstbegeher": "Andrew Lindblade, Athol Whimp",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gunbarrels (rechts), Einstieg",
+     "lat": -43.588,
+     "lon": 170.1412,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gunbarrels (rechts), Mitte",
+     "lat": -43.5915,
+     "lon": 170.1414,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abkürzung vom Linda Gletscher",
+     "von_z": 3280,
+     "bis_z": 3520,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 58,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 3520,
+     "bis_z": 3724,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 47,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook"
+   ],
+   "offen": "Winter 1997 im Abstieg begangen.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AORAKI_CAROLINE_DENZ",
+   "name": "Caroline Face, Denz Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Bill Denz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad 5",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Caroline Face, Denz Route, Wandfuß",
+     "lat": -43.61,
+     "lon": 170.1605,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Caroline Face, Denz Route, Wandmitte",
+     "lat": -43.607,
+     "lon": 170.15,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Caroline Face, Denz Route, oberer Teil",
+     "lat": -43.6045,
+     "lon": 170.145,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Middle Peak",
+     "lat": -43.5995,
+     "lon": 170.1418,
+     "z": 3717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2150,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Eisabbrüche",
+     "von_z": 2900,
+     "bis_z": 3400,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Zum Middle Peak",
+     "von_z": 3400,
+     "bis_z": 3717,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Schneide",
+     "von_z": 3717,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "Nur Name, Jahr und Begeher belegt, Linie frei geschätzt. Es geht kurz runter. kurz bergab vor dem High Peak.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/aoraki-cook/150306 (Caroline Face, Denz Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AORAKI_CAROLINE_MIROSLAV",
+   "name": "Caroline Face, Miroslav Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "erstbegeher": "S. Miroslav",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad 5",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Caroline Face, Miroslav Route, Wandfuß",
+     "lat": -43.6073,
+     "lon": 170.1605,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Caroline Face, Miroslav Route, Wandmitte",
+     "lat": -43.6043,
+     "lon": 170.15,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Caroline Face, Miroslav Route, oberer Teil",
+     "lat": -43.601800000000004,
+     "lon": 170.145,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Middle Peak",
+     "lat": -43.5995,
+     "lon": 170.1418,
+     "z": 3717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2150,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Eisabbrüche",
+     "von_z": 2900,
+     "bis_z": 3400,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Zum Middle Peak",
+     "von_z": 3400,
+     "bis_z": 3717,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Schneide",
+     "von_z": 3717,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "Nur Name, Jahr und Begeher belegt, Linie frei geschätzt. Es geht kurz runter. kurz bergab vor dem High Peak.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/aoraki-cook/150306 (Caroline Face, Miroslav Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AORAKI_EAST_FACE_LEITNER",
+   "name": "East Face, Route Leitner und von Terzi",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "erstbegeher": "H. Leitner, E. von Terzi",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ostschelf nördlich",
+     "lat": -43.5925,
+     "lon": 170.154,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angedeutete Rippe unten",
+     "lat": -43.5932,
+     "lon": 170.149,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat 200 Fuß unter dem Gipfel",
+     "lat": -43.594,
+     "lon": 170.144,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angedeutete Rippe",
+     "von_z": 2550,
+     "bis_z": 3000,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20262-267%20Croll%20Mt.Cook.pdf"
+    },
+    {
+     "name": "Rippe zum Nordostgrat",
+     "von_z": 3000,
+     "bis_z": 3550,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 56,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20262-267%20Croll%20Mt.Cook.pdf"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 3550,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 37,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20262-267%20Croll%20Mt.Cook.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20262-267%20Croll%20Mt.Cook.pdf"
+   ],
+   "offen": "Dezember 1961, rund einen Monat nach der ersten Durchsteigung.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Cook East Face 1961 Cowie Crawford Farrell Walsh Great Gully 1979 route description"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AORAKI_GREAT_GULLY_VARIANT",
+   "name": "East Face, Great Gully Variante",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld unter der Great Gully",
+     "lat": -43.5992,
+     "lon": 170.154,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Engstelle der Great Gully",
+     "lat": -43.5995,
+     "lon": 170.146,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechtes Ende der Great Gully",
+     "lat": -43.6002,
+     "lon": 170.1428,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Middle Peak",
+     "lat": -43.5995,
+     "lon": 170.1418,
+     "z": 3717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wie Great Gully",
+     "von_z": 2550,
+     "bis_z": 3300,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Rechts hinaus",
+     "von_z": 3300,
+     "bis_z": 3640,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Zum Middle Peak",
+     "von_z": 3640,
+     "bis_z": 3717,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 46,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Schneide",
+     "von_z": 3717,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 31,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+   ],
+   "offen": "Jahr und Namen fehlen. Es geht kurz runter. kurz bergab.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_AORAKI_RUMBLESTILTSKIN",
+   "name": "East Face, Rumblestiltskin",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VII, 5+, 6, WI4, M5",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schrund unter Rumblestiltskin",
+     "lat": -43.5984,
+     "lon": 170.1542,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felspfeiler in Falllinie des Middle Peak",
+     "lat": -43.5986,
+     "lon": 170.149,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisgebilde unter dem Gipfelgrat",
+     "lat": -43.599,
+     "lon": 170.144,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Middle Peak",
+     "lat": -43.5995,
+     "lon": 170.1418,
+     "z": 3717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mittelrinne",
+     "von_z": 2550,
+     "bis_z": 3000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Durch den Felspfeiler",
+     "von_z": 3000,
+     "bis_z": 3500,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Eissäule zum Grat",
+     "von_z": 3500,
+     "bis_z": 3717,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Schneide",
+     "von_z": 3717,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+   ],
+   "offen": "Drei Biwaks bei der Erstbegehung, Namen und Jahr fehlen. Es geht kurz runter. kurz bergab.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face (East Face, Rumblestiltskin)"
+   ]
+  },
+  {
+   "id": "MM_NEU_AORAKI_BOOGIE",
+   "name": "East Face, Boogie Til You Puke",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VII, 5+, 17, 6",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß zwischen Rinne und Jones Route",
+     "lat": -43.5972,
+     "lon": 170.1544,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mixed Gelände der Boogie Route",
+     "lat": -43.5978,
+     "lon": 170.1488,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte der beiden Schneiden",
+     "lat": -43.5988,
+     "lon": 170.144,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Middle Peak",
+     "lat": -43.5995,
+     "lon": 170.1418,
+     "z": 3717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mixed Gelände",
+     "von_z": 2550,
+     "bis_z": 3050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Schwere Stelle",
+     "von_z": 3050,
+     "bis_z": 3500,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 78,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Rechte Schneide",
+     "von_z": 3500,
+     "bis_z": 3717,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Schneide",
+     "von_z": 3717,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 29,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+   ],
+   "offen": "Jahr und Namen fehlen. Es geht kurz runter. kurz bergab.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_AORAKI_JONES",
+   "name": "East Face, Jones Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 4, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Linker Rand des großen Firnfelds",
+     "lat": -43.5962,
+     "lon": 170.1545,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Firnfeld",
+     "lat": -43.5966,
+     "lon": 170.148,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe nach links",
+     "lat": -43.5974,
+     "lon": 170.143,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scheitelgrat nördlich des Middle Peak",
+     "lat": -43.5978,
+     "lon": 170.142,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linker Rand des Firnfelds",
+     "von_z": 2550,
+     "bis_z": 3100,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Rampe",
+     "von_z": 3100,
+     "bis_z": 3560,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 3560,
+     "bis_z": 3660,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Grat",
+     "von_z": 3660,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+   ],
+   "offen": "Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face (East Face, Jones Route)"
+   ]
+  },
+  {
+   "id": "MM_NEU_AORAKI_HIGH_PEAK_ROUTE",
+   "name": "East Face, High Peak Route (zerstört 1991)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Alter Einstieg der High Peak Route",
+     "lat": -43.5945,
+     "lon": 170.1542,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südseite zweier Pfeiler",
+     "lat": -43.594,
+     "lon": 170.148,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alter Felsgürtel",
+     "lat": -43.5948,
+     "lon": 170.1445,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südlich an zwei Pfeilern",
+     "von_z": 2550,
+     "bis_z": 3050,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 46,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Felsgürtel",
+     "von_z": 3050,
+     "bis_z": 3450,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 54,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 3450,
+     "bis_z": 3724,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+   ],
+   "offen": "War einmal der übliche Weg durch die Ostwand. Der Felssturz 1991 hat sie zerstört.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_AORAKI_SKIERS",
+   "name": "East Face, Right Side (Skiroute)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rechter Rand der Ostwand",
+     "lat": -43.592,
+     "lon": 170.154,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Ostwandflanke",
+     "lat": -43.5918,
+     "lon": 170.147,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Summit Rocks",
+     "lat": -43.5917,
+     "lon": 170.1422,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechte Flanke",
+     "von_z": 2550,
+     "bis_z": 3100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 44,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Ast zum Schelf über den Summit Rocks",
+     "von_z": 3100,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    },
+    {
+     "name": "Eiskappe und Schneide",
+     "von_z": 3500,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 46,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face"
+   ],
+   "offen": "Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_AORAKI_SHEILA_CENTRAL",
+   "name": "Sheila Face, Central Buttress",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1967,
+   "erstbegeher": "Austin Brookes, Ron Dickie, Ralph Miller",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad 5-",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sheila Face, Central Buttress, Einstieg",
+     "lat": -43.5942,
+     "lon": 170.13,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sheila Face, Central Buttress, Mitte",
+     "lat": -43.5945,
+     "lon": 170.135,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sheila Face, Central Buttress, Ausstieg",
+     "lat": -43.5948,
+     "lon": 170.139,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Sheila Face",
+     "von_z": 2650,
+     "bis_z": 3050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3050,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 66,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 3450,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "Linie geschätzt, nur Name, Jahr und Begeher belegt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AORAKI_SHEILA_LEFT",
+   "name": "Sheila Face, Left Buttress",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": "Bill Denz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad 4",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sheila Face, Left Buttress, Einstieg",
+     "lat": -43.5942,
+     "lon": 170.1285,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sheila Face, Left Buttress, Mitte",
+     "lat": -43.5945,
+     "lon": 170.1335,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sheila Face, Left Buttress, Ausstieg",
+     "lat": -43.5948,
+     "lon": 170.13750000000002,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Sheila Face",
+     "von_z": 2650,
+     "bis_z": 3050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3050,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 66,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 3450,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/aoraki-cook/150306"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/aoraki-cook/150306"
+   ],
+   "offen": "Zweiter Name in der Tabelle abgeschnitten. Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AORAKI_MINISTRY",
+   "name": "Ministry of Silly Walks",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 5, WI4, M4",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ministry of Silly Walks, Einstieg",
+     "lat": -43.5942,
+     "lon": 170.1292,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ministry of Silly Walks, Mitte",
+     "lat": -43.5945,
+     "lon": 170.1342,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ministry of Silly Walks, Ausstieg",
+     "lat": -43.5948,
+     "lon": 170.1382,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Sheila Face",
+     "von_z": 2650,
+     "bis_z": 3050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/sheila-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3050,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 66,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/sheila-face"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 3450,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/sheila-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/sheila-face"
+   ],
+   "offen": "Rechts eine schmale Eisspur hinauf. Jahr und Namen fehlen, rund 650 m.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_AORAKI_PILGRIM",
+   "name": "Pilgrim",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Caleb Jennings, Kim Ladiges",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Pilgrim, Einstieg",
+     "lat": -43.5942,
+     "lon": 170.1308,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pilgrim, Mitte",
+     "lat": -43.5945,
+     "lon": 170.1358,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pilgrim, Ausstieg",
+     "lat": -43.5948,
+     "lon": 170.1398,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Sheila Face",
+     "von_z": 2650,
+     "bis_z": 3050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/new-zealand-another-mixed-climb-up-aoraki-mount-cook/54163"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3050,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 66,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/new-zealand-another-mixed-climb-up-aoraki-mount-cook/54163"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 3450,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/new-zealand-another-mixed-climb-up-aoraki-mount-cook/54163"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/new-zealand-another-mixed-climb-up-aoraki-mount-cook/54163"
+   ],
+   "offen": "Jahr fehlt. Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_AORAKI_CREAMER",
+   "name": "The Creamer",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "J. Kippax, J. Smith",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "The Creamer, Einstieg",
+     "lat": -43.612,
+     "lon": 170.13150000000002,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Creamer, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.133,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Creamer, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.13440000000003,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Ridge über The Creamer",
+     "lat": -43.6068,
+     "lon": 170.1352,
+     "z": 3360,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Rinne",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 2980,
+     "bis_z": 3240,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Zum West Ridge",
+     "von_z": 3240,
+     "bis_z": 3360,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Januar 1990. Rinne links der Sweet Dreams. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_SWEET_DREAMS",
+   "name": "Sweet Dreams",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": "A. Harris, M. Roberts, P. Sinclair",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sweet Dreams, Einstieg",
+     "lat": -43.612,
+     "lon": 170.13230000000001,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sweet Dreams, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.1338,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sweet Dreams, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.13520000000003,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Ridge über Sweet Dreams",
+     "lat": -43.6068,
+     "lon": 170.1358,
+     "z": 3380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wie Wet Dream",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Eisschmiere nach links",
+     "von_z": 2980,
+     "bis_z": 3260,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Gebrochenes Gelände",
+     "von_z": 3260,
+     "bis_z": 3380,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Dezember 1983. Erst wie Wet Dream, dann links über eine Eisspur. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_WET_DREAM",
+   "name": "Wet Dream",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": "K. Logan",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wet Dream, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1329,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wet Dream, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.1344,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wet Dream, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.13580000000002,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Ridge über Wet Dream",
+     "lat": -43.6068,
+     "lon": 170.1364,
+     "z": 3400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Enge Rinne",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Steile Stellen",
+     "von_z": 2980,
+     "bis_z": 3280,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Firnfelder zum Grat",
+     "von_z": 3280,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Februar 1983 nach montblanclines. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_WHITE_DREAM",
+   "name": "White Dream",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "C. Brodie, N. Perry",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "White Dream, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1335,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "White Dream, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.135,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "White Dream, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.1364,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Ridge über White Dream",
+     "lat": -43.6066,
+     "lon": 170.1374,
+     "z": 3420,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eis und Mixed links der oberen Wand",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Links am Eisabbruch vorbei",
+     "von_z": 2980,
+     "bis_z": 3300,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 72,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Zum West Ridge",
+     "von_z": 3300,
+     "bis_z": 3420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Dezember 1980, beliebter Klassiker. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face (White Dream)"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_SLOVENIAN",
+   "name": "Slovenian Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "V. Furlan",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Slovenian Route, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1341,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Slovenian Route, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.13559999999998,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Slovenian Route, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.137,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Low Peak",
+     "lat": -43.6042,
+     "lon": 170.1402,
+     "z": 3593,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hänge unter zwei Eisabbrüchen",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Felsband",
+     "von_z": 2980,
+     "bis_z": 3300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Nach rechts zum Low Peak",
+     "von_z": 3300,
+     "bis_z": 3593,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Januar 1994. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face (Slovenian Route)"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_SOUTH_ORIGINAL",
+   "name": "South Face, Original Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "J. McKinnon, J. Milne, R. Stewart, P. Strang",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "South Face, Original Route, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1347,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Face, Original Route, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.1362,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Face, Original Route, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.13760000000002,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierte Stufe am Südgrat",
+     "lat": -43.6082,
+     "lon": 170.1398,
+     "z": 3350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräg nach rechts durch die Wand",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Neben der Felsrippe",
+     "von_z": 2980,
+     "bis_z": 3230,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Schräg zum Südgrat",
+     "von_z": 3230,
+     "bis_z": 3350,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "November 1962. Lange Schräge vom Pudding Rock über das Noeline Schelf. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face (South Face, Original Route)"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_SOUTH_DIRECT",
+   "name": "South Face, Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Bill Denz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VII, 4",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "South Face, Direct, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1353,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Face, Direct, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.1368,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Face, Direct, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.1382,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aoraki Low Peak",
+     "lat": -43.6042,
+     "lon": 170.1402,
+     "z": 3593,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrinne",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Gerade um die Eisabbrüche",
+     "von_z": 2980,
+     "bis_z": 3300,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Ausstieg nahe Low Peak",
+     "von_z": 3300,
+     "bis_z": 3593,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "November 1972. Eisrinne rechts der großen Eisabbrüche. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face (South Face, Direct)"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_GATES_OF_STEEL",
+   "name": "The Gates of Steel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": "Bill Denz, N. Perry",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VII, 5",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "The Gates of Steel, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1359,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Gates of Steel, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.13739999999999,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Gates of Steel, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.1388,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "lat": -43.6062,
+     "lon": 170.1398,
+     "z": 3500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler rechts der Eisabbrüche",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Durch das Eis",
+     "von_z": 2980,
+     "bis_z": 3300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Zum oberen Südgrat",
+     "von_z": 3300,
+     "bis_z": 3500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 46,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Januar 1981. Fels gemischt. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face (The Gates of Steel)"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_DAVID_AND_GOLIATH",
+   "name": "David and Goliath",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "P. Aubrey, P. Axford",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VII, 5",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "David and Goliath, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1363,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "David and Goliath, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.1378,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "David and Goliath, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.13920000000002,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "lat": -43.6062,
+     "lon": 170.1398,
+     "z": 3500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Auffällige Eisrinne",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Obere Eisrinne",
+     "von_z": 2980,
+     "bis_z": 3300,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Auf den Kopf des Gates Pfeilers",
+     "von_z": 3300,
+     "bis_z": 3500,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "November 1987. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_NERVE_RUNNER",
+   "name": "Nerve Runner",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": "N. Cradock, B. Dyson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VII, 5",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Nerve Runner, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1369,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nerve Runner, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.1384,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nerve Runner, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.1398,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat über Nerve Runner",
+     "lat": -43.6062,
+     "lon": 170.1398,
+     "z": 3480,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler rechts von David and Goliath",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Steile Eisrinnen",
+     "von_z": 2980,
+     "bis_z": 3300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Zum Südgrat",
+     "von_z": 3300,
+     "bis_z": 3480,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 66,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Dezember 1987, 15 Seillängen, nicht wiederholt. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face (Nerve Runner)"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_POUNAMU",
+   "name": "Pounamu",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2011,
+   "erstbegeher": "E. Braun-Elwert, M. Schmidt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Pounamu, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1375,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pounamu, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.13899999999998,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pounamu, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.1404,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat bei Pounamu",
+     "lat": -43.6082,
+     "lon": 170.1398,
+     "z": 3420,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fünf Eislängen",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Mixed Querung nach rechts",
+     "von_z": 2980,
+     "bis_z": 3300,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Zum Kopf von Sodom and Gomorrah",
+     "von_z": 3300,
+     "bis_z": 3420,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Oktober 2011, 13 Seillängen. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_ROMEO_AND_JULIET",
+   "name": "Romeo and Juliet",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "L. Clay, A. Palmer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Romeo and Juliet, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1381,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Romeo and Juliet, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.1396,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Romeo and Juliet, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.14100000000002,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat bei Romeo and Juliet",
+     "lat": -43.6082,
+     "lon": 170.1398,
+     "z": 3400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrinne rechts",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 66,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Neben dem Eisabbruch",
+     "von_z": 2980,
+     "bis_z": 3280,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Ausstieg auf den Südgrat",
+     "von_z": 3280,
+     "bis_z": 3400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Dezember 1987. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_SODOM_AND_GOMORRAH",
+   "name": "Sodom and Gomorrah",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "B. Alder, D. Vass",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 5",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sodom and Gomorrah, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1387,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sodom and Gomorrah, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.1402,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sodom and Gomorrah, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.1416,
+     "z": 3130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Stelle unter der dritten Stufe",
+     "lat": -43.6082,
+     "lon": 170.1398,
+     "z": 3250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Start wie Romeo and Juliet",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Rampe nach rechts oben",
+     "von_z": 2980,
+     "bis_z": 3130,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Gerade zur flachen Gratstelle",
+     "von_z": 3130,
+     "bis_z": 3250,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "November 1988. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_REMEMBRANCE",
+   "name": "Remembrance",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2017,
+   "erstbegeher": "B. Dare",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 6",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Remembrance, Einstieg",
+     "lat": -43.612,
+     "lon": 170.1393,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Remembrance, Wandmitte",
+     "lat": -43.6095,
+     "lon": 170.14079999999998,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Remembrance, oberer Teil",
+     "lat": -43.6072,
+     "lon": 170.1422,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der zweiten Stufe",
+     "lat": -43.6082,
+     "lon": 170.1398,
+     "z": 3200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schmales Eis",
+     "von_z": 2700,
+     "bis_z": 2980,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Dünnes Mixed und Firnrampe",
+     "von_z": 2980,
+     "bis_z": 3080,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    },
+    {
+     "name": "Mixed nach links",
+     "von_z": 3080,
+     "bis_z": 3200,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/aoraki-mt-cook-low-pk/south-face",
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "November 2017, 550 m am linken Rand des Felssturzes von 2014. Endet unter dem höchsten Gipfel, am Grat oder Low Peak.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Linda Glacier)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "erstbegeher": "Hugh Chambers, Jack Clarke, Jim Murphy, Hugh Wright",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Grand Plateau beim Linda Gletscher",
+     "lat": -43.579,
+     "lon": 170.1605,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Teichelmanns Corner",
+     "lat": -43.5795,
+     "lon": 170.1488,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Linda Gletscher",
+     "lat": -43.5855,
+     "lon": 170.1388,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linda Shelf",
+     "lat": -43.59,
+     "lon": 170.1395,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Summit Rocks",
+     "lat": -43.5917,
+     "lon": 170.1422,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Summit Rocks",
+     "lat": -43.5928,
+     "lon": 170.142,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordschneide",
+     "lat": -43.594,
+     "lon": 170.1417,
+     "z": 3690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Linda Gletscher",
+     "von_z": 2300,
+     "bis_z": 2700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Unter Eiswänden aufwärts",
+     "von_z": 2700,
+     "bis_z": 3150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Linda Shelf unter der Eiskappe",
+     "von_z": 3150,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Querung nach links zum Zurbriggen Grat",
+     "von_z": 3400,
+     "bis_z": 3500,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Felsdreieck, rund 180 m",
+     "von_z": 3500,
+     "bis_z": 3620,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Eiskappe",
+     "von_z": 3620,
+     "bis_z": 3690,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat",
+     "von_z": 3690,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier",
+    "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook"
+   ],
+   "offen": "Gilt als leichtester und meist begangener Weg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Aoraki Mount Cook climbnz routes Linda Glacier Zurbriggen Ridge East Ridge Caroline Face Bowie Ridge first ascent"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_AORAKI_MOUNT_COOK_LINDA_GLACIER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AORAKI_ABSTIEG",
+   "name": "Abstieg über den Linda Glacier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Grand Plateau beim Linda Gletscher",
+     "lat": -43.579,
+     "lon": 170.1605,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Teichelmanns Corner",
+     "lat": -43.5795,
+     "lon": 170.1488,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Linda Gletscher",
+     "lat": -43.5855,
+     "lon": 170.1388,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linda Shelf",
+     "lat": -43.59,
+     "lon": 170.1395,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Summit Rocks",
+     "lat": -43.5917,
+     "lon": 170.1422,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Summit Rocks",
+     "lat": -43.5928,
+     "lon": 170.142,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordschneide",
+     "lat": -43.594,
+     "lon": 170.1417,
+     "z": 3690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aoraki High Peak",
+     "lat": -43.595,
+     "lon": 170.1419,
+     "z": 3724,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Linda Gletscher",
+     "von_z": 2300,
+     "bis_z": 2700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Unter Eiswänden aufwärts",
+     "von_z": 2700,
+     "bis_z": 3150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Linda Shelf unter der Eiskappe",
+     "von_z": 3150,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Querung nach links zum Zurbriggen Grat",
+     "von_z": 3400,
+     "bis_z": 3500,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Felsdreieck, rund 180 m",
+     "von_z": 3500,
+     "bis_z": 3620,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Eiskappe",
+     "von_z": 3620,
+     "bis_z": 3690,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat",
+     "von_z": 3690,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier"
+   ],
+   "offen": "Üblichster Abstieg, Bohrhaken zum Abseilen in den Summit Rocks seit 2017.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook/linda-glacier (Abstieg)"
+   ],
+   "gleich_wie": "ROUTE_AORAKI_MOUNT_COOK_LINDA_GLACIER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AORAKI_GLEDHILL_BUTTRESS",
+   "name": "Gledhill Buttress",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": "A. Gledhill, G. Gledhill",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Name, Jahr und Begeher belegt. Welche Wand oder welcher Nebengipfel es ist, sagt die Liste nicht.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_TERMINATOR",
+   "name": "Terminator",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "erstbegeher": "H. Dunn, R. Staszewski",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Name, Jahr und Begeher belegt. Welche Wand oder welcher Nebengipfel es ist, sagt die Liste nicht.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_AORAKI_TOM_AND_BILL",
+   "name": "Tom and Bill",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "A. Daly, B. Wilson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/aoraki-mount-cook-south-face"
+   ],
+   "offen": "Name, Jahr und Begeher belegt. Welche Wand oder welcher Nebengipfel es ist, sagt die Liste nicht.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  }
+ ]
+}
