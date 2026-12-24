@@ -249,6 +249,7 @@ public sealed class Punktwerte
     public readonly double Sturm, Dunkel, DunkelBekannt, EinuebenBis6, EinuebenMax, Nass, Vereist, VereistOhneEisen, Bruechig, KlammeFinger, GrosseKaelte, EisWeich, EisDuenn, NeuschneeAufEis, GuteStufen, SchneeWeich, SteigeisenAb, LastSchwer, OhneSteigeisen, OhnePickel, Angeschlagen;
     private readonly Tabelle _eisKalt;
     private readonly double _eisKaltAb;
+    private readonly double[] _eisOhne;
     internal Punktwerte(JsonElement d, double lastSchwer)
     {
         double Z(string n) => Bewegungsregeln.Z(d, n);
@@ -256,8 +257,10 @@ public sealed class Punktwerte
         Vereist = Z("fels_vereist"); VereistOhneEisen = Z("fels_vereist_ohne_eisen"); Bruechig = Z("fels_bruechig"); KlammeFinger = Z("klamme_finger"); GrosseKaelte = Z("grosse_kaelte_grad"); EisWeich = Z("eis_weich"); EisDuenn = Z("eis_duenn");
         NeuschneeAufEis = Z("neuschnee_auf_eis"); GuteStufen = Z("gute_stufen"); SchneeWeich = Z("schnee_weich"); SteigeisenAb = Z("steigeisen_ab_grad"); LastSchwer = lastSchwer; OhneSteigeisen = Z("ohne_steigeisen"); OhnePickel = Z("ohne_pickel"); Angeschlagen = Z("angeschlagen");
         var e = d.GetProperty("eis_sehr_kalt").EnumerateArray().Select(x => (X: x[0].GetDouble(), Y: x[1].GetDouble())).OrderBy(x => x.X).ToArray();
-        _eisKalt = new Tabelle(e.Select(x => x.X).ToArray(), e.Select(x => x.Y).ToArray()); _eisKaltAb = e[^1].X;
+        _eisKalt = new Tabelle(e.Select(x => x.X).ToArray(), e.Select(x => x.Y).ToArray()); _eisKaltAb = e[^1].X; _eisOhne = Bewegungsregeln.L(d, "eis_ohne_geraete_ab_5");
     }
+    /// <summary>Punkte weniger im Eis ab Wert 5, wenn jemand gar keine Eisgeräte dabeihat.</summary>
+    public double EisOhneGeraete(int wert) => wert < 5 ? 0 : _eisOhne[Math.Min(wert, 7) - 5] + OhnePickel;
     public double EisKalt(double grad) => grad > _eisKaltAb ? 0 : _eisKalt[grad];
 }
 
@@ -317,7 +320,7 @@ public sealed class Abseilregeln
 
 public sealed class Fixseilregeln
 {
-    public readonly double StueckM, SteilAb, HinunterMal, LegenMal, LegenAb, AusbessernMal, EisbruchMal, GeschuetztMal, Reisst, Versteckt, SchlechteSicht;
+    public readonly double StueckM, SteilAb, HinunterMal, LegenMal, LegenAb, AusbessernMal, EisbruchMal, GeschuetztMal, Reisst, Versteckt, SchlechteSicht, SturzAb;
     public readonly double[] AnkerFolge;
     public readonly Stufen Kg, JeWoche, Anker;
     public readonly Tabelle FindetVersteckte;
@@ -325,7 +328,7 @@ public sealed class Fixseilregeln
     {
         double Z(string n) => Bewegungsregeln.Z(d, n);
         StueckM = Z("stueck_m"); SteilAb = Z("steil_ab_grad"); HinunterMal = Z("hinunter_mal"); LegenMal = Z("legen_mal"); LegenAb = Z("legen_ab_summe"); AusbessernMal = Z("ausbessern_mal"); EisbruchMal = Z("im_eisbruch_mal"); GeschuetztMal = Z("geschuetzte_felswand_mal");
-        Reisst = Z("reisst_angeschlagen"); Versteckt = Z("versteckt"); SchlechteSicht = Z("schlechte_sicht_mal"); AnkerFolge = Bewegungsregeln.L(d, "anker_haelt_folge");
+        Reisst = Z("reisst_angeschlagen"); Versteckt = Z("versteckt"); SchlechteSicht = Z("schlechte_sicht_mal"); AnkerFolge = Bewegungsregeln.L(d, "anker_haelt_folge"); SturzAb = Z("sturz_ab_grad");
         Kg = new Stufen(d.GetProperty("kg")); JeWoche = new Stufen(d.GetProperty("schlechter_je_woche")); Anker = new Stufen(d.GetProperty("anker_haelt")); FindetVersteckte = new Tabelle(d.GetProperty("findet_versteckte"));
     }
 }

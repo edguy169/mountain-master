@@ -138,4 +138,22 @@ public static class SicherungTests
         Ist.Gleich(Hindernis.KeinSeil, u.SeileAb(Zwei(100).Select(m => { m.Ausstattung[Teil.Seil] = null; return m; }).ToArray(), st, t, uhr, new Zufall("a")).Hindernis, "ohne Seil geht es nicht");
         var e = u.SeileAb(Zwei(100), st, t, uhr, new Zufall("a")); Ist.Gleich(Stueckart.Abseilen, e.Stuecke[0].Art, "Art"); Nahe(e.Stunden / 2, e.Stuecke[0].StehtStunden, 1e-9, "die halbe Zeit steht jeder");
     }
+
+    [Pruefung]
+    public static void Seile_und_Wechten_im_Spielstand()
+    {
+        using var kern = new Spielkern(Ort.Wurzel(), 5); kern.Starte(); kern.Betrete(Ort.Yosemite); kern.BaueWelt(1975);
+        var g = kern.Unterwegs.Rechnung.G; var weg = Weg.Auf(g, g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!, Regeln); var tag = new DateOnly(1975, 6, 1);
+        int n = weg.Stellen.Take(4).Sum(s => kern.Unterwegs.Fixseile.Lege(s, tag)); foreach (var s in weg.Stellen.Take(4)) kern.Unterwegs.Fixseile.An(s, tag.AddDays(200)); kern.Unterwegs.Gefahren.Wechten.Losgetreten(77, tag);
+        string pfad = Path.Combine(Path.GetTempPath(), "mm_seile_" + Guid.NewGuid().ToString("N")[..8] + ".json");
+        try
+        {
+            SpielstandDatei.Speichern(pfad, kern.Speicherstand()); using var neu = new Spielkern(Ort.Wurzel(), 1); neu.Starte(); neu.Uebernehme(SpielstandDatei.Laden(pfad).Spielstand);
+            Ist.Gleich(n, neu.Unterwegs.Fixseile.Anzahl, "so viele Stücke wie vorher"); Ist.Gleich(kern.Unterwegs.Fixseile.Speichern().ToJsonString(), neu.Unterwegs.Fixseile.Speichern().ToJsonString(), "dieselben Seile"); Ist.Gleich(kern.Unterwegs.Gefahren.Wechten.Speichern().ToJsonString(), neu.Unterwegs.Gefahren.Wechten.Speichern().ToJsonString(), "dieselben Wechten");
+            foreach (var s in weg.Stellen.Take(4)) Ist.Folge(kern.Unterwegs.Fixseile.An(s, tag.AddDays(400)).Select(x => x.Zustand).ToArray(), neu.Unterwegs.Fixseile.An(s, tag.AddDays(400)).Select(x => x.Zustand).ToArray(), "sie altern nach dem Laden gleich weiter");
+            var kaputt = kern.Speicherstand().Stand; kaputt["bewegung"]!["fixseile"]!["stuecke"]![0]![1] = 99999999; Ist.Gleich("spielstand.kaputt", Ist.Wirft<SpielstandException>(() => neu.Uebernehme(Spielstand.Von(new Zufall(1), kaputt)), "kaputt").Schluessel, "ein kaputter Stand wird gemeldet");
+            var alt = kern.Speicherstand().Stand; alt.Remove("bewegung"); neu.Uebernehme(Spielstand.Von(new Zufall(1), alt)); Ist.Gleich(0, neu.Unterwegs.Fixseile.Anzahl, "ältere Spielstände haben noch keine Seile");
+        }
+        finally { File.Delete(pfad); }
+    }
 }

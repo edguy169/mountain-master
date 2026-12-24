@@ -41,11 +41,11 @@ public static class Probetouren
         return JsonSerializer.SerializeToElement(o);
     });
 
-    public static Ergebnis_ Lauf(Tour t, int nr, bool gefahren, Vorlagenstufe? stufe = null, bool haken = true, TextWriter? spur = null)
+    public static Ergebnis_ Lauf(Tour t, int nr, bool gefahren, Vorlagenstufe? stufe = null, bool haken = true, TextWriter? spur = null, Unterwegs? gemeinsam = null, DateOnly? abTag = null, double hoechstens = double.PositiveInfinity)
     {
-        var welt = BewegungHilfe.Welt(t.Gegend, t.Jahr, 7000 + nr); var r = BewegungHilfe.Regeln; var w = new Zufall($"tour|{t.Name}|{nr}|{gefahren}");
-        var rechnung = new Stellenrechnung(r, new Verhaeltnisse(welt, r, JahrTests.Daten["wetter"]));
-        var u = new Unterwegs(new Gefahrenlage(rechnung, gefahren ? BewegungHilfe.Gefahren : new Gefahrenregeln(Ruhig.Value)), rechnung, JahrTests.Daten["entscheiden_am_berg"]);
+        var welt = gemeinsam?.Welt ?? BewegungHilfe.Welt(t.Gegend, t.Jahr, 7000 + nr); var r = BewegungHilfe.Regeln; var w = new Zufall($"tour|{t.Name}|{nr}|{gefahren}");
+        var rechnung = gemeinsam?.Rechnung ?? new Stellenrechnung(r, new Verhaeltnisse(welt, r, JahrTests.Daten["wetter"]));
+        var u = gemeinsam ?? new Unterwegs(new Gefahrenlage(rechnung, gefahren ? BewegungHilfe.Gefahren : new Gefahrenregeln(Ruhig.Value)), rechnung, JahrTests.Daten["entscheiden_am_berg"]);
         var g = welt.Gelaende; var k = KoerperHilfe.Regeln;
         var werte = new Vorlage(t.Wer, stufe ?? t.Stufe).Werte();
         var teile = BewegungHilfe.Alles.Where(x => x is not (Teil.Suchgeraet) && (t.Wand || x is not (Teil.Nachzug or Teil.Trittleitern or Teil.Steigklemmen)) && (t.Gegend == Ort.Eiger || x is not (Teil.Steigeisen or Teil.Pickel or Teil.Eisgeraete))).ToArray();
@@ -59,7 +59,7 @@ public static class Probetouren
         // Los geht es an einem zufälligen Tag, an dem das Wetter gut ist
         var tag = new DateOnly(t.Jahr, t.Monate.Von, 1).AddDays((int)(w.Random() * (new DateOnly(t.Jahr, t.Monate.Bis, 28).DayNumber - new DateOnly(t.Jahr, t.Monate.Von, 1).DayNumber)));
         var ziel = g.Route(t.Auf)!; double hoch = g.Z[ziel.Felder[^1]];
-        while (!Wetter.GuterTag(welt.Wetter.Tag(welt.Zone, hoch, tag))) tag = tag.AddDays(1);
+        if (abTag is { } fest) tag = fest; else while (!Wetter.GuterTag(welt.Wetter.Tag(welt.Zone, hoch, tag))) tag = tag.AddDays(1);
         var e = new Ergebnis_(); double uhr = t.Start, beginn = uhr, heute = 0; int start = tag.DayNumber;
 
         void Nimm(Stueck s)
@@ -130,6 +130,7 @@ public static class Probetouren
                 var lauf = new Stellenlauf { UeberBoden = boden }; int runde = 0; bool gerastet = false;
                 while (true)
                 {
+                    if (Zeit() >= hoechstens) { e.Ende = "Tag um"; return false; }
                     if (!Weiter()) { e.Ende = leute.Any(l => l.Koerper.Tot) ? "tot" : leute.Any(l => l.Koerper.Energie <= 0) ? "Kraft leer" : "schwer verletzt"; spur?.WriteLine("kann nicht mehr: " + string.Join("/", leute.Select(l => $"{l.Koerper.Energie:0} {l.Koerper.Klettern.Kann} {l.Koerper.Gehen.Kann}")) + $" nach {Zeit():0.0} h, Biwaks {e.Biwaks}"); return false; }
                     var lage = rechnung.V.Um(st.FeldVon, tag, uhr); double en = leute.Min(l => l.Koerper.Energie);
                     if (lage.Dunkel && uhr > 12 || uhr < 3 || lage.Schlimm || en < 10 || t.Wand && heute >= t.StundenAmTag || !t.Wand && Halten(weg, nr2, en, ab)) { Biwak(st.FeldVon); if (e.Biwaks > 40) { e.Ende = "zu lange"; return false; } continue; }

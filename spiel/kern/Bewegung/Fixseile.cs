@@ -117,7 +117,7 @@ public sealed class Fixseile
     /// <summary>Wie ein Riss ausgeht: Er fällt bis zum nächsten Anker unter sich. Hält der nicht, stürzt er ab, im Firn kann er sich noch fangen, im Flachen passiert nichts.</summary>
     public Sturzausgang Riss(Geher wer, int feld, Sicherung sicherung, Stellenrechnung s, DateOnly tag, double uhr)
     {
-        if (s.Schwerster(feld) < 3 && _welt.Gelaende.Steil[feld] < 30) return Sturzausgang.Nichts;
+        if (s.Schwerster(feld) < 3 && _welt.Gelaende.Steil[feld] < R.SturzAb) return Sturzausgang.Nichts;
         double anker = R.Anker[_welt.Jahr.Jahr], faengt = sicherung.FaengtSich(wer, feld, tag, uhr); var a = R.AnkerFolge;
         return new Sturzausgang(a[0], a[1], a[2], a[3], 0).Mal(anker).Und(Sturzausgang.Nichts.Mal((1 - anker) * faengt)).Und(Sturzausgang.NurAbsturz.Mal((1 - anker) * (1 - faengt)));
     }

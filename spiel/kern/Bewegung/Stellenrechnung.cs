@@ -97,7 +97,7 @@ public sealed class Stellenrechnung
         if (G.Steil[f] >= p.SteigeisenAb) s += a[Teil.Steigeisen] is { } st ? st.Angeschlagen ? p.Angeschlagen : 0 : p.OhneSteigeisen;
         var geraete = eis >= R.EisgeraeteAb ? a[Teil.Eisgeraete] : null;
         if (geraete is not null) s += geraete.Werte.EisAbzug(eis) + (geraete.Angeschlagen ? p.Angeschlagen : 0);
-        else if (eis >= R.EisgeraeteAb) s += Math.Max(-3, 4 - eis) + p.OhnePickel;                  // wie mit geraden Geräten und noch 2,25 Punkte weniger
+        else if (eis >= R.EisgeraeteAb) s += p.EisOhneGeraete(eis);                  // wie mit geraden Geräten und noch 2,25 Punkte weniger
         else s += a[Teil.Pickel] is { } pi ? pi.Angeschlagen ? p.Angeschlagen : 0 : a.Hat(Teil.Eisgeraete) ? 0 : p.OhnePickel;
         s += p.EisKalt(w.Grad);
         if (_duennForm[G.Baustein[f]]) s += p.EisDuenn;

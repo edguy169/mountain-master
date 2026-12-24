@@ -113,7 +113,7 @@ public sealed class Spaltenbergung
             case Spaltenweg.Ausgang: return (Math.Min(_r.AusgangHoechstens, _r.AusgangJePunkt * K(drin, Faehigkeit.Ueberleben)) * (verletzt == Unfallfolge.Leicht ? _r.AusgangLeicht : verletzt >= Unfallfolge.Schwer ? _r.AusgangSchwer : 1), _r.AusgangStunden);
             default:
                 if (versuch >= _r.Versuche) return null;
-                double pickel = wand < _b.EisgeraeteAb ? 0 : drin.Ausstattung[Teil.Eisgeraete]?.Werte.EisAbzug(wand) ?? Math.Max(-3, 4 - wand) + _b.Punkte.OhnePickel;
+                double pickel = wand < _b.EisgeraeteAb ? 0 : drin.Ausstattung[Teil.Eisgeraete]?.Werte.EisAbzug(wand) ?? _b.Punkte.EisOhneGeraete(wand);
                 return (_b.Klappt(_r.KletternEis * K(drin, Faehigkeit.Eis) + _r.KletternKraft * K(drin, Faehigkeit.Kraft) - wand + pickel + _r.Dunkel(tiefe) + _r.KletternJeVersuch * versuch), _r.KletternStunden);
         }
     }

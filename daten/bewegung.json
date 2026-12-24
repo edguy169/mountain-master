@@ -111,6 +111,8 @@
   "steigeisen_ab_grad": 35,
   "ohne_steigeisen": -4,
   "ohne_pickel": -2.25,
+  "eis_ohne_geraete_ab_5": [-1, -2, -3],
+  "_eis_ohne_geraete_ab_5": "Eiswert 5, 6 und ab 7 wie mit geraden Geräten von 1963, dazu kommt ohne_pickel",
   "angeschlagen": -0.5
  },
  "ausruestung_zeit": {
@@ -203,7 +205,9 @@
   "anker_haelt_folge": [0.4, 0.35, 0.2, 0.05],
   "versteckt": 0.5,
   "findet_versteckte": {"1": 0.1, "2": 0.17, "3": 0.25, "5": 0.33, "8": 0.45, "9": 0.55, "10": 0.67},
-  "schlechte_sicht_mal": 0.5
+  "schlechte_sicht_mal": 0.5,
+  "sturz_ab_grad": 30,
+  "_sturz_ab_grad": "ANNAHME: Reißt das Seil in leichtem Gelände unter 30 Grad, passiert nichts"
  },
  "etappen": {
   "_": "P105, P167, Vorlage verfahren/spiel/etappen_probe.py",
