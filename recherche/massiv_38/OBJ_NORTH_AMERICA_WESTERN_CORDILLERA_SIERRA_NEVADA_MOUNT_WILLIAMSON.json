@@ -77,7 +77,7 @@
    "frei_bis_1962": true,
    "grad_original": "Klasse 3",
    "grad_uiaa": "II",
-   "wert_fels": 4,
+   "wert_fels": 2,
    "wert_eis": 1,
    "mixed": null,
    "linie_art": "rinne",
@@ -90,25 +90,25 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Band mit den schwarzen Streifen",
-     "lat": 36.6575,
-     "lon": -118.316,
-     "z": 4092,
-     "genau": "geschätzt"
+     "name": "Fuß der Wand unter dem schwarzen Fleck",
+     "lat": 36.6571,
+     "lon": -118.3187,
+     "z": 3868,
+     "genau": false
     },
     {
-     "name": "Große Rinne",
-     "lat": 36.6565,
-     "lon": -118.3135,
-     "z": 4182,
-     "genau": "geschätzt"
+     "name": "Oberes Ende der großen Rinne",
+     "lat": 36.6572,
+     "lon": -118.3133,
+     "z": 4249,
+     "genau": false
     },
     {
-     "name": "Kamin unter dem Plateau",
-     "lat": 36.6555,
-     "lon": -118.3125,
-     "z": 4269,
-     "genau": "geschätzt"
+     "name": "Ausstieg des Kamins am Plateau",
+     "lat": 36.657,
+     "lon": -118.3121,
+     "z": 4328,
+     "genau": false
     },
     {
      "name": "Mount Williamson",
@@ -120,11 +120,11 @@
    ],
    "abschnitte": [
     {
-     "name": "Blockfeld aus dem Becken",
+     "name": "Blockfeld vom obersten See zum schwarzen Fleck",
      "von_z": 3709,
-     "bis_z": 4092,
+     "bis_z": 3868,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
      "steil_grad": 32,
      "griffe": 3,
@@ -136,11 +136,11 @@
      "quelle": "https://www.summitpost.org/route/156690/west-face.html"
     },
     {
-     "name": "Rinne über den schwarzen Streifen",
-     "von_z": 4092,
-     "bis_z": 4182,
+     "name": "Rechts am schwarzen Fleck vorbei in die große Rinne (etwa 1500 Fuß, rund 450 m, Klasse 2)",
+     "von_z": 3868,
+     "bis_z": 4249,
      "baustein": "Rinne",
-     "fels": 3,
+     "fels": 2,
      "eis": 1,
      "steil_grad": 42,
      "griffe": 3,
@@ -152,11 +152,11 @@
      "quelle": "https://www.summitpost.org/route/156690/west-face.html"
     },
     {
-     "name": "Schlusskamin",
-     "von_z": 4182,
-     "bis_z": 4269,
+     "name": "Durch eine kleine Scharte nach rechts in den Schlusskamin (etwa 100 Fuß, rund 30 m, Klasse 3)",
+     "von_z": 4249,
+     "bis_z": 4328,
      "baustein": "Kamin",
-     "fels": 4,
+     "fels": 2,
      "eis": 0,
      "steil_grad": 60,
      "griffe": 3,
@@ -168,8 +168,8 @@
      "quelle": "https://www.summitpost.org/route/156690/west-face.html"
     },
     {
-     "name": "Sandiges Plateau zum höchsten Punkt",
-     "von_z": 4269,
+     "name": "Sandiges Plateau und Blöcke zum höchsten Punkt (etwa 200 Fuß)",
+     "von_z": 4328,
      "bis_z": 4383,
      "baustein": "Weg und Geröll",
      "fels": 1,
@@ -188,13 +188,17 @@
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
     "https://en.wikipedia.org/wiki/Mount_Williamson",
-    "https://www.summitpost.org/route/156690/west-face.html"
+    "https://www.summitpost.org/route/156690/west-face.html",
+    "https://www.onxmaps.com/backcountry/trails/hiking/us/california/mt-williamson-dwz7n3wvmql5",
+    "https://www.14ers.com/php14ers/tripreport.php?trip=12592",
+    "https://www.mountainproject.com/route/105906285/west-face",
+    "https://www.summitpost.org/show/route_link.pl/route_id/785/object_id/297"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Die Erstbegehung der Westseite 1896 stammt von den Browns. Mountain Project nennt für die West Face erst 1903 LeConte, ob es dieselbe Linie ist, bleibt offen.",
    "gesucht": [
-    "Mount Williamson routes NE Ridge North Rib Bolton Brown Southeast Face first ascent",
-    "Mount Williamson North Rib long twisting rib first ascent 1954 Sierra Club route Williamson Bowl east face",
-    "Mount Williamson southeast ridge George Creek route description"
+    "Mount Williamson West Face route Shepherd Pass Williamson Bowl black stripes chimney description",
+    "Mount Williamson West Face trip report black stained rock gully chimney summit plateau feet",
+    "Mt Williamson Leconte route class 3 chimney trip report crack above chute notch traverse right"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -241,10 +245,10 @@
     },
     {
      "name": "West Horn",
-     "lat": 36.6595,
-     "lon": -118.31,
-     "z": 4252,
-     "genau": "geschätzt"
+     "lat": 36.65975,
+     "lon": -118.307,
+     "z": 4296,
+     "genau": false
     },
     {
      "name": "Mount Williamson",
@@ -256,11 +260,11 @@
    ],
    "abschnitte": [
     {
-     "name": "Schutt auf die Rippe",
+     "name": "Loser Schutt von Westen durch eine Lücke im Felsband auf die Rippe (etwa 11000 Fuß)",
      "von_z": 3361,
      "bis_z": 3620,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
      "steil_grad": 38,
      "griffe": 3,
@@ -272,11 +276,11 @@
      "quelle": "https://www.mountainproject.com/v/110695852"
     },
     {
-     "name": "Lange Rippe an der Ostseite",
+     "name": "Die Rippe meist links auf der Ostseite, Klasse 3 und 4 (ganze Route rund 900 m)",
      "von_z": 3620,
      "bis_z": 3866,
      "baustein": "Felsgrat",
-     "fels": 4,
+     "fels": 3,
      "eis": 0,
      "steil_grad": 48,
      "griffe": 3,
@@ -288,9 +292,9 @@
      "quelle": "https://www.mountainproject.com/v/110695852"
     },
     {
-     "name": "Schmale Stellen und Türme",
+     "name": "Grat wird schmal, kurze Stellen 5.4, Türme links umgehen",
      "von_z": 3866,
-     "bis_z": 4252,
+     "bis_z": 4296,
      "baustein": "Felsgrat",
      "fels": 4,
      "eis": 0,
@@ -304,8 +308,8 @@
      "quelle": "https://www.mountainproject.com/v/110695852"
     },
     {
-     "name": "Abklettern vom West Horn und Plateau",
-     "von_z": 4252,
+     "name": "Vom West Horn nach Nordwesten abklettern und über das lange Sandplateau",
+     "von_z": 4296,
      "bis_z": 4383,
      "baustein": "Leichter Fels",
      "fels": 4,
@@ -323,15 +327,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/v/110695852",
-    "https://www.mountainproject.com/route/109396886/north-arete"
+    "https://www.mountainproject.com/route/109396886/north-arete",
+    "https://summitpost.org/mount-williamson-s-iii-5-4/60432/c-"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Die Vorgabe nennt North Rib. Eingetragen ist die lange Rippe (North Arete), Gleichsetzung angenommen. Nach dem West Horn geht es kurz runter und über das Plateau.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Die Vorgabe nennt North Rib. Eingetragen ist die lange Rippe (North Arete), Gleichsetzung angenommen. Nach dem West Horn geht es kurz runter und über das Plateau. Die Höhen der einzelnen Stücke nennt keine gelesene Quelle.",
    "gesucht": [
-    "Mount Williamson routes NE Ridge North Rib Bolton Brown Southeast Face first ascent",
+    "Mount Williamson North Arete North Rib route description West Horn East Horn pitches",
     "Mount Williamson North Rib long twisting rib first ascent 1954 Sierra Club route Williamson Bowl east face",
-    "Mount Williamson southeast ridge George Creek route description",
-    "Mount Williamson east face climbing route Bairs Creek snow climb",
-    "Mount Williamson North Face 1957 Mendenhall first ascent route"
+    "\"Long Twisting Rib\" Mount Williamson North Arete trip report bivy ledge towers 5.4"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -460,7 +463,7 @@
    "frei_bis_1962": true,
    "grad_original": "Klasse 2",
    "grad_uiaa": "II",
-   "wert_fels": 3,
+   "wert_fels": 1,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
@@ -503,11 +506,11 @@
    ],
    "abschnitte": [
     {
-     "name": "Hang zum Grat",
+     "name": "Von den Bäumen am nördlichen George Creek zum Grat (etwa 11200 Fuß)",
      "von_z": 3556,
      "bis_z": 3683,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
      "steil_grad": 28,
      "griffe": 3,
@@ -519,11 +522,11 @@
      "quelle": "https://www.summitpost.org/route/156442/southeast-ridge.html"
     },
     {
-     "name": "Südostgrat",
+     "name": "Südostgrat (rund 1900 Fuß Höhe), zwischen den zwei Türmen durch, die Rinne östlich meiden",
      "von_z": 3683,
      "bis_z": 4001,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
      "steil_grad": 30,
      "griffe": 3,
@@ -535,11 +538,11 @@
      "quelle": "https://www.summitpost.org/route/156442/southeast-ridge.html"
     },
     {
-     "name": "Ostflanke",
+     "name": "Über die Mitte der breiten Ostflanke oder durch die Rinne links davon",
      "von_z": 4001,
      "bis_z": 4280,
      "baustein": "Leichter Fels",
-     "fels": 3,
+     "fels": 1,
      "eis": 0,
      "steil_grad": 40,
      "griffe": 3,
@@ -551,11 +554,11 @@
      "quelle": "https://www.summitpost.org/route/156442/southeast-ridge.html"
     },
     {
-     "name": "Plateau zum höchsten Punkt",
+     "name": "Schutt vom Gipfelplateau (etwa 300 Fuß)",
      "von_z": 4280,
      "bis_z": 4383,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
      "steil_grad": 25,
      "griffe": 3,
@@ -570,13 +573,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/route/156442/southeast-ridge.html",
-    "https://www.yosemite.ca.us/library/climbers_guide/whitney.html"
+    "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
+    "https://summitpost.org/southeast-ridge/156442",
+    "https://www.highsierratopix.com/community/viewtopic.php?p=125439"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Weg der Erstbesteiger über George Creek.",
    "gesucht": [
-    "Mount Williamson routes NE Ridge North Rib Bolton Brown Southeast Face first ascent",
-    "Mount Williamson North Rib long twisting rib first ascent 1954 Sierra Club route Williamson Bowl east face",
-    "Mount Williamson southeast ridge George Creek route description"
+    "Mount Williamson Southeast Ridge George Creek route description class 3 summit plateau",
+    "Mount Williamson southeast ridge George Creek route description",
+    "Mount Williamson southeast ridge George Creek two towers east face chute trip report"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -615,10 +620,17 @@
     },
     {
      "name": "East Horn",
-     "lat": 36.661,
-     "lon": -118.306,
-     "z": 4284,
-     "genau": "geschätzt"
+     "lat": 36.66128,
+     "lon": -118.3055,
+     "z": 4322,
+     "genau": false
+    },
+    {
+     "name": "West Horn",
+     "lat": 36.65975,
+     "lon": -118.307,
+     "z": 4296,
+     "genau": false
     },
     {
      "name": "Mount Williamson",
@@ -630,7 +642,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Rinne auf den Grat",
+     "name": "Von etwa 9700 Fuß am Williamson Creek auf den Grat",
      "von_z": 3693,
      "bis_z": 4044,
      "baustein": "Rinne",
@@ -646,9 +658,9 @@
      "quelle": "https://summitpost.org/northeast-ne-ridge/160030"
     },
     {
-     "name": "Grat zum East Horn",
+     "name": "Gratwellen und große Scharte bei etwa 11000 Fuß (unten durch bis 5.8 oder rechts queren), dann Schutt zum East Horn",
      "von_z": 4044,
-     "bis_z": 4284,
+     "bis_z": 4322,
      "baustein": "Felsgrat",
      "fels": 5,
      "eis": 0,
@@ -662,9 +674,9 @@
      "quelle": "https://summitpost.org/northeast-ne-ridge/160030"
     },
     {
-     "name": "Die beiden Hörner und das Plateau",
-     "von_z": 4284,
-     "bis_z": 4383,
+     "name": "Westseitig vom East Horn abklettern oder 30 bis 40 Fuß abseilen, über Platten und Bänder zum West Horn (Klasse 3)",
+     "von_z": 4322,
+     "bis_z": 4296,
      "baustein": "Felsgrat",
      "fels": 5,
      "eis": 0,
@@ -673,7 +685,23 @@
      "haken": 1,
      "fest": "normal",
      "markant": true,
-     "gefahr": "serac",
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-ne-ridge/160030"
+    },
+    {
+     "name": "Steile Rinne durch die erste Scharte, Hang der Klasse 3 zum Plateau und Sand zum höchsten Punkt",
+     "von_z": 4296,
+     "bis_z": 4383,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://summitpost.org/northeast-ne-ridge/160030"
     }
@@ -681,13 +709,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
-    "https://summitpost.org/northeast-ne-ridge/160030"
+    "https://summitpost.org/northeast-ne-ridge/160030",
+    "https://summitpost.org/dayhiking-the-northeast-ridge-of-williamson/168666",
+    "https://www.mountainproject.com/v/106030935",
+    "https://climber.org/reports/2004/1271.html"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Zwischen den Hörnern geht es runter in Scharten und dann wieder rauf. Der ganze Grat ab dem Talboden ist viel länger, eingetragen ist der obere Teil von 1925.",
    "gesucht": [
-    "Mount Williamson routes NE Ridge North Rib Bolton Brown Southeast Face first ascent",
-    "Mount Williamson North Rib long twisting rib first ascent 1954 Sierra Club route Williamson Bowl east face",
-    "Mount Williamson southeast ridge George Creek route description"
+    "Mount Williamson Northeast Ridge 1925 Michael route East Horn traverse description",
+    "Mount Williamson North Arete North Rib route description West Horn East Horn pitches"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -816,7 +846,7 @@
    "frei_bis_1962": null,
    "grad_original": "Klasse 2",
    "grad_uiaa": "II",
-   "wert_fels": 3,
+   "wert_fels": 1,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
@@ -859,11 +889,11 @@
    ],
    "abschnitte": [
     {
-     "name": "Hang zum Grat",
+     "name": "Von den Bäumen am nördlichen George Creek zum Grat (etwa 11200 Fuß)",
      "von_z": 3556,
      "bis_z": 3683,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
      "steil_grad": 28,
      "griffe": 3,
@@ -875,11 +905,11 @@
      "quelle": "https://www.summitpost.org/route/156442/southeast-ridge.html"
     },
     {
-     "name": "Südostgrat",
+     "name": "Südostgrat (rund 1900 Fuß Höhe), zwischen den zwei Türmen durch, die Rinne östlich meiden",
      "von_z": 3683,
      "bis_z": 4001,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
      "steil_grad": 30,
      "griffe": 3,
@@ -891,11 +921,11 @@
      "quelle": "https://www.summitpost.org/route/156442/southeast-ridge.html"
     },
     {
-     "name": "Ostflanke",
+     "name": "Über die Mitte der breiten Ostflanke oder durch die Rinne links davon",
      "von_z": 4001,
      "bis_z": 4280,
      "baustein": "Leichter Fels",
-     "fels": 3,
+     "fels": 1,
      "eis": 0,
      "steil_grad": 40,
      "griffe": 3,
@@ -907,11 +937,11 @@
      "quelle": "https://www.summitpost.org/route/156442/southeast-ridge.html"
     },
     {
-     "name": "Plateau zum höchsten Punkt",
+     "name": "Schutt vom Gipfelplateau (etwa 300 Fuß)",
      "von_z": 4280,
      "bis_z": 4383,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
      "steil_grad": 25,
      "griffe": 3,
@@ -926,13 +956,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/route/156442/southeast-ridge.html",
-    "https://en.wikipedia.org/wiki/Mount_Williamson"
+    "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
+    "https://summitpost.org/southeast-ridge/156442",
+    "https://www.highsierratopix.com/community/viewtopic.php?p=125439"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Technisch der leichteste Weg, der Zustieg ist sehr mühsam. Gleiche Linie wie der Southeast Ridge.",
    "gesucht": [
-    "Mount Williamson routes NE Ridge North Rib Bolton Brown Southeast Face first ascent",
-    "Mount Williamson North Rib long twisting rib first ascent 1954 Sierra Club route Williamson Bowl east face",
-    "Mount Williamson southeast ridge George Creek route description"
+    "Mount Williamson Southeast Ridge George Creek route description class 3 summit plateau",
+    "Mount Williamson southeast ridge George Creek route description",
+    "Mount Williamson southeast ridge George Creek two towers east face chute trip report"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_WILLIAMSON_SOUTHEAST_RIDGE"
@@ -948,7 +980,7 @@
    "frei_bis_1962": null,
    "grad_original": "Klasse 3",
    "grad_uiaa": "II",
-   "wert_fels": 4,
+   "wert_fels": 2,
    "wert_eis": 1,
    "mixed": null,
    "linie_art": "rinne",
@@ -961,25 +993,25 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Band mit den schwarzen Streifen",
-     "lat": 36.6575,
-     "lon": -118.316,
-     "z": 4092,
-     "genau": "geschätzt"
+     "name": "Fuß der Wand unter dem schwarzen Fleck",
+     "lat": 36.6571,
+     "lon": -118.3187,
+     "z": 3868,
+     "genau": false
     },
     {
-     "name": "Große Rinne",
-     "lat": 36.6565,
-     "lon": -118.3135,
-     "z": 4182,
-     "genau": "geschätzt"
+     "name": "Oberes Ende der großen Rinne",
+     "lat": 36.6572,
+     "lon": -118.3133,
+     "z": 4249,
+     "genau": false
     },
     {
-     "name": "Kamin unter dem Plateau",
-     "lat": 36.6555,
-     "lon": -118.3125,
-     "z": 4269,
-     "genau": "geschätzt"
+     "name": "Ausstieg des Kamins am Plateau",
+     "lat": 36.657,
+     "lon": -118.3121,
+     "z": 4328,
+     "genau": false
     },
     {
      "name": "Mount Williamson",
@@ -991,11 +1023,11 @@
    ],
    "abschnitte": [
     {
-     "name": "Blockfeld aus dem Becken",
+     "name": "Blockfeld vom obersten See zum schwarzen Fleck",
      "von_z": 3709,
-     "bis_z": 4092,
+     "bis_z": 3868,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
      "steil_grad": 32,
      "griffe": 3,
@@ -1007,11 +1039,11 @@
      "quelle": "https://www.summitpost.org/route/156690/west-face.html"
     },
     {
-     "name": "Rinne über den schwarzen Streifen",
-     "von_z": 4092,
-     "bis_z": 4182,
+     "name": "Rechts am schwarzen Fleck vorbei in die große Rinne (etwa 1500 Fuß, rund 450 m, Klasse 2)",
+     "von_z": 3868,
+     "bis_z": 4249,
      "baustein": "Rinne",
-     "fels": 3,
+     "fels": 2,
      "eis": 1,
      "steil_grad": 42,
      "griffe": 3,
@@ -1023,11 +1055,11 @@
      "quelle": "https://www.summitpost.org/route/156690/west-face.html"
     },
     {
-     "name": "Schlusskamin",
-     "von_z": 4182,
-     "bis_z": 4269,
+     "name": "Durch eine kleine Scharte nach rechts in den Schlusskamin (etwa 100 Fuß, rund 30 m, Klasse 3)",
+     "von_z": 4249,
+     "bis_z": 4328,
      "baustein": "Kamin",
-     "fels": 4,
+     "fels": 2,
      "eis": 0,
      "steil_grad": 60,
      "griffe": 3,
@@ -1039,8 +1071,8 @@
      "quelle": "https://www.summitpost.org/route/156690/west-face.html"
     },
     {
-     "name": "Sandiges Plateau zum höchsten Punkt",
-     "von_z": 4269,
+     "name": "Sandiges Plateau und Blöcke zum höchsten Punkt (etwa 200 Fuß)",
+     "von_z": 4328,
      "bis_z": 4383,
      "baustein": "Weg und Geröll",
      "fels": 1,
@@ -1057,14 +1089,19 @@
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
+    "https://en.wikipedia.org/wiki/Mount_Williamson",
     "https://www.summitpost.org/route/156690/west-face.html",
-    "https://www.mountainproject.com/v/110695852"
+    "https://www.onxmaps.com/backcountry/trails/hiking/us/california/mt-williamson-dwz7n3wvmql5",
+    "https://www.14ers.com/php14ers/tripreport.php?trip=12592",
+    "https://www.mountainproject.com/route/105906285/west-face",
+    "https://www.summitpost.org/show/route_link.pl/route_id/785/object_id/297"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg zum Shepherd Pass. Wegpunkte stehen in Aufstiegsrichtung.",
    "gesucht": [
-    "Mount Williamson routes NE Ridge North Rib Bolton Brown Southeast Face first ascent",
-    "Mount Williamson North Rib long twisting rib first ascent 1954 Sierra Club route Williamson Bowl east face",
-    "Mount Williamson southeast ridge George Creek route description"
+    "Mount Williamson West Face route Shepherd Pass Williamson Bowl black stripes chimney description",
+    "Mount Williamson West Face trip report black stained rock gully chimney summit plateau feet",
+    "Mt Williamson Leconte route class 3 chimney trip report crack above chute notch traverse right"
    ],
    "vor_1963": null,
    "verlauf": "gelaende",
