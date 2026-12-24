@@ -347,7 +347,7 @@ def unterbau(s):
         rd=g&~(np.pad(g,1)[2:,1:-1]&np.pad(g,1)[:-2,1:-1]&np.pad(g,1)[1:-1,2:]&np.pad(g,1)[1:-1,:-2]);v_,u_=np.nonzero(rd);h_=w['h0']+v_*w['dh'];yi,xi=(w['Y'][v_,u_]/res).astype(int)-i0,(w['X'][v_,u_]/res).astype(int)-j0;ok=(yi>=0)&(xi>=0)&(yi<neu.shape[0]-1)&(xi<neu.shape[1]-1)
         for y_,x_,q_ in zip(yi[ok],xi[ok],h_[ok]):      # am Rand des Netzes muss das Gelände bis zur Wand reichen
             t_=neu[y_:y_+2,x_:x_+2]
-            if q_>t_.max()+w['dh']+2.5:np.maximum(t_,np.minimum(alt[y_:y_+2,x_:x_+2]+4,q_-.3),out=t_)
+            if q_>t_.max()+w['dh']+2.5:np.maximum(t_,np.minimum(np.maximum(alt[y_:y_+2,x_:x_+2]+4,s.z[i0+y_:i0+y_+2,j0+x_:j0+x_+2]),q_-.3),out=t_)
         for y_,x_,q_ in zip(yi[ok],xi[ok],h_[ok]):      # an einer senkrechten Wand liegen Fuß und Oberkante über derselben Zelle: am Fuß bleibt wenigstens eine Ecke unten
             t_=neu[y_:y_+2,x_:x_+2]
             if q_<t_.min()-w['dh']-2.5:t_[np.unravel_index(int(np.argmin(t_)),t_.shape)]=q_+w['dh']+2.4
@@ -391,7 +391,7 @@ def recherche(s,W):
     def zu(i,n=0):
         l=L.get(i)
         if isinstance(l,str) and l.startswith('folgt:') and n<5:return zu(l[6:],n+1)
-        return N.get(str(l.get('wand')).split(':')[0],0) if isinstance(l,dict) else 0
+        return N.get(str(l.get('wand') or l.get('fels')).split(':')[0],0) if isinstance(l,dict) else 0
     return dict(D,routen=[r for r in D['routen'] if zu(r['id'])==ich],orte=D['orte'] if ich==0 else [])
 def saeule_bei(s,w,xy):
     q=np.array(xy,float)+np.array(w['W']['nullpunkt'],float);u=int(np.argmin(np.hypot(*(w['B']-q).T)));return u
@@ -643,6 +643,7 @@ def routen(s):
             if F['routen'][f] and F['steil'][f]>91:am[g&(w['lab']+w['off']==f)]=min(2.5,.5*math.tan(math.radians(F['steil'][f]-90))*float(F['zmax'][f]-F['zmin'][f])+.3)
         if not am.any():continue
         un=np.argmax(g,0);ob=g.shape[0]-1-np.argmax(g[::-1],0);t=np.clip((np.arange(g.shape[0])[:,None]-un[None])/np.maximum(ob-un,1)[None],0,1);am=ndi.gaussian_filter(am,(3/DH,1.2/DS),mode=('nearest','wrap' if w['zu'] else 'nearest'))*np.sin(np.pi*t**1.4);am[~ndi.binary_erosion(np.pad(g,1,mode='wrap')[1:-1] if w['zu'] else np.pad(g,1),np.ones((3,3)))[(slice(None) if w['zu'] else slice(1,-1)),1:-1]]=0
+        if w['zu']:r_=np.clip(np.minimum(np.arange(g.shape[1]),g.shape[1]-1-np.arange(g.shape[1]))*DS/2.5,0,1);am=am*(r_*r_*(3-2*r_))[None]      # freier Turm: an der Naht (erste und letzte Säule) keine Wölbung, sonst liegt sie neben dem Gelände
         w['X']=(w['X']-am*w['nor'][None,:,0]).astype('f4');w['Y']=(w['Y']-am*w['nor'][None,:,1]).astype('f4');w['woelbung']=float(am.max())
     for r in s.routen_out:      # die Linie liegt auf der gewölbten Wand
         if r.get('wand') and r['felder']:

@@ -144,6 +144,7 @@ class Massiv:
             if os.path.exists(s.A+'boden.json'):
                 for f in o.get('wasser_flaechen',[]):cv2.fillPoly(w,[pl(f)],1)
             else:import wasser;w[:]=s.raster(wasser.raster(K,s.A))
+            if K.get('meer_bis_m') is not None:w[np.nan_to_num(s.z,nan=99.)<=float(K['meer_bis_m'])]=1      # Klettergarten am Meer: grobe Höhen, alles bis zu dieser Höhe ist Wasser
             for f in o.get('wasser_linien',[]):
                 if f.get('art') in('river',):cv2.polylines(w,[pl(f['linie'])],False,1,3 if s.fein else 2)
             wm=(w>0)&(s.steil<20);lw,_=ndi.label(wm,np.ones((3,3)));wm&=np.bincount(lw.ravel())[lw]*res*res>=400;bo[wm]=7;s.hat_wasser=True;w[:]=0      # Wasserflecken unter rund 400 m2 gehoeren zum Feld drumherum
