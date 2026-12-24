@@ -354,7 +354,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 90.1 Romsdal Alps (2 Ziele, 10 Einträge)
 
 - [x] Store Trolltind (1788 m), 7, `recherche/massiv_84/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_STORE_TROLLTIND.json`
-- [ ] Romsdalshornet (1550 m), 3, `recherche/massiv_84/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_ROMSDALSHORNET.json`
+- [x] Romsdalshornet (1550 m), 3, `recherche/massiv_84/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_ROMSDALSHORNET.json`
 
 ### Stück 150.1 Apennin (1 Ziele, 4 Einträge)
 
