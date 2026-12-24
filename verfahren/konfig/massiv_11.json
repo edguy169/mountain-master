@@ -1,0 +1,1792 @@
+{
+ "nr": 11,
+ "name": "Annapurna",
+ "ordner": "massiv_11_annapurna",
+ "stueck": "7.1",
+ "art": "Massiv",
+ "welle": 1,
+ "nummer": 11,
+ "recherche": [
+  11
+ ],
+ "massivliste_nr": 11,
+ "grenzen": null,
+ "epsg": 32644,
+ "res": 10,
+ "hoehen": "hma",
+ "hoehen_name": "NASA HMA 8 m (Kacheln 641, 674, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "rgi": 15,
+ "bild_monate": [
+  10,
+  11
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 272,
+ "baumgrenze": 3900,
+ "schneegrenze": 5300,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1,
+  "flaechen": [],
+  "text": "Kreise und Höhen geschätzt nach den Gesteinsangaben der Recherche (flache Störung, Gneis und Marmor unten, Meereskalk oben), keine geologische Karte",
+  "gebiete": [
+   {
+    "name": "Gneis unter der Störung, Süden",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     28.42,
+     83.95,
+     16000
+    ],
+    "z": [
+     0,
+     4600
+    ]
+   },
+   {
+    "name": "Gneis unter der Störung, Südosten",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     28.4,
+     84.18,
+     15000
+    ],
+    "z": [
+     0,
+     4600
+    ]
+   },
+   {
+    "name": "Gneis unter der Störung, Südwesten",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     28.47,
+     83.75,
+     9500
+    ],
+    "z": [
+     0,
+     4600
+    ]
+   },
+   {
+    "name": "Seti-Schlucht",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     28.48,
+     84.02,
+     6000
+    ],
+    "z": [
+     0,
+     4600
+    ]
+   },
+   {
+    "name": "Felsband der Annapurna-Südwand",
+    "gestein": "Marmor",
+    "fest": 0,
+    "umkreis": [
+     28.589,
+     83.823,
+     2500
+    ],
+    "z": [
+     6900,
+     7700
+    ]
+   },
+   {
+    "name": "Annapurna III, Südseite",
+    "gestein": "Kalk",
+    "fest": 2,
+    "umkreis": [
+     28.565,
+     83.985,
+     3500
+    ]
+   },
+   {
+    "name": "Annapurna IV, Südwestseite",
+    "gestein": "Kalk",
+    "fest": 3,
+    "umkreis": [
+     28.518,
+     84.062,
+     2500
+    ]
+   },
+   {
+    "name": "Annapurna II, Südwand",
+    "gestein": "Kalk",
+    "fest": 2,
+    "umkreis": [
+     28.52,
+     84.12,
+     2300
+    ]
+   },
+   {
+    "name": "Hiunchuli, Ostseite",
+    "gestein": "Kalk",
+    "fest": 3,
+    "umkreis": [
+     28.503,
+     83.873,
+     1500
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Annapurna I",
+   "lat": 28.5956,
+   "lon": 83.82086,
+   "z": 8091,
+   "id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_I",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 84 m neben der Kartenliste"
+  },
+  {
+   "name": "Annapurna II",
+   "lat": 28.534802,
+   "lon": 84.121573,
+   "z": 7937,
+   "id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_II",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 63 m neben der Kartenliste"
+  },
+  {
+   "name": "Annapurna III",
+   "lat": 28.585125,
+   "lon": 83.989708,
+   "z": 7555,
+   "id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_III",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  },
+  {
+   "name": "Annapurna IV",
+   "lat": 28.536763,
+   "lon": 84.083126,
+   "z": 7525,
+   "id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_IV",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 89 m neben der Kartenliste"
+  },
+  {
+   "name": "Gangapurna",
+   "lat": 28.605184,
+   "lon": 83.963498,
+   "z": 7455,
+   "id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_GANGAPURNA",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 86 m neben der Kartenliste"
+  },
+  {
+   "name": "Machapuchare",
+   "lat": 28.498,
+   "lon": 83.9459,
+   "z": 6993,
+   "id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_MACHAPUCHARE",
+   "suche_m": 100,
+   "lage": "nach OpenStreetMap, die Kartenliste liegt 450 m daneben"
+  },
+  {
+   "name": "Lamjung Himal",
+   "lat": 28.489318,
+   "lon": 84.188732,
+   "z": 6983,
+   "id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_LAMJUNG_HIMAL",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  },
+  {
+   "name": "Hiunchuli",
+   "lat": 28.51084,
+   "lon": 83.84934,
+   "z": 6441,
+   "id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_HIUNCHULI",
+   "suche_m": 40,
+   "lage": "nach OpenStreetMap und dem höchsten Punkt der Höhen, die Kartenliste liegt 250 m daneben"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {
+  "Südwand 3": 3,
+  "e03a252": 3
+ },
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.14
+ ],
+ "grenze_aussen": [],
+ "grenze_dazu": [],
+ "ziel_nah_m": 2500,
+ "bild_teile": 30,
+ "bild_anzahl": 4,
+ "hma_kacheln": [
+  641,
+  674
+ ],
+ "grat_nachformen": [],
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "einheit_km2": 170,
+ "wegpunkte_berichtigt": {
+  "Annapurna I|Basislager 1950 am Ende des Nord-Annapurna-Gletschers": [
+   28.6432,
+   83.79156,
+   4077
+  ],
+  "Annapurna I|Lager 1 1950 am Fuß der Nordflanke": [
+   28.63501,
+   83.82151,
+   5100
+  ],
+  "Annapurna I|Lager 2 1950 in der vergletscherten Nordflanke": [
+   28.61861,
+   83.82485,
+   5900
+  ],
+  "Annapurna I|Lager 3 1950": [
+   28.61091,
+   83.82199,
+   6600
+  ],
+  "Annapurna I|Lager 4 1950": [
+   28.60717,
+   83.82424,
+   6900
+  ],
+  "Annapurna I|Lager 4B 1950 unter der Sichel": [
+   28.60553,
+   83.82031,
+   7160
+  ],
+  "Annapurna I|Sichel (la faucille), gebogene Eisklippe an der Nordwand": [
+   28.60514,
+   83.82193,
+   7160
+  ],
+  "Annapurna I|Lager 5 1950 auf der Felsrippe": [
+   28.60428,
+   83.81987,
+   7400
+  ],
+  "Annapurna I|Basislager 1977 der Holländer an der Nordseite": [
+   28.64227,
+   83.78867,
+   4048
+  ],
+  "Annapurna I|Lager 1 1977 an der Nordseite des Hauptgletschers": [
+   28.63527,
+   83.82182,
+   5100
+  ],
+  "Annapurna I|Lager 2 1977 auf dem Gletscherplateau": [
+   28.62375,
+   83.83378,
+   5800
+  ],
+  "Annapurna I|Lager 3A 1977 auf der Rippe": [
+   28.61602,
+   83.83224,
+   6300
+  ],
+  "Annapurna I|Lager 3B 1977 am Ende der Rippe": [
+   28.61324,
+   83.83125,
+   6500
+  ],
+  "Annapurna I|Lager 4 1977": [
+   28.6085,
+   83.82969,
+   6850
+  ],
+  "Annapurna I|Lager 5 1977": [
+   28.60279,
+   83.83056,
+   7350
+  ],
+  "Annapurna I|Basislager 1996 der Polen am unteren normalen Basislager": [
+   28.64161,
+   83.78559,
+   4100
+  ],
+  "Annapurna I|Lager 1 1996": [
+   28.63501,
+   83.82151,
+   5100
+  ],
+  "Annapurna I|Lager 2 1996": [
+   28.62529,
+   83.82012,
+   5700
+  ],
+  "Annapurna I|Lager 3 1996": [
+   28.61904,
+   83.81719,
+   6100
+  ],
+  "Annapurna I|Lager 4 1996 auf dem Grat südlich der Blumenkohlrippe": [
+   28.61252,
+   83.81845,
+   6500
+  ],
+  "Annapurna I|Lager 5 1996": [
+   28.60595,
+   83.81787,
+   7100
+  ],
+  "Annapurna I|Basislager 1986 der Franzosen": [
+   28.63956,
+   83.78891,
+   4200
+  ],
+  "Annapurna I|Lager 1 1986": [
+   28.63603,
+   83.8199,
+   5000
+  ],
+  "Annapurna I|Lager 2 1986 am Fuß des Couloirs": [
+   28.6252,
+   83.81582,
+   5500
+  ],
+  "Annapurna I|Kopf des Couloirs 1986, höchster Punkt": [
+   28.62133,
+   83.81562,
+   6000
+  ],
+  "Annapurna I|Basislager 1970 der Britischen Südwandexpedition im Sanctuary": [
+   28.55555,
+   83.86822,
+   4420
+  ],
+  "Annapurna I|Basislager 1970 der Briten im Sanctuary": [
+   28.55555,
+   83.86822,
+   4420
+  ],
+  "Annapurna I|Lager 1 1970 auf dem Rognon": [
+   28.56876,
+   83.84497,
+   4875
+  ],
+  "Annapurna I|Lager 2 1970 am Fuß des Grats": [
+   28.57242,
+   83.83393,
+   5335
+  ],
+  "Annapurna I|Lager 3 1970 im Sattel auf 20.100 Fuß": [
+   28.58199,
+   83.82039,
+   6125
+  ],
+  "Annapurna I|Lager 4 1970 auf dem Eisgrat": [
+   28.58468,
+   83.82128,
+   6550
+  ],
+  "Annapurna I|Ende des Eisgrats 1970 auf 21.600 Fuß": [
+   28.58494,
+   83.82139,
+   6584
+  ],
+  "Annapurna I|Lager 5 1970 am Eisgrat unter der Felsbarriere": [
+   28.58756,
+   83.82146,
+   6930
+  ],
+  "Annapurna I|Lager 5 1970 unter der Felsbarriere": [
+   28.58756,
+   83.82146,
+   6930
+  ],
+  "Annapurna I|Fuß der Felsbarriere 1970": [
+   28.58855,
+   83.82139,
+   7010
+  ],
+  "Annapurna I|Lager 6 1970 in der Felsbarriere": [
+   28.59037,
+   83.82082,
+   7315
+  ],
+  "Annapurna I|Oberkante der Felsbarriere 1970": [
+   28.59243,
+   83.82139,
+   7620
+  ],
+  "Annapurna I|Basislager 1984 der Schweizer am Südfuß": [
+   28.54954,
+   83.87081,
+   4300
+  ],
+  "Annapurna I|Lager 1 1984 auf dem flachen Gletscher": [
+   28.59058,
+   83.87101,
+   5700
+  ],
+  "Annapurna I|Lager 2 1984 im Sattel zwischen Fluted Peak und Glacier Dome": [
+   28.59475,
+   83.88277,
+   6500
+  ],
+  "Annapurna I|Lager 3 1984 unter dem Gipfel des Glacier Dome": [
+   28.60591,
+   83.88788,
+   7100
+  ],
+  "Annapurna I|Vorgeschobenes Basislager 2013 unter der Südwand": [
+   28.56978,
+   83.84357,
+   5000
+  ],
+  "Annapurna I|Randkluft 2013 unter der Südwand": [
+   28.58062,
+   83.83426,
+   5650
+  ],
+  "Annapurna I|Lager 1 2013": [
+   28.58454,
+   83.83211,
+   6100
+  ],
+  "Annapurna I|Biwak 1 2013 in einer Spalte": [
+   28.58908,
+   83.8305,
+   6800
+  ],
+  "Annapurna I|Einmündung in die Britische Route 2013 auf etwa 7900 m": [
+   28.59448,
+   83.82277,
+   7900
+  ],
+  "Basislager 1979 der Italiener an der Südostseite der Fang": [
+   28.55567,
+   83.85382,
+   4300
+  ],
+  "Basislager 1979 der Italiener im Sanctuary": [
+   28.55567,
+   83.85382,
+   4300
+  ],
+  "Lager 1 1979 auf 4950 m": [
+   28.55311,
+   83.84241,
+   4950
+  ],
+  "Lager 2 1979 auf 5400 m": [
+   28.55019,
+   83.83109,
+   5400
+  ],
+  "Höchster Punkt am Südostgrat der Fang 1979": [
+   28.55262,
+   83.8142,
+   6350
+  ],
+  "Ostgipfel der Annapurna": [
+   28.59654,
+   83.83192,
+   8025
+  ],
+  "Mittelgipfel der Annapurna": [
+   28.5951,
+   83.82749,
+   8050
+  ],
+  "Roc Noir (Khangsar Kang)": [
+   28.61252,
+   83.86997,
+   7485
+  ],
+  "Lager 4 1984 der Schweizer, Schneehöhle hinter dem Roc Noir": [
+   28.61254,
+   83.86915,
+   7409
+  ],
+  "Lager 4 1984 Schneehöhle hinter dem Roc Noir": [
+   28.61254,
+   83.86915,
+   7409
+  ],
+  "Annapurna III|Basislager 1961 bei Manangbhot am Fuß des Eisbruchs": [
+   28.65723,
+   84.01251,
+   3600
+  ],
+  "Annapurna III|Lager 1 1961 auf 15.400 Fuß": [
+   28.63689,
+   84.01449,
+   4694
+  ],
+  "Annapurna III|Lager 2 1961 auf 17.400 Fuß": [
+   28.62682,
+   84.01307,
+   5304
+  ],
+  "Annapurna III|Ostkol 1961 (East Col)": [
+   28.62174,
+   84.01446,
+   5640
+  ],
+  "Annapurna III|Ostkol 1961 auf 18.500 Fuß": [
+   28.62174,
+   84.01446,
+   5640
+  ],
+  "Annapurna III|Lager 3 1961 (vorgeschobenes Basislager)": [
+   28.62046,
+   84.01126,
+   5730
+  ],
+  "Annapurna III|Lager 3 1961 (vorgeschobenes Basislager) auf 18.800 Fuß": [
+   28.62046,
+   84.01126,
+   5730
+  ],
+  "Annapurna III|Lager 4 1961 auf 20.800 Fuß hinter dem Nordschelf": [
+   28.61173,
+   84.01438,
+   6340
+  ],
+  "Annapurna III|Lager 5 1961": [
+   28.58956,
+   84.01334,
+   6797
+  ],
+  "Annapurna III|Ostsattel unter dem Gipfel (24.000 Fuß nach dem AAJ)": [
+   28.58574,
+   83.99851,
+   7315
+  ],
+  "Annapurna III|Ostsattel unter dem Gipfel 1961": [
+   28.58574,
+   83.99851,
+   7315
+  ],
+  "Annapurna III|Basislager 1970 der Japanerinnen": [
+   28.52916,
+   83.91285,
+   3750
+  ],
+  "Annapurna III|Lager 1 1970": [
+   28.55887,
+   83.94064,
+   4350
+  ],
+  "Annapurna III|Lager 2 1970": [
+   28.56342,
+   83.95129,
+   4476
+  ],
+  "Annapurna III|Lager 3 1970": [
+   28.57023,
+   83.96957,
+   5300
+  ],
+  "Annapurna III|Lager 4 1970": [
+   28.57563,
+   83.97422,
+   5900
+  ],
+  "Annapurna III|Lager 5 1970 auf dem Grat zwischen Gangapurna und Annapurna III": [
+   28.59539,
+   83.97804,
+   6800
+  ],
+  "Annapurna III|Basislager 1978 der Amerikaner im Sanctuary": [
+   28.54748,
+   83.92939,
+   4100
+  ],
+  "Annapurna III|Oberes Ende des Couloirs 1978 auf 22.000 Fuß": [
+   28.58305,
+   83.98168,
+   6706
+  ],
+  "Annapurna III|Einmündung in den Gipfelgrat 1978 auf 24.000 Fuß": [
+   28.58166,
+   83.98716,
+   7315
+  ],
+  "Annapurna III|Fuß der Felswand am Südwestgrat 2003": [
+   28.55736,
+   83.96032,
+   5000
+  ],
+  "Annapurna III|Erstes Biwak 2003 in der Felswand": [
+   28.55288,
+   83.96305,
+   5300
+  ],
+  "Annapurna III|Beginn des Schneegrats 2003": [
+   28.55174,
+   83.97395,
+   5800
+  ],
+  "Annapurna III|Schneelager 2003, drei Nächte": [
+   28.55907,
+   83.9811,
+   6000
+  ],
+  "Annapurna III|Oberes Felsband 2003, Zelt im Spalt": [
+   28.57441,
+   83.989,
+   6900
+  ],
+  "Annapurna III|Fuß der Südwestwand": [
+   28.57003,
+   83.96241,
+   5000
+  ],
+  "Annapurna III|Mitte des Zentralcouloirs": [
+   28.57554,
+   83.97871,
+   6300
+  ],
+  "Annapurna III|Ausstieg des Zentralcouloirs": [
+   28.5778,
+   83.98664,
+   7000
+  ],
+  "Gangapurna|Basislager 1965": [
+   28.52844,
+   83.91293,
+   3750
+  ],
+  "Gangapurna|Lager 1 1965 auf der linken Seitenmoräne": [
+   28.55714,
+   83.93732,
+   4300
+  ],
+  "Gangapurna|Lager 1 1965 auf 14.100 Fuß": [
+   28.55714,
+   83.93732,
+   4300
+  ],
+  "Gangapurna|Lager 2 1965 am Rand des Eisbruchs": [
+   28.56867,
+   83.96268,
+   5000
+  ],
+  "Gangapurna|Lager 2 1965 auf 16.400 Fuß": [
+   28.56867,
+   83.96268,
+   5000
+  ],
+  "Gangapurna|Lager 3 1965 auf der Felsrippe (Balkon)": [
+   28.58069,
+   83.97007,
+   5700
+  ],
+  "Gangapurna|Lager 3 1965 auf 18.700 Fuß": [
+   28.58069,
+   83.97007,
+   5700
+  ],
+  "Gangapurna|Lager 4 1965 unter dem Eisabbruch": [
+   28.58291,
+   83.97565,
+   6200
+  ],
+  "Gangapurna|Lager 4 1965 auf 20.350 Fuß": [
+   28.58291,
+   83.97565,
+   6200
+  ],
+  "Gangapurna|Sattel zur Annapurna III, Lager 5 1965 auf 22.300 Fuß": [
+   28.59594,
+   83.97775,
+   6800
+  ],
+  "Gangapurna|Sattel zwischen Gangapurna und Annapurna III (Lager 5 1965)": [
+   28.59594,
+   83.97775,
+   6800
+  ],
+  "Gangapurna|Lager 2 1971 am Steilhang": [
+   28.61148,
+   83.95212,
+   6000
+  ],
+  "Gangapurna|Lager 3 1971, 150 m unter dem Schneedom": [
+   28.6057,
+   83.95207,
+   6750
+  ],
+  "Gangapurna|Lager 4 1971 auf dem Messergrat": [
+   28.60574,
+   83.95462,
+   6900
+  ],
+  "Gangapurna|Höchster Punkt 1971, rund 60 m über Lager 4": [
+   28.60607,
+   83.95586,
+   6960
+  ],
+  "Gangapurna|Lager 1 1971 der Nagano-Expedition": [
+   28.57751,
+   83.93789,
+   5180
+  ],
+  "Gangapurna|Lager 2 1971 (Lawine 16. Oktober)": [
+   28.59099,
+   83.93592,
+   5900
+  ],
+  "Gangapurna|Lager 3 1971": [
+   28.60264,
+   83.94799,
+   6850
+  ],
+  "Gangapurna|Lager 4 1971": [
+   28.60568,
+   83.95748,
+   7120
+  ],
+  "Gangapurna|Basislager 1981": [
+   28.54291,
+   83.91538,
+   4000
+  ],
+  "Gangapurna|Akklimatisationslager 1981": [
+   28.56281,
+   83.94208,
+   4570
+  ],
+  "Gangapurna|Vorgeschobenes Basislager 1981": [
+   28.56685,
+   83.96763,
+   5190
+  ],
+  "Gangapurna|Schneehöhle 1981 auf 5480 m": [
+   28.586,
+   83.95826,
+   5480
+  ],
+  "Gangapurna|Lager an der Randkluft 1981": [
+   28.59256,
+   83.96345,
+   5940
+  ],
+  "Gangapurna|Obere Schneehöhle 1981": [
+   28.59906,
+   83.96322,
+   6550
+  ],
+  "Gangapurna|Serac-Biwak 1981": [
+   28.60114,
+   83.96287,
+   6860
+  ],
+  "Gangapurna|Fels-Biwak 1981": [
+   28.6014,
+   83.96309,
+   6950
+  ],
+  "Gangapurna|Biwak 1981 auf 7070 m": [
+   28.60204,
+   83.9631,
+   7070
+  ],
+  "Gangapurna|Fuß der Südwand 2016": [
+   28.59394,
+   83.95797,
+   5955
+  ],
+  "Gangapurna|Biwak 2016 unter den Hauptschwierigkeiten": [
+   28.59493,
+   83.9579,
+   6000
+  ],
+  "Gangapurna|Basislager 1983": [
+   28.64385,
+   83.97317,
+   4900
+  ],
+  "Gangapurna|Vorgeschobenes Basislager 1983": [
+   28.63489,
+   83.95799,
+   5300
+  ],
+  "Gangapurna|Lager 1 1983": [
+   28.62102,
+   83.95311,
+   5600
+  ],
+  "Gangapurna|Lager 2 1983": [
+   28.61218,
+   83.95695,
+   6150
+  ],
+  "Gangapurna|Anschluss an den Nordostgrat 1983 auf rund 7000 m": [
+   28.61018,
+   83.96589,
+   7000
+  ],
+  "Gangapurna|Basislager 1990 der Franzosen": [
+   28.64442,
+   83.97605,
+   4850
+  ],
+  "Gangapurna|Lager 1 1990, östlich der Lawinenbahn vom Tarke Kang": [
+   28.63326,
+   83.96255,
+   5400
+  ],
+  "Gangapurna|Ende des Fixseils am 18. Oktober 1990": [
+   28.61418,
+   83.96028,
+   6100
+  ],
+  "Gangapurna|Höchster Punkt 1990 in der Nordwand": [
+   28.61165,
+   83.96082,
+   6440
+  ],
+  "Gangapurna|Basislager 1971 mitten auf dem Gletscher": [
+   28.64459,
+   83.95152,
+   5097
+  ],
+  "Gangapurna|Lager 1 1971 nahe dem Aufstiegsgrat": [
+   28.63149,
+   83.94839,
+   5300
+  ],
+  "Annapurna III|Basislager 2021 der Ukrainer": [
+   28.55246,
+   84.00237,
+   4600
+  ],
+  "Annapurna III|Lager 1 2021 auf dem Grat zwischen Annapurna III und IV": [
+   28.57111,
+   84.00362,
+   5600,
+   "Lager 1 2021 auf dem Südostgrat"
+  ],
+  "Annapurna III|Lager 2 2021": [
+   28.57314,
+   84.00163,
+   5800
+  ],
+  "Annapurna III|Lager 3 2021": [
+   28.57468,
+   84.00116,
+   6000
+  ],
+  "Annapurna III|Lager 4 2021": [
+   28.57602,
+   84.00192,
+   6100
+  ],
+  "Annapurna III|Lager 5 2021": [
+   28.57628,
+   84.00203,
+   6150
+  ],
+  "Annapurna III|Lager 6 2021": [
+   28.57719,
+   84.00195,
+   6250
+  ],
+  "Annapurna III|Lager 7 2021": [
+   28.57763,
+   84.00227,
+   6400
+  ],
+  "Annapurna III|Lager 8 2021": [
+   28.57844,
+   84.0025,
+   6500
+  ],
+  "Annapurna III|Lager 9 2021": [
+   28.58022,
+   84.00357,
+   6600
+  ],
+  "Annapurna III|Lager 10 2021": [
+   28.58221,
+   84.00342,
+   6800
+  ],
+  "Annapurna III|Lager 11 2021": [
+   28.58294,
+   84.00303,
+   6900
+  ],
+  "Annapurna III|Lager 12 2021, Biwak im Schneesturm": [
+   28.58354,
+   84.00438,
+   7000
+  ],
+  "Annapurna III|Lager 13 2021": [
+   28.58491,
+   83.99553,
+   7400
+  ],
+  "Annapurna III|Vorgeschobenes Basislager 1981 am Fuß des Pfeilers": [
+   28.5512,
+   84.00264,
+   4570
+  ],
+  "Annapurna III|Höchster Punkt am Südostpfeiler 1981": [
+   28.57844,
+   84.0025,
+   6500
+  ],
+  "Annapurna III|Biwak 1 1988": [
+   28.56101,
+   84.02785,
+   5000
+  ],
+  "Annapurna III|Biwak 2 bis 4 1988": [
+   28.58232,
+   84.01855,
+   6100
+  ],
+  "Annapurna III|Biwak 5 1988 am Fuß der Südostgrat-Wand, höchster Punkt": [
+   28.58382,
+   84.01614,
+   6450
+  ],
+  "Annapurna III|Basislager 1981 am Seti Khola": [
+   28.50286,
+   84.00607,
+   3250
+  ],
+  "Annapurna III|Basislager 1988 der Briten am Seti Khola": [
+   28.5046,
+   83.99673,
+   3350
+  ],
+  "Annapurna III|Vorgeschobenes Basislager 1988": [
+   28.55141,
+   84.0336,
+   4600
+  ],
+  "Annapurna IV|Basislager 1955 im Sabzi Chu (Sabje Khola)": [
+   28.59525,
+   84.04958,
+   4000
+  ],
+  "Annapurna IV|Basislager 1955 im Sabzi Chu": [
+   28.59525,
+   84.04958,
+   4000
+  ],
+  "Annapurna IV|Lager 1 1955 auf der ersten Stufe des Grats": [
+   28.57389,
+   84.06091,
+   5441
+  ],
+  "Annapurna IV|Lager 1 1955 auf 17.850 Fuß": [
+   28.57389,
+   84.06091,
+   5441
+  ],
+  "Annapurna IV|Lager 2 1955": [
+   28.56497,
+   84.06045,
+   6096
+  ],
+  "Annapurna IV|Dom, Schneeschulter am Nordwestgrat": [
+   28.55975,
+   84.06398,
+   6401
+  ],
+  "Annapurna IV|Dom 1955": [
+   28.55975,
+   84.06398,
+   6401
+  ],
+  "Annapurna IV|Lager 3 1955 am Fuß des Gipfelgrats": [
+   28.55482,
+   84.06639,
+   6462
+  ],
+  "Annapurna IV|Lager 3 1955 auf 21.200 Fuß am Fuß des Gipfelgrats": [
+   28.55482,
+   84.06639,
+   6462
+  ],
+  "Annapurna IV|Biwakplatz und Gerätedepot 1955 in einer Spaltenwand": [
+   28.54289,
+   84.07942,
+   7102
+  ],
+  "Annapurna IV|Biwak und Depot 1955 auf 23.300 Fuß": [
+   28.54289,
+   84.07942,
+   7102
+  ],
+  "Annapurna IV|Lager auf dem Grat zwischen Annapurna III und IV 2021": [
+   28.56342,
+   84.05305,
+   5800
+  ],
+  "Annapurna IV|Oberkante der Felssperre 2021 mit Anschluss an den Nordwestgrat": [
+   28.56047,
+   84.05981,
+   6300
+  ],
+  "Annapurna IV|Biwak 2021 auf dem Nordwestgrat": [
+   28.54648,
+   84.07605,
+   6900
+  ],
+  "Annapurna II|Akklimatisationslager 1960 an der Sabche-Mündung": [
+   28.6287,
+   84.0579,
+   3622
+  ],
+  "Annapurna II|Basislager 1960 an der Sabche-Mündung (Akklimatisationslager)": [
+   28.6287,
+   84.0579,
+   3622
+  ],
+  "Annapurna II|Hauptbasislager 1960 am Fuß der Annapurna IV": [
+   28.57792,
+   84.05398,
+   4724
+  ],
+  "Annapurna II|Lager 1 1960 auf 17.600 Fuß": [
+   28.57451,
+   84.06103,
+   5364
+  ],
+  "Annapurna II|Lager 2 1960 auf 19.000 Fuß": [
+   28.56914,
+   84.05914,
+   5791
+  ],
+  "Annapurna II|Dom, Schneeschulter am Nordwestgrat der Annapurna IV": [
+   28.55975,
+   84.06398,
+   6401
+  ],
+  "Annapurna II|Dom 1960, Lager 3 auf 21.000 Fuß": [
+   28.55975,
+   84.06398,
+   6401
+  ],
+  "Annapurna II|Lager 3 1960 auf dem Dom (Schneeschulter am Nordwestgrat der Annapurna IV)": [
+   28.55975,
+   84.06398,
+   6401
+  ],
+  "Annapurna II|Lager 4 1960 auf 22.600 Fuß": [
+   28.54667,
+   84.07575,
+   6889
+  ],
+  "Annapurna II|Lager 5 1960 hinter der Schulter der Annapurna IV am Beginn des Grats": [
+   28.54033,
+   84.08885,
+   7270
+  ],
+  "Annapurna II|Lager 5 1960 auf 23.850 Fuß hinter der Schulter der Annapurna IV": [
+   28.54033,
+   84.08885,
+   7270
+  ],
+  "Annapurna II|Lager 6 1960 am Fuß der Gipfelpyramide (Höhenmesser 23.650 Fuß)": [
+   28.5353,
+   84.11178,
+   7209
+  ],
+  "Annapurna II|Basislager 1973 der Japaner im Tal der Sabche (Serangtang)": [
+   28.59686,
+   84.12514,
+   3482,
+   "Basislager 1973 der Japaner im Tal des Salatang Khola"
+  ],
+  "Annapurna II|Lager 1 1973": [
+   28.58186,
+   84.11448,
+   4200
+  ],
+  "Annapurna II|Lager 2 1973": [
+   28.56645,
+   84.11025,
+   5000
+  ],
+  "Annapurna II|Lager 3 1973": [
+   28.55063,
+   84.10774,
+   6000
+  ],
+  "Annapurna II|Lager 4 1973": [
+   28.5425,
+   84.10822,
+   6750
+  ],
+  "Annapurna II|Lager 5 1973 der Japaner auf dem Grat zwischen Annapurna IV und II": [
+   28.53779,
+   84.10522,
+   7300
+  ],
+  "Annapurna II|Lager 5 1973 auf dem Grat zwischen Annapurna IV und II": [
+   28.53779,
+   84.10522,
+   7300
+  ],
+  "Hiunchuli|Basislager 1971 bei Hinko": [
+   28.49873,
+   83.88496,
+   3960
+  ],
+  "Hiunchuli|Lager 1 1971 auf der Seitenmoräne des Südgletschers": [
+   28.50149,
+   83.8739,
+   4575
+  ],
+  "Hiunchuli|Lager 1 1971 auf 15.000 Fuß": [
+   28.50149,
+   83.8739,
+   4575
+  ],
+  "Hiunchuli|Lager 2 1971 am Rand des Nordgletschers": [
+   28.49912,
+   83.85791,
+   5180
+  ],
+  "Hiunchuli|Lager 2 1971 auf 17.000 Fuß": [
+   28.49912,
+   83.85791,
+   5180
+  ],
+  "Hiunchuli|Lager 3 1971 am Fuß des Hängegletschers": [
+   28.50344,
+   83.85404,
+   5500
+  ],
+  "Hiunchuli|Lager 3 1971 unter dem Hängegletscher": [
+   28.50344,
+   83.85404,
+   5500
+  ],
+  "Hiunchuli|Lager 4 1971 vor der großen Spalte": [
+   28.50799,
+   83.85212,
+   6100
+  ],
+  "Hiunchuli|Lager 4 1971 auf 20.000 Fuß": [
+   28.50799,
+   83.85212,
+   6100
+  ],
+  "Hiunchuli|Obere Kante der großen Spalte 1971": [
+   28.50882,
+   83.85123,
+   6160
+  ],
+  "Hiunchuli|Basislager 1981 der Amerikaner südlich der Lawinenrinne": [
+   28.49738,
+   83.88451,
+   4025
+  ],
+  "Hiunchuli|Biwak 1 2009 auf 4700 m": [
+   28.52521,
+   83.86096,
+   4700
+  ],
+  "Hiunchuli|Biwak 2 2009 auf 5350 m": [
+   28.51835,
+   83.8572,
+   5350
+  ],
+  "Hiunchuli|Höchster Punkt 2009 über 5350 m": [
+   28.5178,
+   83.85719,
+   5400
+  ],
+  "Machapuchare|Basislager 1957 am Westufer des Modi Khola": [
+   28.51289,
+   83.90618,
+   3360
+  ],
+  "Machapuchare|Lager 1 1957 auf dem Vorsprung": [
+   28.50794,
+   83.92636,
+   4875
+  ],
+  "Machapuchare|Lager 2 1957 am Fuß der steilen Hänge des Nordgrats": [
+   28.50879,
+   83.94119,
+   5485
+  ],
+  "Machapuchare|Lager 3 1957 auf Eisbuckeln": [
+   28.50946,
+   83.94785,
+   6100
+  ],
+  "Machapuchare|Die Scharte (the Nick) im Nordgrat, von wo die Route auf die Ostseite wechselt": [
+   28.50715,
+   83.94646,
+   6310
+  ],
+  "Machapuchare|Nordsattel am Fuß des Nordgrats": [
+   28.51674,
+   83.95755,
+   5944
+  ],
+  "Machapuchare|Lager 4 1957 im Schneefeld unter dem Felspfeiler": [
+   28.50677,
+   83.95145,
+   6220
+  ],
+  "Machapuchare|Hochlager 1957 unter dem Sattel im Nordgrat": [
+   28.50199,
+   83.95142,
+   6400
+  ],
+  "Machapuchare|Schrund am Fuß der Gipfelwand 1957": [
+   28.49989,
+   83.9484,
+   6706
+  ],
+  "Machapuchare|Höchster Punkt 1957, rund 150 Fuß unter dem Gipfel": [
+   28.49903,
+   83.94633,
+   6950
+  ],
+  "Annapurna IV|Basislager 1976 der Deutschen oberhalb von Hoga": [
+   28.45448,
+   84.09206,
+   3600
+  ],
+  "Annapurna IV|Basislager 1976 oberhalb von Hoga": [
+   28.45448,
+   84.09206,
+   3600
+  ],
+  "Annapurna IV|Lager 1 1976": [
+   28.47149,
+   84.10185,
+   4100
+  ],
+  "Annapurna IV|Lager 2 1976": [
+   28.49269,
+   84.10155,
+   5020
+  ],
+  "Annapurna IV|Lager 3 1976": [
+   28.5285,
+   84.08942,
+   6800
+  ],
+  "Annapurna IV|Biwak 1976": [
+   28.53304,
+   84.08823,
+   7150
+  ],
+  "Annapurna IV|Fuß des Südwestgrats": [
+   28.51147,
+   84.04063,
+   4500
+  ],
+  "Annapurna IV|Mitte des Südwestgrats": [
+   28.51837,
+   84.06707,
+   5700
+  ],
+  "Annapurna IV|Oberer Südwestgrat": [
+   28.51762,
+   84.07634,
+   6500
+  ],
+  "Annapurna IV|Basislager 2003 der Tschechen": [
+   28.51147,
+   84.04063,
+   4500
+  ],
+  "Annapurna IV|Lager 1 2003": [
+   28.52025,
+   84.05967,
+   5100
+  ],
+  "Annapurna IV|Lager 2 2003": [
+   28.52444,
+   84.06959,
+   5700
+  ],
+  "Annapurna IV|Höchster Punkt 2003 in der Südwestwand": [
+   28.52658,
+   84.07466,
+   6400
+  ],
+  "Annapurna IV|Basislager 2015 der Polen": [
+   28.51147,
+   84.04063,
+   4500
+  ],
+  "Annapurna IV|Zwischenpunkt 2015 am Fuß der Südwand": [
+   28.53007,
+   84.05209,
+   4750
+  ],
+  "Annapurna IV|Höchster Punkt 2015 am Südwestpfeiler": [
+   28.53027,
+   84.05904,
+   5000
+  ],
+  "Annapurna II|Basislager 1983 der Australier am Madi Khola bei Hogagoth": [
+   28.44905,
+   84.11293,
+   2600
+  ],
+  "Annapurna II|Vorgeschobenes Basislager 1983": [
+   28.46459,
+   84.10746,
+   3700
+  ],
+  "Annapurna II|Lager 1 1983 über der Felsbarriere": [
+   28.48366,
+   84.11384,
+   4875
+  ],
+  "Annapurna II|Lager 2 1983 am Sattel der Südspur": [
+   28.51833,
+   84.12027,
+   6500
+  ],
+  "Annapurna II|Lager 3 1983": [
+   28.52761,
+   84.12054,
+   7100
+  ],
+  "Annapurna II|Hochbiwak 1983": [
+   28.53247,
+   84.1212,
+   7600
+  ],
+  "Annapurna II|Fuß der Felswand vor dem vorgeschobenen Basislager 1984": [
+   28.45356,
+   84.09673,
+   3400
+  ],
+  "Annapurna II|Felsband unter Lager 1 1984": [
+   28.49307,
+   84.11248,
+   5300
+  ],
+  "Annapurna II|Höchster Punkt der Südwand 1984": [
+   28.50781,
+   84.11465,
+   6000
+  ],
+  "Lamjung Himal|Basislager 1974 der Briten auf Schnee": [
+   28.45917,
+   84.21293,
+   4115
+  ],
+  "Lamjung Himal|Basislager 1974 auf Schnee (13.500 Fuß)": [
+   28.45917,
+   84.21293,
+   4115
+  ],
+  "Lamjung Himal|Fuß der Schneerampe 1974": [
+   28.47733,
+   84.21144,
+   4950
+  ],
+  "Lamjung Himal|Ostsattel (17.730 Fuß) am Fuß des Ostgrats": [
+   28.48425,
+   84.20849,
+   5404
+  ],
+  "Lamjung Himal|Ostsattel 1974 auf 17.730 Fuß": [
+   28.48425,
+   84.20849,
+   5404
+  ],
+  "Lamjung Himal|Verzweigung des Ostgrats 1974": [
+   28.48512,
+   84.20606,
+   5670
+  ],
+  "Lamjung Himal|Fuß der Serac-Wand 1974": [
+   28.48608,
+   84.20374,
+   5975
+  ],
+  "Lamjung Himal|Lager 2 1974 in einer Spalte auf 19.800 Fuß": [
+   28.48671,
+   84.20356,
+   6035
+  ],
+  "Lamjung Himal|Fuß der Eiswand auf 21.000 Fuß 1974": [
+   28.48967,
+   84.19691,
+   6400
+  ],
+  "Lamjung Himal|Hochlager 1974 auf dem Sattel über dem Schneedom": [
+   28.48952,
+   84.19537,
+   6523
+  ],
+  "Lamjung Himal|Hochlager 1974 auf 21.400 Fuß": [
+   28.48952,
+   84.19537,
+   6523
+  ],
+  "Lamjung Himal|Fuß der Südseite": [
+   28.47253,
+   84.18915,
+   4800
+  ],
+  "Lamjung Himal|Mitte der Südseite": [
+   28.48154,
+   84.18574,
+   5900
+  ],
+  "Lamjung Himal|Obere Südseite": [
+   28.48587,
+   84.18587,
+   6500
+  ],
+  "Lamjung Himal|Basislager 1974 der Japaner (Madi Khola)": [
+   28.46008,
+   84.21622,
+   4200
+  ],
+  "Lamjung Himal|Depot 1974 auf 4400 m": [
+   28.46359,
+   84.22031,
+   4400
+  ],
+  "Lamjung Himal|Lager 1 1974 auf 5000 m": [
+   28.47969,
+   84.21059,
+   5000
+  ],
+  "Lamjung Himal|Lager 2 1974 auf 5400 m": [
+   28.48425,
+   84.20859,
+   5400
+  ],
+  "Lamjung Himal|Lager 3 1974 auf 5850 m": [
+   28.48525,
+   84.20464,
+   5850
+  ],
+  "Lamjung Himal|Lager 4 1974 auf 6050 m": [
+   28.48699,
+   84.20346,
+   6050
+  ],
+  "Lamjung Himal|Basislager 1982 der Koreanerinnen": [
+   28.5271,
+   84.21969,
+   3800
+  ],
+  "Lamjung Himal|Lager 1 1982 auf 4900 m": [
+   28.49881,
+   84.21852,
+   4900
+  ],
+  "Lamjung Himal|Lager 2 1982 auf 5300 m": [
+   28.48969,
+   84.2111,
+   5300
+  ],
+  "Lamjung Himal|Lager 3 1982 auf 6300 m": [
+   28.4898,
+   84.19875,
+   6300
+  ],
+  "Lamjung Himal|Biwak 1982 auf 6900 m": [
+   28.48999,
+   84.191,
+   6900
+  ],
+  "Lamjung Himal|Basislager 1980 der Japaner oberhalb von Bhratang": [
+   28.5541,
+   84.17975,
+   3795
+  ],
+  "Lamjung Himal|Basislager 1980 oberhalb von Bhratang": [
+   28.5541,
+   84.17975,
+   3795
+  ],
+  "Lamjung Himal|Lager 1 1980 auf 15.250 Fuß": [
+   28.53112,
+   84.18672,
+   4650
+  ],
+  "Lamjung Himal|Nordgratkuppe 5304 m 1980": [
+   28.51565,
+   84.19279,
+   5304
+  ],
+  "Lamjung Himal|Lager 3 1980 auf der Hochfläche": [
+   28.50965,
+   84.19098,
+   5790
+  ],
+  "Lamjung Himal|Lager 4 1980 auf 21.325 Fuß": [
+   28.50021,
+   84.1859,
+   6500
+  ],
+  "Lamjung Himal|Basislager 1967 der Deutschen": [
+   28.52995,
+   84.21344,
+   3500
+  ],
+  "Lamjung Himal|Lager 1 1967 auf 4250 m": [
+   28.51256,
+   84.21281,
+   4250
+  ],
+  "Lamjung Himal|Lager 2 1967 auf 5050 m": [
+   28.49571,
+   84.2123,
+   5050
+  ],
+  "Lamjung Himal|Höchster Punkt 1967 auf 5900 m": [
+   28.49592,
+   84.19924,
+   5900
+  ],
+  "Lamjung Himal|Basislager 1989 sechs Stunden südlich von Chame": [
+   28.53313,
+   84.21997,
+   3600
+  ],
+  "Lamjung Himal|Lager 1 1989 auf 4575 m": [
+   28.50516,
+   84.2129,
+   4575
+  ],
+  "Lamjung Himal|Lager 2 1989 am Sattel des Messergrats": [
+   28.48997,
+   84.2109,
+   5270
+  ],
+  "Lamjung Himal|Lager auf 5850 m 1989": [
+   28.48525,
+   84.20464,
+   5850
+  ],
+  "Lamjung Himal|Höchster Punkt 1989 auf 5950 m": [
+   28.48554,
+   84.20383,
+   5950
+  ],
+  "Annapurna II|Gipfel Annapurna IV": [
+   28.536763,
+   84.083126,
+   7538
+  ]
+ },
+ "orte_zusatz": [],
+ "lager_ohne_wert": 2,
+ "schnee_ab": 4200,
+ "waende_auto": {
+  "steil": 65,
+  "hoch": 80,
+  "stueck": 12
+ },
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zwischenpunkte": [],
+ "lawine_faktor": 0.5,
+ "lawine_faktor_grund": "Annahme wie im Khumbu: von Oktober bis Mai trocken und windig, der meiste Schnee fällt im Monsun, wenn niemand steigt. Gilt nur für die Stufe der Anzeige, die Zahl der Hänge je Feld bleibt",
+ "luecke_glatt": [],
+ "wege_bis_z": 5200,
+ "namen_umschrift": {
+  "Baraha Shikhar ( Annapurna Fang)": "Baraha Shikhar (Fang)"
+ },
+ "eisbruch_ab_grad": 11,
+ "eisbruch_wert": 3,
+ "grenze_linie": [
+  [
+   28.655,
+   83.785
+  ],
+  [
+   28.6,
+   83.705
+  ],
+  [
+   28.545,
+   83.672
+  ],
+  [
+   28.455,
+   83.765
+  ],
+  [
+   28.41,
+   83.8
+  ],
+  [
+   28.43,
+   83.845
+  ],
+  [
+   28.44,
+   83.935
+  ],
+  [
+   28.44,
+   83.985
+  ],
+  [
+   28.435,
+   84.112
+  ],
+  [
+   28.445,
+   84.225
+  ],
+  [
+   28.55,
+   84.245
+  ],
+  [
+   28.565,
+   84.18
+  ],
+  [
+   28.625,
+   84.13
+  ],
+  [
+   28.655,
+   84.03
+  ],
+  [
+   28.675,
+   83.9
+  ],
+  [
+   28.66,
+   83.862
+  ]
+ ],
+ "ersatz": [
+  [
+   28.476,
+   83.985,
+   5200,
+   0
+  ],
+  [
+   28.4785,
+   84.017,
+   1500,
+   90
+  ],
+  [
+   28.533,
+   84.15,
+   2000,
+   0
+  ]
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Annapurna, Mittelgipfel",
+   "lat": 28.5956,
+   "lon": 83.8273,
+   "z": 8050,
+   "suche_m": 100
+  },
+  {
+   "name": "Annapurna, Ostgipfel",
+   "lat": 28.5976,
+   "lon": 83.8334,
+   "z": 8020,
+   "suche_m": 170
+  },
+  {
+   "name": "Baraha Shikhar (Fang)",
+   "lat": 28.5783,
+   "lon": 83.8007,
+   "z": 7647,
+   "suche_m": 80
+  },
+  {
+   "name": "Annapurna Süd",
+   "lat": 28.5184,
+   "lon": 83.8063,
+   "z": 7219,
+   "suche_m": 60
+  },
+  {
+   "name": "Khangsar Kang (Roc Noir)",
+   "lat": 28.6137,
+   "lon": 83.8717,
+   "z": 7485,
+   "suche_m": 230
+  },
+  {
+   "name": "Gandharwa Chuli",
+   "lat": 28.5392,
+   "lon": 83.9598,
+   "z": 6248,
+   "suche_m": 80
+  },
+  {
+   "name": "Singu Chuli",
+   "lat": 28.5878,
+   "lon": 83.883,
+   "z": 6501,
+   "suche_m": 60
+  },
+  {
+   "name": "Mahendra Peak",
+   "lat": 28.6425,
+   "lon": 83.927,
+   "z": 6170,
+   "suche_m": 100
+  },
+  {
+   "name": "Mardi Himal",
+   "lat": 28.4738,
+   "lon": 83.9275,
+   "z": 5553,
+   "suche_m": 60
+  },
+  {
+   "name": "Tharpu Chuli",
+   "lat": 28.5617,
+   "lon": 83.8897,
+   "z": 5695,
+   "suche_m": 120
+  }
+ ],
+ "leichteste_frei_grund": {
+  "Südwand 3": "Die Route „Südwand und Südspur (Australier 1983)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e03a252": "Die Route „Südwestgrat (Cool, Parnell, Varco 2003)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a024": 3,
+  "e03a252": 3
+ }
+}

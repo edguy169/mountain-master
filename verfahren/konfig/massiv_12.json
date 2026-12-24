@@ -1,0 +1,2145 @@
+{
+ "nr": 12,
+ "name": "Dhaulagiri",
+ "ordner": "massiv_12_dhaulagiri",
+ "stueck": "8.1",
+ "art": "Massiv",
+ "welle": 1,
+ "nummer": 12,
+ "recherche": [
+  12
+ ],
+ "massivliste_nr": 12,
+ "grenzen": null,
+ "epsg": 32644,
+ "res": 10,
+ "hoehen": "hma",
+ "hoehen_name": "NASA HMA 8 m (Kacheln 640, 641, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "rgi": 15,
+ "bild_monate": [
+  10,
+  11
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 272,
+ "baumgrenze": 3900,
+ "schneegrenze": 5300,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1,
+  "flaechen": [],
+  "text": "Kreise und Höhen geschätzt nach den Gesteinsangaben der Recherche (flache Störung, Gneis und Marmor unten, Meereskalk oben), keine geologische Karte",
+  "gebiete": [
+   {
+    "name": "Gneis unter der Störung, Süden",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     28.55,
+     83.4,
+     14000
+    ],
+    "z": [
+     0,
+     4300
+    ]
+   },
+   {
+    "name": "Gneis unter der Störung, Südwesten",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     28.56,
+     83.2,
+     12000
+    ],
+    "z": [
+     0,
+     4300
+    ]
+   },
+   {
+    "name": "Gneis unter der Störung, Osten",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     28.6,
+     83.58,
+     9000
+    ],
+    "z": [
+     0,
+     4300
+    ]
+   },
+   {
+    "name": "Dhaulagiri VI und Gurja Himal",
+    "gestein": "Kalk",
+    "fest": 2,
+    "umkreis": [
+     28.692,
+     83.27,
+     3500
+    ]
+   },
+   {
+    "name": "Dhaulagiri IV, Westgrat",
+    "gestein": "Kalk",
+    "fest": 2,
+    "umkreis": [
+     28.733,
+     83.305,
+     2000
+    ]
+   },
+   {
+    "name": "Chorten-Grat",
+    "gestein": "Schiefer",
+    "fest": 2,
+    "umkreis": [
+     28.78,
+     83.408,
+     1500
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Dhaulagiri I",
+   "lat": 28.697812,
+   "lon": 83.489546,
+   "z": 8167,
+   "id": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_I",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 139 m neben der Kartenliste"
+  },
+  {
+   "name": "Dhaulagiri II",
+   "lat": 28.763255,
+   "lon": 83.387687,
+   "z": 7751,
+   "id": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_II",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 42 m neben der Kartenliste"
+  },
+  {
+   "name": "Dhaulagiri III",
+   "lat": 28.754235,
+   "lon": 83.377346,
+   "z": 7715,
+   "id": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_III",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 28 m neben der Kartenliste"
+  },
+  {
+   "name": "Dhaulagiri IV",
+   "lat": 28.736197,
+   "lon": 83.314598,
+   "z": 7661,
+   "id": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_IV",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 53 m neben der Kartenliste"
+  },
+  {
+   "name": "Dhaulagiri V",
+   "lat": 28.734219,
+   "lon": 83.361129,
+   "z": 7618,
+   "id": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_V",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 92 m neben der Kartenliste"
+  },
+  {
+   "name": "Dhaulagiri VI",
+   "lat": 28.708742,
+   "lon": 83.273671,
+   "z": 7268,
+   "id": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_VI",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 64 m neben der Kartenliste"
+  },
+  {
+   "name": "Gurja Himal",
+   "lat": 28.674608,
+   "lon": 83.275389,
+   "z": 7193,
+   "id": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_GURJA_HIMAL",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 50 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {},
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.22
+ ],
+ "grenze_aussen": [],
+ "grenze_dazu": [],
+ "ziel_nah_m": 2500,
+ "bild_teile": 30,
+ "bild_anzahl": 4,
+ "hma_kacheln": [
+  640,
+  641
+ ],
+ "grat_nachformen": [],
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "einheit_km2": 170,
+ "wegpunkte_berichtigt": {
+  "Dhaulagiri I|Basislager 1960 im Mayangdi-Tal (Mayangdi Base)": [
+   28.74739,
+   83.50659,
+   4700
+  ],
+  "Dhaulagiri I|Basislager 1960 im Mayangdi-Tal": [
+   28.74739,
+   83.50659,
+   4700
+  ],
+  "Dhaulagiri I|Transitlager 1960 am Mayangdi-Gletscher": [
+   28.72449,
+   83.51515,
+   5200
+  ],
+  "Dhaulagiri I|Nordostsattel, Lager 2 1960": [
+   28.70086,
+   83.52451,
+   5800
+  ],
+  "Dhaulagiri I|Lager 3 1960 auf dem Nordostgrat (Ridge Camp 1)": [
+   28.70605,
+   83.51225,
+   6600
+  ],
+  "Dhaulagiri I|Lager 3 1960 auf dem Nordostgrat": [
+   28.70605,
+   83.51225,
+   6600
+  ],
+  "Dhaulagiri I|Lager 4 1960 über der Eiswand (Ridge Camp 2)": [
+   28.70475,
+   83.50496,
+   7050
+  ],
+  "Dhaulagiri I|Lager 4 1960 über der Eiswand": [
+   28.70475,
+   83.50496,
+   7050
+  ],
+  "Dhaulagiri I|Lager 5 1960 nach der Felsstufe (Ridge Camp 3)": [
+   28.70156,
+   83.5015,
+   7450
+  ],
+  "Dhaulagiri I|Lager 5 1960 nach der Felsstufe": [
+   28.70156,
+   83.5015,
+   7450
+  ],
+  "Dhaulagiri I|Lager 6 1960, Biwaklager unter dem Zusammentreffen von Nordostgrat und Südostgrat": [
+   28.69871,
+   83.49939,
+   7800
+  ],
+  "Dhaulagiri I|Lager 6 1960, Biwak unter dem Zusammentreffen der Grate": [
+   28.69871,
+   83.49939,
+   7800
+  ],
+  "Dhaulagiri I|Basislager 1959 der Österreicher": [
+   28.74916,
+   83.48882,
+   4500
+  ],
+  "Dhaulagiri I|Lager 1 1959": [
+   28.72449,
+   83.51515,
+   5200
+  ],
+  "Dhaulagiri I|Lager 2 1959 am Nordostsattel": [
+   28.70086,
+   83.52451,
+   5800
+  ],
+  "Dhaulagiri I|Lager 3 1959": [
+   28.70539,
+   83.51899,
+   6150
+  ],
+  "Dhaulagiri I|Lager 4 1959": [
+   28.70522,
+   83.51315,
+   6500
+  ],
+  "Dhaulagiri I|Lager 5 1959": [
+   28.705,
+   83.50568,
+   7000
+  ],
+  "Dhaulagiri I|Lager 6 1959": [
+   28.702,
+   83.50213,
+   7390
+  ],
+  "Dhaulagiri I|Höchster Punkt 1959 auf dem Nordostgrat": [
+   28.69871,
+   83.49939,
+   7800
+  ],
+  "Dhaulagiri I|Basislager 1980 auf dem Mayangdi-Gletscher": [
+   28.74839,
+   83.49648,
+   4600
+  ],
+  "Dhaulagiri I|Nordostsattel, Vorgeschobenes Lager 1980": [
+   28.69883,
+   83.52201,
+   5821
+  ],
+  "Dhaulagiri I|Biwak 1 1980 auf einem Felsbuckel": [
+   28.69856,
+   83.51259,
+   6400
+  ],
+  "Dhaulagiri I|Biwak 2 1980 in der Ostwand": [
+   28.69912,
+   83.50687,
+   7100
+  ],
+  "Dhaulagiri I|Biwak 3 1980 am Nordostgrat": [
+   28.6995,
+   83.50084,
+   7650
+  ],
+  "Dhaulagiri I|Lager 1 1953": [
+   28.74523,
+   83.47695,
+   4525
+  ],
+  "Dhaulagiri I|Lager 2 1953": [
+   28.73758,
+   83.48578,
+   5130
+  ],
+  "Dhaulagiri I|Lager 3 1953": [
+   28.73124,
+   83.48696,
+   5530
+  ],
+  "Dhaulagiri I|Lager 4 1953": [
+   28.72356,
+   83.48258,
+   5940
+  ],
+  "Dhaulagiri I|Lager 5 1953": [
+   28.71388,
+   83.47898,
+   6550
+  ],
+  "Dhaulagiri I|Höchstes Lager 1953 auf der Nordwand": [
+   28.70277,
+   83.48506,
+   7700
+  ],
+  "Dhaulagiri I|Lager 1 1954": [
+   28.74589,
+   83.47523,
+   4500
+  ],
+  "Dhaulagiri I|Lager 2 1954": [
+   28.73557,
+   83.48215,
+   5000
+  ],
+  "Dhaulagiri I|Lager 3 1954": [
+   28.72973,
+   83.4857,
+   5600
+  ],
+  "Dhaulagiri I|Lager 4 1954": [
+   28.72079,
+   83.48098,
+   6000
+  ],
+  "Dhaulagiri I|Lager 5 1954": [
+   28.71677,
+   83.47925,
+   6300
+  ],
+  "Dhaulagiri I|Lager 6 1954": [
+   28.70932,
+   83.47723,
+   7010
+  ],
+  "Dhaulagiri I|Lager 7 1954": [
+   28.70443,
+   83.48274,
+   7500
+  ],
+  "Dhaulagiri I|Biwak 1954 am 1. Juni": [
+   28.7001,
+   83.48776,
+   8000
+  ],
+  "Dhaulagiri I|Lager 3 1982 am Ende der rechten Seite der Birne": [
+   28.71211,
+   83.4773,
+   6700
+  ],
+  "Dhaulagiri I|Lager 4 1982 auf der Birne": [
+   28.70756,
+   83.47944,
+   7200
+  ],
+  "Dhaulagiri I|Lager 5 1982 auf dem Nordwestgrat": [
+   28.70217,
+   83.4829,
+   7550
+  ],
+  "Dhaulagiri I|Lager 6 1982 nach der schweren Felsstelle": [
+   28.7008,
+   83.4843,
+   7750
+  ],
+  "Dhaulagiri I|Basislager 1988 unter der Westwand": [
+   28.64806,
+   83.42199,
+   3600
+  ],
+  "Dhaulagiri I|Südsattel, Lager 1 1988": [
+   28.66766,
+   83.46091,
+   5100
+  ],
+  "Dhaulagiri I|Biwak 1 1988": [
+   28.67069,
+   83.47274,
+   5650
+  ],
+  "Dhaulagiri I|Biwak 2 1988": [
+   28.67491,
+   83.47407,
+   6100
+  ],
+  "Dhaulagiri I|Biwak 3 1988": [
+   28.6815,
+   83.47412,
+   6500
+  ],
+  "Dhaulagiri I|Biwak 4 1988": [
+   28.68293,
+   83.47446,
+   6700
+  ],
+  "Dhaulagiri I|Biwak 5 1988": [
+   28.68392,
+   83.47459,
+   6900
+  ],
+  "Dhaulagiri I|Biwak 6 1988 auf hartem Eis": [
+   28.68572,
+   83.47483,
+   7200
+  ],
+  "Dhaulagiri I|Biwak 7 1988, Höhle am Südwestgrat": [
+   28.68484,
+   83.4785,
+   7350
+  ],
+  "Dhaulagiri I|Lager 2 1978 auf dem Ostgletscher": [
+   28.68393,
+   83.5373,
+   5400
+  ],
+  "Dhaulagiri I|Lager 3 1978 am Rand des Gletscherbeckens": [
+   28.69669,
+   83.52554,
+   5804
+  ],
+  "Dhaulagiri I|Lager 4 1978 auf dem Südostgrat": [
+   28.69141,
+   83.51354,
+   6500
+  ],
+  "Dhaulagiri I|Lager 5 1978": [
+   28.69149,
+   83.50924,
+   6950
+  ],
+  "Dhaulagiri I|Lager 6 1978": [
+   28.69345,
+   83.50121,
+   7450
+  ],
+  "Dhaulagiri I|Lager 7 1978 der Japaner am Zusammentreffen von Südostgrat und Nordostgrat": [
+   28.69788,
+   83.5006,
+   7800
+  ],
+  "Dhaulagiri I|Lager 7 1978 am Zusammentreffen von Südostgrat und Nordostgrat": [
+   28.69788,
+   83.5006,
+   7800
+  ],
+  "Dhaulagiri I|Basislager 1981 im Thula Khola": [
+   28.65251,
+   83.50954,
+   4005
+  ],
+  "Dhaulagiri I|Zelt unter der Wand 1981": [
+   28.66994,
+   83.4941,
+   5150
+  ],
+  "Dhaulagiri I|Biwak 1981 nach dem Steinschlag": [
+   28.67537,
+   83.49321,
+   5700
+  ],
+  "Dhaulagiri I|Biwak 3 1981 über dem dritten Felsriegel": [
+   28.67718,
+   83.49294,
+   6100
+  ],
+  "Dhaulagiri I|Biwak 4 1981": [
+   28.67925,
+   83.4932,
+   6400
+  ],
+  "Dhaulagiri I|Biwak 5 1981": [
+   28.68709,
+   83.4939,
+   6900
+  ],
+  "Dhaulagiri I|Felsband 1981 mit Seilen der Japaner von 1978": [
+   28.6918,
+   83.49779,
+   7300
+  ],
+  "Dhaulagiri I|Biwak 1981 auf dem Grat": [
+   28.69409,
+   83.50071,
+   7550
+  ],
+  "Dhaulagiri I|Rechter Rand der großen Schneehänge 1981": [
+   28.69843,
+   83.5001,
+   7800
+  ],
+  "Dhaulagiri I|Höchster Punkt 1981 auf dem Südostgrat": [
+   28.69862,
+   83.49458,
+   7950
+  ],
+  "Dhaulagiri I|Nordostsattel 1973 (Ausgangspunkt zum Ostgletscher)": [
+   28.69866,
+   83.5263,
+   5807
+  ],
+  "Dhaulagiri I|Fuß der Rinne zum Südostgrat 1973": [
+   28.69748,
+   83.51737,
+   5923
+  ],
+  "Dhaulagiri I|Südostgrat 1973 bei 6550 m": [
+   28.69151,
+   83.51324,
+   6550
+  ],
+  "Dhaulagiri I|Basislager 1978 der Tokioter im Myangdi-Tal": [
+   28.64821,
+   83.42394,
+   3700
+  ],
+  "Dhaulagiri I|Lager 1 1978 auf dem Südsattel-Plateau": [
+   28.66991,
+   83.46147,
+   5200
+  ],
+  "Dhaulagiri I|Lager 2 1978 auf dem Schneegrat": [
+   28.67111,
+   83.4794,
+   5800
+  ],
+  "Dhaulagiri I|Lager 3 1978 auf dem Felsgrat": [
+   28.67822,
+   83.48049,
+   6500
+  ],
+  "Dhaulagiri I|Faustfelsen 1978": [
+   28.68192,
+   83.48068,
+   7000
+  ],
+  "Dhaulagiri I|Lager 4 1978 auf dem flachen Hang": [
+   28.68534,
+   83.48107,
+   7500
+  ],
+  "Dhaulagiri I|Unglücksstelle am Rand des Gletscherbeckens 1969": [
+   28.68193,
+   83.53858,
+   5335
+  ],
+  "Dhaulagiri I|Basislager 1969 auf dem Ostgletscher": [
+   28.66542,
+   83.5478,
+   4575
+  ],
+  "Dhaulagiri I|Basislager 1978 der Franzosen": [
+   28.64806,
+   83.42199,
+   3600
+  ],
+  "Dhaulagiri I|Höchster Punkt 1978 am Pfeiler": [
+   28.68572,
+   83.47483,
+   7200
+  ],
+  "Dhaulagiri I|Basislager 1980 der Franzosen": [
+   28.64821,
+   83.42394,
+   3700
+  ],
+  "Dhaulagiri I|Vorgeschobenes Basislager 1980": [
+   28.66453,
+   83.45459,
+   5050
+  ],
+  "Dhaulagiri I|Lager 1 1980": [
+   28.66828,
+   83.47176,
+   5600
+  ],
+  "Dhaulagiri I|Lager 2 1980": [
+   28.67392,
+   83.47384,
+   6000
+  ],
+  "Dhaulagiri I|Lager 3 1980": [
+   28.68078,
+   83.474,
+   6400
+  ],
+  "Dhaulagiri I|Lager 4 1980": [
+   28.68366,
+   83.47438,
+   6800
+  ],
+  "Dhaulagiri I|Biwak 1980 auf dem Pfeilerkopf": [
+   28.68432,
+   83.47767,
+   7300
+  ],
+  "Dhaulagiri I|Höchster Punkt 1980 am Südwestgrat": [
+   28.68565,
+   83.47903,
+   7500
+  ],
+  "Dhaulagiri I|Basislager 1984 (Italienisches Basislager)": [
+   28.69376,
+   83.43962,
+   3650
+  ],
+  "Dhaulagiri I|Lager 1 1984 am Rand der Lawinenrinne": [
+   28.70023,
+   83.45614,
+   4700
+  ],
+  "Dhaulagiri I|Lager 2 1984 am Beginn des Felsgrats": [
+   28.70092,
+   83.46762,
+   5700
+  ],
+  "Dhaulagiri I|Lager 3 1984 unter dem Übergang zum Schneefeld": [
+   28.69993,
+   83.47261,
+   6400
+  ],
+  "Dhaulagiri I|Lager 4 1984 auf dem Schneefeld": [
+   28.69653,
+   83.4758,
+   6700
+  ],
+  "Dhaulagiri I|Lager 5 1984 auf dem Nordwestgrat": [
+   28.7033,
+   83.48568,
+   7600
+  ],
+  "Dhaulagiri I|Lager 6 1984 Schneehöhle": [
+   28.69984,
+   83.48704,
+   8000
+  ],
+  "Dhaulagiri I|Basislager 1986 am Thula Khola": [
+   28.64857,
+   83.52295,
+   3800
+  ],
+  "Dhaulagiri I|Lager 1 1986 auf dem unteren Pfeiler": [
+   28.6708,
+   83.48645,
+   5300
+  ],
+  "Dhaulagiri I|Lager 2 1986": [
+   28.67427,
+   83.48439,
+   5800
+  ],
+  "Dhaulagiri I|Lager 3 1986": [
+   28.67675,
+   83.4869,
+   6100
+  ],
+  "Dhaulagiri I|Lager 4 1986": [
+   28.6825,
+   83.48335,
+   7100
+  ],
+  "Dhaulagiri I|Lager 5 1986 am Südwestgrat": [
+   28.68506,
+   83.48147,
+   7500
+  ],
+  "Dhaulagiri I|Höchster Punkt 1986": [
+   28.68652,
+   83.48539,
+   7550
+  ],
+  "Dhaulagiri I|Wandfuß 1999, erstes Biwak": [
+   28.66356,
+   83.50234,
+   4843
+  ],
+  "Dhaulagiri I|Biwak 2 1999 nach dem Felsriegel": [
+   28.67787,
+   83.49951,
+   5700
+  ],
+  "Dhaulagiri I|Biwak 3 1999 am unteren Ende des Séracs": [
+   28.6827,
+   83.49686,
+   6300
+  ],
+  "Dhaulagiri I|Biwak 4 1999 an der Oberkante des Séracs": [
+   28.68836,
+   83.49833,
+   6800
+  ],
+  "Dhaulagiri I|Biwak 5 1999": [
+   28.69094,
+   83.50033,
+   7100
+  ],
+  "Dhaulagiri I|Südostgrat 1999 nach der Querung (Biwak 6)": [
+   28.69251,
+   83.50303,
+   7300
+  ],
+  "Dhaulagiri I|Biwak 7 1999": [
+   28.6967,
+   83.50108,
+   7700
+  ],
+  "Dhaulagiri I|Höchster Punkt 1999 auf dem Südostgrat": [
+   28.69821,
+   83.49723,
+   7900
+  ],
+  "Dhaulagiri II|Basislager 1971 bei Mukut": [
+   28.82752,
+   83.38608,
+   4000
+  ],
+  "Dhaulagiri II|Lager 1 1971 unter dem Chorten-Grat": [
+   28.81088,
+   83.36767,
+   5000
+  ],
+  "Dhaulagiri II|Lager 2 1971 hinter dem Chorten-Grat": [
+   28.79248,
+   83.36265,
+   5300
+  ],
+  "Dhaulagiri II|Lager 3 1971 hinter der Eisbarriere": [
+   28.77692,
+   83.36465,
+   6000
+  ],
+  "Dhaulagiri II|Lager 4 1971 im Windschatten einer Eiswand": [
+   28.7769,
+   83.3709,
+   6450
+  ],
+  "Dhaulagiri II|Basislager 1963 bei Mukut": [
+   28.82752,
+   83.38608,
+   4000
+  ],
+  "Dhaulagiri II|Lager 1 1963 in der großen Mulde unter dem hängenden Gletscher": [
+   28.81088,
+   83.36767,
+   4999
+  ],
+  "Dhaulagiri II|Lager 2 1963 hinter dem Chorten-Grat": [
+   28.79248,
+   83.36265,
+   5304
+  ],
+  "Dhaulagiri II|Lager 3 1963": [
+   28.77811,
+   83.36396,
+   5898
+  ],
+  "Dhaulagiri II|Lager 4 1963": [
+   28.77699,
+   83.36619,
+   6187
+  ],
+  "Dhaulagiri II|Lager 5 1963 am 18. Mai errichtet": [
+   28.77671,
+   83.3714,
+   6492
+  ],
+  "Dhaulagiri II|Basislager 1965 am Mukut Khola": [
+   28.83131,
+   83.38617,
+   3900
+  ],
+  "Dhaulagiri II|Lager 1 1965 nördlich des Chorten-Grats": [
+   28.82116,
+   83.36801,
+   4700
+  ],
+  "Dhaulagiri II|Lager 2 1965 nördlich des Chorten-Grats": [
+   28.8071,
+   83.36738,
+   5200
+  ],
+  "Dhaulagiri II|Lager 3 1965 am Gletscher (nach der Datenbank 5300 m)": [
+   28.79257,
+   83.36234,
+   5300
+  ],
+  "Dhaulagiri II|Höchster Punkt 1965 nach der Datenbank": [
+   28.786,
+   83.36127,
+   5400
+  ],
+  "Dhaulagiri II|Lager 5 1971 über dem Eisbruch auf dem Grat zwischen Dhaulagiri II und III": [
+   28.76312,
+   83.38011,
+   7150
+  ],
+  "Dhaulagiri II|Lager 5 1971 über dem Eisbruch": [
+   28.76312,
+   83.38011,
+   7150
+  ],
+  "Dhaulagiri II|Höchster Punkt 1963": [
+   28.76724,
+   83.37672,
+   7010
+  ],
+  "Dhaulagiri II|Vorläufiges Basislager 1975 am rechten Ufer des Myagdi Khola": [
+   28.69752,
+   83.43602,
+   3700
+  ],
+  "Dhaulagiri II|Depotlager 1975 auf dem kleinen Plateau der Wand": [
+   28.71953,
+   83.43653,
+   4400
+  ],
+  "Dhaulagiri II|Basislager 1975 und 1978 der Japaner an der Südseite": [
+   28.72994,
+   83.4247,
+   5000
+  ],
+  "Dhaulagiri II|Basislager 1975 am Gletscherende": [
+   28.72994,
+   83.4247,
+   5000
+  ],
+  "Dhaulagiri II|Lager 1 1975": [
+   28.72693,
+   83.4061,
+   5300
+  ],
+  "Dhaulagiri II|Lager 2 (vorgeschobenes Basislager) 1975 am Fuß eines Seitengrats": [
+   28.73534,
+   83.39985,
+   5500
+  ],
+  "Dhaulagiri II|Lager 3 1975 unter einer steilen Felswand": [
+   28.75564,
+   83.39468,
+   6700
+  ],
+  "Dhaulagiri II|Höchster Punkt 1975 auf der Schneeflanke": [
+   28.76153,
+   83.39328,
+   7300
+  ],
+  "Dhaulagiri II|Vorläufiges Basislager 1978 an der Südseite": [
+   28.69752,
+   83.43602,
+   3700
+  ],
+  "Dhaulagiri II|Basislager 1978 am Gletscherende": [
+   28.72994,
+   83.4247,
+   5000
+  ],
+  "Dhaulagiri II|Lager 1 1978 (16. April)": [
+   28.73472,
+   83.39953,
+   5500
+  ],
+  "Dhaulagiri II|Lager 2 1978 (17. April)": [
+   28.74643,
+   83.4002,
+   5900
+  ],
+  "Dhaulagiri II|Lager 3 1978 (29. April)": [
+   28.75517,
+   83.3958,
+   6600
+  ],
+  "Dhaulagiri II|Lager 4 1978 der Japaner auf der Südseite des Ostgrats": [
+   28.76055,
+   83.39254,
+   7250
+  ],
+  "Dhaulagiri II|Lager 4 1978 auf der Südseite des Ostgrats": [
+   28.76055,
+   83.39254,
+   7250
+  ],
+  "Dhaulagiri II|Biwak 1978 am 7. Mai": [
+   28.76205,
+   83.3894,
+   7550
+  ],
+  "Dhaulagiri II|Lager 1 1982": [
+   28.69347,
+   83.40544,
+   4800
+  ],
+  "Dhaulagiri II|Lager 2 1982": [
+   28.71003,
+   83.38228,
+   5600
+  ],
+  "Dhaulagiri II|Lager 3 1982": [
+   28.7218,
+   83.37456,
+   6100
+  ],
+  "Dhaulagiri II|Lager 4 1982, höchster Punkt": [
+   28.74324,
+   83.37669,
+   6800
+  ],
+  "Dhaulagiri II|Basislager 1984 der Franzosen": [
+   28.69971,
+   83.43505,
+   3850
+  ],
+  "Dhaulagiri II|Lager 1 1984": [
+   28.7144,
+   83.42587,
+   4800
+  ],
+  "Dhaulagiri II|Lager 2 1984": [
+   28.72754,
+   83.41246,
+   5200
+  ],
+  "Dhaulagiri II|Biwak 1 1984": [
+   28.73468,
+   83.40127,
+   5500
+  ],
+  "Dhaulagiri II|Biwak 2 1984": [
+   28.74653,
+   83.3999,
+   5900
+  ],
+  "Dhaulagiri II|Biwak 3 1984": [
+   28.75154,
+   83.39704,
+   6300
+  ],
+  "Dhaulagiri II|Höchster Punkt 1984": [
+   28.75656,
+   83.39409,
+   6800
+  ],
+  "Dhaulagiri II|Basislager 1986 der Koreaner": [
+   28.69183,
+   83.43149,
+   3500
+  ],
+  "Dhaulagiri II|Vorgeschobenes Basislager 1986": [
+   28.72471,
+   83.42939,
+   4800
+  ],
+  "Dhaulagiri II|Lager 1 1986": [
+   28.734,
+   83.40412,
+   5502
+  ],
+  "Dhaulagiri II|Lager 2 1986": [
+   28.7481,
+   83.39799,
+   6000
+  ],
+  "Dhaulagiri II|Lager 3A 1986": [
+   28.75231,
+   83.3945,
+   6500
+  ],
+  "Dhaulagiri II|Lager 3B 1986": [
+   28.75635,
+   83.3904,
+   7000
+  ],
+  "Dhaulagiri II|Lager 4 1986": [
+   28.75834,
+   83.39024,
+   7200
+  ],
+  "Dhaulagiri III|Basislager 1973 nahe dem Dorf Mukut": [
+   28.82752,
+   83.38608,
+   4000
+  ],
+  "Dhaulagiri III|Basislager 1973 nahe Mukut (21. September)": [
+   28.82752,
+   83.38608,
+   4000
+  ],
+  "Dhaulagiri III|Lager 1 1973 nördlich des Chorten-Grats (24. September)": [
+   28.81088,
+   83.36767,
+   5000
+  ],
+  "Dhaulagiri III|Lager 2 1973 südlich des Chorten-Grats": [
+   28.79248,
+   83.36265,
+   5300
+  ],
+  "Dhaulagiri III|Lager 2 1973 südlich des Chorten-Grats (27. September)": [
+   28.79248,
+   83.36265,
+   5300
+  ],
+  "Dhaulagiri III|Basislager 1963 bei Mukut (19. April)": [
+   28.82752,
+   83.38608,
+   4000
+  ],
+  "Dhaulagiri III|Lager 1 1963 in der großen Mulde unter dem hängenden Gletscher": [
+   28.81088,
+   83.36767,
+   4999
+  ],
+  "Dhaulagiri III|Lager 2 1963 hinter dem Chorten-Grat": [
+   28.79248,
+   83.36265,
+   5304
+  ],
+  "Dhaulagiri III|Lager 3 1963": [
+   28.77811,
+   83.36396,
+   5898
+  ],
+  "Dhaulagiri III|Lager 4 1963": [
+   28.77699,
+   83.36619,
+   6187
+  ],
+  "Dhaulagiri III|Lager 5 1963 am 18. Mai errichtet, höchster Punkt nach der Datenbank": [
+   28.77671,
+   83.3714,
+   6492
+  ],
+  "Dhaulagiri III|Lager 3 1973 (Schneehöhle, 12. Oktober)": [
+   28.76589,
+   83.34546,
+   5850
+  ],
+  "Dhaulagiri III|Lager 4 1973 (Schneehöhle am Fuß des Westgrats)": [
+   28.74767,
+   83.36041,
+   6950
+  ],
+  "Dhaulagiri III|Lager 4 1973 (Schneehöhle am Fuß des Westgrats, 17. oder 18. Oktober)": [
+   28.74767,
+   83.36041,
+   6950
+  ],
+  "Dhaulagiri III|Basislager 1979 an der Südseite (2. September)": [
+   28.73027,
+   83.42614,
+   4900
+  ],
+  "Dhaulagiri III|Lager 1 1979 (8. September)": [
+   28.75134,
+   83.41833,
+   5800
+  ],
+  "Dhaulagiri III|Lager 2 1979 (15. September)": [
+   28.76149,
+   83.41058,
+   6500
+  ],
+  "Dhaulagiri III|Lager 3 1979 (29. September)": [
+   28.76206,
+   83.39923,
+   6800
+  ],
+  "Dhaulagiri III|Lager 4 1979 (5. Oktober)": [
+   28.76237,
+   83.39186,
+   7450
+  ],
+  "Dhaulagiri III|Sattellager 1979 zwischen Dhaulagiri II und III": [
+   28.75848,
+   83.38225,
+   7550
+  ],
+  "Dhaulagiri III|Fuß der Südwand": [
+   28.73805,
+   83.38978,
+   5705
+  ],
+  "Dhaulagiri III|Mitte der Südwand": [
+   28.74536,
+   83.38421,
+   6500
+  ],
+  "Dhaulagiri III|Obere Südwand": [
+   28.75167,
+   83.37975,
+   7300
+  ],
+  "Dhaulagiri IV|Basislager 1975 (Frühjahr) am Kaphe-Gletscher": [
+   28.6942,
+   83.18126,
+   4200
+  ],
+  "Dhaulagiri IV|Lager 1 1975 (Frühjahr)": [
+   28.70667,
+   83.19718,
+   4700
+  ],
+  "Dhaulagiri IV|Lager 2 1975 (Frühjahr)": [
+   28.69817,
+   83.2366,
+   5200
+  ],
+  "Dhaulagiri IV|Lager 3 1975 am Nordgrat des Ghustung North": [
+   28.69735,
+   83.24293,
+   5750
+  ],
+  "Dhaulagiri IV|Lager 5 1975 auf dem Grat vor der Eiswand": [
+   28.71734,
+   83.27232,
+   6800
+  ],
+  "Dhaulagiri IV|Basislager 1970 und 1975 am Ende des Kaphe-Gletschers": [
+   28.68603,
+   83.17915,
+   4200
+  ],
+  "Dhaulagiri IV|Basislager 1970 am Kaphe-Gletscher": [
+   28.68652,
+   83.17681,
+   4100
+  ],
+  "Dhaulagiri IV|Lager 1 1970 am ersten Eisbruch": [
+   28.68949,
+   83.20501,
+   4650
+  ],
+  "Dhaulagiri IV|Lager 2 1970": [
+   28.69226,
+   83.22839,
+   5000
+  ],
+  "Dhaulagiri IV|Lager 3 1970 auf dem Hauptgrat": [
+   28.69187,
+   83.24138,
+   5750
+  ],
+  "Dhaulagiri IV|Lager 4 1970": [
+   28.69859,
+   83.26547,
+   6060
+  ],
+  "Dhaulagiri IV|Lager 5 1970 auf dem Plateau über der Felsklippe": [
+   28.70013,
+   83.27093,
+   6350
+  ],
+  "Dhaulagiri IV|Lager 6 1970 auf dem Plateau am Südgrat": [
+   28.69953,
+   83.27951,
+   6900
+  ],
+  "Dhaulagiri IV|Lager 7 1975 (Frühjahr) hinter dem Gratgipfel 7108 m": [
+   28.72345,
+   83.2788,
+   6950
+  ],
+  "Dhaulagiri IV|Lager 7 1975 hinter dem Gratgipfel von 7108 m": [
+   28.72345,
+   83.2788,
+   6950
+  ],
+  "Dhaulagiri IV|Biwak 1975 am 8. Mai": [
+   28.73246,
+   83.30653,
+   7300
+  ],
+  "Dhaulagiri IV|Biwak 1975 am 9. Mai nach dem Gipfel": [
+   28.73384,
+   83.30973,
+   7500
+  ],
+  "Dhaulagiri IV|Basislager 1975 (Herbst) im Konaban-Tal": [
+   28.66364,
+   83.3577,
+   3450
+  ],
+  "Dhaulagiri IV|Lager 1 1975 (Herbst) am Platz der Vorgänger": [
+   28.66799,
+   83.3356,
+   4850
+  ],
+  "Dhaulagiri IV|Lager 2 1975 (Herbst) unter dem Shoe Rock": [
+   28.67101,
+   83.33291,
+   5150
+  ],
+  "Dhaulagiri IV|Lager 3 1975 (Herbst) am Grat im Schnee": [
+   28.671,
+   83.3281,
+   5800
+  ],
+  "Dhaulagiri IV|Lager 4 1975 (Herbst) auf dem Messergrat": [
+   28.66272,
+   83.32208,
+   6200
+  ],
+  "Dhaulagiri IV|Lager 8 1975 (Herbst) auf dem Westsattel": [
+   28.72938,
+   83.29101,
+   6777
+  ],
+  "Dhaulagiri IV|Lager 9 1975 (Herbst) am Westgrat": [
+   28.73244,
+   83.30244,
+   7100
+  ],
+  "Dhaulagiri IV|Lager 1 1969 (Österreicher) im Konaban-Tal": [
+   28.67065,
+   83.33321,
+   5100
+  ],
+  "Dhaulagiri IV|Lager 2 1969": [
+   28.671,
+   83.3281,
+   5800
+  ],
+  "Dhaulagiri IV|Lager 3 1969": [
+   28.66272,
+   83.32208,
+   6200
+  ],
+  "Dhaulagiri IV|Lager 5 1969 der Österreicher am Westgrat (verschollen)": [
+   28.72938,
+   83.29101,
+   6777
+  ],
+  "Dhaulagiri IV|Lager 5 1969 am Westsattel (Gruppe verschollen)": [
+   28.72938,
+   83.29101,
+   6777
+  ],
+  "Dhaulagiri IV|Lager 5 1973 im Sattel östlich des Gipfels": [
+   28.73886,
+   83.33288,
+   7250
+  ],
+  "Dhaulagiri IV|Basislager 1973 bei Mukut": [
+   28.82752,
+   83.38608,
+   4000
+  ],
+  "Dhaulagiri IV|Lager 1 1973": [
+   28.81088,
+   83.36767,
+   5000
+  ],
+  "Dhaulagiri IV|Lager 2 1973": [
+   28.79248,
+   83.36265,
+   5300
+  ],
+  "Dhaulagiri IV|Lager 3 1973": [
+   28.76911,
+   83.35741,
+   6000
+  ],
+  "Dhaulagiri IV|Lager 4 1973": [
+   28.74618,
+   83.353,
+   6800
+  ],
+  "Dhaulagiri V|Basislager 1975 und 1979 auf dem Tsaurabong-Gletscher (4800 bis 4900 m)": [
+   28.703,
+   83.40709,
+   4850
+  ],
+  "Dhaulagiri V|Basislager 1975 auf dem Tsaurabong-Gletscher südöstlich des Gipfels (13. März)": [
+   28.70315,
+   83.40883,
+   4800
+  ],
+  "Dhaulagiri V|Lager 1 1975 am Ende des Grats vom White Peak (22. März)": [
+   28.69403,
+   83.39911,
+   5300
+  ],
+  "Dhaulagiri V|Lager 2 1975 (3. April)": [
+   28.6951,
+   83.38501,
+   5900
+  ],
+  "Dhaulagiri V|Basislager 1979 auf dem Tsaurabong-Gletscher (2. September)": [
+   28.704,
+   83.40691,
+   4900
+  ],
+  "Dhaulagiri V|Lager 1 1979 am Ende des Grats vom White Peak (7. September)": [
+   28.69416,
+   83.39717,
+   5400
+  ],
+  "Dhaulagiri V|Lager 2 1979 (14. September, Höhe nicht belegt, von 1975 übernommen)": [
+   28.6951,
+   83.38501,
+   5900
+  ],
+  "Dhaulagiri V|Basislager 1971 (Höhe nicht belegt, von 1975 übernommen)": [
+   28.70315,
+   83.40883,
+   4800
+  ],
+  "Dhaulagiri V|Lager 1 1971 (Höhe nicht belegt, geschätzt)": [
+   28.69876,
+   83.39717,
+   5300
+  ],
+  "Dhaulagiri V|Höchster Punkt 1971 (5. Oktober), Lawinenunglück": [
+   28.69794,
+   83.37699,
+   5950
+  ],
+  "Dhaulagiri V|Basislager 1987 auf dem Tsaurabong-Gletscher (26. September)": [
+   28.704,
+   83.40691,
+   4900
+  ],
+  "Dhaulagiri V|Lager 1 1987 (28. September)": [
+   28.69416,
+   83.39717,
+   5400
+  ],
+  "Dhaulagiri V|Depot 1987 (29. September)": [
+   28.6951,
+   83.38501,
+   5900
+  ],
+  "Dhaulagiri V|Lager 3 1975 und 1979 (6400 m, gleicher Platz)": [
+   28.7177,
+   83.37212,
+   6400
+  ],
+  "Dhaulagiri V|Lager 3 1975 (20. April)": [
+   28.7177,
+   83.37212,
+   6400
+  ],
+  "Dhaulagiri V|Lager 4 1975 (nach der Tabelle 26. April, nach dem Text 17. April)": [
+   28.72557,
+   83.36534,
+   7000
+  ],
+  "Dhaulagiri V|Lager 3 1979 am Platz der Okayama-Expedition (17. bis 28. September)": [
+   28.7177,
+   83.37212,
+   6400
+  ],
+  "Dhaulagiri V|Lager 4 1979 (7150 m)": [
+   28.72893,
+   83.36449,
+   7150
+  ],
+  "Dhaulagiri V|Lager 4 1979 (5. Oktober)": [
+   28.72893,
+   83.36449,
+   7150
+  ],
+  "Dhaulagiri V|Fuß der Wand 1971 (Höhe und Lage nicht belegt, geschätzt)": [
+   28.71325,
+   83.35308,
+   5500
+  ],
+  "Dhaulagiri V|Lager 4 1971 der Kenryo-Gruppe": [
+   28.72605,
+   83.3588,
+   6700
+  ],
+  "Dhaulagiri V|Höchster Punkt 1971 (4. Mai), Absturzstelle": [
+   28.72855,
+   83.36039,
+   7000
+  ],
+  "Dhaulagiri V|Höchster Punkt 1987 (6. Oktober) unterhalb des geplanten Lagers 3": [
+   28.72803,
+   83.36447,
+   7080
+  ],
+  "Dhaulagiri VI|Basislager 1970 am Zungenende des Kaphe-Gletschers": [
+   28.68652,
+   83.17681,
+   4100
+  ],
+  "Dhaulagiri VI|Basislager 1970 am Zungenende des Kaphe-Gletschers (1. April)": [
+   28.68652,
+   83.17681,
+   4100
+  ],
+  "Dhaulagiri VI|Basislager 1970 (Herbst) am Kaphe-Gletscher": [
+   28.68652,
+   83.17681,
+   4100
+  ],
+  "Dhaulagiri VI|Lager 1 1970 nahe dem ersten Eisbruch (3. April)": [
+   28.68867,
+   83.20519,
+   4700
+  ],
+  "Dhaulagiri VI|Lager 1 1970 (Herbst)": [
+   28.68975,
+   83.20542,
+   4650
+  ],
+  "Dhaulagiri VI|Lager 2 1970 auf einer kleinen Terrasse (4. April)": [
+   28.68981,
+   83.23458,
+   5500
+  ],
+  "Dhaulagiri VI|Lager 2 1970 (Herbst)": [
+   28.69226,
+   83.22839,
+   5000
+  ],
+  "Dhaulagiri VI|Lager 3 1970 im Eisbecken des oberen Kaphe-Gletschers (5750 m)": [
+   28.69716,
+   83.24313,
+   5750
+  ],
+  "Dhaulagiri VI|Lager 3 1970 im Eisbecken des oberen Kaphe-Gletschers": [
+   28.69716,
+   83.24313,
+   5750
+  ],
+  "Dhaulagiri VI|Lager 3 1970 (Herbst)": [
+   28.69716,
+   83.24313,
+   5750
+  ],
+  "Dhaulagiri VI|Lager 4 1970 (Herbst)": [
+   28.69823,
+   83.26556,
+   6060
+  ],
+  "Dhaulagiri VI|Lager 5 1970 auf dem Plateau über der Felsklippe (6350 m)": [
+   28.69635,
+   83.27023,
+   6350
+  ],
+  "Dhaulagiri VI|Lager 5 1970 auf dem Plateau über der Felsklippe (13. April)": [
+   28.69635,
+   83.27023,
+   6350
+  ],
+  "Dhaulagiri VI|Lager 5 1970 (Herbst)": [
+   28.69635,
+   83.27023,
+   6350
+  ],
+  "Dhaulagiri VI|Südgrat nach der Eiswand (14. April)": [
+   28.69698,
+   83.28099,
+   6820
+  ],
+  "Dhaulagiri VI|Lager 6 1970 auf dem Plateau am Südgrat (7000 m)": [
+   28.70142,
+   83.27986,
+   7000
+  ],
+  "Dhaulagiri VI|Lager 6 1970 auf dem Plateau am Südgrat (16. April)": [
+   28.70142,
+   83.27986,
+   7000
+  ],
+  "Dhaulagiri VI|Lager 6 1970 (Herbst)": [
+   28.69953,
+   83.27951,
+   6900
+  ],
+  "Dhaulagiri VI|Basislager 1972 (2. September)": [
+   28.68652,
+   83.17681,
+   4100
+  ],
+  "Dhaulagiri VI|Lager 1 1972 (8. September)": [
+   28.69293,
+   83.21511,
+   4800
+  ],
+  "Dhaulagiri VI|Lager 2 1972 (11. September)": [
+   28.68753,
+   83.23085,
+   5300
+  ],
+  "Dhaulagiri VI|Lager 3 1972 (20. September)": [
+   28.69824,
+   83.24367,
+   5700
+  ],
+  "Dhaulagiri VI|Lager 4 1972 (29. September)": [
+   28.69655,
+   83.2688,
+   6300
+  ],
+  "Dhaulagiri VI|Lager 5 1972 (3. Oktober)": [
+   28.69526,
+   83.27062,
+   6400
+  ],
+  "Dhaulagiri VI|Lager 6 1972 (13. Oktober)": [
+   28.69953,
+   83.27951,
+   6900
+  ],
+  "Dhaulagiri VI|Basislager 1983 am Kaphe Khola (14. September)": [
+   28.68652,
+   83.17681,
+   4100
+  ],
+  "Dhaulagiri VI|Fuß des Südwestpfeilers (Höhe und Lage nicht belegt, geschätzt)": [
+   28.70306,
+   83.25185,
+   5665
+  ],
+  "Dhaulagiri VI|Basislager 1988 am Kaphe-Gletscher (31. August)": [
+   28.69278,
+   83.19679,
+   4530
+  ],
+  "Dhaulagiri VI|Depot 1988 (2. September)": [
+   28.6931,
+   83.21562,
+   4800
+  ],
+  "Dhaulagiri VI|Lager 1 1988 (6. September)": [
+   28.68697,
+   83.23176,
+   5350
+  ],
+  "Dhaulagiri VI|Lager 2 1988 am Fuß eines Felspfeilers (10. September)": [
+   28.69551,
+   83.24484,
+   5750
+  ],
+  "Dhaulagiri VI|Lager 3 1988 (14. September)": [
+   28.68407,
+   83.27058,
+   6300
+  ],
+  "Dhaulagiri VI|Lager 4 1988 am Nord-Süd-Grat (6750 m)": [
+   28.67989,
+   83.27806,
+   6750
+  ],
+  "Dhaulagiri VI|Lager 4 1988 am Nord-Süd-Grat (25. September)": [
+   28.67989,
+   83.27806,
+   6750
+  ],
+  "Dhaulagiri VI|Basislager 1965 (19. September)": [
+   28.67664,
+   83.17343,
+   4025
+  ],
+  "Dhaulagiri VI|Gletscher-Basislager 1965 (25. September)": [
+   28.68878,
+   83.20949,
+   4725
+  ],
+  "Dhaulagiri VI|Lager 1 1965 (30. September)": [
+   28.68812,
+   83.23342,
+   5360
+  ],
+  "Dhaulagiri VI|Lager 2 1965 als vorgeschobenes Basislager (5. Oktober)": [
+   28.69398,
+   83.2445,
+   5800
+  ],
+  "Dhaulagiri VI|Lager 3 1965 (14. Oktober)": [
+   28.69131,
+   83.26951,
+   6200
+  ],
+  "Dhaulagiri VI|Höchster Punkt 1965 (15. Oktober), Lawinenabgang": [
+   28.69082,
+   83.27195,
+   6400
+  ],
+  "Dhaulagiri VI|Basislager 1962 (Höhe von 1965 übernommen, nicht belegt)": [
+   28.67664,
+   83.17343,
+   4025
+  ],
+  "Dhaulagiri VI|Zwischenpunkt 1962 (Höhe und Lage nicht belegt, geschätzt)": [
+   28.69021,
+   83.23275,
+   5300
+  ],
+  "Dhaulagiri VI|Höchster Punkt 1962": [
+   28.69054,
+   83.27205,
+   6400
+  ],
+  "Dhaulagiri VI|Fuß der Nordwand": [
+   28.70987,
+   83.24944,
+   5700
+  ],
+  "Dhaulagiri VI|Mitte der Nordwand": [
+   28.71204,
+   83.26535,
+   6500
+  ],
+  "Dhaulagiri VI|Obere Nordwand": [
+   28.71068,
+   83.27085,
+   7000
+  ],
+  "Gurja Himal|Basislager 1969 am Ende der Seitenmoräne des Kaphe-Gletschers": [
+   28.68652,
+   83.17681,
+   4100
+  ],
+  "Gurja Himal|Basislager 1969 am Ende der Seitenmoräne (4. Oktober)": [
+   28.68652,
+   83.17681,
+   4100
+  ],
+  "Gurja Himal|Lager 1 1969 am Fuß des ersten Eisbruchs (9. Oktober)": [
+   28.68922,
+   83.21032,
+   4750
+  ],
+  "Gurja Himal|Lager 2 (vorläufig) 1969 (14. Oktober)": [
+   28.69226,
+   83.22839,
+   5000
+  ],
+  "Gurja Himal|Lager 2 1969 (18. Oktober)": [
+   28.69021,
+   83.23275,
+   5300
+  ],
+  "Gurja Himal|Lager 3 1969 auf dem Grat der Ghustung North (5750 m)": [
+   28.69607,
+   83.24362,
+   5750
+  ],
+  "Gurja Himal|Lager 3 1969 auf dem Grat der Ghustung North (22. Oktober)": [
+   28.69607,
+   83.24362,
+   5750
+  ],
+  "Gurja Himal|Lager 4 1969 im oberen Kaphe-Becken (24. Oktober)": [
+   28.68799,
+   83.25777,
+   5900
+  ],
+  "Gurja Himal|Lager 5 1969 auf dem Seitengletscher des oberen Kaphe-Gletschers (6450 m)": [
+   28.6747,
+   83.26444,
+   6450
+  ],
+  "Gurja Himal|Lager 5 1969 auf dem Seitengletscher (29. Oktober)": [
+   28.6747,
+   83.26444,
+   6450
+  ],
+  "Gurja Himal|Westschulter, Sattel am Westgrat auf rund 6800 m": [
+   28.67353,
+   83.26964,
+   6800
+  ],
+  "Gurja Himal|Westschulter am Westgrat (Umkehrpunkt 30. Oktober)": [
+   28.67353,
+   83.26964,
+   6800
+  ],
+  "Gurja Himal|Basislager 1972 oberhalb des japanischen Lagers (3. Oktober)": [
+   28.69385,
+   83.20285,
+   4420
+  ],
+  "Gurja Himal|Lager 1 1972 am Fuß einer Felsbarriere (6. Oktober)": [
+   28.68998,
+   83.22466,
+   5000
+  ],
+  "Gurja Himal|Lager 2 1972 auf dem Gletscherplateau am Fuß des Nordwestsporns (7. Oktober)": [
+   28.69787,
+   83.24366,
+   5700
+  ],
+  "Gurja Himal|Lager 3 1972 auf dem Nordwestsporn (15. Oktober)": [
+   28.68082,
+   83.27102,
+   6500
+  ],
+  "Gurja Himal|Basislager 1976 im Ghustang Khola (9. April)": [
+   28.64531,
+   83.23609,
+   4450
+  ],
+  "Gurja Himal|Lager 1 1976 (12. April)": [
+   28.6583,
+   83.23617,
+   5030
+  ],
+  "Gurja Himal|Lager 2 1976 (16. April)": [
+   28.66538,
+   83.25013,
+   5750
+  ],
+  "Gurja Himal|Lager 3 1976 unter dem Südwestgrat (19. und 20. April)": [
+   28.66957,
+   83.2582,
+   6000
+  ],
+  "Gurja Himal|Lager 4 1976 am Südwestgrat": [
+   28.67363,
+   83.26923,
+   6800
+  ],
+  "Gurja Himal|Basislager 1985 am Kaphe Khola (4. April)": [
+   28.69069,
+   83.18098,
+   4200
+  ],
+  "Gurja Himal|Lager 1 1985 auf dem Gletscher (7. April)": [
+   28.68867,
+   83.20519,
+   4700
+  ],
+  "Gurja Himal|Lager 2 1985 an der Westseite des kleinen Nordgrats der Ghustung North (20. April)": [
+   28.69398,
+   83.2445,
+   5800
+  ],
+  "Gurja Himal|Lager 3 1985 an der Nordwestflanke (26. April)": [
+   28.67861,
+   83.2679,
+   6500
+  ],
+  "Gurja Himal|Sattel auf rund 6800 m am Westgrat (Absturz von Kobayashi beim Abstieg)": [
+   28.67363,
+   83.26923,
+   6800
+  ],
+  "Gurja Himal|Sattel auf rund 6800 m am Westgrat (Umkehrpunkt von Gefährten)": [
+   28.67363,
+   83.26923,
+   6800
+  ],
+  "Gurja Himal|Basislager 1988 am Kaphe-Gletscher (31. August)": [
+   28.69278,
+   83.19679,
+   4530
+  ],
+  "Gurja Himal|Depot 1988 (2. September)": [
+   28.6931,
+   83.21562,
+   4800
+  ],
+  "Gurja Himal|Lager 1 1988 (6. September)": [
+   28.68697,
+   83.23176,
+   5350
+  ],
+  "Gurja Himal|Lager 2 1988 am Fuß eines Felspfeilers (10. September)": [
+   28.69551,
+   83.24484,
+   5750
+  ],
+  "Gurja Himal|Lager 3 1988 (14. September)": [
+   28.68407,
+   83.27058,
+   6300
+  ],
+  "Gurja Himal|Lager 4 1988 am Nord-Süd-Grat (25. September)": [
+   28.67989,
+   83.27806,
+   6750
+  ],
+  "Gurja Himal|Basislager 1989 (17. Oktober)": [
+   28.68652,
+   83.17681,
+   4100
+  ],
+  "Gurja Himal|Lager 1 1989 am unteren Kaphe-Gletscher (21. Oktober)": [
+   28.68867,
+   83.20519,
+   4700
+  ],
+  "Gurja Himal|Lager 2 1989 (24. Oktober)": [
+   28.69226,
+   83.22839,
+   5000
+  ],
+  "Gurja Himal|Lager 3 1989 auf einem Plateau am Nordgrat (27. Oktober)": [
+   28.69289,
+   83.24509,
+   5850
+  ],
+  "Gurja Himal|Lager 5 1989 an der Westseite des Nordgrats (29. Oktober)": [
+   28.68138,
+   83.26459,
+   6200
+  ],
+  "Gurja Himal|Höchster Punkt 1989 (30. Oktober)": [
+   28.67865,
+   83.26596,
+   6400
+  ],
+  "Gurja Himal|Basislager 1996 (7. September)": [
+   28.69423,
+   83.20163,
+   4450
+  ],
+  "Gurja Himal|Lager 1 1996 (14. September)": [
+   28.69144,
+   83.22377,
+   4950
+  ],
+  "Gurja Himal|Lager 2 1996 (18. September)": [
+   28.69787,
+   83.24366,
+   5700
+  ],
+  "Gurja Himal|Lager 3 1996 an der Nordwestflanke (19. September)": [
+   28.6816,
+   83.26735,
+   6300
+  ],
+  "Gurja Himal|Südwand 1985 (Zwischenpunkt, Höhe und Lage nicht belegt)": [
+   28.64925,
+   83.27566,
+   4600
+  ],
+  "Gurja Himal|Höchster Punkt 1985 an der Südwand (Todesfall durch Stein- oder Eisschlag)": [
+   28.66681,
+   83.27205,
+   6000
+  ],
+  "White Peak (Tsaurabong Peak), Gratgipfel von 6300 bis 6395 m": [
+   28.68896,
+   83.38017,
+   6395
+  ],
+  "White Peak (Tsaurabong Peak) 1975": [
+   28.68896,
+   83.38017,
+   6395
+  ],
+  "Lager 2 1987 auf dem Gipfel des White Peak (4. Oktober)": [
+   28.68896,
+   83.38017,
+   6395
+  ],
+  "Basislager 1953 im Mayangdi-Tal": [
+   28.69849,
+   83.43748,
+   3775
+  ],
+  "Basislager 1954": [
+   28.69846,
+   83.43912,
+   3650
+  ],
+  "Basislager 1978 der Japaner": [
+   28.65651,
+   83.56129,
+   4200
+  ],
+  "Akklimatisationslager 1969 auf 12.000 Fuß": [
+   28.64001,
+   83.575,
+   3660
+  ],
+  "Basislager 1982 der Franzosen": [
+   28.68754,
+   83.42413,
+   3500
+  ]
+ },
+ "orte_zusatz": [],
+ "lager_ohne_wert": 2,
+ "schnee_ab": 4200,
+ "waende_auto": {
+  "steil": 65,
+  "hoch": 80,
+  "stueck": 12
+ },
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zwischenpunkte": [
+  {
+   "von": "Lager 4 1988 am Nord-Süd-Grat (25. September)",
+   "nach": "Gipfel Dhaulagiri VI",
+   "punkte": [
+    [
+     "Tiefste Scharte im Nord-Süd-Grat",
+     28.68656,
+     83.27841,
+     6412
+    ],
+    [
+     "Südgrat der Dhaulagiri VI",
+     28.69898,
+     83.2798,
+     6898
+    ]
+   ]
+  }
+ ],
+ "lawine_faktor": 0.5,
+ "lawine_faktor_grund": "Annahme wie im Khumbu: von Oktober bis Mai trocken und windig, der meiste Schnee fällt im Monsun, wenn niemand steigt. Gilt nur für die Stufe der Anzeige, die Zahl der Hänge je Feld bleibt",
+ "luecke_glatt": [],
+ "wege_bis_z": 5200,
+ "namen_umschrift": {
+  "Myagumath": "Myagdi Matha",
+  "Mount Gurja": "Gurja Himal"
+ },
+ "eisbruch_ab_grad": 11,
+ "eisbruch_wert": 3,
+ "grenze_linie": [
+  [
+   28.862,
+   83.28
+  ],
+  [
+   28.857,
+   83.335
+  ],
+  [
+   28.81,
+   83.41
+  ],
+  [
+   28.795,
+   83.47
+  ],
+  [
+   28.8,
+   83.56
+  ],
+  [
+   28.795,
+   83.6
+  ],
+  [
+   28.765,
+   83.66
+  ],
+  [
+   28.735,
+   83.685
+  ],
+  [
+   28.7,
+   83.64
+  ],
+  [
+   28.645,
+   83.59
+  ],
+  [
+   28.61,
+   83.53
+  ],
+  [
+   28.58,
+   83.46
+  ],
+  [
+   28.59,
+   83.387
+  ],
+  [
+   28.57,
+   83.345
+  ],
+  [
+   28.585,
+   83.25
+  ],
+  [
+   28.64,
+   83.16
+  ],
+  [
+   28.72,
+   83.18
+  ],
+  [
+   28.76,
+   83.205
+  ],
+  [
+   28.84,
+   83.2
+  ]
+ ],
+ "ersatz": [
+  [
+   28.615,
+   83.284,
+   2300,
+   15
+  ],
+  [
+   28.684,
+   83.357,
+   1500,
+   80
+  ],
+  [
+   28.643,
+   83.375,
+   900,
+   15
+  ],
+  [
+   28.835,
+   83.278,
+   2500,
+   15
+  ]
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Tukuche Peak",
+   "lat": 28.745,
+   "lon": 83.5574,
+   "z": 6920,
+   "suche_m": 60
+  },
+  {
+   "name": "Manapathi",
+   "lat": 28.6476,
+   "lon": 83.4553,
+   "z": 6380,
+   "suche_m": 60
+  },
+  {
+   "name": "Manapathi Ost",
+   "lat": 28.6516,
+   "lon": 83.4672,
+   "z": 6384,
+   "suche_m": 160
+  },
+  {
+   "name": "Tsaurabong Peak (White Peak)",
+   "lat": 28.6892,
+   "lon": 83.38,
+   "z": 6395,
+   "suche_m": 50
+  },
+  {
+   "name": "Konabon Peak",
+   "lat": 28.66,
+   "lon": 83.3049,
+   "z": 6570,
+   "suche_m": 40
+  },
+  {
+   "name": "Myagdi Matha",
+   "lat": 28.6619,
+   "lon": 83.3211,
+   "z": 6273,
+   "suche_m": 50
+  },
+  {
+   "name": "Sita Chuchura",
+   "lat": 28.7821,
+   "lon": 83.4838,
+   "z": 6611,
+   "suche_m": 60
+  },
+  {
+   "name": "Ruyachaur Dhuri",
+   "lat": 28.615,
+   "lon": 83.4641,
+   "z": 5724,
+   "suche_m": 40
+  },
+  {
+   "name": "Kaya Chuli",
+   "lat": 28.7733,
+   "lon": 83.2402,
+   "z": 6975,
+   "suche_m": 140
+  },
+  {
+   "name": "Jirbang",
+   "lat": 28.6233,
+   "lon": 83.4489,
+   "z": 6062,
+   "suche_m": 40
+  }
+ ]
+}
