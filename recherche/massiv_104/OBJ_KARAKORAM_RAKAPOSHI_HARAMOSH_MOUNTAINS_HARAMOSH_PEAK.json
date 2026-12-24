@@ -183,7 +183,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Lawinengefährdeter Hang zum Haramosh La",
+     "name": "Lawinengefährdeter Hang zum Haramosh La, rund 1400 m, Lager 1 bei 4800 m",
      "von_z": 3400,
      "bis_z": 4800,
      "baustein": "Firnhang",
@@ -196,10 +196,10 @@
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     },
     {
-     "name": "Eisbruch und Spalten unter dem Mani Peak",
+     "name": "Zum Fuß der Eiswand am Mani Peak, Lager 2 (5600 m)",
      "von_z": 4800,
      "bis_z": 5790,
      "baustein": "Gletscherbruch",
@@ -210,12 +210,12 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     },
     {
-     "name": "Eiswand in die Scharte der Mani-Gipfel (200 m)",
+     "name": "Rund 200 m hohe Eiswand unter dem Mani II, vier Tage mit Fixseil vorbereitet, Lager 3 in der Mulde zwischen den Mani-Gipfeln",
      "von_z": 5790,
      "bis_z": 6200,
      "baustein": "Eiswand",
@@ -228,69 +228,68 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     },
     {
-     "name": "Abstieg über die Mani-Gipfel in eine Mulde",
+     "name": "Scharfer Grat hinunter vom Mani in die Senke, Lager 4 (6000 m)",
      "von_z": 6200,
      "bis_z": 6000,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     },
     {
-     "name": "Kilometerlanger Wechtengrat mit der Mausefalle bis zur Schulter",
+     "name": "Langer Grat mit vielen Stufen und Wechten, die Mausefalle, bis zur Schulter (6900 m)",
      "von_z": 6000,
      "bis_z": 6900,
      "baustein": "Firngrat",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": null,
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "wetter",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     },
     {
-     "name": "Große Wechte und Schlussanstieg",
+     "name": "Von der Schulter zum Gipfel, am Gipfeltag 13 Stunden ab Lager 4",
      "von_z": 6900,
      "bis_z": 7409,
-     "baustein": "Firnhang",
+     "baustein": "Firngrat",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf",
-    "https://en.wikipedia.org/wiki/Haramosh_Peak"
+    "https://en.wikipedia.org/wiki/Haramosh_Peak",
+    "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
    ],
-   "offen": "Erstbesteigung im Sturm. Von der Scharte bis zur Mulde geht es rund 200 m runter. Die Briten scheiterten hier 1957 mit einem tödlichen Unglück.",
+   "offen": "Nach Roiss im Himalayan Journal. Vom Mani Peak geht es runter in eine Senke. Neigungen nennt er nicht.",
    "gesucht": [
+    "Haramosh 1958 Erstbesteigung Roiss Pauer Mandl Haramosh La Mani Grat Lager Mausefalle",
     "Haramosh Peak 7409 routes west face 1978 Japanese, southwest face 1988, northwest face new route, ascents history",
-    "American Alpine Journal Haramosh 1978 Japanese first ascent west ridge/face camps; Haramosh 1988 Polish southwest face",
-    "Haramosh 1979 Japanese west face OR west ridge expedition summit 1978 Kyoto Haramosh AAJ Pakistan",
-    "Haramosh południowo-zachodnia ściana 1988 polska wyprawa pierwsze przejście obozy",
-    "Haramosh southwest face 1988 Polish first ascent Ishkapal Jarosz Malczyk Baranek"
+    "American Alpine Journal Haramosh 1978 Japanese first ascent west ridge/face camps; Haramosh 1988 Polish southwest face"
    ]
   },
   {
@@ -417,13 +416,11 @@
     "https://en.wikipedia.org/wiki/Haramosh_Peak",
     "https://karakoramventure.com/haramosh-peak-kutwal-lake-trek-2026/"
    ],
-   "offen": "Nur Jahr, Nation und Westgrat sind belegt. Der alte Bestand nennt Westwand. Verlauf und Grade geschätzt.",
+   "offen": "Keine gelesene Quelle beschreibt den japanischen Weg von Westen, der Verlauf bleibt grob und geschätzt.",
    "gesucht": [
+    "ハラモシュ峰 西稜 1978 日本隊 登頂 ルート",
     "Haramosh Peak 7409 routes west face 1978 Japanese, southwest face 1988, northwest face new route, ascents history",
-    "American Alpine Journal Haramosh 1978 Japanese first ascent west ridge/face camps; Haramosh 1988 Polish southwest face",
-    "Haramosh 1979 Japanese west face OR west ridge expedition summit 1978 Kyoto Haramosh AAJ Pakistan",
-    "Haramosh południowo-zachodnia ściana 1988 polska wyprawa pierwsze przejście obozy",
-    "Haramosh southwest face 1988 Polish first ascent Ishkapal Jarosz Malczyk Baranek"
+    "American Alpine Journal Haramosh 1978 Japanese first ascent west ridge/face camps; Haramosh 1988 Polish southwest face"
    ]
   },
   {
@@ -481,82 +478,97 @@
    ],
    "abschnitte": [
     {
-     "name": "Untere Wand mit 50 Grad Eis und gefährlicher Rinne",
+     "name": "Untere Wand mit rund 50 Grad und sehr gefährlicher Rinne mit Spalten zum Lager 1 (4900 m)",
      "von_z": 3200,
      "bis_z": 4900,
-     "baustein": "Eiswand",
-     "fels": 0,
+     "baustein": "Rinne",
+     "fels": 2,
      "eis": 4,
      "steil_grad": 50,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": "steinschlag",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-haramosh-southwest-face/"
+     "quelle": "https://publications.americanalpineclub.org/articles/12198925602/Asia-Pakistan-Haramosh-Southwest-Face"
     },
     {
-     "name": "Felsstufen bis V und Eis",
+     "name": "Felsstellen bis V und Eis mit 45 bis 50 Grad zum Lager 2 (5900 m)",
      "von_z": 4900,
      "bis_z": 5900,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-haramosh-southwest-face/"
+     "quelle": "https://publications.americanalpineclub.org/articles/12198925602/Asia-Pakistan-Haramosh-Southwest-Face"
     },
     {
-     "name": "Senkrechter Fels und sehr steiles Eis",
+     "name": "Senkrechter Fels im V. Grad und 70 Grad steiles Eis zum Lager 3 (6600 m)",
      "von_z": 5900,
      "bis_z": 6600,
      "baustein": "Steile Wand",
      "fels": 5,
      "eis": 5,
      "steil_grad": 70,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
+     "griffe": 3,
+     "haken": "wenige",
+     "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-haramosh-southwest-face/"
+     "quelle": "https://publications.americanalpineclub.org/articles/12198925602/Asia-Pakistan-Haramosh-Southwest-Face"
     },
     {
-     "name": "Hängegletscher, überhängender Eisbruch und Seracwand",
+     "name": "Gefährlicher Hängegletscher zum Biwak am Fuß des Eisbruchs",
      "von_z": 6600,
+     "bis_z": 6900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198925602/Asia-Pakistan-Haramosh-Southwest-Face"
+    },
+    {
+     "name": "Teils überhängender Eisbruch mit senkrechten Seracs, 16 Stunden ohne Pause bis zum Gipfel",
+     "von_z": 6900,
      "bis_z": 7409,
-     "baustein": "Steiles und dünnes Eis",
+     "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 7,
-     "steil_grad": 80,
+     "steil_grad": 85,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
      "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-haramosh-southwest-face/"
+     "quelle": "https://publications.americanalpineclub.org/articles/12198925602/Asia-Pakistan-Haramosh-Southwest-Face"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-pakistan-haramosh-southwest-face/",
-    "https://en.wikipedia.org/wiki/Haramosh_Peak"
+    "https://en.wikipedia.org/wiki/Haramosh_Peak",
+    "https://publications.americanalpineclub.org/articles/12198925602/Asia-Pakistan-Haramosh-Southwest-Face"
    ],
-   "offen": "4000 m hohe Wand.",
+   "offen": "Nach dem AAJ-Bericht 1989. Die Quelle nennt für den Gipfel 7397 m. Höhe des Biwaks geschätzt.",
    "gesucht": [
+    "Haramosh 1988 południowo-zachodnia ściana Jarosz Malczyk nowa droga obozy opis",
     "Haramosh Peak 7409 routes west face 1978 Japanese, southwest face 1988, northwest face new route, ascents history",
-    "American Alpine Journal Haramosh 1978 Japanese first ascent west ridge/face camps; Haramosh 1988 Polish southwest face",
-    "Haramosh 1979 Japanese west face OR west ridge expedition summit 1978 Kyoto Haramosh AAJ Pakistan",
-    "Haramosh południowo-zachodnia ściana 1988 polska wyprawa pierwsze przejście obozy",
-    "Haramosh southwest face 1988 Polish first ascent Ishkapal Jarosz Malczyk Baranek"
+    "American Alpine Journal Haramosh 1978 Japanese first ascent west ridge/face camps; Haramosh 1988 Polish southwest face"
    ]
   },
   {
@@ -628,7 +640,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Lawinengefährdeter Hang zum Haramosh La",
+     "name": "Lawinengefährdeter Hang zum Haramosh La, rund 1400 m, Lager 1 bei 4800 m",
      "von_z": 3400,
      "bis_z": 4800,
      "baustein": "Firnhang",
@@ -641,10 +653,10 @@
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     },
     {
-     "name": "Eisbruch und Spalten unter dem Mani Peak",
+     "name": "Zum Fuß der Eiswand am Mani Peak, Lager 2 (5600 m)",
      "von_z": 4800,
      "bis_z": 5790,
      "baustein": "Gletscherbruch",
@@ -655,12 +667,12 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     },
     {
-     "name": "Eiswand in die Scharte der Mani-Gipfel (200 m)",
+     "name": "Rund 200 m hohe Eiswand unter dem Mani II, vier Tage mit Fixseil vorbereitet, Lager 3 in der Mulde zwischen den Mani-Gipfeln",
      "von_z": 5790,
      "bis_z": 6200,
      "baustein": "Eiswand",
@@ -673,69 +685,68 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     },
     {
-     "name": "Abstieg über die Mani-Gipfel in eine Mulde",
+     "name": "Scharfer Grat hinunter vom Mani in die Senke, Lager 4 (6000 m)",
      "von_z": 6200,
      "bis_z": 6000,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     },
     {
-     "name": "Kilometerlanger Wechtengrat mit der Mausefalle bis zur Schulter",
+     "name": "Langer Grat mit vielen Stufen und Wechten, die Mausefalle, bis zur Schulter (6900 m)",
      "von_z": 6000,
      "bis_z": 6900,
      "baustein": "Firngrat",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": null,
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "wetter",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     },
     {
-     "name": "Große Wechte und Schlussanstieg",
+     "name": "Von der Schulter zum Gipfel, am Gipfeltag 13 Stunden ab Lager 4",
      "von_z": 6900,
      "bis_z": 7409,
-     "baustein": "Firnhang",
+     "baustein": "Firngrat",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf"
+     "quelle": "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2012-24%20Roiss%20Haramosh.pdf",
-    "https://en.wikipedia.org/wiki/Haramosh_Peak"
+    "https://en.wikipedia.org/wiki/Haramosh_Peak",
+    "https://www.himalayanclub.org/hj/21/7/1958-austrian-expedition-the-ascent-of-haramosh/"
    ],
    "offen": "Weg der Erstbegeher, sehr lang und lawinengefährdet. Von der Scharte bis zur Mulde geht es runter.",
    "gesucht": [
+    "Haramosh 1958 Erstbesteigung Roiss Pauer Mandl Haramosh La Mani Grat Lager Mausefalle",
     "Haramosh Peak 7409 routes west face 1978 Japanese, southwest face 1988, northwest face new route, ascents history",
-    "American Alpine Journal Haramosh 1978 Japanese first ascent west ridge/face camps; Haramosh 1988 Polish southwest face",
-    "Haramosh 1979 Japanese west face OR west ridge expedition summit 1978 Kyoto Haramosh AAJ Pakistan",
-    "Haramosh południowo-zachodnia ściana 1988 polska wyprawa pierwsze przejście obozy",
-    "Haramosh southwest face 1988 Polish first ascent Ishkapal Jarosz Malczyk Baranek"
+    "American Alpine Journal Haramosh 1978 Japanese first ascent west ridge/face camps; Haramosh 1988 Polish southwest face"
    ],
    "gleich_wie": "ROUTE_HARAMOSH_PEAK_HARAMOSH_LA_MANI_PEAKS_EAST_FLANK"
   },
@@ -912,11 +923,9 @@
    ],
    "offen": "Im Abstieg geht es zur Scharte wieder rund 200 m hinauf, in Aufstiegsrichtung also runter.",
    "gesucht": [
+    "Haramosh 1958 Erstbesteigung Roiss Pauer Mandl Haramosh La Mani Grat Lager Mausefalle",
     "Haramosh Peak 7409 routes west face 1978 Japanese, southwest face 1988, northwest face new route, ascents history",
-    "American Alpine Journal Haramosh 1978 Japanese first ascent west ridge/face camps; Haramosh 1988 Polish southwest face",
-    "Haramosh 1979 Japanese west face OR west ridge expedition summit 1978 Kyoto Haramosh AAJ Pakistan",
-    "Haramosh południowo-zachodnia ściana 1988 polska wyprawa pierwsze przejście obozy",
-    "Haramosh southwest face 1988 Polish first ascent Ishkapal Jarosz Malczyk Baranek"
+    "American Alpine Journal Haramosh 1978 Japanese first ascent west ridge/face camps; Haramosh 1988 Polish southwest face"
    ]
   }
  ]
