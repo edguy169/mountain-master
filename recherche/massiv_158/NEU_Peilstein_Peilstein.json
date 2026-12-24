@@ -1,0 +1,1088 @@
+{
+ "ziel": "NEU|Peilstein|Peilstein",
+ "name": "Peilstein",
+ "hoehe": 716,
+ "lat": 48.015,
+ "lon": 16.0519,
+ "gestein": [
+  {
+   "was": "alle Wände",
+   "gestein": "Kalk",
+   "fest": "fest",
+   "quelle": "https://www.bergsteigen.com/touren.aspx?ID=433"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Peilstein",
+   "lat": 48.015,
+   "lon": 16.051,
+   "z": 716,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/299769/peilstein.html"
+  },
+  {
+   "art": "huette",
+   "name": "Peilsteinhaus",
+   "lat": 48.015,
+   "lon": 16.051,
+   "z": 716,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/klettern/cimone-und-vegetariersteig-peilstein/"
+  },
+  {
+   "art": "ort",
+   "name": "Holzschlag",
+   "lat": 48.02211,
+   "lon": 16.05409,
+   "z": 560,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_PEILSTEIN_ALPENKLUBSTEIG",
+   "name": "Alpenklubsteig",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1896,
+   "jahr_genau": "belegt",
+   "erstbegeher": "M. Weiler",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 2+",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Alpenklubsteig",
+     "lat": 48.01405,
+     "lon": 16.049,
+     "z": 632,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alpenklubsteig Stand 1",
+     "lat": 48.0141,
+     "lon": 16.04902,
+     "z": 652,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alpenklubsteig Stand 2",
+     "lat": 48.01415,
+     "lon": 16.04904,
+     "z": 668,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Alpenklubsteig",
+     "lat": 48.0142,
+     "lon": 16.04906,
+     "z": 688,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verwinkelter Einstieg",
+     "von_z": 632,
+     "bis_z": 652,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+    },
+    {
+     "name": "Querung rechts einer Verschneidung",
+     "von_z": 652,
+     "bis_z": 668,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+    },
+    {
+     "name": "Grasiger Ausstieg",
+     "von_z": 668,
+     "bis_z": 688,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+   ],
+   "offen": "Belegt: Vegetarierwand, 2+, 70 m, 1896, verwinkelt, grasig und zum Teil brüchig, drei Seillängen empfohlen. Verlauf in der Wand, Höhen und Lage der Stände geschätzt.",
+   "gesucht": [
+    "Peilstein \"Alpenklubsteig\" Weiler 1896"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 70,
+   "seillaengen": 3
+  },
+  {
+   "id": "MM_NEU_PEILSTEIN_TERZETTKAMIN",
+   "name": "Terzettkamin",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1900,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Gustav Jahn, O. Laubheimer",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5-",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Terzettkamin",
+     "lat": 48.0142,
+     "lon": 16.04912,
+     "z": 640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terzettkamin Stand 1",
+     "lat": 48.01425,
+     "lon": 16.04914,
+     "z": 665,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Terzettkamin",
+     "lat": 48.0143,
+     "lon": 16.04916,
+     "z": 688,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Kamin",
+     "von_z": 640,
+     "bis_z": 665,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+    },
+    {
+     "name": "Flachere Verschneidung",
+     "von_z": 665,
+     "bis_z": 688,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+   ],
+   "offen": "Belegt: Riss-, Kamin- und Verschneidungskletterei, 50 m, zwei Seillängen, beide 5-. Verlauf in der Wand, Höhen und Lage der Stände geschätzt.",
+   "gesucht": [
+    "Peilstein \"Terzettkamin\" Jahn Laubheimer 1900"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 50,
+   "seillaengen": 2
+  },
+  {
+   "id": "MM_NEU_PEILSTEIN_VEGETARIERKANTE",
+   "name": "Vegetarierkante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "jahr_genau": "belegt",
+   "erstbegeher": "H. Schwanda, A. Auger",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Vegetarierkante",
+     "lat": 48.0143,
+     "lon": 16.04896,
+     "z": 635,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vegetarierkante Stand 1",
+     "lat": 48.01435,
+     "lon": 16.04898,
+     "z": 661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Vegetarierkante",
+     "lat": 48.0144,
+     "lon": 16.049,
+     "z": 688,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rissreihe mit Graslöchern",
+     "von_z": 635,
+     "bis_z": 661,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+    },
+    {
+     "name": "Wand links der Kante",
+     "von_z": 661,
+     "bis_z": 688,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398",
+    "https://www.mountainproject.com/route/111572934/vegetarierkante"
+   ],
+   "offen": "Belegt: 57 m, zwei Seillängen, Risse bis zum Stand unter einem Eisenkreuz, dann die Wand links der Kante. Fels viel begangen und glatt. Verlauf in der Wand, Höhen und Lage der Stände geschätzt.",
+   "gesucht": [
+    "Peilstein \"Vegetarierkante\" Klettern Schwanda 1931"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 57,
+   "seillaengen": 2
+  },
+  {
+   "id": "MM_NEU_PEILSTEIN_BG_KAMIN",
+   "name": "BG-Kamin",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1927,
+   "jahr_genau": "belegt",
+   "erstbegeher": "H. Peterka, F. Herrmann",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg BG-Kamin",
+     "lat": 48.01455,
+     "lon": 16.0493,
+     "z": 648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "BG-Kamin Stand 1",
+     "lat": 48.0146,
+     "lon": 16.04932,
+     "z": 661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg BG-Kamin",
+     "lat": 48.01465,
+     "lon": 16.04934,
+     "z": 684,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Vorbau",
+     "von_z": 648,
+     "bis_z": 661,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266"
+    },
+    {
+     "name": "Steiler Kamin",
+     "von_z": 661,
+     "bis_z": 684,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266"
+   ],
+   "offen": "Belegt: Große Peilsteinwand, 5, 55 m, alpiner Klassiker, leichter Beginn und dann steiler Kamin, Steinschlag in der zweiten Länge. Verlauf in der Wand, Höhen und Lage der Stände geschätzt.",
+   "gesucht": [
+    "Peilstein \"BG-Kamin\" Peterka Herrmann 1927 Cimone"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 55,
+   "seillaengen": 2
+  },
+  {
+   "id": "MM_NEU_PEILSTEIN_HUGO_FABIAN_RISS",
+   "name": "Hugo Fabian Riss",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1929,
+   "jahr_genau": "belegt",
+   "erstbegeher": "H. Fickert, F. Knebl",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 6-",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Hugo Fabian Riss",
+     "lat": 48.0147,
+     "lon": 16.04945,
+     "z": 647,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hugo Fabian Riss Stand 1",
+     "lat": 48.01475,
+     "lon": 16.04947,
+     "z": 657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hugo Fabian Riss Stand 2",
+     "lat": 48.0148,
+     "lon": 16.04949,
+     "z": 661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hugo Fabian Riss Stand 3",
+     "lat": 48.01485,
+     "lon": 16.04951,
+     "z": 673,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Hugo Fabian Riss",
+     "lat": 48.0149,
+     "lon": 16.04953,
+     "z": 685,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Riss",
+     "von_z": 647,
+     "bis_z": 657,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266"
+    },
+    {
+     "name": "Überhang",
+     "von_z": 657,
+     "bis_z": 661,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266"
+    },
+    {
+     "name": "Riss darüber",
+     "von_z": 661,
+     "bis_z": 673,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266"
+    },
+    {
+     "name": "Ausstiegskamin",
+     "von_z": 673,
+     "bis_z": 685,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266"
+   ],
+   "offen": "Belegt: Riss- und Kaminroute, 6-, 57 m, mit Überhang tief in der ersten Seillänge. Verlauf in der Wand, Höhen und Lage der Stände geschätzt.",
+   "gesucht": [
+    "Peilstein \"Hugo Fabian Riss\" Fickert Knebl"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 57,
+   "seillaengen": 2
+  },
+  {
+   "id": "MM_NEU_PEILSTEIN_D_ALTEN_MOSER",
+   "name": "D'Alten Moser",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1947,
+   "jahr_genau": "belegt",
+   "erstbegeher": "F. Hackl, S. Loicht",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5+",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg D'Alten Moser",
+     "lat": 48.01462,
+     "lon": 16.04938,
+     "z": 650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "D'Alten Moser Stand 1",
+     "lat": 48.01467,
+     "lon": 16.0494,
+     "z": 663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "D'Alten Moser Stand 2",
+     "lat": 48.01472,
+     "lon": 16.04942,
+     "z": 676,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg D'Alten Moser",
+     "lat": 48.01477,
+     "lon": 16.04944,
+     "z": 684,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Einstieg",
+     "von_z": 650,
+     "bis_z": 663,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266"
+    },
+    {
+     "name": "Riss mit Schlüsselstelle",
+     "von_z": 663,
+     "bis_z": 676,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266"
+    },
+    {
+     "name": "Leichter Ausstieg",
+     "von_z": 676,
+     "bis_z": 684,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745266",
+    "https://www.lezec.cz/en/cesta.php?key=14224"
+   ],
+   "offen": "Belegt: Große Peilsteinwand, 5+, 40 m, Klassiker mit etwas losem Fels und starker Seilreibung. Verlauf in der Wand, Höhen und Lage der Stände geschätzt.",
+   "gesucht": [
+    "Peilstein \"D'Alten Moser\" Hackl Loicht Klettern"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 40
+  },
+  {
+   "id": "MM_NEU_PEILSTEIN_JAHNPFEILER",
+   "name": "Jahnpfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Jahnpfeiler",
+     "lat": 48.0138,
+     "lon": 16.048,
+     "z": 625,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jahnpfeiler Stand 1",
+     "lat": 48.01385,
+     "lon": 16.04802,
+     "z": 639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jahnpfeiler Stand 2",
+     "lat": 48.0139,
+     "lon": 16.04804,
+     "z": 654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Jahnpfeiler",
+     "lat": 48.01395,
+     "lon": 16.04806,
+     "z": 668,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler unten",
+     "von_z": 625,
+     "bis_z": 639,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren.aspx?ID=433"
+    },
+    {
+     "name": "Pfeiler Mitte",
+     "von_z": 639,
+     "bis_z": 654,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren.aspx?ID=433"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "von_z": 654,
+     "bis_z": 668,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren.aspx?ID=433"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergsteigen.com/touren.aspx?ID=433",
+    "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745134"
+   ],
+   "offen": "Belegt: Klassiker im 5. Grad im Sektor Uhuwinkel. Jahr, Erstbegeher und Länge unbekannt, Art der Kletterei und Lage geschätzt.",
+   "gesucht": [
+    "Peilstein \"Jahnpfeiler\" Uhuwinkel Klettern Erstbegehung",
+    "Peilstein \"Jahnpfeiler\" Erstbegehung Jahr Uhuwinkel 5 Riss Kamin"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PEILSTEIN_PAM_PAM_PFEILER",
+   "name": "Pam Pam Pfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Pam Pam Pfeiler",
+     "lat": 48.01396,
+     "lon": 16.04872,
+     "z": 620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pam Pam Pfeiler Stand 1",
+     "lat": 48.01401,
+     "lon": 16.04874,
+     "z": 629,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pam Pam Pfeiler Stand 2",
+     "lat": 48.01406,
+     "lon": 16.04876,
+     "z": 637,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pam Pam Pfeiler Stand 3",
+     "lat": 48.01411,
+     "lon": 16.04878,
+     "z": 642,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Pam Pam Pfeiler",
+     "lat": 48.01416,
+     "lon": 16.0488,
+     "z": 650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsriss",
+     "von_z": 620,
+     "bis_z": 629,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/nostalgiebilder-30-jahre-7ter-grad-am-peilstein/"
+    },
+    {
+     "name": "Wandstelle",
+     "von_z": 629,
+     "bis_z": 637,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/nostalgiebilder-30-jahre-7ter-grad-am-peilstein/"
+    },
+    {
+     "name": "Überhang mit Fingerlöchern",
+     "von_z": 637,
+     "bis_z": 642,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 102,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/nostalgiebilder-30-jahre-7ter-grad-am-peilstein/"
+    },
+    {
+     "name": "Ausstiegsplatte",
+     "von_z": 642,
+     "bis_z": 650,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/nostalgiebilder-30-jahre-7ter-grad-am-peilstein/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergsteigen.com/news/neuigkeiten/nostalgiebilder-30-jahre-7ter-grad-am-peilstein/",
+    "https://www.thecrag.com/de/klettern/austria/peilstein/route/3225496851"
+   ],
+   "offen": "Belegt: am Cimone, erster 7. Grad am Peilstein, 1979 erstmals ohne Ruhen am Haken durch Felix Kromer und Christian Enserer. Jahr der ersten Begehung unbekannt. Aufbau nach der Beschreibung des ersten 7ers auf der Kletterseite, dort ohne sichere Zuordnung zum Namen. Verlauf in der Wand, Höhen und Lage der Stände geschätzt.",
+   "gesucht": [
+    "Peilstein Cimone \"Pam Pam Pfeiler\" Enserer Kromer 1979"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PEILSTEIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Cimone-Couloir)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 1+",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Holzschlag, Parkplatz",
+     "lat": 48.02211,
+     "lon": 16.05409,
+     "z": 560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Cimone-Couloir",
+     "lat": 48.0141,
+     "lon": 16.04885,
+     "z": 630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Cimone-Couloir",
+     "lat": 48.0143,
+     "lon": 16.04915,
+     "z": 682,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Peilstein Gipfel beim Schutzhaus",
+     "lat": 48.015,
+     "lon": 16.051,
+     "z": 716,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Wandfuß",
+     "von_z": 560,
+     "bis_z": 630,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+    },
+    {
+     "name": "Cimone-Couloir",
+     "von_z": 630,
+     "bis_z": 682,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398"
+    },
+    {
+     "name": "Weg zum Gipfel",
+     "von_z": 682,
+     "bis_z": 716,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/cimone-und-vegetariersteig-peilstein/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/peilstein/area/447745398",
+    "https://www.bergsteigen.com/touren/klettern/cimone-und-vegetariersteig-peilstein/"
+   ],
+   "offen": "Belegt: Cimone-Couloir, 1+, 60 m, leichtester Weg durch die Wände, Steinschlag möglich. Vom Parkplatz führt auch ein Wanderweg ganz ohne Klettern zum Gipfel. Höhen geschätzt.",
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_PEILSTEIN_ABSTIEG",
+   "name": "Abstieg über das Schutzhaus",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehgelände",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Holzschlag, Parkplatz",
+     "lat": 48.02211,
+     "lon": 16.05409,
+     "z": 560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldweg unter dem Gipfel",
+     "lat": 48.018,
+     "lon": 16.0535,
+     "z": 650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Peilstein Gipfel beim Schutzhaus",
+     "lat": 48.015,
+     "lon": 16.051,
+     "z": 716,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg unten",
+     "von_z": 560,
+     "bis_z": 650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/cimone-und-vegetariersteig-peilstein/"
+    },
+    {
+     "name": "Wanderweg vom Schutzhaus",
+     "von_z": 650,
+     "bis_z": 716,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/cimone-und-vegetariersteig-peilstein/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/cimone-und-vegetariersteig-peilstein/"
+   ],
+   "offen": "Belegt: vom Ausstieg zum Peilsteinhaus und auf dem Wanderweg zurück nach Holzschlag. Höhen und Zwischenpunkt geschätzt.",
+   "gesucht": [],
+   "verlauf": "gelaende"
+  }
+ ]
+}

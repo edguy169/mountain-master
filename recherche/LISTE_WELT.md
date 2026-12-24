@@ -561,7 +561,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 192.1 Peilstein (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Peilstein (716 m), 0, `recherche/massiv_158/NEU_Peilstein_Peilstein.json`
+- [x] Peilstein (716 m), 0, `recherche/massiv_158/NEU_Peilstein_Peilstein.json`
 
 ### Stück 178.1 Böhmisches Paradies (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
