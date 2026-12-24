@@ -149,7 +149,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Platten am tiefsten Punkt",
+     "name": "Platten am tiefsten Punkt (1. Seillänge)",
      "von_z": 3149,
      "bis_z": 3185,
      "baustein": "Platte",
@@ -197,7 +197,7 @@
      "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
     },
     {
-     "name": "Kamin",
+     "name": "Kamin (etwa 3. Seillänge, 5.6)",
      "von_z": 3245,
      "bis_z": 3282,
      "baustein": "Kamin",
@@ -213,7 +213,7 @@
      "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
     },
     {
-     "name": "Oberer Pfeiler",
+     "name": "Oberer Pfeiler (letzte Seillänge, Klasse 3 bis 4)",
      "von_z": 3282,
      "bis_z": 3310,
      "baustein": "Felsgrat",
@@ -229,7 +229,7 @@
      "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
     },
     {
-     "name": "Riss am Gipfelblock",
+     "name": "Riss am Gipfelblock (rund 5 m, Klasse 4)",
      "von_z": 3310,
      "bis_z": 3326,
      "baustein": "Riss",
@@ -251,12 +251,13 @@
     "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html",
     "https://fastestknowntime.com/comment/12577",
     "https://lamountaineers.org/NAC/browserf/climbs/cathedrl/beta.htm",
-    "https://www.mountainproject.com/area/105835696/cathedral-peak"
+    "https://www.mountainproject.com/area/105835696/cathedral-peak",
+    "https://summitpost.org/se-buttress/155734"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Fünf Seillängen mit etwa 210 m. Die Erstbegeher Wilts und Austin sind sicher, das Jahr nicht: Mountain Project und Fastest Known Time nennen 1943, lamountaineers 1945. Eine Aufteilung Seillänge für Seillänge gibt keine der Seiten.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Fünf Seillängen mit etwa 210 m. Die Erstbegeher Wilts und Austin sind sicher, das Jahr nicht: Mountain Project und Fastest Known Time nennen 1943, lamountaineers 1945. Eine Aufteilung Seillänge für Seillänge gibt keine der Seiten. SummitPost nennt 4 bis 10 Seillängen je nach Linie, ohne Längen je Seillänge.",
    "gesucht": [
+    "Cathedral Peak Southeast Buttress pitch by pitch description topo chimney summit block",
     "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
-    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
     "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
    ],
    "vor_1963": true,
@@ -341,7 +342,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
     },
     {
-     "name": "Schutt und Blöcke zur Scharte",
+     "name": "Schutt und Blöcke zur Scharte (Klasse 2)",
      "von_z": 3085,
      "bis_z": 3228,
      "baustein": "Weg und Geröll",
@@ -357,7 +358,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
     },
     {
-     "name": "Abstieg auf die Westseite und Bänder",
+     "name": "Abstieg auf die Westseite und Bänder (rund 10 m hinab, Klasse 3)",
      "von_z": 3228,
      "bis_z": 3262,
      "baustein": "Leichter Fels",
@@ -389,7 +390,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
     },
     {
-     "name": "Breiter Schrägriss, Querung nach Osten und Aufstemmen zum Gipfel",
+     "name": "Breiter Schrägriss, Querung nach Osten und Aufstemmen zum Gipfel (rund 5 m, Klasse 4)",
      "von_z": 3305,
      "bis_z": 3326,
      "baustein": "Riss",
@@ -408,13 +409,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html",
-    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/392"
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/392",
+    "https://summitpost.org/mountaineers-route/155736"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Keine gelesene Seite kennt eine eigene Route durch die Ostwand. Eingetragen ist Route 1 des Führers von 1954 (Osthang, dann Westwand), auf der John Muir 1869 wahrscheinlich als Erster oben war. SummitPost schreibt ihm dagegen den Weg von der Westseite zu. Der Abstieg hinter der Scharte verliert etwas Höhe, das ist in den Abschnitten nicht abgebildet.",
    "gesucht": [
-    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
-    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
-    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+    "Cathedral Peak Tuolumne mountaineers route class 4 west side John Muir gully description",
+    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face",
+    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
@@ -621,7 +623,7 @@
      "quelle": "https://www.hikr.org/tour/post84053.html"
     },
     {
-     "name": "Risse mit großen Griffen, sehr luftig",
+     "name": "Risse mit großen Griffen, sehr luftig (schräg nach Westen, drei feste Haken)",
      "von_z": 3276,
      "bis_z": 3288,
      "baustein": "Riss",
@@ -660,10 +662,9 @@
     "https://media.library.caltech.edu/CaltechBOOK:2007.004/mstory/eichrn.htm",
     "https://www.mountainproject.com/area/105835696/cathedral-peak"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Höhe der Spitze und der Stellen geschätzt.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Höhe der Spitze und der Stellen geschätzt. SummitPost beschreibt eine einzige Seillänge und oben große Blöcke zur Spitze, andere nennen zwei kurze Seillängen.",
    "gesucht": [
-    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
-    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
+    "Eichorn Pinnacle North Face 5.4 route description pitches trip report",
     "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
    ],
    "vor_1963": true,
@@ -814,9 +815,7 @@
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Fünf Seillängen mit zusammen etwa 210 m. Die Höhen sind verteilt.",
    "gesucht": [
-    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
-    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
-    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -985,9 +984,7 @@
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Sechs Seillängen mit etwa 300 m Kletterlänge. Der Nordpfeiler ist ein eigener Fels nördlich des Hauptgipfels. Das Jahr der Erstbegehung nennt keine Seite, geteilt wurde die Route 2015.",
    "gesucht": [
-    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
-    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
-    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -1069,7 +1066,7 @@
      "quelle": "https://summitpost.org/west-face/158162"
     },
     {
-     "name": "Grashänge und Platten",
+     "name": "Grashänge und Platten (Klasse 1 bis 2)",
      "von_z": 2948,
      "bis_z": 3057,
      "baustein": "Weg und Geröll",
@@ -1101,7 +1098,7 @@
      "quelle": "https://summitpost.org/west-face/158162"
     },
     {
-     "name": "Gestufte Bänder unter dem Grat",
+     "name": "Gestufte Bänder unter dem Grat (Klasse 3)",
      "von_z": 3242,
      "bis_z": 3308,
      "baustein": "Leichter Fels",
@@ -1117,7 +1114,7 @@
      "quelle": "https://summitpost.org/west-face/158162"
     },
     {
-     "name": "Querung an der Ostseite und Aufstieg auf den Gipfelblock",
+     "name": "Querung an der Ostseite und Aufstieg auf den Gipfelblock (oben rund 5 m, Klasse 4)",
      "von_z": 3308,
      "bis_z": 3326,
      "baustein": "Riss",
@@ -1141,9 +1138,9 @@
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher leichtester Weg. John Muir war 1869 als Erster oben, ob genau auf dieser Linie, ist strittig.",
    "gesucht": [
+    "Cathedral Peak Tuolumne mountaineers route class 4 west side John Muir gully description",
     "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
-    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
-    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+    "Cathedral Peak Tuolumne descent north side gully to base of southeast buttress directions"
    ],
    "vor_1963": null
   },
@@ -1269,13 +1266,13 @@
    "quellen": [
     "https://www.mountainproject.com/route/105835705/southeast-buttress",
     "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/392",
-    "https://www.hikr.org/tour/post84053.html"
+    "https://www.hikr.org/tour/post84053.html",
+    "https://summitpost.org/se-buttress/155734"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg nach dem Südostpfeiler. Wegpunkte stehen in Aufstiegsrichtung.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg nach dem Südostpfeiler. Wegpunkte stehen in Aufstiegsrichtung. Üblich ist der Weg der Mountaineers Route rückwärts, erst westseitig, dann über den Nordgrat und ostseitig hinab. Längen nennt keine gelesene Quelle.",
    "gesucht": [
-    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
-    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
-    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+    "Cathedral Peak Tuolumne descent north side gully to base of southeast buttress directions",
+    "Cathedral Peak Tuolumne mountaineers route class 4 west side John Muir gully description"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
