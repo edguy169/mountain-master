@@ -1,0 +1,927 @@
+{
+ "ziel": "NEU|Urner Alpen|Galenstock",
+ "name": "Galenstock",
+ "hoehe": 3586,
+ "lat": 46.61262,
+ "lon": 8.41696,
+ "gestein": [
+  {
+   "was": "Galengrat und Südseite",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpine-climbing/galengrat-verschneidung-704"
+  },
+  {
+   "was": "Stufen am Zustieg des Südostsporns",
+   "gestein": "Brüchige Stufen",
+   "fest": "brüchig",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/via-the-south-east-spur-and-p-3363-on-the-galengrat-429"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Galenstock",
+   "lat": 46.61262,
+   "lon": 8.41696,
+   "z": 3586,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Galenstock"
+  },
+  {
+   "art": "huette",
+   "name": "Albert-Heim-Hütte (SAC)",
+   "lat": 46.6067,
+   "lon": 8.4405,
+   "z": 2542,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=360789"
+  },
+  {
+   "art": "huette",
+   "name": "Sidelenhütte",
+   "lat": 46.5873,
+   "lon": 8.4146,
+   "z": 2708,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/via-the-south-east-spur-and-p-3363-on-the-galengrat-429"
+  },
+  {
+   "art": "scharte",
+   "name": "Galensattel",
+   "lat": 46.603,
+   "lon": 8.4113,
+   "z": 3113,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432"
+  },
+  {
+   "art": "scharte",
+   "name": "Obere Bielenlücke",
+   "lat": 46.6085,
+   "lon": 8.4228,
+   "z": 3200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://hikr.org/tour/post122485.html"
+  },
+  {
+   "art": "ort",
+   "name": "Belvédère am Furkapass",
+   "lat": 46.5761,
+   "lon": 8.3866,
+   "z": 2271,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_GALENSTOCK_LEICHTESTER_WEG",
+   "name": "Normalweg vom Rhonegletscher über die Südflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1845,
+   "erstbegeher": "Eduard Desor, Daniel Dollfuss Vater und Sohn mit H. Währen, M. Bannholzer, P. Brigger und H. Jaun",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SAC)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Belvédère am Furkapass",
+     "lat": 46.5761,
+     "lon": 8.3866,
+     "z": 2271,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rhonegletscher bei 2520 m",
+     "lat": 46.59,
+     "lon": 8.392,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Galensattel",
+     "lat": 46.603,
+     "lon": 8.4113,
+     "z": 3113,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke",
+     "lat": 46.6085,
+     "lon": 8.414,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wechtengrat unter der Spitze",
+     "lat": 46.6115,
+     "lon": 8.4158,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Galenstock",
+     "lat": 46.61262,
+     "lon": 8.41696,
+     "z": 3586,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisgrotte und Rhonegletscher",
+     "von_z": 2271,
+     "bis_z": 2700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432"
+    },
+    {
+     "name": "Felsstufen und Schutt zum Galensattel",
+     "von_z": 2700,
+     "bis_z": 3113,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432"
+    },
+    {
+     "name": "Südwestflanke zur Gipfelkappe",
+     "von_z": 3113,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432"
+    },
+    {
+     "name": "Firngrat mit großer Wechte",
+     "von_z": 3500,
+     "bis_z": 3586,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432",
+    "https://en.wikipedia.org/wiki/Galenstock"
+   ],
+   "offen": "Erstbesteigung 18. August 1845 nach Wikipedia, die Linie der Erstbesteiger ist nicht belegt und hier als gleich angenommen.",
+   "gesucht": [
+    "Galenstock Südostsporn Südgrat Nordostwand Normalroute Sidelenhütte Erstbesteigung 1845 Klettern Route",
+    "Galenstock Nordostwand Erstbegehung; Galenstock Ostwand Klettern Tiefengletscher 1930er; Galenstock Nordgrat Erstbesteigung SAC Route",
+    "Galenstock Südostgrat 5a Erstbegehung; Galenstock Nordostwand Route Erstbegehung 1930 Welzenbach Galenstock Nordwand",
+    "Galenstock Nordgrat Südostgrat erstmals begangen Jahr Urner Alpen Geschichte Erstbegehung Albert Heim Hütte"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_GALENSTOCK_ABSTIEG",
+   "name": "Abstieg über die Südflanke zum Rhonegletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1845,
+   "erstbegeher": "Eduard Desor, Daniel Dollfuss Vater und Sohn mit H. Währen, M. Bannholzer, P. Brigger und H. Jaun",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SAC)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Belvédère am Furkapass",
+     "lat": 46.5761,
+     "lon": 8.3866,
+     "z": 2271,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rhonegletscher bei 2520 m",
+     "lat": 46.59,
+     "lon": 8.392,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Galensattel",
+     "lat": 46.603,
+     "lon": 8.4113,
+     "z": 3113,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke",
+     "lat": 46.6085,
+     "lon": 8.414,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wechtengrat unter der Spitze",
+     "lat": 46.6115,
+     "lon": 8.4158,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Galenstock",
+     "lat": 46.61262,
+     "lon": 8.41696,
+     "z": 3586,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisgrotte und Rhonegletscher",
+     "von_z": 2271,
+     "bis_z": 2700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432"
+    },
+    {
+     "name": "Felsstufen und Schutt zum Galensattel",
+     "von_z": 2700,
+     "bis_z": 3113,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432"
+    },
+    {
+     "name": "Südwestflanke zur Gipfelkappe",
+     "von_z": 3113,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432"
+    },
+    {
+     "name": "Firngrat mit großer Wechte",
+     "von_z": 3500,
+     "bis_z": 3586,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/from-the-rhonegletscher-via-the-south-flank-432",
+    "https://en.wikipedia.org/wiki/Galenstock"
+   ],
+   "offen": "Laut SAC auf dem Aufstiegsweg zurück.",
+   "gesucht": [
+    "Galenstock Südostsporn Südgrat Nordostwand Normalroute Sidelenhütte Erstbesteigung 1845 Klettern Route",
+    "Galenstock Nordostwand Erstbegehung; Galenstock Ostwand Klettern Tiefengletscher 1930er; Galenstock Nordgrat Erstbesteigung SAC Route",
+    "Galenstock Südostgrat 5a Erstbegehung; Galenstock Nordostwand Route Erstbegehung 1930 Welzenbach Galenstock Nordwand",
+    "Galenstock Nordgrat Südostgrat erstmals begangen Jahr Urner Alpen Geschichte Erstbegehung Albert Heim Hütte"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_GALENSTOCK_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_GALENSTOCK_SUEDOSTSPORN",
+   "name": "Südostsporn über P. 3363 im Galengrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1901,
+   "erstbegeher": "R. und M. von Wyss",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, 3b (SAC)",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Furkapass, Furkablick",
+     "lat": 46.5724,
+     "lon": 8.415,
+     "z": 2427,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter dem Sidelengletscher",
+     "lat": 46.589,
+     "lon": 8.4165,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß unter dem Hannibalturm, P. 2882",
+     "lat": 46.599,
+     "lon": 8.4175,
+     "z": 2882,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschulter über P. 3013",
+     "lat": 46.6035,
+     "lon": 8.4178,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rötlicher Turm",
+     "lat": 46.6075,
+     "lon": 8.4183,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3363 im Galengrat",
+     "lat": 46.6095,
+     "lon": 8.4188,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Galenstock",
+     "lat": 46.61262,
+     "lon": 8.41696,
+     "z": 3586,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad, Moräne und Sidelengletscher",
+     "von_z": 2427,
+     "bis_z": 3040,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/via-the-south-east-spur-and-p-3363-on-the-galengrat-429"
+    },
+    {
+     "name": "Brüchige Stufen und steilere Wand, leicht links (3a)",
+     "von_z": 3040,
+     "bis_z": 3200,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/via-the-south-east-spur-and-p-3363-on-the-galengrat-429"
+    },
+    {
+     "name": "Rippe, rötlichen Turm links in steiler Rinne umgehen und Seillängen zu P. 3363",
+     "von_z": 3200,
+     "bis_z": 3363,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/via-the-south-east-spur-and-p-3363-on-the-galengrat-429"
+    },
+    {
+     "name": "Verschneiter Südgrat mit Wechten zum Gipfel",
+     "von_z": 3363,
+     "bis_z": 3586,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/via-the-south-east-spur-and-p-3363-on-the-galengrat-429"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism/via-the-south-east-spur-and-p-3363-on-the-galengrat-429",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/727/archive/"
+   ],
+   "offen": "Jahr 29. September 1901 nach SAC. Französisch 3b als IV- gerechnet. Zwischenhöhen geschätzt. Im SAC-Archiv auch als SE-Sporn 2 bis 3+ geführt.",
+   "gesucht": [
+    "Galenstock Südostsporn Südgrat Nordostwand Normalroute Sidelenhütte Erstbesteigung 1845 Klettern Route",
+    "Galenstock Nordostwand Erstbegehung; Galenstock Ostwand Klettern Tiefengletscher 1930er; Galenstock Nordgrat Erstbesteigung SAC Route",
+    "Galenstock Südostgrat 5a Erstbegehung; Galenstock Nordostwand Route Erstbegehung 1930 Welzenbach Galenstock Nordwand",
+    "Galenstock Nordgrat Südostgrat erstmals begangen Jahr Urner Alpen Geschichte Erstbegehung Albert Heim Hütte"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_GALENSTOCK_SUEDOSTGRAT",
+   "name": "Südostgrat von der Oberen Bielenlücke",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD bis D, 5a (SAC, hikr)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sidelenhütte",
+     "lat": 46.5873,
+     "lon": 8.4146,
+     "z": 2708,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sidelengletscher unter dem Einstiegscouloir",
+     "lat": 46.603,
+     "lon": 8.421,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Bielenlücke",
+     "lat": 46.6085,
+     "lon": 8.4228,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe mit Schlüsselstelle",
+     "lat": 46.6095,
+     "lon": 8.421,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Galengrat",
+     "lat": 46.6102,
+     "lon": 8.4185,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Galenstock",
+     "lat": 46.61262,
+     "lon": 8.41696,
+     "z": 3586,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Klettersteig zur Oberen Bielenlücke",
+     "von_z": 2708,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://hikr.org/tour/post122485.html"
+    },
+    {
+     "name": "Unterer Grat II bis III, guter Granit",
+     "von_z": 3200,
+     "bis_z": 3270,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hikr.org/tour/post122485.html"
+    },
+    {
+     "name": "Platte, leicht überhängende 2-m-Stufe und kleine Wand (5a)",
+     "von_z": 3270,
+     "bis_z": 3320,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hikr.org/tour/post122485.html"
+    },
+    {
+     "name": "Oberer Grat mit Ausweichen in die Nordseite, lose Blöcke",
+     "von_z": 3320,
+     "bis_z": 3380,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://hikr.org/tour/post122485.html"
+    },
+    {
+     "name": "Firn zum Gipfel",
+     "von_z": 3380,
+     "bis_z": 3586,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://hikr.org/tour/post122485.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://hikr.org/tour/post122485.html",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/727/archive/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpinism"
+   ],
+   "offen": "Grad nach SAC (5a) und hikr. Jahr und Erstbegeher in vier Suchen nicht gefunden, ein SE-Grat steht schon im SAC-Führer. Klettersteig ist neuer als 1963. Höhen geschätzt.",
+   "gesucht": [
+    "Galenstock Südostsporn Südgrat Nordostwand Normalroute Sidelenhütte Erstbesteigung 1845 Klettern Route",
+    "Galenstock Nordostwand Erstbegehung; Galenstock Ostwand Klettern Tiefengletscher 1930er; Galenstock Nordgrat Erstbesteigung SAC Route",
+    "Galenstock Südostgrat 5a Erstbegehung; Galenstock Nordostwand Route Erstbegehung 1930 Welzenbach Galenstock Nordwand",
+    "Galenstock Nordgrat Südostgrat erstmals begangen Jahr Urner Alpen Geschichte Erstbegehung Albert Heim Hütte"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_GALENSTOCK_NORDGRAT",
+   "name": "Nordgrat vom Tiefengletscher (Albert-Heim-Hütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "AD (SAC), PD mit Stellen II (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Albert-Heim-Hütte",
+     "lat": 46.6067,
+     "lon": 8.4405,
+     "z": 2542,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefengletscher bei der Moräne",
+     "lat": 46.6125,
+     "lon": 8.434,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau bei den Séracs",
+     "lat": 46.6165,
+     "lon": 8.424,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsstufe",
+     "lat": 46.617,
+     "lon": 8.4195,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": 46.615,
+     "lon": 8.418,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Galenstock",
+     "lat": 46.61262,
+     "lon": 8.41696,
+     "z": 3586,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und zerrissener Gletscher",
+     "von_z": 2542,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/galenstock-north-south-traverse/988697"
+    },
+    {
+     "name": "Steiler Hang zum Plateau bei den Séracs",
+     "von_z": 2900,
+     "bis_z": 3100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/galenstock-north-south-traverse/988697"
+    },
+    {
+     "name": "Gletscher zur Felsstufe",
+     "von_z": 3100,
+     "bis_z": 3280,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/galenstock-north-south-traverse/988697"
+    },
+    {
+     "name": "Felsstufe zum Grat (heute Leiter)",
+     "von_z": 3280,
+     "bis_z": 3350,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/galenstock-north-south-traverse/988697"
+    },
+    {
+     "name": "Grat mit Querung an der Westseite und steilem Schlussfirn",
+     "von_z": 3350,
+     "bis_z": 3586,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/galenstock-north-south-traverse/988697"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/galenstock-north-south-traverse/988697",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/727/archive/",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/775"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Schon lange begangen: SummitPost erzählt von einer frühen Begehung mit Anreise per Bahn nach Tiefenbach, also vor 1963 angenommen. Die Felsstufe hat heute eine etwa 20 m hohe Leiter, ohne Leiter schwerer, Feldwert 3 geschätzt.",
+   "gesucht": [
+    "Galenstock Südostsporn Südgrat Nordostwand Normalroute Sidelenhütte Erstbesteigung 1845 Klettern Route",
+    "Galenstock Nordostwand Erstbegehung; Galenstock Ostwand Klettern Tiefengletscher 1930er; Galenstock Nordgrat Erstbesteigung SAC Route",
+    "Galenstock Südostgrat 5a Erstbegehung; Galenstock Nordostwand Route Erstbegehung 1930 Welzenbach Galenstock Nordwand",
+    "Galenstock Nordgrat Südostgrat erstmals begangen Jahr Urner Alpen Geschichte Erstbegehung Albert Heim Hütte"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_GALENSTOCK_GALENGRAT_VERSCHNEIDUNG",
+   "name": "Galengrat-Südwestwand, Galengrat-Verschneidung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": "Hans-Peter Geier und Dieter Kienast",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a (5c obligatorisch), 11 Seillängen, 330 m",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Fallinie der Verschneidung",
+     "lat": 46.6037,
+     "lon": 8.4176,
+     "z": 2970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenzone",
+     "lat": 46.6052,
+     "lon": 8.4172,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Schlussverschneidung",
+     "lat": 46.6059,
+     "lon": 8.4163,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Galengrat",
+     "lat": 46.6065,
+     "lon": 8.4156,
+     "z": 3300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und Platten im unteren Teil",
+     "von_z": 2970,
+     "bis_z": 3200,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpine-climbing/galengrat-verschneidung-704"
+    },
+    {
+     "name": "Große Verschneidung zum Grat",
+     "von_z": 3200,
+     "bis_z": 3300,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpine-climbing/galengrat-verschneidung-704"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/galenstock-727/alpine-climbing/galengrat-verschneidung-704",
+    "https://summitpost.org/galengrat-verschneidung/636554",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/727/archive/"
+   ],
+   "offen": "Endet am Galengrat, die meisten seilen ab. Französisch 6a als VI+ bis VII- gerechnet. Höhen geschätzt außer Einstieg.",
+   "gesucht": [
+    "Galenstock Südostsporn Südgrat Nordostwand Normalroute Sidelenhütte Erstbesteigung 1845 Klettern Route",
+    "Galenstock Nordostwand Erstbegehung; Galenstock Ostwand Klettern Tiefengletscher 1930er; Galenstock Nordgrat Erstbesteigung SAC Route",
+    "Galenstock Südostgrat 5a Erstbegehung; Galenstock Nordostwand Route Erstbegehung 1930 Welzenbach Galenstock Nordwand",
+    "Galenstock Nordgrat Südostgrat erstmals begangen Jahr Urner Alpen Geschichte Erstbegehung Albert Heim Hütte"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_orte": "Baujahre der Hütten stehen in keiner gelesenen Quelle. Die von SummitPost genannte Koordinate der Albert-Heim-Hütte liegt im Raster 270 m zu hoch, sie ist nach Höhe verschoben.",
+ "bemerkung_fehlend": "Nicht eingetragen sind Routen, von denen nur der Name ohne Verlauf im SAC-Archiv steht (S-Wand Zigzag, NW-Sporn, NW-Wand, S-Pfeiler am SE-Grat-Gendarm, Galengrat-S-Pfeiler)."
+}
