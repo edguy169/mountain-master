@@ -77,8 +77,8 @@ public static class MehrereTeamsTests
     [Pruefung]
     public static void Hobbygruppen_kommen_klettern_und_gehen_wieder()
     {
-        using var k = TeamHilfe.Kern(1990); int vorher = k.Kartei.Anzahl; var x = k.BeginneMitAnderen(new DateOnly(1990, 7, 1)); var alle = new HashSet<Team>(); for (int d = 0; d < 6; d++) { foreach (var t in x.Teams) alle.Add(t); Bis(k, Um(x.Heute, 24)); k.NeuerTagAmBerg(x.Heute.AddDays(1)); }
-        int teams = alle.Count, los = alle.Count(t => t.Tour!.Verlauf.Stuecke.Count > 0); Console.WriteLine($"       sechs Tage im Juli 1990: {teams} Gruppen, {los} sind losgegangen, {x.Getroffen} Begegnungen, {x.Teams.Count} noch da"); Ist.Wahr(teams > 10 && los > 5, "es ist etwas los"); Ist.Wahr(alle.All(t => t.Art == Teamart.Hobby && t.Leute.Count() is >= 1 and <= 5), "eins bis fünf Leute");
+        using var k = TeamHilfe.Kern(1990); int vorher = k.Kartei.Anzahl; var x = k.BeginneMitAnderen(new DateOnly(1990, 7, 1)); var alle = new HashSet<Team>(); var zahl = new List<int>(); for (int d = 0; d < 6; d++) { foreach (var t in x.Teams) if (alle.Add(t)) zahl.Add(t.Leute.Count()); Bis(k, Um(x.Heute, 24)); k.NeuerTagAmBerg(x.Heute.AddDays(1)); }
+        int teams = alle.Count, los = alle.Count(t => t.Tour!.Verlauf.Stuecke.Count > 0); Console.WriteLine($"       sechs Tage im Juli 1990: {teams} Gruppen, {los} sind losgegangen, {x.Getroffen} Begegnungen, {x.Teams.Count} noch da"); Ist.Wahr(teams > 10 && los > 5, "es ist etwas los"); Ist.Wahr(alle.All(t => t.Art == Teamart.Hobby) && zahl.All(n => n is >= 1 and <= 5), "eins bis fünf Leute gehen los, unterwegs können Helfer dazukommen");
         Ist.Wahr(x.Teams.All(t => t.AmBerg), "wer fertig ist, ist weg"); int tote = alle.Sum(t => t.Leute.Count(l => !l.Lebt)); k.BeendeMitAnderen(); Ist.Gleich(vorher + tote, k.Kartei.Anzahl, "wer unten ist, wird nicht gespeichert, nur wer am Berg geblieben ist, behält seinen Namen");
     }
 

@@ -200,8 +200,8 @@ public static class SzenenTests
     public static void Tagebuch_und_Heute()
     {
         using var k = Szenentouren.Kern(Szenentouren.Alle[1], 2, Spielweise.Selbst); var f = k.Szenen!; Ist.Wirft<InvalidOperationException>(() => f.Waehle(0), "noch ist nichts zu wählen"); var s = f.Weiter()!; Ist.Wahr(s.Wahlen.Count > 1, "am Einstieg kommt eine Frage"); Ist.Wirft<InvalidOperationException>(() => f.Weiter(), "erst wählen, dann weiter"); Ist.Wirft<ArgumentOutOfRangeException>(() => f.Waehle(99), "diesen Knopf gibt es nicht");
-        int knopf = Szenentouren.Rat(s); f.Waehle(knopf); Ist.Gleich(knopf, s.Gewaehlt, "gemerkt"); f.Weiter(); var z = f.Zeile(0); Ist.Gleich(k.Texte.Hole(s.Wahlen[knopf].Was), z.Wahl, "die Wahl steht im Tagebuch"); Ist.Wahr(z.Ergebnis is { Length: > 0 }, "und was daraus wurde"); Ist.Wahr(f.Heute().Count is 1, "heute war erst eine Szene");
-        Szenentouren.Lauf(k); Ist.Wahr(f.Heute().Count <= 3, "höchstens drei"); for (int i = 1; i < f.Tagebuch.Count; i++) Ist.Wahr(f.Tagebuch[i].Zeit >= f.Tagebuch[i - 1].Zeit, "die Zeit geht nur vorwärts"); Ist.Wahr(f.Tagebuch.Select((x, i) => (x, i)).All(x => x.x.Nr == x.i), "durchnummeriert"); Ist.Wahr(k.Bergtour!.Verlauf.Stuecke.Count > 0, "die gegangene Linie ist da");
+        int knopf = Szenentouren.Rat(s); f.Waehle(knopf); Ist.Gleich(knopf, s.Gewaehlt, "gemerkt"); var zweite = f.Weiter(); var z = f.Zeile(0); Ist.Gleich(k.Texte.Hole(s.Wahlen[knopf].Was), z.Wahl, "die Wahl steht im Tagebuch"); Ist.Wahr(z.Ergebnis is { Length: > 0 }, "und was daraus wurde"); Ist.Wahr(f.Heute().Count is 1, "heute war erst eine Szene");
+        if (zweite is { Gewaehlt: null } && zweite.Wahlen.Any(w => w.Geht)) f.Waehle(Szenentouren.Rat(zweite)); Szenentouren.Lauf(k); Ist.Wahr(f.Heute().Count <= 3, "höchstens drei"); for (int i = 1; i < f.Tagebuch.Count; i++) Ist.Wahr(f.Tagebuch[i].Zeit >= f.Tagebuch[i - 1].Zeit, "die Zeit geht nur vorwärts"); Ist.Wahr(f.Tagebuch.Select((x, i) => (x, i)).All(x => x.x.Nr == x.i), "durchnummeriert"); Ist.Wahr(k.Bergtour!.Verlauf.Stuecke.Count > 0, "die gegangene Linie ist da");
     }
 
     [Pruefung("test")]
