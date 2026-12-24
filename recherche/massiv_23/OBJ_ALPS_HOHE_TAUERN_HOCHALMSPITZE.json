@@ -79,7 +79,7 @@
    "erstbegeher": "Frido Kordon und Gefährten",
    "rang_bis_1962": 2,
    "frei_bis_1962": true,
-   "grad_original": "I, teils versichert",
+   "grad_original": "I, Klettersteig bis C",
    "grad_uiaa": "I",
    "wert_fels": 2,
    "wert_eis": 2,
@@ -94,6 +94,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Abzweig Rudolstädter Weg",
+     "lat": 46.999,
+     "lon": 13.3335,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Trippkees",
      "lat": 47.0095,
      "lon": 13.328,
@@ -101,10 +108,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Steinerne Mandl am Südostgrat",
-     "lat": 47.01,
-     "lon": 13.3345,
-     "z": 3106,
+     "name": "Wandfuß unter den Steinernen Mandln",
+     "lat": 47.0115,
+     "lon": 13.329,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte bei den Steinernen Mandln",
+     "lat": 47.0125,
+     "lon": 13.3285,
+     "z": 3125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel Hochalmspitze",
+     "lat": 47.0155,
+     "lon": 13.3222,
+     "z": 3346,
      "genau": "geschätzt"
     },
     {
@@ -117,8 +138,24 @@
    ],
    "abschnitte": [
     {
-     "name": "Hüttenweg und Blockgelände",
+     "name": "Weg 519 von der Hütte",
      "von_z": 2215,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
+    },
+    {
+     "name": "Weg 536 über Blöcke zum Trippkees",
+     "von_z": 2450,
      "bis_z": 2874,
      "baustein": "Weg und Geröll",
      "fels": 1,
@@ -130,51 +167,85 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf"
     },
     {
-     "name": "Trippkees und versicherte Felsstufe",
+     "name": "Gletscher unter den Steinernen Mandln, bis 40 Grad",
      "von_z": 2874,
-     "bis_z": 3106,
+     "bis_z": 2975,
      "baustein": "Firnhang",
-     "fels": 1,
+     "fels": 0,
      "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "steil_grad": 38,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": "Spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/151720"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
     },
     {
-     "name": "Südostgrat zum Gipfel",
-     "von_z": 3106,
+     "name": "Versicherte Steilstufe zur Scharte (Klettersteig bis B oder C)",
+     "von_z": 2975,
+     "bis_z": 3125,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hochalmspitze-suedpfeiler/"
+    },
+    {
+     "name": "Ausgesetzter Südostgrat mit einzelnen Seilen",
+     "von_z": 3125,
+     "bis_z": 3346,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/from-south-over-steinerne-maennln/158414"
+    },
+    {
+     "name": "Kurzer Grat vom Vorgipfel zum Hauptgipfel",
+     "von_z": 3346,
      "bis_z": 3360,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 1,
-     "steil_grad": 40,
-     "griffe": 1,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+     "quelle": "https://www.summitpost.org/from-south-over-steinerne-maennln/158414"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Hochalmspitze",
-    "https://www.summitpost.org/mountain/151720"
+    "https://www.summitpost.org/mountain/151720",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf",
+    "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/",
+    "https://www.summitpost.org/from-south-over-steinerne-maennln/158414",
+    "https://www.bergsteigen.com/touren/klettern/hochalmspitze-suedpfeiler/"
    ],
-   "offen": "Punkte geschätzt.",
+   "offen": "Verlauf nach Alpenverein München, bergsteigen.com und SummitPost. Zwischenhöhen teils geschätzt, der Gletscher geht stark zurück.",
    "gesucht": [
-    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
-    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
-    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+    "Hochalmspitze Rudolstädter Weg Steinerne Mandln Trippkees versichert Höhenmeter Beschreibung"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
@@ -188,7 +259,7 @@
    "erstbegeher": "Frido Kordon und Gefährten",
    "rang_bis_1962": 2,
    "frei_bis_1962": true,
-   "grad_original": "I, teils versichert",
+   "grad_original": "I, Klettersteig bis C",
    "grad_uiaa": "I",
    "wert_fels": 2,
    "wert_eis": 2,
@@ -203,6 +274,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Abzweig Rudolstädter Weg",
+     "lat": 46.999,
+     "lon": 13.3335,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Trippkees",
      "lat": 47.0095,
      "lon": 13.328,
@@ -210,10 +288,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Steinerne Mandl am Südostgrat",
-     "lat": 47.01,
-     "lon": 13.3345,
-     "z": 3106,
+     "name": "Wandfuß unter den Steinernen Mandln",
+     "lat": 47.0115,
+     "lon": 13.329,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte bei den Steinernen Mandln",
+     "lat": 47.0125,
+     "lon": 13.3285,
+     "z": 3125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel Hochalmspitze",
+     "lat": 47.0155,
+     "lon": 13.3222,
+     "z": 3346,
      "genau": "geschätzt"
     },
     {
@@ -226,8 +318,24 @@
    ],
    "abschnitte": [
     {
-     "name": "Hüttenweg und Blockgelände",
+     "name": "Weg 519 von der Hütte",
      "von_z": 2215,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
+    },
+    {
+     "name": "Weg 536 über Blöcke zum Trippkees",
+     "von_z": 2450,
      "bis_z": 2874,
      "baustein": "Weg und Geröll",
      "fels": 1,
@@ -239,51 +347,85 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf"
     },
     {
-     "name": "Trippkees und versicherte Felsstufe",
+     "name": "Gletscher unter den Steinernen Mandln, bis 40 Grad",
      "von_z": 2874,
-     "bis_z": 3106,
+     "bis_z": 2975,
      "baustein": "Firnhang",
-     "fels": 1,
+     "fels": 0,
      "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "steil_grad": 38,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": "Spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/151720"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
     },
     {
-     "name": "Südostgrat zum Gipfel",
-     "von_z": 3106,
+     "name": "Versicherte Steilstufe zur Scharte (Klettersteig bis B oder C)",
+     "von_z": 2975,
+     "bis_z": 3125,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hochalmspitze-suedpfeiler/"
+    },
+    {
+     "name": "Ausgesetzter Südostgrat mit einzelnen Seilen",
+     "von_z": 3125,
+     "bis_z": 3346,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/from-south-over-steinerne-maennln/158414"
+    },
+    {
+     "name": "Kurzer Grat vom Vorgipfel zum Hauptgipfel",
+     "von_z": 3346,
      "bis_z": 3360,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 1,
-     "steil_grad": 40,
-     "griffe": 1,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+     "quelle": "https://www.summitpost.org/from-south-over-steinerne-maennln/158414"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Hochalmspitze",
-    "https://www.summitpost.org/mountain/151720"
+    "https://www.summitpost.org/mountain/151720",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf",
+    "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/",
+    "https://www.summitpost.org/from-south-over-steinerne-maennln/158414",
+    "https://www.bergsteigen.com/touren/klettern/hochalmspitze-suedpfeiler/"
    ],
    "offen": "Gleich dem Normalweg, üblich nach dem Detmolder Grat.",
    "gesucht": [
-    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
-    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
-    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+    "Hochalmspitze Rudolstädter Weg Steinerne Mandln Trippkees versichert Höhenmeter Beschreibung"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
@@ -298,10 +440,10 @@
    "erstbegeher": "Ottokar Chiari, Karl Dürr",
    "rang_bis_1962": 3,
    "frei_bis_1962": true,
-   "grad_original": "II, versichert",
+   "grad_original": "II, Klettersteig B/C",
    "grad_uiaa": "II",
-   "wert_fels": 3,
-   "wert_eis": 1,
+   "wert_fels": 2,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -316,21 +458,28 @@
      "name": "Lassacher Winkelscharte",
      "lat": 47.005,
      "lon": 13.312,
-     "z": 2775,
+     "z": 2862,
      "genau": "geschätzt"
     },
     {
-     "name": "Unterer Südwestgrat",
-     "lat": 47.0105,
-     "lon": 13.322,
-     "z": 2975,
+     "name": "Winkelspitz",
+     "lat": 47.0085,
+     "lon": 13.3155,
+     "z": 3112,
      "genau": "geschätzt"
     },
     {
-     "name": "Mittlerer Südwestgrat",
-     "lat": 47.014,
-     "lon": 13.3218,
-     "z": 3138,
+     "name": "Obere Winkelscharte",
+     "lat": 47.01,
+     "lon": 13.3185,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Detmolder Grat",
+     "lat": 47.0115,
+     "lon": 13.32,
+     "z": 3190,
      "genau": "geschätzt"
     },
     {
@@ -343,9 +492,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg zur Scharte",
+     "name": "Schwarzburger Weg 519 durch das Hohe Gößkar",
      "von_z": 2215,
-     "bis_z": 2775,
+     "bis_z": 2862,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -356,52 +505,134 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/151720"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf"
     },
     {
-     "name": "Unterer Grat",
-     "von_z": 2775,
-     "bis_z": 3138,
-     "baustein": "Felsgrat",
-     "fels": 3,
-     "eis": 1,
-     "steil_grad": 42,
-     "griffe": 1,
+     "name": "Blockgelände unter dem Winkelspitz (Weg 535)",
+     "von_z": 2862,
+     "bis_z": 3112,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/Hochalmspitze"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
     },
     {
-     "name": "Oberer Grat über den Vorgipfel",
-     "von_z": 3138,
-     "bis_z": 3360,
-     "baustein": "Felsgrat",
-     "fels": 3,
-     "eis": 1,
-     "steil_grad": 45,
-     "griffe": 1,
+     "name": "Zur Oberen Winkelscharte, kurz abklettern",
+     "von_z": 3112,
+     "bis_z": 3150,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf"
+    },
+    {
+     "name": "Trippkees oberhalb der Randkluft",
+     "von_z": 3150,
+     "bis_z": 3190,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
+    },
+    {
+     "name": "Plattiger steiler Aufschwung auf den Grat (Klettersteig C)",
+     "von_z": 3190,
+     "bis_z": 3220,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
+    },
+    {
+     "name": "Ausgesetzter Blockgrat mit Seilen",
+     "von_z": 3220,
+     "bis_z": 3300,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
+    },
+    {
+     "name": "Scharte und Querung unterhalb des Grats",
+     "von_z": 3300,
+     "bis_z": 3330,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
+    },
+    {
+     "name": "Steiler Schluss mit kleinem Überhang",
+     "von_z": 3330,
+     "bis_z": 3360,
+     "baustein": "Dach und Überhang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Hochalmspitze",
     "https://austria-forum.org/af/AustriaWiki/Hochalmspitze",
-    "https://www.summitpost.org/mountain/151720"
+    "https://www.summitpost.org/mountain/151720",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf",
+    "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
    ],
-   "offen": "Jahr 1877 laut Wikipedia und Austria-Forum. Die 1859 aus der Projektliste gehört zur Besteigung durch Grohmann.",
+   "offen": "Verlauf nach bergsteigen.com und Alpenverein München. Jahr 1877 laut Wikipedia und Austria-Forum. Die 1859 aus der Projektliste gehört zur Besteigung durch Grohmann.",
    "gesucht": [
-    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
-    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
-    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+    "Hochalmspitze Detmolder Grat Gießener Hütte Winkelscharte Vorgipfel Kletterstellen Tourenbericht",
+    "Detmoldergrat Hochalmspitze Klettersteig Einstieg Überhang Topo hikr",
+    "Hochalmspitze Detmolder ridge via ferrata climbing report Winkelscharte"
    ],
    "vor_1963": true,
    "jahr_genau": "genau"
@@ -415,10 +646,10 @@
    "erstbegeher": null,
    "rang_bis_1962": 3,
    "frei_bis_1962": true,
-   "grad_original": "AD, II",
+   "grad_original": "II, Klettersteig B/C",
    "grad_uiaa": "II",
-   "wert_fels": 3,
-   "wert_eis": 1,
+   "wert_fels": 2,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -430,6 +661,20 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Mallnitzer Scharte",
+     "lat": 46.99,
+     "lon": 13.305,
+     "z": 2673,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig unter der Scharte",
+     "lat": 46.991,
+     "lon": 13.302,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Säuleck",
      "lat": 47.0025,
      "lon": 13.308,
@@ -437,10 +682,38 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Mittlerer Südwestgrat",
-     "lat": 47.014,
-     "lon": 13.3218,
-     "z": 3138,
+     "name": "Schneewinkelspitze",
+     "lat": 47.0035,
+     "lon": 13.3095,
+     "z": 3016,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lassacher Winkelscharte",
+     "lat": 47.005,
+     "lon": 13.312,
+     "z": 2862,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Winkelspitz",
+     "lat": 47.0085,
+     "lon": 13.3155,
+     "z": 3112,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Winkelscharte",
+     "lat": 47.01,
+     "lon": 13.3185,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Detmolder Grat",
+     "lat": 47.0115,
+     "lon": 13.32,
+     "z": 3190,
      "genau": "geschätzt"
     },
     {
@@ -453,64 +726,212 @@
    ],
    "abschnitte": [
     {
-     "name": "Aufstieg zum Säuleck",
+     "name": "Buderusweg über Blöcke und Schneefelder zur Mallnitzer Scharte",
      "von_z": 2215,
+     "bis_z": 2673,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hike.uno/hiking_tour/gossgraben_sauleck_buderusweg/57/1015/2739"
+    },
+    {
+     "name": "Kurz hinunter zur Abzweigung",
+     "von_z": 2673,
+     "bis_z": 2630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hike.uno/hiking_tour/gossgraben_sauleck_buderusweg/57/1015/2739"
+    },
+    {
+     "name": "Weg 533A durch die Gipfelflanke auf das Säuleck",
+     "von_z": 2630,
      "bis_z": 3086,
      "baustein": "Weg und Geröll",
-     "fels": 2,
-     "eis": 1,
+     "fels": 1,
+     "eis": 0,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hike.uno/hiking_tour/gossgraben_sauleck_buderusweg/57/1015/2739"
+    },
+    {
+     "name": "Detmolder Weg über den langen Grat, viel Auf und Ab",
+     "von_z": 3086,
+     "bis_z": 3016,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
      "haken": 0,
      "fest": "brüchig",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/151720"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf"
     },
     {
-     "name": "Grat über die Winkelscharte",
-     "von_z": 3086,
-     "bis_z": 3138,
+     "name": "Grat hinunter zur Lassacher Winkelscharte",
+     "von_z": 3016,
+     "bis_z": 2862,
      "baustein": "Felsgrat",
-     "fels": 3,
-     "eis": 1,
-     "steil_grad": 42,
-     "griffe": 1,
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/151720"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf"
     },
     {
-     "name": "Detmolder Grat oben",
-     "von_z": 3138,
-     "bis_z": 3360,
-     "baustein": "Felsgrat",
-     "fels": 3,
-     "eis": 1,
-     "steil_grad": 45,
-     "griffe": 1,
+     "name": "Blockgelände unter dem Winkelspitz (Weg 535)",
+     "von_z": 2862,
+     "bis_z": 3112,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
+    },
+    {
+     "name": "Zur Oberen Winkelscharte, kurz abklettern",
+     "von_z": 3112,
+     "bis_z": 3150,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf"
+    },
+    {
+     "name": "Trippkees oberhalb der Randkluft",
+     "von_z": 3150,
+     "bis_z": 3190,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
+    },
+    {
+     "name": "Plattiger steiler Aufschwung auf den Grat (Klettersteig C)",
+     "von_z": 3190,
+     "bis_z": 3220,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/Hochalmspitze"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
+    },
+    {
+     "name": "Ausgesetzter Blockgrat mit Seilen",
+     "von_z": 3220,
+     "bis_z": 3300,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
+    },
+    {
+     "name": "Scharte und Querung unterhalb des Grats",
+     "von_z": 3300,
+     "bis_z": 3330,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/"
+    },
+    {
+     "name": "Steiler Schluss mit kleinem Überhang",
+     "von_z": 3330,
+     "bis_z": 3360,
+     "baustein": "Dach und Überhang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.summitpost.org/mountain/151720",
-    "https://de.wikipedia.org/wiki/Hochalmspitze"
+    "https://de.wikipedia.org/wiki/Hochalmspitze",
+    "https://www.hike.uno/hiking_tour/gossgraben_sauleck_buderusweg/57/1015/2739",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/oFkBgNBdOIfCeyS0BYPjFg/hochalmspitze.pdf",
+    "https://www.bergsteigen.com/touren/klettersteig/detmolder-grat-steinerne-mandln/",
+    "https://www.summitpost.org/saeuleck/151189"
    ],
-   "offen": "Jahr der ersten Überschreitung nicht gefunden. Der Grat fällt zur Lassacher Winkelscharte auf etwa 2860 m ab, dieser Punkt fehlt in den Wegpunkten.",
+   "offen": "Zwischen Säuleck und Winkelscharte geht es mehrmals auf und ab und am Ende rund 220 m runter. Jahr der ersten Überschreitung nicht gefunden. Gussenbauerspitze liegt am Grat, Höhe unbekannt.",
    "gesucht": [
-    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
-    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
-    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+    "Hochalmspitze Säuleck Überschreitung Lassacher Winkelscharte Detmolder Grat II AD Bericht",
+    "Säuleck Schneewinkelspitze Gussenbauerspitze Gratübergang Detmolder Weg Höhenmeter",
+    "Säuleck Hochalmspitze traverse ridge report ferrata grade"
    ],
    "vor_1963": true
   },
@@ -523,9 +944,9 @@
    "erstbegeher": "Karl Gussenbauer, J. Weichslederer, Krapfl",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "Eis bis 55°",
+   "grad_original": "Firn oder Eis bis 55°",
    "grad_uiaa": "III",
-   "wert_fels": 2,
+   "wert_fels": 3,
    "wert_eis": 3,
    "mixed": 3,
    "linie_art": "couloir",
@@ -538,10 +959,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Mitte der Rinne",
+     "name": "Schlüsselstelle Gussenbauerrinne",
      "lat": 47.0158,
      "lon": 13.319,
-     "z": 3220,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Gussenbauerrinne",
+     "lat": 47.0158,
+     "lon": 13.3202,
+     "z": 3310,
      "genau": "geschätzt"
     },
     {
@@ -554,34 +982,50 @@
    ],
    "abschnitte": [
     {
-     "name": "Untere Rinne",
+     "name": "Rinne aus dem Gletscherbecken",
      "von_z": 3080,
-     "bis_z": 3220,
-     "baustein": "Eiswand",
+     "bis_z": 3240,
+     "baustein": "Rinne",
      "fels": 0,
      "eis": 3,
      "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
+     "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": "Lawine",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/gussenbauerrinne/"
     },
     {
-     "name": "Ausstieg mit Felsstellen",
-     "von_z": 3220,
-     "bis_z": 3360,
+     "name": "Schlüsselstelle kurz vor dem Ausstieg, bei Ausaperung Fels bis III",
+     "von_z": 3240,
+     "bis_z": 3310,
      "baustein": "Rinne",
-     "fels": 2,
+     "fels": 3,
      "eis": 3,
      "steil_grad": 55,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/gussenbauerrinne/"
+    },
+    {
+     "name": "Kurzer Grat zum Gipfel",
+     "von_z": 3310,
+     "bis_z": 3360,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/gussenbauerrinne/"
     }
@@ -591,11 +1035,9 @@
     "https://www.summitpost.org/mountain/151720",
     "https://www.bergsteigen.com/touren/eisklettern/gussenbauerrinne/"
    ],
-   "offen": "280 m. Erstbegehung laut SummitPost. Punkte geschätzt.",
+   "offen": "280 m. Verlauf nach bergsteigen.com, Höhen der Zwischenpunkte geschätzt. Erstbegehung laut SummitPost.",
    "gesucht": [
-    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
-    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
-    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+    "Gussenbauerrinne Hochalmspitze Eistour Bericht Länge Neigung Ausstieg"
    ],
    "vor_1963": true,
    "jahr_genau": "genau"
@@ -611,7 +1053,7 @@
    "frei_bis_1962": true,
    "grad_original": "Firn oder Eis bis 55°",
    "grad_uiaa": "III",
-   "wert_fels": 1,
+   "wert_fels": 2,
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "couloir",
@@ -624,10 +1066,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Mitte der Nördlichsten Rinne",
+     "name": "Ausstieg auf den Grat",
      "lat": 47.017,
-     "lon": 13.319,
-     "z": 3230,
+     "lon": 13.3205,
+     "z": 3300,
      "genau": "geschätzt"
     },
     {
@@ -640,34 +1082,34 @@
    ],
    "abschnitte": [
     {
-     "name": "Untere Rinne",
+     "name": "Rinne aus dem Gletscherbecken",
      "von_z": 3100,
-     "bis_z": 3230,
-     "baustein": "Firnhang",
-     "fels": 0,
+     "bis_z": 3300,
+     "baustein": "Rinne",
+     "fels": 1,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 52,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
+     "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": "Steinschlag",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/noerdlichste-rinne/"
     },
     {
-     "name": "Obere Rinne und Grat",
-     "von_z": 3230,
+     "name": "Am Grat nach rechts zum Gipfel",
+     "von_z": 3300,
      "bis_z": 3360,
-     "baustein": "Eiswand",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 55,
-     "griffe": 1,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": "stein",
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/noerdlichste-rinne/"
     }
@@ -677,11 +1119,9 @@
     "https://www.bergsteigen.com/touren/eisklettern/noerdlichste-rinne/",
     "https://www.summitpost.org/mountain/151720"
    ],
-   "offen": "260 m. Erstbegeher unbekannt. Punkte geschätzt.",
+   "offen": "260 m. Verlauf nach bergsteigen.com, Höhe des Ausstiegs geschätzt. Erstbegeher unbekannt.",
    "gesucht": [
-    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
-    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
-    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+    "\"Nördlichste Rinne\" Hochalmspitze Winkelkees Firnrinne Bericht"
    ],
    "vor_1963": true
   },
@@ -694,7 +1134,7 @@
    "erstbegeher": null,
    "rang_bis_1962": 2,
    "frei_bis_1962": true,
-   "grad_original": "Hochtour, Rinne unter der Scharte",
+   "grad_original": "Hochtour",
    "grad_uiaa": "II",
    "wert_fels": 2,
    "wert_eis": 2,
@@ -709,24 +1149,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Großelendkees",
-     "lat": 47.035,
-     "lon": 13.324,
-     "z": 2700,
+     "name": "Moränenkamm",
+     "lat": 47.045,
+     "lon": 13.312,
+     "z": 2300,
      "genau": "geschätzt"
     },
     {
-     "name": "Rinne unter der Preimlscharte",
-     "lat": 47.025,
-     "lon": 13.322,
-     "z": 2894,
+     "name": "Rand des Großelendkees",
+     "lat": 47.035,
+     "lon": 13.32,
+     "z": 2660,
      "genau": "geschätzt"
     },
     {
      "name": "Preimlscharte",
      "lat": 47.021,
      "lon": 13.325,
-     "z": 3000,
+     "z": 2953,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel Hochalmspitze",
+     "lat": 47.0155,
+     "lon": 13.3222,
+     "z": 3346,
      "genau": "geschätzt"
     },
     {
@@ -739,80 +1186,128 @@
    ],
    "abschnitte": [
     {
-     "name": "Großelendtal",
+     "name": "Weg 552 am Großelendbach und über die Moräne",
      "von_z": 2026,
-     "bis_z": 2700,
+     "bis_z": 2300,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 25,
+     "steil_grad": 18,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+     "quelle": "https://www.summitpost.org/route/319185/from-osnabr-cker-h-tte.html"
     },
     {
-     "name": "Großelendkees",
-     "von_z": 2700,
-     "bis_z": 2894,
+     "name": "Seitenmoränen und Felsgelände zum Gletscher",
+     "von_z": 2300,
+     "bis_z": 2660,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/5700"
+    },
+    {
+     "name": "Großelendkees, um 20 Grad",
+     "von_z": 2660,
+     "bis_z": 2900,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 22,
+     "steil_grad": 20,
      "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
-    },
-    {
-     "name": "Steile Rinne zur Scharte",
-     "von_z": 2894,
-     "bis_z": 3000,
-     "baustein": "Rinne",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "brüchig",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/151720"
-    },
-    {
-     "name": "Hochalmkees und Gipfelgrat",
-     "von_z": 3000,
-     "bis_z": 3360,
-     "baustein": "Firngrat",
-     "fels": 2,
-     "eis": 2,
-     "steil_grad": 38,
-     "griffe": 1,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
+     "markant": false,
+     "gefahr": "Spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+     "quelle": "https://www.summitpost.org/route/319185/from-osnabr-cker-h-tte.html"
+    },
+    {
+     "name": "Rutschiger Moränenschutt zur Preimlscharte",
+     "von_z": 2900,
+     "bis_z": 2953,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/319185/from-osnabr-cker-h-tte.html"
+    },
+    {
+     "name": "Hochalmkees an den Elendköpfen vorbei",
+     "von_z": 2953,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/5700"
+    },
+    {
+     "name": "Steiler Gipfelaufbau zum Vorgipfel",
+     "von_z": 3250,
+     "bis_z": 3346,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/5700"
+    },
+    {
+     "name": "Kurzer Grat vom Vorgipfel zum Hauptgipfel",
+     "von_z": 3346,
+     "bis_z": 3360,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/from-south-over-steinerne-maennln/158414"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://de.wikipedia.org/wiki/Hochalmspitze",
-    "https://www.summitpost.org/mountain/151720"
+    "https://www.summitpost.org/mountain/151720",
+    "https://www.bergwelten.com/t/b/5700",
+    "https://www.summitpost.org/route/319185/from-osnabr-cker-h-tte.html"
    ],
-   "offen": "Zwischenpunkte geschätzt.",
+   "offen": "Verlauf nach Bergwelten und SummitPost. Keine Quelle nennt eine Rinne unter der Scharte.",
    "gesucht": [
-    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
-    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
-    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+    "Hochalmspitze Osnabrücker Hütte Preimlscharte Großelendkees Anstieg Rinne Beschreibung"
    ],
    "vor_1963": null
   },
@@ -840,17 +1335,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Unteres Hochalmkees",
+     "name": "Rand des Hochalmkees",
      "lat": 47.015,
      "lon": 13.345,
      "z": 2753,
      "genau": "geschätzt"
     },
     {
-     "name": "Oberes Hochalmkees",
-     "lat": 47.016,
-     "lon": 13.33,
-     "z": 3031,
+     "name": "Scharte bei den Steinernen Mandln",
+     "lat": 47.0125,
+     "lon": 13.3285,
+     "z": 3125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel Hochalmspitze",
+     "lat": 47.0155,
+     "lon": 13.3222,
+     "z": 3346,
      "genau": "geschätzt"
     },
     {
@@ -863,7 +1365,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg zum Gletscher",
+     "name": "Sommerweg über die Schwarze Schneid",
      "von_z": 2194,
      "bis_z": 2753,
      "baustein": "Weg und Geröll",
@@ -876,51 +1378,67 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/151720"
+     "quelle": "https://www.bergsteigen.com/touren/skitour/hochalmspitze-vom-maltatal/"
     },
     {
-     "name": "Hochalmkees",
+     "name": "Hochalmkees zum Südostgrat",
      "von_z": 2753,
-     "bis_z": 3031,
+     "bis_z": 3125,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
      "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
+     "fest": "normal",
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": "Spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+     "quelle": "https://www.via-ferrata.de/gipfeldatenbank/bergtour/hochalmspitze"
     },
     {
-     "name": "Firn und Gipfelgrat",
-     "von_z": 3031,
+     "name": "Ausgesetzter Südostgrat mit einzelnen Seilen",
+     "von_z": 3125,
+     "bis_z": 3346,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/from-south-over-steinerne-maennln/158414"
+    },
+    {
+     "name": "Kurzer Grat vom Vorgipfel zum Hauptgipfel",
+     "von_z": 3346,
      "bis_z": 3360,
      "baustein": "Felsgrat",
      "fels": 2,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+     "quelle": "https://www.summitpost.org/from-south-over-steinerne-maennln/158414"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://de.wikipedia.org/wiki/Hochalmspitze",
-    "https://www.summitpost.org/mountain/151720"
+    "https://www.summitpost.org/mountain/151720",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/hochalmspitze",
+    "https://www.bergsteigen.com/touren/skitour/hochalmspitze-vom-maltatal/"
    ],
-   "offen": "Laut Wikipedia oben gleich dem Normalweg. Punkte geschätzt.",
+   "offen": "Im Sommer über das Kees zum Südostgrat (via-ferrata.de). Mit Ski geht man nördlich um den Felskopf 3116 direkt zum Vorgipfel. Zwischenhöhen geschätzt.",
    "gesucht": [
-    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
-    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
-    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+    "Hochalmspitze Villacher Hütte Hochalmkees Anstieg Lassacher Schulter Tourenbericht"
    ],
    "vor_1963": null
   },
@@ -1000,11 +1518,9 @@
    "quellen": [
     "https://www.bergsteigen.com/touren/klettern/hochalmspitze-suedpfeiler/"
    ],
-   "offen": "280 m, fester Gneis. Erstbegehung nicht gefunden. Punkte geschätzt.",
+   "offen": "280 m, kompakter Gneis, nur wenige Haken. Keine Quelle nennt den Verlauf in Worten, er steht nur im Bild eines Topos. Abschnitte grob geschätzt.",
    "gesucht": [
-    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
-    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
-    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+    "Hochalmspitze Südpfeiler Kletterei Seillängen Topo Tourenbericht Gneis 5"
    ],
    "vor_1963": null
   },
