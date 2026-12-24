@@ -556,6 +556,8 @@ SUCHEN_NACH = {
   'Son of Heart': ['Son of Heart El Capitan route pitches description'],
   'Sunkist': ['Sunkist El Capitan route pitches trip report'],
   'El Corazón': ['El Corazón El Capitan free route pitches topo Huber'],
+  'Ready to Go': ['"Ready to Go" Mediterraneo El Capitan route pitches'],
+  'Mediterraneo': ['"Ready to Go" Mediterraneo El Capitan route pitches'],
 }
 for _r in NEU:
     for _q in SUCHEN_NACH.get(_r['name'],[]):
