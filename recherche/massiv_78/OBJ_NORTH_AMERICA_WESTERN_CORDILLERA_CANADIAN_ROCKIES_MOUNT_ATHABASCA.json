@@ -4,7 +4,7 @@
  "hoehe": 3491,
  "lat": 52.18115,
  "lon": -117.19991,
- "offen": "Noch zu lesen: eigene Seiten zu Nordgletscher und Nordgrat, die Routenliste bei theCrag (dort steht eine Mixedroute an einem Pfeiler am Nordwestgrat) und ein in Wikipedia erwähnter Kletterweg auf der Südseite des Silverhorn.",
+ "offen": "Ein in Wikipedia erwähnter Kletterweg auf der Südseite des Silverhorn ist nirgends beschrieben und nicht eingetragen. Zum Silverhorn-Pfeiler nennt theCrag nur AI2.",
  "gestein": [
   {
    "was": "Nordseite",
@@ -54,14 +54,14 @@
    "name": "Nordgletscher (Normalweg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
+   "jahr": 1920,
+   "erstbegeher": "J.W.A. Hickson, E.L. Redford, E. Fuez Jr.",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "vor_1963": true,
    "grad_original": "II",
    "grad_uiaa": "II",
-   "wert_fels": 1,
+   "wert_fels": 2,
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "grat",
@@ -132,7 +132,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Steig auf die Moräne",
+     "name": "Steiler loser Steig auf die Moräne",
      "von_z": 2299,
      "bis_z": 2545,
      "baustein": "Weg und Geröll",
@@ -145,7 +145,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
      "name": "Zum Gletscher",
@@ -161,7 +161,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
      "name": "Unterer Gletscher",
@@ -177,10 +177,10 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Steile Stufe unter Seracs",
+     "name": "Querung über der Eisabbruchkante",
      "von_z": 2976,
      "bis_z": 3158,
      "baustein": "Gletscherbruch",
@@ -193,13 +193,13 @@
      "markant": true,
      "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Zum oberen Gletscher",
+     "name": "Langer Schneehang",
      "von_z": 3158,
      "bis_z": 3336,
-     "baustein": "Flacher Gletscher",
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
      "steil_grad": 25,
@@ -207,12 +207,12 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Hang rechts am Silverhorn",
+     "name": "Unterer Teil des Hangs rechts am Silverhorn",
      "von_z": 3336,
      "bis_z": 3436,
      "baustein": "Firnhang",
@@ -225,26 +225,26 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Hinter dem Silverhorn herum",
+     "name": "Loser Steig auf die Schulter",
      "von_z": 3436,
      "bis_z": 3466,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 2,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
      "steil_grad": 25,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
-     "fest": null,
+     "fest": "brüchig",
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Letzter Anstieg",
+     "name": "Leichter Gipfelgrat",
      "von_z": 3466,
      "bis_z": 3491,
      "baustein": "Firngrat",
@@ -257,21 +257,23 @@
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/107000221/north-glacier (North Glacier)",
     "Mount Athabasca Columbia Icefield summitpost routes North Glacier AA Col Silverhorn North Ridge Hourglass east ridge",
     "Seite geöffnet https://www.mountainproject.com/route/117371937/aa-col (Gipfel über den North Glacier)",
     "Seite geöffnet https://summitpost.org/north-face/430710 (Zustieg und Abstieg über den North Glacier)"
    ],
    "quellen": [
+    "https://www.mountainproject.com/route/107000221/north-glacier",
     "https://summitpost.org/north-face/430710",
-    "https://www.mountainproject.com/route/117371937/aa-col",
-    "https://en.wikipedia.org/wiki/Mount_Athabasca"
+    "https://www.mountainproject.com/route/117371937/aa-col"
    ],
-   "offen": "Linie folgt dem kartierten Weg, dort geht es kurz ein Stück runter. Das alte Jahr 1898 gehört laut SummitPost zum Nordgrat. Eine eigene Seite zum Nordgletscher ist noch nicht gelesen.",
+   "offen": "Jahr und Namen stehen im Kopf der Seite bei Mountain Project. Der Text dort nennt außerdem 1898, als Collie und Woolley über diesen Weg zum ersten Mal abstiegen. Linie folgt dem kartierten Weg, dort geht es kurz ein Stück runter.",
+   "jahr_genau": "belegt",
    "verlauf": "gelaende"
   },
   {
@@ -480,11 +482,11 @@
    "name": "Nordwand (Regular Route)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": 1967,
-   "erstbegeher": "Phil Boche, John McHugh, Don Lashier",
+   "jahr": 1957,
+   "erstbegeher": "Charlie Dupre, Tony Klettl",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": false,
+   "vor_1963": true,
    "grad_original": "III 5.8 (auch AI3 M4/5)",
    "grad_uiaa": "V+",
    "wert_fels": 5,
@@ -689,22 +691,25 @@
    "stufe": "A",
    "gesucht": [
     "Seite geöffnet https://summitpost.org/north-face/430710 (North Face)",
+    "Seite geöffnet https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407 (North Face)",
     "Seite geöffnet https://www.summitpost.org/mount-athabasca/150332 (North Face)",
+    "Mount Athabasca north face first ascent 1957 Dupre Klettl",
     "Mount Athabasca Silverhorn first ascent year North Face first ascent 1971 history"
    ],
    "quellen": [
+    "https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407",
     "https://summitpost.org/north-face/430710",
     "https://lamountaineers.org/NAC/browserf/climbs/athabasc/beta.htm",
     "https://en.wikipedia.org/wiki/Mount_Athabasca"
    ],
-   "offen": "Juli 1967 nach SummitPost, dort 2025 von einem der Erstbegeher bestätigt. lamountaineers.org nennt D. Rau und D. Soper, August 1971. Linie geschätzt.",
+   "offen": "Die Quellen widersprechen sich. theCrag nennt Dupre und Klettl 1957, SummitPost Boche, McHugh und Lashier im Juli 1967, lamountaineers.org D. Rau und D. Soper im August 1971. Eingetragen ist die älteste Angabe. Linie geschätzt.",
    "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOUNT_ATHABASCA_NORDGRAT",
    "name": "Nordgrat",
    "art": "ROUTE",
-   "wichtig": "C",
+   "wichtig": "B",
    "jahr": 1898,
    "erstbegeher": "J. Norman Collie, Herman Woolley",
    "rang_bis_1962": null,
@@ -713,15 +718,15 @@
    "grad_original": "III 5.5",
    "grad_uiaa": "IV",
    "wert_fels": 4,
-   "wert_eis": 2,
+   "wert_eis": 3,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Fuß des Nordgrats",
-     "lat": 52.19194,
-     "lon": -117.20042,
-     "z": 2789,
+     "name": "Sattel zwischen Boundary Peak und Athabasca",
+     "lat": 52.19278,
+     "lon": -117.19958,
+     "z": 2761,
      "genau": "geschätzt"
     },
     {
@@ -736,6 +741,13 @@
      "lat": 52.18528,
      "lon": -117.19792,
      "z": 3176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherstufe am Nordgrat",
+     "lat": 52.18278,
+     "lon": -117.19833,
+     "z": 3325,
      "genau": "geschätzt"
     },
     {
@@ -755,20 +767,20 @@
    ],
    "abschnitte": [
     {
-     "name": "Schutt auf den Grat",
-     "von_z": 2789,
+     "name": "Trockener Fels am Grat",
+     "von_z": 2761,
      "bis_z": 2944,
-     "baustein": "Weg und Geröll",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 30,
-     "griffe": 1,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
      "haken": 0,
      "fest": "brüchig",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-athabasca/150332"
+     "quelle": "https://mountainconditions.ca/node/4182"
     },
     {
      "name": "Gratstufen",
@@ -784,13 +796,13 @@
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Mount_Athabasca"
+     "quelle": "https://mountainconditions.ca/node/4182"
     },
     {
-     "name": "Oberer Grat",
+     "name": "Weiter auf dem Grat",
      "von_z": 3176,
-     "bis_z": 3398,
-     "baustein": "Felsgrat",
+     "bis_z": 3325,
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 3,
      "eis": 2,
      "steil_grad": 40,
@@ -798,9 +810,25 @@
      "haken": 0,
      "fest": "brüchig",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Mount_Athabasca"
+     "quelle": "https://mountainconditions.ca/node/4182"
+    },
+    {
+     "name": "Vergletscherte Stufe, hier kommt der Bypass dazu",
+     "von_z": 3325,
+     "bis_z": 3398,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainconditions.ca/node/4182"
     },
     {
      "name": "Gipfelschnee",
@@ -819,15 +847,17 @@
      "quelle": "https://en.wikipedia.org/wiki/Mount_Athabasca"
     }
    ],
-   "stufe": "C",
+   "stufe": "B",
    "gesucht": [
+    "Mount Athabasca North Ridge route description 5.5 approach Boundary Glacier col rock steps",
     "Seite geöffnet https://www.summitpost.org/mount-athabasca/150332 (Geschichte, North Ridge)"
    ],
    "quellen": [
+    "https://mountainconditions.ca/node/4182",
     "https://www.summitpost.org/mount-athabasca/150332",
     "https://en.wikipedia.org/wiki/Mount_Athabasca"
    ],
-   "offen": "SummitPost nennt den Nordgrat als Weg der ersten Besteigung 1898. Eine Beschreibung der Route ist noch nicht gelesen. Zustieg nicht eingezeichnet, Linie und Gelände geschätzt.",
+   "offen": "SummitPost nennt den Nordgrat als Weg der ersten Besteigung 1898. Zum Sattel kommt man über den Gletscher, dieses Stück ist nicht eingezeichnet. Ein Bericht erwähnt auch einen Nordostgrat, der nicht eigens beschrieben ist. Linie geschätzt.",
    "jahr_genau": "belegt",
    "verlauf": "gelaende"
   },
@@ -1693,6 +1723,747 @@
    "offen": "Bildet sich nur manchmal. Erstbegeher unsicher. Linie geschätzt."
   },
   {
+   "id": "MM_NEU_MOUNT_ATHABASCA_NORDWAND_CARMAN",
+   "name": "Nordwand, Route Carman, Chouinard, Plenier",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Peter T. Carman, Yvon Chouinard, Francois Plenier",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Snocoach-Straße",
+     "lat": 52.19487,
+     "lon": -117.23411,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne",
+     "lat": 52.18915,
+     "lon": -117.22983,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 52.1834,
+     "lon": -117.22285,
+     "z": 2844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter der Nordwand",
+     "lat": 52.1835,
+     "lon": -117.203,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund der Nordwand",
+     "lat": 52.1826,
+     "lon": -117.203,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Rinne",
+     "lat": 52.182,
+     "lon": -117.20245,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Im Felsband östlich der alten Rinne",
+     "lat": 52.18155,
+     "lon": -117.20185,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Athabasca",
+     "lat": 52.18115,
+     "lon": -117.19991,
+     "z": 3491,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig auf die Moräne",
+     "von_z": 2299,
+     "bis_z": 2545,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-athabaska/"
+    },
+    {
+     "name": "Zum Gletscher",
+     "von_z": 2545,
+     "bis_z": 2844,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-athabaska/"
+    },
+    {
+     "name": "Ins Kar",
+     "von_z": 2844,
+     "bis_z": 3120,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-athabaska/"
+    },
+    {
+     "name": "Bergschrund",
+     "von_z": 3120,
+     "bis_z": 3170,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-athabaska/"
+    },
+    {
+     "name": "Eis bis unter die Rinne",
+     "von_z": 3170,
+     "bis_z": 3290,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-athabaska/"
+    },
+    {
+     "name": "Durch das Felsband",
+     "von_z": 3290,
+     "bis_z": 3375,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-athabaska/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3375,
+     "bis_z": 3491,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-athabaska/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-athabaska/ (new route north face)"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-athabaska/"
+   ],
+   "offen": "Begangen in einem August, veröffentlicht 1971, das Jahr steht nicht dabei. Ohne Stufenschlagen geklettert. Grad unbekannt, Linie und Schwierigkeit geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_SLAWINSKI_TAKEDA",
+   "name": "Westpfeiler, Slawinski/Takeda",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2003,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "M6 (auch als M5 geführt)",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Slawinski/Takeda",
+     "lat": 52.1839,
+     "lon": -117.2415,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Slawinski/Takeda",
+     "lat": 52.1839,
+     "lon": -117.2399,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Slawinski/Takeda",
+     "lat": 52.1839,
+     "lon": -117.23905,
+     "z": 2865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Slawinski/Takeda",
+     "lat": 52.1839,
+     "lon": -117.2382,
+     "z": 2930,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne",
+     "von_z": 2690,
+     "bis_z": 2800,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/"
+    },
+    {
+     "name": "Mixedrinne",
+     "von_z": 2800,
+     "bis_z": 2865,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/"
+    },
+    {
+     "name": "Schlüsselstelle",
+     "von_z": 2865,
+     "bis_z": 2930,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/ (Slawinski-Takeda)",
+    "Seite geöffnet https://gripped.com/?p=32435 (Slawinski/Takeda)",
+    "Mount Athabasca Slawinski-Takeda route McKibbin Route Pullan Vonk northwest face new mixed route"
+   ],
+   "quellen": [
+    "https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/",
+    "https://gripped.com/?p=32435"
+   ],
+   "offen": "Jahr belegt, Vornamen nicht genannt. Endet oben auf dem Pfeiler am Nordwestgrat, nicht auf dem höchsten Punkt. Lage am Pfeiler und Abschnitte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_MCKIBBIN",
+   "name": "Westpfeiler, McKibbin Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2013,
+   "erstbegeher": "Brandon Pullan, Darren Vonk",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "M5",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg McKibbin Route",
+     "lat": 52.1833,
+     "lon": -117.2415,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte McKibbin Route",
+     "lat": 52.1833,
+     "lon": -117.2399,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel McKibbin Route",
+     "lat": 52.1833,
+     "lon": -117.23905,
+     "z": 2865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg McKibbin Route",
+     "lat": 52.1833,
+     "lon": -117.2382,
+     "z": 2930,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau",
+     "von_z": 2690,
+     "bis_z": 2800,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407"
+    },
+    {
+     "name": "Riss",
+     "von_z": 2800,
+     "bis_z": 2865,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2865,
+     "bis_z": 2930,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407 (The McKibbin Route)",
+    "Seite geöffnet https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/ (McKibbin)",
+    "Mount Athabasca Slawinski-Takeda route McKibbin Route Pullan Vonk northwest face new mixed route"
+   ],
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407",
+    "https://gripped.com/?p=32435",
+    "https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/"
+   ],
+   "offen": "Endet oben auf dem Pfeiler am Nordwestgrat, nicht auf dem höchsten Punkt. Lage am Pfeiler und Abschnitte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_ABDOMINAL_DRAIN",
+   "name": "Westpfeiler, The Abdominal Drain",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "M6",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Abdominal Drain",
+     "lat": 52.1828,
+     "lon": -117.2415,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte The Abdominal Drain",
+     "lat": 52.1828,
+     "lon": -117.2399,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel The Abdominal Drain",
+     "lat": 52.1828,
+     "lon": -117.23905,
+     "z": 2865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg The Abdominal Drain",
+     "lat": 52.1828,
+     "lon": -117.2382,
+     "z": 2930,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne",
+     "von_z": 2690,
+     "bis_z": 2800,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/"
+    },
+    {
+     "name": "Schmales Eis",
+     "von_z": 2800,
+     "bis_z": 2865,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/"
+    },
+    {
+     "name": "Mixedausstieg",
+     "von_z": 2865,
+     "bis_z": 2930,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/ (Abdominal Drain)",
+    "Seite geöffnet https://gripped.com/?p=32435 (Abdominal Drain)"
+   ],
+   "quellen": [
+    "https://gripped.com/news/climbers-ascend-classic-rockies-alpine-route/",
+    "https://gripped.com/?p=32435"
+   ],
+   "offen": "Nur Name und Grad belegt. Endet oben auf dem Pfeiler am Nordwestgrat, nicht auf dem höchsten Punkt. Lage am Pfeiler und Abschnitte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_EAST_CHIMNEY",
+   "name": "Westpfeiler, East Chimney",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2019,
+   "erstbegeher": "Grant Stewart, Ryan Patteson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "M5 WI3, vier Seillängen",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg East Chimney",
+     "lat": 52.1815,
+     "lon": -117.2415,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte East Chimney",
+     "lat": 52.1815,
+     "lon": -117.2399,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel East Chimney",
+     "lat": 52.1815,
+     "lon": -117.23905,
+     "z": 2890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg East Chimney",
+     "lat": 52.1815,
+     "lon": -117.2382,
+     "z": 2980,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eis, 60 Meter",
+     "von_z": 2690,
+     "bis_z": 2800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407"
+    },
+    {
+     "name": "Steileis, 30 Meter",
+     "von_z": 2800,
+     "bis_z": 2890,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407"
+    },
+    {
+     "name": "Kamin und Couloir mit Klemmblock",
+     "von_z": 2890,
+     "bis_z": 2980,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407 (East Chimney)",
+    "Seite geöffnet https://gripped.com/?p=32435 (East Chimney)"
+   ],
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/canada/alberta/area/2819620407",
+    "https://gripped.com/?p=32435"
+   ],
+   "offen": "Endet oben auf dem Pfeiler am Nordwestgrat, nicht auf dem höchsten Punkt. Lage am Pfeiler und Abschnitte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_ATHABASCA_TOURIST_TRAP",
+   "name": "Westpfeiler, Tourist Trap Chimney",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "M5 WI3, vier Seillängen",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Tourist Trap Chimney",
+     "lat": 52.1821,
+     "lon": -117.2415,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Tourist Trap Chimney",
+     "lat": 52.1821,
+     "lon": -117.2399,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Tourist Trap Chimney",
+     "lat": 52.1821,
+     "lon": -117.23905,
+     "z": 2875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Tourist Trap Chimney",
+     "lat": 52.1821,
+     "lon": -117.2382,
+     "z": 2950,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Eisteil",
+     "von_z": 2690,
+     "bis_z": 2800,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215538.pdf"
+    },
+    {
+     "name": "Kamin",
+     "von_z": 2800,
+     "bis_z": 2875,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215538.pdf"
+    },
+    {
+     "name": "Ausstiegsrinne",
+     "von_z": 2875,
+     "bis_z": 2950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215538.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Mount Athabasca Slawinski-Takeda route McKibbin Route Pullan Vonk northwest face new mixed route"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215538.pdf"
+   ],
+   "offen": "Laut AAJ von Hamill eröffnet, Jahr und voller Name nicht genannt. Möglicherweise dieselbe Linie wie der East Chimney. Endet oben auf dem Pfeiler am Nordwestgrat, nicht auf dem höchsten Punkt. Lage am Pfeiler und Abschnitte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
    "id": "MM_NEU_MOUNT_ATHABASCA_LEICHTESTER_WEG",
    "name": "Leichtester Weg",
    "art": "ROUTE",
@@ -1704,7 +2475,7 @@
    "vor_1963": true,
    "grad_original": "II",
    "grad_uiaa": "II",
-   "wert_fels": 1,
+   "wert_fels": 2,
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "grat",
@@ -1775,7 +2546,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Steig auf die Moräne",
+     "name": "Steiler loser Steig auf die Moräne",
      "von_z": 2299,
      "bis_z": 2545,
      "baustein": "Weg und Geröll",
@@ -1788,7 +2559,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
      "name": "Zum Gletscher",
@@ -1804,7 +2575,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
      "name": "Unterer Gletscher",
@@ -1820,10 +2591,10 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Steile Stufe unter Seracs",
+     "name": "Querung über der Eisabbruchkante",
      "von_z": 2976,
      "bis_z": 3158,
      "baustein": "Gletscherbruch",
@@ -1836,13 +2607,13 @@
      "markant": true,
      "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Zum oberen Gletscher",
+     "name": "Langer Schneehang",
      "von_z": 3158,
      "bis_z": 3336,
-     "baustein": "Flacher Gletscher",
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
      "steil_grad": 25,
@@ -1850,12 +2621,12 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Hang rechts am Silverhorn",
+     "name": "Unterer Teil des Hangs rechts am Silverhorn",
      "von_z": 3336,
      "bis_z": 3436,
      "baustein": "Firnhang",
@@ -1868,26 +2639,26 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Hinter dem Silverhorn herum",
+     "name": "Loser Steig auf die Schulter",
      "von_z": 3436,
      "bis_z": 3466,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 2,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
      "steil_grad": 25,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
-     "fest": null,
+     "fest": "brüchig",
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Letzter Anstieg",
+     "name": "Leichter Gipfelgrat",
      "von_z": 3466,
      "bis_z": 3491,
      "baustein": "Firngrat",
@@ -1900,15 +2671,15 @@
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "gesucht": [],
    "quellen": [
+    "https://www.mountainproject.com/route/107000221/north-glacier",
     "https://summitpost.org/north-face/430710",
-    "https://www.mountainproject.com/route/117371937/aa-col",
-    "https://en.wikipedia.org/wiki/Mount_Athabasca"
+    "https://www.mountainproject.com/route/117371937/aa-col"
    ],
    "offen": "Wie der Weg über den Nordgletscher. Dort geht es kurz ein Stück runter.",
    "verlauf": "gelaende",
@@ -1926,7 +2697,7 @@
    "vor_1963": true,
    "grad_original": "II",
    "grad_uiaa": "II",
-   "wert_fels": 1,
+   "wert_fels": 2,
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "grat",
@@ -1997,7 +2768,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Steig auf die Moräne",
+     "name": "Steiler loser Steig auf die Moräne",
      "von_z": 2299,
      "bis_z": 2545,
      "baustein": "Weg und Geröll",
@@ -2010,7 +2781,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
      "name": "Zum Gletscher",
@@ -2026,7 +2797,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
      "name": "Unterer Gletscher",
@@ -2042,10 +2813,10 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Steile Stufe unter Seracs",
+     "name": "Querung über der Eisabbruchkante",
      "von_z": 2976,
      "bis_z": 3158,
      "baustein": "Gletscherbruch",
@@ -2058,13 +2829,13 @@
      "markant": true,
      "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Zum oberen Gletscher",
+     "name": "Langer Schneehang",
      "von_z": 3158,
      "bis_z": 3336,
-     "baustein": "Flacher Gletscher",
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
      "steil_grad": 25,
@@ -2072,12 +2843,12 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Hang rechts am Silverhorn",
+     "name": "Unterer Teil des Hangs rechts am Silverhorn",
      "von_z": 3336,
      "bis_z": 3436,
      "baustein": "Firnhang",
@@ -2090,26 +2861,26 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/north-face/430710"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Hinter dem Silverhorn herum",
+     "name": "Loser Steig auf die Schulter",
      "von_z": 3436,
      "bis_z": 3466,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 2,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
      "steil_grad": 25,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
-     "fest": null,
+     "fest": "brüchig",
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     },
     {
-     "name": "Letzter Anstieg",
+     "name": "Leichter Gipfelgrat",
      "von_z": 3466,
      "bis_z": 3491,
      "baustein": "Firngrat",
@@ -2122,15 +2893,15 @@
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/117371937/aa-col"
+     "quelle": "https://www.mountainproject.com/route/107000221/north-glacier"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "gesucht": [],
    "quellen": [
+    "https://www.mountainproject.com/route/107000221/north-glacier",
     "https://summitpost.org/north-face/430710",
-    "https://www.mountainproject.com/route/117371937/aa-col",
-    "https://en.wikipedia.org/wiki/Mount_Athabasca"
+    "https://www.mountainproject.com/route/117371937/aa-col"
    ],
    "offen": "Wie der Weg über den Nordgletscher. Dort geht es kurz ein Stück runter.",
    "verlauf": "gelaende",

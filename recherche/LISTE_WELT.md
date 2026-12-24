@@ -689,7 +689,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Mount Andromeda (3450 m), 4, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ANDROMEDA.json`
 - [x] Mount Columbia (3747 m), 3, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_COLUMBIA.json`
 - [x] Mount Kitchener (3505 m), 3, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_KITCHENER.json`
-- [ ] Mount Athabasca (3491 m), 3, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ATHABASCA.json`
+- [x] Mount Athabasca (3491 m), 3, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ATHABASCA.json`
 
 ### Stück 84.1 Kanadische Rockies, Mount Edith Cavell (1 Ziele, 4 Einträge)
 
