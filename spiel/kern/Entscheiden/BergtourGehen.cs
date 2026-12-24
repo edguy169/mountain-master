@@ -28,6 +28,7 @@ public sealed partial class Bergtour
     /// <summary>Alle Seile versuchen die nächste Stelle. Sie klettern nebeneinander, es dauert so lange wie das langsamste.</summary>
     private void Gehe(Berggruppe g, List<Mitglied> leute)
     {
+        if (MussWarten(g)) return;
         var st = g.Weg.Stellen[g.Stelle]; bool vorherKlettern = g.Seile.Count > 0 && g.Kletterten;
         if (g.Seile.Count == 0 || vorherKlettern != st.Klettern || g.Seile.Sum(s => s.Leute.Count(l => l.Lebt)) != leute.Count)
         {
@@ -88,7 +89,7 @@ public sealed partial class Bergtour
         {
             Leute = l.Select(x => x.Nummer).ToArray(), Tag = tag, Uhr = uhr, Stunden = stunden, Felder = st.Glieder.Select(x => x.Feld).ToArray(), Linie = st.Linie, Abwaerts = g.Abwaerts, Seil = wie.Seil, Wert = st.Wert, HoechsterPunkt = hoch, Geschafft = da,
             Art = abseilen ? Fortbewegung.Abseilen : !st.Klettern ? Fortbewegung.Gehen : wie.AmFixseil ? Fortbewegung.AmFixseil : wie.MitHaken ? Fortbewegung.MitHaken : Fortbewegung.Frei, MitFlasche = l.Where(x => x.Koerper.Flasche).Select(x => x.Nummer).ToArray(),
-            Haken = e.Haken, FixseilGelegt = e.FixseilStuecke, Fehlversuche = e.Ausgang is Ausgang.Fehlversuch or Ausgang.Sturz ? 1 : 0,
+            Haken = e.Haken, FixseilGelegt = e.FixseilStuecke, Fixseil = wie.AmFixseil && !abseilen ? SeilVon?.Invoke(g, st) ?? Fixseilherkunft.Keins : Fixseilherkunft.Keins, Fehlversuche = e.Ausgang is Ausgang.Fehlversuch or Ausgang.Sturz ? 1 : 0,
         });
     }
 

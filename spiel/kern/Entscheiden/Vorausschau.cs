@@ -83,9 +83,15 @@ public sealed class Vorausschau
 
     // ---- Schlafen ------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Dürfen sie an dieses Fixseil (P180)? Gefüllt von den anderen Teams, ohne Angabe darf jeder. Ändert sich eine Antwort, <see cref="Vergiss"/> aufrufen.</summary>
+    public Func<IReadOnlyList<Mitglied>, Stelle, bool>? DarfAnsSeil { get; set; }
+    /// <summary>Steht hier ein fremdes Zelt, in dem sie schlafen dürfen (P180)?</summary>
+    public Func<IReadOnlyList<Mitglied>, int, bool>? FremdesZelt { get; set; }
+
     /// <summary>Wo und wie sie an diesem Feld die Nacht verbringen könnten, das Beste, wofür sie etwas dabeihaben.</summary>
     public (Unterkunft Was, Rastplatz[] Plaetze, double Baustunden, bool Nass) Nachtlager(IReadOnlyList<Mitglied> leute, int feld, bool zelt, DateTime jetzt)
     {
+        zelt |= FremdesZelt?.Invoke(leute, feld) == true;
         var w = Lage(feld, jetzt); int n = leute.Count; var platz = new Rastplatz[n]; var a = leute[0].Geher.Ausstattung; bool huette = false;
         foreach (int o in _g.OrteAmFeld(feld)) if (_g.Orte[o].Art == "huette" && U.Welt.Jahr.Steht(o)) huette = true;
         var b = new Bauplatz(Unterkunft.Huette, 0);
@@ -182,7 +188,7 @@ public sealed class Vorausschau
             }
             if (st.Abseilen && abwaerts && leute.All(l => l.Koerper.KannAbseilen) && Ausstattung.Beste(leute, Teil.Seil) is not null) { }
             // Hängt hier ein Fixseil, gehen sie daran (P69, P99)
-            else if (U.Fixseile.Liegt(st) && leute.All(l => l.Ausstattung.Hat(Teil.Steigklemmen) || abwaerts)) Pruefe(new Vorgehen { AmFixseil = true, Abwaerts = abwaerts });
+            else if (U.Fixseile.Liegt(st) && (DarfAnsSeil?.Invoke(seil, st) ?? true) && leute.All(l => l.Ausstattung.Hat(Teil.Steigklemmen) || abwaerts)) Pruefe(new Vorgehen { AmFixseil = true, Abwaerts = abwaerts });
             else if (mitHaken) Pruefe(new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal });
             else
             {

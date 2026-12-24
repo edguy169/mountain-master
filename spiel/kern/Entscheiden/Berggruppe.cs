@@ -93,6 +93,7 @@ public sealed class Berggruppe
     public int? Hilflos { get; internal set; }
     internal DateTime Gut;                       // so rechnen sie, wenn sie mit gutem Wetter planen
     internal readonly Dictionary<(Weg, int), bool> Schlafplatz = new();
+    internal (Weg, int) GewartetAn;              // vor dieser Stelle standen sie schon Schlange
     internal bool Kletterten, Gebaut;
     /// <summary>Haken, die sie bisher stecken ließen.</summary>
     public double Haken { get; internal set; }

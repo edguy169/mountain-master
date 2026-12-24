@@ -9,6 +9,10 @@ namespace MountainMaster.Kern.Bewegung;
 /// <param name="Seile">So viele Stück Fixseil sind weg.</param>
 public sealed record Bergereignis(DateOnly Tag, double Uhr, int Feld, Einschlag Was, IReadOnlyList<Lager> Lager, int Seile);
 
+/// <summary>Eine Lawine, die jemand selbst ausgelöst hat.</summary>
+/// <param name="Wer">Nummern der Seilschaft, die es war.</param>
+public sealed record Losgetreten(IReadOnlyList<int> Wer, uint Hang, Lawinenstufe Stufe, int Feld, DateOnly Tag, double Uhr);
+
 // Was Lawinen, Eis, Wechten und Steine am Berg selbst anrichten, ob jemand da ist oder nicht (P69, P118)
 public sealed partial class Unterwegs
 {
@@ -42,6 +46,7 @@ public sealed partial class Unterwegs
         return aus;
     }
 
+    private Lawinenstufe _letzteStufe;
     private static IEnumerable<int> MitLager(Lagerbuch? buch) => buch is null ? Array.Empty<int>() : buch.Alle.Where(l => !l.Weg && !l.Leer).Select(l => l.Feld);
 
     /// <summary>Eine Lawine geht ab: Der Hang ist leer, und was in ihrer Bahn steht, ist weg.</summary>
@@ -49,7 +54,7 @@ public sealed partial class Unterwegs
     private (IReadOnlyList<Lager> Lager, int Seile) LawineAb(uint hang, int f, DateOnly tag, double uhr)
     {
         if (hang == 0) return Zerstoere(new[] { f }, tag, uhr);
-        var stufe = Gefahren.GehtAb(hang, tag, uhr);
+        var stufe = _letzteStufe = Gefahren.GehtAb(hang, tag, uhr);
         return Zerstoere(MitLager(Lager?.Invoke()).Concat(Fixseile.Felder).Distinct().Where(x => x != f && Gefahren.Haenge.Erfasst(hang, x, stufe)).Append(f).ToArray(), tag, uhr);
     }
 

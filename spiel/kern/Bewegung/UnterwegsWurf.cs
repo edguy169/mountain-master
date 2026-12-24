@@ -176,8 +176,14 @@ public sealed partial class Unterwegs
     private void Lawine(Lauf a, Stelle? st, int f, int[] wen, double nach, bool selbst)
     {
         var (tag, uhr) = Verhaeltnisse.Zeit(a.Tag, a.Uhr + nach);
-        LawineAb(selbst ? _g.LawinenHang[f] : Gefahren.Hang(f, tag, uhr), f, tag, uhr);
+        uint hang = selbst ? _g.LawinenHang[f] : Gefahren.Hang(f, tag, uhr); LawineAb(hang, f, tag, uhr);
         if (st is not null) { var felder = st.Glieder.Select(g => g.Feld).ToArray(); _welt.Spuren.Loesche(felder); Fixseile.Loesche(felder); }
+        if (selbst && hang != 0) Losgetreten?.Invoke(new Losgetreten(a.Nummern, hang, _letzteStufe, f, tag, uhr));
+        Verschuettet(a, f, wen, nach);
+    }
+
+    private void Verschuettet(Lauf a, int f, int[] wen, double nach)
+    {
         var folge = wen.Select(i => (I: i, L: Treffer.WirfLawine(_g.LawinenWand[f] != 0, a.Wurf))).ToArray();
         // Wer nicht begraben und nicht schwer verletzt ist, gräbt sofort, einen nach dem anderen und die flach Liegenden zuerst
         var helfer = Enumerable.Range(0, a.Leute.Count).Where(i => !a.Tot[i] && !a.Liegt[i] && folge.All(x => x.I != i || x.L.Lage <= Verschuettung.Teilweise && x.L.Folge < Unfallfolge.Schwer)).Select(i => a.Leute[i]).ToList();
@@ -194,6 +200,17 @@ public sealed partial class Unterwegs
             a.Neu(i, new Unfall(Unfallursache.Lawine, fo, 0, false, nach));
         }
         a.Dazu += minuten / 60; a.Stopp(nach, f);
+    }
+
+    /// <summary>Jemand hat eine Lawine losgetreten. Wer darunter ist, den trifft sie auch (P116).</summary>
+    public Action<Losgetreten>? Losgetreten { get; set; }
+    /// <summary>Erfasst eine losgetretene Lawine dieses Feld?</summary>
+    public bool Erfasst(Losgetreten l, int feld) => Gefahren.Haenge.Erfasst(l.Hang, feld, l.Stufe);
+    /// <summary>Eine Lawine, die andere losgetreten haben, kommt auf sie herunter. Es gelten dieselben Folgen wie bei jeder anderen.</summary>
+    public Ergebnis VonLawineErfasst(IReadOnlyList<Geher> leute, int feld, DateOnly tag, double uhr, Zufall wurf)
+    {
+        (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr); var a = new Lauf(leute, tag, uhr, wurf); Verschuettet(a, feld, Enumerable.Range(0, leute.Count).Where(i => !a.Tot[i]).ToArray(), 0);
+        return Fertig(a, new Stelle { Nr = -1, Glieder = new[] { new Glied(feld, 0, 0) }, LaengeM = 0, Hoehenmeter = 0, Wert = 0, Gefahr = 0, Ort = -1, Minuten = 0 }, new Vorgehen(), 0, Ausgang.Unfall, null, null, null, 0, Stueckart.Warten);
     }
 
     // ---- Klettern ---------------------------------------------------------------------------------------------------------------------------
