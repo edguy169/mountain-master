@@ -1,0 +1,995 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BLAITIERE",
+ "name": "Aiguille de Blaitière",
+ "hoehe": 3522,
+ "lat": 45.89889,
+ "lon": 6.89889,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%2095-97%20Ayrton%20Rebuffat.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Aiguille de Blaitière",
+   "lat": 45.89319,
+   "lon": 6.90736,
+   "z": 3522,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Plan de l’Aiguille",
+   "lat": 45.90514,
+   "lon": 6.89125,
+   "z": 2207,
+   "genau": "geschätzt",
+   "baujahr": 1869,
+   "lager": "CAMP_ALPS_PLAN_AIGUILLE",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de l’Envers des Aiguilles",
+   "lat": 45.88125,
+   "lon": 6.92736,
+   "z": 2493,
+   "genau": "geschätzt",
+   "baujahr": 1957,
+   "lager": "CAMP_ALPS_ENVERS_AIGUILLES",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "scharte",
+   "name": "Brèche de Blaitière",
+   "lat": 45.89403,
+   "lon": 6.90653,
+   "z": 3449,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+  },
+  {
+   "art": "scharte",
+   "name": "Brèche zwischen Mittel- und Südgipfel",
+   "lat": 45.89319,
+   "lon": 6.90792,
+   "z": 3506,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 3.522 m aus daten/massivliste.json, Wikipedia und SummitPost nennen ebenfalls 3.522 m für den Mittelgipfel (Südgipfel 3.521 m, Nordgipfel 3.507 m). Die Massivlistenkoordinate (45,89889 N, 6,89889 E) liegt im 30-m-Höhengitter bei 2.553 m und damit rund 900 m neben dem Berg, deshalb stehen alle Wegpunkte und der Gipfel auf dem Gitterpunkt 3.522 m bei 45,89319 N, 6,90736 E. Hütten aus der Hüttenliste, Plan de l’Aiguille 2.207 m (seit 1869) und Envers des Aiguilles 2.493 m (neues Haus 1957, die Liste führt zusätzlich einen Eintrag Envers mit 2.523 m, der als nach 1963 gebaut gilt und hier nicht benutzt wird), die Lage beider kommt aus dem Gitter. Die Brèchen (3.449 m und 3.506 m) stehen bei SummitPost, die Lage kommt aus dem Gitter. Die Wandfüße der Westwand (2.950 m) und der Spencer-Rinne (3.249 m) sind geschätzt, der Fuß des Südostgrats (3.022 m) ist aus 500 m Grathöhe gerechnet.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Verlauf, Grad und Länge der Westwand oberhalb der Fontaine-Bänder und der Linie von Brown und Whillans (nur die Fissure Brown und die ersten Längen aus dem Alpine Journal 1964), Zustieg zu allen Routen, Verlauf und Erstbegeher der Dreigipfel-Überschreitung, Erstbegeher der Spencer-Rinne, Abstieg, die Nordwestwand (Livingstone und Smith, Januar 2023, WI 4+, M6+, ohne Längen und Höhen), die vielen modernen Routen am Roten Pfeiler (zum Beispiel Nabot-Léon und Deux Goals, nur als Längen von 170 m bis 400 m in Suchtreffern). Die Jahre aus daten/routen.json weichen bei Spencer-Rinne (1963, kein Jahr belegt), Ostgrat (1963 gegen 1874) ab, bei der Dreigipfel-Überschreitung steht 1963 ohne Quelle.",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_DE_BLAITI_RE_SPENCER_COULOIR_NORMAL_ROUTE",
+   "name": "Spencer-Rinne, Normalweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Normalweg)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Plan de l’Aiguille (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.90514,
+     "lon": 6.89125,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nantillons-Gletscher, unterer Teil (Lage aus dem Gitter, Weg geschätzt)",
+     "lat": 45.89792,
+     "lon": 6.90153,
+     "z": 2779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Spencer-Rinne (Höhe und Lage geschätzt)",
+     "lat": 45.89542,
+     "lon": 6.90458,
+     "z": 3249,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche de Blaitière (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.89403,
+     "lon": 6.90653,
+     "z": 3449,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Blaitière (Lage aus dem Gitter)",
+     "lat": 45.89319,
+     "lon": 6.90736,
+     "z": 3522,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte über Moränen zum Nantillons-Gletscher (Weg nicht belegt, Höhen geschätzt)",
+     "von_z": 2207,
+     "bis_z": 2779,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    },
+    {
+     "name": "Nantillons-Gletscher auf dem sichersten Weg bis zum Fuß der Rinne, stark steinschlaggefährdet (Höhen geschätzt)",
+     "von_z": 2779,
+     "bis_z": 3249,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=49207"
+    },
+    {
+     "name": "Spencer-Rinne, durchgehend rund 45 Grad, oben 50 Grad, drei Längen zur Brèche (200 m)",
+     "von_z": 3249,
+     "bis_z": 3449,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=226101"
+    },
+    {
+     "name": "Von der Brèche de Blaitière zum Mittelgipfel, Wege nur allgemein genannt (Werte geschätzt)",
+     "von_z": 3449,
+     "bis_z": 3522,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=226101"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/aiguille-de-blaiti-re/151022",
+    "https://www.ukclimbing.com/logbook/c.php?i=226101",
+    "https://fatmap.com/discover/route/france/haute-savoie/ski-touring/spencer-couloir/28445",
+    "https://www.ukclimbing.com/logbook/c.php?i=49207",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20136-145%20Notes%20W%20Alps.pdf"
+   ],
+   "gesucht": [
+    "Aiguille de Blaitière routes Ryan-Lochmatter ridge Brown-Whillans Pilier Fou Envers du Plan first ascent",
+    "Aiguille de Blaitière Spencer couloir route description Nantillons glacier Plan de l'Aiguille grade length pitches",
+    "Abruf https://summitpost.org/aiguille-de-blaiti-re/151022"
+   ],
+   "offen": "SummitPost nennt die Spencer-Rinne den Normalweg, AD, vom Nantillons-Gletscher, schnell zum Gipfel und als Alpintour am besten bei guten Verhältnissen im Frühsommer. Nach einem UKC-Eintrag 200 m, 3 Längen, 51 Grad bis zur Brèche de Blaitière (3.449 m nach SummitPost), von dort verschiedene Wege zum Nord- oder Mittelgipfel. FATMAP nennt für die Rinne 45 Grad, oben 50 Grad. Nach Rockfax ist der Nantillons-Gletscher sehr steinschlaggefährdet. Das Alpine Journal 1970 meldet einen tödlichen Unfall von drei Bergsteigern in der Spencer-Rinne. Der Weg von der Hütte (Plan de l’Aiguille, 2.207 m nach Hüttenliste) zum Gletscher, der Fuß der Rinne und der Weg zum Mittelgipfel stehen in keiner gelesenen Quelle genau, Höhen sind geschätzt. Wer die Rinne zuerst ging, steht in keiner gelesenen Quelle, das Alpine Journal 1972 nennt die Nordostrinne der Blaitière als 1963 erstmals erstiegen, ob dies dieselbe Rinne ist, bleibt offen, das Jahr 1963 aus daten/routen.json steht deshalb nicht als Jahr. Der Gipfel liegt bei der Lage aus dem Höhengitter."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DE_BLAITI_RE_WEST_FACE_BROWN_WHILLANS",
+   "name": "Westwand, Brown und Whillans (Fissure Brown)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Joe Brown und Don Whillans, 1954",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5.11 (Fissure Brown, artandpopularculture)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Plan de l’Aiguille (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.90514,
+     "lon": 6.89125,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand (Höhe und Lage geschätzt)",
+     "lat": 45.89292,
+     "lon": 6.90181,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fontaine-Bänder (Höhe und Lage geschätzt)",
+     "lat": 45.89302,
+     "lon": 6.90385,
+     "z": 3160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Blaitière (Lage aus dem Gitter)",
+     "lat": 45.89319,
+     "lon": 6.90736,
+     "z": 3522,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte zum Wandfuß, rund zwei Stunden (Weg nicht belegt, Höhen geschätzt)",
+     "von_z": 2207,
+     "bis_z": 2950,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%2095-97%20Ayrton%20Rebuffat.pdf"
+    },
+    {
+     "name": "Fissure Brown, rund 25 m, gekrümmter Riss nach links (Werte nach 5.11 geschätzt)",
+     "von_z": 2950,
+     "bis_z": 2975,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%2095-97%20Ayrton%20Rebuffat.pdf"
+    },
+    {
+     "name": "Folgender Riss, rund 40 m und noch schwerer (Werte geschätzt)",
+     "von_z": 2975,
+     "bis_z": 3015,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%2095-97%20Ayrton%20Rebuffat.pdf"
+    },
+    {
+     "name": "Risse, Platten, Quergänge und Stände bis zu den falschen Bändern (Höhen geschätzt)",
+     "von_z": 3015,
+     "bis_z": 3100,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%2095-97%20Ayrton%20Rebuffat.pdf"
+    },
+    {
+     "name": "Mehrere schwerere Längen zu den Fontaine-Bändern (Höhen geschätzt)",
+     "von_z": 3100,
+     "bis_z": 3160,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 8,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%2095-97%20Ayrton%20Rebuffat.pdf"
+    },
+    {
+     "name": "Wand über den Fontaine-Bändern bis zum Gipfel, Verlauf nicht belegt (Werte geschätzt)",
+     "von_z": 3160,
+     "bis_z": 3522,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 10,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%2095-97%20Ayrton%20Rebuffat.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%2095-97%20Ayrton%20Rebuffat.pdf",
+    "https://www.artandpopularculture.com/The_Aiguille_Blaitiere",
+    "https://summitpost.org/aiguille-de-blaiti-re/151022",
+    "https://www.planetmountain.com/en/news/alpinism/tom-livingstone-rob-smith-climb-nw-face-aiguille-du-blaitiere.html"
+   ],
+   "gesucht": [
+    "Aiguille de Blaitière routes Ryan-Lochmatter ridge Brown-Whillans Pilier Fou Envers du Plan first ascent",
+    "Blaitière Brown Whillans crack west face 1954 grade length pitches Fissure Brown Whillans Pilier Rouge Envers hut approach",
+    "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%2095-97%20Ayrton%20Rebuffat.pdf",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/tom-livingstone-rob-smith-climb-nw-face-aiguille-du-blaitiere.html"
+   ],
+   "offen": "Joe Brown und Don Whillans kletterten 1954 die Westwand der Blaitière mit der berühmten Fissure Brown, eingetragen mit 5.11 (Zeitleiste auf artandpopularculture, eine Wikipedia-Fassung), SummitPost nennt nur den berühmten Riss am Westpfeiler ohne Jahr, Grad und Länge. Das Alpine Journal 1964 beschreibt die Begehung von Gaston Rebuffat, Hubert Cretton, Bob Mazard und R. Ayrton im Juli 1963 von der Hütte Plan de l’Aiguille, Aufbruch um 4 Uhr, Wandfuß um 6 Uhr, Fissure Brown rund 25 m, danach ein rund 40 m langer Riss, dann Risse, Platten, Quergänge, falsche Bänder und mehrere schwerere Längen zu den Fontaine-Bändern, dort stiegen die meisten Parteien zum Nantillons-Gletscher ab, die Gruppe verbrauchte rund 45 Haken und war um 22.30 Uhr zurück. Der Verlauf über den Fontaine-Bändern bis zum Gipfel steht in keiner gelesenen Quelle, ebenso Länge und Grad der ganzen Route, Höhen und Werte sind geschätzt. Planetmountain (2023) erwähnt eine Linie von Brown und Whillans durch denselben Schild der Nordwestwand wie die Winterroute von Livingstone und Smith, ob sie mit dieser Route zusammenfällt, bleibt offen."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DE_BLAITI_RE_EAST_RIDGE_ROCHER_LA_CORDE",
+   "name": "Ostgrat über den Rocher de la Corde",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1874,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Edward R. Whitwell mit Christian und Johann Lauener, 6. August 1874",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Plan de l’Aiguille (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.90514,
+     "lon": 6.89125,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nantillons-Gletscher, unterer Teil (Lage aus dem Gitter, Weg geschätzt)",
+     "lat": 45.89792,
+     "lon": 6.90153,
+     "z": 2779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung zur Brèche (Lage geschätzt)",
+     "lat": 45.8942,
+     "lon": 6.90655,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche zwischen Mittel- und Südgipfel (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.89319,
+     "lon": 6.90792,
+     "z": 3506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Blaitière (Lage aus dem Gitter)",
+     "lat": 45.89319,
+     "lon": 6.90736,
+     "z": 3522,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte über Moränen zum Nantillons-Gletscher (Weg nicht belegt, Höhen geschätzt)",
+     "von_z": 2207,
+     "bis_z": 2779,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    },
+    {
+     "name": "Nantillons-Gletscher queren und lange Querung zur Brèche (Höhen geschätzt)",
+     "von_z": 2779,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    },
+    {
+     "name": "Fels und Schnee zur Brèche zwischen Mittel- und Südgipfel (Höhen geschätzt)",
+     "von_z": 3350,
+     "bis_z": 3506,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    },
+    {
+     "name": "Enger Kamin zum Gipfel (Werte geschätzt)",
+     "von_z": 3506,
+     "bis_z": 3522,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/aiguille-de-blaiti-re/151022",
+    "https://en.wikipedia.org/wiki/Aiguille_de_Blaiti%C3%A8re"
+   ],
+   "gesucht": [
+    "Aiguille de Blaitière routes Ryan-Lochmatter ridge Brown-Whillans Pilier Fou Envers du Plan first ascent",
+    "Abruf https://summitpost.org/aiguille-de-blaiti-re/151022",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_de_Blaiti%C3%A8re"
+   ],
+   "offen": "SummitPost führt die Arête E du Rocher de la Corde als klassischen Normalweg zum Mittelgipfel, AD, von Plan de l’Aiguille über den Nantillons-Gletscher, eine lange Querung zur Brèche (3.506 m), dann ein enger Kamin zum Gipfel, und nennt sie den Weg der Erstbesteiger. Den Mittelgipfel erstiegen nach Wikipedia und SummitPost am 6. August 1874 Edward R. Whitwell mit Christian und Johann Lauener. Die Hüttenliste ordnet den Weg der Hütte Envers (2.493 m) zu, der Eintrag folgt SummitPost und beginnt an der Hütte Plan de l’Aiguille (2.207 m). Das Jahr 1963 aus daten/routen.json passt nicht zu den Quellen. Der Weg über die Moränen, die Höhen der Querung und die Werte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DE_BLAITI_RE_THREE_SUMMIT_TRAVERSE_VIA_CISEAUX_AND_FOU",
+   "name": "Dreigipfel-Überschreitung über Ciseaux und Fou (nur Name)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1963,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge de l’Envers des Aiguilles (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.88125,
+     "lon": 6.92736,
+     "z": 2493,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Überschreitung (nur vermutet)",
+     "lat": 45.89319,
+     "lon": 6.91292,
+     "z": 3032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Dreigipfel-Überschreitung über Ciseaux und Fou (nur vermutet)",
+     "lat": 45.89319,
+     "lon": 6.91014,
+     "z": 3277,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Blaitière (Lage aus dem Gitter)",
+     "lat": 45.89319,
+     "lon": 6.90736,
+     "z": 3522,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Envers (Weg nicht belegt, Werte geschätzt)",
+     "von_z": 2493,
+     "bis_z": 3032,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    },
+    {
+     "name": "Überschreitung (Verlauf unbekannt, Werte geschätzt)",
+     "von_z": 3032,
+     "bis_z": 3522,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/aiguille-de-blaiti-re/151022",
+    "https://en.wikipedia.org/wiki/Aiguille_de_Blaiti%C3%A8re",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille de Blaitière routes Ryan-Lochmatter ridge Brown-Whillans Pilier Fou Envers du Plan first ascent",
+    "Blaitière Brown Whillans crack west face 1954 grade length pitches Fissure Brown Whillans Pilier Rouge Envers hut approach",
+    "Abruf https://summitpost.org/aiguille-de-blaiti-re/151022",
+    "Abruf https://en.wikipedia.org/wiki/Aiguille_de_Blaiti%C3%A8re"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost nennt zum Ostgrat nur die Überschreitung mit den Aiguilles des Ciseaux und dem Fou als nicht behandelt. Wikipedia nennt keine Routen. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge, Lage und Werte sind geschätzt, der Beginn an der Hütte Envers ist nach der Hüttenliste angenommen. Das Jahr 1963 stammt aus daten/routen.json."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DE_BLAITIERE_SOUTHEAST_RIDGE_LEININGER",
+   "name": "Südostgrat, Leininger",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1937,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean und Raymond Leininger, 1937",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "TD, V (SummitPost)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de l’Envers des Aiguilles (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.88125,
+     "lon": 6.92736,
+     "z": 2493,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostgrats (Höhe aus 500 m Gratlänge, Lage aus dem Gitter)",
+     "lat": 45.89319,
+     "lon": 6.91292,
+     "z": 3022,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Kamins (Lage geschätzt)",
+     "lat": 45.89319,
+     "lon": 6.90983,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Blaitière (Lage aus dem Gitter)",
+     "lat": 45.89319,
+     "lon": 6.90736,
+     "z": 3522,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte Envers über den Envers-de-Blaitière-Gletscher zum Fuß des Grats (Weg nicht belegt, Höhen geschätzt)",
+     "von_z": 2493,
+     "bis_z": 3022,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    },
+    {
+     "name": "Südostgrat, zuerst eine sonnige Kante (Höhen geschätzt)",
+     "von_z": 3022,
+     "bis_z": 3300,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    },
+    {
+     "name": "Schwieriger Kamin mit altem dicken Seil (Höhenlage geschätzt)",
+     "von_z": 3300,
+     "bis_z": 3340,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel (Höhen geschätzt)",
+     "von_z": 3340,
+     "bis_z": 3522,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/aiguille-de-blaiti-re/151022",
+    "https://publications.americanalpineclub.org/articles/12196408100/First-Ascents-in-the-Mont-Blanc-Alps"
+   ],
+   "gesucht": [
+    "Aiguille de Blaitière routes Ryan-Lochmatter ridge Brown-Whillans Pilier Fou Envers du Plan first ascent",
+    "Blaitière Brown Whillans crack west face 1954 grade length pitches Fissure Brown Whillans Pilier Rouge Envers hut approach",
+    "Abruf https://summitpost.org/aiguille-de-blaiti-re/151022"
+   ],
+   "offen": "SummitPost nennt den Südostgrat von Jean und Raymond Leininger 1937, TD, V, 500 m, er beginnt auf einer sonnigen Kante, quert einen schwierigen Kamin mit altem dicken Seil und sei in neuen Topos vergessen. Das American Alpine Journal 1964 nennt den klassischen Südostgrat der Blaitière als Zustieg für eine Wand des Fou. Der Fuß bei 3.022 m folgt aus 500 m Grathöhe, seine Lage kommt aus dem Gitter, die Lage des Kamins und die Teilhöhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DE_BLAITIERE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Spencer-Rinne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Normalweg)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Plan de l’Aiguille (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.90514,
+     "lon": 6.89125,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nantillons-Gletscher, unterer Teil (Lage aus dem Gitter, Weg geschätzt)",
+     "lat": 45.89792,
+     "lon": 6.90153,
+     "z": 2779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Spencer-Rinne (Höhe und Lage geschätzt)",
+     "lat": 45.89542,
+     "lon": 6.90458,
+     "z": 3249,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche de Blaitière (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.89403,
+     "lon": 6.90653,
+     "z": 3449,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Blaitière (Lage aus dem Gitter)",
+     "lat": 45.89319,
+     "lon": 6.90736,
+     "z": 3522,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte über Moränen zum Nantillons-Gletscher (Weg nicht belegt, Höhen geschätzt)",
+     "von_z": 2207,
+     "bis_z": 2779,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    },
+    {
+     "name": "Nantillons-Gletscher auf dem sichersten Weg bis zum Fuß der Rinne, stark steinschlaggefährdet (Höhen geschätzt)",
+     "von_z": 2779,
+     "bis_z": 3249,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=49207"
+    },
+    {
+     "name": "Spencer-Rinne, durchgehend rund 45 Grad, oben 50 Grad, drei Längen zur Brèche (200 m)",
+     "von_z": 3249,
+     "bis_z": 3449,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=226101"
+    },
+    {
+     "name": "Von der Brèche de Blaitière zum Mittelgipfel, Wege nur allgemein genannt (Werte geschätzt)",
+     "von_z": 3449,
+     "bis_z": 3522,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=226101"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/aiguille-de-blaiti-re/151022",
+    "https://www.ukclimbing.com/logbook/c.php?i=226101",
+    "https://fatmap.com/discover/route/france/haute-savoie/ski-touring/spencer-couloir/28445",
+    "https://www.ukclimbing.com/logbook/c.php?i=49207",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20136-145%20Notes%20W%20Alps.pdf"
+   ],
+   "gesucht": [
+    "Aiguille de Blaitière routes Ryan-Lochmatter ridge Brown-Whillans Pilier Fou Envers du Plan first ascent",
+    "Aiguille de Blaitière Spencer couloir route description Nantillons glacier Plan de l'Aiguille grade length pitches",
+    "Abruf https://summitpost.org/aiguille-de-blaiti-re/151022"
+   ],
+   "offen": "SummitPost nennt die Spencer-Rinne den Normalweg, AD, vom Nantillons-Gletscher, schnell zum Gipfel und als Alpintour am besten bei guten Verhältnissen im Frühsommer. Nach einem UKC-Eintrag 200 m, 3 Längen, 51 Grad bis zur Brèche de Blaitière (3.449 m nach SummitPost), von dort verschiedene Wege zum Nord- oder Mittelgipfel. FATMAP nennt für die Rinne 45 Grad, oben 50 Grad. Nach Rockfax ist der Nantillons-Gletscher sehr steinschlaggefährdet. Das Alpine Journal 1970 meldet einen tödlichen Unfall von drei Bergsteigern in der Spencer-Rinne. Der Weg von der Hütte (Plan de l’Aiguille, 2.207 m nach Hüttenliste) zum Gletscher, der Fuß der Rinne und der Weg zum Mittelgipfel stehen in keiner gelesenen Quelle genau, Höhen sind geschätzt. Wer die Rinne zuerst ging, steht in keiner gelesenen Quelle, das Alpine Journal 1972 nennt die Nordostrinne der Blaitière als 1963 erstmals erstiegen, ob dies dieselbe Rinne ist, bleibt offen, das Jahr 1963 aus daten/routen.json steht deshalb nicht als Jahr. Der Gipfel liegt bei der Lage aus dem Höhengitter.",
+   "gleich_wie": "ROUTE_AIGUILLE_DE_BLAITI_RE_SPENCER_COULOIR_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DE_BLAITIERE_ABSTIEG",
+   "name": "Üblicher Abstieg über die Spencer-Rinne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "wie Spencer-Rinne",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Plan de l’Aiguille (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.90514,
+     "lon": 6.89125,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nantillons-Gletscher, unterer Teil (Lage aus dem Gitter, Weg geschätzt)",
+     "lat": 45.89792,
+     "lon": 6.90153,
+     "z": 2779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Spencer-Rinne (Höhe und Lage geschätzt)",
+     "lat": 45.89542,
+     "lon": 6.90458,
+     "z": 3249,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche de Blaitière (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.89403,
+     "lon": 6.90653,
+     "z": 3449,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille de Blaitière (Lage aus dem Gitter)",
+     "lat": 45.89319,
+     "lon": 6.90736,
+     "z": 3522,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte über Moränen zum Nantillons-Gletscher (Weg nicht belegt, Höhen geschätzt)",
+     "von_z": 2207,
+     "bis_z": 2779,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/aiguille-de-blaiti-re/151022"
+    },
+    {
+     "name": "Nantillons-Gletscher auf dem sichersten Weg bis zum Fuß der Rinne, stark steinschlaggefährdet (Höhen geschätzt)",
+     "von_z": 2779,
+     "bis_z": 3249,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=49207"
+    },
+    {
+     "name": "Spencer-Rinne, durchgehend rund 45 Grad, oben 50 Grad, drei Längen zur Brèche (200 m)",
+     "von_z": 3249,
+     "bis_z": 3449,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=226101"
+    },
+    {
+     "name": "Von der Brèche de Blaitière zum Mittelgipfel, Wege nur allgemein genannt (Werte geschätzt)",
+     "von_z": 3449,
+     "bis_z": 3522,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=226101"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/aiguille-de-blaiti-re/151022",
+    "https://www.ukclimbing.com/logbook/c.php?i=226101",
+    "https://fatmap.com/discover/route/france/haute-savoie/ski-touring/spencer-couloir/28445",
+    "https://www.ukclimbing.com/logbook/c.php?i=49207",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20136-145%20Notes%20W%20Alps.pdf"
+   ],
+   "gesucht": [
+    "Aiguille de Blaitière routes Ryan-Lochmatter ridge Brown-Whillans Pilier Fou Envers du Plan first ascent",
+    "Aiguille de Blaitière Spencer couloir route description Nantillons glacier Plan de l'Aiguille grade length pitches",
+    "Abruf https://summitpost.org/aiguille-de-blaiti-re/151022"
+   ],
+   "offen": "Der Abstieg ist in keiner gelesenen Quelle beschrieben, der Eintrag wiederholt den Aufstieg über die Spencer-Rinne als Weg. SummitPost nennt die Spencer-Rinne den Normalweg, AD, vom Nantillons-Gletscher, schnell zum Gipfel und als Alpintour am besten bei guten Verhältnissen im Frühsommer. Nach einem UKC-Eintrag 200 m, 3 Längen, 51 Grad bis zur Brèche de Blaitière (3.449 m nach SummitPost), von dort verschiedene Wege zum Nord- oder Mittelgipfel. FATMAP nennt für die Rinne 45 Grad, oben 50 Grad. Nach Rockfax ist der Nantillons-Gletscher sehr steinschlaggefährdet. Das Alpine Journal 1970 meldet einen tödlichen Unfall von drei Bergsteigern in der Spencer-Rinne. Der Weg von der Hütte (Plan de l’Aiguille, 2.207 m nach Hüttenliste) zum Gletscher, der Fuß der Rinne und der Weg zum Mittelgipfel stehen in keiner gelesenen Quelle genau, Höhen sind geschätzt. Wer die Rinne zuerst ging, steht in keiner gelesenen Quelle, das Alpine Journal 1972 nennt die Nordostrinne der Blaitière als 1963 erstmals erstiegen, ob dies dieselbe Rinne ist, bleibt offen, das Jahr 1963 aus daten/routen.json steht deshalb nicht als Jahr. Der Gipfel liegt bei der Lage aus dem Höhengitter.",
+   "gleich_wie": "ROUTE_AIGUILLE_DE_BLAITI_RE_SPENCER_COULOIR_NORMAL_ROUTE"
+  }
+ ]
+}
