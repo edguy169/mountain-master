@@ -57,8 +57,13 @@ public sealed class Route
         WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = felder, Abschnitte = Abschnitte, Linie = Array.Empty<(double, double, double)>(),
     };
 
+    /// <summary>Am 1. Januar 1963 hat sie noch niemand geklettert. Ab da ist die Welt frei, also ist sie nur eine mögliche Linie (P6).</summary>
+    internal bool OffenAmAnfang => Vor1963 != true && Jahr is >= Startregeln.ErstesJahr;
     /// <summary>In dieser Welt war jemand früher da als in der Geschichte.</summary>
-    internal Route Begangen(int jahr, string wer) => new()
+    internal Route Begangen(int jahr, string wer) => Mit(jahr, wer);
+    /// <summary>In dieser Welt noch nicht geklettert.</summary>
+    internal Route NochOffen() => Mit(null, null);
+    private Route Mit(int? jahr, string? wer) => new()
     {
         Nr = Nr, Id = Id, Ziel = Ziel, Name = Name, Jahr = jahr, Vor1963 = false, Erstbegeher = wer, Versuch = false, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe, GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
         WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = Felder, Abschnitte = Abschnitte, Linie = Linie,

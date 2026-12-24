@@ -176,6 +176,8 @@ public sealed class Schnee
     }
     internal IReadOnlyDictionary<uint, int> AbgegangeneHaenge => _abgegangen;
     internal void SetzeAbgegangen(uint hang, int minute) { _abgegangen[hang] = _haenge.ContainsKey(hang) ? minute : throw new InvalidDataException("Lawine an einem Hang, den es nicht gibt"); _neuester = Math.Max(_neuester, minute); Aenderung++; }
+    /// <summary>Kein Hang ist abgegangen, wie in einer frischen Welt.</summary>
+    internal void VergissAbgegangene() { lock (_schloss) { if (_abgegangen.Count == 0) return; _abgegangen.Clear(); Aenderung++; } }
     /// <summary>Nach dem Rückblick macht es keinen Unterschied mehr, ob ein Hang einmal leer war.</summary>
     internal void VergissAlte(int minute)
     {

@@ -1,0 +1,70 @@
+using System.Text.Json.Nodes;
+
+namespace MountainMaster.Kern.Karriere.Fern;
+
+internal enum Fernart : byte { Tot, Verschollen, Verletzt }
+/// <summary>Etwas, das an diesem Tag geschehen ist und das die Welt dann erfährt.</summary>
+/// <param name="Zahl">Bei Toten die Ursache, bei Verletzten die Art mal zehn plus die Stufe.</param>
+/// <param name="Tage">So lange fällt ein Verletzter aus.</param>
+internal sealed record Fernereignis(DateOnly Tag, int Wer, Fernart Art, int Zahl, int Tage = 0);
+
+/// <summary>Was bei einer fernen Fahrt herauskam. Es steht fest, sobald sie am Berg ankommen, und wird Tag für Tag bekannt.</summary>
+internal sealed class Fernausgang
+{
+    public List<Fernereignis> Ereignisse { get; } = new();
+    public int[] Oben = Array.Empty<int>(); public DateOnly? Gipfeltag;
+    /// <summary>An diesem Tag sind alle wieder unten oder tot.</summary>
+    public DateOnly Ende; public bool Flaschen; public int Versuche;
+    /// <summary>Die Route wurde bis zu ihrem Ende geklettert, bei einer kurzen in der Wand zählt ihr letzter Stand.</summary>
+    public bool Geschafft; public int[] Durch = Array.Empty<int>(); public double Stunden, Hoechster; public int Hochtraegertote;
+    public List<(int Wer, Lernstoff[] Was)> Gelernt { get; } = new();
+    /// <summary>Wie sich Vertrauen und Sympathie geändert haben, je in eine Richtung.</summary>
+    public List<(int Wer, int Zu, double Vertrauen, double Sympathie)> Folgen { get; } = new();
+    /// <summary>Wer an einem klaren Tag oben unterwegs war und die Wände ringsum gesehen hat (P222).</summary>
+    public int[] SahAlles = Array.Empty<int>();
+    /// <summary>Haken und Seile einer Expedition, mit Feldnummern der Karte. Andere Touren lassen sie gleich am Berg.</summary>
+    public JsonObject? Haken, Seile;
+
+    private static JsonArray Z(IEnumerable<int> x) => Bergzustand.Zahlen(x);
+    private static int[] Z(JsonNode? a) => a!.AsArray().Select(x => x!.GetValue<int>()).ToArray();
+    public JsonObject Speichern()
+    {
+        var o = new JsonObject { ["ende"] = Ende.DayNumber, ["werte"] = new JsonArray(Gipfeltag?.DayNumber ?? 0, Flaschen ? 1 : 0, Versuche, Geschafft ? 1 : 0, Hochtraegertote), ["zeit"] = new JsonArray(Stunden, Hoechster), ["oben"] = Z(Oben), ["durch"] = Z(Durch) };
+        if (Ereignisse.Count > 0) o["was"] = new JsonArray(Ereignisse.Select(e => (JsonNode?)Z(new[] { e.Tag.DayNumber, e.Wer, (int)e.Art, e.Zahl, e.Tage })).ToArray()); if (SahAlles.Length > 0) o["sah"] = Z(SahAlles);
+        if (Gelernt.Count > 0) o["gelernt"] = new JsonArray(Gelernt.Select(g => (JsonNode?)new JsonArray(g.Wer, new JsonArray(g.Was.Select(l => (JsonNode?)new JsonArray((int)l.Faehigkeit, l.Punkte, l.Schwere, l.Hoechstens)).ToArray()))).ToArray());
+        if (Folgen.Count > 0) o["folgen"] = new JsonArray(Folgen.Select(f => (JsonNode?)new JsonArray(f.Wer, f.Zu, f.Vertrauen, f.Sympathie)).ToArray()); if (Haken is not null) o["haken"] = Haken.DeepClone(); if (Seile is not null) o["seile"] = Seile.DeepClone(); return o;
+    }
+    public static Fernausgang Laden(JsonObject o)
+    {
+        var w = Z(o["werte"]); var a = new Fernausgang { Ende = DateOnly.FromDayNumber(o["ende"]!.GetValue<int>()), Gipfeltag = w[0] == 0 ? null : DateOnly.FromDayNumber(w[0]), Flaschen = w[1] != 0, Versuche = w[2], Geschafft = w[3] != 0, Hochtraegertote = w[4], Stunden = o["zeit"]![0]!.GetValue<double>(), Hoechster = o["zeit"]![1]!.GetValue<double>(), Oben = Z(o["oben"]), Durch = Z(o["durch"]), Haken = o["haken"]?.DeepClone().AsObject(), Seile = o["seile"]?.DeepClone().AsObject() };
+        foreach (var e in o["was"]?.AsArray() ?? new JsonArray()) { var z = Z(e); a.Ereignisse.Add(new(DateOnly.FromDayNumber(z[0]), z[1], (Fernart)z[2], z[3], z[4])); } if (o["sah"] is { } s) a.SahAlles = Z(s);
+        foreach (var g in o["gelernt"]?.AsArray() ?? new JsonArray()) a.Gelernt.Add((g![0]!.GetValue<int>(), g[1]!.AsArray().Select(l => new Lernstoff((Faehigkeit)l![0]!.GetValue<int>(), l[1]!.GetValue<double>(), l[2]!.GetValue<double>(), l[3]!.GetValue<int>())).ToArray()));
+        foreach (var f in o["folgen"]?.AsArray() ?? new JsonArray()) a.Folgen.Add((f![0]!.GetValue<int>(), f[1]!.GetValue<int>(), f[2]!.GetValue<double>(), f[3]!.GetValue<double>())); return a;
+    }
+}
+
+/// <summary>Eine Fahrt, die weit weg am Berg ist.</summary>
+internal sealed class Fernfahrt
+{
+    public required int Nr { get; init; } public required string Karte { get; init; } public required string Route { get; init; } public required string Ziel { get; init; } public required int Leiter { get; init; } public required int[] Leute { get; init; }
+    /// <summary>Am Morgen dieses Tages sind sie am Fuß des Bergs, und bis zu jenem wollen sie wieder dort sein.</summary>
+    public required DateOnly Ab { get; init; } public required DateOnly Bis { get; init; }
+    public required int Rueckweg { get; init; } public required bool Expedition { get; init; }
+    public Fernausgang? Aus; public Task<Fernausgang>? Rechnet { get; set; }
+    /// <summary>So viele Ereignisse kennt die Welt schon.</summary>
+    public int Bekannt;
+    /// <summary>Der Spieler ist dort, das Team klettert gerade auf der Karte.</summary>
+    public bool AufKarte;
+    public DateOnly Daheim => Aus!.Ende.AddDays(Rueckweg);
+
+    public JsonObject Speichern()
+    {
+        if (Aus is null && Rechnet is not null) Aus = Rechnet.GetAwaiter().GetResult();
+        return new JsonObject { ["nr"] = Nr, ["karte"] = Karte, ["route"] = Route, ["ziel"] = Ziel, ["leute"] = Bergzustand.Zahlen(Leute.Prepend(Leiter)), ["zahlen"] = Bergzustand.Zahlen(new[] { Ab.DayNumber, Bis.DayNumber, Rueckweg, Expedition ? 1 : 0, Bekannt, AufKarte ? 1 : 0 }), ["aus"] = Aus?.Speichern() };
+    }
+    public static Fernfahrt Laden(JsonObject o)
+    {
+        var l = o["leute"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray();
+        return new Fernfahrt { Nr = o["nr"]!.GetValue<int>(), Karte = o["karte"]!.GetValue<string>(), Route = o["route"]!.GetValue<string>(), Ziel = o["ziel"]!.GetValue<string>(), Leiter = l[0], Leute = l[1..], Ab = DateOnly.FromDayNumber(z[0]), Bis = DateOnly.FromDayNumber(z[1]), Rueckweg = z[2], Expedition = z[3] != 0, Bekannt = z[4], AufKarte = z[5] != 0, Aus = o["aus"] is JsonObject a ? Fernausgang.Laden(a) : null };
+    }
+}

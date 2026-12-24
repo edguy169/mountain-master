@@ -13,7 +13,7 @@ public static class Blattdatei
     private static readonly byte[] Marke = "MMEB"u8.ToArray();
 
     /// <summary>Was vorn in der Datei steht, damit man beim Start weiß, zu welcher Karte sie gehört.</summary>
-    public sealed record Kopf(string Ordner, string Name, int Kartenversion, int KartenN, string[] Ziele);
+    public sealed record Kopf(string Ordner, string Name, int Kartenversion, int KartenN, string[] Ziele, string Kartenstand);
 
     // ---- Schreiben -------------------------------------------------------------------------------------------------------------------------------
 
@@ -21,9 +21,23 @@ public static class Blattdatei
     {
         using var aus = new MemoryStream(); aus.Write(Marke); using (var k = new BinaryWriter(aus, Encoding.UTF8, true))
         {
-            k.Write(Etappenblatt.Format); k.Write(b.Ordner); k.Write(b.Name); k.Write(b.Kartenversion); k.Write(b.KartenN); Texte(k, b.Routen.Select(r => r.Ziel).Concat(b.Linien.Select(l => l.Ziel)).Distinct().OrderBy(z => z, StringComparer.Ordinal).ToArray());
+            k.Write(Etappenblatt.Format); k.Write(b.Ordner); k.Write(b.Name); k.Write(b.Kartenversion); k.Write(b.KartenN); Texte(k, b.Routen.Select(r => r.Ziel).Concat(b.Linien.Select(l => l.Ziel)).Distinct().OrderBy(z => z, StringComparer.Ordinal).ToArray()); k.Write(b.Kartenstand);
         }
-        using (var z = new BrotliStream(aus, CompressionLevel.SmallestSize, true)) using (var w = new BinaryWriter(z, Encoding.UTF8)) Rest(w, b); return aus.ToArray();
+        // Zwei Teile: das Blatt selbst und die Einblicke, die nur jemand auspackt, der neue Linien plant
+        byte[] blatt = Gepackt(w => Rest(w, b)), blicke = Gepackt(w => Blicke(w, b.Einblicke)); using (var k = new BinaryWriter(aus, Encoding.UTF8, true)) k.Write(blatt.Length); aus.Write(blatt); aus.Write(blicke); return aus.ToArray();
+    }
+    private static byte[] Gepackt(Action<BinaryWriter> tun) { using var m = new MemoryStream(); using (var z = new BrotliStream(m, CompressionLevel.SmallestSize, true)) using (var w = new BinaryWriter(z, Encoding.UTF8)) tun(w); return m.ToArray(); }
+    private static BinaryReader Offen(byte[] datei, int ab, int lang) => new(new BufferedStream(new BrotliStream(new MemoryStream(datei, ab, lang), CompressionMode.Decompress), 1 << 16), Encoding.UTF8);
+
+    private static void Blicke(BinaryWriter w, Einblick[] l)
+    {
+        w.Write(l.Length); int von = 0, linie = 0; foreach (var e in l) { w.Write7BitEncodedInt(e.Route - von); von = e.Route; } foreach (var e in l) { int d = e.Linie - linie; w.Write7BitEncodedInt(d << 1 ^ d >> 31); linie = e.Linie; }
+        foreach (var e in l) w.Write((byte)Math.Round(e.Direkt * 240)); foreach (var e in l) w.Write((byte)Math.Round(e.Sichtbar * 240));          // auf ein Viertelprozent genau
+    }
+    private static Einblick[] Blicke(BinaryReader r)
+    {
+        int m = r.ReadInt32(); var vonR = new int[m]; var zuL = new int[m]; for (int i = 0, x = 0; i < m; i++) vonR[i] = x += r.Read7BitEncodedInt(); for (int i = 0, x = 0; i < m; i++) { int d = r.Read7BitEncodedInt(); zuL[i] = x += (int)((uint)d >> 1) ^ -(d & 1); }
+        var direkt = Genau(r, m); var sieht = Genau(r, m); var blicke = new Einblick[m]; for (int i = 0; i < m; i++) blicke[i] = new Einblick(vonR[i], zuL[i], direkt[i] / 240f, sieht[i] / 240f); return blicke;
     }
 
     private static void Rest(BinaryWriter w, Etappenblatt b)
@@ -41,9 +55,6 @@ public static class Blattdatei
         }
         w.Write(b.Orte.Length); foreach (var o in b.Orte) { w.Write(o.Art); w.Write(o.Name); w.Write(o.X); w.Write(o.Y); w.Write(o.Z); w.Write(o.Feld); Vielleicht(w, o.Baujahr); Vielleicht(w, o.Lager); Text(w, o.Dienst); Text(w, o.Unterkunft); Text(w, o.NebengipfelVon); Vielleicht(w, o.Abriss); }
         w.Write(b.Linien.Length); foreach (var l in b.Linien) { w.Write(l.Id); w.Write(l.Ziel); Kette(w, l.Felder); w.Write((byte)l.Fels); w.Write((byte)l.Eis); w.Write((byte)l.Gefahr); w.Write(l.LaengeM); w.Write(l.Hoehenmeter); w.Write(l.Stunden); w.Write(l.InDerWand); w.Write(l.Von); w.Write(l.Nach); }
-        w.Write(b.Einblicke.Length); int von = 0, linie = 0; foreach (var e in b.Einblicke) { w.Write7BitEncodedInt(e.Route - von); von = e.Route; }
-        foreach (var e in b.Einblicke) { int d = e.Linie - linie; w.Write7BitEncodedInt(d << 1 ^ d >> 31); linie = e.Linie; }
-        foreach (var e in b.Einblicke) w.Write((byte)Math.Round(e.Direkt * 240)); foreach (var e in b.Einblicke) w.Write((byte)Math.Round(e.Sichtbar * 240));          // auf ein Viertelprozent genau
     }
 
     private static void Texte(BinaryWriter w, string[] l) { w.Write(l.Length); foreach (string s in l) w.Write(s); }
@@ -65,13 +76,13 @@ public static class Blattdatei
     private static BinaryReader Vorn(byte[] datei, out Kopf kopf)
     {
         if (datei.Length < 8 || !datei.AsSpan(0, 4).SequenceEqual(Marke)) throw new InvalidDataException("MMEB"); var r = new BinaryReader(new MemoryStream(datei, 4, datei.Length - 4), Encoding.UTF8); int f = r.ReadInt32(); if (f != Etappenblatt.Format) throw new InvalidDataException("Format " + f);
-        kopf = new Kopf(r.ReadString(), r.ReadString(), r.ReadInt32(), r.ReadInt32(), Texte(r)); return r;
+        kopf = new Kopf(r.ReadString(), r.ReadString(), r.ReadInt32(), r.ReadInt32(), Texte(r), r.ReadString()); return r;
     }
     public static Kopf LiesKopf(byte[] datei) { using var r = Vorn(datei, out var k); return k; }
 
     public static Etappenblatt Lies(byte[] datei)
     {
-        using var v = Vorn(datei, out var kopf); using var r = new BinaryReader(new BufferedStream(new BrotliStream(v.BaseStream, CompressionMode.Decompress), 1 << 16), Encoding.UTF8);
+        using var v = Vorn(datei, out var kopf); int lang = v.ReadInt32(), ab = 4 + (int)v.BaseStream.Position; if (ab + lang > datei.Length) throw new InvalidDataException("Die Datei ist zu kurz"); using var r = Offen(datei, ab, lang);
         string stueck = r.ReadString(); int nr = r.ReadInt32(); bool sued = r.ReadBoolean(); double wind = r.ReadDouble(), baum = r.ReadDouble(), schnee = r.ReadDouble(); int n = r.ReadInt32(), hang = r.ReadInt32();
         var karte = Steigend(r).Concat(Enumerable.Repeat(-1, hang)).ToArray(); var spalten = new Dictionary<string, Array>(StringComparer.Ordinal); foreach (var (name, typ) in Massiv.Pflichtspalten) spalten[name] = Spalte(r, n, typ); var schutz = Genau(r, n); var enden = Steigend(r);
         var verz = new Dictionary<string, string[]>(StringComparer.Ordinal); for (int i = r.ReadInt32(); i > 0; i--) { string s = r.ReadString(); verz[s] = Texte(r); }
@@ -88,9 +99,7 @@ public static class Blattdatei
         }
         var orte = new Bergort[r.ReadInt32()]; for (int i = 0; i < orte.Length; i++) { string art = r.ReadString(), name = r.ReadString(); double x = r.ReadDouble(), y = r.ReadDouble(), z = r.ReadDouble(); int feld = r.ReadInt32(); int? bau = Vielleicht(r), lager = Vielleicht(r); string? dienst = Text(r), unter = Text(r), neben = Text(r); orte[i] = new Bergort(i, art, name, x, y, z, feld, bau, lager, dienst, unter, neben, Vielleicht(r)); }
         var linien = new Blattlinie[r.ReadInt32()]; for (int i = 0; i < linien.Length; i++) linien[i] = new Blattlinie(r.ReadString(), r.ReadString(), Kette(r), r.ReadByte(), r.ReadByte(), r.ReadByte(), r.ReadDouble(), r.ReadDouble(), r.ReadDouble(), r.ReadBoolean(), r.ReadInt32(), r.ReadInt32());
-        int m = r.ReadInt32(); var vonR = new int[m]; var zuL = new int[m]; for (int i = 0, x = 0; i < m; i++) vonR[i] = x += r.Read7BitEncodedInt(); for (int i = 0, x = 0; i < m; i++) { int d = r.Read7BitEncodedInt(); zuL[i] = x += (int)((uint)d >> 1) ^ -(d & 1); }
-        var direkt = r.ReadBytes(m); var sieht = r.ReadBytes(m); var blicke = new Einblick[m]; for (int i = 0; i < m; i++) blicke[i] = new Einblick(vonR[i], zuL[i], direkt[i] / 240f, sieht[i] / 240f);
-        return new Etappenblatt { Ordner = kopf.Ordner, Name = kopf.Name, Kartenversion = kopf.Kartenversion, KartenN = kopf.KartenN, Stueck = stueck, Nr = nr, Suedhalbkugel = sued, HauptwindGrad = wind, Baumgrenze = baum, Schneegrenze = schnee, N = n, Hangfelder = hang, AufKarte = karte, Spalten = spalten, Schutz = schutz, WandEnden = enden, Verzeichnis = verz, Nachbarn = paare, Routen = routen, Orte = orte, Linien = linien, Einblicke = blicke };
+        return new Etappenblatt { Ordner = kopf.Ordner, Name = kopf.Name, Kartenversion = kopf.Kartenversion, KartenN = kopf.KartenN, Kartenstand = kopf.Kartenstand, Stueck = stueck, Nr = nr, Suedhalbkugel = sued, HauptwindGrad = wind, Baumgrenze = baum, Schneegrenze = schnee, N = n, Hangfelder = hang, AufKarte = karte, Spalten = spalten, Schutz = schutz, WandEnden = enden, Verzeichnis = verz, Nachbarn = paare, Routen = routen, Orte = orte, Linien = linien, Blickquelle = () => { using var q = Offen(datei, ab + lang, datei.Length - ab - lang); return Blicke(q); } };
     }
 
     private static Abschnitt[] Abschnitte(BinaryReader r) { var l = new Abschnitt[r.ReadUInt16()]; for (int i = 0; i < l.Length; i++) l[i] = new Abschnitt(r.ReadString(), r.ReadDouble(), r.ReadDouble(), r.ReadString(), r.ReadByte(), r.ReadByte(), r.ReadByte(), r.ReadBoolean(), r.ReadInt32(), r.ReadInt32(), r.ReadBoolean(), r.ReadDouble()); return l; }

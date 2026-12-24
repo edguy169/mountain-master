@@ -21,7 +21,7 @@ public readonly record struct Einblick(int Route, int Linie, float Direkt, float
 public sealed partial class Etappenblatt
 {
     /// <summary>Ändert sich das Format, werden alle Blätter neu geschrieben.</summary>
-    public const int Format = 1;
+    public const int Format = 2;
 
     /// <summary>Ordner der Karte, zu der es gehört, und deren Stand.</summary>
     public required string Ordner { get; init; }
@@ -30,6 +30,8 @@ public sealed partial class Etappenblatt
     public required int Nr { get; init; }
     public required int Kartenversion { get; init; }
     public required int KartenN { get; init; }
+    /// <summary>Kurze Prüfzahl über Felder, Nachbarn, Routen und Orte der Karte. Ist sie anders, muss das Blatt neu geschrieben werden. Leer bei einem Blatt, das im Spiel entstanden ist.</summary>
+    public string Kartenstand { get; init; } = "";
     public required bool Suedhalbkugel { get; init; }
     public required double HauptwindGrad { get; init; }
     public required double Baumgrenze { get; init; }
@@ -49,11 +51,18 @@ public sealed partial class Etappenblatt
     public required Route[] Routen { get; init; }
     public required Bergort[] Orte { get; init; }
     public required Blattlinie[] Linien { get; init; }
-    public required Einblick[] Einblicke { get; init; }
+    public Einblick[] Einblicke => _einblicke ??= Blickquelle();
+    private Einblick[]? _einblicke;
+    /// <summary>Die Einblicke sind groß und nur beim Planen wichtig. Ausgepackt werden sie erst, wenn jemand danach fragt.</summary>
+    public required Func<Einblick[]> Blickquelle { get; init; }
 
     /// <summary>Das Gelände für den Rechenkern. Es enthält nur, was im Blatt steht, gerechnet wird darauf wie auf jeder Karte.</summary>
     public Gelaende Gelaende => _gelaende ??= new Gelaende(Massiv.Aus(this)) { Schutz = Schutz, VonKarte = (AufKarte, KartenN) };
     private Gelaende? _gelaende;
+
+    private ILookup<int, Einblick>? _blicke;
+    /// <summary>Von wo aus man diese Linie sieht. Die Linien zählen zuerst, danach die Routen.</summary>
+    public IEnumerable<Einblick> Blicke(int linie) => (_blicke ??= Einblicke.ToLookup(e => e.Linie))[linie];
 
     public bool EndetInDerWand(int feld) => Array.BinarySearch(WandEnden, feld) >= 0;
 

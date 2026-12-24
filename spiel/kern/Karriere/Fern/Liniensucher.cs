@@ -89,20 +89,22 @@ public static class Liniensucher
     /// <summary>
     /// Was man von einer Route oder Linie aus von jeder Linie weiß (P222): welcher Teil direkt daneben liegt und welchen man von fünf Punkten aus sieht. Von den Linien zählt eine Probe von höchstens 16 Feldern.
     /// </summary>
-    /// <returns>Zuerst zählen die Routen in ihrer Reihenfolge, danach die Linien.</returns>
+    /// <remarks>Gesehen werden kann auch eine Route, die in Wirklichkeit erst ab 1963 geklettert wurde. In dieser Welt ist sie zuerst nur eine mögliche Linie wie jede andere (P6).</remarks>
+    /// <returns>Wer schaut: zuerst zählen die Routen in ihrer Reihenfolge, danach die Linien. Was er sieht: zuerst die Linien, danach die Routen.</returns>
     public static List<Einblick> Einblicke(Spielkern k, IReadOnlyList<Blattbauer.Rohlinie> linien)
     {
-        var g = k.Gelaende!; var sicht = new Sicht(g, k.Welt!.Regeln); int nr = g.Routen.Count; var ziele = linien.Select(l => l.Felder.Length <= 16 ? l.Felder : Enumerable.Range(0, 16).Select(i => l.Felder[(int)((long)i * (l.Felder.Length - 1) / 15)]).ToArray()).ToArray();
+        var g = k.Gelaende!; var sicht = new Sicht(g, k.Welt!.Regeln); int nr = g.Routen.Count; var offen = g.Routen.Select((r, i) => (r, i)).Where(x => x.r.OffenAmAnfang && x.r.Felder.Count(f => f >= 0) > 1).ToArray(); var was = linien.Select((l, j) => (Felder: l.Felder, Nr: j, Selbst: nr + j)).Concat(offen.Select(x => (Felder: x.r.Felder.Where(f => f >= 0).ToArray(), Nr: linien.Count + x.i, Selbst: x.i))).ToArray();
+        var ziele = was.Select(l => l.Felder.Length <= 16 ? l.Felder : Enumerable.Range(0, 16).Select(i => l.Felder[(int)((long)i * (l.Felder.Length - 1) / 15)]).ToArray()).ToArray();
         var mitte = ziele.Select(z => (X: z.Average(f => (double)g.X[f]), Y: z.Average(f => (double)g.Y[f]))).ToArray(); var teile = new List<Einblick>[nr + linien.Count];
         Parallel.For(0, teile.Length, o =>
         {
             var l = teile[o] = new(); var felder = o < nr ? g.Routen[o].Felder.Where(f => f >= 0).ToArray() : linien[o - nr].Felder; if (felder.Length < 2) return;
             var neben = new HashSet<int>(felder); foreach (int f in felder) foreach (int n in g.Nachbarn(f)) neben.Add(n); var augen = new[] { 0, .25, .5, .75, 1 }.Select(q => sicht.AugenAuf(felder[(int)(q * (felder.Length - 1))])).ToArray();
-            for (int j = 0; j < linien.Count; j++)
+            for (int j = 0; j < was.Length; j++)
             {
-                if (o - nr == j) continue; double nah = augen.Min(a => { double x = a.X - mitte[j].X, y = a.Y - mitte[j].Y; return x * x + y * y; }); if (nah > 4000.0 * 4000) continue; int d = 0, s = 0;
+                if (o == was[j].Selbst) continue; double nah = augen.Min(a => { double x = a.X - mitte[j].X, y = a.Y - mitte[j].Y; return x * x + y * y; }); if (nah > 4000.0 * 4000) continue; int d = 0, s = 0;
                 foreach (int f in ziele[j]) if (neben.Contains(f)) d++; else foreach (var a in augen) if (sicht.Entfernung(a, f) >= 0) { s++; break; }
-                if (d + s > ziele[j].Length / 20) l.Add(new Einblick(o, j, (float)d / ziele[j].Length, (float)s / ziele[j].Length));
+                if (d + s > ziele[j].Length / 20) l.Add(new Einblick(o, was[j].Nr, (float)d / ziele[j].Length, (float)s / ziele[j].Length));
             }
         });
         return teile.SelectMany(t => t).ToList();

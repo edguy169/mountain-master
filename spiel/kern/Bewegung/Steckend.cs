@@ -295,6 +295,9 @@ public sealed class Steckend
             return new JsonObject { ["seit"] = Seit, ["linien"] = linien, ["neu"] = neu };
         }
     }
+    /// <summary>Haken auf Linien, die keine Route sind, fallen weg. Ferne Touren lassen nur an Routen etwas zurück (WM-E).</summary>
+    internal void VergissEigene() { lock (_schloss) { if (_neueAmFeld.Count == 0) return; _neueAmFeld.Clear(); foreach (string id in _linien.Where(l => l.Value.Route is null).Select(l => l.Key).ToArray()) _linien.Remove(id); } }
+
     public void Laden(JsonObject o)
     {
         lock (_schloss)

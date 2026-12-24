@@ -44,6 +44,8 @@ public sealed class Fixseile
     }
 
     public int Anzahl => _stuecke.Count;
+    /// <summary>Die Nummer des nächsten Stücks. Was später gelegt wird, hat diese oder eine höhere.</summary>
+    internal int Naechste => _naechste;
     public IReadOnlyCollection<Fixseilstueck> Stuecke => _stuecke.Values;
 
     /// <summary>So viele Stück braucht ein Weg, jedes 50 m.</summary>

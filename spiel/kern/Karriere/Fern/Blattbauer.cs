@@ -58,7 +58,7 @@ public static partial class Blattbauer
         {
             Ordner = g.Ordner, Name = g.Name, Stueck = g.Stueck, Nr = m.Nr, Kartenversion = g.Version, KartenN = g.N, Suedhalbkugel = g.Suedhalbkugel, HauptwindGrad = g.HauptwindGrad, Baumgrenze = g.Baumgrenze, Schneegrenze = g.Schneegrenze,
             N = ganz, Hangfelder = haenge.Length, AufKarte = alle, Spalten = spalten, Schutz = schutz, WandEnden = enden, Verzeichnis = m.Verzeichnis.Where(p => p.Key is "baustein" or "boden" or "gestein").ToDictionary(p => p.Key, p => p.Value),
-            Nachbarn = paare.ToArray(), Routen = routen, Orte = orte, Linien = linien.Select(l => Mass(g, l, Ins(l.Felder))).ToArray(), Einblicke = einblicke.ToArray(),
+            Nachbarn = paare.ToArray(), Routen = routen, Orte = orte, Linien = linien.Select(l => Mass(g, l, Ins(l.Felder))).ToArray(), Blickquelle = einblicke.ToArray,
         };
     }
 

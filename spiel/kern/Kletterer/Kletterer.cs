@@ -32,6 +32,9 @@ public sealed partial class Kletterer
         set => Koennen[(int)f] = value is >= 1 and <= 10 ? (byte)value : throw new ArgumentOutOfRangeException(nameof(value), "Fähigkeiten gehen von 1 bis 10");
     }
 
+    /// <summary>Derselbe Mensch noch einmal, damit eine Rechnung nebenher nicht merkt, wenn sich das Original ändert.</summary>
+    internal Kletterer Kopie() { var k = (Kletterer)MemberwiseClone(); k.Koennen = (byte[])Koennen.Clone(); k.Eigenschaften = new(Eigenschaften); return k; }
+
     public bool Hat(Eigenschaft e) => Eigenschaften.Contains(e.Nr);
 
     public int Alter(DateOnly am) => am.Year - Geburtstag.Year - (am.Month < Geburtstag.Month || (am.Month == Geburtstag.Month && am.Day < Geburtstag.Day) ? 1 : 0);

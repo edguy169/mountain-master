@@ -14,6 +14,12 @@ public class FernPlatzhalter : Thema, IFern
         l.EnumerateArray().Select(r => new Fernroute(r.GetProperty("id").GetString()!, r.GetProperty("name").GetString()!, r.TryGetProperty("route_status_1963", out var s) && s.GetString() == "EXISTING_BY_1963",
             r.TryGetProperty("first_success_year", out var j) && double.TryParse(j.ToString(), System.Globalization.CultureInfo.InvariantCulture, out double jahr) ? (int)jahr : 0)).OrderBy(r => !r.Bekannt).ToArray();
 
+    public virtual double Unbekannt(int wer, string ziel, string route, double amAnfang = 1) => Routen(ziel).Any(r => r.Id == route && r.Bekannt) ? 0 : amAnfang;
+    public virtual IReadOnlyList<(Fahrt Fahrt, Entscheiden.Bergtour Tour)> AufDieKarte() => Array.Empty<(Fahrt, Entscheiden.Bergtour)>();
+    public virtual void VonDerKarte() { }
+    public virtual void RechneZuEnde(Fahrt f, Entscheiden.Bergtour tour) => throw new InvalidOperationException("Der Platzhalter gibt keine Tour auf die Karte");
+    public virtual void NeueRoute(string id, string ziel, string name, IReadOnlyList<int> felder, IReadOnlyList<int> leute, DateOnly tag) { }
+
     public virtual void Rechne(Fahrt f) => Merke(Naechste(f), "fern/etappe", 0, f.Nr);
 
     /// <summary>Alle sieben Tage einmal nachsehen und am letzten Tag Schluss machen.</summary>

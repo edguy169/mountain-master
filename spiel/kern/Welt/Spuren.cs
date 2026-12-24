@@ -61,6 +61,10 @@ public sealed class Spuren
         _schnee.VergissAlte(Schnee.Minute(tag, stunde));
     }
 
+    /// <summary>Alle Spuren als Feld und Minute, für ferne Touren (WM-E).</summary>
+    internal (int Feld, int Minute)[] Abzug() { var l = new (int, int)[_spur.Count]; int i = 0; foreach (var p in _spur) l[i++] = (p.Key, p.Value); return l; }
+    internal void Setze(IEnumerable<(int Feld, int Minute)> spur) { _spur.Clear(); _zuletzt = int.MinValue; foreach (var (f, m) in spur) { _spur[f] = m; _zuletzt = Math.Max(_zuletzt, m); } }
+
     /// <summary>Spuren als kurzer Text: Feld und Minute, der Reihe nach, jeweils der Abstand zum vorigen, gepackt.</summary>
     public string Speichern()
     {

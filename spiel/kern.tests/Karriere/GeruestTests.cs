@@ -344,7 +344,8 @@ public static class GeruestTests
     [Pruefung]
     public static void Eine_Tour_in_der_Karriere_nimmt_der_Welt_niemanden_weg()
     {
-        var k = Weltprobe.Neu(200, 1, Platz, mitSpieler: true);
+        // Mit den echten Themen, denn nach dem Laden sind sie es auch. Sonst fehlte dem Stand jedes, das inzwischen fertig ist
+        var k = Weltprobe.Neu(200, 1, mitSpieler: true);
         var kern = k.Kern;
         k.Weiter(5);
         string vorher = Weltprobe.Stand(k);

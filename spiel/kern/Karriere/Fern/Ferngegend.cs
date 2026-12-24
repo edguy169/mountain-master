@@ -1,0 +1,56 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Karriere.Fern;
+
+/// <summary>Eine Karte, auf der in dieser Welt ferne Touren laufen: ihr Zustand und, solange man ihn braucht, der Rechenkern auf ihrem Blatt.</summary>
+internal sealed class Ferngegend
+{
+    public string Karte { get; } public Bergzustand Zustand { get; }
+    private Etappenblatt? _blatt; private Spielkern? _kern; private int _jahr; public long Zuletzt { get; set; }
+
+    public Ferngegend(string karte, Bergzustand z) => (Karte, Zustand) = (karte, z);
+
+    /// <summary>Das Blatt mit allen Routen, die in dieser Welt dazukamen, die möglichen Linien als Routen dahinter.</summary>
+    public Etappenblatt Blatt(Blattregal regal) => _blatt ??= Baue(regal).ZumRechnen(id => Zustand.Begangen.TryGetValue(id, out var b) ? (b.Tag.Year, b.Name, b.Wer) : null);
+    /// <summary>Das Blatt der Karte mit den Stücken, die in dieser Welt dazukamen.</summary>
+    public Etappenblatt Grundblatt(Blattregal regal) => Baue(regal);
+    private Etappenblatt Baue(Blattregal regal)
+    {
+        var b = regal.Hole(Karte);
+        // Hat die Karte inzwischen andere Felder, passt das Stück nicht mehr. Die Route steht weiter in der Chronik, nur klettern kann sie fern niemand. ANNAHME
+        foreach (byte[] s in Zustand.Stuecke) try { b = b.Vereint(Blattdatei.Lies(s)); } catch (InvalidDataException) { } return b;
+    }
+    /// <summary>Der Rechenkern für dieses Jahr. In einem neuen Jahr kennt die Szene die Routen des alten (P168).</summary>
+    public Spielkern Kern(Karrierewelt k, Blattregal regal)
+    {
+        int jahr = Math.Clamp(k.Heute.Year, Startregeln.ErstesJahr, 2020); if (_kern is not null && _jahr == jahr) return _kern; Sichere(); (_blatt, _kern) = (null, null); var b = Blatt(regal); _kern = Neu(k.Kern, b, jahr, k.Saat); _jahr = jahr; return _kern;
+    }
+    /// <summary>Ein eigener Kern mit demselben Zustand, für eine Expedition, die nebenher gerechnet wird.</summary>
+    public Spielkern Eigener(Karrierewelt k, Blattregal regal) { Sichere(); var b = Blatt(regal); return Neu(k.Kern, b, Math.Clamp(k.Heute.Year, Startregeln.ErstesJahr, 2020), k.Saat); }
+
+    private Spielkern Neu(Spielkern haupt, Etappenblatt b, int jahr, long saat)
+    {
+        var k = haupt.FuerBlatt(b, jahr, saat); Setze(k, b, Zustand.Haken, Zustand.Seile, Zustand.Spur); return k;
+    }
+    internal static void Setze(Spielkern k, Etappenblatt b, JsonObject? haken, JsonObject? seile, IEnumerable<(int Feld, int Minute)> spur)
+    {
+        if (Bergzustand.HakenUm(haken, b.ImBlatt) is { } h) { foreach (var (id, _) in h["linien"]!.AsObject().ToArray()) if (k.Gelaende!.Route(id) is null && h["neu"]?[id] is null) h["linien"]!.AsObject().Remove(id); k.Unterwegs.Rechnung.Stecken!.Laden(h); }
+        if (Bergzustand.SeileUm(seile, b.ImBlatt) is { } s) k.Unterwegs.Fixseile.Laden(s); k.Welt!.Spuren.Setze(spur.Select(x => (b.ImBlatt(x.Feld), x.Minute)).Where(x => x.Item1 >= 0));
+    }
+
+    /// <summary>Schreibt zurück, was am Berg geblieben ist. Vor dem Speichern, vor einem neuen Jahr und bevor der Kern weggelegt wird.</summary>
+    public void Sichere()
+    {
+        if (_kern is not { } k || _blatt is not { } b) return; int Um(int f) => b.AufKarte[f]; var st = k.Unterwegs.Rechnung.Stecken!; st.VergissEigene(); var h = st.Speichern(); Zustand.Haken = h["linien"]!.AsObject().Count == 0 ? null : Bergzustand.HakenUm(h, Um);
+        Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeileUm(k.Unterwegs.Fixseile.Speichern(), Um); Zustand.Spur = k.Welt!.Spuren.Abzug().Select(s => (Um(s.Feld), s.Minute)).ToArray();
+    }
+    /// <summary>Alte Spuren sind verweht und zugeschneit. Einmal am Tag, bevor dort jemand losgeht.</summary>
+    public static void RaeumeAuf(Spielkern k, DateOnly tag) { if (k.Welt!.Spuren.Anzahl > 0) k.Welt.Spuren.RaeumeAuf(tag, 0); }
+
+    /// <summary>Der Zustand hat sich von außen geändert, etwa durch die Karte des Spielers. Der Kern wird beim nächsten Mal neu gebaut.</summary>
+    public void Neu() { _blatt = null; _kern = null; }
+    /// <summary>Den Kern weglegen, um Speicher zu sparen.</summary>
+    public void Schliesse() { Sichere(); Neu(); }
+    public bool Offen => _kern is not null;
+}

@@ -8,8 +8,14 @@ public sealed partial class Etappenblatt
 {
     private Etappenblatt Mit(int n, int hang, int[] aufKarte, IReadOnlyDictionary<string, Array> spalten, byte[] schutz, int[] enden, NachbarPaar[] paare, Route[] routen, Bergort[] orte) => new()
     {
-        Ordner = Ordner, Name = Name, Stueck = Stueck, Nr = Nr, Kartenversion = Kartenversion, KartenN = KartenN, Suedhalbkugel = Suedhalbkugel, HauptwindGrad = HauptwindGrad, Baumgrenze = Baumgrenze, Schneegrenze = Schneegrenze,
-        N = n, Hangfelder = hang, AufKarte = aufKarte, Spalten = spalten, Schutz = schutz, WandEnden = enden, Verzeichnis = Verzeichnis, Nachbarn = paare, Routen = routen, Orte = orte, Linien = Linien, Einblicke = Einblicke,
+        Ordner = Ordner, Name = Name, Stueck = Stueck, Nr = Nr, Kartenversion = Kartenversion, KartenN = KartenN, Kartenstand = Kartenstand, Suedhalbkugel = Suedhalbkugel, HauptwindGrad = HauptwindGrad, Baumgrenze = Baumgrenze, Schneegrenze = Schneegrenze,
+        N = n, Hangfelder = hang, AufKarte = aufKarte, Spalten = spalten, Schutz = schutz, WandEnden = enden, Verzeichnis = Verzeichnis, Nachbarn = paare, Routen = routen, Orte = orte, Linien = Linien, Blickquelle = () => Einblicke,
+    };
+
+    public Etappenblatt MitStand(string stand) => new()
+    {
+        Ordner = Ordner, Name = Name, Stueck = Stueck, Nr = Nr, Kartenversion = Kartenversion, KartenN = KartenN, Kartenstand = stand, Suedhalbkugel = Suedhalbkugel, HauptwindGrad = HauptwindGrad, Baumgrenze = Baumgrenze, Schneegrenze = Schneegrenze,
+        N = N, Hangfelder = Hangfelder, AufKarte = AufKarte, Spalten = Spalten, Schutz = Schutz, WandEnden = WandEnden, Verzeichnis = Verzeichnis, Nachbarn = Nachbarn, Routen = Routen, Orte = Orte, Linien = Linien, Blickquelle = () => Einblicke,
     };
 
     /// <summary>
@@ -18,7 +24,7 @@ public sealed partial class Etappenblatt
     /// <param name="begangen">Zu einer Kennung, was man über die erste Begehung in dieser Welt weiß.</param>
     internal Etappenblatt ZumRechnen(Func<string, (int Jahr, string Name, string Wer)?> begangen)
     {
-        var routen = new List<Route>(Routen.Length + Linien.Length); foreach (var r in Routen) routen.Add(begangen(r.Id) is { } b && (r.Jahr is not int j || b.Jahr < j) ? r.Begangen(b.Jahr, b.Wer) : r);
+        var routen = new List<Route>(Routen.Length + Linien.Length); foreach (var r in Routen) routen.Add(begangen(r.Id) is { } b && (r.Jahr is not int j || b.Jahr < j) ? r.Begangen(b.Jahr, b.Wer) : r.OffenAmAnfang ? r.NochOffen() : r);
         foreach (var l in Linien) { var b = begangen(l.Id); routen.Add(NeueRoute(routen.Count, l.Id, l.Ziel, b?.Name ?? "", b?.Jahr, b?.Wer, l.Felder, l.Fels, l.Eis, l.LaengeM, l.Hoehenmeter)); }
         return Mit(N, Hangfelder, AufKarte, Spalten, Schutz, WandEnden, Nachbarn, routen.ToArray(), Orte);
     }
@@ -43,11 +49,11 @@ public sealed partial class Etappenblatt
         var routen = Routen.Select(r => r.ImBlatt(Um(this, r.Felder))).ToList(); foreach (var r in dazu.Routen) if (routen.All(x => x.Id != r.Id)) routen.Add(NeueRoute(routen.Count, r.Id, r.Ziel, r.Name, r.Jahr, r.Erstbegeher, Um(dazu, r.Felder), r.WertFels, r.WertEis, r.LaengeM, r.Hoehenmeter));
         var orte = Orte.Select(o => o with { Feld = nr[AufKarte[o.Feld]] }).ToArray(); var linien = Linien.Select(l => l with { Felder = Um(this, l.Felder) }).ToArray(); var enden = WandEnden.Select(f => nr[AufKarte[f]]).Concat(dazu.WandEnden.Select(f => nr[dazu.AufKarte[f]])).Distinct().OrderBy(f => f).ToArray();
         // Die Einblicke zählen erst die Routen, dann die Linien. Kommt eine Route dazu, rücken die Linien weiter
-        int mehr = routen.Count - Routen.Length; var blicke = mehr == 0 ? Einblicke : Array.ConvertAll(Einblicke, e => e.Route < Routen.Length ? e : e with { Route = e.Route + mehr });
+        int mehr = routen.Count - Routen.Length; var vorher = this; int alt = Routen.Length; Einblick[] Blicke() => mehr == 0 ? vorher.Einblicke : Array.ConvertAll(vorher.Einblicke, e => e.Route < alt ? e : e with { Route = e.Route + mehr });
         return new Etappenblatt
         {
-            Ordner = Ordner, Name = Name, Stueck = Stueck, Nr = Nr, Kartenversion = Kartenversion, KartenN = KartenN, Suedhalbkugel = Suedhalbkugel, HauptwindGrad = HauptwindGrad, Baumgrenze = Baumgrenze, Schneegrenze = Schneegrenze, N = ganz, Hangfelder = haenge.Length,
-            AufKarte = karte.Concat(Enumerable.Repeat(-1, haenge.Length)).ToArray(), Spalten = spalten, Schutz = Array.ConvertAll(aus, q => q.Neu ? dazu.Schutz[q.Feld] : Schutz[q.Feld]), WandEnden = enden, Verzeichnis = Verzeichnis, Nachbarn = paare, Routen = routen.ToArray(), Orte = orte, Linien = linien, Einblicke = blicke,
+            Ordner = Ordner, Name = Name, Stueck = Stueck, Nr = Nr, Kartenversion = Kartenversion, KartenN = KartenN, Kartenstand = Kartenstand, Suedhalbkugel = Suedhalbkugel, HauptwindGrad = HauptwindGrad, Baumgrenze = Baumgrenze, Schneegrenze = Schneegrenze, N = ganz, Hangfelder = haenge.Length,
+            AufKarte = karte.Concat(Enumerable.Repeat(-1, haenge.Length)).ToArray(), Spalten = spalten, Schutz = Array.ConvertAll(aus, q => q.Neu ? dazu.Schutz[q.Feld] : Schutz[q.Feld]), WandEnden = enden, Verzeichnis = Verzeichnis, Nachbarn = paare, Routen = routen.ToArray(), Orte = orte, Linien = linien, Blickquelle = Blicke,
         };
     }
 }
