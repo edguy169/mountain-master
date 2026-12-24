@@ -4,7 +4,7 @@ using MountainMaster.Kern.Welt;
 namespace MountainMaster.Kern.Leiten;
 
 /// <summary>Wie es um die Expedition steht.</summary>
-public enum Expeditionsstand : byte { Laeuft, Fertig, ZeitVorbei, NachUnglueckSchluss, KeinerMehrFuerDenGipfel, ZuGefaehrlich, KriseOhneAusweg, AlleTot }
+public enum Expeditionsstand : byte { Laeuft, Fertig, ZeitVorbei, NachUnglueckSchluss, KeinerMehrFuerDenGipfel, ZuGefaehrlich, KriseOhneAusweg, AlleTot, ZeitReichtNicht, KleineresZiel }
 
 /// <summary>Die Leute auf dem Weg zum Gipfel.</summary>
 public sealed class Gipfelangriff
@@ -136,8 +136,12 @@ public sealed partial class Expedition
     /// <summary>Liegt überall, was dort liegen soll? Die Reserve darf angebrochen sein, dafür ist sie da.</summary>
     public bool Voll { get { if (NaechstesLager <= Letztes) return false; for (int i = 1; i <= Letztes; i++) if (Kg(Fehlt(i)) > Math.Max(.1, Reserve / (1 + Reserve)) * Plan.Bedarf.Skip(i - 1).Sum(b => b.Kg)) return false; return true; } }
 
-    /// <summary>Reicht es im letzten Lager wenigstens für eine Gipfelgruppe? Dauert es länger, als der Plan im schlechten Fall vorsah, geht der Leiter damit los und wartet nicht, bis alle zu müde sind.</summary>
-    public bool GenugFuerEine { get { var l = Lager[^1]; int g = Plan.Gipfelgruppe; return Letztes > 0 && l.Steht && Schlafplaetze(Letztes) >= g && l.Rationen >= 2 * g && (!Plan.Flaschen || l.Flaschen >= 3 * g); } }
+    /// <summary>
+    /// Für wie viele Gipfelleute reicht, was im letzten Lager wirklich liegt: Schlafplätze, zwei Tage Essen und drei Flaschen für jeden (P98). Dauert es länger, als der Plan im schlechten Fall vorsah, rechnet der Leiter damit weiter und schickt eine
+    /// kleinere Gruppe, statt zu warten, bis alle zu müde sind.
+    /// </summary>
+    public int ReichtFuer { get { if (Letztes == 0) return 0; var l = Lager[^1]; return l.Steht ? (int)Math.Min(Schlafplaetze(Letztes), Math.Min(l.Rationen / 2, Plan.Flaschen ? l.Flaschen / 3 : 99) + 1e-9) : 0; } }
+    public bool GenugFuerEine => ReichtFuer >= 2;
     private bool Bereit => Voll || TagNr >= Plan.Aufbau.Bis && GenugFuerEine;
     /// <summary>Wie krank jemand ist, soweit es der Leiter weiß.</summary>
     private Krankenrat Rat(Expeditionsteilnehmer t) => !t.Bekannt ? Krankenrat.Nichts : L.Kranker(Jetzt(Chef), t.M.Koerper.Hoehenkrankheit, t.KrankGestern, Koerperregeln.HatOedem(t.M.Koerper), Arzt(t) is { } a ? AlsArzt(a) : null);
@@ -187,9 +191,11 @@ public sealed partial class Expedition
     {
         var r = new Dictionary<int, Tagesauftrag>(); int gruppe = 0; bool klein = Leute.Count < 8; void Gib(Expeditionsteilnehmer t, Tagwerk was, int nach, int gr = 0) => r[t.Nummer] = new(t.Nummer, was, t.Wo, nach, gr);
         bool Frei(Expeditionsteilnehmer t) => t.Da && !r.ContainsKey(t.Nummer);
-        // 1. Kranke, Verletzte und wer nicht mehr mitmacht
+        // 1. Kranke, Verletzte und wer nicht mehr mitmacht. Wer auf Erkundung ist, ist nicht da
+        var unten = Unten(); bool schautErst = SchautErst(unten); foreach (var t in Da) if (t.Erkundet is not null) Gib(t, Tagwerk.Erkunden, 0);
         foreach (var t in Da)
         {
+            if (t.Erkundet is not null) continue;
             var rat = Rat(t); bool runter = rat >= Krankenrat.Runter || Schwer(t) || t.BleibtUnten || t.OhneEssen >= 1;          /* ohne Essen und Gas gibt es auch kein Wasser, dann geht es selbst im Sturm hinunter */
             if (runter && t.Wo > 0) Gib(t, Tagwerk.Hinunter, 0, ++gruppe); else if (runter || rat == Krankenrat.NichtHoeher) Gib(t, Tagwerk.Ruhen, t.Wo);
         }
@@ -214,7 +220,7 @@ public sealed partial class Expedition
                 // Zwei Seilschaften gehen vorn, zwei ruhen oben und lösen sie ab, wenn dafür Platz ist
                 int betten = Math.Min(Schlafplaetze(s - 1), 2 * P.Aufbau.Vorne); var kand = Da.Where(t => Frei(t) && !t.BleibtUnten && (s == 1 || Angepasst(t, s - 1)) && !Schont(t) && (KannArbeiten(t) || s > 1 && t.Wo == s - 1 && HaeltVorne(t, false))).OrderBy(t => t.M.Koerper.Obergrenze < 75).ThenBy(t => t.Rolle == Bergaufgabe.WegVorbereiten ? 0 : t.Hochtraeger ? 2 : 1).ThenByDescending(t => LegtSeile(t, s)).ThenByDescending(t => Math.Max(t.M.Koerper.Koennen(Faehigkeit.Eis), t.M.Koerper.Koennen(Faehigkeit.Fels))).ToList();
                 var oben = kand.Where(t => t.Wo == s - 1).ToList(); var bereit = oben.Where(t => KannArbeiten(t) && Angepasst(t, s) && Wegteil(t, s) >= .4).ToList(); if (bereit.Take(P.Aufbau.Vorne).All(t => !LegtSeile(t, s)) && bereit.FirstOrDefault(t => LegtSeile(t, s)) is { } legt) { bereit.Remove(legt); bereit.Insert(0, legt); } bereit = bereit.Take(P.Aufbau.Vorne).ToList(); if (bereit.All(t => !LegtSeile(t, s))) bereit.Clear(); int g = ++gruppe;
-                if (bereit.Count >= 2 && WetterReicht(s)) foreach (var t in bereit) Gib(t, Tagwerk.WegVorbereiten, s, g); if (s > 1) foreach (var t in oben.Take(betten)) if (Frei(t)) Gib(t, Tagwerk.Ruhen, t.Wo);
+                if (bereit.Count >= 2 && WetterReicht(s) && !schautErst) foreach (var t in bereit) Gib(t, Tagwerk.WegVorbereiten, s, g); if (s > 1) foreach (var t in oben.Take(betten)) if (Frei(t)) Gib(t, Tagwerk.Ruhen, t.Wo);
                 int mehr = betten - Math.Min(oben.Count, betten); if (s > 1 && (mehr >= 2 || oben.Count > 0)) foreach (var t in kand.Where(t => t.Wo != s - 1).Take(mehr).ToArray()) Hin(t, s - 1, g, s - 1 > Plan.Gross + 1);
             }
             // 3. Lasten: Trupps pendeln auf den Etappen, auf denen am meisten fehlt
@@ -248,7 +254,7 @@ public sealed partial class Expedition
         // Geflickt wird, was die nächste Gruppe braucht. Bei allem anderen flicken die, die frei haben
         int kaputt = Da.Sum(t => t.M.Geher.Ausstattung.Alle.Count(a => a.Geraet.Angeschlagen && Abnutzung?.ZuAlt(a.Teil, a.Geraet, Jahr) != true)); bool eilig = kaputt > 0 && Da.Any(t => Angeschlagenes(t) is not null && (r.TryGetValue(t.Nummer, out var a) && a.Nach > a.Von || Angriff?.Leute.Contains(t.Nummer) == true || t.Rolle == Bergaufgabe.WegVorbereiten));
         if (eilig && Da.Where(t => Frei(t) && t.Wo == 0 && Fragbar(t)).MaxBy(t => t.M.Koerper.Koennen(Faehigkeit.Ueberleben)) is { } flickt) { Gib(flickt, Tagwerk.Flicken, 0); kaputt--; }
-        if ((TagNr < 3 || Berg.Wetter(Heute.AddDays(-1)) != Phase.Gut) && Berg.Wetter(Heute) == Phase.Gut && Da.Where(t => Frei(t) && t.Wo == 0 && Fragbar(t) && t.M.Koerper.Energie >= Basislager.AusruhenUnter).MaxBy(t => t.M.Koerper.Koennen(Faehigkeit.Risiko)) is { } schaut) Gib(schaut, Tagwerk.Fernglas, 0);
+        Spaehen(unten, Frei, r, ref gruppe);
         // Alle anderen haben frei
         foreach (var t in Da.Where(Frei).ToArray()) r[t.Nummer] = Freizeit(t, ref kaputt);
         // Niemand geht am Berg allein (P309), außer gesund bei gutem Wetter auf dem bekannten Weg mit seinen Seilen
@@ -306,6 +312,7 @@ public sealed partial class Expedition
         Folgen.Clear(); var heute = (auftraege ?? Vorschlag()).ToDictionary(a => a.Wer); int null_ = 0; foreach (var t in Da) if (!heute.ContainsKey(t.Nummer)) heute[t.Nummer] = SelbstEinteilen ? Freizeit(t, ref null_) : new(t.Nummer, Tagwerk.Ruhen, t.Wo, t.Wo); MerkeRat(heute); var morgens = Da.ToDictionary(t => t.Nummer, t => t.Wo);
         foreach (var t in Da) { t.Heute = heute[t.Nummer].Was; if (t.Pause > 0) t.Pause--; if (t.Heute is not (Tagwerk.Ruhen or Tagwerk.Frei) && !heute[t.Nummer].Frei) t.Mitgearbeitet++; }
         for (int i = 1; i <= Letztes; i++) if (Lager[i].Steht) Lager[i].SeileSeit++;
+        BrichtAuf(heute); foreach (var t in Da) if (heute.TryGetValue(t.Nummer, out var er) && er.Was == Tagwerk.Erkunden) t.Heute = Tagwerk.Erkunden;
         foreach (var t in Da.ToArray()) if (t.M.Lebt && ImLager(t, heute[t.Nummer])) heute[t.Nummer] = heute[t.Nummer] with { Was = Tagwerk.Frei };
         // Erst wer hinuntergeht, damit oben Betten frei werden, dann von oben nach unten
         foreach (var gr in heute.Values.Where(a => Von(a.Wer).Da).GroupBy(a => (a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht)).OrderBy(g => g.Key.Was == Tagwerk.Hinunter ? 0 : 1).ThenByDescending(g => g.Key.Von).ThenBy(g => g.Key.Gruppe).ToArray()) Mach(gr.Select(a => Von(a.Wer)).Where(t => t.Da).ToList(), gr.First());

@@ -5,7 +5,7 @@ using MountainMaster.Kern.Welt;
 namespace MountainMaster.Kern.Leiten;
 
 /// <summary>Was einer an einem Tag tut (P67, P98, P119). Ab KleineTour ist es etwas, das man sich im Basislager selbst aussucht.</summary>
-public enum Tagwerk : byte { Frei, Ruhen, WegVorbereiten, LastenTragen, Runde, ZumLager, Gipfelgang, Hinunter, KrankeVersorgen, Flicken, Fernglas, SeilePruefen, Trainieren, Abbauen, AufEigeneFaust, KleineTour, Reden, MutMachen, StreitKlaeren, Besuchen, Schreiben }
+public enum Tagwerk : byte { Frei, Ruhen, WegVorbereiten, LastenTragen, Runde, ZumLager, Gipfelgang, Hinunter, KrankeVersorgen, Flicken, Fernglas, SeilePruefen, Trainieren, Abbauen, AufEigeneFaust, KleineTour, Reden, MutMachen, StreitKlaeren, Besuchen, Schreiben, Zuschauen, Erkunden }
 
 /// <summary>Der Auftrag eines Einzelnen für heute.</summary>
 /// <param name="Von">Lager, von dem es losgeht, 0 ist das Basislager.</param>
@@ -27,6 +27,12 @@ public enum Folgeart : byte
 /// <param name="Wer">Wer es getan oder erlebt hat. Wer von beiden danach anders denkt, steht je Anlass in den Regeln.</param>
 /// <param name="Mal">Weniger als 1, wenn einer nur dabei war.</param>
 public readonly record struct Beziehungsfolge(DateOnly Tag, int Wer, int Zu, Folgeart Art, double Mal = 1);
+
+/// <summary>Eine Erkundungstour zum besten Aussichtsplatz (P171): zu zweit, höchstens drei Tage, einen davon schauen sie mit dem Fernglas.</summary>
+/// <param name="Stunden">Einfacher Weg dorthin.</param>
+/// <param name="Tag">Tage, die sie schon unterwegs sind.</param>
+/// <param name="Dort">Schlafen sie dort? Dann zählt die Höhe des Platzes zum Anpassen.</param>
+public sealed record Erkundung(int Feld, double Hoehe, double Stunden, int Tag = 0, bool Geschaut = false, bool Dort = false);
 
 /// <summary>Einer in der Expedition.</summary>
 public sealed class Expeditionsteilnehmer
@@ -71,6 +77,8 @@ public sealed class Expeditionsteilnehmer
     public bool RatUebergangen { get; internal set; }
     /// <summary>Ihm fehlt etwas, ohne das er nicht auf den Gletscher kann, und niemand hat es übrig.</summary>
     public bool OhneAusruestung { get; internal set; }
+    /// <summary>Er ist gerade auf einer Erkundungstour, sonst null.</summary>
+    public Erkundung? Erkundet { get; internal set; }
     internal int ZuletztGedrueckt = -99, Gepflegt;
     internal int ZuletztGeredet = -99, RundeZiel = -1, RundeNaechte, Mitgearbeitet; internal bool Schwieg;
     public int Nummer => M.Nummer; public bool Da => M.Lebt && !Heim && KommtAm is null;
@@ -79,14 +87,14 @@ public sealed class Expeditionsteilnehmer
     internal JsonObject Speichern(Func<Mitglied, JsonObject> mitglied) => new()
     {
         ["m"] = mitglied(M), ["ht"] = Hochtraeger, ["versprochen"] = Versprochen, ["zahlen"] = new JsonArray((int)Rolle, Trupp, Wo, Pause, Lasten, Runden, (int)Heute, ZuletztGeredet, RundeZiel, RundeNaechte, Mitgearbeitet, OhneEssen), ["krank"] = KrankGestern, ["ja"] = new JsonArray(WarOben, Heim, BleibtUnten, Bekannt, Enttaeuscht, Schwieg, ArztVonBeruf, RatUebergangen, OhneAusruestung),
-        ["liste"] = new JsonArray(Dauerliste.Select(d => (JsonNode?)(int)d).ToArray()), ["lager"] = new JsonArray(Trainingstage, Schreibtage), ["gemeldet"] = new JsonArray(GemeldetWo, GemeldetAm, ZuletztGedrueckt, Gepflegt), ["kommt"] = KommtAm?.DayNumber,
+        ["liste"] = new JsonArray(Dauerliste.Select(d => (JsonNode?)(int)d).ToArray()), ["lager"] = new JsonArray(Trainingstage, Schreibtage), ["gemeldet"] = new JsonArray(GemeldetWo, GemeldetAm, ZuletztGedrueckt, Gepflegt), ["kommt"] = KommtAm?.DayNumber, ["erkundet"] = Erkundet is { } e ? new JsonArray(e.Feld, e.Hoehe, e.Stunden, e.Tag, e.Geschaut ? 1 : 0, e.Dort ? 1 : 0) : null,
     };
     internal static Expeditionsteilnehmer Laden(JsonObject o, Func<JsonObject, Mitglied> mitglied)
     {
         var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); var j = o["ja"]!.AsArray().Select(x => x!.GetValue<bool>()).ToArray();
         var x = new Expeditionsteilnehmer(mitglied(o["m"]!.AsObject())) { ArztVonBeruf = j.Length > 6 && j[6], RatUebergangen = j.Length > 7 && j[7], OhneAusruestung = j.Length > 8 && j[8], Hochtraeger = o["ht"]!.GetValue<bool>(), Versprochen = o["versprochen"]!.GetValue<bool>(), Rolle = (Bergaufgabe)z[0], Trupp = z[1], Wo = z[2], Pause = z[3], Lasten = z[4], Runden = z[5], Heute = (Tagwerk)z[6], ZuletztGeredet = z[7], RundeZiel = z[8], RundeNaechte = z[9], Mitgearbeitet = z[10], OhneEssen = z[11], KrankGestern = o["krank"]!.GetValue<double>(), WarOben = j[0], Heim = j[1], BleibtUnten = j[2], Bekannt = j[3], Enttaeuscht = j[4], Schwieg = j[5] };
         if (o["liste"] is JsonArray li) x.Dauerliste.AddRange(li.Select(d => (Tagwerk)d!.GetValue<int>())); if (o["lager"] is JsonArray la) (x.Trainingstage, x.Schreibtage) = (la[0]!.GetValue<double>(), la[1]!.GetValue<double>());
-        if (o["gemeldet"] is JsonArray ge) (x.GemeldetWo, x.GemeldetAm, x.ZuletztGedrueckt, x.Gepflegt) = (ge[0]!.GetValue<int>(), ge[1]!.GetValue<int>(), ge[2]!.GetValue<int>(), ge[3]!.GetValue<int>()); if (o["kommt"] is { } ka) x.KommtAm = DateOnly.FromDayNumber(ka.GetValue<int>()); return x;
+        if (o["gemeldet"] is JsonArray ge) (x.GemeldetWo, x.GemeldetAm, x.ZuletztGedrueckt, x.Gepflegt) = (ge[0]!.GetValue<int>(), ge[1]!.GetValue<int>(), ge[2]!.GetValue<int>(), ge[3]!.GetValue<int>()); if (o["kommt"] is { } ka) x.KommtAm = DateOnly.FromDayNumber(ka.GetValue<int>()); if (o["erkundet"] is JsonArray er) x.Erkundet = new(er[0]!.GetValue<int>(), er[1]!.GetValue<double>(), er[2]!.GetValue<double>(), er[3]!.GetValue<int>(), er[4]!.GetValue<int>() == 1, er[5]!.GetValue<int>() == 1); return x;
     }
 }
 
@@ -138,4 +146,14 @@ public interface IExpeditionsberg
     void Vorbereitet(int lager, DateOnly tag) { }
     /// <summary>Einer schaut einen Tag lang mit dem Fernglas hinauf und trägt es in seine Karte ein (P104, P110). Gibt, wie viele Felder er gesehen hat, 0 bei schlechter Sicht oder ohne Karte.</summary>
     int Fernglas(Mitglied wer, int lager, DateOnly tag) => 0;
+    /// <summary>Einer schaut vom Lager aus einen Tag lang zu, wie oft etwas abgeht (P221). Gibt, wie viele Tage er das von dort schon getan hat.</summary>
+    int Zuschauen(Mitglied wer, int lager, DateOnly tag) => 0;
+    int Zugeschaut(Mitglied wer, int lager) => 0;
+    /// <summary>Welcher Anteil der Strecke von einem Lager zum nächsten ihm unbekannt ist und wie viel er hinnimmt, beides 0 bis 1 (P168).</summary>
+    (double Grau, double Hoechstens) Unbekannt(Mitglied wer, int bis) => (0, 1);
+    /// <summary>Die besten Plätze, um sich das Unbekannte an der Linie anzusehen, höchstens drei Tage hin und zurück. Leer, wenn es nichts bringt.</summary>
+    IReadOnlyList<Linien.Aussichtsplatz> Aussicht(Mitglied wer, DateOnly tag) => Array.Empty<Linien.Aussichtsplatz>();
+    /// <summary>Er steht an diesem Platz und schaut einen Tag mit dem Fernglas. Falsch bei schlechter Sicht.</summary>
+    bool SchauVon(Mitglied wer, int feld, DateOnly tag) => false;
+    double Hoehe(int feld) => 0;
 }

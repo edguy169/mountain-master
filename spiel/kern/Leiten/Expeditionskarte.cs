@@ -65,6 +65,20 @@ public sealed class Expeditionskarte : IExpeditionsberg
 
     public int Fernglas(Mitglied wer, int lager, DateOnly tag) { int f = Feld(Math.Min(lager, Lager.Length - 1)); return wer.Karte is not { } k ? 0 : _welt.Lernen.Fernglas(k, wer.Blick, f, Kern.Welt.Wetter.TagNr(tag), _welt.Wetter.FreieSicht(_zone, _g.Z[f], tag, 12)); }
 
+    public int Zuschauen(Mitglied wer, int lager, DateOnly tag) { int f = Feld(Math.Min(lager, Lager.Length - 1)); if (wer.Karte is not { } k) return 0; _welt.Lernen.Zuschauen(k, f, 1, _welt.Wetter.FreieSicht(_zone, _g.Z[f], tag, 12)); return k.Zugeschaut(f); }
+    public int Zugeschaut(Mitglied wer, int lager) => wer.Karte?.Zugeschaut(Feld(Math.Min(lager, Lager.Length - 1))) ?? 0;
+    public (double Grau, double Hoechstens) Unbekannt(Mitglied wer, int bis) { if (wer.Karte is not { } k) return (0, 1); var f = Felder(bis - 1, bis); return (f.Length == 0 ? 0 : (double)f.Count(k.Grau) / f.Length, _welt.Regeln.GrauHoechstens(wer.Blick)); }
+    /// <summary>Sucht die Aussichtsplätze auf der Karte des Einzelnen, vom Basislager aus. Den Planer hat der Kern.</summary>
+    public Func<Mitglied, DateOnly, IReadOnlyList<Linien.Aussichtsplatz>>? Aussichten { get; init; }
+    private readonly Dictionary<int, (DateOnly Tag, IReadOnlyList<Linien.Aussichtsplatz> Plaetze)> _aussicht = new();
+    public IReadOnlyList<Linien.Aussichtsplatz> Aussicht(Mitglied wer, DateOnly tag)
+    {
+        if (Aussichten is null || wer.Karte is null) return Array.Empty<Linien.Aussichtsplatz>(); if (_aussicht.TryGetValue(wer.Nummer, out var a) && a.Tag == tag) return a.Plaetze;
+        var p = Aussichten(wer, tag); _aussicht[wer.Nummer] = (tag, p); return p;
+    }
+    public bool SchauVon(Mitglied wer, int feld, DateOnly tag) => wer.Karte is { } k && _welt.Lernen.Fernglas(k, wer.Blick, feld, Kern.Welt.Wetter.TagNr(tag), _welt.Wetter.FreieSicht(_zone, _g.Z[feld], tag, 12)) > 0;
+    public double Hoehe(int feld) => _g.Z[feld];
+
     /// <summary>Ein Lager geht verloren, wenn eine Lawine oder ein Serac darüber kommt, oder wenn im Sturm die Zelte brechen. ANNAHME: Dafür müsste jedes Zelt in einer Nacht zweimal schlechter werden (P123).</summary>
     public IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w)
     {

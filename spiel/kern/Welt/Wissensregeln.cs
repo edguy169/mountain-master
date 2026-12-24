@@ -102,6 +102,8 @@ public sealed class Wissensregeln
     /// <summary>So viele Stufen liegt er höchstens daneben, wie oft etwas kommt, mit Risikoeinschätzung (P221).</summary>
     public double SpanneHaeufigkeit(int stufe, double risiko) => SpanneGefahr[stufe] * _risikoMal[risiko];
 
+    /// <summary>Länger zuschauen bringt nichts Neues.</summary>
+    public int ZuschauenBis => _zuschauen[^1].Ab;
     /// <summary>Nach so vielen Tagen Zuschauen liegt er höchstens so viele Stufen daneben.</summary>
     public int Zuschauen(int tage)
     {

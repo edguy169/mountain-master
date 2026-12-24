@@ -5,7 +5,7 @@ public static class Leitentexte
 {
     private static readonly string[] Tagwerks =
     {
-        "leiten.auftrag_frei", "leiten.auftrag_ruhen", "leiten.auftrag_weg_vorbereiten", "leiten.auftrag_lasten", "leiten.auftrag_runde", "leiten.auftrag_zum_lager", "leiten.auftrag_gipfelgang", "leiten.auftrag_hinunter", "leiten.auftrag_kranke", "leiten.auftrag_flicken", "leiten.auftrag_fernglas", "leiten.auftrag_seile", "leiten.auftrag_trainieren", "leiten.auftrag_abbauen", "leiten.auftrag_eigene_faust", "expedition.tag_kleine_tour", "expedition.tag_reden", "expedition.tag_mut_machen", "expedition.tag_streit_klaeren", "expedition.tag_besuchen", "expedition.tag_schreiben",
+        "leiten.auftrag_frei", "leiten.auftrag_ruhen", "leiten.auftrag_weg_vorbereiten", "leiten.auftrag_lasten", "leiten.auftrag_runde", "leiten.auftrag_zum_lager", "leiten.auftrag_gipfelgang", "leiten.auftrag_hinunter", "leiten.auftrag_kranke", "leiten.auftrag_flicken", "leiten.auftrag_fernglas", "leiten.auftrag_seile", "leiten.auftrag_trainieren", "leiten.auftrag_abbauen", "leiten.auftrag_eigene_faust", "expedition.tag_kleine_tour", "expedition.tag_reden", "expedition.tag_mut_machen", "expedition.tag_streit_klaeren", "expedition.tag_besuchen", "expedition.tag_schreiben", "expedition.tag_zuschauen", "expedition.tag_erkunden",
     };
     private static readonly string[] Bergaufgabes =
     {
@@ -13,7 +13,7 @@ public static class Leitentexte
     };
     private static readonly string[] Expeditionsstands =
     {
-        "leiten.stand_laeuft", "leiten.stand_fertig", "leiten.stand_zeit_vorbei", "leiten.stand_nach_unglueck", "leiten.stand_keiner_mehr", "leiten.stand_zu_gefaehrlich", "leiten.stand_ohne_ausweg", "leiten.stand_alle_tot",
+        "leiten.stand_laeuft", "leiten.stand_fertig", "leiten.stand_zeit_vorbei", "leiten.stand_nach_unglueck", "leiten.stand_keiner_mehr", "leiten.stand_zu_gefaehrlich", "leiten.stand_ohne_ausweg", "leiten.stand_alle_tot", "expedition.stand_zeit_reicht_nicht", "expedition.stand_kleineres_ziel",
     };
     private static readonly string[] Auswegarts =
     {
@@ -58,11 +58,11 @@ public static class Leitentexte
 
     private static readonly string[] Lagergrunds =
     {
-        "expedition.grund_geht", "expedition.grund_nicht_unten", "expedition.grund_zu_hoch", "expedition.grund_keine_kraft", "expedition.grund_krank", "expedition.grund_nichts_angeschlagen", "expedition.grund_niemand_krank", "expedition.grund_schlechte_sicht", "expedition.grund_schon_geredet", "expedition.grund_kein_streit", "expedition.grund_niemand_da", "expedition.grund_sturm", "expedition.grund_unterwegs",
+        "expedition.grund_geht", "expedition.grund_nicht_unten", "expedition.grund_zu_hoch", "expedition.grund_keine_kraft", "expedition.grund_krank", "expedition.grund_nichts_angeschlagen", "expedition.grund_niemand_krank", "expedition.grund_schlechte_sicht", "expedition.grund_schon_geredet", "expedition.grund_kein_streit", "expedition.grund_niemand_da", "expedition.grund_sturm", "expedition.grund_unterwegs", "expedition.grund_nichts_neues",
     };
     private static readonly string[] Haltegrunds =
     {
-        "expedition.halt_gutes_wetter", "expedition.halt_gruppe_zurueck", "expedition.halt_auftrag", "expedition.halt_jemand_krank", "expedition.halt_notruf", "expedition.halt_essen_knapp", "expedition.halt_frage", "expedition.halt_todesfall", "expedition.halt_lager_weg", "expedition.halt_ende",
+        "expedition.halt_gutes_wetter", "expedition.halt_gruppe_zurueck", "expedition.halt_auftrag", "expedition.halt_jemand_krank", "expedition.halt_notruf", "expedition.halt_essen_knapp", "expedition.halt_frage", "expedition.halt_todesfall", "expedition.halt_lager_weg", "expedition.halt_ende", "expedition.halt_zeit_reicht_nicht",
     };
     private static readonly string[] Marschtags =
     {

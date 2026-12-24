@@ -35,7 +35,7 @@ public sealed partial class Spielkern
     /// <summary>
     /// Bereitet eine Tour in der gebauten Welt vor. Danach kommen die Gruppen mit <see cref="Entscheiden.Bergtour.Beginne"/> dazu, und mit <see cref="Entscheiden.Bergtour.Schritt"/> geht es voran.
     /// </summary>
-    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), Speichert = () => NachEntscheidung() };
+    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), Speichert = () => NachEntscheidung(), SchautErst = SchautErst };
 
     /// <summary>
     /// Ein Umweg um die nächste schlimme Stelle (P333), gesucht auf der Karte dessen, der den Weg am besten findet. Nur über Felder, die er kennt.

@@ -5,10 +5,10 @@ using MountainMaster.Kern.Welt;
 namespace MountainMaster.Kern.Leiten;
 
 /// <summary>Warum etwas heute nicht geht (P78, P119).</summary>
-public enum Lagergrund : byte { Geht, NichtUnten, ZuHoch, KeineKraft, Krank, NichtsAngeschlagen, NiemandKrank, SchlechteSicht, SchonGeredet, KeinStreit, NiemandDa, Sturm, Unterwegs }
+public enum Lagergrund : byte { Geht, NichtUnten, ZuHoch, KeineKraft, Krank, NichtsAngeschlagen, NiemandKrank, SchlechteSicht, SchonGeredet, KeinStreit, NiemandDa, Sturm, Unterwegs, NichtsNeues }
 
 /// <summary>Warum „Weiter, bis etwas passiert“ anhält (P78).</summary>
-public enum Haltegrund : byte { GutesWetter, GruppeZurueck, Auftrag, JemandKrank, Notruf, EssenKnapp, Frage, Todesfall, LagerWeg, Ende }
+public enum Haltegrund : byte { GutesWetter, GruppeZurueck, Auftrag, JemandKrank, Notruf, EssenKnapp, Frage, Todesfall, LagerWeg, Ende, ZeitReichtNicht }
 
 /// <summary>Was unten über ein Lager bekannt ist.</summary>
 /// <param name="EssenTage">So lange reicht das Essen für die, die zuletzt dort waren, für einen, wenn dort niemand ist.</param>
@@ -133,17 +133,19 @@ public sealed partial class Expedition
     public Func<DateOnly, bool>? AndereDa { get; set; }
 
     /// <summary>Was man sich an einem Tag im Basislager selbst aussuchen kann, in der Reihenfolge der Liste im Konzept.</summary>
-    public static readonly IReadOnlyList<Tagwerk> Lagerliste = new[] { Tagwerk.Ruhen, Tagwerk.Trainieren, Tagwerk.KleineTour, Tagwerk.Fernglas, Tagwerk.Reden, Tagwerk.MutMachen, Tagwerk.StreitKlaeren, Tagwerk.KrankeVersorgen, Tagwerk.Flicken, Tagwerk.Schreiben, Tagwerk.Besuchen };
+    public static readonly IReadOnlyList<Tagwerk> Lagerliste = new[] { Tagwerk.Ruhen, Tagwerk.Trainieren, Tagwerk.KleineTour, Tagwerk.Fernglas, Tagwerk.Zuschauen, Tagwerk.Erkunden, Tagwerk.Reden, Tagwerk.MutMachen, Tagwerk.StreitKlaeren, Tagwerk.KrankeVersorgen, Tagwerk.Flicken, Tagwerk.Schreiben, Tagwerk.Besuchen };
 
     /// <summary>Geht das heute, und wenn nicht, warum? Gewürfelt wird dabei nichts.</summary>
     /// <param name="mit">Mit wem, beim Reden, Mut machen und Vertragen. 0 heißt, ob es überhaupt mit jemandem geht.</param>
     public Lagergrund KannHeute(int wer, Tagwerk was, int mit = 0)
     {
-        var x = Von(wer); if (!x.Da) return Lagergrund.Unterwegs; if (was is Tagwerk.Ruhen or Tagwerk.Frei) return Lagergrund.Geht; var k = x.M.Koerper; bool krank = k.Hoehenkrankheit >= P.Hoehe.Kopfweh || Koerperregeln.Schlimmste(k) >= Stufe.Mittel;
+        var x = Von(wer); if (!x.Da || x.Erkundet is not null) return Lagergrund.Unterwegs; if (was is Tagwerk.Ruhen or Tagwerk.Frei) return Lagergrund.Geht; var k = x.M.Koerper; bool krank = k.Hoehenkrankheit >= P.Hoehe.Kopfweh || Koerperregeln.Schlimmste(k) >= Stufe.Mittel;
         switch (was)
         {
             case Tagwerk.Reden: case Tagwerk.MutMachen: case Tagwerk.StreitKlaeren: return mit > 0 ? Mit(Von(mit)) : Da.Where(o => o != x).Select(Mit).DefaultIfEmpty(Lagergrund.NiemandDa).Min();
             case Tagwerk.Flicken: return Da.Any(o => o.Wo == x.Wo && Angeschlagenes(o) is not null) ? Lagergrund.Geht : Lagergrund.NichtsAngeschlagen;
+            case Tagwerk.Fernglas: return Berg.Wetter(Heute) == Phase.Gut ? Lagergrund.Geht : Lagergrund.SchlechteSicht;       // von jedem Lager sieht man mehr (P171)
+            case Tagwerk.Zuschauen: return Berg.Zugeschaut(x.M, x.Wo) >= ZuschauenBis ? Lagergrund.NichtsNeues : Berg.Wetter(Heute) == Phase.Gut ? Lagergrund.Geht : Lagergrund.SchlechteSicht;
             case Tagwerk.KrankeVersorgen: return Da.Any(o => o != x && o.Wo == x.Wo && IstKrank(o)) ? Lagergrund.Geht : Lagergrund.NiemandKrank;
         }
         if (x.Wo > 0) return Lagergrund.NichtUnten;
@@ -151,7 +153,7 @@ public sealed partial class Expedition
         {
             case Tagwerk.Schreiben: return Lagergrund.Geht;
             case Tagwerk.Besuchen: return AndereDa?.Invoke(Heute) == true && BesucheAndere is not null ? Lagergrund.Geht : Lagergrund.NiemandDa;
-            case Tagwerk.Fernglas: return Berg.Wetter(Heute) == Phase.Gut ? Lagergrund.Geht : Lagergrund.SchlechteSicht;
+            case Tagwerk.Erkunden: return krank ? Lagergrund.Krank : k.Energie < Basislager.KleineTour.EnergieAb ? Lagergrund.KeineKraft : Berg.Wetter(Heute) == Phase.Sturm ? Lagergrund.Sturm : (mit > 0 ? !KannMit(Von(mit)) : !Da.Any(o => o != x && KannMit(o))) ? Lagergrund.NiemandDa : Berg.Aussicht(x.M, Heute).Count == 0 ? Lagergrund.NichtsNeues : Lagergrund.Geht;
             case Tagwerk.Trainieren: return Lager[0].Hoehe > L.TrainierenBis ? Lagergrund.ZuHoch : krank ? Lagergrund.Krank : L.DarfTrainieren(Jetzt(x), Lager[0].Hoehe, k.Hoehenkrankheit) ? Lagergrund.Geht : Lagergrund.KeineKraft;
             case Tagwerk.KleineTour: return krank ? Lagergrund.Krank : k.Energie < Basislager.KleineTour.EnergieAb ? Lagergrund.KeineKraft : Berg.Wetter(Heute) == Phase.Sturm ? Lagergrund.Sturm : Lagergrund.Geht;
             default: return Lagergrund.NichtUnten;
@@ -188,11 +190,13 @@ public sealed partial class Expedition
     /// <summary>Was einer heute im Lager tut. Gibt falsch, wenn es kein Lagertag ist.</summary>
     private bool ImLager(Expeditionsteilnehmer t, Tagesauftrag a)
     {
-        if (a.Was is Tagwerk.KrankeVersorgen or Tagwerk.Flicken or Tagwerk.Fernglas && !a.Frei && DruecktSich(t)) { t.ZuletztGedrueckt = TagNr; t.Heute = Tagwerk.Ruhen; Melde("berg.auftrag_abgelehnt", 8, t.Wo, new[] { t.Nummer, Leiter }); Folge(t.Nummer, Leiter, Folgeart.EgoistischGehandelt); return true; }
+        if (a.Was is Tagwerk.KrankeVersorgen or Tagwerk.Flicken or Tagwerk.Fernglas or Tagwerk.Zuschauen && !a.Frei && DruecktSich(t)) { t.ZuletztGedrueckt = TagNr; t.Heute = Tagwerk.Ruhen; Melde("berg.auftrag_abgelehnt", 8, t.Wo, new[] { t.Nummer, Leiter }); Folge(t.Nummer, Leiter, Folgeart.EgoistischGehandelt); return true; }
         switch (a.Was)
         {
             case Tagwerk.Flicken: if (Flicke(t)) Melde("berg.ausruestung_geflickt", 12, t.Wo, dazu: new[] { t.Nummer }); return true;
-            case Tagwerk.Fernglas: Berg.Fernglas(t.M, t.Wo, Heute); if (t.Nummer != Leiter && t.M.Karte is { } k && Chef.M.Karte is { } ck && !ReferenceEquals(k, ck)) ck.ErzaehltVon(k); Melde("berg.fernglas", 11, t.Wo, dazu: new[] { t.Nummer }); return true;       // im Team erzählt man dem Leiter alles, was man gesehen hat (P168)
+            case Tagwerk.Fernglas: if (Berg.Fernglas(t.M, t.Wo, Heute) > 0) _geschaut.Add(Lager[t.Wo].Feld); Erzaehle(t); Melde("berg.fernglas", 11, t.Wo, dazu: new[] { t.Nummer }); return true;
+            case Tagwerk.Zuschauen: Berg.Zuschauen(t.M, t.Wo, Heute); Erzaehle(t); return true;
+            case Tagwerk.Erkunden: Erkunde(t); return true;
             case Tagwerk.KrankeVersorgen: if (Da.Where(x => x.Wo == t.Wo && x != t && IstKrank(x)).MaxBy(x => x.M.Koerper.Hoehenkrankheit) is { } kr) { Melde("berg.versorgt", 12, t.Wo, new[] { t.Nummer, kr.Nummer }); Hilft(t, kr); } return true;
             case Tagwerk.Trainieren: t.Trainingstage += Basislager.TrainierenAnteil; return true;
             case Tagwerk.Schreiben: t.Schreibtage += Basislager.SchreibtagAnteil; return true;
@@ -200,7 +204,7 @@ public sealed partial class Expedition
             case Tagwerk.KleineTour: { var (h, hoch, last, _) = Basislager.KleineTour; double u = Lager[0].Hoehe; var s = new Stueck { Kletterer = t.Nummer, Tag = Heute, Uhr = 9, Stunden = h / 2, FeldVon = Lager[0].Feld, FeldBis = Lager[0].Feld, HoeheVon = u, HoeheBis = u + hoch, Art = Stueckart.Gehen, LastAnteil = last }; K.Bewege(t.M.Koerper, s, Berg.Luft(u + hoch / 2, Heute, 11), _w, Meldungen); if (t.M.Lebt) K.Bewege(t.M.Koerper, s with { HoeheVon = u + hoch, HoeheBis = u, Uhr = 9 + h / 2 }, Berg.Luft(u + hoch / 2, Heute, 13), _w, Meldungen); return true; }
             case Tagwerk.Reden: case Tagwerk.MutMachen: case Tagwerk.StreitKlaeren:
                 if (a.Mit <= 0 || KannHeute(t.Nummer, a.Was, a.Mit) != Lagergrund.Geht) return true; var o = Von(a.Mit); _geredet[Gespraechspaar(a.Was, t.Nummer, o.Nummer)] = TagNr;
-                if (a.Was == Tagwerk.Reden) Folge(t.Nummer, o.Nummer, Folgeart.Geredet); else if (a.Was == Tagwerk.MutMachen) { o.M.Koerper.Verfassung += Basislager.MutMachen(t.M.Koerper.Koennen(Faehigkeit.Fuehrung)); Melde("berg.mut_gemacht", 18, t.Wo, new[] { t.Nummer, o.Nummer }); } else Vertrage(t, o); return true;
+                if (a.Was == Tagwerk.Reden) { Folge(t.Nummer, o.Nummer, Folgeart.Geredet); Erzaehlt_(t, o); Erzaehlt_(o, t); } else if (a.Was == Tagwerk.MutMachen) { o.M.Koerper.Verfassung += Basislager.MutMachen(t.M.Koerper.Koennen(Faehigkeit.Fuehrung)); Melde("berg.mut_gemacht", 18, t.Wo, new[] { t.Nummer, o.Nummer }); } else Vertrage(t, o); return true;
         }
         return false;
     }
@@ -267,6 +271,7 @@ public sealed partial class Expedition
             var v = Merke(); Tag(); var r = new List<Haltegrund>(); var n = Merke();
             if (n.Tote > v.Tote) r.Add(Haltegrund.Todesfall); if (n.LagerDa < v.LagerDa) r.Add(Haltegrund.LagerWeg); if (n.Not.Any(x => !v.Not.Contains(x)) || Notruf?.Invoke(Heute) == true) r.Add(Haltegrund.Notruf); if (n.Krank.Any(x => !v.Krank.Contains(x))) r.Add(Haltegrund.JemandKrank);
             if (n.GutesWetter && !v.GutesWetter) r.Add(Haltegrund.GutesWetter); if (Da.Any(x => x.Wo == 0 && v.Wo[x.Nummer] > 0 && x != Hier) && Hier.Wo == 0) r.Add(Haltegrund.GruppeZurueck); if (n.EssenKnapp && !v.EssenKnapp) r.Add(Haltegrund.EssenKnapp);
+            if (Nachgerechnet is { Reicht: false } nr && nr.Tag == TagNr && Hier.Nummer == Leiter && Stand == Expeditionsstand.Laeuft) r.Add(Haltegrund.ZeitReichtNicht);
             if (r.Count > 0) { r.AddRange(StehtAn().Where(g => !r.Contains(g))); return (r, tage + 1); }
         }
     }

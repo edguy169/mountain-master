@@ -54,6 +54,8 @@ public sealed class Berggruppe
     public bool Abwaerts { get; internal set; }
     /// <summary>Sind sie auf dem Hinweg umgekehrt?</summary>
     public bool Umgekehrt { get; internal set; }
+    /// <summary>Eine Erkundungstour: Am Ziel schauen sie einen Tag mit dem Fernglas, bevor sie zurückgehen (P171).</summary>
+    public bool SchautOben { get; init; }
     /// <summary>Waren sie am Ziel?</summary>
     public bool WarOben => ObenUm is not null;
     public DateTime? ObenUm { get; internal set; }

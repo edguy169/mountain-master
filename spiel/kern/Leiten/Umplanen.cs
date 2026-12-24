@@ -73,6 +73,8 @@ public sealed class Umplanen
         tage < _vRuhe + tageVersuch + tageHeim ? Versuchsende.ZeitUm : p.Verfassung < (ziel == Zielgewicht.Training ? _vTraining : _vSonst) ? Versuchsende.WillNicht
         : obergrenze < _vEnergie || p.Verletzt > _vVerletzt ? Versuchsende.KoerperNicht : zuSchwer >= _vSchwer && !umwegOderHaken ? Versuchsende.StelleZuSchwer : Versuchsende.Keines;
     public double Ruhetage => _vRuhe;
+    /// <summary>So viele Tage schaut man höchstens zu (P221).</summary>
+    public double ZuschauenHoechstens => _zuschauen;
     /// <summary>Bleibt man noch unten, oder geht man hoch und baut das nächste Lager? Es zählt nur die Strecke bis dorthin, alles darüber sieht man von oben besser.</summary>
     /// <param name="grau">Unbekannter Anteil dieser Strecke, 0 bis 1.</param>
     /// <param name="hoechstens">So viel nimmt er hin, 5, 15 oder 30 % (P168).</param>

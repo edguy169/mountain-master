@@ -64,7 +64,7 @@ public sealed partial class Bergtour
         var gut = V.GuteZeit(g.Beginn, hoch); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : Tourrolle.Teilnehmer));
         foreach (var l in g.Leute) if (l.Koerper.Sauerstoff.Summe > 0 && (l.Flaschenplan == Flaschenplan.AmGipfeltag && g.Gipfeltag || l.Flaschenplan == Flaschenplan.AbHoehe && _g.Z[g.Feld] >= l.FlascheAbM)) Flasche(g, l);
-        Melde(g, "berg.aufbruch", null, new object[] { OrtAn(g.Feld), Uhr(g) });
+        SchautErst?.Invoke(this, g); if (g.Lebende.Any()) Melde(g, "berg.aufbruch", null, new object[] { OrtAn(g.Feld), Uhr(g) });
     }
 
     private void Plane(Berggruppe g, DateTime gut)
@@ -187,6 +187,7 @@ public sealed partial class Bergtour
         // Bleiben kostet nur Zeit, sie gehen gleich hinunter (P170)
         g.Abwaerts = true; g.Weg = g.Ab; g.Stelle = 0; g.Seile.Clear(); g.Technik = Technik.Ueblich; g.NeuEntscheiden = true; g.Anlass = Lagenart.Gipfel; g.GefragtAn = -1;
         if (wand) Melde(g, "berg.abseilen"); else Melde(g, "berg.abstieg_beginnt", null, new object[] { OrtAn(feld), Uhr(g) });
+        if (g.SchautOben) Spaehe(g);
     }
 
     // ---- Umkehrzeit (P177) ------------------------------------------------------------------------------------------------------------------------

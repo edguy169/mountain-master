@@ -266,6 +266,7 @@ public static class Bergereignisse
         new("berg.abbau", Ereignisgruppe.Leiten, false, Keine, new[] { "ort" }, "Ein Lager wird abgebaut"),
         new("berg.anderes_ziel", Ereignisgruppe.Leiten, false, Keine, new[] { "ort" }, "Das Ziel geht nicht mehr, und jeder überlegt, was er jetzt macht"),
         new("berg.arzt_rat", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Der Arzt sagt, dass jemand hinunter muss"),
+        new("berg.erkundung_zurueck", Ereignisgruppe.Leiten, false, Keine, Keine, "Die Erkundungstour ist zurück und erzählt, was sie gesehen hat (P171)"),
         new("berg.fernglas", Ereignisgruppe.Leiten, false, Keine, Keine, "Man hat den Berg lange mit dem Fernglas angesehen"),
         new("berg.lasten_oben", Ereignisgruppe.Leiten, false, Keine, new[] { "ort" }, "Die Lasten sind im oberen Lager"),
         new("berg.pause_nach_tod", Ereignisgruppe.Leiten, false, Keine, Keine, "Nach einem Todesfall ist ein paar Tage Pause"),
