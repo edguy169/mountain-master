@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v4
+# Mountain Master Coding-Plan World Mode v5
 
 Dec 24, 2026 · @Pascal
 
@@ -67,7 +67,8 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | Schritt | Wer | Was | Wann |
 | --- | --- | --- | --- |
 | Gerüst | 1 Chat | WM0.1 und alle Anschlüsse zwischen den Themen, mit Platzhaltern | seit 24.12.2026, neben RED |
-| Daten | 2 Chats mit Sonnet | A28, A29, A50 und A39, A40, A47 | seit 24.12.2026 |
+| Ferne Touren (WM-E) | 1 Chat | Etappenblatt je Karte, damit Touren weit weg ohne Karte gerechnet werden, mögliche neue Routen, Gleichheitstest | seit 24.12.2026, neben RED |
+| Daten | 2 Chats mit Sonnet | A28, A29, A50 und A39, A40, A47 | fertig am 24.12.2026 |
 | Themen | 8 Chats | siehe unten | wenn das Gerüst geprüft ist und die Fehler aus RED 2 behoben sind |
 | Prüfer | 1 Chat | setzt laufend zusammen, testet das Ganze, schreibt auf, was rot ist und wem es gehört | mit den Themen |
 | Abnahme | Betreuer | prüft, legt Fragen vor | danach |
@@ -99,7 +100,7 @@ Es gelten alle Regeln aus dem Coding-Plan des Prototyps (kein Test über 20 Minu
 
 | Punkt | Was | Vorschlag |
 | --- | --- | --- |
-| Daten | Bergwerte (A28), Erstbesteigungen (A29), Anmärsche (A39), Orte (A40), Tote bis 1962 (A50) und erstes Dorf (A47) | Läuft seit 24.12.2026, Auftrag recherche/AUFTRAG_DATEN_WM.md |
+| Daten | Bergwerte (A28), Erstbesteigungen (A29), Anmärsche (A39), Orte (A40), Tote bis 1962 (A50) und erstes Dorf (A47) | Fertig am 24.12.2026, vieles geschätzt, siehe recherche/BERICHT_D1.md und BERICHT_D2.md |
 | Ereignisse | Viele Lagen zuhause haben noch keinen Text (A49, A10) | Erst zählen, wie oft eine Lage vorkommt, dann schreiben |
 | Tempo | Normale Wochen sind unkritisch, der Vortest brauchte 0,04 Sekunden (P117). Seit P343 planen die Leute übers Jahr verteilt, voll wird es nur im Hochsommer | Die Hochsommerwoche in WM0.2 messen |
 | Größe | Alle Karten zusammen sollen höchstens rund 6 GB haben (P329) | Nach der dritten Kartenwelle messen, sonst Grundspiel und Kartenpaket |
