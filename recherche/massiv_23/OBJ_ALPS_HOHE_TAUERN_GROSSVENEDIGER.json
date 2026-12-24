@@ -1,0 +1,1050 @@
+{
+ "ziel": "OBJ_ALPS_HOHE_TAUERN_GROSSVENEDIGER",
+ "name": "Großvenediger",
+ "hoehe": 3657,
+ "lat": 47.10919,
+ "lon": 12.34639,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Großvenediger",
+   "lat": 47.1092,
+   "lon": 12.34609,
+   "z": 3657,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+  },
+  {
+   "art": "huette",
+   "name": "Neue Prager Hütte",
+   "lat": 47.1236,
+   "lon": 12.3916,
+   "z": 2796,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+  },
+  {
+   "art": "huette",
+   "name": "Defreggerhaus",
+   "lat": 47.083,
+   "lon": 12.37,
+   "z": 2963,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+  },
+  {
+   "art": "huette",
+   "name": "Kürsingerhütte",
+   "lat": 47.133,
+   "lon": 12.315,
+   "z": 2558,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+  },
+  {
+   "art": "scharte",
+   "name": "Venedigerscharte",
+   "lat": 47.1175,
+   "lon": 12.3573,
+   "z": 3413,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+  }
+ ],
+ "bemerkung_orte": "Zwischenpunkte geschätzt.",
+ "bemerkung_fehlend": "Gestein nicht belegt.",
+ "routen": [
+  {
+   "id": "ROUTE_GROSSVENEDIGER_EAST_ASCENT_VIA_SCHLATENKEES_NEUE_PRAGER_HUETTE",
+   "name": "Ostanstieg von der Neuen Prager Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Hochtour WS",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Neue Prager Hütte",
+     "lat": 47.1236,
+     "lon": 12.3916,
+     "z": 2796,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlatenkees",
+     "lat": 47.118,
+     "lon": 12.375,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Venedigerscharte",
+     "lat": 47.115,
+     "lon": 12.36,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Firn",
+     "lat": 47.1112,
+     "lon": 12.3505,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großvenediger",
+     "lat": 47.1092,
+     "lon": 12.34609,
+     "z": 3657,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Schlatenkees",
+     "von_z": 2796,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    },
+    {
+     "name": "Ansteigender Gletscher",
+     "von_z": 3100,
+     "bis_z": 3380,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    },
+    {
+     "name": "Firnhang",
+     "von_z": 3380,
+     "bis_z": 3550,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    },
+    {
+     "name": "Schmaler Firngrat",
+     "von_z": 3550,
+     "bis_z": 3657,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger",
+    "https://www.almenrausch.at/touren/detail/grossvenediger-3666-m-von-der-neuen-prager-huette/"
+   ],
+   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "gesucht": [
+    "Großvenediger Erstbesteigung 1841 Nordwand Erstbegehung Nordgrat Westgrat Kürsingerhütte Neue Prager Hütte Defreggerhaus Anstiege",
+    "Großvenediger Nordwand Erstbegehung Eiswand Nordgrat Westgrat erstmals begangen Schwierigkeit Venediger Nordflanke",
+    "Großvenediger Neue Prager Hütte Schlatenkees Defreggerhaus Rainertörl Normalweg Gehzeit Koordinaten"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_GROSSVENEDIGER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von der Neuen Prager Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Hochtour WS",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Neue Prager Hütte",
+     "lat": 47.1236,
+     "lon": 12.3916,
+     "z": 2796,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlatenkees",
+     "lat": 47.118,
+     "lon": 12.375,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Venedigerscharte",
+     "lat": 47.115,
+     "lon": 12.36,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Firn",
+     "lat": 47.1112,
+     "lon": 12.3505,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großvenediger",
+     "lat": 47.1092,
+     "lon": 12.34609,
+     "z": 3657,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Schlatenkees",
+     "von_z": 2796,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    },
+    {
+     "name": "Ansteigender Gletscher",
+     "von_z": 3100,
+     "bis_z": 3380,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    },
+    {
+     "name": "Firnhang",
+     "von_z": 3380,
+     "bis_z": 3550,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    },
+    {
+     "name": "Schmaler Firngrat",
+     "von_z": 3550,
+     "bis_z": 3657,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger",
+    "https://www.almenrausch.at/touren/detail/grossvenediger-3666-m-von-der-neuen-prager-huette/"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
+   "gesucht": [
+    "Großvenediger Erstbesteigung 1841 Nordwand Erstbegehung Nordgrat Westgrat Kürsingerhütte Neue Prager Hütte Defreggerhaus Anstiege",
+    "Großvenediger Nordwand Erstbegehung Eiswand Nordgrat Westgrat erstmals begangen Schwierigkeit Venediger Nordflanke",
+    "Großvenediger Neue Prager Hütte Schlatenkees Defreggerhaus Rainertörl Normalweg Gehzeit Koordinaten"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_GROSSVENEDIGER_ABSTIEG",
+   "name": "Üblicher Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Hochtour WS",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Neue Prager Hütte",
+     "lat": 47.1236,
+     "lon": 12.3916,
+     "z": 2796,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlatenkees",
+     "lat": 47.118,
+     "lon": 12.375,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Venedigerscharte",
+     "lat": 47.115,
+     "lon": 12.36,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Firn",
+     "lat": 47.1112,
+     "lon": 12.3505,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großvenediger",
+     "lat": 47.1092,
+     "lon": 12.34609,
+     "z": 3657,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Schlatenkees",
+     "von_z": 2796,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.almenrausch.at/touren/detail/grossvenediger-3666-m-von-der-neuen-prager-huette/"
+    },
+    {
+     "name": "Ansteigender Gletscher",
+     "von_z": 3100,
+     "bis_z": 3380,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.almenrausch.at/touren/detail/grossvenediger-3666-m-von-der-neuen-prager-huette/"
+    },
+    {
+     "name": "Firnhang",
+     "von_z": 3380,
+     "bis_z": 3550,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.almenrausch.at/touren/detail/grossvenediger-3666-m-von-der-neuen-prager-huette/"
+    },
+    {
+     "name": "Schmaler Firngrat",
+     "von_z": 3550,
+     "bis_z": 3657,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.almenrausch.at/touren/detail/grossvenediger-3666-m-von-der-neuen-prager-huette/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.almenrausch.at/touren/detail/grossvenediger-3666-m-von-der-neuen-prager-huette/",
+    "https://www.bergwelten.com/a/skihochtour-auf-den-grossvenediger"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
+   "gesucht": [
+    "Großvenediger Erstbesteigung 1841 Nordwand Erstbegehung Nordgrat Westgrat Kürsingerhütte Neue Prager Hütte Defreggerhaus Anstiege",
+    "Großvenediger Nordwand Erstbegehung Eiswand Nordgrat Westgrat erstmals begangen Schwierigkeit Venediger Nordflanke",
+    "Großvenediger Neue Prager Hütte Schlatenkees Defreggerhaus Rainertörl Normalweg Gehzeit Koordinaten"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_GROSSVENEDIGER_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_GROSSVENEDIGER_SOUTH_ASCENT_VIA_DEFREGGERHAUS_RAINERTOERL",
+   "name": "Südanstieg vom Defreggerhaus über das Rainertörl",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Hochtour WS",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Defreggerhaus",
+     "lat": 47.083,
+     "lon": 12.37,
+     "z": 2963,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mullwitzkees",
+     "lat": 47.093,
+     "lon": 12.366,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rainertörl",
+     "lat": 47.1035,
+     "lon": 12.357,
+     "z": 3421,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großvenediger",
+     "lat": 47.1092,
+     "lon": 12.34609,
+     "z": 3657,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rücken zum Gletscher",
+     "von_z": 2963,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    },
+    {
+     "name": "Gletscher zum Törl",
+     "von_z": 3200,
+     "bis_z": 3421,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    },
+    {
+     "name": "Firnhang und Grat",
+     "von_z": 3421,
+     "bis_z": 3657,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger",
+    "https://www.bergwelten.com/a/skihochtour-auf-den-grossvenediger"
+   ],
+   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "gesucht": [
+    "Großvenediger Erstbesteigung 1841 Nordwand Erstbegehung Nordgrat Westgrat Kürsingerhütte Neue Prager Hütte Defreggerhaus Anstiege",
+    "Großvenediger Nordwand Erstbegehung Eiswand Nordgrat Westgrat erstmals begangen Schwierigkeit Venediger Nordflanke",
+    "Großvenediger Neue Prager Hütte Schlatenkees Defreggerhaus Rainertörl Normalweg Gehzeit Koordinaten"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_GROSSVENEDIGER_NORTH_ASCENT_VIA_KUERSINGERHUETTE_VENEDIGERSCHARTE",
+   "name": "Nordanstieg von der Kürsingerhütte über die Venedigerscharte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1841,
+   "erstbegeher": "Gruppe um Josef Schwab mit I. von Kürsinger und A. von Ruthner (3. September 1841)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Hochtour WS",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Kürsingerhütte",
+     "lat": 47.133,
+     "lon": 12.315,
+     "z": 2558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Venedigerkees",
+     "lat": 47.12,
+     "lon": 12.34,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Venedigerscharte",
+     "lat": 47.1175,
+     "lon": 12.3573,
+     "z": 3413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großvenediger",
+     "lat": 47.1092,
+     "lon": 12.34609,
+     "z": 3657,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2558,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    },
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 3000,
+     "bis_z": 3413,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    },
+    {
+     "name": "Von der Scharte auf den höchsten Punkt",
+     "von_z": 3413,
+     "bis_z": 3657,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fvenediger",
+    "https://www.grossvenediger.com/"
+   ],
+   "offen": "Die genaue Linie von 1841 ist nicht sicher. Punkte geschätzt",
+   "gesucht": [
+    "Großvenediger Erstbesteigung 1841 Nordwand Erstbegehung Nordgrat Westgrat Kürsingerhütte Neue Prager Hütte Defreggerhaus Anstiege",
+    "Großvenediger Nordwand Erstbegehung Eiswand Nordgrat Westgrat erstmals begangen Schwierigkeit Venediger Nordflanke",
+    "Großvenediger Neue Prager Hütte Schlatenkees Defreggerhaus Rainertörl Normalweg Gehzeit Koordinaten"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_GROSSVENEDIGER_NORTH_RIDGE",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1892,
+   "erstbegeher": "H. Meynow, W. Weigand, J. Unterwurzacher und N. Kaserer (ab der Meynowscharte, 1921 ganz durch R. Szalay und R. Stein)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "IV-",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kürsingerhütte",
+     "lat": 47.133,
+     "lon": 12.315,
+     "z": 2558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torwächter",
+     "lat": 47.115,
+     "lon": 12.3455,
+     "z": 3465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Meynowscharte",
+     "lat": 47.1136,
+     "lon": 12.3456,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": 47.1118,
+     "lon": 12.346,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großvenediger",
+     "lat": 47.1092,
+     "lon": 12.34609,
+     "z": 3657,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und unterer Grat",
+     "von_z": 2558,
+     "bis_z": 3465,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/nordgrat-grossvenediger/"
+    },
+    {
+     "name": "Kurz hinab in die Scharte",
+     "von_z": 3465,
+     "bis_z": 3400,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/nordgrat-grossvenediger/"
+    },
+    {
+     "name": "Schlüsselstelle",
+     "von_z": 3400,
+     "bis_z": 3550,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/nordgrat-grossvenediger/"
+    },
+    {
+     "name": "Firn und Fels",
+     "von_z": 3550,
+     "bis_z": 3657,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/nordgrat-grossvenediger/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/nordgrat-grossvenediger/",
+    "https://tauern-sports.com/en/products/grossvenediger-nordgrat"
+   ],
+   "offen": "Hinter dem Torwächter geht es runter in die Meynowscharte. Punkte geschätzt",
+   "gesucht": [
+    "Großvenediger Erstbesteigung 1841 Nordwand Erstbegehung Nordgrat Westgrat Kürsingerhütte Neue Prager Hütte Defreggerhaus Anstiege",
+    "Großvenediger Nordwand Erstbegehung Eiswand Nordgrat Westgrat erstmals begangen Schwierigkeit Venediger Nordflanke",
+    "Großvenediger Neue Prager Hütte Schlatenkees Defreggerhaus Rainertörl Normalweg Gehzeit Koordinaten"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GROSSVENEDIGER_WEST_RIDGE_VIA_OBERSULZBACHTOERL",
+   "name": "Westgrat über das Obersulzbachtörl",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "ZS, II, Eis bis 65 Grad",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kürsingerhütte",
+     "lat": 47.133,
+     "lon": 12.315,
+     "z": 2558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obersulzbachkees",
+     "lat": 47.115,
+     "lon": 12.32,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obersulzbachtörl",
+     "lat": 47.108,
+     "lon": 12.326,
+     "z": 2921,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 47.109,
+     "lon": 12.338,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großvenediger",
+     "lat": 47.1092,
+     "lon": 12.34609,
+     "z": 3657,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2558,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenvereinaktiv.com/de/tour/grossvenediger-westgrat/14650293/"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 2900,
+     "bis_z": 2921,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpenvereinaktiv.com/de/tour/grossvenediger-westgrat/14650293/"
+    },
+    {
+     "name": "Steile Eisflanke zum Grat",
+     "von_z": 2921,
+     "bis_z": 3400,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpenvereinaktiv.com/de/tour/grossvenediger-westgrat/14650293/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3400,
+     "bis_z": 3657,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpenvereinaktiv.com/de/tour/grossvenediger-westgrat/14650293/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpenvereinaktiv.com/de/tour/grossvenediger-westgrat/14650293/",
+    "https://outdooractive.com/de/poi/osttirol/grossvenediger-3667m/1306465"
+   ],
+   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "gesucht": [
+    "Großvenediger Erstbesteigung 1841 Nordwand Erstbegehung Nordgrat Westgrat Kürsingerhütte Neue Prager Hütte Defreggerhaus Anstiege",
+    "Großvenediger Nordwand Erstbegehung Eiswand Nordgrat Westgrat erstmals begangen Schwierigkeit Venediger Nordflanke",
+    "Großvenediger Neue Prager Hütte Schlatenkees Defreggerhaus Rainertörl Normalweg Gehzeit Koordinaten"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_GROSSVENEDIGER_NORDOSTFLANKE",
+   "name": "Nordostflanke zum Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "55 Grad, III+",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kürsingerhütte",
+     "lat": 47.133,
+     "lon": 12.315,
+     "z": 2558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Nordostflanke",
+     "lat": 47.1155,
+     "lon": 12.35,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordgrat",
+     "lat": 47.1125,
+     "lon": 12.347,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großvenediger",
+     "lat": 47.1092,
+     "lon": 12.34609,
+     "z": 3657,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2558,
+     "bis_z": 3350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.bergsteigen.com/eiswand/salzburg/glockner-gruppe/venediger-no-flanke"
+    },
+    {
+     "name": "Firnwand",
+     "von_z": 3350,
+     "bis_z": 3500,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "http://www.bergsteigen.com/eiswand/salzburg/glockner-gruppe/venediger-no-flanke"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 3500,
+     "bis_z": 3657,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://www.bergsteigen.com/eiswand/salzburg/glockner-gruppe/venediger-no-flanke"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www.bergsteigen.com/eiswand/salzburg/glockner-gruppe/venediger-no-flanke"
+   ],
+   "offen": "Jahr nicht gefunden, nur eine Quelle. Punkte geschätzt",
+   "gesucht": [
+    "Großvenediger Erstbesteigung 1841 Nordwand Erstbegehung Nordgrat Westgrat Kürsingerhütte Neue Prager Hütte Defreggerhaus Anstiege",
+    "Großvenediger Nordwand Erstbegehung Eiswand Nordgrat Westgrat erstmals begangen Schwierigkeit Venediger Nordflanke",
+    "Großvenediger Neue Prager Hütte Schlatenkees Defreggerhaus Rainertörl Normalweg Gehzeit Koordinaten"
+   ],
+   "vor_1963": true
+  }
+ ]
+}

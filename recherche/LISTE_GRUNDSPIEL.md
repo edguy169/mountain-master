@@ -89,7 +89,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 18.2 Zillertaler Alpen, Großglockner (8 Ziele, 22 Einträge)
 
 - [x] Großglockner (3798 m), 5, `recherche/massiv_23/OBJ_ALPS_HOHE_TAUERN_GROSSGLOCKNER.json`
-- [ ] Großvenediger (3657 m), 5, `recherche/massiv_23/OBJ_ALPS_HOHE_TAUERN_GROSSVENEDIGER.json`
+- [x] Großvenediger (3657 m), 5, `recherche/massiv_23/OBJ_ALPS_HOHE_TAUERN_GROSSVENEDIGER.json`
 - [x] Kleinglockner (3770 m), 2, `recherche/massiv_24/OBJ_ALPS_EASTERN_ALPS_GLOCKNER_GROUP_KLEINGLOCKNER.json`
 - [ ] Großes Wiesbachhorn (3564 m), 2, `recherche/massiv_23/OBJ_ALPS_HOHE_TAUERN_GROSSES_WIESBACHHORN.json`
 - [ ] Hochfeiler (3509 m), 2, `recherche/massiv_22/OBJ_ALPS_ZILLERTAL_ALPS_HOCHFEILER.json`
