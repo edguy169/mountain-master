@@ -129,7 +129,7 @@ public sealed partial class Bergtour
         if (leute.Any(l => l.Gemuet.MussStehen(g.Jetzt))) { Ruhe(g, Math.Clamp((leute.Max(l => l.Gemuet.SteigtNichtBis ?? g.Jetzt) - g.Jetzt).TotalHours, .1, 2), false); return; }
         Kleinigkeiten(g, leute);
         bool neu = false; foreach (var l in leute) neu |= V.SiehtSichUm(l, g.Weg, g.Stelle, g.Stelle + 12, g.Jetzt);
-        if (neu || g.KartenNeu) { V.Vergiss(); g.KartenNeu = false; }
+        if (neu || g.KartenNeu) { if (Fern is { } fern) fern.NeuesWissen(g.Haken); else V.Vergiss(); g.KartenNeu = false; }
         if (g.Verirrt && !g.VerirrtGemerkt && _w.Random() < _welt.Regeln.Erkennt(leute.Max(l => l.Koerper.Koennen(Faehigkeit.Orientierung))))
         {
             g.VerirrtGemerkt = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; Melde(g, g.Abwaerts && !g.Umgekehrt ? "berg.falsch_abgestiegen" : "berg.verirrt", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer });

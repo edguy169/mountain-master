@@ -70,8 +70,7 @@ public sealed class Vorhersage
         for (int d = 1; d <= tage; d++)
         {
             var echt = Tagesphase(zone, heute.AddDays(d));
-            var r = new Zufall($"{_wetter.Saat}|vorhersage|{zone}|{nr}|{nr + d}");
-            double wurf = r.Random(), seite = r.Random();
+            var (wurf, seite) = Wurf(zone, nr, d);
             aus[d] = wurf < Trefferchance(zone, heute.Year, d, quelle, risikoeinschaetzung) ? echt : echt switch
             {
                 Phase.Gut or Phase.Sturm => Phase.Schlecht,
@@ -80,6 +79,13 @@ public sealed class Vorhersage
         }
         return aus;
     }
+
+    private (double, double) Wurf(string zone, int nr, int d)
+    {
+        if (_wuerfe.TryGetValue((zone, nr, d), out var da)) return da; if (_wuerfe.Count > 5000) _wuerfe.Clear();
+        var r = new Zufall($"{_wetter.Saat}|vorhersage|{zone}|{nr}|{nr + d}"); return _wuerfe[(zone, nr, d)] = (r.Random(), r.Random());
+    }
+    private readonly Dictionary<(string, int, int), (double, double)> _wuerfe = new();
 
     /// <summary>So viele Stunden vorher merkt man am Berg, dass das Wetter umschlägt: bis 3 eine, mit 5 zwei, ab 8 vier Stunden, dazwischen gleitend.</summary>
     public double MerktUmschwungStunden(double risikoeinschaetzung) => Tabelle.Zwischen(_merktBei, _merktStunden, risikoeinschaetzung);

@@ -103,6 +103,7 @@ public sealed partial class Bergtour
         {
             Mitglied? m = null; foreach (var l in leute) if (l.Nummer == s.Kletterer) m = l; if (m is null || !m.Lebt) continue;
             var (tag, uhr) = Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden / 2); var helm = m.Geher.Ausstattung[Bewegung.Teil.Helm]; int vorher = Verletzt(m.Koerper);
+            if (Fern is not null) { TrageFern(g, m, leute, s, tag, uhr, helm); Unfaelle(g, m, s.Unfaelle, vorher, danach); continue; }
             _k.Bewege(m.Koerper, s, Umgebung.Aus(_welt.Wetter, _welt.Zone, (s.HoeheVon + s.HoeheBis) / 2, tag, uhr), _w, Meldungen, helm is not null, helm?.Angeschlagen ?? false); Blendet(g, m, s);
             if (Nutzt is not null)
             {

@@ -16,7 +16,7 @@ public sealed partial class Bergtour
         public required Berggruppe G; public required List<Mitglied> Leute; public required Lagenart Lage;
         public readonly List<Wahl> Wahlen = new(); public readonly List<Moeglichkeit[]> Je = new();       // je Wahl, je Person
         public required Person[] Personen; public required double[] Grenzen; public Dictionary<Technik, Stueckblick[]> Blicke = new(); public List<Mitglied[]> Seile = new();
-        public int?[]? Vorab; public Mitglied? Haengt;
+        public int?[]? Vorab; public Mitglied? Haengt; public int Klar = -1; public double[]? Braucht;
         public IReadOnlyList<IReadOnlyList<Moeglichkeit>> JePerson() { var r = new IReadOnlyList<Moeglichkeit>[Leute.Count]; for (int i = 0; i < r.Length; i++) r[i] = Je.Select(x => x[i]).ToArray(); return r; }
     }
 
@@ -96,7 +96,7 @@ public sealed partial class Bergtour
         {
             var en = kraft ?? energie; int bis = x[0].Bis; foreach (var s in x) bis = Math.Min(bis, s.Bis); double stunden = x.Max(s => s.Stunden), rest = plan.StundenAb[bis];
             var braucht = new double[n]; for (int i = 0; i < n; i++) { var (s, p) = Wo(i); braucht[i] = x[s].Energie[p] + plan.Energie(leute[i].Nummer, bis, weg.Stellen.Count); }
-            double ziel = vorher + stunden + rest + Naechte(g, leute, en, braucht); var weit = bis >= weg.Stellen.Count;
+            b.Braucht ??= braucht; double ziel = vorher + stunden + rest + Naechte(g, leute, en, braucht); var weit = bis >= weg.Stellen.Count;
             Dazu(wahl, i =>
             {
                 var (s, p) = Wo(i); var l = leute[i]; double kosten = x[s].Energie[p] + (weit && g.Abwaerts ? 0 : weit ? BisSicherOben(g, leute, l) : BisSicher(g, leute, l, weg, bis));
@@ -121,17 +121,18 @@ public sealed partial class Bergtour
         bool sucht = g.WeissVerirrt; bool abseilbar = true; var ueblich = Blick(b, Technik.Ueblich, jetzt, weg, ab, g.Abwaerts); if (ueblich is not null && sucht) Weiter(Was.Suchen, Technik.Ueblich, ueblich, new Wahl(Was.Suchen, Technik.Ueblich, 1), 1); else if (ueblich is not null) Weiter(g.Abwaerts ? Was.Abstieg : Was.Weiter, Technik.Ueblich, ueblich, new Wahl(g.Abwaerts ? Was.Abstieg : Was.Weiter)); else abseilbar = false;
         if (ueblich is not null && !sucht && ueblich.Max(x => x.Draussen) >= E.R.KleinsteChance && Blick(b, Technik.Schnell, jetzt, weg, ab, g.Abwaerts) is { } sch) Weiter(Was.Schnell, Technik.Schnell, sch, new Wahl(Was.Schnell, Technik.Schnell));
         Stueckblick[]? haken = null;
-        if (!g.Abwaerts && !sucht && (haken = Blick(b, Technik.Haken, jetzt, weg, ab, false)) is not null && haken.Any(x => x.Hakenstellen > 0)) Weiter(Was.Haken, Technik.Haken, haken, new Wahl(Was.Haken, Technik.Haken), stilbruch: g.Frei); else haken = null;
+        if (!g.Abwaerts && !sucht && !OhneHaken(ueblich) && (haken = Blick(b, Technik.Haken, jetzt, weg, ab, false)) is not null && haken.Any(x => x.Hakenstellen > 0)) Weiter(Was.Haken, Technik.Haken, haken, new Wahl(Was.Haken, Technik.Haken), stilbruch: g.Frei); else haken = null;
         // 3 stehen bleiben: rasten, biwakieren oder auf besseres Wetter warten. Danach geht es so weiter, wie es dann aussieht
         double min = energie.Min(), ankunft = ueblich is null ? 0 : ueblich.Max(x => x.Stunden); var schlimm = V.Erwartet(g.Feld, jetzt, jetzt.AddHours(4), V.MerktStunden(leute)); bool schlecht = schlimm != Bergwetter.Gut && schlimm != Bergwetter.Wind;
         bool dunkelt = nacht || jetzt.AddHours(ankunft) > dunkel; double essen = leute.Min(l => l.Rationen);
+        if (IstKlar(b, energie, schlecht, dunkelt || min < 45 || lage == Lagenart.Koerper)) return b;                 // nur auf fernen Touren (WM-E)
         void Bleiben(Was was, double stunden, double[] kraft, bool gutDanach, Wahl wahl)
         {
             // Bei gutem Wetter und Tageslicht sieht die Stelle so aus wie beim Planen, sonst so, wie es dann wirklich ist
             var wann = gutDanach ? g.Gut.Date.AddHours(Math.Max(7, jetzt.AddHours(stunden).TimeOfDay.TotalHours)) : jetzt.AddHours(stunden); var warten = V.Bleiben(leute, g.Feld, jetzt, Math.Min(stunden, 24));
             // Sie rechnen damit, dass sie danach ausgeruht sind
             Stueckblick[]? beste; for (int i = 0; i < n; i++) leute[i].Koerper.Energie = kraft[i];
-            try { beste = Blick(b, Technik.Ueblich, wann, weg, ab, g.Abwaerts); if (!g.Abwaerts && !g.Frei && Blick(b, Technik.Haken, wann, weg, ab, false) is { } h2 && h2.Any(x => x.Hakenstellen > 0) && (beste is null || h2.Max(x => x.Schlimm.Max()) < beste.Max(x => x.Schlimm.Max()))) beste = h2; }
+            try { beste = Blick(b, Technik.Ueblich, wann, weg, ab, g.Abwaerts); if (!g.Abwaerts && !g.Frei && !OhneHaken(beste) && Blick(b, Technik.Haken, wann, weg, ab, false) is { } h2 && h2.Any(x => x.Hakenstellen > 0) && (beste is null || h2.Max(x => x.Schlimm.Max()) < beste.Max(x => x.Schlimm.Max()))) beste = h2; }
             finally { for (int i = 0; i < n; i++) leute[i].Koerper.Energie = energie[i]; }
             if (beste is null)
             {
@@ -175,6 +176,7 @@ public sealed partial class Bergtour
             finally { foreach (var l in ohne) l.Koerper.Flasche = false; }
         }
 
+        if (SindEinig(b)) return b;                                                                                // nur auf fernen Touren (WM-E)
         // 5 umkehren, bis zum nächsten Platz dahinter
         if (!g.Abwaerts)
         {
@@ -197,7 +199,7 @@ public sealed partial class Bergtour
     private void Entscheide(Berggruppe g, List<Mitglied> leute, Lagenart lage)
     {
         if (++g.OhneFortschritt > 40) { if (Rettung is null) g.Stand = Gruppenstand.SitztFest; else BeginneNot(g, leute[0], Kern.Notfall.Notart.SitzenFest); return; }
-        var b = Sammle(g, leute, lage);
+        var b = Sammle(g, leute, lage); if (b.Klar >= 0) { Fuehre(g, b, b.Klar); return; }
         if (b.Haengt is { } fest) { Hilfe(g, fest, Kern.Notfall.Notart.Haengt); return; }
         if (lage == Lagenart.Umkehrzeit) Abgesprochen(b);
         // Der Spieler wählt selbst, wenn er dabei ist und gefragt werden will. Im Sturm und bei Panik gilt für ihn dasselbe wie für alle

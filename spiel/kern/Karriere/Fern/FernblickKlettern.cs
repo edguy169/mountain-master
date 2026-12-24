@@ -226,6 +226,32 @@ public sealed partial class Fernblick
         }
     }
 
+    /// <summary>Wie <see cref="Abnutzung.ImEinsatz"/>.</summary>
+    internal void ImEinsatz(Geher g, IReadOnlyList<Mitglied> leute, Stueck s, List<(string, Geraet)> liste)
+    {
+        if (s.Art == Stueckart.Warten) return; bool schnee = false, eis = false, spalten = false; int eiswert = 0;
+        void Sieh(int f) { if (f < 0 || f >= _g.N) return; schnee |= _s.AufSchnee(f, s.Tag, s.Schnee); eis |= _s.IstEis(f); spalten |= _g.Spalten[f] > 0; eiswert = Math.Max(eiswert, _g.Eis[f]); }
+        Sieh(s.FeldVon); if (s.FeldBis != s.FeldVon) Sieh(s.FeldBis); bool klettert = s.Art is Stueckart.Klettern or Stueckart.Sichern;
+        void Eigen(string t) { if (g.Ausstattung[t] is { } x) liste.Add((t, x)); }
+        void Alle(string t) { Geraet? b = null; for (int i = 0; i < leute.Count; i++) if (leute[i].Geher.Ausstattung[t] is { } x && (b is null || x.Modell.KaufbarAb > b.Modell.KaufbarAb || x.Modell.KaufbarAb == b.Modell.KaufbarAb && x.Zustand < b.Zustand)) b = x; if (b is not null) liste.Add((t, b)); }
+        if (klettert || s.Art == Stueckart.Abseilen || s.AmFixseil) Eigen(Teil.Helm);
+        if (schnee || eis) { Eigen(Teil.Steigeisen); Eigen(Teil.Pickel); Eigen(Teil.Suchgeraet); }
+        if (klettert && eiswert >= 5) Eigen(Teil.Eisgeraete); if (s.AmFixseil || s.MitHaken) Eigen(Teil.Steigklemmen);
+        if (s.Gesichert || s.MitHaken || s.Art is Stueckart.Abseilen or Stueckart.Sichern || spalten && leute.Count > 1) Alle(Teil.Seil);
+        if ((s.Gesichert || s.MitHaken) && klettert) Alle(Teil.Felssicherung); if (s.MitHaken) Alle(Teil.Trittleitern); if (klettert && s.LastAnteil <= 0 && g.LastKg > 0) Alle(Teil.Nachzug);
+    }
+
+    private readonly Dictionary<int, Form> _plaetze = new();
+    /// <summary>Wie <see cref="Vorausschau.Bleiben"/>: was ihnen droht, wenn sie so lange hierbleiben, alle drei Stunden neu nachgesehen.</summary>
+    internal double[] Bleiben(IReadOnlyList<Mitglied> leute, int feld, DateTime wann, double stunden)
+    {
+        int n = leute.Count; var heil = new double[n]; if (_droht[feld] == 0) return heil; Array.Fill(heil, 1);
+        if (!_plaetze.TryGetValue(feld, out var m)) { var st = new Stelle { Nr = -1, Glieder = new[] { new Glied(feld, .01, 0) }, LaengeM = .01, Hoehenmeter = 0, Wert = 0, Gefahr = 0, Ort = -1, Minuten = 0 }; _plaetze[feld] = m = new Form { St = st, N = 1, Feld = new[] { feld }, Laenge = new[] { .01 }, Hoch = new double[1], HVon = _g.Z[feld], HBis = _g.Z[feld], Droht = _droht[feld] }; }
+        var k = new Kopf[n]; for (int i = 0; i < n; i++) k[i] = Lies(leute[i]);
+        for (double t = 0; t < stunden - 1e-9; t += 3) { var (tag, uhr) = Vorausschau.Zeit(wann.AddHours(t + Math.Min(1.5, (stunden - t) / 2))); Drohen(leute, k, m, Array.Empty<Feldlage>(), tag, uhr, Math.Min(3, stunden - t), false, 1, Gangart.Normal, 0, 1, default, out var v, out var a); for (int i = 0; i < n; i++) heil[i] *= i == 0 ? v.Alles : a.Alles; }
+        for (int i = 0; i < n; i++) heil[i] = 1 - heil[i]; return heil;
+    }
+
     private Stellenblick Fertig(IReadOnlyList<Mitglied> seil, Kopf[] k, Form m, Feldlage[] l, Vorgehen wie, bool abseilen, DateOnly tag, double uhr, double stunden, double fehl, double hinueber, Klettern? klettern, int vorn, ReadOnlySpan<double> last, double[]? fehler, ReadOnlySpan<Spurstand> spur, double?[]? summe = null)
     {
         int n = k.Length; bool kl = m.St.Klettern; int amSeil = wie.Seil == Seilart.OhneSeil && !wie.MitHaken || Beste(k, Teil.Seil) is null ? 1 : n; Drohen(seil, k, m, l, tag, uhr, stunden, kl && !abseilen && !wie.MitHaken && wie.Seil == Seilart.OhneSeil, amSeil, wie.Gangart, vorn, hinueber, spur, out var v, out var a);

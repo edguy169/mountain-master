@@ -145,10 +145,21 @@ public sealed partial class Fernblick
             sieh(genau, ich, $"{technik} {(abwaerts ? "ab" : "auf")} Wert {st.Wert} {w:dd.MM. HH:mm} n {n} lauf {(neu ? lauf!.Verfehlt : null)}"); return genau;
         }
         if (neu) return Rechne(seil, k, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
-        int fach = (int)((wann - DateTime.UnixEpoch).TotalHours / 2); h = h * 100_003 + fach;
+        int fach = (int)((wann - DateTime.UnixEpoch).TotalHours / 2); h = (h * 100_003 + fach) * 1_009 + Wissen(seil, Von(st)); h = (h * 100_003 + _hakenstand) * 100_003 + _welt.Schnee.Aenderung;
         if (_gemerkt.TryGetValue((st, h), out var b)) return b; if (_gemerkt.Count > 20000) _gemerkt.Clear();
         return _gemerkt[(st, h)] = Rechne(seil, k, st, technik, DateTime.UnixEpoch.AddHours(fach * 2 + 1), abwaerts, null, nachziehen, neuland);
     }
+
+    /// <summary>Was sie zusammen von den Gefahren dieses Stücks wissen, als Zahl. Ändert es sich, wird neu geschätzt, deshalb muss sonst nichts vergessen werden, wenn jemand etwas Neues sieht.</summary>
+    private int Wissen(IReadOnlyList<Mitglied> seil, Form m)
+    {
+        if (m.Droht == 0) return 0; for (int i = 0; i < seil.Count; i++) if (seil[i].Karte is null) return 0; int h = 1;
+        foreach (int f in m.Feld) { if (_droht[f] == 0) continue; var u = Gefahrenart.Alle; bool eine = false; for (int i = 0; i < seil.Count; i++) { byte r = seil[i].Karte!.Roh(f); if (Welt.Wissen.Gefahr(r) == 0) continue; eine = true; u &= Welt.Wissen.Uebersehen(r); } h = h * 31 + (eine ? (int)u + 1 : 0); }
+        return h;
+    }
+    private double _hakenZahl = -1;
+    /// <summary>Statt alles zu vergessen: Neu geschätzt wird nur, wo jemand etwas anderes weiß als vorher, und bei neuen Haken.</summary>
+    internal void NeuesWissen(double haken) { if (haken != _hakenZahl) { _hakenZahl = haken; NeueHaken(); } }
 
     /// <summary>Was beim Klettern selbst herauskommt, je Person.</summary>
     private sealed class Klettern

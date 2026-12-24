@@ -183,6 +183,21 @@ public sealed class Wetter
 
     // ---- Das Wetter eines Schritts ----------------------------------------------------------------------------------------------------
 
+    /// <summary>Die ersten Würfe eines Schritts. Dieselben acht Stunden werden für viele Höhen gebraucht, den Würfel dafür jedes Mal neu zu füllen, war das Teuerste am Wetter.</summary>
+    private sealed record Wurfsatz(string Zone, int Tag, int Schritt, double A, double B, double C, double D, double E);
+    private readonly Wurfsatz?[] _wuerfe = new Wurfsatz?[4096];
+    private Wurfsatz Wuerfe(string zone, int d, int schritt)
+    {
+        int i = (int)((uint)(zone.GetHashCode() * 31 + d * 3 + schritt) % 4096); if (_wuerfe[i] is { } w && w.Tag == d && w.Schritt == schritt && w.Zone == zone) return w;
+        var r = new Zufall($"{Saat}|{zone}|{d}|{schritt}"); return _wuerfe[i] = new Wurfsatz(zone, d, schritt, r.Random(), r.Random(), r.Random(), r.Random(), r.Random());
+    }
+    private struct Wurfreihe(Wurfsatz w)
+    {
+        private int _i;
+        public double Random() => _i++ switch { 0 => w.A, 1 => w.B, 2 => w.C, 3 => w.D, 4 => w.E, _ => throw new InvalidOperationException("Mehr Würfe, als ein Schritt braucht") };
+        public double Uniform(double a, double b) => a + (b - a) * Random();
+    }
+
     /// <summary>Wetter von acht Stunden. schritt: 0 Nacht bis 8 Uhr, 1 Tag bis 16 Uhr, 2 Abend bis Mitternacht.</summary>
     public Wetterschritt Schritt(string zone, double hoehe, DateOnly tag, int schritt)
     {
@@ -191,7 +206,7 @@ public sealed class Wetter
         int d = TagNr(tag);
         if (d < 0) throw new ArgumentOutOfRangeException(nameof(tag), "vor dem Beginn der Welt");
         var ph = _lagen[z.Lage].An(d + schritt / 3.0);
-        var r = new Zufall($"{Saat}|{zone}|{d}|{schritt}");
+        var r = new Wurfreihe(Wuerfe(zone, d, schritt));
         int m = tag.Month - 1;
         double km = hoehe / 1000;
         bool gut = ph.Art == Phase.Gut;
