@@ -160,7 +160,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 28.1 Vercors und Chartreuse, Grand Veymont (2 Ziele, 0 Einträge)
 
 - [x] Grand Veymont (2341 m), 0, `recherche/massiv_34/NEU_Vercors und Chartreuse_Grand Veymont.json`
-- [ ] Mont Aiguille (2085 m), 0, `recherche/massiv_34/NEU_Vercors und Chartreuse_Mont Aiguille.json`
+- [x] Mont Aiguille (2085 m), 0, `recherche/massiv_34/NEU_Vercors und Chartreuse_Mont Aiguille.json`
 
 ## Stück 29.1 Vercors und Chartreuse, Dent de Crolles (1 Ziele, 0 Einträge)
 

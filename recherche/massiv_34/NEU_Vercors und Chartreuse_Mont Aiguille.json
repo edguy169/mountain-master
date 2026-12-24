@@ -1,0 +1,1489 @@
+{
+ "ziel": "NEU|Vercors und Chartreuse|Mont Aiguille",
+ "name": "Mont Aiguille",
+ "hoehe": 2085,
+ "lat": 44.84194,
+ "lon": 5.5525,
+ "gestein": [
+  {
+   "was": "Kalk, stellenweise brüchig",
+   "gestein": "Kalk",
+   "fest": "brüchig",
+   "quelle": "https://www.camptocamp.org/waypoints/107248/fr/mont-aiguille"
+  }
+ ],
+ "orte": [
+  {
+   "art": "startort",
+   "name": "Parkplatz La Richardière",
+   "lat": 44.84,
+   "lon": 5.572,
+   "z": 1050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_MONT_AIGUILLE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Voie Normale)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1834,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean Liotard",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 3c",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Parkplatz La Richardière",
+     "lat": 44.84,
+     "lon": 5.572,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Aupet",
+     "lat": 44.843,
+     "lon": 5.56,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Voie Normale",
+     "lat": 44.84394,
+     "lon": 5.551,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Voie Normale",
+     "lat": 44.84314,
+     "lon": 5.5516000000000005,
+     "z": 1967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Aiguille",
+     "lat": 44.84194,
+     "lon": 5.5525,
+     "z": 2085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Col",
+     "von_z": 1050,
+     "bis_z": 1627,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1627,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Bänder und Stufen",
+     "von_z": 1850,
+     "bis_z": 1967,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Meules und Ausstiegsrinne",
+     "von_z": 1967,
+     "bis_z": 2085,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille",
+    "https://www.camptocamp.org/waypoints/107248/fr/mont-aiguille",
+    "https://www.alpes-ascensions.com/en/itineraires/mont-aiguille,-voie-normale"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+   ],
+   "offen": "16. Juni 1834 allein durch Liotard. Erste Besteigung 1492 durch Antoine de Ville, vermutlich über Freychet und Tubulaires. Heute mit Kabeln.",
+   "gleich_wie": "MM_NEU_MONT_AIGUILLE_VOIE_NORMALE"
+  },
+  {
+   "id": "MM_NEU_MONT_AIGUILLE_ABSTIEG",
+   "name": "Abstieg über die Tubulaires",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1922,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Max Lughinbühl und Léon Zwingelstein",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD+",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Parkplatz La Richardière",
+     "lat": 44.84,
+     "lon": 5.572,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Aupet",
+     "lat": 44.843,
+     "lon": 5.56,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Tubulaires",
+     "lat": 44.840740000000004,
+     "lon": 5.5513,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Tubulaires",
+     "lat": 44.84122,
+     "lon": 5.55178,
+     "z": 1967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Aiguille",
+     "lat": 44.84194,
+     "lon": 5.5525,
+     "z": 2085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Col",
+     "von_z": 1050,
+     "bis_z": 1627,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1627,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Schrofen unten",
+     "von_z": 1850,
+     "bis_z": 1967,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Tubulaires Kamine",
+     "von_z": 1967,
+     "bis_z": 2085,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille",
+    "https://www.camptocamp.org/waypoints/107248/fr/mont-aiguille"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+   ],
+   "offen": "Mit Abseilstelle. In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "MM_NEU_MONT_AIGUILLE_VOIE_DES_TUBULAIRES"
+  },
+  {
+   "id": "MM_NEU_MONT_AIGUILLE_VOIE_NORMALE",
+   "name": "Voie Normale (Nordwestseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1834,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean Liotard",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 3c",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Parkplatz La Richardière",
+     "lat": 44.84,
+     "lon": 5.572,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Aupet",
+     "lat": 44.843,
+     "lon": 5.56,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Voie Normale",
+     "lat": 44.84394,
+     "lon": 5.551,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Voie Normale",
+     "lat": 44.84314,
+     "lon": 5.5516000000000005,
+     "z": 1967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Aiguille",
+     "lat": 44.84194,
+     "lon": 5.5525,
+     "z": 2085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Col",
+     "von_z": 1050,
+     "bis_z": 1627,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1627,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Bänder und Stufen",
+     "von_z": 1850,
+     "bis_z": 1967,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Meules und Ausstiegsrinne",
+     "von_z": 1967,
+     "bis_z": 2085,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille",
+    "https://www.camptocamp.org/waypoints/107248/fr/mont-aiguille",
+    "https://www.alpes-ascensions.com/en/itineraires/mont-aiguille,-voie-normale"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+   ],
+   "offen": "16. Juni 1834 allein durch Liotard. Erste Besteigung 1492 durch Antoine de Ville, vermutlich über Freychet und Tubulaires. Heute mit Kabeln."
+  },
+  {
+   "id": "MM_NEU_MONT_AIGUILLE_VOIE_DES_TUBULAIRES",
+   "name": "Voie des Tubulaires",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1922,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Max Lughinbühl und Léon Zwingelstein",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD+",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Parkplatz La Richardière",
+     "lat": 44.84,
+     "lon": 5.572,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Aupet",
+     "lat": 44.843,
+     "lon": 5.56,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Tubulaires",
+     "lat": 44.840740000000004,
+     "lon": 5.5513,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Tubulaires",
+     "lat": 44.84122,
+     "lon": 5.55178,
+     "z": 1967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Aiguille",
+     "lat": 44.84194,
+     "lon": 5.5525,
+     "z": 2085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Col",
+     "von_z": 1050,
+     "bis_z": 1627,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1627,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Schrofen unten",
+     "von_z": 1850,
+     "bis_z": 1967,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Tubulaires Kamine",
+     "von_z": 1967,
+     "bis_z": 2085,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille",
+    "https://www.camptocamp.org/waypoints/107248/fr/mont-aiguille"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+   ],
+   "offen": "4. Juni 1922. Übliche Abseil und Abstiegslinie."
+  },
+  {
+   "id": "MM_NEU_MONT_AIGUILLE_VOIE_FREYCHET",
+   "name": "Voie Freychet",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1929,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Capitant, Courtial, Freychet und Magnan",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "ED, 7b (frei), 6c Pflicht",
+   "grad_uiaa": 9,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Parkplatz La Richardière",
+     "lat": 44.84,
+     "lon": 5.572,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Aupet",
+     "lat": 44.843,
+     "lon": 5.56,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Freychet",
+     "lat": 44.84314,
+     "lon": 5.5537,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Freychet",
+     "lat": 44.84266,
+     "lon": 5.5532200000000005,
+     "z": 1967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Aiguille",
+     "lat": 44.84194,
+     "lon": 5.5525,
+     "z": 2085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Col",
+     "von_z": 1050,
+     "bis_z": 1627,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1627,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Gelbe Wand",
+     "von_z": 1850,
+     "bis_z": 1967,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Ausstiegsrisse",
+     "von_z": 1967,
+     "bis_z": 2085,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille",
+    "https://www.camptocamp.org/waypoints/107248/fr/mont-aiguille"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+   ],
+   "offen": "23. August 1929. Damals mit künstlichen Mitteln, heutiger Grad für freie Kletterei."
+  },
+  {
+   "id": "MM_NEU_MONT_AIGUILLE_VOIE_DU_29_MAI",
+   "name": "Voie du 29 Mai",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Serge Coupé und G. Lyan",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": false,
+   "grad_original": "TD-, 5b, A1",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Parkplatz La Richardière",
+     "lat": 44.84,
+     "lon": 5.572,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Aupet",
+     "lat": 44.843,
+     "lon": 5.56,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg 29 Mai",
+     "lat": 44.84094,
+     "lon": 5.5543000000000005,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte 29 Mai",
+     "lat": 44.84134,
+     "lon": 5.55358,
+     "z": 1967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Aiguille",
+     "lat": 44.84194,
+     "lon": 5.5525,
+     "z": 2085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Col",
+     "von_z": 1050,
+     "bis_z": 1627,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1627,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Verschneidungen unten",
+     "von_z": 1850,
+     "bis_z": 1967,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Obere Platten",
+     "von_z": 1967,
+     "bis_z": 2085,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille",
+    "https://www.camptocamp.org/waypoints/107248/fr/mont-aiguille"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+   ],
+   "offen": "29. Mai 1951."
+  },
+  {
+   "id": "MM_NEU_MONT_AIGUILLE_PILIER_SUD",
+   "name": "Südpfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Serge Coupé und A. Cornaz",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "TD-, 5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Parkplatz La Richardière",
+     "lat": 44.84,
+     "lon": 5.572,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Aupet",
+     "lat": 44.843,
+     "lon": 5.56,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südpfeiler",
+     "lat": 44.83974,
+     "lon": 5.5529,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südpfeiler",
+     "lat": 44.84062,
+     "lon": 5.55274,
+     "z": 1967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Aiguille",
+     "lat": 44.84194,
+     "lon": 5.5525,
+     "z": 2085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Col",
+     "von_z": 1050,
+     "bis_z": 1627,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1627,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Pfeiler unten",
+     "von_z": 1850,
+     "bis_z": 1967,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Pfeiler oben",
+     "von_z": 1967,
+     "bis_z": 2085,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille",
+    "https://www.camptocamp.org/waypoints/107248/fr/mont-aiguille",
+    "https://www.trieves-vercors.fr/activites/518705_voies-descalade-du-mont-aiguille/"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+   ],
+   "offen": "1. Juni 1952. Direkter Ausstieg 1958 durch Coupé und Mariet."
+  },
+  {
+   "id": "MM_NEU_MONT_AIGUILLE_VOIE_DES_ETUDIANTS",
+   "name": "Voie des Étudiants",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. L. Bernezat und J. C. Lassalle",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "TD, 6b",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Parkplatz La Richardière",
+     "lat": 44.84,
+     "lon": 5.572,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Aupet",
+     "lat": 44.843,
+     "lon": 5.56,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Étudiants",
+     "lat": 44.84114,
+     "lon": 5.5547,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Étudiants",
+     "lat": 44.84146,
+     "lon": 5.55382,
+     "z": 1967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Aiguille",
+     "lat": 44.84194,
+     "lon": 5.5525,
+     "z": 2085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Col",
+     "von_z": 1050,
+     "bis_z": 1627,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1627,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Steile Risse",
+     "von_z": 1850,
+     "bis_z": 1967,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Bauchiger Ausstieg",
+     "von_z": 1967,
+     "bis_z": 2085,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille",
+    "https://www.camptocamp.org/waypoints/107248/fr/mont-aiguille"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+   ],
+   "offen": "20. und 21. August 1960."
+  },
+  {
+   "id": "MM_NEU_MONT_AIGUILLE_TOUR_DES_GEMEAUX",
+   "name": "Tour des Gémeaux",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "erstbegeher": "B. Clunet-Coste und J. C. Planchon",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, 5c",
+   "grad_uiaa": 5,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Parkplatz La Richardière",
+     "lat": 44.84,
+     "lon": 5.572,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Aupet",
+     "lat": 44.843,
+     "lon": 5.56,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Gémeaux",
+     "lat": 44.84254,
+     "lon": 5.5503,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Gémeaux",
+     "lat": 44.8423,
+     "lon": 5.5511800000000004,
+     "z": 1967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Aiguille",
+     "lat": 44.84194,
+     "lon": 5.5525,
+     "z": 2085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Col",
+     "von_z": 1050,
+     "bis_z": 1627,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1627,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Turm unten",
+     "von_z": 1850,
+     "bis_z": 1967,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Turm oben",
+     "von_z": 1967,
+     "bis_z": 2085,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille",
+    "https://www.camptocamp.org/waypoints/107248/fr/mont-aiguille",
+    "https://www.trieves-vercors.fr/activites/518705_voies-descalade-du-mont-aiguille/"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+   ],
+   "offen": "25. Mai 1963."
+  },
+  {
+   "id": "MM_NEU_MONT_AIGUILLE_DIRECTISSIME_EST",
+   "name": "Direktissima Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "G. Cretin, M. Robert und A. Rebreyend",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 6b, A2",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Parkplatz La Richardière",
+     "lat": 44.84,
+     "lon": 5.572,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Aupet",
+     "lat": 44.843,
+     "lon": 5.56,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Direktissima",
+     "lat": 44.84234,
+     "lon": 5.5551,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Direktissima",
+     "lat": 44.84218,
+     "lon": 5.55406,
+     "z": 1967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Aiguille",
+     "lat": 44.84194,
+     "lon": 5.5525,
+     "z": 2085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Col",
+     "von_z": 1050,
+     "bis_z": 1627,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1627,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Untere Ostwand",
+     "von_z": 1850,
+     "bis_z": 1967,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Dächer",
+     "von_z": 1967,
+     "bis_z": 2085,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+   ],
+   "offen": "26. September 1965."
+  },
+  {
+   "id": "MM_NEU_MONT_AIGUILLE_VOIE_DES_DIABLES",
+   "name": "Voie des Diables",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "jahr_genau": "belegt",
+   "erstbegeher": "C. Baudet, H. Desmoulins, F. Diaféra und J. Durand",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 6b, A1",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Parkplatz La Richardière",
+     "lat": 44.84,
+     "lon": 5.572,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de l'Aupet",
+     "lat": 44.843,
+     "lon": 5.56,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Diables",
+     "lat": 44.84414,
+     "lon": 5.5537,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Diables",
+     "lat": 44.84326,
+     "lon": 5.5532200000000005,
+     "z": 1967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Aiguille",
+     "lat": 44.84194,
+     "lon": 5.5525,
+     "z": 2085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Col",
+     "von_z": 1050,
+     "bis_z": 1627,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1627,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Diables unten",
+     "von_z": 1850,
+     "bis_z": 1967,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    },
+    {
+     "name": "Diables oben",
+     "von_z": 1967,
+     "bis_z": 2085,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mont-aiguille.fr/blogs/les-topos/ascension-du-mont-aiguille",
+    "https://www.camptocamp.org/waypoints/107248/fr/mont-aiguille"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+   ],
+   "offen": "Nur Name und Grad belegt."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Weitere der rund 50 Routen (Coluche, Trilio und andere) nicht aufgenommen."
+}
