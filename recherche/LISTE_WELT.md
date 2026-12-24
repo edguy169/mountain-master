@@ -937,7 +937,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 299.1 Hoggar / Ahaggar (1 Ziele, 1 Einträge)
 
-- [ ] Mount Tahat (2908 m), 1, `recherche/massiv_244/OBJ_AFRICA_SAHARA_MOUNT_TAHAT.json`
+- [x] Mount Tahat (2908 m), 1, `recherche/massiv_244/OBJ_AFRICA_SAHARA_MOUNT_TAHAT.json`
 
 ### Stück 295.1 Tibesti, Emi Koussi (1 Ziele, 1 Einträge)
 
