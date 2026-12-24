@@ -4,7 +4,7 @@ Erzeugt am 21.12.2026 aus `daten/massivliste.json` und `daten/routen.json`. 21 A
 
 Jedes Abenteuer hat genau eine Route (P46). Stehen in `daten/routen.json` zwei Einträge, ist einer die Route und der andere eine Variante oder ein Stil. Dann die üblichste Strecke als Route nehmen und den Rest unter `varianten` vermerken. Was je Abenteuer recherchiert wird und wie die Datei aussieht, steht am Ende von `recherche/FORMAT_RECHERCHE.md` unter „Abenteuer (P331)“. Geprüft wird mit `python3 recherche/pruefen_abenteuer.py <datei>`.
 
-- [ ] Ski to the South Pole, 2, `recherche/abenteuer/ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE.json`. Die Varianten allein oder ohne Unterstützung sind Stile auf derselben Route, keine eigenen Abenteuer. Ihre Einträge aus `daten/routen.json` gehören hierher, vor allem für die Rekorde.
+- [x] Ski to the South Pole, 2, `recherche/abenteuer/ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE.json`. Die Varianten allein oder ohne Unterstützung sind Stile auf derselben Route, keine eigenen Abenteuer. Ihre Einträge aus `daten/routen.json` gehören hierher, vor allem für die Rekorde.
 - [x] Southern Patagonian Icefield Crossing, 1, `recherche/abenteuer/ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_SOUTHERN_PATAGONIAN_ICEFIELD_CROSSING.json`.
 - [x] Full North-South Patagonian Icefield Traverse, 1, `recherche/abenteuer/ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_FULL_NORTH_SOUTH_PATAGONIAN_ICEFIELD_TRAVERSE.json`.
 - [x] Alaska-Yukon Wilderness Traverse, 1, `recherche/abenteuer/ADV_NORTH_AMERICA_ALASKA_YUKON_ALASKA_YUKON_WILDERNESS_TRAVERSE.json`.

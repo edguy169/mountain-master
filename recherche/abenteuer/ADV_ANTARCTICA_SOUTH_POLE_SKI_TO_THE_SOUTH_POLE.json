@@ -1,0 +1,301 @@
+{
+ "ziel": "ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE",
+ "name": "Ski to the South Pole",
+ "start": {
+  "name": "Hercules Inlet",
+  "lat": -79.98,
+  "lon": -79.9
+ },
+ "ende": {
+  "name": "Geografischer Südpol",
+  "lat": -90.0,
+  "lon": 0.0
+ },
+ "laenge_km": 1130,
+ "wegpunkte": [
+  {
+   "name": "Hercules Inlet",
+   "lat": -79.98,
+   "lon": -79.9,
+   "z": 242,
+   "km": 0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Aufstieg bei den Wilson-Nunatakern",
+   "lat": -80.0199,
+   "lon": -80.1996,
+   "z": 480,
+   "km": 8,
+   "genau": "belegt"
+  },
+  {
+   "name": "Messpunkt 80,6 Grad Süd",
+   "lat": -80.5775,
+   "lon": -80.5941,
+   "z": 824,
+   "km": 82,
+   "genau": "belegt"
+  },
+  {
+   "name": "Messpunkt 81,6 Grad Süd",
+   "lat": -81.6401,
+   "lon": -80.6311,
+   "z": 852,
+   "km": 200,
+   "genau": "belegt"
+  },
+  {
+   "name": "Erster Nachschub bei 83 Grad",
+   "lat": -83.0,
+   "lon": -80.7,
+   "z": 1112,
+   "km": 353,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Thiel Corner Skiway",
+   "lat": -85.0833,
+   "lon": -80.7833,
+   "z": 1355,
+   "km": 583,
+   "genau": "belegt"
+  },
+  {
+   "name": "Dritter Nachschub bei 87 Grad",
+   "lat": -87.0,
+   "lon": -81.0,
+   "z": 2134,
+   "km": 796,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Letzter Breitengrad (89 Grad)",
+   "lat": -89.0,
+   "lon": -81.0,
+   "z": 2728,
+   "km": 1019,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Geografischer Südpol",
+   "lat": -90.0,
+   "lon": 0.0,
+   "z": 2835,
+   "km": 1130,
+   "genau": "belegt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Aufstieg vom Schelfeis durch die Spaltenzone",
+   "von_km": 0,
+   "bis_km": 82,
+   "boden": "Gletscher",
+   "hoehe_von": 242,
+   "hoehe_bis": 824,
+   "gefahren": [
+    "Gletscherspalten",
+    "Gegenwind",
+    "Kälte"
+   ]
+  },
+  {
+   "name": "Offene Schneefläche",
+   "von_km": 82,
+   "bis_km": 200,
+   "boden": "Schnee",
+   "hoehe_von": 824,
+   "hoehe_bis": 852,
+   "gefahren": [
+    "Gegenwind",
+    "Whiteout",
+    "vereinzelte Spalten"
+   ]
+  },
+  {
+   "name": "Erste höhere Windrippen",
+   "von_km": 200,
+   "bis_km": 353,
+   "boden": "Sastrugi",
+   "hoehe_von": 852,
+   "hoehe_bis": 1112,
+   "gefahren": [
+    "Gegenwind",
+    "Whiteout",
+    "Sastrugi"
+   ]
+  },
+  {
+   "name": "Weg zum Thiel Corner",
+   "von_km": 353,
+   "bis_km": 583,
+   "boden": "Schnee",
+   "hoehe_von": 1112,
+   "hoehe_bis": 1355,
+   "gefahren": [
+    "Gegenwind",
+    "Spalten",
+    "Kälte"
+   ]
+  },
+  {
+   "name": "Anstieg auf das Polarplateau",
+   "von_km": 583,
+   "bis_km": 796,
+   "boden": "Sastrugi",
+   "hoehe_von": 1355,
+   "hoehe_bis": 2134,
+   "gefahren": [
+    "große Sastrugi",
+    "Gegenwind",
+    "Kälte"
+   ]
+  },
+  {
+   "name": "Hohes Plateau mit bis zu 1 m hohen Sastrugi",
+   "von_km": 796,
+   "bis_km": 1019,
+   "boden": "Sastrugi",
+   "hoehe_von": 2134,
+   "hoehe_bis": 2728,
+   "gefahren": [
+    "große Sastrugi",
+    "Kälte",
+    "Höhe",
+    "Erschöpfung"
+   ]
+  },
+  {
+   "name": "Letzter Breitengrad zur Station",
+   "von_km": 1019,
+   "bis_km": 1130,
+   "boden": "Schnee",
+   "hoehe_von": 2728,
+   "hoehe_bis": 2835,
+   "gefahren": [
+    "Kälte",
+    "Höhe",
+    "Erfrierungen"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "Anfang November bis Mitte Januar",
+  "temperatur": "minus 40 bis minus 25 Grad, mit Wind gefühlt bis minus 50",
+  "wind": "fast ständig Gegenwind von vorn, dazu Tage ohne Sicht"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1911,
+   "wer": "Roald Amundsen mit vier Begleitern, auf Ski mit Hundeschlitten von der Walfischbucht, erste Menschen am Pol am 14.12.1911",
+   "quelle": "https://en.wikipedia.com/wiki/Amundsen"
+  },
+  {
+   "art": "erster",
+   "jahr": 1986,
+   "wer": "Robert Swan, Roger Mear und Gareth Wood, erste Skiexpedition ohne Hunde, 69 Tage vom Ross-Schelfeis, Ankunft 11.1.1986",
+   "quelle": "https://www.guinnessworldrecords.com/world-records/663833-first-ski-expedition-to-the-south-pole"
+  },
+  {
+   "art": "erster",
+   "jahr": 1989,
+   "wer": "Gruppe unter Martyn Williams, erste geführte Skitour von dieser Seite mit Schneemobilen als Begleitung, Ankunft 17.1.1989, darunter Victoria Murden und Shirley Metz als erste Frauen über Land",
+   "quelle": "https://southpolestation.com/trivia/history/skiers.html"
+  },
+  {
+   "art": "erster",
+   "jahr": 1989,
+   "wer": "Reinhold Messner und Arved Fuchs, am 30.12.1989 erstmals ohne Tiere und Motoren am Pol (Ski und Segel, anderer Startpunkt, Teil ihrer Durchquerung)",
+   "quelle": "https://en.wikipedia.com/wiki/South_Pole"
+  },
+  {
+   "art": "allein",
+   "jahr": 1993,
+   "wer": "Erling Kagge, erster allein und ohne Nachschub, 50 Tage von der Berkner-Insel, Ankunft 7.1.1993",
+   "quelle": "https://www.guinnessworldrecords.com/world-records/first-solo-expedition-to-the-south-pole"
+  },
+  {
+   "art": "allein",
+   "jahr": 1994,
+   "wer": "Liv Arnesen, erste Frau allein und ohne Hilfe, 50 Tage ab Hercules Inlet, Ankunft 24.12.1994",
+   "quelle": "https://www.guinnessworldrecords.com/world-records/115583-first-woman-to-complete-a-journey-to-the-south-pole-solo-unsupported-and-unassis"
+  },
+  {
+   "art": "schnellster",
+   "jahr": 2011,
+   "wer": "Christian Eide, allein ohne Nachschub ab Hercules Inlet in 24 Tagen 1 Stunde 13 Minuten (Rekord bis 2024)",
+   "quelle": "https://www.guinnessworldrecords.com/world-records/fastest-solo-unsupported-and-unassisted-journey-to-the-south-pole"
+  },
+  {
+   "art": "schnellster",
+   "jahr": 2024,
+   "wer": "Vincent Colliard, allein ohne Nachschub ab Hercules Inlet in 22 Tagen 6 Stunden 8 Minuten",
+   "quelle": "https://www.guinnessworldrecords.com/world-records/fastest-solo-unsupported-and-unassisted-journey-to-the-south-pole"
+  },
+  {
+   "art": "schnellster",
+   "jahr": 2023,
+   "wer": "Preet Chandi, schnellste Frau allein ohne Nachschub, 31 Tage 13 Stunden 19 Minuten",
+   "quelle": "https://www.guinnessworldrecords.com/world-records/fastest-solo-unsupported-and-unassisted-journey-to-the-south-pole-%28female%29"
+  }
+ ],
+ "stand_1963": "Die Route gab es noch nicht. Am Pol waren bis dahin Amundsen (1911, Ski und Hunde), Scott (1912, zu Fuß und mit Ski, Rückweg tödlich) und spätere Fahrten mit Flugzeug und Fahrzeugen. Von Hercules Inlet war noch niemand gegangen. Am Pol stand seit 1956 die amerikanische Station.",
+ "anreise": {
+  "wie": "Flug von Punta Arenas zum Lager am Union Glacier (früher Patriot Hills), weiter mit Kufenflugzeug nach Hercules Inlet, Rückflug vom Pol",
+  "ab_jahr": 1985,
+  "erlaubnis": "Genehmigung eines Staates des Antarktisvertrags nötig, der Anbieter hilft dabei"
+ },
+ "stationen": [
+  {
+   "name": "Patriot Hills",
+   "baujahr": 1987,
+   "lat": -80.33,
+   "lon": -81.33
+  },
+  {
+   "name": "Union Glacier Camp",
+   "baujahr": null,
+   "lat": -79.77,
+   "lon": -83.27
+  },
+  {
+   "name": "Thiel Corner Skiway",
+   "baujahr": null,
+   "lat": -85.0833,
+   "lon": -80.7833
+  },
+  {
+   "name": "Amundsen-Scott-Station am Südpol",
+   "baujahr": 1956,
+   "lat": -90.0,
+   "lon": 0.0
+  }
+ ],
+ "varianten": "Stile auf derselben Route sind allein, ohne Nachschub, ohne Hilfe durch Wind oder Fahrzeuge. Andere Startpunkte sind der Messner Start (kürzer, rund 860 km), die Berkner-Insel (Kagge) und Amundsens Weg über den Axel-Heiberg-Gletscher. Viele gehen nur den letzten Breitengrad (111 km).",
+ "quellen": [
+  "https://antarctic-logistics.com/wp-content/uploads/2016/07/Ski_SP_Hercules_Inlet_Itinerary.pdf",
+  "https://explorersweb.com/the-10-most-popular-routes-to-the-south-pole/",
+  "https://explorersweb.com/?p=1878",
+  "https://explorersweb.com/?p=1006",
+  "https://explorersweb.com/?p=229",
+  "https://southpolestation.com/trivia/history/skiers.html",
+  "https://explorersweb.com/?p=681",
+  "https://antarctic-logistics.com/about-ale/our-history/",
+  "https://adventureconsultants.com/files/Trip-Notes-Antarctica-Arctic/South-Pole-ATW-2026-27-Trip-Notes.pdf",
+  "https://adventureconsultants.com/files/Trip-Notes-Antarctica-Arctic/Ski-Antarctica-2025-26-Trip-Notes.pdf",
+  "https://www.wikipedia.org/wiki/Antarctic_tourism",
+  "https://www.bergundsteigen.com/en/?p=458",
+  "daten/routen.json",
+  "https://en.wikipedia.com/wiki/Amundsen",
+  "https://en.wikipedia.com/wiki/South_Pole",
+  "https://southpolestation.com/trivia/history/skiers.html",
+  "https://www.guinnessworldrecords.com/world-records/115583-first-woman-to-complete-a-journey-to-the-south-pole-solo-unsupported-and-unassis",
+  "https://www.guinnessworldrecords.com/world-records/663833-first-ski-expedition-to-the-south-pole",
+  "https://www.guinnessworldrecords.com/world-records/fastest-solo-unsupported-and-unassisted-journey-to-the-south-pole",
+  "https://www.guinnessworldrecords.com/world-records/fastest-solo-unsupported-and-unassisted-journey-to-the-south-pole-%28female%29",
+  "https://www.guinnessworldrecords.com/world-records/first-solo-expedition-to-the-south-pole"
+ ],
+ "bemerkung_fehlend": "Lage von Hercules Inlet und der Nachschubpunkte bei 83 und 87 Grad geschätzt. Höhen aus dem Höhenraster, die Messpunkte bei 80, 80,6 und 81,6 Grad stammen von Expeditionen aus dem Dezember 2015. Die Grenzen der Abschnitte sind geschätzt. Eine Winterbegehung zum Pol wurde nicht gefunden. Die Lage von Thiel Corner ist je nach Quelle verschieden (Anbieter 80 Grad West, Wikipedia 88 Grad West), genommen ist die Angabe des Anbieters. Der Eintrag 'Solo Unsupported South Pole Route' in daten/routen.json nennt 1967 als erstes Jahr, dafür fand sich kein Beleg, die erste belegte Alleingehung ist 1993. Die Routen über die Transantarktischen Berge sind nicht erfasst."
+}
