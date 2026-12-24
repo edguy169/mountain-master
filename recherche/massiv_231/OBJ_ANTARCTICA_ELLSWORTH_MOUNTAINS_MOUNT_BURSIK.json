@@ -1,0 +1,465 @@
+{
+ "ziel": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_BURSIK",
+ "name": "Mount Bursik",
+ "hoehe": 2500,
+ "lat": -79.711,
+ "lon": -84.403,
+ "offen": "Gipfel laut Höhenmodell bei -79.711, -84.403 (2460 m), die Liste hat -79.7167, -84.3833.",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Sandstein, Konglomerat und Vulkangestein",
+   "fest": "normal",
+   "quelle": "https://EN.wikipedia.com/wiki/Geology_of_the_Ellsworth_Mountains"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Bursik",
+   "lat": -79.711,
+   "lon": -84.403,
+   "z": 2500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Bursik"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_BURSIK_NORTH_FACE_SECOND_ASCENT",
+   "name": "Nordwand von Westen, zweite Besteigung",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Ralf Laier, Simon Abrahams, Todd Passey",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "neue Route, mit Ski abgefahren",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Eisfläche westlich der Soholt Peaks",
+     "lat": -79.705,
+     "lon": -84.485,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter der Nordwand",
+     "lat": -79.7065,
+     "lon": -84.442,
+     "z": 2051,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -79.7085,
+     "lon": -84.425,
+     "z": 2189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand, Mitte",
+     "lat": -79.7095,
+     "lon": -84.415,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Bursik",
+     "lat": -79.711,
+     "lon": -84.403,
+     "z": 2500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch von Westen",
+     "von_z": 1830,
+     "bis_z": 2051,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    },
+    {
+     "name": "Ins Becken",
+     "von_z": 2051,
+     "bis_z": 2189,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    },
+    {
+     "name": "Untere Nordwand",
+     "von_z": 2189,
+     "bis_z": 2270,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 2270,
+     "bis_z": 2500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": 30,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf",
+    "https://antarctic-logistics.com/?p=469",
+    "https://antarctic-logistics.com/the-heritage-of-discovery/"
+   ],
+   "gesucht": [
+    "Mount Bursik Heritage Range Antarctica ascent north face Patriot Hills climbers",
+    "\"Bursik\" first ascent 2000s Heritage Range Soholt Peaks climbed Gildea",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf north face from the west",
+    "Seite geöffnet https://antarctic-logistics.com/?p=469 second ascent new route"
+   ],
+   "offen": "Dezember 2011. Belegt sind Anstieg von Westen durch die Nordwand und erste Skiabfahrt. Linie, Schwierigkeit und Punkte sind geschätzt. Die Daten im Spiel nennen 1966, das ist falsch."
+  },
+  {
+   "id": "ROUTE_MOUNT_BURSIK_NORMAL_GLACIER_RIDGE_ROUTE",
+   "name": "Erstbesteigung (Weg unbekannt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf",
+    "https://antarctic-logistics.com/?p=469"
+   ],
+   "gesucht": [
+    "Mount Bursik Heritage Range Antarctica ascent north face Patriot Hills climbers",
+    "\"Bursik\" first ascent 2000s Heritage Range Soholt Peaks climbed Gildea",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf Bursik first ascent",
+    "Seite geöffnet https://antarctic-logistics.com/?p=469 first ascent nicht genannt",
+    "Seite geöffnet https://antarctic-logistics.com/the-heritage-of-discovery/ first ascent nicht genannt"
+   ],
+   "offen": "Die zweite Besteigung 2011 belegt, dass der Berg vorher einmal bestiegen wurde. Wer, wann und auf welchem Weg, steht nirgends. Die Daten im Spiel nennen 1966 und einen Grat, dafür gibt es keinen Beleg. Ohne Linie.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_BURSIK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Ralf Laier, Simon Abrahams, Todd Passey",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "neue Route, mit Ski abgefahren",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Eisfläche westlich der Soholt Peaks",
+     "lat": -79.705,
+     "lon": -84.485,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter der Nordwand",
+     "lat": -79.7065,
+     "lon": -84.442,
+     "z": 2051,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -79.7085,
+     "lon": -84.425,
+     "z": 2189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand, Mitte",
+     "lat": -79.7095,
+     "lon": -84.415,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Bursik",
+     "lat": -79.711,
+     "lon": -84.403,
+     "z": 2500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch von Westen",
+     "von_z": 1830,
+     "bis_z": 2051,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    },
+    {
+     "name": "Ins Becken",
+     "von_z": 2051,
+     "bis_z": 2189,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    },
+    {
+     "name": "Untere Nordwand",
+     "von_z": 2189,
+     "bis_z": 2270,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 2270,
+     "bis_z": 2500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": 30,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf",
+    "https://antarctic-logistics.com/?p=469",
+    "https://antarctic-logistics.com/the-heritage-of-discovery/"
+   ],
+   "gesucht": [
+    "Mount Bursik Heritage Range Antarctica ascent north face Patriot Hills climbers",
+    "\"Bursik\" first ascent 2000s Heritage Range Soholt Peaks climbed Gildea",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf north face from the west",
+    "Seite geöffnet https://antarctic-logistics.com/?p=469 second ascent new route"
+   ],
+   "offen": "Dezember 2011. Belegt sind Anstieg von Westen durch die Nordwand und erste Skiabfahrt. Linie, Schwierigkeit und Punkte sind geschätzt. Die Daten im Spiel nennen 1966, das ist falsch.",
+   "gleich_wie": "ROUTE_MOUNT_BURSIK_NORTH_FACE_SECOND_ASCENT"
+  },
+  {
+   "id": "MM_NEU_BURSIK_ABSTIEG",
+   "name": "Üblicher Abstieg über die Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Ralf Laier, Simon Abrahams, Todd Passey",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "neue Route, mit Ski abgefahren",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Eisfläche westlich der Soholt Peaks",
+     "lat": -79.705,
+     "lon": -84.485,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter der Nordwand",
+     "lat": -79.7065,
+     "lon": -84.442,
+     "z": 2051,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -79.7085,
+     "lon": -84.425,
+     "z": 2189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand, Mitte",
+     "lat": -79.7095,
+     "lon": -84.415,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Bursik",
+     "lat": -79.711,
+     "lon": -84.403,
+     "z": 2500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch von Westen",
+     "von_z": 1830,
+     "bis_z": 2051,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    },
+    {
+     "name": "Ins Becken",
+     "von_z": 2051,
+     "bis_z": 2189,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    },
+    {
+     "name": "Untere Nordwand",
+     "von_z": 2189,
+     "bis_z": 2270,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 2270,
+     "bis_z": 2500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": 30,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf",
+    "https://antarctic-logistics.com/?p=469",
+    "https://antarctic-logistics.com/the-heritage-of-discovery/"
+   ],
+   "gesucht": [
+    "Mount Bursik Heritage Range Antarctica ascent north face Patriot Hills climbers",
+    "\"Bursik\" first ascent 2000s Heritage Range Soholt Peaks climbed Gildea",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20313-317%20Antarctica%20Notes.pdf north face from the west",
+    "Seite geöffnet https://antarctic-logistics.com/?p=469 second ascent new route"
+   ],
+   "offen": "Dezember 2011. Belegt sind Anstieg von Westen durch die Nordwand und erste Skiabfahrt. Linie, Schwierigkeit und Punkte sind geschätzt. Die Daten im Spiel nennen 1966, das ist falsch.",
+   "gleich_wie": "ROUTE_MOUNT_BURSIK_NORTH_FACE_SECOND_ASCENT"
+  }
+ ]
+}

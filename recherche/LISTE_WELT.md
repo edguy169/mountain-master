@@ -990,7 +990,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 284.1 Heritage Range (1 Ziele, 2 Einträge)
 
-- [ ] Mount Bursik (2500 m), 2, `recherche/massiv_231/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_BURSIK.json`
+- [x] Mount Bursik (2500 m), 2, `recherche/massiv_231/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_BURSIK.json`
 
 ### Stück 208.1 Sentinel Range (7 Ziele, 15 Einträge)
 
