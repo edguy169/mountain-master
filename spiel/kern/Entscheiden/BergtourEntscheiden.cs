@@ -280,7 +280,7 @@ public sealed partial class Bergtour
     public Beschluss? LetzterBeschluss { get; private set; }
 
     /// <summary>
-    /// OFFENE FRAGE im Bericht S4a, ohne Entscheidung aus: Weigert sich einer und sie dürfen sich nicht teilen, kehren laut P170 alle um, auch wenn beide lieber gewartet hätten. Ist das hier an, nehmen sie zuerst etwas, wobei sich keiner weigert.
+    /// P341: Weigert sich einer und sie dürfen sich nicht teilen, nehmen sie zuerst etwas, wobei sich keiner weigert (Pause, Biwak, mit Haken statt frei). Aus heißt, alle kehren sofort um.
     /// </summary>
     public bool ErstEinenAnderenWeg { get; set; } = true;
 
