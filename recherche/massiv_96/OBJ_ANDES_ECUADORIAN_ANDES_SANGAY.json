@@ -1,0 +1,751 @@
+{
+ "ziel": "OBJ_ANDES_ECUADORIAN_ANDES_SANGAY",
+ "name": "Sangay",
+ "hoehe": 5230,
+ "lat": -2.0049,
+ "lon": -78.3417,
+ "gestein": [
+  {
+   "was": "Berg allgemein",
+   "gestein": "Lava und Asche",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Sangay",
+   "lat": -2.0049,
+   "lon": -78.3417,
+   "z": 5230,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager La Playa",
+   "lat": -2.015,
+   "lon": -78.372,
+   "z": 3600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+  }
+ ],
+ "bemerkung_orte": "Gipfel nach OpenStreetMap, Lager geschätzt. Das Höhenraster zeigt am Lager 3734 m.",
+ "bemerkung_fehlend": "Weitere Wege der Guides sind möglich, gelesen wurde nichts dazu.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_SANGAY_NORTHWEST_NORMAL_ROUTE",
+   "name": "Normalweg von La Playa (Südwestflanke)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1929,
+   "erstbegeher": [
+    "Waddell Austin",
+    "Robert Moore",
+    "Terris Moore",
+    "Lewis Thorne"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager La Playa",
+     "lat": -2.015,
+     "lon": -78.372,
+     "z": 3734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ebene über dem Páramo",
+     "lat": -2.0128,
+     "lon": -78.3632,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwestflanke",
+     "lat": -2.0095,
+     "lon": -78.354,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterplateau",
+     "lat": -2.0062,
+     "lon": -78.345,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sangay",
+     "lat": -2.0049,
+     "lon": -78.3417,
+     "z": 5230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Roter Lavastrom",
+     "von_z": 3734,
+     "bis_z": 4000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    },
+    {
+     "name": "Asche und Geröll",
+     "von_z": 4000,
+     "bis_z": 4600,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    },
+    {
+     "name": "Gefrorene Asche und Firn",
+     "von_z": 4600,
+     "bis_z": 5150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    },
+    {
+     "name": "Kraterrand",
+     "von_z": 5150,
+     "bis_z": 5230,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-southwest-face/167514",
+    "https://www.summitpost.org/view_object.php?object_id=154963",
+    "https://americanalpineclub.org/publications/aaj/south-america-ecuador-sangay/"
+   ],
+   "offen": "4. August 1929 laut SummitPost. Die alte Liste nennt Nordwest, die Quellen nennen die West- und Südwestseite. Die Lage des höchsten Punkts ändert sich mit den Kratern. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Sangay volcano climbing route description first ascent 1929 La Playa northwest flank",
+    "Seite geöffnet https://summitpost.org/normal-route-southwest-face/167514 Normal Route",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-ecuador-sangay/ west side"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SANGAY_WEST_RIDGE",
+   "name": "Westrücken (alte Liste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westrückens",
+     "lat": -2.0052,
+     "lon": -78.37,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Westrücken",
+     "lat": -2.005,
+     "lon": -78.356,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Westrücken",
+     "lat": -2.0047,
+     "lon": -78.348,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sangay",
+     "lat": -2.0049,
+     "lon": -78.3417,
+     "z": 5230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Rücken",
+     "von_z": 3900,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    },
+    {
+     "name": "Steiler Rücken",
+     "von_z": 4400,
+     "bis_z": 4950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4950,
+     "bis_z": 5230,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/normal-route-southwest-face/167514",
+    "https://americanalpineclub.org/publications/aaj/south-america-ecuador-sangay/"
+   ],
+   "offen": "Die alte Liste nennt 1955, in den gelesenen Texten kommt kein eigener Westgrat vor. Linie geschätzt.",
+   "gesucht": [
+    "Sangay volcano climbing route description first ascent 1929 La Playa northwest flank",
+    "Seite geöffnet https://summitpost.org/normal-route-southwest-face/167514 other routes",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-ecuador-sangay/ west side"
+   ]
+  },
+  {
+   "id": "MM_NEU_SANGAY_OSTFLANKE_1966",
+   "name": "Ostflanke von Macas (Bonington, Snow, Larrea)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": [
+    "Christian Bonington",
+    "Sebastian Snow",
+    "Jorge Larrea"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager im Urwald Ost",
+     "lat": -2.006,
+     "lon": -78.31,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostflanke",
+     "lat": -2.0057,
+     "lon": -78.324,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher der Ostflanke",
+     "lat": -2.0052,
+     "lon": -78.334,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sangay",
+     "lat": -2.0049,
+     "lon": -78.3417,
+     "z": 5230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch den Urwald",
+     "von_z": 3500,
+     "bis_z": 4100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-ecuador-sangay/"
+    },
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 4100,
+     "bis_z": 4800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-ecuador-sangay/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4800,
+     "bis_z": 5230,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-ecuador-sangay/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-ecuador-sangay/"
+   ],
+   "offen": "Sechs Tage durch den Urwald. Jahr aus dem Erscheinungsjahr 1967 geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Sangay volcano climbing route description first ascent 1929 La Playa northwest flank",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-ecuador-sangay/ east flank"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_SANGAY_SUEDOSTHAENGE_1971",
+   "name": "Südosthänge (Bednar)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "erstbegeher": [
+    "Peter Bednar"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "35 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Südost",
+     "lat": -2.025,
+     "lon": -78.325,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südosthang",
+     "lat": -2.016,
+     "lon": -78.332,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südosthang",
+     "lat": -2.009,
+     "lon": -78.338,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sangay",
+     "lat": -2.0049,
+     "lon": -78.3417,
+     "z": 5230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lavahänge",
+     "von_z": 3900,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197345202"
+    },
+    {
+     "name": "Fünfunddreißig Grad Hang",
+     "von_z": 4500,
+     "bis_z": 5000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197345202"
+    },
+    {
+     "name": "Gipfelbereich",
+     "von_z": 5000,
+     "bis_z": 5230,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197345202"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197345202"
+   ],
+   "offen": "8. Januar 1971. Nach dem Beben von 1970 hatte sich der Lavastrom verlegt. Linie geschätzt.",
+   "gesucht": [
+    "Sangay volcano climbing route description first ascent 1929 La Playa northwest flank"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SANGAY_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (von La Playa)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1929,
+   "erstbegeher": [
+    "Waddell Austin",
+    "Robert Moore",
+    "Terris Moore",
+    "Lewis Thorne"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager La Playa",
+     "lat": -2.015,
+     "lon": -78.372,
+     "z": 3734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ebene über dem Páramo",
+     "lat": -2.0128,
+     "lon": -78.3632,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwestflanke",
+     "lat": -2.0095,
+     "lon": -78.354,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterplateau",
+     "lat": -2.0062,
+     "lon": -78.345,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sangay",
+     "lat": -2.0049,
+     "lon": -78.3417,
+     "z": 5230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Roter Lavastrom",
+     "von_z": 3734,
+     "bis_z": 4000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    },
+    {
+     "name": "Asche und Geröll",
+     "von_z": 4000,
+     "bis_z": 4600,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    },
+    {
+     "name": "Gefrorene Asche und Firn",
+     "von_z": 4600,
+     "bis_z": 5150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    },
+    {
+     "name": "Kraterrand",
+     "von_z": 5150,
+     "bis_z": 5230,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-southwest-face/167514",
+    "https://www.summitpost.org/view_object.php?object_id=154963"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "Sangay volcano climbing route description first ascent 1929 La Playa northwest flank",
+    "Seite geöffnet https://summitpost.org/normal-route-southwest-face/167514 walk-up"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SANGAY_NORTHWEST_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SANGAY_ABSTIEG",
+   "name": "Abstieg nach La Playa",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager La Playa",
+     "lat": -2.015,
+     "lon": -78.372,
+     "z": 3734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ebene",
+     "lat": -2.0128,
+     "lon": -78.3632,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterplateau",
+     "lat": -2.0062,
+     "lon": -78.345,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sangay",
+     "lat": -2.0049,
+     "lon": -78.3417,
+     "z": 5230,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lavastrom hinab",
+     "von_z": 3734,
+     "bis_z": 4000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    },
+    {
+     "name": "Südwestflanke hinab",
+     "von_z": 4000,
+     "bis_z": 5150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    },
+    {
+     "name": "Vom Gipfel zum Plateau",
+     "von_z": 5150,
+     "bis_z": 5230,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-southwest-face/167514"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-southwest-face/167514"
+   ],
+   "offen": "Etwa drei Stunden.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/normal-route-southwest-face/167514 descent"
+   ]
+  }
+ ]
+}

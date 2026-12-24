@@ -813,15 +813,15 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 114.1 Ecuadorian Andes, Sangay (1 Ziele, 2 Einträge)
 
-- [ ] Sangay (5230 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_SANGAY.json`
+- [x] Sangay (5230 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_SANGAY.json`
 
 ### Stück 113.1 Ecuadorian Andes, El Altar - El Obispo (1 Ziele, 2 Einträge)
 
-- [ ] El Altar - El Obispo (5319 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_EL_ALTAR_EL_OBISPO.json`
+- [x] El Altar - El Obispo (5319 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_EL_ALTAR_EL_OBISPO.json`
 
 ### Stück 109.1 Ecuadorian Andes, Chimborazo (2 Ziele, 4 Einträge)
 
-- [ ] Chimborazo (6263 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_CHIMBORAZO.json`
+- [x] Chimborazo (6263 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_CHIMBORAZO.json`
 - [ ] Carihuairazo (5018 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_CARIHUAIRAZO.json`
 
 ### Stück 110.1 Ecuadorian Andes, Cotopaxi (1 Ziele, 2 Einträge)

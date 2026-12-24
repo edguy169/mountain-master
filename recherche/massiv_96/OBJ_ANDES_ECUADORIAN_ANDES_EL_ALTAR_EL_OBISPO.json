@@ -1,0 +1,550 @@
+{
+ "ziel": "OBJ_ANDES_ECUADORIAN_ANDES_EL_ALTAR_EL_OBISPO",
+ "name": "El Altar - El Obispo",
+ "hoehe": 5319,
+ "lat": -1.68459,
+ "lon": -78.4228,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Vulkangestein",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/el-obispo-italian-route-modern/1015819"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel El Obispo",
+   "lat": -1.68459,
+   "lon": -78.4228,
+   "z": 5319,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Italiano",
+   "lat": -1.69566,
+   "lon": -78.43634,
+   "z": 4620,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Lager nach OpenStreetMap. Das Höhenraster zeigt den Gipfel zu niedrig. Die Lage in der Massivliste liegt rund 2,6 km daneben.",
+ "bemerkung_fehlend": "Die übrigen Gipfel des El Altar sind eigene Ziele oder nicht aufgenommen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_EL_ALTAR_EL_OBISPO_ITALIAN_ROUTE_OBISPO_NORMAL_ROUTE",
+   "name": "Italienerroute (ursprüngliche Linie)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": [
+    "Ferdinando Gaspard",
+    "Marino Tremonti",
+    "Claudio Zardini"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+/TD",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campamento Italiano",
+     "lat": -1.69566,
+     "lon": -78.43634,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": -1.692,
+     "lon": -78.4305,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des alten Couloirs",
+     "lat": -1.6892,
+     "lon": -78.4258,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus dem Couloir",
+     "lat": -1.6868,
+     "lon": -78.424,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Obispo",
+     "lat": -1.68459,
+     "lon": -78.4228,
+     "z": 5319,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne",
+     "von_z": 4620,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4750,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    },
+    {
+     "name": "Großes Couloir",
+     "von_z": 4900,
+     "bis_z": 5180,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 5180,
+     "bis_z": 5319,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern",
+    "https://www.summitpost.org/el-obispo-italian-route-modern/1015819",
+    "https://summitpost.org/el-altar/1015818"
+   ],
+   "offen": "7. Juli 1963. Das große Couloir ist heute stark ausgeapert. Ein Bericht von 1991 spricht von der Nordwand, die übrigen Quellen von der Südseite. Werte und Linie geschätzt.",
+   "gesucht": [
+    "El Altar Obispo routes first ascent 1963 Marino Tremonti Italian route south face",
+    "Seite geöffnet https://www.summitpost.org/el-obispo-italian-route-modern/1015819 Italian Route",
+    "Seite geöffnet https://mountainproject.com/route/113940222/el-obispo-italian-route-modern original route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_EL_ALTAR_EL_OBISPO_SOUTH_FACE_TECHNICAL_ROUTE",
+   "name": "Südwand, heutige Variante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+/TD, AI4, M4, 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campamento Italiano",
+     "lat": -1.69566,
+     "lon": -78.43634,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": -1.6925,
+     "lon": -78.4295,
+     "z": 4760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der heutigen Variante",
+     "lat": -1.689,
+     "lon": -78.4245,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemischte Rinnen",
+     "lat": -1.6866,
+     "lon": -78.4228,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Obispo",
+     "lat": -1.68459,
+     "lon": -78.4228,
+     "z": 5319,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne",
+     "von_z": 4620,
+     "bis_z": 4760,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    },
+    {
+     "name": "Gletscher zur Wand",
+     "von_z": 4760,
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    },
+    {
+     "name": "Gemischte Rinnen mit Eis",
+     "von_z": 4950,
+     "bis_z": 5180,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    },
+    {
+     "name": "Senkrechte Schlussseillänge",
+     "von_z": 5180,
+     "bis_z": 5319,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern",
+    "https://publications.americanalpineclub.org/articles/12198318402",
+    "https://www.summitpost.org/el-obispo-italian-route-modern/1015819"
+   ],
+   "offen": "Heute der übliche Weg auf den Obispo. Wer die Variante zuerst ging, ist nicht genannt. Die letzte Seillänge ist kaum abzusichern. Werte und Linie geschätzt.",
+   "gesucht": [
+    "El Altar Obispo routes first ascent 1963 Marino Tremonti Italian route south face",
+    "Seite geöffnet https://mountainproject.com/route/113940222/el-obispo-italian-route-modern modern variation",
+    "Seite geöffnet https://www.summitpost.org/el-obispo-italian-route-modern/1015819 mixed terrain"
+   ]
+  },
+  {
+   "id": "MM_NEU_EL_ALTAR_EL_OBISPO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+/TD, AI4, M4, 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campamento Italiano",
+     "lat": -1.69566,
+     "lon": -78.43634,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": -1.6925,
+     "lon": -78.4295,
+     "z": 4760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der heutigen Variante",
+     "lat": -1.689,
+     "lon": -78.4245,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemischte Rinnen",
+     "lat": -1.6866,
+     "lon": -78.4228,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Obispo",
+     "lat": -1.68459,
+     "lon": -78.4228,
+     "z": 5319,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne",
+     "von_z": 4620,
+     "bis_z": 4760,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    },
+    {
+     "name": "Gletscher zur Wand",
+     "von_z": 4760,
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    },
+    {
+     "name": "Gemischte Rinnen mit Eis",
+     "von_z": 4950,
+     "bis_z": 5180,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    },
+    {
+     "name": "Senkrechte Schlussseillänge",
+     "von_z": 5180,
+     "bis_z": 5319,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern",
+    "https://publications.americanalpineclub.org/articles/12198318402"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "El Altar Obispo routes first ascent 1963 Marino Tremonti Italian route south face",
+    "Seite geöffnet https://mountainproject.com/route/113940222/el-obispo-italian-route-modern normal way"
+   ],
+   "gleich_wie": "ROUTE_EL_ALTAR_EL_OBISPO_SOUTH_FACE_TECHNICAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_EL_ALTAR_EL_OBISPO_ABSTIEG",
+   "name": "Abstieg mit Abseilen über die Südseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campamento Italiano",
+     "lat": -1.69566,
+     "lon": -78.43634,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": -1.692,
+     "lon": -78.4305,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstand unten",
+     "lat": -1.689,
+     "lon": -78.4245,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel El Obispo",
+     "lat": -1.68459,
+     "lon": -78.4228,
+     "z": 5319,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne hinab",
+     "von_z": 4620,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    },
+    {
+     "name": "Gletscher hinab",
+     "von_z": 4750,
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    },
+    {
+     "name": "Abseilen über Fels und Eis",
+     "von_z": 4950,
+     "bis_z": 5319,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/route/113940222/el-obispo-italian-route-modern",
+    "https://publications.americanalpineclub.org/articles/12198318402"
+   ],
+   "offen": "Abseilstände an alten Schlingen. 1981 auch über den langen Ostgrat zum Sattel vor der Monja Grande.",
+   "gesucht": [
+    "Seite geöffnet https://mountainproject.com/route/113940222/el-obispo-italian-route-modern rappel stations"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1619 @@
+{
+ "ziel": "OBJ_ANDES_ECUADORIAN_ANDES_CHIMBORAZO",
+ "name": "Chimborazo",
+ "hoehe": 6263,
+ "lat": -1.46908,
+ "lon": -78.81595,
+ "gestein": [
+  {
+   "was": "Berg allgemein",
+   "gestein": "Vulkangestein",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/chimborazo/150349"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Chimborazo",
+   "lat": -1.46908,
+   "lon": -78.81595,
+   "z": 6263,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Carrel",
+   "lat": -1.47523,
+   "lon": -78.84582,
+   "z": 4850,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Whymper",
+   "lat": -1.47285,
+   "lon": -78.83874,
+   "z": 5060,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager El Castillo",
+   "lat": -1.4738,
+   "lon": -78.8338,
+   "z": 5350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.summitpost.org/chimborazo/150349"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Hütten nach OpenStreetMap.",
+ "bemerkung_fehlend": "Weitere Varianten an den Nebengipfeln sind nicht gelesen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_CHIMBORAZO_EL_CASTILLO_WHYMPER_NORMAL_ROUTE",
+   "name": "Normalweg über El Castillo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, Hänge bis 60 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Carrel",
+     "lat": -1.47523,
+     "lon": -78.84582,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refugio Whymper",
+     "lat": -1.47285,
+     "lon": -78.83874,
+     "z": 5060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Castillo",
+     "lat": -1.4738,
+     "lon": -78.8338,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": -1.4718,
+     "lon": -78.8295,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": -1.4695,
+     "lon": -78.826,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veintimilla",
+     "lat": -1.46748,
+     "lon": -78.82264,
+     "z": 6228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chimborazo (Whymper)",
+     "lat": -1.46908,
+     "lon": -78.81595,
+     "z": 6263,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur oberen Hütte",
+     "von_z": 4850,
+     "bis_z": 5060,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Geröll zum Castillo",
+     "von_z": 5060,
+     "bis_z": 5350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Erster Firnrücken",
+     "von_z": 5350,
+     "bis_z": 5700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Steile Hänge",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Vorgipfelkuppe",
+     "von_z": 6000,
+     "bis_z": 6228,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Senke und Gipfelfeld",
+     "von_z": 6228,
+     "bis_z": 6263,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/chimborazo/150349",
+    "https://alpenglowexpeditions.com/wp-content/uploads/2016/01/Ecuador2.pdf"
+   ],
+   "offen": "Die alte Liste nennt 1955, nicht belegt. Zwischen Veintimilla und Whymper geht es kurz runter. Linie geschätzt.",
+   "gesucht": [
+    "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history",
+    "Seite geöffnet https://www.summitpost.org/chimborazo/150349 normal route El Castillo",
+    "Seite geöffnet https://www.summitpost.org/chimborazo/150349 climbing routes table"
+   ]
+  },
+  {
+   "id": "ROUTE_CHIMBORAZO_WHYMPER_DIRECT_EL_CORREDOR",
+   "name": "Ursprünglicher Weg über Südwestgrat und Flanke (Whymper, El Corredor)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1880,
+   "erstbegeher": [
+    "Edward Whymper",
+    "Jean-Antoine Carrel",
+    "Louis Carrel"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Carrel",
+     "lat": -1.47523,
+     "lon": -78.84582,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refugio Whymper",
+     "lat": -1.47285,
+     "lon": -78.83874,
+     "z": 5060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Corredor",
+     "lat": -1.4715,
+     "lon": -78.8345,
+     "z": 5280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke unten",
+     "lat": -1.47,
+     "lon": -78.8295,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke oben",
+     "lat": -1.4685,
+     "lon": -78.8255,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veintimilla",
+     "lat": -1.46748,
+     "lon": -78.82264,
+     "z": 6228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chimborazo (Whymper)",
+     "lat": -1.46908,
+     "lon": -78.81595,
+     "z": 6263,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur oberen Hütte",
+     "von_z": 4850,
+     "bis_z": 5060,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Der Korridor",
+     "von_z": 5060,
+     "bis_z": 5280,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Flanke",
+     "von_z": 5280,
+     "bis_z": 5650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Obere Flanke",
+     "von_z": 5650,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Vorgipfelkuppe",
+     "von_z": 6000,
+     "bis_z": 6228,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Senke und Gipfelfeld",
+     "von_z": 6228,
+     "bis_z": 6263,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/chimborazo/150349",
+    "https://Www.wikipedia.org/wiki/Chimborazo"
+   ],
+   "offen": "4. Januar 1880. Dazwischen geht es kurz runter. Linie geschätzt.",
+   "gesucht": [
+    "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history",
+    "Seite geöffnet https://www.summitpost.org/chimborazo/150349 Original Route",
+    "Seite geöffnet https://www.summitpost.org/chimborazo/150349 Carrel Whymper 1880"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHIMBORAZO_MURALLAS_ROJAS_1880",
+   "name": "Nordseite über Las Murallas Rojas",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1880,
+   "erstbegeher": [
+    "Beltran",
+    "Campana",
+    "Carrel",
+    "Whymper"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Nordseite",
+     "lat": -1.4555,
+     "lon": -78.835,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rote Wände",
+     "lat": -1.4595,
+     "lon": -78.828,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestflanke",
+     "lat": -1.464,
+     "lon": -78.825,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veintimilla",
+     "lat": -1.46748,
+     "lon": -78.82264,
+     "z": 6228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chimborazo (Whymper)",
+     "lat": -1.46908,
+     "lon": -78.81595,
+     "z": 6263,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterhalb der roten Wände",
+     "von_z": 5000,
+     "bis_z": 5450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Vorbei an den roten Wänden",
+     "von_z": 5450,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Nordwestflanke",
+     "von_z": 5900,
+     "bis_z": 6228,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Gipfelfelder",
+     "von_z": 6228,
+     "bis_z": 6263,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/chimborazo/150349"
+   ],
+   "offen": "Genannt sind nur Nachnamen. Linie geschätzt.",
+   "gesucht": [
+    "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history",
+    "Seite geöffnet https://www.summitpost.org/chimborazo/150349 Las Murallas Rojas"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHIMBORAZO_NORD_UEBER_CASTILLO",
+   "name": "Nordseite über El Castillo",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Whymper",
+     "lat": -1.47285,
+     "lon": -78.83874,
+     "z": 5060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Castillo",
+     "lat": -1.4738,
+     "lon": -78.8338,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung nach Norden",
+     "lat": -1.469,
+     "lon": -78.83,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestschulter",
+     "lat": -1.466,
+     "lon": -78.8255,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veintimilla",
+     "lat": -1.46748,
+     "lon": -78.82264,
+     "z": 6228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chimborazo (Whymper)",
+     "lat": -1.46908,
+     "lon": -78.81595,
+     "z": 6263,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zum Castillo",
+     "von_z": 5060,
+     "bis_z": 5350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Querung",
+     "von_z": 5350,
+     "bis_z": 5650,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Schulter",
+     "von_z": 5650,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Vorgipfelkuppe",
+     "von_z": 6000,
+     "bis_z": 6228,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Gipfelfeld",
+     "von_z": 6228,
+     "bis_z": 6263,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/chimborazo/150349"
+   ],
+   "offen": "Linie geschätzt.",
+   "gesucht": [
+    "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history"
+   ]
+  },
+  {
+   "id": "MM_NEU_CHIMBORAZO_THIELMANN_GLETSCHER",
+   "name": "Nordseite über den Thielmann Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II bis III, 40 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Whymper",
+     "lat": -1.47285,
+     "lon": -78.83874,
+     "z": 5060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Thielmann Gletschers",
+     "lat": -1.4655,
+     "lon": -78.837,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Thielmann Gletscher Mitte",
+     "lat": -1.4645,
+     "lon": -78.83,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus dem Gletscher",
+     "lat": -1.4655,
+     "lon": -78.825,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veintimilla",
+     "lat": -1.46748,
+     "lon": -78.82264,
+     "z": 6228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chimborazo (Whymper)",
+     "lat": -1.46908,
+     "lon": -78.81595,
+     "z": 6263,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung zum Gletscher",
+     "von_z": 5060,
+     "bis_z": 5150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5150,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Vierzig Grad Hang",
+     "von_z": 5600,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Vorgipfelkuppe",
+     "von_z": 6000,
+     "bis_z": 6228,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Gipfelfeld",
+     "von_z": 6228,
+     "bis_z": 6263,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/chimborazo/150349"
+   ],
+   "offen": "Jahr und Erstbegeher nicht genannt. Linie geschätzt.",
+   "gesucht": [
+    "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history",
+    "Seite geöffnet https://www.summitpost.org/chimborazo/150349 Thielmann Glacier"
+   ]
+  },
+  {
+   "id": "MM_NEU_CHIMBORAZO_WESTWAND_1996",
+   "name": "Westwand (House)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "erstbegeher": [
+    "S. House"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI4, Mixed bis 85 Grad, 1190 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Carrel",
+     "lat": -1.47523,
+     "lon": -78.84582,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": -1.468,
+     "lon": -78.835,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand Mitte",
+     "lat": -1.4675,
+     "lon": -78.829,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand oben",
+     "lat": -1.4672,
+     "lon": -78.8255,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veintimilla",
+     "lat": -1.46748,
+     "lon": -78.82264,
+     "z": 6228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chimborazo (Whymper)",
+     "lat": -1.46908,
+     "lon": -78.81595,
+     "z": 6263,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4850,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5100,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Gemischte Zone",
+     "von_z": 5600,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6000,
+     "bis_z": 6228,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Gipfelfeld",
+     "von_z": 6228,
+     "bis_z": 6263,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/chimborazo/150349"
+   ],
+   "offen": "Werte und Linie geschätzt.",
+   "gesucht": [
+    "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history",
+    "Seite geöffnet https://www.summitpost.org/chimborazo/150349 West Face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHIMBORAZO_SUEDWESTWAND_1984",
+   "name": "Südwestwand (Griffin und Woolridge)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": [
+    "L. Griffin",
+    "M. Woolridge"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 50 Grad und steiler, 1520 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Carrel",
+     "lat": -1.47523,
+     "lon": -78.84582,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": -1.479,
+     "lon": -78.83,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand Mitte",
+     "lat": -1.4755,
+     "lon": -78.825,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand oben",
+     "lat": -1.472,
+     "lon": -78.822,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chimborazo (Whymper)",
+     "lat": -1.46908,
+     "lon": -78.81595,
+     "z": 6263,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 4850,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Untere Flanke",
+     "von_z": 5100,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Steile Zone",
+     "von_z": 5600,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6000,
+     "bis_z": 6263,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/chimborazo/150349"
+   ],
+   "offen": "Eineinhalb Tage. Linie geschätzt.",
+   "gesucht": [
+    "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history",
+    "Seite geöffnet https://www.summitpost.org/chimborazo/150349 South West Face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHIMBORAZO_NORDGRAT_1968",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Nordseite",
+     "lat": -1.4555,
+     "lon": -78.835,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": -1.4585,
+     "lon": -78.821,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Mitte",
+     "lat": -1.4625,
+     "lon": -78.8185,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat oben",
+     "lat": -1.466,
+     "lon": -78.817,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chimborazo (Whymper)",
+     "lat": -1.46908,
+     "lon": -78.81595,
+     "z": 6263,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196928500"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5300,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196928500"
+    },
+    {
+     "name": "Mittlerer Grat",
+     "von_z": 5750,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196928500"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6100,
+     "bis_z": 6263,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196928500"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196928500"
+   ],
+   "offen": "10. August 1968, die ganze Gruppe. Namen nicht sicher zugeordnet. Linie geschätzt.",
+   "gesucht": [
+    "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHIMBORAZO_ARISTA_DEL_SOL_1983",
+   "name": "Arista del Sol",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": [
+    "J. Anhalzer",
+    "R. Cardenas",
+    "R. Navarrete"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, etwa 1000 m, zwei Tage",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/chimborazo/150349"
+   ],
+   "ohne_linie": true,
+   "offen": "Gilt als schwerste Route. Welche Seite des Bergs, war nicht zu lesen.",
+   "gesucht": [
+    "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history",
+    "Seite geöffnet https://www.summitpost.org/chimborazo/150349 Arista del Sol"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHIMBORAZO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (über El Castillo)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, Hänge bis 60 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Carrel",
+     "lat": -1.47523,
+     "lon": -78.84582,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refugio Whymper",
+     "lat": -1.47285,
+     "lon": -78.83874,
+     "z": 5060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Castillo",
+     "lat": -1.4738,
+     "lon": -78.8338,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": -1.4718,
+     "lon": -78.8295,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": -1.4695,
+     "lon": -78.826,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veintimilla",
+     "lat": -1.46748,
+     "lon": -78.82264,
+     "z": 6228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chimborazo (Whymper)",
+     "lat": -1.46908,
+     "lon": -78.81595,
+     "z": 6263,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur oberen Hütte",
+     "von_z": 4850,
+     "bis_z": 5060,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Geröll zum Castillo",
+     "von_z": 5060,
+     "bis_z": 5350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Erster Firnrücken",
+     "von_z": 5350,
+     "bis_z": 5700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Steile Hänge",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Vorgipfelkuppe",
+     "von_z": 6000,
+     "bis_z": 6228,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Senke und Gipfelfeld",
+     "von_z": 6228,
+     "bis_z": 6263,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/chimborazo/150349",
+    "https://alpenglowexpeditions.com/wp-content/uploads/2016/01/Ecuador2.pdf"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history",
+    "Seite geöffnet https://www.summitpost.org/chimborazo/150349 normal"
+   ],
+   "gleich_wie": "ROUTE_CHIMBORAZO_EL_CASTILLO_WHYMPER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHIMBORAZO_ABSTIEG",
+   "name": "Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Carrel",
+     "lat": -1.47523,
+     "lon": -78.84582,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refugio Whymper",
+     "lat": -1.47285,
+     "lon": -78.83874,
+     "z": 5060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Castillo",
+     "lat": -1.4738,
+     "lon": -78.8338,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veintimilla",
+     "lat": -1.46748,
+     "lon": -78.82264,
+     "z": 6228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chimborazo (Whymper)",
+     "lat": -1.46908,
+     "lon": -78.81595,
+     "z": 6263,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur unteren Hütte",
+     "von_z": 4850,
+     "bis_z": 5060,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Geröll hinab",
+     "von_z": 5060,
+     "bis_z": 5350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Lange Firnhänge hinab",
+     "von_z": 5350,
+     "bis_z": 6228,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    },
+    {
+     "name": "Vom Gipfel zum Vorgipfel",
+     "von_z": 6228,
+     "bis_z": 6263,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chimborazo/150349"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/chimborazo/150349"
+   ],
+   "offen": "Früh absteigen wegen Steinschlag.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/chimborazo/150349 rockfall"
+   ]
+  }
+ ]
+}
