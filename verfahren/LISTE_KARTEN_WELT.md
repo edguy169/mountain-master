@@ -133,9 +133,9 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 81.1 Banff und Bow Valley | 3 | 551 | Kanada HRDEM, wo vorhanden |
 | [x] | 82.1 Kanadische Rockies, Mount Temple | 5 | 337 | Kanada HRDEM, wo vorhanden |
 | [x] | 83.1 Kanadische Rockies, North Twin Peak | 6 | 528 | Kanada HRDEM, wo vorhanden |
-| [ ] | 84.1 Kanadische Rockies, Mount Edith Cavell | 1 | 113 | Kanada HRDEM, wo vorhanden |
-| [ ] | 198.1 Bugaboos | 3 | 148 | Kanada HRDEM, wo vorhanden |
-| [ ] | 215.1 Selkirk Mountains | 1 | 113 | Kanada HRDEM, wo vorhanden |
+| [x] | 84.1 Kanadische Rockies, Mount Edith Cavell | 1 | 113 | Kanada HRDEM, wo vorhanden |
+| [x] | 198.1 Bugaboos | 3 | 148 | Kanada HRDEM, wo vorhanden |
+| [x] | 215.1 Selkirk Mountains | 1 | 113 | Kanada HRDEM, wo vorhanden |
 | [ ] | 226.1 Waddington Range | 4 | 178 | Kanada HRDEM, wo vorhanden |
 | [ ] | 165.1 Squamish / Sea-to-Sky | 1 | 113 | Kanada HRDEM, wo vorhanden |
 | [ ] | 218.1 Mackenzie Mountains | 1 | 113 | ArcticDEM 2 m |

@@ -9,6 +9,9 @@ Begonnen 24.12.2026, 22:20 Uhr. Je Karte ein eigener Agent, gebaut mit `verfahre
 | 81.1 Banff und Bow Valley | 165.156 | 21, 6 | 39,3 | ja, ja |
 | 82.1 Mount Temple | 85.746 | 33, 10 | 20,1 | ja, ja |
 | 83.1 North Twin Peak und Columbia | 115.205 | 52, 12 | 29,4 | ja, ja |
+| 84.1 Mount Edith Cavell | 24.215 | 10, 2 | 7,2 | ja, ja |
+| 198.1 Bugaboos | 33.278 | 50, 5 | 10,6 | ja, ja |
+| 215.1 Selkirk, Mount Sir Donald | 35.876 | 14, 1 | 9,8 | ja, ja |
 
 ## Lagen, die falsch waren, und Annahmen
 
@@ -21,6 +24,14 @@ Begonnen 24.12.2026, 22:20 Uhr. Je Karte ein eigener Agent, gebaut mit `verfahre
 **82.1 Mount Temple** (322 km²). Keine feinen Höhen. Berichtigt: Victoria Nordwand, Lefroy Ostgrat, Nordgrat und Nordwand, Stephen Ostwand, Squashed Bones und Greenwood-Jones am Temple. Schneegrenze 2750 m, Gesteinsgrenze und genauer Verlauf in den Nordwänden geschätzt.
 
 **83.1 North Twin Peak und Columbia** (511 km²). Keine feinen Höhen, die groben hatten Löcher bis 530 m an South Twin, Twins Tower, Alberta und Cromwell. Dort stecken jetzt amtliche kanadische Höhen (CDEM, NRCan). Wer die Höhen neu lädt, muss `verfahren/nacht/flicken_83_1.py` noch einmal laufen lassen. Berichtigt: fünf Westpfeiler am Athabasca, Skyladder, Shooting Gallery, AA-Sattel, Zustiege am Alberta, Alberta-Hütte (1,6 km daneben). Eine Meldung bleibt: North West Shoulder Direct liegt auf der Nordseite, das stimmt aber so. Baumgrenze 2100 m und Schneegrenze 2700 m geschätzt.
+
+Ab hier sparsam gebaut: das Programm legt die Linien, von Hand nur Falsches.
+
+**84.1 Mount Edith Cavell** (99 km²). Berg auf 30 m. Nichts von Hand. Lage der sieben Nordwandrouten, Baumgrenze 2100 m und Schneegrenze 2700 m geschätzt.
+
+**198.1 Bugaboos** (110 km²). Feine Höhen auf 47 %, die Howser Towers stehen auf 30 m und sind zu flach. Fünf Routen am South Howser Tower lagen falsch, sein Gipfel 170 m daneben. Der Abstieg über die Howser-Ostflanke ist schwerer als in der Recherche, Grund offen.
+
+**215.1 Mount Sir Donald** (143 km²). Berg auf 30 m. Lage der Wheeler-Hütte geschätzt. Der Südrand schneidet gerade durch Gletscher und Tal, weit weg von allen Routen.
 
 ## Hängt
 

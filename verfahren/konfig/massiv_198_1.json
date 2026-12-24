@@ -1,0 +1,245 @@
+{
+ "nr": 164,
+ "name": "Bugaboos",
+ "ordner": "massiv_164_bugaboos",
+ "stueck": "198.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  164
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32611,
+ "hoehen": [
+  "kanada",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2300,
+ "schneegrenze": 2700,
+ "hauptwind_grad": 278,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Howser Spire",
+   "lat": 50.730004,
+   "lon": -116.813782,
+   "z": 3412,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_HOWSER_SPIRE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 65 m neben der Kartenliste"
+  },
+  {
+   "name": "Bugaboo Spire",
+   "lat": 50.746507,
+   "lon": -116.788345,
+   "z": 3204,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_BUGABOO_SPIRE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 140 m neben der Kartenliste"
+  },
+  {
+   "name": "Snowpatch Spire",
+   "lat": 50.736424,
+   "lon": -116.782297,
+   "z": 3084,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_SNOWPATCH_SPIRE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 40 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Howser Spire, Westwand 2": 5,
+  "e01a042": 4
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gipfel_heben": true,
+ "grenze_ring": {
+  "kern_m": 2300,
+  "schliessen_m": 3000,
+  "weit_m": 4500
+ },
+ "gipfel_dazu": [
+  {
+   "name": "South Howser Tower",
+   "lat": 50.72707,
+   "lon": -116.80728,
+   "z": 3292,
+   "suche_m": 60
+  }
+ ],
+ "wegpunkte_berichtigt": {
+  "Südturm": [
+   50.72725,
+   -116.807276,
+   3292
+  ]
+ },
+ "wegpunkte_grund": "Seiten des Südturms im Gelände",
+ "wege_bis_z": 2600,
+ "offen_punkte": [
+  "Die genauen 2-m-Höhen von Kanada decken knapp die Hälfte der Karte mit Bugaboo Spire, Snowpatch Spire und Pigeon Spire. Die Howser Towers stehen nur auf 30-m-Höhen, ihre Wände sind dort zu flach.",
+  "Howser Spire ist um 51 m, der South Howser Tower um 87 m auf 3292 m angehoben. Seine Lage ist die südlichste Spitze im Gelände, der mittlere Turm ist nicht eigens benannt.",
+  "Der höchste Punkt des Bugaboo Spire liegt in den genauen Höhen 80 m nordöstlich vom Eintrag der Landkarte, die Routen enden dort.",
+  "Die Routenlinien hat das Programm nach der Recherche auf das Gelände gelegt. In den Wänden der Howser Towers und des Snowpatch Spire ist der Verlauf geschätzt.",
+  "Baumgrenze 2300 m und Schneegrenze 2700 m sind geschätzt.",
+  "Die Grenze läuft als Tallinie in einem Ring um alle Ziele, das Stück hat 110 statt 148 km²."
+ ],
+ "leichteste_frei_grund": {
+  "Howser Spire, Westwand 2": "Die Route „Main Howser – West Buttress (nur Spielliste)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a042": "Die Routen „Snowpatch Route (Südostkante, Wiessner)“, „Attachment Theory“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a014": 5,
+  "e01a042": 4
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_HOWSER_SPIRE_SOUTH_TOWER_NORTH_FACE": {
+   "punkte": [
+    [
+     "Scharte zwischen Mittel- und Südturm",
+     50.7288,
+     -116.8073,
+     3106
+    ],
+    [
+     "Alte Haken in der Nordwand",
+     50.728,
+     -116.8073,
+     3202
+    ],
+    [
+     "Südturm",
+     50.72725,
+     -116.80728,
+     3286
+    ]
+   ],
+   "enden": [
+    3202
+   ]
+  },
+  "MM_NEU_HOWSER_SPIRE_SOUTH_TOWER_1941": {
+   "punkte": [
+    [
+     "Randkluft im Nordosten",
+     50.7284,
+     -116.8048,
+     3029
+    ],
+    [
+     "Kamin am Eisfinger",
+     50.728,
+     -116.8057,
+     3116
+    ],
+    [
+     "Biwakschulter 1941",
+     50.7276,
+     -116.8064,
+     3212
+    ],
+    [
+     "Südturm",
+     50.72725,
+     -116.80728,
+     3286
+    ]
+   ],
+   "enden": [
+    3116,
+    3212
+   ]
+  },
+  "ROUTE_HOWSER_SPIRE_SOUTH_HOWSER_NORTHEAST_BUTTRESS": {
+   "punkte": [
+    [
+     "Fuß des Nordostpfeilers",
+     50.7288,
+     -116.8055,
+     3051
+    ],
+    [
+     "Pfeilerkopf",
+     50.7279,
+     -116.8067,
+     3196
+    ],
+    [
+     "Südturm",
+     50.72725,
+     -116.80728,
+     3286
+    ]
+   ],
+   "enden": [
+    3196
+   ]
+  },
+  "ROUTE_HOWSER_SPIRE_SOUTH_TOWER_EAST_FACE": {
+   "punkte": [
+    [
+     "Randspalte unter der Ostwand",
+     50.7274,
+     -116.8042,
+     2944
+    ],
+    [
+     "Wandmitte Ost",
+     50.7273,
+     -116.8056,
+     3127
+    ],
+    [
+     "Südturm",
+     50.72725,
+     -116.80728,
+     3286
+    ]
+   ],
+   "enden": [
+    3127
+   ]
+  },
+  "MM_NEU_HOWSER_SPIRE_EAST_FACE_BUTTRESS": {
+   "punkte": [
+    [
+     "Eis über der Randspalte Ost",
+     50.727,
+     -116.8043,
+     2908
+    ],
+    [
+     "Linksgerichtete Verschneidung",
+     50.727,
+     -116.8057,
+     3105
+    ],
+    [
+     "Südturm",
+     50.72725,
+     -116.80728,
+     3286
+    ]
+   ],
+   "enden": [
+    3105
+   ]
+  }
+ }
+}
