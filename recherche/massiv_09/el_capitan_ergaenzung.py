@@ -745,3 +745,20 @@ SUCHEN_6 = {
 for _r in NEU:
     for _q in SUCHEN_6.get(_r['name'],[]):
         if _q not in _r['gesucht']: _r['gesucht'].append(_q)
+SUCHEN_7 = {
+ "The Shaft": [
+  "The Shaft El Capitan free route 2024 first free ascent pitches",
+  "The Shaft El Cap Muir variation pitch-by-pitch topo 5.13"
+ ],
+ "PreMuir": [
+  "PreMuir El Capitan Sjong Miller free Muir Wall line description",
+  "PreMuir Wall El Cap free ascent crux pitches headwall"
+ ],
+ "The Secret Passage": [
+  "The Secret Passage El Capitan Favresse Villanueva line pitches Bad to the Bone Eagle's Way",
+  "Secret Passage second ascent Whittaker McManus pitch descriptions El Cap"
+ ]
+}
+for _r in NEU:
+    for _q in SUCHEN_7.get(_r['name'],[]):
+        if _q not in _r['gesucht']: _r['gesucht'].append(_q)
