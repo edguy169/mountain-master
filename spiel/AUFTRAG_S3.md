@@ -67,3 +67,17 @@ Fallen Zahlen auf, die nicht realistisch sind, kommen sie in `spiel/EICHEN.md`. 
 ## Bericht
 
 `spiel/BERICHT_S3a.md` und `spiel/BERICHT_S3b.md`: je Paket fertig oder nicht, was geprüft wurde, Zeiten, Abweichungen von der Vorlage, Annahmen, Fragen mit Vorschlag. Dazu in `STAND.md` die eigene Zeile pflegen. Danach auf die nächste Freigabe warten.
+
+## Abnahme (24.12.2026)
+
+S3a und S3b sind geprüft und angenommen, 190 Prüfungen und alle 13 Proben in Ordnung. Zu den Fragen in den Berichten gilt:
+
+| Frage | Entscheidung | Grund |
+|---|---|---|
+| S3a 1 | Im Seil übernachten ja, der Fortschritt bleibt | Steht im Konzept (Schlafplätze in der Wand). Kommt mit S4 |
+| S3a 2, 3, 6, 7 | Wie vorgeschlagen | Kleine Lücken |
+| S3a 5 | Harter Firn wird in der Sonne erst Bruchharsch, dann weich | Steht im Konzept (Tagesgang) |
+| S3b 1 | Das Glück der Tour ändert auch, wie schnell man sich anpasst. Den Rest beim Eichen | Steht im Konzept (P64) |
+| S3b 2, 4, 5, 6 | Wie vorgeschlagen | Kleine Lücken |
+| S3b 3 | Angst, Trauer und Schreck (P54, P129) kommen zu S4.1 | Gehört zu den Entscheidungen am Berg |
+| S3a 4, 8 und S3b 7, 8 | Offen, liegen beim Auftraggeber | |
