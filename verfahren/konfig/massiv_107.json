@@ -117,7 +117,12 @@
  ],
  "waende": [],
  "markant": [],
- "leichteste_frei": {},
+ "leichteste_frei": {
+  "Shishapangma, Südwestwand 2": 4,
+  "e01a213": 4,
+  "Langtang Lirung, Südostwand 6": 4,
+  "e06a116": 4
+ },
  "grob_rand": [
   0.12,
   0.14,
@@ -474,5 +479,22 @@
    "z": 7703,
    "suche_m": 250
   }
+ ],
+ "leichteste_frei_grund": {
+  "Shishapangma, Südwestwand 2": "Die Route „Südwand, Mittelrinne (Kurtyka, Loretan, Troillet 1990)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a213": "Die Route „Südwand, Mittelrinne (Kurtyka, Loretan, Troillet 1990)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Langtang Lirung, Südostwand 6": "Die Route „Südostgrat (häufigster Weg, 1980)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e06a116": "Die Routen „Ostwand (nicht belegt)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a031": 4,
+  "e01a213": 4,
+  "e05a086": 4,
+  "e06a116": 4
+ },
+ "offen_text": [
+  "**Yala Peak.** Der Gipfel der Kartenliste (5.720 m) passt nicht zur genannten Höhe von 5.500 m. Gebaut ist der südliche Gipfel, den auch die Landkarte so nennt.",
+  "**Rand im Osten.** Im Tal von Nyalam endet die Karte auf 1,8 km gerade, rund 500 m vor dem tiefsten Punkt des Tals.",
+  "**Basislager im Norden** des Shishapangma steht am nördlichen Rand der Karte auf 5.469 m statt 5.000 m, das echte liegt weiter draußen und ist Anmarsch."
  ]
 }

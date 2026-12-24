@@ -66,3 +66,6 @@ Kopie von `verfahren/landschaft/khumbu/`, Aufruf `sh verfahren/landschaft/hima_c
 | hoehen_putzen.py | `rau` bei `grat_nachformen`: Rippen und Rinnen statt glatter Dachflächen | am Jannu fehlen in allen Höhen 680 m Gipfelaufbau | allgemein |
 | werkzeug/daten.py, `bild` | weitere Seiten der Bildersuche, fehlende Aufnahmen überspringen, Kacheln am Rand nach vier leeren Aufnahmen lassen | am Shishapangma fand das Programm kein Bild, und die Platte lief voll | allgemein |
 | veroeffentlichen.py, index_eintrag.py, stand.py, fotos.py | eigene Ordner, eigener Bericht, eigener Anschluss | drei Agenten auf einem Rechner | nur hier |
+| grenze.py | Randlinie auch dann geschlossen, wenn das Stück den Rand der groben Höhen berührt | am Shishapangma lief sie im Tal von Nyalam auf 1,8 km aus dem Ausschnitt | allgemein, Fehler |
+| stueck.py, zusammen | angehobene Nebengipfel (`gipfel_dazu`) behalten ihren Namen aus der Konfig | Kirat Chuli und Kangbachen hießen sonst nach ihrer Höhe | allgemein |
+| veroeffentlichen.py | nimmt die Ausgabe der beiden Prüfungen aus dem Arbeitsordner, wenn sie jünger ist als die Karte | spart eine zweite lange Prüfung | allgemein |

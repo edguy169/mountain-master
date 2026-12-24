@@ -79,8 +79,8 @@ def stueck(nr,rand_km=2.0):
                 if f_>.1:print('   Rest am Nachbarn',round(f_,2),'km²',flush=True)
                 if f_<KF.get('rest_km2',15):st[sl]|=m_
     st=ndi.binary_fill_holes(st)&~fest;lab_,n_=ndi.label(st);st=lab_==np.bincount(lab_[st]).argmax()
-    np.save(A+'stueck.npy',st);km2=float(st.sum()*res*res/1e6);c=max(measure.find_contours(st.astype(float),.5),key=len)[::4];Ti=Transformer.from_crs(EP,4326,always_xy=True)
-    lo,la=Ti.transform(x0+c[:,1]*res,y1-c[:,0]*res);hz=ndi.map_coordinates(z,[c[:,0],c[:,1]],order=1)
+    np.save(A+'stueck.npy',st);km2=float(st.sum()*res*res/1e6);c=max(measure.find_contours(np.pad(st,1).astype(float),.5),key=len)-1;c=np.concatenate([c[:-1:4],c[-1:]])      # Rahmen darum, damit die Linie auch geschlossen ist, wenn das Stück bis an den Rand der groben Höhen reicht;Ti=Transformer.from_crs(EP,4326,always_xy=True)
+    lo,la=Ti.transform(x0+c[:,1]*res,y1-c[:,0]*res);hz=ndi.map_coordinates(z,[c[:,0],c[:,1]],order=1,mode='nearest')
     json.dump(dict(stueck=ich['nr'],km2=round(km2,1),regel='Tallinie zwischen den eigenen Bergen und dem nächsten selbständigen Berg (ab %d m Schartenhöhe) außerhalb'%PR,quelle='Copernicus DEM 30 m',linie=[[round(float(a),5),round(float(b),5),int(h)] for a,b,h in zip(la,lo,hz)]),open(A+'grenze.json','w'))
     rr,cc=np.nonzero(st);la0,lo0=Ti.transform(x0+cc.min()*res,y1-rr.max()*res)[::-1];la1,lo1=Ti.transform(x0+cc.max()*res,y1-rr.min()*res)[::-1]
     print('Stück',ich['nr'],'km²',round(km2),'Kasten',round(la0,3),round(lo0,3),round(la1,3),round(lo1,3),'Rand höchster Punkt',int(hz.max()),'tiefster',int(hz.min()),'selbständige Berge',len(P),'innen',sum(1 for x in info if x[2]));print(sorted(info,reverse=True)[:60])
