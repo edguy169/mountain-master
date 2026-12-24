@@ -1,6 +1,6 @@
 # FIX-6, Fehler im Code aus RED-C Runde 2 (S4c, 25.12.2026)
 
-Alle 15 Funde, die Spuren und der Nachtrag aus FIX-5b sind erledigt. Zu jedem Fund gibt es eine Prüfung in `kern.tests/Suche/Fix6Tests.cs`, die ohne die Korrektur rot ist. Funde 1 und 3 waren schon behoben, dafür habe ich die Korrektur zum Beweis kurz herausgenommen.
+Alle 16 Funde, die Spuren und der Nachtrag aus FIX-5b sind erledigt. Zu jedem Fund gibt es eine Prüfung in `kern.tests/Suche/Fix6Tests.cs`, die ohne die Korrektur rot ist. Funde 1 und 3 waren schon behoben, dafür habe ich die Korrektur zum Beweis kurz herausgenommen.
 
 ## Je Fund eine Zeile
 
@@ -21,6 +21,7 @@ Alle 15 Funde, die Spuren und der Nachtrag aus FIX-5b sind erledigt. Zu jedem Fu
 | 13 Zwei Lager in einer Nacht zerstört | Sie steigen bis zum nächsten ab, das noch steht | `ExpeditionTag.Raeume` | `Fund_13` |
 | 14 Geholter Leiter führt weiter | Noch am selben Tag leitet jemand anderes | `Expedition.NachAbholung` | `Fund_14` |
 | 15 Andere Nummern nach dem Laden | Dieselbe gesuchte Linie heißt immer gleich, Suchen verbraucht keine Nummer | `Linienbuch.Suchkennung` | `Fund_15` |
+| 16 Nach dem Laden andere Zahlen | Die Leute hatten sich Schätzungen gemerkt, die nicht im Spielstand stehen. Beim Speichern und vor jeder Frage an den Spieler wird neu geschätzt | `Vorausschau.Vergiss` in `Entscheide`, `EntscheideNot`, `Speicherstand` | `Fund_16` |
 
 ## Spuren, Nachtrag und eigene Funde
 
@@ -30,7 +31,7 @@ Alle 15 Funde, die Spuren und der Nachtrag aus FIX-5b sind erledigt. Zu jedem Fu
 | „Die Tour hat keine Frage mehr“ | Nachgestellt und behoben, mit Fund 10 |
 | Leute oben, Expedition zu Ende | Behoben mit Fund 7. Vorher in etwa jeder zweiten zufälligen Expedition |
 | Leiter fort, obwohl er lebt | Behoben mit Fund 14 |
-| Nach dem Laden minimal anders | Die Leute hatten sich Schätzungen gemerkt, die nicht im Spielstand stehen. Beim Speichern und vor jeder Frage an den Spieler werden sie jetzt neu gemacht |
+| Nach dem Laden minimal anders | Dieselbe Ursache wie Fund 16, behoben |
 | Eigener Fund, Tod ohne Meldung in der Expedition | Wer erfror oder auf der Etappe starb, stand nirgends. Jetzt gemeldet oder vermisst |
 | Eigener Fund, Helfer doppelt | Dieselben Leute brachen zu zwei Verletzten gleichzeitig auf |
 | Sauerstoff abgeben | Neuer Knopf im Notfall, „Sauerstoff abgeben“ und „Give them some of your oxygen“. Danach entscheidet man weiter |
@@ -38,9 +39,9 @@ Alle 15 Funde, die Spuren und der Nachtrag aus FIX-5b sind erledigt. Zu jedem Fu
 | Andere Teams mit Lagern (FIX-5b) | Kennen Rivalen, Zuschauer und den Block im Kopf, auch nach dem Laden |
 | Rote Prüfung in `kern/Teams` (FIX-5b) | Wieder grün, sie sucht jetzt weiter, bis ein gemeinsames Seil vorkommt |
 
-Dazu die 15 verdrehten Stellen, die RED-C bis jetzt als unbemerkt gemeldet hat. Sie fallen jetzt alle auf (`kern.tests/Suche/LueckenTests.cs`, mit absichtlich verdrehtem Code nachgewiesen).
+Dazu alle verdrehten Stellen, die RED-C bis jetzt als unbemerkt gemeldet hat. Sie fallen jetzt auf (`kern.tests/Suche/LueckenTests.cs`, mit absichtlich verdrehtem Code nachgewiesen).
 
-Vier weitere alte Prüfungen waren schon vor FIX-6 rot, meist wegen des neuen Wetters. Am Spiel war nichts falsch, sie suchen sich jetzt einen passenden Tag (`SicherungTests` Fixseile, `Fix4Tests` N59, `FixTests` Lawinenhang) oder rechnen mit den 77 % aus P179 (`EreignisTests` Fernglas).
+Zwei weitere alte Prüfungen waren schon vor FIX-6 rot, weil sie ein bestimmtes Wetter brauchen (`SicherungTests` Fixseile, `Fix4Tests` N59). Sie suchen sich jetzt einen passenden Tag. `TexteTests` hielt zwei Dateinamen von WM-E für Texte, das ist auch behoben.
 
 ## Der Suchlauf
 

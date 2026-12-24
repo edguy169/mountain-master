@@ -230,6 +230,19 @@ public static class Fix6Tests
         string[] Suche() => k.Linienplaner.Vorschlaege(ich.Karte, kopf, new[] { r.Felder[0] }, new[] { r.Felder[^1] }, wieviele: 3).Select(v => v.Linie.Id).ToArray(); var a = Suche(); var b = Suche(); Ist.Wahr(a.Length > 0, "es gibt Vorschläge"); Ist.Folge(a, b, "beim zweiten Mal dieselben Namen"); Ist.Gleich(a.Length, a.Distinct().Count(), "jede hat ihren eigenen"); Ist.Wahr(k.Linienbuch.Leer, "Suchen verbraucht keine Nummer");
     }
 
+    /// <summary>Fund 16: Nach dem Laden stehen bei derselben Frage dieselben Zahlen, auch wenn sich die Leute vorher schon etwas gemerkt hatten.</summary>
+    [Pruefung("test")]
+    public static void Fund_16_Nach_dem_Laden_dieselben_Zahlen()
+    {
+        int n = 0; for (int s = 1; s <= 4; s++)
+        {
+            using var k = TeamHilfe.Kern(1966, s); var tag = TeamHilfe.GuterTag(k, new DateOnly(1966, 7, 1).AddDays(3 * s)); var t = TeamHilfe.Spieler(k, TeamHilfe.Mittellegi, tag, 4, 5, Spielweise.Selbst, TeamHilfe.Neutral); for (int i = 0; i < 60 && t.Frage is null && !t.Fertig; i++) t.Schritt(); if (t.Frage is not { } erste) continue; n++;
+            var g = erste.Gruppe; void Kraft(double e) { foreach (var l in g.Leute) Setze(l.Koerper, "Energie", e); } Kraft(46); Rufe(t, "Sammle", g, g.Lebende.ToList(), erste.Lage); Kraft(69); Setze(t, "Frage", null); Setze(g, "NeuEntscheiden", true); Setze(g, "Anlass", erste.Lage); t.Schritt(); if (t.Frage is not { } f) throw new PruefungFehlt("er wird wieder gefragt");
+            static string Zahlen(Spielerfrage q) => string.Join(" ", q.Moeglich.Select((m, i) => $"{m.Art} {m.Stunden:R} {m.Chance:R} {m.Rueckweg:R} {q.Gefahr[i]:R}")); using var neu = Geladen(k); if (neu.Bergtour!.Frage is null) neu.Bergtour.Schritt(); Ist.Gleich(Zahlen(f), Zahlen(neu.Bergtour.Frage!), "dieselben Zahlen");
+        }
+        Ist.Wahr(n >= 3, "er wird gefragt");
+    }
+
     // ---- Eigene Funde ------------------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Kein Tod geht verloren: Wer in einer Expedition stirbt, dessen Tod wird gemeldet, oder er gilt als vermisst.</summary>
