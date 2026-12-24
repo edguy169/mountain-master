@@ -30,6 +30,7 @@ def anlegen(st,land=None,zu={}):
     for n in nachbar.nummern(dict(stueck=st)):      # Netz des fertigen Nachbarn
         o=nachbar.ordner(n)
         if o:K['epsg']=o[1]['epsg'];K['res']=o[1]['raster']['res'];break
+    if la<-60:K['bild_monate']=[12,1];K['rgi']=19;K['eis_antarktis']=True
     if land!='wueste':K['baumgrenze']=schaetze(la,((0,3700),(15,3900),(30,3800),(38,3000),(46,2100),(60,900),(68,400),(75,0)));K['schneegrenze']=schaetze(la,((0,4900),(15,5400),(30,5300),(38,4000),(46,2900),(60,1600),(70,900),(80,300),(90,0)))
     try:
         import wind;K['hauptwind_grad']=int(round(wind.hauptwind(la,lo,float(np.median([Z[i]['hoehe'] for i in zi if i in Z] or [3000])))[0]))

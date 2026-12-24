@@ -162,9 +162,12 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
                 z0,zl,_=d.dem(*B,K['epsg'],30,hma=False);i,j=np.nonzero(np.isnan(z));z[i,j]=ndi.map_coordinates(np.nan_to_num(z0),[(zl.f-(ziel.f-(i+.5)*res))/30-.5,(ziel.c+(j+.5)*res-zl.c)/30-.5],order=1,mode='nearest')
         import formen;z=formen.anwenden(nr,K,A,G,z,dom)
         np.save(A+'z.npy.teil.npy',z.astype('f4'));os.replace(A+'z.npy.teil.npy',A+'z.npy');print('Höhen',z.shape,round(float(z.min())),round(float(z.max())),flush=True);del z
-    if 'bild' in was and not os.path.exists(A+'bild.npy'):bild(d,K,A,ziel.c,ziel.f,*form,res)
+    if 'bild' in was and not os.path.exists(A+'bild.npy'):
+        if K.get('eis_antarktis') and B[0]<-82.5:import antarktis;geduldig(d);antarktis.bild_ersatz(K,A,B,ziel.c,ziel.f,*form,res)
+        else:bild(d,K,A,ziel.c,ziel.f,*form,res)
     if 'eis' in was and K.get('rgi') and not os.path.exists(A+'eis.npy'):
         e=d.gletscher(*B,K['epsg'],ziel,form,K['rgi']);km=lambda e:round(float(e.sum())*res*res/1e6,2)
+        if K.get('eis_antarktis'):import antarktis;geduldig(d);e=antarktis.eis(K,A,B,ziel,form)
         if (K.get('vulkan') or {}).get('eis_heute'):import vulkan;np.save(A+'eis_archiv.npy',e);print('Gletscher km² laut Archiv',km(e),flush=True);e=vulkan.eis_heute(e,np.load(A+'bild.npy'),np.load(A+'z.npy'),res)
         for q in K.get('eis_dazu',[]):      # Eis, das im Gletscherarchiv fehlt (Konfig, mit Grund): Mittellinie und Breite in Metern
             import cv2

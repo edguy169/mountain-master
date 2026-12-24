@@ -128,6 +128,7 @@ Eine Datei in `quellen/` mit `NAME`, `LIZENZ` und `hoehen(B,epsg,ziel,form,res,d
 
 ## Gut zu wissen
 
+- **Antarktis.** `neu.py` setzt südlich von 60 Grad `eis_antarktis`: Dort ist alles Eis, was kein Fels ist (Felsumrisse aus OpenStreetMap, dazu Bild und Steilheit), denn das Gletscherarchiv kennt das Festland nicht. Südlich von 82,5 Grad gibt es kein Satellitenbild, die Farben sind dann gemalt (`antarktis.py`), das gehört in `offen_punkte`. Bildmonate sind Dezember und Januar.
 - `wandform` nur an wirklich senkrechten Wänden (Türme, Tafelberge). In gewöhnlichem Hochgebirge macht es die groben Höhen schlechter, das ist an vier Bergen nachgemessen.
 - Bei `rechnen` werden Berge, an denen viele Routen eng nebeneinander liegen, besser von Hand gesetzt. Danach immer das Bild ansehen.
 - Fertige Nachbarn legen Grenze, Netz und Höhen am Rand fest. Das neue Stück passt sich an, der Nachbar bleibt unverändert.
