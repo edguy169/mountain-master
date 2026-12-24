@@ -1,0 +1,1459 @@
+{
+ "ziel": "OBJ_ALPS_HOHE_TAUERN_GROSSGLOCKNER",
+ "name": "Großglockner",
+ "hoehe": 3798,
+ "lat": 47.07486,
+ "lon": 12.69525,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Großglockner",
+   "lat": 47.07472,
+   "lon": 12.69328,
+   "z": 3798,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+  },
+  {
+   "art": "huette",
+   "name": "Stüdlhütte",
+   "lat": 47.0595,
+   "lon": 12.6783,
+   "z": 2801,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+  },
+  {
+   "art": "huette",
+   "name": "Erzherzog-Johann-Hütte",
+   "lat": 47.0718,
+   "lon": 12.6995,
+   "z": 3454,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+  },
+  {
+   "art": "huette",
+   "name": "Glockner-Biwak",
+   "lat": 47.0765,
+   "lon": 12.7035,
+   "z": 3205,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+  },
+  {
+   "art": "scharte",
+   "name": "Obere Glocknerscharte",
+   "lat": 47.0744,
+   "lon": 12.6937,
+   "z": 3756,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+  }
+ ],
+ "bemerkung_orte": "Zwischenpunkte geschätzt.",
+ "bemerkung_fehlend": "Gestein nicht belegt.",
+ "routen": [
+  {
+   "id": "ROUTE_GROSSGLOCKNER_NORMAL_ROUTE_VIA_ADLERSRUHE",
+   "name": "Normalweg über die Adlersruhe",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1800,
+   "erstbegeher": "Führer der Expedition des Fürstbischofs Salm, darunter die Brüder Klotz (28. Juli 1800)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Stüdlhütte",
+     "lat": 47.0595,
+     "lon": 12.6783,
+     "z": 2801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erzherzog-Johann-Hütte",
+     "lat": 47.0718,
+     "lon": 12.6995,
+     "z": 3454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Glocknerleitl",
+     "lat": 47.0736,
+     "lon": 12.6972,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleinglockner",
+     "lat": 47.074,
+     "lon": 12.6945,
+     "z": 3770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Glocknerscharte",
+     "lat": 47.0744,
+     "lon": 12.6937,
+     "z": 3756,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großglockner",
+     "lat": 47.07472,
+     "lon": 12.69328,
+     "z": 3798,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ködnitzkees und Felssteig",
+     "von_z": 2801,
+     "bis_z": 3454,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Glocknerleitl",
+     "von_z": 3454,
+     "bis_z": 3660,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Grat auf den Kleinglockner",
+     "von_z": 3660,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Kurz hinab in die Scharte",
+     "von_z": 3770,
+     "bis_z": 3756,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 3756,
+     "bis_z": 3798,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
+    "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+   ],
+   "offen": "Vom Kleinglockner geht es runter in die Scharte. Punkte geschätzt",
+   "gesucht": [
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
+    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GROSSGLOCKNER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Adlersruhe",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1800,
+   "erstbegeher": "Führer der Expedition Salm",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Stüdlhütte",
+     "lat": 47.0595,
+     "lon": 12.6783,
+     "z": 2801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erzherzog-Johann-Hütte",
+     "lat": 47.0718,
+     "lon": 12.6995,
+     "z": 3454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Glocknerleitl",
+     "lat": 47.0736,
+     "lon": 12.6972,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleinglockner",
+     "lat": 47.074,
+     "lon": 12.6945,
+     "z": 3770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Glocknerscharte",
+     "lat": 47.0744,
+     "lon": 12.6937,
+     "z": 3756,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großglockner",
+     "lat": 47.07472,
+     "lon": 12.69328,
+     "z": 3798,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ködnitzkees und Felssteig",
+     "von_z": 2801,
+     "bis_z": 3454,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Glocknerleitl",
+     "von_z": 3454,
+     "bis_z": 3660,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Grat auf den Kleinglockner",
+     "von_z": 3660,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Kurz hinab in die Scharte",
+     "von_z": 3770,
+     "bis_z": 3756,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 3756,
+     "bis_z": 3798,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
+    "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt. Vom Kleinglockner geht es runter in die Scharte",
+   "gesucht": [
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
+    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GROSSGLOCKNER_ABSTIEG",
+   "name": "Üblicher Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Stüdlhütte",
+     "lat": 47.0595,
+     "lon": 12.6783,
+     "z": 2801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erzherzog-Johann-Hütte",
+     "lat": 47.0718,
+     "lon": 12.6995,
+     "z": 3454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Glocknerleitl",
+     "lat": 47.0736,
+     "lon": 12.6972,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleinglockner",
+     "lat": 47.074,
+     "lon": 12.6945,
+     "z": 3770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Glocknerscharte",
+     "lat": 47.0744,
+     "lon": 12.6937,
+     "z": 3756,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großglockner",
+     "lat": 47.07472,
+     "lon": 12.69328,
+     "z": 3798,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ködnitzkees und Felssteig",
+     "von_z": 2801,
+     "bis_z": 3454,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+    },
+    {
+     "name": "Glocknerleitl",
+     "von_z": 3454,
+     "bis_z": 3660,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+    },
+    {
+     "name": "Grat auf den Kleinglockner",
+     "von_z": 3660,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+    },
+    {
+     "name": "Kurz hinab in die Scharte",
+     "von_z": 3770,
+     "bis_z": 3756,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 3756,
+     "bis_z": 3798,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/",
+    "https://www.thecrag.com/de/klettern/austria/grossglockner"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
+   "gesucht": [
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
+    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_GROSSGLOCKNER_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_GROSSGLOCKNER_ST_DLGRAT",
+   "name": "Stüdlgrat (Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "erstbegeher": "Josef Kerer und Peter Groder (10. September 1864)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "III+",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Stüdlhütte",
+     "lat": 47.0595,
+     "lon": 12.6783,
+     "z": 2801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Luisengrat",
+     "lat": 47.07,
+     "lon": 12.686,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühstücksplatzl",
+     "lat": 47.073,
+     "lon": 12.6912,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kanzel",
+     "lat": 47.0739,
+     "lon": 12.692,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großglockner",
+     "lat": 47.07472,
+     "lon": 12.69328,
+     "z": 3798,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Grat",
+     "von_z": 2801,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 3300,
+     "bis_z": 3550,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Steiler Gratabschnitt",
+     "von_z": 3550,
+     "bis_z": 3640,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 3640,
+     "bis_z": 3798,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
+    "https://www.bergsteigen.com/touren/klettern/stuedlgrat-grossglockner/",
+    "https://www.alpenvereinaktiv.com/de/tour/grossglockner-3.798-m-ueber-stuedlgrat/12214513/"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
+    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GROSSGLOCKNER_PALLAVICINI_COULOIR",
+   "name": "Pallavicinirinne",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1876,
+   "erstbegeher": "A. Pallavicini, J. Tribusser, G. Bäuerle und J. Kramser",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "55 Grad, Fels IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Glockner-Biwak",
+     "lat": 47.0765,
+     "lon": 12.7035,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Pallavicinirinne",
+     "lat": 47.0764,
+     "lon": 12.699,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Pallavicinirinne",
+     "lat": 47.0754,
+     "lon": 12.696,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Glocknerscharte",
+     "lat": 47.0744,
+     "lon": 12.6937,
+     "z": 3756,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großglockner",
+     "lat": 47.07472,
+     "lon": 12.69328,
+     "z": 3798,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3205,
+     "bis_z": 3220,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Untere Rinne",
+     "von_z": 3220,
+     "bis_z": 3480,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 3480,
+     "bis_z": 3756,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 3756,
+     "bis_z": 3798,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
+    "https://www.planetmountain.com/en/routes/pallavicinirinne-grossglockner.html"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
+    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GROSSGLOCKNER_BERGLERRINNE",
+   "name": "Berglerrinne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1929,
+   "erstbegeher": "E. Rainer (9. September 1929)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "50 Grad",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Glockner-Biwak",
+     "lat": 47.0765,
+     "lon": 12.7035,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Berglerrinne",
+     "lat": 47.0772,
+     "lon": 12.6955,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Berglerrinne oben",
+     "lat": 47.0764,
+     "lon": 12.6938,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat",
+     "lat": 47.0755,
+     "lon": 12.6928,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großglockner",
+     "lat": 47.07472,
+     "lon": 12.69328,
+     "z": 3798,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3205,
+     "bis_z": 3260,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Rinne",
+     "von_z": 3260,
+     "bis_z": 3520,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 3520,
+     "bis_z": 3660,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 3660,
+     "bis_z": 3798,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
+    "https://www.alpenvereinaktiv.com/de/tour/grossglockner-3.798-m-nordwand-berglerrinne/12540401/"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
+    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GROSSGLOCKNER_MAYERLRAMPE",
+   "name": "Mayerlrampe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "erstbegeher": "S. Mayerl, H. Lindner und H. Messner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "70 Grad, WI4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Glockner-Biwak",
+     "lat": 47.0765,
+     "lon": 12.7035,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Mayerlrampe",
+     "lat": 47.0768,
+     "lon": 12.6978,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe in der Mitte",
+     "lat": 47.0759,
+     "lon": 12.6955,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegseis",
+     "lat": 47.0751,
+     "lon": 12.694,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großglockner",
+     "lat": 47.07472,
+     "lon": 12.69328,
+     "z": 3798,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3205,
+     "bis_z": 3240,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Rampe unten",
+     "von_z": 3240,
+     "bis_z": 3500,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Steiles Eis",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3700,
+     "bis_z": 3798,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
+    "https://www.thecrag.com/de/klettern/austria/grossglockner"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
+    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GROSSGLOCKNER_NORDWAND",
+   "name": "Nordwand (Welzenbach, Wien)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1926,
+   "erstbegeher": "Willo Welzenbach und K. Wien (19. September 1926)",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "IV+, 55 Grad",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Glockner-Biwak",
+     "lat": 47.0765,
+     "lon": 12.7035,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund unter der Nordwand",
+     "lat": 47.0772,
+     "lon": 12.6965,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 47.0761,
+     "lon": 12.6945,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": 47.0752,
+     "lon": 12.6935,
+     "z": 3690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großglockner",
+     "lat": 47.07472,
+     "lon": 12.69328,
+     "z": 3798,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3205,
+     "bis_z": 3280,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Eiswand unten",
+     "von_z": 3280,
+     "bis_z": 3520,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Kombinierte Mitte",
+     "von_z": 3520,
+     "bis_z": 3690,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3690,
+     "bis_z": 3798,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
+    "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=10718"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
+    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GROSSGLOCKNER_NORDWESTGRAT",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1879,
+   "erstbegeher": "G. Gröger und C. Ranggetiner",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Stüdlhütte",
+     "lat": 47.0595,
+     "lon": 12.6783,
+     "z": 2801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Teischnitzkees",
+     "lat": 47.07,
+     "lon": 12.681,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Glocknerscharte",
+     "lat": 47.077,
+     "lon": 12.688,
+     "z": 3598,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordwestgrat",
+     "lat": 47.076,
+     "lon": 12.6915,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großglockner",
+     "lat": 47.07472,
+     "lon": 12.69328,
+     "z": 3798,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2801,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 3100,
+     "bis_z": 3598,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Grat unten",
+     "von_z": 3598,
+     "bis_z": 3650,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3650,
+     "bis_z": 3798,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
+    "https://www.thecrag.com/de/klettern/austria/grossglockner"
+   ],
+   "offen": "Die Zuordnung der Erstbegeher ist nur an einer Stelle belegt. Punkte geschätzt",
+   "gesucht": [
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
+    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_GROSSGLOCKNER_PILLWAXRINNE",
+   "name": "Südwand mit Pillwaxrinne",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1891,
+   "erstbegeher": "V. Pillwax, P. Unterberger und S. Huter",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "IV, Eis 45 Grad",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Stüdlhütte",
+     "lat": 47.0595,
+     "lon": 12.6783,
+     "z": 2801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ködnitzkees unter der Südwand",
+     "lat": 47.0705,
+     "lon": 12.6945,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pillwaxrinne unten",
+     "lat": 47.0725,
+     "lon": 12.6942,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pillwaxrinne oben",
+     "lat": 47.0739,
+     "lon": 12.6938,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großglockner",
+     "lat": 47.07472,
+     "lon": 12.69328,
+     "z": 3798,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 2801,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Schneefeld zur Rinne",
+     "von_z": 3200,
+     "bis_z": 3450,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Rinne",
+     "von_z": 3450,
+     "bis_z": 3650,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    },
+    {
+     "name": "Ausstieg zum höchsten Punkt",
+     "von_z": 3650,
+     "bis_z": 3798,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
+    "https://www.thecrag.com/de/klettern/austria/grossglockner"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
+    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
