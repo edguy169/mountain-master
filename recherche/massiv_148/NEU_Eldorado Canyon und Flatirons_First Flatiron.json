@@ -1,0 +1,532 @@
+{
+ "ziel": "NEU|Eldorado Canyon und Flatirons|First Flatiron",
+ "name": "First Flatiron",
+ "hoehe": 2205,
+ "lat": 39.99014,
+ "lon": -105.29458,
+ "gestein": [
+  {
+   "was": "Fels",
+   "gestein": "Sandstein, fest",
+   "fest": "fest",
+   "quelle": "https://www.mountainproject.com/area/105797700/flatirons?print=1"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "First Flatiron",
+   "lat": 39.99014,
+   "lon": -105.29458,
+   "z": 2205,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/first-flatiron-direct-east-face-5-6/167600",
+   "bemerkung": "Höhe aus dem Höhenraster, geschätzt."
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_FIRST_FLATIRON_DIRECT_EAST_FACE",
+   "name": "Direct East Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": [
+    "Pat Ament",
+    "Larry Dalke"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 39.99103,
+     "lon": -105.29233,
+     "z": 2005,
+     "genau": "belegt"
+    },
+    {
+     "name": "Wulst in der Wandmitte",
+     "lat": 39.9907,
+     "lon": -105.29315,
+     "z": 2070,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter der Kopfwand",
+     "lat": 39.99045,
+     "lon": -105.29385,
+     "z": 2135,
+     "genau": "belegt"
+    },
+    {
+     "name": "First Flatiron",
+     "lat": 39.99014,
+     "lon": -105.29458,
+     "z": 2205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 2005,
+     "bis_z": 2070,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/first-flatiron-direct-east-face-5-6/167600"
+    },
+    {
+     "name": "Mittlere Platten",
+     "von_z": 2070,
+     "bis_z": 2135,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/first-flatiron-direct-east-face-5-6/167600"
+    },
+    {
+     "name": "Kopfwand und Gipfelgrat",
+     "von_z": 2135,
+     "bis_z": 2205,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/first-flatiron-direct-east-face-5-6/167600"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/first-flatiron-direct-east-face-5-6/167600",
+    "https://dannygilbert.substack.com/p/ttiad"
+   ],
+   "offen": "Die bekannteste Linie, etwa zehn Seillängen mit weiten Abständen. Als Zeit steht nur um 1960. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
+    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
+    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
+    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
+    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
+    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
+    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
+    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
+    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
+    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
+    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
+    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_FIRST_FLATIRON_NORTH_ARETE",
+   "name": "North Arete",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.4",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scharte am Nordfuß",
+     "lat": 39.9911,
+     "lon": -105.2934,
+     "z": 2070,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordgrat Mitte",
+     "lat": 39.9907,
+     "lon": -105.2939,
+     "z": 2130,
+     "genau": "belegt"
+    },
+    {
+     "name": "First Flatiron",
+     "lat": 39.99014,
+     "lon": -105.29458,
+     "z": 2205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 2070,
+     "bis_z": 2130,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/classic-flatiron-routes/247637"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 2130,
+     "bis_z": 2205,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/classic-flatiron-routes/247637"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/classic-flatiron-routes/247637",
+    "https://www.summitpost.org/first-flatiron/climbers-log/676091"
+   ],
+   "offen": "Leichtester gesicherter Weg auf den Gipfel. Jahr und Erstbegeher waren auf keiner gelesenen Seite zu finden. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
+    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
+    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
+    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
+    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
+    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
+    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
+    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
+    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
+    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
+    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
+    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_FIRST_FLATIRON_BAKERS_WAY",
+   "name": "Baker's Way",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.4",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand links",
+     "lat": 39.99125,
+     "lon": -105.2926,
+     "z": 2020,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rinne unter der Kopfwand",
+     "lat": 39.9906,
+     "lon": -105.2936,
+     "z": 2110,
+     "genau": "belegt"
+    },
+    {
+     "name": "First Flatiron",
+     "lat": 39.99014,
+     "lon": -105.29458,
+     "z": 2205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rippen und Rinnen",
+     "von_z": 2020,
+     "bis_z": 2110,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/classic-flatiron-routes/247637"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 2110,
+     "bis_z": 2205,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/classic-flatiron-routes/247637"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/classic-flatiron-routes/247637",
+    "https://www.summitpost.org/first-flatiron-direct-east-face-5-6/167600"
+   ],
+   "offen": "Verlauf geschätzt. Jahr und Erstbegeher waren auf keiner gelesenen Seite zu finden. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
+    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
+    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
+    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
+    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
+    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
+    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
+    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
+    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
+    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
+    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
+    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_FIRST_FLATIRON_LEICHTESTER_WEG",
+   "name": "North Arete",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.4",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scharte am Nordfuß",
+     "lat": 39.9911,
+     "lon": -105.2934,
+     "z": 2070,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordgrat Mitte",
+     "lat": 39.9907,
+     "lon": -105.2939,
+     "z": 2130,
+     "genau": "belegt"
+    },
+    {
+     "name": "First Flatiron",
+     "lat": 39.99014,
+     "lon": -105.29458,
+     "z": 2205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 2070,
+     "bis_z": 2130,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/classic-flatiron-routes/247637"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 2130,
+     "bis_z": 2205,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/classic-flatiron-routes/247637"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/classic-flatiron-routes/247637"
+   ],
+   "offen": "Gleiche Linie wie North Arete. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
+    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
+    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
+    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
+    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
+    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
+    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
+    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
+    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
+    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
+    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
+    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_FIRST_FLATIRON_NORTH_ARETE"
+  },
+  {
+   "id": "MM_NEU_FIRST_FLATIRON_ABSTIEG",
+   "name": "Abseilen nach Westen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Waldboden hinter dem Gipfel",
+     "lat": 39.99005,
+     "lon": -105.29475,
+     "z": 2175,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kante über der Westwand",
+     "lat": 39.99012,
+     "lon": -105.29465,
+     "z": 2200,
+     "genau": "belegt"
+    },
+    {
+     "name": "First Flatiron",
+     "lat": 39.99014,
+     "lon": -105.29458,
+     "z": 2205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseillänge an Ringen",
+     "von_z": 2175,
+     "bis_z": 2200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/first-flatiron-direct-east-face-5-6/167600",
+     "abseilen": true,
+     "hoehe_m": 30
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2200,
+     "bis_z": 2205,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/first-flatiron-direct-east-face-5-6/167600"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/first-flatiron-direct-east-face-5-6/167600"
+   ],
+   "offen": "Von eingebohrten Ringen 30 m nach Westen abseilen. Wegpunkte stehen in Aufstiegsrichtung. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
+    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
+    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
+    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
+    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
+    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
+    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
+    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
+    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
+    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
+    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
+    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_orte": "",
+ "bemerkung_fehlend": "Große Platte mit mehreren langen leichten Routen. Als Klettergarten nur die bekanntesten Routen."
+}
