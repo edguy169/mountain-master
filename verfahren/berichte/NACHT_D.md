@@ -8,6 +8,7 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 | 234.1 | massiv_187_southern_patagonian_icefield_cerro_mayo | 24367 | 2, dazu 2 | 6.7 | ja, ja, 36 von 36 | 0 | Gestein Schiefer (nicht belegt), Schneegrenze 1200, Baumgrenze 1000, grob_rand nach Norden vergrößert. Beide Routen von Hand gelegt (setzen.json). Basislager 1984 an das bewaldete Ufer südlich des Gipfels verlegt, Start 1931 ans Seeufer, Linie über die Gletscherzunge. |
 | 252.1 | massiv_202_northern_patagonian_icefield_monte_san_lorenzo | 65738 | 12, dazu 2 | 18.0 | ja, ja, 36 von 36 | 0. Ein PRÜFEN beim Nordgrat (soll Nord, gemessen Nordnordwest bis West), passt, weil die Route nach der Nordwand des Grats auf der Westseite unter dem Nordgipfel zur Hochfläche quert. | Alle 10 Linien von Hand gesetzt. Refugio Toni Rohrer, Paso del Comedor, Brecha de la Cornisa nach OpenStreetMap, Lager 1 an der Brecha. Ostgrat auf der Gratschneide, Lagune im Osten ist der See auf 1040 m. Südwandversuch in der Rinne nördlich des Pilar Sur, Buscaini über die Gletscherzunge südlich des Pilar Sur, Südgrat beginnt auf dem Calluqueo-Gletscher. Baumgrenze 1200 m geschätzt, Schneegrenze 1800 m und Granodiorit (brüchig) belegt. Karte 224 statt 113 km², weil Hütte und Zustiege außerhalb des Kastens liegen. grob_rand vergrößert. |
 | 253.1 | massiv_202_northern_patagonian_icefield_monte_san_valentin | 58528 | 8, dazu 2 | 15.6 | ja, ja, 36 von 36 | 0 | Schneegrenze 1200 m (USGS 1050 bis 1350), Baumgrenze 1000 m geschätzt, Gestein Granit angenommen. Nordsporn vom Nordwestgrat an den Nordostgrat verlegt (AAJ 2024, östlichster Arm des Grosse-Gletschers, Grenze zum Exploradores). Start der Südrouten vom Kamm am Cerro Fiero aufs Eisfeld gelegt. Verlauf von Südseite 1969, Südostgrat 1992 und Chilenen 1981 geschätzt, steht in offen_punkte. |
+| 211.1 | massiv_172_cordillera_darwin_monte_sarmiento | 31992 | 9, dazu 2 | 8.8 | ja, ja, 36 von 36 | 0 | Strand im Norden ans Westufer am Magdalena Kanal gelegt, Ufer im Südwesten an die Mündung des Lovisato in den Seno Negri (Bericht 1995), Caleta Escandallo an den Seno Martínez im Osten (Landkarte). Gestein Schiefer angenommen, Baumgrenze 500 m, Schneegrenze 750 m. Westgipfel als Nebengipfel auf 2145 m gehoben. Grenze 172 statt 113 km², weil die drei Ufer dazugehören. |
 <!--KARTEN-->
 
 ## Alte Karten berichtigt
@@ -20,10 +21,12 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 
 ## Fehler im Programm
 - 234.1. Seen und Fjorde waren in der Karte grüne Flächen, weil Ufer aus vielen Stücken falsch gefüllt wurden. Behoben für alle (`wasser.py`), Karte danach neu gebaut.
+- 211.1. Zwischenpunkte am Seeufer führen zu Stichen oder zu einer Linie über den See, die Routensuche behandelt Seefelder offenbar als begehbar (Schritt routen). Vorschlag: Wasserfelder für Routen sperren.
 <!--PROGRAMM-->
 
 ## Fragen mit Vorschlag
 - **233.1.** Sattel 1973, der Bericht nennt nur einen Sattel auf 9000 Fuß und eine Querung zur Pazifikseite. Vorschlag, die Lage am Südgrat so lassen.
 - **252.1.** Die Buscaini-Linie (Südgipfel) und der Südgrat sind nur dünn belegt. Vorschlag: so lassen, steht in offen_punkte. Gipfel in der Kartenliste liegt 300 m daneben, Berichtigung in liste.json.
 - **253.1.** Das Stück hat 232 km² statt 113 km² laut Liste, weil die Routen weit draußen beginnen. Vorschlag: so lassen.
+- **211.1.** Die Route von 1993 quert am Westende des Sees im Osten ein kurzes Stück Wasser (etwa 150 m). Vorschlag: in zwischenpunkte den Punkt Westende des Sees weiter nach Westen rücken und ab routen neu bauen.
 <!--FRAGEN-->
