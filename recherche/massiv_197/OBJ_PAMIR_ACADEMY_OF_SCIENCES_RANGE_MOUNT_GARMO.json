@@ -1,0 +1,1065 @@
+{
+ "ziel": "OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_MOUNT_GARMO",
+ "name": "Mount Garmo",
+ "hoehe": 6595,
+ "lat": 38.81082,
+ "lon": 72.07199,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mount Garmo",
+   "lat": 38.81082,
+   "lon": 72.07199,
+   "z": 6595,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 38.81082,
+   "lon": 72.07199,
+   "z": 6595,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager III am Wawilow-Gletscher",
+   "lat": 38.83333,
+   "lon": 71.98278,
+   "z": 3900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+  },
+  {
+   "art": "markant",
+   "name": "Oberes Gletscherbecken unter Garmo",
+   "lat": 38.81806,
+   "lon": 72.04778,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Ausstieg auf den Westgrat",
+   "lat": 38.80861,
+   "lon": 72.05917,
+   "z": 5850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Gratlager 6200",
+   "lat": 38.80889,
+   "lon": 72.06639,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+  },
+  {
+   "art": "markant",
+   "name": "Eisbruch des Wawilow-Gletschers",
+   "lat": 38.815,
+   "lon": 72.03,
+   "z": 4700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager im Westast des RGO-Gletschers",
+   "lat": 38.75806,
+   "lon": 72.05472,
+   "z": 4300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitx.info/en/articles/64762386"
+  },
+  {
+   "art": "markant",
+   "name": "Südgrat: Aufstieg zum Kamm",
+   "lat": 38.78722,
+   "lon": 72.05056,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südgrat: Schulter 5800",
+   "lat": 38.795,
+   "lon": 72.055,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südgrat: Punkt 6150",
+   "lat": 38.80028,
+   "lon": 72.05667,
+   "z": 6150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Dreieck: Fuß",
+   "lat": 38.81889,
+   "lon": 72.06444,
+   "z": 5550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Dreieck: Spitze",
+   "lat": 38.81361,
+   "lon": 72.06889,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "sattel",
+   "name": "Sattel 5700 zur Spitze 6045",
+   "lat": 38.8175,
+   "lon": 72.0925,
+   "z": 5720,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitx.info/en/articles/64762386"
+  },
+  {
+   "art": "lager",
+   "name": "Erstes Polster",
+   "lat": 38.81639,
+   "lon": 72.08556,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitx.info/en/articles/64762386"
+  },
+  {
+   "art": "lager",
+   "name": "Zweites Polster an der Randkluft",
+   "lat": 38.81389,
+   "lon": 72.07778,
+   "z": 6370,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitx.info/en/articles/64762386"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_GARMO_FIRST_ASCENT_NORMAL_GLACIER_RIDGE",
+   "name": "Nordwestgrat vom Wawilow-Gletscher (Erstbesteigung 1948)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": "A. Bagrow, W. Iwanow, W. Muchin, A. Iwanow, I. Daibog, A. Goschew, W. Gussew",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 4,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager III am Wawilow-Gletscher",
+     "lat": 38.83333,
+     "lon": 71.98278,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch des Wawilow-Gletschers",
+     "lat": 38.815,
+     "lon": 72.03,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken unter Garmo",
+     "lat": 38.81806,
+     "lon": 72.04778,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 38.80861,
+     "lon": 72.05917,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratlager 6200",
+     "lat": 38.80889,
+     "lon": 72.06639,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.81082,
+     "lon": 72.07199,
+     "z": 6595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3900,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    },
+    {
+     "name": "Zweiter Eisbruch",
+     "von_z": 4700,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    },
+    {
+     "name": "Eishang mit Randkluft",
+     "von_z": 5200,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    },
+    {
+     "name": "Grat unten",
+     "von_z": 5850,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://khroniki-alpinizma.ru/peak-garmo-path-to-the-top-of-the-central-pamirs/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6200,
+     "bis_z": 6595,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://khroniki-alpinizma.ru/peak-garmo-path-to-the-top-of-the-central-pamirs/",
+    "https://www.summitx.info/en/articles/64762386",
+    "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+   ],
+   "offen": "30. August 1948, Expedition des Sportvereins Nauka unter A. Muchin, neun Lager bis 6400 m, 5B. 1962 von Briten und Sowjets wiederholt, dabei stürzten Wilfrid Noyce und Robin Smith im Abstieg tödlich ab. Die Quellen nennen den Grat Nordwestgrat, Nordgrat oder Westgrat, ich halte das für dieselbe Linie. Lage und Werte geschätzt.",
+   "gesucht": [
+    "пик Гармо 6595 маршруты первовосхождение 1948 Иванов северное ребро 5Б список маршрутов",
+    "Seite geöffnet https://khroniki-alpinizma.ru/peak-garmo-path-to-the-top-of-the-central-pamirs/",
+    "Seite geöffnet https://www.summitx.info/en/articles/64762386",
+    "Seite geöffnet https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/",
+    "Pik Garmo 6595 m routes history first ascent 1948 British Soviet 1962 south ridge new route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GARMO_SUEDGRAT_GEORGIEN_1957",
+   "name": "Südgrat vom RGO-Gletscher (Georgier 1957)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1957,
+   "erstbegeher": "Georgische Bergsteiger (Namen nicht belegt)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": 3,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager im Westast des RGO-Gletschers",
+     "lat": 38.75806,
+     "lon": 72.05472,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat: Aufstieg zum Kamm",
+     "lat": 38.78722,
+     "lon": 72.05056,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat: Schulter 5800",
+     "lat": 38.795,
+     "lon": 72.055,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat: Punkt 6150",
+     "lat": 38.80028,
+     "lon": 72.05667,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.81082,
+     "lon": 72.07199,
+     "z": 6595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4300,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64762386"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 5400,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64762386"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 5800,
+     "bis_z": 6150,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64762386"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6150,
+     "bis_z": 6595,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64762386"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitx.info/en/articles/64762386",
+    "https://summitx.info/en/objects/peaks/12674324/materials"
+   ],
+   "offen": "1957 eröffneten Georgier eine neue Route aus dem Wantsch-Tal über den Westast des RGO-Gletschers, 1972 diente der Südgrat als Abstieg. Namen der Bergsteiger sind dort nicht genannt. Die Stilklasse bis 1962 ist geschätzt. Verlauf, Höhen und Werte geschätzt, ein Grad ist nicht belegt.",
+   "gesucht": [
+    "грузинские альпинисты 1957 пик Гармо с ущелья Ванч ледник РГО южный гребень первопрохождение",
+    "Seite geöffnet https://www.summitx.info/en/articles/64762386",
+    "Медзмариашвили 1957 пик Гармо грузинская экспедиция Дарваз восхождение траверс",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12674324/materials",
+    "Pik Garmo 6595 m routes history first ascent 1948 British Soviet 1962 south ridge new route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GARMO_DREIECK_KUSMIN_1969",
+   "name": "Nordwand-Dreieck vom Wawilow (Kusmin 1969)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "erstbegeher": "J. Kusmin und Mannschaft (Leningrad)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": 4,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager III am Wawilow-Gletscher",
+     "lat": 38.83333,
+     "lon": 71.98278,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken unter Garmo",
+     "lat": 38.81806,
+     "lon": 72.04778,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dreieck: Fuß",
+     "lat": 38.81889,
+     "lon": 72.06444,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dreieck: Spitze",
+     "lat": 38.81361,
+     "lon": 72.06889,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.81082,
+     "lon": 72.07199,
+     "z": 6595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3900,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64762386"
+    },
+    {
+     "name": "Zum Dreieck",
+     "von_z": 5200,
+     "bis_z": 5550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64762386"
+    },
+    {
+     "name": "Dreieck",
+     "von_z": 5550,
+     "bis_z": 6200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20159-165%20Soviet%20Union.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6200,
+     "bis_z": 6595,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20159-165%20Soviet%20Union.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20159-165%20Soviet%20Union.pdf",
+    "https://www.summitx.info/en/articles/64762386"
+   ],
+   "offen": "Leningrader unter J. Kusmin stiegen 1969 über ein Dreieck auf einer neuen, schwereren Route vom Wawilow-Gletscher auf und überschritten dann Patriot, Russland, Kommunismus und Pamir. Wo das Dreieck genau liegt, steht nirgends: Lage, Höhen und Werte sind geschätzt.",
+   "gesucht": [
+    "Кузьмин 1969 ленинградцы пик Гармо по треугольнику с ледника Вавилова траверс Патриот Коммунизма",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20159-165%20Soviet%20Union.pdf",
+    "Seite geöffnet https://www.summitx.info/en/articles/64762386",
+    "пик Гармо восхождения 1957 1969 новый маршрут по треугольнику южная стена траверс категория сложности"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GARMO_OSTRIPPE_1972",
+   "name": "Ostrippe aus dem Sattel 5700 (Armee 1972)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "W. Nekrassow und Mannschaft (Streitkräfte)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": 4,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager im Westast des RGO-Gletschers",
+     "lat": 38.75806,
+     "lon": 72.05472,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel 5700 zur Spitze 6045",
+     "lat": 38.8175,
+     "lon": 72.0925,
+     "z": 5720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Polster",
+     "lat": 38.81639,
+     "lon": 72.08556,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Polster an der Randkluft",
+     "lat": 38.81389,
+     "lon": 72.07778,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.81082,
+     "lon": 72.07199,
+     "z": 6595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Sattel",
+     "von_z": 4300,
+     "bis_z": 5720,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64762386"
+    },
+    {
+     "name": "Schneerippen und Eiswände",
+     "von_z": 5720,
+     "bis_z": 6050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64762386"
+    },
+    {
+     "name": "Vereiste Felsrippe",
+     "von_z": 6050,
+     "bis_z": 6370,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64762386"
+    },
+    {
+     "name": "Randkluft und Gipfelgrat",
+     "von_z": 6370,
+     "bis_z": 6595,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64762386"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitx.info/en/articles/64762386",
+    "https://summitx.info/en/objects/peaks/12674324/materials"
+   ],
+   "offen": "20. bis 22. August 1972 im Rahmen der Überschreitung Kommunistische Akademie, Spitze 6045, Garmo. Rund 900 m Rippe, davon 430 m mit 60 bis 70 Grad. Abstieg über den Westgrat und den Südgrat. Ein eigener Grad für den Garmo-Teil ist nicht belegt. Lage geschätzt.",
+   "gesucht": [
+    "tourlib вертикали пик Гармо восточное ребро 1972 южное ребро 1957 категории маршрутов пика Гармо 5Б 6А",
+    "Seite geöffnet https://www.summitx.info/en/articles/64762386",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12674324/materials",
+    "пик Гармо 6595 маршруты первовосхождение 1948 Иванов северное ребро 5Б список маршрутов",
+    "пик Гармо восхождения 1957 1969 новый маршрут по треугольнику южная стена траверс категория сложности"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GARMO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwestgrat vom Wawilow-Gletscher (Erstbesteigung 1948)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": "A. Bagrow, W. Iwanow, W. Muchin, A. Iwanow, I. Daibog, A. Goschew, W. Gussew",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 4,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager III am Wawilow-Gletscher",
+     "lat": 38.83333,
+     "lon": 71.98278,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch des Wawilow-Gletschers",
+     "lat": 38.815,
+     "lon": 72.03,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken unter Garmo",
+     "lat": 38.81806,
+     "lon": 72.04778,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 38.80861,
+     "lon": 72.05917,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratlager 6200",
+     "lat": 38.80889,
+     "lon": 72.06639,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.81082,
+     "lon": 72.07199,
+     "z": 6595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3900,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    },
+    {
+     "name": "Zweiter Eisbruch",
+     "von_z": 4700,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    },
+    {
+     "name": "Eishang mit Randkluft",
+     "von_z": 5200,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    },
+    {
+     "name": "Grat unten",
+     "von_z": 5850,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://khroniki-alpinizma.ru/peak-garmo-path-to-the-top-of-the-central-pamirs/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6200,
+     "bis_z": 6595,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://khroniki-alpinizma.ru/peak-garmo-path-to-the-top-of-the-central-pamirs/",
+    "https://www.summitx.info/en/articles/64762386",
+    "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+   ],
+   "offen": "Der Weg der Erstbesteiger ist der leichteste belegte. Gleiche Linie wie die Route, auf die gleich_wie zeigt. 30. August 1948, Expedition des Sportvereins Nauka unter A. Muchin, neun Lager bis 6400 m, 5B. 1962 von Briten und Sowjets wiederholt, dabei stürzten Wilfrid Noyce und Robin Smith im Abstieg tödlich ab. Die Quellen nennen den Grat Nordwestgrat, Nordgrat oder Westgrat, ich halte das für dieselbe Linie. Lage und Werte geschätzt.",
+   "gesucht": [
+    "пик Гармо 6595 маршруты первовосхождение 1948 Иванов северное ребро 5Б список маршрутов",
+    "Seite geöffnet https://khroniki-alpinizma.ru/peak-garmo-path-to-the-top-of-the-central-pamirs/",
+    "Seite geöffnet https://www.summitx.info/en/articles/64762386",
+    "Seite geöffnet https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/",
+    "Pik Garmo 6595 m routes history first ascent 1948 British Soviet 1962 south ridge new route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_GARMO_FIRST_ASCENT_NORMAL_GLACIER_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GARMO_ABSTIEG",
+   "name": "Üblicher Abstieg: Nordwestgrat vom Wawilow-Gletscher (Erstbesteigung 1948)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": "A. Bagrow, W. Iwanow, W. Muchin, A. Iwanow, I. Daibog, A. Goschew, W. Gussew",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 4,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager III am Wawilow-Gletscher",
+     "lat": 38.83333,
+     "lon": 71.98278,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch des Wawilow-Gletschers",
+     "lat": 38.815,
+     "lon": 72.03,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken unter Garmo",
+     "lat": 38.81806,
+     "lon": 72.04778,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 38.80861,
+     "lon": 72.05917,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratlager 6200",
+     "lat": 38.80889,
+     "lon": 72.06639,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.81082,
+     "lon": 72.07199,
+     "z": 6595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3900,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    },
+    {
+     "name": "Zweiter Eisbruch",
+     "von_z": 4700,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    },
+    {
+     "name": "Eishang mit Randkluft",
+     "von_z": 5200,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    },
+    {
+     "name": "Grat unten",
+     "von_z": 5850,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://khroniki-alpinizma.ru/peak-garmo-path-to-the-top-of-the-central-pamirs/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6200,
+     "bis_z": 6595,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://khroniki-alpinizma.ru/peak-garmo-path-to-the-top-of-the-central-pamirs/",
+    "https://www.summitx.info/en/articles/64762386",
+    "https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/"
+   ],
+   "offen": "Der Weg der Erstbesteiger ist der leichteste belegte. Gleiche Linie wie die Route, auf die gleich_wie zeigt. 30. August 1948, Expedition des Sportvereins Nauka unter A. Muchin, neun Lager bis 6400 m, 5B. 1962 von Briten und Sowjets wiederholt, dabei stürzten Wilfrid Noyce und Robin Smith im Abstieg tödlich ab. Die Quellen nennen den Grat Nordwestgrat, Nordgrat oder Westgrat, ich halte das für dieselbe Linie. Lage und Werte geschätzt.",
+   "gesucht": [
+    "пик Гармо 6595 маршруты первовосхождение 1948 Иванов северное ребро 5Б список маршрутов",
+    "Seite geöffnet https://khroniki-alpinizma.ru/peak-garmo-path-to-the-top-of-the-central-pamirs/",
+    "Seite geöffnet https://www.summitx.info/en/articles/64762386",
+    "Seite geöffnet https://www.himalayanclub.org/hj/24/16/british-soviet-pamirs-expedition-1962/",
+    "Pik Garmo 6595 m routes history first ascent 1948 British Soviet 1962 south ridge new route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_GARMO_FIRST_ASCENT_NORMAL_GLACIER_RIDGE"
+  }
+ ]
+}
