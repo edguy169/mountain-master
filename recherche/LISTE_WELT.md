@@ -104,7 +104,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Höllenhund, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Höllenhund.json`
 - [x] Lokomotive, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Lokomotive.json`
-- [ ] Rauschenstein, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Rauschenstein.json`
+- [x] Rauschenstein, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Rauschenstein.json`
 - [x] Barbarine, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Barbarine.json`
 - [x] Bloßstock, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Bloßstock.json`
 - [ ] Schrammsteine, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Schrammsteine.json`

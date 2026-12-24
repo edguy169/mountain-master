@@ -1,0 +1,674 @@
+{
+ "ziel": "NEU|Sächsische Schweiz|Rauschenstein",
+ "name": "Rauschenstein",
+ "hoehe": 406,
+ "lat": 50.90202,
+ "lon": 14.22962,
+ "gestein": [
+  {
+   "was": "ganzer Fels",
+   "gestein": "Sandstein (Elbsandstein)",
+   "fest": "normal",
+   "quelle": "https://www.komoot.com/highlight/731386"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Rauschenstein",
+   "lat": 50.90202,
+   "lon": 14.22962,
+   "z": 406,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.komoot.com/highlight/731386"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_RAUSCHENSTEIN_ALTER_SUEDWEG",
+   "name": "Alter Südweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1893,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Friedrich Böhme, C. Meurer, Oscar Schuster, O. Weidenbach",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Band der Südseite",
+     "lat": 50.90172,
+     "lon": 14.22962,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Absatz",
+     "lat": 50.90184,
+     "lon": 14.22957,
+     "z": 368,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rauschenstein",
+     "lat": 50.90202,
+     "lon": 14.22962,
+     "z": 406,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung auf dem großen Band nach links",
+     "von_z": 340,
+     "bis_z": 342,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208"
+    },
+    {
+     "name": "Gelbliche Verschneidung",
+     "von_z": 342,
+     "bis_z": 352,
+     "baustein": "Verschneidung",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208"
+    },
+    {
+     "name": "Rinne zum ersten Absatz",
+     "von_z": 352,
+     "bis_z": 368,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208"
+    },
+    {
+     "name": "Rinnen mit Platten und Querung nach rechts",
+     "von_z": 368,
+     "bis_z": 392,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=3140"
+    },
+    {
+     "name": "Gipfelübergang",
+     "von_z": 392,
+     "bis_z": 406,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=3140"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208",
+    "https://www.thecrag.com/climbing/germany/sachsische-schweiz/schmilka/area/125480148",
+    "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=3140"
+   ],
+   "offen": "Verlauf aus den Beschreibungen (Band, gelbliche Verschneidung, Rinnen, 5 m Querung, Gipfelübergang), Länge 70 m laut theCrag. Höhen geschätzt.",
+   "gesucht": [
+    "Rauschenstein Burgwarte Kletterwege Hexentanz Ostkante \"Alter Südweg\" Verlauf Gipfel",
+    "Rauschenstein Schmilka Kletterfelsen Alter Weg Erstbesteigung Kletterwege"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_RAUSCHENSTEIN_OSTKANTE",
+   "name": "Ostkante",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1916,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernhard Klemm, F. Hörig, R. Klemm",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIb",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Winklerturmscharte",
+     "lat": 50.90202,
+     "lon": 14.22992,
+     "z": 366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz an der Kante",
+     "lat": 50.90202,
+     "lon": 14.22982,
+     "z": 378,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rauschenstein",
+     "lat": 50.90202,
+     "lon": 14.22962,
+     "z": 406,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandstufe zum Absatz an der Kante",
+     "von_z": 366,
+     "bis_z": 378,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208"
+    },
+    {
+     "name": "Flache Mulde am Nachholering vorbei zum Band",
+     "von_z": 378,
+     "bis_z": 390,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208"
+    },
+    {
+     "name": "Kante von rechts zum Gipfel",
+     "von_z": 390,
+     "bis_z": 406,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208",
+    "http://www.on-sight.de/gebiete/schmilka.html"
+   ],
+   "offen": "Verlauf aus dem Gipfelbuch, nur der Anfang gelesen, das Ende geschätzt. Wikipedia nennt VIIa. Höhen geschätzt.",
+   "gesucht": [
+    "Rauschenstein Burgwarte Kletterwege Hexentanz Ostkante \"Alter Südweg\" Verlauf Gipfel",
+    "Rauschenstein Schmilka Kletterfelsen Alter Weg Erstbesteigung Kletterwege"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_RAUSCHENSTEIN_NEUBERWEG",
+   "name": "Neuberweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "Hans Neuber",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VI (on-sight nennt V)",
+   "grad_uiaa": "V+",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://sandsteinmeister.de/leistungsklasse-3/256-rauschenstein-neuberweg-auch-mit-ev-oder-av",
+    "http://www.on-sight.de/gebiete/schmilka.html"
+   ],
+   "offen": "Jahr nicht gefunden. Kein Verlauf gefunden, deshalb ohne Linie.",
+   "gesucht": [
+    "Rauschenstein Schmilka Hexentanz Gondakante Neuberweg Erstbegehung Jahr Bernd Arnold Gonda Neuber"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_RAUSCHENSTEIN_STOLLEPFEILER",
+   "name": "Stollepfeiler mit Einstiegsvariante",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIb (VIIIa)",
+   "grad_uiaa": "VI",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "http://www.on-sight.de/gebiete/schmilka.html"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Kein Verlauf gefunden, deshalb ohne Linie.",
+   "gesucht": [],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_RAUSCHENSTEIN_GONDAKANTE",
+   "name": "Gondakante",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIIa",
+   "grad_uiaa": "VII-",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://sandsteinmeister.de/leistungsklasse-3/256-rauschenstein-neuberweg-auch-mit-ev-oder-av",
+    "http://www.on-sight.de/gebiete/schmilka.html"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Kein Verlauf gefunden, deshalb ohne Linie.",
+   "gesucht": [
+    "Rauschenstein Schmilka Hexentanz Gondakante Neuberweg Erstbegehung Jahr Bernd Arnold Gonda Neuber"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_RAUSCHENSTEIN_SCHOENE_WAND",
+   "name": "Schöne Wand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIIb",
+   "grad_uiaa": "VII",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "http://www.on-sight.de/gebiete/schmilka.html"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Kein Verlauf gefunden, deshalb ohne Linie.",
+   "gesucht": [],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_RAUSCHENSTEIN_HEXENTANZ",
+   "name": "Hexentanz",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Xa",
+   "grad_uiaa": "IX-",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/climbing/germany/sachsische-schweiz/schmilka/area/125480148",
+    "https://sandsteinmeister.de/leistungsklasse-3/256-rauschenstein-neuberweg-auch-mit-ev-oder-av"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden, wegen des Grades als nach 1962 angenommen. Kein Verlauf gefunden, deshalb ohne Linie.",
+   "gesucht": [
+    "Rauschenstein Schmilka Hexentanz Gondakante Neuberweg Erstbegehung Jahr Bernd Arnold Gonda Neuber"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_RAUSCHENSTEIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Alter Südweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1893,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Friedrich Böhme, C. Meurer, Oscar Schuster, O. Weidenbach",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Band der Südseite",
+     "lat": 50.90172,
+     "lon": 14.22962,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Absatz",
+     "lat": 50.90184,
+     "lon": 14.22957,
+     "z": 368,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rauschenstein",
+     "lat": 50.90202,
+     "lon": 14.22962,
+     "z": 406,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung auf dem großen Band nach links",
+     "von_z": 340,
+     "bis_z": 342,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208"
+    },
+    {
+     "name": "Gelbliche Verschneidung",
+     "von_z": 342,
+     "bis_z": 352,
+     "baustein": "Verschneidung",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208"
+    },
+    {
+     "name": "Rinne zum ersten Absatz",
+     "von_z": 352,
+     "bis_z": 368,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208"
+    },
+    {
+     "name": "Rinnen mit Platten und Querung nach rechts",
+     "von_z": 368,
+     "bis_z": 392,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=3140"
+    },
+    {
+     "name": "Gipfelübergang",
+     "von_z": 392,
+     "bis_z": 406,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=3140"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208",
+    "https://www.thecrag.com/climbing/germany/sachsische-schweiz/schmilka/area/125480148",
+    "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=3140"
+   ],
+   "offen": "Der Alte Südweg (II) ist der leichteste gefundene Weg.",
+   "gesucht": [
+    "Rauschenstein Burgwarte Kletterwege Hexentanz Ostkante \"Alter Südweg\" Verlauf Gipfel",
+    "Rauschenstein Schmilka Kletterfelsen Alter Weg Erstbesteigung Kletterwege"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "gleich_wie": "MM_NEU_RAUSCHENSTEIN_ALTER_SUEDWEG"
+  },
+  {
+   "id": "MM_NEU_RAUSCHENSTEIN_ABSTIEG",
+   "name": "Abseilen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Abseilseite",
+     "lat": 50.90202,
+     "lon": 14.22997,
+     "z": 366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenabsatz beim Abseilen",
+     "lat": 50.90202,
+     "lon": 14.2298,
+     "z": 386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rauschenstein",
+     "lat": 50.90202,
+     "lon": 14.22962,
+     "z": 406,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Abseilstrecke",
+     "von_z": 366,
+     "bis_z": 386,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null,
+     "abseilen": true,
+     "hoehe_m": 20
+    },
+    {
+     "name": "Obere Abseilstrecke",
+     "von_z": 386,
+     "bis_z": 406,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null,
+     "abseilen": true,
+     "hoehe_m": 20
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4208"
+   ],
+   "offen": "Abstieg nicht belegt, ganz geschätzt. Wird von oben nach unten begangen.",
+   "gesucht": [],
+   "sicherung": "Abseilen an vorhandenen Abseilösen.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  }
+ ]
+}
