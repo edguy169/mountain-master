@@ -126,7 +126,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 
 ## G (10 Routen)
 
-- [ ] Denali North Peak, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI_NORTH_PEAK.json`
+- [x] Denali North Peak, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI_NORTH_PEAK.json`
   - Überschreitung vom Südgipfel über den Denali Pass zum North Peak (`ROUTE_DENALI_NORTH_PEAK_DENALI_NORTH_PEAK_TRAVERSE_FROM_SOUTH_SUMMIT`)
 - [ ] Mount Silverthrone, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_SILVERTHRONE.json`
   - Südwestgrat vom Nordarm des Ruth-Gletschers (`ROUTE_MOUNT_SILVERTHRONE_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE`)

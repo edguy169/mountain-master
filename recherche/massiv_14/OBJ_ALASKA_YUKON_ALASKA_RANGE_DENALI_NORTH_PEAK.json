@@ -855,8 +855,8 @@
    "wichtig": "C",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
    "grad_original": "keine Wertung, Mountain Project nennt den oberen Harper-Gletscher mild",
    "grad_uiaa": "Fels 2, Eis 3 (Kopfwand der West Buttress)",
    "wert_fels": 2,
@@ -1217,9 +1217,10 @@
     "https://www.alpineinstitute.com/?p=108199",
     "https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/",
     "https://summitpost.org/route/159690/west-buttress.html",
-    "https://www.mountainproject.com/route/105953883"
+    "https://www.mountainproject.com/route/105953883",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-american-mount-mckinley-expedition/"
    ],
-   "offen": "Zuordnung und Verlauf sind eine Annahme. Die Liste führt die Überschreitung vom Südgipfel ohne weitere Angabe. Eine Quelle, die genau diese Überschreitung beschreibt, wurde nicht gefunden. Gebaut ist sie aus zwei belegten Teilen. Der Weg von der Basis über die West Buttress zum Südgipfel ist gleich wie im Denali-Eintrag (AAJ 1952, SummitPost, Mountain Project). Danach geht es zurück zum Denali Pass, den die Alpine-Institute-Seite als tiefsten Punkt zwischen dem höheren Südgipfel und dem North Peak (19.470 Fuß) nennt, und von dort nach Norden. Für den letzten Teil gibt es zwei Belege. Der Bericht von Lindley im AAJ 1933 (Gruppe von 1932, Südgipfel zuerst, North Peak am vierten klaren Tag, vom Kopf des Gletschers über einen kurzen Felsgrat auf ein Plateau am Fuß der Westwand, dann Quergänge auf Steigeisen, auf demselben Weg zurück, wer oben stand, ist nicht genannt) und Mountain Project (oberer Harper-Gletscher mild bis zum Denali Pass, von dort viele Wege zum North Peak, Gipfeltag von der Nordseite 10 bis 16 Stunden hin und zurück). Die Linie vom Denali Pass zum Gipfel ist aus dem Höhengitter berechnet (rund 2,5 km, rund 400 m Aufstieg), Höhen von Plateau und Gletscherende stammen aus dem Gitter. Die Gruppe von 1932 stieg an verschiedenen Tagen auf beide Gipfel, keine Überschreitung in einem Zug, und kam von der Muldrow-Seite, nicht von der West Buttress, die es erst seit 1951 gibt. Jahr, Erstbegeher und Rang der Überschreitung sind deshalb offen. Das Gelände geht nach dem Südgipfel erst hinunter und dann wieder hinauf, deshalb liegt ein Wegpunkt tiefer als der vorige (runter). Koordinaten sind aus dem Höhengitter (Copernicus 30 m, höchste Zelle 5.924 m gegen 5.934 m) berechnet oder auf Linien im Gitter gelegt und deshalb geschätzt. Wo kein Bericht Winkel nennt, stammen sie aus dem Gitter und sind eher zu flach, weil das Gitter steile Flanken glättet. ",
+   "offen": "Zuordnung und Verlauf sind eine Annahme. Die Liste führt die Überschreitung vom Südgipfel ohne weitere Angabe. Eine Quelle, die genau diese Überschreitung beschreibt, wurde nicht gefunden. Gebaut ist sie aus zwei belegten Teilen. Der Weg von der Basis über die West Buttress zum Südgipfel ist gleich wie im Denali-Eintrag (AAJ 1952, SummitPost, Mountain Project). Danach geht es zurück zum Denali Pass, den die Alpine-Institute-Seite als tiefsten Punkt zwischen dem höheren Südgipfel und dem North Peak (19.470 Fuß) nennt, und von dort nach Norden. Für den letzten Teil gibt es zwei Belege. Der Bericht von Lindley im AAJ 1933 (Gruppe von 1932, Südgipfel zuerst, North Peak am vierten klaren Tag, vom Kopf des Gletschers über einen kurzen Felsgrat auf ein Plateau am Fuß der Westwand, dann Quergänge auf Steigeisen, auf demselben Weg zurück, wer oben stand, ist nicht genannt) und Mountain Project (oberer Harper-Gletscher mild bis zum Denali Pass, von dort viele Wege zum North Peak, Gipfeltag von der Nordseite 10 bis 16 Stunden hin und zurück). Die Linie vom Denali Pass zum Gipfel ist aus dem Höhengitter berechnet (rund 2,5 km, rund 400 m Aufstieg), Höhen von Plateau und Gletscherende stammen aus dem Gitter. Die Gruppe von 1932 stieg an verschiedenen Tagen auf beide Gipfel, keine Überschreitung in einem Zug, und kam von der Muldrow-Seite, nicht von der West Buttress, die es erst seit 1951 gibt. Das Gelände geht nach dem Südgipfel erst hinunter und dann wieder hinauf, deshalb liegt ein Wegpunkt tiefer als der vorige (runter). Koordinaten sind aus dem Höhengitter (Copernicus 30 m, höchste Zelle 5.924 m gegen 5.934 m) berechnet oder auf Linien im Gitter gelegt und deshalb geschätzt. Wo kein Bericht Winkel nennt, stammen sie aus dem Gitter und sind eher zu flach, weil das Gitter steile Flanken glättet. Nachtrag 1963. vor_1963 true, weil 1958 zwei Bergsteiger (Dornan und der Verfasser des AAJ Berichts) am selben Tag vom Südgipfel zurück zum Denali Pass und auf den North Peak stiegen. Ob das die erste Überschreitung war, bleibt offen, deshalb kein Jahr.",
    "gesucht": [
     "Denali North Peak climb from Denali Pass route description Harper Glacier west face ridge hours",
     "Denali North Peak Wikipedia elevation 5934 first ascent 1932 Lindley Liek routes North Buttress Harper Glacier",
@@ -1227,9 +1228,10 @@
     "Abruf https://www.mountainproject.com/route/107221642/muldrow-glacier",
     "Treffer https://www.alpineinstitute.com/?p=108199",
     "Abruf https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/",
-    "Abruf https://summitpost.org/route/159690/west-buttress.html"
+    "Abruf https://summitpost.org/route/159690/west-buttress.html",
+    "McKinley first traverse of both summits North Peak and South Peak same day via Denali Pass before 1963"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_DENALI_NORTH_PEAK_LEICHTESTER_WEG",
