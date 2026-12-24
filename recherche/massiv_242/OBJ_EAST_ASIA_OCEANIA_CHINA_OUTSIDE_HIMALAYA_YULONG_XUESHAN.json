@@ -1,0 +1,547 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_YULONG_XUESHAN",
+ "name": "Yulong Xueshan (Jadedrachen-Schneeberg)",
+ "hoehe": 5596,
+ "lat": 27.09861,
+ "lon": 100.17611,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Kalk",
+   "fest": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Gletscherlager 1987",
+   "lat": 27.102,
+   "lon": 100.186,
+   "z": 4877,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel am Fuß des Nordgrats",
+   "lat": 27.1065,
+   "lon": 100.1785,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201215701"
+  },
+  {
+   "art": "gipfel",
+   "name": "Shanzidou",
+   "lat": 27.09861,
+   "lon": 100.17611,
+   "z": 5596,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_YULONG_XUESHAN_SHANZIDOU_FIRST_ASCENT_ROUTE",
+   "name": "Ostflanke und Nordgrat (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Phil Peralta-Ramos und Eric Perlman, 8. Mai",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7, Eis",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager",
+     "lat": 27.106,
+     "lon": 100.194,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherlager (4877 m)",
+     "lat": 27.102,
+     "lon": 100.186,
+     "z": 4877,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordgrat (5486 m)",
+     "lat": 27.1005,
+     "lon": 100.1767,
+     "z": 5486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shanzidou",
+     "lat": 27.09861,
+     "lon": 100.17611,
+     "z": 5596,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll und Gletscher",
+     "von_z": 4500,
+     "bis_z": 4877,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+    },
+    {
+     "name": "Schneerinnen und Kalkstufen mit Schnee, bis 5.7",
+     "von_z": 4877,
+     "bis_z": 5486,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+    },
+    {
+     "name": "Meterbreiter Grat mit steilem lockerem Schnee",
+     "von_z": 5486,
+     "bis_z": 5596,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198826502",
+    "https://publications.americanalpineclub.org/articles/13201215701",
+    "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain"
+   ],
+   "offen": "Chinesische Stellen bestreiten die Besteigung. Berg seit Jahren gesperrt. Höhe des Ausstiegs aus 18000 Fuß umgerechnet. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198826502 (Bericht Perlman)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215701 (Überblick)",
+    "Yulong Xueshan Shanzidou first ascent 1987 Peterson Schoening AAJ Jade Dragon Snow Mountain climbing attempts"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_YULONG_XUESHAN_TECHNICAL_FACE_RIDGE_ROUTE",
+   "name": "Ganzer Nordgrat (Versuche 1985 und 1986)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "Amerikanische Expedition mit Eric Perlman",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager",
+     "lat": 27.106,
+     "lon": 100.194,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Nordgrats",
+     "lat": 27.1065,
+     "lon": 100.1785,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1986 (etwa 5446 m)",
+     "lat": 27.102,
+     "lon": 100.1768,
+     "z": 5446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Sattel",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215701"
+    },
+    {
+     "name": "Langer gewundener Grat",
+     "von_z": 5200,
+     "bis_z": 5446,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215701",
+    "https://publications.americanalpineclub.org/articles/12198826502",
+    "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain"
+   ],
+   "offen": "1985 erreichten Amerikaner den Sattel, 1986 blieb man 150 m unter dem Gipfel. Frühere Versuche 1938 (Expedition von Marie Byles) und 1984 (Japaner), Linien unbekannt. Das Jahr 1990 in der alten Liste ist nicht belegt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215701 (Versuche)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198826502 (frühere Linien)",
+    "Yulong Shan 1986 attempt north ridge American expedition 150 meters below summit AAJ 1987 Jade Dragon 1985 col",
+    "Yulong Xueshan Shanzidou first ascent 1987 Peterson Schoening AAJ Jade Dragon Snow Mountain climbing attempts"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YULONG_XUESHAN_ROCK_GULLY_ATTEMPT",
+   "name": "Felsrinne (früherer Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager",
+     "lat": 27.106,
+     "lon": 100.194,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsrinne",
+     "lat": 27.099,
+     "lon": 100.184,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Rinne",
+     "lat": 27.0975,
+     "lon": 100.179,
+     "z": 5300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4500,
+     "bis_z": 4950,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+    },
+    {
+     "name": "Felsrinne",
+     "von_z": 4950,
+     "bis_z": 5300,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198826502"
+   ],
+   "offen": "Nur erwähnt, dass frühere Versuche eine Felsrinne nutzten. Linie und Höhe geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198826502 (frühere Linien)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_YULONG_XUESHAN_LEICHTESTER_WEG",
+   "name": "Leichtester bekannter Weg: Ostflanke und Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "Peralta-Ramos und Perlman",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7, Eis",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager",
+     "lat": 27.106,
+     "lon": 100.194,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherlager (4877 m)",
+     "lat": 27.102,
+     "lon": 100.186,
+     "z": 4877,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordgrat (5486 m)",
+     "lat": 27.1005,
+     "lon": 100.1767,
+     "z": 5486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shanzidou",
+     "lat": 27.09861,
+     "lon": 100.17611,
+     "z": 5596,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll und Gletscher",
+     "von_z": 4500,
+     "bis_z": 4877,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+    },
+    {
+     "name": "Schneerinnen und Kalkstufen mit Schnee, bis 5.7",
+     "von_z": 4877,
+     "bis_z": 5486,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+    },
+    {
+     "name": "Meterbreiter Grat mit steilem lockerem Schnee",
+     "von_z": 5486,
+     "bis_z": 5596,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198826502",
+    "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain"
+   ],
+   "offen": "Einzige gemeldete Besteigung, Berg gesperrt.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain (leichtester Weg Ostseite)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_YULONG_XUESHAN_SHANZIDOU_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_YULONG_XUESHAN_ABSTIEG",
+   "name": "Abstieg auf dem Aufstiegsweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Rückweg 1987",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager",
+     "lat": 27.106,
+     "lon": 100.194,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherlager (4877 m)",
+     "lat": 27.102,
+     "lon": 100.186,
+     "z": 4877,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordgrat (5486 m)",
+     "lat": 27.1005,
+     "lon": 100.1767,
+     "z": 5486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shanzidou",
+     "lat": 27.09861,
+     "lon": 100.17611,
+     "z": 5596,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück zum Vorgeschobenen Lager",
+     "von_z": 4500,
+     "bis_z": 4877,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+    },
+    {
+     "name": "In den Rinnen abseilen",
+     "von_z": 4877,
+     "bis_z": 5486,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502",
+     "abseilen": true,
+     "hoehe_m": 400
+    },
+    {
+     "name": "Grat zurückklettern",
+     "von_z": 5486,
+     "bis_z": 5596,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198826502"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198826502"
+   ],
+   "offen": "Abstieg im Einzelnen nicht beschrieben, Abschnitte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198826502 (Abstieg)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}

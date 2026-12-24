@@ -1223,7 +1223,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 297.1 Yulong Snow Mountains (1 Ziele, 2 Einträge)
 
-- [ ] Yulong Xueshan (5596 m), 2, `recherche/massiv_242/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_YULONG_XUESHAN.json`
+- [x] Yulong Xueshan (5596 m), 2, `recherche/massiv_242/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_YULONG_XUESHAN.json`
 
 ### Stück 263.1 Meili Snow Mountains (3 Ziele, 4 Einträge)
 
