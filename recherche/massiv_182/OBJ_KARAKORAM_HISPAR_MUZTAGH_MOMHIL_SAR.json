@@ -1,0 +1,1187 @@
+{
+ "ziel": "OBJ_KARAKORAM_HISPAR_MUZTAGH_MOMHIL_SAR",
+ "name": "Momhil Sar",
+ "hoehe": 7343,
+ "lat": 36.31968,
+ "lon": 75.03419,
+ "gestein": [
+  {
+   "was": "Ostgrat",
+   "gestein": "unbekannt",
+   "fest": "brüchig",
+   "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Momhil Sar",
+   "lat": 36.31815,
+   "lon": 75.03732,
+   "z": 7343,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Momhil_Sar"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Momhil Sar und Trivor",
+   "lat": 36.30969,
+   "lon": 75.06111,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1964",
+   "lat": 36.24509,
+   "lon": 74.99611,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": 1964,
+   "lager": 0,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_MOMHIL_SUEDWAND_1964",
+   "name": "Rampe durch die Südwand zum Südwestgrat (Österreicher 1964, Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Hanns Schell, Rudolf Pischinger, Horst Schindlbacher, Leo Schlömmer und Rudolf Widerhofer (29. Juni 1964)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; Rampe 45 bis 50 Grad, Rinne 50 bis 55 Grad",
+   "grad_uiaa": "III (geschätzt), Eis um 55 Grad",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Trivor-Gletscher (4600 m)",
+     "lat": 36.24509,
+     "lon": 74.99611,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (5400 m)",
+     "lat": 36.27135,
+     "lon": 75.01833,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II zwischen Eiswänden (5900 m)",
+     "lat": 36.29692,
+     "lon": 75.051,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III im Sattel unter dem Ostgrat (6500 m)",
+     "lat": 36.30969,
+     "lon": 75.06111,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung der Lawinenrinne unter dem Sattel (6450 m)",
+     "lat": 36.31027,
+     "lon": 75.05734,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsturm am Beginn der Rampe (6650 m)",
+     "lat": 36.31592,
+     "lon": 75.04554,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher über der Rampe (6950 m)",
+     "lat": 36.3145,
+     "lon": 75.04067,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelrinne (7050 m)",
+     "lat": 36.31471,
+     "lon": 75.03789,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südwestgrat (7250 m)",
+     "lat": 36.31589,
+     "lon": 75.03491,
+     "z": 7260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Momhil Sar",
+     "lat": 36.31815,
+     "lon": 75.03732,
+     "z": 7343,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch des Trivor-Gletschers",
+     "von_z": 4650,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Gletscherterrasse zwischen Eiswänden",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Hang zum Sattel",
+     "von_z": 5900,
+     "bis_z": 6550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf"
+    },
+    {
+     "name": "Abstieg und Querung der Lawinenrinne",
+     "von_z": 6550,
+     "bis_z": 6450,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Schneenase und ansteigende Querung zum Felsturm",
+     "von_z": 6450,
+     "bis_z": 6650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Rampe aus Schnee und Eis unter Eisbrüchen",
+     "von_z": 6650,
+     "bis_z": 6950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Hängegletscher",
+     "von_z": 6950,
+     "bis_z": 7050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Gipfelrinne",
+     "von_z": 7050,
+     "bis_z": 7260,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf"
+    },
+    {
+     "name": "Letzter steiler Schneehang am Grat",
+     "von_z": 7260,
+     "bis_z": 7343,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf",
+    "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/",
+    "https://en.wikipedia.org/wiki/Momhil_Sar"
+   ],
+   "offen": "Lager und Abschnitte belegt, Lagen auf der Karte geschätzt. Vom Sattel geht es erst rund 90 m runter. Die Quellen nennen die Wand mal Süd, mal Südost, den Grat mal Süd, mal Südwest.",
+   "gesucht": [
+    "Momhil Sar 1964 first ascent Austrian Pischinger Schindlbacher east ridge camps altitudes",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/ (Tagebuch Schindlbacher)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf (Pischinger)",
+    "Seite geöffnet https://explorersweb.com/hanns-schell-unlocking-the-7000ers/ (Schell)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Momhil_Sar (Erstbesteigung)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOMHIL_SAR_EAST_RIDGE",
+   "name": "Ostgrat vom Sattel (Österreicher 1964), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "Versuch: österreichische Expedition 1964",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; schlechter Fels, lose Wechten und Pulverschnee",
+   "grad_uiaa": "IV (geschätzt), Eis um 55 Grad",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Trivor-Gletscher (4600 m)",
+     "lat": 36.24509,
+     "lon": 74.99611,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (5400 m)",
+     "lat": 36.27135,
+     "lon": 75.01833,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II zwischen Eiswänden (5900 m)",
+     "lat": 36.29692,
+     "lon": 75.051,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III im Sattel unter dem Ostgrat (6500 m)",
+     "lat": 36.30969,
+     "lon": 75.06111,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Pfeiler, Umkehr (6800 m)",
+     "lat": 36.3186,
+     "lon": 75.04804,
+     "z": 6800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch des Trivor-Gletschers",
+     "von_z": 4650,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Gletscherterrasse zwischen Eiswänden",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Hang zum Sattel",
+     "von_z": 5900,
+     "bis_z": 6550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf"
+    },
+    {
+     "name": "Ostgrat zum ersten Pfeiler",
+     "von_z": 6550,
+     "bis_z": 6800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf",
+    "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/",
+    "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+   ],
+   "offen": "Die alte Liste führt den Ostgrat als Route. Belegt ist nur ein Versuch bis rund 6800 m, der Gipfel wurde 1964 über die Südwand erreicht. Lagen geschätzt.",
+   "gesucht": [
+    "Momhil Sar 1964 first ascent Austrian Pischinger Schindlbacher east ridge camps altitudes",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf (Ostgratversuch)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/ (erster Pfeiler)",
+    "Seite geöffnet https://explorersweb.com/hanns-schell-unlocking-the-7000ers/ (Wechsel zur Südwand)",
+    "Momhil Sar second ascent attempts 1988 1991 2000s north ridge south-east face climbing history"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOMHIL_OSTGRAT_MOMHIL_1991",
+   "name": "Ostgrat vom Momhil-Gletscher (Japaner 1991), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Versuch: Miyoshi, Hashimoto, Izawa, Endo, Tuchizawa und Onuki (5. September)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; steile Eisrinne als Ende",
+   "grad_uiaa": "III bis IV (geschätzt), Eis um 65 Grad",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Momhil-Gletscher (4300 m)",
+     "lat": 36.36654,
+     "lon": 75.08599,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager (4880 m)",
+     "lat": 36.33838,
+     "lon": 75.078,
+     "z": 4880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I auf dem Sporn (5480 m)",
+     "lat": 36.32691,
+     "lon": 75.06289,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II (6050 m)",
+     "lat": 36.322,
+     "lon": 75.057,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III an der Gratgabelung (6730 m)",
+     "lat": 36.31827,
+     "lon": 75.047,
+     "z": 6740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Eisrinne, Umkehr (7000 m)",
+     "lat": 36.31983,
+     "lon": 75.04358,
+     "z": 7000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4400,
+     "bis_z": 4880,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-trivor-ascent-and-momhil-sar-attempt/"
+    },
+    {
+     "name": "Brüchiger Fels am Sporn",
+     "von_z": 4880,
+     "bis_z": 5450,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-trivor-ascent-and-momhil-sar-attempt/"
+    },
+    {
+     "name": "Sporn nach Nordosten",
+     "von_z": 5450,
+     "bis_z": 6740,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-trivor-ascent-and-momhil-sar-attempt/"
+    },
+    {
+     "name": "Steiler Grat bis zur Eisrinne",
+     "von_z": 6740,
+     "bis_z": 7000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-trivor-ascent-and-momhil-sar-attempt/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-trivor-ascent-and-momhil-sar-attempt/"
+   ],
+   "offen": "Belegt sind Lagerhöhen und Umkehr bei rund 7000 m. Lage des Sporns auf der Karte geschätzt.",
+   "gesucht": [
+    "Momhil Sar second ascent attempts 1988 1991 2000s north ridge south-east face climbing history",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-pakistan-trivor-ascent-and-momhil-sar-attempt/ (Onuki AAJ 1992)",
+    "Trivor 7577 climbing history 1970s Japanese second ascent south ridge attempts Trivor expedition"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOMHIL_NORDOSTGRAT_1988",
+   "name": "Nordostgrat von Shimshal (Deutsche 1988), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Versuch: Expedition Herbert Tschochner",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; ausgesetzt, Eis bis 60 Grad",
+   "grad_uiaa": "Eis bis 60 Grad",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4300 m)",
+     "lat": 36.36919,
+     "lon": 75.08335,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (5800 m)",
+     "lat": 36.3491,
+     "lon": 75.05545,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II (6600 m)",
+     "lat": 36.34637,
+     "lon": 75.03989,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (6700 m)",
+     "lat": 36.34281,
+     "lon": 75.03133,
+     "z": 6700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Fuß des Grats und hinauf",
+     "von_z": 4400,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198926103/Asia-Pakistan-Disteghil-Sar-and-Momhil-Sar-Attempts"
+    },
+    {
+     "name": "Ausgesetzter Grat mit 60-Grad-Eis",
+     "von_z": 5800,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198926103/Asia-Pakistan-Disteghil-Sar-and-Momhil-Sar-Attempts"
+    },
+    {
+     "name": "Grat bis zum höchsten Punkt",
+     "von_z": 6600,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198926103/Asia-Pakistan-Disteghil-Sar-and-Momhil-Sar-Attempts"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198926103/Asia-Pakistan-Disteghil-Sar-and-Momhil-Sar-Attempts"
+   ],
+   "offen": "Belegt sind Nordostgrat, Lager 5800 und 6600 m, höchster Punkt 6700 m. Welcher Grat genau gemeint ist, steht nicht da; Linie geschätzt. Jahr aus dem Erscheinen 1989 abgeleitet.",
+   "gesucht": [
+    "Momhil Sar second ascent attempts 1988 1991 2000s north ridge south-east face climbing history",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198926103/Asia-Pakistan-Disteghil-Sar-and-Momhil-Sar-Attempts (AAJ 1989)",
+    "Momhil Sar 1964 first ascent Austrian Pischinger Schindlbacher east ridge camps altitudes"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOMHIL_SAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwandrampe und Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Hanns Schell, Rudolf Pischinger, Horst Schindlbacher, Leo Schlömmer und Rudolf Widerhofer (29. Juni 1964)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; Rampe 45 bis 50 Grad, Rinne 50 bis 55 Grad",
+   "grad_uiaa": "III (geschätzt), Eis um 55 Grad",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Trivor-Gletscher (4600 m)",
+     "lat": 36.24509,
+     "lon": 74.99611,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (5400 m)",
+     "lat": 36.27135,
+     "lon": 75.01833,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II zwischen Eiswänden (5900 m)",
+     "lat": 36.29692,
+     "lon": 75.051,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III im Sattel unter dem Ostgrat (6500 m)",
+     "lat": 36.30969,
+     "lon": 75.06111,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung der Lawinenrinne unter dem Sattel (6450 m)",
+     "lat": 36.31027,
+     "lon": 75.05734,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsturm am Beginn der Rampe (6650 m)",
+     "lat": 36.31592,
+     "lon": 75.04554,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher über der Rampe (6950 m)",
+     "lat": 36.3145,
+     "lon": 75.04067,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelrinne (7050 m)",
+     "lat": 36.31471,
+     "lon": 75.03789,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südwestgrat (7250 m)",
+     "lat": 36.31589,
+     "lon": 75.03491,
+     "z": 7260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Momhil Sar",
+     "lat": 36.31815,
+     "lon": 75.03732,
+     "z": 7343,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch des Trivor-Gletschers",
+     "von_z": 4650,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Gletscherterrasse zwischen Eiswänden",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Hang zum Sattel",
+     "von_z": 5900,
+     "bis_z": 6550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf"
+    },
+    {
+     "name": "Abstieg und Querung der Lawinenrinne",
+     "von_z": 6550,
+     "bis_z": 6450,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Schneenase und ansteigende Querung zum Felsturm",
+     "von_z": 6450,
+     "bis_z": 6650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Rampe aus Schnee und Eis unter Eisbrüchen",
+     "von_z": 6650,
+     "bis_z": 6950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Hängegletscher",
+     "von_z": 6950,
+     "bis_z": 7050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Gipfelrinne",
+     "von_z": 7050,
+     "bis_z": 7260,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf"
+    },
+    {
+     "name": "Letzter steiler Schneehang am Grat",
+     "von_z": 7260,
+     "bis_z": 7343,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf",
+    "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/",
+    "https://en.wikipedia.org/wiki/Momhil_Sar"
+   ],
+   "offen": "Lager und Abschnitte belegt, Lagen auf der Karte geschätzt. Vom Sattel geht es erst rund 90 m runter. Die Quellen nennen die Wand mal Süd, mal Südost, den Grat mal Süd, mal Südwest.",
+   "gesucht": [
+    "Momhil Sar 1964 first ascent Austrian Pischinger Schindlbacher east ridge camps altitudes",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/ (Tagebuch Schindlbacher)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf (Pischinger)",
+    "Seite geöffnet https://explorersweb.com/hanns-schell-unlocking-the-7000ers/ (Schell)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Momhil_Sar (Erstbesteigung)"
+   ],
+   "gleich_wie": "MM_NEU_MOMHIL_SUEDWAND_1964"
+  },
+  {
+   "id": "ROUTE_MOMHIL_SAR_ABSTIEG",
+   "name": "Üblicher Abstieg: Abseilen durch die Gipfelrinne und zurück über die Rampe",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Hanns Schell, Rudolf Pischinger, Horst Schindlbacher, Leo Schlömmer und Rudolf Widerhofer (29. Juni 1964)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; Rampe 45 bis 50 Grad, Rinne 50 bis 55 Grad",
+   "grad_uiaa": "III (geschätzt), Eis um 55 Grad",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Trivor-Gletscher (4600 m)",
+     "lat": 36.24509,
+     "lon": 74.99611,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (5400 m)",
+     "lat": 36.27135,
+     "lon": 75.01833,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II zwischen Eiswänden (5900 m)",
+     "lat": 36.29692,
+     "lon": 75.051,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III im Sattel unter dem Ostgrat (6500 m)",
+     "lat": 36.30969,
+     "lon": 75.06111,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung der Lawinenrinne unter dem Sattel (6450 m)",
+     "lat": 36.31027,
+     "lon": 75.05734,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsturm am Beginn der Rampe (6650 m)",
+     "lat": 36.31592,
+     "lon": 75.04554,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher über der Rampe (6950 m)",
+     "lat": 36.3145,
+     "lon": 75.04067,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelrinne (7050 m)",
+     "lat": 36.31471,
+     "lon": 75.03789,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südwestgrat (7250 m)",
+     "lat": 36.31589,
+     "lon": 75.03491,
+     "z": 7260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Momhil Sar",
+     "lat": 36.31815,
+     "lon": 75.03732,
+     "z": 7343,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch des Trivor-Gletschers",
+     "von_z": 4650,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Gletscherterrasse zwischen Eiswänden",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Hang zum Sattel",
+     "von_z": 5900,
+     "bis_z": 6550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf"
+    },
+    {
+     "name": "Abstieg und Querung der Lawinenrinne",
+     "von_z": 6550,
+     "bis_z": 6450,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Schneenase und ansteigende Querung zum Felsturm",
+     "von_z": 6450,
+     "bis_z": 6650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Rampe aus Schnee und Eis unter Eisbrüchen",
+     "von_z": 6650,
+     "bis_z": 6950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Hängegletscher",
+     "von_z": 6950,
+     "bis_z": 7050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    },
+    {
+     "name": "Abseilen durch die Gipfelrinne",
+     "von_z": 7050,
+     "bis_z": 7260,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/",
+     "abseilen": true,
+     "hoehe_m": 210
+    },
+    {
+     "name": "Letzter steiler Schneehang am Grat",
+     "von_z": 7260,
+     "bis_z": 7343,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf",
+    "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/",
+    "https://en.wikipedia.org/wiki/Momhil_Sar"
+   ],
+   "offen": "1964 in der Dunkelheit durch die Rinne abgeseilt, unter dem Sattel geht es runter und wieder hoch. Lagen geschätzt.",
+   "gesucht": [
+    "Momhil Sar 1964 first ascent Austrian Pischinger Schindlbacher east ridge camps altitudes",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/9/momhil-sar-24090-feet/ (Tagebuch Schindlbacher)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%2069-73%20Pischinger%20Karakorum.pdf (Pischinger)",
+    "Seite geöffnet https://explorersweb.com/hanns-schell-unlocking-the-7000ers/ (Schell)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Momhil_Sar (Erstbesteigung)"
+   ],
+   "gleich_wie": "MM_NEU_MOMHIL_SUEDWAND_1964"
+  }
+ ]
+}
