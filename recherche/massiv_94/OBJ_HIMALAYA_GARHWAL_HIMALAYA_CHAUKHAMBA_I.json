@@ -1,0 +1,919 @@
+{
+ "ziel": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_CHAUKHAMBA_I",
+ "name": "Chaukhamba I",
+ "hoehe": 7138,
+ "lat": 30.74982,
+ "lon": 79.28915,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Chaukhamba I",
+   "lat": 30.74982,
+   "lon": 79.28915,
+   "z": 7138,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Bhagirath Kharak",
+   "lat": 30.79303,
+   "lon": 79.29956,
+   "z": 4627,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Basislager",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Meades-Sattel Chaukhamba",
+   "lat": 30.76496,
+   "lon": 79.26989,
+   "z": 6053,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-07.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CHAUKHAMBA_I_NORTHEAST_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Nordostseite (Franzosen 1952)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": "Lucien Georges und Victor Russenberger, 13. Juni 1952",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; Eis und Schnee",
+   "grad_uiaa": "Fels III, Eis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bhagirath Kharak",
+     "lat": 30.79303,
+     "lon": 79.29956,
+     "z": 4627,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 30.76691,
+     "lon": 79.29878,
+     "z": 5700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager 1952",
+     "lat": 30.76191,
+     "lon": 79.29823,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": 30.75663,
+     "lon": 79.29378,
+     "z": 6360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flachstück im Gipfelhang",
+     "lat": 30.75358,
+     "lon": 79.29267,
+     "z": 6580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chaukhamba I",
+     "lat": 30.74982,
+     "lon": 79.28915,
+     "z": 7138,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher Bhagirath Kharak",
+     "von_z": 4627,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Felsrippe links in der Wand",
+     "von_z": 5700,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Wand zum Nordostgrat",
+     "von_z": 5950,
+     "bis_z": 6360,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 6360,
+     "bis_z": 6580,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6580,
+     "bis_z": 7138,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216472.pdf",
+    "https://www.himalayanclub.org/hj/45/12/central-garhwal-and-kumaon/",
+    "https://www.himalayanclub.org/hj/61/12/chaukhamba-the-mountain-on-the-far-horizon/"
+   ],
+   "offen": "Die Linie von 1952 ist heute nach dem Bericht von 2022 nicht mehr gehbar, weil sich der Gletscher unter der Wand verändert hat.",
+   "gesucht": [
+    "Chaukhamba I routes southwest face northwest ridge ascent history 1995",
+    "Abruf https://www.himalayanclub.org/hj/45/12/central-garhwal-and-kumaon/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216472.pdf",
+    "Abruf https://www.himalayanclub.org/hj/61/12/chaukhamba-the-mountain-on-the-far-horizon/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CHAUKHAMBA_I_SOUTHWEST_FACE",
+   "name": "Südwestwand (Bergschule Uttarkashi 1995)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "M. P. Yadav, V. S. Joshi, Ratan Singh, Sanjay Pun, 9. Juli 1995",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; belagert",
+   "grad_uiaa": "Fels III, Eis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager am oberen Gangotri-Gletscher",
+     "lat": 30.73941,
+     "lon": 79.26684,
+     "z": 5730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand unterer Teil",
+     "lat": 30.74802,
+     "lon": 79.27601,
+     "z": 6340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand oberer Teil",
+     "lat": 30.74552,
+     "lon": 79.28906,
+     "z": 6730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chaukhamba I",
+     "lat": 30.74982,
+     "lon": 79.28915,
+     "z": 7138,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Südwestwand",
+     "von_z": 5730,
+     "bis_z": 6340,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20254-260%20India.pdf"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 6340,
+     "bis_z": 6730,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20254-260%20India.pdf"
+    },
+    {
+     "name": "Gipfelflanke",
+     "von_z": 6730,
+     "bis_z": 7138,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20254-260%20India.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20254-260%20India.pdf",
+    "https://www.himalayanclub.org/hj/61/12/chaukhamba-the-mountain-on-the-far-horizon/",
+    "https://www.mef.org.uk/uploads/uploads/MEF-95-07.pdf"
+   ],
+   "offen": "Die Quellen nennen Südwestwand oder Westwand. Die indische Armee wiederholte sie 1996 mit einer Variante.",
+   "gesucht": [
+    "Chaukhamba I routes southwest face northwest ridge ascent history 1995",
+    "Abruf https://www.himalayanclub.org/hj/45/12/central-garhwal-and-kumaon/",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20254-260%20India.pdf",
+    "Abruf https://www.himalayanclub.org/hj/61/12/chaukhamba-the-mountain-on-the-far-horizon/",
+    "Abruf https://www.mef.org.uk/uploads/uploads/MEF-95-07.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CHAUKHAMBA_I_NORTHWEST_RIDGE",
+   "name": "Nordwestgrat (Versuch 1995)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1995,
+   "erstbegeher": "Britische Expedition unter Simon Yearsley, Höchstpunkt 3. Oktober 1995",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; unvollendet",
+   "grad_uiaa": "Fels IV, Eis 55 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager am Eisbruch",
+     "lat": 30.78274,
+     "lon": 79.26767,
+     "z": 5410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch oben",
+     "lat": 30.76802,
+     "lon": 79.26795,
+     "z": 5760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Meades-Sattel Chaukhamba",
+     "lat": 30.76496,
+     "lon": 79.26989,
+     "z": 6020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstpunkt am Grat",
+     "lat": 30.76024,
+     "lon": 79.27489,
+     "z": 6420,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch mit Felswand",
+     "von_z": 5410,
+     "bis_z": 5760,
+     "baustein": "Gletscherbruch",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-07.pdf"
+    },
+    {
+     "name": "Weiter zum Sattel",
+     "von_z": 5760,
+     "bis_z": 6020,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-07.pdf"
+    },
+    {
+     "name": "Flacher Grat vor der Felsburg",
+     "von_z": 6020,
+     "bis_z": 6420,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-07.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-95-07.pdf"
+   ],
+   "offen": "Umkehr vor der großen Felsburg wegen Wind, Kälte und knapper Vorräte. Schon 1938 kamen Österreicher bis kurz unter den Sattel.",
+   "gesucht": [
+    "Chaukhamba I routes southwest face northwest ridge ascent history 1995",
+    "Chaukhamba I northwest ridge attempt Yearsley 1995 Meade's Col Castle",
+    "Chaukhamba 1938 Austrian expedition Gangotri glacier attempt northwest ridge",
+    "Abruf https://www.mef.org.uk/uploads/uploads/MEF-95-07.pdf",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216472.pdf",
+    "Abruf https://www.himalayanclub.org/hj/61/12/chaukhamba-the-mountain-on-the-far-horizon/",
+    "Abruf https://www.himalayanclub.org/hj/45/12/central-garhwal-and-kumaon/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHAUKHAMBA_I_NORDOSTGRAT_2022",
+   "name": "Nordostgrat über die linke Nordwandflanke (2022)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2022,
+   "erstbegeher": "Boris Textor, allein, 10. Mai 2022",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "Hänge 45 Grad, Rinne 60 Grad mit Stelle 80 Grad",
+   "grad_uiaa": "80 Grad Eis",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bhagirath Kharak",
+     "lat": 30.79303,
+     "lon": 79.29956,
+     "z": 4627,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 1 unter der Eiswand",
+     "lat": 30.76691,
+     "lon": 79.29891,
+     "z": 5700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 2 an der Eiswand",
+     "lat": 30.76246,
+     "lon": 79.29712,
+     "z": 6010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordostgrat",
+     "lat": 30.75663,
+     "lon": 79.29378,
+     "z": 6360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flachstück im Gipfelhang",
+     "lat": 30.75358,
+     "lon": 79.29267,
+     "z": 6580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Schlusshang",
+     "lat": 30.75108,
+     "lon": 79.29017,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chaukhamba I",
+     "lat": 30.74982,
+     "lon": 79.28915,
+     "z": 7138,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher Bhagirath Kharak",
+     "von_z": 4627,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Linke Flanke der Nordwand",
+     "von_z": 5700,
+     "bis_z": 6010,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Eisrinne mit steiler Stufe",
+     "von_z": 6010,
+     "bis_z": 6360,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Grat und Schneehang",
+     "von_z": 6360,
+     "bis_z": 6580,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Oberer Gipfelgrat",
+     "von_z": 6580,
+     "bis_z": 6900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Schlusshang",
+     "von_z": 6900,
+     "bis_z": 7138,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+   ],
+   "offen": "Alleingang auf dem letzten Teil, ohne Fixseil.",
+   "gesucht": [
+    "Chaukhamba I routes southwest face northwest ridge ascent history 1995",
+    "Abruf https://www.himalayanclub.org/hj/45/12/central-garhwal-and-kumaon/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216472.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHAUKHAMBA_I_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordostseite von 1952",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": "Lucien Georges und Victor Russenberger, 13. Juni 1952",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; Eis und Schnee",
+   "grad_uiaa": "Fels III, Eis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bhagirath Kharak",
+     "lat": 30.79303,
+     "lon": 79.29956,
+     "z": 4627,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 30.76691,
+     "lon": 79.29878,
+     "z": 5700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager 1952",
+     "lat": 30.76191,
+     "lon": 79.29823,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": 30.75663,
+     "lon": 79.29378,
+     "z": 6360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flachstück im Gipfelhang",
+     "lat": 30.75358,
+     "lon": 79.29267,
+     "z": 6580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chaukhamba I",
+     "lat": 30.74982,
+     "lon": 79.28915,
+     "z": 7138,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher Bhagirath Kharak",
+     "von_z": 4627,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Felsrippe links in der Wand",
+     "von_z": 5700,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Wand zum Nordostgrat",
+     "von_z": 5950,
+     "bis_z": 6360,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 6360,
+     "bis_z": 6580,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6580,
+     "bis_z": 7138,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216472.pdf",
+    "https://www.himalayanclub.org/hj/45/12/central-garhwal-and-kumaon/",
+    "https://www.himalayanclub.org/hj/61/12/chaukhamba-the-mountain-on-the-far-horizon/"
+   ],
+   "offen": "Von der Nordseite gab es die meisten Besteigungen.",
+   "gesucht": [
+    "Chaukhamba I routes southwest face northwest ridge ascent history 1995",
+    "Abruf https://www.himalayanclub.org/hj/45/12/central-garhwal-and-kumaon/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216472.pdf",
+    "Abruf https://www.himalayanclub.org/hj/61/12/chaukhamba-the-mountain-on-the-far-horizon/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CHAUKHAMBA_I_NORTHEAST_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHAUKHAMBA_I_ABSTIEG",
+   "name": "Üblicher Abstieg: Nordostseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": "Lucien Georges und Victor Russenberger, 13. Juni 1952",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; Eis und Schnee",
+   "grad_uiaa": "Fels III, Eis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bhagirath Kharak",
+     "lat": 30.79303,
+     "lon": 79.29956,
+     "z": 4627,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 30.76691,
+     "lon": 79.29878,
+     "z": 5700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager 1952",
+     "lat": 30.76191,
+     "lon": 79.29823,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": 30.75663,
+     "lon": 79.29378,
+     "z": 6360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flachstück im Gipfelhang",
+     "lat": 30.75358,
+     "lon": 79.29267,
+     "z": 6580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chaukhamba I",
+     "lat": 30.74982,
+     "lon": 79.28915,
+     "z": 7138,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher Bhagirath Kharak",
+     "von_z": 4627,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Felsrippe links in der Wand",
+     "von_z": 5700,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Wand zum Nordostgrat",
+     "von_z": 5950,
+     "bis_z": 6360,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 6360,
+     "bis_z": 6580,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6580,
+     "bis_z": 7138,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216472.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216472.pdf",
+    "https://www.himalayanclub.org/hj/45/12/central-garhwal-and-kumaon/",
+    "https://www.himalayanclub.org/hj/61/12/chaukhamba-the-mountain-on-the-far-horizon/"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Chaukhamba I routes southwest face northwest ridge ascent history 1995",
+    "Abruf https://www.himalayanclub.org/hj/45/12/central-garhwal-and-kumaon/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216472.pdf",
+    "Abruf https://www.himalayanclub.org/hj/61/12/chaukhamba-the-mountain-on-the-far-horizon/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CHAUKHAMBA_I_NORTHEAST_FACE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}

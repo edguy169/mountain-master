@@ -181,7 +181,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Bhagirathi I (6856 m), 3, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_I.json`
 - [x] Nilkantha (6596 m), 4, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_NILKANTHA.json`
 - [x] Mana Peak (7272 m), 3, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_MANA_PEAK.json`
-- [ ] Chaukhamba I (7138 m), 3, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_CHAUKHAMBA_I.json`
+- [x] Chaukhamba I (7138 m), 3, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_CHAUKHAMBA_I.json`
 - [x] Abi Gamin (7355 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_ABI_GAMIN.json`
 - [ ] Kedar Dome (6831 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_KEDAR_DOME.json`
 
