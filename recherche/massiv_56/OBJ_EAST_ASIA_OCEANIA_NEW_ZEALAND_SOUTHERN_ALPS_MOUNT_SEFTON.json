@@ -1,0 +1,2481 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_SEFTON",
+ "name": "Mount Sefton",
+ "hoehe": 3151,
+ "lat": -43.68278,
+ "lon": 170.04167,
+ "gestein": [
+  {
+   "was": "East Ridge unten",
+   "gestein": "nicht benannt, sehr lose",
+   "fest": "lose",
+   "quelle": "https://www.summitpost.org/mount-sefton/789067"
+  }
+ ],
+ "orte": [
+  {
+   "art": "biwak",
+   "name": "Sefton Biwak",
+   "lat": -43.6765,
+   "lon": 170.064,
+   "z": 1650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mount-sefton/789067"
+  },
+  {
+   "art": "huette",
+   "name": "Douglas Rock Hut",
+   "lat": -43.65,
+   "lon": 170.038,
+   "z": 700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mount-sefton/789067"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mount Sefton",
+   "lat": -43.68278,
+   "lon": 170.04167,
+   "z": 3151,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Sefton"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_SEFTON_NORTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "East Ridge (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1895,
+   "erstbegeher": "Edward FitzGerald, Mattias Zurbriggen",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sefton Biwak",
+     "lat": -43.6765,
+     "lon": 170.064,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Footstool Grat",
+     "lat": -43.675,
+     "lon": 170.055,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tuckett Col",
+     "lat": -43.6772,
+     "lon": 170.0495,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Stufe am East Ridge",
+     "lat": -43.68,
+     "lon": 170.0455,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Stufe am East Ridge",
+     "lat": -43.6815,
+     "lon": 170.0432,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hänge unter dem Footstool Grat",
+     "von_z": 1650,
+     "bis_z": 2300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Zum Tuckett Col",
+     "von_z": 2300,
+     "bis_z": 2500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Erste Stufen, sehr lose",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Zweite Stufe",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Dritte Stufe und Gipfel",
+     "von_z": 3000,
+     "bis_z": 3151,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/mount-sefton/789067",
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+   ],
+   "offen": "Februar 1895. Die alte Liste nennt North Ridge, die Quellen nennen für die Erstbesteigung den East Ridge. Wikipedia nennt Ende 1894. Unten sehr loser Fels, heute selten begangen.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Sefton climbnz North Ridge East Face first ascent FitzGerald Zurbriggen 1895 routes",
+    "climbnz Mt Sefton East Face North Ridge South Ridge West Ridge routes Douglas Neve Mueller Hut",
+    "Seite geöffnet: https://www.summitpost.org/mount-sefton/789067 (East Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton (East Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_SEFTON_EAST_FACE",
+   "name": "East Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": null,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mueller Gletscher unter der Ostwand",
+     "lat": -43.68,
+     "lon": 170.066,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt und Stufen über dem Mueller Gletscher",
+     "lat": -43.6805,
+     "lon": 170.059,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Shelf",
+     "lat": -43.681,
+     "lon": 170.052,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Shelf",
+     "lat": -43.6815,
+     "lon": 170.0465,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Stufen",
+     "von_z": 1100,
+     "bis_z": 1600,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://teara.govt.nz/en/mountaineering/print"
+    },
+    {
+     "name": "Zum Shelf Gletscher",
+     "von_z": 1600,
+     "bis_z": 2300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://teara.govt.nz/en/mountaineering/print"
+    },
+    {
+     "name": "Über das Shelf",
+     "von_z": 2300,
+     "bis_z": 2750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://teara.govt.nz/en/mountaineering/print"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 2750,
+     "bis_z": 3151,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://teara.govt.nz/en/mountaineering/print"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://teara.govt.nz/en/mountaineering/print",
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+   ],
+   "offen": "Jahr nach Te Ara, das die Ostwand von 1953 nennt. Wer sie beging und auf welcher Linie, ist nicht belegt. Linie geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Sefton climbnz North Ridge East Face first ascent FitzGerald Zurbriggen 1895 routes",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton (East Face)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face (East Face)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_DIRECT_ROUTE",
+   "name": "East Face, Direct Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Ross Gooder, John Stanton, Murray Jones",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mueller Gletscher unter der Ostwand",
+     "lat": -43.68,
+     "lon": 170.066,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stufen zum oberen Frind Gletscher",
+     "lat": -43.6815,
+     "lon": 170.0585,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnwand der Direct Route",
+     "lat": -43.6832,
+     "lon": 170.051,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneide am Shelf Gletscher",
+     "lat": -43.6835,
+     "lon": 170.047,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Felsbänder",
+     "von_z": 1100,
+     "bis_z": 1650,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Firnwand",
+     "von_z": 1650,
+     "bis_z": 2350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Schneide am Rand des Shelf Gletschers",
+     "von_z": 2350,
+     "bis_z": 2750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 2750,
+     "bis_z": 3151,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+   ],
+   "offen": "Erstbegehung Ende der 1960er oder Anfang der 1970er Jahre, genaues Jahr fehlt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face (Direct Route)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_FOR_WHOM_THE_BELL_TOLLS",
+   "name": "For Whom the Bell Tolls",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VII, 14, 4",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "For Whom the Bell Tolls, Wandfuß",
+     "lat": -43.6808,
+     "lon": 170.065,
+     "z": 1173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "For Whom the Bell Tolls, Wandmitte",
+     "lat": -43.68146,
+     "lon": 170.05722,
+     "z": 1832,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "For Whom the Bell Tolls, oberer Teil",
+     "lat": -43.68212,
+     "lon": 170.04945,
+     "z": 2491,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1173,
+     "bis_z": 1832,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1832,
+     "bis_z": 2491,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2491,
+     "bis_z": 3151,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+   ],
+   "offen": "2000 m, Pfeiler durch die Eisabbrüche mit Biwak, oben wie The Sun Also Rises. Jahr und Begeher fehlen, Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face (For Whom the Bell Tolls)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_TRIPLE_DIRECT",
+   "name": "Triple Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VII, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Triple Direct, Wandfuß",
+     "lat": -43.6834,
+     "lon": 170.065,
+     "z": 1178,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triple Direct, Wandmitte",
+     "lat": -43.68319,
+     "lon": 170.05722,
+     "z": 1835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triple Direct, oberer Teil",
+     "lat": -43.68299,
+     "lon": 170.04945,
+     "z": 2493,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1178,
+     "bis_z": 1835,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1835,
+     "bis_z": 2493,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2493,
+     "bis_z": 3151,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+   ],
+   "offen": "2150 m, zentraler Felspfeiler und Sattel zwischen den Gipfeln. Jahr und Begeher fehlen, Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face (Triple Direct)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_SEFTON_BIVVY_RIB",
+   "name": "East Face, Rippe hinter dem Sefton Biwak (ohne Namen)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "East Face, Rippe hinter dem Sefton Biwak (ohne Namen), Wandfuß",
+     "lat": -43.6785,
+     "lon": 170.065,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Face, Rippe hinter dem Sefton Biwak (ohne Namen), Wandmitte",
+     "lat": -43.67993,
+     "lon": 170.05722,
+     "z": 1863,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Face, Rippe hinter dem Sefton Biwak (ohne Namen), oberer Teil",
+     "lat": -43.68135,
+     "lon": 170.04945,
+     "z": 2507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1220,
+     "bis_z": 1863,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 64,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1863,
+     "bis_z": 2507,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2507,
+     "bis_z": 3151,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+   ],
+   "offen": "Über den oberen Huddleston Gletscher auf das obere Shelf. Jahr und Begeher fehlen, Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_SUN_ALSO_RISES",
+   "name": "The Sun Also Rises",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "The Sun Also Rises, Wandfuß",
+     "lat": -43.6826,
+     "lon": 170.065,
+     "z": 1161,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Sun Also Rises, Wandmitte",
+     "lat": -43.68307,
+     "lon": 170.05767,
+     "z": 1790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Sun Also Rises, oberer Teil",
+     "lat": -43.68353,
+     "lon": 170.05033,
+     "z": 2419,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3048",
+     "lat": -43.684,
+     "lon": 170.043,
+     "z": 3048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1161,
+     "bis_z": 1790,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 58,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1790,
+     "bis_z": 2419,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2419,
+     "bis_z": 3048,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+   ],
+   "offen": "Eisrinnen und steile Firnfelder vom Shelf Gletscher, endet am Punkt 3048. Jahr und Begeher fehlen, Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face (The Sun Also Rises)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_HARROW_RAMP",
+   "name": "Harrow Ramp",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Harrow Ramp",
+     "lat": -43.687,
+     "lon": 170.062,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Harrow Ramp",
+     "lat": -43.6885,
+     "lon": 170.05,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Summit",
+     "lat": -43.6852,
+     "lon": 170.0411,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe nach links",
+     "von_z": 1500,
+     "bis_z": 2400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "von_z": 2400,
+     "bis_z": 3100,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Westflanke zum Gipfel",
+     "von_z": 3100,
+     "bis_z": 3151,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+   ],
+   "offen": "Jahr und Begeher fehlen.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_THREE_OF_THREE",
+   "name": "3 of 3",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 5+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "3 of 3, Wandfuß",
+     "lat": -43.6885,
+     "lon": 170.0545,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "3 of 3, Wandmitte",
+     "lat": -43.6874,
+     "lon": 170.05003,
+     "z": 2366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "3 of 3, oberer Teil",
+     "lat": -43.6863,
+     "lon": 170.04557,
+     "z": 2733,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Summit",
+     "lat": -43.6852,
+     "lon": 170.0411,
+     "z": 3100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2000,
+     "bis_z": 2366,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2366,
+     "bis_z": 2733,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2733,
+     "bis_z": 3100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+   ],
+   "offen": "Dünne Eislinie rechts der Harrow Ramp. Endet am South Summit. Jahr und Begeher fehlen, Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_GOLDSMITH_ROUTE",
+   "name": "Goldsmith Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Goldsmith Route, Wandfuß",
+     "lat": -43.6885,
+     "lon": 170.056,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goldsmith Route, Wandmitte",
+     "lat": -43.6874,
+     "lon": 170.05103,
+     "z": 2366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goldsmith Route, oberer Teil",
+     "lat": -43.6863,
+     "lon": 170.04607,
+     "z": 2733,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Summit",
+     "lat": -43.6852,
+     "lon": 170.0411,
+     "z": 3100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2000,
+     "bis_z": 2366,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2366,
+     "bis_z": 2733,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2733,
+     "bis_z": 3100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+   ],
+   "offen": "Kurzes Couloir und Firnhänge. Endet am South Summit. Jahr und Begeher fehlen, Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_DIRECT_COULOIR",
+   "name": "East Face, Direct (Couloir zwischen den Gipfeln)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 5",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "East Face, Direct (Couloir zwischen den Gipfeln), Wandfuß",
+     "lat": -43.6842,
+     "lon": 170.056,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Face, Direct (Couloir zwischen den Gipfeln), Wandmitte",
+     "lat": -43.68373,
+     "lon": 170.05122,
+     "z": 2183,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Face, Direct (Couloir zwischen den Gipfeln), oberer Teil",
+     "lat": -43.68325,
+     "lon": 170.04645,
+     "z": 2667,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1700,
+     "bis_z": 2183,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2183,
+     "bis_z": 2667,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2667,
+     "bis_z": 3151,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+   ],
+   "offen": "Jahr und Begeher fehlen, Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face (Direct couloir)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_NORTH_RIDGE",
+   "name": "North Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Bruce Harrison, Nick Von Tunzelmann, Aat Vervoorn",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Douglas Rock Hut Gebiet",
+     "lat": -43.65,
+     "lon": 170.038,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt am Fuß des North Ridge",
+     "lat": -43.66,
+     "lon": 170.04,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstrebepfeiler am North Ridge",
+     "lat": -43.668,
+     "lon": 170.041,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswulst am North Ridge",
+     "lat": -43.675,
+     "lon": 170.0405,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Schutt am Jasper Gletscherbach",
+     "von_z": 800,
+     "bis_z": 1600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/north-ridge"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 1600,
+     "bis_z": 2300,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/north-ridge"
+    },
+    {
+     "name": "Drei Felspfeiler",
+     "von_z": 2300,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/north-ridge"
+    },
+    {
+     "name": "Eiswulst, Firnrippe und Gipfel",
+     "von_z": 2800,
+     "bis_z": 3151,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/north-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/north-ridge",
+    "https://www.summitpost.org/mount-sefton/789067"
+   ],
+   "offen": "Dezember 1964. Rund 2400 m.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-sefton/789067 (North Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton (North Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_WEST_RIDGE",
+   "name": "Scott Creek, West Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "erstbegeher": "Jack Clarke, Laurence Earle, Alec Graham, Bernard Head",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 2+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scott Creek oberhalb der Waldgrenze",
+     "lat": -43.679,
+     "lon": 170.015,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Welcome Pass",
+     "lat": -43.684,
+     "lon": 170.026,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Douglas Névé",
+     "lat": -43.6855,
+     "lon": 170.031,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Stelle am West Ridge",
+     "lat": -43.6835,
+     "lon": 170.036,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Welcome Pass",
+     "von_z": 1950,
+     "bis_z": 2390,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/scott-creek/west-ridge"
+    },
+    {
+     "name": "Über das Névé",
+     "von_z": 2390,
+     "bis_z": 2600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/scott-creek/west-ridge"
+    },
+    {
+     "name": "Auf den West Ridge",
+     "von_z": 2600,
+     "bis_z": 2850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/scott-creek/west-ridge"
+    },
+    {
+     "name": "West Ridge",
+     "von_z": 2850,
+     "bis_z": 3151,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/scott-creek/west-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/scott-creek/west-ridge",
+    "https://www.summitpost.org/mount-sefton/789067",
+    "https://www.alpineteam.co.nz/post/west-ridge-mt-sefton-3151m"
+   ],
+   "offen": "März 1912. Rund 500 m ab dem Névé.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-sefton/789067 (West Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton (Scott Creek West Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_FRIND_ROUTE",
+   "name": "Frind Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1914,
+   "erstbegeher": "Otto Frind, Conrad Kain, Dick Young",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Frind Gletscher",
+     "lat": -43.6895,
+     "lon": 170.06,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Donne Gletscher",
+     "lat": -43.692,
+     "lon": 170.051,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brunner Col",
+     "lat": -43.694,
+     "lon": 170.041,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Summit",
+     "lat": -43.6852,
+     "lon": 170.0411,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne und Felsrippe",
+     "von_z": 1500,
+     "bis_z": 2150,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Unter den Sharks Teeth zum Col",
+     "von_z": 2150,
+     "bis_z": 2380,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Über Névé und oberen Südgrat",
+     "von_z": 2380,
+     "bis_z": 3100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Gipfelgrat vom South Summit",
+     "von_z": 3100,
+     "bis_z": 3151,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-sefton/789067",
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+   ],
+   "offen": "März 1914. Kurz runter auf das Douglas Névé, hier zusammengefasst.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-sefton/789067 (Frind Route)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton (Frind Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_SOUTH_RIDGE",
+   "name": "South Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Stu Allan, Olly McCahon, Rob Rowlands, Brin Williman",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Brunner Col Südseite",
+     "lat": -43.6945,
+     "lon": 170.041,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockiger Grat über Mount Brunner",
+     "lat": -43.6915,
+     "lon": 170.0405,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Pfeiler am South Ridge",
+     "lat": -43.688,
+     "lon": 170.0408,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Summit",
+     "lat": -43.6852,
+     "lon": 170.0411,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über Mount Brunner auf den Grat",
+     "von_z": 2400,
+     "bis_z": 2650,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Steiler Pfeiler",
+     "von_z": 2650,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Firnschneide zum South Summit",
+     "von_z": 2900,
+     "bis_z": 3100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 3100,
+     "bis_z": 3151,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-sefton/789067",
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+   ],
+   "offen": "Januar 1971.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-sefton/789067 (South Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton (South Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_SOUTH_RIDGE_ORIGINAL",
+   "name": "South Ridge, Originalroute durch das Couloir",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Douglas Névé unter Mount Brunner",
+     "lat": -43.6935,
+     "lon": 170.034,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lücke zwischen Brunner und Sefton",
+     "lat": -43.6905,
+     "lon": 170.04,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Summit",
+     "lat": -43.6852,
+     "lon": 170.0411,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Couloir zur Lücke",
+     "von_z": 2500,
+     "bis_z": 2850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 2850,
+     "bis_z": 3100,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 3100,
+     "bis_z": 3151,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 36,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+   ],
+   "offen": "Jahr und Begeher fehlen.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_SOUTH_RIDGE_DIRECT",
+   "name": "South Ridge Direct",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Brunner Col Südseite",
+     "lat": -43.6945,
+     "lon": 170.041,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direkter Einstieg am South Ridge",
+     "lat": -43.691,
+     "lon": 170.04,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Summit",
+     "lat": -43.6852,
+     "lon": 170.0411,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Direkter Grat",
+     "von_z": 2400,
+     "bis_z": 2750,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 2750,
+     "bis_z": 3100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 3100,
+     "bis_z": 3151,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+   ],
+   "offen": "Nur Name und Grad belegt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_NORTH_EAST_RIDGE",
+   "name": "North East Ridge",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des North East Ridge",
+     "lat": -43.67,
+     "lon": 170.052,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North East Ridge, Mitte",
+     "lat": -43.675,
+     "lon": 170.0465,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 2300,
+     "bis_z": 2700,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 2700,
+     "bis_z": 3151,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton"
+   ],
+   "offen": "Nur Name und Grad belegt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_NORTH_FACE",
+   "name": "North Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": "Steve Elder",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Unter der Nordwand jenseits des Tuckett Col",
+     "lat": -43.6765,
+     "lon": 170.048,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnrampe in Wandmitte",
+     "lat": -43.6785,
+     "lon": 170.044,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter 180 m unter dem Gipfel",
+     "lat": -43.6805,
+     "lon": 170.0428,
+     "z": 2970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe nach rechts",
+     "von_z": 2450,
+     "bis_z": 2750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Gerade links hinauf",
+     "von_z": 2750,
+     "bis_z": 2970,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 62,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2970,
+     "bis_z": 3151,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-sefton/789067"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-sefton/789067"
+   ],
+   "offen": "November 1987.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-sefton/789067 (North Face)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (West Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "erstbegeher": "Jack Clarke, Laurence Earle, Alec Graham, Bernard Head",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scott Creek oberhalb der Waldgrenze",
+     "lat": -43.679,
+     "lon": 170.015,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Welcome Pass",
+     "lat": -43.684,
+     "lon": 170.026,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Douglas Névé",
+     "lat": -43.6855,
+     "lon": 170.031,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Stelle am West Ridge",
+     "lat": -43.6835,
+     "lon": 170.036,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Welcome Pass",
+     "von_z": 1950,
+     "bis_z": 2390,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpineteam.co.nz/post/west-ridge-mt-sefton-3151m"
+    },
+    {
+     "name": "Über das Névé",
+     "von_z": 2390,
+     "bis_z": 2600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpineteam.co.nz/post/west-ridge-mt-sefton-3151m"
+    },
+    {
+     "name": "Auf den West Ridge",
+     "von_z": 2600,
+     "bis_z": 2850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpineteam.co.nz/post/west-ridge-mt-sefton-3151m"
+    },
+    {
+     "name": "West Ridge",
+     "von_z": 2850,
+     "bis_z": 3151,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpineteam.co.nz/post/west-ridge-mt-sefton-3151m"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpineteam.co.nz/post/west-ridge-mt-sefton-3151m",
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/scott-creek/west-ridge"
+   ],
+   "offen": "Laut Alpine Team der leichteste Weg.",
+   "vor_1963": true,
+   "gesucht": [
+    "climbnz Mt Sefton East Face North Ridge South Ridge West Ridge routes Douglas Neve Mueller Hut"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_MOUNT_SEFTON_WEST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_SEFTON_ABSTIEG",
+   "name": "Abstieg über den West Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scott Creek oberhalb der Waldgrenze",
+     "lat": -43.679,
+     "lon": 170.015,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Welcome Pass",
+     "lat": -43.684,
+     "lon": 170.026,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Douglas Névé",
+     "lat": -43.6855,
+     "lon": 170.031,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Stelle am West Ridge",
+     "lat": -43.6835,
+     "lon": 170.036,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sefton",
+     "lat": -43.68278,
+     "lon": 170.04167,
+     "z": 3151,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Welcome Pass",
+     "von_z": 1950,
+     "bis_z": 2390,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/scott-creek/west-ridge"
+    },
+    {
+     "name": "Über das Névé",
+     "von_z": 2390,
+     "bis_z": 2600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/scott-creek/west-ridge"
+    },
+    {
+     "name": "Auf den West Ridge",
+     "von_z": 2600,
+     "bis_z": 2850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/scott-creek/west-ridge"
+    },
+    {
+     "name": "West Ridge",
+     "von_z": 2850,
+     "bis_z": 3151,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/scott-creek/west-ridge"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/scott-creek/west-ridge",
+    "https://www.summitpost.org/mount-sefton/789067"
+   ],
+   "offen": "Üblicher Abstieg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mount-sefton/789067 (Abstieg)"
+   ],
+   "gleich_wie": "MM_NEU_MOUNT_SEFTON_WEST_RIDGE"
+  }
+ ]
+}
