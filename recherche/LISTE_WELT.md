@@ -521,7 +521,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 191.1 Peak District (3 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Stanage Edge (458 m), 0, `recherche/massiv_157/NEU_Peak District_Stanage Edge.json`
+- [x] Stanage Edge (458 m), 0, `recherche/massiv_157/NEU_Peak District_Stanage Edge.json`
 - [ ] Curbar Edge, 0, `recherche/massiv_157/NEU_Peak District_Curbar Edge.json`
 - [ ] Froggatt Edge, 0, `recherche/massiv_157/NEU_Peak District_Froggatt Edge.json`
 
