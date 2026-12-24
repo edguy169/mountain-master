@@ -1,0 +1,816 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MOINE",
+ "name": "Aiguille du Moine",
+ "hoehe": 3412,
+ "lat": 45.91667,
+ "lon": 6.96139,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://UKClimbing.com/logbook/crag.php?id=2614"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Aiguille du Moine",
+   "lat": 45.9166,
+   "lon": 6.9617,
+   "z": 3412,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Couvercle",
+   "lat": 45.91708,
+   "lon": 6.95514,
+   "z": 2687,
+   "genau": "geschätzt",
+   "baujahr": 1904,
+   "lager": "CAMP_ALPS_COUVERCLE",
+   "quelle": "daten/lager_und_huetten.json"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 3.412 m aus daten/massivliste.json, SummitPost und UKC. Die Koordinate der Massivliste (45,91667 N, 6,96139 E) und die von SummitPost (45,9166 N, 6,9617 E) liegen im 30-m-Höhengitter bei rund 3.190 bis 3.230 m, das Gitter glättet die Nadel, deshalb steht der Gipfel auf der SummitPost-Koordinate. Die Hütte Couvercle (2.687 m, erste Hütte 1904) kommt aus der Hüttenliste, die Lage aus dem Gitter (2.687 m). Die Wandfüße (Südwand 2.980 m aus 450 m, Ostwand 3.012 m aus 400 m Wandlänge) sind aus den Wandlängen gerechnet, ihre Lage ist ein Gitterpunkt mit dieser Höhe.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Erstbegeher und Jahr von Südwand und Südgrat, Verlauf der Ostwand (Contamine) in Längen mit Graden und der Abstieg dort, das Rockfax-Topo zur Südwand (nur Angaben aus den Einträgen), der Südgrat Integral (240 m, D+ 5c, nicht aufgenommen, unter 300 m). Jahre aus daten/routen.json: Normalweg 1963 und Südgrat 1901 ohne Quelle, Contamine 1963 gegen 1954.",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_DU_MOINE_NORMAL_ROUTE",
+   "name": "Südwand, Normalweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Berg 1871 nach einer Reiseseite)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD- bis AD- (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.91708,
+     "lon": 6.95514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moine-Gletscher (Lage geschätzt)",
+     "lat": 45.9158,
+     "lon": 6.95707,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand am Moine-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.91375,
+     "lon": 6.96014,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform der Wegtrennung (Lage geschätzt)",
+     "lat": 45.91487,
+     "lon": 6.96075,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Moine (Lage nach SummitPost, das Höhengitter glättet die Nadel auf rund 3.230 m)",
+     "lat": 45.9166,
+     "lon": 6.9617,
+     "z": 3412,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf dem Weg mit Steinmännern zum Moine-Gletscher (Höhen geschätzt)",
+     "von_z": 2687,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/132644/Aiguille_du_Moine:_Face_S_-_Voie_normale"
+    },
+    {
+     "name": "Gletscher geradeaus zum höchsten Punkt, Steigeisen nützlich besonders auf den letzten 50 m, zum Fuß der Südwand (Höhen geschätzt)",
+     "von_z": 2800,
+     "bis_z": 2980,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/132644/Aiguille_du_Moine:_Face_S_-_Voie_normale"
+    },
+    {
+     "name": "Randkluft, nach UKC etwas unbequem aber machbar, dann Rinne in der Mitte der Südwand (Höhen geschätzt)",
+     "von_z": 2980,
+     "bis_z": 3060,
+     "baustein": "Randkluft",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=52616"
+    },
+    {
+     "name": "Erste Länge (II) zur Plattform, wo sich Südgrat und Normalweg trennen, dann Südwand und Südwestgrat, Schwierigkeit III, ein Fehlweg führt in einen III+ bis IV+ Riss (Werte geschätzt)",
+     "von_z": 3060,
+     "bis_z": 3412,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face/156746"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/south-face/156746",
+    "https://www.ukclimbing.com/logbook/c.php?i=52616",
+    "https://fatmap.com/routeid/132644/Aiguille_du_Moine:_Face_S_-_Voie_normale",
+    "https://summitpost.org/aiguille-du-moine/151084",
+    "https://www.explore-share.com/trip/aiguille-du-moine-guided-climbing-south-ridge",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille du Moine Contamine route normal route Couvercle hut first ascent 1901 south ridge grade",
+    "Abruf https://summitpost.org/south-face/156746",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=52616"
+   ],
+   "offen": "SummitPost führt die Südwand als leichtesten Weg, PD-, Fels bis III, Zustieg 30 Minuten von der Hütte, auf der Seite wird sie ab dem Couloir in der Mitte der Südwand beschrieben, ein Kommentator nennt AD- mit Längen bis III+. Rockfax (UKC) nennt 450 m, nach den Einträgen etwa 3,5 Stunden ab der Hütte, die Routenfindung ist schwierig, der Abstieg lang mit mehreren Abseilen am unteren Ende (drei nahe dem Fuß). FATMAP beschreibt den Weg über den Moine-Gletscher, eine kurze Länge (2) zu einer Plattform, wo Südgrat und Normalweg sich trennen, und mehrere Möglichkeiten zum Gipfel (Südostgrat, Südwestgrat oder Südwand). Wer die Südwand zuerst ging, steht in keiner gelesenen Quelle, eine Reiseseite nennt als Erstbesteigung des Berges 1871. Das Jahr 1963 aus daten/routen.json ist ohne Quelle und steht nicht als Jahr. Der Wandfuß (2.980 m) ist aus der Wandlänge von 450 m und der Gipfelhöhe gerechnet, die Teilhöhen und Werte sind geschätzt. Hütte Couvercle 2.687 m (Hüttenliste, erste Hütte 1904)."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MOINE_SOUTH_RIDGE",
+   "name": "Südgrat (klassisch)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD- (SummitPost), AD+/D- (Laroche und Lelong)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.91708,
+     "lon": 6.95514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moine-Gletscher (Lage geschätzt)",
+     "lat": 45.9158,
+     "lon": 6.95707,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand am Moine-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.91375,
+     "lon": 6.96014,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Doppelhammer-Turm (Lage geschätzt)",
+     "lat": 45.9158,
+     "lon": 6.96126,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Moine (Lage nach SummitPost, das Höhengitter glättet die Nadel auf rund 3.230 m)",
+     "lat": 45.9166,
+     "lon": 6.9617,
+     "z": 3412,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf dem Weg mit Steinmännern zum Moine-Gletscher (Höhen geschätzt)",
+     "von_z": 2687,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/158486"
+    },
+    {
+     "name": "Gletscher geradeaus zum höchsten Punkt, Steigeisen nützlich besonders auf den letzten 50 m, zum Fuß der Südwand (Höhen geschätzt)",
+     "von_z": 2800,
+     "bis_z": 2980,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/158486"
+    },
+    {
+     "name": "Rinne am Fuß der Südwand, meist schneefrei, dann nach links auf Bändern (Höhen geschätzt)",
+     "von_z": 2980,
+     "bis_z": 3050,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/158486"
+    },
+    {
+     "name": "Bänder nach links, rund 200 m, wenig Absicherung (ab und zu ein Bohrhaken und Schlingen), im Gehen am kurzen Seil möglich (Höhen geschätzt)",
+     "von_z": 3050,
+     "bis_z": 3200,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/158486"
+    },
+    {
+     "name": "Leichtes Gelände nach rechts, dann nach links zum Grat unter dem Turm in Form eines Doppelhammers, der letzte Zug auf den Grat vielleicht eine Länge (Höhen geschätzt)",
+     "von_z": 3200,
+     "bis_z": 3290,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/158486"
+    },
+    {
+     "name": "Grat und Band an der Südwestwand zu einer Verschneidung (Höhen geschätzt)",
+     "von_z": 3290,
+     "bis_z": 3350,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/158486"
+    },
+    {
+     "name": "Riss IV (4 m), dann Kamin III",
+     "von_z": 3350,
+     "bis_z": 3380,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/158486"
+    },
+    {
+     "name": "Senkrechte Wand V+ (3 m), links in einem ausgesetzten Riss IV zu umgehen oder im Hilfsklettern",
+     "von_z": 3380,
+     "bis_z": 3395,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/158486"
+    },
+    {
+     "name": "Felsiger Grat zum Gipfel",
+     "von_z": 3395,
+     "bis_z": 3412,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/158486"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/south-ridge/158486",
+    "https://www.ukclimbing.com/articles/page.php?id=15473",
+    "https://UKClimbing.com/logbook/crag.php?id=2614",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille du Moine Contamine route normal route Couvercle hut first ascent 1901 south ridge grade",
+    "Abruf https://summitpost.org/south-ridge/158486",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=52617"
+   ],
+   "offen": "SummitPost gibt den Südgrat als AD-, ein Kommentar nennt AD+/D- nach Laroche und Lelong, Zeit die meiste Zeit eines Tages, Zustieg von der Hütte direkt hinter ihr über Felsgelände (nicht auf den tiefen Weg zu einer anderen Hütte) zum kleinen Gletscher am Fuß der Südwand in einer halben Stunde, Steigeisen und Eispickel am Fuß der Südwand lassen. Ein UKC-Artikel führt den Südgrat unter D+ 5c. Wer ihn zuerst ging und wann, steht in keiner gelesenen Quelle, das Jahr 1901 aus daten/routen.json ist ohne Quelle und steht nicht als Jahr. Die Teilhöhen sind geschätzt, nur die Sprünge V+ und IV bei SummitPost sind belegt, die Höhen stehen nirgends. Der Wandfuß (2.980 m) ist aus der Wandlänge der Südwand gerechnet. Der längere Südgrat Integral (Rockfax D+ 5c, rund 240 m, 8 Längen) ist ein anderer Weg und wurde nicht aufgenommen, weil er unter 300 m Wandhöhe liegt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_MOINE_CONTAMINE_ROUTE",
+   "name": "Ostwand direkt, Contamine",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Contamine und Labrunie, 25. Juli 1954",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "VI-, VI oder VI+ (UKC Stimmen)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.91708,
+     "lon": 6.95514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Ostwand (Lage geschätzt)",
+     "lat": 45.91679,
+     "lon": 6.95833,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand (Höhe aus 400 m Wandlänge gerechnet, Lage aus dem Gitter)",
+     "lat": 45.91625,
+     "lon": 6.96431,
+     "z": 3012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand (Lage geschätzt)",
+     "lat": 45.91646,
+     "lon": 6.96276,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Moine (Lage nach SummitPost, das Höhengitter glättet die Nadel auf rund 3.230 m)",
+     "lat": 45.9166,
+     "lon": 6.9617,
+     "z": 3412,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf dem Weg mit Steinmännern zum Moine-Gletscher (Höhen geschätzt)",
+     "von_z": 2687,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_de_moine-2614/east_face_direct-41751"
+    },
+    {
+     "name": "Gletscher zum Fuß der Ostwand (Weg nicht belegt, Höhen geschätzt)",
+     "von_z": 2800,
+     "bis_z": 3012,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_de_moine-2614/east_face_direct-41751"
+    },
+    {
+     "name": "Erste Länge mit der schwersten Stelle der Route (Verlauf nicht belegt, Werte nach VI geschätzt)",
+     "von_z": 3012,
+     "bis_z": 3045,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_de_moine-2614/east_face_direct-41751"
+    },
+    {
+     "name": "Untere und mittlere Ostwand in rund 8 Längen (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 3045,
+     "bis_z": 3250,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_de_moine-2614/east_face_direct-41751"
+    },
+    {
+     "name": "Obere Ostwand in rund 4 Längen zum Gipfel (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 3250,
+     "bis_z": 3412,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/aiguille_de_moine-2614/east_face_direct-41751"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/aiguille_de_moine-2614/east_face_direct-41751",
+    "https://UKClimbing.com/logbook/crag.php?id=2614",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille du Moine Contamine route normal route Couvercle hut first ascent 1901 south ridge grade",
+    "Abruf https://www.ukclimbing.com/logbook/crags/aiguille_de_moine-2614/east_face_direct-41751",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=52617"
+   ],
+   "offen": "UKC (Rockfax Great Alpine Routes not in Chamonix und Rébuffat, 100 schönste Routen) führt die East Face Direct mit 400 m und 13 Längen, die schwerste Stelle liegt in der ersten Länge, hervorragender Granit, die Wand ist steil und trocknet bei der Sonne schnell nach Schlechtwetter. Die Stimmen zur Schwierigkeit verteilen sich auf VI-, VI und VI+. Erstbegehung am 25. Juli 1954 durch Contamine und Labrunie. Nach UKC rund 6 Stunden ab der Hütte, ob damit nur der Zustieg gemeint ist, steht auf der Seite nicht. Länge der Längen, Verlauf und Abstieg stehen nirgends, Werte und Teilhöhen sind geschätzt, der Fuß (3.012 m) ist aus 400 m Wandlänge gerechnet. Das Jahr 1963 aus daten/routen.json passt nicht zu UKC (1954)."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_MOINE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Berg 1871 nach einer Reiseseite)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD- bis AD- (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.91708,
+     "lon": 6.95514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moine-Gletscher (Lage geschätzt)",
+     "lat": 45.9158,
+     "lon": 6.95707,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand am Moine-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.91375,
+     "lon": 6.96014,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform der Wegtrennung (Lage geschätzt)",
+     "lat": 45.91487,
+     "lon": 6.96075,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Moine (Lage nach SummitPost, das Höhengitter glättet die Nadel auf rund 3.230 m)",
+     "lat": 45.9166,
+     "lon": 6.9617,
+     "z": 3412,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf dem Weg mit Steinmännern zum Moine-Gletscher (Höhen geschätzt)",
+     "von_z": 2687,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/132644/Aiguille_du_Moine:_Face_S_-_Voie_normale"
+    },
+    {
+     "name": "Gletscher geradeaus zum höchsten Punkt, Steigeisen nützlich besonders auf den letzten 50 m, zum Fuß der Südwand (Höhen geschätzt)",
+     "von_z": 2800,
+     "bis_z": 2980,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/132644/Aiguille_du_Moine:_Face_S_-_Voie_normale"
+    },
+    {
+     "name": "Randkluft, nach UKC etwas unbequem aber machbar, dann Rinne in der Mitte der Südwand (Höhen geschätzt)",
+     "von_z": 2980,
+     "bis_z": 3060,
+     "baustein": "Randkluft",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=52616"
+    },
+    {
+     "name": "Erste Länge (II) zur Plattform, wo sich Südgrat und Normalweg trennen, dann Südwand und Südwestgrat, Schwierigkeit III, ein Fehlweg führt in einen III+ bis IV+ Riss (Werte geschätzt)",
+     "von_z": 3060,
+     "bis_z": 3412,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face/156746"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/south-face/156746",
+    "https://www.ukclimbing.com/logbook/c.php?i=52616",
+    "https://fatmap.com/routeid/132644/Aiguille_du_Moine:_Face_S_-_Voie_normale",
+    "https://summitpost.org/aiguille-du-moine/151084",
+    "https://www.explore-share.com/trip/aiguille-du-moine-guided-climbing-south-ridge",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille du Moine Contamine route normal route Couvercle hut first ascent 1901 south ridge grade",
+    "Abruf https://summitpost.org/south-face/156746",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=52616"
+   ],
+   "offen": "SummitPost führt die Südwand als leichtesten Weg, PD-, Fels bis III, Zustieg 30 Minuten von der Hütte, auf der Seite wird sie ab dem Couloir in der Mitte der Südwand beschrieben, ein Kommentator nennt AD- mit Längen bis III+. Rockfax (UKC) nennt 450 m, nach den Einträgen etwa 3,5 Stunden ab der Hütte, die Routenfindung ist schwierig, der Abstieg lang mit mehreren Abseilen am unteren Ende (drei nahe dem Fuß). FATMAP beschreibt den Weg über den Moine-Gletscher, eine kurze Länge (2) zu einer Plattform, wo Südgrat und Normalweg sich trennen, und mehrere Möglichkeiten zum Gipfel (Südostgrat, Südwestgrat oder Südwand). Wer die Südwand zuerst ging, steht in keiner gelesenen Quelle, eine Reiseseite nennt als Erstbesteigung des Berges 1871. Das Jahr 1963 aus daten/routen.json ist ohne Quelle und steht nicht als Jahr. Der Wandfuß (2.980 m) ist aus der Wandlänge von 450 m und der Gipfelhöhe gerechnet, die Teilhöhen und Werte sind geschätzt. Hütte Couvercle 2.687 m (Hüttenliste, erste Hütte 1904).",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_MOINE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_MOINE_ABSTIEG",
+   "name": "Üblicher Abstieg über die Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "wie Normalweg",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "PD- bis AD- (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.91708,
+     "lon": 6.95514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moine-Gletscher (Lage geschätzt)",
+     "lat": 45.9158,
+     "lon": 6.95707,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand am Moine-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.91375,
+     "lon": 6.96014,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform der Wegtrennung (Lage geschätzt)",
+     "lat": 45.91487,
+     "lon": 6.96075,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Moine (Lage nach SummitPost, das Höhengitter glättet die Nadel auf rund 3.230 m)",
+     "lat": 45.9166,
+     "lon": 6.9617,
+     "z": 3412,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf dem Weg mit Steinmännern zum Moine-Gletscher (Höhen geschätzt)",
+     "von_z": 2687,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/132644/Aiguille_du_Moine:_Face_S_-_Voie_normale"
+    },
+    {
+     "name": "Gletscher geradeaus zum höchsten Punkt, Steigeisen nützlich besonders auf den letzten 50 m, zum Fuß der Südwand (Höhen geschätzt)",
+     "von_z": 2800,
+     "bis_z": 2980,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/132644/Aiguille_du_Moine:_Face_S_-_Voie_normale"
+    },
+    {
+     "name": "Randkluft, nach UKC etwas unbequem aber machbar, dann Rinne in der Mitte der Südwand (Höhen geschätzt)",
+     "von_z": 2980,
+     "bis_z": 3060,
+     "baustein": "Randkluft",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=52616"
+    },
+    {
+     "name": "Erste Länge (II) zur Plattform, wo sich Südgrat und Normalweg trennen, dann Südwand und Südwestgrat, Schwierigkeit III, ein Fehlweg führt in einen III+ bis IV+ Riss (Werte geschätzt)",
+     "von_z": 3060,
+     "bis_z": 3412,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face/156746"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/south-face/156746",
+    "https://www.ukclimbing.com/logbook/c.php?i=52616",
+    "https://fatmap.com/routeid/132644/Aiguille_du_Moine:_Face_S_-_Voie_normale",
+    "https://summitpost.org/aiguille-du-moine/151084",
+    "https://www.explore-share.com/trip/aiguille-du-moine-guided-climbing-south-ridge",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille du Moine Contamine route normal route Couvercle hut first ascent 1901 south ridge grade",
+    "Abruf https://summitpost.org/south-face/156746",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=52616"
+   ],
+   "offen": "Der Abstieg folgt dem Aufstieg mit mehreren Abseilen am unteren Ende, er dauert nach SummitPost oft so lange wie der Aufstieg und ist nach UKC lang und leicht zu verfehlen, der Eintrag wiederholt den Aufstieg. SummitPost führt die Südwand als leichtesten Weg, PD-, Fels bis III, Zustieg 30 Minuten von der Hütte, auf der Seite wird sie ab dem Couloir in der Mitte der Südwand beschrieben, ein Kommentator nennt AD- mit Längen bis III+. Rockfax (UKC) nennt 450 m, nach den Einträgen etwa 3,5 Stunden ab der Hütte, die Routenfindung ist schwierig, der Abstieg lang mit mehreren Abseilen am unteren Ende (drei nahe dem Fuß). FATMAP beschreibt den Weg über den Moine-Gletscher, eine kurze Länge (2) zu einer Plattform, wo Südgrat und Normalweg sich trennen, und mehrere Möglichkeiten zum Gipfel (Südostgrat, Südwestgrat oder Südwand). Wer die Südwand zuerst ging, steht in keiner gelesenen Quelle, eine Reiseseite nennt als Erstbesteigung des Berges 1871. Das Jahr 1963 aus daten/routen.json ist ohne Quelle und steht nicht als Jahr. Der Wandfuß (2.980 m) ist aus der Wandlänge von 450 m und der Gipfelhöhe gerechnet, die Teilhöhen und Werte sind geschätzt. Hütte Couvercle 2.687 m (Hüttenliste, erste Hütte 1904).",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_MOINE_NORMAL_ROUTE"
+  }
+ ]
+}
