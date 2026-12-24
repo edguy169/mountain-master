@@ -1,0 +1,608 @@
+{
+ "ziel": "OBJ_ALPS_ORTLER_ALPS_MONTE_CEVEDALE",
+ "name": "Monte Cevedale",
+ "hoehe": 3769,
+ "lat": 46.44806,
+ "lon": 10.62083,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Gestein in den gelesenen Quellen nicht genannt, vergletschert",
+   "fest": "normal",
+   "quelle": "https://de.wikipedia.org/wiki/Monte_Cevedale"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Rifugio Casati",
+   "lat": 46.45889,
+   "lon": 10.62,
+   "z": 3254,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+  },
+  {
+   "art": "gipfel",
+   "name": "Südliche Zufallspitze",
+   "lat": 46.451,
+   "lon": 10.626,
+   "z": 3757,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergnews.com/touren/europatouren/monte_cevedale_ortler.php"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel vor dem Cevedale",
+   "lat": 46.449,
+   "lon": 10.6235,
+   "z": 3698,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergnews.com/touren/europatouren/monte_cevedale_ortler.php"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_CEVEDALE_NORMAL_ROUTE_FROM_RIFUGIO_CASATI",
+   "name": "Normalweg vom Rifugio Casati",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1865,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Julius Payer mit Johann Pinggera und Josef Reinstadler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "F bis PD, Eis bis 40 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Casati",
+     "lat": 46.45889,
+     "lon": 10.62,
+     "z": 3254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherboden hinter der Hütte",
+     "lat": 46.45472,
+     "lon": 10.62194,
+     "z": 3308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter der Nordwestflanke",
+     "lat": 46.45139,
+     "lon": 10.61889,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat rechts vom Felszahn",
+     "lat": 46.44833,
+     "lon": 10.62111,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Cevedale",
+     "lat": 46.44806,
+     "lon": 10.62083,
+     "z": 3769,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurz hinab und auf den Gletscher",
+     "von_z": 3254,
+     "bis_z": 3308,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    },
+    {
+     "name": "Sanfter Gletscher mit zwei Aufschwüngen",
+     "von_z": 3308,
+     "bis_z": 3510,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    },
+    {
+     "name": "Steile Nordwestflanke mit Randkluft, spät im Jahr blank",
+     "von_z": 3510,
+     "bis_z": 3660,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    },
+    {
+     "name": "Firngrat zum Gipfel",
+     "von_z": 3660,
+     "bis_z": 3769,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/cevedale-from-casati-hut/169830",
+    "https://de.wikipedia.org/wiki/Monte_Cevedale",
+    "https://www.bergnews.com/touren/europatouren/monte_cevedale_ortler.php"
+   ],
+   "gesucht": [
+    "Monte Cevedale Normalweg Casatihuette; Ueberschreitung Zufallspitzen; Nordwand Cevedale Erstbegehung; Erstbesteigung 1865",
+    "Cevedale parete nord prima salita; cresta nord-est; via normale Rifugio Larcher; Rifugio Casati normale Monte Cevedale",
+    "Zufallspitze Cevedale Ueberschreitung Erstbegehung 1879"
+   ],
+   "offen": "7. September 1865 über das Langenferner Joch, der heutige Weg weicht davon ab. Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MONTE_CEVEDALE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (vom Rifugio Casati)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Julius Payer mit Johann Pinggera und Josef Reinstadler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "F bis PD",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Casati",
+     "lat": 46.45889,
+     "lon": 10.62,
+     "z": 3254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherboden hinter der Hütte",
+     "lat": 46.45472,
+     "lon": 10.62194,
+     "z": 3308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter der Nordwestflanke",
+     "lat": 46.45139,
+     "lon": 10.61889,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat rechts vom Felszahn",
+     "lat": 46.44833,
+     "lon": 10.62111,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Cevedale",
+     "lat": 46.44806,
+     "lon": 10.62083,
+     "z": 3769,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurz hinab und auf den Gletscher",
+     "von_z": 3254,
+     "bis_z": 3308,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    },
+    {
+     "name": "Sanfter Gletscher mit zwei Aufschwüngen",
+     "von_z": 3308,
+     "bis_z": 3510,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    },
+    {
+     "name": "Steile Nordwestflanke mit Randkluft, spät im Jahr blank",
+     "von_z": 3510,
+     "bis_z": 3660,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    },
+    {
+     "name": "Firngrat zum Gipfel",
+     "von_z": 3660,
+     "bis_z": 3769,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/cevedale-from-casati-hut/169830",
+    "https://de.wikipedia.org/wiki/Monte_Cevedale"
+   ],
+   "gesucht": [
+    "Monte Cevedale Normalweg Casatihuette; Ueberschreitung Zufallspitzen; Nordwand Cevedale Erstbegehung; Erstbesteigung 1865",
+    "Cevedale parete nord prima salita; cresta nord-est; via normale Rifugio Larcher; Rifugio Casati normale Monte Cevedale",
+    "Zufallspitze Cevedale Ueberschreitung Erstbegehung 1879"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_MONTE_CEVEDALE_NORMAL_ROUTE_FROM_RIFUGIO_CASATI"
+  },
+  {
+   "id": "MM_NEU_MONTE_CEVEDALE_ABSTIEG",
+   "name": "Abstieg zum Rifugio Casati",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Julius Payer mit Johann Pinggera und Josef Reinstadler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "F bis PD",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Casati",
+     "lat": 46.45889,
+     "lon": 10.62,
+     "z": 3254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherboden hinter der Hütte",
+     "lat": 46.45472,
+     "lon": 10.62194,
+     "z": 3308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter der Nordwestflanke",
+     "lat": 46.45139,
+     "lon": 10.61889,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat rechts vom Felszahn",
+     "lat": 46.44833,
+     "lon": 10.62111,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Cevedale",
+     "lat": 46.44806,
+     "lon": 10.62083,
+     "z": 3769,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurz hinab und auf den Gletscher",
+     "von_z": 3254,
+     "bis_z": 3308,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    },
+    {
+     "name": "Sanfter Gletscher mit zwei Aufschwüngen",
+     "von_z": 3308,
+     "bis_z": 3510,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    },
+    {
+     "name": "Steile Nordwestflanke mit Randkluft, spät im Jahr blank",
+     "von_z": 3510,
+     "bis_z": 3660,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    },
+    {
+     "name": "Firngrat zum Gipfel",
+     "von_z": 3660,
+     "bis_z": 3769,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cevedale-from-casati-hut/169830"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/cevedale-from-casati-hut/169830"
+   ],
+   "gesucht": [
+    "Monte Cevedale Normalweg Casatihuette; Ueberschreitung Zufallspitzen; Nordwand Cevedale Erstbegehung; Erstbesteigung 1865",
+    "Cevedale parete nord prima salita; cresta nord-est; via normale Rifugio Larcher; Rifugio Casati normale Monte Cevedale",
+    "Zufallspitze Cevedale Ueberschreitung Erstbegehung 1879"
+   ],
+   "offen": "Wie der Aufstieg, von oben nach unten.",
+   "gleich_wie": "ROUTE_MONTE_CEVEDALE_NORMAL_ROUTE_FROM_RIFUGIO_CASATI"
+  },
+  {
+   "id": "ROUTE_MONTE_CEVEDALE_CEVEDALE_ZUFALLSPITZE_TRAVERSE",
+   "name": "Überschreitung der Zufallspitzen zum Cevedale",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1868,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Johann Pinggera (Führer)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Firn bis 40 Grad, leichter Fels",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Casati",
+     "lat": 46.45889,
+     "lon": 10.62,
+     "z": 3254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordausläufer unter der Zufallspitze",
+     "lat": 46.4525,
+     "lon": 10.62361,
+     "z": 3491,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nördliche Zufallspitze",
+     "lat": 46.4532,
+     "lon": 10.627,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südliche Zufallspitze",
+     "lat": 46.451,
+     "lon": 10.626,
+     "z": 3757,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor dem Cevedale",
+     "lat": 46.449,
+     "lon": 10.6235,
+     "z": 3698,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Cevedale",
+     "lat": 46.44806,
+     "lon": 10.62083,
+     "z": 3769,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Auf dem Normalweg und hinüber zum Nordausläufer",
+     "von_z": 3254,
+     "bis_z": 3491,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/5706-monte-cevedale-3769m-von-der-casatihuette-via-zufallspitzen"
+    },
+    {
+     "name": "Steil zur Nördlichen Zufallspitze",
+     "von_z": 3491,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/5706-monte-cevedale-3769m-von-der-casatihuette-via-zufallspitzen"
+    },
+    {
+     "name": "Schmaler Firngrat und Felsen der Südlichen Zufallspitze",
+     "von_z": 3700,
+     "bis_z": 3757,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/5706-monte-cevedale-3769m-von-der-casatihuette-via-zufallspitzen"
+    },
+    {
+     "name": "Abwärts in den Sattel",
+     "von_z": 3757,
+     "bis_z": 3698,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergnews.com/touren/europatouren/monte_cevedale_ortler.php"
+    },
+    {
+     "name": "Firngrat mit Felsen in der Mitte zum Cevedale",
+     "von_z": 3698,
+     "bis_z": 3769,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/5706-monte-cevedale-3769m-von-der-casatihuette-via-zufallspitzen"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gipfelbuch.ch/routen/5706-monte-cevedale-3769m-von-der-casatihuette-via-zufallspitzen",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=774",
+    "https://www.bergnews.com/touren/europatouren/monte_cevedale_ortler.php"
+   ],
+   "gesucht": [
+    "Monte Cevedale Normalweg Casatihuette; Ueberschreitung Zufallspitzen; Nordwand Cevedale Erstbegehung; Erstbesteigung 1865",
+    "Cevedale parete nord prima salita; cresta nord-est; via normale Rifugio Larcher; Rifugio Casati normale Monte Cevedale",
+    "Zufallspitze Cevedale Ueberschreitung Erstbegehung 1879"
+   ],
+   "offen": "26. Juli 1868 (in unserer Liste 1879). Zwischen Südlicher Zufallspitze und Sattel geht es runter."
+  }
+ ],
+ "bemerkung_orte": "Punkte aus dem Höhenmodell geschätzt.",
+ "bemerkung_fehlend": "Keine Wand mit beschriebener Route ab rund 300 m gefunden."
+}
