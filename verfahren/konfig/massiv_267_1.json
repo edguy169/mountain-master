@@ -1,0 +1,84 @@
+{
+ "nr": 216,
+ "name": "Wrangell Mountains",
+ "ordner": "massiv_216_wrangell_mountains",
+ "stueck": "267.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  216
+ ],
+ "landschaft": [
+  "alaska",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32606,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 1,
+ "halbkugel": "N",
+ "baumgrenze": 900,
+ "schneegrenze": 2000,
+ "hauptwind_grad": 215,
+ "res": 10,
+ "bild_res": 10,
+ "schattenseite": "Nord",
+ "spalten_geschaetzt": null,
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Sanford",
+   "lat": 62.215676,
+   "lon": -144.129785,
+   "z": 4949,
+   "id": "OBJ_ALASKA_YUKON_WRANGELL_MOUNTAINS_MOUNT_SANFORD",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 208 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Wrangell",
+   "lat": 62.005983,
+   "lon": -144.018076,
+   "z": 4317,
+   "id": "OBJ_ALASKA_YUKON_WRANGELL_MOUNTAINS_MOUNT_WRANGELL",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 155 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "zu_pruefen": [],
+ "grob_rand": [
+  0.15,
+  0.3,
+  0.15,
+  0.3
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Höhen ganz aus ArcticDEM (2 m, auf 10 m gerechnet), Lücken füllt Copernicus. Mount Sanford im Modell 4947 m (echt 4949 m), Mount Wrangell 4320 m (echt 4317 m).",
+  "Alle Linien hat das Programm selbst gelegt, nichts von Hand. Die Lagen sind geschätzt, im Mittel 183 m verschoben.",
+  "Sunset-Gletscher: Das Ende der Pferdestrecke liegt im Modell auf 1932 m, der Bericht nennt rund 1829 m.",
+  "Die Ostgrenze läuft gerade über die flache Eiskuppel des Mount Wrangell, weil der Kasten der Kartenliste dort endet. Der höchste Punkt am Rand liegt auf 4125 m.",
+  "Gestein überall Andesit, brüchig. Baumgrenze 900 m und Firnlinie 2000 m sind geschätzt.",
+  "Die Karte ist mit 608 km² größer als in der Liste (366 km²)."
+ ]
+}
