@@ -1,0 +1,25 @@
+{
+ "landschaften": {
+  "alpen": {"was": "Hochgebirge mit Gletschern und feinen Höhen der Länder", "res": 5, "bild_res": 10, "bild_monate": [7, 8, 9], "halbkugel": "N", "rgi": 11, "kachel_km": 10, "kachel_rand_km": 2.5, "markant": []},
+  "dolomit": {"was": "gebankte Kalk- und Dolomitwände mit gelben glatten Zonen", "dolomit": true, "hoehen": ["suedtirol_fels", "venetien", "trentino", "italien5"], "res": 5, "bild_res": 10, "bild_monate": [7, 8, 9], "halbkugel": "N", "rgi": 11, "kachel_km": 10, "kachel_rand_km": 2.5, "markant": [], "gestein": {"standard": "Dolomit", "fest": 1, "flaechen": [{"name": "Gelbe Wände", "gestein": "Dolomit, gelb und glatt", "fest": 2}]}},
+  "vulkan": {"was": "junger Kegel aus Asche, Schlacke und Lava, in den Tropen ohne gemessene Gletscher", "hoehen": "copernicus", "res": 5, "bild_res": 10, "vulkan": {"asche_bis": 38, "lava_ab": 28, "lava_hoch": 3.0, "eis_heute": true}, "schattenseite": "keine", "spalten_geschaetzt": {"anteil": [0.2, 0.45, 0.27]}, "serac_kante": true, "markant": [], "gestein": {"standard": "Andesit", "fest": 2, "flaechen": [{"name": "Asche und Schutt", "gestein": "Vulkanasche und Schutt", "fest": 3, "boden": ["Geröll", "Moräne"]}]}},
+  "wueste": {"was": "Sandsteintürme über Sand und Kies, kein Eis", "wueste": true, "hoehen": "copernicus", "wandform": {"weg_m": 75, "ab": 36, "voll": 46, "min_hoehe": 50, "glatt_m": 30, "pfeiler_m": 7, "pfeiler_breit": 38}, "sand": {"rot": 2.45, "schutt_ab": 8.0, "steil_bis": 32.0}, "res": 5, "bild_res": 10, "rgi": null, "baumgrenze": 9999, "schneegrenze": 9999, "selbstaendig_ab": 200, "selbstaendig_aussen": 50, "kachel_km": 10, "kachel_rand_km": 1.5, "markant": [], "gestein": {"standard": "Sandstein", "fest": 1, "flaechen": []}},
+  "granittuerme": {"was": "Granitnadeln, die im 30-m-Modell fehlen, mit Raueis auf den Gipfeln (Patagonien)", "hoehen": "copernicus", "res": 5, "bild_res": 10, "rgi": 17, "halbkugel": "S", "bild_monate": [1, 2, 3], "kachel_km": 10, "kachel_rand_km": 1.5, "einheit_gruppe_km": 2.6, "einheit_nah_km": 0.9, "markant": [], "gestein": {"standard": "Granit", "fest": 0, "flaechen": []}},
+  "himalaya": {"was": "sehr große Karten auf 10 m, Eisbrüche, Lager, trockene Klettersaison", "hoehen": "nasa_hma", "res": 10, "bild_res": 10, "bild_monate": [10, 11], "halbkugel": "N", "kachel_km": 10, "kachel_rand_km": 2.5, "einheit_klein_km2": 60, "einheit_gross_km2": 260, "lager_ohne_wert": 2, "waende_auto": {"steil": 65, "hoch": 80, "stueck": 12}, "eisbruch_ab_grad": 11, "eisbruch_wert": 3, "lawine_faktor": 0.5, "markant": []},
+  "alaska": {"was": "sehr große Karten auf 10 m, lange Gletscher, Grenze als Ring um die Berge", "hoehen": "alaska", "res": 10, "bild_res": 10, "halbkugel": "N", "rgi": 1, "kachel_km": 10, "kachel_rand_km": 2.5, "einheit_klein_km2": 60, "einheit_gross_km2": 260, "lager_ohne_wert": 2, "waende_auto": {"steil": 65, "hoch": 80, "stueck": 12}, "eisbruch_ab_grad": 11, "eisbruch_wert": 3, "wege_bis_z": 1500, "spalten_bild": true, "grenze_ring": {"kern_m": 1500, "schliessen_m": 3000, "weit_m": 3000}, "markant": []},
+  "sierra": {"was": "lange Granitkämme mit wenig Eis auf 4 m (USA)", "hoehen": "usa", "res": 4, "bild_res": 8, "bild_monate": [7, 8, 9], "halbkugel": "N", "rgi": 2, "schneegrenze": 9999, "kachel_km": 10, "kachel_rand_km": 2.0, "markant": [], "gestein": {"standard": "Granit", "fest": 0, "flaechen": []}},
+  "klettergarten": {"was": "einzelne Felsen aus dem Laserscan (1 m) mit eigenem feinem Wandnetz und den Wegen dazwischen", "res": 1, "bild_res": 10, "bild_monate": [6, 7, 8, 9], "halbkugel": "N", "rgi": null, "schneegrenze": 9999, "waende_auto": false, "feldgroesse_m": 45, "weg_breite_m": 6, "weg_stueck_m": 250, "weg_einheit_m": 2000, "streifen_m": 100, "kachel_km": 1, "kachel_rand_km": 0.12, "maske_ansicht_teiler": 8}
+ },
+ "karten": {
+  "07": {"wegpunkte": "landschaft/g2/wegpunkte_07.json"},
+  "305": {"wegpunkte": "landschaft/g2/wegpunkte_305.json"},
+  "27": {"wegpunkte": "landschaft/g5/wegpunkte_27.json"},
+  "29": {"wegpunkte": "landschaft/g5/wegpunkte_29.json"},
+  "08": {"lage": "landschaft/dolomiten/lage.json"},
+  "24": {"geologie": "landschaft/g4/geologie_24.json", "dazu": {"gelaendelinie": true}},
+  "43": {"geologie": "landschaft/g4/geologie_43.json", "dazu": {"gelaendelinie": true}},
+  "48": {"konfig": "landschaft/fraenkische/konfig/massiv_48.json", "wege": "landschaft/fraenkische/konfig/wege_48.json"},
+  "148": {"konfig": "landschaft/g8/konfig/massiv_148.json", "wege": "landschaft/g8/konfig/wege_148.json"},
+  "128": {"konfig": "landschaft/wadi_rum/konfig/massiv_128.json"}
+ }
+}
