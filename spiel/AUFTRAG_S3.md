@@ -82,4 +82,35 @@ S3a und S3b sind geprüft und angenommen, 190 Prüfungen und alle 13 Proben in O
 | S3b 3 | Angst, Trauer und Schreck (P54, P129) kommen zu S4.1 | Gehört zu den Entscheidungen am Berg |
 | S3a 8 | Wer über einem klettert, tritt Steine los. In brüchigem Fels doppelt so viel Steinschlag, solange jemand darüber ist | Auftraggeber, 24.12.2026 |
 | S3b 7 | Schneehöhle klappt mit Überleben 2 zu 60 %, mit 5 zu 85 %, ab 8 immer | Auftraggeber, 24.12.2026 |
-| S3a 4 und S3b 8 | Steckende Haken werden ausgerechnet, nicht von Hand eingetragen. Die genaue Rechnung und wie schnell man trocknet, sind noch offen | Vorschlag liegt beim Auftraggeber |
+| S3a 4 und S3b 8 | Entschieden, siehe Nachtrag unten | Auftraggeber, 24.12.2026 |
+
+## Nachtrag S3a (S3.7), 24.12.2026
+
+1. **Steckende Haken werden ausgerechnet (P337).** Nichts wird von Hand in die Karte geschrieben.
+   - **Wer lässt etwas zurück.** Nur wer selbst Haken setzt, und nur dort, wo noch nichts steckt. Was schon steckt, wird eingehängt, daneben schlägt oder bohrt niemand etwas. Wer selbst schlägt, setzt rund alle 2 m einen und verliert davon je 100 m 5 Stück (Material von 1963), 3 (ab 1970) oder 2 (ab 1980), also 10, 6 oder 4 % (P139). Je 100 m sind höchstens 50 Plätze belegt.
+   - **Bohrhaken** setzt nur die erste Seilschaft an glatten Stellen, sie bleiben stecken. Alle danach nutzen sie.
+   - **Wo.** Reihenfolge auf der Route: glatte Stellen, Standplätze, schwerste Stellen, dann der Rest. Nur Strecken, die mit Haken geklettert werden, dazu die Standplätze dort. Fester Wurf je Ort, damit nach dem Laden dasselbe steckt.
+   - **Wie viele Seilschaften waren schon da.** Vom Jahr der Erstbegehung bis zum gewählten Jahr, geschätzt aus Andrang der Region, Bekanntheit (`wichtig`) und Schwierigkeit. Die Zahlen sind eine markierte Annahme in `daten/`, vergleichen an The Nose (1958 bis 1975) und Eiger-Nordwand (1938 bis 1966). Nennt eine Quelle echte Zahlen zu einer Route, gelten die.
+   - **Karriere.** Jede echte Tour im Spiel zählt nach derselben Regel mit, auch auf neuen Linien. Im Spielstand steht je Route nur, was seit Spielbeginn dazukam, keine Liste einzelner Haken.
+   - Danach The Nose 1975 noch einmal rechnen. Das Konzept nennt 5,5 Tage ohne und 4,5 Tage mit vielen steckenden Haken.
+2. **Steine von oben.** In brüchigem Fels doppelt so viel Steinschlag, solange jemand darüber klettert.
+3. **Bruchharsch.** Harter Firn wird in der Sonne erst Bruchharsch, dann weich (Konzept, Tagesgang).
+4. **Randkluft** wie eine Stelle mit wenigen Spalten. **Wechsel der Sicherung** kostet 5 Minuten.
+5. Im Seil übernachten kommt erst mit S4.
+
+## Nachtrag S3b (S3.8), 24.12.2026
+
+1. **Durchnässt (P338).** Nach zwei Stunden Regen im Freien, dazu wie bisher in Hängematte und Portaledge ohne Sturmzelt. Trocken wird man nach Stunden, zwischen den Werten wird gerade gerechnet, unter 2 und über 8 gelten 2 und 8:
+
+   | Wo | Überleben 2 | 5 | 8 |
+   |---|---|---|---|
+   | Sonne, kein Frost | 5 | 4 | 3 |
+   | Hütte oder Tal | 7,5 | 6 | 4,5 |
+   | Zelt oder Schneehöhle | 15 | 12 | 9 |
+   | Draußen bei Frost oder Regen | gar nicht | gar nicht | gar nicht |
+
+2. **Schneehöhle.** Mit Überleben 2 klappt sie zu 60 %, mit 5 zu 85 %, ab 8 immer. Misslingt sie, ist die Zeit trotzdem weg.
+3. **Anpassung.** Das Glück der Tour ändert auch, wie schnell man sich anpasst (P64). Danach die Tabelle der Höhenkrankheit neu vergleichen, Rest in `spiel/EICHEN.md`.
+4. Angst, Trauer und Schreck (P54, P129) kommen erst mit S4.1.
+
+Für beide Nachträge gelten die Regeln von oben: eigene Prüfungen, feste Lagen, Tempo, Bericht ergänzen, hochladen, dann warten.
