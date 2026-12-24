@@ -81,6 +81,10 @@ class Massiv:
                     if q_['art']!=art_:continue
                     m_=np.zeros(z.shape,'u1');cv2.fillPoly(m_,[np.array([[x_/res,y_/res] for x_,y_ in (s.lokal(la,lo) for la,lo in l_)]).round().clip(-30000,30000).astype(np.int32).reshape(-1,1,2) for l_ in q_['linien'] if len(l_)>3],1);ug[m_>0]=nr_
             bo[ug<255]=ug[ug<255];bo[s.steil>45]=0;bo=cv2.medianBlur(bo,5)
+        if K.get('wueste'):      # Wüste: kein Wald und keine Wiese. Was über seine Umgebung aufragt, steil ist oder in OpenStreetMap als Fels steht, ist Fels, der Rest Grus und Schutt
+            k_=int(60/res)|1;hoch=ndi.gaussian_filter(z-ndi.uniform_filter(ndi.minimum_filter(z,k_),k_),1.);bo=np.where((hoch>K['wueste'].get('fels_ab_m',5))|(s.steil>K['wueste'].get('fels_ab_grad',34)),0,1).astype('u1')
+            if os.path.exists(s.A+'boden.json'):bo[(ug==0)&(s.steil>18)]=0
+            bo=cv2.medianBlur(bo,5)
         # Gletscher, Firn und Moraene (Gletscherumrisse aus dem Randolph Glacier Inventory, Firn ueber der Schneegrenze)
         s.eis=s.raster(np.load(s.A+'eis.npy',mmap_mode='r')).astype(bool) if os.path.exists(s.A+'eis.npy') else np.zeros(z.shape,bool);sg=K.get('schneegrenze',9999)
         if s.eis.any() or (z>sg).any():

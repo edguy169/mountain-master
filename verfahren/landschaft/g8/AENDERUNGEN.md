@@ -15,3 +15,12 @@ Ausgangspunkt ist `verfahren/landschaft/fraenkische/` mit den berichtigten Ränd
 | `spur.py` (neu) | Setzt eine Route aus ihren Wegpunkten in Felder um, am Netz, über das Gelände oder erst das eine und dann das andere. Jede Route behält ihre schwerste Stelle | Bisher musste jede Route ihren eigenen Streifen haben | **ja** |
 | `stueck.py` | Felsfarbe aus der Konfig hat bei Klettergärten Vorrang | Das Satellitenbild (10 m) mischt Wald unter den Fels, er wurde fast schwarz | für kleine Felsen |
 | `routenbild.py` | Nummer der Karte als Angabe | | ja |
+| `punktwolke.py` (neu), `klettergarten.py` `fein` | Holt die Punktwolke des Laserscans für einen kleinen Umriss und macht daraus eine Kachel mit 1 m (Konfig `punktwolke`, Eintrag `punktwolke:NAME` unter `laserscan`). Braucht laspy und lazrs | Das fertige Höhenmodell zeigt nur den Boden, der Hidden Tower (18 m hoch, 10 m dick) war dort gelöscht | **ja**, für schmale Türme in den USA |
+| `bau.py`, `gelaende` (`wueste`) | Kein Wald und keine Wiese. Fels ist, was aufragt oder steil ist, der Rest Geröll | Joshua Tree liegt in der Wüste | für Wüsten |
+| `spur.py` | `hang_ab` und `weiter`: Route läuft oben über das Gelände weiter. `umweg`: Zwischenpunkte im Gelände. `fuss_dazu`: Feld am Fuß der Abseilstelle gehört zu ihr | Die Wände enden an einer Schulter, der Kopf liegt dahinter | ja |
+| `klettergarten.py`, `wand` | `oben_plus`: Säule endet kurz hinter ihrem Punkt an der Oberkante. `oben` geht auch rund um einen Turm | An der Platte der Saddle Rocks liefen die Säulen über den Kopf hinaus | ja |
+| `klettergarten.py`, `unterbau` | `_unterbau_m` und `_kante_m`: Gelände liegt unter flachen Absätzen tiefer und taucht an der Oberkante allmählich unter das Netz | Helle Flecken auf Absätzen, Zacken an der Oberkante | ja |
+| `klettergarten.py`, `routen` | `griffe_passend`: leichter Weg über steiles Blockwerk bekommt große Griffe. `orte_lage`: berichtigte Lage eines Orts | Prüfregel Steilheit gegen Griffe, falsche Lage in der Recherche | ja |
+| `stueck.py`, `zusammen` | `bild_hell` und `fels_im_bild`: Helligkeit des Satellitenbilds, flache Felsköpfe in der Farbe des Felsens | Die Köpfe waren reinweiß | für helle Landschaften |
+
+Alle neuen Schalter sind ohne Eintrag in der Konfig aus. Drei Wandnetze der Karte 148 wurden mit altem und neuem Programm verglichen, sie sind gleich.

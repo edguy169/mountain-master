@@ -1,0 +1,2059 @@
+{
+ "nr": 152,
+ "name": "Joshua Tree",
+ "ordner": "massiv_152_joshua_tree",
+ "art": "Klettergarten",
+ "welle": 3,
+ "stueck": "187.1",
+ "epsg": 26911,
+ "res": 1,
+ "bild_res": 10,
+ "bild_monate": [
+  3,
+  4,
+  5,
+  10,
+  11
+ ],
+ "halbkugel": "N",
+ "hoehen_name": "USGS 3DEP, Laserscan 1 m (südöstliches Kalifornien 2017), Hidden Tower aus der Punktwolke desselben Scans, weit weg von den Felsen Copernicus 30 m",
+ "laserscan": [
+  "punktwolke:hidden_tower",
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SE_Fault_Zone_2017/TIFF/USGS_one_meter_x57y377_CA_SE_Fault_Zone_2017.tif",
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SE_Fault_Zone_2017/TIFF/USGS_one_meter_x58y377_CA_SE_Fault_Zone_2017.tif"
+ ],
+ "hauptwind_grad": 270,
+ "baumgrenze": 9999,
+ "schneegrenze": 9999,
+ "rgi": null,
+ "gestein": {
+  "standard": "Quarzmonzonit",
+  "fest": 0
+ },
+ "waende_auto": false,
+ "feldgroesse_m": 28,
+ "weg_breite_m": 6,
+ "weg_stueck_m": 250,
+ "weg_einheit_m": 2000,
+ "streifen_m": 100,
+ "kachel_km": 1,
+ "kachel_rand_km": 0.12,
+ "maske_ansicht_teiler": 4,
+ "wege_zwischen": [
+  "weg_turm_kreuzung",
+  "weg_kreuzung_alte_frau",
+  "weg_kreuzung_zyklop",
+  "weg_zyklop_sattel"
+ ],
+ "hinweise_hoehen": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program (gemeinfrei)",
+  "Höhen abseits der Felsen: Copernicus DEM GLO-30 (ESA, DLR, Airbus)",
+  "Verbindungswege: Wegsuche mit BRouter auf OpenStreetMap"
+ ],
+ "felsfarbe": [
+  0.8,
+  0.68,
+  0.55
+ ],
+ "felsen": [
+  {
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 10,
+   "hoehe_m": 10,
+   "glatt": 4,
+   "mind_hoehe": 7,
+   "kurz": "intersection",
+   "name": "Intersection Rock",
+   "nullpunkt": [
+    577265,
+    3764140
+   ],
+   "umkreis_m": 85,
+   "recherche": "NEU_Joshua Tree_Intersection Rock",
+   "tiefe": 30,
+   "absatz_m": 5,
+   "fuss": [
+    [
+     24,
+     -14
+    ],
+    [
+     25,
+     -6
+    ],
+    [
+     24,
+     2
+    ],
+    [
+     21,
+     12
+    ],
+    [
+     14,
+     21
+    ],
+    [
+     4,
+     26
+    ],
+    [
+     -8,
+     30
+    ],
+    [
+     -20,
+     32
+    ],
+    [
+     -32,
+     33
+    ],
+    [
+     -46,
+     33
+    ],
+    [
+     -40,
+     9
+    ],
+    [
+     -36,
+     5
+    ],
+    [
+     -33,
+     0
+    ],
+    [
+     -31,
+     -8
+    ],
+    [
+     -25,
+     -17
+    ],
+    [
+     -18,
+     -26
+    ],
+    [
+     -12,
+     -34
+    ],
+    [
+     -4,
+     -39
+    ],
+    [
+     4,
+     -38
+    ],
+    [
+     12,
+     -31
+    ],
+    [
+     20,
+     -22
+    ]
+   ],
+   "teile": [
+    {
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 10,
+     "hoehe_m": 10,
+     "glatt": 4,
+     "mind_hoehe": 7,
+     "kurz": "intersection_nord",
+     "name": "Intersection Rock, Nord- und Ostseite",
+     "nullpunkt": [
+      577265,
+      3764140
+     ],
+     "recherche": "NEU_Joshua Tree_Intersection Rock",
+     "tiefe": 30,
+     "absatz_m": 5,
+     "fuss": [
+      [
+       24,
+       -14
+      ],
+      [
+       25,
+       -6
+      ],
+      [
+       24,
+       2
+      ],
+      [
+       21,
+       12
+      ],
+      [
+       14,
+       21
+      ],
+      [
+       4,
+       26
+      ],
+      [
+       -8,
+       30
+      ],
+      [
+       -20,
+       32
+      ],
+      [
+       -32,
+       33
+      ],
+      [
+       -46,
+       33
+      ]
+     ],
+     "oben": [
+      [
+       10,
+       -8
+      ],
+      [
+       11,
+       -4
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       10,
+       9
+      ],
+      [
+       6,
+       14
+      ],
+      [
+       0,
+       18
+      ],
+      [
+       -8,
+       20
+      ],
+      [
+       -18,
+       21
+      ],
+      [
+       -26,
+       20
+      ],
+      [
+       -36,
+       22
+      ]
+     ],
+     "oben_plus": 3,
+     "streifen": [
+      {
+       "name": "NW-Schulter",
+       "bei": [
+        -36,
+        33
+       ]
+      },
+      {
+       "name": "North Overhang",
+       "bei": [
+        -21,
+        32
+       ]
+      },
+      {
+       "name": "Abseilen Nord",
+       "bei": [
+        -12,
+        31
+       ]
+      },
+      {
+       "name": "Left Ski Track",
+       "bei": [
+        -3,
+        29
+       ]
+      },
+      {
+       "name": "Zigzag",
+       "bei": [
+        18,
+        17
+       ]
+      }
+     ],
+     "suche": 12000,
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5
+    },
+    {
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 10,
+     "hoehe_m": 10,
+     "glatt": 4,
+     "mind_hoehe": 7,
+     "kurz": "intersection_sued",
+     "name": "Intersection Rock, West- und Südseite",
+     "nullpunkt": [
+      577265,
+      3764140
+     ],
+     "recherche": "NEU_Joshua Tree_Intersection Rock",
+     "tiefe": 36,
+     "absatz_m": 16,
+     "oben_plus": 3,
+     "fuss": [
+      [
+       -40,
+       9
+      ],
+      [
+       -36,
+       5
+      ],
+      [
+       -33,
+       0
+      ],
+      [
+       -31,
+       -8
+      ],
+      [
+       -25,
+       -17
+      ],
+      [
+       -18,
+       -26
+      ],
+      [
+       -12,
+       -34
+      ],
+      [
+       -4,
+       -39
+      ],
+      [
+       4,
+       -38
+      ],
+      [
+       12,
+       -31
+      ],
+      [
+       20,
+       -22
+      ]
+     ],
+     "oben": [
+      [
+       -24,
+       15
+      ],
+      [
+       -21,
+       8
+      ],
+      [
+       -18,
+       2
+      ],
+      [
+       -15,
+       -2
+      ],
+      [
+       -11,
+       -5
+      ],
+      [
+       -8,
+       -7
+      ],
+      [
+       -5,
+       -8
+      ],
+      [
+       -2,
+       -9
+      ],
+      [
+       1,
+       -9
+      ],
+      [
+       4,
+       -7
+      ],
+      [
+       7,
+       -4
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "Overhang Bypass",
+       "bei": [
+        -34,
+        3
+       ]
+      },
+      {
+       "name": "The Flake",
+       "bei": [
+        -31,
+        -7
+       ]
+      },
+      {
+       "name": "Mike's Books",
+       "bei": [
+        10,
+        -33
+       ]
+      }
+     ],
+     "suche": 12000,
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5
+    }
+   ],
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5
+  },
+  {
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 10,
+   "hoehe_m": 10,
+   "glatt": 4,
+   "mind_hoehe": 7,
+   "kurz": "old_woman",
+   "name": "The Old Woman",
+   "nullpunkt": [
+    577212,
+    3764314
+   ],
+   "umkreis_m": 80,
+   "recherche": "NEU_Joshua Tree_The Old Woman",
+   "tiefe": 18,
+   "absatz_m": 4,
+   "fuss": [
+    [
+     -33,
+     22
+    ],
+    [
+     -29,
+     14
+    ],
+    [
+     -22,
+     8
+    ],
+    [
+     -16,
+     0
+    ],
+    [
+     -10,
+     -9
+    ],
+    [
+     -4,
+     -16
+    ],
+    [
+     1,
+     -23
+    ],
+    [
+     8,
+     -30
+    ],
+    [
+     16,
+     -34
+    ],
+    [
+     24,
+     -34
+    ],
+    [
+     28,
+     -27
+    ],
+    [
+     26,
+     -17
+    ],
+    [
+     22,
+     -9
+    ],
+    [
+     16,
+     -4
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     1,
+     14
+    ],
+    [
+     -6,
+     19
+    ],
+    [
+     -13,
+     23
+    ]
+   ],
+   "oben": [
+    [
+     -23,
+     24
+    ],
+    [
+     -21,
+     20
+    ],
+    [
+     -13,
+     14
+    ],
+    [
+     -8,
+     7
+    ],
+    [
+     -3,
+     1
+    ],
+    [
+     2,
+     -4
+    ],
+    [
+     7,
+     -11
+    ],
+    [
+     11,
+     -18
+    ],
+    [
+     14,
+     -21
+    ],
+    [
+     17,
+     -22
+    ],
+    [
+     18,
+     -19
+    ],
+    [
+     16,
+     -14
+    ],
+    [
+     12,
+     -10
+    ],
+    [
+     7,
+     -5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     -4,
+     8
+    ],
+    [
+     -9,
+     12
+    ],
+    [
+     -14,
+     15
+    ]
+   ],
+   "streifen": [
+    {
+     "name": "Dogleg",
+     "bei": [
+      -17,
+      2
+     ]
+    },
+    {
+     "name": "Double Cross",
+     "bei": [
+      -9,
+      -10
+     ]
+    },
+    {
+     "name": "Sexy Grandma",
+     "bei": [
+      -2,
+      -19
+     ]
+    },
+    {
+     "name": "Orphan",
+     "bei": [
+      9,
+      -31
+     ]
+    },
+    {
+     "name": "Toe Jam",
+     "bei": [
+      26,
+      -18
+     ]
+    },
+    {
+     "name": "Geronimo",
+     "bei": [
+      12,
+      2
+     ]
+    },
+    {
+     "name": "Abstieg",
+     "bei": [
+      3,
+      13
+     ]
+    }
+   ],
+   "suche": 12000,
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5
+  },
+  {
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 10,
+   "hoehe_m": 10,
+   "glatt": 3,
+   "mind_hoehe": 7,
+   "kurz": "cyclops",
+   "name": "Cyclops Rock",
+   "nullpunkt": [
+    577607,
+    3764111
+   ],
+   "umkreis_m": 85,
+   "recherche": "NEU_Joshua Tree_Cyclops Rock",
+   "tiefe": 22,
+   "absatz_m": 4,
+   "fuss": [
+    [
+     14,
+     55
+    ],
+    [
+     4,
+     62
+    ],
+    [
+     -8,
+     66
+    ],
+    [
+     -20,
+     63
+    ],
+    [
+     -28,
+     54
+    ],
+    [
+     -26,
+     45
+    ],
+    [
+     -22,
+     38
+    ],
+    [
+     -22,
+     31
+    ],
+    [
+     -19,
+     26
+    ],
+    [
+     -16,
+     21
+    ],
+    [
+     -22,
+     16
+    ],
+    [
+     -23,
+     12
+    ],
+    [
+     -28,
+     7
+    ],
+    [
+     -29,
+     -3
+    ],
+    [
+     -25,
+     -13
+    ],
+    [
+     -18,
+     -22
+    ],
+    [
+     -9,
+     -31
+    ],
+    [
+     2,
+     -38
+    ],
+    [
+     13,
+     -40
+    ],
+    [
+     24,
+     -42
+    ]
+   ],
+   "oben": [
+    [
+     4,
+     46
+    ],
+    [
+     0,
+     50
+    ],
+    [
+     -7,
+     54
+    ],
+    [
+     -14,
+     52
+    ],
+    [
+     -17,
+     48
+    ],
+    [
+     -16,
+     43
+    ],
+    [
+     -11,
+     37
+    ],
+    [
+     -8,
+     32
+    ],
+    [
+     -5,
+     26
+    ],
+    [
+     0,
+     19
+    ],
+    [
+     -2,
+     14
+    ],
+    [
+     -4,
+     11
+    ],
+    [
+     -6,
+     7
+    ],
+    [
+     -9,
+     0
+    ],
+    [
+     -9,
+     -8
+    ],
+    [
+     -6,
+     -14
+    ],
+    [
+     0,
+     -20
+    ],
+    [
+     6,
+     -25
+    ],
+    [
+     13,
+     -30
+    ],
+    [
+     20,
+     -32
+    ]
+   ],
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5
+  },
+  {
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 9,
+   "hoehe_m": 9,
+   "glatt": 2,
+   "mind_hoehe": 7,
+   "kurz": "hidden_tower",
+   "name": "Hidden Tower",
+   "nullpunkt": [
+    576801,
+    3764081
+   ],
+   "umkreis_m": 75,
+   "recherche": "NEU_Joshua Tree_Hidden Tower",
+   "tiefe": 10,
+   "absatz_m": 3,
+   "rund": true,
+   "fuss": [
+    [
+     -6,
+     -1
+    ],
+    [
+     -5,
+     -6
+    ],
+    [
+     -1,
+     -10
+    ],
+    [
+     3,
+     -13
+    ],
+    [
+     8,
+     -11
+    ],
+    [
+     11,
+     -8
+    ],
+    [
+     11,
+     -3
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     -4,
+     4
+    ]
+   ],
+   "oben": [
+    [
+     0,
+     -3.5
+    ],
+    [
+     0.5,
+     -4.5
+    ],
+    [
+     1.5,
+     -6
+    ],
+    [
+     3,
+     -7.5
+    ],
+    [
+     4.5,
+     -7.5
+    ],
+    [
+     5.5,
+     -6.5
+    ],
+    [
+     5.5,
+     -5
+    ],
+    [
+     4,
+     -4
+    ],
+    [
+     2,
+     -3
+    ],
+    [
+     1,
+     -3
+    ]
+   ],
+   "streifen": [
+    {
+     "name": "Sail Away",
+     "bei": [
+      5,
+      2
+     ]
+    },
+    {
+     "name": "Splotch",
+     "bei": [
+      10,
+      -10
+     ]
+    }
+   ],
+   "suche": 8000,
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5
+  },
+  {
+   "kurz": "saddle",
+   "name": "Saddle Rocks",
+   "nullpunkt": [
+    579490,
+    3761836
+   ],
+   "umkreis_m": 100,
+   "recherche": "NEU_Joshua Tree_Hidden Valley und Saddle Rocks",
+   "netz_m": 1,
+   "feld_min_m": 10.2,
+   "breite_m": 14,
+   "hoehe_m": 14,
+   "tiefe": 85,
+   "absatz_m": 25,
+   "glatt": 16,
+   "mind_hoehe": 15,
+   "ab_steigung": 0.75,
+   "weich": 1.5,
+   "fuss": [
+    [
+     12,
+     50
+    ],
+    [
+     0,
+     52
+    ],
+    [
+     -14,
+     54
+    ],
+    [
+     -28,
+     58
+    ],
+    [
+     -44,
+     60
+    ],
+    [
+     -58,
+     55
+    ],
+    [
+     -70,
+     49
+    ],
+    [
+     -82,
+     40
+    ],
+    [
+     -92,
+     30
+    ],
+    [
+     -100,
+     18
+    ],
+    [
+     -103,
+     6
+    ],
+    [
+     -102,
+     -6
+    ]
+   ],
+   "oben": [
+    [
+     4,
+     28
+    ],
+    [
+     -4,
+     28
+    ],
+    [
+     -13,
+     28
+    ],
+    [
+     -24,
+     30
+    ],
+    [
+     -30,
+     27
+    ],
+    [
+     -33,
+     23
+    ],
+    [
+     -35,
+     20
+    ],
+    [
+     -36,
+     17
+    ],
+    [
+     -37,
+     14
+    ],
+    [
+     -38,
+     10
+    ],
+    [
+     -39,
+     4
+    ],
+    [
+     -40,
+     -3
+    ]
+   ],
+   "oben_plus": 2,
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5
+  }
+ ],
+ "linien": {
+  "MM_NEU_INTERSECTION_ROCK_UPPER_RIGHT_SKI_TRACK": {
+   "wand": "intersection_nord",
+   "bei": [
+    [
+     -34,
+     32
+    ],
+    [
+     -20,
+     27
+    ],
+    [
+     -5,
+     20
+    ],
+    [
+     -4,
+     18
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    0.9,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     3
+    ]
+   ]
+  },
+  "MM_NEU_INTERSECTION_ROCK_ORIGINAL_ZIGZAG": {
+   "wand": "intersection_nord",
+   "bei": [
+    [
+     18,
+     18
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     11,
+     11
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    0.8,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     3
+    ]
+   ]
+  },
+  "MM_NEU_INTERSECTION_ROCK_MIKES_BOOKS": {
+   "wand": "intersection_sued",
+   "bei": [
+    [
+     9,
+     -36
+    ],
+    [
+     5,
+     -22
+    ],
+    [
+     3,
+     -14
+    ],
+    [
+     2,
+     -9
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.45,
+    0.85,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     3
+    ]
+   ]
+  },
+  "MM_NEU_INTERSECTION_ROCK_OVERHANG_BYPASS": {
+   "wand": "intersection_sued",
+   "bei": [
+    [
+     -34,
+     3
+    ],
+    [
+     -29,
+     4
+    ],
+    [
+     -22,
+     5
+    ],
+    [
+     -18,
+     5
+    ],
+    [
+     -16,
+     5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.3,
+    0.75,
+    0.9,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     3
+    ]
+   ]
+  },
+  "MM_NEU_INTERSECTION_ROCK_THE_FLAKE": {
+   "wand": "intersection_sued",
+   "bei": [
+    [
+     -33,
+     -5
+    ],
+    [
+     -25,
+     -4
+    ],
+    [
+     -18,
+     -2
+    ],
+    [
+     -16,
+     -1
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.45,
+    0.85,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     3
+    ]
+   ]
+  },
+  "MM_NEU_INTERSECTION_ROCK_NORTH_OVERHANG": {
+   "wand": "intersection_nord",
+   "bei": [
+    [
+     -21,
+     32
+    ],
+    [
+     -20,
+     25
+    ],
+    [
+     -19,
+     22
+    ],
+    [
+     -18,
+     19
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.55,
+    0.7,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     3
+    ]
+   ]
+  },
+  "MM_NEU_INTERSECTION_ROCK_LEFT_SKI_TRACK": {
+   "wand": "intersection_nord",
+   "bei": [
+    [
+     -3,
+     29
+    ],
+    [
+     3,
+     23
+    ],
+    [
+     7,
+     14
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.6,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     3
+    ]
+   ]
+  },
+  "MM_NEU_INTERSECTION_ROCK_LEICHTESTER_WEG": "folgt:MM_NEU_INTERSECTION_ROCK_UPPER_RIGHT_SKI_TRACK",
+  "MM_NEU_INTERSECTION_ROCK_ABSTIEG": {
+   "wand": "intersection_nord",
+   "bei": [
+    [
+     -12,
+     31
+    ],
+    [
+     -11,
+     27
+    ],
+    [
+     -10,
+     20
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.3,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     3
+    ]
+   ]
+  },
+  "MM_NEU_OLD_WOMAN_TOE_JAM": {
+   "wand": "old_woman",
+   "bei": [
+    [
+     25,
+     -19
+    ],
+    [
+     24,
+     -16
+    ],
+    [
+     18,
+     -12
+    ],
+    [
+     16,
+     -14
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.15,
+    0.65,
+    0.95
+   ],
+   "spalten": [
+    95,
+    175
+   ]
+  },
+  "MM_NEU_OLD_WOMAN_DOUBLE_CROSS": {
+   "wand": "old_woman",
+   "bei": [
+    [
+     -9,
+     -10
+    ],
+    [
+     -12,
+     -5
+    ],
+    [
+     -4,
+     1
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.28,
+    0.95
+   ],
+   "spalten": [
+    0,
+    82
+   ]
+  },
+  "MM_NEU_OLD_WOMAN_DOGLEG": {
+   "wand": "old_woman",
+   "bei": [
+    [
+     -18,
+     3
+    ],
+    [
+     -16,
+     5
+    ],
+    [
+     -11,
+     8
+    ],
+    [
+     -8,
+     8
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.2,
+    0.8,
+    1
+   ],
+   "spalten": [
+    0,
+    82
+   ]
+  },
+  "MM_NEU_OLD_WOMAN_GERONIMO": {
+   "wand": "old_woman",
+   "bei": [
+    [
+     8,
+     0
+    ],
+    [
+     5,
+     -2
+    ],
+    [
+     2,
+     -3
+    ]
+   ],
+   "hoehen": [
+    0.6,
+    0.9,
+    1
+   ],
+   "spalten": [
+    95,
+    175
+   ]
+  },
+  "MM_NEU_OLD_WOMAN_ORPHAN": {
+   "wand": "old_woman",
+   "bei": [
+    [
+     8,
+     -30
+    ],
+    [
+     9,
+     -27
+    ],
+    [
+     11,
+     -22
+    ],
+    [
+     12,
+     -17
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.4,
+    0.7,
+    1
+   ],
+   "spalten": [
+    0,
+    82
+   ]
+  },
+  "MM_NEU_OLD_WOMAN_SEXY_GRANDMA": {
+   "wand": "old_woman",
+   "bei": [
+    [
+     -2,
+     -18
+    ],
+    [
+     1,
+     -12
+    ],
+    [
+     3,
+     -9
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.7,
+    0.9
+   ],
+   "spalten": [
+    0,
+    82
+   ]
+  },
+  "MM_NEU_OLD_WOMAN_LEICHTESTER_WEG": "folgt:MM_NEU_OLD_WOMAN_TOE_JAM",
+  "MM_NEU_OLD_WOMAN_ABSTIEG": {
+   "wand": "old_woman",
+   "bei": [
+    [
+     4,
+     13
+    ],
+    [
+     -1,
+     8
+    ],
+    [
+     -1,
+     5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.8,
+    1
+   ],
+   "spalten": [
+    95,
+    175
+   ]
+  },
+  "MM_NEU_CYCLOPS_ROCK_THE_EYE": {
+   "wand": "cyclops",
+   "bei": [
+    [
+     -26,
+     22
+    ],
+    [
+     -12,
+     18
+    ],
+    [
+     -4,
+     9
+    ],
+    [
+     0,
+     27
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.3,
+    1,
+    1
+   ],
+   "hang_bis": 1,
+   "hang_ab": 1
+  },
+  "MM_NEU_CYCLOPS_ROCK_LEICHTESTER_WEG": "folgt:MM_NEU_CYCLOPS_ROCK_THE_EYE",
+  "MM_NEU_CYCLOPS_ROCK_ABSTIEG": {
+   "hang": 1,
+   "bei": [
+    [
+     -26,
+     22
+    ],
+    [
+     6,
+     66
+    ],
+    [
+     37,
+     11
+    ],
+    [
+     0,
+     27
+    ]
+   ],
+   "umweg": {
+    "0": [
+     [
+      -32,
+      31
+     ],
+     [
+      -32,
+      45
+     ],
+     [
+      -31,
+      52
+     ],
+     [
+      -25,
+      59
+     ],
+     [
+      -18,
+      66
+     ]
+    ],
+    "1": [
+     [
+      13,
+      61
+     ],
+     [
+      20,
+      55
+     ],
+     [
+      27,
+      48
+     ],
+     [
+      34,
+      45
+     ],
+     [
+      41,
+      38
+     ],
+     [
+      43,
+      31
+     ],
+     [
+      37,
+      24
+     ],
+     [
+      34,
+      18
+     ]
+    ],
+    "2": [
+     [
+      30,
+      7
+     ],
+     [
+      23,
+      5
+     ],
+     [
+      16,
+      7
+     ],
+     [
+      6,
+      16
+     ]
+    ]
+   }
+  },
+  "MM_NEU_HIDDEN_TOWER_SAIL_AWAY": {
+   "wand": "hidden_tower",
+   "bei": [
+    [
+     4,
+     3
+    ],
+    [
+     3,
+     -1
+    ],
+    [
+     2,
+     -4
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.8,
+    1
+   ]
+  },
+  "MM_NEU_HIDDEN_TOWER_LEICHTESTER_WEG": {
+   "wand": "hidden_tower",
+   "bei": [
+    [
+     11,
+     -9
+    ],
+    [
+     6,
+     -8
+    ],
+    [
+     3,
+     -6
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.8,
+    1
+   ]
+  },
+  "MM_NEU_HIDDEN_TOWER_ABSTIEG": {
+   "wand": "hidden_tower",
+   "bei": [
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     3,
+     -4
+    ]
+   ],
+   "hoehen": [
+    0,
+    0,
+    1
+   ],
+   "hang_bis": 1
+  },
+  "MM_NEU_SADDLE_ROCKS_RIGHT_ON": {
+   "wand": "saddle",
+   "bei": [
+    [
+     -76,
+     46
+    ],
+    [
+     -62,
+     37
+    ],
+    [
+     -55,
+     32
+    ],
+    [
+     -43,
+     25
+    ],
+    [
+     -35,
+     21
+    ]
+   ]
+  },
+  "MM_NEU_SADDLE_ROCKS_WALK_ON_THE_WILD_SIDE": {
+   "wand": "saddle",
+   "bei": [
+    [
+     -100,
+     8
+    ],
+    [
+     -78,
+     9
+    ],
+    [
+     -60,
+     9
+    ],
+    [
+     -41,
+     9
+    ]
+   ]
+  },
+  "MM_NEU_SADDLE_ROCKS_WHERE_HAVE_ALL_THE_COWBOYS_GONE": {
+   "wand": "saddle",
+   "bei": [
+    [
+     -42,
+     59
+    ],
+    [
+     -39,
+     46
+    ],
+    [
+     -36,
+     38
+    ],
+    [
+     -33,
+     25
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.3,
+    0.7,
+    1
+   ]
+  },
+  "MM_NEU_SADDLE_ROCKS_SPACE_MOUNTAIN": {
+   "wand": "saddle",
+   "bei": [
+    [
+     -13,
+     54
+    ],
+    [
+     -12,
+     46
+    ],
+    [
+     -15,
+     44
+    ],
+    [
+     -16,
+     33
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.2,
+    0.3,
+    0.8
+   ]
+  },
+  "MM_NEU_SADDLE_ROCKS_LEICHTESTER_WEG": "folgt:MM_NEU_SADDLE_ROCKS_RIGHT_ON",
+  "MM_NEU_SADDLE_ROCKS_ABSTIEG": {
+   "hang": 1,
+   "fuss_dazu": 1,
+   "bei": [
+    [
+     -108,
+     12
+    ],
+    [
+     -27,
+     9
+    ],
+    [
+     -34,
+     11
+    ]
+   ],
+   "umweg": {
+    "0": [
+     [
+      -121,
+      14
+     ],
+     [
+      -128,
+      15
+     ],
+     [
+      -135,
+      10
+     ],
+     [
+      -139,
+      3
+     ],
+     [
+      -139,
+      -11
+     ],
+     [
+      -134,
+      -18
+     ],
+     [
+      -113,
+      -16
+     ],
+     [
+      -99,
+      -18
+     ],
+     [
+      -93,
+      -25
+     ],
+     [
+      -91,
+      -32
+     ],
+     [
+      -78,
+      -40
+     ],
+     [
+      -57,
+      -41
+     ],
+     [
+      -47,
+      -47
+     ],
+     [
+      -38,
+      -45
+     ],
+     [
+      -39,
+      -21
+     ],
+     [
+      -40,
+      -7
+     ],
+     [
+      -31,
+      -4
+     ],
+     [
+      -28,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "gipfel": [
+  {
+   "id": "NEU|Joshua Tree|Intersection Rock",
+   "name": "Kopf des Intersection Rock",
+   "lat": 34.015083,
+   "lon": -116.1632,
+   "z": 1320.4
+  },
+  {
+   "id": "NEU|Joshua Tree|The Old Woman",
+   "name": "Kopf der Old Woman",
+   "lat": 34.016593,
+   "lon": -116.163727,
+   "z": 1318.3
+  },
+  {
+   "id": "NEU|Joshua Tree|Cyclops Rock",
+   "name": "Kopf des Cyclops Rock",
+   "lat": 34.015013,
+   "lon": -116.159486,
+   "z": 1313.9
+  },
+  {
+   "id": "NEU|Joshua Tree|Hidden Tower",
+   "name": "Kopf des Hidden Tower",
+   "lat": 34.014513,
+   "lon": -116.16822,
+   "z": 1316.7
+  },
+  {
+   "id": "NEU|Joshua Tree|Hidden Valley und Saddle Rocks",
+   "name": "Kopf der Saddle Rocks",
+   "lat": 33.994175,
+   "lon": -116.139293,
+   "z": 1476
+  }
+ ],
+ "wueste": {
+  "fels_ab_m": 5,
+  "fels_ab_grad": 34
+ },
+ "punktwolke": [
+  {
+   "name": "hidden_tower",
+   "projekt": "CA_SE_Fault_Zone_2017",
+   "nullpunkt": [
+    576801,
+    3764081
+   ],
+   "umriss": [
+    [
+     -17,
+     4
+    ],
+    [
+     -10,
+     5.5
+    ],
+    [
+     -4,
+     5
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     12,
+     -4
+    ],
+    [
+     13,
+     -9
+    ],
+    [
+     6,
+     -13
+    ],
+    [
+     0,
+     -12
+    ],
+    [
+     -4,
+     -7
+    ],
+    [
+     -10,
+     -4
+    ],
+    [
+     -17,
+     -3
+    ]
+   ]
+  }
+ ],
+ "griffe_passend": true,
+ "orte_lage": {
+  "Unterer Kopf": {
+   "lat": 33.994187,
+   "lon": -116.139672,
+   "z": 1453
+  }
+ },
+ "bild_hell": 0.62,
+ "fels_im_bild": 0.8
+}
