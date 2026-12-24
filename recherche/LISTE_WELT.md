@@ -271,7 +271,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 153.1 Sierra Nevada (1 Ziele, 4 Einträge)
 
-- [ ] Mulhacén (3479 m), 4, `recherche/massiv_119/OBJ_EUROPE_OUTSIDE_ALPS_SIERRA_NEVADA_MULHACEN.json`
+- [x] Mulhacén (3479 m), 4, `recherche/massiv_119/OBJ_EUROPE_OUTSIDE_ALPS_SIERRA_NEVADA_MULHACEN.json`
 
 ### Stück 66.1 Pyrenäen, Mallos de Riglos (1 Ziele, 10 Einträge)
 

@@ -1,0 +1,989 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SIERRA_NEVADA_MULHACEN",
+ "name": "Mulhacén",
+ "hoehe": 3479,
+ "lat": 37.05333,
+ "lon": -3.31139,
+ "gestein": [
+  {
+   "was": "Nordseite und Hochlagen",
+   "gestein": "dunkler Schiefer (metamorph)",
+   "fest": "brüchig",
+   "quelle": "https://dialnet.unirioja.es/descarga/articulo/7007245.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mulhacén",
+   "lat": 37.05333,
+   "lon": -3.31139,
+   "z": 3479,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mulhac%C3%A9n"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Poqueira",
+   "lat": 37.02778,
+   "lon": -3.32417,
+   "z": 2500,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.summitpost.org/la-alcazaba-se-slope-from-poqueira-hut/167898"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio de la Caldera (unbewirtschaftet)",
+   "lat": 37.05444,
+   "lon": -3.32306,
+   "z": 3074,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.summitpost.org/mulhac-n/617430"
+  },
+  {
+   "art": "lager",
+   "name": "Siete Lagunas, Laguna Hondera",
+   "lat": 37.04793,
+   "lon": -3.29301,
+   "z": 2900,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.juntadeandalucia.es/medioambiente/portal/documents/20151/d4727c7b-fdc2-6e45-4bd8-647958ffdef7"
+  },
+  {
+   "art": "markant",
+   "name": "Laguna de la Mosca unter der Nordwand",
+   "lat": 37.0592,
+   "lon": -3.314,
+   "z": 2895,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://summitpost.org/mulhac-n-canuto-central-north-face/167968"
+  },
+  {
+   "art": "scharte",
+   "name": "Collado de Siete Lagunas",
+   "lat": 37.05917,
+   "lon": -3.30667,
+   "z": 3187,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/raspa-del-tanto/359007"
+  },
+  {
+   "art": "ort",
+   "name": "Trevélez",
+   "lat": 37.00306,
+   "lon": -3.26639,
+   "z": 1480,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.juntadeandalucia.es/medioambiente/portal/documents/20151/d4727c7b-fdc2-6e45-4bd8-647958ffdef7"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MULHACEN_POQUEIRA_SOUTH_RIDGE_ROUTE",
+   "name": "Südkamm (Loma del Mulhacén) von der Poqueira-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt, vor 1500 bestiegen; erste belegte Besteigung zur Höhenmessung 1804 durch Simón de Rojas Clemente (Weg nicht genannt)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderung ohne technische Schwierigkeit",
+   "grad_uiaa": "ohne",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "verlauf": "gelaende",
+   "wegpunkte": [
+    {
+     "name": "Refugio Poqueira",
+     "lat": 37.02778,
+     "lon": -3.32417,
+     "z": 2485,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamm der Loma del Mulhacén oberhalb der Hütte",
+     "lat": 37.03028,
+     "lon": -3.30222,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loma del Tanto",
+     "lat": 37.03528,
+     "lon": -3.30306,
+     "z": 3089,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulhacén II (Vorgipfel im Südkamm)",
+     "lat": 37.0445,
+     "lon": -3.3117,
+     "z": 3362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mulhacén",
+     "lat": 37.05333,
+     "lon": -3.31139,
+     "z": 3479,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von der Hütte Poqueira nach Osten auf den Kamm",
+     "von_z": 2485,
+     "bis_z": 3010,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/poqueira-valley/203716"
+    },
+    {
+     "name": "Breiter Kamm über Loma del Tanto zum Vorgipfel Mulhacén II",
+     "von_z": 3010,
+     "bis_z": 3362,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://walkingenglishman.com/europe10.html"
+    },
+    {
+     "name": "Letzter Aufschwung zum Gipfel",
+     "von_z": 3362,
+     "bis_z": 3479,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://walkingenglishman.com/europe10.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Mulhacén desde refugio Poqueira ruta cara sur desnivel",
+    "Mulhacén primera ascensión historia Clemente de Rojas subida por el sur",
+    "Mulhacén south route Loma del Mulhacén Caldera refuge walking description"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mulhac%C3%A9n",
+    "https://summitpost.org/poqueira-valley/203716",
+    "https://walkingenglishman.com/europe10.html",
+    "https://www.iaph.es/revistaph/index.php/revistaph/article/view/2645/2645",
+    "https://abierta.ugr.es/pluginfile.php/116315/mod_page/content/38/5.5_Mulhac%C3%A9n.pdf"
+   ],
+   "offen": "Erstbesteiger und Jahr sind unbekannt. Wegpunkte auf dem Kamm sind am Höhenraster geschätzt. Im Winter liegt Schnee, hier als schneefreier Weg eingetragen."
+  },
+  {
+   "id": "ROUTE_MULHACEN_TREVELEZ_EAST_ROUTE",
+   "name": "Von Trevélez über Siete Lagunas und Cuerda del Resuello",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Bergwanderung ohne Kletterstellen",
+   "grad_uiaa": "ohne",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "verlauf": "gelaende",
+   "wegpunkte": [
+    {
+     "name": "Trevélez",
+     "lat": 37.00306,
+     "lon": -3.26639,
+     "z": 1480,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hang oberhalb Trevélez (Lage geschätzt)",
+     "lat": 37.02542,
+     "lon": -3.27966,
+     "z": 2444,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Laguna Hondera (Siete Lagunas)",
+     "lat": 37.04793,
+     "lon": -3.29301,
+     "z": 2900,
+     "genau": "belegt"
+    },
+    {
+     "name": "Cuerda del Resuello unten",
+     "lat": 37.04946,
+     "lon": -3.30201,
+     "z": 3032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cuerda del Resuello oben",
+     "lat": 37.05049,
+     "lon": -3.308,
+     "z": 3291,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mulhacén",
+     "lat": 37.05333,
+     "lon": -3.31139,
+     "z": 3479,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Alter Pfad von Trevélez hinauf zu den Siete Lagunas",
+     "von_z": 1480,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.juntadeandalucia.es/medioambiente/portal/documents/20151/d4727c7b-fdc2-6e45-4bd8-647958ffdef7"
+    },
+    {
+     "name": "Steiler Hang von der Lagune auf die Cuerda del Resuello",
+     "von_z": 2900,
+     "bis_z": 3032,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.juntadeandalucia.es/medioambiente/portal/documents/20151/012e2453-5992-eb18-78f0-cfb459f39c11"
+    },
+    {
+     "name": "Über den breiten Rücken Cuerda del Resuello zum Gipfel",
+     "von_z": 3032,
+     "bis_z": 3479,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.juntadeandalucia.es/medioambiente/portal/documents/20151/012e2453-5992-eb18-78f0-cfb459f39c11"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Mulhacén desde Trevélez por Siete Lagunas Cuesta del Resuello ruta",
+    "Trevélez romería Mulhacén Virgen de las Nieves 1717 subida camino historia",
+    "Trevélez Mulhacén east route Siete Lagunas Loma del Resuello first ascent guide"
+   ],
+   "quellen": [
+    "https://www.juntadeandalucia.es/medioambiente/portal/documents/20151/012e2453-5992-eb18-78f0-cfb459f39c11",
+    "https://www.juntadeandalucia.es/medioambiente/portal/documents/20151/d4727c7b-fdc2-6e45-4bd8-647958ffdef7",
+    "https://www.summitpost.org/mulhac-n/617430",
+    "https://www.iaph.es/revistaph/index.php/revistaph/article/view/2645/2645"
+   ],
+   "offen": "Kein Jahr und kein Erstbegeher. vor_1963 ja, weil der Gipfel lange vorher bestiegen war und seit rund 1913 eine Wallfahrt von Trevélez hinaufgeht; ob sie genau diesen Weg nimmt, ist nicht belegt. Punkte am Kamm und im Hang geschätzt."
+  },
+  {
+   "id": "ROUTE_MULHACEN_NORTH_FACE_LAGUNA_DE_LA_CALDERA_ROUTE",
+   "name": "Nordwestseite der Nordwand, Zustieg von der Laguna de la Caldera",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Fidel Fernández Rubio, José Fierro, Francisco de Juan Fernández (die Quelle nennt sie als Gruppe)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad für diese Linie belegt; Nordwandrouten im Winter bis AD",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Nordwestseite (Lage geschätzt)",
+     "lat": 37.05687,
+     "lon": -3.31717,
+     "z": 2935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 37.05564,
+     "lon": -3.31617,
+     "z": 3063,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 37.05483,
+     "lon": -3.3155,
+     "z": 3182,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 37.0536,
+     "lon": -3.3145,
+     "z": 3341,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unter dem Gipfel",
+     "lat": 37.0535,
+     "lon": -3.31235,
+     "z": 3415,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mulhacén",
+     "lat": 37.05333,
+     "lon": -3.31139,
+     "z": 3479,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn am Wandfuß",
+     "von_z": 2935,
+     "bis_z": 3063,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mulhac-n/617430"
+    },
+    {
+     "name": "Steiler Firn und Fels der Nordwestseite",
+     "von_z": 3063,
+     "bis_z": 3341,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 47,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://peakvisor.com/de/peak/pico-de-mulhacen.html"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 3341,
+     "bis_z": 3479,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mulhac-n/617430"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Mulhacén cara norte primera ascensión invernal historia escaladores Granada años 40 50",
+    "Mulhacén north west face 1951 climbing route Laguna de la Caldera first ascent",
+    "Mulhacén pared norte vía 1951 Fidel Fernández Rubio José Fierro escalada Sierra Nevada"
+   ],
+   "quellen": [
+    "https://abierta.ugr.es/pluginfile.php/116324/mod_page/content/18/M6.1_es.pdf",
+    "https://peakvisor.com/de/peak/pico-de-mulhacen.html",
+    "https://en.wikipedia.org/wiki/Mulhac%C3%A9n",
+    "https://www.summitpost.org/mulhac-n/617430"
+   ],
+   "offen": "Die Universität Granada nennt nur, dass 1951, zwei Jahre nach der Alcazaba, die Nordwestseite des Mulhacén durchstiegen wurde. Verlauf unbekannt, Linie, Grad und Werte sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SIERRA_NEVADA_MULHACEN_CANUTO_CENTRAL",
+   "name": "Nordwand, Canuto Central",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "Cuevas, López, Asiain, Motóse, Gómez (März 1970)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD- (SummitPost), 45 bis 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Laguna de la Mosca",
+     "lat": 37.0592,
+     "lon": -3.314,
+     "z": 2895,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg in den Canuto Central am großen Block",
+     "lat": 37.05752,
+     "lon": -3.31329,
+     "z": 2985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Engstelle",
+     "lat": 37.05668,
+     "lon": -3.31293,
+     "z": 3095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufweitung um den Felsvorsprung",
+     "lat": 37.05585,
+     "lon": -3.31257,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Engstelle (Schlüsselstelle)",
+     "lat": 37.05459,
+     "lon": -3.31204,
+     "z": 3333,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg unter dem Westgrat",
+     "lat": 37.05375,
+     "lon": -3.31168,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mulhacén",
+     "lat": 37.05333,
+     "lon": -3.31139,
+     "z": 3479,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuttkegel und schräges Schneeband zum Einstieg",
+     "von_z": 2895,
+     "bis_z": 2985,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mulhac-n-canuto-central-north-face/167968"
+    },
+    {
+     "name": "Untere Rinne mit erster Engstelle",
+     "von_z": 2985,
+     "bis_z": 3095,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mulhac-n-canuto-central-north-face/167968"
+    },
+    {
+     "name": "Breitere Rinne um den Felsvorsprung",
+     "von_z": 3095,
+     "bis_z": 3205,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mulhac-n-canuto-central-north-face/167968"
+    },
+    {
+     "name": "Zweite Engstelle, oft vereiste Mixed-Stelle",
+     "von_z": 3205,
+     "bis_z": 3333,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mulhac-n-canuto-central-north-face/167968"
+    },
+    {
+     "name": "Originalausstieg nach rechts über steilen Firn zum Westgrat",
+     "von_z": 3333,
+     "bis_z": 3440,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mulhac-n-canuto-central-north-face/167968"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 3440,
+     "bis_z": 3479,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mulhac-n-canuto-central-north-face/167968"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Mulhacén cara norte Canuto Central corredor desde Hoya del Mulhacén longitud pendiente"
+   ],
+   "quellen": [
+    "https://summitpost.org/mulhac-n-canuto-central-north-face/167968",
+    "https://www.gulliver.it/?p=776575",
+    "https://www.gulliver.it/itinerari/mulhacen-versante-nord-da-lalbergue-universitario/"
+   ],
+   "offen": "Ausstiegsvarianten (links über Firn, gerade durch die Felswand) nicht eingetragen. Gulliver nennt zusätzlich die Variante Lorente-Monleón zum Gipfelgrat. Punkte am Höhenraster geschätzt."
+  },
+  {
+   "id": "ROUTE_MULHACEN_SIERRA_NEVADA_MAIN_RIDGE_TRAVERSE_VIA_MULHACEN",
+   "name": "Überschreitung des Hauptkamms (Integral de los tresmiles), Teilstück Siete Lagunas, Nordostgrat, Mulhacén",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; Nordostgrat mit leicht technischen Stellen",
+   "grad_uiaa": "kein Grad belegt",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "verlauf": "gelaende",
+   "wegpunkte": [
+    {
+     "name": "Siete Lagunas, Laguna Hondera",
+     "lat": 37.04793,
+     "lon": -3.29301,
+     "z": 2900,
+     "genau": "belegt"
+    },
+    {
+     "name": "Collado de Siete Lagunas",
+     "lat": 37.05917,
+     "lon": -3.30667,
+     "z": 3187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": 37.05625,
+     "lon": -3.30903,
+     "z": 3247,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Teil des Nordostgrats",
+     "lat": 37.05479,
+     "lon": -3.31021,
+     "z": 3414,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mulhacén",
+     "lat": 37.05333,
+     "lon": -3.31139,
+     "z": 3479,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von den Lagunen zum Collado de Siete Lagunas",
+     "von_z": 2900,
+     "bis_z": 3187,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/raspa-del-tanto/359007"
+    },
+    {
+     "name": "Nordostgrat mit leicht technischen Stellen",
+     "von_z": 3187,
+     "bis_z": 3414,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mulhac%C3%A9n"
+    },
+    {
+     "name": "Obere Grathöhe zum Gipfel",
+     "von_z": 3414,
+     "bis_z": 3479,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mulhac%C3%A9n"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Integral de Sierra Nevada tresmiles recorrido Alcazaba Mulhacén Veleta crestería pasos dificultad",
+    "primera integral de los tresmiles de Sierra Nevada historia año montañeros que la completaron",
+    "Sierra Nevada three-thousanders main ridge traverse Mulhacén Alcazaba scrambling grade description"
+   ],
+   "quellen": [
+    "https://deportes.ugr.es/sites/centros/cad/public/inline-files/integraldesierranevada.pdf",
+    "https://en.wikipedia.org/wiki/Mulhac%C3%A9n",
+    "https://abierta.ugr.es/pluginfile.php/116246/mod_page/content/8/1.4_es.pdf"
+   ],
+   "offen": "Die ganze Überschreitung ist rund 40 km lang und läuft von Jérez del Marquesado nach Westen; eingetragen ist nur das Stück am Mulhacén im Aufstieg, der weitere Weg zum Veleta fehlt. Erste Begehung nicht gefunden. Der Wert 1 für den Grat ist aus der Beschreibung geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SIERRA_NEVADA_MULHACEN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südkamm von der Poqueira-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt, vor 1500 bestiegen; erste belegte Besteigung zur Höhenmessung 1804 durch Simón de Rojas Clemente (Weg nicht genannt)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderung ohne technische Schwierigkeit",
+   "grad_uiaa": "ohne",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "verlauf": "gelaende",
+   "wegpunkte": [
+    {
+     "name": "Refugio Poqueira",
+     "lat": 37.02778,
+     "lon": -3.32417,
+     "z": 2485,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamm der Loma del Mulhacén oberhalb der Hütte",
+     "lat": 37.03028,
+     "lon": -3.30222,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loma del Tanto",
+     "lat": 37.03528,
+     "lon": -3.30306,
+     "z": 3089,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulhacén II (Vorgipfel im Südkamm)",
+     "lat": 37.0445,
+     "lon": -3.3117,
+     "z": 3362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mulhacén",
+     "lat": 37.05333,
+     "lon": -3.31139,
+     "z": 3479,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von der Hütte Poqueira nach Osten auf den Kamm",
+     "von_z": 2485,
+     "bis_z": 3010,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/poqueira-valley/203716"
+    },
+    {
+     "name": "Breiter Kamm über Loma del Tanto zum Vorgipfel Mulhacén II",
+     "von_z": 3010,
+     "bis_z": 3362,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://walkingenglishman.com/europe10.html"
+    },
+    {
+     "name": "Letzter Aufschwung zum Gipfel",
+     "von_z": 3362,
+     "bis_z": 3479,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://walkingenglishman.com/europe10.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mulhac%C3%A9n",
+    "https://summitpost.org/poqueira-valley/203716",
+    "https://walkingenglishman.com/europe10.html",
+    "https://www.iaph.es/revistaph/index.php/revistaph/article/view/2645/2645",
+    "https://abierta.ugr.es/pluginfile.php/116315/mod_page/content/38/5.5_Mulhac%C3%A9n.pdf"
+   ],
+   "offen": "Gleich wie der Südkamm.",
+   "gleich_wie": "ROUTE_MULHACEN_POQUEIRA_SOUTH_RIDGE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SIERRA_NEVADA_MULHACEN_ABSTIEG",
+   "name": "Üblicher Abstieg: über den Südkamm zur Poqueira-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt, vor 1500 bestiegen; erste belegte Besteigung zur Höhenmessung 1804 durch Simón de Rojas Clemente (Weg nicht genannt)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderung ohne technische Schwierigkeit",
+   "grad_uiaa": "ohne",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "verlauf": "gelaende",
+   "wegpunkte": [
+    {
+     "name": "Refugio Poqueira",
+     "lat": 37.02778,
+     "lon": -3.32417,
+     "z": 2485,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamm der Loma del Mulhacén oberhalb der Hütte",
+     "lat": 37.03028,
+     "lon": -3.30222,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loma del Tanto",
+     "lat": 37.03528,
+     "lon": -3.30306,
+     "z": 3089,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulhacén II (Vorgipfel im Südkamm)",
+     "lat": 37.0445,
+     "lon": -3.3117,
+     "z": 3362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mulhacén",
+     "lat": 37.05333,
+     "lon": -3.31139,
+     "z": 3479,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von der Hütte Poqueira nach Osten auf den Kamm",
+     "von_z": 2485,
+     "bis_z": 3010,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/poqueira-valley/203716"
+    },
+    {
+     "name": "Breiter Kamm über Loma del Tanto zum Vorgipfel Mulhacén II",
+     "von_z": 3010,
+     "bis_z": 3362,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://walkingenglishman.com/europe10.html"
+    },
+    {
+     "name": "Letzter Aufschwung zum Gipfel",
+     "von_z": 3362,
+     "bis_z": 3479,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://walkingenglishman.com/europe10.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mulhac%C3%A9n",
+    "https://summitpost.org/poqueira-valley/203716",
+    "https://walkingenglishman.com/europe10.html",
+    "https://www.iaph.es/revistaph/index.php/revistaph/article/view/2645/2645",
+    "https://abierta.ugr.es/pluginfile.php/116315/mod_page/content/38/5.5_Mulhac%C3%A9n.pdf"
+   ],
+   "offen": "Gleich wie der Südkamm, in Gegenrichtung begangen. Punkte in Aufstiegsreihenfolge.",
+   "gleich_wie": "ROUTE_MULHACEN_POQUEIRA_SOUTH_RIDGE_ROUTE"
+  }
+ ],
+ "bemerkung_fehlend": "Baujahre der Hütten nicht gesucht oder nicht gefunden. Die Ostrippe Raspa del Tanto (SummitPost) ist nicht als eigene Route aufgenommen, ihre Wandhöhe ist nicht geprüft."
+}
