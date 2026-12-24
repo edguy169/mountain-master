@@ -1,0 +1,956 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_HINTERES_FIESCHERHORN",
+ "name": "Hinteres Fiescherhorn",
+ "hoehe": 4025,
+ "lat": 46.54639,
+ "lon": 8.06778,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Hinteres Fiescherhorn",
+   "lat": 46.54639,
+   "lon": 8.06778,
+   "z": 4025,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Finsteraarhornhütte (SAC)",
+   "lat": 46.52158,
+   "lon": 8.11475,
+   "z": 3048,
+   "genau": "geschätzt",
+   "baujahr": 1905,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/150694"
+  },
+  {
+   "art": "huette",
+   "name": "Konkordiahütte (SAC)",
+   "lat": 46.503,
+   "lon": 8.005,
+   "z": 2850,
+   "genau": "geschätzt",
+   "baujahr": 1877,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/150694"
+  },
+  {
+   "art": "scharte",
+   "name": "Fieschersattel",
+   "lat": 46.5495,
+   "lon": 8.065,
+   "z": 3923,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/150694"
+  }
+ ],
+ "bemerkung_orte": "Orte. Gipfel nach Wikipedia und Massivliste (46,54639 / 8,06778), Höhe 4025 m. Finsteraarhornhütte 3048 m (SummitPost, SAC), Lage und Baujahr 1905 aus anderen Dateien übernommen, nicht selbst gelesen. Konkordiahütte 2850 m (SummitPost, Bergwelten), Hütte seit 1877 am heutigen Standort (Bergwelten, nicht in dieser Datei gelesen, aus der Datei zum Gletscherhorn übernommen), Lage aus anderen Dateien übernommen. Fieschersattel 3923 m (SummitPost; das SAC-Skiportal führt den Punkt mit 3922 m), Lage aus der Datei zum Grossen Fiescherhorn übernommen. Der südliche Felsturm P. 3981 m (Wikipedia) hat keine Koordinate in den Quellen und ist nicht eingetragen. Zum Gestein steht in keiner gelesenen Quelle etwas, außer losem und leichtem Fels am Anfang eines Anstiegs aus dem Ewigschneefeld (SummitPost-Bericht).",
+ "bemerkung_fehlend": "Nicht eingetragen sind die Südostgrat-Einträge des SAC-Archivs (ZS, ZS- und PD), die Nordwestgrat-, Südostwand- und Westflanken-Einträge, weil keine Quelle eine Linie nennt und sie keine Wand von 300 m mit bekannter Linie sind. Offen sind Jahr und Begeher der ersten Besteigung des Hinteren Fiescherhorns und aller Linien, die Linie der Südwestrippe und ob die Nordroute den Fieschersattel berührt. Die Nordwand (Fiescherwand) gehört zum Grossen Fiescherhorn (Welzenbach und Tillmann 1930) und steht in der Datei zu diesem Berg. Eine eigene Seite zur Besteigungsgeschichte des Hinteren Fiescherhorns kam nicht als Suchergebnis.",
+ "routen": [
+  {
+   "id": "ROUTE_HINTERES_FIESCHERHORN_NORTH_ROUTE_FROM_FINSTERAARHORNHUTTE",
+   "name": "Von Norden über den Nordgrat (von der Finsteraarhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SAC Routenportal, „Von Norden“, Normalweg); WS (Jungfrau Region 2010); L (Berner Alpen 2013)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walliser Fiescherfirn, Ebene",
+     "lat": 46.5303,
+     "lon": 8.1054,
+     "z": 3084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walliser Fiescherfirn, Mitte",
+     "lat": 46.5355,
+     "lon": 8.0998,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walliser Fiescherfirn, oberes Becken",
+     "lat": 46.542,
+     "lon": 8.09,
+     "z": 3217,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Spaltenbruchs",
+     "lat": 46.545,
+     "lon": 8.084,
+     "z": 3276,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenbruch, unterer Teil",
+     "lat": 46.547,
+     "lon": 8.08,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenbruch, oberer Teil",
+     "lat": 46.548,
+     "lon": 8.078,
+     "z": 3571,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang",
+     "lat": 46.549,
+     "lon": 8.076,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, oberer Teil",
+     "lat": 46.5492,
+     "lon": 8.0732,
+     "z": 3853,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnplateau östlich des Fieschersattels",
+     "lat": 46.5492,
+     "lon": 8.07,
+     "z": 3885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnplateau am Fuß des Nordgrats",
+     "lat": 46.5484,
+     "lon": 8.0684,
+     "z": 3899,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, unterer Teil",
+     "lat": 46.5476,
+     "lon": 8.0676,
+     "z": 3955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, oberer Teil",
+     "lat": 46.547,
+     "lon": 8.0678,
+     "z": 3985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hinteres Fiescherhorn",
+     "lat": 46.54639,
+     "lon": 8.06778,
+     "z": 4025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Walliser Fiescherfirn",
+     "von_z": 3048,
+     "bis_z": 3276,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Spaltenzone unter den Séracs",
+     "von_z": 3276,
+     "bis_z": 3571,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Firnhang zum Plateau",
+     "von_z": 3571,
+     "bis_z": 3853,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Firnplateau",
+     "von_z": 3853,
+     "bis_z": 3899,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Nordgrat, Firngrat",
+     "von_z": 3899,
+     "bis_z": 4025,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87277041"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/hinteres-fiescherhorn-622/alpinism/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "https://summitpost.org/mountain/150694",
+    "https://www.lehmanns.ch/media/87277041",
+    "https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
+    "https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/"
+   ],
+   "offen": "Belegt sind Name und Grad. Das SAC-Routenportal führt als Hauptweg „Von Norden“ mit PD+, 4:30 bis 5:30 Stunden und 1060 m Aufstieg bei 90 m Abstieg, im Archiv „Von Norden“ mit WS (Jungfrau Region 2010) und L (Berner Alpen 2013); eine Hütte nennt die Seite nicht. SummitPost beschreibt von der Finsteraarhornhütte (3048 m) den Aufstieg über den Fieschergletscher, viele Spalten, am besten mit Ski, 5 Stunden, bis zum Gipfel; Ski könne man bis zum Gipfel mitnehmen oder am Fieschersattel (3923 m) lassen. Das Skiführer-Auszug von Daniel Anker (Rother) beschreibt zuletzt den Nordgrat auf das Hintere Fiescherhorn, die Ski bleiben am Fuß des Steilhangs zum Nordgrat; der Abstieg vom Gipfel sei nur bei besten Verhältnissen möglich, mit einer kurzen Stelle über 40 Grad. Das SAC-Skiportal beschreibt den Fieschersattel von der Finsteraarhornhütte her über die Spaltenzone zwischen etwa 3200 und 3500 m unter Séracs (Eisschlaggefahr). Die Höhendifferenz von der Hütte zum Gipfel (rund 980 m) passt zu den 1060 m des Portals; ob das Portal diese Hütte meint, ist nicht gesagt. Jahr und Begeher der ersten Besteigung stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json lautet „North Route from Finsteraarhornhütte“ mit Jahr 1885, „Dino Vitale“, „gewürfelt“ und Jahr „genau“; er ist nicht belegt. Die Linie ist nach dem Raster geschätzt (Walliser Fiescherfirn nach Nordwesten, dann Spaltenbruch, Plateau östlich des Sattels, Nordgrat), ob sie den Fieschersattel selbst berührt, ist offen; Neigungen, Fels- und Eisanteile und der Grad II sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfel etwa 40 m zu niedrig (Raster 3984 m gegen 4025 m). Die SAC-Seite nennt Namen und Grade, aber keine Linien; Jahr und Begeher der ersten Besteigung des Hinteren Fiescherhorns stehen in keiner gelesenen Quelle (die Seiten nennen nur die Erstbesteigung 1862 des Grossen Fiescherhorns).",
+   "gesucht": [
+    "Hinteres Fiescherhorn 4025 Erstbesteigung Normalweg Südwestflanke Fieschersattel Nordwand Route",
+    "Hinteres Fiescherhorn Nordwand Erstbegehung Fiescherwand Nordostwand Route Schwierigkeit",
+    "Hinteres Fiescherhorn Wikipedia Berner Alpen Fieschergletscher Gross Fiescherhorn Hinter Fiescherhorn summitpost",
+    "sac-cas.ch sac-route-portal hinteres-fiescherhorn-622 alpinism Hinteres Fiescherhorn Normalweg Fieschersattel Nordgrat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/hinteres-fiescherhorn-622/alpinism/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "Abruf https://summitpost.org/mountain/150694",
+    "Abruf https://www.lehmanns.ch/media/87277041",
+    "Abruf https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
+    "Abruf https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_HINTERES_FIESCHERHORN_SOUTHWEST_RIB_AND_SOUTH_RIDGE_FROM_KONKORDIAHUTTE",
+   "name": "Südwestrippe und oberer Teil des Südostgrats (von der Konkordiahütte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht genannt (SAC Archiv, Jungfrau Region 2010)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Konkordiahütte",
+     "lat": 46.503,
+     "lon": 8.005,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Konkordiaplatz",
+     "lat": 46.506,
+     "lon": 8.03,
+     "z": 2711,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher nach Norden",
+     "lat": 46.518,
+     "lon": 8.03,
+     "z": 2755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, unterer Teil",
+     "lat": 46.524,
+     "lon": 8.03,
+     "z": 2965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld",
+     "lat": 46.527,
+     "lon": 8.03,
+     "z": 3082,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld, Mitte",
+     "lat": 46.5298,
+     "lon": 8.0454,
+     "z": 3194,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ewigschneefeld unter der Westflanke",
+     "lat": 46.534,
+     "lon": 8.052,
+     "z": 3209,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestrippe",
+     "lat": 46.537,
+     "lon": 8.0565,
+     "z": 3324,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestrippe, unterer Teil",
+     "lat": 46.539,
+     "lon": 8.0595,
+     "z": 3476,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestrippe, Mitte",
+     "lat": 46.541,
+     "lon": 8.0625,
+     "z": 3622,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestrippe, oberer Teil",
+     "lat": 46.543,
+     "lon": 8.0655,
+     "z": 3748,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe am Südostgrat",
+     "lat": 46.544,
+     "lon": 8.067,
+     "z": 3874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, oberer Teil",
+     "lat": 46.5448,
+     "lon": 8.0673,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5456,
+     "lon": 8.0675,
+     "z": 3975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat",
+     "lat": 46.546,
+     "lon": 8.0677,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hinteres Fiescherhorn",
+     "lat": 46.54639,
+     "lon": 8.06778,
+     "z": 4025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Konkordiaplatz",
+     "von_z": 2850,
+     "bis_z": 2711,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/hinteres-fiescherhorn-622/alpinism/"
+    },
+    {
+     "name": "Konkordiaplatz und Ewigschneefeld hinauf",
+     "von_z": 2711,
+     "bis_z": 3209,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/fiescherhorn/climbers-log/150694"
+    },
+    {
+     "name": "Firnhang unter der Rippe",
+     "von_z": 3209,
+     "bis_z": 3476,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/fiescherhorn/climbers-log/150694"
+    },
+    {
+     "name": "Südwestrippe, Fels im Wechsel mit Firn",
+     "von_z": 3476,
+     "bis_z": 3874,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/hinteres-fiescherhorn-622/alpinism/"
+    },
+    {
+     "name": "Oberer Teil des Südostgrats",
+     "von_z": 3874,
+     "bis_z": 4025,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/hinteres-fiescherhorn-622/alpinism/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/hinteres-fiescherhorn-622/alpinism/",
+    "https://summitpost.org/fiescherhorn/climbers-log/150694",
+    "https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn"
+   ],
+   "offen": "Nur der Name ist belegt. Das SAC-Archiv führt „Südwestrippe und oberer Teil des Südostgrates“ (Jungfrau Region 2010) ohne Grad, daneben eine „Westflanke“ und eine „Südostwand“ ohne Grad. Ein SummitPost-Eintrag beschreibt einen langen Gletscherweg vom Ewigschneefeld zum Fuß des Hinteren Fiescherhorns mit anschließendem Anstieg, leichtem und losem Fels am Anfang, der bald besser werde; ob das diese Rippe ist, ist nicht gesagt. Der Platzhalter in daten/routen.json lautet „Southwest Rib and South Ridge from Konkordiahütte“ mit Jahr 1905, „Roger Leroy“, „gewürfelt“, Jahr „geschätzt“, erste Begehung 1930; er ist nicht belegt. Die Konkordiahütte steht seit 1877 am heutigen Standort (Bergwelten). Die Linie ist nach dem Raster geschätzt (Konkordiaplatz, Ewigschneefeld nach Nordosten, Rippe im Südwesten des Gipfels, dann nach Norden zum Gipfel; der Grat ist im Raster nicht klar vom Südostgrat zu trennen). Der Weg geht zwischendurch runter (von der Hütte zum Konkordiaplatz). Neigungen, Fels- und Eisanteile und der Grad III sind geschätzt. Der Punkt am Südostgrat unter dem Gipfel weicht um bis zu 45 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfel etwa 40 m zu niedrig (Raster 3984 m gegen 4025 m). Die SAC-Seite nennt Namen und Grade, aber keine Linien; Jahr und Begeher der ersten Besteigung des Hinteren Fiescherhorns stehen in keiner gelesenen Quelle (die Seiten nennen nur die Erstbesteigung 1862 des Grossen Fiescherhorns).",
+   "gesucht": [
+    "Hinteres Fiescherhorn 4025 Erstbesteigung Normalweg Südwestflanke Fieschersattel Nordwand Route",
+    "Hinteres Fiescherhorn Nordwand Erstbegehung Fiescherwand Nordostwand Route Schwierigkeit",
+    "Hinteres Fiescherhorn Wikipedia Berner Alpen Fieschergletscher Gross Fiescherhorn Hinter Fiescherhorn summitpost",
+    "sac-cas.ch sac-route-portal hinteres-fiescherhorn-622 alpinism Hinteres Fiescherhorn Normalweg Fieschersattel Nordgrat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/hinteres-fiescherhorn-622/alpinism/",
+    "Abruf https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
+    "Treffer https://summitpost.org/fiescherhorn/climbers-log/150694"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_HINTERES_FIESCHERHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (von Norden über den Nordgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SAC Routenportal, „Von Norden“, Normalweg); WS (Jungfrau Region 2010); L (Berner Alpen 2013)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walliser Fiescherfirn, Ebene",
+     "lat": 46.5303,
+     "lon": 8.1054,
+     "z": 3084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walliser Fiescherfirn, Mitte",
+     "lat": 46.5355,
+     "lon": 8.0998,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walliser Fiescherfirn, oberes Becken",
+     "lat": 46.542,
+     "lon": 8.09,
+     "z": 3217,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Spaltenbruchs",
+     "lat": 46.545,
+     "lon": 8.084,
+     "z": 3276,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenbruch, unterer Teil",
+     "lat": 46.547,
+     "lon": 8.08,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenbruch, oberer Teil",
+     "lat": 46.548,
+     "lon": 8.078,
+     "z": 3571,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang",
+     "lat": 46.549,
+     "lon": 8.076,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, oberer Teil",
+     "lat": 46.5492,
+     "lon": 8.0732,
+     "z": 3853,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnplateau östlich des Fieschersattels",
+     "lat": 46.5492,
+     "lon": 8.07,
+     "z": 3885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnplateau am Fuß des Nordgrats",
+     "lat": 46.5484,
+     "lon": 8.0684,
+     "z": 3899,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, unterer Teil",
+     "lat": 46.5476,
+     "lon": 8.0676,
+     "z": 3955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, oberer Teil",
+     "lat": 46.547,
+     "lon": 8.0678,
+     "z": 3985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hinteres Fiescherhorn",
+     "lat": 46.54639,
+     "lon": 8.06778,
+     "z": 4025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Walliser Fiescherfirn",
+     "von_z": 3048,
+     "bis_z": 3276,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Spaltenzone unter den Séracs",
+     "von_z": 3276,
+     "bis_z": 3571,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Firnhang zum Plateau",
+     "von_z": 3571,
+     "bis_z": 3853,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Firnplateau",
+     "von_z": 3853,
+     "bis_z": 3899,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Nordgrat, Firngrat",
+     "von_z": 3899,
+     "bis_z": 4025,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87277041"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/hinteres-fiescherhorn-622/alpinism/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "https://summitpost.org/mountain/150694",
+    "https://www.lehmanns.ch/media/87277041",
+    "https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
+    "https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/"
+   ],
+   "offen": "Das SAC-Portal führt „Von Norden“ als Hauptweg mit PD+ (Archiv 2013 sogar mit L); die Südostgrat-Einträge sind schwieriger (ZS und ZS-). Annahme: Wegpunkte und Abschnitte wie die Nordroute. Belegt sind Name und Grad. Das SAC-Routenportal führt als Hauptweg „Von Norden“ mit PD+, 4:30 bis 5:30 Stunden und 1060 m Aufstieg bei 90 m Abstieg, im Archiv „Von Norden“ mit WS (Jungfrau Region 2010) und L (Berner Alpen 2013); eine Hütte nennt die Seite nicht. SummitPost beschreibt von der Finsteraarhornhütte (3048 m) den Aufstieg über den Fieschergletscher, viele Spalten, am besten mit Ski, 5 Stunden, bis zum Gipfel; Ski könne man bis zum Gipfel mitnehmen oder am Fieschersattel (3923 m) lassen. Das Skiführer-Auszug von Daniel Anker (Rother) beschreibt zuletzt den Nordgrat auf das Hintere Fiescherhorn, die Ski bleiben am Fuß des Steilhangs zum Nordgrat; der Abstieg vom Gipfel sei nur bei besten Verhältnissen möglich, mit einer kurzen Stelle über 40 Grad. Das SAC-Skiportal beschreibt den Fieschersattel von der Finsteraarhornhütte her über die Spaltenzone zwischen etwa 3200 und 3500 m unter Séracs (Eisschlaggefahr). Die Höhendifferenz von der Hütte zum Gipfel (rund 980 m) passt zu den 1060 m des Portals; ob das Portal diese Hütte meint, ist nicht gesagt. Jahr und Begeher der ersten Besteigung stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json lautet „North Route from Finsteraarhornhütte“ mit Jahr 1885, „Dino Vitale“, „gewürfelt“ und Jahr „genau“; er ist nicht belegt. Die Linie ist nach dem Raster geschätzt (Walliser Fiescherfirn nach Nordwesten, dann Spaltenbruch, Plateau östlich des Sattels, Nordgrat), ob sie den Fieschersattel selbst berührt, ist offen; Neigungen, Fels- und Eisanteile und der Grad II sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfel etwa 40 m zu niedrig (Raster 3984 m gegen 4025 m). Die SAC-Seite nennt Namen und Grade, aber keine Linien; Jahr und Begeher der ersten Besteigung des Hinteren Fiescherhorns stehen in keiner gelesenen Quelle (die Seiten nennen nur die Erstbesteigung 1862 des Grossen Fiescherhorns).",
+   "gesucht": [
+    "Hinteres Fiescherhorn 4025 Erstbesteigung Normalweg Südwestflanke Fieschersattel Nordwand Route",
+    "Hinteres Fiescherhorn Nordwand Erstbegehung Fiescherwand Nordostwand Route Schwierigkeit",
+    "Hinteres Fiescherhorn Wikipedia Berner Alpen Fieschergletscher Gross Fiescherhorn Hinter Fiescherhorn summitpost",
+    "sac-cas.ch sac-route-portal hinteres-fiescherhorn-622 alpinism Hinteres Fiescherhorn Normalweg Fieschersattel Nordgrat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/hinteres-fiescherhorn-622/alpinism/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "Abruf https://summitpost.org/mountain/150694",
+    "Abruf https://www.lehmanns.ch/media/87277041",
+    "Abruf https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
+    "Abruf https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_HINTERES_FIESCHERHORN_NORTH_ROUTE_FROM_FINSTERAARHORNHUTTE"
+  },
+  {
+   "id": "MM_NEU_HINTERES_FIESCHERHORN_ABSTIEG",
+   "name": "Üblicher Abstieg (Nordgrat zurück zum Plateau und zur Finsteraarhornhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+ (SAC Routenportal, „Von Norden“, Normalweg); WS (Jungfrau Region 2010); L (Berner Alpen 2013)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Finsteraarhornhütte",
+     "lat": 46.52158,
+     "lon": 8.11475,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walliser Fiescherfirn, Ebene",
+     "lat": 46.5303,
+     "lon": 8.1054,
+     "z": 3084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walliser Fiescherfirn, Mitte",
+     "lat": 46.5355,
+     "lon": 8.0998,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Walliser Fiescherfirn, oberes Becken",
+     "lat": 46.542,
+     "lon": 8.09,
+     "z": 3217,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Spaltenbruchs",
+     "lat": 46.545,
+     "lon": 8.084,
+     "z": 3276,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenbruch, unterer Teil",
+     "lat": 46.547,
+     "lon": 8.08,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenbruch, oberer Teil",
+     "lat": 46.548,
+     "lon": 8.078,
+     "z": 3571,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang",
+     "lat": 46.549,
+     "lon": 8.076,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, oberer Teil",
+     "lat": 46.5492,
+     "lon": 8.0732,
+     "z": 3853,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnplateau östlich des Fieschersattels",
+     "lat": 46.5492,
+     "lon": 8.07,
+     "z": 3885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnplateau am Fuß des Nordgrats",
+     "lat": 46.5484,
+     "lon": 8.0684,
+     "z": 3899,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, unterer Teil",
+     "lat": 46.5476,
+     "lon": 8.0676,
+     "z": 3955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, oberer Teil",
+     "lat": 46.547,
+     "lon": 8.0678,
+     "z": 3985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hinteres Fiescherhorn",
+     "lat": 46.54639,
+     "lon": 8.06778,
+     "z": 4025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Walliser Fiescherfirn",
+     "von_z": 3048,
+     "bis_z": 3276,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Spaltenzone unter den Séracs",
+     "von_z": 3276,
+     "bis_z": 3571,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Firnhang zum Plateau",
+     "von_z": 3571,
+     "bis_z": 3853,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Firnplateau",
+     "von_z": 3853,
+     "bis_z": 3899,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157"
+    },
+    {
+     "name": "Nordgrat, Firngrat",
+     "von_z": 3899,
+     "bis_z": 4025,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.lehmanns.ch/media/87277041"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/hinteres-fiescherhorn-622/alpinism/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "https://summitpost.org/mountain/150694",
+    "https://www.lehmanns.ch/media/87277041",
+    "https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
+    "https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/"
+   ],
+   "offen": "Als Abstieg gilt der Weg des Aufstiegs; der Skiführer-Auszug nennt als Abfahrtsrichtungen Osten und Süden und für das Hintere Fiescherhorn selbst nur bei besten Verhältnissen mit einer kurzen Stelle über 40 Grad. Die Abschnitte gelten in Gegenrichtung. Belegt sind Name und Grad. Das SAC-Routenportal führt als Hauptweg „Von Norden“ mit PD+, 4:30 bis 5:30 Stunden und 1060 m Aufstieg bei 90 m Abstieg, im Archiv „Von Norden“ mit WS (Jungfrau Region 2010) und L (Berner Alpen 2013); eine Hütte nennt die Seite nicht. SummitPost beschreibt von der Finsteraarhornhütte (3048 m) den Aufstieg über den Fieschergletscher, viele Spalten, am besten mit Ski, 5 Stunden, bis zum Gipfel; Ski könne man bis zum Gipfel mitnehmen oder am Fieschersattel (3923 m) lassen. Das Skiführer-Auszug von Daniel Anker (Rother) beschreibt zuletzt den Nordgrat auf das Hintere Fiescherhorn, die Ski bleiben am Fuß des Steilhangs zum Nordgrat; der Abstieg vom Gipfel sei nur bei besten Verhältnissen möglich, mit einer kurzen Stelle über 40 Grad. Das SAC-Skiportal beschreibt den Fieschersattel von der Finsteraarhornhütte her über die Spaltenzone zwischen etwa 3200 und 3500 m unter Séracs (Eisschlaggefahr). Die Höhendifferenz von der Hütte zum Gipfel (rund 980 m) passt zu den 1060 m des Portals; ob das Portal diese Hütte meint, ist nicht gesagt. Jahr und Begeher der ersten Besteigung stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json lautet „North Route from Finsteraarhornhütte“ mit Jahr 1885, „Dino Vitale“, „gewürfelt“ und Jahr „genau“; er ist nicht belegt. Die Linie ist nach dem Raster geschätzt (Walliser Fiescherfirn nach Nordwesten, dann Spaltenbruch, Plateau östlich des Sattels, Nordgrat), ob sie den Fieschersattel selbst berührt, ist offen; Neigungen, Fels- und Eisanteile und der Grad II sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfel etwa 40 m zu niedrig (Raster 3984 m gegen 4025 m). Die SAC-Seite nennt Namen und Grade, aber keine Linien; Jahr und Begeher der ersten Besteigung des Hinteren Fiescherhorns stehen in keiner gelesenen Quelle (die Seiten nennen nur die Erstbesteigung 1862 des Grossen Fiescherhorns).",
+   "gesucht": [
+    "Hinteres Fiescherhorn 4025 Erstbesteigung Normalweg Südwestflanke Fieschersattel Nordwand Route",
+    "Hinteres Fiescherhorn Nordwand Erstbegehung Fiescherwand Nordostwand Route Schwierigkeit",
+    "Hinteres Fiescherhorn Wikipedia Berner Alpen Fieschergletscher Gross Fiescherhorn Hinter Fiescherhorn summitpost",
+    "sac-cas.ch sac-route-portal hinteres-fiescherhorn-622 alpinism Hinteres Fiescherhorn Normalweg Fieschersattel Nordgrat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/hinteres-fiescherhorn-622/alpinism/",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
+    "Abruf https://summitpost.org/mountain/150694",
+    "Abruf https://www.lehmanns.ch/media/87277041",
+    "Abruf https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
+    "Abruf https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_HINTERES_FIESCHERHORN_LEICHTESTER_WEG"
+  }
+ ]
+}
