@@ -18,10 +18,10 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M11 Kaukasus | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 11 Ziele, 134 Routen, 84 neu |
 | M12 Klettergärten weltweit 1 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 16 Ziele, 157 Routen, 149 neu. Geprüft, nur die Stichprobe im Netz fehlt noch |
 | M13 Klettergärten weltweit 2 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 17 Ziele, 158 Routen, 139 neu |
-| M14 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | fertig (24.12.2026): 25 Ziele, 223 Einträge, 50 neue Routen, 89 ohne genauen Verlauf |
+| M14 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 25 Ziele, 173 Routen, 50 neu |
 | M15 Nordamerika und Arktis 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
-| M16 Ozeanien | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 26 Ziele, 371 Einträge, 318 neu gefundene Routen (darin 52 Einträge für leichtesten Weg und Abstieg), 8 ohne Linie, alle anderen Linien nur geschätzt |
-| M17 Südamerika 1 | `recherche/LISTE_WELT.md` | ohne 110.1 Cotopaxi, ist fertig | fertig 24.12.2026 |
+| M16 Ozeanien | `recherche/LISTE_WELT.md` |  | Nacharbeit nötig 24.12.2026: Neuseeland, Verläufe nur geschätzt, aber als belegt eingetragen |
+| M17 Südamerika 1 | `recherche/LISTE_WELT.md` | ohne 110.1 Cotopaxi, ist fertig | fertig und geprüft 24.12.2026: 30 Ziele, 277 Routen, 186 neu. Kolumbien dünn, dort gibt es wenig Quellen |
 | M18 Südamerika 2 | `recherche/LISTE_WELT.md` |  | frei |
 | M19 Afrika und Nahost | `recherche/LISTE_WELT.md` |  | frei |
 | M20 Antarktis | `recherche/LISTE_WELT.md` |  | frei |

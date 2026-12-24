@@ -50,6 +50,9 @@ for f in [x for x in sys.argv[1:] if not x.startswith('--')]:
         if r.get('gesucht') and r.get('wichtig') in('A','B'):g.setdefault(json.dumps(r['gesucht'],ensure_ascii=False),[]).append(r['name'])
         if r.get('wegpunkte'):li.setdefault(tuple((q['lat'],q['lon'],q['z']) for q in r['wegpunkte']),[]).append(r['name'])
         if r.get('wichtig') in('A','B') and not r.get('gesucht'):H.append(r['name']+': keine eigene Suche eingetragen')
+    PAU=re.compile(r'(Unter|Mittler|Ober|Einstieg|Schwer|Gipfel)\w* ?(Teil|Wandteil|Wand|Stelle|Hälfte|Drittel)?$')
+    H+=[r['name']+': Abschnitte nur unten, Mitte, oben, das ist geschätzt und braucht Stufe C' for r in echt if r.get('wichtig') in('A','B') and r.get('stufe')!='C' and r.get('abschnitte') and all(PAU.match(x['name']) for x in r['abschnitte'])]
+    H+=[r['name']+': nur der Name ist belegt, das braucht Stufe C' for r in echt if r.get('stufe')!='C' and re.search(r'[Nn]ur (der )?Name\b[^.]*belegt',r.get('offen') or '')]
     H+=[f'dieselbe Suchliste bei {len(v)} Routen: {", ".join(v)}' for v in g.values() if len(v)>1]
     H+=[f'genau dieselbe Linie bei {len(v)} Routen (P336): {", ".join(v)}' for v in li.values() if len(v)>1]
     if STRENG:F+=H;H=[]
