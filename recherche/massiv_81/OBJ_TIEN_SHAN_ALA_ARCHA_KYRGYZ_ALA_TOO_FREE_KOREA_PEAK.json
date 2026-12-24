@@ -1,0 +1,3258 @@
+{
+ "ziel": "OBJ_TIEN_SHAN_ALA_ARCHA_KYRGYZ_ALA_TOO_FREE_KOREA_PEAK",
+ "name": "Free Korea Peak",
+ "hoehe": 4740,
+ "lat": 42.49606,
+ "lon": 74.5483,
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Freie Korea",
+   "lat": 42.49606,
+   "lon": 74.5483,
+   "z": 4740,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+  },
+  {
+   "art": "lager",
+   "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "lat": 42.53111,
+   "lon": 74.52833,
+   "z": 3300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alp.org.ua/en/archives/93425"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_FREIE_KOREA_ERSTBESTEIGUNG",
+   "name": "Südseite der Erstbesteiger (Simagin)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": "Gruppe unter B. Simagin",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Top-Karagai-Seite unter dem Südhang (4000 m)",
+     "lat": 42.48694,
+     "lon": 74.545,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke auf 4400 m",
+     "lat": 42.4925,
+     "lon": 74.54694,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg um den Berg auf die Südseite",
+     "von_z": 3300,
+     "bis_z": 4000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)"
+    },
+    {
+     "name": "Südliche Rinnen und Schutt",
+     "von_z": 4000,
+     "bis_z": 4400,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)"
+    },
+    {
+     "name": "Felsen zum Gipfel",
+     "von_z": 4400,
+     "bis_z": 4740,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)",
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+   ],
+   "offen": "Die Linie der Erstbesteigung ist nicht gelesen, hier als südlicher 4B Weg angesetzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_ANDREJEW",
+   "name": "Nordwestwand und Ostgrat (Andrejew)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Gruppe unter W. Andrejew",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Andrejew: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5535,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Andrejew: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5535,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat (4600 m)",
+     "lat": 42.49667,
+     "lon": 74.54639,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Untere Wand links",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Ausstieg zum Ostgrat",
+     "von_z": 4450,
+     "bis_z": 4600,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 4600,
+     "bis_z": 4740,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya",
+    "https://alp.org.ua/en/archives/93425"
+   ],
+   "offen": "Erster Weg von Norden, heute selten begangen. Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_MYSCHLJAJEW",
+   "name": "Rechter Teil der Nordwand (Myschljajew)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "erstbegeher": "Burewestnik unter Lew Myschljajew",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Myschljajew: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5438,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Myschljajew: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5438,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Eis am rechten Wandteil",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Rechte Rippe",
+     "von_z": 4450,
+     "bis_z": 4740,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya",
+    "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+   ],
+   "offen": "Noch im selben Jahr von Spartak wiederholt. Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_STUDENIN",
+   "name": "Linker Wandteil (Studenin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": "Mannschaft unter Boris Studenin",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI, A1",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Studenin: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5528,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Studenin: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5528,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat (4600 m)",
+     "lat": 42.49667,
+     "lon": 74.54639,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Linke Wand unten",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Bänderzone und Dach",
+     "von_z": 4450,
+     "bis_z": 4600,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 4600,
+     "bis_z": 4740,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya",
+    "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml",
+    "https://alp.org.ua/en/archives/93425"
+   ],
+   "offen": "Endet am Ostgrat. Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_BESSUBKIN",
+   "name": "Mitte der Nordwand (Bessubkin)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": "Krasnojarsk unter Waleri Bessubkin",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI, A1",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bessubkin: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5468,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bessubkin: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5468,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Unterer Sockel",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.stolby.ru/Mat/Stolbist/29/10-11.asp"
+    },
+    {
+     "name": "Zentrale Wand",
+     "von_z": 4450,
+     "bis_z": 4650,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ausstieg links vom Gipfel",
+     "von_z": 4650,
+     "bis_z": 4740,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya",
+    "https://alp.org.ua/en/archives/93425",
+    "http://www.stolby.ru/Mat/Stolbist/29/10-11.asp"
+   ],
+   "offen": "Gilt als der beliebteste Weg der Wand. Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_KUSTOWSKI",
+   "name": "Linke Nordwand (Kustowski)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "erstbegeher": "ukrainische Mannschaft unter A. Kustowski",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI, A1",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kustowski: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5515,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kustowski: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5515,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat (4600 m)",
+     "lat": 42.49667,
+     "lon": 74.54639,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Steile Platten",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Verschneidungsreihe",
+     "von_z": 4450,
+     "bis_z": 4600,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 4600,
+     "bis_z": 4740,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya",
+    "https://alp.org.ua/en/archives/93425",
+    "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+   ],
+   "offen": "Laut Quelle nicht wiederholt. Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_BAGAJEW",
+   "name": "Dreieck der Nordwand (Bagajew)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "Krasnojarsk unter Boris Bagajew",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bagajew: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5455,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bagajew: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5455,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Felsdreieck",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Über dem Dreieck",
+     "von_z": 4450,
+     "bis_z": 4740,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya",
+    "https://alp.org.ua/en/archives/93425"
+   ],
+   "offen": "Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_POPENKO",
+   "name": "Zentrum der Nordwand (Popenko)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": "Mannschaft aus Alma-Ata unter Ju. Popenko",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch), im Mittel 79 Grad, 1010 m",
+   "grad_uiaa": "VI, A2",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Popenko: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5482,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Popenko: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5482,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Unterbau",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Rotes Dach, rechts umgangen",
+     "von_z": 4450,
+     "bis_z": 4600,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 4600,
+     "bis_z": 4740,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya",
+    "https://alp.org.ua/en/archives/93425",
+    "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+   ],
+   "offen": "Viele Bohrhaken an der Schlüsselstelle. 2001 machte Ruchkin dort allein eine Variante links vorbei. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "ROUTE_FREE_KOREA_PEAK_NORTH_FACE_BARBER_ROUTE",
+   "name": "Barber-Kuloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Henry Barber, allein",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch), AI4, M4, 700 m",
+   "grad_uiaa": "V, WI4",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barber: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5443,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barber: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5443,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpina.guide/objects/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpina.guide/objects/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpina.guide/objects/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Breites Kuloir",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpina.guide/objects/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Schmaler Eisschlauch",
+     "von_z": 4450,
+     "bis_z": 4600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpina.guide/objects/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Sattel und Gipfelturm",
+     "von_z": 4600,
+     "bis_z": 4740,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpina.guide/objects/pik-svobodnaya-koreya"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpina.guide/objects/pik-svobodnaya-koreya",
+    "https://alp.org.ua/en/archives/93425",
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+   ],
+   "offen": "Jahr je nach Quelle 1975 oder 1976. Heute ein Klassiker.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "ROUTE_FREE_KOREA_PEAK_NORTH_FACE_LOW_ROUTE",
+   "name": "Lowe-Kuloir (Nordwestwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Jeff Lowe, allein",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "IV, WI3",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lowe: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5425,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lowe: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5425,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Eisrinne",
+     "von_z": 4250,
+     "bis_z": 4500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Oberer Ausstieg",
+     "von_z": 4500,
+     "bis_z": 4740,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alp.org.ua/en/archives/93425",
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya",
+    "http://www.stolby.ru/Mat/Stolbist/29/10-11.asp"
+   ],
+   "offen": "Dient auch als üblicher Abstieg nach Norden. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_SCHWAB",
+   "name": "Linker Pfeiler der Nordwand (Schwab)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Mannschaft des Lagers Ala-Artscha unter A. Schwab",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch), der Autor hält 6A für richtig",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwab: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5545,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwab: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5545,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat (4600 m)",
+     "lat": 42.49667,
+     "lon": 74.54639,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Pfeilerfuß",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Pfeiler",
+     "von_z": 4450,
+     "bis_z": 4600,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 4600,
+     "bis_z": 4740,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alp.org.ua/en/archives/93425",
+    "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+   ],
+   "offen": "Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_SEMILETKIN",
+   "name": "Semiletkin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Leningrader Mannschaft unter S. Semiletkin",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch), 1998 auf 6A abgewertet",
+   "grad_uiaa": "VI+, A2",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Semiletkin: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5503,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Semiletkin: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5503,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Gemischte erste Längen und Eis",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+    },
+    {
+     "name": "Überhängende Zentralzone",
+     "von_z": 4450,
+     "bis_z": 4650,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)"
+    },
+    {
+     "name": "Schlusswand",
+     "von_z": 4650,
+     "bis_z": 4740,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alp.org.ua/en/archives/93425",
+    "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)",
+    "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+   ],
+   "offen": "Lange der schwerste Weg der Wand. Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_BALESIN_1991",
+   "name": "Obdach der Nordwand (Balesin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Krasnojarsk unter Waleri Balesin",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V+",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balesin: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5492,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balesin: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5492,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Steiles linkes Dreieck",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Obere Wand mit Schnee",
+     "von_z": 4450,
+     "bis_z": 4740,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alp.org.ua/en/archives/93425",
+    "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+   ],
+   "offen": "Steilster Teil der Wand. Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_NORDWESTBASTION",
+   "name": "Nordwestbastion (Balesin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "Mannschaft unter Waleri Balesin, im Winter",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bastion: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5412,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bastion: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5412,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Bastion unten",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Bastion oben und Grat",
+     "von_z": 4450,
+     "bis_z": 4740,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alp.org.ua/en/archives/93425",
+    "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+   ],
+   "offen": "Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_RUTSCHKIN_1997",
+   "name": "Schmale Eisrinne rechts (Rutschkin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1997,
+   "erstbegeher": "Alexander Rutschkin und A. Putschinin, im Winter",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A Winter (russisch)",
+   "grad_uiaa": "VI, WI5",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rutschkin: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5447,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rutschkin: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5447,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Enges Kuloir",
+     "von_z": 4250,
+     "bis_z": 4500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ausstieg am rechten Wandteil",
+     "von_z": 4500,
+     "bis_z": 4740,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alp.org.ua/en/archives/93425",
+    "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+   ],
+   "offen": "Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_OSTGRATRINNEN",
+   "name": "Rinnen der Ostgratwand (Balesin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Mannschaft unter Waleri Balesin, Februar 2000",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch), als Winterweg 5B gemeldet",
+   "grad_uiaa": "VI",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgratrinnen: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5555,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgratrinnen: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5555,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat (4600 m)",
+     "lat": 42.49667,
+     "lon": 74.54639,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+    },
+    {
+     "name": "Rinnensystem",
+     "von_z": 4250,
+     "bis_z": 4600,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 4600,
+     "bis_z": 4740,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountain.ru/eng/climb/2000/Sv_Korea/korea2000.shtml",
+    "https://alp.org.ua/en/archives/93425"
+   ],
+   "offen": "Lage der Linie geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_BARIN",
+   "name": "Barin (Pawlenko, allein)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2020,
+   "erstbegeher": "Dmitri Pawlenko, allein, November 2019 bis März 2020",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A A4 (russisch)",
+   "grad_uiaa": "VI, A4",
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barin: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.551,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barin: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.551,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat beim Ausstieg (4650 m)",
+     "lat": 42.4961,
+     "lon": 74.551,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+    },
+    {
+     "name": "Gemeinsam mit Semiletkin",
+     "von_z": 4250,
+     "bis_z": 4400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+    },
+    {
+     "name": "Dächer bis A3",
+     "von_z": 4400,
+     "bis_z": 4550,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+    },
+    {
+     "name": "Schlüssellänge A4",
+     "von_z": 4550,
+     "bis_z": 4620,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+    },
+    {
+     "name": "Eis zum Grat",
+     "von_z": 4620,
+     "bis_z": 4650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 4650,
+     "bis_z": 4740,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/pik-free-korea-north-face-barin-solo-first-ascent/"
+   ],
+   "offen": "Endet am Ostgrat, rund 500 m meist überhängender Granit. Lage der Linie geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_CHUMBA",
+   "name": "Chumba und Raccoon",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2022,
+   "erstbegeher": "Dmitri und Swetlana Pawlenko, 15. bis 19.9.2022",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+ 6b A3, 800 m",
+   "grad_uiaa": "VI+, A3",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chumba: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5475,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chumba: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5475,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-svobodnaya-korea-north-face-chumba-and-raccoon/"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-svobodnaya-korea-north-face-chumba-and-raccoon/"
+    },
+    {
+     "name": "Randkluft und Anlauf",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-svobodnaya-korea-north-face-chumba-and-raccoon/"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 4250,
+     "bis_z": 4450,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-svobodnaya-korea-north-face-chumba-and-raccoon/"
+    },
+    {
+     "name": "Überhängende Felsen",
+     "von_z": 4450,
+     "bis_z": 4600,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-svobodnaya-korea-north-face-chumba-and-raccoon/"
+    },
+    {
+     "name": "Sechs Längen zum Grat",
+     "von_z": 4600,
+     "bis_z": 4740,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-svobodnaya-korea-north-face-chumba-and-raccoon/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/pik-svobodnaya-korea-north-face-chumba-and-raccoon/"
+   ],
+   "offen": "Zwischen Popenko und Bessubkin. Lage der Linie geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "ROUTE_FREE_KOREA_PEAK_WEST_FACE_RIDGE",
+   "name": "Westwand und Westgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1955,
+   "erstbegeher": "nicht gelesen",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad gelesen",
+   "grad_uiaa": "geschätzt IV",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westseite (4100 m)",
+     "lat": 42.49472,
+     "lon": 74.53556,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat (4450 m)",
+     "lat": 42.49778,
+     "lon": 74.5425,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zur Westseite",
+     "von_z": 3300,
+     "bis_z": 4100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Westflanke",
+     "von_z": 4100,
+     "bis_z": 4450,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 4450,
+     "bis_z": 4740,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya",
+    "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)"
+   ],
+   "offen": "Nur der Name ist belegt, aus dem alten Bestand. Das Jahr 1955 liegt vor der hier gelesenen Erstbesteigung von 1957 und ist fraglich.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südseite (4B)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": "Gruppe unter B. Simagin",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Top-Karagai-Seite unter dem Südhang (4000 m)",
+     "lat": 42.48694,
+     "lon": 74.545,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke auf 4400 m",
+     "lat": 42.4925,
+     "lon": 74.54694,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg um den Berg auf die Südseite",
+     "von_z": 3300,
+     "bis_z": 4000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)"
+    },
+    {
+     "name": "Südliche Rinnen und Schutt",
+     "von_z": 4000,
+     "bis_z": 4400,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)"
+    },
+    {
+     "name": "Felsen zum Gipfel",
+     "von_z": 4400,
+     "bis_z": 4740,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)",
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+   ],
+   "offen": "Niedrigster Grad am Berg, Rückweg aus dem Nachbartal ist lang. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ],
+   "gleich_wie": "MM_NEU_FREIE_KOREA_ERSTBESTEIGUNG"
+  },
+  {
+   "id": "MM_NEU_FREIE_KOREA_ABSTIEG",
+   "name": "Abstieg: Abseilen über das Lowe-Kuloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "üblicher Abstieg nach Norden",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+     "lat": 42.50111,
+     "lon": 74.54694,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lowe: Einstieg (4250 m)",
+     "lat": 42.4995,
+     "lon": 74.5425,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lowe: Wandmitte (4450 m)",
+     "lat": 42.498,
+     "lon": 74.5425,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Freie Korea",
+     "lat": 42.49606,
+     "lon": 74.5483,
+     "z": 4740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Ak-Sai-Gletscher zum Wandfuß",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425"
+    },
+    {
+     "name": "Abseilen über die Randkluft",
+     "von_z": 4050,
+     "bis_z": 4250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.stolby.ru/Mat/Stolbist/29/10-11.asp",
+     "abseilen": true,
+     "hoehe_m": 120
+    },
+    {
+     "name": "Abseilen in der Eisrinne",
+     "von_z": 4250,
+     "bis_z": 4500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.stolby.ru/Mat/Stolbist/29/10-11.asp",
+     "abseilen": true,
+     "hoehe_m": 250
+    },
+    {
+     "name": "Abseilen vom Gipfel",
+     "von_z": 4500,
+     "bis_z": 4740,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/en/archives/93425",
+     "abseilen": true,
+     "hoehe_m": 240
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://www.stolby.ru/Mat/Stolbist/29/10-11.asp",
+    "https://alp.org.ua/en/archives/93425",
+    "https://silkadv.com/en/content/pik-svobodnaya-koreya"
+   ],
+   "offen": "Höhen der Abseilstrecken geschätzt.",
+   "gesucht": [
+    "пик Свободной Кореи маршруты: первовосхождение 1959, по восточному гребню, Лоу 1976, Барбера, Беззубкина, Семилеткина, категории и годы",
+    "Pik Free Korea north face routes history first ascent Ala Archa AAJ Barber Lowe Semiletkin Popenko",
+    "Свободная Корея южный маршрут 4Б Топкарагай западная стена гребень первовосхождение Симагин 1957"
+   ]
+  }
+ ]
+}
