@@ -30,7 +30,7 @@ def setzen(K,L,J):
         for r in D['routen']:
             r['wegpunkte']=[dict(p) for p in r['wegpunkte']];r['offen']=r.get('offen') or '';alt=copy.deepcopy(r['wegpunkte'])
             for p in r['wegpunkte']:      # Punkte mit dem Namen eines berichtigten Orts wandern mit
-                q=J['punkte'].get(p['name']) or next((o for n,o in ort.items() if n==p['name'] or n.split(' (')[0]==p['name'].split(' (')[0]),None)
+                q=J['punkte'].get(p['name']) or next((o for n,o in ort.items() if n==p['name'] or n.split(' (')[0]==(p['name'] or '').split(' (')[0]),None)
                 if isinstance(q,dict):p['lat'],p['lon'],p['z']=q['lat'],q['lon'],q['z']
                 elif q:p['lat'],p['lon']=q[0],q[1];p['z']=q[2] if len(q)>2 else p['z']
             e=J['routen'].get(r['id'])

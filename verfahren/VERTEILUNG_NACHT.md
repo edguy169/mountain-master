@@ -106,7 +106,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 ## Liste C, Hohe Anden, Kaukasus, Altai, Krim
 
 - [x] 95.1 Cordillera Blanca, Huascarán Sur, 732 km²
-- [ ] 96.1 Cordillera Blanca, Ranrapalca, 245 km²
+- [x] 96.1 Cordillera Blanca, Ranrapalca, 245 km²
 - [x] 197.1 Cordillera Huayhuash, 172 km²
 - [x] 118.1 Cordillera Real, Huayna Potosí, 280 km²
 - [x] 119.1 Cordillera Real, Illampu, 162 km²
