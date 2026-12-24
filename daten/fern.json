@@ -1,0 +1,26 @@
+{
+ "stand": "24.12.2026, WM-E",
+ "regel": "Ferne Touren (P116, P117, P345) und was man bei ihnen lernt (P56, P95). Die Lernpunkte stehen so in der Tabelle im Konzept, je Stunde oder je Tag, mit der Schwere, gegen die das Können verglichen wird. Was ANNAHME heißt, steht nicht im Konzept",
+ "lernpunkte": {
+  "fels_je_stunde": 0.8, "eis_je_stunde": 1.2, "ausdauer_je_stunde": 0.3, "kraft_je_stunde": 0.3, "orientierung_je_stunde": 0.4, "risiko_je_stunde": 0.4, "nerven_je_stunde": 0.45,
+  "ausdauer_schwere": [[0, 4], [6, 6], [10, 7.5]],
+  "kraft_schwere": [[0, 0], [10, 3], [20, 5], [25, 6], [30, 7]],
+  "hoehe_je_tag": [[3000, 1, 2, 4], [4000, 2, 3.5, 5], [5000, 3, 4.5, 6], [6000, 10, 5.5, 7], [7000, 40, 7, 8], [8000, 150, 7.5, 9]], "hoehe_ohne_flasche": [300, 8, 10],
+  "nacht": [[0, 1.5, 3], [5000, 3, 5], [7000, 5, 7]],
+  "ungeplantes_biwak": [40, 6], "schwere_notlage": [120, 8], "andere_gerettet": [60, 7],
+  "fuehrung_klein": [1.5, 4], "fuehrung_gross": [3, 7], "fuehrung_notlage": [80, 8], "gross_ab_leuten": 8,
+  "annahme": "Orientierung zählt für die Stunden zu Fuß auf Wegen, die er nicht kennt, Risikoeinschätzung für alle Stunden auf Stücken ab Wert 3, Nerven für alle Stunden am Seil und ab Wert 4. Eine Expedition gilt ab acht Leuten als groß"
+ },
+ "warten": {
+  "tage_voraus": 3, "versuche": 3, "ruhetage": 2, "stunden_je_tag": 9,
+  "annahme": "Ein Team geht los, wenn für die Tage seiner Tour, höchstens drei, kein schlechtes Wetter angesagt ist. Am letzten Tag, an dem es sich ausgeht, reicht ein Tag ohne schlechtes Wetter. Kommen alle heil und ohne Gipfel zurück, ruhen sie zwei Tage und versuchen es noch einmal, höchstens dreimal, solange Tage übrig sind"
+ },
+ "rueckmarsch_mal": 0.8,
+ "expedition": {
+  "ab_hoehe": 6500, "hochtraeger_je_kletterer": 1.5, "flaschen_ab_hoehe": 8000, "flaschen_ab_hoehe_seit_1978": 8400, "leistung_kg": 6,
+  "annahme": "Bis das Thema Expeditionen mehr sagt: Eine Expedition auf einen Berg ab 6.500 m mit mindestens vier Leuten baut Lager auf, wo es Hochträger gibt mit anderthalb je Kletterer. Flaschen nehmen sie ab 8.000 m, seit 1978 erst ab 8.400 m"
+ },
+ "routenwahl": { "reserve": 1, "annahme": "Steht im Plan keine Route, nehmen sie eine bekannte, bei der ihr Können (die Mitte zwischen dem Besten und dem Schwächsten) in Fels und Eis mindestens einen Punkt über der Route liegt, die schweren lieber als die leichten. Das eigentliche Aussuchen (P219, P220) macht das Thema Planung" },
+ "wissen": { "touren_je_kletterer": 40, "annahme": "Je Kletterer bleiben die letzten 40 Routen mit freier Sicht im Kopf" },
+ "seile_tage": 1095
+}
