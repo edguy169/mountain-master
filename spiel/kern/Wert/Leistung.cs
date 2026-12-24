@@ -39,6 +39,10 @@ public sealed record Gipfelleistung(Bergangabe Berg, int Ort, string Weg, bool N
     public double Laenge { get; init; } = 1;
     /// <summary>Sie hört in der Wand auf, ohne Gipfel.</summary>
     public bool InDerWand { get; init; }
+    /// <summary>Bei einer Verlängerung, die wieder in der Wand aufhört: was die Wiederholung der kurzen Route allein wert gewesen wäre. Weniger bekommt er nie (P340).</summary>
+    public Gipfelleistung? Wiederholung { get; init; }
+    /// <summary>Stufe mal Länge mal Rekorde, ohne den Berg.</summary>
+    public double Mal(Wertregeln r) => Math.Max(r.StufeMal(Stufe) * Laenge * RekordeMal, Wiederholung?.Mal(r) ?? 0);
     /// <summary>Die Felder, über die es hinaufging.</summary>
     public IReadOnlyList<int> Felder { get; init; } = Array.Empty<int>();
     public double RekordeMal => Rekorde.Aggregate(1.0, (a, r) => a * r.Mal);
@@ -56,7 +60,7 @@ public sealed record Gipfelleistung(Bergangabe Berg, int Ort, string Weg, bool N
 public sealed record Leistung(IReadOnlyList<Gipfelleistung> Gipfel, int Rang, double RangMal, double Ueberschreitung, Rekordstufe? UeberschreitungStufe, IReadOnlyList<Preis> Preise, double Stunden = 0)
 {
     public int Stufe => Gipfel.Max(g => g.Stufe);
-    public double OhnePreise(Wertregeln r) => Gipfel.Sum(g => g.Berg.Szene * r.StufeMal(g.Stufe) * g.Laenge * g.RekordeMal) * Ueberschreitung * RangMal;
+    public double OhnePreise(Wertregeln r) => Gipfel.Sum(g => g.Berg.Szene * g.Mal(r)) * Ueberschreitung * RangMal;
     /// <summary>Was die ganze Leistung fürs Ansehen in der Szene wert ist, vor dem Verteilen im Team.</summary>
     public double Wert(Wertregeln r) => OhnePreise(r) + Preise.Sum(p => p.Wert);
 
@@ -74,13 +78,13 @@ public sealed record Leistung(IReadOnlyList<Gipfelleistung> Gipfel, int Rang, do
         foreach (var g in Gipfel)
         {
             if (!alle && !g.HatRekord && !rekord) continue;
-            double mal = g.RuhmMal(r);
+            double mal = Math.Max(g.Laenge * g.RuhmMal(r), g.Wiederholung is { } w && (w.HatRekord || rekord) ? w.Laenge * w.RuhmMal(r) : 0);
             if (ersterAusDemLand)
             {
                 double besteigung = g.Rekorde.Where(x => x.Art is Rekordart.Berg or Rekordart.Route or Rekordart.WenigeOben or Rekordart.ErsteFrau).Select(x => x.Art == Rekordart.ErsteFrau ? r.FrauRuhm : x.Mal).DefaultIfEmpty(1).Max();
                 mal = mal / besteigung * Math.Max(besteigung, r.LandRuhm);
             }
-            summe += g.Berg.Ruhm * g.Laenge * mal;
+            summe += g.Berg.Ruhm * mal;
         }
         return summe * (alle ? Ueberschreitung : 1) * (drama ? r.Drama : 1) + preise;
     }

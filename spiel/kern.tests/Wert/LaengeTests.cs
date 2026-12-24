@@ -68,7 +68,7 @@ public static class LaengeTests
         int i = Mitten(b, r).First(n => n >= r.Felder.Length / 3); var bis = r.Felder[..(i + 1)]; var kurz = Plan(b, bis);
         var w = Geh(b, ElCap, kurz.Id, bis); var g = w.Leistungen.Single().Gipfel.Single();
         Ist.Wahr(g.NeueRoute && g.InDerWand && g.Ort == -1 && g.Weg == kurz.Id && g.Berg.Name == ElCap, "eine neue Route ohne Gipfel"); BewegungHilfe.Nahe(b.G.Z[bis[^1]] - b.G.Z[bis[0]], g.Hoehenmeter, .01, "vom Einstieg bis zum Ende");
-        BewegungHilfe.Nahe(70 * b.R.StufeMal(g.Stufe) * g.Hoehenmeter / 500 * 3, w.Leistungen[0].OhnePreise(b.R), .01, "Berg mal Stufe mal Länge mal 3"); Ist.Gleich("weltgrenze|frei|8", w.Leistungen[0].Preise.Single().Name, "so schwer war 1963 noch niemand frei geklettert, der große Preis hängt nicht an der Länge"); Ist.Wahr(w.Ruhm > 0, "auch Ruhm");
+        BewegungHilfe.Nahe(70 * b.R.StufeMal(g.Stufe) * g.Hoehenmeter / 500 * 3, w.Leistungen[0].OhnePreise(b.R), .01, "Berg mal Stufe mal Länge mal 3"); Ist.Wahr(w.Ruhm > 0, "auch Ruhm");
         // Umkehren bleibt ein Versuch
         Ist.Gleich(0, Geh(b, ElCap, Mescalito, bis).Leistungen.Count, "wer nach oben wollte und umkehrt, hat keine neue Route"); Ist.Gleich(0, Geh(b, ElCap, null, bis).Leistungen.Count, "ohne Plan auch nicht");
         Ist.Gleich(0, Geh(b, ElCap, Plan(b, r.Felder).Id, bis).Leistungen.Count, "und wer seine eigene Linie nicht zu Ende klettert, auch nicht");
@@ -96,6 +96,22 @@ public static class LaengeTests
         Ist.Gleich(mehr.Skip(i + 1).Max(f => Math.Max((int)b.G.Fels[f], b.G.Eis[f])), g.Rechnung.Stelle, "auch die schwerste Stelle nur dort");
         // Ohne die kurze davor zählt alles
         var leer = new TourwertungTests.Buehne(Ort.Yosemite, 1963); BewegungHilfe.Nahe(b.G.Z[mehr[^1]] - b.G.Z[mehr[0]], Geh(leer, ElCap, Plan(leer, mehr).Id, mehr).Leistungen[0].Gipfel[0].Hoehenmeter, .01, "war dort noch niemand, zählt die ganze Linie");
+    }
+
+    [Pruefung]
+    public static void Wer_verlaengert_bekommt_mindestens_so_viel_wie_fuer_die_Wiederholung()
+    {
+        var b = new TourwertungTests.Buehne(Ort.Yosemite, 1963); var r = b.G.Route(Mescalito)!; var m = Mitten(b, r); int i = m.First(n => n >= r.Felder.Length / 3), j = m.First(n => n > i);
+        var kurz = r.Felder[..(i + 1)]; var mehr = r.Felder[..(j + 1)]; Geh(b, ElCap, Plan(b, kurz).Id, kurz, merke: true); var wieder = Geh(b, ElCap, Plan(b, kurz).Id, kurz); var w = Geh(b, ElCap, Plan(b, mehr).Id, mehr); var g = w.Leistungen.Single().Gipfel.Single();
+        Ist.Wahr(g.NeueRoute && g.Hoehenmeter < 60, "ein kleines Stück mehr, und es ist neu"); Ist.Wahr(b.R.StufeMal(g.Stufe) * g.Laenge * g.RekordeMal * 70 < wieder.Ansehen, "die neuen Meter allein wären weniger als die Wiederholung"); BewegungHilfe.Nahe(wieder.Ansehen, w.Ansehen, .01, "er bekommt so viel wie für die Wiederholung"); BewegungHilfe.Nahe(wieder.Ruhm, w.Ruhm, .01, "beim Ruhm auch");
+        Geh(b, ElCap, Plan(b, mehr).Id, mehr, merke: true); Ist.Wahr(Geh(b, ElCap, Plan(b, mehr).Id, mehr).Leistungen.Single().Gipfel[0] is { NeueRoute: false }, "die längere Route gibt es danach trotzdem");
+    }
+
+    [Pruefung]
+    public static void Den_grossen_Preis_fuer_den_schwersten_Grad_gibt_es_nur_bis_oben()
+    {
+        var b = new TourwertungTests.Buehne(Ort.Yosemite, 1963); var r = b.G.Route(Mescalito)!; int i = Mitten(b, r).First(n => n >= r.Felder.Length / 3); var bis = r.Felder[..(i + 1)];
+        Ist.Wahr(Geh(b, ElCap, Mescalito, r.Felder).Leistungen[0].Preise.Any(p => p.Name.StartsWith("weltgrenze")), "bis oben frei mit Grad 8, das konnte 1963 niemand"); var k = Geh(b, ElCap, Plan(b, bis).Id, bis).Leistungen[0]; Ist.Wahr(k.Gipfel[0].Rechnung.Stelle == 8 && k.Preise.Count == 0, "genauso schwer, aber in der Wand zu Ende, kein Preis");
     }
 
     [Pruefung]
