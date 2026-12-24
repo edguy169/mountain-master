@@ -1,0 +1,864 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_ISHINCA",
+ "name": "Ishinca",
+ "hoehe": 5530,
+ "lat": -9.39227,
+ "lon": -77.40622,
+ "gestein": [
+  {
+   "was": "ganzes Tal, aus der Angabe über Granitgipfel dort geschlossen",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150901"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Ishinca",
+   "lat": -9.39227,
+   "lon": -77.40622,
+   "z": 5530,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Ishinca",
+   "lat": -9.36875,
+   "lon": -77.42621,
+   "z": 4385,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Ishinca",
+   "lat": -9.36758,
+   "lon": -77.427,
+   "z": 4377,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Vivaque Longoni",
+   "lat": -9.3874,
+   "lon": -77.41674,
+   "z": 5000,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "ort",
+   "name": "Laguna Ishinca",
+   "lat": -9.3914,
+   "lon": -77.41571,
+   "z": 4944,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Baujahre der Hütten nicht gefunden.",
+ "bemerkung_fehlend": "Südwand und Ostgrat gezielt gesucht, nichts gefunden.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_ISHINCA_ALTERNATE_RIDGE_GLACIER_ROUTE",
+   "name": "Südwestgrat, Weg der Erstbesteiger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": [
+    "P. Baltazar",
+    "C. Fernandez",
+    "C. Morales",
+    "M. Romero",
+    "F. Suazo"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ishinca",
+     "lat": -9.36875,
+     "lon": -77.42621,
+     "z": 4385,
+     "genau": "belegt"
+    },
+    {
+     "name": "Laguna Ishinca",
+     "lat": -9.3914,
+     "lon": -77.41571,
+     "z": 4944,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher südwestlich",
+     "lat": -9.39485,
+     "lon": -77.41184,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestgrats",
+     "lat": -9.39645,
+     "lon": -77.40907,
+     "z": 5340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": -9.39387,
+     "lon": -77.40768,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ishinca",
+     "lat": -9.39227,
+     "lon": -77.40622,
+     "z": 5530,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Lagune",
+     "von_z": 4385,
+     "bis_z": 4944,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Moräne und Gletscher",
+     "von_z": 4944,
+     "bis_z": 5340,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 5340,
+     "bis_z": 5490,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Kurzer steiler Gipfelhang",
+     "von_z": 5490,
+     "bis_z": 5530,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/ishinca/150901",
+    "https://www.mountainproject.com/v/107234786",
+    "https://publications.americanalpineclub.org/articles/12196739102"
+   ],
+   "offen": "11. Mai 1954. Bis Ende 1962 die einzige belegte Route. Eiswerte, Rang und Linie geschätzt.",
+   "gesucht": [
+    "Ishinca northwest slopes southwest ridge normal route first ascent",
+    "Nevado Ishinca primera ascensión arista suroeste ruta normal andeshandbook",
+    "Ishinca southwest ridge 1954 first ascent Morales Baltazar"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ISHINCA_STANDARD_GLACIER_NORMAL_ROUTE",
+   "name": "Nordwesthänge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": [
+    "J. Fonrouge",
+    "W. Lindaver",
+    "H. Salger",
+    "H. Schmidbauer",
+    "V. Staudacher"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD-",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ishinca",
+     "lat": -9.36875,
+     "lon": -77.42621,
+     "z": 4385,
+     "genau": "belegt"
+    },
+    {
+     "name": "Refugio Vivaque Longoni",
+     "lat": -9.3874,
+     "lon": -77.41674,
+     "z": 5000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestgletscher",
+     "lat": -9.38953,
+     "lon": -77.41104,
+     "z": 5060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwesthänge",
+     "lat": -9.39021,
+     "lon": -77.40768,
+     "z": 5280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat unter dem Gipfel",
+     "lat": -9.39119,
+     "lon": -77.40632,
+     "z": 5440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ishinca",
+     "lat": -9.39227,
+     "lon": -77.40622,
+     "z": 5530,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Biwakhütte",
+     "von_z": 4385,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107234786"
+    },
+    {
+     "name": "Gletscher nach rechts aufwärts",
+     "von_z": 5000,
+     "bis_z": 5440,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107234786"
+    },
+    {
+     "name": "Steiler Schlusshang mit Randkluft",
+     "von_z": 5440,
+     "bis_z": 5530,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107234786"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/ishinca/150901",
+    "https://en.wikipedia.org/wiki/Ishinca",
+    "https://www.mountainproject.com/v/107234786"
+   ],
+   "offen": "Heute der übliche Weg. Die alten Daten sagen 1950, belegt ist 1964. Eiswert und Linie geschätzt.",
+   "gesucht": [
+    "Ishinca northwest slopes southwest ridge normal route first ascent",
+    "Nevado Ishinca primera ascensión arista suroeste ruta normal andeshandbook",
+    "Ishinca northwest slopes 1964 Fonrouge Salger Schmidbauer first ascent"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ISHINCA_NORDOSTGRAT",
+   "name": "Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": [
+    "W. Basset",
+    "J. Hough",
+    "C. Satterfield",
+    "S. Turner"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ishinca",
+     "lat": -9.36875,
+     "lon": -77.42621,
+     "z": 4385,
+     "genau": "belegt"
+    },
+    {
+     "name": "Refugio Vivaque Longoni",
+     "lat": -9.3874,
+     "lon": -77.41674,
+     "z": 5000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordgletscher",
+     "lat": -9.38784,
+     "lon": -77.40701,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": -9.38869,
+     "lon": -77.40412,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": -9.39123,
+     "lon": -77.40594,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ishinca",
+     "lat": -9.39227,
+     "lon": -77.40622,
+     "z": 5530,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Biwakhütte",
+     "von_z": 4385,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Gletscher zum Grat",
+     "von_z": 5000,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 5330,
+     "bis_z": 5470,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Schlusshang, rund 60 m",
+     "von_z": 5470,
+     "bis_z": 5530,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/ishinca/150901",
+    "https://www.mountainproject.com/v/107234786"
+   ],
+   "offen": "23. Juni 1965. Eiswert und Linie geschätzt.",
+   "gesucht": [
+    "Ishinca northeast ridge 1965 Turner Bassett Iowa Mountaineers Quebrada Ishinca"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ISHINCA_SUEDOSTGRAT",
+   "name": "Südostgrat von der Quebrada Cojup",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager bei der Laguna Perolcocha",
+     "lat": -9.40102,
+     "lon": -77.40439,
+     "z": 5091,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": -9.39523,
+     "lon": -77.4037,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": -9.39335,
+     "lon": -77.40512,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ishinca",
+     "lat": -9.39227,
+     "lon": -77.40622,
+     "z": 5530,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Grat",
+     "von_z": 5091,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ishinca/climbers-log/150901/d-33409"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 5200,
+     "bis_z": 5530,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ishinca/climbers-log/150901/d-33409"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/ishinca/climbers-log/150901/d-33409"
+   ],
+   "offen": "Nur durch einen Eintrag im Gipfelbuch von 2008 belegt. Jahr der ersten Begehung, Grad und Linie unbekannt, Werte geschätzt.",
+   "gesucht": [
+    "Ishinca south face east ridge new route AAJ"
+   ]
+  },
+  {
+   "id": "MM_NEU_ISHINCA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": [
+    "P. Baltazar",
+    "C. Fernandez",
+    "C. Morales",
+    "M. Romero",
+    "F. Suazo"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ishinca",
+     "lat": -9.36875,
+     "lon": -77.42621,
+     "z": 4385,
+     "genau": "belegt"
+    },
+    {
+     "name": "Laguna Ishinca",
+     "lat": -9.3914,
+     "lon": -77.41571,
+     "z": 4944,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher südwestlich",
+     "lat": -9.39485,
+     "lon": -77.41184,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestgrats",
+     "lat": -9.39645,
+     "lon": -77.40907,
+     "z": 5340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": -9.39387,
+     "lon": -77.40768,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ishinca",
+     "lat": -9.39227,
+     "lon": -77.40622,
+     "z": 5530,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Lagune",
+     "von_z": 4385,
+     "bis_z": 4944,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Moräne und Gletscher",
+     "von_z": 4944,
+     "bis_z": 5340,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 5340,
+     "bis_z": 5490,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Kurzer steiler Gipfelhang",
+     "von_z": 5490,
+     "bis_z": 5530,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/ishinca/150901"
+   ],
+   "offen": "Gleiche Linie wie der Südwestgrat.",
+   "gesucht": [
+    "Ishinca northwest slopes southwest ridge normal route first ascent"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ISHINCA_ALTERNATE_RIDGE_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ISHINCA_ABSTIEG",
+   "name": "Abstieg über den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ishinca",
+     "lat": -9.36875,
+     "lon": -77.42621,
+     "z": 4385,
+     "genau": "belegt"
+    },
+    {
+     "name": "Laguna Ishinca",
+     "lat": -9.3914,
+     "lon": -77.41571,
+     "z": 4944,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher südwestlich",
+     "lat": -9.39485,
+     "lon": -77.41184,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestgrats",
+     "lat": -9.39645,
+     "lon": -77.40907,
+     "z": 5340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": -9.39387,
+     "lon": -77.40768,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ishinca",
+     "lat": -9.39227,
+     "lon": -77.40622,
+     "z": 5530,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Lagune",
+     "von_z": 4385,
+     "bis_z": 4944,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Moräne und Gletscher",
+     "von_z": 4944,
+     "bis_z": 5340,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 5340,
+     "bis_z": 5490,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    },
+    {
+     "name": "Kurzer steiler Gipfelhang",
+     "von_z": 5490,
+     "bis_z": 5530,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/ishinca/150901"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/ishinca/150901"
+   ],
+   "offen": "Üblicher Abstieg, gleiche Linie wie der Südwestgrat.",
+   "gesucht": [
+    "Ishinca northwest slopes southwest ridge normal route first ascent"
+   ],
+   "gleich_wie": "ROUTE_ISHINCA_ALTERNATE_RIDGE_GLACIER_ROUTE",
+   "verlauf": "gelaende"
+  }
+ ]
+}

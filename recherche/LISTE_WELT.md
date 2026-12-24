@@ -796,7 +796,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Ranrapalca (6162 m), 4, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_RANRAPALCA.json`
 - [ ] Tocllaraju (6034 m), 2, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_TOCLLARAJU.json`
 - [ ] Vallunaraju (5686 m), 2, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_VALLUNARAJU.json`
-- [ ] Ishinca (5530 m), 2, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_ISHINCA.json`
+- [x] Ishinca (5530 m), 2, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_ISHINCA.json`
 
 ### Stück 95.1 Cordillera Blanca, Huascarán Sur (10 Ziele, 47 Einträge)
 

@@ -1,0 +1,1151 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_VALLUNARAJU",
+ "name": "Vallunaraju",
+ "hoehe": 5686,
+ "lat": -9.42124,
+ "lon": -77.45643,
+ "gestein": [
+  {
+   "was": "ganzes Tal, aus der Angabe über Granitgipfel dort geschlossen",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150901"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Vallunaraju Nord",
+   "lat": -9.42124,
+   "lon": -77.45643,
+   "z": 5686,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Vallunaraju Süd",
+   "lat": -9.42455,
+   "lon": -77.45591,
+   "z": 5605,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Llaca",
+   "lat": -9.43718,
+   "lon": -77.44791,
+   "z": 4466,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Moränenlager Vallunaraju",
+   "lat": -9.44001,
+   "lon": -77.45958,
+   "z": 4926,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Baujahre der Hütten nicht gefunden.",
+ "bemerkung_fehlend": "Ein Nordostgrat einer Gruppe aus Glasgow (ohne Jahr) und ein Südostgrat am Südgipfel von 1975 sind nur beiläufig genannt und haben keinen Eintrag.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_VALLUNARAJU_STANDARD_GLACIER_NORMAL_ROUTE",
+   "name": "Südwestgletscher, üblicher Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "erstbegeher": [
+    "A. Szepessy",
+    "M. Szepessy"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD, auch PD+",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refugio Llaca",
+     "lat": -9.43718,
+     "lon": -77.44791,
+     "z": 4466,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Vallunaraju",
+     "lat": -9.44001,
+     "lon": -77.45958,
+     "z": 4926,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher südwestlich",
+     "lat": -9.43205,
+     "lon": -77.46352,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Gletscher",
+     "lat": -9.42546,
+     "lon": -77.45934,
+     "z": 5370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Nord- und Südgipfel",
+     "lat": -9.423,
+     "lon": -77.4564,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vallunaraju Nord",
+     "lat": -9.42124,
+     "lon": -77.45643,
+     "z": 5686,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch das Tal zur Moräne",
+     "von_z": 4466,
+     "bis_z": 4926,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4926,
+     "bis_z": 5370,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    },
+    {
+     "name": "Hänge zum Sattel",
+     "von_z": 5370,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    },
+    {
+     "name": "Gipfelhang mit Randkluft",
+     "von_z": 5500,
+     "bis_z": 5686,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/south-west/702142",
+    "https://en.wikipedia.org/wiki/Vallunaraju",
+    "https://alpinist.com/?p=53876"
+   ],
+   "offen": "Erste Besteigung 1949, mit Ski. Die Quelle nennt sie ausdrücklich für diese Route. Höhen und Linie geschätzt.",
+   "gesucht": [
+    "Vallunaraju normal route first ascent description andeshandbook",
+    "Nevado Vallunaraju primera ascensión 1949 Szepessy ruta normal cara sur cara oeste",
+    "Vallunaraju southwest glacier normal route Llaca moraine camp description"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_VALLUNARAJU_ALTERNATE_RIDGE_GLACIER_ROUTE",
+   "name": "Nordgrat über die Eisrampe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AI3, Grad III, Rampe 50 bis 80 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refugio Llaca",
+     "lat": -9.43718,
+     "lon": -77.44791,
+     "z": 4466,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zur Südostseite",
+     "lat": -9.42704,
+     "lon": -77.44625,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der linken Rampe",
+     "lat": -9.40153,
+     "lon": -77.43645,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordgrat",
+     "lat": -9.41398,
+     "lon": -77.45579,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": -9.42035,
+     "lon": -77.45659,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vallunaraju Nord",
+     "lat": -9.42124,
+     "lon": -77.45643,
+     "z": 5686,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Weg, Rinne und Blockfeld",
+     "von_z": 4466,
+     "bis_z": 5200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/650645"
+    },
+    {
+     "name": "Eisrampe, rund 200 m",
+     "von_z": 5200,
+     "bis_z": 5450,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/650645"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 5450,
+     "bis_z": 5686,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/650645"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/north-ridge/650645",
+    "https://Summitpost.org/south-west/702142",
+    "https://www.ukclimbing.com/logbook/crag.php?id=9942"
+   ],
+   "offen": "Jahr und erste Begeher unbekannt, die alten Angaben ließen sich nicht belegen. Galt früher als üblicher Weg. Linie geschätzt.",
+   "gesucht": [
+    "Vallunaraju north ridge route AI3 first ascent",
+    "Vallunaraju normal route first ascent description andeshandbook",
+    "Nevado Vallunaraju primera ascensión 1949 Szepessy ruta normal cara sur cara oeste"
+   ]
+  },
+  {
+   "id": "MM_NEU_VALLUNARAJU_SUEDWAND_2010",
+   "name": "Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": [
+    "Steven Fuentes",
+    "Rolando Morales",
+    "Beto Pinto Toledo"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Hänge 50 bis 60 Grad, fast senkrechte Schlüsselwand 300 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Llaca",
+     "lat": -9.43718,
+     "lon": -77.44791,
+     "z": 4466,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": -9.43629,
+     "lon": -77.45857,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Schlüsselwand",
+     "lat": -9.42965,
+     "lon": -77.45733,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der Schlüsselwand",
+     "lat": -9.42376,
+     "lon": -77.45652,
+     "z": 5540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vallunaraju Nord",
+     "lat": -9.42124,
+     "lon": -77.45643,
+     "z": 5686,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuß",
+     "von_z": 4466,
+     "bis_z": 5080,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53876"
+    },
+    {
+     "name": "Schneehänge",
+     "von_z": 5080,
+     "bis_z": 5250,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53876"
+    },
+    {
+     "name": "Fast senkrechte Mischwand, 300 m",
+     "von_z": 5250,
+     "bis_z": 5540,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53876"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5540,
+     "bis_z": 5686,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53876"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=53876"
+   ],
+   "offen": "9. Juli 2010. Fels- und Eiswert und Linie geschätzt.",
+   "gesucht": [
+    "Vallunaraju south face southeast face new route AAJ"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_VALLUNARAJU_OSTWAND_1975",
+   "name": "Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "erstbegeher": [
+    "Rod Brooks"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis rund 40 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refugio Llaca",
+     "lat": -9.43718,
+     "lon": -77.44791,
+     "z": 4466,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": -9.42055,
+     "lon": -77.44844,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand",
+     "lat": -9.42077,
+     "lon": -77.45374,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nördlicher Gipfelgrat",
+     "lat": -9.41929,
+     "lon": -77.45529,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vallunaraju Nord",
+     "lat": -9.42124,
+     "lon": -77.45643,
+     "z": 5686,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4466,
+     "bis_z": 5050,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/vallunaraju/climbers-log/150639/d-933"
+    },
+    {
+     "name": "Gletscher der Ostseite",
+     "von_z": 5050,
+     "bis_z": 5480,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/vallunaraju/climbers-log/150639/d-933"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat",
+     "von_z": 5480,
+     "bis_z": 5686,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/vallunaraju/climbers-log/150639/d-933"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/vallunaraju/climbers-log/150639/d-933"
+   ],
+   "offen": "Juni 1975 laut Eintrag eines Begleiters, dessen Name fehlt. Dass es die erste Begehung war, vermutet er nur. Abstieg über den Nordgrat.",
+   "gesucht": [
+    "Vallunaraju normal route first ascent description andeshandbook"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_VALLUNARAJU_SUED_ZENTRALSATTEL_1975",
+   "name": "Südgipfel über den Mittelsattel und den Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "erstbegeher": [
+    "Mauro Arias",
+    "Pat Miller",
+    "César Aguirre",
+    "Joachim Packa"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Ostgletscher unter dem Südsattel",
+     "lat": -9.4274,
+     "lon": -77.4515,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Nord- und Südgipfel",
+     "lat": -9.423,
+     "lon": -77.4564,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vallunaraju Süd",
+     "lat": -9.42455,
+     "lon": -77.45591,
+     "z": 5605,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Mittelsattel",
+     "von_z": 5100,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648702/South-America-Peru-Cordillera-Blanca-Jangyaraju-and-Vallunaraju-Group"
+    },
+    {
+     "name": "Nordgrat des Südgipfels",
+     "von_z": 5500,
+     "bis_z": 5605,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648702/South-America-Peru-Cordillera-Blanca-Jangyaraju-and-Vallunaraju-Group"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197648702/South-America-Peru-Cordillera-Blanca-Jangyaraju-and-Vallunaraju-Group"
+   ],
+   "offen": "22. Juni, Jahr nach dem Jahrbuch wahrscheinlich 1975. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Vallunaraju south face southeast face new route AAJ"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_VALLUNARAJU_SUED_NORDWESTWAND_1975",
+   "name": "Südgipfel über Nordwestwand und Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "erstbegeher": [
+    "Langmade",
+    "Slaymaker"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Moränenlager Vallunaraju",
+     "lat": -9.44001,
+     "lon": -77.45958,
+     "z": 4926,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": -9.42283,
+     "lon": -77.46071,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestwand",
+     "lat": -9.42186,
+     "lon": -77.4582,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vallunaraju Süd",
+     "lat": -9.42455,
+     "lon": -77.45591,
+     "z": 5605,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4926,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648702/South-America-Peru-Cordillera-Blanca-Jangyaraju-and-Vallunaraju-Group"
+    },
+    {
+     "name": "Nordwestwand",
+     "von_z": 5300,
+     "bis_z": 5450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648702/South-America-Peru-Cordillera-Blanca-Jangyaraju-and-Vallunaraju-Group"
+    },
+    {
+     "name": "Nordgrat des Südgipfels",
+     "von_z": 5450,
+     "bis_z": 5605,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648702/South-America-Peru-Cordillera-Blanca-Jangyaraju-and-Vallunaraju-Group"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197648702/South-America-Peru-Cordillera-Blanca-Jangyaraju-and-Vallunaraju-Group"
+   ],
+   "offen": "22. Juni, wahrscheinlich 1975. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Vallunaraju south face southeast face new route AAJ"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_VALLUNARAJU_SUED_SUEDOSTWAND_1987",
+   "name": "Südgipfel über die Südostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": [
+    "Marco Schenone",
+    "Guido Ghigo",
+    "Enrico Tessera"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "heikles Mischgelände",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager am Ostgletscher unter dem Südsattel",
+     "lat": -9.4274,
+     "lon": -77.4515,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostwand",
+     "lat": -9.42648,
+     "lon": -77.45427,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostwand",
+     "lat": -9.42517,
+     "lon": -77.45538,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vallunaraju Süd",
+     "lat": -9.42455,
+     "lon": -77.45591,
+     "z": 5605,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5100,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198815602/South-America-PeruCordillera-Blanca-Climbs-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Gemischte Wand",
+     "von_z": 5250,
+     "bis_z": 5605,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198815602/South-America-PeruCordillera-Blanca-Climbs-in-the-Cordillera-Blanca"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198815602/South-America-PeruCordillera-Blanca-Climbs-in-the-Cordillera-Blanca"
+   ],
+   "offen": "8. August 1987. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Vallunaraju south face southeast face new route AAJ"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_VALLUNARAJU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über den Südwestgletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "erstbegeher": [
+    "A. Szepessy",
+    "M. Szepessy"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refugio Llaca",
+     "lat": -9.43718,
+     "lon": -77.44791,
+     "z": 4466,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Vallunaraju",
+     "lat": -9.44001,
+     "lon": -77.45958,
+     "z": 4926,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher südwestlich",
+     "lat": -9.43205,
+     "lon": -77.46352,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Gletscher",
+     "lat": -9.42546,
+     "lon": -77.45934,
+     "z": 5370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Nord- und Südgipfel",
+     "lat": -9.423,
+     "lon": -77.4564,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vallunaraju Nord",
+     "lat": -9.42124,
+     "lon": -77.45643,
+     "z": 5686,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch das Tal zur Moräne",
+     "von_z": 4466,
+     "bis_z": 4926,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4926,
+     "bis_z": 5370,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    },
+    {
+     "name": "Hänge zum Sattel",
+     "von_z": 5370,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    },
+    {
+     "name": "Gipfelhang mit Randkluft",
+     "von_z": 5500,
+     "bis_z": 5686,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/south-west/702142"
+   ],
+   "offen": "Gleiche Linie wie der übliche Weg.",
+   "gesucht": [
+    "Vallunaraju normal route first ascent description andeshandbook"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_VALLUNARAJU_STANDARD_GLACIER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_VALLUNARAJU_ABSTIEG",
+   "name": "Abstieg über den Südwestgletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refugio Llaca",
+     "lat": -9.43718,
+     "lon": -77.44791,
+     "z": 4466,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Vallunaraju",
+     "lat": -9.44001,
+     "lon": -77.45958,
+     "z": 4926,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher südwestlich",
+     "lat": -9.43205,
+     "lon": -77.46352,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Gletscher",
+     "lat": -9.42546,
+     "lon": -77.45934,
+     "z": 5370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Nord- und Südgipfel",
+     "lat": -9.423,
+     "lon": -77.4564,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vallunaraju Nord",
+     "lat": -9.42124,
+     "lon": -77.45643,
+     "z": 5686,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch das Tal zur Moräne",
+     "von_z": 4466,
+     "bis_z": 4926,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4926,
+     "bis_z": 5370,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    },
+    {
+     "name": "Hänge zum Sattel",
+     "von_z": 5370,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    },
+    {
+     "name": "Gipfelhang mit Randkluft",
+     "von_z": 5500,
+     "bis_z": 5686,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/south-west/702142"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/south-west/702142"
+   ],
+   "offen": "Gleiche Linie wie der übliche Weg.",
+   "gesucht": [
+    "Vallunaraju normal route first ascent description andeshandbook"
+   ],
+   "gleich_wie": "ROUTE_VALLUNARAJU_STANDARD_GLACIER_NORMAL_ROUTE",
+   "verlauf": "gelaende"
+  }
+ ]
+}
