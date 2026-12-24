@@ -1,0 +1,1166 @@
+{
+ "ziel": "OBJ_HIMALAYA_GANESH_HIMAL_PABIL",
+ "name": "Pabil (Ganesh IV)",
+ "hoehe": 7104,
+ "lat": 28.345,
+ "lon": 85.07861,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 1978",
+   "lat": 28.30027,
+   "lon": 85.08592,
+   "z": 3700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1980 Südsüdwestgrat",
+   "lat": 28.322,
+   "lon": 85.066,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN480301/1980"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1982 Nordostgrat",
+   "lat": 28.38392,
+   "lon": 85.08531,
+   "z": 4300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN482301/1982"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pabil",
+   "lat": 28.345,
+   "lon": 85.07861,
+   "z": 7104,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/GAN4"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PABIL_HISTORIC_FIRST_ASCENT_ROUTE",
+   "name": "Südwand und Südostgrat (Erstbesteigung 1978)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Japanisch-nepalesische Polizeiexpedition unter Shigehiko Toyoda und Yogendra Thapa, 20. Oktober (Tomita, Yoshio, Aoyagi, Hashimoto und weitere)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht, 3400 m Fixseil",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager (3700 m)",
+     "lat": 28.3,
+     "lon": 85.08639,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4330 m)",
+     "lat": 28.31083,
+     "lon": 85.08944,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (4900 m)",
+     "lat": 28.32417,
+     "lon": 85.08972,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (5300 m)",
+     "lat": 28.32833,
+     "lon": 85.08972,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhle (5700 m)",
+     "lat": 28.33556,
+     "lon": 85.09389,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Südostgrat (6600 m)",
+     "lat": 28.34472,
+     "lon": 85.08861,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 (6900 m)",
+     "lat": 28.34556,
+     "lon": 85.08306,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pabil",
+     "lat": 28.345,
+     "lon": 85.07861,
+     "z": 7104,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felskletterei und Schneehang",
+     "von_z": 3700,
+     "bis_z": 4330,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4330,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Hängegletscher",
+     "von_z": 4900,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Eiswand",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Umweg auf den Südostgrat",
+     "von_z": 5700,
+     "bis_z": 6600,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 6600,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6900,
+     "bis_z": 7104,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978",
+    "https://publications.americanalpineclub.org/articles/12197927001",
+    "https://en.wikipedia.org/wiki/Pabil",
+    "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+   ],
+   "offen": "Die Lawinen zwangen die Gruppe aus der Wand auf den Südostgrat. Lagerhöhen belegt, Lage geschätzt.",
+   "gesucht": [
+    "Pabil Ganesh IV first ascent 1978 Japanese-Nepalese police south face southeast ridge camps summit",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN478301/1978 (Lager)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/GAN4 (Fahrten)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PABIL_SOUTH_RIDGE",
+   "name": "Südsüdwestgrat (Franzosen 1980)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Erik Decamp, Guy Dufour, Alain Richier, 11. Oktober (Leiter Michel Feuillarade)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4800 m)",
+     "lat": 28.32194,
+     "lon": 85.06556,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5700 m)",
+     "lat": 28.33083,
+     "lon": 85.05972,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 1 (6100 m)",
+     "lat": 28.33806,
+     "lon": 85.06694,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 2 (6500 m)",
+     "lat": 28.34111,
+     "lon": 85.07194,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 3 (6900 m)",
+     "lat": 28.34333,
+     "lon": 85.07694,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pabil",
+     "lat": 28.345,
+     "lon": 85.07861,
+     "z": 7104,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg auf den Pfeiler",
+     "von_z": 4800,
+     "bis_z": 5700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN480301/1980"
+    },
+    {
+     "name": "Südwestsporn",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN480301/1980"
+    },
+    {
+     "name": "Grat",
+     "von_z": 6100,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN480301/1980"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 6500,
+     "bis_z": 6900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN480301/1980"
+    },
+    {
+     "name": "Gipfelflanke",
+     "von_z": 6900,
+     "bis_z": 7104,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN480301/1980"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN480301/1980",
+    "https://himalayanclub.org/hj/42/6/ganesh-himal/",
+    "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-iv-pabil-attempt-2/"
+   ],
+   "offen": "Weitgehend im Alpinstil. Abstieg über Südostgrat und Südwand. Spanier erreichten 1989 auf dieser Route 6100 m. Lage geschätzt.",
+   "gesucht": [
+    "Ganesh IV 1980 French SSW ridge first ascent; 1989 Spanish SSW spur; 1983 American SE ridge",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN480301/1980 (Biwaks)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-iv-pabil-attempt-2/ (1989)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PABIL_SOUTH_FACE_1982",
+   "name": "Südwand und Ostgrat (Koreaner 1982)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Lee Sung-Ryul, Dorje Sherpa, Ajiwa Sherpa, 5. Oktober (Leiter Joo Si-Jeong)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4220 m)",
+     "lat": 28.30917,
+     "lon": 85.08972,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5000 m)",
+     "lat": 28.32556,
+     "lon": 85.08806,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5700 m)",
+     "lat": 28.33556,
+     "lon": 85.09389,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6360 m)",
+     "lat": 28.3425,
+     "lon": 85.08861,
+     "z": 6360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat (6900 m)",
+     "lat": 28.34556,
+     "lon": 85.08306,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pabil",
+     "lat": 28.345,
+     "lon": 85.07861,
+     "z": 7104,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4220,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN482302/1982"
+    },
+    {
+     "name": "Gletscherstufen",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN482302/1982"
+    },
+    {
+     "name": "Südwand",
+     "von_z": 5700,
+     "bis_z": 6360,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN482302/1982"
+    },
+    {
+     "name": "Zum Ostgrat",
+     "von_z": 6360,
+     "bis_z": 6900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN482302/1982"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6900,
+     "bis_z": 7104,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN482302/1982"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN482302/1982",
+    "https://himalayanclub.org/hj/42/6/ganesh-himal/",
+    "https://himalayan-database.climbing-history.org/expedition/GAN485301/1985"
+   ],
+   "offen": "Die Datenbank nennt die Südwand, eine Notiz spricht von einem Wechsel auf den Südgrat. 1985 versuchten Polen eine Linie durch die Südwand zum Ostgrat, drei Bergsteiger blieben bei einer Lawine vermisst. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN482302/1982 (1982)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN485301/1985 (Polen 1985)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PABIL_NE_RIDGE_1982",
+   "name": "Nordostgrat (Versuch 1982, bis 6200 m)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Japaner der Universität Shinshu unter Shigeru Nakada",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4300 m)",
+     "lat": 28.38389,
+     "lon": 85.08528,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5060 m)",
+     "lat": 28.37056,
+     "lon": 85.07917,
+     "z": 5060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5800 m)",
+     "lat": 28.35694,
+     "lon": 85.08278,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (6200 m)",
+     "lat": 28.35361,
+     "lon": 85.08056,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4300,
+     "bis_z": 5060,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN482301/1982"
+    },
+    {
+     "name": "Aufschwung zum Grat",
+     "von_z": 5060,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN482301/1982"
+    },
+    {
+     "name": "Grat mit langen Fixseilen",
+     "von_z": 5800,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN482301/1982"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN482301/1982"
+   ],
+   "offen": "Aufgegeben am 22. Oktober wegen Krankheit und Wetter. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN482301/1982 (1982)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PABIL_SE_RIB_1983",
+   "name": "Eis und Felsrippe am Schiffsbug (Versuch 1983, bis etwa 6400 m)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": "Amerikaner unter Richard Ranson (Kent, Seibel, Ganesh Gurung, Nawang Sherpa), 21. Oktober",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4350 m)",
+     "lat": 28.31111,
+     "lon": 85.08917,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5330 m)",
+     "lat": 28.32861,
+     "lon": 85.08917,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Schiffsbug (5700 m)",
+     "lat": 28.33556,
+     "lon": 85.09389,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (6400 m)",
+     "lat": 28.34306,
+     "lon": 85.09028,
+     "z": 6400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter dem Südostgrat",
+     "von_z": 4350,
+     "bis_z": 5330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-himal-iv-pabil/"
+    },
+    {
+     "name": "Gletscherstufe",
+     "von_z": 5330,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-himal-iv-pabil/"
+    },
+    {
+     "name": "Eis und Felsrippe",
+     "von_z": 5700,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-himal-iv-pabil/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-himal-iv-pabil/"
+   ],
+   "offen": "Ein eingestürzter Eisturm versperrte den Ausstieg. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-himal-iv-pabil/ (1983)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PABIL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwand und Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Siehe Erstbesteigung",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager (3700 m)",
+     "lat": 28.3,
+     "lon": 85.08639,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4330 m)",
+     "lat": 28.31083,
+     "lon": 85.08944,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (4900 m)",
+     "lat": 28.32417,
+     "lon": 85.08972,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (5300 m)",
+     "lat": 28.32833,
+     "lon": 85.08972,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhle (5700 m)",
+     "lat": 28.33556,
+     "lon": 85.09389,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Südostgrat (6600 m)",
+     "lat": 28.34472,
+     "lon": 85.08861,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 (6900 m)",
+     "lat": 28.34556,
+     "lon": 85.08306,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pabil",
+     "lat": 28.345,
+     "lon": 85.07861,
+     "z": 7104,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felskletterei und Schneehang",
+     "von_z": 3700,
+     "bis_z": 4330,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4330,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Hängegletscher",
+     "von_z": 4900,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Eiswand",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Umweg auf den Südostgrat",
+     "von_z": 5700,
+     "bis_z": 6600,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 6600,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6900,
+     "bis_z": 7104,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978",
+    "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+   ],
+   "offen": "Als üblicher Weg gilt die Route von 1978, sie wurde 1981 von Australiern wiederholt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayanclub.org/hj/42/6/ganesh-himal/ (Übersicht)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_PABIL_HISTORIC_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_PABIL_ABSTIEG",
+   "name": "Abstieg über Südostgrat und Südwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": "Franzosen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager (3700 m)",
+     "lat": 28.3,
+     "lon": 85.08639,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4330 m)",
+     "lat": 28.31083,
+     "lon": 85.08944,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (4900 m)",
+     "lat": 28.32417,
+     "lon": 85.08972,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (5300 m)",
+     "lat": 28.32833,
+     "lon": 85.08972,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhle (5700 m)",
+     "lat": 28.33556,
+     "lon": 85.09389,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Südostgrat (6600 m)",
+     "lat": 28.34472,
+     "lon": 85.08861,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 (6900 m)",
+     "lat": 28.34556,
+     "lon": 85.08306,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pabil",
+     "lat": 28.345,
+     "lon": 85.07861,
+     "z": 7104,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterste Stufe abklettern",
+     "von_z": 3700,
+     "bis_z": 4330,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Gletscher hinaus",
+     "von_z": 4330,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Hängegletscher",
+     "von_z": 4900,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+    },
+    {
+     "name": "Eiswand abseilen",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978",
+     "abseilen": true,
+     "hoehe_m": 400
+    },
+    {
+     "name": "Vom Grat in die Wand",
+     "von_z": 5700,
+     "bis_z": 6600,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN480301/1980"
+    },
+    {
+     "name": "Gipfelgrat und Südostgrat",
+     "von_z": 6600,
+     "bis_z": 7104,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN480301/1980"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN480301/1980",
+    "https://himalayan-database.climbing-history.org/expedition/GAN478301/1978"
+   ],
+   "offen": "Die Franzosen stiegen 1980 so ab. Einzelheiten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN480301/1980 (Abstieg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
