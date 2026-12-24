@@ -128,3 +128,31 @@ R('NEVER_NEVER_LAND','Never Never Land',1978,'Bruce Hawkins, Mark Chapman','VI 5
   'Gemeinsamer Anfang mit der Aquarian Wall bis Timbuktu. Ausstieg über der Thanksgiving Ledge ist nicht beschrieben.',
   ['Never Never Land El Capitan 1978 Hawkins Chapman route description pitches'])
 
+
+R('WINGS_OF_STEEL','Wings of Steel',1982,'Richard Jensen, Mark Smith','VI 5.10+ A4+, 13 eigene Seillängen',"VII und A4",
+  [('Einstieg an der großen Platte (King Slab)',-455,'F'),('Untere Platte mit Cliffstellen',-448,1600),('Obere Platte',-460,1770),('Bathook Traverse, Länge 12',-475,1870)]+von('AQUARIAN_WALL',ab='Kahuna'),
+  [S('Große Platte, fast nur Cliffs',1770,'Platte',8,70,5,3,markant=True,gefahr=None),S('Bathook Traverse und Anschluss an die Aquarian Wall',1900,'Quergang',8,80,5,3)],
+  [W+'118007757/wings-of-steel',MB,SP],
+  'Belegt sind die große Platte unten, der Bathook Traverse in Länge 12 und der Anschluss an die Aquarian Wall in Länge 13. Rein technisch, der Wert ist aus A4 abgeleitet.',
+  ['"Winds of Change" El Capitan Richard Jensen 1991 route King Swing slab'],stufe='B')
+
+R('HORSE_CHUTE','Horse Chute',1974,'Charlie Porter, Hugh Burton','VI 5.8 A3, 22 Seillängen',"VI und A3",
+  von('DIHEDRAL_WALL',bis='Untere Verschneidung')+[('Frog Spawn Bogen',-440,1720),('Dachquergang zur großen Verschneidung',-458,1800),('Die große Verschneidung',-462,1880),('Truck Stop Ledge',-458,1960),('Dächer rechts, zurück zur Dihedral Wall',-432,2030)]+von('DIHEDRAL_WALL',ab='Thanksgiving'),
+  [S('Links unter dem Dreiecksdach weg, Bänder und freie Stellen',1720,'Riss',7,80,3,1),S('Frog Spawn Bogen und Dachquergang',1800,'Dach und Überhang',8,95,3,1,markant=True),S('Die große Verschneidung',1960,'Verschneidung',8,88,3,1,markant=True),
+   S('Dächer rechts zurück',2030,'Dach und Überhang',8,95,3,1),S('Gemeinsame Längen zur Thanksgiving Ledge',2090,'Verschneidung',8,85,3,1)],
+  [W+'200457535/horse-chute','https://www.mountainproject.com/forum/message/202828209',MB],
+  'Die ersten fünf Längen sind die der Dihedral Wall, dann links am Dreiecksdach. Höhen der eigenen Punkte geschätzt.',
+  ['"Horse Chute" El Capitan Porter Burton 1974 route Dihedral Wall start'])
+
+F('Horse Play','VI A3, Grossman und Harrington 1984','Ausstiegsvariante der Horse Chute, ab Truck Stop Ledge nur als schräg links hinauf beschrieben')
+
+R('COSMOS','Cosmos',1972,'Jim Dunn (allein)','VI 5.9 A4, 26 Seillängen, rund 880 m',"V+ und A4",
+  [('Einstieg links an La Escuela',-378,'F'),('Risse schräg links, vier Längen',-397,1590),('Band über Länge 6',-386,1660),('Pendel nach links',-395,1730),('The Window',-398,1780),('Biwakband unter Stand 14',-394,1850),('Schmutzige Risse der oberen Wand',-388,1980),('Thanksgiving Ledge an der Einmündung',-400,2086)]+von('WEST_BUTTRESS',ab='Thanksgiving'),
+  [S('Geschwungene Risse',1590,'Riss',7,82,3,1),S('Nieten, Cliffs und Heads',1730,'Steile Wand',8,88,5,3),S('Pendel und Riss zum Window',1780,'Riss',7,85,3,2),S('Weiter zum Biwakband',1850,'Riss',7,85,3,2),
+   S('Geradliniges Haken mit Gras und Schmutz',2086,'Riss',7,80,3,1,fest='normal'),S('Quergang über die Thanksgiving Ledge und Ausstieg','T','Quergang',6,60,2,0)],
+  [W+'201938467/cosmos','https://Summitpost.Org/la-escuela-11b-or-10a-c1/700852',MB],
+  'Lage zwischen Dihedral Wall und Excalibur aus dem Einstieg an La Escuela geschlossen. Höhen der Wegpunkte aus den Seillängen geschätzt.',
+  ['"La Escuela" El Capitan base climbs location Dihedral Wall Cosmos'])
+
+F('Winds of Change','VI 5.10 A5, Richard Jensen allein 1991','bekannt ist nur, dass sie an der Pinnacle of Hammerdom vorbeikommt')
+F('Timbuktu Left','VI 5.10 A3, Fabrizio Perlotto 1988','kein Verlauf gefunden')
