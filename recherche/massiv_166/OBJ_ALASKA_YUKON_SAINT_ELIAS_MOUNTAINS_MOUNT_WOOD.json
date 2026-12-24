@@ -1,0 +1,1037 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_WOOD",
+ "name": "Mount Wood",
+ "hoehe": 4842,
+ "lat": 61.233,
+ "lon": -140.512,
+ "gestein": [],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_WOOD_EAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Weg der Erstbesteiger (Ostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1941,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Walter Wood, Anderson Bakewell, Albert Jackman",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am linken Ufer des Wolf-Creek-Gletschers",
+     "lat": 61.232,
+     "lon": -140.425,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II im Firnbecken",
+     "lat": 61.2305,
+     "lon": -140.439,
+     "z": 3499,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des ersten Schneepfeilers",
+     "lat": 61.2265,
+     "lon": -140.46,
+     "z": 3946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbänke unter dem Gipfelkegel",
+     "lat": 61.2265,
+     "lon": -140.488,
+     "z": 4354,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wood",
+     "lat": 61.233,
+     "lon": -140.512,
+     "z": 4842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne, Schnee und Schutt zum Firnbecken",
+     "von_z": 3167,
+     "bis_z": 3499,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    },
+    {
+     "name": "Scharfer Grat aus Schnee und Eis, dann an großen Eistürmen vorbei",
+     "von_z": 3499,
+     "bis_z": 3946,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    },
+    {
+     "name": "Gletscherbänke",
+     "von_z": 3946,
+     "bis_z": 4354,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    },
+    {
+     "name": "Steiler Gipfelkegel, mit Schneeschuhen begangen",
+     "von_z": 4354,
+     "bis_z": 4842,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194234100",
+    "https://en.wikipedia.org/wiki/Mount_Wood_(Yukon)"
+   ],
+   "gesucht": [
+    "Mount Wood Yukon first ascent 1941 east ridge Walter Wood Bakewell Jackman American Alpine Journal route",
+    "Mount Wood St Elias new route south ridge OR southeast ridge OR north face first ascent AAJ Kluane",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194234100 (Weg der Erstbesteiger)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Wood_(Yukon) (Weg der Erstbesteiger)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194000100 (Weg der Erstbesteiger)"
+   ],
+   "offen": "Gipfel um den 25. Juli 1941. Ob der Weg eher als Ostgrat oder Südostflanke zu gelten hat, sagt die Quelle nicht klar; Verlauf auf der Karte und Schwierigkeit geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_WOOD_SOUTH_RIDGE",
+   "name": "Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Peter Fuhrmann, Peter Brogden, Judy Cook, William Hurst, Stan Paterson, Neil McCubbin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hochlager am Fuß des Südostgrats",
+     "lat": 61.2055,
+     "lon": -140.423,
+     "z": 3462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Absatz am Südostgrat",
+     "lat": 61.217,
+     "lon": -140.459,
+     "z": 3876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": 61.226,
+     "lon": -140.486,
+     "z": 4333,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wood",
+     "lat": 61.233,
+     "lon": -140.512,
+     "z": 4842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 3462,
+     "bis_z": 3876,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    },
+    {
+     "name": "Aufschwung",
+     "von_z": 3876,
+     "bis_z": 4333,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4333,
+     "bis_z": 4842,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+   ],
+   "gesucht": [
+    "Mount Wood St Elias new route south ridge OR southeast ridge OR north face first ascent AAJ Kluane",
+    "Mount Wood Yukon south ridge 1946 first ascent",
+    "Nagano expedition 1969 Mount Wood northwest ridge Brabazon Glacier Shimada Mount Craig first ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/ (Südostgrat)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Wood_(Yukon) (Südostgrat)"
+   ],
+   "offen": "Die Spielliste nennt einen \"South Ridge\" von 1946. Dafür fand sich nichts; belegt ist der Südostgrat (dritte Besteigung am 10. August 1967). Verlauf im Einzelnen und Schwierigkeit geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WOOD_OSTNORDOSTSPORN",
+   "name": "Ostnordostsporn (erste Winterbegehung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2019,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Pascale Marceau, Lonnie Dupre",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade III, Eis 60 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Ostwand am Hodgson-Gletscher",
+     "lat": 61.25,
+     "lon": -140.445,
+     "z": 2777,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 \"Happy Camp\" (11.200 Fuß)",
+     "lat": 61.2435,
+     "lon": -140.458,
+     "z": 3414,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Ostnordostsporn (12.500 Fuß)",
+     "lat": 61.2385,
+     "lon": -140.468,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostnordostsporn",
+     "lat": 61.229,
+     "lon": -140.495,
+     "z": 4487,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wood",
+     "lat": 61.233,
+     "lon": -140.512,
+     "z": 4842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spalten und anhaltend 60 Grad steiles Eis, der schwerste Teil",
+     "von_z": 2777,
+     "bis_z": 3414,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215537"
+    },
+    {
+     "name": "Sporn",
+     "von_z": 3414,
+     "bis_z": 3810,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215537"
+    },
+    {
+     "name": "Oberer Sporn",
+     "von_z": 3810,
+     "bis_z": 4487,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215537"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4487,
+     "bis_z": 4842,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215537"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215537"
+   ],
+   "gesucht": [
+    "Mount Wood St Elias new route south ridge OR southeast ridge OR north face first ascent AAJ Kluane",
+    "Mount Wood Yukon first ascent 1941 east ridge Walter Wood Bakewell Jackman American Alpine Journal route",
+    "Mount Wood Yukon south ridge 1946 first ascent",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215537 (Ostnordostsporn)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Wood_(Yukon) (Ostnordostsporn)"
+   ],
+   "offen": "Gipfel am 11. März 2019 (Bildunterschrift nennt den 10. März). Die Ostflanke war im Sommer schon öfter begangen, die Linien sind nicht bekannt. Lage der Lager auf der Karte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WOOD_NORDWESTGRAT",
+   "name": "Nordwestgrat über den Nordgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Kazuo Kasai, Mitsugu Nakazawa, Shinei Matsumi",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Brabazon-Gletscher (6.000 Fuß)",
+     "lat": 61.3,
+     "lon": -140.615,
+     "z": 1829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I am Nordwestgrat (7.875 Fuß)",
+     "lat": 61.288,
+     "lon": -140.596,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II am Nordwestgrat (9.500 Fuß)",
+     "lat": 61.282,
+     "lon": -140.585,
+     "z": 2896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III am Nordwestgrat (10.825 Fuß)",
+     "lat": 61.2745,
+     "lon": -140.581,
+     "z": 3299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel des Mount Wood",
+     "lat": 61.243,
+     "lon": -140.541,
+     "z": 4689,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wood",
+     "lat": 61.233,
+     "lon": -140.512,
+     "z": 4842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Grat",
+     "von_z": 1829,
+     "bis_z": 2400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-wood-first-ascent-of-mount-craig/"
+    },
+    {
+     "name": "Brüchiger Felsgrat",
+     "von_z": 2400,
+     "bis_z": 2896,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-wood-first-ascent-of-mount-craig/"
+    },
+    {
+     "name": "Messerschneide, viele Spalten",
+     "von_z": 2896,
+     "bis_z": 3299,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-wood-first-ascent-of-mount-craig/"
+    },
+    {
+     "name": "Lange Messerschneide mit Eiswand zum Nordgipfel",
+     "von_z": 3299,
+     "bis_z": 4689,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-wood-first-ascent-of-mount-craig/"
+    },
+    {
+     "name": "Übergang zum höheren Südgipfel",
+     "von_z": 4689,
+     "bis_z": 4842,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-wood-first-ascent-of-mount-craig/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-wood-first-ascent-of-mount-craig/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20206-209%20North%20America.pdf"
+   ],
+   "gesucht": [
+    "Nagano expedition 1969 Mount Wood northwest ridge Brabazon Glacier Shimada Mount Craig first ascent",
+    "Mount Wood St Elias new route south ridge OR southeast ridge OR north face first ascent AAJ Kluane",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-wood-first-ascent-of-mount-craig/ (Nordwestgrat)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20206-209%20North%20America.pdf (Nordwestgrat)",
+    "Mount Wood Yukon first ascent 1941 east ridge Walter Wood Bakewell Jackman American Alpine Journal route"
+   ],
+   "offen": "Gipfel am 13. Juni 1969, dabei erste Besteigung des Nordgipfels. Lage und Höhen der oberen Punkte geschätzt. Zwischen Nordgipfel und Hauptgipfel geht es ein Stück runter."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WOOD_VERSUCH_1939",
+   "name": "Versuch von 1939 über den Ostgrat",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1939,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Walter Wood, Foresta Wood, Anderson Bakewell, Roger Drury",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscherlager unter dem Ostgrat (1939)",
+     "lat": 61.232,
+     "lon": -140.425,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II im Firnbecken",
+     "lat": 61.2305,
+     "lon": -140.439,
+     "z": 3499,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Schneeband unter dem Grat (10.300 Fuß)",
+     "lat": 61.2275,
+     "lon": -140.446,
+     "z": 3674,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Plateau am Ostgrat",
+     "lat": 61.2268,
+     "lon": -140.482,
+     "z": 4225,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Schnee zum Firnbecken",
+     "von_z": 3167,
+     "bis_z": 3499,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194000100"
+    },
+    {
+     "name": "Hang zum Schneeband",
+     "von_z": 3499,
+     "bis_z": 3674,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194000100"
+    },
+    {
+     "name": "Überwechteter Grat, Querung eines steilen Hangs, Grat zum oberen Plateau",
+     "von_z": 3674,
+     "bis_z": 4225,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194000100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194000100",
+    "https://publications.americanalpineclub.org/articles/12194234100"
+   ],
+   "gesucht": [
+    "Mount Wood Yukon first ascent 1941 east ridge Walter Wood Bakewell Jackman American Alpine Journal route",
+    "Mount Wood St Elias new route south ridge OR southeast ridge OR north face first ascent AAJ Kluane",
+    "Mount Wood Yukon south ridge 1946 first ascent",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194000100 (Versuch 1939)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194234100 (Versuch 1939)"
+   ],
+   "offen": "Umkehr wegen Sturm etwa 1.800 Fuß unter dem Gipfel (bei rund 13.500 bis 14.000 Fuß). Höchster Punkt und Verlauf auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_WOOD_HODGSON_PLATEAU",
+   "name": "Südseite über den Hodgson-Gletscher und das obere Plateau",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Alun Hubbard, Jeremy Frimer, Dave Hildes, John Millar, David Persson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Lager am Hodgson-Gletscher",
+     "lat": 61.195,
+     "lon": -140.47,
+     "z": 2846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Plateau zwischen Wood und Macaulay",
+     "lat": 61.21,
+     "lon": -140.505,
+     "z": 4067,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsattel unter dem Mount Wood (4.200 m)",
+     "lat": 61.2205,
+     "lon": -140.514,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wood",
+     "lat": 61.233,
+     "lon": -140.512,
+     "z": 4842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei Eisbrüche von je etwa 300 m",
+     "von_z": 2846,
+     "bis_z": 4067,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-98-48.pdf"
+    },
+    {
+     "name": "Weites Plateau, meist mit Ski",
+     "von_z": 4067,
+     "bis_z": 4200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-98-48.pdf"
+    },
+    {
+     "name": "Südrücken zum Gipfel",
+     "von_z": 4200,
+     "bis_z": 4842,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-98-48.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-98-48.pdf"
+   ],
+   "gesucht": [
+    "Mount Wood St Elias new route south ridge OR southeast ridge OR north face first ascent AAJ Kluane",
+    "Mount Wood Yukon south ridge 1946 first ascent",
+    "Nagano expedition 1969 Mount Wood northwest ridge Brabazon Glacier Shimada Mount Craig first ascent",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-98-48.pdf (Südseite Hodgson)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Wood_(Yukon) (Südseite Hodgson)"
+   ],
+   "offen": "Teil der Überschreitung Wood, Macaulay, Steele von 1998. Eisbrüche und Plateau belegt, der letzte Anstieg zum Gipfel geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WOOD_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ostseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1941,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Walter Wood, Anderson Bakewell, Albert Jackman",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am linken Ufer des Wolf-Creek-Gletschers",
+     "lat": 61.232,
+     "lon": -140.425,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II im Firnbecken",
+     "lat": 61.2305,
+     "lon": -140.439,
+     "z": 3499,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des ersten Schneepfeilers",
+     "lat": 61.2265,
+     "lon": -140.46,
+     "z": 3946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbänke unter dem Gipfelkegel",
+     "lat": 61.2265,
+     "lon": -140.488,
+     "z": 4354,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wood",
+     "lat": 61.233,
+     "lon": -140.512,
+     "z": 4842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne, Schnee und Schutt zum Firnbecken",
+     "von_z": 3167,
+     "bis_z": 3499,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    },
+    {
+     "name": "Scharfer Grat aus Schnee und Eis, dann an großen Eistürmen vorbei",
+     "von_z": 3499,
+     "bis_z": 3946,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    },
+    {
+     "name": "Gletscherbänke",
+     "von_z": 3946,
+     "bis_z": 4354,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    },
+    {
+     "name": "Steiler Gipfelkegel, mit Schneeschuhen begangen",
+     "von_z": 4354,
+     "bis_z": 4842,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194234100",
+    "https://en.wikipedia.org/wiki/Mount_Wood_(Yukon)"
+   ],
+   "gesucht": [
+    "Mount Wood Yukon first ascent 1941 east ridge Walter Wood Bakewell Jackman American Alpine Journal route",
+    "Mount Wood St Elias new route south ridge OR southeast ridge OR north face first ascent AAJ Kluane",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194234100 (Weg der Erstbesteiger)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Wood_(Yukon) (Weg der Erstbesteiger)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194000100 (Weg der Erstbesteiger)"
+   ],
+   "offen": "Wikipedia beschreibt den leichtesten Weg nur als Gletscher, Schnee und Eis, ohne Seite. Angenommen wird der Weg von 1941.",
+   "gleich_wie": "ROUTE_MOUNT_WOOD_EAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_WOOD_ABSTIEG",
+   "name": "Abstieg über die Ostseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1941,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Walter Wood, Anderson Bakewell, Albert Jackman",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am linken Ufer des Wolf-Creek-Gletschers",
+     "lat": 61.232,
+     "lon": -140.425,
+     "z": 3167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II im Firnbecken",
+     "lat": 61.2305,
+     "lon": -140.439,
+     "z": 3499,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des ersten Schneepfeilers",
+     "lat": 61.2265,
+     "lon": -140.46,
+     "z": 3946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbänke unter dem Gipfelkegel",
+     "lat": 61.2265,
+     "lon": -140.488,
+     "z": 4354,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Wood",
+     "lat": 61.233,
+     "lon": -140.512,
+     "z": 4842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne, Schnee und Schutt zum Firnbecken",
+     "von_z": 3167,
+     "bis_z": 3499,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    },
+    {
+     "name": "Scharfer Grat aus Schnee und Eis, dann an großen Eistürmen vorbei",
+     "von_z": 3499,
+     "bis_z": 3946,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    },
+    {
+     "name": "Gletscherbänke",
+     "von_z": 3946,
+     "bis_z": 4354,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    },
+    {
+     "name": "Steiler Gipfelkegel, mit Schneeschuhen begangen",
+     "von_z": 4354,
+     "bis_z": 4842,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194234100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194234100",
+    "https://en.wikipedia.org/wiki/Mount_Wood_(Yukon)"
+   ],
+   "gesucht": [
+    "Mount Wood Yukon first ascent 1941 east ridge Walter Wood Bakewell Jackman American Alpine Journal route",
+    "Mount Wood St Elias new route south ridge OR southeast ridge OR north face first ascent AAJ Kluane",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194234100 (Weg der Erstbesteiger)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Wood_(Yukon) (Weg der Erstbesteiger)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194000100 (Weg der Erstbesteiger)"
+   ],
+   "offen": "Üblicher Abstieg ist nicht belegt; angenommen wird der Weg der Erstbesteiger zurück.",
+   "gleich_wie": "ROUTE_MOUNT_WOOD_EAST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
