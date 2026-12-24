@@ -2399,7 +2399,90 @@
    "gesucht": [],
    "jahr_genau": "wahrscheinlich",
    "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SHKHARA_SUEDPFEILER_MITTELGIPFEL_TEWDORASCHWILI",
+   "name": "Südpfeiler des Mittelgipfels (Tewdoraschwili)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südpfeilers zum Mittelgipfel",
+     "lat": 42.981,
+     "lon": 43.1,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers zum Mittelgipfel",
+     "lat": 42.992,
+     "lon": 43.1025,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel der Schchara",
+     "lat": 42.9994,
+     "lon": 43.105,
+     "z": 5050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 3100,
+     "bis_z": 4150,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thirteen-days-on-shkhara-a-new-route-and-first-winter-ascent-from-the-south/"
+    },
+    {
+     "name": "Oberer Pfeiler zum Mittelgipfel",
+     "von_z": 4150,
+     "bis_z": 5050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/thirteen-days-on-shkhara-a-new-route-and-first-winter-ascent-from-the-south/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/thirteen-days-on-shkhara-a-new-route-and-first-winter-ascent-from-the-south/"
+   ],
+   "offen": "Belegt sind nur Name und Lage aus einer Bildunterschrift. Jahr, Grad und Erstbegeher unbekannt. Linie geschätzt. Endet auf dem Mittelgipfel.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/thirteen-days-on-shkhara-a-new-route-and-first-winter-ascent-from-the-south/ Tevdorashvili Route",
+    "Шхара Центральная по южному контрфорсу маршрут Тевдорашвили восхождение год"
+   ],
+   "endet_unter_gipfel": true
   }
- ],
- "bemerkung_fehlend": "Route Tewdoraschwili am Südpfeiler des Mittelgipfels nur aus einer Bildunterschrift bekannt, nicht eingetragen."
+ ]
 }
