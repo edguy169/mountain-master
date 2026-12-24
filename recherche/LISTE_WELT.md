@@ -913,7 +913,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Huayna Potosí (6088 m), 3, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_HUAYNA_POTOSI.json`
 - [x] Cabeza del Cóndor (5648 m), 2, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_CABEZA_DEL_CONDOR.json`
-- [ ] Pequeño Alpamayo (5370 m), 2, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_PEQUENO_ALPAMAYO.json`
+- [x] Pequeño Alpamayo (5370 m), 2, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_PEQUENO_ALPAMAYO.json`
 
 ### Stück 119.1 Cordillera Real, Illampu (2 Ziele, 5 Einträge)
 
