@@ -27,6 +27,8 @@ public sealed partial class Spielwerte : ISeitenwerte
         _kopf.Bereite(); _ziele = null;
         if (_kern.Daten is not { } d || !_kern.Bericht.Ok) return;
         _ziele = new Reiseziele(_kern.Wurzel, d, _kern.Bericht);
+        // Einmal mit eigenem Würfel und eigener Kartei durchgespielt, dann steht die erste Tour nach dem Klick sofort da
+        if (Bereit) _ = Teams.Gewuerfelt(_kern.Anlage, new Kartei(), new Zufall(1), Anspruch.Aus(6, 4, 3000), 1, 1975);
     }
 
     // ---- Kleine Helfer ----------------------------------------------------------------------------------------------------
