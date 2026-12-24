@@ -18,7 +18,7 @@ H=os.path.dirname(os.path.abspath(__file__))
 FEIN=[('sachsen',(50.15,11.85,51.7,15.1)),('baden_wuerttemberg',(47.5,7.5,49.8,10.5)),('rheinland_pfalz',(48.95,6.1,50.95,8.55)),('tschechien',(48.5,12.05,51.1,18.9)),('england',(49.85,-6.5,55.85,1.8)),('oesterreich',(46.35,9.5,49.05,17.2)),('frankreich',(41.3,-5.2,51.1,9.6)),('japan_1m',(24.,122.,45.7,146.)),('japan',(24.,122.,45.7,146.))]
 def scan(b):
     """Höhen mit 1 m für diesen Kasten, danach Copernicus. USA: laserscan (Adressen der Kacheln) statt scan_quellen, Bayern: beides weglassen"""
-    la,lo=(b[0]+b[2])/2,(b[1]+b[3])/2;return [n for n,(s,w,n_,e) in FEIN if s<=la<=n_ and w<=lo<=e]+['copernicus']
+    la,lo=(b[0]+b[2])/2,(b[1]+b[3])/2;o=[n for n,(s,w,n_,e) in FEIN if s<=la<=n_ and w<=lo<=e];return (o[:2] if o[:1]==['japan_1m'] else o[:1])+['copernicus']
 def anlegen(st,zu={}):
     import neu
     s=laden.stueck_daten(st);b=s['grenzen'];la,lo=(b[0]+b[2])/2,(b[1]+b[3])/2;nr=int(s['massivliste'][0]);key=str(st).replace('.','_');f=os.path.join(V,'konfig','massiv_%s.json'%key)

@@ -348,6 +348,9 @@ def unterbau(s):
         for y_,x_,q_ in zip(yi[ok],xi[ok],h_[ok]):      # am Rand des Netzes muss das Gelände bis zur Wand reichen
             t_=neu[y_:y_+2,x_:x_+2]
             if q_>t_.max()+w['dh']+2.5:np.maximum(t_,np.minimum(alt[y_:y_+2,x_:x_+2]+4,q_-.3),out=t_)
+        for y_,x_,q_ in zip(yi[ok],xi[ok],h_[ok]):      # an einer senkrechten Wand liegen Fuß und Oberkante über derselben Zelle: am Fuß bleibt wenigstens eine Ecke unten
+            t_=neu[y_:y_+2,x_:x_+2]
+            if q_<t_.min()-w['dh']-2.5:t_[np.unravel_index(int(np.argmin(t_)),t_.shape)]=q_+w['dh']+2.4
         z[i0:i1,j0:j1]=neu
     return z
 def gelaende_stueckweise(O,z,ids,dom,res,bild=None,bild_bis=-1,bild_kb=10):

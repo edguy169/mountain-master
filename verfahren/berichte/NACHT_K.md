@@ -20,6 +20,7 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | 178.1 | Böhmisches Paradies | 642 | 9 | Beide Prüfungen ja. Recherche lag 1,3 bis 2 km daneben, Türme nach der Landkarte gesetzt (Kapelník 50,55216 / 15,17824). Routenlinien geschätzt. |
 | 175.1 | Adersbach und Teplitz | 748 | 12 | Beide Prüfungen ja. Recherche bis 900 m daneben. Orel, Martinská koruna, Goliáš und Kat fehlen in der Landkarte, Lage geschätzt. |
 | 170.1 | Mount Piddington | 151 | 17 | Beide Prüfungen ja. Wand nachgebaut, keine feinen Höhen frei erreichbar. |
+| 193.1 | Pfälzer Felsenland | 339 | 26 | Beide Prüfungen ja. Umrisse gerechnet, Routenlinien geschätzt. Der Teufelstisch sieht wie ein runder Klotz aus, nicht wie ein Tisch. |
 
 ## Hängt
 
