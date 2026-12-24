@@ -17,6 +17,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 230.1 Nevado de Toluca | 124 km² | 14.953 | 7, 2 | 5,6 | ja, ja | Gipfel in der Kartenliste 1,5 km daneben (stand im Krater), berichtigt |
 | 231.1 La Malinche | 230 km² | 25.287 | 5, 2 | 7,4 | ja, ja | keine |
 | 224.1 Llullaillaco | 253 km² | 13.780 | 7, 3 | 5,6 | ja, ja | keine |
+| 228.1 Popocatépetl und Iztaccíhuatl | 365 km² | 56.159 | 11, 4 | 15,8 | ja, ja | keine Route, zwei Gipfel in der Kartenliste 0,2 und 0,5 km daneben, berichtigt |
 
 ## Annahmen je Karte
 
@@ -33,6 +34,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 - **230.1 Nevado de Toluca.** Baumgrenze 4.000 m und Wiese bis 4.400 m geschätzt. Beide Kraterseen sind drin, kein Gletscher.
 - **231.1 La Malinche.** Baumgrenze 4.000 m und Wiese bis 4.300 m geschätzt. Größer als in der Liste, weil die fünf Wege in Dörfern rund um den Berg beginnen.
 - **224.1 Llullaillaco.** Kein Wald, Schneegrenze 6.200 m geschätzt, Bild aus dem Südsommer. Kein Gletscher im Archiv, nur ein Schneefeld westlich des Gipfels. Größer als in der Liste, weil die Route aus Chile weit im Nordwesten beginnt.
+- **228.1 Popocatépetl.** Kein Eis mehr am Popocatépetl, 0,19 km² am Iztaccíhuatl. Baumgrenze 4.000 m, Schneegrenze 5.000 m geschätzt.
 
 ## Hängt
 
@@ -47,3 +49,4 @@ Der Vorschlag ist jeweils schon gebaut.
 - **Sangay, Höhe.** 5.286 m nach dem Smithsonian statt 5.230 in der alten Liste. Vorschlag: 5.286.
 - **Pichincha, Talstation der Seilbahn.** Als Ort dazu? Vorschlag: ja, wenn die Recherche sie nennt.
 - 129.1: Die Route Laberintos liegt nach der Recherche im Nordnordwesten, der Name sagt Nordost. Vorschlag: bei der Recherche bleiben.
+- 228.1: La Joya liegt laut Landkarte rund 1 km weiter westlich als in der Recherche. Vorschlag: bei der nächsten Berichtigung auf die Landkarte setzen.
