@@ -1,0 +1,629 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_DENT_DU_REQUIN",
+ "name": "Dent du Requin",
+ "hoehe": 3422,
+ "lat": 45.8878,
+ "lon": 6.9175,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=151000"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Dent du Requin",
+   "lat": 45.88848,
+   "lon": 6.91208,
+   "z": 3422,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Requin",
+   "lat": 45.88653,
+   "lon": 6.92764,
+   "z": 2516,
+   "genau": "geschätzt",
+   "baujahr": 1926,
+   "lager": "CAMP_ALPS_REQUIN",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "markant",
+   "name": "Startband der Ostwand",
+   "lat": 45.88931,
+   "lon": 6.91986,
+   "z": 2852,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://better-off-fred.blogspot.com/2011_08_13_archive.html"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 3.422 m aus daten/massivliste.json. Die Koordinate der Massivliste (45,8878 N, 6,9175 E) liegt im 30-m-Höhengitter bei 3.004 m, rund 420 m unter dem Gipfel, deshalb steht der Gipfel bei 45,88848 N, 6,91208 E, wo das Gitter 3.270 m zeigt und nach Westen zur Aiguille du Fou weiter ansteigt (Lage nur grob, der Gipfel ist im Gitter geglättet). Die Hütte (2.516 m, seit 1926) kommt aus der Hüttenliste, die Lage aus dem Gitter. Fuß und Mitte der Ostwand sind aus der Wandhöhe von 570 m geschätzt.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: genaue Lage des Gipfels, Verlauf und Länge des Normalwegs (SummitPost Südwest, Gulliver Ost und Südost), Linie der Erstbesteigung von 1893, Aufteilung der Längen der Renaudie-Route, Gesteinsgüte im Einzelnen, Erstbegeher im Wortlaut der Daten (Gray und Guérin passen nicht zu den Quellen). Nicht aufgenommen: Ostpfeiler (V+, UKC), Zentrale Verschneidung, die Nordwandrouten (ED3 bis TD, SummitPost; Beaumont Gaby, Sorenson-Eastman), Shark Attack von 2025. Für sie wurde kein Verlauf gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_DENT_DU_REQUIN_SOUTHEAST_SIDE_NORMAL_ROUTE",
+   "name": "Normalweg, Ostwand unten und Südostgrat (nur Name mit Angaben)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Gipfel erstmals 25. Juli 1893 durch Hastings, Mummery, Collie und Slingsby)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD- (SummitPost), AD (Gulliver)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Requin (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.88653,
+     "lon": 6.92764,
+     "z": 2516,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand, Startband (Höhe aus Wandhöhe 570 m geschätzt, Lage aus dem Gitter)",
+     "lat": 45.88931,
+     "lon": 6.91986,
+     "z": 2852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.88875,
+     "lon": 6.91514,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat (Lage geschätzt)",
+     "lat": 45.8886,
+     "lon": 6.91345,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent du Requin (Höhe nach Liste, Lage aus dem Gitter, dort nur rund 3.270 m)",
+     "lat": 45.88848,
+     "lon": 6.91208,
+     "z": 3422,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Moräne zum Gletscher unter der Ostwand, rund zwei Stunden (Teilhöhen geschätzt)",
+     "von_z": 2516,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    },
+    {
+     "name": "Schneehang von etwa 35 Grad zum Startband, Steigeisen (Teilhöhen geschätzt)",
+     "von_z": 2780,
+     "bis_z": 2852,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://better-off-fred.blogspot.com/2011_08_13_archive.html"
+    },
+    {
+     "name": "Unterer Teil der Ostwand auf Bändern, dann nach rechts zu den Pfeilern und zum Südostgrat, III mit Stellen IV (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 2852,
+     "bis_z": 3150,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    },
+    {
+     "name": "Südostgrat (Arête du Chapeau à Cornes) über einen Gendarm zur Einschartung im Nordostgrat (IV), dann zum Gipfel (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3422,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151000",
+    "https://www.gulliver.it/?p=237821",
+    "https://www.gulliver.it/?p=155681",
+    "https://www.ukclimbing.com/logbook/crag.php?id=2930",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Dent du Requin normal route southeast side Requin hut Aiguilles de Chamonix grade first ascent 1893 east face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151000",
+    "Abruf https://www.gulliver.it/?p=237821"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost nennt als Normalweg die Südwestwand, AD-, guter Granit mit einigen leichten Rissen, 3 bis 4 Stunden von der Requin-Hütte (2.516 m). Gulliver nennt als normalsten noch möglichen Weg einen, der im unteren Teil der Ostwand folgt und sich dann dem Südostgrat (Arête du Chapeau à Cornes, AD, 300 m) anschließt, mit einer Einschartung im Nordostgrat (IV). SummitPost und Gulliver widersprechen sich in der Seite (Südwest gegen Ost und Südost), der Verlauf bleibt deshalb ungeklärt. Die Erstbesteigung war nach SummitPost am 25. Juli 1893 durch Hastings, Mummery, Collie und Slingsby, welche Linie sie nahmen, steht in keiner gelesenen Quelle. Der Name David Gray und das Jahr 1865 in daten/routen.json stimmen mit keiner gelesenen Quelle überein und stehen nicht als Erstbegeher. Alle Teilhöhen und Werte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_DENT_DU_REQUIN_EAST_FACE",
+   "name": "Renaudie-Sporn (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Herr und Frau Jean Renaudie, 4. August 1946",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D+ mit einer Länge V+ (Gulliver), V (UKC)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Requin (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.88653,
+     "lon": 6.92764,
+     "z": 2516,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand, Startband (Höhe aus Wandhöhe 570 m geschätzt, Lage aus dem Gitter)",
+     "lat": 45.88931,
+     "lon": 6.91986,
+     "z": 2852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.88875,
+     "lon": 6.91514,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn unter dem Gipfelaufbau (Lage geschätzt)",
+     "lat": 45.88861,
+     "lon": 6.91357,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent du Requin (Höhe nach Liste, Lage aus dem Gitter, dort nur rund 3.270 m)",
+     "lat": 45.88848,
+     "lon": 6.91208,
+     "z": 3422,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Moräne zum Gletscher unter der Ostwand, rund zwei Stunden (Teilhöhen geschätzt)",
+     "von_z": 2516,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    },
+    {
+     "name": "Schneehang von etwa 35 Grad zum Startband, Steigeisen (Teilhöhen geschätzt)",
+     "von_z": 2780,
+     "bis_z": 2852,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://better-off-fred.blogspot.com/2011_08_13_archive.html"
+    },
+    {
+     "name": "Beginn der Wand, gemeinsam über leichtes Gelände, dann die Wand wird senkrecht (Teilhöhen geschätzt)",
+     "von_z": 2852,
+     "bis_z": 2950,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://better-off-fred.blogspot.com/2011_08_13_archive.html"
+    },
+    {
+     "name": "Sporn der Ostwand, D mit einer Länge V+ (Aufteilung der Längen nicht belegt, Werte geschätzt)",
+     "von_z": 2950,
+     "bis_z": 3250,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    },
+    {
+     "name": "Schlüssellänge V+ im Sporn (Teilhöhe und Lage geschätzt)",
+     "von_z": 3250,
+     "bis_z": 3290,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    },
+    {
+     "name": "Oberer Sporn bis zur Stufe unter dem höchsten Punkt, dann zum Gipfel (Teilhöhen geschätzt)",
+     "von_z": 3290,
+     "bis_z": 3422,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://better-off-fred.blogspot.com/2011_08_13_archive.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/?p=237821",
+    "https://www.gulliver.it/?p=155681",
+    "https://better-off-fred.blogspot.com/2011_08_13_archive.html",
+    "https://www.ukclimbing.com/logbook/crag.php?id=2930",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Dent du Requin face est éperon Renaudie première ascension année voie normale Requin camptocamp",
+    "Abruf https://better-off-fred.blogspot.com/2011_08_13_archive.html",
+    "Abruf https://www.gulliver.it/?p=237821",
+    "Abruf https://www.gulliver.it/?p=155681"
+   ],
+   "offen": "Der Blog Better Off Fred nennt die Voie Renaudie (Ostwand), erstmals am 4. August 1946 von Herrn und Frau Jean Renaudie begangen, 570 m Fels und 900 m Aufstieg von der Hütte, das Startband liegt hinter einem etwa 35 Grad steilen Hang, der Hüttenwart nennt sie die beste Route, Abstieg mit mindestens 17 Abseilen. Gulliver nennt den Renaudie-Sporn D+, D mit einer Länge V+, rund 570 m Wandhöhe, Zustieg zwei Stunden von der Hütte, Abstieg mit rund 18 Abseilen von 50 m ab der Cheminée Fontaine, nur etwa ein Dutzend Bohrhaken, deshalb meist selbst abzusichern, etwa 13 Stunden ab der Hütte. UKC führt Renaudie Direct als V mit drei Sternen. Die Zahlen für Länge, Grad und Aufstieg unterscheiden sich je nach Quelle. Das Jahr 1935 und der Name Claude Guérin (1905) in daten/routen.json stimmen mit keiner gelesenen Quelle überein und stehen nicht als Jahr oder Erstbegeher. Die Aufteilung der Längen steht in keiner Quelle, alle Teilhöhen und Werte sind geschätzt, die Gipfelhöhe von Gulliver (3.432 m) weicht von 3.422 m ab."
+  },
+  {
+   "id": "MM_NEU_DENT_DU_REQUIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Gipfel erstmals 25. Juli 1893 durch Hastings, Mummery, Collie und Slingsby)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD- (SummitPost), AD (Gulliver)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Requin (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.88653,
+     "lon": 6.92764,
+     "z": 2516,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand, Startband (Höhe aus Wandhöhe 570 m geschätzt, Lage aus dem Gitter)",
+     "lat": 45.88931,
+     "lon": 6.91986,
+     "z": 2852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.88875,
+     "lon": 6.91514,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat (Lage geschätzt)",
+     "lat": 45.8886,
+     "lon": 6.91345,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent du Requin (Höhe nach Liste, Lage aus dem Gitter, dort nur rund 3.270 m)",
+     "lat": 45.88848,
+     "lon": 6.91208,
+     "z": 3422,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Moräne zum Gletscher unter der Ostwand, rund zwei Stunden (Teilhöhen geschätzt)",
+     "von_z": 2516,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    },
+    {
+     "name": "Schneehang von etwa 35 Grad zum Startband, Steigeisen (Teilhöhen geschätzt)",
+     "von_z": 2780,
+     "bis_z": 2852,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://better-off-fred.blogspot.com/2011_08_13_archive.html"
+    },
+    {
+     "name": "Unterer Teil der Ostwand auf Bändern, dann nach rechts zu den Pfeilern und zum Südostgrat, III mit Stellen IV (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 2852,
+     "bis_z": 3150,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    },
+    {
+     "name": "Südostgrat (Arête du Chapeau à Cornes) über einen Gendarm zur Einschartung im Nordostgrat (IV), dann zum Gipfel (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3422,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151000",
+    "https://www.gulliver.it/?p=237821",
+    "https://www.gulliver.it/?p=155681",
+    "https://www.ukclimbing.com/logbook/crag.php?id=2930",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Dent du Requin normal route southeast side Requin hut Aiguilles de Chamonix grade first ascent 1893 east face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151000",
+    "Abruf https://www.gulliver.it/?p=237821"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost nennt als Normalweg die Südwestwand, AD-, guter Granit mit einigen leichten Rissen, 3 bis 4 Stunden von der Requin-Hütte (2.516 m). Gulliver nennt als normalsten noch möglichen Weg einen, der im unteren Teil der Ostwand folgt und sich dann dem Südostgrat (Arête du Chapeau à Cornes, AD, 300 m) anschließt, mit einer Einschartung im Nordostgrat (IV). SummitPost und Gulliver widersprechen sich in der Seite (Südwest gegen Ost und Südost), der Verlauf bleibt deshalb ungeklärt. Die Erstbesteigung war nach SummitPost am 25. Juli 1893 durch Hastings, Mummery, Collie und Slingsby, welche Linie sie nahmen, steht in keiner gelesenen Quelle. Der Name David Gray und das Jahr 1865 in daten/routen.json stimmen mit keiner gelesenen Quelle überein und stehen nicht als Erstbegeher. Alle Teilhöhen und Werte sind geschätzt.",
+   "gleich_wie": "ROUTE_DENT_DU_REQUIN_SOUTHEAST_SIDE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_DENT_DU_REQUIN_ABSTIEG",
+   "name": "Üblicher Abstieg, Abseilen über die Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "wie Normalweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD- (SummitPost), AD (Gulliver)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Requin (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.88653,
+     "lon": 6.92764,
+     "z": 2516,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand, Startband (Höhe aus Wandhöhe 570 m geschätzt, Lage aus dem Gitter)",
+     "lat": 45.88931,
+     "lon": 6.91986,
+     "z": 2852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.88875,
+     "lon": 6.91514,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat (Lage geschätzt)",
+     "lat": 45.8886,
+     "lon": 6.91345,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent du Requin (Höhe nach Liste, Lage aus dem Gitter, dort nur rund 3.270 m)",
+     "lat": 45.88848,
+     "lon": 6.91208,
+     "z": 3422,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Moräne zum Gletscher unter der Ostwand, rund zwei Stunden (Teilhöhen geschätzt)",
+     "von_z": 2516,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    },
+    {
+     "name": "Schneehang von etwa 35 Grad zum Startband, Steigeisen (Teilhöhen geschätzt)",
+     "von_z": 2780,
+     "bis_z": 2852,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://better-off-fred.blogspot.com/2011_08_13_archive.html"
+    },
+    {
+     "name": "Unterer Teil der Ostwand auf Bändern, dann nach rechts zu den Pfeilern und zum Südostgrat, III mit Stellen IV (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 2852,
+     "bis_z": 3150,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    },
+    {
+     "name": "Südostgrat (Arête du Chapeau à Cornes) über einen Gendarm zur Einschartung im Nordostgrat (IV), dann zum Gipfel (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3422,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=237821"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151000",
+    "https://www.gulliver.it/?p=237821",
+    "https://www.gulliver.it/?p=155681",
+    "https://www.ukclimbing.com/logbook/crag.php?id=2930",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Dent du Requin normal route southeast side Requin hut Aiguilles de Chamonix grade first ascent 1893 east face",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151000",
+    "Abruf https://www.gulliver.it/?p=237821"
+   ],
+   "offen": "Der Abstieg geht nach Gulliver mit rund 18 Abseilen von 50 m ab der Cheminée Fontaine über die Ostwand zum Schneefeld, die Linie wiederholt den Aufstieg. Nur der Name ist belegt. SummitPost nennt als Normalweg die Südwestwand, AD-, guter Granit mit einigen leichten Rissen, 3 bis 4 Stunden von der Requin-Hütte (2.516 m). Gulliver nennt als normalsten noch möglichen Weg einen, der im unteren Teil der Ostwand folgt und sich dann dem Südostgrat (Arête du Chapeau à Cornes, AD, 300 m) anschließt, mit einer Einschartung im Nordostgrat (IV). SummitPost und Gulliver widersprechen sich in der Seite (Südwest gegen Ost und Südost), der Verlauf bleibt deshalb ungeklärt. Die Erstbesteigung war nach SummitPost am 25. Juli 1893 durch Hastings, Mummery, Collie und Slingsby, welche Linie sie nahmen, steht in keiner gelesenen Quelle. Der Name David Gray und das Jahr 1865 in daten/routen.json stimmen mit keiner gelesenen Quelle überein und stehen nicht als Erstbegeher. Alle Teilhöhen und Werte sind geschätzt.",
+   "gleich_wie": "ROUTE_DENT_DU_REQUIN_SOUTHEAST_SIDE_NORMAL_ROUTE"
+  }
+ ]
+}
