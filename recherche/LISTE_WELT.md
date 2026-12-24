@@ -504,7 +504,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 196.1 Suesca (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Rocas de Suesca, 0, `recherche/massiv_162/NEU_Suesca_Rocas de Suesca.json`
+- [x] Rocas de Suesca, 0, `recherche/massiv_162/NEU_Suesca_Rocas de Suesca.json`
 
 ### Stück 194.1 Shawangunks (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
