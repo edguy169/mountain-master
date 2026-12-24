@@ -25,6 +25,7 @@ Bisher keine.
 - 164.1 Spitzkoppe: genaue Lage des höchsten Punkts. Die Karte legt ihn nach den Schatten 260 m südlich von OpenStreetMap.
 - 155.1 Warrumbungles: Einstiege am Crater Bluff und Belougery Spire, nur die Cornerstone Rib ist belegt.
 - 97.1 Mount Kenya: genaue Spitze des Batian (die Landkarte hat dort keinen Punkt) und die Größe des Lewisgletschers, im Archiv ist er größer als heute.
+- 237.1 Rwenzori: Form des Alexandra Peak, in den groben Höhen fehlt er. Er ist geschätzt nachgeformt und wirkt zu spitz.
 
 ## Alte Karte Wadi Rum
 

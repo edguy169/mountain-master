@@ -65,3 +65,5 @@ Ursache in `bau.py`, `punkt()` in `routen_felder`: Dort endet das Wandnetz auf 1
 
 Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netzes und seitlich über 15 m daneben, gilt das Gelände. Danach in allen Karten solche Zacken suchen und nur die Routen neu rechnen (`karte.py KARTE routen`), die Felder bleiben. Echte Querungen und Pendel nicht glätten, die stehen als Wegpunkt oder Abschnitt in der Recherche.
 - **J, 25.12.2026. Zu hohes Feld in einer sehr hohen Wand** (`bau.py`, `form_retten` teilt es, `umschlossen_weg` legt es gleich wieder zusammen, Trollwand). Karte blieb bei `FERTIG: nein`. Umgangen mit `waende_auto` `steil` 67. Vorschlag: die Ausnahme für zu hohe Felder in `umschlossen_weg` auch in Wandnetzen anwenden.
+
+- **`tuerme` ohne `profil` bricht beim Laden des Eises ab (Liste H, 25.12.2026, nicht geändert).** `tuerme.py`, `eis_setzen`, `turm.npz` fehlt dann. Vorschlag: `eis_setzen` nur aufrufen, wenn ein Turm ein `profil` hat. Umgehung: `grat_nachformen`.
