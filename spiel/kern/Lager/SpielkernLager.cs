@@ -47,7 +47,7 @@ public sealed partial class Spielkern
 
     private void SpeichereLager(JsonObject stand)
     {
-        if (Welt is not null && _lagerbuch is not null && ReferenceEquals(_lagerbuchWelt, Welt) && _lagerbuch.Alle.Count > 0) stand[LagerImStand] = _lagerbuch.Speichern();
+        if (Welt is not null && _lagerbuch is not null && ReferenceEquals(_lagerbuchWelt, Welt) && _lagerbuch.GabEsWelche) stand[LagerImStand] = _lagerbuch.Speichern();
     }
 
     private void LadeLager(JsonObject stand)

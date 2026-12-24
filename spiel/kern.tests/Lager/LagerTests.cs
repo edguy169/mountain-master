@@ -67,6 +67,19 @@ public static class LagerTests
     }
 
     [Pruefung]
+    public static void Auch_ohne_Lager_zaehlt_die_Nummer_nach_dem_Laden_weiter()
+    {
+        // An der Nummer hängen die festen Würfe. Fängt sie wieder bei 1 an, gehen nach dem Laden andere Zelte kaputt
+        Spielkern Kern() { var k = KletterHilfe.Neu(5); k.Betrete(Ort.Eiger); k.BaueWelt(1966, 5); return k; }
+        var tag = new DateOnly(1966, 1, 10); var kern = Kern(); var g = kern.Gelaende!; var plaetze = Enumerable.Range(0, g.N).Where(f => g.Lager[f] >= 2 && g.Z[f] > 3000).Take(50).ToArray();
+        for (int i = 0; i < 3; i++) kern.Lagerbuch.BaueAb(kern.Lagerbuch.Baue(plaetze[i], 1, tag, 2), tag.AddDays(1)); Ist.Gleich(0, kern.Lagerbuch.Alle.Count, "alle abgebaut");
+        var geladen = Kern(); geladen.Uebernehme(Spielstand.Von(kern.Wuerfel, JsonNode.Parse(kern.Speicherstand().Stand.ToJsonString())!.AsObject()));
+        foreach (var k in new[] { kern, geladen }) { foreach (int f in plaetze) k.Lagerbuch.Baue(f, 1, tag.AddDays(2), 3); k.Lagerbuch.HoleNach(tag.AddDays(42)); }
+        Ist.Gleich(kern.Lagerbuch.Speichern().ToJsonString(), geladen.Lagerbuch.Speichern().ToJsonString(), "nach dem Laden genau dieselben Schäden");
+        Ist.Wahr(Kern().Speicherstand().Stand["lager"] is null, "wer nie ein Lager gebaut hat, hat auch keins im Spielstand");
+    }
+
+    [Pruefung]
     public static void Geschuetzt_ist_der_Platz_hinter_dem_Berg()
     {
         // Eine Ebene auf 3.000 m, auf einer Seite ein 100 m hoher Rücken oder ein Abbruch. In der Karte läuft y nach Süden, Zeile 0 ist also ganz im Norden

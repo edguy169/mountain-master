@@ -224,6 +224,28 @@ public static class KoerperTests
         var x = Neu(5); Nah(45 * (1000 + 1000 - 1450) / 1000.0, Regeln.KrankAenderung(x, 8000, 5000, true), 1e-9, "Lücke mit Flasche"); Nah(45 * (3000 - 1450) / 1000.0, Regeln.KrankAenderung(x, 8000, 5000, false), 1e-9, "Lücke ohne Flasche");
     }
 
+    [Pruefung]
+    public static void Nur_die_Zeit_mit_Sauerstoff_zaehlt_mit()
+    {
+        // Eine volle Flasche hat 16 Teile, im Sitzen und Schlafen reicht ein Teil eine Stunde, beim Gehen drei
+        (double Energie, double Frost, double Kalt) Lauf(double? teile, Action<Koerper> was) { var k = Neu(5, ("energie", 40), ("angepasst", 7000)); if (teile is { } t) { k.Sauerstoff.Lade(t); k.Flasche = true; } was(k); return (k.Energie, k.FrostFuesse, k.Unterkuehlung); }
+        var kalt = Luft(8000, -50); var wuerfel = new Zufall(1);
+        foreach (var (name, was, stunden, je) in new (string, Action<Koerper>, double, double)[]
+        {
+            ("Rast im Zelt", k => Regeln.Raste(k, 8, ImZelt, kalt, wuerfel), 8, 1), ("Rast draußen", k => Regeln.Raste(k, 4, Draussen, kalt, wuerfel), 4, 1), ("Nacht im Zelt", k => Regeln.Schlafe(k, 8, ImZelt, kalt, wuerfel), 8, 1),
+            ("Tag im Sturm", k => Regeln.SitzeFest(k, ImZelt, kalt, wuerfel), 24, 1), ("Gehen", k => Regeln.Bewege(k, Gang(3, 8000), kalt, wuerfel), 3, 3),
+        })
+        {
+            double voll = stunden * je; var ohne = Lauf(null, was); var mit = voll <= 16 ? Lauf(voll, was) : (Energie: double.NaN, Frost: double.NaN, Kalt: 0.0); var fast = Lauf(.05, was); var halb = Lauf(Math.Min(16, voll) / 2, was);
+            Nah(ohne.Energie, fast.Energie, .3, $"{name}: drei Minuten Sauerstoff helfen fast nichts"); Nah(ohne.Frost, fast.Frost, .5, $"{name}: auch nicht gegen die Kälte");
+            if (double.IsNaN(mit.Energie)) { Ist.Wahr(halb.Energie > ohne.Energie && halb.Frost < ohne.Frost, $"{name}: acht Stunden helfen"); continue; }
+            Ist.Wahr(mit.Energie > ohne.Energie && mit.Frost < ohne.Frost, $"{name}: eine volle hilft"); Nah((ohne.Frost + mit.Frost) / 2, halb.Frost, 1e-6, $"{name}: halbe Zeit, halber Schutz"); Ist.Wahr(halb.Energie > ohne.Energie && halb.Energie < mit.Energie, $"{name}: halbe Zeit liegt dazwischen");
+        }
+        // Zwei Hälften nacheinander sind dasselbe wie am Stück
+        var a = Neu(5, ("energie", 40)); a.Sauerstoff.Lade(3); a.Flasche = true; Regeln.Raste(a, 8, ImZelt, kalt, wuerfel); var b = Neu(5, ("energie", 40)); b.Sauerstoff.Lade(3); b.Flasche = true; Regeln.Raste(b, 3, ImZelt, kalt, wuerfel); Regeln.Raste(b, 5, ImZelt, kalt, wuerfel);
+        Nah(b.Energie, a.Energie, 1e-9, "am Stück und geteilt gleich"); Nah(b.FrostFuesse, a.FrostFuesse, 1e-9, "auch beim Frieren");
+    }
+
     private static Koerper MitOedem(string art)
     {
         var o = new System.Text.Json.Nodes.JsonObject { ["oedem_m"] = 6400.0, ["angepasst"] = 6400.0, ["leiden"] = new System.Text.Json.Nodes.JsonArray((System.Text.Json.Nodes.JsonNode)new System.Text.Json.Nodes.JsonArray(art, 3, 1.0, 90.0, 0.0, 0, 0.0, 0)) };

@@ -70,7 +70,15 @@ public sealed partial class Koerperregeln
     }
 
     /// <summary>Kälte und Nässe über diese Stunden. Wird er mittendrin nass oder trocken, zählt jeder Teil für sich.</summary>
+    /// <param name="anteilFlasche">So viel der Zeit reicht der Sauerstoff, danach geht es ohne weiter.</param>
     /// <param name="platz">Wo er rastet oder schläft, null unterwegs.</param>
+    private void Friere(Koerper k, double stunden, Kaelteort ort, in Umgebung u, double anteilFlasche, List<Koerpermeldung>? m, Rastplatz? platz = null)
+    {
+        double mit = stunden * Math.Clamp(anteilFlasche, 0, 1);
+        Friere(k, mit, ort, u, true, m, platz);
+        Friere(k, stunden - mit, ort, u, false, m, platz);
+    }
+
     private void Friere(Koerper k, double stunden, Kaelteort ort, in Umgebung u, bool flasche, List<Koerpermeldung>? m, Rastplatz? platz = null)
     {
         if (stunden <= 0 || k.Tot) return;

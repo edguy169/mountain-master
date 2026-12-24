@@ -211,8 +211,8 @@ public sealed partial class Koerperregeln
         double kosten = anteil >= 1 ? Kosten(k, s, true) : anteil <= 0 ? Kosten(k, s, false) : anteil * Kosten(k, s, true) + (1 - anteil) * Kosten(k, s, false);
         Nimm(k, kosten, m);
         double steht = s.Art == Bewegung.Stueckart.Sichern ? s.Stunden : Math.Min(s.StehtStunden, s.Stunden);
-        Friere(k, s.Stunden - steht, Kaelteort.Unterwegs, u, mit, m);
-        Friere(k, steht, Kaelteort.ImFreien, u, mit, m);
+        Friere(k, s.Stunden - steht, Kaelteort.Unterwegs, u, anteil, m);
+        Friere(k, steht, Kaelteort.ImFreien, u, anteil, m);
         k.RastStunden = 0;
         k.HoechsterHeute = Math.Max(k.HoechsterHeute, Math.Max(s.HoeheVon, s.HoeheBis));
         if (s.Art == Bewegung.Stueckart.Klettern) k.KletterStunden += s.Stunden;
@@ -269,12 +269,13 @@ public sealed partial class Koerperregeln
     {
         if (k.Tot || stunden <= 0) return;
         bool mit = k.Flasche;
-        if (mit) Atme(k, stunden, true, m);
-        double plus = PauseBringt(k, stunden, u, mit);
+        // Nur solange die Flasche reicht, hilft sie
+        double reicht = mit ? Atme(k, stunden, true, m) : 0, plus = 0;
+        if (reicht > 0) { plus += PauseBringt(k, reicht, u, true); k.RastStunden += reicht; }
+        if (reicht < stunden) { plus += PauseBringt(k, stunden - reicht, u, false); k.RastStunden += stunden - reicht; }
         if (platz.Kaelte is Kaelteort.ImFreien or Kaelteort.Biwaksack) plus -= _zusatz[u.Hoehe] * _zusatzSitzen * stunden;
-        k.RastStunden += stunden;
         Nimm(k, -plus, m);
-        Friere(k, stunden, platz.Kaelte, u, mit, m, platz);
+        Friere(k, stunden, platz.Kaelte, u, reicht / stunden, m, platz);
         PruefeRettung(k, u.Hoehe, m);
         HaeltDurch(k, stunden, u.Hoehe, platz.Kaelte, true, m);
     }
@@ -296,13 +297,13 @@ public sealed partial class Koerperregeln
     {
         if (k.Tot || stunden <= 0) return;
         bool mit = k.Flasche;
-        double reicht = mit ? Atme(k, stunden, true, m) : 0;
-        Nimm(k, -NachtBringt(k, stunden, platz, u, mit && reicht >= stunden / 2), m);
+        double reicht = mit ? Atme(k, stunden, true, m) : 0, anteil = reicht / stunden;
+        Nimm(k, -(anteil <= 0 ? 0 : anteil * NachtBringt(k, stunden, platz, u, true)) - (anteil >= 1 ? 0 : (1 - anteil) * NachtBringt(k, stunden, platz, u, false)), m);
         k.SchliefMitFlasche = mit && reicht >= stunden / 2;
         k.RastStunden = 0;
         k.Aufputschmittel = 0;
         k.Schmerztabletten = 0;
-        Friere(k, stunden, platz.Kaelte, u, mit, m, platz);
+        Friere(k, stunden, platz.Kaelte, u, anteil, m, platz);
         PruefeRettung(k, u.Hoehe, m);
         HaeltDurch(k, stunden, u.Hoehe, platz.Kaelte, true, m);
     }
@@ -327,7 +328,7 @@ public sealed partial class Koerperregeln
         Nimm(k, reicht / 24 * FestsitzenKostet(k, platz, u.Hoehe, true) + (1 - reicht / 24) * FestsitzenKostet(k, platz, u.Hoehe, false), m);
         k.SchliefMitFlasche = reicht >= 12;
         k.RastStunden = 0; k.Aufputschmittel = 0; k.Schmerztabletten = 0;
-        Friere(k, 24, platz.Kaelte, u, mit, m, platz);
+        Friere(k, 24, platz.Kaelte, u, reicht / 24, m, platz);
         HaeltDurch(k, 24, u.Hoehe, platz.Kaelte, true, m);
     }
 

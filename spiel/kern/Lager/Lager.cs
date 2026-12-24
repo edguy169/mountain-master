@@ -94,6 +94,8 @@ public sealed class Lagerbuch
 
     public Lagerregeln Regeln { get; }
     public IReadOnlyCollection<Lager> Alle => _alle.Values;
+    /// <summary>Wurde hier je ein Lager gebaut? Auch wenn alle wieder weg sind, muss die Zählung in den Spielstand, denn an der Nummer hängen die Würfe.</summary>
+    public bool GabEsWelche => _naechste > 1;
     public Lager this[int nr] => _alle[nr];
     public Lager? Finde(int nr) => _alle.GetValueOrDefault(nr);
 
