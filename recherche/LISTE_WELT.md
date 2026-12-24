@@ -1384,9 +1384,9 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 209.1 Baffin Island, Auyuittuq (4 Ziele, 15 Einträge)
 
 - [x] Mount Asgard (2015 m), 10, `recherche/massiv_170/OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_ASGARD.json`
-- [ ] Mount Odin (2147 m), 2, `recherche/massiv_194/OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_ODIN.json`
+- [x] Mount Odin (2147 m), 2, `recherche/massiv_194/OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_ODIN.json`
 - [x] Mount Thor (1675 m), 2, `recherche/massiv_194/OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_THOR.json`
-- [ ] Mount Tête Blanche (2156 m), 1, `recherche/massiv_194/OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_TETE_BLANCHE.json`
+- [x] Mount Tête Blanche (2156 m), 1, `recherche/massiv_194/OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_TETE_BLANCHE.json`
 
 ### Stück 240.1 Baffin Island, Walker Citadel (2 Ziele, 2 Einträge)
 

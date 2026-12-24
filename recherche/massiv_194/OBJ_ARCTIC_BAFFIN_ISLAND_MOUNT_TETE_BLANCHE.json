@@ -1,0 +1,467 @@
+{
+ "ziel": "OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_TETE_BLANCHE",
+ "name": "Mount Tête Blanche",
+ "hoehe": 2156,
+ "lat": 66.77056,
+ "lon": -65.15833,
+ "gestein": [
+  {
+   "was": "Grate",
+   "gestein": "unter Firn und Eis, Gesteinsart für diesen Berg nicht belegt",
+   "fest": "normal",
+   "quelle": "https://pubs.aina.ucalgary.ca/arctic/Arctic6-4-226.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 66.77056,
+   "lon": -65.15833,
+   "z": 2156,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pubs.aina.ucalgary.ca/arctic/Arctic6-4-226.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_TTE_BLANCHE_FIRST_ASCENT_RIDGE_ROUTE",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "J. Marmet, H. Röthlisberger, H. Weber",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher nordwestlich",
+     "lat": 66.78328,
+     "lon": -65.19057,
+     "z": 1588,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordwestgrat",
+     "lat": 66.77946,
+     "lon": -65.1809,
+     "z": 1605,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler oberer Grat",
+     "lat": 66.77628,
+     "lon": -65.17284,
+     "z": 2031,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.77056,
+     "lon": -65.15833,
+     "z": 2156,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zum Sattel",
+     "von_z": 1588,
+     "bis_z": 1605,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pubs.aina.ucalgary.ca/arctic/Arctic6-4-226.pdf"
+    },
+    {
+     "name": "Steiler Grataufschwung",
+     "von_z": 1605,
+     "bis_z": 2031,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lockerer Schnee",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap"
+    },
+    {
+     "name": "Scharfer Firngrat",
+     "von_z": 2031,
+     "bis_z": 2156,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": "Wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pubs.aina.ucalgary.ca/arctic/Arctic6-4-226.pdf",
+    "https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap"
+   ],
+   "offen": "Um den 29.06.1953. Die alte Liste nannte 1972. Schwierigkeit und Punkte geschätzt. 1980 kehrte dort eine Gruppe im lockeren Schnee um.",
+   "gesucht": [
+    "Seite geöffnet: https://pubs.aina.ucalgary.ca/arctic/Arctic6-4-226.pdf (Tête Blanche northwest ridge)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap (northwest ridge)",
+    "\"Tête Blanche\" Baffin first ascent 1972 expedition ascent of Tete Blanche 7000 feet Penny highland British OR Canadian party"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TETE_BLANCHE_OSTGRAT_VERSUCH",
+   "name": "Versuch am langen Ostgrat bis zur Bastille",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "Michael MacCallum, Bob Paul, Stan Rosenbaum",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fels mit Haken",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher östlich",
+     "lat": 66.75892,
+     "lon": -65.04821,
+     "z": 787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": 66.75887,
+     "lon": -65.07691,
+     "z": 1382,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grattürme",
+     "lat": 66.76195,
+     "lon": -65.09834,
+     "z": 1491,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel Bastille",
+     "lat": 66.76441,
+     "lon": -65.11548,
+     "z": 1653,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 787,
+     "bis_z": 1382,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1966.pdf"
+    },
+    {
+     "name": "Steiler Ostgrat",
+     "von_z": 1382,
+     "bis_z": 1491,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1966.pdf"
+    },
+    {
+     "name": "Türme zur Bastille",
+     "von_z": 1491,
+     "bis_z": 1653,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1966.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1966.pdf",
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/"
+   ],
+   "offen": "Aus Zeitgründen am 14.07. auf dem Vorgipfel Bastille beendet. Jahr 1965 aus dem Jahrbuch 1966 erschlossen. Linie und Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1966.pdf (east ridge)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/ (Bastille)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TETE_BLANCHE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "J. Marmet, H. Röthlisberger, H. Weber",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher nordwestlich",
+     "lat": 66.78328,
+     "lon": -65.19057,
+     "z": 1588,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordwestgrat",
+     "lat": 66.77946,
+     "lon": -65.1809,
+     "z": 1605,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler oberer Grat",
+     "lat": 66.77628,
+     "lon": -65.17284,
+     "z": 2031,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.77056,
+     "lon": -65.15833,
+     "z": 2156,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zum Sattel",
+     "von_z": 1588,
+     "bis_z": 1605,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pubs.aina.ucalgary.ca/arctic/Arctic6-4-226.pdf"
+    },
+    {
+     "name": "Steiler Grataufschwung",
+     "von_z": 1605,
+     "bis_z": 2031,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lockerer Schnee",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap"
+    },
+    {
+     "name": "Scharfer Firngrat",
+     "von_z": 2031,
+     "bis_z": 2156,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": "Wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pubs.aina.ucalgary.ca/arctic/Arctic6-4-226.pdf",
+    "https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap"
+   ],
+   "offen": "Einzige belegte Route zum höchsten Punkt.",
+   "gesucht": [
+    "Seite geöffnet: https://pubs.aina.ucalgary.ca/arctic/Arctic6-4-226.pdf (route)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap (Tête Blanche)",
+    "\"Tête Blanche\" Baffin first ascent 1972 expedition ascent of Tete Blanche 7000 feet Penny highland British OR Canadian party"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_TTE_BLANCHE_FIRST_ASCENT_RIDGE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TETE_BLANCHE_ABSTIEG",
+   "name": "Abstieg über den Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "J. Marmet, H. Röthlisberger, H. Weber",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher nordwestlich",
+     "lat": 66.78328,
+     "lon": -65.19057,
+     "z": 1588,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordwestgrat",
+     "lat": 66.77946,
+     "lon": -65.1809,
+     "z": 1605,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler oberer Grat",
+     "lat": 66.77628,
+     "lon": -65.17284,
+     "z": 2031,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.77056,
+     "lon": -65.15833,
+     "z": 2156,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zum Sattel",
+     "von_z": 1588,
+     "bis_z": 1605,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pubs.aina.ucalgary.ca/arctic/Arctic6-4-226.pdf"
+    },
+    {
+     "name": "Steiler Grataufschwung",
+     "von_z": 1605,
+     "bis_z": 2031,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lockerer Schnee",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap"
+    },
+    {
+     "name": "Scharfer Firngrat",
+     "von_z": 2031,
+     "bis_z": 2156,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": "Wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pubs.aina.ucalgary.ca/arctic/Arctic6-4-226.pdf",
+    "https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap"
+   ],
+   "offen": "1953 im schlechten Wetter. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://pubs.aina.ucalgary.ca/arctic/Arctic6-4-226.pdf (descent)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12198120202/North-America-Canada-Canadian-Arctic-Penny-Icecap (ridge)",
+    "\"Tête Blanche\" Baffin first ascent 1972 expedition ascent of Tete Blanche 7000 feet Penny highland British OR Canadian party"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_TTE_BLANCHE_FIRST_ASCENT_RIDGE_ROUTE"
+  }
+ ]
+}
