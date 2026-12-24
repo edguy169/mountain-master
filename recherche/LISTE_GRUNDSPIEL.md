@@ -218,8 +218,8 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 183.1 Eldorado Canyon und Flatirons (2 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Flatirons, 0, `recherche/massiv_148/NEU_Eldorado Canyon und Flatirons_Flatirons.json`
-- [ ] Redgarden Wall, 0, `recherche/massiv_148/NEU_Eldorado Canyon und Flatirons_Redgarden Wall.json`
+- [x] Flatirons, 0, `recherche/massiv_148/NEU_Eldorado Canyon und Flatirons_Flatirons.json`
+- [x] Redgarden Wall, 0, `recherche/massiv_148/NEU_Eldorado Canyon und Flatirons_Redgarden Wall.json`
 
 ## Stück 187.1 Joshua Tree (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
