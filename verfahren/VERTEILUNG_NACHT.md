@@ -181,7 +181,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 240.1 Baffin Island, Walker Citadel, 214 km², Gipfel weit weg: Walker Citadel 20,8 km, Gipfel weit weg: Polar Sun Spire 15,4 km
 - [x] 241.1 Baffin Island, Scott Island towers, 113 km², Gipfel weit weg: Scott Island towers 1,6 km
 - [x] 270.1 Ellesmere Island, Barbeau Peak, 113 km²
-- [ ] 271.1 Ellesmere Island, Commonwealth Mountain, 113 km²
+- [x] 271.1 Ellesmere Island, Commonwealth Mountain, 113 km²
 - [x] 244.1 Südgrönland, Tasermiut, 218 km², Gipfel weit weg: Hermelnbjerg 4,0 km, Gipfel weit weg: Agdlerussakasit 23,8 km
 - [ ] 302.1 Schweizerland, 113 km²
 - [ ] 304.1 Watkins Range, 113 km²

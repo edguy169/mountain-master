@@ -1,0 +1,59 @@
+{
+ "nr": 219,
+ "name": "Ellesmere Island, Commonwealth Mountain",
+ "ordner": "massiv_219_ellesmere_island_commonwealth_mountain",
+ "stueck": "271.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  219
+ ],
+ "landschaft": "alaska",
+ "grenzen": null,
+ "epsg": 32618,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 3,
+ "halbkugel": "N",
+ "baumgrenze": 0,
+ "schneegrenze": 800,
+ "hauptwind_grad": 67,
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 3,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Commonwealth Mountain",
+   "lat": 82.401171,
+   "lon": -76.756321,
+   "z": 2275,
+   "id": "OBJ_ARCTIC_ELLESMERE_ISLAND_COMMONWEALTH_MOUNTAIN",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 158 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 0,
+ "res": 10,
+ "bild_monate": [
+  7,
+  8
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Höhe des Commonwealth Mountain. Kartenliste und Recherche nennen 2.225 m, das ArcticDEM (2 m, auf Meereshöhe berichtigt) misst eine glatte Kuppe von 2.275 m, 158 m neben der Lage der Liste. Gebaut ist mit der gemessenen Höhe 2.275 m, bitte entscheiden, welche Zahl im Spiel stehen soll.",
+  "Gestein Schiefer und Sandstein, sehr brüchig, geschätzt. Kein Wald und keine Wiese, Firnlinie 800 m geschätzt.",
+  "Alle Linien hat das Programm selbst gelegt, nichts von Hand. In der Landkarte gibt es dort keine Wege und Hütten.",
+  "Höhen nur aus dem ArcticDEM, die 30-m-Höhen wurden nicht gebraucht und nicht zum Vergleich geladen."
+ ]
+}
