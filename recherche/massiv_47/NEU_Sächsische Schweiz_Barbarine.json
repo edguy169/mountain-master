@@ -1,7 +1,7 @@
 {
  "ziel": "NEU|Sächsische Schweiz|Barbarine",
  "name": "Barbarine",
- "hoehe": 427,
+ "hoehe": 418,
  "lat": 50.89654,
  "lon": 14.08191,
  "gestein": [
@@ -18,11 +18,11 @@
    "name": "Gipfel Barbarine",
    "lat": 50.89654,
    "lon": 14.08191,
-   "z": 427,
+   "z": 418,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://en.wikipedia.org/wiki/Barbarine"
+   "quelle": "https://de.wikipedia.org/wiki/Barbarine"
   }
  ],
  "routen": [
@@ -37,78 +37,83 @@
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "unbekannt",
-   "grad_uiaa": null,
+   "grad_original": "VI",
+   "grad_uiaa": "V+",
    "wert_fels": 5,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "pfeiler",
    "wegpunkte": [
     {
-     "name": "Wandfuß Barbarine",
+     "name": "Einstieg in der Scharte",
      "lat": 50.89654,
-     "lon": 14.08211,
-     "z": 384,
+     "lon": 14.08206,
+     "z": 392,
      "genau": "geschätzt"
     },
     {
-     "name": "Unter dem Gipfelkopf",
-     "lat": 50.89654,
-     "lon": 14.08201,
-     "z": 418,
+     "name": "Schulter mit Ring",
+     "lat": 50.89649,
+     "lon": 14.08199,
+     "z": 408,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Barbarine",
      "lat": 50.89654,
      "lon": 14.08191,
-     "z": 427,
+     "z": 418,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Riss bis unter den Gipfelkopf",
-     "von_z": 384,
-     "bis_z": 418,
+     "name": "Riss zur Schulter",
+     "von_z": 392,
+     "bis_z": 408,
      "baustein": "Riss",
      "fels": 5,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 2,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": null
+     "quelle": "https://czippe.hier-im-netz.de/HomepageClassic01/barbarin.htm"
     },
     {
-     "name": "Überhang am Gipfelkopf",
-     "von_z": 418,
-     "bis_z": 427,
+     "name": "Gipfelkopf mit Überhang",
+     "von_z": 408,
+     "bis_z": 418,
      "baustein": "Dach und Überhang",
      "fels": 5,
      "eis": 0,
      "steil_grad": 95,
      "griffe": 2,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": null
+     "quelle": "https://de.wikipedia.org/wiki/Barbarine"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://en.wikipedia.org/wiki/Barbarine",
     "https://www.deutsche-digitale-bibliothek.de/item/R4YWF2MYQQKDQ45YRZM24DMKOAMHXYDH",
-    "https://www.saechsische-schweiz.de/ausflugsziele/barbarine?type=1773135491"
+    "https://www.saechsische-schweiz.de/ausflugsziele/barbarine?type=1773135491",
+    "https://de.wikipedia.org/wiki/Barbarine",
+    "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/area/4830091563",
+    "http://www.1999er.gipfelbuch.de/page_h84.htm",
+    "https://czippe.hier-im-netz.de/HomepageClassic01/barbarin.htm"
    ],
-   "offen": "Belegt sind Datum (19.9.1905), Erstbegeher, ein Riss und ein Überhang am Ende. Grad nicht gefunden. Seite, Höhen und Schwierigkeit geschätzt. Gipfelhöhe aus Geländemodell plus 42,7 m Felshöhe geschätzt. Seit 1975 gesperrt.",
+   "offen": "Scharte, Riss, Ring an der Schulter und Überhang am Gipfelkopf belegt. Talseite 42,7 m, Gipfel 418,2 m. Linie geschätzt, Lage und Höhen nicht belegt. Seit 1975 gesperrt.",
    "gesucht": [
-    "Barbarine Pfaffenstein Kletterfelsen Erstbesteigung 1905 Fehrmann Perry-Smith Alter Weg Kletterwege Sperrung"
+    "Barbarine Pfaffenstein Kletterfelsen Erstbesteigung 1905 Fehrmann Perry-Smith Alter Weg Kletterwege Sperrung",
+    "Barbarine \"Alter Weg\" Fehrmann Perry-Smith Talseite Riss Scharte Beschreibung gipfelbuch Hermann Talweg 1924"
    ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken. Die Barbarine ist seit 1975 für das Klettern gesperrt.",
    "sicherung_quellen": [
@@ -118,35 +123,110 @@
   },
   {
    "id": "MM_NEU_BARBARINE_TALSEITE_1924",
-   "name": "Zweite Route auf der Talseite",
+   "name": "Talseite",
    "art": "ROUTE",
-   "wichtig": "C",
+   "wichtig": "B",
    "jahr": 1924,
    "jahr_genau": "belegt",
-   "erstbegeher": "Alfred Hermann",
+   "erstbegeher": "Alfred Hermann, M. Hoffmann, E. Pokorny, F. Richter, P. Hofmann",
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "unbekannt",
-   "grad_uiaa": null,
-   "wert_fels": null,
+   "grad_original": "VIIc",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Talseite",
+     "lat": 50.89654,
+     "lon": 14.08171,
+     "z": 375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Risses unter dem Gipfelkopf",
+     "lat": 50.89654,
+     "lon": 14.08181,
+     "z": 406,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barbarine",
+     "lat": 50.89654,
+     "lon": 14.08191,
+     "z": 418,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Ring und Einstiegswand",
+     "von_z": 375,
+     "bis_z": 388,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.1999er.gipfelbuch.de/page_h84.htm"
+    },
+    {
+     "name": "Riss bis unter den Gipfelkopf",
+     "von_z": 388,
+     "bis_z": 406,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.1999er.gipfelbuch.de/page_h84.htm"
+    },
+    {
+     "name": "Gipfelkopf von der Talseite",
+     "von_z": 406,
+     "bis_z": 418,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
    "stufe": "C",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Barbarine"
+    "https://en.wikipedia.org/wiki/Barbarine",
+    "https://de.wikipedia.org/wiki/Barbarine",
+    "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/area/4830091563",
+    "http://www.1999er.gipfelbuch.de/page_h84.htm"
    ],
-   "offen": "Belegt ist nur, dass Alfred Hermann am 8.7.1924 eine Route auf der Talseite eröffnet hat. Name, Grad und Verlauf fehlen, deshalb ohne Linie. Seit 1975 gesperrt.",
-   "gesucht": [],
+   "offen": "Talseite, unterer Ring und Riss bis unter den Gipfelkopf belegt (8.7.1924), die Linie ist geschätzt. Seit 1975 gesperrt.",
+   "gesucht": [
+    "Barbarine \"Alter Weg\" Fehrmann Perry-Smith Talseite Riss Scharte Beschreibung gipfelbuch Hermann Talweg 1924"
+   ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken. Die Barbarine ist seit 1975 für das Klettern gesperrt.",
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
-   ],
-   "ohne_linie": true
+   ]
   },
   {
    "id": "MM_NEU_BARBARINE_LEICHTESTER_WEG",
@@ -159,78 +239,83 @@
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "unbekannt",
-   "grad_uiaa": null,
+   "grad_original": "VI",
+   "grad_uiaa": "V+",
    "wert_fels": 5,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "pfeiler",
    "wegpunkte": [
     {
-     "name": "Wandfuß Barbarine",
+     "name": "Einstieg in der Scharte",
      "lat": 50.89654,
-     "lon": 14.08211,
-     "z": 384,
+     "lon": 14.08206,
+     "z": 392,
      "genau": "geschätzt"
     },
     {
-     "name": "Unter dem Gipfelkopf",
-     "lat": 50.89654,
-     "lon": 14.08201,
-     "z": 418,
+     "name": "Schulter mit Ring",
+     "lat": 50.89649,
+     "lon": 14.08199,
+     "z": 408,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Barbarine",
      "lat": 50.89654,
      "lon": 14.08191,
-     "z": 427,
+     "z": 418,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Riss bis unter den Gipfelkopf",
-     "von_z": 384,
-     "bis_z": 418,
+     "name": "Riss zur Schulter",
+     "von_z": 392,
+     "bis_z": 408,
      "baustein": "Riss",
      "fels": 5,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 2,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": null
+     "quelle": "https://czippe.hier-im-netz.de/HomepageClassic01/barbarin.htm"
     },
     {
-     "name": "Überhang am Gipfelkopf",
-     "von_z": 418,
-     "bis_z": 427,
+     "name": "Gipfelkopf mit Überhang",
+     "von_z": 408,
+     "bis_z": 418,
      "baustein": "Dach und Überhang",
      "fels": 5,
      "eis": 0,
      "steil_grad": 95,
      "griffe": 2,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": null
+     "quelle": "https://de.wikipedia.org/wiki/Barbarine"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://en.wikipedia.org/wiki/Barbarine",
     "https://www.deutsche-digitale-bibliothek.de/item/R4YWF2MYQQKDQ45YRZM24DMKOAMHXYDH",
-    "https://www.saechsische-schweiz.de/ausflugsziele/barbarine?type=1773135491"
+    "https://www.saechsische-schweiz.de/ausflugsziele/barbarine?type=1773135491",
+    "https://de.wikipedia.org/wiki/Barbarine",
+    "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/area/4830091563",
+    "http://www.1999er.gipfelbuch.de/page_h84.htm",
+    "https://czippe.hier-im-netz.de/HomepageClassic01/barbarin.htm"
    ],
    "offen": "Annahme, dass der Alte Weg der leichteste ist, keine Quelle sagt das. Seit 1975 gesperrt.",
    "gesucht": [
-    "Barbarine Pfaffenstein Kletterfelsen Erstbesteigung 1905 Fehrmann Perry-Smith Alter Weg Kletterwege Sperrung"
+    "Barbarine Pfaffenstein Kletterfelsen Erstbesteigung 1905 Fehrmann Perry-Smith Alter Weg Kletterwege Sperrung",
+    "Barbarine \"Alter Weg\" Fehrmann Perry-Smith Talseite Riss Scharte Beschreibung gipfelbuch Hermann Talweg 1924"
    ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken. Die Barbarine ist seit 1975 für das Klettern gesperrt.",
    "sicherung_quellen": [
@@ -258,10 +343,10 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Wandfuß Abseilseite",
+     "name": "Scharte Abseilseite",
      "lat": 50.89654,
      "lon": 14.08226,
-     "z": 384,
+     "z": 392,
      "genau": "geschätzt"
     },
     {
@@ -275,14 +360,14 @@
      "name": "Gipfel Barbarine",
      "lat": 50.89654,
      "lon": 14.08191,
-     "z": 427,
+     "z": 418,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
      "name": "Untere Abseilstrecke",
-     "von_z": 384,
+     "von_z": 392,
      "bis_z": 405,
      "baustein": "Steile Wand",
      "fels": 0,
@@ -296,12 +381,12 @@
      "alle_tage": null,
      "quelle": null,
      "abseilen": true,
-     "hoehe_m": 21
+     "hoehe_m": 13
     },
     {
      "name": "Obere Abseilstrecke",
      "von_z": 405,
-     "bis_z": 427,
+     "bis_z": 418,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -314,7 +399,7 @@
      "alle_tage": null,
      "quelle": null,
      "abseilen": true,
-     "hoehe_m": 22
+     "hoehe_m": 13
     }
    ],
    "stufe": "C",
