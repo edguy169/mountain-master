@@ -21,8 +21,16 @@ Ausgangspunkt ist `verfahren/` vom 24.12.2026 (Stand nach Schritt 4c). „Allgem
 | `bau.py`, `gipfel_sperren` | Kein Weg vom Fuß zu einem Zielgipfel ist leichter als seine leichteste echte Route (aus Patagonien) | Türme wie die Torre Trieste | ja |
 | `bau.py`, Fuß und Kante der Wand | Ein steiles Wandfeld gehört zum schweren Abschnitt, nicht zum Zustieg | Sonst stand am Fuß jeder Nordwand ein Band mit Wert 1 | ja |
 | `bau.py`, Werte auf der Route | Flacher Absatz nicht so schwer wie der Abschnitt, steiles Feld in leichtem Abschnitt mit Mindestwert, schwerste Stelle auf steilem Feld, `folgt` breiter, gezeichnete Linie ohne Umwege (aus Patagonien) | siehe dort | ja |
-| `bau.py`, `neben` | Mehr Versuche für eine eigene Linie, bis zu 60 Runden (aus Patagonien) | 14 Routen in der Nordwand der Westlichen Zinne auf 350 m Breite | ja |
+| `bau.py`, `neben` | Mehr Versuche für eine eigene Linie, bis zu 60 Runden (aus Patagonien) | viele Routen dicht nebeneinander in den Nordwänden der Zinnen | ja |
 | `bau.py`, `punkt` und Form | Leichter Abschnitt in einer Schlucht springt nicht auf die Wand daneben. Formregeln bis zu 10 Runden und mit derselben Fläche wie in der Prüfung (aus Wadi Rum) | siehe dort | ja |
 | `bau.py` | Kein Wald über der Baumgrenze (aus Patagonien) | dunkle Felsschatten galten als Wald | ja |
 | `packung.py` | Stufen nie kleiner als 0 (aus Patagonien) | kleiner Ausschnitt | ja |
 | `ausgabe.py`, `stueck.py` | Lizenzhinweise der Höhen aus der Konfig | drei neue Quellen | ja |
+| `seiten.py` (neu) | Prüft die Himmelsrichtung im Namen gegen die Bergseite und jede Hütte gegen die Landkarte | Nachtrag vom 24.12.2026, die beiden Prüfungen merken das nicht | ja, wichtig |
+| `laden.py`, Steinschlag | Angabe der Recherche nur bei brüchigem Fels, in Rinnen oder wo beschrieben | Nachtrag vom 24.12.2026 | ja |
+| `wegsuche.py zustiege`, `lage.py` | Zustiege der Wandrouten auf Wegen. Ein Abschnitt endet genau an seinem Wegpunkt (`ende_wp`) | Sonst begann der schwere Teil schon im Zustieg, wenn der Weg vorher auf derselben Höhe war | ja, wichtig |
+| `bau.py`, Teilstücke | Liegt in einer Einheit nur der Zustieg einer Route, dürfen mehrere Routen denselben Weg nehmen | Sonst fielen drei Routen am Pelmo aus der Karte | ja, wichtig |
+| `bau.py`, Wanderweg im schweren Abschnitt | gehört zum nächsten leichten Abschnitt | Als Kletterfeld hatte er keine Form | ja |
+| `bau.py`, `wandstueck` | Einzelne Randpunkte eines Wandnetzes rücken auf das Gelände (höchstens 12 m) | ein Punkt lag daneben | ja |
+| `bau.py`, Reste im Wasser | Neben Wasser zählt auch ein Wandnetz als Rand | Zwei winzige Felder in einer Klamm | ja |
+| `grenze.py` | Randlinie auch dann geschlossen, wenn das Stück den Rand der Höhenkarte berührt | Norden bei Toblach | ja |
