@@ -193,10 +193,10 @@
    "name": "West Ridge / Short Side",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
+   "jahr": 1886,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Stocker, Parker",
+   "rang_bis_1962": 4,
    "frei_bis_1962": null,
    "grad_original": "Very Difficult (Wikipedia), Severe (Skye Guides)",
    "grad_uiaa": "IV-",
@@ -204,7 +204,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Westfuß der Zinne",
@@ -262,18 +262,18 @@
      "quelle": "https://skyeguides.co.uk/?p=423"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1944_files/AJ54%201944%20337-347%20Bicknell%20Skye.pdf",
     "https://skyeguides.co.uk/?p=423",
-    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Dearg",
-    "https://www.geograph.org.uk/photo/1673920"
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Dearg"
    ],
    "gesucht": [
     "Inaccessible Pinnacle West Ridge short side Very Difficult first ascent 1886 Stocker Parker",
     "Inaccessible Pinnacle \"west side\" first climbed 1886 Stocker history Very Difficult 20m",
     "Inaccessible Pinnacle West Ridge first ascent A H Stocker A G Parker 1886 Skye"
    ],
-   "offen": "Jahr und Erstbegeher nicht gefunden. Länge 18 bis 20 m. Grad je nach Quelle verschieden, eingetragen ist der höhere. Aufteilung der zwei Abschnitte geschätzt."
+   "offen": "Jahr und Namen aus Alpine Journal 1944. Länge 18 bis 20 m. Grad je nach Quelle verschieden, eingetragen ist der höhere. Aufteilung der zwei Abschnitte geschätzt. Rang: kleine Seilschaft angenommen."
   },
   {
    "id": "ROUTE_SGRR_DEARG_INACCESSIBLE_PINNACLE_SOUTH_CRACK",
