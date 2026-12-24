@@ -1,0 +1,1015 @@
+{
+ "ziel": "NEU_Fontainebleau_Cuvier und Trois Pignons",
+ "name": "Cuvier und Trois Pignons",
+ "hoehe": 134,
+ "lat": 48.42,
+ "lon": 2.59,
+ "gestein": [
+  {
+   "was": "Sandsteinblöcke",
+   "gestein": "Sandstein, hart",
+   "fest": "fest",
+   "quelle": "https://UKClimbing.com/logbook/crag.php?id=1654"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Bas Cuvier",
+   "lat": 48.446301,
+   "lon": 2.63763,
+   "z": 95,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://27crags.com/crags/Bas-Cuvier/map"
+  },
+  {
+   "art": "markant",
+   "name": "Cul de Chien",
+   "lat": 48.376271,
+   "lon": 2.523445,
+   "z": 81,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbingaway.fr/en/climbing-areas/fontainebleau-les-trois-pignons-le-cul-de-chien"
+  },
+  {
+   "art": "markant",
+   "name": "95.2",
+   "lat": 48.38593,
+   "lon": 2.52922,
+   "z": 88,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.harasdelafontaine.com/en/cottage-rock-climbing-fontainebleau"
+  }
+ ],
+ "bemerkung_orte": "Zwei Gebiete etwa acht Kilometer auseinander. Keine Gipfel, nur einzelne Blöcke von wenigen Metern.",
+ "bemerkung_fehlend": "Erfasst sind 10 Blöcke. Nicht erfasst sind zum Beispiel La Stalingrad (1950, Paul Jouy) und die nummerierten Parcours.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_BLEAU_WEHRLIN",
+   "name": "La Fissure Wehrlin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1908,
+   "erstbegeher": [
+    "Jacques Wehrlin"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Fb 3+",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Fuß La Fissure Wehrlin",
+     "lat": 48.4461,
+     "lon": 2.6393,
+     "z": 91,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte La Fissure Wehrlin",
+     "lat": 48.44611,
+     "lon": 2.6393,
+     "z": 93,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg La Fissure Wehrlin",
+     "lat": 48.44612,
+     "lon": 2.6393,
+     "z": 95,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Großer Riss",
+     "von_z": 91,
+     "bis_z": 95,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/5615/la-fissure-wehrlin"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing-history.org/climb/5615/la-fissure-wehrlin",
+    "https://kaskadcoaching.com/blog/bas-cuvier-fontainebleau"
+   ],
+   "offen": "Erster Aufstieg mit Nagelschuhen. Lage im Gebiet und Höhe des Blocks sind geschätzt.",
+   "gesucht": [
+    "Fissure Wehrlin Bas Cuvier 1908 Jacques Wehrlin bloc"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BLEAU_PRESTAT",
+   "name": "La Prestat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1914,
+   "erstbegeher": [
+    "Jacques de Lépiney"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Fb 4 (vor dem Ausbruch), heute 3+",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Fuß La Prestat",
+     "lat": 48.44625,
+     "lon": 2.6376,
+     "z": 91,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte La Prestat",
+     "lat": 48.44626,
+     "lon": 2.6376,
+     "z": 93,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg La Prestat",
+     "lat": 48.44627,
+     "lon": 2.6376,
+     "z": 95,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurze Rissfolge",
+     "von_z": 91,
+     "bis_z": 93,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/1246/la-prestat-(pre-break)"
+    },
+    {
+     "name": "Ausstieg auf den Block",
+     "von_z": 93,
+     "bis_z": 95,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/1246/la-prestat-(pre-break)"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing-history.org/climb/1246/la-prestat-(pre-break)",
+    "https://fr-academic.com/dic.nsf/frwiki/593329"
+   ],
+   "offen": "Nach Louis Prestat benannt. Eine Platte ist später ausgebrochen. Form des Zuges nicht genau belegt. Lage im Gebiet und Höhe des Blocks sind geschätzt.",
+   "gesucht": [
+    "La Prestat Bas Cuvier 1914 Lépiney fissure bloc description"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BLEAU_ANGLE_ALLAIN",
+   "name": "L'Angle Allain",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "erstbegeher": [
+    "Pierre Allain"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Fb 5+ (Mountain Project: 6A)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß L'Angle Allain",
+     "lat": 48.44554,
+     "lon": 2.64688,
+     "z": 130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte L'Angle Allain",
+     "lat": 48.44555,
+     "lon": 2.64688,
+     "z": 132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg L'Angle Allain",
+     "lat": 48.44556,
+     "lon": 2.64688,
+     "z": 134,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Scharfe Kante",
+     "von_z": 130,
+     "bis_z": 134,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/201108531/langle-allain"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/201108531/langle-allain",
+    "https://www.planetmountain.com/en/news/climbing/c-etait-demain-the-first-8a-boulder-problem-in-fontainebleau.html"
+   ],
+   "offen": "Block am Cuvier Rempart. Lage im Gebiet und Höhe des Blocks sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/201108531/langle-allain L'Angle Allain"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BLEAU_MARIE_ROSE",
+   "name": "La Marie Rose",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": [
+    "René Ferlet"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Fb 6a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß La Marie Rose",
+     "lat": 48.44635,
+     "lon": 2.6375,
+     "z": 95,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte La Marie Rose",
+     "lat": 48.44636,
+     "lon": 2.6375,
+     "z": 97,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg La Marie Rose",
+     "lat": 48.44637,
+     "lon": 2.6375,
+     "z": 99,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kleine Leiste und runde Tritte",
+     "von_z": 95,
+     "bis_z": 97,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/travel/classic-routes-fontainebleaus-la-marie-rose/"
+    },
+    {
+     "name": "Zwei weite Züge",
+     "von_z": 97,
+     "bis_z": 98,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/travel/classic-routes-fontainebleaus-la-marie-rose/"
+    },
+    {
+     "name": "Aufstützen auf den flachen Block",
+     "von_z": 98,
+     "bis_z": 99,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/travel/classic-routes-fontainebleaus-la-marie-rose/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbing.com/travel/classic-routes-fontainebleaus-la-marie-rose/",
+    "https://fr.wikipedia.org/wiki/Ren%C3%A9_Ferlet",
+    "https://www.planetmountain.com/en/news/climbing/c-etait-demain-the-first-8a-boulder-problem-in-fontainebleau.html"
+   ],
+   "offen": "Manche Quellen nennen auch Pierre Allain. Nummer 22 im roten Parcours. Lage im Gebiet und Höhe des Blocks sind geschätzt.",
+   "gesucht": [
+    "Fontainebleau Cuvier historique premiers blocs Marie-Rose 1946 René Ferlet La Prestat bloc historique cotation",
+    "Seite geöffnet https://www.planetmountain.com/en/news/climbing/c-etait-demain-the-first-8a-boulder-problem-in-fontainebleau.html La Marie Rose"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BLEAU_CARRE_DAS",
+   "name": "Le Carré d'As",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1950,
+   "erstbegeher": [
+    "Paul Jouy"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Fb 6C+",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß Le Carré d'As",
+     "lat": 48.44615,
+     "lon": 2.639,
+     "z": 90,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Le Carré d'As",
+     "lat": 48.44616,
+     "lon": 2.639,
+     "z": 92,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Le Carré d'As",
+     "lat": 48.44617,
+     "lon": 2.639,
+     "z": 94,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwere Wandstelle",
+     "von_z": 90,
+     "bis_z": 94,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/1249/le-carre-d’as"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing-history.org/climb/1249/le-carre-d’as",
+    "https://www.ukclimbing.com/logbook/c.php?i=33943"
+   ],
+   "offen": "Nummer 30 im schwarzen Parcours. Züge nicht belegt. Lage im Gebiet und Höhe des Blocks sind geschätzt.",
+   "gesucht": [
+    "Le Carré d'As Bas Cuvier bloc Jouy première 6c"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BLEAU_JOKER",
+   "name": "La Joker",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": [
+    "Robert Paragot"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Fb 7A",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß La Joker",
+     "lat": 48.4464,
+     "lon": 2.63775,
+     "z": 96,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte La Joker",
+     "lat": 48.44641,
+     "lon": 2.63775,
+     "z": 98,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg La Joker",
+     "lat": 48.44642,
+     "lon": 2.63775,
+     "z": 100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schlüsselstelle",
+     "von_z": 96,
+     "bis_z": 99,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/1247/la-joker"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 99,
+     "bis_z": 100,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/1247/la-joker"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing-history.org/climb/1247/la-joker"
+   ],
+   "offen": "Züge nicht belegt. Erster Block im siebten Grad, nachträglich so eingestuft. Lage im Gebiet und Höhe des Blocks sind geschätzt.",
+   "gesucht": [
+    "La Joker Bas Cuvier 1953 Robert Paragot bloc 7a description",
+    "Seite geöffnet https://climbing-history.org/climb/1247/la-joker La Joker"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BLEAU_ABATTOIR",
+   "name": "L'Abattoir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": [
+    "Michel Libert"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Fb 7A+ (erstbewertet 7A)",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß L'Abattoir",
+     "lat": 48.44622,
+     "lon": 2.63785,
+     "z": 92,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte L'Abattoir",
+     "lat": 48.44623,
+     "lon": 2.63785,
+     "z": 94,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg L'Abattoir",
+     "lat": 48.44624,
+     "lon": 2.63785,
+     "z": 96,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überhängende Stelle",
+     "von_z": 92,
+     "bis_z": 96,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/5610/labattoir"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing-history.org/climb/5610/labattoir"
+   ],
+   "offen": "Verlauf nicht belegt. Lage im Gebiet und Höhe des Blocks sind geschätzt.",
+   "gesucht": [
+    "L'Abattoir Bas Cuvier Michel Libert 1960 bloc 7a"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BLEAU_CETAIT_DEMAIN",
+   "name": "C'était demain",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": [
+    "Jacky Godoffe"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fb 8A",
+   "grad_uiaa": "X",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß C'était demain",
+     "lat": 48.44545,
+     "lon": 2.647,
+     "z": 130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte C'était demain",
+     "lat": 48.44546,
+     "lon": 2.647,
+     "z": 132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg C'était demain",
+     "lat": 48.44547,
+     "lon": 2.647,
+     "z": 134,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zug zum bekannten Untergriff",
+     "von_z": 130,
+     "bis_z": 132,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/1250"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 132,
+     "bis_z": 134,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/1250"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing-history.org/climb/1250",
+    "https://www.planetmountain.com/en/news/climbing/c-etait-demain-the-first-8a-boulder-problem-in-fontainebleau.html"
+   ],
+   "offen": "Sechs Monate Arbeit laut Quelle. Lage im Gebiet und Höhe des Blocks sind geschätzt.",
+   "gesucht": [
+    "C'était demain Cuvier Rempart Jacky Godoffe 1984 premier 8a bloc",
+    "Seite geöffnet https://www.planetmountain.com/en/news/climbing/c-etait-demain-the-first-8a-boulder-problem-in-fontainebleau.html C'était demain"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BLEAU_TOIT_CUL_DE_CHIEN",
+   "name": "Le Toit du Cul de Chien",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [
+    "Jo Montchaussé"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fb 7A (erstbewertet 6B)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "dach",
+   "wegpunkte": [
+    {
+     "name": "Fuß Le Toit du Cul de Chien",
+     "lat": 48.377,
+     "lon": 2.523,
+     "z": 74,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Le Toit du Cul de Chien",
+     "lat": 48.37701,
+     "lon": 2.523,
+     "z": 76,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Le Toit du Cul de Chien",
+     "lat": 48.37702,
+     "lon": 2.523,
+     "z": 78,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unter dem Dach",
+     "von_z": 74,
+     "bis_z": 76,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 120,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/8067/le-toit-du-cul-de-chien"
+    },
+    {
+     "name": "Über die Dachkante",
+     "von_z": 76,
+     "bis_z": 78,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/8067/le-toit-du-cul-de-chien"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing-history.org/climb/8067/le-toit-du-cul-de-chien"
+   ],
+   "offen": "Jahr nicht belegt. Damals ohne Sturzmatte. Lage im Gebiet und Höhe des Blocks sind geschätzt.",
+   "gesucht": [
+    "Toit du Cul de Chien Trois Pignons bloc première ascension cotation description",
+    "Seite geöffnet https://climbing-history.org/climb/8067/le-toit-du-cul-de-chien Le Toit du Cul de Chien"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_BLEAU_PTIT_TOIT",
+   "name": "Le P'tit Toit (95.2)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fb 6B+ (bis 2002: 7a)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "dach",
+   "wegpunkte": [
+    {
+     "name": "Fuß Le P'tit Toit (95.2)",
+     "lat": 48.38593,
+     "lon": 2.52922,
+     "z": 88,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Le P'tit Toit (95.2)",
+     "lat": 48.38594,
+     "lon": 2.52922,
+     "z": 89,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Le P'tit Toit (95.2)",
+     "lat": 48.38595,
+     "lon": 2.52922,
+     "z": 91,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quergang unter dem kleinen Dach",
+     "von_z": 88,
+     "bis_z": 90,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fontainebleaupassion.blogspot.com/2015/01/p-toit.html"
+    },
+    {
+     "name": "Um die Ecke und hinauf",
+     "von_z": 90,
+     "bis_z": 91,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fontainebleaupassion.blogspot.com/2015/01/p-toit.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://fontainebleaupassion.blogspot.com/2015/01/p-toit.html"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Griffe durch Bürsten verändert. Lage im Gebiet und Höhe des Blocks sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://fontainebleaupassion.blogspot.com/2015/01/p-toit.html Le P'tit Toit"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_BLEAU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (La Fissure Wehrlin)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1908,
+   "erstbegeher": [
+    "Jacques Wehrlin"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Fb 3+",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Fuß La Fissure Wehrlin",
+     "lat": 48.4461,
+     "lon": 2.6393,
+     "z": 91,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte La Fissure Wehrlin",
+     "lat": 48.44611,
+     "lon": 2.6393,
+     "z": 93,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg La Fissure Wehrlin",
+     "lat": 48.44612,
+     "lon": 2.6393,
+     "z": 95,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Großer Riss",
+     "von_z": 91,
+     "bis_z": 95,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/5615/la-fissure-wehrlin"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing-history.org/climb/5615/la-fissure-wehrlin",
+    "https://kaskadcoaching.com/blog/bas-cuvier-fontainebleau"
+   ],
+   "offen": "Gleiche Linie wie die Fissure Wehrlin.",
+   "gesucht": [
+    "Fissure Wehrlin Bas Cuvier 1908 Jacques Wehrlin bloc"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_BLEAU_WEHRLIN"
+  },
+  {
+   "id": "MM_NEU_BLEAU_ABSTIEG",
+   "name": "Abstieg über die Rückseite des Blocks",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abklettern",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß Rückseite",
+     "lat": 48.4463,
+     "lon": 2.6375,
+     "z": 95,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockkante",
+     "lat": 48.44633,
+     "lon": 2.6375,
+     "z": 97,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Marie Rose",
+     "lat": 48.44637,
+     "lon": 2.6375,
+     "z": 99,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandboden zum Block",
+     "von_z": 95,
+     "bis_z": 96,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/travel/classic-routes-fontainebleaus-la-marie-rose/"
+    },
+    {
+     "name": "Stufen auf der Rückseite",
+     "von_z": 96,
+     "bis_z": 99,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/travel/classic-routes-fontainebleaus-la-marie-rose/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.climbing.com/travel/classic-routes-fontainebleaus-la-marie-rose/"
+   ],
+   "offen": "Verlauf geschätzt, Rückseite nicht belegt.",
+   "gesucht": [],
+   "vor_1963": null
+  }
+ ]
+}
