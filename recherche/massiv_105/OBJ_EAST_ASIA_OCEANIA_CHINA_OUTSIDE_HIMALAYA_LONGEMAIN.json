@@ -90,7 +90,7 @@
    "frei_bis_1962": null,
    "grad_original": "etwa Alaska Grad 4",
    "grad_uiaa": null,
-   "wert_fels": 1,
+   "wert_fels": 3,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "grat",
@@ -131,10 +131,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westgrat über dem ersten Aufschwung",
-     "lat": 29.65236,
-     "lon": 101.8225,
-     "z": 5450,
+     "name": "Kleine Felsstufe am Westgrat",
+     "lat": 29.6528,
+     "lon": 101.821,
+     "z": 5360,
      "genau": "geschätzt"
     },
     {
@@ -145,10 +145,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Oberer Westgrat",
-     "lat": 29.65042,
-     "lon": 101.83347,
-     "z": 6050,
+     "name": "Querung neben dem Grat unter P 6074",
+     "lat": 29.6505,
+     "lon": 101.833,
+     "z": 6010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisabbrüche unter dem Gipfel",
+     "lat": 29.6515,
+     "lon": 101.8366,
+     "z": 6200,
      "genau": "geschätzt"
     },
     {
@@ -161,13 +168,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Talweg auf den Moränen",
+     "name": "Von der Wiese ins Gletschertal",
      "von_z": 3870,
      "bis_z": 4330,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 12,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -177,7 +184,7 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Gletscher zum vorgeschobenen Lager",
+     "name": "Gletscher zum vorgeschobenen Lager, 3 Stunden vom Basislager",
      "von_z": 4330,
      "bis_z": 4700,
      "baustein": "Flacher Gletscher",
@@ -193,46 +200,46 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Gletscherboden unter Eisbrüchen",
+     "name": "Zum Fuß der Rinne",
      "von_z": 4700,
      "bis_z": 4890,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 25,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Fegefeuerrinne mit tiefem losem Schnee",
+     "name": "Fegefeuerrinne mit haltlosem Schnee auf den Grat beim dreieckigen Nebengipfel",
      "von_z": 4890,
      "bis_z": 5270,
      "baustein": "Rinne",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 48,
-     "griffe": 1,
+     "steil_grad": 45,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
     },
     {
-     "name": "Erster Gratabschnitt",
+     "name": "Westgrat vom Lager 1 zur Felsstufe",
      "von_z": 5270,
-     "bis_z": 5750,
+     "bis_z": 5340,
      "baustein": "Firngrat",
-     "fels": 1,
+     "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
-     "griffe": 1,
+     "steil_grad": 35,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
@@ -241,9 +248,57 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Aufschwünge mit hartem Firn",
+     "name": "Kleine Felsstufe, mit Fixseil gesichert",
+     "von_z": 5340,
+     "bis_z": 5380,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Westgrat über den Nebengipfel zum Lager 2",
+     "von_z": 5380,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Oberer Westgrat mit Querung unter P 6074",
      "von_z": 5750,
-     "bis_z": 6050,
+     "bis_z": 6074,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Zerfurchte Eisabbrüche kurz unter dem breiten Gipfel",
+     "von_z": 6074,
+     "bis_z": 6294,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
@@ -252,38 +307,22 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": null,
+     "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
-    },
-    {
-     "name": "Gipfelgrat",
-     "von_z": 6050,
-     "bis_z": 6294,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
     }
    ],
-   "stufe": "A",
+   "stufe": "B",
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/",
     "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
    ],
    "gesucht": [
-    "Longemain 6294m climbing 2012 attempt Daxue Shan west ridge repeat",
-    "朗格曼因峰 6294 攀登 路线 登顶",
-    "Daddomain 6380m first ascent 2004 Longemain west ridge AAJ Lapsha"
+    "朗格曼因 6294米 西山脊 攀登 路线 炼狱沟 营地 首登 2012 雪崩",
+    "Longemain 6294 west ridge Purgatory Gully 2004 camp 5270 sastrugi summit Waters Kippax",
+    "Daddomain 6380 first ascent west ridge MEF report 2004 New Zealand Daxue Shan"
    ],
-   "offen": "Belegt: Fegefeuerrinne (im Bericht Purgatory Gully) auf den Westgrat, Lager 1 bei 5270 m, Lager 2 um 5750 m, Gipfel am 20. Oktober, etwa Alaska Grad 4. Hangneigungen nennt der Bericht nicht, sie sind geschätzt, ebenso alle Lagen",
+   "offen": "Belegt: Fegefeuerrinne (im Bericht Purgatory Gully) auf den Westgrat, Lager 1 bei 5270 m, kleine Felsstufe mit Fixseil, Lager 2 um 5750 m über dem Nebengipfel, Querung unter P 6074, Eisabbrüche unter dem Gipfel, Gipfel am 20. Oktober um 16.20 Uhr, Alaska Grad 4. Hangneigungen und Längen nennt keine Quelle, sie sind geschätzt, ebenso alle Lagen",
    "jahr_genau": "belegt"
   },
   {
@@ -388,11 +427,11 @@
     "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
    ],
    "gesucht": [
-    "Longemain 6294m climbing 2012 attempt Daxue Shan west ridge repeat",
-    "朗格曼因峰 6294 攀登 路线 登顶",
-    "Daddomain 6380m first ascent 2004 Longemain west ridge AAJ Lapsha"
+    "朗格曼因 6294米 西山脊 攀登 路线 炼狱沟 营地 首登 2012 雪崩",
+    "Longemain 6294 west ridge Purgatory Gully 2004 camp 5270 sastrugi summit Waters Kippax",
+    "Daddomain 6380 first ascent west ridge MEF report 2004 New Zealand Daxue Shan"
    ],
-   "offen": "Belegt ist nur ein Satz: 2012 wegen einer Lawine bei 5300 m abgebrochen. Dass der Versuch auf der Linie von 2004 lief, ist angenommen"
+   "offen": "Belegt ist nur ein Satz: 2012 wegen einer Lawine bei 5300 m abgebrochen. Keine Quelle nennt den Verlauf. Dass der Versuch auf der Linie von 2004 lief, ist angenommen"
   },
   {
    "id": "MM_NEU_LONGEMAIN_LEICHTESTER_WEG",
@@ -406,7 +445,7 @@
    "frei_bis_1962": null,
    "grad_original": "etwa Alaska Grad 4",
    "grad_uiaa": null,
-   "wert_fels": 1,
+   "wert_fels": 3,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "grat",
@@ -447,10 +486,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westgrat über dem ersten Aufschwung",
-     "lat": 29.65236,
-     "lon": 101.8225,
-     "z": 5450,
+     "name": "Kleine Felsstufe am Westgrat",
+     "lat": 29.6528,
+     "lon": 101.821,
+     "z": 5360,
      "genau": "geschätzt"
     },
     {
@@ -461,10 +500,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Oberer Westgrat",
-     "lat": 29.65042,
-     "lon": 101.83347,
-     "z": 6050,
+     "name": "Querung neben dem Grat unter P 6074",
+     "lat": 29.6505,
+     "lon": 101.833,
+     "z": 6010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisabbrüche unter dem Gipfel",
+     "lat": 29.6515,
+     "lon": 101.8366,
+     "z": 6200,
      "genau": "geschätzt"
     },
     {
@@ -477,13 +523,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Talweg auf den Moränen",
+     "name": "Von der Wiese ins Gletschertal",
      "von_z": 3870,
      "bis_z": 4330,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 12,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -493,7 +539,7 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Gletscher zum vorgeschobenen Lager",
+     "name": "Gletscher zum vorgeschobenen Lager, 3 Stunden vom Basislager",
      "von_z": 4330,
      "bis_z": 4700,
      "baustein": "Flacher Gletscher",
@@ -509,46 +555,46 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Gletscherboden unter Eisbrüchen",
+     "name": "Zum Fuß der Rinne",
      "von_z": 4700,
      "bis_z": 4890,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 25,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Fegefeuerrinne mit tiefem losem Schnee",
+     "name": "Fegefeuerrinne mit haltlosem Schnee auf den Grat beim dreieckigen Nebengipfel",
      "von_z": 4890,
      "bis_z": 5270,
      "baustein": "Rinne",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 48,
-     "griffe": 1,
+     "steil_grad": 45,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
     },
     {
-     "name": "Erster Gratabschnitt",
+     "name": "Westgrat vom Lager 1 zur Felsstufe",
      "von_z": 5270,
-     "bis_z": 5750,
+     "bis_z": 5340,
      "baustein": "Firngrat",
-     "fels": 1,
+     "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
-     "griffe": 1,
+     "steil_grad": 35,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
@@ -557,9 +603,57 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Aufschwünge mit hartem Firn",
+     "name": "Kleine Felsstufe, mit Fixseil gesichert",
+     "von_z": 5340,
+     "bis_z": 5380,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Westgrat über den Nebengipfel zum Lager 2",
+     "von_z": 5380,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Oberer Westgrat mit Querung unter P 6074",
      "von_z": 5750,
-     "bis_z": 6050,
+     "bis_z": 6074,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Zerfurchte Eisabbrüche kurz unter dem breiten Gipfel",
+     "von_z": 6074,
+     "bis_z": 6294,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
@@ -568,25 +662,9 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": null,
+     "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
-    },
-    {
-     "name": "Gipfelgrat",
-     "von_z": 6050,
-     "bis_z": 6294,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
     }
    ],
    "stufe": "B",
@@ -595,9 +673,9 @@
     "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
    ],
    "gesucht": [
-    "Longemain 6294m climbing 2012 attempt Daxue Shan west ridge repeat",
-    "朗格曼因峰 6294 攀登 路线 登顶",
-    "Daddomain 6380m first ascent 2004 Longemain west ridge AAJ Lapsha"
+    "朗格曼因 6294米 西山脊 攀登 路线 炼狱沟 营地 首登 2012 雪崩",
+    "Longemain 6294 west ridge Purgatory Gully 2004 camp 5270 sastrugi summit Waters Kippax",
+    "Daddomain 6380 first ascent west ridge MEF report 2004 New Zealand Daxue Shan"
    ],
    "offen": "Gleiche Linie wie die Erstbesteigung, die einzige bekannte Route",
    "gleich_wie": "ROUTE_MX_LONGEMAIN_WEST_RIDGE_FIRST_ASCENT_ROUTE",
@@ -616,7 +694,7 @@
    "frei_bis_1962": null,
    "grad_original": "etwa Alaska Grad 4",
    "grad_uiaa": null,
-   "wert_fels": 1,
+   "wert_fels": 3,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "grat",
@@ -657,10 +735,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westgrat über dem ersten Aufschwung",
-     "lat": 29.65236,
-     "lon": 101.8225,
-     "z": 5450,
+     "name": "Kleine Felsstufe am Westgrat",
+     "lat": 29.6528,
+     "lon": 101.821,
+     "z": 5360,
      "genau": "geschätzt"
     },
     {
@@ -671,10 +749,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Oberer Westgrat",
-     "lat": 29.65042,
-     "lon": 101.83347,
-     "z": 6050,
+     "name": "Querung neben dem Grat unter P 6074",
+     "lat": 29.6505,
+     "lon": 101.833,
+     "z": 6010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisabbrüche unter dem Gipfel",
+     "lat": 29.6515,
+     "lon": 101.8366,
+     "z": 6200,
      "genau": "geschätzt"
     },
     {
@@ -687,13 +772,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Talweg auf den Moränen",
+     "name": "Von der Wiese ins Gletschertal",
      "von_z": 3870,
      "bis_z": 4330,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 12,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -703,7 +788,7 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Gletscher zum vorgeschobenen Lager",
+     "name": "Gletscher zum vorgeschobenen Lager, 3 Stunden vom Basislager",
      "von_z": 4330,
      "bis_z": 4700,
      "baustein": "Flacher Gletscher",
@@ -719,46 +804,46 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Gletscherboden unter Eisbrüchen",
+     "name": "Zum Fuß der Rinne",
      "von_z": 4700,
      "bis_z": 4890,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 25,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Fegefeuerrinne mit tiefem losem Schnee",
+     "name": "Fegefeuerrinne mit haltlosem Schnee auf den Grat beim dreieckigen Nebengipfel",
      "von_z": 4890,
      "bis_z": 5270,
      "baustein": "Rinne",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 48,
-     "griffe": 1,
+     "steil_grad": 45,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
     },
     {
-     "name": "Erster Gratabschnitt",
+     "name": "Westgrat vom Lager 1 zur Felsstufe",
      "von_z": 5270,
-     "bis_z": 5750,
+     "bis_z": 5340,
      "baustein": "Firngrat",
-     "fels": 1,
+     "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
-     "griffe": 1,
+     "steil_grad": 35,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
@@ -767,9 +852,57 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Aufschwünge mit hartem Firn",
+     "name": "Kleine Felsstufe, mit Fixseil gesichert",
+     "von_z": 5340,
+     "bis_z": 5380,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Westgrat über den Nebengipfel zum Lager 2",
+     "von_z": 5380,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Oberer Westgrat mit Querung unter P 6074",
      "von_z": 5750,
-     "bis_z": 6050,
+     "bis_z": 6074,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Zerfurchte Eisabbrüche kurz unter dem breiten Gipfel",
+     "von_z": 6074,
+     "bis_z": 6294,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
@@ -778,25 +911,9 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": null,
+     "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
-    },
-    {
-     "name": "Gipfelgrat",
-     "von_z": 6050,
-     "bis_z": 6294,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
     }
    ],
    "stufe": "B",
@@ -805,9 +922,9 @@
     "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
    ],
    "gesucht": [
-    "Longemain 6294m climbing 2012 attempt Daxue Shan west ridge repeat",
-    "朗格曼因峰 6294 攀登 路线 登顶",
-    "Daddomain 6380m first ascent 2004 Longemain west ridge AAJ Lapsha"
+    "朗格曼因 6294米 西山脊 攀登 路线 炼狱沟 营地 首登 2012 雪崩",
+    "Longemain 6294 west ridge Purgatory Gully 2004 camp 5270 sastrugi summit Waters Kippax",
+    "Daddomain 6380 first ascent west ridge MEF report 2004 New Zealand Daxue Shan"
    ],
    "offen": "2004 zurück über Lager 2 ins vorgeschobene Lager. Punkte und Abschnitte in Aufstiegsrichtung",
    "gleich_wie": "ROUTE_MX_LONGEMAIN_WEST_RIDGE_FIRST_ASCENT_ROUTE",
