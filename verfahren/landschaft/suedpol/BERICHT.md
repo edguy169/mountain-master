@@ -30,7 +30,7 @@
 
 ## Fragen mit Vorschlag
 
-1. **Wer zählt als Erster?** Am Pol war Amundsen schon 1911, aber auf einem anderen Weg. Diese Strecke ging erst 1989 jemand ganz. Vorschlag: Wer sie im Spiel vor 1989 schafft, zählt als Erster, weil das Konzept Ansehen nur für genau diese Route gibt. So ist es eingetragen.
+1. **Wer zählt als Erster?** Am Pol war Amundsen schon 1911, aber auf einem anderen Weg. Diese Strecke ging erst 1989 jemand ganz. Vorschlag: Wer sie im Spiel vor 1989 schafft, zählt als Erster, weil das Konzept Ansehen nur für genau diese Route gibt. **Entschieden am 24.12.2026 vom Auftraggeber:** Es geht darum, den Pol zu erreichen, also ist Amundsen (1911) der Erste, egal von wo er kam. Geändert.
 2. **Ab wann gibt es Nachschub unterwegs?** Für die drei Nachschubpunkte fand sich kein Jahr. Vorschlag: ab 1987, als das erste Lager für Flüge ins Innere entstand. Vorher muss man alles selbst ziehen. So ist es eingetragen.
 3. **Kurze Abenteuer feiner?** Südgeorgien (41 km), Jostedalsbreen (65 km) und Grand Canyon (68 km) wären mit einem Punkt je 500 m sehr grob. Vorschlag: dort ein Punkt je 100 m. Das Programm kann das schon.
 

@@ -227,4 +227,4 @@ Der Ordner liegt neben den Massiven. In `index.json` steht `"art":"Abenteuer"`, 
 - `abschnitte` ohne Lücke, `punkt_von` bis `punkt_bis` (der Endpunkt ist der Anfang des nächsten), `boden` (Wortlaut der Recherche, danach geht das Tempo), Höhen, `aufstieg_m`, `abstieg_m`, `spalten_anteil`, `gefahren` als `art` (Kürzel), `stufe` 1 leicht bis 3 schwer und `text`.
 - `stellen`, einzelne belegte Stellen mit eigener Gefahr innerhalb der Abschnitte, mit Quelle.
 - `stationen` mit `baujahr`, `abriss` (wie bei Hütten), `km` und `abstand_m` zur Linie, `an_der_route`. `orte` sind Namen für die Karte (`berg`, `gebirge`, `bucht`, `eis`, `landschaft`).
-- `erste` (wer diese Route zuerst ging), `rekorde`, `jahreszeit`, `stand_1963`, `anreise`, `varianten`, `quellen` aus der Recherche.
+- `erste` (wer das Abenteuer zuerst geschafft hat, egal auf welcher Linie), `rekorde`, `jahreszeit`, `stand_1963`, `anreise`, `varianten`, `quellen` aus der Recherche.
