@@ -10,6 +10,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 268.1 Independence Peak | 198 km² (Liste 113) | 56.364 | 16, 4 | 9,4 | ja, ja | 28 von 71, bis 2,2 km |
 | 124.1 Khan Tengri und Pobeda | 620 km² (Liste 757) | 274.013 | 46, 12 | 51,5 | ja, ja | 185 von 310, bis 8 km |
 | 87.1 Ala Archa | 100 km² (Liste 154) | rund 53.000 | 47, 6 | 17,7 | ja, ja | Korona 410 m daneben (vierter statt sechster Turm), 0 falsch gemeldet |
+| 239.1 Kokshaal-Too | 593 km² (Liste 448) | 212.916 | 30, 4 | 37,3 | ja, ja | 0 falsch gemeldet, Pik Sabor geklärt |
 
 ## Höhen der NASA
 
@@ -43,6 +44,7 @@ Die ersten vier brauchen den Schlüssel also nicht und werden zuerst gebaut.
 - **268.1.** Größer wegen des Zustiegs von Süden. Gestein Granit und Baumgrenze geschätzt. Bei Kondakow, Staroselz, Studenin und Chazkewitsch ist nur die Bergseite belegt. Pik Tumanny ist nicht eindeutig (Landkarte 6.542 m, Gelände 6.460 m) und fehlt unter den Nebengipfeln.
 - **124.1.** 87 % NASA, Lücken vor allem in den steilen Wänden, die dadurch zu weich sind. Marmorwand 6.146 statt 6.400 m (Gelände 6.130 m), Kartenliste berichtigt. Gestein und der Südgrat des Pobeda von China geschätzt. Am Pobeda Ost und Pik Walichanow steht je eine kleine künstliche Spitze.
 - **87.1.** 90 % NASA. Free Korea Peak in der Kartenliste auf 4.777 m berichtigt (Landkarte und Messung), in der Karte 4.765 m. Die Koronahütten fehlen in der Landkarte, das Biwak ist geschätzt. Der 18 km lange Zustieg zur Südseite des Free Korea ist geschätzt.
+- **239.1.** Ab hier nach „Sparsam bauen“. 86 % NASA, die steilsten Wände nur 30 m. **Bekannt falsch, von der Prüfung nicht gemeldet:** The Spear (2016) läuft neben Lost in China statt in der Wandmitte, Dankova 1998 beginnt im Osten statt am Grigorjew-Gletscher. Basislager geschätzt.
 
 ## Hängt
 
@@ -55,3 +57,4 @@ Der Vorschlag ist jeweils schon umgesetzt.
 1. **221.1 teilen?** Ja, sonst würde eine Karte 97 km Leere umfassen.
 2. **Recherche zum Pik Slesova berichtigen?** Vorschlag: ja, eine Notiz mit der richtigen Lage. Die Karte stimmt schon, die Recherche ist unverändert.
 3. **199.1 in zwei Karten teilen, weil die Ziele 20 km auseinanderliegen?** Vorschlag: nein, dazwischen stehen bekannte Berge (Pik Alexander Blok, Piramidalny, Asan).
+4. **239.1, The Spear und Dankova 1998 noch richten?** Vorschlag: ja, mit dem Nachtragen von Routen, ohne Neubau.

@@ -1,0 +1,797 @@
+{
+ "nr": 193,
+ "name": "Western Kokshaal-Too",
+ "ordner": "massiv_193_western_kokshaal_too",
+ "stueck": "239.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  193
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 13,
+ "halbkugel": "N",
+ "baumgrenze": 2900,
+ "schneegrenze": 4300,
+ "hauptwind_grad": 263,
+ "gestein": {
+  "standard": "Kalkstein",
+  "fest": 1,
+  "flaechen": [],
+  "text": "Geschätzt nach Expeditionsberichten: im Westen um Kyzyl Asker und Komarowa-Gletscher guter Granit, im Osten um Dankova meist schlechter Kalk mit etwas Umwandlungsgestein. Grenzen als Kreise gesetzt, keine geologische Karte",
+  "gebiete": [
+   {
+    "name": "Granit am Kyzyl Asker",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     41.028,
+     77.34,
+     5200
+    ]
+   },
+   {
+    "name": "Granit am Komarowa-Gletscher",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     41.028,
+     77.425,
+     5000
+    ]
+   },
+   {
+    "name": "Brüchiger Kalk an der Südseite des Dankova",
+    "gestein": "Kalkstein",
+    "fest": 2,
+    "umkreis": [
+     41.052,
+     77.67,
+     1500
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Dankova Peak",
+   "lat": 41.058989,
+   "lon": 77.683362,
+   "z": 5982,
+   "id": "OBJ_TIEN_SHAN_WESTERN_KOKSHAAL_TOO_DANKOVA_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 64 m neben der Kartenliste"
+  },
+  {
+   "name": "Kyzyl Asker",
+   "lat": 41.027751,
+   "lon": 77.335389,
+   "z": 5842,
+   "id": "OBJ_TIEN_SHAN_WESTERN_KOKSHAAL_TOO_KYZYL_ASKER",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 22 m neben der Kartenliste"
+  },
+  {
+   "name": "Pik Sabor",
+   "lat": 41.04066,
+   "lon": 77.356069,
+   "z": 5250,
+   "id": "OBJ_TIEN_SHAN_WESTERN_KOKSHAAL_TOO_PIK_SABOR",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 44 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "hma_kacheln": [
+  174
+ ],
+ "luecke_glatt": [],
+ "zu_pruefen": [],
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Westgletscher, Zunge",
+   "lat": 41.10298,
+   "lon": 77.28253,
+   "art": "tal"
+  },
+  {
+   "name": "Vorland, flacher Rücken West",
+   "lat": 41.12286,
+   "lon": 77.30629,
+   "art": "pass"
+  },
+  {
+   "name": "Vorland Kysyl-Asker-Gletscher",
+   "lat": 41.10868,
+   "lon": 77.33194,
+   "art": "tal"
+  },
+  {
+   "name": "Moränenrücken Nord 1",
+   "lat": 41.11578,
+   "lon": 77.36872,
+   "art": "pass"
+  },
+  {
+   "name": "Vorland 2",
+   "lat": 41.11381,
+   "lon": 77.39364,
+   "art": "tal"
+  },
+  {
+   "name": "Moränenrücken Nord 2",
+   "lat": 41.12055,
+   "lon": 77.41888,
+   "art": "pass"
+  },
+  {
+   "name": "Vorland 3",
+   "lat": 41.11436,
+   "lon": 77.43672,
+   "art": "tal"
+  },
+  {
+   "name": "Rücken Nord 3",
+   "lat": 41.1168,
+   "lon": 77.45834,
+   "art": "pass"
+  },
+  {
+   "name": "Komarowa-Vorland",
+   "lat": 41.1143,
+   "lon": 77.48016,
+   "art": "tal"
+  },
+  {
+   "name": "Flusstal Nord",
+   "lat": 41.13314,
+   "lon": 77.50972,
+   "art": "tal"
+  },
+  {
+   "name": "Tal Nord Mitte",
+   "lat": 41.11211,
+   "lon": 77.54044,
+   "art": "tal"
+  },
+  {
+   "name": "Tal Nord Mitte oben",
+   "lat": 41.08449,
+   "lon": 77.54053,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Nord Mitte",
+   "lat": 41.08093,
+   "lon": 77.56998,
+   "art": "pass"
+  },
+  {
+   "name": "Tal Nord Ost",
+   "lat": 41.09784,
+   "lon": 77.5937,
+   "art": "tal"
+  },
+  {
+   "name": "Tal des Grigorjew-Gletschers",
+   "lat": 41.11041,
+   "lon": 77.6165,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Nordost",
+   "lat": 41.10792,
+   "lon": 77.66176,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher Nordost",
+   "lat": 41.10868,
+   "lon": 77.69139,
+   "art": "tal"
+  },
+  {
+   "name": "Vorland Ostgletscher",
+   "lat": 41.10365,
+   "lon": 77.72002,
+   "art": "tal"
+  },
+  {
+   "name": "Ostgletscher",
+   "lat": 41.07867,
+   "lon": 77.73128,
+   "art": "tal"
+  },
+  {
+   "name": "Ostgletscher oben",
+   "lat": 41.04324,
+   "lon": 77.75401,
+   "art": "tal"
+  },
+  {
+   "name": "Grenzkamm Ost",
+   "lat": 41.0149,
+   "lon": 77.75936,
+   "art": "pass"
+  },
+  {
+   "name": "Südtal Ost",
+   "lat": 40.99821,
+   "lon": 77.75214,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Süd 1",
+   "lat": 40.99429,
+   "lon": 77.73355,
+   "art": "pass"
+  },
+  {
+   "name": "Südtal 2",
+   "lat": 40.98744,
+   "lon": 77.716,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Süd 2",
+   "lat": 40.98786,
+   "lon": 77.69798,
+   "art": "pass"
+  },
+  {
+   "name": "Südtal 3",
+   "lat": 40.97673,
+   "lon": 77.67643,
+   "art": "tal"
+  },
+  {
+   "name": "Südtal 3 oben",
+   "lat": 40.99632,
+   "lon": 77.64652,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Süd 3",
+   "lat": 40.98057,
+   "lon": 77.6363,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher Süd 4",
+   "lat": 40.97528,
+   "lon": 77.61307,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Süd 4",
+   "lat": 40.96687,
+   "lon": 77.59931,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher Süd 5",
+   "lat": 40.96871,
+   "lon": 77.58212,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Süd 5",
+   "lat": 40.96482,
+   "lon": 77.56087,
+   "art": "pass"
+  },
+  {
+   "name": "Südtal 6",
+   "lat": 40.96392,
+   "lon": 77.5359,
+   "art": "tal"
+  },
+  {
+   "name": "Südtal 6 West",
+   "lat": 40.97912,
+   "lon": 77.50579,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscherpass Süd",
+   "lat": 40.99531,
+   "lon": 77.4968,
+   "art": "pass"
+  },
+  {
+   "name": "Großer Südgletscher",
+   "lat": 40.99226,
+   "lon": 77.43529,
+   "art": "tal"
+  },
+  {
+   "name": "Südgletscher, Biegung",
+   "lat": 40.96802,
+   "lon": 77.38452,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher Südost",
+   "lat": 40.98659,
+   "lon": 77.35833,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm südlich Kysyl Asker",
+   "lat": 40.98398,
+   "lon": 77.34366,
+   "art": "pass"
+  },
+  {
+   "name": "Südgletscher Kysyl Asker",
+   "lat": 40.98435,
+   "lon": 77.32563,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Südwest",
+   "lat": 40.99651,
+   "lon": 77.2992,
+   "art": "pass"
+  },
+  {
+   "name": "Südtal West",
+   "lat": 40.98831,
+   "lon": 77.27282,
+   "art": "tal"
+  },
+  {
+   "name": "Uigurenpass",
+   "lat": 41.00407,
+   "lon": 77.28487,
+   "art": "pass"
+  },
+  {
+   "name": "Westgletscher oben",
+   "lat": 41.04071,
+   "lon": 77.27001,
+   "art": "tal"
+  }
+ ],
+ "gras_bis": 3900,
+ "schnee_ab": 4200,
+ "hoehen_name": "NASA HMA 8 m (Kachel 174, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "namen_umschrift": {
+  "Краков": "Pik Krakau",
+  "Лунное ребро": "Mondscheingrat",
+  "Джерри Гарсиа": "Jerry Garcia",
+  "Неизвестный": "Pik Neiswestny",
+  "Рототаева": "Pik Rototajewa",
+  "Бабушка": "Babuschka",
+  "Молодежный": "Pik Molodjoschny",
+  "Неизвестный солдат": "Unbekannter Soldat",
+  "БШ": "Pik Sabor (Verniy)",
+  "Застава": "Pik Sastawa",
+  "Эффект бабочки": "Schmetterlingseffekt",
+  "Уйгур": "Pik Uigur",
+  "Точка Слепоты": "Point Blindness",
+  "Пять бастионов": "Fünf Basteien",
+  "Пони": "Pony",
+  "Панорамный": "Pik Panoramny",
+  "Обзорный": "Pik Obsorny",
+  "Ночная бабочка": "Nachtfalter",
+  "Ледяная Стрекоза": "Eislibelle",
+  "Нога бабочки": "Schmetterlingsbein",
+  "Каменная лошадь": "Rock Horse",
+  "Длинный шпиль": "Lange Spitze",
+  "Ворон": "Raven",
+  "Белый веер": "Weißer Fächer",
+  "Ак-Байтал восточный": "Ak-Baital Ost",
+  "Ак-Байтал": "Ak-Baital",
+  "Пирамида": "Pyramide",
+  "Кызыл-Аскер Северный": "Kyzyl Asker Nordgrat",
+  "Кафедральный собор": "Kathedrale",
+  "Забор": "Sabor-Kamm",
+  "Большая белая": "Große Weiße",
+  "Космос": "Pik Kosmos",
+  "Трапеция": "Trapez",
+  "Промежуточный": "Pik Promeschutotschny",
+  "Панфиловской дивизии": "Pik Panfilowskoi Diwisii",
+  "Летавета": "Pik Letaweta",
+  "Кызыл-Аскер": "Kyzyl Asker",
+  "Крылья Советов": "Pik Krylja Sowetow",
+  "Идеал": "Pik Ideal",
+  "Дружбы": "Pik Druschby",
+  "Гипротрансмост": "Pik Giprotransmost",
+  "Кафедра": "Kanzel",
+  "Спутник надежды": "Sputnik der Hoffnung",
+  "Анин": "Pik Anin",
+  "Трезубец": "Tresubez",
+  "Первая": "Pik Perwaja",
+  "Обзорная": "Pik Obsornaja",
+  "Корзуна": "Pik Korsuna",
+  "Значкистов": "Pik Snatschkistow",
+  "Пожарных героев Чернобыля": "Pik der Feuerwehrhelden von Tschernobyl",
+  "Витязь": "Pik Witjas",
+  "Черноголовка": "Pik Tschernogolowka",
+  "Горных водителей": "Pik Gornych Woditelei",
+  "Стол": "Pik Stol",
+  "Джурек": "Pik Dschurek",
+  "Кристалл": "Pik Kristall",
+  "Евгении": "Pik Jewgenii (Dscholdasch)",
+  "Альпинист": "Pik Alpinist",
+  "40 лет Октябрьской революции": "Pik 40 Jahre Oktoberrevolution",
+  "ГОЭЛРО": "Pik GOELRO",
+  "Чон-Турасу": "Pik Tschontura",
+  "Большой гребень": "Großer Grat",
+  "Карниз": "Pik Karnis",
+  "XVII Олимпийских игр": "Pik der 17. Olympischen Spiele",
+  "Марона": "Pik Marona",
+  "Молдова": "Pik Moldowa",
+  "Турист": "Pik Koroljowa",
+  "Пропеллер": "Pik Propeller",
+  "Подмосковный": "Pik Podmoskowny",
+  "Скалистый": "Pik Skalisty",
+  "Данков чокусу": "Dankova Peak",
+  "Белая трапеция": "Weißes Trapez",
+  "Профессора Горелика": "Pik Professor Gorelik",
+  "Зинаида": "Pik Sinaida",
+  "Джирганакту": "Dschirganaktu"
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MX_KYZYL_ASKER_SOVIET_FIRST_ASCENT_ROUTE_VIA_ROCK_HORSE_RAVEN": {
+   "punkte": [
+    [
+     "Basislager nahe der Zunge des Kyzyl-Asker-Gletschers",
+     41.098,
+     77.324,
+     3901
+    ],
+    [
+     "Punkt auf 3984 m",
+     41.088,
+     77.3255,
+     3984
+    ],
+    [
+     "Punkt auf 4087 m",
+     41.077,
+     77.3245,
+     4087
+    ],
+    [
+     "Punkt auf 4188 m",
+     41.065,
+     77.3225,
+     4188
+    ],
+    [
+     "Punkt auf 4333 m",
+     41.052,
+     77.322,
+     4333
+    ],
+    [
+     "Punkt auf 4580 m",
+     41.043,
+     77.3275,
+     4580
+    ],
+    [
+     "Punkt auf 4635 m",
+     41.0365,
+     77.3303,
+     4635
+    ],
+    [
+     "Einstieg in die Nordwestwand",
+     41.0328,
+     77.3312,
+     4746
+    ],
+    [
+     "Beginn der steilsten Zone",
+     41.0321,
+     77.3321,
+     4837
+    ],
+    [
+     "Oberes Ende der steilsten Zone",
+     41.0306,
+     77.334,
+     5414
+    ],
+    [
+     "Ende des Wandteils",
+     41.0299,
+     77.335,
+     5570
+    ],
+    [
+     "Gipfel Kyzyl Asker",
+     41.027751,
+     77.335389,
+     5842
+    ]
+   ],
+   "enden": [
+    4746,
+    4837,
+    5414,
+    5570
+   ]
+  },
+  "MM_NEU_KYZYL_ASKER_SUEDOSTPFEILER_2007": {
+   "punkte": [
+    [
+     "Lager unter der Südostwand",
+     41.024,
+     77.346,
+     4606
+    ],
+    [
+     "Schneerampe zum Pfeiler",
+     41.0252,
+     77.3428,
+     4745
+    ],
+    [
+     "Ende des ersten Bollwerks",
+     41.0259,
+     77.3402,
+     5060
+    ],
+    [
+     "Eismesser zwischen zweitem und drittem Bollwerk",
+     41.0266,
+     77.3384,
+     5456
+    ],
+    [
+     "Oberes Ende der senkrechten Wand",
+     41.0273,
+     77.3365,
+     5708
+    ],
+    [
+     "Gipfel Kyzyl Asker",
+     41.027751,
+     77.335389,
+     5842
+    ]
+   ],
+   "enden": [
+    4745,
+    5060,
+    5456,
+    5708
+   ]
+  },
+  "MM_NEU_KYZYL_ASKER_SUEDPFEILER_FRANKOBELGIER_2013": {
+   "punkte": [
+    [
+     "Sturmlager auf dem Gletscher",
+     41.0236,
+     77.3455,
+     4603
+    ],
+    [
+     "Fuß des unteren Pfeilers",
+     41.0244,
+     77.3432,
+     4703
+    ],
+    [
+     "Punkt auf 4802 m",
+     41.0247,
+     77.3418,
+     4802
+    ],
+    [
+     "Kopf des unteren Pfeilers",
+     41.025,
+     77.3407,
+     4878
+    ],
+    [
+     "Lager 2",
+     41.0254,
+     77.3396,
+     5093
+    ],
+    [
+     "Lager 3 an der Route von 2007",
+     41.026,
+     77.3389,
+     5284
+    ],
+    [
+     "Ende der steilen Seillängen",
+     41.0269,
+     77.3378,
+     5564
+    ],
+    [
+     "Punkt auf 5774 m",
+     41.0275,
+     77.336,
+     5774
+    ],
+    [
+     "Gipfel Kyzyl Asker",
+     41.027751,
+     77.335389,
+     5842
+    ]
+   ],
+   "enden": [
+    4703,
+    4802,
+    4878,
+    5093,
+    5564,
+    5774
+   ]
+  },
+  "MM_NEU_KYZYL_ASKER_LOST_IN_CHINA_2016": {
+   "punkte": [
+    [
+     "Lager unter der Eisrinne",
+     41.0228,
+     77.345,
+     4611
+    ],
+    [
+     "Fuß der Südosteisrinne",
+     41.0236,
+     77.3423,
+     4704
+    ],
+    [
+     "Mitte der Rinne",
+     41.0249,
+     77.339,
+     5099
+    ],
+    [
+     "Punkt auf 5463 m",
+     41.0257,
+     77.3374,
+     5463
+    ],
+    [
+     "Biwak zwei Seillängen unter dem Grat",
+     41.0265,
+     77.336,
+     5629
+    ],
+    [
+     "Grat unter dem höchsten Punkt",
+     41.0273,
+     77.3354,
+     5790
+    ],
+    [
+     "Gipfel Kyzyl Asker",
+     41.027751,
+     77.335389,
+     5842
+    ]
+   ],
+   "enden": [
+    4704,
+    5099,
+    5629,
+    5790
+   ]
+  },
+  "MM_NEU_DANKOVA_PEAK_WESTGRAT_SUEDVARIANTE_2014": {
+   "punkte": [
+    [
+     "Vorgeschobenes Lager auf dem Grigorjew-Gletscher",
+     41.0473,
+     77.659,
+     4135
+    ],
+    [
+     "Punkt auf 4360 m",
+     41.05,
+     77.664,
+     4360
+    ],
+    [
+     "Fuß der 70-m-Wand auf der Südseite",
+     41.052,
+     77.6677,
+     4572
+    ],
+    [
+     "Punkt auf 4691 m",
+     41.0525,
+     77.668,
+     4691
+    ],
+    [
+     "Punkt auf 4740 m",
+     41.0535,
+     77.6673,
+     4740
+    ],
+    [
+     "Westgrat über dem zweiten Felsriegel",
+     41.0553,
+     77.6655,
+     4946
+    ],
+    [
+     "Punkt auf 5045 m",
+     41.0567,
+     77.669,
+     5045
+    ],
+    [
+     "Hängegletscher mit Lager",
+     41.0567,
+     77.6716,
+     5199
+    ],
+    [
+     "Punkt auf 5468 m",
+     41.0575,
+     77.6765,
+     5468
+    ],
+    [
+     "Unteres Ende des oberen Felsbands",
+     41.0587,
+     77.6805,
+     5775
+    ],
+    [
+     "Punkt auf 5864 m",
+     41.0589,
+     77.6817,
+     5864
+    ],
+    [
+     "Gipfel Dankova",
+     41.058989,
+     77.683362,
+     5982
+    ]
+   ],
+   "enden": [
+    4572,
+    4691,
+    4740,
+    4946,
+    5199,
+    5775,
+    5864
+   ]
+  }
+ },
+ "wegpunkte_grund": "Fünf berühmte Routen von Hand nach NASA-Höhen, Satellitenbild und Berichten gesetzt, alle anderen Linien legt das Programm",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Höhen zu 86 Prozent aus der NASA-Messung mit 8 m, in den steilsten Wänden (Kyzyl Asker Südost und Nordwest, Pik Sabor, Dankova Nordwest) fehlt sie, dort gilt Copernicus mit 30 m und die Wände sind zu weich.",
+  "Fünf Routen sind von Hand gelegt (Kyzyl Asker 1985, 2007, 2013, Lost in China, Dankova 2014), die übrigen Linien hat das Programm gelegt, sie sind geschätzt.",
+  "The Spear (2016) liegt links bei Lost in China, gehört nach den Berichten aber in die Mitte der Wand rechts der Route von 2007.",
+  "Der Nordnordostgrat am Dankova (1998) beginnt in der Karte am Ostgletscher, nach dem Bericht kam die Mannschaft vom Grigorjew-Gletscher im Westen.",
+  "Pik Sabor steht auf dem Granitturm nördlich des Pik Panfilowskoi Diwisii, wie im Expeditionsbericht von 1997 und als БШ in OpenStreetMap. Der Gipfel mit 5.244 m weiter südlich ist der Pik Panfilowskoi Diwisii.",
+  "Die Karte ist 593 statt 448 km² groß, die Grenze ist von Hand durch Täler und über Pässe gelegt. Rasterweite 10 m.",
+  "Granit im Westen und Kalk im Osten nach Expeditionsberichten, die Grenzen sind geschätzte Kreise. Schneegrenze 4.300 m nach Berichten (4.200 bis 4.300 m), Baumgrenze 2.900 m und Wiese bis 3.900 m geschätzt."
+ ]
+}
