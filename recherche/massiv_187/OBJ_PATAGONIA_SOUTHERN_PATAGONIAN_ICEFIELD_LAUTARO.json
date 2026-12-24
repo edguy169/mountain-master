@@ -1,0 +1,828 @@
+{
+ "ziel": "OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_LAUTARO",
+ "name": "Volcán Lautaro",
+ "hoehe": 3623,
+ "lat": -49.01907,
+ "lon": -73.50529,
+ "gestein": [
+  {
+   "was": "Vulkankegel",
+   "gestein": "vulkanisches Gestein unter Eis",
+   "fest": "sehr brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/12197420002"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Volcán Lautaro",
+   "lat": -49.01907,
+   "lon": -73.50529,
+   "z": 3623,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lautaro_(volcano)"
+  },
+  {
+   "art": "lager",
+   "name": "Lager von 1964 am Vulkanfuß",
+   "lat": -49.045,
+   "lon": -73.45,
+   "z": 2085,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+  },
+  {
+   "art": "markant",
+   "name": "Aktiver Krater knapp unter dem Gipfel",
+   "lat": -49.0195,
+   "lon": -73.5045,
+   "z": 3573,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel auf der Südseite",
+   "lat": -49.029,
+   "lon": -73.508,
+   "z": 3132,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197420002"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LAUTARO_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südostgrat (Erstbesteigung 1964)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "Pedro Skvarca, Luciano Pera",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gletschergrat mit Eiswand bis etwa 65°",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Vulkans",
+     "lat": -49.045,
+     "lon": -73.45,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "lat": -49.037,
+     "lon": -73.47,
+     "z": 2367,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter mit Schründen",
+     "lat": -49.03,
+     "lon": -73.485,
+     "z": 2792,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": -49.0285,
+     "lon": -73.497,
+     "z": 3393,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel im Südosten",
+     "lat": -49.027,
+     "lon": -73.501,
+     "z": 3472,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kratermulde",
+     "lat": -49.022,
+     "lon": -73.503,
+     "z": 3388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Volcán Lautaro",
+     "lat": -49.01907,
+     "lon": -73.50529,
+     "z": 3623,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher mit weiten Spalten",
+     "von_z": 2085,
+     "bis_z": 2367,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+    },
+    {
+     "name": "Südostgrat mit senkrechten Schrundwänden",
+     "von_z": 2367,
+     "bis_z": 3393,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+    },
+    {
+     "name": "Vorgipfel und Abstieg in die Kratermulde",
+     "von_z": 3393,
+     "bis_z": 3388,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+    },
+    {
+     "name": "Letzte Eiswand, rund 150 m",
+     "von_z": 3388,
+     "bis_z": 3623,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Volcán Lautaro first ascent 1964 Skvarca southeast ridge Cerro Lautaro climbing routes",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196422300 1964 southeast ridge",
+    "Seite geöffnet https://explorersweb.com/first-ski-descent-of-the-north-face-of-chiles-lautaro-volcano/ southeast ridge 1964"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196422300",
+    "https://en.wikipedia.org/wiki/Lautaro_(volcano)",
+    "https://explorersweb.com/first-ski-descent-of-the-north-face-of-chiles-lautaro-volcano/"
+   ],
+   "offen": "Verlauf belegt, 29. Januar 1964, Lager am Marconigletscher. Vom Vorgipfel geht es kurz runter in die Kratermulde. Ein fester Grad fehlt, Werte aus der Beschreibung und Wegpunkte geschätzt. Die Liste nennt 1955."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_LAUTARO_ZWEITBESTEIGUNG_1973",
+   "name": "Zweitbesteigung 1973 über Sattel und Pazifikseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "Leo Dickinson, Eric Jones, Mick Coffey",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis 55°",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Eisfeld südlich des Vulkans",
+     "lat": -49.045,
+     "lon": -73.513,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel auf 2750 m",
+     "lat": -49.029,
+     "lon": -73.508,
+     "z": 3132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishänge zur Pazifikseite",
+     "lat": -49.0235,
+     "lon": -73.514,
+     "z": 3261,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Hang",
+     "lat": -49.021,
+     "lon": -73.512,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Volcán Lautaro",
+     "lat": -49.01907,
+     "lon": -73.50529,
+     "z": 3623,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg vom Eisfeld zum Sattel",
+     "von_z": 2400,
+     "bis_z": 3132,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420002"
+    },
+    {
+     "name": "Querung der Eishänge und Lawinenhang",
+     "von_z": 3132,
+     "bis_z": 3261,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420002"
+    },
+    {
+     "name": "Rund 55° steiles Eis",
+     "von_z": 3261,
+     "bis_z": 3445,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420002"
+    },
+    {
+     "name": "Eis über Schlamm und Geröll zum Krater",
+     "von_z": 3445,
+     "bis_z": 3623,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420002"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197420002 Zweitbesteigung 1973",
+    "Volcán Lautaro first ascent 1964 Skvarca southeast ridge Cerro Lautaro climbing routes",
+    "\"Don Bosco\" Patagonia second ascent third ascent Salz 1973 AAJ icecap peak"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197420002",
+    "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%20258-260%20Notes%20Echev%20SAmerica.pdf"
+   ],
+   "offen": "Belegt sind 2. März, Sattel, Querung zur Pazifikseite, Lawinenhang und 55° Eis. Höhe des Sattels im Bericht rund 2750 m. Lage der Wegpunkte geschätzt."
+  },
+  {
+   "id": "ROUTE_LAUTARO_NORTH_RIDGE",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "nicht bekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis 55°",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Eisfeld nördlich des Vulkans",
+     "lat": -48.995,
+     "lon": -73.52,
+     "z": 1868,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": -49.0,
+     "lon": -73.506,
+     "z": 2344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "lat": -49.006,
+     "lon": -73.506,
+     "z": 2621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -49.0108,
+     "lon": -73.505,
+     "z": 2991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Volcán Lautaro",
+     "lat": -49.01907,
+     "lon": -73.50529,
+     "z": 3623,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg auf dem Eis",
+     "von_z": 1868,
+     "bis_z": 2344,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/first-ski-descent-of-the-north-face-of-chiles-lautaro-volcano/"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "von_z": 2344,
+     "bis_z": 2991,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/first-ski-descent-of-the-north-face-of-chiles-lautaro-volcano/"
+    },
+    {
+     "name": "Steile Stufe bis etwa 55°",
+     "von_z": 2991,
+     "bis_z": 3623,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/first-ski-descent-of-the-north-face-of-chiles-lautaro-volcano/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Volcán Lautaro ascensión arista norte cara norte expedición cumbre Patagonia Chile andinistas",
+    "Tufts Retzlaff Volcán Lautaro cara norte descenso esquí Patagonia Vertical arista norte ascenso",
+    "Seite geöffnet https://explorersweb.com/first-ski-descent-of-the-north-face-of-chiles-lautaro-volcano/ North Ridge",
+    "Seite geöffnet https://www.montagna.tv/?p=248305 parete Nord",
+    "Volcán Lautaro first ascent 1964 Skvarca southeast ridge Cerro Lautaro climbing routes"
+   ],
+   "quellen": [
+    "https://explorersweb.com/first-ski-descent-of-the-north-face-of-chiles-lautaro-volcano/",
+    "https://www.montagna.tv/?p=248305"
+   ],
+   "offen": "Keine Begehung des Nordgrats belegt. Bekannt ist nur eine Skiabfahrt über die Nordseite 2024 (Tufts, Retzlaff, 2200 m, kurze Stelle 55°), Aufstiegsweg nicht genannt. Linie und Werte geschätzt. Die Liste nennt 1955."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_LAUTARO_NORDOSTWAND_2019",
+   "name": "Nordostwand (Versuch 2019)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2019,
+   "erstbegeher": "Big Ice Expeditions",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis 70°",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Eisfeld östlich des Vulkans",
+     "lat": -49.005,
+     "lon": -73.475,
+     "z": 2427,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": -49.014,
+     "lon": -73.488,
+     "z": 2497,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serakzone",
+     "lat": -49.0165,
+     "lon": -73.4945,
+     "z": 2968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt am Grat",
+     "lat": -49.018,
+     "lon": -73.499,
+     "z": 3300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuß",
+     "von_z": 2427,
+     "bis_z": 2497,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/big-ice-lautaro-4-the-northeast-face/"
+    },
+    {
+     "name": "Seraks, 50° Schnee und 15 m 70° Eis",
+     "von_z": 2497,
+     "bis_z": 2968,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/big-ice-lautaro-4-the-northeast-face/"
+    },
+    {
+     "name": "35 bis 40° Hänge zum Grat",
+     "von_z": 2968,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/big-ice-lautaro-4-the-northeast-face/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/big-ice-lautaro-4-the-northeast-face/ Northeast Face 2019",
+    "Volcán Lautaro first ascent 1964 Skvarca southeast ridge Cerro Lautaro climbing routes",
+    "Volcán Lautaro ascensión arista norte cara norte expedición cumbre Patagonia Chile andinistas",
+    "Tufts Retzlaff Volcán Lautaro cara norte descenso esquí Patagonia Vertical arista norte ascenso",
+    "Lautaro northeast face attempt 2019 Big Ice Expeditions"
+   ],
+   "quellen": [
+    "https://explorersweb.com/big-ice-lautaro-4-the-northeast-face/"
+   ],
+   "offen": "Versuch, Umkehr rund 150 m unter dem Gipfel wegen Sturm. Höhen und Wegpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_LAUTARO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg von Osten über den Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "Pedro Skvarca, Luciano Pera",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gletschergrat mit Eiswand bis etwa 65°",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Vulkans",
+     "lat": -49.045,
+     "lon": -73.45,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "lat": -49.037,
+     "lon": -73.47,
+     "z": 2367,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter mit Schründen",
+     "lat": -49.03,
+     "lon": -73.485,
+     "z": 2792,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": -49.0285,
+     "lon": -73.497,
+     "z": 3393,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel im Südosten",
+     "lat": -49.027,
+     "lon": -73.501,
+     "z": 3472,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kratermulde",
+     "lat": -49.022,
+     "lon": -73.503,
+     "z": 3388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Volcán Lautaro",
+     "lat": -49.01907,
+     "lon": -73.50529,
+     "z": 3623,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher mit weiten Spalten",
+     "von_z": 2085,
+     "bis_z": 2367,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+    },
+    {
+     "name": "Südostgrat mit senkrechten Schrundwänden",
+     "von_z": 2367,
+     "bis_z": 3393,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+    },
+    {
+     "name": "Vorgipfel und Abstieg in die Kratermulde",
+     "von_z": 3393,
+     "bis_z": 3388,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+    },
+    {
+     "name": "Letzte Eiswand, rund 150 m",
+     "von_z": 3388,
+     "bis_z": 3623,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Volcán Lautaro first ascent 1964 Skvarca southeast ridge Cerro Lautaro climbing routes",
+    "Seite geöffnet https://explorersweb.com/big-ice-lautaro-4-the-northeast-face/ normal route from the east",
+    "Seite geöffnet https://explorersweb.com/rare-good-weather-on-the-patagonian-ice-field-leads-to-a-double-ascent/ Lautaro Normalweg 5 November"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196422300",
+    "https://explorersweb.com/big-ice-lautaro-4-the-northeast-face/",
+    "https://explorersweb.com/rare-good-weather-on-the-patagonian-ice-field-leads-to-a-double-ascent/"
+   ],
+   "offen": "Der Normalweg von Osten ist belegt, sein genauer Verlauf nicht. Gleichgesetzt mit der Linie der Erstbesteigung, mit kurzem Stück runter in die Kratermulde.",
+   "gleich_wie": "ROUTE_LAUTARO_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_LAUTARO_ABSTIEG",
+   "name": "Abstieg über den Ostgrat (1964)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "Pedro Skvarca, Luciano Pera",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Eisfeld im Nordosten",
+     "lat": -49.009,
+     "lon": -73.46,
+     "z": 1913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "lat": -49.013,
+     "lon": -73.4795,
+     "z": 2301,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratabschnitt Mitte",
+     "lat": -49.016,
+     "lon": -73.491,
+     "z": 2801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": -49.0178,
+     "lon": -73.50014,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Volcán Lautaro",
+     "lat": -49.01907,
+     "lon": -73.50529,
+     "z": 3623,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Auslauf zum Eisfeld",
+     "von_z": 1913,
+     "bis_z": 2301,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+    },
+    {
+     "name": "Unterer Teil des Ostgrats",
+     "von_z": 2301,
+     "bis_z": 2801,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+    },
+    {
+     "name": "Oberer Ostgrat mit Schründen",
+     "von_z": 2801,
+     "bis_z": 3623,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196422300"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196422300 descent east ridge",
+    "Volcán Lautaro first ascent 1964 Skvarca southeast ridge Cerro Lautaro climbing routes",
+    "Lautaro 1964 descent east ridge Skvarca Pera"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196422300",
+    "https://en.wikipedia.org/wiki/Lautaro_(volcano)"
+   ],
+   "offen": "Belegt ist nur, dass die Erstbegeher über den Ostgrat abstiegen. Verlauf und Werte geschätzt."
+  }
+ ]
+}

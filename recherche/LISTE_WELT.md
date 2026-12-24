@@ -1448,7 +1448,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 233.1 Southern Patagonian Icefield, Lautaro (1 Ziele, 2 Einträge)
 
-- [ ] Lautaro (3623 m), 2, `recherche/massiv_187/OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_LAUTARO.json`
+- [x] Lautaro (3623 m), 2, `recherche/massiv_187/OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_LAUTARO.json`
 
 ### Stück 252.1 Northern Patagonian Icefield, Monte San Lorenzo (1 Ziele, 3 Einträge)
 
