@@ -64,3 +64,38 @@ Als Erstes das Programm aus `verfahren/landschaft/khumbu/` nach `verfahren/lands
 # Abnahme G1, G3, G6 und Ränder der Fränkischen Schweiz
 
 24.12.2026. Mont Blanc, Écrins, Tuolumne und die berichtigte Fränkische Schweiz sind angesehen. Alle Fragen in den Berichten g1, G3 und g6 gelten wie vorgeschlagen.
+
+# Nachtrag vom 24.12.2026, 17:40 Uhr, nicht mehr auf die Dolomiten warten
+
+Das Dolomiten-Programm ist geschrieben und hochgeladen, offen ist nur noch die Abgabe der Karte 4.2. Deshalb beginnt jetzt:
+
+| Auftrag | Was | Chat |
+|---|---|---|
+| G10 | Kalkalpen Ost: 15.1 Kaisergebirge, 14.1 Wetterstein und Karwendel, 16.1 Berchtesgadener Alpen, 20.1 Dachstein, 21.1 Gesäuse mit Planspitze, 23.1 Rax | G3 |
+| G11 | Kalkalpen West und Süd: 26.1 Alpstein, 32.1 Grigna und Resegone, 28.1 Grand Veymont, 29.1 Dent de Crolles | G6 |
+| BP | Gemeinsames Bauprogramm | G1 |
+
+4.1 Marmolada baut der Dolomiten-Chat nach 4.2, wegen des gemeinsamen Randes.
+
+## G10 und G11, Kalkalpen
+
+- Kopie von `verfahren/landschaft/dolomiten/` nach `verfahren/landschaft/g10/` oder `g11/`, dazu die acht Punkte aus `verfahren/LISTE_KARTEN_WELT.md` („Das muss jede Kopie können“) nachsehen und übernehmen.
+- Zuerst die kleinste Karte mit einer berühmten Wand als Probe, beide Prüfungen, Bild ansehen, dann die anderen.
+- Vor jedem Bau einer weiteren Karte nachsehen, ob der Dolomiten-Chat sein Programm geändert hat, und Wichtiges übernehmen. Schon fertige Karten nur neu bauen, wenn sonst etwas sichtbar falsch wäre.
+- Kalk ist nicht überall Dolomit. Gelbe Wände und waagrechte Bänder nur, wo es sie gibt. Wetterstein, Kaiser und Alpstein haben oft geneigte Schichten und glatte Platten. Festigkeit je Gebirge, Belege oder Annahme in die Konfig.
+- Bessere Höhen: für Österreich, Bayern, die Schweiz, die Lombardei und Frankreich gibt es freie Laserdaten. Die französischen liest das Programm aus `landschaft/g1/`.
+- Die beiden Nachträge oben (Bergseiten, Hütten, Steinschlag) gelten von Anfang an.
+
+## BP, gemeinsames Bauprogramm
+
+**Ziel.** Ein einziges Programm in `verfahren/programm/`, das jede Landschaft bauen kann. Die Kopien in `verfahren/landschaft/` bleiben unverändert, denn andere Chats bauen noch damit.
+
+- Ausgangspunkt ist das Programm von Eiger (`verfahren/`). Aus jeder Kopie kommt, was in ihrer `AENDERUNGEN.md` für alle taugt. Besonderheiten einer Landschaft (Dolomit, Vulkan, Wüstenturm, Klettergarten, Khumbu mit Eisbruch, Patagonien mit Raureif, Granit) werden Schalter in der Konfig, keine eigenen Dateien mit doppeltem Inhalt.
+- Reihenfolge: zuerst die fertigen (`khumbu`, `patagonien`, `g1`, `g3`, `g6`, `cotopaxi`, `wadi_rum`, `fraenkische`), danach die, an denen noch gearbeitet wird (`dolomiten`, `g2`, `g4`, `g5`, `g8`, `g9`), jeweils mit dem neuesten Stand. Was sich dort bis zum Schluss noch ändert, zuletzt nachziehen.
+- Die acht Punkte aus `verfahren/LISTE_KARTEN_WELT.md` sind Pflicht, dazu: Karten nach Ordner statt nach Nummer suchen, Wanderwege nicht auf Gletschern, Gesteinsgrenze auch nach Höhe, Steinschlag aus der Recherche nur bei brüchigem Fels, in Rinnen oder mit eigener Beschreibung.
+- **Neue Prüfregel.** Die Himmelsrichtung im Namen einer Route muss zur Seite passen, auf der sie liegt, und Hütten müssen an ihrem Platz auf der Landkarte stehen. Ohne Netz oder ohne Treffer nur ein Hinweis, kein Fehler. Danach alle fertigen Karten im Kartenprojekt damit prüfen, Liste der Funde in den Bericht. Berichtigen erst, wenn der Betreuer es freigibt.
+- **Werkzeug für Lagen.** Aus `g1`, `dolomiten` (`lage.py`, `wegsuche.py`, `wandblick.py`) und den anderen wird ein gemeinsames Werkzeug, mit dem ein Chat geschätzte Lagen auf das Gelände setzt.
+- **Höhenquellen** an einer Stelle: Schweiz, Frankreich, Aostatal, Südtirol, Venetien, Österreich, USA, weltweit. Neue Quellen lassen sich als eigene Datei ergänzen. Nur frei, ohne Anmeldung, mit Erlaubnis zum Verkauf. Die NASA-Quelle nur als Anschluss, ohne Schlüssel.
+- **Probe.** Von jeder Landschaft ein kleiner Ausschnitt mit bekannter Wand, neu gebaut und mit der fertigen Karte verglichen: beide Prüfungen ja, Vergleichsrouten gleich schwer, Felder und Flächen ähnlich, Bild nebeneinander angesehen. Danach eine kleine ganze Karte. Fertige Karten werden nicht ersetzt.
+- Anleitung `verfahren/programm/ANLEITUNG.md`: so kurz, dass ein neuer Chat damit eine Karte bauen kann, mit allen Schaltern und einem Beispiel.
+- Bericht `verfahren/berichte/BP.md`, darin auch Bauzeit je 100 km².
