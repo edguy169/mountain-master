@@ -75,7 +75,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 246.1 Cordillera Occidental, 493 km²
 - [ ] 228.1 Central Mexican Volcanoes, Popocatépetl, 287 km²
 - [x] 229.1 Central Mexican Volcanoes, Pico de Orizaba, 113 km²
-- [ ] 230.1 Central Mexican Volcanoes, Nevado de Toluca, 113 km²
+- [x] 230.1 Central Mexican Volcanoes, Nevado de Toluca, 113 km²
 - [ ] 231.1 Central Mexican Volcanoes, La Malinche, 113 km²
 - [ ] 279.1 Colima Volcanic Complex, 113 km²
 - [ ] 280.1 Costa Rica, 113 km²

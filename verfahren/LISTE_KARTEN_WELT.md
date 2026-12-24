@@ -59,7 +59,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 246.1 Cordillera Occidental | 3 | 493 | Copernicus 30 m |
 | [ ] | 228.1 Central Mexican Volcanoes, Popocatépetl | 2 | 287 | Copernicus 30 m |
 | [x] | 229.1 Central Mexican Volcanoes, Pico de Orizaba | 1 | 113 | Copernicus 30 m |
-| [ ] | 230.1 Central Mexican Volcanoes, Nevado de Toluca | 1 | 113 | Copernicus 30 m |
+| [x] | 230.1 Central Mexican Volcanoes, Nevado de Toluca | 1 | 113 | Copernicus 30 m |
 | [ ] | 231.1 Central Mexican Volcanoes, La Malinche | 1 | 113 | Copernicus 30 m |
 | [ ] | 279.1 Colima Volcanic Complex | 1 | 113 | Copernicus 30 m |
 | [ ] | 280.1 Costa Rica | 1 | 113 | Copernicus 30 m |
