@@ -1,0 +1,918 @@
+{
+ "ziel": "OBJ_PATAGONIA_TORRES_DEL_PAINE_TORRE_SUR_DEL_PAINE",
+ "name": "Torre Sur del Paine",
+ "hoehe": 2500,
+ "lat": -50.946,
+ "lon": -72.985,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Miozän), die Kappen mancher Gipfel dunkles metamorphes Gestein",
+   "fest": null,
+   "quelle": "https://en.wikipedia.org/wiki/Cordillera_Paine"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Torre Sur",
+   "lat": -50.946,
+   "lon": -72.985,
+   "z": 2500,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/torre-sur-torres-del-paine/151366"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Condor (Scharte zwischen Torre Sur und Torre Central)",
+   "lat": -50.9468,
+   "lon": -72.9855,
+   "z": 1670,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/knowledge/mm_en.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Ostwand und des Südostpfeilers (Lager auf dem Felsvorsprung unter der Ostwand)",
+   "lat": -50.946,
+   "lon": -72.978,
+   "z": 1400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/hoth-route-southest-buttress/157432"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Südwestpfeilers",
+   "lat": -50.949,
+   "lon": -72.992,
+   "z": 1050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/torre-sur-torres-del-paine/151366"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westseite (Il Lungo Sogno)",
+   "lat": -50.946,
+   "lon": -72.993,
+   "z": 1600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/knowledge/mm_en.html"
+  }
+ ],
+ "bemerkung_orte": "Der Gipfel steht mit 2500 m in der Massivliste, SummitPost nennt 2501 m. Alle anderen Höhen und Lagen sind geschätzt. Der Col Condor liegt mit 1670 m wie in der Datei der Torre Central, auf den rund 800 m der Aste. Der Fuß der Ostwand liegt mit 1400 m auf den 1100 m der Hoth, der Fuß des Südwestpfeilers mit 1050 m auf den 1450 m der Route von 1986 bis 1987. Die Koordinaten der Massivliste liegen für die drei Türme sehr nahe beieinander, die Lagen der Scharten und Wandfüße sind deshalb nur grob geschätzt.",
+ "bemerkung_fehlend": "Die Quellen nennen keine Seillängen mit Einzelgraden, deshalb haben die Routen einen einzigen Abschnitt mit dem Gesamtgrad. Der Zustieg zum Wandfuß ist nicht als Abschnitt aufgeführt. Die alte Kennung East Face ist dem ersten Durchstieg der Ostwand (In the Eye of the Hurricane) zugeordnet, die Quelle nennt den Namen East Face nur für die Versuchslinie Mala Pata. Die alte Kennung South Face British Route ist nur ein Platzhalter. Wikipedia wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_TORRE_SUR_DEL_PAINE_ASTE_ROUTE",
+   "name": "Aste (Nordwand und Nordgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Armando Aste, Vasco Taldo, Nando Nusdeo, Giuseppe Aiazzi und Carluccio Casati (Italien), 9. Februar 1963, erste Besteigung des Turms; erste Wiederholungen unter anderem Pennings und Ennis 1997 (28 Stunden), Steve Schneider 2002",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI- A1 an der ersten Schulter, IV bis V+ am Grat, rund 800 m (SummitPost); 6a A1, 21 Längen, 800 m (theCrag); 5.11 A1, 900 m (AAJ 2013)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Aste (Nordwand und Nordgrat)",
+     "lat": -50.9468,
+     "lon": -72.9855,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Aste (Nordwand und Nordgrat)",
+     "lat": -50.9464,
+     "lon": -72.98525,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Sur",
+     "lat": -50.946,
+     "lon": -72.985,
+     "z": 2500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Nordwand und Nordgrat bis zum Gipfel (Gesamtgrad)",
+     "von_z": 1670,
+     "bis_z": 2500,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/torre-sur-torres-del-paine/151366"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "https://www.thecrag.com/en/climbing/chile/area/13904166246",
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://publications.americanalpineclub.org/articles/13201212275",
+    "https://publications.americanalpineclub.org/articles/13201213195",
+    "https://publications.americanalpineclub.org/articles/12199726300",
+    "https://publications.americanalpineclub.org/articles/12199217402"
+   ],
+   "gesucht": [
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Torre Sur del Paine routes Aste Hoth In the Eye of the Hurricane",
+    "Torre Sur Paine Self Right to Suicide southwest ridge Il Lungo Sogno",
+    "Torre Sur south tower Paine Wall of Paine east face attempt",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246",
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212275",
+    "Abruf https://publications.americanalpineclub.org/articles/13201213195",
+    "Abruf https://publications.americanalpineclub.org/articles/12199726300"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Quellen nennen 800 m (SummitPost, theCrag), 900 m (AAJ 2013) und 1100 m (AAJ 2015). Pataclimb nennt sie Nordgrat und Nordostgrat. Die Erstbesteiger nutzten 200 m Fixseil. Das AAJ 1992 berichtet von einem Abstieg in 22 Abseilstellen, die unteren 300 m des Grats seien brüchig, darüber guter Fels. Der Eintrag beginnt am Col Condor und nimmt den freien Gesamtgrad 5.11. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_SUR_DEL_PAINE_HOTH_ROUTE",
+   "name": "Hoth (Südostpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Sean Easton und Conny Amelunxen (Kanada), 1999 bis 2000, 24 Tage mit 19 Nächten im Portaledge",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10+ A4 WI2/3, 27 Längen, 1100 m (SummitPost, AAJ); 850 m (Pataclimb)",
+   "grad_uiaa": "VII+, A4",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Hoth (Südostpfeiler)",
+     "lat": -50.946,
+     "lon": -72.978,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Hoth (Südostpfeiler)",
+     "lat": -50.946,
+     "lon": -72.9815,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Sur",
+     "lat": -50.946,
+     "lon": -72.985,
+     "z": 2500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganzer Südostpfeiler mit Eisfeldern (Gesamtgrad)",
+     "von_z": 1400,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hoth-route-southest-buttress/157432"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/hoth-route-southest-buttress/157432",
+    "https://publications.americanalpineclub.org/articles/12200027200/South-Tower-Southeast-Buttress-Hoth",
+    "https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://publications.americanalpineclub.org/articles/13201212275"
+   ],
+   "gesucht": [
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Torre Sur del Paine routes Aste Hoth In the Eye of the Hurricane",
+    "Torre Sur Paine Self Right to Suicide southwest ridge Il Lungo Sogno",
+    "Torre Sur south tower Paine Wall of Paine east face attempt",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246",
+    "Abruf https://summitpost.org/hoth-route-southest-buttress/157432",
+    "Abruf https://publications.americanalpineclub.org/articles/12200027200/South-Tower-Southeast-Buttress-Hoth"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Das AAJ meldet, dass die Besteiger am 22. Dezember 1999 am Eingang des Parks ankamen und am 12. Februar wieder in der Stadt waren, die Erstbegehung fällt also in den Jahreswechsel, der Eintrag trägt 2000 wie SummitPost. Pataclimb nennt 850 m, die Quellen für 1100 m sind SummitPost und das AAJ. Die Route ist ein Abstieg bei den Traversen (Pedro Cifuentes 2013). Eis WI2 bis 3 steckt im Gesamtgrad mit Eis 3. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRES_DEL_PAINE_SOUTH_TOWER_EAST_FACE",
+   "name": "In the Eye of the Hurricane (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Michel Piola (Schweiz) und Vincent Sprungli (Frankreich), Februar 1992, Gipfel am 28. Februar, Piolet d'Or",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+ 6b A4, rund 900 m (AJ 1993, SummitPost 5.10c A4, 2970 Fuß)",
+   "grad_uiaa": "VII, A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg In the Eye of the Hurricane (Ostwand)",
+     "lat": -50.946,
+     "lon": -72.97927,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte In the Eye of the Hurricane (Ostwand)",
+     "lat": -50.946,
+     "lon": -72.98214,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Sur",
+     "lat": -50.946,
+     "lon": -72.985,
+     "z": 2500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Ostwand, steiler Mittelteil, oben roter Granit (Gesamtgrad)",
+     "von_z": 1600,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/in-the-eye-of-the-hurricane/157434"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/in-the-eye-of-the-hurricane/157434",
+    "https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ 1993 264-267 SAmerica Antarctica.pdf"
+   ],
+   "gesucht": [
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Torre Sur del Paine routes Aste Hoth In the Eye of the Hurricane",
+    "Torre Sur Paine Self Right to Suicide southwest ridge Il Lungo Sogno",
+    "Torre Sur south tower Paine Wall of Paine east face attempt",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246",
+    "Abruf https://summitpost.org/in-the-eye-of-the-hurricane/157434"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die alte Kennung heißt East Face. Die Linie ist die erste Durchsteigung der Ostwand des Turms (im Alpine Journal als Dans l'Oeil du Cyclone mit 900 m, ED+, 6b A4 und Gipfel am 28. Februar 1992 genannt). SummitPost nennt als Datum Januar 1992, die Gipfelzahl im Alpine Journal passt zum 28. Februar. Die zweite Hälfte klettert über roten Granit. Sie teilt die Längen 16 bis 21 mit der Versuchslinie Mala Pata von 1984. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_SUR_DEL_PAINE_ATTEMPT_1985_EAST_FACE_MALA_PATA",
+   "name": "Versuch Ostwand Mala Pata (Peer, Davies und Gordon)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1985,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Versuch Ostwand Mala Pata (Peer, Davies und Gordon)",
+     "lat": -50.946,
+     "lon": -72.978,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Versuch Ostwand Mala Pata (Peer, Davies und Gordon)",
+     "lat": -50.946,
+     "lon": -72.98102,
+     "z": 1875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Versuch Ostwand Mala Pata (Peer, Davies und Gordon)",
+     "lat": -50.946,
+     "lon": -72.98405,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angesetzter Abschnitt, Verlauf nicht belegt",
+     "von_z": 1400,
+     "bis_z": 2350,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-mala-pata/157436"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/east-face-mala-pata/157436",
+    "https://www.summitpost.org/torre-sur-torres-del-paine/151366"
+   ],
+   "gesucht": [
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Torre Sur del Paine routes Aste Hoth In the Eye of the Hurricane",
+    "Torre Sur Paine Self Right to Suicide southwest ridge Il Lungo Sogno",
+    "Torre Sur south tower Paine Wall of Paine east face attempt",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246",
+    "Abruf https://summitpost.org/east-face-mala-pata/157436"
+   ],
+   "offen": "Nur der Name ist belegt. Craig Peer, David Davies und Johnathan Gordon versuchten die Ostwand 1984 und im Dezember 1985, die Seite nennt als höchsten Punkt rund 150 m unter dem Gipfel, 22 Längen, VI A4 (SummitPost). Der AAJ von 1986 (Seiten 87 bis 95) berichtet darüber. Der Eintrag zeigt nur diese Angaben, der Verlauf ist angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TORRE_SUR_DEL_PAINE_SELF_RIGHT_TO_SUICIDE",
+   "name": "Self Right to Suicide (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2004,
+   "erstbegeher": "Chris Belczynski, Boguslaw Kowalski und Wiwatowski (Polen), 2004",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A4 5.10+ 55 Grad Eis, 3300 Fuß (Alpinist, SummitPost)",
+   "grad_uiaa": "VII, A4",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Self Right to Suicide (Ostwand)",
+     "lat": -50.946,
+     "lon": -72.97864,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Self Right to Suicide (Ostwand)",
+     "lat": -50.946,
+     "lon": -72.98182,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Sur",
+     "lat": -50.946,
+     "lon": -72.985,
+     "z": 2500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route mit Dach und Eisfeld (Gesamtgrad)",
+     "von_z": 1500,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57852"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57852",
+    "https://summitpost.org/self-right-to-suicide/161054",
+    "https://summitpost.org/the-routes-on-the-south-tower/14474/c-",
+    "https://www.summitpost.org/torre-sur-torres-del-paine/151366"
+   ],
+   "gesucht": [
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Torre Sur del Paine routes Aste Hoth In the Eye of the Hurricane",
+    "Torre Sur Paine Self Right to Suicide southwest ridge Il Lungo Sogno",
+    "Torre Sur south tower Paine Wall of Paine east face attempt",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246",
+    "Abruf https://alpinist.com/?p=57852",
+    "Abruf https://summitpost.org/self-right-to-suicide/161054"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Linie folgt zuerst der In the Eye of the Hurricane, trifft kurz danach auf die Mala Pata Linie, geht dann links um das große Dach (Dach auf Länge 13) und führt zum Gipfel. Länge 3300 Fuß sind rund 1000 m. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_SUR_DEL_PAINE_SUEDWESTGRAT_1987",
+   "name": "Südwestgrat (Südwestpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Giuseppe Bagattoli, Michele Cagol, Josef Espen, Paola Fanton und Fabio Leoni (Italien), 29. Oktober 1986 bis 11. Januar 1987",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Rund 1450 m, sieben Längen gemischtes Gelände bis 65 Grad und V+, Stellen VI+ und A2 (SummitPost)",
+   "grad_uiaa": "VII, A2",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestgrat (Südwestpfeiler)",
+     "lat": -50.949,
+     "lon": -72.992,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Südwestgrat (Südwestpfeiler)",
+     "lat": -50.9475,
+     "lon": -72.9885,
+     "z": 1775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Sur",
+     "lat": -50.946,
+     "lon": -72.985,
+     "z": 2500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganzer Südwestgrat mit Eis und Fels (Gesamtgrad)",
+     "von_z": 1050,
+     "bis_z": 2500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/torre-sur-torres-del-paine/151366"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "https://summitpost.org/the-routes-on-the-south-tower/14474/c-"
+   ],
+   "gesucht": [
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Torre Sur del Paine routes Aste Hoth In the Eye of the Hurricane",
+    "Torre Sur Paine Self Right to Suicide southwest ridge Il Lungo Sogno",
+    "Torre Sur south tower Paine Wall of Paine east face attempt",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. SummitPost führt die Route einmal als Südwestpfeiler (Southwest Buttress) und im Zusatz als Südwestgrat. Die Expedition dauerte mehr als zwei Monate. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_SUR_DEL_PAINE_IL_LUNGO_SOGNO",
+   "name": "Il Lungo Sogno (Westgrat, Nordseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht genannt; Seán Villanueva O'Driscoll stieg die Route im Februar 2024 am Anfang seiner Traverse",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "900 m, 60 Grad, 5.10 A2 (Pataclimb, theCrag)",
+   "grad_uiaa": "VII, A2",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Il Lungo Sogno (Westgrat, Nordseite)",
+     "lat": -50.946,
+     "lon": -72.993,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Il Lungo Sogno (Westgrat, Nordseite)",
+     "lat": -50.946,
+     "lon": -72.989,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Sur",
+     "lat": -50.946,
+     "lon": -72.985,
+     "z": 2500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route am Westgrat (Gesamtgrad)",
+     "von_z": 1600,
+     "bis_z": 2500,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/knowledge/mm_en.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://www.thecrag.com/en/climbing/chile/area/13904166246"
+   ],
+   "gesucht": [
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Torre Sur del Paine routes Aste Hoth In the Eye of the Hurricane",
+    "Torre Sur Paine Self Right to Suicide southwest ridge Il Lungo Sogno",
+    "Torre Sur south tower Paine Wall of Paine east face attempt",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Pataclimb beschreibt eine schöne Route, die zuerst eine auffällige Verschneidung auf der Nordseite des Westgrats nimmt. Weder Jahr noch Erstbegeher sind genannt. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_TORRE_SUR_DEL_PAINE_WALL_OF_PAINE",
+   "name": "Wall of Paine (Südostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Mike Turner, Jerry Gore, Calum Muskett (Großbritannien) und Raphael Jochaud (Frankreich), 2013, 100 m unter dem Gipfel umgekehrt; Versuch Turner und McAleese 2006 bis rund 300 m unter dem Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Rund 900 m, bis E3 und A3+ (Planetmountain)",
+   "grad_uiaa": "VI+, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Wall of Paine (Südostwand)",
+     "lat": -50.946,
+     "lon": -72.97927,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Wall of Paine (Südostwand)",
+     "lat": -50.946,
+     "lon": -72.98182,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster belegter Punkt Wall of Paine (Südostwand)",
+     "lat": -50.946,
+     "lon": -72.98436,
+     "z": 2400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südostwand bis rund 100 m unter den Gipfel (Gesamtgrad)",
+     "von_z": 1600,
+     "bis_z": 2400,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/torres-del-paine-south-tower-wall-of-paine.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/torres-del-paine-south-tower-wall-of-paine.html"
+   ],
+   "gesucht": [
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Torre Sur del Paine routes Aste Hoth In the Eye of the Hurricane",
+    "Torre Sur Paine Self Right to Suicide southwest ridge Il Lungo Sogno",
+    "Torre Sur south tower Paine Wall of Paine east face attempt",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/torres-del-paine-south-tower-wall-of-paine.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Quelle nennt als höchsten Punkt etwa 100 m unter dem Hauptgipfel und Festseile an der Route. Das Jahr 2013 steht nur in einer Zeittafel des Berichts. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TORRES_DEL_PAINE_SOUTH_TOWER_SOUTH_FACE_BRITISH_ROUTE",
+   "name": "South Face British Route (alter Eintrag, nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg South Face British Route (alter Eintrag, nicht belegt)",
+     "lat": -50.946,
+     "lon": -72.978,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte South Face British Route (alter Eintrag, nicht belegt)",
+     "lat": -50.946,
+     "lon": -72.97959,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt South Face British Route (alter Eintrag, nicht belegt)",
+     "lat": -50.946,
+     "lon": -72.98118,
+     "z": 1900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angesetzter Abschnitt, Verlauf nicht belegt",
+     "von_z": 1400,
+     "bis_z": 1900,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/torre-sur-torres-del-paine/151366"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/torre-sur-torres-del-paine/151366"
+   ],
+   "gesucht": [
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Torre Sur del Paine routes Aste Hoth In the Eye of the Hurricane",
+    "Torre Sur Paine Self Right to Suicide southwest ridge Il Lungo Sogno",
+    "Torre Sur south tower Paine Wall of Paine east face attempt",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246"
+   ],
+   "offen": "Nur der Name ist belegt. Eine Route mit diesem Namen fand sich in keiner gelesenen Quelle. Die britische Wall of Paine liegt an der Südostwand und ist als eigener Eintrag aufgeführt. Der Eintrag zeigt nur angesetzte Höhen.",
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TORRE_SUR_DEL_PAINE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Aste",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Armando Aste, Vasco Taldo, Nando Nusdeo, Giuseppe Aiazzi und Carluccio Casati (Italien), 9. Februar 1963, erste Besteigung des Turms; erste Wiederholungen unter anderem Pennings und Ennis 1997 (28 Stunden), Steve Schneider 2002",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI- A1 an der ersten Schulter, IV bis V+ am Grat, rund 800 m (SummitPost); 6a A1, 21 Längen, 800 m (theCrag); 5.11 A1, 900 m (AAJ 2013)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Aste (Nordwand und Nordgrat)",
+     "lat": -50.9468,
+     "lon": -72.9855,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Aste (Nordwand und Nordgrat)",
+     "lat": -50.9464,
+     "lon": -72.98525,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Sur",
+     "lat": -50.946,
+     "lon": -72.985,
+     "z": 2500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Nordwand und Nordgrat bis zum Gipfel (Gesamtgrad)",
+     "von_z": 1670,
+     "bis_z": 2500,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/torre-sur-torres-del-paine/151366"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "https://www.thecrag.com/en/climbing/chile/area/13904166246",
+    "https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "gesucht": [
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Torre Sur del Paine routes Aste Hoth In the Eye of the Hurricane",
+    "Torre Sur Paine Self Right to Suicide southwest ridge Il Lungo Sogno",
+    "Torre Sur south tower Paine Wall of Paine east face attempt",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "offen": "Die Aste ist die Route der ersten Besteigung und die einzige Route mit Grad unter 5.11 ohne Hakenhilfe an den Wänden, die anderen sind Wände mit A3 oder A4. Dass sie die leichteste ist, ist ein Vergleich und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Aste.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TORRE_SUR_DEL_PAINE_ASTE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TORRE_SUR_DEL_PAINE_ABSTIEG",
+   "name": "Üblicher Abstieg durch Abseilen über die Aste zum Col Condor",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Armando Aste und Gefährten, 1963, Abstieg nach AAJ und Pataclimb über dieselbe Route",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über den Nordgrat, 22 Abseilstellen (AAJ 1992)",
+   "grad_uiaa": "Fels",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Col Condor (Scharte zwischen Torre Sur und Torre Central)",
+     "lat": -50.9468,
+     "lon": -72.9855,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Abseilens Aste",
+     "lat": -50.9464,
+     "lon": -72.98525,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Sur",
+     "lat": -50.946,
+     "lon": -72.985,
+     "z": 2500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über die unteren Längen zum Col Condor",
+     "von_z": 1670,
+     "bis_z": 2085,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199217402",
+     "abseilen": true,
+     "hoehe_m": 415
+    },
+    {
+     "name": "Abseilen über die oberen Längen vom Gipfel",
+     "von_z": 2085,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199217402",
+     "abseilen": true,
+     "hoehe_m": 415
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199217402",
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://www.summitpost.org/torre-sur-torres-del-paine/151366"
+   ],
+   "gesucht": [
+    "Abruf https://www.summitpost.org/torre-sur-torres-del-paine/151366",
+    "Torre Sur del Paine routes Aste Hoth In the Eye of the Hurricane",
+    "Torre Sur Paine Self Right to Suicide southwest ridge Il Lungo Sogno",
+    "Torre Sur south tower Paine Wall of Paine east face attempt",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246",
+    "Abruf https://publications.americanalpineclub.org/articles/12199217402",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "offen": "Das AAJ 1992 nennt einen Abstieg in 22 Abseilstellen, Pataclimb beschreibt das Abseilen der Aste bei Traversen der Türme. Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Die Aufteilung in zwei Abschnitte ist angesetzt. Der Weg vom Col Condor nach unten ist nicht aufgeführt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
