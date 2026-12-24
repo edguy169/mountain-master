@@ -316,9 +316,9 @@
     "https://lamountaineers.org/NAC/browserf/climbs/conness/beta.htm",
     "https://fastestknowntime.com/route/mt-conness-ca"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Jahr 1957 und Dick Long stehen bei zwei Seiten, Jim Wilson nur bei einer. Mountain Project nennt die Erstbegeher unbekannt. Die Höhen der einzelnen Stellen sind verteilt.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Jahr 1957 und Dick Long stehen bei zwei Seiten, Jim Wilson nur bei einer. Mountain Project nennt die Erstbegeher unbekannt. Die Höhen der einzelnen Stellen sind verteilt. Keine gelesene Quelle nennt Längen und Grade je Seillänge, die Abschnitte bleiben so grob wie bisher.",
    "gesucht": [
-    "Mount Conness West Ridge 12 pitches 5.6 first ascent Harding Rowell southwest face routes mountainproject",
+    "Mount Conness West Ridge route pitch by pitch description trip report",
     "Mount Conness West Ridge mountainproject FA Dick Long 1957 descent gully pitches",
     "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King"
    ],
@@ -396,7 +396,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Flacher Verbindungsgrat",
+     "name": "Flacher Verbindungsgrat (rund 800 m, Klasse 3)",
      "von_z": 3529,
      "bis_z": 3640,
      "baustein": "Felsgrat",
@@ -412,7 +412,7 @@
      "quelle": "https://summitpost.org/route/156776/north-ridge.html"
     },
     {
-     "name": "Erster Turm, oben steiler",
+     "name": "Erster Turm, oben steiler (Klasse 4)",
      "von_z": 3640,
      "bis_z": 3671,
      "baustein": "Leichter Fels",
@@ -444,7 +444,7 @@
      "quelle": "https://summitpost.org/route/156776/north-ridge.html"
     },
     {
-     "name": "Aufschwung des zweiten Turms",
+     "name": "Aufschwung des zweiten Turms (Klasse 4)",
      "von_z": 3693,
      "bis_z": 3703,
      "baustein": "Leichter Fels",
@@ -460,7 +460,7 @@
      "quelle": "https://summitpost.org/route/156776/north-ridge.html"
     },
     {
-     "name": "Vom Turm in die Scharte, abklettern oder zweimal abseilen",
+     "name": "Vom Turm in die Scharte, abklettern oder zweimal abseilen (5.6, zwei Abseillängen)",
      "von_z": 3703,
      "bis_z": 3705,
      "baustein": "Verschneidung",
@@ -476,7 +476,7 @@
      "quelle": "https://summitpost.org/route/156776/north-ridge.html"
     },
     {
-     "name": "Grathöhe nach der Scharte",
+     "name": "Grathöhe nach der Scharte (Klasse 4 bis 5.4)",
      "von_z": 3705,
      "bis_z": 3790,
      "baustein": "Felsgrat",
@@ -530,11 +530,11 @@
     "https://www.mountainproject.com/route/105982681/north-ridge",
     "https://fastestknowntime.com/route/mt-conness-ca"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Vom zweiten Turm geht es runter in die Scharte, diese Stelle ist die schwerste. Jahr und Namen sind strittig: Mountain Project nennt Galen Rowell und Barry Hagen 1969, Fastest Known Time Susanne Pestel und Herbert Rickert 1968. Eingetragen ist die erste Angabe.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Vom zweiten Turm geht es runter in die Scharte, diese Stelle ist die schwerste. Jahr und Namen sind strittig: Mountain Project nennt Galen Rowell und Barry Hagen 1969, Fastest Known Time Susanne Pestel und Herbert Rickert 1968. Eingetragen ist die erste Angabe. SummitPost nennt 4 bis 8 Seillängen ab der Scharte, ohne Längen.",
    "gesucht": [
+    "Mount Conness North Ridge climb description gendarmes rappel pitches",
     "Mount Conness North Ridge 5.6 route description notch towers from North Peak first ascent",
-    "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King",
-    "Mount Conness West Ridge 12 pitches 5.6 first ascent Harding Rowell southwest face routes mountainproject"
+    "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King"
    ],
    "vor_1963": false,
    "jahr_genau": "wahrscheinlich"
@@ -708,13 +708,14 @@
     "https://www.mountainproject.com/route/126787866/east-ridge",
     "https://www.summitpost.org/east-ridge-from-alpine-lake/155656",
     "https://summitpost.org/mountain/150473",
-    "https://themtsarecalling.com/connesswestridge/"
+    "https://themtsarecalling.com/connesswestridge/",
+    "https://www.summitpost.org/route/155852/east-ridge.html"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Jahr und Erstbegeher unbekannt. Unterer Teil nach der SummitPost Beschreibung geschätzt, die Seite selbst ließ sich nur im Suchergebnis lesen.",
    "gesucht": [
+    "Mount Conness East Ridge scramble from Saddlebag Lake route description plateau",
     "Mount Conness East Ridge from Saddlebag Lake class 3 scramble description SummitPost",
-    "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King",
-    "Mount Conness West Ridge 12 pitches 5.6 first ascent Harding Rowell southwest face routes mountainproject"
+    "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King"
    ],
    "vor_1963": null
   },
@@ -783,7 +784,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Verschneidung zum Dach, oft nass",
+     "name": "Verschneidung zum Dach, oft nass (1. Seillänge)",
      "von_z": 3470,
      "bis_z": 3498,
      "baustein": "Dach und Überhang",
@@ -799,7 +800,7 @@
      "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
     },
     {
-     "name": "Fingerriss und Piazschuppe, Schlüsselstelle",
+     "name": "Fingerriss und Piazschuppe, Schlüsselstelle (2. Seillänge, 5.10c)",
      "von_z": 3498,
      "bis_z": 3548,
      "baustein": "Riss",
@@ -815,7 +816,7 @@
      "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
     },
     {
-     "name": "Schuppe zur brüchigen Verschneidung und Quergang unter dem Dach",
+     "name": "Schuppe zur brüchigen Verschneidung und Quergang unter dem Dach (3. Seillänge, leichter)",
      "von_z": 3548,
      "bis_z": 3595,
      "baustein": "Kamin",
@@ -831,7 +832,7 @@
      "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
     },
     {
-     "name": "Eckriss, dann breiter Riss an alten Bohrhaken",
+     "name": "Eckriss, dann breiter Riss an alten Bohrhaken (4. Seillänge, 5.10a mit 5.8 Kamin)",
      "von_z": 3595,
      "bis_z": 3635,
      "baustein": "Riss",
@@ -847,7 +848,7 @@
      "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
     },
     {
-     "name": "Quergang auf dem Band nach rechts und Schritt am alten Bohrhaken",
+     "name": "Quergang auf dem Band nach rechts und Schritt am alten Bohrhaken (5. Seillänge, 5.10a)",
      "von_z": 3635,
      "bis_z": 3657,
      "baustein": "Quergang",
@@ -863,7 +864,7 @@
      "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
     },
     {
-     "name": "Steile Verschneidung zum Kamin",
+     "name": "Steile Verschneidung zum Kamin (6. Seillänge, 5.8)",
      "von_z": 3657,
      "bis_z": 3684,
      "baustein": "Verschneidung",
@@ -948,12 +949,13 @@
     "https://www.mountainproject.com/v/112113233",
     "https://stephabegg.com/trip-reports/california/conness-harding/",
     "https://americanalpineclub.org/publications/aaj/new-ways-up-old-walls-high-sierra/",
-    "https://en.wikipedia.org/wiki/Mount_Conness"
+    "https://en.wikipedia.org/wiki/Mount_Conness",
+    "https://summitpost.org/southwest-face-harding-route/159998"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Erste Begehung im Mai 1959 über vier Tage mit viel Hakenkletterei und einigen Bohrhaken, erste freie Begehung 1976 durch Galen Rowell und Chris Vandiver. Die Höhen der Stände sind aus den Seillängen verteilt.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Erste Begehung im Mai 1959 über vier Tage mit viel Hakenkletterei und einigen Bohrhaken, erste freie Begehung 1976 durch Galen Rowell und Chris Vandiver. Die Höhen der Stände sind aus den Seillängen verteilt. SummitPost nennt 9 Seillängen mit 60 m Seil, beschreibt aber nur die ersten sechs und gibt keine Einzellängen.",
    "gesucht": [
+    "Mount Conness Southwest Face Harding Route pitch by pitch topo",
     "Mount Conness Harding Route southwest face 1959 first ascent pitches grade",
-    "Mount Conness West Ridge 12 pitches 5.6 first ascent Harding Rowell southwest face routes mountainproject",
     "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King"
    ],
    "vor_1963": true,
@@ -1137,8 +1139,7 @@
    "offen": "Sieben meist 60 m lange Seillängen. Das Jahr steht nicht im Text, 2001 folgt aus dem Jahrgang 2002 des Jahrbuchs. Der Bericht beschreibt nur den unteren und mittleren Teil, die oberen Risse und alle Höhen sind geschätzt.",
    "gesucht": [
     "Mount Conness \"Rosy Crown\" route southwest face first ascent",
-    "Mount Conness southwest face new route AAJ free climb Peter Croft Conness wall 5.12",
-    "Mount Conness Harding Route southwest face 1959 first ascent pitches grade"
+    "Mount Conness southwest face new route AAJ free climb Peter Croft Conness wall 5.12"
    ],
    "vor_1963": false,
    "jahr_genau": "wahrscheinlich"
@@ -1282,7 +1283,7 @@
      "quelle": "https://summitpost.org/south-slope-from-young-lakes/156204"
     },
     {
-     "name": "Schmaler Grat mit luftigen Bändern zum Gipfel",
+     "name": "Schmaler Grat mit luftigen Bändern zum Gipfel (mit rund 30 m langem, stellenweise nur 3 m breitem Gang)",
      "von_z": 3720,
      "bis_z": 3835,
      "baustein": "Felsgrat",
@@ -1301,13 +1302,13 @@
    "stufe": "B",
    "quellen": [
     "https://summitpost.org/south-slope-from-young-lakes/156204",
-    "https://summitpost.org/mountain/150473"
+    "https://summitpost.org/mountain/150473",
+    "https://www.backpacker.com/trips/backyard-everests-mt-conness?scope=anon"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Jahr und Erstbegeher unbekannt. Die Erstbesteigung des Bergs 1864 durch Clarence King und James Gardiner ist belegt, ihr genauer Weg nicht.",
    "gesucht": [
-    "Mount Conness class 2 from Young Lakes west slopes route Secor first ascent 1864 Clarence King route taken",
-    "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King",
-    "Mount Conness East Ridge from Saddlebag Lake class 3 scramble description SummitPost"
+    "Mount Conness from Young Lakes south slope class 2 route description",
+    "Mount Conness class 2 from Young Lakes west slopes route Secor first ascent 1864 Clarence King route taken"
    ],
    "vor_1963": null
   },
@@ -1457,13 +1458,13 @@
     "https://www.mountainproject.com/route/126787866/east-ridge",
     "https://stephabegg.com/trip-reports/california/conness-harding/",
     "https://themtsarecalling.com/connesswestridge/",
-    "https://www.mountainproject.com/route/105982681/north-ridge"
+    "https://www.mountainproject.com/route/105982681/north-ridge",
+    "https://summitpost.org/getting-down-from-the-north-ridge/169428"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg zum Saddlebag Lake. Wegpunkte stehen in Aufstiegsrichtung.",
    "gesucht": [
-    "Mount Conness East Ridge from Saddlebag Lake class 3 scramble description SummitPost",
-    "Mount Conness West Ridge 12 pitches 5.6 first ascent Harding Rowell southwest face routes mountainproject",
-    "Mount Conness West Ridge mountainproject FA Dick Long 1957 descent gully pitches"
+    "Mount Conness descent East Ridge plateau waterfall chute back to Saddlebag Lake directions",
+    "Mount Conness East Ridge from Saddlebag Lake class 3 scramble description SummitPost"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
