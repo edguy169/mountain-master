@@ -22,3 +22,4 @@
 - **Leichter Weg neben einer Route unter 50 Grad bleibt offen (Liste H, 24.12.2026, nicht geändert).** `bau.py`, Gipfelsperre. Am Great White Throne (Zion) führt neben der Route 5.7 ein Weg mit Fels 4 hinauf.
 
 - **Löcher in dünnen Türmen auf den Bildern (Liste H, 24.12.2026, behoben).** `strahl.c` machte zu große Schritte, `bilder.py` zeigte Löcher und Haken, die nicht in der Karte sind. Wer sie noch sieht: `/tmp/strahl.so` löschen.
+- **J, 24.12.2026.** `bau.py`, Abseilstellen: Liegt ein Wanderpfad der Landkarte auf einem Feld über 60 Grad, wird daraus auf dem leichtesten Weg ohne Meldung eine Abseilstelle (Pedraforca, drei Stellen). Umgangen durch leicht verlegte Linie. Vorschlag: Warnzeile mit `!`, wenn eine Route mit Wert 1 oder 2 so eine Stelle bekommt.
