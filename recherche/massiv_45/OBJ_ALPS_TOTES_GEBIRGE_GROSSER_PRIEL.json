@@ -533,9 +533,9 @@
     },
     {
      "name": "Grasband über den Türmen",
-     "lat": 47.7195,
+     "lat": 47.7193,
      "lon": 14.0535,
-     "z": 2000,
+     "z": 2029,
      "genau": "geschätzt"
     },
     {
@@ -566,7 +566,7 @@
     {
      "name": "Grat über drei Türme und Platte",
      "von_z": 1800,
-     "bis_z": 2000,
+     "bis_z": 2029,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
@@ -581,7 +581,7 @@
     },
     {
      "name": "Schrofen zum Gipfel",
-     "von_z": 2000,
+     "von_z": 2029,
      "bis_z": 2515,
      "baustein": "Leichter Fels",
      "fels": 1,
@@ -867,7 +867,7 @@
     {
      "name": "Oberer Grat",
      "lat": 47.716,
-     "lon": 14.0655,
+     "lon": 14.0643,
      "z": 2350,
      "genau": "geschätzt"
     },
@@ -970,15 +970,15 @@
     },
     {
      "name": "Einstieg Südostsporn",
-     "lat": 47.7093,
-     "lon": 14.0725,
-     "z": 1700,
+     "lat": 47.7108,
+     "lon": 14.075,
+     "z": 1735,
      "genau": "geschätzt"
     },
     {
      "name": "Oberer Grat",
      "lat": 47.716,
-     "lon": 14.0655,
+     "lon": 14.0643,
      "z": 2350,
      "genau": "geschätzt"
     },
@@ -994,7 +994,7 @@
     {
      "name": "Zustieg zum Wandfuß",
      "von_z": 1420,
-     "bis_z": 1700,
+     "bis_z": 1735,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -1009,7 +1009,7 @@
     },
     {
      "name": "Versicherter Sporn und Wände",
-     "von_z": 1700,
+     "von_z": 1735,
      "bis_z": 2350,
      "baustein": "Steile Wand",
      "fels": 4,
@@ -1095,9 +1095,9 @@
     },
     {
      "name": "Obere grüne Schulter",
-     "lat": 47.7209,
-     "lon": 14.0645,
-     "z": 2150,
+     "lat": 47.7218,
+     "lon": 14.0626,
+     "z": 2115,
      "genau": "geschätzt"
     },
     {
@@ -1144,7 +1144,7 @@
     {
      "name": "Rinne und rote Rampe",
      "von_z": 1985,
-     "bis_z": 2150,
+     "bis_z": 2115,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
@@ -1159,7 +1159,7 @@
     },
     {
      "name": "Grat mit Türmen zum Gipfel",
-     "von_z": 2150,
+     "von_z": 2115,
      "bis_z": 2515,
      "baustein": "Felsgrat",
      "fels": 3,
