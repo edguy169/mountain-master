@@ -1,0 +1,248 @@
+{
+ "ziel": "ADV_NORTH_AMERICA_ALASKA_YUKON_ALASKA_YUKON_WILDERNESS_TRAVERSE",
+ "name": "Alaska-Yukon Wilderness Traverse",
+ "start": {
+  "name": "Pazifikküste südlich des Malaspina",
+  "lat": 59.75,
+  "lon": -140.45
+ },
+ "ende": {
+  "name": "Südende des Kluane Lake",
+  "lat": 60.99,
+  "lon": -138.5
+ },
+ "laenge_km": 241.4,
+ "wegpunkte": [
+  {
+   "name": "Pazifikküste südlich des Malaspina",
+   "lat": 59.75,
+   "lon": -140.45,
+   "z": 0,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Rand des Malaspina-Gletschers",
+   "lat": 59.9,
+   "lon": -140.45,
+   "z": 300,
+   "km": 22.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Unterer Seward-Gletscher",
+   "lat": 60.12,
+   "lon": -140.15,
+   "z": 700,
+   "km": 60.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Oberer Seward-Gletscher",
+   "lat": 60.36,
+   "lon": -139.95,
+   "z": 1765,
+   "km": 102.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Anstieg zur Wasserscheide",
+   "lat": 60.56,
+   "lon": -139.8,
+   "z": 2500,
+   "km": 132.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Glacier Divide",
+   "lat": 60.75,
+   "lon": -139.67,
+   "z": 2600,
+   "km": 154.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Oberer Kaskawulsh",
+   "lat": 60.74,
+   "lon": -139.2,
+   "z": 2200,
+   "km": 184.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Zunge des Kaskawulsh",
+   "lat": 60.79,
+   "lon": -138.65,
+   "z": 1000,
+   "km": 221.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Südende des Kluane Lake",
+   "lat": 60.99,
+   "lon": -138.5,
+   "z": 781,
+   "km": 241.4,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Von der Küste zum Gletscherrand",
+   "von_km": 0.0,
+   "bis_km": 22.0,
+   "boden": "Geröll",
+   "hoehe_von": 0,
+   "hoehe_bis": 300,
+   "gefahren": [
+    "Flüsse",
+    "dichtes Gebüsch",
+    "Bären"
+   ]
+  },
+  {
+   "name": "Malaspina",
+   "von_km": 22.0,
+   "bis_km": 60.0,
+   "boden": "Gletscher",
+   "hoehe_von": 300,
+   "hoehe_bis": 700,
+   "gefahren": [
+    "Spalten",
+    "Moränenschutt",
+    "Nässe",
+    "Nebel"
+   ]
+  },
+  {
+   "name": "Aufstieg am Seward",
+   "von_km": 60.0,
+   "bis_km": 102.0,
+   "boden": "Gletscher",
+   "hoehe_von": 700,
+   "hoehe_bis": 1765,
+   "gefahren": [
+    "Spalten",
+    "Eisbruch",
+    "Schneefall"
+   ]
+  },
+  {
+   "name": "Oberer Seward",
+   "von_km": 102.0,
+   "bis_km": 132.0,
+   "boden": "Schnee",
+   "hoehe_von": 1765,
+   "hoehe_bis": 2500,
+   "gefahren": [
+    "Sturm",
+    "Whiteout",
+    "Spalten"
+   ]
+  },
+  {
+   "name": "Querung an der Wasserscheide",
+   "von_km": 132.0,
+   "bis_km": 154.0,
+   "boden": "Gletscher",
+   "hoehe_von": 2500,
+   "hoehe_bis": 2600,
+   "gefahren": [
+    "Sturm",
+    "Whiteout",
+    "Kälte"
+   ]
+  },
+  {
+   "name": "Zum Kaskawulsh",
+   "von_km": 154.0,
+   "bis_km": 184.0,
+   "boden": "Gletscher",
+   "hoehe_von": 2600,
+   "hoehe_bis": 2200,
+   "gefahren": [
+    "Spalten",
+    "Sturm"
+   ]
+  },
+  {
+   "name": "Kaskawulsh hinunter",
+   "von_km": 184.0,
+   "bis_km": 221.0,
+   "boden": "Gletscher",
+   "hoehe_von": 2200,
+   "hoehe_bis": 1000,
+   "gefahren": [
+    "Spalten",
+    "Schmelzwasser",
+    "Moränen"
+   ]
+  },
+  {
+   "name": "Slims-Tal zum Kluane Lake",
+   "von_km": 221.0,
+   "bis_km": 241.4,
+   "boden": "Geröll",
+   "hoehe_von": 1000,
+   "hoehe_bis": 781,
+   "gefahren": [
+    "Flussquerungen",
+    "Treibsand",
+    "Staubsturm",
+    "Bären"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "Mai bis Juni",
+  "temperatur": "geschätzt, oben minus 25 bis 0 Grad, an der Küste 0 bis 15 Grad",
+  "wind": "oben Stürme über 100 km/h, an der Küste viel Niederschlag (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1965,
+   "wer": "eine Vierergruppe des Icefield Ranges Research Project im Mai 1965, Namen in der Quelle nicht genannt",
+   "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-st-elias-mountains-icefield-ranges-research-project/"
+  }
+ ],
+ "stand_1963": "Nicht auf dieser Linie belegt. Seit Anfang der 1960er Jahre Forschungslager des Icefield Ranges Research Project. Nach Allgemeinwissen querte schon Washburns Expedition 1935 das Gebirge von Norden nach Yakutat, nicht nachgeprüft.",
+ "anreise": {
+  "wie": "Flug nach Yakutat, mit Boot oder Flugzeug an die Küste, am Ziel Alaska Highway (seit 1942)",
+  "ab_jahr": 1942,
+  "erlaubnis": "Grenzübertritt USA und Kanada, heute Nationalparks Wrangell-St. Elias und Kluane mit Anmeldung (nicht nachgeprüft)"
+ },
+ "stationen": [
+  {
+   "name": "Basislager Kluane Lake, Alaska Highway Meile 1054",
+   "baujahr": 1961,
+   "lat": 61.02,
+   "lon": -138.41
+  },
+  {
+   "name": "Hochlager Glacier Divide",
+   "baujahr": null,
+   "lat": 60.75,
+   "lon": -139.67
+  },
+  {
+   "name": "Hochlager Seward-Gletscher",
+   "baujahr": null,
+   "lat": 60.33,
+   "lon": -140.0
+  },
+  {
+   "name": "Hochlager Kaskawulsh-Gletscher",
+   "baujahr": null,
+   "lat": 60.74,
+   "lon": -139.14
+  }
+ ],
+ "varianten": "Keine weitere in daten/routen.json.",
+ "quellen": [
+  "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-st-elias-mountains-icefield-ranges-research-project/",
+  "https://publications.americanalpineclub.org/articles/12196615200",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Gletscherfolge, Höhen und Abschnittslängen aus daten/routen.json, dort als Annahme gekennzeichnet. Koordinaten geschätzt. Gesamtlänge 150 Meilen belegt. Baujahr 1961 des Basislagers aus Allgemeinwissen. Keine weiteren Rekorde gefunden."
+}

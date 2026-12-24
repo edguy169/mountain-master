@@ -7,7 +7,7 @@ Jedes Abenteuer hat genau eine Route (P46). Stehen in `daten/routen.json` zwei E
 - [ ] Ski to the South Pole, 2, `recherche/abenteuer/ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE.json`. Die Varianten allein oder ohne Unterstützung sind Stile auf derselben Route, keine eigenen Abenteuer. Ihre Einträge aus `daten/routen.json` gehören hierher, vor allem für die Rekorde.
 - [x] Southern Patagonian Icefield Crossing, 1, `recherche/abenteuer/ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_SOUTHERN_PATAGONIAN_ICEFIELD_CROSSING.json`.
 - [x] Full North-South Patagonian Icefield Traverse, 1, `recherche/abenteuer/ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_FULL_NORTH_SOUTH_PATAGONIAN_ICEFIELD_TRAVERSE.json`.
-- [ ] Alaska-Yukon Wilderness Traverse, 1, `recherche/abenteuer/ADV_NORTH_AMERICA_ALASKA_YUKON_ALASKA_YUKON_WILDERNESS_TRAVERSE.json`.
+- [x] Alaska-Yukon Wilderness Traverse, 1, `recherche/abenteuer/ADV_NORTH_AMERICA_ALASKA_YUKON_ALASKA_YUKON_WILDERNESS_TRAVERSE.json`.
 - [x] Ski to the North Pole, 3, `recherche/abenteuer/ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE.json`. Die Varianten allein oder ohne Unterstützung sind Stile auf derselben Route, keine eigenen Abenteuer. Ihre Einträge aus `daten/routen.json` gehören hierher, vor allem für die Rekorde.
 - [ ] Sahara Desert Traverse, 2, `recherche/abenteuer/ADV_AFRICA_SAHARA_SAHARA_DESERT_TRAVERSE.json`.
 - [ ] Sahara West-East Crossing, 1, `recherche/abenteuer/ADV_AFRICA_SAHARA_SAHARA_WEST_EAST_CROSSING.json`.
