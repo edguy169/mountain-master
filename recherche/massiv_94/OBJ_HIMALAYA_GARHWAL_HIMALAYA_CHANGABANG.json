@@ -66,8 +66,8 @@
   {
    "art": "lager",
    "name": "Basislager Bagini-Gletscher",
-   "lat": 30.53,
-   "lon": 79.905,
+   "lat": 30.563,
+   "lon": 79.939,
    "z": 4550,
    "genau": "geschätzt",
    "baujahr": null,
@@ -77,9 +77,9 @@
   {
    "art": "lager",
    "name": "Basislager Rhamani-Gletscher",
-   "lat": 30.47,
-   "lon": 79.9,
-   "z": 5240,
+   "lat": 30.455,
+   "lon": 79.87,
+   "z": 4750,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
@@ -116,9 +116,9 @@
    "wegpunkte": [
     {
      "name": "Basislager am Rhamani-Gletscher",
-     "lat": 30.47,
-     "lon": 79.9,
-     "z": 5240,
+     "lat": 30.455,
+     "lon": 79.87,
+     "z": 4750,
      "genau": "geschätzt"
     },
     {
@@ -167,7 +167,7 @@
    "abschnitte": [
     {
      "name": "Gezackter Grat und steile Flanke zum Shipton Col, rund 300 m Fixseil",
-     "von_z": 5240,
+     "von_z": 4750,
      "bis_z": 5900,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
@@ -264,9 +264,9 @@
    "wegpunkte": [
     {
      "name": "Basislager am Rhamani-Gletscher",
-     "lat": 30.47,
-     "lon": 79.9,
-     "z": 5240,
+     "lat": 30.455,
+     "lon": 79.87,
+     "z": 4750,
      "genau": "geschätzt"
     },
     {
@@ -315,7 +315,7 @@
    "abschnitte": [
     {
      "name": "Gezackter Grat und steile Flanke zum Shipton Col, rund 300 m Fixseil",
-     "von_z": 5240,
+     "von_z": 4750,
      "bis_z": 5900,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
@@ -413,9 +413,9 @@
    "wegpunkte": [
     {
      "name": "Basislager am Rhamani-Gletscher",
-     "lat": 30.47,
-     "lon": 79.9,
-     "z": 5240,
+     "lat": 30.455,
+     "lon": 79.87,
+     "z": 4750,
      "genau": "geschätzt"
     },
     {
@@ -464,7 +464,7 @@
    "abschnitte": [
     {
      "name": "Gezackter Grat und steile Flanke zum Shipton Col, rund 300 m Fixseil",
-     "von_z": 5240,
+     "von_z": 4750,
      "bis_z": 5900,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
@@ -562,9 +562,9 @@
    "wegpunkte": [
     {
      "name": "Basislager am Rhamani-Gletscher",
-     "lat": 30.47,
-     "lon": 79.9,
-     "z": 5240,
+     "lat": 30.455,
+     "lon": 79.87,
+     "z": 4750,
      "genau": "geschätzt"
     },
     {
@@ -613,7 +613,7 @@
    "abschnitte": [
     {
      "name": "Zustieg und Bergschrund",
-     "von_z": 5240,
+     "von_z": 4750,
      "bis_z": 5630,
      "baustein": "Flacher Gletscher",
      "fels": 0,
@@ -726,9 +726,9 @@
    "wegpunkte": [
     {
      "name": "Basislager am Rhamani-Gletscher",
-     "lat": 30.47,
-     "lon": 79.9,
-     "z": 5240,
+     "lat": 30.455,
+     "lon": 79.87,
+     "z": 4750,
      "genau": "geschätzt"
     },
     {
@@ -763,7 +763,7 @@
    "abschnitte": [
     {
      "name": "Gezackter Grat zum Shipton Col",
-     "von_z": 5240,
+     "von_z": 4750,
      "bis_z": 5900,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
@@ -844,9 +844,9 @@
    "wegpunkte": [
     {
      "name": "Basislager am Rhamani-Gletscher",
-     "lat": 30.47,
-     "lon": 79.9,
-     "z": 5240,
+     "lat": 30.455,
+     "lon": 79.87,
+     "z": 4750,
      "genau": "geschätzt"
     },
     {
@@ -881,7 +881,7 @@
    "abschnitte": [
     {
      "name": "Sockel mit brüchigem Fels in Mischgelände",
-     "von_z": 5240,
+     "von_z": 4750,
      "bis_z": 5990,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
@@ -1095,16 +1095,16 @@
    "wegpunkte": [
     {
      "name": "Basislager am Bagini-Gletscher",
-     "lat": 30.53,
-     "lon": 79.905,
+     "lat": 30.563,
+     "lon": 79.939,
      "z": 4550,
      "genau": "geschätzt"
     },
     {
      "name": "Vorgeschobenes Lager gegenüber der Nordwand",
-     "lat": 30.512,
-     "lon": 79.928,
-     "z": 5285,
+     "lat": 30.5135,
+     "lon": 79.9345,
+     "z": 5150,
      "genau": "geschätzt"
     },
     {
@@ -1235,16 +1235,16 @@
    "wegpunkte": [
     {
      "name": "Basislager am Bagini-Gletscher",
-     "lat": 30.53,
-     "lon": 79.905,
+     "lat": 30.563,
+     "lon": 79.939,
      "z": 4550,
      "genau": "geschätzt"
     },
     {
      "name": "Vorgeschobenes Lager gegenüber der Nordwand",
-     "lat": 30.512,
-     "lon": 79.928,
-     "z": 5285,
+     "lat": 30.5135,
+     "lon": 79.9345,
+     "z": 5150,
      "genau": "geschätzt"
     },
     {
@@ -1352,16 +1352,16 @@
    "wegpunkte": [
     {
      "name": "Basislager am Bagini-Gletscher",
-     "lat": 30.53,
-     "lon": 79.905,
+     "lat": 30.563,
+     "lon": 79.939,
      "z": 4550,
      "genau": "geschätzt"
     },
     {
      "name": "Vorgeschobenes Lager gegenüber der Nordwand",
-     "lat": 30.512,
-     "lon": 79.928,
-     "z": 5285,
+     "lat": 30.5135,
+     "lon": 79.9345,
+     "z": 5150,
      "genau": "geschätzt"
     },
     {
