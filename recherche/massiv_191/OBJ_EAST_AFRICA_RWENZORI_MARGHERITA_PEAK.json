@@ -1,0 +1,1267 @@
+{
+ "ziel": "OBJ_EAST_AFRICA_RWENZORI_MARGHERITA_PEAK",
+ "name": "Margherita Peak",
+ "hoehe": 5109,
+ "lat": 0.38561,
+ "lon": 29.87295,
+ "gestein": [
+  {
+   "was": "Gipfelstock",
+   "gestein": "Gneis, Amphibolit und metamorpher Schiefer",
+   "fest": "mittel",
+   "quelle": "https://cambridge.org/core/journals/journal-of-glaciology/article/british-ruwenzori-expedition-1952-glaciological-observationspreliminary-report/EDD2625B1A1CC1D46E6733D7A097052D"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Margherita Peak",
+   "lat": 0.38561,
+   "lon": 29.87295,
+   "z": 5109,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+  },
+  {
+   "art": "huette",
+   "name": "Elena-Hütte",
+   "lat": 0.3748,
+   "lon": 29.8825,
+   "z": 4541,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.rwenzoritrekkingexpeditions.com/mount-emin-mount-gessi-mount-speke-mount-stanley-mount-baker-mount-luigi/"
+  },
+  {
+   "art": "huette",
+   "name": "Margherita-Lager",
+   "lat": 0.37228,
+   "lon": 29.88422,
+   "z": 4485,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.rwenzoriexpeditions.com/routes/kilembe/"
+  },
+  {
+   "art": "huette",
+   "name": "Hunwick-Lager",
+   "lat": 0.3442,
+   "lon": 29.88188,
+   "z": 3974,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://labaafrica.com/?p=39473"
+  },
+  {
+   "art": "scharte",
+   "name": "Scott-Elliot-Pass",
+   "lat": 0.37037,
+   "lon": 29.88859,
+   "z": 4372,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.rwenzoritrekkingexpeditions.com/mount-emin-mount-gessi-mount-speke-mount-stanley-mount-baker-mount-luigi/"
+  },
+  {
+   "art": "scharte",
+   "name": "Stuhlmann-Pass",
+   "lat": 0.39008,
+   "lon": 29.88336,
+   "z": 4176,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MARGHERITA_PEAK_STANLEY_PLATEAU_ELENA_ROUTE",
+   "name": "Elena-Hütte, Stanley-Plateau und Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Luigi Amedeo von Savoyen",
+    "Joseph Petigax",
+    "César Ollier",
+    "Joseph Brocherel"
+   ],
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 4, erste 20 m leicht 5. Klasse",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Elena-Hütte",
+     "lat": 0.3748,
+     "lon": 29.8825,
+     "z": 4541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Stanley-Plateaus",
+     "lat": 0.3778,
+     "lon": 29.8782,
+     "z": 4730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stanley-Plateau",
+     "lat": 0.381,
+     "lon": 29.874,
+     "z": 4876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsfuß unter dem Südostgrat der Alexandra",
+     "lat": 0.383,
+     "lon": 29.8722,
+     "z": 4930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Margheritagletscher unter der Schuttrinne",
+     "lat": 0.3842,
+     "lon": 29.8718,
+     "z": 4860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel zur Alexandra",
+     "lat": 0.3851,
+     "lon": 29.8722,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Margherita Peak",
+     "lat": 0.38561,
+     "lon": 29.87295,
+     "z": 5109,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Risse zum Plateau",
+     "von_z": 4541,
+     "bis_z": 4730,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Eisfeld zum Plateau",
+     "von_z": 4730,
+     "bis_z": 4876,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Querung des Plateaus zum Südostgrat",
+     "von_z": 4876,
+     "bis_z": 4930,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Schuttrinne hinab zum Margheritagletscher",
+     "von_z": 4930,
+     "bis_z": 4860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Margheritagletscher zwischen Alexandra und Margherita",
+     "von_z": 4860,
+     "bis_z": 5000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Steiler Firn und Felswändchen zum Ostgrat, oben Gratkraxelei",
+     "von_z": 5000,
+     "bis_z": 5109,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200433202/Africa-Uganda-Rwenzori-Ruwenzori-Mountains-Mountains-of-the-Moon-an-Historical-Overview-and-Recent-Ascent-of-Mt-Stanley-Margherita-Peak-5109-m"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/margherita-peak-via-margherita-glacier/212962",
+    "https://publications.americanalpineclub.org/articles/12200433202/Africa-Uganda-Rwenzori-Ruwenzori-Mountains-Mountains-of-the-Moon-an-Historical-Overview-and-Recent-Ascent-of-Mt-Stanley-Margherita-Peak-5109-m",
+    "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "Rwenzori climbing routes Margherita Alexandra Speke Baker Emin Gessi guide Osmaston Pasteur routes grades",
+    "Seite geöffnet https://summitpost.org/margherita-peak-via-margherita-glacier/212962 (Elena route)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200433202/Africa-Uganda-Rwenzori-Ruwenzori-Mountains-Mountains-of-the-Moon-an-Historical-Overview-and-Recent-Ascent-of-Mt-Stanley-Margherita-Peak-5109-m (Ostgrat heute)"
+   ],
+   "offen": "Die heutige Linie ist aus Teilen älterer Wege zusammengesetzt. 1906 kam der Herzog vom Sattel gerade durch steiles Eis und die Wechte zum Gipfel, den großen Teil des Margheritagletschers gingen erst 1926 Humphreys und Begleiter. In der Schuttrinne geht es runter. Schwierigkeit des Eises geschätzt, die Gletscher schrumpfen schnell.",
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_MARGHERITA_PEAK_KILEMBE_SOUTHERN_APPROACH",
+   "name": "Von Süden über den Kilembe-Weg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2009,
+   "jahr_genau": "belegt",
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "mehrtägiger Anmarsch, Gipfeltag wie Elena-Route",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bugata-Lager",
+     "lat": 0.30492,
+     "lon": 29.89104,
+     "z": 4062,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bamwanjara-Pass",
+     "lat": 0.31535,
+     "lon": 29.8774,
+     "z": 4450,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunwick-Lager",
+     "lat": 0.3442,
+     "lon": 29.88188,
+     "z": 3974,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scott-Elliot-Pass",
+     "lat": 0.37037,
+     "lon": 29.88859,
+     "z": 4372,
+     "genau": "belegt"
+    },
+    {
+     "name": "Margherita-Lager",
+     "lat": 0.37228,
+     "lon": 29.88422,
+     "z": 4485,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stanley-Plateau",
+     "lat": 0.381,
+     "lon": 29.874,
+     "z": 4876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel zur Alexandra",
+     "lat": 0.3851,
+     "lon": 29.8722,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Margherita Peak",
+     "lat": 0.38561,
+     "lon": 29.87295,
+     "z": 5109,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Bamwanjara-Pass",
+     "von_z": 4062,
+     "bis_z": 4450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://labaafrica.com/?p=39473"
+    },
+    {
+     "name": "Abstieg zum Hunwick-Lager",
+     "von_z": 4450,
+     "bis_z": 3974,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://labaafrica.com/?p=39473"
+    },
+    {
+     "name": "Hinauf zum Scott-Elliot-Pass",
+     "von_z": 3974,
+     "bis_z": 4372,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://muchbetteradventures.com/magazine/rwenzori-mountains-guide-ugandas-mountains-moon"
+    },
+    {
+     "name": "Zum Margherita-Lager",
+     "von_z": 4372,
+     "bis_z": 4485,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rwenzoriexpeditions.com/routes/kilembe/"
+    },
+    {
+     "name": "Felsstufe und Eis zum Plateau",
+     "von_z": 4485,
+     "bis_z": 4876,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Plateau und Margheritagletscher zum Sattel",
+     "von_z": 4876,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 5000,
+     "bis_z": 5109,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200433202/Africa-Uganda-Rwenzori-Ruwenzori-Mountains-Mountains-of-the-Moon-an-Historical-Overview-and-Recent-Ascent-of-Mt-Stanley-Margherita-Peak-5109-m"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://labaafrica.com/?p=39473",
+    "https://muchbetteradventures.com/magazine/rwenzori-mountains-guide-ugandas-mountains-moon",
+    "https://summitpost.org/mutinda-lookout/960164"
+   ],
+   "gesucht": [
+    "Kilembe trail Rwenzori southern route Margherita Bugata Bamwanjara Hunwick's camp opened",
+    "Rwenzori climbing routes Margherita Alexandra Speke Baker Emin Gessi guide Osmaston Pasteur routes grades",
+    "Seite geöffnet https://summitpost.org/margherita-peak-via-margherita-glacier/212962 (Gipfeltag)"
+   ],
+   "offen": "Der Anmarsch wurde 2009 eröffnet, der Gipfeltag ist derselbe wie auf der Elena-Route. Unterwegs geht es zwischen Bamwanjara-Pass und Hunwick-Lager und in der Schuttrinne runter. Lage der Wegpunkte am Gipfeltag geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_MARGHERITA_PEAK_NORDOSTGRAT",
+   "name": "Nordostgrat (Polnische Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1939,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Bernardzikiewicz",
+    "Pawlowski"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "als schwierig beschrieben",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hochlager hinter dem Stuhlmann-Pass",
+     "lat": 0.3901,
+     "lon": 29.8834,
+     "z": 4176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Sattel im Grat",
+     "lat": 0.3884,
+     "lon": 29.88,
+     "z": 4542,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Grat",
+     "lat": 0.3866,
+     "lon": 29.875,
+     "z": 4868,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Margherita Peak",
+     "lat": 0.38561,
+     "lon": 29.87295,
+     "z": 5109,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Sattel unter dem ersten Aufschwung",
+     "von_z": 4176,
+     "bis_z": 4542,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Aufschwung rechts umgangen, Querung und Rinne durch die Wechte",
+     "von_z": 4542,
+     "bis_z": 4868,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel",
+     "von_z": 4868,
+     "bis_z": 5109,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64 1959 254-270 Expeditions.pdf"
+   ],
+   "gesucht": [
+    "Osmaston \"North-east ridge of Margherita\" first ascent Ruwenzori",
+    "Margherita Peak north-east ridge first ascent Ruwenzori Busk Firmin 1949 1951 Alpine Journal Stanley",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf (Nordostgrat)"
+   ],
+   "offen": "Lager, Sattel und Biwakhöhe stammen aus dem Bericht von 1939, ihre genaue Lage am Grat ist geschätzt. Schwierigkeitsgrade geschätzt. 1953 wurde der Grat wiederholt, etwa vier Stunden vom Lager.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MARGHERITA_PEAK_DEUTSCHE_NORDROUTE",
+   "name": "Deutsche Route von 1938 über die Nordseite",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1938,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [],
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Eiskamin und Querung",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hochlager hinter dem Stuhlmann-Pass",
+     "lat": 0.3901,
+     "lon": 29.8834,
+     "z": 4176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld unter der Nordwand",
+     "lat": 0.3885,
+     "lon": 29.8745,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zwischen Margherita und Albert",
+     "lat": 0.3866,
+     "lon": 29.8722,
+     "z": 5030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Margherita Peak",
+     "lat": 0.38561,
+     "lon": 29.87295,
+     "z": 5109,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zum Schneefeld",
+     "von_z": 4176,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Schneefeld, rechts bleiben, Felsrippe",
+     "von_z": 4700,
+     "bis_z": 5030,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1956_files/AJ61%201956%20387-398%20Alpine%20Notes.pdf"
+    },
+    {
+     "name": "Eiskamin und Querung zum Gipfel",
+     "von_z": 5030,
+     "bis_z": 5109,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1956_files/AJ61%201956%20387-398%20Alpine%20Notes.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf (German 1938 route)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1956_files/AJ61%201956%20387-398%20Alpine%20Notes.pdf (Variante 1956)"
+   ],
+   "offen": "Die Namen der deutschen Erstbegeher sind nicht belegt, die Expedition war im Winter 1937 auf 1938 unterwegs. Der Verlauf ist nur grob beschrieben, Wegpunkte und Schwierigkeiten sind geschätzt. 1956 stieg eine Gruppe um Davies eine Variante über eine Felsrippe.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MARGHERITA_PEAK_ALEXANDRA_GLETSCHER",
+   "name": "Alexandragletscher von Westen (Belgier 1932)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1932,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Xavier de Grunne",
+    "Pierre Solvay",
+    "Walter Ganshof van der Meersch",
+    "H. de Schryver",
+    "Joseph Georges"
+   ],
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Eisrinne und Eisgrat",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Alexandragletscher unten",
+     "lat": 0.3847,
+     "lon": 29.8672,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eisrinne",
+     "lat": 0.3859,
+     "lon": 29.8705,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisgrat nördlich des Gipfels",
+     "lat": 0.3866,
+     "lon": 29.8724,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Margherita Peak",
+     "lat": 0.38561,
+     "lon": 29.87295,
+     "z": 5109,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 4650,
+     "bis_z": 4900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%20275-289%20De%20Grunne%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Eisrinne",
+     "von_z": 4900,
+     "bis_z": 5040,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%20275-289%20De%20Grunne%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Eisgrat zum Gipfel",
+     "von_z": 5040,
+     "bis_z": 5109,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%20275-289%20De%20Grunne%20Ruwenzori.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%20275-289%20De%20Grunne%20Ruwenzori.pdf",
+    "https://publications.americanalpineclub.org/articles/12193313204/Africa-Ruwenzori"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%20275-289%20De%20Grunne%20Ruwenzori.pdf (13. Juli 1932)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193313204/Africa-Ruwenzori (neue Route Alexandra glacier)"
+   ],
+   "offen": "Verlauf nur in Stichworten belegt: Gletscher, Eisrinne, Eisgrat nördlich des Gipfels. Lage und Höhen der Wegpunkte geschätzt, Abstieg damals über den Südostgrat der Alexandra.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MARGHERITA_PEAK_WESTWAND",
+   "name": "Westwand (Ghiglione)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Piero Ghiglione",
+    "Georges Gualco",
+    "Ernest Frachey"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "steile Eiswand, rund 600 m",
+   "grad_uiaa": "IV",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 0.3857,
+     "lon": 29.8668,
+     "z": 4509,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 0.3857,
+     "lon": 29.87,
+     "z": 4820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Margherita Peak",
+     "lat": 0.38561,
+     "lon": 29.87295,
+     "z": 5109,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 4509,
+     "bis_z": 4820,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1956_files/AJ61%201956%20387-398%20Alpine%20Notes.pdf"
+    },
+    {
+     "name": "Oberer Wandteil zum Gipfel",
+     "von_z": 4820,
+     "bis_z": 5109,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1956_files/AJ61%201956%20387-398%20Alpine%20Notes.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1956_files/AJ61%201956%20387-398%20Alpine%20Notes.pdf",
+    "https://publications.americanalpineclub.org/articles/12196016302"
+   ],
+   "gesucht": [
+    "Ghiglione 1956 Ruwenzori west face first ascent Frachey Margherita Alexandra parete ovest",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1956_files/AJ61%201956%20387-398%20Alpine%20Notes.pdf (25. März 1956)"
+   ],
+   "offen": "Belegt sind nur Wand, Tag und Höhe von rund 600 Metern. Die Linie in der Wand und die Steilheit sind geschätzt. Das American Alpine Journal 1960 schreibt Ghiglione eine Erstbegehung der Westwand der Alexandra zu, das kann dieselbe Tour oder eine zweite sein.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MARGHERITA_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Elena-Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1906,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Luigi Amedeo von Savoyen",
+    "Joseph Petigax",
+    "César Ollier",
+    "Joseph Brocherel"
+   ],
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 4, erste 20 m leicht 5. Klasse",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Elena-Hütte",
+     "lat": 0.3748,
+     "lon": 29.8825,
+     "z": 4541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Stanley-Plateaus",
+     "lat": 0.3778,
+     "lon": 29.8782,
+     "z": 4730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stanley-Plateau",
+     "lat": 0.381,
+     "lon": 29.874,
+     "z": 4876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsfuß unter dem Südostgrat der Alexandra",
+     "lat": 0.383,
+     "lon": 29.8722,
+     "z": 4930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Margheritagletscher unter der Schuttrinne",
+     "lat": 0.3842,
+     "lon": 29.8718,
+     "z": 4860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel zur Alexandra",
+     "lat": 0.3851,
+     "lon": 29.8722,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Margherita Peak",
+     "lat": 0.38561,
+     "lon": 29.87295,
+     "z": 5109,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Risse zum Plateau",
+     "von_z": 4541,
+     "bis_z": 4730,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Eisfeld zum Plateau",
+     "von_z": 4730,
+     "bis_z": 4876,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Querung des Plateaus zum Südostgrat",
+     "von_z": 4876,
+     "bis_z": 4930,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Schuttrinne hinab zum Margheritagletscher",
+     "von_z": 4930,
+     "bis_z": 4860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Margheritagletscher zwischen Alexandra und Margherita",
+     "von_z": 4860,
+     "bis_z": 5000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Steiler Firn und Felswändchen zum Ostgrat, oben Gratkraxelei",
+     "von_z": 5000,
+     "bis_z": 5109,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200433202/Africa-Uganda-Rwenzori-Ruwenzori-Mountains-Mountains-of-the-Moon-an-Historical-Overview-and-Recent-Ascent-of-Mt-Stanley-Margherita-Peak-5109-m"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/margherita-peak-via-margherita-glacier/212962",
+    "https://publications.americanalpineclub.org/articles/12200433202/Africa-Uganda-Rwenzori-Ruwenzori-Mountains-Mountains-of-the-Moon-an-Historical-Overview-and-Recent-Ascent-of-Mt-Stanley-Margherita-Peak-5109-m",
+    "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "Rwenzori climbing routes Margherita Alexandra Speke Baker Emin Gessi guide Osmaston Pasteur routes grades",
+    "Seite geöffnet https://summitpost.org/margherita-peak-via-margherita-glacier/212962 (Elena route)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200433202/Africa-Uganda-Rwenzori-Ruwenzori-Mountains-Mountains-of-the-Moon-an-Historical-Overview-and-Recent-Ascent-of-Mt-Stanley-Margherita-Peak-5109-m (Ostgrat heute)"
+   ],
+   "offen": "Gleiche Linie wie die Route von der Elena-Hütte, an der Schuttrinne geht es runter.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MARGHERITA_PEAK_STANLEY_PLATEAU_ELENA_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MARGHERITA_PEAK_ABSTIEG",
+   "name": "Üblicher Abstieg (zurück zur Elena-Hütte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Luigi Amedeo von Savoyen",
+    "Joseph Petigax",
+    "César Ollier",
+    "Joseph Brocherel"
+   ],
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 4, erste 20 m leicht 5. Klasse",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Elena-Hütte",
+     "lat": 0.3748,
+     "lon": 29.8825,
+     "z": 4541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Stanley-Plateaus",
+     "lat": 0.3778,
+     "lon": 29.8782,
+     "z": 4730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stanley-Plateau",
+     "lat": 0.381,
+     "lon": 29.874,
+     "z": 4876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsfuß unter dem Südostgrat der Alexandra",
+     "lat": 0.383,
+     "lon": 29.8722,
+     "z": 4930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Margheritagletscher unter der Schuttrinne",
+     "lat": 0.3842,
+     "lon": 29.8718,
+     "z": 4860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel zur Alexandra",
+     "lat": 0.3851,
+     "lon": 29.8722,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Margherita Peak",
+     "lat": 0.38561,
+     "lon": 29.87295,
+     "z": 5109,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Risse zum Plateau",
+     "von_z": 4541,
+     "bis_z": 4730,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Eisfeld zum Plateau",
+     "von_z": 4730,
+     "bis_z": 4876,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Querung des Plateaus zum Südostgrat",
+     "von_z": 4876,
+     "bis_z": 4930,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Schuttrinne hinab zum Margheritagletscher",
+     "von_z": 4930,
+     "bis_z": 4860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Margheritagletscher zwischen Alexandra und Margherita",
+     "von_z": 4860,
+     "bis_z": 5000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/margherita-peak-via-margherita-glacier/212962"
+    },
+    {
+     "name": "Steiler Firn und Felswändchen zum Ostgrat, oben Gratkraxelei",
+     "von_z": 5000,
+     "bis_z": 5109,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200433202/Africa-Uganda-Rwenzori-Ruwenzori-Mountains-Mountains-of-the-Moon-an-Historical-Overview-and-Recent-Ascent-of-Mt-Stanley-Margherita-Peak-5109-m"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/margherita-peak-via-margherita-glacier/212962",
+    "https://publications.americanalpineclub.org/articles/12200433202/Africa-Uganda-Rwenzori-Ruwenzori-Mountains-Mountains-of-the-Moon-an-Historical-Overview-and-Recent-Ascent-of-Mt-Stanley-Margherita-Peak-5109-m",
+    "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "Rwenzori climbing routes Margherita Alexandra Speke Baker Emin Gessi guide Osmaston Pasteur routes grades",
+    "Seite geöffnet https://summitpost.org/margherita-peak-via-margherita-glacier/212962 (Elena route)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200433202/Africa-Uganda-Rwenzori-Ruwenzori-Mountains-Mountains-of-the-Moon-an-Historical-Overview-and-Recent-Ascent-of-Mt-Stanley-Margherita-Peak-5109-m (Ostgrat heute)"
+   ],
+   "offen": "Gleiche Linie, insgesamt runter, Felsstellen an Fixseilen.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MARGHERITA_PEAK_STANLEY_PLATEAU_ELENA_ROUTE"
+  }
+ ]
+}

@@ -957,7 +957,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 237.1 Rwenzori (7 Ziele, 13 Einträge)
 
-- [ ] Margherita Peak (5109 m), 2, `recherche/massiv_191/OBJ_EAST_AFRICA_RWENZORI_MARGHERITA_PEAK.json`
+- [x] Margherita Peak (5109 m), 2, `recherche/massiv_191/OBJ_EAST_AFRICA_RWENZORI_MARGHERITA_PEAK.json`
 - [ ] Mount Speke (4890 m), 2, `recherche/massiv_191/OBJ_EAST_AFRICA_RWENZORI_MOUNT_SPEKE.json`
 - [ ] Mount Baker (4844 m), 2, `recherche/massiv_191/OBJ_EAST_AFRICA_RWENZORI_MOUNT_BAKER.json`
 - [ ] Mount Emin (4798 m), 2, `recherche/massiv_191/OBJ_AFRICA_EAST_AFRICA_MOUNT_EMIN.json`
