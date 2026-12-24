@@ -897,7 +897,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 120.1 Principal Cordillera, Aconcagua (1 Ziele, 6 Einträge)
 
-- [ ] Aconcagua (6961 m), 6, `recherche/massiv_98/OBJ_ANDES_PRINCIPAL_CORDILLERA_ACONCAGUA.json`
+- [x] Aconcagua (6961 m), 6, `recherche/massiv_98/OBJ_ANDES_PRINCIPAL_CORDILLERA_ACONCAGUA.json`
 
 ### Stück 122.1 Principal Cordillera, Cerro Mercedario (3 Ziele, 7 Einträge)
 
