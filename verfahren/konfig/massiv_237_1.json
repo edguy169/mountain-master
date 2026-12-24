@@ -1,0 +1,1002 @@
+{
+ "nr": 191,
+ "name": "Rwenzori",
+ "ordner": "massiv_191_rwenzori",
+ "stueck": "237.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  191
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32635,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "N",
+ "bild_monate": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "baumgrenze": 3800,
+ "schneegrenze": 4700,
+ "gras_bis": 4600,
+ "hauptwind_grad": 84,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Margherita Peak",
+   "lat": 0.38552,
+   "lon": 29.87259,
+   "z": 5109,
+   "id": "OBJ_EAST_AFRICA_RWENZORI_MARGHERITA_PEAK",
+   "suche_m": 30
+  },
+  {
+   "name": "Alexandra Peak",
+   "lat": 0.38471,
+   "lon": 29.86998,
+   "z": 5091,
+   "id": "OBJ_EAST_AFRICA_RWENZORI_ALEXANDRA_PEAK",
+   "suche_m": 30
+  },
+  {
+   "name": "Mount Speke",
+   "lat": 0.39838,
+   "lon": 29.89256,
+   "z": 4890,
+   "id": "OBJ_EAST_AFRICA_RWENZORI_MOUNT_SPEKE",
+   "suche_m": 30
+  },
+  {
+   "name": "Mount Baker",
+   "lat": 0.36147,
+   "lon": 29.89282,
+   "z": 4844,
+   "id": "OBJ_EAST_AFRICA_RWENZORI_MOUNT_BAKER",
+   "suche_m": 30
+  },
+  {
+   "name": "Mount Emin",
+   "lat": 0.42874,
+   "lon": 29.8998,
+   "z": 4798,
+   "id": "OBJ_AFRICA_EAST_AFRICA_MOUNT_EMIN",
+   "suche_m": 30
+  },
+  {
+   "name": "Mount Gessi",
+   "lat": 0.42431,
+   "lon": 29.91757,
+   "z": 4715,
+   "id": "OBJ_AFRICA_EAST_AFRICA_MOUNT_GESSI",
+   "suche_m": 30
+  },
+  {
+   "name": "Mount Luigi di Savoia",
+   "lat": 0.3322,
+   "lon": 29.89048,
+   "z": 4627,
+   "id": "OBJ_AFRICA_EAST_AFRICA_MOUNT_LUIGI_DI_SAVOIA",
+   "suche_m": 30
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a020": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "bild_klar": 40,
+ "grenze_ring": {
+  "kern_m": 2500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "offen_punkte": [
+  "Für Uganda und Kongo gibt es nur freie Höhen mit 30 m Abstand. Die Gipfel sind auf ihre echte Höhe gehoben.",
+  "Der Alexandra Peak fehlt in den Höhen als eigene Spitze, dort steht nur ein gemeinsamer Rücken mit der Margherita. Er ist am Punkt der Landkarte als Felsspitze nachgeformt, seine Form ist geschätzt.",
+  "Mount Emin, Kraepelin-Spitze, Mount Gessi und Bottego liegen auf der Landkarte rund 400 m neben den Spitzen im Gelände. Es gelten die Spitzen im Gelände.",
+  "Die Punkte der Routen sind mit den Gipfeln verschoben. Der genaue Verlauf ist geschätzt.",
+  "Die Gletscher schrumpfen schnell. Ihre Umrisse stammen aus dem Gletscherarchiv, heute kann weniger Eis da sein.",
+  "Das Gebirge liegt fast immer in Wolken. Das Bild ist aus den klarsten Aufnahmen zusammengesetzt, einzelne Wolkenreste sind möglich.",
+  "Baumgrenze 3.800 m, Schneegrenze 4.700 m und das einheitliche Gestein Gneis sind geschätzt. Quarzit und Amphibolit sind nicht getrennt."
+ ],
+ "wegpunkte_berichtigt": {
+  "ROUTE_MOUNT_BAKER_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Kitandara-Hütte": [
+   0.348848,
+   29.8875,
+   4023
+  ],
+  "ROUTE_MOUNT_BAKER_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Freshfield-Pass": [
+   0.3475,
+   29.89116,
+   4250
+  ],
+  "ROUTE_MOUNT_BAKER_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Südgrat": [
+   0.354878,
+   29.891947,
+   4443
+  ],
+  "ROUTE_MOUNT_BAKER_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Oberer Südgrat": [
+   0.359192,
+   29.892529,
+   4650
+  ],
+  "ROUTE_MOUNT_BAKER_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Edward Peak": [
+   0.36147,
+   29.89282,
+   4844
+  ],
+  "ROUTE_MOUNT_BAKER_EDWARD_PEAK_TRAVERSE_RIDGE_ROUTE|Scott-Elliot-Pass": [
+   0.370578,
+   29.888045,
+   4372
+  ],
+  "ROUTE_MOUNT_BAKER_EDWARD_PEAK_TRAVERSE_RIDGE_ROUTE|Aufstieg zum Grat": [
+   0.366331,
+   29.891006,
+   4482
+  ],
+  "ROUTE_MOUNT_BAKER_EDWARD_PEAK_TRAVERSE_RIDGE_ROUTE|Semper Peak": [
+   0.36258,
+   29.893293,
+   4794
+  ],
+  "ROUTE_MOUNT_BAKER_EDWARD_PEAK_TRAVERSE_RIDGE_ROUTE|Edward Peak": [
+   0.36147,
+   29.89282,
+   4844
+  ],
+  "MM_NEU_MOUNT_BAKER_NORDWAND|Bujuku-Hütte": [
+   0.38482,
+   29.88793,
+   3962
+  ],
+  "MM_NEU_MOUNT_BAKER_NORDWAND|Fuß der Nordwand": [
+   0.369673,
+   29.892981,
+   4300
+  ],
+  "MM_NEU_MOUNT_BAKER_NORDWAND|Nordgrat": [
+   0.365302,
+   29.893154,
+   4700
+  ],
+  "MM_NEU_MOUNT_BAKER_NORDWAND|Edward Peak": [
+   0.36147,
+   29.89282,
+   4844
+  ],
+  "MM_NEU_MOUNT_BAKER_DEUTSCHE_ROUTE_1938|Scott-Elliot-Pass": [
+   0.370578,
+   29.888045,
+   4372
+  ],
+  "MM_NEU_MOUNT_BAKER_DEUTSCHE_ROUTE_1938|Unteres Biwak am Pass": [
+   0.366376,
+   29.890961,
+   4470
+  ],
+  "MM_NEU_MOUNT_BAKER_DEUTSCHE_ROUTE_1938|Oberer Grat": [
+   0.365156,
+   29.892262,
+   4750
+  ],
+  "MM_NEU_MOUNT_BAKER_DEUTSCHE_ROUTE_1938|Edward Peak": [
+   0.36147,
+   29.89282,
+   4844
+  ],
+  "MM_NEU_MOUNT_BAKER_FIRMIN_RINNE|Scott-Elliot-Pass": [
+   0.370578,
+   29.888045,
+   4372
+  ],
+  "MM_NEU_MOUNT_BAKER_FIRMIN_RINNE|Fuß der Rinne": [
+   0.366421,
+   29.891095,
+   4480
+  ],
+  "MM_NEU_MOUNT_BAKER_FIRMIN_RINNE|Grat beim Vorgipfel": [
+   0.365156,
+   29.891813,
+   4700
+  ],
+  "MM_NEU_MOUNT_BAKER_FIRMIN_RINNE|Semper Peak": [
+   0.36258,
+   29.893293,
+   4794
+  ],
+  "MM_NEU_MOUNT_BAKER_FIRMIN_RINNE|Edward Peak": [
+   0.36147,
+   29.89282,
+   4844
+  ],
+  "ROUTE_MOUNT_SPEKE_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Bujuku-Hütte": [
+   0.38482,
+   29.88793,
+   3962
+  ],
+  "ROUTE_MOUNT_SPEKE_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Unter dem Stuhlmann-Pass": [
+   0.38969,
+   29.883923,
+   4176
+  ],
+  "ROUTE_MOUNT_SPEKE_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Lager V unter dem Gipfel": [
+   0.395156,
+   29.88738,
+   4475
+  ],
+  "ROUTE_MOUNT_SPEKE_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Westgrat": [
+   0.397594,
+   29.890612,
+   4730
+  ],
+  "ROUTE_MOUNT_SPEKE_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Vittorio Emanuele": [
+   0.39838,
+   29.89256,
+   4890
+  ],
+  "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS|Bujuku-Hütte": [
+   0.38482,
+   29.88793,
+   3962
+  ],
+  "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS|Unter dem Stuhlmann-Pass": [
+   0.38969,
+   29.883923,
+   4176
+  ],
+  "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS|Breiter Rücken": [
+   0.393525,
+   29.889042,
+   4544
+  ],
+  "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS|Speke-Gletscher": [
+   0.396141,
+   29.890191,
+   4696
+  ],
+  "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS|Vittorio Emanuele": [
+   0.39838,
+   29.89256,
+   4890
+  ],
+  "MM_NEU_MOUNT_SPEKE_GRATUEBERSCHREITUNG|Bujuku-Hütte": [
+   0.38482,
+   29.88793,
+   3962
+  ],
+  "MM_NEU_MOUNT_SPEKE_GRATUEBERSCHREITUNG|Nordende des Grats": [
+   0.405863,
+   29.887877,
+   4589
+  ],
+  "MM_NEU_MOUNT_SPEKE_GRATUEBERSCHREITUNG|Johnston-Gipfel": [
+   0.400305,
+   29.891511,
+   4834
+  ],
+  "MM_NEU_MOUNT_SPEKE_GRATUEBERSCHREITUNG|Ensonga": [
+   0.398814,
+   29.892318,
+   4865
+  ],
+  "MM_NEU_MOUNT_SPEKE_GRATUEBERSCHREITUNG|Vittorio Emanuele": [
+   0.39838,
+   29.89256,
+   4890
+  ],
+  "MM_NEU_MOUNT_SPEKE_NORDGRAT_CAVALLI|Unterstand unter dem Cavalli-Pass": [
+   0.4109,
+   29.9025,
+   4128
+  ],
+  "MM_NEU_MOUNT_SPEKE_NORDGRAT_CAVALLI|Cavalli-Pass": [
+   0.40699,
+   29.894834,
+   4625
+  ],
+  "MM_NEU_MOUNT_SPEKE_NORDGRAT_CAVALLI|Grat über Ensonga": [
+   0.401796,
+   29.891421,
+   4800
+  ],
+  "MM_NEU_MOUNT_SPEKE_NORDGRAT_CAVALLI|Vittorio Emanuele": [
+   0.39838,
+   29.89256,
+   4890
+  ],
+  "MM_NEU_MOUNT_SPEKE_NORDOSTWAND_VERSUCH|Bujuku-Hütte": [
+   0.38482,
+   29.88793,
+   3962
+  ],
+  "MM_NEU_MOUNT_SPEKE_NORDOSTWAND_VERSUCH|Fuß der Nordostwand": [
+   0.401206,
+   29.897435,
+   4500
+  ],
+  "MM_NEU_MOUNT_SPEKE_NORDOSTWAND_VERSUCH|Umkehrpunkt": [
+   0.399536,
+   29.894427,
+   4700
+  ],
+  "ROUTE_MOUNT_LUIGI_DI_SAVOIA_SELLA_WEISMANN_PEAK_VIA_FRESHFIELD_PASS|Freshfield-Pass": [
+   0.3475,
+   29.89116,
+   4250
+  ],
+  "ROUTE_MOUNT_LUIGI_DI_SAVOIA_SELLA_WEISMANN_PEAK_VIA_FRESHFIELD_PASS|Nordkamm": [
+   0.33963,
+   29.891581,
+   4200
+  ],
+  "ROUTE_MOUNT_LUIGI_DI_SAVOIA_SELLA_WEISMANN_PEAK_VIA_FRESHFIELD_PASS|Unter dem Stairs Peak": [
+   0.334074,
+   29.88772,
+   4400
+  ],
+  "ROUTE_MOUNT_LUIGI_DI_SAVOIA_SELLA_WEISMANN_PEAK_VIA_FRESHFIELD_PASS|Sella Peak": [
+   0.3322,
+   29.89048,
+   4627
+  ],
+  "ROUTE_MOUNT_LUIGI_DI_SAVOIA_STAIRSSELLAWEISMANN_RIDGE_TRAVERSE|Freshfield-Pass": [
+   0.3475,
+   29.89116,
+   4250
+  ],
+  "ROUTE_MOUNT_LUIGI_DI_SAVOIA_STAIRSSELLAWEISMANN_RIDGE_TRAVERSE|Westgrat": [
+   0.334436,
+   29.886418,
+   4350
+  ],
+  "ROUTE_MOUNT_LUIGI_DI_SAVOIA_STAIRSSELLAWEISMANN_RIDGE_TRAVERSE|Stairs Peak": [
+   0.331996,
+   29.886732,
+   4565
+  ],
+  "ROUTE_MOUNT_LUIGI_DI_SAVOIA_STAIRSSELLAWEISMANN_RIDGE_TRAVERSE|Senke": [
+   0.332177,
+   29.887809,
+   4520
+  ],
+  "ROUTE_MOUNT_LUIGI_DI_SAVOIA_STAIRSSELLAWEISMANN_RIDGE_TRAVERSE|Weismann Peak": [
+   0.33001,
+   29.88793,
+   4620
+  ],
+  "ROUTE_MOUNT_LUIGI_DI_SAVOIA_STAIRSSELLAWEISMANN_RIDGE_TRAVERSE|Einschnitt": [
+   0.331047,
+   29.88911,
+   4540
+  ],
+  "ROUTE_MOUNT_LUIGI_DI_SAVOIA_STAIRSSELLAWEISMANN_RIDGE_TRAVERSE|Sella Peak": [
+   0.3322,
+   29.89048,
+   4627
+  ],
+  "MM_NEU_MOUNT_LUIGI_WEISMANN_NORDWEST|Hunwick's Camp (Butawu)": [
+   0.344603,
+   29.881978,
+   3974
+  ],
+  "MM_NEU_MOUNT_LUIGI_WEISMANN_NORDWEST|Felskessel": [
+   0.336109,
+   29.882245,
+   4200
+  ],
+  "MM_NEU_MOUNT_LUIGI_WEISMANN_NORDWEST|Sattel im Westgrat": [
+   0.330596,
+   29.885879,
+   4480
+  ],
+  "MM_NEU_MOUNT_LUIGI_WEISMANN_NORDWEST|Weismann Peak": [
+   0.33001,
+   29.88793,
+   4620
+  ],
+  "MM_NEU_MOUNT_LUIGI_WEISMANN_ERSTBESTEIGUNG_1932|Kitandara-Hütte": [
+   0.348848,
+   29.8875,
+   4023
+  ],
+  "MM_NEU_MOUNT_LUIGI_WEISMANN_ERSTBESTEIGUNG_1932|Freshfield-Pass": [
+   0.3475,
+   29.89116,
+   4250
+  ],
+  "MM_NEU_MOUNT_LUIGI_WEISMANN_ERSTBESTEIGUNG_1932|Oberer Kamm": [
+   0.335926,
+   29.890862,
+   4400
+  ],
+  "MM_NEU_MOUNT_LUIGI_WEISMANN_ERSTBESTEIGUNG_1932|Weismann Peak": [
+   0.33001,
+   29.88793,
+   4620
+  ],
+  "MM_NEU_MOUNT_LUIGI_WEISMANN_SUED_1935|Hunwick's Camp (Butawu)": [
+   0.344603,
+   29.881978,
+   3974
+  ],
+  "MM_NEU_MOUNT_LUIGI_WEISMANN_SUED_1935|Südflanke": [
+   0.324677,
+   29.885967,
+   4350
+  ],
+  "MM_NEU_MOUNT_LUIGI_WEISMANN_SUED_1935|Weismann Peak": [
+   0.33001,
+   29.88793,
+   4620
+  ],
+  "ROUTE_ALEXANDRA_PEAK_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Elena-Hütte": [
+   0.3748,
+   29.8825,
+   4541
+  ],
+  "ROUTE_ALEXANDRA_PEAK_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Stanley-Plateau": [
+   0.380943,
+   29.873846,
+   4876
+  ],
+  "ROUTE_ALEXANDRA_PEAK_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Ecksystem am Gratfuß": [
+   0.383056,
+   29.871651,
+   4930
+  ],
+  "ROUTE_ALEXANDRA_PEAK_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Scharte vor dem Gipfelaufbau": [
+   0.384183,
+   29.870413,
+   5030
+  ],
+  "ROUTE_ALEXANDRA_PEAK_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE|Alexandra Peak": [
+   0.38471,
+   29.86998,
+   5091
+  ],
+  "MM_NEU_ALEXANDRA_PEAK_OSTGLETSCHER_1943|Cooking-Pot-Unterstand": [
+   0.384584,
+   29.888005,
+   3959
+  ],
+  "MM_NEU_ALEXANDRA_PEAK_OSTGLETSCHER_1943|Lager unter der Schneemulde": [
+   0.384133,
+   29.885447,
+   4115
+  ],
+  "MM_NEU_ALEXANDRA_PEAK_OSTGLETSCHER_1943|Irene-Seen": [
+   0.382779,
+   29.881766,
+   4389
+  ],
+  "MM_NEU_ALEXANDRA_PEAK_OSTGLETSCHER_1943|Eisbruch des Ostgletschers": [
+   0.381967,
+   29.877592,
+   4650
+  ],
+  "MM_NEU_ALEXANDRA_PEAK_OSTGLETSCHER_1943|Stanley-Plateau": [
+   0.381442,
+   29.873834,
+   4876
+  ],
+  "MM_NEU_ALEXANDRA_PEAK_OSTGLETSCHER_1943|Alexandra Peak": [
+   0.38471,
+   29.86998,
+   5091
+  ],
+  "MM_NEU_ALEXANDRA_PEAK_WESTWAND|Fuß der Westwand": [
+   0.384681,
+   29.867406,
+   4600
+  ],
+  "MM_NEU_ALEXANDRA_PEAK_WESTWAND|Wandmitte": [
+   0.384688,
+   29.868566,
+   4850
+  ],
+  "MM_NEU_ALEXANDRA_PEAK_WESTWAND|Alexandra Peak": [
+   0.38471,
+   29.86998,
+   5091
+  ],
+  "ROUTE_MOUNT_GESSI_IOLANDA_PEAK_VIA_MUGUSU_VALLEY_ROCCATI_PASS|Lager am Roccati-Pass": [
+   0.422028,
+   29.911982,
+   4200
+  ],
+  "ROUTE_MOUNT_GESSI_IOLANDA_PEAK_VIA_MUGUSU_VALLEY_ROCCATI_PASS|Moosplatten": [
+   0.421982,
+   29.913912,
+   4350
+  ],
+  "ROUTE_MOUNT_GESSI_IOLANDA_PEAK_VIA_MUGUSU_VALLEY_ROCCATI_PASS|Gletscherrand (früher)": [
+   0.422427,
+   29.916012,
+   4550
+  ],
+  "ROUTE_MOUNT_GESSI_IOLANDA_PEAK_VIA_MUGUSU_VALLEY_ROCCATI_PASS|Iolanda": [
+   0.42431,
+   29.91757,
+   4715
+  ],
+  "ROUTE_MOUNT_GESSI_IOLANDABOTTEGO_RIDGE_TRAVERSE|Lager X im Mugusu-Tal": [
+   0.41606,
+   29.923065,
+   4166
+  ],
+  "ROUTE_MOUNT_GESSI_IOLANDABOTTEGO_RIDGE_TRAVERSE|Westlich unter Bottego": [
+   0.422954,
+   29.915049,
+   4450
+  ],
+  "ROUTE_MOUNT_GESSI_IOLANDABOTTEGO_RIDGE_TRAVERSE|Bottego": [
+   0.42433,
+   29.917368,
+   4699
+  ],
+  "ROUTE_MOUNT_GESSI_IOLANDABOTTEGO_RIDGE_TRAVERSE|Grateinschnitt": [
+   0.42433,
+   29.916964,
+   4640
+  ],
+  "ROUTE_MOUNT_GESSI_IOLANDABOTTEGO_RIDGE_TRAVERSE|Iolanda": [
+   0.42431,
+   29.91757,
+   4715
+  ],
+  "MM_NEU_MOUNT_GESSI_BOTTEGO_WESTWAND|Lager am Roccati-Pass": [
+   0.422028,
+   29.911982,
+   4200
+  ],
+  "MM_NEU_MOUNT_GESSI_BOTTEGO_WESTWAND|Fuß der Westwand": [
+   0.423698,
+   29.914945,
+   4450
+  ],
+  "MM_NEU_MOUNT_GESSI_BOTTEGO_WESTWAND|Bottego": [
+   0.42433,
+   29.917368,
+   4699
+  ],
+  "MM_NEU_MOUNT_GESSI_BOTTEGO_WESTWAND|Iolanda": [
+   0.42431,
+   29.91757,
+   4715
+  ],
+  "MM_NEU_MOUNT_GESSI_HICKS_SUEDGRAT|Lager im Mijusi-Tal": [
+   0.414885,
+   29.925757,
+   4000
+  ],
+  "MM_NEU_MOUNT_GESSI_HICKS_SUEDGRAT|Bandbiwak in der Ostflanke": [
+   0.418049,
+   29.921898,
+   4300
+  ],
+  "MM_NEU_MOUNT_GESSI_HICKS_SUEDGRAT|Südgrat": [
+   0.422522,
+   29.920105,
+   4482
+  ],
+  "MM_NEU_MOUNT_GESSI_HICKS_SUEDGRAT|Schneefeld unter der Iolanda": [
+   0.423426,
+   29.917413,
+   4620
+  ],
+  "MM_NEU_MOUNT_GESSI_HICKS_SUEDGRAT|Iolanda": [
+   0.42431,
+   29.91757,
+   4715
+  ],
+  "ROUTE_MARGHERITA_PEAK_STANLEY_PLATEAU_ELENA_ROUTE|Elena-Hütte": [
+   0.3748,
+   29.8825,
+   4541
+  ],
+  "ROUTE_MARGHERITA_PEAK_STANLEY_PLATEAU_ELENA_ROUTE|Rand des Stanley-Plateaus": [
+   0.377494,
+   29.877681,
+   4730
+  ],
+  "ROUTE_MARGHERITA_PEAK_STANLEY_PLATEAU_ELENA_ROUTE|Stanley-Plateau": [
+   0.380943,
+   29.873846,
+   4876
+  ],
+  "ROUTE_MARGHERITA_PEAK_STANLEY_PLATEAU_ELENA_ROUTE|Felsfuß unter dem Südostgrat der Alexandra": [
+   0.382873,
+   29.871893,
+   4930
+  ],
+  "ROUTE_MARGHERITA_PEAK_STANLEY_PLATEAU_ELENA_ROUTE|Margheritagletscher unter der Schuttrinne": [
+   0.38337,
+   29.870861,
+   4860
+  ],
+  "ROUTE_MARGHERITA_PEAK_STANLEY_PLATEAU_ELENA_ROUTE|Schneesattel zur Alexandra": [
+   0.384951,
+   29.871714,
+   5000
+  ],
+  "ROUTE_MARGHERITA_PEAK_STANLEY_PLATEAU_ELENA_ROUTE|Margherita Peak": [
+   0.38552,
+   29.87259,
+   5109
+  ],
+  "ROUTE_MARGHERITA_PEAK_KILEMBE_SOUTHERN_APPROACH|Bugata-Lager": [
+   0.30492,
+   29.89104,
+   4062
+  ],
+  "ROUTE_MARGHERITA_PEAK_KILEMBE_SOUTHERN_APPROACH|Bamwanjara-Pass": [
+   0.315508,
+   29.877752,
+   4450
+  ],
+  "ROUTE_MARGHERITA_PEAK_KILEMBE_SOUTHERN_APPROACH|Hunwick-Lager": [
+   0.344603,
+   29.881978,
+   3974
+  ],
+  "ROUTE_MARGHERITA_PEAK_KILEMBE_SOUTHERN_APPROACH|Scott-Elliot-Pass": [
+   0.370578,
+   29.888045,
+   4372
+  ],
+  "ROUTE_MARGHERITA_PEAK_KILEMBE_SOUTHERN_APPROACH|Margherita-Lager": [
+   0.37228,
+   29.88422,
+   4485
+  ],
+  "ROUTE_MARGHERITA_PEAK_KILEMBE_SOUTHERN_APPROACH|Stanley-Plateau": [
+   0.380943,
+   29.873846,
+   4876
+  ],
+  "ROUTE_MARGHERITA_PEAK_KILEMBE_SOUTHERN_APPROACH|Schneesattel zur Alexandra": [
+   0.384951,
+   29.871714,
+   5000
+  ],
+  "ROUTE_MARGHERITA_PEAK_KILEMBE_SOUTHERN_APPROACH|Margherita Peak": [
+   0.38552,
+   29.87259,
+   5109
+  ],
+  "MM_NEU_MARGHERITA_PEAK_NORDOSTGRAT|Hochlager hinter dem Stuhlmann-Pass": [
+   0.3901,
+   29.8834,
+   4176
+  ],
+  "MM_NEU_MARGHERITA_PEAK_NORDOSTGRAT|Kleiner Sattel im Grat": [
+   0.387388,
+   29.87921,
+   4542
+  ],
+  "MM_NEU_MARGHERITA_PEAK_NORDOSTGRAT|Biwak am Grat": [
+   0.386667,
+   29.874856,
+   4868
+  ],
+  "MM_NEU_MARGHERITA_PEAK_NORDOSTGRAT|Margherita Peak": [
+   0.38552,
+   29.87259,
+   5109
+  ],
+  "MM_NEU_MARGHERITA_PEAK_DEUTSCHE_NORDROUTE|Hochlager hinter dem Stuhlmann-Pass": [
+   0.3901,
+   29.8834,
+   4176
+  ],
+  "MM_NEU_MARGHERITA_PEAK_DEUTSCHE_NORDROUTE|Schneefeld unter der Nordwand": [
+   0.388474,
+   29.874408,
+   4700
+  ],
+  "MM_NEU_MARGHERITA_PEAK_DEUTSCHE_NORDROUTE|Grat zwischen Margherita und Albert": [
+   0.386523,
+   29.871904,
+   5030
+  ],
+  "MM_NEU_MARGHERITA_PEAK_DEUTSCHE_NORDROUTE|Margherita Peak": [
+   0.38552,
+   29.87259,
+   5109
+  ],
+  "MM_NEU_MARGHERITA_PEAK_ALEXANDRA_GLETSCHER|Alexandragletscher unten": [
+   0.384681,
+   29.86763,
+   4650
+  ],
+  "MM_NEU_MARGHERITA_PEAK_ALEXANDRA_GLETSCHER|Fuß der Eisrinne": [
+   0.385878,
+   29.870422,
+   4900
+  ],
+  "MM_NEU_MARGHERITA_PEAK_ALEXANDRA_GLETSCHER|Eisgrat nördlich des Gipfels": [
+   0.38652,
+   29.872092,
+   5040
+  ],
+  "MM_NEU_MARGHERITA_PEAK_ALEXANDRA_GLETSCHER|Margherita Peak": [
+   0.38552,
+   29.87259,
+   5109
+  ],
+  "MM_NEU_MARGHERITA_PEAK_WESTWAND|Fuß der Westwand": [
+   0.384817,
+   29.866733,
+   4509
+  ],
+  "MM_NEU_MARGHERITA_PEAK_WESTWAND|Wandmitte": [
+   0.386036,
+   29.870054,
+   4820
+  ],
+  "MM_NEU_MARGHERITA_PEAK_WESTWAND|Margherita Peak": [
+   0.38552,
+   29.87259,
+   5109
+  ],
+  "ROUTE_MOUNT_EMIN_UMBERTO_PEAK_NORMAL_ROUTE_VIA_MUGUSUROCCATI_SIDE|Lager am Roccati-Pass": [
+   0.422028,
+   29.911982,
+   4200
+  ],
+  "ROUTE_MOUNT_EMIN_UMBERTO_PEAK_NORMAL_ROUTE_VIA_MUGUSUROCCATI_SIDE|Ende der Senezien": [
+   0.425464,
+   29.904265,
+   4400
+  ],
+  "ROUTE_MOUNT_EMIN_UMBERTO_PEAK_NORMAL_ROUTE_VIA_MUGUSUROCCATI_SIDE|Fuß der Blockrinne": [
+   0.427092,
+   29.901932,
+   4550
+  ],
+  "ROUTE_MOUNT_EMIN_UMBERTO_PEAK_NORMAL_ROUTE_VIA_MUGUSUROCCATI_SIDE|Umberto Peak": [
+   0.42874,
+   29.8998,
+   4798
+  ],
+  "ROUTE_MOUNT_EMIN_KRAEPELIN_PEAK_TRAVERSE|Lager VII am Stuhlmann-Pass": [
+   0.3901,
+   29.8834,
+   4176
+  ],
+  "ROUTE_MOUNT_EMIN_KRAEPELIN_PEAK_TRAVERSE|Sattel im Sporn vom Speke": [
+   0.410651,
+   29.891694,
+   4693
+  ],
+  "ROUTE_MOUNT_EMIN_KRAEPELIN_PEAK_TRAVERSE|Westgrat der Kraepelin-Spitze": [
+   0.436942,
+   29.897313,
+   4600
+  ],
+  "ROUTE_MOUNT_EMIN_KRAEPELIN_PEAK_TRAVERSE|Kraepelin-Spitze": [
+   0.43649,
+   29.90014,
+   4751
+  ],
+  "ROUTE_MOUNT_EMIN_KRAEPELIN_PEAK_TRAVERSE|Sattel zum Umberto": [
+   0.433463,
+   29.899197,
+   4600
+  ],
+  "ROUTE_MOUNT_EMIN_KRAEPELIN_PEAK_TRAVERSE|Umberto Peak": [
+   0.42874,
+   29.8998,
+   4798
+  ],
+  "MM_NEU_MOUNT_EMIN_UMBERTO_NEUE_ROUTE_1932|Lager am Roccati-Pass": [
+   0.422028,
+   29.911982,
+   4200
+  ],
+  "MM_NEU_MOUNT_EMIN_UMBERTO_NEUE_ROUTE_1932|Wandfuß": [
+   0.427439,
+   29.903192,
+   4500
+  ],
+  "MM_NEU_MOUNT_EMIN_UMBERTO_NEUE_ROUTE_1932|Obere Felsen": [
+   0.428096,
+   29.900902,
+   4680
+  ],
+  "MM_NEU_MOUNT_EMIN_UMBERTO_NEUE_ROUTE_1932|Umberto Peak": [
+   0.42874,
+   29.8998,
+   4798
+  ]
+ },
+ "orte_korrektur": {
+  "Edward Peak": {
+   "lat": 0.36147,
+   "lon": 29.89282,
+   "z": 4837
+  },
+  "Kitandara-Hütte": {
+   "lat": 0.34896,
+   "lon": 29.88694,
+   "z": 3984
+  },
+  "Freshfield-Pass": {
+   "lat": 0.3475,
+   "lon": 29.89116,
+   "z": 4251
+  },
+  "Scott-Elliot-Pass": {
+   "lat": 0.37037,
+   "lon": 29.88859,
+   "z": 4333
+  },
+  "Vittorio Emanuele": {
+   "lat": 0.39838,
+   "lon": 29.89256,
+   "z": 4883
+  },
+  "Bujuku-Hütte": {
+   "lat": 0.38482,
+   "lon": 29.88793,
+   "z": 3964
+  },
+  "Stuhlmann-Pass": {
+   "lat": 0.39008,
+   "lon": 29.88336,
+   "z": 4180
+  },
+  "Sella Peak": {
+   "lat": 0.3322,
+   "lon": 29.89048,
+   "z": 4621
+  },
+  "Hunwick's Camp (Butawu)": {
+   "lat": 0.3442,
+   "lon": 29.88188,
+   "z": 4001
+  },
+  "Weismann Peak": {
+   "lat": 0.33001,
+   "lon": 29.88793,
+   "z": 4613
+  },
+  "Alexandra Peak": {
+   "lat": 0.38471,
+   "lon": 29.86998,
+   "z": 5091
+  },
+  "Elena-Hütte": {
+   "lat": 0.3748,
+   "lon": 29.8825,
+   "z": 4542
+  },
+  "Cooking-Pot-Unterstand": {
+   "lat": 0.3846,
+   "lon": 29.888,
+   "z": 3960
+  },
+  "Iolanda": {
+   "lat": 0.42431,
+   "lon": 29.91757,
+   "z": 4709
+  },
+  "Lager am Roccati-Pass": {
+   "lat": 0.4222,
+   "lon": 29.91,
+   "z": 4063
+  },
+  "Bottego": {
+   "lat": 0.424,
+   "lon": 29.916,
+   "z": 4511
+  },
+  "Margherita Peak": {
+   "lat": 0.38552,
+   "lon": 29.87259,
+   "z": 5103
+  },
+  "Margherita-Lager": {
+   "lat": 0.37228,
+   "lon": 29.88422,
+   "z": 4484
+  },
+  "Hunwick-Lager": {
+   "lat": 0.3442,
+   "lon": 29.88188,
+   "z": 4001
+  },
+  "Umberto Peak": {
+   "lat": 0.42874,
+   "lon": 29.8998,
+   "z": 4794
+  },
+  "Kraepelin-Spitze": {
+   "lat": 0.43651,
+   "lon": 29.90016,
+   "z": 4751
+  }
+ },
+ "wegpunkte_grund": "Gipfel auf die Spitzen im Gelände, Punkte der Routen mit verschoben, Lager und Pässe nach OpenStreetMap",
+ "grat_nachformen": [
+  {
+   "name": "Alexandra Peak",
+   "flanke": 58,
+   "rau": 0.12,
+   "punkte": [
+    [
+     0.38505,
+     29.8695,
+     5055
+    ],
+    [
+     0.38471,
+     29.86998,
+     5091
+    ],
+    [
+     0.3844,
+     29.8705,
+     5050
+    ]
+   ]
+  }
+ ],
+ "leichteste_frei_grund": {
+  "e01a020": "Die Route „Ostgletscher vom Bujuku-Tal (Polen 1943)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a020": 4
+ },
+ "zwischenpunkte": [
+  {
+   "route": "MM_NEU_MOUNT_SPEKE_GRATUEBERSCHREITUNG",
+   "von": "Bujuku-Hütte",
+   "nach": "Nordende des Grats",
+   "punkte": [
+    [
+     "Unter dem Stuhlmann-Pass",
+     0.3895,
+     29.8842,
+     4162
+    ],
+    [
+     "Westseite des Speke",
+     0.397,
+     29.8838,
+     4176
+    ],
+    [
+     "Nordwestseite des Speke",
+     0.4035,
+     29.885,
+     4441
+    ]
+   ],
+   "grund": "Zugang um die Westseite, die gerade Linie liefe quer über den Berg"
+  }
+ ]
+}
