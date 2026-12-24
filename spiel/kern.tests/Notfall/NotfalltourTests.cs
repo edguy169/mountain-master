@@ -18,12 +18,12 @@ public static class NotfalltourTests
 
     /// <summary>Eine Gruppe am Eiger, die schon ein Stück oben ist. Danach kann man jemandem etwas zustoßen lassen.</summary>
     /// <param name="stelle">Anteil des Wegs, 0 bis 1.</param>
-    internal static Lage Eiger(long saat, int leute, int jahr = 1966, string auf = Westflanke, double stelle = .5, int koennen = 7, Spielweise weise = Spielweise.Ueberspringen, bool schoen = true, Naehe naehe = Naehe.Team, bool funk = false)
+    internal static Lage Eiger(long saat, int leute, int jahr = 1966, string auf = Westflanke, double stelle = .5, int koennen = 7, Spielweise weise = Spielweise.Ueberspringen, bool schoen = true, Naehe naehe = Naehe.Team, bool funk = false, bool zelt = false)
     {
         var k = KletterHilfe.Neu(saat); Ist.Wahr(k.Betrete(Ort.Eiger).Ok, "Gegend"); k.BaueWelt(jahr, saat); var g = k.Gelaende!; var tag = new DateTime(jahr, 7, 5).AddDays(saat % 30); while (schoen && !Enumerable.Range(0, 3).All(i => Wetter.GuterTag(k.Welt!.Wetter.Tag(k.Welt.Zone, 3900, DateOnly.FromDateTime(tag.AddDays(i)))))) tag = tag.AddDays(1);
         var weg = auf == Westflanke ? Weg.Ueber(g, g.Route(auf)!.Felder[0] is var a && g.Z[a] > g.Z[g.Route(auf)!.Felder[^1]] ? g.Route(auf)!.Felder.Reverse().ToArray() : g.Route(auf)!.Felder, k.Unterwegs.Regeln, k.Welt!.Jahr.Steht, auf) : Weg.Auf(g, g.Route(auf)!, k.Unterwegs.Regeln, false, k.Welt!.Jahr.Steht);
         var t = k.NeueTour(new Tourverlauf { Gegend = Ort.Eiger, Beginn = DateOnly.FromDateTime(tag), BeginnUhr = 5, Ausgangspunkt = weg.Stellen[0].FeldVon }); t.Spielweise = weise;
-        var gr = new Berggruppe { Auf = weg, Ab = weg.Zurueck(), Beginn = tag.AddHours(5), Funk = funk };
+        var gr = new Berggruppe { Auf = weg, Ab = weg.Zurueck(), Beginn = tag.AddHours(5), Funk = funk, Zelt = zelt };
         for (int i = 0; i < leute; i++)
         {
             var p = k.NeuerKletterer(new Vorlage(Schwerpunkt.EisMixed, (Vorlagenstufe)koennen), jahr).Fertig(k.Kartei, k.Wuerfel); p.Eigenschaften.Clear(); var m = k.Mitglied(p.Nummer, Ausstattung.Neueste(k.Welt.Jahr, Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, "biwaksack", "schlafsack"), 7.5);
@@ -95,11 +95,23 @@ public static class NotfalltourTests
         using (var l = Eiger(3, 1, 1985))
         {
             l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst("Tibet", 1985)) { Bleibt = l.Kern.Verschollene.Dazu }; Bricht(l, 0, Stufe.SehrSchwer); Laufe(l); Ist.Gleich(Gruppenstand.AlleTot, l.Gruppe.Stand, "allein"); var t = l.Kern.Verschollene.Alle.Single(); Ist.Wahr(!t.Bekannt && t.Todesart == "notfall.tod_verschwunden" && !t.Geborgen, "verschwunden"); Ist.Wahr(t.HoechsterPunkt < t.HoechsterWirklichM && t.ZuletztFeld == l.Tour.Verlauf.Ausgangspunkt, "zuletzt gesehen beim Aufbruch"); Ist.Wahr(l.Tour.Verlauf.Vorfaelle.Any(v => v.Art == Vorfallart.Vermisst), "steht im Verlauf"); Ist.Gleich(1, l.Hat("notfall.verschwunden"), "gemeldet");
+            Ist.Gleich(1, l.Hat("notfall.fuer_tot_gehalten"), "gesucht hat keiner"); Ist.Gleich(0, l.Tour.TotGeglaubt.Count(), "er lebt nicht mehr");
             // Jahre später geht jemand dort vorbei. Bei guter Sicht findet man ihn in der Hälfte der Fälle
             string text = System.Text.Json.JsonSerializer.Serialize(l.Kern.Speicherstand()); Ist.Wahr(text.Contains("\"notfall\""), "steht im Spielstand"); var g = l.G; var regeln = l.Kern.Notfallregeln.Verschollen; int da = 0; for (int i = 0; i < 2000; i++) da += l.Kern.Verschollene.Vorbei(regeln, g, new[] { t.Feld }, 1000 + i, new DateOnly(1987, 7, 1), false, _ => false).Count; double soll = regeln.SiehtIhn(Math.Sqrt(g.Flaeche[t.Feld]) / 4, false); BewegungHilfe.Nahe(soll, da / 2000.0, .04, "auf demselben Feld");
             Ist.Gleich(0, l.Kern.Verschollene.Vorbei(regeln, g, new[] { t.Feld }, 1, new DateOnly(1987, 7, 1), false, _ => true).Count, "unter Neuschnee findet ihn keiner"); Ist.Gleich(0, l.Kern.Verschollene.Vorbei(regeln, g, new[] { g.Route(Westflanke)!.Felder[^1] == t.Feld ? 0 : g.Route(Westflanke)!.Felder[^1] }, 1, new DateOnly(1987, 7, 1), false, _ => false).Count, "weit weg auch nicht");
             using var b = KletterHilfe.Neu(1); b.Uebernehme(System.Text.Json.JsonSerializer.Deserialize<Spielstand>(text)!); Ist.Wahr(b.Verschollene.Alle.Single() is { Bekannt: false } z && z.Nummer == t.Nummer && z.Feld == t.Feld, "nach dem Laden noch da");
         }
+    }
+
+    /// <summary>Alle hielten ihn für tot, und dann kommt er doch noch herunter (P192, P318).</summary>
+    [Pruefung("test")]
+    public static void Fuer_tot_gehalten_und_zurueck()
+    {
+        // Er liegt mit gebrochenem Bein und viel Essen im Zelt. Nach zwei Wochen gibt ihn jeder auf, dann hört doch noch jemand seinen Funkspruch
+        using var l = Eiger(3, 1, 1985, stelle: .1, zelt: true); void Dienst(string region) => l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst(region, 1985)) { Bleibt = l.Kern.Verschollene.Dazu }; Dienst("Tibet"); Bricht(l, 0); l.Gruppe.Leute[0].Rationen = 40; int n = 0; while (l.Gruppe.Suche?.Aufgegeben is null) { Ist.Wahr(l.Tour.Schritt() && ++n < 3000, $"er lebt noch, {l.Gruppe.Leute[0].Koerper.Ursache}: " + Kurz(l)); }
+        Ist.Wahr(l.Tour.TotGeglaubt.Any(), "alle halten ihn für tot"); Dienst("Alpen"); l.Tour.Rettung!.Andere.Add(new Station()); l.Gruppe.Funk = true; Laufe(l); Ist.Wahr(l.Gruppe.Stand == Gruppenstand.Gerettet && l.Hat("notfall.totgeglaubt") == 1 && l.Tour.TotGeglaubt.Single() == l.Gruppe.Leute[0].Nummer, "wieder da: " + Kurz(l));
+        // Und vom leeren Lager geht es allein ins erste Dorf (P192)
+        using var h = Eiger(4, 1, 1985); int? tage = h.Kern.GehtAlleinHeim(h.Gruppe.Leute[0].Nummer, "Mount Everest", 1, new DateOnly(1985, 7, 10), 2300, 1000); Ist.Wahr(tage is 3, $"drei Gehtage, gesund ein Drittel schneller: {tage}");
     }
 
     [Pruefung("test")]

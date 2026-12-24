@@ -26,23 +26,30 @@ public sealed partial class Bergtour
     {
         var r = Rettung!; if (g.Suche is null)
         {
-            if (!r.Vermisst || g.Not?.Gemeldet is not null || g.Jetzt < g.Beginn.AddHours(12) || r.Dienst.Stufe == Rettungsstufe.Niemand && r.Andere.Count == 0 && Gruppen.Count < 2) return; var ab = VermisstAb(g); if (g.Jetzt < ab) return;
+            if (!r.Vermisst || g.Not?.Gemeldet is not null || g.Jetzt < g.Beginn.AddHours(12)) return; var ab = VermisstAb(g); if (g.Jetzt < ab) return;
             // Mit Funk melden sie sich, solange jemand reden kann. Dann sucht sie keiner
             if (Funkt(g) && HoertWer(g) && g.Lebende.Any(l => l.Koerper.EntscheidetMit)) return; double kommt = r.Dienst.Stufe switch { Rettungsstufe.Selten => 24, Rettungsstufe.Niemand => 0, _ => 2 };
-            g.Suche = new Suche { Vermisst = ab, Naechste = ab.AddHours(kommt) }; MeldeDraussen(g, "berg.vermisst", new[] { g.Lebende.First().Nummer });
+            g.Suche = new Suche { Vermisst = ab, Naechste = ab.AddHours(kommt) }; MeldeDraussen(g, "berg.vermisst", new[] { g.Lebende.First().Nummer }, ab);
         }
-        if (g.Suche.Aufgegeben is not null && g.Stelle >= g.Weg.Stellen.Count) { foreach (var l in g.Lebende) Sage("notfall.totgeglaubt", g, l.Nummer); g.Suche = null; return; }
+        if (g.Suche.Aufgegeben is not null && g.Stelle >= g.Weg.Stellen.Count) { WiederDa(g, g.Lebende); g.Suche = null; return; }
         if (g.Not?.Gemeldet is not null) return; for (int i = 0; i < 40 && g.Suche.Laeuft && g.Suche.Naechste <= g.Jetzt; i++) Runde(g, g.Suche, g.Not?.Art == Notart.InDerSpalte);
         if (g.Suche.Gefunden && g.Not is { Gemeldet: null } n) { n.Gemeldet = g.Jetzt; n.Entschieden = false; (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); }
     }
 
+    /// <summary>Wen alle für tot hielten und wer trotzdem lebt. Dafür gibt es eigenen Ruhm (P318, S4b). Er kommt zurück, wenn er selbst hinunterfindet oder ihn jemand findet, gewürfelt wird das nie.</summary>
+    public IEnumerable<int> TotGeglaubt => Gruppen.SelectMany(g => g.Lebende).Select(l => l.Nummer).Where(nr => Verlauf.Vorfaelle.Any(v => v.Kletterer == nr && v.Art == Vorfallart.Vermisst));
+
+    private void WiederDa(Berggruppe g, IEnumerable<Mitglied> wer) { if (g.Suche?.Aufgegeben is not null) foreach (var l in wer.ToArray()) Sage("notfall.totgeglaubt", g, l.Nummer); }
+
     /// <summary>Das bekommen nur die mit, die nicht bei dieser Gruppe sind.</summary>
-    private void MeldeDraussen(Berggruppe g, string kennung, int[] wer) { var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); Ereignisse.Add(Bergereignis.Neu(kennung, tag, uhr, g.Feld, wer, null, null, Gruppen.Where(x => !ReferenceEquals(x, g)).SelectMany(x => x.Leute).Select(l => l.Nummer).ToArray())); }
+    private void MeldeDraussen(Berggruppe g, string kennung, int[] wer, DateTime? um = null) { var (tag, uhr) = Vorausschau.Zeit(um ?? _sucheUm ?? g.Jetzt); Ereignisse.Add(Bergereignis.Neu(kennung, tag, uhr, g.Feld, wer, null, null, Gruppen.Where(x => !ReferenceEquals(x, g)).SelectMany(x => x.Leute).Select(l => l.Nummer).ToArray())); }
 
     /// <summary>
     /// Vier Stunden suchen, danach wird neu entschieden (P170). Gesucht wird bei Tag und nicht im Sturm, auf dem Weg, den sie gehen wollten. Sind alle Aussichten vorbei, suchen nur noch die Engsten.
     /// </summary>
-    private void Runde(Berggruppe g, Suche s, bool unauffindbar)
+    private void Runde(Berggruppe g, Suche s, bool unauffindbar) { _sucheUm = s.Naechste; try { Suchrunde(g, s, unauffindbar); } finally { _sucheUm = null; } }
+    private DateTime? _sucheUm;                  // was draußen geschieht, hat seine eigene Uhr
+    private void Suchrunde(Berggruppe g, Suche s, bool unauffindbar)
     {
         var r = Rettung!; var wann = s.Naechste; var (hell, dunkel) = V.Hell(wann); var lage = V.Lage(g.Feld, wann); double lang = r.Regeln.SuchrundeStunden; DateTime Frueh() => V.Hell(wann.Date.AddDays(1).AddHours(1)).Von;
         if (wann < hell) { s.Naechste = hell; return; } if (wann.AddHours(lang / 2) > dunkel) { s.Naechste = Frueh(); return; }
@@ -63,13 +70,16 @@ public sealed partial class Bergtour
         double felder = g.Auf.Stellen.Sum(x => x.Glieder.Length) + (ReferenceEquals(g.Ab, g.Auf) ? 0 : g.Ab.Stellen.Sum(x => x.Glieder.Length)), chance = unauffindbar ? 0 : r.Regeln.Findet(_welt.Regeln, bester.Orientierung, bester.Ueberleben, _welt.Regeln.VermisstOrt("plan_bekannt"), lang, wetter, felder);
         if (_w.Random() < chance)
         {
-            s.Gefunden = true; bool lebt = g.Lebende.Any(); int wer = (g.Lebende.FirstOrDefault() ?? g.Leute[0]).Nummer; if (bester.Nummer > 0) MeldeDraussen(g, lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", new[] { bester.Nummer, wer }); else Sage(lebt ? "notfall.rettung_findet_lebend" : "notfall.rettung_findet_tot", g, wer); return;
+            s.Gefunden = true; bool lebt = g.Lebende.Any(); int wer = (g.Lebende.FirstOrDefault() ?? g.Leute[0]).Nummer; if (bester.Nummer > 0) MeldeDraussen(g, lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", new[] { bester.Nummer, wer }); else Sage(lebt ? "notfall.rettung_findet_lebend" : "notfall.rettung_findet_tot", g, wer);
+            // Haben sie nur gesucht und muss niemand geholt werden, kostet das trotzdem einen Einsatz (P151)
+            if (r.Dienst.Stufe != Rettungsstufe.Niemand && bester.Nummer == 0 && (g.Not is null || !lebt)) { var (tag, _) = Vorausschau.Zeit(wann); r.Bezahlt?.Invoke(new(tag, r.Dienst.Region, r.Dienst.Stufe, 0, r.Dienst.Kosten(0), g.Leute.Select(l => l.Nummer).ToArray(), lebt, 0)); }
+            return;
         }
         s.Naechste = s.Runden % r.Regeln.RundenAmTag == 0 ? Frueh() : wann.AddHours(lang);
 
         void Aus()
         {
-            s.Aufgegeben = wann; Sage("notfall.suche_eingestellt", g, g.Leute[0].Nummer); var (tag, uhr) = Vorausschau.Zeit(wann); foreach (var l in g.Leute) if (Verlauf.Vorfaelle.All(v => v.Kletterer != l.Nummer || v.Art != Vorfallart.Vermisst)) Verlauf.Vorfaelle.Add(new Tourvorfall(l.Nummer, Vorfallart.Vermisst, g.GesehenFeld < 0 ? Verlauf.Ausgangspunkt : g.GesehenFeld, tag, uhr));
+            s.Aufgegeben = wann; Sage(s.Runden > 0 ? "notfall.suche_eingestellt" : "notfall.fuer_tot_gehalten", g, g.Leute[0].Nummer); var (tag, uhr) = Vorausschau.Zeit(wann); foreach (var l in g.Leute) if (Verlauf.Vorfaelle.All(v => v.Kletterer != l.Nummer || v.Art != Vorfallart.Vermisst)) Verlauf.Vorfaelle.Add(new Tourvorfall(l.Nummer, Vorfallart.Vermisst, g.GesehenFeld < 0 ? Verlauf.Ausgangspunkt : g.GesehenFeld, tag, uhr));
             // Sobald ihn alle aufgeben, trauern sie wie um einen Toten (P308)
             foreach (var x in Gruppen) if (!ReferenceEquals(x, g)) foreach (var l in x.Lebende) foreach (var t in g.Leute) Gemuet.Erlebt(l.Koerper, l.Gemuet, l.Wesen, Erlebnis.TodGehoert, wann, _w, naehe: l.Naehe(t.Nummer), sicher: true);
             if (r.Dienst.Stufe != Rettungsstufe.Niemand && s.Runden > 0) r.Bezahlt?.Invoke(new(tag, r.Dienst.Region, r.Dienst.Stufe, 0, r.Dienst.Kosten(0), g.Leute.Select(l => l.Nummer).ToArray(), false, 0));
@@ -112,7 +122,7 @@ public sealed partial class Bergtour
                 if (!bekannt && g.Suche?.Aufgegeben is null && r.Vermisst)
                 {
                     // Die anderen warten, dann suchen sie. Zeit am Berg vergeht dabei keine mehr, denn es ist niemand mehr unterwegs
-                    if (g.Suche is null) { var ab = VermisstAb(g); if (ab < g.Jetzt) ab = g.Jetzt; g.Suche = new Suche { Vermisst = ab, Naechste = ab.AddHours(2) }; MeldeDraussen(g, "berg.vermisst", new[] { m.Nummer }); }
+                    if (g.Suche is null) { var ab = VermisstAb(g); if (ab < g.Jetzt) ab = g.Jetzt; g.Suche = new Suche { Vermisst = ab, Naechste = ab.AddHours(2) }; MeldeDraussen(g, "berg.vermisst", new[] { m.Nummer }, ab); }
                     for (int i = 0; i < 400 && g.Suche.Laeuft; i++) Runde(g, g.Suche, tote.All(Unten)); bekannt = g.Suche.Gefunden && !weg;
                 }
                 bool geborgen = g.Geborgen.Contains(m.Nummer) || bekannt && !weg && Holen(feld); double hoch = _g.Z[Verlauf.Ausgangspunkt], ganz = hoch; int zuletzt = g.GesehenFeld < 0 ? Verlauf.Ausgangspunkt : g.GesehenFeld; var um = g.GesehenUm; hoch = Math.Max(hoch, _g.Z[zuletzt]);

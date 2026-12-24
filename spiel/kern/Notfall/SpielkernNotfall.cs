@@ -38,6 +38,16 @@ public sealed partial class Spielkern
         var l = Verschollene.Vorbei(Notfallregeln.Verschollen, Gelaende!, felder, g.Lebende.FirstOrDefault()?.Nummer ?? 0, tag, v.Um(felder[0], tag, uhr).SchlechteSicht, f => Welt!.Schnee.Stufe(schnee.Neuschnee(f)) != Schneestufe.Keiner); foreach (var t in l) Verschollene.Gefunden(Notfallregeln.Verschollen, t, tag, Wuerfel); return l;
     }
 
+    /// <summary>
+    /// Er kam ins leere Lager zurück und geht allein los, Tag für Tag mit dem echten Körper und dem echten Wetter (P192). Gibt die Tage bis ins erste Dorf, null wenn er es nicht erreicht.
+    /// </summary>
+    /// <param name="berg">Name des Bergs, danach richten sich die Gehtage bis ins Dorf.</param>
+    /// <param name="rationen">Was im Lager liegen blieb.</param>
+    public int? GehtAlleinHeim(int nummer, string berg, double rationen, DateOnly tag, double lagerhoehe, double dorfhoehe, bool unbewohnt = false)
+    {
+        bool winter = Gelaende!.Suedhalbkugel ? tag.Month is >= 6 and <= 8 : tag.Month is 12 or <= 2; return Notfallregeln.Heimweg.Gehe(Koerperregeln, Koerper(nummer), Notfallregeln.Heimweg.DorfGehtage(berg, unbewohnt), rationen, tag, winter, (h, d) => Umgebung.Aus(Welt!.Wetter, Welt.Zone, h, d, 2), a => lagerhoehe + (dorfhoehe - lagerhoehe) * a, Wuerfel);
+    }
+
     private const string NotfallImStand = "notfall";
     private void SpeichereNotfall(JsonObject stand)
     {

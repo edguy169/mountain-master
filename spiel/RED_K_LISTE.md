@@ -4,11 +4,11 @@ Geprüfter Stand `b8935ad`. Vom Konzept v448 aus gelesen, von vorn bis hinten. D
 
 | Ergebnis | Zahl |
 |---|---|
-| Stimmt | 396 |
-| Kommt noch | 173 |
+| Stimmt | 406 |
+| Kommt noch | 162 |
 | Offen | 41 |
 | Vergessen | 11 |
-| Halb | 11 |
+| Halb | 12 |
 | Falsch | 8 |
 | Fehlt | 6 |
 | Widerspruch | 1 |
@@ -184,7 +184,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K138 | P178 | 4612-4663 | Auf eigene Faust zum Gipfel, Punkte | Kommt noch | S4.2 |
 | K139 | P180 | 4665-4706 | Andere Expeditionen: Seile, Spur, Lager teilen | Kommt noch | S4.2 |
 | K140 | P181 | 4712-4727 | Aufhören, heimgehen (allein 2 Gehtage, Überleben ab 6 bis 4), Lager abbauen | Kommt noch | S4.2 |
-| K141 | P192 | 4754-4793 | Allein zurück ins leere Lager, Heimweg, Überleben findet Essen, Hunger ab 20 fehlenden Rationen tödlich | Kommt noch | S4.4 |
+| K141 | P192 | 4754-4793 | Allein zurück ins leere Lager, Heimweg, Überleben findet Essen, Hunger ab 20 fehlenden Rationen tödlich | Halb | S4c: Dorf, Tempo, Essen finden, Hunger, Bote und ob noch jemand im Lager ist, geprüft gegen die Tabelle, `kern/Notfall/Heimweg.cs`. Den Weg ins leere Lager und heim startet S4e, bis dahin ruft es niemand auf |
 | K142 | P171 | 4851-4870 | Beobachten, erkunden (zwei Leute höchstens drei Tage), Route ändern, höchstens 14 Tage zuschauen | Kommt noch | S4.2 |
 | K143 | P120 | 4872-4892 | Arzt behandelt wie Überleben 9; merkt mit 10 % je Punkt und Tag; pflegt 5 % schneller je Punkt; 2,2 % weniger Dauerschäden je Punkt | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K144 | P163 | 4911-4937 | Hochträger vier Stufen: 14, 21, 29, 43 M; Punkte 20/30/40 (65/30/5), 20/30/40/50 (5/60/30/5), 40/50/65/80 (15/60/24/1), 50/65/80/100 (10/65/24/1); Höhe und Kraft mindestens 3, 4, 5, 6 | Vergessen | B. Hochträger werden nirgends erzeugt, der Kern kennt nur ihre Zahl je Saison (`Weltjahr.Hochtraeger`) |
@@ -223,7 +223,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K177 | P222 | 5828-5893 | Kurzer Weg für Kletterer weit weg: Prozent unbekannt je Linie | Stimmt | Gelesen in `spiel/kern/Welt` und die Probe Karte und Wissen gibt mit der Vorlage dasselbe |
 | K178 | P179 | 5894-5925 | Jeder entscheidet auf eigener Karte mit letztem bekanntem Stand; Älteres überschreibt nie Neueres; Irrtum bleibt gleich, bis er mehr weiß | Stimmt | Gelesen in `spiel/kern/Welt` und die Probe Karte und Wissen gibt mit der Vorlage dasselbe |
 | K179 | P179 | 5924 | Wo etwas abging, kommt es gefährlicher vor: Lawine 2 Stufen fünf Tage, Steinschlag 2 zwei Wochen, Serac 3 und Spalte 2 für immer; nur wer davon weiß | Stimmt | Nachgerechnet mit eigenem Programm, Teil Welt, `spiel/kern/Welt` |
-| K180 | P178, P179 | 5932-5943 | Vermisste finden in vier Stunden: 84, 80, 34, 4, 3 % | Kommt noch | S4.4 |
+| K180 | P178, P179 | 5932-5943 | Vermisste finden in vier Stunden: 84, 80, 34, 4, 3 % | Stimmt | S4c: 84, 80 und 3 % nachgerechnet, bei der Richtung hängt es an der Zahl der Felder, `Notfallregeln.Findet` |
 | K181 | P167, P1 | 5955-6050 | Szenen nur mit Grund; Warnung, wenn jemand die Gefahr erkennt, einen erreicht und es eine andere Möglichkeit gibt | Kommt noch | S5.1 |
 | K182 | P38 | 5961 | Gerechnet in Minuten, gezeigt volle Stunden | Kommt noch | S5.1 |
 | K183 | P36 | 6022-6053 | Drei Arten zu spielen: selbst, fragen bei Gefahr, ganz überspringen, gleiche Regeln; umschalten jederzeit; Voreinstellung | Kommt noch | S5.1 |
@@ -231,7 +231,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K185 | P54 | 6131 | Verfassung 0 bis 100; Nerven 1 trifft 1,6-fach, 5 normal, 10 0,2-fach; Erschöpfte bis 1,75-mal | Kommt noch | S4.1 |
 | K186 | P54 | 6137 | Unter 20 Verfassung klettert man einen Punkt schlechter | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K187 | P170 | 6141-6158 | Uneinigkeit im Team, wer nicht will, Teilung oder Umkehr | Kommt noch | S4.1 |
-| K188 | Verirren | 6158 | Verirren aus Orientierung, Sicht, Gelände, Müdigkeit, Kenntnis; nachts 1,42-mal, schnell 1,22-mal | Kommt noch | S4.4 |
+| K188 | Verirren | 6158 | Verirren aus Orientierung, Sicht, Gelände, Müdigkeit, Kenntnis; nachts 1,42-mal, schnell 1,22-mal | Stimmt | S3 und S4a: `Unterwegs.VerfehltChance`, geprüft in `Fix4Tests` und `FixTests`. Müdigkeit zählt über den Abzug bei der Orientierung |
 | K189 | P192 | 6161 | Hunger in fehlenden Tagesrationen: ab 0,5 spürbar, ab 1,5 Ausdauer minus 0,5, ab 3 auch Kraft und Nerven je 0,5, ab 5 Ausdauer und Kraft 1, ab 10 zwei, ab 20 tot; Stufen leicht 0,5, mittel 3, schwer 10 | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K190 | §28 | 6172 | Ausrüstung nutzt sich langsam ab, geht vor allem durch Stürze und Schläge kaputt; schlechter Zustand versagt eher | Vergessen | B. Ausrüstung nutzt sich weder im Einsatz noch durch Alter ab, `HaeltJahre` liest niemand |
 | K191 | P125 | 6177 | Nach einem Fehlversuch geht mit 2 % ein Teil verloren, mit tauben Fingern 5 %; im Fels Hammer oder Handschuh, im Eis Pickel oder Handschuh, für den Rest der Tour weg | Fehlt | B. Nach einem Fehlversuch geht nie etwas verloren, `Koerper.TaubeHaende` fragt niemand ab |
@@ -475,10 +475,10 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K429 | P66 | 9591-9607 | Last ein Viertel, halb, drei Viertel, voll, ein Drittel zu viel: Zeit 1,05, 1,17, 1,36, 1,65, 2,2; Energie 1,02, 1,05, 1,17, 1,35, 2,2 | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
 | K430 | P66 | 9610 | Rucksack leicht bis ein Drittel, schwer über drei Vierteln, dann halber Punkt weniger beim Klettern | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung`, mit K267 |
 | K431 | P65, P66 | 9615-9630 | Gewichte: Essen und Gas 1 kg je Tag, Material 4 kg je Schlafplatz, Flasche 6 kg, ab 1982 3,8 kg, Fixseil 4 kg | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
-| K432 | P13 | 9640 | Funk nur Handgerät zu Handgerät oder Station, Wetter stört; Pflicht nirgends | Kommt noch | S4.4 |
-| K433 | P72 | 9653-9663 | Reihenfolge Hilfe: selbst, Begleitung, tragen, außen | Kommt noch | S4.4 |
-| K434 | P72 | 9665-9682 | Tragen: gehen 1 bis 2 halb; flach 6 halb; Schnee 4 300 m/h; steil 3 150 m/h; über 7.000 2 mehr und halb; über 8.000 nur mit Mithilfe 50 m/h | Kommt noch | S4.4 |
-| K435 | P151 | 9685-9750 | Rettung von außen je Region und Jahr (Alpen und Yosemite Bergrettung immer; Nepal 1963 niemand, 1970 bis 2000 selten, ab 2010 schnell); nur bei Tag und gutem Wetter | Kommt noch | S4.4 |
+| K432 | P13 | 9640 | Funk nur Handgerät zu Handgerät oder Station, Wetter stört; Pflicht nirgends | Stimmt | S4c: `Bergtour.Benachrichtige`, gehört wird nur, wo jemand ein Gerät hat, viermal je Meldung mit dem Wert des Jahres. Wer Geräte hat, setzen S4e und die Vorbereitung |
+| K433 | P72 | 9653-9663 | Reihenfolge Hilfe: selbst, Begleitung, tragen, außen | Stimmt | S4c: `kern/Notfall/BergtourNotfall.cs`, geprüft auf ganzen Touren |
+| K434 | P72 | 9665-9682 | Tragen: gehen 1 bis 2 halb; flach 6 halb; Schnee 4 300 m/h; steil 3 150 m/h; über 7.000 2 mehr und halb; über 8.000 nur mit Mithilfe 50 m/h | Stimmt | S4c: `Notfallregeln.Bringe`, Beispiel Südsattel mit fünf Leuten und rund zwei Tagen nachgerechnet |
+| K435 | P151 | 9685-9750 | Rettung von außen je Region und Jahr (Alpen und Yosemite Bergrettung immer; Nepal 1963 niemand, 1970 bis 2000 selten, ab 2010 schnell); nur bei Tag und gutem Wetter | Stimmt | S4c: `Notfallregeln.Dienst`, alle Regionen und Jahre, Beispiel Everest 1963, 1980 und 2020 geprüft. Welche Karte zu welcher Zeile gehört, ist teils angenommen |
 | K436 | P209, P152 | 9857-9875 | Feste Figuren der Welt (Karriere) | Kommt noch | Karriere, nicht im Prototyp |
 | K437 | §61.6 | 10138-10148 | Talent gewürfelt: 40, 30, 20, 9, 1 % | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K438 | §61.6 | 10150-10156 | Punkte je Wert: 1, 2, 3, 4, 5, 6, 8, 10, 13, 16 | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
@@ -524,9 +524,9 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K478 | P170 | 15078-15108 | Zusammenschließen mit anderen Gruppen | Kommt noch | S4.6 |
 | K479 | P285 | 15112-15180 | Konkurrenten am selben Berg, Punkte | Kommt noch | S4.6 |
 | K480 | P286 | 15182-15196 | Wenn das Ziel nicht mehr geht: vier Schritte | Kommt noch | S4.2 |
-| K481 | P170 | 15200-15244 | Helfen: Aussicht, Grenze je Nähe 50, 60, 85, 90, 100 | Kommt noch | S4.4 |
-| K482 | P170 | 15245-15250 | Vermisste suchen: 8 % plus 4,5 Orientierung, 2,5 Überleben, 5,5 je Stunde, Ort 12, Plan 8, Richtung 4; Felder je Stunde 200, 160, 60, 80, 40; 1,5 bis 94 % | Kommt noch | S4.4 |
-| K483 | P170 | 15251-15262 | Verirren: Orientierung 5 5 % der Stellen, je Punkt weniger ein Drittel öfter, mehr ein Viertel seltener, nachts 1,42, schnell 1,22; zurück finden 18 % plus 6,5 und 2,5 je Stunde | Kommt noch | S4.4 |
+| K481 | P170 | 15200-15244 | Helfen: Aussicht, Grenze je Nähe 50, 60, 85, 90, 100 | Stimmt | S4a und S4c: `Entscheidung.GrenzeRettung` und `Bergtour.EntscheideNot`, alle fünf Zeilen der Tabelle geprüft |
+| K482 | P170 | 15245-15250 | Vermisste suchen: 8 % plus 4,5 Orientierung, 2,5 Überleben, 5,5 je Stunde, Ort 12, Plan 8, Richtung 4; Felder je Stunde 200, 160, 60, 80, 40; 1,5 bis 94 % | Stimmt | S4c: `Notfallregeln.Findet` und `Bergtour.Runde`, geprüft mit allen Wetterarten |
+| K483 | P170 | 15251-15262 | Verirren: Orientierung 5 5 % der Stellen, je Punkt weniger ein Drittel öfter, mehr ein Viertel seltener, nachts 1,42, schnell 1,22; zurück finden 18 % plus 6,5 und 2,5 je Stunde | Stimmt | S3, S4a und S4c: `VerfehltChance` und `FindetWeg`, alle Zahlen geprüft |
 | K484 | P170 | 15265 | Essen strecken: halbe Rationen, wenn es nicht bis einen Tag nach Ende reicht | Stimmt | Nachgerechnet mit eigenem Programm, Teil Lager, `spiel/kern/Lager` |
 | K485 | P170 | 15267 | Flasche nach Plan: nie, Notfall, Gipfeltag, ab Lager | Kommt noch | S4.1 |
 | K486 | P170 | 15269 | Sauerstoffgerät kaputt je Einsatztag 2 % bis 1979, danach 1 %; Flicken 10 % je Punkt Überleben | Kommt noch | S4.1 |
@@ -536,7 +536,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K490 | P166 | 15386-15445 | Firmen am Everest ab 1995: fertige Seile und Spur in der Saison | Vergessen | C. Firmen am Everest ab 1995 stehen in keinem Paket |
 | K491 | P211 | 16720-16737 | Routennamen im Spiel mit erfundenen Namen (Hilliard Step, Salvard Wall), Berge und Orte echt; Schalter im Menü für echte Routennamen, nie für Menschen | Vergessen | B. Routen tragen echte Namen von Menschen, erfundene Namen und Umschalter fehlen |
 | K492 | P211 | 16597-16625 | Berg und Route zeigen, wer sie wann als Erster gemacht hat; unsichere Jahre „um 1910“ | Kommt noch | Karriere, nicht im Prototyp |
-| K493 | P308 | 16560-16588 | Verschwunden: ohne Zeugen und ohne Fund; Wiederfinden 50 % bis 20 m, 20 % bis 100 m, bei Nacht 20 % bis 5 m | Kommt noch | S4.4 |
+| K493 | P308 | 16560-16588 | Verschwunden: ohne Zeugen und ohne Fund; Wiederfinden 50 % bis 20 m, 20 % bis 100 m, bei Nacht 20 % bis 5 m | Stimmt | S4c: `kern/Notfall/Verschollene.cs`, geprüft mit der Probe aus dem Konzept (37 % bis 2020) |
 | K494 | P127, P317 | 16752-16788 | Bergwert Tabelle, Ruhm und Szene (9 Zeilen) | Kommt noch | S4.5 |
 | K495 | P127, P332 | 16790-16826 | Stufen dazu: Höhe 1/1/2/3, Gefahr 1/2/3 ab 1, 3, 6 %, Winter 1 (über 8.000 m 2), mehrere gescheitert 1; je Gruppe nur die höchste; fremde Fixseile eine weniger | Kommt noch | S4.5 |
 | K496 | P127 | 16827-16850 | Stufe zu Faktor: bis 4 0,2, 5 0,5, 6 1, 7 2, 8 3, 9 5, 10 7, 11 10, 12 15, 13 23, weiter mal 1,5 | Kommt noch | S4.5 |

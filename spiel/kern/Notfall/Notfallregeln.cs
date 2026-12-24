@@ -40,6 +40,7 @@ public sealed class Notfallregeln
     private readonly JsonElement _jahreswerte; private readonly Tabelle _irrtum;
 
     public double StundenAmTag { get; }
+    public double SteilMJeStunde => _steil;
     public (double Von, double Bis) BergrettungStunden { get; }
     public (double Von, double Bis) SeltenTage { get; }
     /// <summary>ANNAHME: P151 sagt nur "am selben Tag".</summary>

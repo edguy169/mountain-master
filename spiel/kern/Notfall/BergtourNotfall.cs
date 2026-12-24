@@ -18,7 +18,7 @@ public sealed partial class Bergtour
     /// <summary>Meldungen zum Notfall, für die es kein Ereignis gibt, zum Abholen wie <see cref="Ereignisse"/>.</summary>
     public List<Notfallmeldung> Notmeldungen { get; } = new();
 
-    private void Sage(string schluessel, Berggruppe g, params int[] wer) { var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); Notmeldungen.Add(new(schluessel, tag, uhr, g.Feld, wer)); }
+    private void Sage(string schluessel, Berggruppe g, params int[] wer) { var (tag, uhr) = Vorausschau.Zeit(_sucheUm ?? g.Jetzt); Notmeldungen.Add(new(schluessel, tag, uhr, g.Feld, wer)); }
 
     private void BeginneNot(Berggruppe g, Mitglied wer, Notart art)
     {
@@ -210,7 +210,7 @@ public sealed partial class Bergtour
     /// <summary>Diese Leute sind gerettet und verlassen den Berg. Wer noch selbst gehen kann, geht hinunter.</summary>
     private void InSicherheit(Berggruppe g, Notlage n, List<Mitglied> wer)
     {
-        Bezahle(g, n, true); Dankt(g, n, wer); g.Not = null; g.Hilflos = null; var v = g; if (g.Lebende.Any(l => !wer.Contains(l))) { v = Spalte(g, wer); g.Suche = null; if (!g.Abwaerts) KehreUm(g); g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg; g.OhneFortschritt = 0; }
+        Bezahle(g, n, true); Dankt(g, n, wer); WiederDa(g, wer); g.Not = null; g.Hilflos = null; var v = g; if (g.Lebende.Any(l => !wer.Contains(l))) { v = Spalte(g, wer); g.Suche = null; if (!g.Abwaerts) KehreUm(g); g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg; g.OhneFortschritt = 0; }
         v.Not = null; v.Suche = null; v.Stand = Gruppenstand.Gerettet; foreach (var l in wer) { Melde(v, "berg.gerettet", new[] { l.Nummer }); Geholt(v, l); Gemuet.NachTour(l.Gemuet, l.Wesen, l.Ziel >= Zielgewicht.Gross); }
     }
     private void Bezahle(Berggruppe g, Notlage n, bool gerettet) { if (!n.Einsatz || Rettung!.Dienst.Stufe == Rettungsstufe.Niemand) return; n.Einsatz = false; Rettung.Bezahlt?.Invoke(new(DateOnly.FromDateTime(g.Jetzt), Rettung.Dienst.Region, Rettung.Dienst.Stufe, n.Fluege, Rettung.Dienst.Kosten(n.Fluege), new[] { n.Wer }, gerettet, n.RetterVerletzt)); }
@@ -230,7 +230,19 @@ public sealed partial class Bergtour
     /// <param name="wer">null für zwei gewöhnliche Leute, die den Weg kennen.</param>
     private Aufstieg? Hinauf(Berggruppe g, Mitglied[]? wer)
     {
-        wer ??= Retter(new Notlage { Wer = 0, Seit = g.Jetzt, Trupp = new[] { 50, 50 } }); var weg = g.Abwaerts ? g.Weg.Zurueck() : g.Auf; int bis = g.Abwaerts ? weg.Stellen.Count - g.Stelle : g.Stelle; double h = 0, heil = 1, stueck = 1, schlimm = 0, summe = 9; bool nacht = false; var (_, dunkel) = V.Hell(g.Jetzt);
+        wer ??= Retter(new Notlage { Wer = 0, Seit = g.Jetzt, Trupp = new[] { 50, 50 } }); var weg = g.Abwaerts ? g.Weg.Zurueck() : g.Auf; return Hinauf(g, wer, weg, g.Abwaerts ? weg.Stellen.Count - g.Stelle : g.Stelle);
+    }
+    /// <summary>
+    /// Von oben: auf dem leichten Weg zum Gipfel und dann am Seil zu ihnen hinunter. ANNAHME, das Konzept sagt nur, dass der Trupp hochsteigt: So holten Bergretter Leute aus großen Wänden. Abgelassen wird mit 150 m je Stunde.
+    /// </summary>
+    private Aufstieg? VonOben(Berggruppe g, Mitglied[] wer)
+    {
+        if (g.NurHin || g.NurHinunter || g.Abwaerts && !g.Umgekehrt) return null; var weg = g.Ab.Zurueck(); int gipfel = g.Auf.Stellen[^1].FeldBis; if (Hinauf(g, wer, weg, weg.Stellen.Count) is not { } a) return null;
+        return a with { Stunden = a.Stunden + Meter(weg.Stellen[^1].FeldBis, gipfel) / 2000 + Math.Max(0, _g.Z[gipfel] - _g.Z[g.Feld]) / Rettung!.Regeln.SteilMJeStunde };          // endet der leichte Weg nicht genau über ihnen, gehen sie oben mit 2 km je Stunde hinüber
+    }
+    private Aufstieg? Hinauf(Berggruppe g, Mitglied[] wer, Weg weg, int bis)
+    {
+        double h = 0, heil = 1, stueck = 1, schlimm = 0, summe = 9; bool nacht = false; var (_, dunkel) = V.Hell(g.Jetzt);
         for (int i = 0; i < bis; i++)
         {
             var st = weg.Stellen[i]; var b = V.Stelle(wer, st, Technik.Ueblich, g.Jetzt) ?? V.Stelle(wer, st, Technik.Haken, g.Jetzt); if (b is null) return null; h += b.Stunden; double c = b.Schlimm.Max(); heil *= 1 - c; stueck *= 1 - c; schlimm = Math.Max(schlimm, 1 - stueck); if (st.Ort >= 0) stueck = 1; foreach (var s in b.Summe) if (s is { } x) summe = Math.Min(summe, x); nacht |= g.Jetzt.AddHours(h) > dunkel;
@@ -246,11 +258,11 @@ public sealed partial class Bergtour
         if (AmFussDerRoute(g)) { Dazu(); return; } if (!r.Dienst.SteigtHoch || g.Jetzt < n.TruppWieder) return;
         // Kann ihn ein Hubschrauber hier holen, warten sie darauf bis zum nächsten Tag. Sonst geht der Trupp los, sobald es für ihn sicher genug ist
         var lage = V.Lage(g.Feld, g.Jetzt); if (KannHolen(g.Feld) && (g.Jetzt - fuss).TotalHours < 24) return; if (lage.Dunkel) { n.TruppWieder = Morgen(g); return; }
-        n.TruppWieder = Morgen(g); var trupp = Retter(n); if (Hinauf(g, trupp) is not { } a) { Sage("notfall.trupp_kommt_nicht_hin", g, n.Wer); n.TruppWieder = g.Jetzt.AddDays(3); return; }
-        var opfer = g.Leute.First(l => l.Nummer == n.Wer); var leiter = trupp[0].Jetzt(g.Jetzt); var aussicht = Entscheidung.Aussicht(Haelt(g, n, opfer, g.Lebende) * 24, a.Stunden * 1.5);
-        if (aussicht == HilfeAussicht.Keine || E.Gefahr(leiter, Moeglich(a, g, leiter)) > E.GrenzeRettung(leiter, Entscheiden.Naehe.Fremder, Zielgewicht.Normal, aussicht)) { Sage("notfall.trupp_wartet", g, n.Wer); return; }
+        n.TruppWieder = Morgen(g); var trupp = Retter(n); var unten = Hinauf(g, trupp); var oberhalb = VonOben(g, trupp); var chef = trupp[0].Jetzt(g.Jetzt); if ((unten is null || oberhalb is not null && E.Gefahr(chef, Moeglich(oberhalb, g, chef)) < E.Gefahr(chef, Moeglich(unten, g, chef)) ? oberhalb : unten) is not { } a) { Sage("notfall.trupp_kommt_nicht_hin", g, n.Wer); n.TruppWieder = g.Jetzt.AddDays(3); return; }
+        var opfer = g.Leute.First(l => l.Nummer == n.Wer); var leiter = chef; var aussicht = Entscheidung.Aussicht(Haelt(g, n, opfer, g.Lebende) * 24, a.Stunden * 1.5);
+        if (aussicht == HilfeAussicht.Keine || E.Gefahr(leiter, Moeglich(a, g, leiter)) > E.GrenzeRettung(leiter, Entscheiden.Naehe.Fremder, Zielgewicht.Normal, aussicht)) { if (!n.TruppWartet) Sage("notfall.trupp_wartet", g, n.Wer); n.TruppWartet = true; return; }
         if (_w.Random() < a.Schlimm) { n.RetterVerletzt++; n.TruppWieder = g.Jetzt.AddDays(2); Sage("notfall.trupp_verunglueckt", g, n.Wer); return; }           // sie bringen zuerst ihren eigenen Mann hinunter
-        n.TruppOben = g.Jetzt.AddHours(a.Stunden + 14 * Math.Floor(a.Stunden / r.Regeln.StundenAmTag)); Sage("notfall.trupp_steigt_auf", g, n.Wer);
+        n.TruppWartet = false; n.TruppOben = g.Jetzt.AddHours(a.Stunden + 14 * Math.Floor(a.Stunden / r.Regeln.StundenAmTag)); Sage("notfall.trupp_steigt_auf", g, n.Wer);
         void Dazu() { n.Retter = Math.Max(1, r.Regeln.TruppLeute - n.RetterVerletzt); n.Unterwegs = n.Art != Notart.InDerSpalte; n.BisStelle = int.MaxValue; n.Entschieden = true; Melde(g, "berg.rettung_da"); }
     }
     /// <summary>Kommt auf dem Weg hinunter keine Kletterei mehr?</summary>
