@@ -1,0 +1,683 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_NGGA_PULU",
+ "name": "Ngga Pulu",
+ "hoehe": 4862,
+ "lat": -4.06389,
+ "lon": 137.18417,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Kalkstein",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": -4.06389,
+   "lon": 137.18417,
+   "z": 4862,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager",
+   "lat": -4.074,
+   "lon": 137.165,
+   "z": 4250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NGGA_PULU_NORTHWALL_FIRN_FIRST_ASCENT_ROUTE",
+   "name": "Über Meren-Tal und Nordwandfirn (1936)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Anton Colijn, Jean Jacques Dozy, Frits Wissel",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager bei den Seen",
+     "lat": -4.074,
+     "lon": 137.165,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Meren-Tal",
+     "lat": -4.0705,
+     "lon": 137.171,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Meren-Tals",
+     "lat": -4.07,
+     "lon": 137.178,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Nordwandfirns",
+     "lat": -4.0675,
+     "lon": 137.1825,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.06389,
+     "lon": 137.18417,
+     "z": 4862,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talboden",
+     "von_z": 4250,
+     "bis_z": 4330,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+    },
+    {
+     "name": "Gletscherschliff",
+     "von_z": 4330,
+     "bis_z": 4450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+    },
+    {
+     "name": "Aufstieg zum Firn",
+     "von_z": 4450,
+     "bis_z": 4680,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ngga_Pulu"
+    },
+    {
+     "name": "Firnfeld",
+     "von_z": 4680,
+     "bis_z": 4862,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ngga_Pulu"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ngga_Pulu",
+    "https://www.ispo.com/en/know-how/ngga-pulu-4862m-mountain-peak-victim-global-warming",
+    "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+   ],
+   "offen": "5. Dezember 1936. Das Eis ist seither stark geschrumpft. Punkte geschätzt.",
+   "gesucht": [
+    "Ngga Pulu 1936 Colijn Dozy Wissel first ascent north face route Meren glacier",
+    "Colijn 1937 Alpine Journal Carstensz massif ascent Northwall Firn Ngga Pulu 5 December route from Meren valley",
+    "AAJ Carstensz 1971 1972 Isherwood Irian Jaya new routes Carstensz Pyramid east ridge Messner south face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NGGA_PULU_NORDWAND",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Dick Isherwood (allein)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "600 m, Grad nicht angegeben",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -4.057,
+     "lon": 137.1842,
+     "z": 4270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwand",
+     "lat": -4.0595,
+     "lon": 137.1842,
+     "z": 4440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": -4.0618,
+     "lon": 137.1842,
+     "z": 4670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.06389,
+     "lon": 137.18417,
+     "z": 4862,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandfuß",
+     "von_z": 4270,
+     "bis_z": 4440,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ngga_Pulu"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 4440,
+     "bis_z": 4670,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ngga_Pulu"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 4670,
+     "bis_z": 4862,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ngga_Pulu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ngga_Pulu",
+    "https://www.ispo.com/en/know-how/ngga-pulu-4862m-mountain-peak-victim-global-warming"
+   ],
+   "offen": "September 1972 im Alleingang. Linie und Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Colijn 1937 Alpine Journal Carstensz massif ascent Northwall Firn Ngga Pulu 5 December route from Meren valley",
+    "AAJ Carstensz 1971 1972 Isherwood Irian Jaya new routes Carstensz Pyramid east ridge Messner south face",
+    "Carstensz Pyramid new route south face 1979 OR 1993 OR 2004 first ascent AAJ Irian Jaya"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_NGGA_PULU_UEBERSCHREITUNG",
+   "name": "Überschreitung der drei Gipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Peter Boardman, Hilary Collins, Bernard Domenech und ein weiterer Franzose",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Firn und leichter Fels",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager bei den Seen",
+     "lat": -4.074,
+     "lon": 137.165,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke des Sumantri",
+     "lat": -4.0665,
+     "lon": 137.168,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sumantri Schulter",
+     "lat": -4.0628,
+     "lon": 137.173,
+     "z": 4760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke am Nordrand",
+     "lat": -4.0632,
+     "lon": 137.179,
+     "z": 4772,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.06389,
+     "lon": 137.18417,
+     "z": 4862,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südflanke",
+     "von_z": 4250,
+     "bis_z": 4560,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197931500"
+    },
+    {
+     "name": "Zum ersten Gipfel",
+     "von_z": 4560,
+     "bis_z": 4760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197931500"
+    },
+    {
+     "name": "Firngrat",
+     "von_z": 4760,
+     "bis_z": 4772,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197931500"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 4772,
+     "bis_z": 4862,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197931500"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197931500",
+    "https://en.wikipedia.org/wiki/Ngga_Pulu"
+   ],
+   "offen": "Januar 1979. Weicher Schnee. Verlauf zwischen den Gipfeln geschätzt.",
+   "gesucht": [
+    "Boardman \"South Face\" Carstensz Pyramid 1978 route description AAJ 1979 Sacred Summits Dugundugoo Fabre French north face route 1979",
+    "Carstensz Pyramid new route south face 1979 OR 1993 OR 2004 first ascent AAJ Irian Jaya",
+    "Ngga Pulu 1936 Colijn Dozy Wissel first ascent north face route Meren glacier"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NGGA_PULU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: über den Meren-Gletscherboden",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Anton Colijn, Jean Jacques Dozy, Frits Wissel",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager bei den Seen",
+     "lat": -4.074,
+     "lon": 137.165,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Meren-Tal",
+     "lat": -4.0705,
+     "lon": 137.171,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Meren-Tals",
+     "lat": -4.07,
+     "lon": 137.178,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Nordwandfirns",
+     "lat": -4.0675,
+     "lon": 137.1825,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.06389,
+     "lon": 137.18417,
+     "z": 4862,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talboden",
+     "von_z": 4250,
+     "bis_z": 4330,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+    },
+    {
+     "name": "Gletscherschliff",
+     "von_z": 4330,
+     "bis_z": 4450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+    },
+    {
+     "name": "Aufstieg zum Firn",
+     "von_z": 4450,
+     "bis_z": 4680,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ngga_Pulu"
+    },
+    {
+     "name": "Firnfeld",
+     "von_z": 4680,
+     "bis_z": 4862,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ngga_Pulu"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ngga_Pulu",
+    "https://www.ispo.com/en/know-how/ngga-pulu-4862m-mountain-peak-victim-global-warming",
+    "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+   ],
+   "offen": "Gleich wie der Weg von 1936, heute fast nur Fels und Firnreste.",
+   "gesucht": [
+    "Ngga Pulu 1936 Colijn Dozy Wissel first ascent north face route Meren glacier",
+    "Colijn 1937 Alpine Journal Carstensz massif ascent Northwall Firn Ngga Pulu 5 December route from Meren valley",
+    "Carstensz Pyramid normal route Harrer route pitches Tyrolean traverse summit ridge gaps base camp Lembah Danau description"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NGGA_PULU_NORTHWALL_FIRN_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_NGGA_PULU_ABSTIEG",
+   "name": "Abstieg ins Meren-Tal",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Anton Colijn, Jean Jacques Dozy, Frits Wissel",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager bei den Seen",
+     "lat": -4.074,
+     "lon": 137.165,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Meren-Tal",
+     "lat": -4.0705,
+     "lon": 137.171,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Meren-Tals",
+     "lat": -4.07,
+     "lon": 137.178,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Nordwandfirns",
+     "lat": -4.0675,
+     "lon": 137.1825,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.06389,
+     "lon": 137.18417,
+     "z": 4862,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talboden",
+     "von_z": 4250,
+     "bis_z": 4330,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+    },
+    {
+     "name": "Gletscherschliff",
+     "von_z": 4330,
+     "bis_z": 4450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+    },
+    {
+     "name": "Aufstieg zum Firn",
+     "von_z": 4450,
+     "bis_z": 4680,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ngga_Pulu"
+    },
+    {
+     "name": "Firnfeld",
+     "von_z": 4680,
+     "bis_z": 4862,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ngga_Pulu"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ngga_Pulu",
+    "https://www.ispo.com/en/know-how/ngga-pulu-4862m-mountain-peak-victim-global-warming",
+    "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+   ],
+   "offen": "Abstieg auf demselben Weg.",
+   "gesucht": [
+    "Ngga Pulu 1936 Colijn Dozy Wissel first ascent north face route Meren glacier",
+    "Colijn 1937 Alpine Journal Carstensz massif ascent Northwall Firn Ngga Pulu 5 December route from Meren valley",
+    "Boardman \"South Face\" Carstensz Pyramid 1978 route description AAJ 1979 Sacred Summits Dugundugoo Fabre French north face route 1979"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NGGA_PULU_NORTHWALL_FIRN_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}

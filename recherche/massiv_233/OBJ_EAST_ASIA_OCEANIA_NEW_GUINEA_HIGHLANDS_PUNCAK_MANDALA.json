@@ -1,0 +1,569 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_MANDALA",
+ "name": "Puncak Mandala",
+ "hoehe": 4760,
+ "lat": -4.70861,
+ "lon": 140.28917,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Kalkstein",
+   "fest": "normal",
+   "quelle": "geschätzt"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": -4.70861,
+   "lon": 140.28917,
+   "z": 4760,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ae-info.org/ae/User/Verstappen_Herman/OtherInformation"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager",
+   "lat": -4.73641,
+   "lon": 140.29664,
+   "z": 3250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://ae-info.org/ae/User/Verstappen_Herman/OtherInformation"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PUNCAK_MANDALA_NORTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Route der Erstbesteigung (1959)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Herman Verstappen, Arthur Escher, Max Tissing, Jan de Wijn, Piet ter Laag",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "See bei 3250 m",
+     "lat": -4.73641,
+     "lon": 140.29664,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moränen",
+     "lat": -4.72809,
+     "lon": 140.29262,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Gipfel",
+     "lat": -4.71791,
+     "lon": 140.29256,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand der damaligen Eiskappe",
+     "lat": -4.71269,
+     "lon": 140.29108,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.70861,
+     "lon": 140.28917,
+     "z": 4760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom See hinauf",
+     "von_z": 3250,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ae-info.org/ae/User/Verstappen_Herman/OtherInformation"
+    },
+    {
+     "name": "Felshänge",
+     "von_z": 3700,
+     "bis_z": 4200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://papuaerfgoed.org/en/FI/1200/161"
+    },
+    {
+     "name": "Unter der Eiskappe",
+     "von_z": 4200,
+     "bis_z": 4480,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://papuaerfgoed.org/en/FI/1200/161"
+    },
+    {
+     "name": "Eiskappe",
+     "von_z": 4480,
+     "bis_z": 4760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ae-info.org/ae/User/Verstappen_Herman/OtherInformation"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Puncak_Mandala",
+    "https://ae-info.org/ae/User/Verstappen_Herman/OtherInformation",
+    "https://papuaerfgoed.org/en/FI/1200/161"
+   ],
+   "offen": "9. September 1959, von der Südseite über den Sibil-Stützpunkt. Die Eiskappe ist heute fort. Punkte geschätzt.",
+   "gesucht": [
+    "Puncak Mandala Juliana Top first ascent 1959 Dutch Star Mountains expedition route",
+    "summitpost Puncak Mandala route cave camp summit ridge Stangl 2012 ascent description",
+    "mountainguides Trikora Mandala 2013 trip report Zokaites Mandala summit route slabs high camp north side"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_MANDALA_NORDSEITE",
+   "name": "Nordseite über Platten (heutiger Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt, begangen 2013 von Dan Zokaites und Anthony Nightingale",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichtes Klettern",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz im Buschwald",
+     "lat": -4.67098,
+     "lon": 140.28587,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager an der Waldgrenze",
+     "lat": -4.68613,
+     "lon": 140.28917,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Plattenhang",
+     "lat": -4.69621,
+     "lon": 140.28698,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Plattenhang",
+     "lat": -4.7034,
+     "lon": 140.28777,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.70861,
+     "lon": 140.28917,
+     "z": 4760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dichtes Gestrüpp",
+     "von_z": 3500,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=10962"
+    },
+    {
+     "name": "Zu den Platten",
+     "von_z": 3850,
+     "bis_z": 4250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=10962"
+    },
+    {
+     "name": "Platten",
+     "von_z": 4250,
+     "bis_z": 4500,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=10962"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4500,
+     "bis_z": 4760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainguides.com/pdf/Carstensz2013_Trip_Report_Papua_Trikora_Mandala.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainguides.com/wordpress/?p=10962",
+    "https://www.mountainguides.com/pdf/Carstensz2013_Trip_Report_Papua_Trikora_Mandala.pdf"
+   ],
+   "offen": "Christian Stangl war am 28. Februar 2012 oben, welchen Weg er nahm, steht nicht. Punkte geschätzt.",
+   "gesucht": [
+    "mountainguides Trikora Mandala 2013 trip report Zokaites Mandala summit route slabs high camp north side",
+    "summitpost Puncak Mandala route cave camp summit ridge Stangl 2012 ascent description",
+    "Puncak Mandala Juliana Top first ascent 1959 Dutch Star Mountains expedition route"
+   ]
+  },
+  {
+   "id": "MM_NEU_PUNCAK_MANDALA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt, begangen 2013 von Dan Zokaites und Anthony Nightingale",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichtes Klettern",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz im Buschwald",
+     "lat": -4.67098,
+     "lon": 140.28587,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager an der Waldgrenze",
+     "lat": -4.68613,
+     "lon": 140.28917,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Plattenhang",
+     "lat": -4.69621,
+     "lon": 140.28698,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Plattenhang",
+     "lat": -4.7034,
+     "lon": 140.28777,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.70861,
+     "lon": 140.28917,
+     "z": 4760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dichtes Gestrüpp",
+     "von_z": 3500,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=10962"
+    },
+    {
+     "name": "Zu den Platten",
+     "von_z": 3850,
+     "bis_z": 4250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=10962"
+    },
+    {
+     "name": "Platten",
+     "von_z": 4250,
+     "bis_z": 4500,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=10962"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4500,
+     "bis_z": 4760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainguides.com/pdf/Carstensz2013_Trip_Report_Papua_Trikora_Mandala.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainguides.com/wordpress/?p=10962",
+    "https://www.mountainguides.com/pdf/Carstensz2013_Trip_Report_Papua_Trikora_Mandala.pdf"
+   ],
+   "offen": "Gleich wie die Nordseite.",
+   "gesucht": [
+    "mountainguides Trikora Mandala 2013 trip report Zokaites Mandala summit route slabs high camp north side",
+    "summitpost Puncak Mandala route cave camp summit ridge Stangl 2012 ascent description",
+    "Puncak Mandala Juliana Top first ascent 1959 Dutch Star Mountains expedition route"
+   ],
+   "gleich_wie": "MM_NEU_PUNCAK_MANDALA_NORDSEITE"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_MANDALA_ABSTIEG",
+   "name": "Abstieg über die Nordseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt, begangen 2013 von Dan Zokaites und Anthony Nightingale",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichtes Klettern",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz im Buschwald",
+     "lat": -4.67098,
+     "lon": 140.28587,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager an der Waldgrenze",
+     "lat": -4.68613,
+     "lon": 140.28917,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Plattenhang",
+     "lat": -4.69621,
+     "lon": 140.28698,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Plattenhang",
+     "lat": -4.7034,
+     "lon": 140.28777,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.70861,
+     "lon": 140.28917,
+     "z": 4760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dichtes Gestrüpp",
+     "von_z": 3500,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=10962"
+    },
+    {
+     "name": "Zu den Platten",
+     "von_z": 3850,
+     "bis_z": 4250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=10962"
+    },
+    {
+     "name": "Platten",
+     "von_z": 4250,
+     "bis_z": 4500,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=10962"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4500,
+     "bis_z": 4760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainguides.com/pdf/Carstensz2013_Trip_Report_Papua_Trikora_Mandala.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainguides.com/wordpress/?p=10962",
+    "https://www.mountainguides.com/pdf/Carstensz2013_Trip_Report_Papua_Trikora_Mandala.pdf"
+   ],
+   "offen": "Abstieg auf demselben Weg.",
+   "gesucht": [
+    "mountainguides Trikora Mandala 2013 trip report Zokaites Mandala summit route slabs high camp north side",
+    "summitpost Puncak Mandala route cave camp summit ridge Stangl 2012 ascent description",
+    "Puncak Mandala Juliana Top first ascent 1959 Dutch Star Mountains expedition route"
+   ],
+   "gleich_wie": "MM_NEU_PUNCAK_MANDALA_NORDSEITE"
+  }
+ ]
+}

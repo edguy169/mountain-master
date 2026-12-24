@@ -1,0 +1,1799 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_JAYA",
+ "name": "Puncak Jaya",
+ "hoehe": 4884,
+ "lat": -4.07861,
+ "lon": 137.15944,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Kalkstein",
+   "fest": "fest",
+   "quelle": "https://www.carstenszpapua.com/summit_climbing_routes.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": -4.07861,
+   "lon": 137.15944,
+   "z": 4884,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.carstenszpapua.com/summit_climbing_routes.html"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager",
+   "lat": -4.069,
+   "lon": 137.1605,
+   "z": 4285,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.carstenszpapua.com/summit_climbing_routes.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PUNCAK_JAYA_HARRER_NORMAL_ROUTE",
+   "name": "Harrer-Route (Nordwand und Westgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Heinrich Harrer, Philip Temple, Russell Kippax, Albert Huizenga",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Gelben Tal",
+     "lat": -4.069,
+     "lon": 137.1605,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandfleck am Wandfuß",
+     "lat": -4.075,
+     "lon": 137.159,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnen der Nordwand",
+     "lat": -4.0765,
+     "lon": 137.1586,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Terrasse",
+     "lat": -4.0776,
+     "lon": 137.1578,
+     "z": 4690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Gipfelgrat",
+     "lat": -4.07855,
+     "lon": 137.1571,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Scharte mit Seilbrücke",
+     "lat": -4.0786,
+     "lon": 137.1583,
+     "z": 4812,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.07861,
+     "lon": 137.15944,
+     "z": 4884,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Rücken",
+     "von_z": 4285,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    },
+    {
+     "name": "Risse und Rinnen",
+     "von_z": 4350,
+     "bis_z": 4520,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-climbers-death-mars-the-long-awaited-opening-of-carstensz-pyramid/"
+    },
+    {
+     "name": "Schrofenbänder",
+     "von_z": 4520,
+     "bis_z": 4690,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    },
+    {
+     "name": "Steile Stufe unter dem Grat",
+     "von_z": 4690,
+     "bis_z": 4800,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.carstenszpapua.com/summit_climbing_routes.html"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4800,
+     "bis_z": 4812,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    },
+    {
+     "name": "Scharten und Gipfelaufschwung",
+     "von_z": 4812,
+     "bis_z": 4884,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.carstenszpapua.com/summit_climbing_routes.html",
+    "https://7summits.com/carstensz/routes.php",
+    "https://explorersweb.com/a-climbers-death-mars-the-long-awaited-opening-of-carstensz-pyramid/"
+   ],
+   "offen": "13. Februar 1962. Die schwerste Stelle liegt rund 80 m unter dem Gipfel. Zwischenpunkte geschätzt, das Geländemodell glättet den schmalen Berg.",
+   "gesucht": [
+    "Puncak Jaya Carstensz Pyramid climbing routes list first ascents north face Harrer American Direct East Ridge new routes",
+    "Carstensz Pyramid normal route Harrer route pitches Tyrolean traverse summit ridge gaps base camp Lembah Danau description",
+    "AAJ Carstensz 1971 1972 Isherwood Irian Jaya new routes Carstensz Pyramid east ridge Messner south face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PUNCAK_JAYA_EAST_RIDGE",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "erstbegeher": "Reinhold Messner und Begleitung",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "meist Kraxeln, schmaler und brüchig",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Gelben Tal",
+     "lat": -4.069,
+     "lon": 137.1605,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Ostgrat",
+     "lat": -4.0768,
+     "lon": 137.165,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "lat": -4.0785,
+     "lon": 137.1635,
+     "z": 4640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Mitte",
+     "lat": -4.0789,
+     "lon": 137.162,
+     "z": 4740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe im Ostgrat",
+     "lat": -4.0787,
+     "lon": 137.1606,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.07861,
+     "lon": 137.15944,
+     "z": 4884,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Sattel",
+     "von_z": 4285,
+     "bis_z": 4480,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.carstenszpapua.com/summit_climbing_routes.html"
+    },
+    {
+     "name": "Blockgrat",
+     "von_z": 4480,
+     "bis_z": 4640,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.carstenszpapua.com/summit_climbing_routes.html"
+    },
+    {
+     "name": "Lange Kraxelei",
+     "von_z": 4640,
+     "bis_z": 4740,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.carstenszpapua.com/summit_climbing_routes.html"
+    },
+    {
+     "name": "Schmale Stellen",
+     "von_z": 4740,
+     "bis_z": 4800,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.carstenszpapua.com/summit_climbing_routes.html"
+    },
+    {
+     "name": "Steilstufe",
+     "von_z": 4800,
+     "bis_z": 4884,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.carstenszpapua.com/summit_climbing_routes.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.carstenszpapua.com/summit_climbing_routes.html",
+    "https://globalsummitguide.com/?p=2258",
+    "https://www.carstenszpapua.com/7summits-history.html"
+   ],
+   "offen": "Jahr 1971 wahrscheinlich (Messners Jahr auf dem Berg). Schwierigkeit und Punkte geschätzt.",
+   "gesucht": [
+    "carstenszpapua East Ridge American Direct first ascent 1971 1973 Carstensz Pyramid Lou Reichardt route",
+    "Carstensz East Ridge description notches route from col Meren valley first ascent 1971 Austrian Japanese",
+    "Reinhold Messner 1971 Carstensz Pyramid East Ridge first ascent Bigarella",
+    "AAJ Carstensz 1971 1972 Isherwood Irian Jaya new routes Carstensz Pyramid east ridge Messner south face"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_JAYA_BRITENROUTE_1972",
+   "name": "Britische Nordwandroute (Isherwood)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Dick Isherwood und Gefährten",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Gelben Tal",
+     "lat": -4.069,
+     "lon": 137.1605,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg rechts der Wandmitte",
+     "lat": -4.0749,
+     "lon": 137.1583,
+     "z": 4370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Rissreihe",
+     "lat": -4.0763,
+     "lon": 137.158,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rissreihe",
+     "lat": -4.0775,
+     "lon": 137.1583,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "lat": -4.0785,
+     "lon": 137.1586,
+     "z": 4815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.07861,
+     "lon": 137.15944,
+     "z": 4884,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4285,
+     "bis_z": 4370,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ 1996 284 Indonesia.pdf"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 4370,
+     "bis_z": 4520,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ 1996 284 Indonesia.pdf"
+    },
+    {
+     "name": "Rissreihe",
+     "von_z": 4520,
+     "bis_z": 4680,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200935900/Australasia-Irian-Jaya-Carstensz-Pyramid-4884m-North-Face-Root-Matrix"
+    },
+    {
+     "name": "Oberwand",
+     "von_z": 4680,
+     "bis_z": 4815,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200935900/Australasia-Irian-Jaya-Carstensz-Pyramid-4884m-North-Face-Root-Matrix"
+    },
+    {
+     "name": "Grat",
+     "von_z": 4815,
+     "bis_z": 4884,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ 1996 284 Indonesia.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ 1996 284 Indonesia.pdf",
+    "http://publications.americanalpineclub.org/articles/12200935900/Australasia-Irian-Jaya-Carstensz-Pyramid-4884m-North-Face-Root-Matrix"
+   ],
+   "offen": "Nur als Bezugslinie genannt. Verlauf und Schwierigkeit geschätzt.",
+   "gesucht": [
+    "AAJ Carstensz 1971 1972 Isherwood Irian Jaya new routes Carstensz Pyramid east ridge Messner south face",
+    "Carstensz Pyramid new route south face 1979 OR 1993 OR 2004 first ascent AAJ Irian Jaya",
+    "\"Root Matrix\" Carstensz 2008 Charlie Mace Hans Florine new route north face"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_PUNCAK_JAYA_AMERICAN_DIRECT",
+   "name": "American Direct",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1973,
+   "erstbegeher": "Bruce Carson (allein)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8, 12 Längen",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Gelben Tal",
+     "lat": -4.069,
+     "lon": 137.1605,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg unter der Gipfellinie",
+     "lat": -4.0749,
+     "lon": 137.1596,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Platten",
+     "lat": -4.0764,
+     "lon": 137.1596,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halbe Höhe, Terrasse",
+     "lat": -4.0773,
+     "lon": 137.1595,
+     "z": 4640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberste Nordwand",
+     "lat": -4.07815,
+     "lon": 137.1595,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.07861,
+     "lon": 137.15944,
+     "z": 4884,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4285,
+     "bis_z": 4360,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+    },
+    {
+     "name": "Rillenplatten",
+     "von_z": 4360,
+     "bis_z": 4520,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 4520,
+     "bis_z": 4640,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/blind-american-climbs-the-seven-summits"
+    },
+    {
+     "name": "Oberwand",
+     "von_z": 4640,
+     "bis_z": 4780,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/blind-american-climbs-the-seven-summits"
+    },
+    {
+     "name": "Headwall",
+     "von_z": 4780,
+     "bis_z": 4884,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/blind-american-climbs-the-seven-summits"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197422502/Australasia-New-Guinea-Carstenz-Range",
+    "https://www.thebmc.co.uk/blind-american-climbs-the-seven-summits"
+   ],
+   "offen": "1973, direkt durch die Nordwand. Verlauf in der Wand geschätzt.",
+   "gesucht": [
+    "carstenszpapua East Ridge American Direct first ascent 1971 1973 Carstensz Pyramid Lou Reichardt route",
+    "AAJ Carstensz 1971 1972 Isherwood Irian Jaya new routes Carstensz Pyramid east ridge Messner south face",
+    "AAJ Carstensz Pyramid Root Matrix Mace Weihenmayer north face 2002 pitches 5.9 route line"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_JAYA_SUEDWAND",
+   "name": "Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Peter Boardman, Hilary Collins",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht, keine technischen Schwierigkeiten bis 45 m unter dem Grat",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscherrest unter der Südwand",
+     "lat": -4.0838,
+     "lon": 137.159,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Südwand",
+     "lat": -4.082,
+     "lon": 137.1592,
+     "z": 4540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand",
+     "lat": -4.0803,
+     "lon": 137.1594,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelgrat",
+     "lat": -4.0792,
+     "lon": 137.1588,
+     "z": 4835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.07861,
+     "lon": 137.15944,
+     "z": 4884,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Eis in den Fels",
+     "von_z": 4400,
+     "bis_z": 4540,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197931500"
+    },
+    {
+     "name": "Gemischte Wand",
+     "von_z": 4540,
+     "bis_z": 4700,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197931500"
+    },
+    {
+     "name": "Lockere Zone",
+     "von_z": 4700,
+     "bis_z": 4835,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197931500"
+    },
+    {
+     "name": "Letzte Stufe",
+     "von_z": 4835,
+     "bis_z": 4884,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197931500"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197931500",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ 1996 284 Indonesia.pdf"
+   ],
+   "offen": "Dezember 1978. 1995 gab es eine Variante mit einer Länge 5.8. Punkte geschätzt.",
+   "gesucht": [
+    "Carstensz Pyramid new route south face 1979 OR 1993 OR 2004 first ascent AAJ Irian Jaya",
+    "Boardman \"South Face\" Carstensz Pyramid 1978 route description AAJ 1979 Sacred Summits Dugundugoo Fabre French north face route 1979",
+    "AAJ Carstensz 1971 1972 Isherwood Irian Jaya new routes Carstensz Pyramid east ridge Messner south face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_JAYA_FRANZOSENROUTE_1979",
+   "name": "Französische Nordwandroute",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Jean Fabre, Bernard Domenech",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Gelben Tal",
+     "lat": -4.069,
+     "lon": 137.1605,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg links der Wandmitte",
+     "lat": -4.0749,
+     "lon": 137.1604,
+     "z": 4370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand links",
+     "lat": -4.0763,
+     "lon": 137.1606,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand links",
+     "lat": -4.0776,
+     "lon": 137.1604,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.07861,
+     "lon": 137.15944,
+     "z": 4884,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4285,
+     "bis_z": 4370,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200935900/Australasia-Irian-Jaya-Carstensz-Pyramid-4884m-North-Face-Root-Matrix"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 4370,
+     "bis_z": 4520,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200935900/Australasia-Irian-Jaya-Carstensz-Pyramid-4884m-North-Face-Root-Matrix"
+    },
+    {
+     "name": "Überhang",
+     "von_z": 4520,
+     "bis_z": 4700,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200935900/Australasia-Irian-Jaya-Carstensz-Pyramid-4884m-North-Face-Root-Matrix"
+    },
+    {
+     "name": "Oberwand",
+     "von_z": 4700,
+     "bis_z": 4884,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200935900/Australasia-Irian-Jaya-Carstensz-Pyramid-4884m-North-Face-Root-Matrix"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12200935900/Australasia-Irian-Jaya-Carstensz-Pyramid-4884m-North-Face-Root-Matrix",
+    "https://publications.americanalpineclub.org/articles/12197931500"
+   ],
+   "offen": "6. Januar 1979 oben. Verlauf und Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Boardman \"South Face\" Carstensz Pyramid 1978 route description AAJ 1979 Sacred Summits Dugundugoo Fabre French north face route 1979",
+    "Carstensz Pyramid new route south face 1979 OR 1993 OR 2004 first ascent AAJ Irian Jaya",
+    "AAJ Carstensz Pyramid Root Matrix Mace Weihenmayer north face 2002 pitches 5.9 route line"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_JAYA_SCOTT_1995",
+   "name": "Nordwand, Route von Doug Scott",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Doug Scott, Sharu Scott, Chris Brown, Mark Bowen, Tom Calaghan",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8 bis 5.9, etwa TD",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Gelben Tal",
+     "lat": -4.069,
+     "lon": 137.1605,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg westlich",
+     "lat": -4.0749,
+     "lon": 137.1574,
+     "z": 4380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rillen unten",
+     "lat": -4.0762,
+     "lon": 137.1571,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rillen oben",
+     "lat": -4.0775,
+     "lon": 137.1572,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratausstieg westlich",
+     "lat": -4.07856,
+     "lon": 137.1579,
+     "z": 4820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.07861,
+     "lon": 137.15944,
+     "z": 4884,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4285,
+     "bis_z": 4380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ 1996 284 Indonesia.pdf"
+    },
+    {
+     "name": "Lange Längen unten",
+     "von_z": 4380,
+     "bis_z": 4520,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ 1996 284 Indonesia.pdf"
+    },
+    {
+     "name": "Rillen",
+     "von_z": 4520,
+     "bis_z": 4680,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ 1996 284 Indonesia.pdf"
+    },
+    {
+     "name": "Oberwand",
+     "von_z": 4680,
+     "bis_z": 4820,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ 1996 284 Indonesia.pdf"
+    },
+    {
+     "name": "Grat",
+     "von_z": 4820,
+     "bis_z": 4884,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ 1996 284 Indonesia.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ 1996 284 Indonesia.pdf",
+    "https://globalsummitguide.com/?p=2258"
+   ],
+   "offen": "13. Mai 1995, links der Linie von 1972. Punkte geschätzt.",
+   "gesucht": [
+    "Carstensz Pyramid new route south face 1979 OR 1993 OR 2004 first ascent AAJ Irian Jaya",
+    "AAJ Carstensz 1971 1972 Isherwood Irian Jaya new routes Carstensz Pyramid east ridge Messner south face",
+    "Puncak Jaya Carstensz Pyramid climbing routes list first ascents north face Harrer American Direct East Ridge new routes"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_JAYA_KOCH_MILNE",
+   "name": "Koch-Milne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2002,
+   "erstbegeher": "Stephen Koch, Rob Milne",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.9+",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Gelben Tal",
+     "lat": -4.069,
+     "lon": 137.1605,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Start neben American Direct",
+     "lat": -4.0749,
+     "lon": 137.1599,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserrillen",
+     "lat": -4.0764,
+     "lon": 137.1601,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halbe Höhe Terrasse",
+     "lat": -4.0773,
+     "lon": 137.16,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlusslängen",
+     "lat": -4.07815,
+     "lon": 137.1598,
+     "z": 4785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.07861,
+     "lon": 137.15944,
+     "z": 4884,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4285,
+     "bis_z": 4360,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200342600"
+    },
+    {
+     "name": "Wasserrillen",
+     "von_z": 4360,
+     "bis_z": 4520,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200342600"
+    },
+    {
+     "name": "Gemeinsam geklettert",
+     "von_z": 4520,
+     "bis_z": 4650,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200342600"
+    },
+    {
+     "name": "Schlüsselstelle",
+     "von_z": 4650,
+     "bis_z": 4785,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200342600"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 4785,
+     "bis_z": 4884,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200342600"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200342600",
+    "https://www.thebmc.co.uk/blind-american-climbs-the-seven-summits"
+   ],
+   "offen": "Sechs Längen. SummitPost nennt 2001, der Jahresband 2003 spricht für 2002.",
+   "gesucht": [
+    "Carstensz Pyramid new route south face 1979 OR 1993 OR 2004 first ascent AAJ Irian Jaya",
+    "Boardman \"South Face\" Carstensz Pyramid 1978 route description AAJ 1979 Sacred Summits Dugundugoo Fabre French north face route 1979",
+    "AAJ Carstensz Pyramid Root Matrix Mace Weihenmayer north face 2002 pitches 5.9 route line"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_JAYA_ROOT_MATRIX",
+   "name": "Root Matrix",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2008,
+   "erstbegeher": "Hans Florine, Charley Mace",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9+, 11 Längen",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Gelben Tal",
+     "lat": -4.069,
+     "lon": 137.1605,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Start zwischen 1972 und 1973",
+     "lat": -4.0749,
+     "lon": 137.159,
+     "z": 4365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Acht Fuß Dach",
+     "lat": -4.0762,
+     "lon": 137.1591,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse in Wandmitte",
+     "lat": -4.0772,
+     "lon": 137.159,
+     "z": 4640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schrägquerung nach rechts",
+     "lat": -4.0776,
+     "lon": 137.1584,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Headwall nahe American Direct",
+     "lat": -4.07818,
+     "lon": 137.1592,
+     "z": 4790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.07861,
+     "lon": 137.15944,
+     "z": 4884,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4285,
+     "bis_z": 4365,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200935900/Australasia-Irian-Jaya-Carstensz-Pyramid-4884m-North-Face-Root-Matrix"
+    },
+    {
+     "name": "Dach",
+     "von_z": 4365,
+     "bis_z": 4480,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200935900/Australasia-Irian-Jaya-Carstensz-Pyramid-4884m-North-Face-Root-Matrix"
+    },
+    {
+     "name": "Zur Terrasse",
+     "von_z": 4480,
+     "bis_z": 4640,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/blind-american-climbs-the-seven-summits"
+    },
+    {
+     "name": "Quergang",
+     "von_z": 4640,
+     "bis_z": 4700,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/blind-american-climbs-the-seven-summits"
+    },
+    {
+     "name": "Direkt durch die Headwall",
+     "von_z": 4700,
+     "bis_z": 4790,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/blind-american-climbs-the-seven-summits"
+    },
+    {
+     "name": "Gipfelstück",
+     "von_z": 4790,
+     "bis_z": 4884,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/blind-american-climbs-the-seven-summits"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12200935900/Australasia-Irian-Jaya-Carstensz-Pyramid-4884m-North-Face-Root-Matrix",
+    "https://www.thebmc.co.uk/blind-american-climbs-the-seven-summits"
+   ],
+   "offen": "Jahr 2008 wahrscheinlich. Punkte geschätzt.",
+   "gesucht": [
+    "AAJ Carstensz Pyramid Root Matrix Mace Weihenmayer north face 2002 pitches 5.9 route line",
+    "\"Root Matrix\" Carstensz 2008 Charlie Mace Hans Florine new route north face",
+    "Carstensz Pyramid new route south face 1979 OR 1993 OR 2004 first ascent AAJ Irian Jaya"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_JAYA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Harrer-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Heinrich Harrer, Philip Temple, Russell Kippax, Albert Huizenga",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Gelben Tal",
+     "lat": -4.069,
+     "lon": 137.1605,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandfleck am Wandfuß",
+     "lat": -4.075,
+     "lon": 137.159,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnen der Nordwand",
+     "lat": -4.0765,
+     "lon": 137.1586,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Terrasse",
+     "lat": -4.0776,
+     "lon": 137.1578,
+     "z": 4690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Gipfelgrat",
+     "lat": -4.07855,
+     "lon": 137.1571,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Scharte mit Seilbrücke",
+     "lat": -4.0786,
+     "lon": 137.1583,
+     "z": 4812,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.07861,
+     "lon": 137.15944,
+     "z": 4884,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Rücken",
+     "von_z": 4285,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    },
+    {
+     "name": "Risse und Rinnen",
+     "von_z": 4350,
+     "bis_z": 4520,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-climbers-death-mars-the-long-awaited-opening-of-carstensz-pyramid/"
+    },
+    {
+     "name": "Schrofenbänder",
+     "von_z": 4520,
+     "bis_z": 4690,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    },
+    {
+     "name": "Steile Stufe unter dem Grat",
+     "von_z": 4690,
+     "bis_z": 4800,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.carstenszpapua.com/summit_climbing_routes.html"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4800,
+     "bis_z": 4812,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    },
+    {
+     "name": "Scharten und Gipfelaufschwung",
+     "von_z": 4812,
+     "bis_z": 4884,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.carstenszpapua.com/summit_climbing_routes.html",
+    "https://7summits.com/carstensz/routes.php",
+    "https://explorersweb.com/a-climbers-death-mars-the-long-awaited-opening-of-carstensz-pyramid/"
+   ],
+   "offen": "Gleich wie die Harrer-Route.",
+   "gesucht": [
+    "Carstensz Pyramid normal route Harrer route pitches Tyrolean traverse summit ridge gaps base camp Lembah Danau description",
+    "Puncak Jaya Carstensz Pyramid climbing routes list first ascents north face Harrer American Direct East Ridge new routes",
+    "AAJ Carstensz 1971 1972 Isherwood Irian Jaya new routes Carstensz Pyramid east ridge Messner south face"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PUNCAK_JAYA_HARRER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_JAYA_ABSTIEG",
+   "name": "Abseilen über die Harrer-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Heinrich Harrer, Philip Temple, Russell Kippax, Albert Huizenga",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Gelben Tal",
+     "lat": -4.069,
+     "lon": 137.1605,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandfleck am Wandfuß",
+     "lat": -4.075,
+     "lon": 137.159,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnen der Nordwand",
+     "lat": -4.0765,
+     "lon": 137.1586,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Terrasse",
+     "lat": -4.0776,
+     "lon": 137.1578,
+     "z": 4690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Gipfelgrat",
+     "lat": -4.07855,
+     "lon": 137.1571,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Scharte mit Seilbrücke",
+     "lat": -4.0786,
+     "lon": 137.1583,
+     "z": 4812,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.07861,
+     "lon": 137.15944,
+     "z": 4884,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Rücken",
+     "von_z": 4285,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    },
+    {
+     "name": "Risse und Rinnen",
+     "von_z": 4350,
+     "bis_z": 4520,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-climbers-death-mars-the-long-awaited-opening-of-carstensz-pyramid/"
+    },
+    {
+     "name": "Schrofenbänder",
+     "von_z": 4520,
+     "bis_z": 4690,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    },
+    {
+     "name": "Steile Stufe unter dem Grat",
+     "von_z": 4690,
+     "bis_z": 4800,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.carstenszpapua.com/summit_climbing_routes.html"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4800,
+     "bis_z": 4812,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    },
+    {
+     "name": "Scharten und Gipfelaufschwung",
+     "von_z": 4812,
+     "bis_z": 4884,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://7summits.com/carstensz/routes.php"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.carstenszpapua.com/summit_climbing_routes.html",
+    "https://7summits.com/carstensz/routes.php",
+    "https://explorersweb.com/a-climbers-death-mars-the-long-awaited-opening-of-carstensz-pyramid/"
+   ],
+   "offen": "Abstieg auf derselben Linie, meist abseilend.",
+   "gesucht": [
+    "Carstensz Pyramid normal route Harrer route pitches Tyrolean traverse summit ridge gaps base camp Lembah Danau description",
+    "carstenszpapua East Ridge American Direct first ascent 1971 1973 Carstensz Pyramid Lou Reichardt route",
+    "Puncak Jaya Carstensz Pyramid climbing routes list first ascents north face Harrer American Direct East Ridge new routes"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PUNCAK_JAYA_HARRER_NORMAL_ROUTE"
+  }
+ ]
+}

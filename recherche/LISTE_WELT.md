@@ -1419,16 +1419,16 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 286.1 Jayawijaya Mountains, Puncak Mandala (1 Ziele, 1 Einträge)
 
-- [ ] Puncak Mandala (4760 m), 1, `recherche/massiv_233/OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_MANDALA.json`
+- [x] Puncak Mandala (4760 m), 1, `recherche/massiv_233/OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_MANDALA.json`
 
 ### Stück 287.1 Jayawijaya Mountains, Puncak Trikora (1 Ziele, 1 Einträge)
 
-- [ ] Puncak Trikora (4750 m), 1, `recherche/massiv_233/OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_TRIKORA.json`
+- [x] Puncak Trikora (4750 m), 1, `recherche/massiv_233/OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_TRIKORA.json`
 
 ### Stück 216.1 Sudirman Range (2 Ziele, 4 Einträge)
 
-- [ ] Puncak Jaya (4884 m), 3, `recherche/massiv_176/OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_JAYA.json`
-- [ ] Ngga Pulu (4862 m), 1, `recherche/massiv_176/OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_NGGA_PULU.json`
+- [x] Puncak Jaya (4884 m), 3, `recherche/massiv_176/OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_JAYA.json`
+- [x] Ngga Pulu (4862 m), 1, `recherche/massiv_176/OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_NGGA_PULU.json`
 
 ### Stück 217.1 Lord Howe Island (1 Ziele, 2 Einträge)
 

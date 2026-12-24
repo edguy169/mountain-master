@@ -1,0 +1,751 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_TRIKORA",
+ "name": "Puncak Trikora",
+ "hoehe": 4750,
+ "lat": -4.26167,
+ "lon": 138.68194,
+ "gestein": [
+  {
+   "was": "Gipfelgrat",
+   "gestein": "Kalkstein",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Puncak_Trikora"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": -4.26167,
+   "lon": 138.68194,
+   "z": 4750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/820535"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager",
+   "lat": -4.248,
+   "lon": 138.675,
+   "z": 3800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/mountain/820535"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PUNCAK_TRIKORA_SOUTH_FIRST_ASCENT_ROUTE",
+   "name": "Weg der Erstbesteigung: Nordflanke und Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Alphons Franssen Herderschee, Paul Hubrecht, Gerard Versteeg",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schrofen und ein kurzer Kamin",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Somalak-Höhle",
+     "lat": -4.248,
+     "lon": 138.675,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasflanke",
+     "lat": -4.2535,
+     "lon": 138.675,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kurzer Kamin unter dem Grat",
+     "lat": -4.2592,
+     "lon": 138.6752,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": -4.2615,
+     "lon": 138.6763,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel im Westgrat",
+     "lat": -4.2619,
+     "lon": 138.6795,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.26167,
+     "lon": 138.68194,
+     "z": 4750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grashänge",
+     "von_z": 3800,
+     "bis_z": 4150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Zum Kamin",
+     "von_z": 4150,
+     "bis_z": 4420,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Kamin",
+     "von_z": 4420,
+     "bis_z": 4560,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Gratzacken",
+     "von_z": 4560,
+     "bis_z": 4680,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 4680,
+     "bis_z": 4750,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/puncak-trikora/820535",
+    "https://summitpost.org/mountain/820535",
+    "https://en.wikipedia.org/wiki/Puncak_Trikora"
+   ],
+   "offen": "21. Februar 1913. Wikipedia sagt, die Expedition kam von Süden. SummitPost sagt, sie nahm den heutigen Weg, der über die Nordflanke führt. Punkte geschätzt.",
+   "gesucht": [
+    "Puncak Trikora Wilhelmina Top 1913 Herderschee first ascent route Lake Habema climb description",
+    "summitpost Puncak Trikora Somalak cave summit ridge route south side description",
+    "Cesar Perez de Tudela Trikora north face 1994 new route Somalak; Munday Trikora 2010 east ridge"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_TRIKORA_NORDWAND",
+   "name": "Nordwand zum Westgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "Jules Stewart, Juan Luis Salcedo, César Pérez de Tudela",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA IV+",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Somalak-Höhle",
+     "lat": -4.248,
+     "lon": 138.675,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -4.2555,
+     "lon": 138.68,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwand",
+     "lat": -4.258,
+     "lon": 138.6805,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": -4.2613,
+     "lon": 138.6805,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.26167,
+     "lon": 138.68194,
+     "z": 4750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 3800,
+     "bis_z": 4250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199532802/Australasia-Irian-Jaya-Trikora-Carstensz-Group"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 4250,
+     "bis_z": 4400,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199532802/Australasia-Irian-Jaya-Trikora-Carstensz-Group"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 4400,
+     "bis_z": 4650,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199532802/Australasia-Irian-Jaya-Trikora-Carstensz-Group"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 4650,
+     "bis_z": 4750,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199532802/Australasia-Irian-Jaya-Trikora-Carstensz-Group"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199532802/Australasia-Irian-Jaya-Trikora-Carstensz-Group",
+    "https://www.summitpost.org/puncak-trikora/820535"
+   ],
+   "offen": "8. Juni, laut Jahresband 1995, also wohl 1994. Linie geschätzt.",
+   "gesucht": [
+    "Cesar Perez de Tudela Trikora north face 1994 new route Somalak; Munday Trikora 2010 east ridge",
+    "Puncak Trikora Wilhelmina Top 1913 Herderschee first ascent route Lake Habema climb description",
+    "summitpost Puncak Trikora Somalak cave summit ridge route south side description"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_TRIKORA_OSTGRAT",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichte Kraxelei",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Somalak-Höhle",
+     "lat": -4.248,
+     "lon": 138.675,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar östlich unter dem Gipfel",
+     "lat": -4.253,
+     "lon": 138.686,
+     "z": 4180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Ostgrat",
+     "lat": -4.2605,
+     "lon": 138.687,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.26167,
+     "lon": 138.68194,
+     "z": 4750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 3800,
+     "bis_z": 4180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gunungbagging.com/trikora/"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 4180,
+     "bis_z": 4480,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gunungbagging.com/trikora/"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 4480,
+     "bis_z": 4750,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gunungbagging.com/trikora/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.gunungbagging.com/trikora/",
+    "https://www.summitpost.org/puncak-trikora/820535"
+   ],
+   "offen": "Nur eine kurze Angabe eines Bergsteigers. Linie geschätzt.",
+   "gesucht": [
+    "Cesar Perez de Tudela Trikora north face 1994 new route Somalak; Munday Trikora 2010 east ridge",
+    "summitpost Puncak Trikora Somalak cave summit ridge route south side description",
+    "Puncak Trikora Wilhelmina Top 1913 Herderschee first ascent route Lake Habema climb description"
+   ]
+  },
+  {
+   "id": "MM_NEU_PUNCAK_TRIKORA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordflanke und Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Alphons Franssen Herderschee, Paul Hubrecht, Gerard Versteeg",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schrofen und ein kurzer Kamin",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Somalak-Höhle",
+     "lat": -4.248,
+     "lon": 138.675,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasflanke",
+     "lat": -4.2535,
+     "lon": 138.675,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kurzer Kamin unter dem Grat",
+     "lat": -4.2592,
+     "lon": 138.6752,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": -4.2615,
+     "lon": 138.6763,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel im Westgrat",
+     "lat": -4.2619,
+     "lon": 138.6795,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.26167,
+     "lon": 138.68194,
+     "z": 4750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grashänge",
+     "von_z": 3800,
+     "bis_z": 4150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Zum Kamin",
+     "von_z": 4150,
+     "bis_z": 4420,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Kamin",
+     "von_z": 4420,
+     "bis_z": 4560,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Gratzacken",
+     "von_z": 4560,
+     "bis_z": 4680,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 4680,
+     "bis_z": 4750,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/puncak-trikora/820535",
+    "https://summitpost.org/mountain/820535",
+    "https://en.wikipedia.org/wiki/Puncak_Trikora"
+   ],
+   "offen": "Gleich wie der Weg von 1913.",
+   "gesucht": [
+    "summitpost Puncak Trikora Somalak cave summit ridge route south side description",
+    "Puncak Trikora Wilhelmina Top 1913 Herderschee first ascent route Lake Habema climb description",
+    "Cesar Perez de Tudela Trikora north face 1994 new route Somalak; Munday Trikora 2010 east ridge"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PUNCAK_TRIKORA_SOUTH_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_PUNCAK_TRIKORA_ABSTIEG",
+   "name": "Abstieg über Westgrat und Nordflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Alphons Franssen Herderschee, Paul Hubrecht, Gerard Versteeg",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schrofen und ein kurzer Kamin",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Somalak-Höhle",
+     "lat": -4.248,
+     "lon": 138.675,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasflanke",
+     "lat": -4.2535,
+     "lon": 138.675,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kurzer Kamin unter dem Grat",
+     "lat": -4.2592,
+     "lon": 138.6752,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": -4.2615,
+     "lon": 138.6763,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel im Westgrat",
+     "lat": -4.2619,
+     "lon": 138.6795,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -4.26167,
+     "lon": 138.68194,
+     "z": 4750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grashänge",
+     "von_z": 3800,
+     "bis_z": 4150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Zum Kamin",
+     "von_z": 4150,
+     "bis_z": 4420,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Kamin",
+     "von_z": 4420,
+     "bis_z": 4560,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Gratzacken",
+     "von_z": 4560,
+     "bis_z": 4680,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 4680,
+     "bis_z": 4750,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/820535"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/puncak-trikora/820535",
+    "https://summitpost.org/mountain/820535",
+    "https://en.wikipedia.org/wiki/Puncak_Trikora"
+   ],
+   "offen": "Abstieg auf demselben Weg.",
+   "gesucht": [
+    "summitpost Puncak Trikora Somalak cave summit ridge route south side description",
+    "Cesar Perez de Tudela Trikora north face 1994 new route Somalak; Munday Trikora 2010 east ridge",
+    "Puncak Trikora Wilhelmina Top 1913 Herderschee first ascent route Lake Habema climb description"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PUNCAK_TRIKORA_SOUTH_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
