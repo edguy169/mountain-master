@@ -67,7 +67,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 114.1 Ecuadorian Andes, Sangay, 113 km²
 - [x] 115.1 Ecuadorian Andes, Illiniza Sur, 133 km²
 - [x] 116.1 Ecuadorian Andes, Rucu Pichincha, 113 km²
-- [ ] 128.1 Colombian Andes, Nevado del Huila, 113 km²
+- [x] 128.1 Colombian Andes, Nevado del Huila, 113 km²
 - [ ] 129.1 Colombian Andes, Nevado del Ruiz, 385 km²
 - [ ] 223.1 Central Volcanic Zone, Ojos del Salado, 983 km²
 - [ ] 224.1 Central Volcanic Zone, Llullaillaco, 113 km²
