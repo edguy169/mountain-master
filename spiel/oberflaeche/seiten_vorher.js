@@ -108,10 +108,13 @@
 
   B.seiten.heimat = function (d) { return neu('heimat', 0, d, 'seite.heimat_wuerfeln', h('div', '.kasten.zeilen-weit', null, zeilen('heimat', d.zeilen))); };
 
+  var warte = 0;
   B.seiten.aussehen = function (d) {
     function feld(schluessel, wert, merk) {
       var e = h('input', '', { type: 'text', value: wert, maxlength: 30, spellcheck: 'false', 'aria-label': t(schluessel), merk: merk });
-      e.addEventListener('change', function () { Bruecke.senden('aussehen', 'name_schreiben', { vorname: vor.value, nachname: nach.value }); });
+      function schicke() { clearTimeout(warte); Bruecke.senden('aussehen', 'name_schreiben', { vorname: vor.value, nachname: nach.value }); }
+      e.addEventListener('change', schicke);
+      e.addEventListener('input', function () { clearTimeout(warte); warte = setTimeout(schicke, 250); });      // sonst bliebe Weiter grau, bis man woanders hinklickt
       e.addEventListener('keydown', function (x) { if (x.key === 'Enter') e.blur(); });
       return e;
     }

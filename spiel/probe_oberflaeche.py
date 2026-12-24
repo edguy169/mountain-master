@@ -50,6 +50,9 @@ PRUEF='''()=>{
  for(const e of wurzel.querySelectorAll('*')){if(e.children.length||!e.textContent.trim()||!sicht(e))continue;const g=parseFloat(getComputedStyle(e).fontSize);if(g<14)aus.push('Schrift unter 14 '+name(e))}
  return aus}'''
 
+# Der Kern antwortet der Reihe nach. Kommt die Antwort auf diese Frage, ist alles davor erledigt
+RUHE="""()=>new Promise(f=>{const k='ruhe'+Math.random(),h=e=>{if(e.data&&e.data.seite==='gesicht'&&e.data.daten.schluessel===k){window.__h.splice(window.__h.indexOf(h),1);f()}};window.__h.push(h);Bruecke.senden('gesicht','holen',{schluessel:k})})"""
+
 class Seite:
     """Ein Fenster in einer Größe. Alle Klicks gehen an den Kern."""
     def __init__(s,g,kern):s.g=g;s.kern=kern
@@ -61,7 +64,7 @@ class Seite:
         if nach:await s.g.evaluate('document.body.removeAttribute("data-steht")')
         await e.click(timeout=60000)
         if nach:await s.steht(nach)
-        else:await s.g.wait_for_timeout(60)
+        else:await s.g.evaluate(RUHE);await s.g.wait_for_timeout(40)
     async def irgendwohin(s,css=None,merk=None):
         """Klickt und wartet, bis wieder eine Seite steht, egal welche."""
         await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.locator(css or f'[data-merk="{merk}"]').first.click(timeout=60000);await s.g.wait_for_function('document.body.getAttribute("data-steht")',timeout=180000)
@@ -71,8 +74,8 @@ class Seite:
         await s.g.wait_for_function('document.body.getAttribute("data-berg")!==null&&!!window.Berg3D',timeout=sekunden*1000);await s.g.evaluate('window.Berg3D.ansicht.fertig(400)')
     async def miss(s,css,nach):
         """Zeit vom Klick, bis die nächste Seite steht, in der Seite selbst gemessen (P324, 0,2 s)."""
-        await s.berg()      # das Betreten einer Gegend hat seine eigene Grenze
-        ms=await s.g.evaluate("""([c,n])=>new Promise(f=>{const b=[...document.querySelectorAll(c)].pop(),a=performance.now();document.body.removeAttribute('data-steht');const o=new MutationObserver(()=>{if(document.body.getAttribute('data-steht')===n){o.disconnect();document.body.offsetHeight;f(performance.now()-a)}});o.observe(document.body,{attributes:true});b.click()})""",[css,nach])
+        await s.berg();await s.g.evaluate(RUHE)      # das Betreten einer Gegend hat seine eigene Grenze
+        ms=await s.g.evaluate("""([c,n])=>new Promise((f,r)=>{const b=[...document.querySelectorAll(c)].pop(),a=performance.now();setTimeout(()=>r(new Error('nach '+c+' kommt nicht '+n+', sondern '+document.body.getAttribute('data-steht'))),40000);document.body.removeAttribute('data-steht');const o=new MutationObserver(()=>{if(document.body.getAttribute('data-steht')===n){o.disconnect();document.body.offsetHeight;f(performance.now()-a)}});o.observe(document.body,{attributes:true});b.click()})""",[css,nach])
         zeiten.append((ms/1000,nach,css))
     async def koepfe(s):await s.g.wait_for_function('[...document.querySelectorAll(".gesicht")].every(e=>e.querySelector("img"))',timeout=120000)
     async def text(s,css):return (await s.g.locator(css).first.inner_text()).strip()

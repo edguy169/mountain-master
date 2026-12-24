@@ -129,7 +129,7 @@ public sealed partial class Spielwerte
     /// <summary>Die Gegend und was das Würfeln eines Teams über die Route wissen will, damit der Klick danach sofort antwortet.</summary>
     public void Vorbereiten()
     {
-        Sicher(); if (!Betritt() || _t.Laeuft || Zielroute is not { } r || _kern.Gelaende!.Route(r.Id) is not { Felder.Length: > 1 }) return; Teamwahl.Stufen(_kern.Anspruch(r.Id, _z.Frei), 2, null, v => _kern.Passt(r.Id, v, _z.Jahr, _z.Frei));
+        Sicher(); if (!Betritt() || _t.Laeuft) return; Packe(); if (Zielroute is not { } r || _kern.Gelaende!.Route(r.Id) is not { Felder.Length: > 1 }) return; Teamwahl.Stufen(_kern.Anspruch(r.Id, _z.Frei), 2, null, v => _kern.Passt(r.Id, v, _z.Jahr, _z.Frei));
     }
 
     /// <summary>Welche Route der Karte gerade geplant ist, leer bei einer eigenen Linie.</summary>

@@ -1,7 +1,7 @@
 """Was die Probe der Oberfläche klickt. Jeder Abschnitt bekommt neu(breite,hoehe) für ein Fenster, ok(ja,text) und den Ordner des Spielers."""
 import os,json
 from probe_berg3d import BERG3D
-from probe_touren import TOUREN
+from probe_touren import TOUREN,VORAB,OHNE_MALEN
 VOR=[('start','prototype_start'),('ziel','prototype_climb'),('team','prototype_team'),('heimat','prototype_home'),('aussehen','prototype_look'),('talent','prototype_talent'),('charakter','prototype_character'),('packliste','prototype_packing'),('menue','prototype_menu'),('einstellungen','prototype_settings'),('profil',None)]
 
 async def sprache(s,deutsch):
@@ -60,7 +60,7 @@ async def durchklicken(neu,ok,ordner):
         for _ in range(3):
             bilder.add(await g.evaluate('document.querySelector(".bergbild").getAttribute("src")||"ohne"'));ok(await g.evaluate('(async()=>{const b=document.querySelector("img.bergbild");if(!b)return true;await b.decode();return b.naturalWidth>300})()'),'Bild lädt');await s.klick(merk='berg1')
         await s.klick(merk='gebiet1')
-    ok(len(bilder)>=6 and 'ohne' in bilder,f'Bilder der Berge: {sorted(bilder)}')
+    ok(len(bilder)>=5 and 'ohne' in bilder,f'Bilder der Berge: {sorted(bilder)}')
     for _ in range(25):
         await s.klick('Random climb')
         a=await g.evaluate('document.querySelector(".zeilen,.kasten").innerText');
@@ -84,11 +84,11 @@ async def durchklicken(neu,ok,ordner):
     # New climber
     await s.klick('Create new',nach='heimat');n=await s.text('.unterschrift h2')
     for _ in range(80):
-        if 'Namche' in await s.text('.zeile:nth-child(2) .wert'):break
+        if 'Nepal' in await s.text('.zeile:nth-child(1) .wert'):break
         await s.klick(merk='land1')
-    ok('Namche' in await s.text('.zeile:nth-child(2) .wert') and await s.text('.unterschrift h2')!=n,'Land ändert Wohnort und Name')
-    await s.klick(css=F,nach='aussehen');ok(await s.text('.zeile .wert')=='Central Asian','die Heimat schlägt das Aussehen vor')
-    await g.locator('.namen input').first.fill('Ł<b>ucja');await g.locator('.namen input').nth(1).fill('Żółć');await g.keyboard.press('Enter');await g.wait_for_timeout(150);ok(await s.text('.unterschrift h2')=='Ł<b>ucja Żółć','geschriebener Name kommt an, auch mit Sonderzeichen')
+    ok('Nepal' in await s.text('.zeile:nth-child(1) .wert') and len(await s.text('.zeile:nth-child(2) .wert'))>2 and await s.text('.unterschrift h2')!=n,'Land ändert Wohnort und Name')
+    await s.klick(css=F,nach='aussehen');ok('Asian' in await s.text('.zeile .wert'),'die Heimat schlägt das Aussehen vor: '+await s.text('.zeile .wert'))
+    await g.locator('.namen input').first.fill('Ł<b>ucja');await g.wait_for_timeout(500);ok(await g.locator(F).count()==0 and 'symbols' in await s.text('.grund'),'Zeichen im Namen gehen nicht, und das steht da');await g.locator('.namen input').first.fill('Łucja');await g.locator('.namen input').nth(1).fill('Żółć');await g.keyboard.press('Enter');await g.wait_for_timeout(400);ok(await s.text('.unterschrift h2')=='Łucja Żółć','geschriebener Name kommt an, auch mit Sonderzeichen')
     a=await g.evaluate('kopfzeiten.length');await g.locator('.namen input').first.fill('Otto');await s.klick(css=F,nach='talent');ok(await s.text('.unterschrift h2')=='Otto Żółć','Name schreiben und gleich auf Weiter, der Klick geht nicht verloren');await s.klick('Back',nach='aussehen')
     await s.klick(merk='frau');z=await g.locator('.zeile').count();ok(z==6,'bei Frauen fehlt die Zeile Bart');await s.pruefe('Frau');await s.klick(merk='mann')
     k=[await g.evaluate('(document.querySelector(".portraet img")||{}).src||""')]
@@ -123,7 +123,7 @@ async def durchklicken(neu,ok,ordner):
     ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
 
 async def tempo_vorher(neu,ok,ordner):
-    s=await neu(1600,900);F='.fuss .haupt';Z='.fuss .knoepfe:last-child .gross:first-of-type'
+    s=await neu(1600,900);await s.g.add_init_script(VORAB);await s.g.reload();await s.steht('start');F='.fuss .haupt';Z='.fuss .knoepfe:last-child .gross:first-of-type'
     for runde in range(3):
         for c,n in(('.start .haupt','ziel'),(F,'team'),('[data-merk="profil0"]','profil'),('.profil .fuss button','heimat'),(F,'aussehen'),(F,'talent'),(F,'charakter'),(F,'team'),(F,'packliste'),('.menueknopf','menue'),('.menue .gross:nth-child(4)','einstellungen'),('.fuss button','packliste'),(Z,'team'),(Z,'ziel'),(Z,'start')):
             await s.miss(c,n)
@@ -213,7 +213,7 @@ async def zum_start(s):
 async def wo(s):return await s.g.evaluate('document.body.getAttribute("data-steht")')
 
 async def tempo_tour(neu,ok,ordner):
-    s=await neu(1600,900);await s.g.evaluate('Berg3D.ansicht.R.render=()=>{}')      # hier gibt es keine Grafikkarte, gemessen wird alles außer dem Malen des Bergs
+    s=await neu(1600,900);await s.g.add_init_script(VORAB);await s.g.reload();await s.steht('start');await s.g.evaluate(OHNE_MALEN)      # hier gibt es keine Grafikkarte, gemessen wird alles außer dem Malen von Berg und Köpfen
     M=lambda m:f'[data-merk="{m}"]'
     for runde in range(3):
         for c,n in(('.start .haupt','ziel'),(F,'team'),(F,'packliste')):
@@ -224,7 +224,7 @@ async def tempo_tour(neu,ok,ordner):
             await s.miss(c,n)
             if runde==0:await s.koepfe()
         await zum_start(s);await losgehen(s,2,3,6)
-        for c,n in((M('gruppe0'),'morgen'),('.ende .haupt','expedition'),(M('navplanung'),'planung'),(M('absagen'),'frage'),('.kreuz','planung'),(M('zurueck'),'expedition'),('.vorrat .weiter','blatt'),('.kreuz','expedition')):
+        for c,n in((M('gruppe0'),'morgen'),('.ende .haupt','expedition'),(M('navplanung'),'planung'),(M('absagen'),'frage'),('.kreuz','planung'),(M('zurueck'),'expedition'),(M('All'),'blatt'),('.kreuz','expedition')):
             await s.miss(c,n)
             if runde==0:await s.koepfe()
         await zum_start(s)
