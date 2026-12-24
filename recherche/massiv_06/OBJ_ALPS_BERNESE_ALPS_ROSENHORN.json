@@ -94,8 +94,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD (SAC Routenportal, Normalweg); WS (Berner Alpen 5, 1996 und Auswahlführer 2013); PD (Alpes bernoises 2002)",
    "grad_uiaa": "II",
    "wert_fels": 3,
@@ -329,9 +329,11 @@
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/archive/",
     "https://en.wikipedia.org/wiki/Rosenhorn",
     "https://en.wikipedia.org/wiki/Wetterhorn",
-    "https://www.plattformj.ch/artikel/208390/"
+    "https://www.plattformj.ch/artikel/208390/",
+    "https://www.sac-cas.ch/de/die-alpen/aus-vergilbten-huettenbuchseiten-der-dossenhuette-6547/",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/rosenhorn-1529/hochtouren/von-der-dossenhuette-sac-191/"
    ],
-   "offen": "Belegt sind Verlauf und Grad. Das SAC-Portal beschreibt die Route ab der Dossenhütte mit PD, 5 bis 6 Stunden, 1080 m Aufstieg und 60 m Abstieg: auf dem Dossengrat mit Seilen und Tritten bis P. 3032, Abstieg zum Dossensattel (etwa 3008 m, 30 m Seil), dann auf dem Bänderweg an der Nordwestflanke des Dossen, durch Rippen und Rinnen mit Bohrhaken zu einem Schnee- oder Blockhang südwestlich des Dossen, über den Rosenlauigletscher nach Süden westlich des Ränfenjochs (3043 m) und des Ränfenhorns (3225 m), bei P. 3250 nach Südsüdwest, in einem Bogen südlich um P. 3507, über den Schneehang nördlich der Rosenegg zum Vorgipfel (P. 3643) und über den felsigen, leichten Grat zum Hauptgipfel; Abstieg wie Aufstieg. Die Linie geht auch über den Dossen selbst (Variante, Fels bis III, etwa eine Stunde), das ist hier nicht gezeichnet. Die erste Besteigung des Rosenhorns war laut SAC am 28. August 1844 von der Gauli-Seite durch Desor, Dupasquier, Dollfus und Stengel (Neuenburger Wissenschaftsgilde) mit den Führern Johann Warren, Melchior Bannholzer und Johann Jaun; das Wetterhorn wurde drei Tage später bestiegen (Wikipedia). Diese Route von Rosenlaui über die Dossenhütte kann nicht die Erstbesteigungsroute sein, die Hütte wurde erst später gebaut. Der Platzhalter in daten/routen.json lautet „Normal Route from Rosenlaui / Dossenhütte“ mit Jahr 1844, „Daniel Rousseau“, „gewürfelt“ und Jahr „genau“; er ist nicht belegt, deshalb steht hier kein Jahr. Jahr und Begeher der ersten Begehung dieser Linie stehen in keiner gelesenen Quelle. Der Weg geht zwischendurch runter (P. 3032 zum Dossensattel). Die Linie ist nach dem Raster geschätzt; der Dossensattel weicht um 76 m und der Vorgipfel um 54 m vom Raster ab (schmale Grate), alle anderen Punkte um höchstens 45 m. Neigungen, Fels- und Eisanteile sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 30 m zu niedrig (Raster 3661 m gegen 3689 m). Die SAC-Seite zur Dossenhütte nennt den Gipfel mit 3688 m und die Dossenhütte mit 2663 m und 2623 m, ich nehme 3689 m und 2663 m.",
+   "offen": "Belegt sind Verlauf und Grad. Das SAC-Portal beschreibt die Route ab der Dossenhütte mit PD, 5 bis 6 Stunden, 1080 m Aufstieg und 60 m Abstieg: auf dem Dossengrat mit Seilen und Tritten bis P. 3032, Abstieg zum Dossensattel (etwa 3008 m, 30 m Seil), dann auf dem Bänderweg an der Nordwestflanke des Dossen, durch Rippen und Rinnen mit Bohrhaken zu einem Schnee- oder Blockhang südwestlich des Dossen, über den Rosenlauigletscher nach Süden westlich des Ränfenjochs (3043 m) und des Ränfenhorns (3225 m), bei P. 3250 nach Südsüdwest, in einem Bogen südlich um P. 3507, über den Schneehang nördlich der Rosenegg zum Vorgipfel (P. 3643) und über den felsigen, leichten Grat zum Hauptgipfel; Abstieg wie Aufstieg. Die Linie geht auch über den Dossen selbst (Variante, Fels bis III, etwa eine Stunde), das ist hier nicht gezeichnet. Die erste Besteigung des Rosenhorns war laut SAC am 28. August 1844 von der Gauli-Seite durch Desor, Dupasquier, Dollfus und Stengel (Neuenburger Wissenschaftsgilde) mit den Führern Johann Warren, Melchior Bannholzer und Johann Jaun; das Wetterhorn wurde drei Tage später bestiegen (Wikipedia). Diese Route von Rosenlaui über die Dossenhütte kann nicht die Erstbesteigungsroute sein, die Hütte wurde erst später gebaut. Der Platzhalter in daten/routen.json lautet „Normal Route from Rosenlaui / Dossenhütte“ mit Jahr 1844, „Daniel Rousseau“, „gewürfelt“ und Jahr „genau“; er ist nicht belegt, deshalb steht hier kein Jahr. Jahr und Begeher der ersten Begehung dieser Linie stehen in keiner gelesenen Quelle. Der Weg geht zwischendurch runter (P. 3032 zum Dossensattel). Die Linie ist nach dem Raster geschätzt; der Dossensattel weicht um 76 m und der Vorgipfel um 54 m vom Raster ab (schmale Grate), alle anderen Punkte um höchstens 45 m. Neigungen, Fels- und Eisanteile sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 30 m zu niedrig (Raster 3661 m gegen 3689 m). Die SAC-Seite zur Dossenhütte nennt den Gipfel mit 3688 m und die Dossenhütte mit 2663 m und 2623 m, ich nehme 3689 m und 2663 m. Nachtrag 1963. Vor 1963: es ist der Normalweg, und das Hüttenbuch der Dossenhütte zeigt schon ab 1894 Touren am Rosenhorn.",
    "gesucht": [
     "Rosenhorn 3689 Wetterhorngruppe Erstbesteigung 1844 Normalweg Rosenegg Gleckstein Route Schwierigkeit",
     "Rosenhorn Nordwand Südgrat Rosenlaui Dossenhütte Rosenhorn Berner Alpen sac-cas.ch route portal",
@@ -341,9 +343,10 @@
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/archive/",
     "Treffer https://en.wikipedia.org/wiki/Rosenhorn",
     "Treffer https://en.wikipedia.org/wiki/Wetterhorn",
-    "Treffer https://www.plattformj.ch/artikel/208390/"
+    "Treffer https://www.plattformj.ch/artikel/208390/",
+    "Rosenhorn Westgrat Erstbegehung Jahr Rosenhorn von der Dossenhütte Rosenegg Gleckstein Besteigung Geschichte"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {
@@ -583,8 +586,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD (SAC Routenportal, Normalweg); WS (Berner Alpen Auswahlführer 2013); WS+ (Berner Alpen 5, 1996)",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -817,9 +820,11 @@
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/alpinism/from-the-glecksteinhuette-over-the-rosenegg-222",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/archive/",
     "https://www.bergwelten.com/t/b/35358",
-    "https://en.wikipedia.org/wiki/Rosenhorn"
+    "https://en.wikipedia.org/wiki/Rosenhorn",
+    "https://www.sac-cas.ch/de/die-alpen/alte-neuigkeiten-8564/",
+    "https://www.sac-cas.ch/de/die-alpen/aus-vergilbten-huettenbuchseiten-der-dossenhuette-6547/"
    ],
-   "offen": "Belegt sind Verlauf und Grad. Das SAC-Portal beschreibt die Route von der Glecksteinhütte (2316 m) mit PD, 5 bis 6 Stunden, 1460 m Aufstieg und 100 m Abstieg: ein markierter Weg leicht abwärts zu einer Schlucht bei rund 2200 m mit Drahtseilen, über Moräne und eine hohe Felsstufe mit Drahtseil zum Beesibärgli, dann nördlich von P. 2840 auf den Oberen Grindelwaldgletscher, nach Nordnordosten bis etwa 3300 m, nördlich der Felsinsel P. 3339 in die Mulde unter der Südwestflanke, nach Osten durch die Mulde, vor der Rosenegg (3455 m) nach Nordnordosten, den steileren Schneehang zum Vorgipfel (3644 m) und über den Grat ohne große Schwierigkeit zum Hauptgipfel. Der Weg wurde laut SAC 1986 neu gebaut wegen der Eisgefahr am alten. Die Route ist wegen des Gletscherrückgangs heute der häufigste Zugang. Jahr und Begeher stehen in keiner gelesenen Quelle; es ist ein Weg, der in dieser Form erst durch den Gletscherrückgang üblich wurde, ob er vor 1963 begangen wurde, ist offen. Der Weg geht zwischendurch runter (Hütte zur Schlucht). Die Linie ist nach dem Raster geschätzt; Neigungen, Fels- und Eisanteile sind geschätzt. Der Vorgipfel weicht vom Raster um 54 m ab (schmaler Grat). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 30 m zu niedrig (Raster 3661 m gegen 3689 m). Die SAC-Seite zur Dossenhütte nennt den Gipfel mit 3688 m und die Dossenhütte mit 2663 m und 2623 m, ich nehme 3689 m und 2663 m.",
+   "offen": "Belegt sind Verlauf und Grad. Das SAC-Portal beschreibt die Route von der Glecksteinhütte (2316 m) mit PD, 5 bis 6 Stunden, 1460 m Aufstieg und 100 m Abstieg: ein markierter Weg leicht abwärts zu einer Schlucht bei rund 2200 m mit Drahtseilen, über Moräne und eine hohe Felsstufe mit Drahtseil zum Beesibärgli, dann nördlich von P. 2840 auf den Oberen Grindelwaldgletscher, nach Nordnordosten bis etwa 3300 m, nördlich der Felsinsel P. 3339 in die Mulde unter der Südwestflanke, nach Osten durch die Mulde, vor der Rosenegg (3455 m) nach Nordnordosten, den steileren Schneehang zum Vorgipfel (3644 m) und über den Grat ohne große Schwierigkeit zum Hauptgipfel. Der Weg wurde laut SAC 1986 neu gebaut wegen der Eisgefahr am alten. Die Route ist wegen des Gletscherrückgangs heute der häufigste Zugang. Der Weg geht zwischendurch runter (Hütte zur Schlucht). Die Linie ist nach dem Raster geschätzt; Neigungen, Fels- und Eisanteile sind geschätzt. Der Vorgipfel weicht vom Raster um 54 m ab (schmaler Grat). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 30 m zu niedrig (Raster 3661 m gegen 3689 m). Die SAC-Seite zur Dossenhütte nennt den Gipfel mit 3688 m und die Dossenhütte mit 2663 m und 2623 m, ich nehme 3689 m und 2663 m. Nachtrag 1963. Jahr und Begeher stehen in keiner gelesenen Quelle. Die heutige Wegführung ist neu, aber schon im Juni 1894 stieg Coolidge mit Almer vom Rosenhorn zur Rosenegg ab und kam laut Hüttenbuch von der Glecksteinhütte her.",
    "gesucht": [
     "Rosenhorn 3689 Wetterhorngruppe Erstbesteigung 1844 Normalweg Rosenegg Gleckstein Route Schwierigkeit",
     "Rosenhorn Nordwand Südgrat Rosenlaui Dossenhütte Rosenhorn Berner Alpen sac-cas.ch route portal",
@@ -828,9 +833,10 @@
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/alpinism/from-the-glecksteinhuette-over-the-rosenegg-222",
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/archive/",
     "Abruf https://www.bergwelten.com/t/b/35358",
-    "Treffer https://en.wikipedia.org/wiki/Rosenhorn"
+    "Treffer https://en.wikipedia.org/wiki/Rosenhorn",
+    "Rosenhorn Westgrat Erstbegehung Jahr Rosenhorn von der Dossenhütte Rosenegg Gleckstein Besteigung Geschichte"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {
@@ -840,8 +846,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ZS (Berner Alpen 5, 1996 und Auswahlführer 2013); AD (Alpes bernoises 2002); Kletterstellen bis 3a (Bergwelten); PD (UKClimbing)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -1060,9 +1066,10 @@
     "https://www.bergwelten.com/t/b/35358",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/archive/",
     "https://www.ukclimbing.com/logbook/crag.php?id=10703",
-    "https://en.wikipedia.org/wiki/Rosenhorn"
+    "https://en.wikipedia.org/wiki/Rosenhorn",
+    "https://www.sac-cas.ch/de/die-alpen/alte-neuigkeiten-8564/"
    ],
-   "offen": "Belegt sind Verlauf und Grad. Bergwelten beschreibt den Weg von der Glecksteinhütte nach Nordosten Richtung Wetterhorn bis etwa 2500 m, nach Osten zum Fuß der Felswand „Augen“, über die Felsen auf den Oberen Grindelwaldgletscher (etwa 2900 m), kurz nach Süden, dann nach Osten über den zerklüfteten Gletscher in die Lücke zwischen dem Südgrat des Mittelhorns und P. 3339, nach Nordosten zu einem Sattel rechts eines Felsturms im Westgrat und über den Westgrat mit Kletterstellen bis 3a zum Gipfel; Schwierigkeit ZS, 1370 Höhenmeter. Das SAC-Archiv führt „Über den Westgrat“ mit ZS (1996 und 2013) und AD (2002), UKClimbing nennt den Westgrat mit PD. Jahr und Begeher stehen in keiner gelesenen Quelle. Der Weg geht zwischendurch runter (Hütte zur Schlucht). Die Linie ist nach dem Raster geschätzt, Neigungen und Anteile sind geschätzt; der Westgrat selbst ist im Raster nur etwa 230 Höhenmeter hoch. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 30 m zu niedrig (Raster 3661 m gegen 3689 m). Die SAC-Seite zur Dossenhütte nennt den Gipfel mit 3688 m und die Dossenhütte mit 2663 m und 2623 m, ich nehme 3689 m und 2663 m.",
+   "offen": "Belegt sind Verlauf und Grad. Bergwelten beschreibt den Weg von der Glecksteinhütte nach Nordosten Richtung Wetterhorn bis etwa 2500 m, nach Osten zum Fuß der Felswand „Augen“, über die Felsen auf den Oberen Grindelwaldgletscher (etwa 2900 m), kurz nach Süden, dann nach Osten über den zerklüfteten Gletscher in die Lücke zwischen dem Südgrat des Mittelhorns und P. 3339, nach Nordosten zu einem Sattel rechts eines Felsturms im Westgrat und über den Westgrat mit Kletterstellen bis 3a zum Gipfel; Schwierigkeit ZS, 1370 Höhenmeter. Das SAC-Archiv führt „Über den Westgrat“ mit ZS (1996 und 2013) und AD (2002), UKClimbing nennt den Westgrat mit PD. Jahr und Begeher stehen in keiner gelesenen Quelle. Der Weg geht zwischendurch runter (Hütte zur Schlucht). Die Linie ist nach dem Raster geschätzt, Neigungen und Anteile sind geschätzt; der Westgrat selbst ist im Raster nur etwa 230 Höhenmeter hoch. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 30 m zu niedrig (Raster 3661 m gegen 3689 m). Die SAC-Seite zur Dossenhütte nennt den Gipfel mit 3688 m und die Dossenhütte mit 2663 m und 2623 m, ich nehme 3689 m und 2663 m. Nachtrag 1963. Vor 1963: Coolidge und die Brüder Almer gingen den Westgrat 1884, er galt damals schon als der übliche Weg von Grindelwald (Die Alpen). Wer ihn zuerst ging, bleibt offen.",
    "gesucht": [
     "Rosenhorn 3689 Wetterhorngruppe Erstbesteigung 1844 Normalweg Rosenegg Gleckstein Route Schwierigkeit",
     "Rosenhorn Nordwand Südgrat Rosenlaui Dossenhütte Rosenhorn Berner Alpen sac-cas.ch route portal",
@@ -1071,9 +1078,10 @@
     "Abruf https://www.bergwelten.com/t/b/35358",
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/archive/",
     "Treffer https://www.ukclimbing.com/logbook/crag.php?id=10703",
-    "Treffer https://en.wikipedia.org/wiki/Rosenhorn"
+    "Treffer https://en.wikipedia.org/wiki/Rosenhorn",
+    "Rosenhorn Westgrat Erstbegehung Jahr Rosenhorn von der Dossenhütte Rosenegg Gleckstein Besteigung Geschichte"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {
