@@ -1,0 +1,1657 @@
+{
+ "nr": 108,
+ "name": "Batura Muztagh",
+ "ordner": "massiv_108_batura_muztagh",
+ "stueck": "138.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  108
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "nasa_hma"
+ ],
+ "rgi": 14,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 3700,
+ "schneegrenze": 4900,
+ "hauptwind_grad": 262,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": [],
+  "gebiete": [],
+  "text": "Granodiorit des Karakorum-Batholiths nach allgemeiner Kenntnis der Gegend, die Recherche nennt kein Gestein"
+ },
+ "gipfel": [
+  {
+   "name": "Batura Sar",
+   "lat": 36.511007,
+   "lon": 74.522631,
+   "z": 7795,
+   "id": "OBJ_KARAKORAM_BATURA_MUZTAGH_BATURA_SAR",
+   "suche_m": 300,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 110 m neben der Kartenliste"
+  },
+  {
+   "name": "Shispare",
+   "lat": 36.441037,
+   "lon": 74.680831,
+   "z": 7611,
+   "id": "OBJ_KARAKORAM_BATURA_MUZTAGH_SHISPARE",
+   "suche_m": 300,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 131 m neben der Kartenliste"
+  },
+  {
+   "name": "Passu Sar",
+   "lat": 36.4869,
+   "lon": 74.5931,
+   "z": 7476,
+   "id": "OBJ_KARAKORAM_BATURA_MUZTAGH_PASSU_SAR",
+   "suche_m": 100,
+   "lage": "höchste Stelle der Höhen, 35 m neben OpenStreetMap"
+  },
+  {
+   "name": "Ultar Sar",
+   "lat": 36.390911,
+   "lon": 74.716049,
+   "z": 7388,
+   "id": "OBJ_KARAKORAM_BATURA_MUZTAGH_ULTAR_SAR",
+   "suche_m": 150,
+   "lage": "Südostgipfel nach OpenStreetMap, dort enden auch Südgrat und Südostpfeiler. Die Recherche stand auf dem Bojohagur Duanasir, 2,3 km nordwestlich"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Nordostwand 4": 3
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zu_pruefen": [],
+ "hma_kacheln": [
+  336
+ ],
+ "hoehen_name": "NASA HMA 8 m (Kachel 336, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "gras_bis": 4500,
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.14
+ ],
+ "ziel_nah_m": 2500,
+ "bild_teile": 12,
+ "bild_anzahl": 4,
+ "schnee_ab": 4300,
+ "wege_bis_z": 5000,
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "grenze_linie": [
+  [
+   36.602,
+   74.49
+  ],
+  [
+   36.595,
+   74.468
+  ],
+  [
+   36.572,
+   74.449
+  ],
+  [
+   36.5528,
+   74.452
+  ],
+  [
+   36.53,
+   74.44
+  ],
+  [
+   36.505,
+   74.437
+  ],
+  [
+   36.482,
+   74.437
+  ],
+  [
+   36.4672,
+   74.4607
+  ],
+  [
+   36.4645,
+   74.4695
+  ],
+  [
+   36.455,
+   74.492
+  ],
+  [
+   36.447,
+   74.508
+  ],
+  [
+   36.455,
+   74.545
+  ],
+  [
+   36.457,
+   74.602
+  ],
+  [
+   36.43,
+   74.616
+  ],
+  [
+   36.4,
+   74.614
+  ],
+  [
+   36.35,
+   74.583
+  ],
+  [
+   36.31,
+   74.586
+  ],
+  [
+   36.297,
+   74.612
+  ],
+  [
+   36.312,
+   74.665
+  ],
+  [
+   36.302,
+   74.735
+  ],
+  [
+   36.301,
+   74.785
+  ],
+  [
+   36.335,
+   74.787
+  ],
+  [
+   36.358,
+   74.775
+  ],
+  [
+   36.372,
+   74.776
+  ],
+  [
+   36.3795,
+   74.781
+  ],
+  [
+   36.398,
+   74.815
+  ],
+  [
+   36.393,
+   74.86
+  ],
+  [
+   36.395,
+   74.874
+  ],
+  [
+   36.43,
+   74.88
+  ],
+  [
+   36.48,
+   74.884
+  ],
+  [
+   36.503,
+   74.868
+  ],
+  [
+   36.515,
+   74.8
+  ],
+  [
+   36.545,
+   74.72
+  ],
+  [
+   36.555,
+   74.63
+  ],
+  [
+   36.592,
+   74.58
+  ],
+  [
+   36.607,
+   74.52
+  ]
+ ],
+ "orte_korrektur": {
+  "Basislager am östlichen Baltar-Gletscher": {
+   "lat": 36.4893,
+   "lon": 74.4655,
+   "z": 4216
+  },
+  "Batokshi": {
+   "lat": 36.4718,
+   "lon": 74.474,
+   "z": 6047
+  },
+  "Batokshi-Pass (5900 m)": {
+   "lat": 36.4764,
+   "lon": 74.4843,
+   "z": 5643
+  },
+  "Basislager Oyarmin am Muchuhar-Gletscher (4000 m)": {
+   "lat": 36.456,
+   "lon": 74.513,
+   "z": 3983
+  },
+  "Passu Sar|Basislager am Passu-Gletscher (4200 m)": {
+   "lat": 36.477,
+   "lon": 74.7367,
+   "z": 4178
+  },
+  "Shispare|Basislager am Passu-Gletscher (4200 m)": {
+   "lat": 36.4703,
+   "lon": 74.7358,
+   "z": 4362
+  },
+  "Basislager Bathbakor über Karimabad": {
+   "lat": 36.359,
+   "lon": 74.6785,
+   "z": 3383
+  },
+  "Gipfel Batura Sar": {
+   "lat": 36.511007,
+   "lon": 74.522631,
+   "z": 7795
+  },
+  "Gipfel Shispare": {
+   "lat": 36.441037,
+   "lon": 74.680831,
+   "z": 7611
+  },
+  "Gipfel Passu Sar": {
+   "lat": 36.4869,
+   "lon": 74.5931,
+   "z": 7476
+  },
+  "Gipfel Ultar Sar": {
+   "lat": 36.390911,
+   "lon": 74.716049,
+   "z": 7388
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_BATURA_SAR_SOUTH_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am östlichen Arm des Baltar-Gletschers",
+     36.4893,
+     74.4655,
+     4216
+    ],
+    [
+     "Gletscher unter dem Batokshi",
+     36.486,
+     74.4755,
+     4549
+    ],
+    [
+     "Lager 1 (5180 m)",
+     36.4795,
+     74.4775,
+     5140
+    ],
+    [
+     "Sattel am Batokshi, Lager 2 (5830 m)",
+     36.4736,
+     74.4749,
+     5865
+    ],
+    [
+     "Batokshi (Sattelgipfel, 6050 m)",
+     36.4718,
+     74.474,
+     6047
+    ],
+    [
+     "Batokshi-Pass (5900 m)",
+     36.4764,
+     74.4843,
+     5643
+    ],
+    [
+     "Batura-Grat",
+     36.491,
+     74.4936,
+     5747
+    ],
+    [
+     "Lager 2 am Fuß der Südwand (6060 m)",
+     36.5003,
+     74.5026,
+     6057
+    ],
+    [
+     "Südwand auf 6300 m",
+     36.5048,
+     74.504,
+     6278
+    ],
+    [
+     "Unter der Gipfelwand",
+     36.5063,
+     74.511,
+     6460
+    ],
+    [
+     "Lager 4 in der Südwand (6790 m)",
+     36.506,
+     74.5162,
+     6777
+    ],
+    [
+     "Schulter, Lager 5 (7160 m)",
+     36.5064,
+     74.5212,
+     7172
+    ],
+    [
+     "Ostgrat (7500 m)",
+     36.508,
+     74.5262,
+     7501
+    ],
+    [
+     "Gipfel Batura Sar",
+     36.511007,
+     74.522631,
+     7795
+    ]
+   ],
+   "enden": [
+    5865,
+    6047,
+    5643,
+    6777,
+    7172
+   ]
+  },
+  "MM_NEU_BATURA_SAR_SUEDWAND_MUCHUHAR": {
+   "punkte": [
+    [
+     "Basislager Oyarmin am Muchuhar-Gletscher (4000 m)",
+     36.456,
+     74.513,
+     3983
+    ],
+    [
+     "Muchuhar-Gletscher",
+     36.4665,
+     74.5097,
+     4143
+    ],
+    [
+     "Hängegletscher",
+     36.4735,
+     74.4994,
+     4702
+    ],
+    [
+     "Lager 1 (5000 m)",
+     36.482,
+     74.4993,
+     4996
+    ],
+    [
+     "Unterer Teil der Südwand über Muchuhar (5200 m)",
+     36.4865,
+     74.5014,
+     5179
+    ],
+    [
+     "Mulde unter dem Batura-Pass",
+     36.4943,
+     74.5046,
+     5738
+    ],
+    [
+     "Lager 2 (5900 m)",
+     36.4985,
+     74.5012,
+     5997
+    ],
+    [
+     "Südwand auf 6300 m",
+     36.5048,
+     74.504,
+     6278
+    ],
+    [
+     "Unter der Gipfelwand",
+     36.5063,
+     74.511,
+     6460
+    ],
+    [
+     "Lager 4 in der Südwand (6790 m)",
+     36.506,
+     74.5162,
+     6777
+    ],
+    [
+     "Schulter, Lager 5 (7160 m)",
+     36.5064,
+     74.5212,
+     7172
+    ],
+    [
+     "Ostgrat (7500 m)",
+     36.508,
+     74.5262,
+     7501
+    ],
+    [
+     "Gipfel Batura Sar",
+     36.511007,
+     74.522631,
+     7795
+    ]
+   ],
+   "enden": [
+    5179,
+    6278,
+    7172,
+    7501
+   ]
+  },
+  "MM_NEU_BATURA_SAR_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager Oyarmin am Muchuhar-Gletscher (4000 m)",
+     36.456,
+     74.513,
+     3983
+    ],
+    [
+     "Muchuhar-Gletscher",
+     36.4665,
+     74.5097,
+     4143
+    ],
+    [
+     "Hängegletscher",
+     36.4735,
+     74.4994,
+     4702
+    ],
+    [
+     "Lager 1 (5000 m)",
+     36.482,
+     74.4993,
+     4996
+    ],
+    [
+     "Unterer Teil der Südwand über Muchuhar (5200 m)",
+     36.4865,
+     74.5014,
+     5179
+    ],
+    [
+     "Mulde unter dem Batura-Pass",
+     36.4943,
+     74.5046,
+     5738
+    ],
+    [
+     "Lager 2 (5900 m)",
+     36.4985,
+     74.5012,
+     5997
+    ],
+    [
+     "Südwand auf 6300 m",
+     36.5048,
+     74.504,
+     6278
+    ],
+    [
+     "Unter der Gipfelwand",
+     36.5063,
+     74.511,
+     6460
+    ],
+    [
+     "Lager 4 in der Südwand (6790 m)",
+     36.506,
+     74.5162,
+     6777
+    ],
+    [
+     "Schulter, Lager 5 (7160 m)",
+     36.5064,
+     74.5212,
+     7172
+    ],
+    [
+     "Ostgrat (7500 m)",
+     36.508,
+     74.5262,
+     7501
+    ],
+    [
+     "Gipfel Batura Sar",
+     36.511007,
+     74.522631,
+     7795
+    ]
+   ],
+   "enden": [
+    5179,
+    6278,
+    7172
+   ]
+  },
+  "MM_NEU_BATURA_SAR_NORDSEITE_1959": {
+   "punkte": [
+    [
+     "Basis am Batura-Gletscher im Norden",
+     36.5733,
+     74.5169,
+     4027
+    ],
+    [
+     "Eisbruch",
+     36.5692,
+     74.5129,
+     4239
+    ],
+    [
+     "Oberer Eisbruch",
+     36.5635,
+     74.5066,
+     4709
+    ],
+    [
+     "Gletscherstufe",
+     36.557,
+     74.5016,
+     5074
+    ],
+    [
+     "Nordseite auf 5200 m",
+     36.5546,
+     74.5012,
+     5217
+    ],
+    [
+     "Hängegletscher",
+     36.5527,
+     74.5073,
+     5316
+    ],
+    [
+     "Oberer Hängegletscher",
+     36.5492,
+     74.5164,
+     5488
+    ],
+    [
+     "Fuß der Eiswand (6000 m)",
+     36.5427,
+     74.517,
+     6025
+    ],
+    [
+     "Nordseite auf 6500 m",
+     36.5395,
+     74.5148,
+     6574
+    ]
+   ],
+   "enden": [
+    5217,
+    6025
+   ]
+  },
+  "ROUTE_BATURA_SAR_BATURA_TRAVERSE_HIGH_RIDGE_LINK": {
+   "punkte": [
+    [
+     "Basislager am östlichen Baltar-Gletscher",
+     36.4893,
+     74.4655,
+     4216
+    ],
+    [
+     "Gletscher unter dem Batokshi",
+     36.486,
+     74.4755,
+     4549
+    ],
+    [
+     "Lager 1 (5180 m)",
+     36.4795,
+     74.4775,
+     5140
+    ],
+    [
+     "Batokshi-Pass (5900 m)",
+     36.4764,
+     74.4843,
+     5643
+    ],
+    [
+     "Batura-Grat",
+     36.491,
+     74.4936,
+     5747
+    ],
+    [
+     "Fuß der Südwand",
+     36.5003,
+     74.5026,
+     6057
+    ],
+    [
+     "Südwand auf 6500 m",
+     36.5095,
+     74.5035,
+     6553
+    ],
+    [
+     "Steilstufe unter der Mauer",
+     36.5135,
+     74.506,
+     7235
+    ],
+    [
+     "Gratmauer westlich des Gipfels (7400 m)",
+     36.5149,
+     74.5082,
+     7530
+    ],
+    [
+     "Westgipfel",
+     36.5144,
+     74.5119,
+     7693
+    ],
+    [
+     "Grateinschnitt",
+     36.5131,
+     74.515,
+     7581
+    ],
+    [
+     "Gratmauer",
+     36.5122,
+     74.5196,
+     7732
+    ],
+    [
+     "Gipfel Batura Sar",
+     36.511007,
+     74.522631,
+     7795
+    ]
+   ],
+   "enden": [
+    5643,
+    6553,
+    7530
+   ]
+  },
+  "ROUTE_PASSU_SAR_SOUTH_BATURA_GLACIER_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am Passu-Gletscher (4000 m)",
+     36.477,
+     74.7367,
+     4178
+    ],
+    [
+     "Passu-Gletscher",
+     36.4754,
+     74.72,
+     4543
+    ],
+    [
+     "Passu-Gletscher auf 4900 m",
+     36.4716,
+     74.7033,
+     4912
+    ],
+    [
+     "Platz neben den Eisbrüchen (5000 m)",
+     36.4715,
+     74.6892,
+     5008
+    ],
+    [
+     "Gletscherbecken",
+     36.4723,
+     74.6758,
+     5325
+    ],
+    [
+     "Oberes Gletscherbecken (5700 m)",
+     36.468,
+     74.6664,
+     5750
+    ],
+    [
+     "Große Gletscherspalte",
+     36.4652,
+     74.6621,
+     5928
+    ],
+    [
+     "Passu-Terrasse (6100 m)",
+     36.4687,
+     74.6544,
+     6119
+    ],
+    [
+     "Obere Terrasse",
+     36.473,
+     74.6473,
+     6344
+    ],
+    [
+     "Oberer Passu-Gletscher",
+     36.48,
+     74.6339,
+     6744
+    ],
+    [
+     "Sattel und Nordostflanke (7000 m)",
+     36.4808,
+     74.6212,
+     6997
+    ],
+    [
+     "Gipfelhang",
+     36.4821,
+     74.6088,
+     7155
+    ],
+    [
+     "Flacher Sattel",
+     36.4864,
+     74.596,
+     7306
+    ],
+    [
+     "Gipfel Passu Sar",
+     36.4869,
+     74.5931,
+     7476
+    ]
+   ],
+   "enden": [
+    5008,
+    5750,
+    6119,
+    6997
+   ]
+  },
+  "MM_NEU_PASSU_SAR_PRICE_UEBER_PASSU_DIAR_NORDSEITE": {
+   "punkte": [
+    [
+     "Batura-Gletscher unter dem Hiriz (3900 m)",
+     36.525,
+     74.7,
+     3503
+    ],
+    [
+     "Nordgrat des Hiriz",
+     36.517,
+     74.7,
+     4227
+    ],
+    [
+     "Nordgrat",
+     36.511,
+     74.7008,
+     4673
+    ],
+    [
+     "Oberer Nordgrat",
+     36.505,
+     74.704,
+     4992
+    ],
+    [
+     "Übergang am Hiriz (5400 m)",
+     36.4973,
+     74.7015,
+     5509
+    ],
+    [
+     "Hang südlich des Hiriz",
+     36.492,
+     74.697,
+     5226
+    ],
+    [
+     "Passu-Kessel (5500 m)",
+     36.487,
+     74.684,
+     5104
+    ],
+    [
+     "Fuß des Eisbruchs",
+     36.4872,
+     74.672,
+     5238
+    ],
+    [
+     "Eisbruch",
+     36.485,
+     74.664,
+     5660
+    ],
+    [
+     "Nordseite des Passu Diar (6300 m)",
+     36.4847,
+     74.6565,
+     6223
+    ],
+    [
+     "Oberer Passu-Gletscher",
+     36.485,
+     74.648,
+     6782
+    ],
+    [
+     "Kamm östlich des Passu Diar",
+     36.487,
+     74.636,
+     6816
+    ],
+    [
+     "Grat Richtung Hauptgipfel (6900 m)",
+     36.4811,
+     74.6255,
+     6916
+    ],
+    [
+     "Firngrat",
+     36.4811,
+     74.6165,
+     7054
+    ],
+    [
+     "Oberer Firngrat",
+     36.4815,
+     74.6078,
+     7190
+    ],
+    [
+     "Gratkuppe",
+     36.4846,
+     74.5985,
+     7369
+    ],
+    [
+     "Letzter Sattel",
+     36.4864,
+     74.596,
+     7306
+    ],
+    [
+     "Gipfel Passu Sar",
+     36.4869,
+     74.5931,
+     7476
+    ]
+   ],
+   "enden": [
+    5509,
+    5104,
+    6223,
+    6916
+   ]
+  },
+  "ROUTE_SHISPARE_EASTSOUTHEAST_RIDGE_PASSU_GLACIER_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am Passu-Gletscher (4200 m)",
+     36.4703,
+     74.7358,
+     4362
+    ],
+    [
+     "Fuß des Pfeilers",
+     36.4662,
+     74.7324,
+     4733
+    ],
+    [
+     "Lager 1 (4850 m)",
+     36.4643,
+     74.7311,
+     4834
+    ],
+    [
+     "Felspfeiler",
+     36.4597,
+     74.7314,
+     5140
+    ],
+    [
+     "Oberer Pfeiler",
+     36.4551,
+     74.7311,
+     5543
+    ],
+    [
+     "Pfeiler über dem Passu-Gletscher (5600 m)",
+     36.453,
+     74.7301,
+     5670
+    ],
+    [
+     "Lager 2 auf dem Kamm (5700 m)",
+     36.4505,
+     74.7301,
+     5745
+    ],
+    [
+     "Kamm über dem Ghulkin-Gletscher",
+     36.4486,
+     74.7254,
+     5946
+    ],
+    [
+     "Ostgrat auf 6100 m",
+     36.4473,
+     74.7231,
+     6066
+    ],
+    [
+     "Lager 3 (6250 m)",
+     36.4443,
+     74.7188,
+     6257
+    ],
+    [
+     "Flacher Grat",
+     36.4418,
+     74.7111,
+     6297
+    ],
+    [
+     "Fuß des Eisgrats",
+     36.4391,
+     74.7064,
+     6336
+    ],
+    [
+     "Eisgrat auf 6600 m",
+     36.4359,
+     74.7024,
+     6594
+    ],
+    [
+     "Lager 4 (6750 m)",
+     36.4326,
+     74.6984,
+     6820
+    ],
+    [
+     "Schneeplateau",
+     36.4321,
+     74.6927,
+     7015
+    ],
+    [
+     "Lager unter dem Schlusshang (7050 m)",
+     36.4343,
+     74.6893,
+     7053
+    ],
+    [
+     "Schlusshang",
+     36.4369,
+     74.687,
+     7121
+    ],
+    [
+     "Oberer Schlusshang",
+     36.4385,
+     74.685,
+     7270
+    ],
+    [
+     "Gipfel Shispare",
+     36.441037,
+     74.680831,
+     7611
+    ]
+   ],
+   "enden": [
+    5670,
+    6066,
+    6594,
+    7053
+   ]
+  },
+  "MM_NEU_SHISPARE_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager am Passu-Gletscher (4200 m)",
+     36.4703,
+     74.7358,
+     4362
+    ],
+    [
+     "Fuß des Pfeilers",
+     36.4662,
+     74.7324,
+     4733
+    ],
+    [
+     "Lager 1 (4850 m)",
+     36.4643,
+     74.7311,
+     4834
+    ],
+    [
+     "Felspfeiler",
+     36.4597,
+     74.7314,
+     5140
+    ],
+    [
+     "Oberer Pfeiler",
+     36.4551,
+     74.7311,
+     5543
+    ],
+    [
+     "Pfeiler über dem Passu-Gletscher (5600 m)",
+     36.453,
+     74.7301,
+     5670
+    ],
+    [
+     "Lager 2 auf dem Kamm (5700 m)",
+     36.4505,
+     74.7301,
+     5745
+    ],
+    [
+     "Kamm über dem Ghulkin-Gletscher",
+     36.4486,
+     74.7254,
+     5946
+    ],
+    [
+     "Ostgrat auf 6100 m",
+     36.4473,
+     74.7231,
+     6066
+    ],
+    [
+     "Lager 3 (6250 m)",
+     36.4443,
+     74.7188,
+     6257
+    ],
+    [
+     "Flacher Grat",
+     36.4418,
+     74.7111,
+     6297
+    ],
+    [
+     "Fuß des Eisgrats",
+     36.4391,
+     74.7064,
+     6336
+    ],
+    [
+     "Eisgrat auf 6600 m",
+     36.4359,
+     74.7024,
+     6594
+    ],
+    [
+     "Lager 4 (6750 m)",
+     36.4326,
+     74.6984,
+     6820
+    ],
+    [
+     "Schneeplateau",
+     36.4321,
+     74.6927,
+     7015
+    ],
+    [
+     "Lager unter dem Schlusshang (7050 m)",
+     36.4343,
+     74.6893,
+     7053
+    ],
+    [
+     "Schlusshang",
+     36.4369,
+     74.687,
+     7121
+    ],
+    [
+     "Oberer Schlusshang",
+     36.4385,
+     74.685,
+     7270
+    ],
+    [
+     "Gipfel Shispare",
+     36.441037,
+     74.680831,
+     7611
+    ]
+   ],
+   "enden": [
+    5670,
+    6066,
+    6594,
+    7053
+   ]
+  },
+  "MM_NEU_SHISPARE_NORDOSTWAND_SHUKRIYA": {
+   "punkte": [
+    [
+     "Basislager am Passu-Gletscher (4200 m)",
+     36.4703,
+     74.7358,
+     4362
+    ],
+    [
+     "Passu-Gletscher",
+     36.47,
+     74.718,
+     4641
+    ],
+    [
+     "Gletscherlabyrinth",
+     36.462,
+     74.708,
+     4852
+    ],
+    [
+     "Fuß der Nordostwand (4900 m)",
+     36.454,
+     74.708,
+     4955
+    ],
+    [
+     "Lager in der Nordostwand (5450 m)",
+     36.4505,
+     74.6985,
+     5543
+    ],
+    [
+     "Untere Nordostwand",
+     36.4463,
+     74.693,
+     5950
+    ],
+    [
+     "Band in der Nordostwand (6500 m)",
+     36.4437,
+     74.6897,
+     6574
+    ],
+    [
+     "Lager in der Nordostwand (6860 m)",
+     36.4423,
+     74.689,
+     6858
+    ],
+    [
+     "Ausstieg auf den Ostgrat (7200 m)",
+     36.4398,
+     74.6865,
+     7270
+    ],
+    [
+     "Gipfel Shispare",
+     36.441037,
+     74.680831,
+     7611
+    ]
+   ],
+   "enden": [
+    5543,
+    6574,
+    6858,
+    7270
+   ]
+  },
+  "MM_NEU_SHISPARE_SUEDWESTWAND_VERSUCH": {
+   "punkte": [
+    [
+     "Basis unter der Südwestwand (4300 m)",
+     36.4222,
+     74.645,
+     4331
+    ],
+    [
+     "Gletscher unter der Wand",
+     36.4255,
+     74.656,
+     4672
+    ],
+    [
+     "Wandfuß (4800 m)",
+     36.427,
+     74.6615,
+     4771
+    ],
+    [
+     "Südwestwand auf 5350 m",
+     36.4295,
+     74.667,
+     5338
+    ],
+    [
+     "Höchster Punkt unter dem Eisturm (5700 m)",
+     36.4322,
+     74.6697,
+     5732
+    ]
+   ],
+   "enden": [
+    4771,
+    5338
+   ]
+  },
+  "ROUTE_ULTAR_SAR_SOUTHWEST_RIDGE_SOUTH_FACE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager Bathbakor über Karimabad",
+     36.359,
+     74.6785,
+     3383
+    ],
+    [
+     "Ultar-Gletscher",
+     36.3655,
+     74.6815,
+     4065
+    ],
+    [
+     "Oberer Ultar-Gletscher",
+     36.37,
+     74.6825,
+     4277
+    ],
+    [
+     "Ultar-Gletscher unter der Südwestflanke (4400 m)",
+     36.374,
+     74.6845,
+     4356
+    ],
+    [
+     "Rinne",
+     36.3775,
+     74.6935,
+     4838
+    ],
+    [
+     "Obere Rinne",
+     36.3795,
+     74.698,
+     5111
+    ],
+    [
+     "Unterer Teil der Südwestflanke (5400 m)",
+     36.3812,
+     74.701,
+     5377
+    ],
+    [
+     "Mittelflanke",
+     36.384,
+     74.7038,
+     5816
+    ],
+    [
+     "Südwestflanke auf 6300 m",
+     36.3886,
+     74.7071,
+     6282
+    ],
+    [
+     "Obere Flanke",
+     36.3905,
+     74.7093,
+     6648
+    ],
+    [
+     "Oberer Ausstieg (7000 m)",
+     36.3918,
+     74.7125,
+     6904
+    ],
+    [
+     "Gipfel Ultar Sar",
+     36.390911,
+     74.716049,
+     7388
+    ]
+   ],
+   "enden": [
+    4356,
+    5377,
+    6282,
+    6904
+   ]
+  },
+  "MM_NEU_ULTAR_SAR_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager Bathbakor über Karimabad",
+     36.359,
+     74.6785,
+     3383
+    ],
+    [
+     "Ultar-Gletscher",
+     36.3655,
+     74.6815,
+     4065
+    ],
+    [
+     "Oberer Ultar-Gletscher",
+     36.37,
+     74.6825,
+     4277
+    ],
+    [
+     "Ultar-Gletscher unter der Südwestflanke (4400 m)",
+     36.374,
+     74.6845,
+     4356
+    ],
+    [
+     "Rinne",
+     36.3775,
+     74.6935,
+     4838
+    ],
+    [
+     "Obere Rinne",
+     36.3795,
+     74.698,
+     5111
+    ],
+    [
+     "Unterer Teil der Südwestflanke (5400 m)",
+     36.3812,
+     74.701,
+     5377
+    ],
+    [
+     "Mittelflanke",
+     36.384,
+     74.7038,
+     5816
+    ],
+    [
+     "Südwestflanke auf 6300 m",
+     36.3886,
+     74.7071,
+     6282
+    ],
+    [
+     "Obere Flanke",
+     36.3905,
+     74.7093,
+     6648
+    ],
+    [
+     "Oberer Ausstieg (7000 m)",
+     36.3918,
+     74.7125,
+     6904
+    ],
+    [
+     "Gipfel Ultar Sar",
+     36.390911,
+     74.716049,
+     7388
+    ]
+   ],
+   "enden": [
+    4356,
+    5377,
+    6282,
+    6904
+   ]
+  },
+  "ROUTE_ULTAR_SAR_SOUTHEAST_RIDGE_JAPANESE_ROUTE": {
+   "punkte": [
+    [
+     "Basislager Bathbakor über Karimabad",
+     36.359,
+     74.6785,
+     3383
+    ],
+    [
+     "Ultar-Gletscher",
+     36.3655,
+     74.682,
+     4090
+    ],
+    [
+     "Firnhang unter dem Südgrat",
+     36.3695,
+     74.688,
+     4599
+    ],
+    [
+     "Lager am Südgrat (5200 m)",
+     36.3725,
+     74.6977,
+     5200
+    ],
+    [
+     "Unterer Südgrat",
+     36.3739,
+     74.7001,
+     5528
+    ],
+    [
+     "Gratturm",
+     36.3758,
+     74.7051,
+     5863
+    ],
+    [
+     "Südgrat auf 6000 m",
+     36.376,
+     74.7065,
+     6046
+    ],
+    [
+     "Gratstufe",
+     36.3777,
+     74.7101,
+     6302
+    ],
+    [
+     "Flaches Gratstück",
+     36.3815,
+     74.7131,
+     6402
+    ],
+    [
+     "Oberer Südgrat",
+     36.3837,
+     74.7134,
+     6478
+    ],
+    [
+     "Gratschulter (6800 m)",
+     36.3868,
+     74.715,
+     6791
+    ],
+    [
+     "Firngrat auf 7200 m",
+     36.3893,
+     74.7164,
+     7230
+    ],
+    [
+     "Gipfel Ultar Sar",
+     36.390911,
+     74.716049,
+     7388
+    ]
+   ],
+   "enden": [
+    5200,
+    6046,
+    6791,
+    7230
+   ]
+  },
+  "MM_NEU_ULTAR_SAR_SUEDOSTPFEILER_SHOOTING_THE_MOON": {
+   "punkte": [
+    [
+     "Fuß des Südostpfeilers im verborgenen Tal (4300 m)",
+     36.366,
+     74.7375,
+     4304
+    ],
+    [
+     "Eingangsfächer unten",
+     36.372,
+     74.7325,
+     4469
+    ],
+    [
+     "Eingangsfächer (5000 m)",
+     36.3765,
+     74.7335,
+     5035
+    ],
+    [
+     "Unterer Pfeiler",
+     36.378,
+     74.7338,
+     5267
+    ],
+    [
+     "Dünnes Eis auf 5900 m",
+     36.3815,
+     74.73,
+     5753
+    ],
+    [
+     "Steiles Eis",
+     36.384,
+     74.7245,
+     6117
+    ],
+    [
+     "Fuß des Felspfeilers (6700 m)",
+     36.3865,
+     74.7205,
+     6719
+    ],
+    [
+     "Hängemattenbiwak (7000 m)",
+     36.3884,
+     74.719,
+     7079
+    ],
+    [
+     "Ende der Felssperre (7200 m)",
+     36.39,
+     74.7178,
+     7224
+    ],
+    [
+     "Gipfel Ultar Sar",
+     36.390911,
+     74.716049,
+     7388
+    ]
+   ],
+   "enden": [
+    5035,
+    5753,
+    6719,
+    7224
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nach den Berichten (himalaya-info, American Alpine Journal, Alpine Journal, ExplorersWeb) auf Grate, Gletscher und Wände der Höhen gelegt.",
+ "grenze_regel": "Von Hand durch die Täler gelegt (Batura-Gletscher, Hunza, Hassanabad, Shishper, Muchuhar, Baltar), über die Kämme nur wo Ausläufer ohne Ziel weitergehen",
+ "offen_punkte": [
+  "**Grenze.** Von Hand durch die Täler gelegt. Die Karte ist mit 778 km² größer als in der Liste (361 km²), weil sie bis in die tiefen Täler reicht. Nach Westen (hinter dem Baltar-Gletscher), nach Süden (Hachindar Chhish) und nach Südosten (Ahmadabad) sind Ausläufer ohne Ziel abgeschnitten.",
+  "**Höhen.** Die NASA misst hier nur rund 11 Prozent der Karte (westlich des Batura Sar), der Rest ist Copernicus mit 30 m. Steile Wände sind dort zu weich. Der Ultar Sar wurde um rund 85 m angehoben.",
+  "**Batura Sar.** Der Batokshi-Pass liegt im Gelände auf rund 5.650 m statt 5.900 m. Der Versuch von 1959 folgt dem Eisbruch im Norden, seine genaue Linie ist geschätzt.",
+  "**Passu Sar.** Copernicus ist am Gipfel 100 m zu hoch (7.577 m), die Spitze ist auf 7.476 m gesenkt. Wo der Passu Diar liegt, sagen Landkarte und Bericht verschieden. Die Linie von 2022 vom Hiriz über den Kessel und den Eisbruch ist nach der Beschreibung gelegt.",
+  "**Ultar Sar.** In der Recherche stand er auf dem Bojohagur Duanasir (7.329 m). Nach OpenStreetMap ist er der Südostgipfel 2,3 km weiter, dort enden Südgrat und Südostpfeiler auch im Gelände. Alle Routen sind neu gelegt, die Südwestflanke ist nach dem Gelände geschätzt.",
+  "**Gestein.** Granit nach allgemeiner Kenntnis der Gegend (Granodiorit des Karakorum), die Recherche nennt kein Gestein."
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Bojohagur Duanasir",
+   "lat": 36.401585,
+   "lon": 74.694263,
+   "z": 7329,
+   "suche_m": 80
+  },
+  {
+   "name": "Muchu Chhish",
+   "lat": 36.503456,
+   "lon": 74.5569367,
+   "z": 7453,
+   "suche_m": 150
+  }
+ ],
+ "spitzen_kappe": [
+  [
+   36.4869,
+   74.5931,
+   600,
+   7476
+  ]
+ ],
+ "leichteste_frei_grund": {
+  "Nordostwand 4": "Die Route „Batokshi-Pass, Südwand und Ostgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a076": 3
+ }
+}
