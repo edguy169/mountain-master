@@ -100,6 +100,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Törl",
+     "lat": 47.6875,
+     "lon": 15.701,
+     "z": 1770,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Karl-Ludwig-Haus",
      "lat": 47.689,
      "lon": 15.6997,
@@ -122,75 +129,90 @@
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 25,
-     "griffe": 0,
+     "steil_grad": 30,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+     "quelle": "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665"
     },
     {
-     "name": "Weg in den Kessel",
+     "name": "Weg zur Siebenbrunnenwiese",
      "von_z": 1361,
      "bis_z": 1450,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
-     "griffe": 0,
+     "steil_grad": 30,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+     "quelle": "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665"
     },
     {
-     "name": "Schlangenweg",
+     "name": "Schlangenweg in Kehren",
      "von_z": 1450,
+     "bis_z": 1770,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665"
+    },
+    {
+     "name": "Am Törl rechts halten zum Haus",
+     "von_z": 1770,
      "bis_z": 1804,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+     "quelle": "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665"
     },
     {
-     "name": "Weg zum Gipfel",
+     "name": "Über die Hochfläche nach Westen",
      "von_z": 1804,
      "bis_z": 2007,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 15,
-     "griffe": 0,
+     "steil_grad": 10,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+     "quelle": "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665",
+    "https://www.bergwelten.com/t/w/42040",
     "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe",
     "https://www.bergfex.at/sommer/niederoesterreich/touren/wanderung/2940601,ueber-den-schlangenweg-auf-die-rax-im-naturpark-muerzer-oberland/"
    ],
    "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
    "gesucht": [
-    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
-    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
-    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
-    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+    "Rax Schlangenweg Preiner Gscheid Karl-Ludwig-Haus Heukuppe Wegbeschreibung"
    ],
    "vor_1963": true
   },
@@ -232,6 +254,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Törl",
+     "lat": 47.6875,
+     "lon": 15.701,
+     "z": 1770,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Karl-Ludwig-Haus",
      "lat": 47.689,
      "lon": 15.6997,
@@ -254,75 +283,91 @@
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 25,
-     "griffe": 0,
+     "steil_grad": 30,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+     "quelle": "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665"
     },
     {
-     "name": "Weg in den Kessel",
+     "name": "Weg zur Siebenbrunnenwiese",
      "von_z": 1361,
      "bis_z": 1450,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
-     "griffe": 0,
+     "steil_grad": 30,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+     "quelle": "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665"
     },
     {
-     "name": "Schlangenweg",
+     "name": "Schlangenweg in Kehren",
      "von_z": 1450,
+     "bis_z": 1770,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665"
+    },
+    {
+     "name": "Am Törl rechts halten zum Haus",
+     "von_z": 1770,
      "bis_z": 1804,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+     "quelle": "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665"
     },
     {
-     "name": "Weg zum Gipfel",
+     "name": "Über die Hochfläche nach Westen",
      "von_z": 1804,
      "bis_z": 2007,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 15,
-     "griffe": 0,
+     "steil_grad": 10,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+     "quelle": "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe",
-    "http://www.styria-alpin.at/index_htm_files/ks-bismarck.pdf"
+    "http://www.styria-alpin.at/index_htm_files/ks-bismarck.pdf",
+    "https://www.steiermark.com/en/Hochsteiermark/Region/Outdoor-activities/Hiking%20and%20Pilgrimage/Hiking-trails/Via-the-Schlangenweg-to-the-Rax-in-the-Murzer-Oberland-Nature-Park_tour_853665",
+    "https://www.bergwelten.com/t/w/42040",
+    "https://www.bergfex.at/sommer/niederoesterreich/touren/wanderung/2940601,ueber-den-schlangenweg-auf-die-rax-im-naturpark-muerzer-oberland/"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
-    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
-    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
-    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+    "Rax Schlangenweg Preiner Gscheid Karl-Ludwig-Haus Heukuppe Wegbeschreibung"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_HEUKUPPE_RAX_LEICHTESTER_WEG"
@@ -365,6 +410,20 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Über der ersten Steilstufe",
+     "lat": 47.6844,
+     "lon": 15.6941,
+     "z": 1775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Eisenleitern",
+     "lat": 47.6848,
+     "lon": 15.694,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Block mit Kreuz und Steigbuch",
      "lat": 47.6855,
      "lon": 15.6936,
@@ -394,7 +453,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig/"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig-und-gretchensteig-rax/"
     },
     {
      "name": "Zustieg zum Wandfuß",
@@ -410,24 +469,55 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig/"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig-und-gretchensteig-rax/"
     },
     {
-     "name": "Einstiegsplatte und lange Eisenleiter",
+     "name": "Einstiegsplatte, kurze Steilstufe",
      "von_z": 1750,
-     "bis_z": 1850,
+     "bis_z": 1775,
      "baustein": "Steile Wand",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 60,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig/",
-     "laenge_m": 100
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig-und-gretchensteig-rax/"
+    },
+    {
+     "name": "Gehgelände und Querung nach links",
+     "von_z": 1775,
+     "bis_z": 1800,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig-und-gretchensteig-rax/"
+    },
+    {
+     "name": "Zwei steile Eisenleitern",
+     "von_z": 1800,
+     "bis_z": 1850,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig-und-gretchensteig-rax/"
     },
     {
      "name": "Flacheres Gelände und Hochfläche zum Gipfel",
@@ -443,17 +533,19 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig/"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig-und-gretchensteig-rax/"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig/",
     "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig-und-gretchensteig-rax/",
+    "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig/",
     "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
    ],
    "offen": "Baujahr nicht gefunden. Einstieg auf 1750 m nach Quelle, Punkte sonst geschätzt",
-   "gesucht": [],
+   "gesucht": [
+    "Reißtalersteig Rax Einstiegsplatte Eisenleiter Heukuppe Beschreibung"
+   ],
    "vor_1963": true
   },
   {
@@ -604,7 +696,9 @@
     "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
    ],
    "offen": "Baujahr nicht gefunden. Punkte geschätzt",
-   "gesucht": [],
+   "gesucht": [
+    "Gretchensteig Heukuppe Blockgrat Klettersteig Beschreibung Tourenbericht"
+   ],
    "vor_1963": true
   },
   {
@@ -755,7 +849,9 @@
     "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
    ],
    "offen": "Hieß früher Karl-Franz-Joseph-Steig. Die Quellen nennen den Einstieg uneinheitlich (eine sagt 1830 m, das liegt über dem Haus). Höhen geschätzt",
-   "gesucht": [],
+   "gesucht": [
+    "Karl-Kantner-Steig Rax Latschenrinne Ketten Siebenbrunnenkessel Tourenbericht"
+   ],
    "vor_1963": true
   },
   {
@@ -995,10 +1091,14 @@
    "quellen": [
     "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf",
     "https://www.bergsteigen.com/touren/klettern/wildes-gamseck/",
-    "https://www.bergwelten.com/a/7-spektakulaere-bergtouren-in-ostoesterreich"
+    "https://www.bergwelten.com/a/7-spektakulaere-bergtouren-in-ostoesterreich",
+    "https://www.bergwelten.com/t/w/klettertour-auf-die-heukuppe-ueber-das-wilde-gamseck",
+    "https://www.steiermark.com/de/Hochsteiermark/Urlaub-planen/Tourenportal/Ueber-das-Wildes-Gamseck-auf-die-Rax-im-Naturpark-Muerzer-Oberland_tour_1430401"
    ],
    "offen": "Zwischenhöhen geschätzt. Die Quellen nennen 180 bis 200 m Kletterei. Unterwegs geht es kurz runter",
-   "gesucht": [],
+   "gesucht": [
+    "Wildes Gamseck Heukuppe Kletterei Nasskamm Tourenbericht Kamin Gamseck"
+   ],
    "vor_1963": true,
    "jahr_genau": "belegt"
   },
@@ -1195,7 +1295,9 @@
     "https://www.muerzeroberland.at/v2/wp-content/uploads/2020/11/Leichte-Klettertouren-Steirische-Raxseite.pdf"
    ],
    "offen": "Höhen und Punkte geschätzt. Fels unten teils brüchig",
-   "gesucht": [],
+   "gesucht": [
+    "Inthalerband Raxenmäuer Spannaglriss Kahlmäuer Gamseck Kletterei"
+   ],
    "vor_1963": true,
    "jahr_genau": "belegt"
   },
@@ -1439,7 +1541,9 @@
     "https://www.muerzeroberland.at/v2/wp-content/uploads/2020/11/Leichte-Klettertouren-Steirische-Raxseite.pdf"
    ],
    "offen": "Jahr nur ungefähr (um 1900). Höhen und Punkte geschätzt, der Führer nennt kaum Meter",
-   "gesucht": [],
+   "gesucht": [
+    "Kahlmäuergrat Rax Gamseck Kletterei Felsentor Tourenbericht"
+   ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
@@ -1659,7 +1763,9 @@
     "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
    ],
    "offen": "Fels teils brüchig, keine Haken. Höhen und Punkte geschätzt. Unterwegs geht es kurz runter",
-   "gesucht": [],
+   "gesucht": [
+    "Turnerbergsteigerweg Rax Gamseck Kletterei überhängender Kamin"
+   ],
    "vor_1963": true,
    "jahr_genau": "belegt"
   },
@@ -1948,7 +2054,9 @@
     "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
    ],
    "offen": "Fels brüchig und splittrig. Höhen und Punkte geschätzt. Unterwegs geht es kurz runter",
-   "gesucht": [],
+   "gesucht": [
+    "Bergsteigerklubweg Wiener Weg Rax Raxenmäuer Altenbergersteig Felsenfenster Kletterei"
+   ],
    "vor_1963": true,
    "jahr_genau": "belegt"
   }
