@@ -371,11 +371,9 @@
     "https://publications.americanalpineclub.org/articles/13201214625.pdf"
    ],
    "gesucht": [
-    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
-    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
-    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
-    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
-    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+    "Mount Edgar 2001 Korean first ascent west face spur camps foresummit Kim Jae-myung Lee Yong-boo",
+    "에드가봉 6618m 2001 한국 원정대 초등 서벽 능선 캠프 정상",
+    "爱德嘉峰 2001年韩国队首登 西壁 雪脊 营地 路线"
    ],
    "offen": "Belegt: überwiegend Schnee- und Eissporn in der Westwand, drei Lager, das höchste bei 5900 m, Gipfel über einen Vorgipfel auf den verwechteten höchsten Punkt, Kim Jae-myung und Lee Yong-boo. Keine Quelle nennt Neigungen, Längen oder Fixseil, diese sind geschätzt. Manche Seiten nennen 2000 oder 2002. Anmarsch wie 2017, ob die Koreaner genau so gingen ist nicht belegt",
    "jahr_genau": "wahrscheinlich"
@@ -426,17 +424,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Oberes Ende der Verschneidung an der Eisrampe",
-     "lat": 29.7296,
-     "lon": 101.9196,
-     "z": 5600,
+     "name": "Schwache Verschneidung über dem Firnfeld",
+     "lat": 29.72962,
+     "lon": 101.9186,
+     "z": 5800,
      "genau": "geschätzt"
     },
     {
      "name": "Sitzbiwak auf zwei gehackten Leisten",
-     "lat": 29.73011,
-     "lon": 101.91765,
-     "z": 5800,
+     "lat": 29.73004,
+     "lon": 101.9167,
+     "z": 6000,
      "genau": "geschätzt"
     },
     {
@@ -476,7 +474,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-rose-of-no-mans-land/"
     },
     {
      "name": "Durch die Anmarschrinne unter einem Serac zum Einstieg",
@@ -492,79 +490,127 @@
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-10-22a.pdf"
     },
     {
-     "name": "Linke Wandseite, um die Abflussrinne und ihre fallenden Wechten zu meiden",
+     "name": "Tiefer Pulverschnee links der Abflussrinne bis zur Schneehöhle",
      "von_z": 4860,
      "bis_z": 5500,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
-     "eis": 6,
-     "steil_grad": 65,
-     "griffe": 2,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-10-22a.pdf"
     },
     {
-     "name": "Zwei Seillängen Eisrampe, zuerst eine flache Verschneidung mit M6",
+     "name": "Zwei Seillängen Eisrampe bis 70 Grad über den untersten Felsriegel",
      "von_z": 5500,
-     "bis_z": 5600,
-     "baustein": "Verschneidung",
-     "fels": 6,
-     "eis": 6,
-     "steil_grad": 80,
-     "griffe": 2,
-     "haken": 0,
-     "fest": null,
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
-    },
-    {
-     "name": "Drei Seillängen steiles dünnes Eis",
-     "von_z": 5600,
-     "bis_z": 5800,
-     "baustein": "Steiles und dünnes Eis",
+     "bis_z": 5640,
+     "baustein": "Eiswand",
      "fels": 0,
-     "eis": 7,
-     "steil_grad": 80,
+     "eis": 5,
+     "steil_grad": 70,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-10-22a.pdf"
     },
     {
-     "name": "Dünnes, dann kein Eis mehr, Klettern mit Eisgeräten auf Platten zum Schneesattel",
+     "name": "Steiler Firn",
+     "von_z": 5640,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-rose-of-no-mans-land/"
+    },
+    {
+     "name": "Eine trockene Länge in schwacher Verschneidung mit M6 und heiklem Ausstieg",
      "von_z": 5800,
-     "bis_z": 6200,
-     "baustein": "Platte",
-     "fels": 5,
-     "eis": 5,
-     "steil_grad": 65,
+     "bis_z": 5850,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 85,
      "griffe": 2,
      "haken": 0,
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-rose-of-no-mans-land/"
     },
     {
-     "name": "Lange Eisquerung",
+     "name": "Drei Seillängen steiles dünnes Eis bis WI5 auf Platten",
+     "von_z": 5850,
+     "bis_z": 6000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-10-22a.pdf"
+    },
+    {
+     "name": "Eine gute Eislänge nach links, dann steile Plattenwände mit zu wenig Eis",
+     "von_z": 6000,
+     "bis_z": 6100,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-10-22a.pdf"
+    },
+    {
+     "name": "Flache Verschneidung unter einem Dach mit morschem Eis, Klettern mit Eisgeräten auf Fels, Plattenquergang zum Sattel",
+     "von_z": 6100,
+     "bis_z": 6200,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-10-22a.pdf"
+    },
+    {
+     "name": "Langer Eisquergang nach links, rund 45 Grad, zur Südseite",
      "von_z": 6200,
      "bis_z": 6441,
      "baustein": "Quergang",
      "fels": 0,
-     "eis": 4,
+     "eis": 3,
      "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
@@ -572,14 +618,14 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-10-22a.pdf"
     },
     {
-     "name": "Südgrat mit schwierigen Stellen zum Gipfel",
+     "name": "Durch eine Serackreihe auf den runden Südgrat und zum Gipfel",
      "von_z": 6441,
      "bis_z": 6618,
      "baustein": "Firngrat",
-     "fels": 1,
+     "fels": 0,
      "eis": 3,
      "steil_grad": 40,
      "griffe": 0,
@@ -588,23 +634,24 @@
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-rose-of-no-mans-land/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land",
     "https://www.sohu.com/a/811081931_121124433",
-    "https://publications.americanalpineclub.org/articles/12201134801"
+    "https://publications.americanalpineclub.org/articles/12201134801",
+    "https://alpinist.com/?p=53801",
+    "https://www.mef.org.uk/uploads/uploads/MEF-10-22a.pdf",
+    "https://americanalpineclub.org/publications/aaj/the-rose-of-no-mans-land/"
    ],
    "gesucht": [
-    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
-    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
-    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
-    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
-    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+    "Rose of No Man's Land Mount Edgar east face Normand Dempster pitches ice runnel bivouac 2010 report",
+    "爱德嘉峰 东壁 2010 Normand Dempster 路线 绳距 营地海拔",
+    "爱德嘉峰 无人区玫瑰 路线 冰壁 岩石 露营 2010 东壁攀登报告"
    ],
-   "offen": "Belegt: Lager 4100 m, Höhle am Fuß der Eisrampe 5500 m, zwei Längen Rampe mit M6, drei Längen dünnes Eis, Sitzbiwak um 5800 m, Sattel 6200 m, lange Eisquerung, Südgrat, Gipfel um 14.30 Uhr im Nebel, Abstieg über Südgrat und Südgletscher mit Biwak bei 5700 m. WI5 M6. Lagen und Zwischenhöhen geschätzt",
+   "offen": "Belegt: Lager 4100 m, Schneehöhle 5500 m am Fuß der Eisrampe, zwei Längen Rampe bis 70 Grad, Firn bis 5800 m, M6 in einer schwachen Verschneidung, drei Längen dünnes Eis bis WI5, Sitzbiwak (6000 m nach Alpinist), flache Verschneidung unter einem Dach, Sattel 6200 m, langer Eisquergang mit 45 Grad, Südgrat, Gipfel um 14.30 Uhr im Nebel. Im Nebel standen zwei rund 100 m entfernte höchste Punkte zur Wahl, bestiegen wurde der südliche. Abstieg über Südgrat und Südgletscher mit Biwak bei 5700 m. Höhen zwischen den genannten Punkten und alle Lagen geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -829,16 +876,14 @@
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201214625.pdf",
     "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
-    "https://www.sohu.com/a/811081931_121124433"
+    "https://www.sohu.com/a/811081931_121124433",
+    "https://www.montagna.tv/115317/la-cina-cinque-vie-un-autunno-grande-successo-per-la-spedizione-italiana-al-monte-edgar/"
    ],
    "gesucht": [
-    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
-    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
-    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
-    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
-    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+    "Monte Edgar parete ovest The Moon's Power Franchini solitaria canalini ghiaccio misto racconto",
+    "Tomas Franchini Edgar solo west face goulotte mixed account Moon's Power 2017"
    ],
-   "offen": "Belegt: rund 1000 bis 1100 m, WI4+ M4+ mit dünnem Eis, Start kurz nach Mitternacht, Gipfel am 7. Oktober gegen 6.15 Uhr, Abstieg über den Südwestgrat der Koreaner. Keine Quelle nennt Seillängen oder Höhen in der Wand, die Lage der Linie ist aus dem Höhengitter geschätzt",
+   "offen": "Belegt: rund 1000 bis 1100 m, WI4+ M4+ mit dünnem Eis, Rinnensystem zum Schlussgrat mit Schneepilzen und schlechtem Schnee, Start kurz nach Mitternacht, Gipfel am 7. Oktober gegen 6.15 Uhr, Abstieg über den Südwestgrat der Koreaner. Keine Quelle nennt Seillängen oder Höhen in der Wand, die Lage der Linie ist aus dem Höhengitter geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -1079,16 +1124,13 @@
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201214625.pdf",
     "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
-    "https://www.planetmountain.com/en/news/alpinism/mount-edgar-summit-and-new-italian-west-face-climb-in-china.html"
+    "https://www.planetmountain.com/en/news/alpinism/mount-edgar-summit-and-new-italian-west-face-climb-in-china.html",
+    "https://www.montagna.tv/115317/la-cina-cinque-vie-un-autunno-grande-successo-per-la-spedizione-italiana-al-monte-edgar/"
    ],
    "gesucht": [
-    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
-    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
-    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
-    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
-    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+    "Monte Edgar Colpo Finale Cazzanelli Franchini Faletti tiri cascata 600 metri cresta sud ovest"
    ],
-   "offen": "Belegt: rund 600 m neue Linie in der rechten Westwand bis zum Südwestgrat, WI5 und 90 Grad, dann die Route der Koreaner, Gipfel am 25. Oktober um 13 Uhr zu dritt. Keine Quelle nennt Seillängen oder Höhen in der Wand, Lage und Einstieg geschätzt",
+   "offen": "Belegt: rund 600 m Höhe in einer Eisrinne der rechten Westwand bis zum Südwestgrat, WI5 und 90 Grad, dann die Route der Koreaner, Gipfel am 25. Oktober um 13 Uhr zu dritt. Keine Quelle nennt Seillängen oder Höhen in der Wand, Lage und Einstieg geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -1243,16 +1285,15 @@
    "stufe": "C",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201214625.pdf",
-    "https://www.sohu.com/a/811081931_121124433"
+    "https://www.sohu.com/a/811081931_121124433",
+    "https://www.montagna.tv/115317/la-cina-cinque-vie-un-autunno-grande-successo-per-la-spedizione-italiana-al-monte-edgar/",
+    "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
    ],
    "gesucht": [
-    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
-    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
-    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
-    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
-    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+    "Monte Edgar cresta nord ovest Pilier de l'Espoir 6450 tiri calate Cazzanelli Ratti Favre; cresta est 5840 tentativo",
+    "Mount Edgar Pilier de l'Espoir northwest pillar attempt Clavel Edgar northeast ridge attempt Moon's Power Colpo Finale pitches"
    ],
-   "offen": "Belegt sind Umkehrhöhe 6450 m, technische Schwierigkeit, sehr unsicherer Schnee und 25 Abseilstellen im Rückzug. Verlauf und Grade der Abschnitte sind geschätzt",
+   "offen": "Belegt sind Umkehr rund 150 m unter dem Gipfel auf dem ersten von zwei Felspfeilern (6450 m), technische Schwierigkeit, sehr unsicherer Schnee und 25 Abseilstellen im Rückzug. Keine Quelle nennt den Verlauf darunter, Wegpunkte und Grade der Abschnitte sind geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -1378,16 +1419,13 @@
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201214625.pdf",
     "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
-    "https://www.sohu.com/a/811081931_121124433"
+    "https://www.sohu.com/a/811081931_121124433",
+    "https://www.montagna.tv/115317/la-cina-cinque-vie-un-autunno-grande-successo-per-la-spedizione-italiana-al-monte-edgar/"
    ],
    "gesucht": [
-    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
-    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
-    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
-    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
-    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+    "Monte Edgar cresta nord ovest Pilier de l'Espoir 6450 tiri calate Cazzanelli Ratti Favre; cresta est 5840 tentativo"
    ],
-   "offen": "Belegt ist nur: zwei Tage bis 5840 m, darüber keine sichere Linie, Rückzug wegen Wärme. Verlauf und Schwierigkeit geschätzt",
+   "offen": "Belegt ist nur: zwei Tage bis 5840 m, darüber keine sichere Linie, Rückzug wegen Wärme. Die italienischen Seiten nennen die Linie Ostgrat und 5800 m, der AAJ Nordostgrat. Keine Quelle nennt den Verlauf, Wegpunkte und Schwierigkeit geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -1515,11 +1553,7 @@
     "https://www.8264.com/viewnews-71849-page-2.html"
    ],
    "gesucht": [
-    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
-    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
-    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
-    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
-    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+    "Эдгар 6618 Сычуань северная стена 2010 российская экспедиция отчет бивак ледовая веревка"
    ],
    "offen": "Belegt: vorgeschobenes Lager 4400 m, Biwaks bei 5100, 5560 und 5900 m, meist verschneiter Fels ohne Sicherung, eine Länge senkrechtes Eis, Rückzug über die linke Westwand und den Sattel zum Jiazi. Die Höhe der Eislänge, Grade im Fels und alle Lagen sind geschätzt. 2011 kehrten Russen in der Westwand erneut um, die Linie dazu ist nicht beschrieben",
    "jahr_genau": "belegt"
@@ -1604,11 +1638,9 @@
     "https://thebmc.co.uk/search-for-top-american-climber-abandoned"
    ],
    "gesucht": [
-    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
-    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
-    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
-    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
-    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+    "Mount Edgar southeast face attempt 2009 Copp Dash Johnson planned line avalanche",
+    "爱德嘉峰 东壁 2010 Normand Dempster 路线 绳距 营地海拔",
+    "Эдгар 6618 Сычуань северная стена 2010 российская экспедиция отчет бивак ледовая веревка"
    ],
    "offen": "Im Spiel ist diese Route als freies Neutourenprojekt ohne echtes Vorbild angelegt. Hier auf die bis heute undurchstiegene Südostwand gelegt (Zuordnung von mir, bitte prüfen). Die drei Kletterer starben 2009 im Zustieg in einer Lawine, die Wand selbst wurde nicht berührt. Darüber ist nichts bekannt",
    "jahr_genau": "belegt"
@@ -1856,11 +1888,9 @@
     "https://publications.americanalpineclub.org/articles/13201214625.pdf"
    ],
    "gesucht": [
-    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
-    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
-    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
-    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
-    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+    "Mount Edgar 2001 Korean first ascent west face spur camps foresummit Kim Jae-myung Lee Yong-boo",
+    "에드가봉 6618m 2001 한국 원정대 초등 서벽 능선 캠프 정상",
+    "爱德嘉峰 2001年韩国队首登 西壁 雪脊 营地 路线"
    ],
    "offen": "Gleiche Linie wie die Erstbesteigung, sie gilt als Normalweg",
    "gleich_wie": "ROUTE_MX_MOUNT_EDGAR_2001_KOREAN_FIRST_ASCENT_ROUTE",
@@ -2110,11 +2140,9 @@
     "https://publications.americanalpineclub.org/articles/13201214625.pdf"
    ],
    "gesucht": [
-    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
-    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
-    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
-    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
-    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+    "Mount Edgar 2001 Korean first ascent west face spur camps foresummit Kim Jae-myung Lee Yong-boo",
+    "에드가봉 6618m 2001 한국 원정대 초등 서벽 능선 캠프 정상",
+    "爱德嘉峰 2001年韩国队首登 西壁 雪脊 营地 路线"
    ],
    "offen": "Üblicher Abstieg, auch nach den neuen Westwandrouten. Punkte und Abschnitte in Aufstiegsrichtung. Wo abgeseilt wird ist nicht belegt",
    "gleich_wie": "ROUTE_MX_MOUNT_EDGAR_2001_KOREAN_FIRST_ASCENT_ROUTE",
