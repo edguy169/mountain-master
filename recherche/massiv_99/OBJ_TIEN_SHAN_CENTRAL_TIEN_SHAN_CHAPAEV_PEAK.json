@@ -184,11 +184,11 @@
     "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%A7%D0%B0%D0%BF%D0%B0%D0%B5%D0%B2%D0%B0",
     "https://en.wikipedia.org/wiki/Chapaev_Peak"
    ],
-   "offen": "Nur die Erstbesteigung selbst ist belegt, die Linie nicht. Hier frei über den Westsattel geschätzt.",
+   "offen": "Keine gelesene Quelle beschreibt den Weg von 1937. Die Linie über den Westsattel ist angenommen.",
    "gesucht": [
+    "пик Чапаева 1937 Тютюнников первое восхождение маршрут ледник Семеновского описание",
     "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
-    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
-    "пик Чапаева по западной части южной стены 1980 Жура 6Б"
+    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты"
    ]
   },
   {
@@ -203,8 +203,8 @@
    "frei_bis_1962": null,
    "grad_original": "6B (russisch, vorgeschlagen)",
    "grad_uiaa": "VI+, A2",
-   "wert_fels": 7,
-   "wert_eis": 6,
+   "wert_fels": 5,
+   "wert_eis": 4,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -216,25 +216,39 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Hochfläche unter der Südwand (4700 m)",
+     "name": "Erstes Biwak in der Südwand (4470 m)",
      "lat": 42.18306,
      "lon": 80.12194,
-     "z": 4700,
-     "genau": "geschätzt"
+     "z": 4470,
+     "genau": false
     },
     {
-     "name": "Westliche Südwand auf 5200 m",
+     "name": "Zweites Biwak am Grat (4750 m)",
      "lat": 42.18806,
      "lon": 80.12194,
-     "z": 5200,
-     "genau": "geschätzt"
+     "z": 4750,
+     "genau": false
     },
     {
-     "name": "Westliche Südwand auf 5900 m",
+     "name": "Südwandgrat auf 5260 m",
+     "lat": 42.18806,
+     "lon": 80.12194,
+     "z": 5260,
+     "genau": false
+    },
+    {
+     "name": "Südwandgrat auf 5700 m",
      "lat": 42.19472,
      "lon": 80.13,
-     "z": 5900,
-     "genau": "geschätzt"
+     "z": 5700,
+     "genau": false
+    },
+    {
+     "name": "Südwandgrat auf 6010 m",
+     "lat": 42.19472,
+     "lon": 80.13,
+     "z": 6010,
+     "genau": false
     },
     {
      "name": "Gipfel Pik Tschapajew",
@@ -246,96 +260,110 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Eisbruch",
+     "name": "Einstieg durch inneren Winkel und Wandstufen (R0 bis R5), 620 m, bis 85 Grad, erstes Biwak",
      "von_z": 4000,
-     "bis_z": 4200,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 15,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64781938"
-    },
-    {
-     "name": "Eisbruch zur Hochfläche",
-     "von_z": 4200,
-     "bis_z": 4700,
-     "baustein": "Gletscherbruch",
-     "fels": 2,
-     "eis": 6,
-     "steil_grad": 70,
-     "griffe": 2,
-     "haken": 2,
-     "fest": null,
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64781938"
-    },
-    {
-     "name": "Unterer Wandteil",
-     "von_z": 4700,
-     "bis_z": 5200,
+     "bis_z": 4470,
      "baustein": "Verschneidung",
-     "fels": 6,
-     "eis": 4,
-     "steil_grad": 65,
-     "griffe": 2,
-     "haken": 3,
-     "fest": null,
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64781938"
-    },
-    {
-     "name": "Mittlere Wand",
-     "von_z": 5200,
-     "bis_z": 5900,
-     "baustein": "Steile Wand",
-     "fels": 7,
-     "eis": 5,
+     "fels": 5,
+     "eis": 3,
      "steil_grad": 55,
-     "griffe": 2,
-     "haken": 3,
+     "griffe": 3,
+     "haken": "wenige",
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://summitx.info/en/articles/64781938"
     },
     {
-     "name": "Ausstieg zum Gipfel",
-     "von_z": 5900,
-     "bis_z": 6371,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
-     "eis": 4,
+     "name": "Bänder und Verschneidung zum Grat (R5 bis R8), 460 m, 35 bis 70 Grad, zweites Biwak",
+     "von_z": 4470,
+     "bis_z": 4750,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
      "steil_grad": 45,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://summitx.info/en/articles/64781938"
+    },
+    {
+     "name": "Schnee-Eisgrat und Eis-Schneegrat (R8 bis R11), 720 m, 50 bis 60 Grad",
+     "von_z": 4750,
+     "bis_z": 5260,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781938"
+    },
+    {
+     "name": "Sportgrat, Platte und verschneiter Fels (R11 bis R15), 780 m, oben 65 bis 70 Grad",
+     "von_z": 5260,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781938"
+    },
+    {
+     "name": "Schnee-Eisgrat und Schnee-Felsgrat (R15 bis R17), 400 m um 60 Grad",
+     "von_z": 5700,
+     "bis_z": 6010,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781938"
+    },
+    {
+     "name": "Schneegrat und Eisgrat zum Gipfel (R17 bis R21), 670 m, 20 bis 45 Grad",
+     "von_z": 6010,
+     "bis_z": 6371,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781938"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://summitx.info/en/articles/64781938",
     "https://www.summitx.info/en/objects/peaks/12775196/materials"
    ],
-   "offen": "Höhenunterschied 2371 m, im Mittel 55 Grad. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Bericht von 1980: 21 Stücke, rund 3650 m Länge, 2371 Höhenmeter, sechs Nächte, 26.7. bis 2.8. Höhen der Stücke sind aus Länge und Neigung geschätzt. Der Einstieg liegt danach tiefer als die Hochfläche auf 4700 m.",
    "gesucht": [
-    "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
-    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
-    "пик Чапаева по западной части южной стены 1980 Жура 6Б"
+    "пик Чапаева западная часть южной стены 1980 Шура отчет участки R крутизна"
    ]
   },
   {
@@ -399,25 +427,25 @@
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 15,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214491"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-chapaev-saber-pik-irbis-first-ascent-via-north-face/"
     },
     {
-     "name": "Eisbruch mit senkrechten Eisstufen",
+     "name": "Eisbruch mit Schneebrücken und senkrechten Stufen von 20 bis 30 m zur Hochfläche (4700 m)",
      "von_z": 4200,
      "bis_z": 4700,
      "baustein": "Gletscherbruch",
      "fels": 2,
      "eis": 7,
-     "steil_grad": 85,
+     "steil_grad": 60,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": true,
      "gefahr": "serac",
@@ -425,15 +453,15 @@
      "quelle": "https://risk.ru/blog/213160"
     },
     {
-     "name": "Unter die linke Südwand",
+     "name": "Unter die linke Südwand, AI bis 90 Grad",
      "von_z": 4700,
      "bis_z": 5400,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
@@ -441,48 +469,47 @@
      "quelle": "https://risk.ru/blog/213160"
     },
     {
-     "name": "Eislinie mit kurzer Mixedstelle",
+     "name": "Eis- und Mixedlänge um 65 bis 70 Grad, M4, Biwaks in Spalten",
      "von_z": 5400,
      "bis_z": 6100,
      "baustein": "Steiles und dünnes Eis",
      "fels": 5,
      "eis": 6,
-     "steil_grad": 70,
+     "steil_grad": 68,
      "griffe": 3,
-     "haken": 2,
+     "haken": "wenige",
      "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
+     "markant": true,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://risk.ru/blog/213160"
     },
     {
-     "name": "Westgrat zum Gipfel",
+     "name": "Westgrat zum Gipfel, dünner Schnee auf Eis und Fels",
      "von_z": 6100,
      "bis_z": 6371,
-     "baustein": "Firngrat",
-     "fels": 2,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214491"
+     "quelle": "https://risk.ru/blog/213160"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201214491",
-    "https://risk.ru/blog/213160"
+    "https://risk.ru/blog/213160",
+    "https://americanalpineclub.org/publications/aaj/pik-chapaev-saber-pik-irbis-first-ascent-via-north-face/"
    ],
-   "offen": "35 Seillängen, drei Nächte in Spalten ohne Zelt. Abstieg auf demselben Weg.",
+   "offen": "Nach AAJ und risk.ru: 35 Seillängen, IV/4 M4, Eis bis 90 Grad, gesamt 5A, drei Biwaks ohne Zelt, 25. bis 27.8.2017. Höhen nur für Hochfläche 4700 m und Westgrat rund 6100 m.",
    "gesucht": [
-    "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
-    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
-    "пик Чапаева по западной части южной стены 1980 Жура 6Б"
+    "Урубко Карделл 2017 пик Чапаева Шашка южная стена описание веревки"
    ]
   },
   {
@@ -497,8 +524,8 @@
    "frei_bis_1962": null,
    "grad_original": "5B (russisch)",
    "grad_uiaa": "V",
-   "wert_fels": 6,
-   "wert_eis": 4,
+   "wert_fels": 5,
+   "wert_eis": 6,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -513,7 +540,7 @@
      "name": "Fuß des Südostgrats (4150 m)",
      "lat": 42.17611,
      "lon": 80.15194,
-     "z": 4250,
+     "z": 4150,
      "genau": "geschätzt"
     },
     {
@@ -553,25 +580,25 @@
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 15,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://summitx.info/en/articles/64781931"
     },
     {
-     "name": "Unterer Felsteil, 820 m um 70 Grad",
+     "name": "Unterer Felsteil, 820 m um 70 Grad, Wand bei 75 Grad und Felstürme bis 80 Grad",
      "von_z": 4150,
      "bis_z": 5120,
      "baustein": "Steile Wand",
-     "fels": 6,
+     "fels": 5,
      "eis": 3,
      "steil_grad": 70,
      "griffe": 3,
-     "haken": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": true,
      "gefahr": null,
@@ -579,31 +606,31 @@
      "quelle": "https://summitx.info/en/articles/64781931"
     },
     {
-     "name": "Langer Wechtengrat, 2320 m",
+     "name": "Langer Wechtengrat, 2320 m um 42 Grad, überhängende Wechten und 150 m Schnee-Eiswand um 75 bis 80 Grad",
      "von_z": 5120,
      "bis_z": 6100,
      "baustein": "Firngrat",
-     "fels": 3,
-     "eis": 4,
+     "fels": 5,
+     "eis": 6,
      "steil_grad": 42,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": "wenige",
      "fest": null,
-     "markant": false,
+     "markant": true,
      "gefahr": "wechte",
      "alle_tage": null,
      "quelle": "https://summitx.info/en/articles/64781931"
     },
     {
-     "name": "Pfeiler um 60 Grad",
+     "name": "Pfeiler, 300 m um 60 Grad",
      "von_z": 6100,
      "bis_z": 6250,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 6,
+     "fels": 5,
      "eis": 4,
      "steil_grad": 60,
-     "griffe": 2,
-     "haken": 2,
+     "griffe": 3,
+     "haken": "wenige",
      "fest": null,
      "markant": false,
      "gefahr": null,
@@ -611,18 +638,18 @@
      "quelle": "https://summitx.info/en/articles/64781931"
     },
     {
-     "name": "Gipfelgrat",
+     "name": "Gipfelgrat, 340 m um 45 Grad, breiter Rücken am Ende",
      "von_z": 6250,
      "bis_z": 6371,
      "baustein": "Firngrat",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": "wetter",
      "alle_tage": null,
      "quelle": "https://summitx.info/en/articles/64781931"
     }
@@ -632,11 +659,9 @@
     "https://summitx.info/en/articles/64781931",
     "https://www.summitx.info/en/objects/peaks/12775196/materials"
    ],
-   "offen": "Eine Seite führt ihn auch als Nordostgrat. Lage der Punkte geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Bericht von 1980: 2200 Höhenmeter, 810 m im 5. und 65 m im 6. Grad, fünf Biwaks, 60 Kletterstunden. Er gibt Höhen nur für die vier großen Teile.",
    "gesucht": [
-    "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
-    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
-    "пик Чапаева по западной части южной стены 1980 Жура 6Б"
+    "пик Чапаева юго-восточный гребень 1980 Онин 5Б паспорт восхождения участки"
    ]
   },
   {
@@ -944,9 +969,9 @@
    ],
    "offen": "Abseilhöhe geschätzt.",
    "gesucht": [
+    "пик Чапаева 1937 Тютюнников первое восхождение маршрут ледник Семеновского описание",
     "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
-    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
-    "пик Чапаева по западной части южной стены 1980 Жура 6Б"
+    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты"
    ]
   }
  ]
