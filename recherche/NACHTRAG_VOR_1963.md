@@ -14,7 +14,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 
 ## D2 (15 Routen)
 
-- [ ] Aiguille de Tré-la-Tête, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRE_LA_TETE.json`
+- [x] Aiguille de Tré-la-Tête, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRE_LA_TETE.json`
   - Südwestgrat vom Col de Trélatête zum Zentralgipfel und weiter zum höchsten Punkt (`ROUTE_AIGUILLE_DE_TR_LA_T_TE_SOUTHWEST_RIDGE`)
   - Tré-la-Tête Überschreitung vom Bivacco Rainetto über den Ostgipfel zum höchsten Punkt und über den Südwestgrat zum Col de Trélatête und zur Elisabetta-Hütte (Aufstieg wie Normalweg) (`ROUTE_AIGUILLE_DE_TR_LA_T_TE_TR_LA_T_TE_TRAVERSE`)
 - [ ] Aiguille de Triolet, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRIOLET.json`

@@ -687,11 +687,11 @@
    "name": "Südwestgrat vom Col de Trélatête zum Zentralgipfel und weiter zum höchsten Punkt",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "vor_1963": null,
-   "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1878,
+   "vor_1963": true,
+   "erstbegeher": "Martino Baretti mit Jean-Joseph Maquignaz, Augusto und Vittorio Sibille am 8. August 1878 (angeloelli)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "nicht belegt, Felsen nie über II (Gulliver)",
    "grad_uiaa": "Fels II, Eis 40 Grad, geschätzt",
    "wert_fels": 2,
@@ -759,14 +759,18 @@
    "quellen": [
     "https://www.summitpost.org/aiguilles-de-tr-lat-te/152459",
     "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/",
-    "https://www.gulliver.it/?p=158624"
+    "https://www.gulliver.it/?p=158624",
+    "http://www.angeloelli.it/alpinisti/file/Baretti%20Martino.html"
    ],
    "gesucht": [
     "Aiguille de Trélatête voie normale arête ENE bivouac Rainetto Glacier de Trélatête refuge des Conscrits",
     "Whymper Reilly Aiguille de Trélatête 1864 first ascent route Lex Blanche glacier Courmayeur",
-    "Aiguilles de Trélatête Col de Trélatête rifugio Elisabetta cresta sud-ovest via normale cima centrale"
+    "Aiguilles de Trélatête Col de Trélatête rifugio Elisabetta cresta sud-ovest via normale cima centrale",
+    "Aiguille de Tré-la-Tête première ascension arête sud-ouest col de Trélatête 1890 1900",
+    "angeloelli GRUPPO Glaciers-Trélatête Massiccio del Monte Bianco Aiguille des Glaciers 1° ascensione cresta"
    ],
-   "offen": "Jahr, Erstbegeher und Grad fehlen. SummitPost nennt nur den Normalweg vom Col de Trélatête zum Zentralgipfel mit Zustieg von der Elisabetta-Hütte und den Südwestgrat als Abstieg zum Col. Die Beschreibung auf Gulliver gilt für den Abstieg und wird hier umgekehrt gelesen. Die Höhe des Zentralgipfels Nordwest steht mit 3846 (Wikipedia) und 3908 bis 3917 (SummitPost, Gulliver) widersprüchlich in den Quellen, deshalb gibt es dafür keinen eigenen Wegpunkt. Der Col de Trélatête liegt laut Höhengitter bei rund 3457 m, die Quellen nennen keine Höhe (geschätzt). Der Zustieg von der Elisabetta-Hütte (rund 2195 m) über den Lex-Blanche-Gletscher ist nicht beschrieben und fehlt in der Route. runter: Der Weg verliert zwischen dem Zentralgipfel Nordwest und dem höchsten Punkt einige Meter an einem Colletto, die Höhe ist nicht belegt."
+   "offen": "SummitPost nennt nur den Normalweg vom Col de Trélatête zum Zentralgipfel mit Zustieg von der Elisabetta-Hütte und den Südwestgrat als Abstieg zum Col. Die Beschreibung auf Gulliver gilt für den Abstieg und wird hier umgekehrt gelesen. Die Höhe des Zentralgipfels Nordwest steht mit 3846 (Wikipedia) und 3908 bis 3917 (SummitPost, Gulliver) widersprüchlich in den Quellen, deshalb gibt es dafür keinen eigenen Wegpunkt. Der Col de Trélatête liegt laut Höhengitter bei rund 3457 m, die Quellen nennen keine Höhe (geschätzt). Der Zustieg von der Elisabetta-Hütte (rund 2195 m) über den Lex-Blanche-Gletscher ist nicht beschrieben und fehlt in der Route. runter: Der Weg verliert zwischen dem Zentralgipfel Nordwest und dem höchsten Punkt einige Meter an einem Colletto, die Höhe ist nicht belegt. Nachtrag 1963. Laut angeloelli erste Besteigung des Zentralgipfels über den Südwestgrat am 8. August 1878. Ob die Gesellschaft bis zum höchsten Punkt weiterging, ist nicht gelesen. Der Grad fehlt weiter.",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_AIGUILLE_DE_TR_LA_T_TE_TR_LA_T_TE_TRAVERSE",
@@ -775,10 +779,10 @@
    "wichtig": "B",
    "jahr": null,
    "jahr_genau": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD (Aufstieg), Felsen im Grat nie über II (Gulliver)",
    "grad_uiaa": "Fels II, Eis 40 Grad",
    "wert_fels": 2,
@@ -954,14 +958,18 @@
    "quellen": [
     "https://www.gulliver.it/itinerari/trelatete-aiguilles-de-traversata-la-visaille-bivacco-rainetto-rifugio-elisabetta-soldini/2026/06/14/343007/",
     "https://www.gulliver.it/?p=158624",
-    "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m"
+    "https://www.altituderando.com/Aiguilles-de-Tre-la-Tete-3930m",
+    "https://whympr.com/en/summit/9343-aiguilles-de-tre-la-tete-mont-blanc-italy",
+    "http://www.angeloelli.it/alpinisti/file/Baretti%20Martino.html"
    ],
    "gesucht": [
     "Aiguille de Trélatête voie normale arête ENE bivouac Rainetto Glacier de Trélatête refuge des Conscrits",
     "Whymper Reilly Aiguille de Trélatête 1864 first ascent route Lex Blanche glacier Courmayeur",
-    "Aiguilles de Trélatête Col de Trélatête rifugio Elisabetta cresta sud-ovest via normale cima centrale"
+    "Aiguilles de Trélatête Col de Trélatête rifugio Elisabetta cresta sud-ovest via normale cima centrale",
+    "Aiguille de Tré-la-Tête prima salita cresta sud-ovest storia traversata Vallot Guida Monte Bianco",
+    "Aiguille de Tré-la-Tête première ascension arête sud-ouest col de Trélatête 1890 1900"
    ],
-   "offen": "Jahr und Erstbegeher fehlen. Die Überschreitung (Gulliver, Tour vom Bivacco Rainetto zum Rifugio Elisabetta Soldini) ist erst nach dem Bau des Biwaks 1964 mit diesem Ausgangspunkt möglich, eine ältere Überschreitung ist nicht belegt. Der Aufstieg ist der Normalweg bis zum höchsten Punkt, der Abstieg über den Südwestgrat zum Col de Trélatête, dann zum Ansatz des Grats vom Bivacco Hess auf rund 3100 m und zur Hütte, entspricht der Südwestgrat-Route in umgekehrter Richtung und ist hier nicht als eigener Abschnitt eingetragen. runter: siehe Normalweg.",
+   "offen": "Jahr und Erstbegeher fehlen. Die Überschreitung (Gulliver, Tour vom Bivacco Rainetto zum Rifugio Elisabetta Soldini) ist erst nach dem Bau des Biwaks 1964 mit diesem Ausgangspunkt möglich, eine ältere Überschreitung ist nicht belegt. Der Aufstieg ist der Normalweg bis zum höchsten Punkt, der Abstieg über den Südwestgrat zum Col de Trélatête, dann zum Ansatz des Grats vom Bivacco Hess auf rund 3100 m und zur Hütte, entspricht der Südwestgrat-Route in umgekehrter Richtung und ist hier nicht als eigener Abschnitt eingetragen. runter: siehe Normalweg. Nachtrag 1963. vor_1963 true, weil die Teile längst begangen waren (Ostgipfel am 12. Juli 1864 durch Reilly und Whymper, Südwestgrat am 8. August 1878 durch Baretti). Wann die Überschreitung als Ganzes zuerst gemacht wurde, bleibt offen.",
    "gleich_wie": "ROUTE_AIGUILLE_DE_TR_LA_T_TE_GLACIER_DE_TR_LA_T_TE_NORMAL_ROUTE"
   }
  ]
