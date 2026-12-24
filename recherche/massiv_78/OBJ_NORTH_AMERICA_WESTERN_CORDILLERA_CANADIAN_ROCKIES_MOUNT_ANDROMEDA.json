@@ -4,7 +4,7 @@
  "hoehe": 3450,
  "lat": 52.17786,
  "lon": -117.2313,
- "offen": "Noch nicht abgehakt: DTCB (Slawinski und Semple 2006) fehlt, Nordwestgrat ist noch nicht belegt, Asteroid Alley braucht eine eigene Suche. Die drei kurzen Übungsrinnen in der Nordostwand sind nicht eingetragen. Der Berg liegt laut Karte rund 500 m nordöstlich der alten Koordinate.",
+ "offen": "Der Nordwestgrat aus dem alten Bestand ist nicht belegt. Der Berg liegt laut Karte rund 500 m nordöstlich der alten Koordinate.",
  "gestein": [
   {
    "was": "Wände und Rinnen",
@@ -741,13 +741,14 @@
     "Mount Andromeda northwest ridge 1936 first ascent west ridge climb",
     "\"Andromeda\" \"northwest ridge\" Columbia Icefield climb description",
     "Mount Andromeda 1936 ascent Canadian Alpine Journal new route ridge Athabasca col",
-    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (Routenliste ohne Nordwestgrat)"
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (Routenliste ohne Nordwestgrat)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/ascents-along-the-athabaska/ (Saison 1936, Andromeda nicht erwähnt)"
    ],
    "quellen": [
     "https://www.summitpost.org/mount-andromeda/150407",
     "https://www.mountainproject.com/area/119355727/mount-andromeda?print=1"
    ],
-   "offen": "In keiner gelesenen Seite als Route beschrieben. Linie, Gelände und Schwierigkeit geschätzt. Das alte Jahr 1936 ist nicht belegt. Noch zu prüfen: AAJ 1937, Ascents Along the Athabaska."
+   "offen": "In keiner gelesenen Seite als Route beschrieben, auch der Bericht im AAJ 1937 über die Saison 1936 erwähnt den Berg nicht. Linie, Gelände und Schwierigkeit geschätzt. Das alte Jahr 1936 ist nicht belegt."
   },
   {
    "id": "MM_NEU_MOUNT_ANDROMEDA_PHOTO_FINISH",
@@ -1439,10 +1440,10 @@
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "vor_1963": false,
-   "grad_original": "IV 5.9, loser Fels",
+   "grad_original": "IV 5.9, nach Mountain Project M6, 5 Seillängen",
    "grad_uiaa": "VI",
    "wert_fels": 7,
-   "wert_eis": 4,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "rinne",
    "wegpunkte": [
@@ -1468,7 +1469,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Kopf des untersten Eisfelds",
+     "name": "Unter dem ersten Klemmblock",
      "lat": 52.1808,
      "lon": -117.2305,
      "z": 3040,
@@ -1504,58 +1505,58 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+     "quelle": "https://www.mountainproject.com/route/120753990/asteroid-alley"
     },
     {
-     "name": "Zum Einstieg",
+     "name": "Schneerinne zum festen Haken",
      "von_z": 2757,
      "bis_z": 2980,
-     "baustein": "Randkluft",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
      "haken": 0,
-     "fest": null,
+     "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+     "quelle": "https://www.mountainproject.com/route/120753990/asteroid-alley"
     },
     {
-     "name": "Unterstes Eisfeld der Shooting Gallery",
+     "name": "Eiskamin unter dem ersten Klemmblock",
      "von_z": 2980,
      "bis_z": 3040,
-     "baustein": "Eiswand",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
-    },
-    {
-     "name": "Kamin gerade hinauf, loser Fels",
-     "von_z": 3040,
-     "bis_z": 3287,
      "baustein": "Kamin",
      "fels": 7,
-     "eis": 4,
+     "eis": 5,
      "steil_grad": 80,
      "griffe": 4,
-     "haken": 3,
-     "fest": "sehr brüchig",
+     "haken": 2,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+     "quelle": "https://www.mountainproject.com/route/120753990/asteroid-alley"
     },
     {
-     "name": "Ausstieg zum Gipfel",
+     "name": "Platte links oder steile Risse rechts, Wulst zum Grat",
+     "von_z": 3040,
+     "bis_z": 3287,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/120753990/asteroid-alley"
+    },
+    {
+     "name": "Grat zum Gipfel",
      "von_z": 3287,
      "bis_z": 3450,
      "baustein": "Firngrat",
@@ -1573,12 +1574,15 @@
    ],
    "stufe": "B",
    "gesucht": [
-    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (Asteroid Alley)"
+    "Seite geöffnet https://www.mountainproject.com/route/120753990/asteroid-alley (Asteroid Alley)",
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (Asteroid Alley)",
+    "Mount Andromeda Asteroid Alley chimney above Shooting Gallery climb"
    ],
    "quellen": [
+    "https://www.mountainproject.com/route/120753990/asteroid-alley",
     "https://www.summitpost.org/mount-andromeda/150407"
    ],
-   "offen": "Oktober 1981. theCrag nennt für eine Kaminroute Jeff Lowe 1980. Eigene Suche fehlt noch. Punkte geschätzt.",
+   "offen": "Jahr laut SummitPost Oktober 1981, Mountain Project und theCrag nennen 1980. Obere zwei Seillängen auch in der Quelle unsicher. Punkte geschätzt.",
    "jahr_genau": "belegt"
   },
   {
@@ -1759,6 +1763,287 @@
    ],
    "offen": "16. und 17. April 1983 mit einem Biwak. Frei 1997 durch Turner und Culberson. Im Sommer starker Steinschlag. Punkte geschätzt.",
    "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_DTCB",
+   "name": "DTCB",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2006,
+   "erstbegeher": "Raphael Slawinski, Scott Semple",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "V M7, 700 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordostwand",
+     "lat": 52.1838,
+     "lon": -117.2285,
+     "z": 2757,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß DTCB",
+     "lat": 52.1806,
+     "lon": -117.2238,
+     "z": 2883,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Felsen DTCB",
+     "lat": 52.1796,
+     "lon": -117.2235,
+     "z": 2901,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung links vom Andromeda Strain",
+     "lat": 52.1788,
+     "lon": -117.2238,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der großen Wechte",
+     "lat": 52.1779,
+     "lon": -117.2242,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 1975,
+     "bis_z": 2757,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57436"
+    },
+    {
+     "name": "Randkluft und Lawinenkegel",
+     "von_z": 2757,
+     "bis_z": 2883,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57436"
+    },
+    {
+     "name": "Plattiges Eis zum Fels",
+     "von_z": 2883,
+     "bis_z": 2901,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57436"
+    },
+    {
+     "name": "Loser steiler Riss mit verstecktem Eis",
+     "von_z": 2901,
+     "bis_z": 2990,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57436"
+    },
+    {
+     "name": "Eisband in der Verschneidung mit Überhängen",
+     "von_z": 2990,
+     "bis_z": 3240,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57436"
+    },
+    {
+     "name": "Unter der Wechte hinaus aus der Wand",
+     "von_z": 3240,
+     "bis_z": 3450,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57436"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=57436 (DTCB)"
+   ],
+   "quellen": [
+    "https://alpinist.com/?p=57436"
+   ],
+   "offen": "Frühjahr 2006. Lage nach dem Bericht nur ungefähr links vom Andromeda Strain. Ausstieg zum Gipfel und Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_PRACTICE_GULLIES",
+   "name": "North East Face Practice Gullies",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "III, Schnee 40 bis 45 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Übungsrinnen",
+     "lat": 52.1808,
+     "lon": -117.219,
+     "z": 2923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Übungsrinnen",
+     "lat": 52.1792,
+     "lon": -117.2195,
+     "z": 2966,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Ostgrat",
+     "lat": 52.1776,
+     "lon": -117.2205,
+     "z": 3183,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 1975,
+     "bis_z": 2923,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Unterer Teil einer der drei Rinnen",
+     "von_z": 2923,
+     "bis_z": 2966,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Oberer Teil zum Grat",
+     "von_z": 2966,
+     "bis_z": 3183,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (Practice Gullies)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-andromeda/150407"
+   ],
+   "offen": "Drei kurze Rinnen, endet am Grat unter dem Gipfel. Punkte geschätzt.",
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_MOUNT_ANDROMEDA_OSTGRAT",

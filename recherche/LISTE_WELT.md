@@ -686,7 +686,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] North Twin Peak (3730 m), 4, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_NORTH_TWIN_PEAK.json`
 - [x] Mount Alberta (3619 m), 4, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ALBERTA.json`
-- [ ] Mount Andromeda (3450 m), 4, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ANDROMEDA.json`
+- [x] Mount Andromeda (3450 m), 4, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ANDROMEDA.json`
 - [ ] Mount Columbia (3747 m), 3, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_COLUMBIA.json`
 - [ ] Mount Kitchener (3505 m), 3, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_KITCHENER.json`
 - [ ] Mount Athabasca (3491 m), 3, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ATHABASCA.json`
