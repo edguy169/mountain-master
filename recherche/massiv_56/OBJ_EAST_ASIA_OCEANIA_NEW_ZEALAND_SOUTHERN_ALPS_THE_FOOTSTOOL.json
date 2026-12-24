@@ -1,0 +1,1071 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_THE_FOOTSTOOL",
+ "name": "The Footstool",
+ "hoehe": 2764,
+ "lat": -43.67558,
+ "lon": 170.06378,
+ "gestein": [
+  {
+   "was": "Ostwand",
+   "gestein": "nicht benannt, brüchig",
+   "fest": "lose",
+   "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+  }
+ ],
+ "orte": [
+  {
+   "art": "biwak",
+   "name": "Sefton Biwak",
+   "lat": -43.685,
+   "lon": 170.0765,
+   "z": 1660,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpineguides.co.nz/footstool"
+  },
+  {
+   "art": "gipfel",
+   "name": "The Footstool",
+   "lat": -43.67558,
+   "lon": 170.06378,
+   "z": 2764,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_THE_FOOTSTOOL_NORTH_RIDGE_STANDARD_ROUTE",
+   "name": "Main Divide (Normalweg und Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1894,
+   "erstbegeher": "Tom Fyfe, George Graham",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sefton Biwak",
+     "lat": -43.685,
+     "lon": 170.0765,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ebene Stelle im East Ridge",
+     "lat": -43.6805,
+     "lon": 170.0705,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eugenie Gletscher",
+     "lat": -43.674,
+     "lon": 170.0685,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Main Divide über dem Eugenie",
+     "lat": -43.673,
+     "lon": 170.0638,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel The Footstool",
+     "lat": -43.67558,
+     "lon": 170.06378,
+     "z": 2764,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tewaewae Gletscher, Quergang zum East Ridge",
+     "von_z": 1660,
+     "bis_z": 2100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool/main-divide"
+    },
+    {
+     "name": "Über den Eugenie Gletscher",
+     "von_z": 2100,
+     "bis_z": 2350,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool/main-divide"
+    },
+    {
+     "name": "Auf die Main Divide",
+     "von_z": 2350,
+     "bis_z": 2620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool/main-divide"
+    },
+    {
+     "name": "Nordost Firnhänge, kleine Stufe zum Gipfel",
+     "von_z": 2620,
+     "bis_z": 2764,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool/main-divide"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool/main-divide",
+    "https://alpineguides.co.nz/footstool",
+    "https://en.wikipedia.org/wiki/The_Footstool"
+   ],
+   "offen": "Januar 1894. Große Spalten am Eugenie Gletscher, im Sommer oft gesperrt.",
+   "vor_1963": true,
+   "gesucht": [
+    "The Footstool New Zealand climbnz routes first ascent 1894 Main Divide East Face Footstolen traverse",
+    "Footstool Sefton Bivouac Eugenie Glacier North Ridge normal route description Tuckett Col",
+    "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_THE_FOOTSTOOL_SEFTONFOOTSTOOL_TRAVERSE",
+   "name": "Footstolen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Footstolen, Wandfuß",
+     "lat": -43.679,
+     "lon": 170.069,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Footstolen, Wandmitte",
+     "lat": -43.67786,
+     "lon": 170.06726,
+     "z": 2488,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Footstolen, oberer Teil",
+     "lat": -43.67672,
+     "lon": 170.06552,
+     "z": 2626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel The Footstool",
+     "lat": -43.67558,
+     "lon": 170.06378,
+     "z": 2764,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2350,
+     "bis_z": 2488,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 64,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2488,
+     "bis_z": 2626,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 64,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2626,
+     "bis_z": 2764,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 64,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool",
+    "https://en.wikipedia.org/wiki/The_Footstool"
+   ],
+   "offen": "Laut climbnz eine kurze Eisroute an der Ostseite, die in den East Ridge mündet, keine Überschreitung zum Sefton. Das Jahr 1990 der alten Liste ist nicht belegt.",
+   "vor_1963": false,
+   "gesucht": [
+    "The Footstool New Zealand climbnz routes first ascent 1894 Main Divide East Face Footstolen traverse",
+    "Footstolen Sefton Footstool traverse 1990 first ascent",
+    "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route"
+   ]
+  },
+  {
+   "id": "MM_NEU_THE_FOOTSTOOL_DIRECT_EAST_FACE",
+   "name": "East Face Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Ray Button, Graeme Dingle",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 4",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "East Face Direct, Wandfuß",
+     "lat": -43.6765,
+     "lon": 170.07,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Face Direct, Wandmitte",
+     "lat": -43.67619,
+     "lon": 170.06793,
+     "z": 2454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Face Direct, oberer Teil",
+     "lat": -43.67589,
+     "lon": 170.06585,
+     "z": 2609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel The Footstool",
+     "lat": -43.67558,
+     "lon": 170.06378,
+     "z": 2764,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2300,
+     "bis_z": 2454,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2454,
+     "bis_z": 2609,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2609,
+     "bis_z": 2764,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool",
+    "https://en.wikipedia.org/wiki/The_Footstool"
+   ],
+   "offen": "Juli 1979. Flache Rinne rechts der Couloir Route.",
+   "vor_1963": false,
+   "gesucht": [
+    "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THE_FOOTSTOOL_COULOIR_ROUTE",
+   "name": "Couloir Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Graeme Dingle, Jill Tremain",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Couloir Route, Wandfuß",
+     "lat": -43.6758,
+     "lon": 170.07,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Route, Wandmitte",
+     "lat": -43.67573,
+     "lon": 170.06793,
+     "z": 2454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Route, oberer Teil",
+     "lat": -43.67565,
+     "lon": 170.06585,
+     "z": 2609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel The Footstool",
+     "lat": -43.67558,
+     "lon": 170.06378,
+     "z": 2764,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2300,
+     "bis_z": 2454,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2454,
+     "bis_z": 2609,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2609,
+     "bis_z": 2764,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool",
+    "https://en.wikipedia.org/wiki/The_Footstool"
+   ],
+   "offen": "Große Rinne der Ostwand, nur bis Frühsommer. Das Jahr der Erstbegehung wurde nicht gelesen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route",
+    "The Footstool New Zealand climbnz routes first ascent 1894 Main Divide East Face Footstolen traverse"
+   ]
+  },
+  {
+   "id": "MM_NEU_THE_FOOTSTOOL_REQUIEM_FOR_A_DREAM",
+   "name": "Requiem for a Dream",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Requiem for a Dream, Wandfuß",
+     "lat": -43.6752,
+     "lon": 170.07,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Requiem for a Dream, Wandmitte",
+     "lat": -43.67533,
+     "lon": 170.06793,
+     "z": 2454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Requiem for a Dream, oberer Teil",
+     "lat": -43.67545,
+     "lon": 170.06585,
+     "z": 2609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel The Footstool",
+     "lat": -43.67558,
+     "lon": 170.06378,
+     "z": 2764,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2300,
+     "bis_z": 2454,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2454,
+     "bis_z": 2609,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2609,
+     "bis_z": 2764,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool",
+    "https://en.wikipedia.org/wiki/The_Footstool"
+   ],
+   "offen": "Rinnen 200 m links vom Hauptcouloir, rund 300 m.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_THE_FOOTSTOOL_WOMBATS_ON_HEAT",
+   "name": "Wombats on Heat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Michael Batchelor, Gordon Poultney",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wombats on Heat, Wandfuß",
+     "lat": -43.6747,
+     "lon": 170.07,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wombats on Heat, Wandmitte",
+     "lat": -43.67499,
+     "lon": 170.06793,
+     "z": 2454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wombats on Heat, oberer Teil",
+     "lat": -43.67529,
+     "lon": 170.06585,
+     "z": 2609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel The Footstool",
+     "lat": -43.67558,
+     "lon": 170.06378,
+     "z": 2764,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2300,
+     "bis_z": 2454,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2454,
+     "bis_z": 2609,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2609,
+     "bis_z": 2764,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool",
+    "https://en.wikipedia.org/wiki/The_Footstool"
+   ],
+   "offen": "Durch das Felsband unter dem großen Firnfeld auf die Main Divide südlich des Gipfels.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THE_FOOTSTOOL_EAST_RIDGE",
+   "name": "East Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Jack Clarke",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sefton Biwak",
+     "lat": -43.685,
+     "lon": 170.0765,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer East Ridge",
+     "lat": -43.68,
+     "lon": 170.071,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer East Ridge",
+     "lat": -43.6775,
+     "lon": 170.0675,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel The Footstool",
+     "lat": -43.67558,
+     "lon": 170.06378,
+     "z": 2764,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Tewaewae Gletscher zum Grat",
+     "von_z": 1660,
+     "bis_z": 2150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Grat",
+     "von_z": 2150,
+     "bis_z": 2450,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2450,
+     "bis_z": 2764,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 46,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool",
+    "https://en.wikipedia.org/wiki/The_Footstool"
+   ],
+   "offen": "Erstbegeher nach Wikipedia mit Jack Clarke, weitere Namen und Jahr wurden nicht gelesen.",
+   "vor_1963": false,
+   "gesucht": [
+    "The Footstool New Zealand climbnz routes first ascent 1894 Main Divide East Face Footstolen traverse"
+   ]
+  },
+  {
+   "id": "MM_NEU_THE_FOOTSTOOL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Main Divide)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1894,
+   "erstbegeher": "Tom Fyfe, George Graham",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sefton Biwak",
+     "lat": -43.685,
+     "lon": 170.0765,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ebene Stelle im East Ridge",
+     "lat": -43.6805,
+     "lon": 170.0705,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eugenie Gletscher",
+     "lat": -43.674,
+     "lon": 170.0685,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Main Divide über dem Eugenie",
+     "lat": -43.673,
+     "lon": 170.0638,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel The Footstool",
+     "lat": -43.67558,
+     "lon": 170.06378,
+     "z": 2764,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tewaewae Gletscher, Quergang zum East Ridge",
+     "von_z": 1660,
+     "bis_z": 2100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/footstool"
+    },
+    {
+     "name": "Über den Eugenie Gletscher",
+     "von_z": 2100,
+     "bis_z": 2350,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/footstool"
+    },
+    {
+     "name": "Auf die Main Divide",
+     "von_z": 2350,
+     "bis_z": 2620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/footstool"
+    },
+    {
+     "name": "Nordost Firnhänge, kleine Stufe zum Gipfel",
+     "von_z": 2620,
+     "bis_z": 2764,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/footstool"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineguides.co.nz/footstool"
+   ],
+   "offen": "Geführter Normalweg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Footstool Sefton Bivouac Eugenie Glacier North Ridge normal route description Tuckett Col"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_THE_FOOTSTOOL_NORTH_RIDGE_STANDARD_ROUTE"
+  },
+  {
+   "id": "MM_NEU_THE_FOOTSTOOL_ABSTIEG",
+   "name": "Abstieg über die Main Divide",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sefton Biwak",
+     "lat": -43.685,
+     "lon": 170.0765,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ebene Stelle im East Ridge",
+     "lat": -43.6805,
+     "lon": 170.0705,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eugenie Gletscher",
+     "lat": -43.674,
+     "lon": 170.0685,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Main Divide über dem Eugenie",
+     "lat": -43.673,
+     "lon": 170.0638,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel The Footstool",
+     "lat": -43.67558,
+     "lon": 170.06378,
+     "z": 2764,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tewaewae Gletscher, Quergang zum East Ridge",
+     "von_z": 1660,
+     "bis_z": 2100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool/main-divide"
+    },
+    {
+     "name": "Über den Eugenie Gletscher",
+     "von_z": 2100,
+     "bis_z": 2350,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool/main-divide"
+    },
+    {
+     "name": "Auf die Main Divide",
+     "von_z": 2350,
+     "bis_z": 2620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool/main-divide"
+    },
+    {
+     "name": "Nordost Firnhänge, kleine Stufe zum Gipfel",
+     "von_z": 2620,
+     "bis_z": 2764,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool/main-divide"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool/main-divide",
+    "https://www.southernalpsphotography.com/Tramping/Mt-Cook-Westland/The-Footstool"
+   ],
+   "offen": "Üblicher Abstieg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route"
+   ],
+   "gleich_wie": "ROUTE_THE_FOOTSTOOL_NORTH_RIDGE_STANDARD_ROUTE"
+  }
+ ]
+}

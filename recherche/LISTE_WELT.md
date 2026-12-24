@@ -769,7 +769,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Mount Hicks (3216 m), 6, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_HICKS.json`
 - [x] Hochstetter Dome (2827 m), 3, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_HOCHSTETTER_DOME.json`
 - [x] Mount Dampier (3440 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_DAMPIER.json`
-- [ ] The Footstool (2764 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_THE_FOOTSTOOL.json`
+- [x] The Footstool (2764 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_THE_FOOTSTOOL.json`
 
 ### Stück 51.1 Neuseeländische Alpen, Mount Whitcombe (2 Ziele, 4 Einträge)
 
