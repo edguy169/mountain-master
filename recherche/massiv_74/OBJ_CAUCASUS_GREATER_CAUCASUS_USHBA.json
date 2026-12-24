@@ -1,0 +1,2757 @@
+{
+ "ziel": "OBJ_CAUCASUS_GREATER_CAUCASUS_USHBA",
+ "name": "Ushba",
+ "hoehe": 4710,
+ "lat": 43.12429,
+ "lon": 42.65856,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Granit",
+   "fest": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Uschba Südgipfel",
+   "lat": 43.12429,
+   "lon": 42.65856,
+   "z": 4710,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=43.12429&mlon=42.65856"
+  },
+  {
+   "art": "gipfel",
+   "name": "Uschba Nordgipfel",
+   "lat": 43.12768,
+   "lon": 42.66481,
+   "z": 4694,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=43.12429&mlon=42.65856"
+  },
+  {
+   "art": "scharte",
+   "name": "Mazeri Sattel",
+   "lat": 43.11571,
+   "lon": 42.65726,
+   "z": 3650,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=43.12429&mlon=42.65856"
+  },
+  {
+   "art": "huette",
+   "name": "Gul Biwak",
+   "lat": 43.09666,
+   "lon": 42.67781,
+   "z": 3281,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": true,
+   "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+  },
+  {
+   "art": "ort",
+   "name": "Mazeri",
+   "lat": 43.07,
+   "lon": 42.6,
+   "z": 1500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+  },
+  {
+   "art": "gletscher",
+   "name": "Gul Gletscher",
+   "lat": 43.11905,
+   "lon": 42.66854,
+   "z": 3550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=43.12429&mlon=42.65856"
+  },
+  {
+   "art": "scharte",
+   "name": "Uschbinski Sattel",
+   "lat": 43.14024,
+   "lon": 42.66325,
+   "z": 3863,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=43.12429&mlon=42.65856"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_USHBA_SOUTH_PEAK_KHERGIANI_GABRIELI_NORMAL_ROUTE",
+   "name": "Südgipfel, Südgrat (Gabrieli oder Chergiani Weg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1937,
+   "erstbegeher": "Gabriel Chergiani mit drei Gefährten",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gul Biwak auf der Moräne",
+     "lat": 43.09666,
+     "lon": 42.67781,
+     "z": 3281,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gul Gletscher unter dem Südgrat",
+     "lat": 43.113,
+     "lon": 42.666,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats, Hauptlager",
+     "lat": 43.1185,
+     "lon": 42.66,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Felsgürtel",
+     "lat": 43.121,
+     "lon": 42.6592,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler Gipfelgrat",
+     "lat": 43.1232,
+     "lon": 42.659,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Couloir",
+     "von_z": 3281,
+     "bis_z": 3550,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Breites Schneecouloir und Bänder",
+     "von_z": 3550,
+     "bis_z": 3950,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Gratrippe mit Wandstufen",
+     "von_z": 3950,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Rissystem und steiles Eiscouloir",
+     "von_z": 4250,
+     "bis_z": 4600,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Schmaler Gipfelgrat mit Wechten",
+     "von_z": 4600,
+     "bis_z": 4710,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734",
+    "https://publications.americanalpineclub.org/articles/13201216341"
+   ],
+   "offen": "Erstbegehung am 12. September 1937, fünf Tage (summitpost). Grad dort 5B, die AAJ nennt 5A bis 5B. Teamgröße vier laut AAJ, Namen der drei Begleiter nicht gefunden. Kartenlage der Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Габриэль Хергиани 1937 первовосхождение на Южную Ушбу по южному гребню 5А",
+    "Khergiani route South Ushba 1937 south ridge Mazeri col bivouac",
+    "Ушба маршруты классификатор Южная Ушба 5Б Габриэля Хергиани Шульце «красный угол» Северная Ушба по северному гребню 4А"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_USHBA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg zum Südgipfel: Chergiani Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": "Gabriel Chergiani mit drei Gefährten",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gul Biwak auf der Moräne",
+     "lat": 43.09666,
+     "lon": 42.67781,
+     "z": 3281,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gul Gletscher unter dem Südgrat",
+     "lat": 43.113,
+     "lon": 42.666,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats, Hauptlager",
+     "lat": 43.1185,
+     "lon": 42.66,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Felsgürtel",
+     "lat": 43.121,
+     "lon": 42.6592,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler Gipfelgrat",
+     "lat": 43.1232,
+     "lon": 42.659,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Couloir",
+     "von_z": 3281,
+     "bis_z": 3550,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Breites Schneecouloir und Bänder",
+     "von_z": 3550,
+     "bis_z": 3950,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Gratrippe mit Wandstufen",
+     "von_z": 3950,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Rissystem und steiles Eiscouloir",
+     "von_z": 4250,
+     "bis_z": 4600,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Schmaler Gipfelgrat mit Wechten",
+     "von_z": 4600,
+     "bis_z": 4710,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734",
+    "https://publications.americanalpineclub.org/articles/13201216341"
+   ],
+   "offen": "Erstbegehung am 12. September 1937, fünf Tage (summitpost). Grad dort 5B, die AAJ nennt 5A bis 5B. Teamgröße vier laut AAJ, Namen der drei Begleiter nicht gefunden. Kartenlage der Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Габриэль Хергиани 1937 первовосхождение на Южную Ушбу по южному гребню 5А",
+    "Khergiani route South Ushba 1937 south ridge Mazeri col bivouac",
+    "Ушба маршруты классификатор Южная Ушба 5Б Габриэля Хергиани Шульце «красный угол» Северная Ушба по северному гребню 4А"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_USHBA_SOUTH_PEAK_KHERGIANI_GABRIELI_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_USHBA_ABSTIEG",
+   "name": "Abstieg über den Chergiani Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": "Gabriel Chergiani mit drei Gefährten",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gul Biwak auf der Moräne",
+     "lat": 43.09666,
+     "lon": 42.67781,
+     "z": 3281,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gul Gletscher unter dem Südgrat",
+     "lat": 43.113,
+     "lon": 42.666,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats, Hauptlager",
+     "lat": 43.1185,
+     "lon": 42.66,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Felsgürtel",
+     "lat": 43.121,
+     "lon": 42.6592,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler Gipfelgrat",
+     "lat": 43.1232,
+     "lon": 42.659,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Couloir",
+     "von_z": 3281,
+     "bis_z": 3550,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Breites Schneecouloir und Bänder",
+     "von_z": 3550,
+     "bis_z": 3950,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Gratrippe mit Wandstufen",
+     "von_z": 3950,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Rissystem und steiles Eiscouloir",
+     "von_z": 4250,
+     "bis_z": 4600,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Schmaler Gipfelgrat mit Wechten",
+     "von_z": 4600,
+     "bis_z": 4710,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734",
+    "https://publications.americanalpineclub.org/articles/13201216341"
+   ],
+   "offen": "Erstbegehung am 12. September 1937, fünf Tage (summitpost). Grad dort 5B, die AAJ nennt 5A bis 5B. Teamgröße vier laut AAJ, Namen der drei Begleiter nicht gefunden. Kartenlage der Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Габриэль Хергиани 1937 первовосхождение на Южную Ушбу по южному гребню 5А",
+    "Khergiani route South Ushba 1937 south ridge Mazeri col bivouac",
+    "Ушба маршруты классификатор Южная Ушба 5Б Габриэля Хергиани Шульце «красный угол» Северная Ушба по северному гребню 4А"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_USHBA_SOUTH_PEAK_KHERGIANI_GABRIELI_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_USHBA_SOUTH_PEAK_SCHULZE_RED_CORNER_ROUTE",
+   "name": "Südgipfel, Rote Ecke (Schulze)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1903,
+   "erstbegeher": "Adolf Schulze und Gefährten (Expedition Rickmers)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gul Biwak auf der Moräne",
+     "lat": 43.09666,
+     "lon": 42.67781,
+     "z": 3281,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gul Gletscher unter dem Südgrat",
+     "lat": 43.113,
+     "lon": 42.666,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mazeri Sattel",
+     "lat": 43.11571,
+     "lon": 42.65726,
+     "z": 3650,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südwestwand über dem Mazeri Sattel",
+     "lat": 43.1205,
+     "lon": 42.657,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rote Ecke",
+     "lat": 43.1228,
+     "lon": 42.6572,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher",
+     "von_z": 3281,
+     "bis_z": 3550,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gabriel-khergiani-route-south-ushba/164734"
+    },
+    {
+     "name": "Couloir zum Mazeri Sattel",
+     "von_z": 3550,
+     "bis_z": 3650,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+    },
+    {
+     "name": "Südwestwand",
+     "von_z": 3650,
+     "bis_z": 4100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+    },
+    {
+     "name": "Rote Ecke",
+     "von_z": 4100,
+     "bis_z": 4500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+    },
+    {
+     "name": "Gipfelbereich",
+     "von_z": 4500,
+     "bis_z": 4710,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216341",
+    "https://summitx.info/en/articles/64749543"
+   ],
+   "offen": "Erste Besteigung des Südgipfels 1903 (Wikiwand nennt den 26. Juli). Verlauf nach AAJ, Höhen und Kartenlage der Wandpunkte geschätzt. Wegen Steinschlag selten wiederholt.",
+   "gesucht": [
+    "Южная Ушба 5Б по юго-западной стене Шульце «красный угол» описание участков Мазерский зуб",
+    "Schulze 1903 Ushba south peak first ascent Rickmers expedition Mazeri col red corner",
+    "Ушба маршруты классификатор Южная Ушба 5Б Габриэля Хергиани Шульце «красный угол» Северная Ушба по северному гребню 4А"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_USHBA_SOUTH_PEAK_GEORGIAN_WEST_FACE_ROUTE",
+   "name": "Südgipfel, georgische Nordwestwand (Marr)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "erstbegeher": "Kako Marr und georgische Gruppe",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Uschba Gletscher unter der Westwand",
+     "lat": 43.1248,
+     "lon": 42.649,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Georgisches Band",
+     "lat": 43.1248,
+     "lon": 42.653,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung links über die Westwand",
+     "lat": 43.1262,
+     "lon": 42.656,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uschba Sattel zwischen den Gipfeln",
+     "lat": 43.1262,
+     "lon": 42.6616,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gletscher auf das Band",
+     "von_z": 3363,
+     "bis_z": 3850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58805656/materials"
+    },
+    {
+     "name": "Georgisches Band, steile Schneeplatten",
+     "von_z": 3850,
+     "bis_z": 4150,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58805656/materials"
+    },
+    {
+     "name": "Querung zum Sattel",
+     "von_z": 4150,
+     "bis_z": 4550,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749543"
+    },
+    {
+     "name": "Vom Sattel zum Südgipfel",
+     "von_z": 4550,
+     "bis_z": 4710,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749543"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216341",
+    "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/",
+    "https://summitx.info/en/articles/64749543"
+   ],
+   "offen": "Jahr 1946 nach AAJ, ein russischer Bericht nennt 1955 und sagt, die Gruppe querte die Wand von rechts nach links zum Sattel. Grad nicht gefunden. Linie und Werte geschätzt.",
+   "gesucht": [
+    "Ушба западная стена 1946 Како Марр грузинские альпинисты первопрохождение маршрут",
+    "Kako Marr 1946 Ushba west face Georgian route",
+    "უშბა 1946 კაკო მარი დასავლეთ კედელი ალპინისტები"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_USHBA_NORTH_PEAK_NORTH_RIDGE_NORMAL_ROUTE",
+   "name": "Nordgipfel, Nordgrat vom Uschba Plateau",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1935,
+   "erstbegeher": "Boris Aleinikow, Wladimir Kisel",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4A (russisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Deutsches Biwak",
+     "lat": 43.15301,
+     "lon": 42.67446,
+     "z": 3483,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uschba Plateau",
+     "lat": 43.137,
+     "lon": 42.662,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uschbakissen",
+     "lat": 43.134,
+     "lon": 42.6638,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nastenko Felsen",
+     "lat": 43.1312,
+     "lon": 42.6642,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneebrett unter dem Gipfelkamm",
+     "lat": 43.1295,
+     "lon": 42.6646,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uschba Nordgipfel",
+     "lat": 43.12768,
+     "lon": 42.66481,
+     "z": 4694,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Uschba Eisbruch",
+     "von_z": 3483,
+     "bis_z": 4000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-north-ushba-from-russia/164722"
+    },
+    {
+     "name": "Hang zum Uschbakissen",
+     "von_z": 4000,
+     "bis_z": 4100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-north-ushba-from-russia/164722"
+    },
+    {
+     "name": "Nastenko Felsen",
+     "von_z": 4100,
+     "bis_z": 4300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-north-ushba-from-russia/164722"
+    },
+    {
+     "name": "Schneebrett",
+     "von_z": 4300,
+     "bis_z": 4500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-north-ushba-from-russia/164722"
+    },
+    {
+     "name": "Gipfelkamm mit Wechten",
+     "von_z": 4500,
+     "bis_z": 4694,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-north-ushba-from-russia/164722"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216341",
+    "https://summitpost.org/normal-north-ushba-from-russia/164722",
+    "https://summitx.info/en/routes/58805250/materials"
+   ],
+   "offen": "summitx nennt 4A im Titel und 4B im Text. Höhe 4000 m am Plateau belegt, die übrigen geschätzt.",
+   "gesucht": [
+    "Северная Ушба по северному гребню 4А описание маршрута Ушбинское плато подушка Ушбы высота ночевки",
+    "Алейников Кизель 1935 первопрохождение северного гребня Северной Ушбы",
+    "Ушба маршруты классификатор Южная Ушба 5Б Габриэля Хергиани Шульце «красный угол» Северная Ушба по северному гребню 4А"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_USHBA_NORTH_PEAK_COCKIN_ALMER_ROUTE",
+   "name": "Nordgipfel von Osten über den Sattel (Cockin und Almer)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1888,
+   "erstbegeher": "John Garford Cockin, Ulrich Almer",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4A (russisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Gul Biwak auf der Moräne",
+     "lat": 43.09666,
+     "lon": 42.67781,
+     "z": 3281,
+     "genau": "belegt"
+    },
+    {
+     "name": "Cockin Biwak im Kar",
+     "lat": 43.1175,
+     "lon": 42.668,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletschermitte über der großen Spalte",
+     "lat": 43.122,
+     "lon": 42.6655,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uschba Sattel zwischen den Gipfeln",
+     "lat": 43.1262,
+     "lon": 42.6616,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uschba Nordgipfel",
+     "lat": 43.12768,
+     "lon": 42.66481,
+     "z": 4694,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Cockin Biwak",
+     "von_z": 3281,
+     "bis_z": 3600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749282"
+    },
+    {
+     "name": "Gletscher und Schneehang",
+     "von_z": 3600,
+     "bis_z": 4050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749282"
+    },
+    {
+     "name": "Eisleiter zum Sattel",
+     "von_z": 4050,
+     "bis_z": 4550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749282"
+    },
+    {
+     "name": "Südgrat des Nordgipfels",
+     "von_z": 4550,
+     "bis_z": 4694,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749282"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216341",
+    "https://summitx.info/en/articles/64749282",
+    "https://summitx.info/en/articles/64749543"
+   ],
+   "offen": "Erstbesteigung des Nordgipfels im September 1888. Heutiger Verlauf nach summitx (Südgrat von Osten, 4A). Sattelhöhe und Kartenlage geschätzt. Lawinengefährlich.",
+   "gesucht": [
+    "Cockin Almer 1888 North Ushba first ascent route Gul glacier saddle",
+    "Коккин Альмер 1888 Северная Ушба с Гульского ледника через перемычку маршрут 4А",
+    "Cockin Almer 1888 Alpine Journal Ushba saddle ice couloir north peak"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_USHBA_SOUTH_PEAK_TKACHENKO_PILLAR",
+   "name": "Südgipfel, Ostwandpfeiler (Tkatschenko)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": "A. Tkatschenko, E. Schischin, W. Baranow, I. Chazkewitsch, A. Tschmychow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Moräne unter Gulba",
+     "lat": 43.11,
+     "lon": 42.67,
+     "z": 3074,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft unter der Ostwand",
+     "lat": 43.1205,
+     "lon": 42.6645,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Terrassen",
+     "lat": 43.1222,
+     "lon": 42.6625,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Terrassen",
+     "lat": 43.1233,
+     "lon": 42.6605,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gulba Felsen und Schneerinne",
+     "von_z": 3074,
+     "bis_z": 3800,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749753"
+    },
+    {
+     "name": "Randkluft und erste Wandstufe",
+     "von_z": 3800,
+     "bis_z": 4150,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749753"
+    },
+    {
+     "name": "Zweite Wandstufe",
+     "von_z": 4150,
+     "bis_z": 4450,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749753"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 4450,
+     "bis_z": 4710,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749753"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64749753",
+    "https://publications.americanalpineclub.org/articles/13201216341"
+   ],
+   "offen": "Begehung 13. bis 18. August 1966, Gipfel am 17., 33 Abschnitte. Grad 5B laut Team. Höhen und Kartenlage geschätzt.",
+   "gesucht": [
+    "Ушба Южная маршрут Ткаченко по контрфорсу восточной стены категория",
+    "Ткаченко 1966 восточная стена Южной Ушбы команда Вооруженных Сил первопрохождение",
+    "Tkachenko pillar Ushba 1966 east face Soviet army team"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_USHBA_SOUTH_PEAK_MONOGAROV_ROUTE",
+   "name": "Südgipfel, Südpfeiler (Monogarow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": "Wladimir Monogarow und Gruppe",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gul Biwak auf der Moräne",
+     "lat": 43.09666,
+     "lon": 42.67781,
+     "z": 3281,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mazeri Sattel",
+     "lat": 43.11571,
+     "lon": 42.65726,
+     "z": 3650,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südpfeiler, Mitte",
+     "lat": 43.12,
+     "lon": 42.6578,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg links aus dem Pfeiler",
+     "lat": 43.122,
+     "lon": 42.6568,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rote Ecke",
+     "lat": 43.1228,
+     "lon": 42.6572,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über den Gletscher",
+     "von_z": 3281,
+     "bis_z": 3650,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+    },
+    {
+     "name": "Sockel des Südpfeilers",
+     "von_z": 3650,
+     "bis_z": 4200,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-4710m-south-pillar-harakternik/"
+    },
+    {
+     "name": "Steiler Mittelteil",
+     "von_z": 4200,
+     "bis_z": 4400,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-4710m-south-pillar-harakternik/"
+    },
+    {
+     "name": "Schräg links zur Roten Ecke",
+     "von_z": 4400,
+     "bis_z": 4500,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-4710m-south-pillar-harakternik/"
+    },
+    {
+     "name": "Rote Ecke zum Gipfel",
+     "von_z": 4500,
+     "bis_z": 4710,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/ushba-4710m-south-pillar-harakternik/",
+    "https://publications.americanalpineclub.org/articles/13201216341"
+   ],
+   "offen": "Monogarow stieg 1960 bis zwei Drittel Höhe mittig, dann schräg links. Grad 5B aus der Bildunterschrift. Stil und Werte geschätzt.",
+   "gesucht": [
+    "Монограров маршрут на Южную Ушбу 1960 южный контрфорс красный угол 5Б",
+    "Monogarov 1960 Ushba south pillar first ascent route",
+    "Монограрова маршрут южный контрфорс Ушбы «столб» повторение"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_USHBA_SOUTH_PEAK_SNESAREV_ROUTE",
+   "name": "Nordgipfel, Nordostwand (Snessarew)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": "B. Karablin, A. Snessarew, W. Sawin, G. Stepanow und Gefährten",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Tschalaati Gletscher unter der Ostwand",
+     "lat": 43.129,
+     "lon": 42.675,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Wandstufe",
+     "lat": 43.1286,
+     "lon": 42.6705,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Wandstufe",
+     "lat": 43.1283,
+     "lon": 42.6682,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Wandstufe",
+     "lat": 43.128,
+     "lon": 42.6665,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uschba Nordgipfel",
+     "lat": 43.12768,
+     "lon": 42.66481,
+     "z": 4694,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch und Einstieg",
+     "von_z": 3450,
+     "bis_z": 3950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749291"
+    },
+    {
+     "name": "Erste Wand",
+     "von_z": 3950,
+     "bis_z": 4200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749291"
+    },
+    {
+     "name": "Zweite Wand",
+     "von_z": 4200,
+     "bis_z": 4450,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749291"
+    },
+    {
+     "name": "Dritte Wand zum Gipfel",
+     "von_z": 4450,
+     "bis_z": 4694,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749291"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216341",
+    "https://summitx.info/en/articles/64749291"
+   ],
+   "offen": "Die Liste führt die Route beim Südgipfel, nach AAJ und dem Bericht von 1960 führt sie auf den Nordgipfel. Mit Unterstützungsgruppe. Grad nicht gefunden. Verlauf und Werte geschätzt.",
+   "gesucht": [
+    "Ушба Северная восточная стена маршрут Снесарева 1960 6А описание",
+    "Снесарев 1960 первопрохождение восточной стены Северной Ушбы с Чалаатского ледника",
+    "Snesarev 1960 Ushba north peak east wall route Chalaadi"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_USHBA_ARTSISHEVSKIY_ROUTE",
+   "name": "Südgipfel, Nordwestwand linke Verschneidung (Arzischewski)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Ju. Arzischewski und Ausbilder von Adyl Su",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Uschba Gletscher unter der Westwand",
+     "lat": 43.1248,
+     "lon": 42.649,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Georgisches Band",
+     "lat": 43.1248,
+     "lon": 42.653,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des oberen Felsriegels",
+     "lat": 43.1246,
+     "lon": 42.656,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Verschneidung im Felsriegel",
+     "lat": 43.125,
+     "lon": 42.6572,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gletscher zum Band",
+     "von_z": 3363,
+     "bis_z": 3850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/"
+    },
+    {
+     "name": "Eisfeld zur oberen Wand",
+     "von_z": 3850,
+     "bis_z": 4200,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/"
+    },
+    {
+     "name": "Linke Verschneidung",
+     "von_z": 4200,
+     "bis_z": 4450,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4450,
+     "bis_z": 4710,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/",
+    "https://summitx.info/en/articles/64749543"
+   ],
+   "offen": "Zwei Wochen im Belagerungsstil. AAJ 2021 nennt 6A, eine andere AAJ Bildunterschrift 5B. Werte und Höhen geschätzt.",
+   "gesucht": [
+    "Арцишевский 1971 Южная Ушба по центру северо-западной стены 6А",
+    "Artsishevskiy route 1971 Ushba northwest face Rockband corner",
+    "маршрут Арцишевского на Южную Ушбу 1971 инструкторы Адыл-Су СЗ стена"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_USHBA_GRIGORENKOPRIGODA_ROUTE",
+   "name": "Südgipfel, Westwand (Grigorenko und Prigoda)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Juri Grigorenko Prigoda mit fünf Gefährten",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Uschba Gletscher unter der Westwand",
+     "lat": 43.1248,
+     "lon": 42.649,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Felsgürtel",
+     "lat": 43.1247,
+     "lon": 42.6515,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Georgisches Band",
+     "lat": 43.1248,
+     "lon": 42.653,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des oberen Felsriegels",
+     "lat": 43.1246,
+     "lon": 42.656,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in der Gipfelwand",
+     "lat": 43.1244,
+     "lon": 42.657,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eishang zum unteren Gürtel",
+     "von_z": 3363,
+     "bis_z": 3600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58805656/materials"
+    },
+    {
+     "name": "Unterer Felsgürtel",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58805656/materials"
+    },
+    {
+     "name": "Georgisches Band und mittlerer Riegel",
+     "von_z": 3850,
+     "bis_z": 4200,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-west-face-grigorenko-prigoda-route-and-variant-first-alpine-style-ascent-and-traverse-of-both-summits/"
+    },
+    {
+     "name": "Eisfeld und Kopfwand",
+     "von_z": 4200,
+     "bis_z": 4400,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-west-face-grigorenko-prigoda-route-and-variant-first-alpine-style-ascent-and-traverse-of-both-summits/"
+    },
+    {
+     "name": "Überhängende Gipfelwand",
+     "von_z": 4400,
+     "bis_z": 4710,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-west-face-grigorenko-prigoda-route-and-variant-first-alpine-style-ascent-and-traverse-of-both-summits/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/ushba-west-face-grigorenko-prigoda-route-and-variant-first-alpine-style-ascent-and-traverse-of-both-summits/",
+    "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/",
+    "https://summitx.info/en/routes/58805656/materials"
+   ],
+   "offen": "Sechs Leute, 13 Tage. Grad 6A (AAJ 2021), ältere Angaben 5B. Erste Alpinstilbegehung erst 2015. Höhen teils geschätzt.",
+   "gesucht": [
+    "Григоренко Пригода 1972 маршрут на Южную Ушбу западная стена 13 дней команда Алибек",
+    "Grigorenko Prigoda route Ushba 1972 west face repeat",
+    "Ушба по юго-западному ребру Григоренко Пригода 6А описание участков"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_USHBA_BADRIASHVILITEPNADZE_NORTHWEST_FACE",
+   "name": "Südgipfel, Nordwestwand direkt (Badriaschwili und Tepnadze)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2020,
+   "erstbegeher": "Artschil Badriaschwili, Giorgi Tepnadze",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "6A/6B, UIAA VI/VII A4",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Uschba Gletscher unter der Westwand",
+     "lat": 43.1248,
+     "lon": 42.649,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felssporn zum Band",
+     "lat": 43.1256,
+     "lon": 42.652,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Georgisches Band",
+     "lat": 43.1248,
+     "lon": 42.653,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld in der Mitte",
+     "lat": 43.1249,
+     "lon": 42.6545,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des oberen Felsriegels",
+     "lat": 43.1246,
+     "lon": 42.656,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Felsriegels",
+     "lat": 43.1247,
+     "lon": 42.6572,
+     "z": 4470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sporn zum Georgischen Band",
+     "von_z": 3363,
+     "bis_z": 3850,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/"
+    },
+    {
+     "name": "Unterer Nordwestpfeiler",
+     "von_z": 3850,
+     "bis_z": 4020,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/"
+    },
+    {
+     "name": "Großes Eisfeld",
+     "von_z": 4020,
+     "bis_z": 4200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/"
+    },
+    {
+     "name": "Überhänge im Felsriegel",
+     "von_z": 4200,
+     "bis_z": 4470,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 4,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 4470,
+     "bis_z": 4710,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/ushba-a-new-route-by-a-new-generation-on-the-northwest-face/",
+    "https://planetmountain.com/en/news/alpinism/ushba-ailama-difficult-new-georgian-climbs-caucasus-archil-badriashvili-giorgi-tepnadze-levan-lashkarashvili.html"
+   ],
+   "offen": "10. bis 14. September 2020, 1700 m. Felsriegel ab etwa 4200 m belegt, übrige Höhen geschätzt.",
+   "gesucht": [
+    "Badriashvili Tepnadze 2020 Ushba new route northwest wall direct",
+    "Бадриашвили Тепнадзе 2020 новый маршрут на Южную Ушбу по СЗ стене",
+    "ბადრიაშვილი თეფნაძე უშბა 2020 ახალი მარშრუტი ჩრდილო-დასავლეთ კედელი"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_USHBA_MYSCHLJAJEW_1960",
+   "name": "Südgipfel, Westwand (Myschljajew)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": "Lew Myschljajew, Oleg Kosmatschow",
+   "vor_1963": true,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": false,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Uschba Gletscher unter der Westwand",
+     "lat": 43.1248,
+     "lon": 42.649,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin links im mittleren Gürtel",
+     "lat": 43.1232,
+     "lon": 42.6525,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Westrippe",
+     "lat": 43.1232,
+     "lon": 42.655,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rote Ecke",
+     "lat": 43.1228,
+     "lon": 42.6572,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dach der Uschba",
+     "lat": 43.1236,
+     "lon": 42.658,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel und Eisrinnen",
+     "von_z": 3363,
+     "bis_z": 3850,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/myshliaev-route-south-ushba/164738"
+    },
+    {
+     "name": "Schneehang zur Westrippe",
+     "von_z": 3850,
+     "bis_z": 4200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/myshliaev-route-south-ushba/164738"
+    },
+    {
+     "name": "Senkrechte Wand der Westrippe",
+     "von_z": 4200,
+     "bis_z": 4500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/myshliaev-route-south-ushba/164738"
+    },
+    {
+     "name": "Gratwand über der Roten Ecke",
+     "von_z": 4500,
+     "bis_z": 4600,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/myshliaev-route-south-ushba/164738"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 4600,
+     "bis_z": 4710,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/myshliaev-route-south-ushba/164738"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/myshliaev-route-south-ushba/164738",
+    "https://summitx.info/en/articles/64749543",
+    "https://publications.americanalpineclub.org/articles/13201216341"
+   ],
+   "offen": "Juli 1960, 17 Tage laut summitpost, 18 laut AAJ. Grad 6A, AAJ nennt 5B. Höhen geschätzt.",
+   "gesucht": [
+    "Мышляев Космачев 1960 западная стена Южной Ушбы первопрохождение золотые медали",
+    "Myshlyaev route South Ushba 1960 first ascent Kosmachev"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_USHBA_NORDOSTWAND_MONOGAROW_1971",
+   "name": "Nordgipfel, Mitte der Ostwand (Monogarow 1971)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "erstbegeher": "W. Monogarow, M. Aleksjuk, W. Gontscharow, D. Lawrinenko, W. Kosjawkin, W. Gromko",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "6. Kategorie (russisch)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Tschalaati Gletscher unter der Ostwand",
+     "lat": 43.129,
+     "lon": 42.675,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnfelder unter der Wand",
+     "lat": 43.1284,
+     "lon": 42.672,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem großen Überhang",
+     "lat": 43.1281,
+     "lon": 42.669,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem Überhang",
+     "lat": 43.1279,
+     "lon": 42.6678,
+     "z": 4260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uschba Nordgipfel",
+     "lat": 43.12768,
+     "lon": 42.66481,
+     "z": 4694,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee und Lawinenrinnen",
+     "von_z": 3450,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749321"
+    },
+    {
+     "name": "Eis und Felsinseln",
+     "von_z": 3650,
+     "bis_z": 3900,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749321"
+    },
+    {
+     "name": "Riesiger Überhang",
+     "von_z": 3900,
+     "bis_z": 4260,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 2,
+     "haken": 4,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749321"
+    },
+    {
+     "name": "Firngrat mit Felsen",
+     "von_z": 4260,
+     "bis_z": 4694,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749321"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64749321"
+   ],
+   "offen": "August 1971, 1240 m Höhenunterschied, Überhang bis 125 Grad. Höhen aus den Seillängen geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_USHBA_SPIEGEL_CHERGIANI_1964",
+   "name": "Nordgipfel, Spiegel der Nordostwand (Michail Chergiani)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1964,
+   "erstbegeher": "Michail Chergiani und Gruppe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Tschalaati Gletscher unter der Ostwand",
+     "lat": 43.129,
+     "lon": 42.675,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Hang der Ostwand",
+     "lat": 43.1302,
+     "lon": 42.6715,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräg über den Spiegel",
+     "lat": 43.129,
+     "lon": 42.6685,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uschba Nordgipfel",
+     "lat": 43.12768,
+     "lon": 42.66481,
+     "z": 4694,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 3450,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749428"
+    },
+    {
+     "name": "Spiegel, schräg",
+     "von_z": 3900,
+     "bis_z": 4300,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+    },
+    {
+     "name": "Gipfelbereich",
+     "von_z": 4300,
+     "bis_z": 4694,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749428"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216341",
+    "https://summitx.info/en/articles/64749428",
+    "https://summitx.info/en/articles/64749321"
+   ],
+   "offen": "1964 über die linke Seite der Ostwand begangen, etwa 650 m in der Wand, nicht frei. Grad nicht gefunden, Linie geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_USHBA_SUEDPFEILER_HARAKTERNIK",
+   "name": "Südgipfel, Südpfeiler direkt (Harakternik)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2011,
+   "erstbegeher": "Igor Tschaplinski, Michail Fomin, Witali Todorenko",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "6A, 6c A3",
+   "grad_uiaa": "VII",
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gul Biwak auf der Moräne",
+     "lat": 43.09666,
+     "lon": 42.67781,
+     "z": 3281,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mazeri Sattel",
+     "lat": 43.11571,
+     "lon": 42.65726,
+     "z": 3650,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südpfeiler, Mitte",
+     "lat": 43.12,
+     "lon": 42.6578,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilernase",
+     "lat": 43.1215,
+     "lon": 42.658,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über den Gletscher",
+     "von_z": 3281,
+     "bis_z": 3650,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-4710m-south-pillar-harakternik/"
+    },
+    {
+     "name": "Sockel",
+     "von_z": 3650,
+     "bis_z": 4200,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-4710m-south-pillar-harakternik/"
+    },
+    {
+     "name": "Gerade über die Pfeilernase",
+     "von_z": 4200,
+     "bis_z": 4500,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-4710m-south-pillar-harakternik/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4500,
+     "bis_z": 4710,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/ushba-4710m-south-pillar-harakternik/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/ushba-4710m-south-pillar-harakternik/"
+   ],
+   "offen": "2011 erstmals gerade über die Nase. Höhen geschätzt. 6c als VII bis VIII, A3 gesetzt auf Wert 8.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_USHBA_UEBERSCHREITUNG_1903",
+   "name": "Überschreitung beider Gipfel 1903 (Distel, Leuchs, Pfann)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1903,
+   "erstbegeher": "Ludwig Distel, Georg Leuchs, Hans Pfann",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Uschba Gletscher unter der Westwand",
+     "lat": 43.1248,
+     "lon": 42.649,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat des Nordgipfels",
+     "lat": 43.1305,
+     "lon": 42.664,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uschba Nordgipfel",
+     "lat": 43.12768,
+     "lon": 42.66481,
+     "z": 4694,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uschba Sattel zwischen den Gipfeln",
+     "lat": 43.1262,
+     "lon": 42.6616,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Uschba Süd",
+     "lat": 43.12429,
+     "lon": 42.65856,
+     "z": 4710,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Westen auf den Nordgrat",
+     "von_z": 3363,
+     "bis_z": 4350,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+    },
+    {
+     "name": "Nordgrat zum Nordgipfel",
+     "von_z": 4350,
+     "bis_z": 4694,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+    },
+    {
+     "name": "Hinab in den Sattel",
+     "von_z": 4694,
+     "bis_z": 4550,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+    },
+    {
+     "name": "Neuland zum Südgipfel",
+     "von_z": 4550,
+     "bis_z": 4710,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216341"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216341"
+   ],
+   "offen": "Fünf Tage. Vom Nordgipfel geht es runter in den Sattel, dann auf den Südgipfel, Abstieg über den Schulze Weg. Linie und Werte geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_USHBA_NORDGIPFEL_SUEDOSTWAND_STARIZKI",
+   "name": "Nordgipfel, Südostwand (Starizki)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "W. Starizki und Gruppe",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gul Biwak auf der Moräne",
+     "lat": 43.09666,
+     "lon": 42.67781,
+     "z": 3281,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": 43.1215,
+     "lon": 42.668,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak Dach",
+     "lat": 43.125,
+     "lon": 42.6668,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uschba Nordgipfel",
+     "lat": 43.12768,
+     "lon": 42.66481,
+     "z": 4694,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneehänge zum Gratfuß",
+     "von_z": 3281,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749288"
+    },
+    {
+     "name": "Südostgrat mit Kaminen und Überhang",
+     "von_z": 3800,
+     "bis_z": 4350,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749288"
+    },
+    {
+     "name": "Verschneiter Ausstieg",
+     "von_z": 4350,
+     "bis_z": 4694,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64749288"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64749288",
+    "https://summitx.info/en/articles/64749428",
+    "https://summitx.info/en/articles/64749543"
+   ],
+   "offen": "Jahr unsicher, der Bericht selbst nennt keines. Ein Überblick nennt 1956 eine Ostwand vom Gul Gletscher, ein anderer 1954 eine Südostwand Starizkis. Höhen geschätzt.",
+   "gesucht": []
+  }
+ ],
+ "bemerkung_fehlend": "An der Uschba gibt es laut AAJ über 50 Wege und Varianten. Eingetragen sind die Listenwege und die wichtigsten weiteren mit Quelle. Höhenraster ist an den schmalen Gipfeln ungenau."
+}
