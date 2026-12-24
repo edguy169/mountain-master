@@ -117,7 +117,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [ ] Dürrenhorn / Dirruhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN.json`
   - Nadelgrat-Nordende über Galenjoch, Chli Dirruhorn und Selle (`ROUTE_DURRENHORN_DIRRUHORN_NADELGRAT_TRAVERSE_VIA_DURRENHORN`)
   - Firncouloir zum Dirrujoch und Aufstieg zum Dürrenhorn (`MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR`)
-- [ ] Östliches Breithorn, `recherche/massiv_07/NEU_Walliser Alpen_Östliches Breithorn.json`
+- [x] Östliches Breithorn, `recherche/massiv_07/NEU_Walliser Alpen_Östliches Breithorn.json`
   - Younggrat (Klein Triftjigrat) von der Gandegghütte (`MM_NEU_BREITHORN_OESTLICHES_BREITHORN_YOUNGGRAT`)
 - [ ] Punta Giordani, `recherche/massiv_07/NEU_Walliser Alpen_Punta Giordani.json`
   - Von der Capanna Città di Mantova über den Indrengletscher zum Sattel (`MM_NEU_PUNTA_GIORDANI_VON_MANTOVA_UEBER_INDRENGLETSCHER`)
