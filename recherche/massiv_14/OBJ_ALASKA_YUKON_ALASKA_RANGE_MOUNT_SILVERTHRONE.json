@@ -1,0 +1,889 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_SILVERTHRONE",
+ "name": "Mount Silverthrone",
+ "hoehe": 4029,
+ "lat": 63.11581,
+ "lon": -150.67631,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Silverthrone",
+   "lat": 63.11581,
+   "lon": -150.67631,
+   "z": 4029,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Silverthrone"
+  },
+  {
+   "art": "scharte",
+   "name": "Silverthrone Col",
+   "lat": 63.146,
+   "lon": -150.716,
+   "z": 3343,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
+  },
+  {
+   "art": "scharte",
+   "name": "McGonagall-Pass",
+   "lat": 63.2328,
+   "lon": -150.7311,
+   "z": 1751,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mount-silverthrone/150663"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager am Nordarm des Ruth-Gletschers",
+   "lat": 63.056,
+   "lon": -150.745,
+   "z": 2214,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-peaks-around-ruth-glacier-ski-ascents/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel nach Wikipedia (63.115806 N, 150.676306 W), Höhe 4.029 m nach Peakbook und SummitPost (Wikipedia 13.220 Fuß), das Höhengitter zeigt 4.018 m. Alle Zwischenpunkte sind aus dem Höhengitter berechnet, deshalb geschätzt.",
+ "bemerkung_fehlend": "Die Liste führt zwei Routen. Der Nordgrat ist als Weg der Erstbesteigung von 1945 eingetragen (nur aus Suchtexten und SummitPost, der Bericht von 1945 wurde nicht gefunden). Der Südwestgrat ist mit der Besteigung des Deutschen Alpenvereins belegt (AAJ 1982), die Liste nennt ihn fälschlich als Weg der Erstbesteigung. Neu gefunden sind die Westwand direkt (SummitPost, Erstbegeher nicht gefunden) und die Südseite über den südlichen Eisbruch (AAJ 1981, nur Kurzmeldung). Die West Face von SuperTopo (III, 60 Grad) ist hier mit der Westwand direkt gleichgesetzt, ob es dieselbe Linie ist, ist nicht geprüft. Nicht lesbar waren der Bericht der Erstbesteigung von 1945 (Washburn-Archiv, nur Verzeichnis gesehen), die SuperTopo-Seite (Umleitungsschleife, nur Suchtext), die PDF-Fassung des AAJ 1981 und der Bericht über die Südgrat-Linie von der Ruth-Gletscher-Seite. Das Gestein ist in keiner Quelle genannt.",
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_SILVERTHRONE_NORTH_RIDGE",
+   "name": "Nordgrat vom Brooks-Gletscher über den Silverthrone Col",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1945,
+   "erstbegeher": "Norman Bright und Frank Foster (Wikipedia, April 1945, Armee-Testexpedition)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "keine Wertung, SummitPost nennt den Nordgrat den bei weitem sichersten und leichtesten Weg",
+   "grad_uiaa": "Fels 0, Eis 2",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "McGonagall-Pass",
+     "lat": 63.2328,
+     "lon": -150.7311,
+     "z": 1751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mündung des Brooks-Gletschers in den Muldrow (Lage aus dem Gitter)",
+     "lat": 63.1925,
+     "lon": -150.721,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brooks-Gletscher am Fuß des Anstiegs zum Sattel (Lage aus dem Gitter)",
+     "lat": 63.171,
+     "lon": -150.712,
+     "z": 2456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Silverthrone Col am Kopf des Brooks-Gletschers (Lage und Höhe aus dem Gitter)",
+     "lat": 63.146,
+     "lon": -150.716,
+     "z": 3343,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat auf rund 3.550 m (Lage aus dem Gitter)",
+     "lat": 63.124,
+     "lon": -150.69,
+     "z": 3554,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Silverthrone",
+     "lat": 63.11581,
+     "lon": -150.67631,
+     "z": 4029,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Muldrow-Gletscher vom McGonagall-Pass zur Mündung des Brooks-Gletschers",
+     "von_z": 1751,
+     "bis_z": 1780,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 3,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-silverthrone/150663"
+    },
+    {
+     "name": "Brooks-Gletscher bis zum Fuß des Anstiegs (Spalten, tiefer nasser Schnee)",
+     "von_z": 1780,
+     "bis_z": 2456,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
+    },
+    {
+     "name": "Aufstieg über den Gletscher zum Silverthrone Col",
+     "von_z": 2456,
+     "bis_z": 3343,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
+    },
+    {
+     "name": "Nordgrat und Mulde westlich davon bis zum Gipfel (beliebtes Skiziel)",
+     "von_z": 3343,
+     "bis_z": 4029,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Silverthrone",
+    "https://summitpost.org/mount-silverthrone/150663",
+    "http://www.supertopo.com/rock-climbing/Alaska-USA-Mount-Silverthrone-West-Face",
+    "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/",
+    "https://www.nps.gov/articles/dena-wwii-training.htm"
+   ],
+   "offen": "Die Erstbesteigung lief nach SuperTopo von Norden, deshalb gilt hier der Nordgrat als Weg der Erstbesteiger, das Jahr 1945 ist wahrscheinlich. Wikipedia nennt den 12. April 1945, andere Quellen im Suchergebnis nennen den 23. April, die Gruppe war eine Testexpedition der Armee mit Washburn (NPS Zweiter Weltkrieg). Gelesen wurde nur der Suchtext, der Bericht von 1945 selbst wurde nicht gefunden. Belegt durch SummitPost (Nordgrat über den Brooks-Gletscher, rund 15 Meilen Gletscherweg vom McGonagall-Pass, bei weitem der sicherste und leichteste Weg) und den AAJ-Bericht von Wichelns 2016 (Aufstieg über den Brooks-Gletscher zum Silverthrone Col, Gipfel am 8. Juli in einer Mulde westlich des Nordgrats, tiefer nasser Schnee). Das Lager auf 6.600 Fuß unter Mount Deception ist nicht eingetragen, weil seine Lage nicht bestimmt werden konnte. Die Linie ist aus dem Höhengitter berechnet, der Col liegt dort auf rund 3.340 m. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 4.018 m gegen 4.029 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach, weil das Gitter steile Flanken glättet. Das Gestein wird in keiner gelesenen Quelle genannt. Rang bis 1962 gilt als selbstständig, frei.",
+   "gesucht": [
+    "Mount Silverthrone Alaska Range first ascent route",
+    "1945 Silverthrone first ascent Bright Foster Army Cold Weather test Brooks Glacier American Alpine Journal",
+    "Washburn 1945 Army Air Forces test expedition Alaska Silverthrone Brooks Glacier Bright Foster summit ascent northwest ridge",
+    "\"Silverthrone\" Alaska American Alpine Journal Bright Foster Washburn 1945 first ascent route ridge Brooks Glacier \"Silverthrone\"",
+    "Abruf https://summitpost.org/mount-silverthrone/150663",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/",
+    "Abruf https://www.nps.gov/articles/dena-wwii-training.htm",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Silverthrone",
+    "Treffer http://www.supertopo.com/rock-climbing/Alaska-USA-Mount-Silverthrone-West-Face"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_MOUNT_SILVERTHRONE_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südwestgrat vom Nordarm des Ruth-Gletschers",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Heinz Strobach, Heinz Rückert und Günther Bühler (Deutscher Alpenverein, 27. Mai, Jahr nicht genannt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung, letzter eisiger Hang mit sieben Eisschrauben",
+   "grad_uiaa": "Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Nordarm des Ruth-Gletschers, Ausgangspunkt Südwestgrat (Lage geschätzt)",
+     "lat": 63.056,
+     "lon": -150.745,
+     "z": 2214,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestflanke (Lage aus dem Gitter)",
+     "lat": 63.058,
+     "lon": -150.733,
+     "z": 2601,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat auf rund 2.900 m (Lage aus dem Gitter)",
+     "lat": 63.062,
+     "lon": -150.718,
+     "z": 2907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat unter dem letzten Hang (Lage aus dem Gitter)",
+     "lat": 63.1085,
+     "lon": -150.673,
+     "z": 3455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Silverthrone",
+     "lat": 63.11581,
+     "lon": -150.67631,
+     "z": 4029,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordarm des Ruth-Gletschers vom Hochlager zum Fuß der Südwestflanke (tiefer Schnee)",
+     "von_z": 2214,
+     "bis_z": 2601,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-peaks-around-ruth-glacier-ski-ascents/"
+    },
+    {
+     "name": "Hang zum Südwestgrat",
+     "von_z": 2601,
+     "bis_z": 2907,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-peaks-around-ruth-glacier-ski-ascents/"
+    },
+    {
+     "name": "Südwestgrat bis unter den letzten Hang (Skigelände, Lage aus dem Gitter)",
+     "von_z": 2907,
+     "bis_z": 3455,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-peaks-around-ruth-glacier-ski-ascents/"
+    },
+    {
+     "name": "Letzter eisiger Hang mit sieben Eisschrauben",
+     "von_z": 3455,
+     "bis_z": 4029,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-peaks-around-ruth-glacier-ski-ascents/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-peaks-around-ruth-glacier-ski-ascents/",
+    "https://summitpost.org/mount-silverthrone/150663",
+    "https://en.wikipedia.org/wiki/Mount_Silverthrone"
+   ],
+   "offen": "Zuordnung ist teilweise eine Annahme. Die Liste nennt den Südwestgrat als Weg der Erstbesteigung, die Erstbesteigung 1945 lief aber nach SuperTopo von Norden, der Südwestgrat steht hier als belegte spätere Besteigung. Belegt durch den Bericht von Buchelt im AAJ 1982 (Gruppe des Deutschen Alpenvereins, 25. Mai bis 6. Juni, Hochlager am Nordarm des Ruth-Gletschers, am 27. Mai gingen Strobach, Rückert und Bühler durch tiefen Schnee und stiegen den letzten eisigen Hang mit sieben Eisschrauben zum Südwestgrat). Der Bericht nennt kein Jahr der Besteigung und keinen Abstieg, ob dort Ski benutzt wurden, steht für den Silverthrone nicht im Text. Ob der Südwestgrat vor 1963 begangen wurde, ist offen. Die Lage der Abschnitte ist aus dem Höhengitter berechnet, die Reihenfolge, nach der der eisige Hang unter dem Gipfel liegt, ist eine Annahme. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 4.018 m gegen 4.029 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach, weil das Gitter steile Flanken glättet. Das Gestein wird in keiner gelesenen Quelle genannt. ",
+   "gesucht": [
+    "Mount Silverthrone south ridge southwest ridge Ruth Glacier Don Sheldon Amphitheater ascent Alaska climb report",
+    "Mount Silverthrone Alaska Range first ascent route",
+    "1945 Silverthrone first ascent Bright Foster Army Cold Weather test Brooks Glacier American Alpine Journal",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-peaks-around-ruth-glacier-ski-ascents/",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Silverthrone",
+    "Abruf https://summitpost.org/mount-silverthrone/150663"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MOUNT_SILVERTHRONE_WEST_FACE_DIRECT",
+   "name": "Westwand direkt (Laron 2011)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht genannt, Wiederholung oder Besteigung von Laron am 2. September 2011 laut SummitPost",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AI3 und 60 Grad, 4.000 Fuß über dem Bergschrund",
+   "grad_uiaa": "Eis 5",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "McGonagall-Pass",
+     "lat": 63.2328,
+     "lon": -150.7311,
+     "z": 1751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kar mit Taschengletscher unter der Westwand (Lage und Höhe aus dem Gitter)",
+     "lat": 63.135,
+     "lon": -150.745,
+     "z": 2354,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund am Fuß der Westwand (4.000 Fuß unter dem Gipfel)",
+     "lat": 63.1335,
+     "lon": -150.718,
+     "z": 2810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ausgang der Rinne (2.000 Fuß unter dem Gipfel)",
+     "lat": 63.1265,
+     "lon": -150.697,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Silverthrone",
+     "lat": 63.11581,
+     "lon": -150.67631,
+     "z": 4029,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom McGonagall-Pass über den Muldrow und südlich auf dem Traleika-Gletscher, rund 9 Meilen, Lager auf der Mittelmoräne und im Kar (Höhen geschätzt)",
+     "von_z": 1751,
+     "bis_z": 2354,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face-direct-itinerary-not-recommended/800928"
+    },
+    {
+     "name": "Taschengletscher im Kar rechts am Eisbruch vorbei zum Bergschrund (hängende Seracs)",
+     "von_z": 2354,
+     "bis_z": 2810,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face-direct-itinerary-not-recommended/800928"
+    },
+    {
+     "name": "Bergschrund",
+     "von_z": 2810,
+     "bis_z": 2840,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face-direct-itinerary-not-recommended/800928"
+    },
+    {
+     "name": "Dünne Schnee und Eisrinne nach links ansteigend, erste 2.000 Fuß",
+     "von_z": 2840,
+     "bis_z": 3440,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face-direct-itinerary-not-recommended/800928"
+    },
+    {
+     "name": "Obere Schnee und Eiswand mit Stellen von AI3 und 60 Grad, letzte 2.000 Fuß",
+     "von_z": 3440,
+     "bis_z": 4029,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face-direct-itinerary-not-recommended/800928"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/west-face-direct-itinerary-not-recommended/800928",
+    "https://summitpost.org/mount-silverthrone/150663",
+    "http://www.supertopo.com/rock-climbing/Alaska-USA-Mount-Silverthrone-West-Face"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch die SummitPost-Seite West Face Direct (Zustieg südlich auf dem Traleika-Gletscher, Lager auf der Mittelmoräne, ins Kar mit Taschengletscher, rechts am Eisbruch vorbei, 4.000 Fuß Eis ab dem Bergschrund, erste 2.000 Fuß eine dünne Rinne, letzte 2.000 Fuß AI3 und 60 Grad, Abstieg über den Westgrat in die Rinne zurück zum Taschengletscher) und einen Suchtreffer von SuperTopo (West Face III, 60 Grad Schnee und Eis, Routenhöhe 5.600 Fuß, 1 bis 2 Tage, Zustieg 2 bis 6 Tage). Erstbegeher und Jahr der ersten Begehung sind nicht gelesen worden, deshalb sind Jahr und Erstbegeher offen, vor 1963 ist unbekannt. Der Zustieg ist aus dem Gitter geschätzt (Traleika-Gletscher selbst nicht im Gitter geprüft). Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 4.018 m gegen 4.029 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach, weil das Gitter steile Flanken glättet. Das Gestein wird in keiner gelesenen Quelle genannt. ",
+   "gesucht": [
+    "Mount Silverthrone Alaska Range first ascent route",
+    "Silverthrone Mount Crosson Denali traverse Eldridge Glacier climb route",
+    "Abruf https://summitpost.org/west-face-direct-itinerary-not-recommended/800928",
+    "Abruf https://summitpost.org/mount-silverthrone/150663",
+    "Treffer http://www.supertopo.com/rock-climbing/Alaska-USA-Mount-Silverthrone-West-Face"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MOUNT_SILVERTHRONE_SOUTH_ICEFALL_ROUTE",
+   "name": "Südseite über den südlichen Eisbruch (Skiaufstieg Hackett)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Steven Hackett, Rod Newcomb, Dean Moore und Jake Elkins (AAJ 1981, Jahr der Besteigung nicht genannt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung, nur Wegfindung im Eisbruch genannt",
+   "grad_uiaa": "Eis 2 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Nordarm des Ruth-Gletschers, Ausgangspunkt der Südseite (Lage geschätzt)",
+     "lat": 63.0455,
+     "lon": -150.69,
+     "z": 1995,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des südlichen Eisbruchs (Lage aus dem Gitter)",
+     "lat": 63.0615,
+     "lon": -150.672,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des südlichen Eisbruchs (Lage aus dem Gitter)",
+     "lat": 63.078,
+     "lon": -150.669,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat der Südseite (Höhe geschätzt, Quelle nennt nur Gipfelgrat)",
+     "lat": 63.1135,
+     "lon": -150.675,
+     "z": 3850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordarm des Ruth-Gletschers zum Fuß des südlichen Eisbruchs",
+     "von_z": 1995,
+     "bis_z": 2430,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-silverthrone-2/"
+    },
+    {
+     "name": "Südlicher Eisbruch, Wegfindung schwierig (Skiaufstieg)",
+     "von_z": 2430,
+     "bis_z": 2842,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-silverthrone-2/"
+    },
+    {
+     "name": "Hänge über dem Eisbruch zum Gipfelgrat",
+     "von_z": 2842,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-silverthrone/150663"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-silverthrone-2/",
+    "https://summitpost.org/mount-silverthrone/150663",
+    "http://www.supertopo.com/rock-climbing/Alaska-USA-Mount-Silverthrone-West-Face"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt nur durch eine kurze Meldung im AAJ 1981 (Hackett, Newcomb, Moore und Elkins stiegen auf Ski durch den südlichen Eisbruch zum Gipfelgrat, Wegfindung im Eisbruch ein erhebliches Problem, Abfahrt auf Ski) und durch SummitPost (der Südgrat von der Ruth-Gletscher-Seite war lange ein leichter Weg, seit dem Zerfall des Eisbruchs im Nordarm nicht mehr empfohlen). Ob die Gruppe den Gipfel selbst erreichte, sagt die Meldung nicht, sie endet am Gipfelgrat, deshalb endet der Eintrag unter dem Gipfel (Höhe 3.850 m geschätzt). Ob der Weg mit dem Südwestgrat der deutschen Gruppe zusammenfällt, ist offen. Jahr offen, vor 1963 unbekannt. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 4.018 m gegen 4.029 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach, weil das Gitter steile Flanken glättet. Das Gestein wird in keiner gelesenen Quelle genannt. ",
+   "gesucht": [
+    "Mount Silverthrone south ridge southwest ridge Ruth Glacier Don Sheldon Amphitheater ascent Alaska climb report",
+    "Mount Silverthrone Alaska Range first ascent route",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-silverthrone-2/",
+    "Abruf https://summitpost.org/mount-silverthrone/150663",
+    "Treffer http://www.supertopo.com/rock-climbing/Alaska-USA-Mount-Silverthrone-West-Face"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_SILVERTHRONE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Nordgrat vom Brooks-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung, SummitPost nennt den Nordgrat den bei weitem sichersten und leichtesten Weg",
+   "grad_uiaa": "Fels 0, Eis 2",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "McGonagall-Pass",
+     "lat": 63.2328,
+     "lon": -150.7311,
+     "z": 1751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mündung des Brooks-Gletschers in den Muldrow (Lage aus dem Gitter)",
+     "lat": 63.1925,
+     "lon": -150.721,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brooks-Gletscher am Fuß des Anstiegs zum Sattel (Lage aus dem Gitter)",
+     "lat": 63.171,
+     "lon": -150.712,
+     "z": 2456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Silverthrone Col am Kopf des Brooks-Gletschers (Lage und Höhe aus dem Gitter)",
+     "lat": 63.146,
+     "lon": -150.716,
+     "z": 3343,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat auf rund 3.550 m (Lage aus dem Gitter)",
+     "lat": 63.124,
+     "lon": -150.69,
+     "z": 3554,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Silverthrone",
+     "lat": 63.11581,
+     "lon": -150.67631,
+     "z": 4029,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Muldrow-Gletscher vom McGonagall-Pass zur Mündung des Brooks-Gletschers",
+     "von_z": 1751,
+     "bis_z": 1780,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 3,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-silverthrone/150663"
+    },
+    {
+     "name": "Brooks-Gletscher bis zum Fuß des Anstiegs (Spalten, tiefer nasser Schnee)",
+     "von_z": 1780,
+     "bis_z": 2456,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
+    },
+    {
+     "name": "Aufstieg über den Gletscher zum Silverthrone Col",
+     "von_z": 2456,
+     "bis_z": 3343,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
+    },
+    {
+     "name": "Nordgrat und Mulde westlich davon bis zum Gipfel (beliebtes Skiziel)",
+     "von_z": 3343,
+     "bis_z": 4029,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Silverthrone",
+    "https://summitpost.org/mount-silverthrone/150663",
+    "http://www.supertopo.com/rock-climbing/Alaska-USA-Mount-Silverthrone-West-Face",
+    "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/",
+    "https://www.nps.gov/articles/dena-wwii-training.htm"
+   ],
+   "offen": "Als leichtester Weg gilt der Nordgrat, weil SummitPost ihn den bei weitem sichersten und leichtesten Weg nennt und der SuperTopo-Treffer ihn ein langes beliebtes Skiziel nennt. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 4.018 m gegen 4.029 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach, weil das Gitter steile Flanken glättet. Das Gestein wird in keiner gelesenen Quelle genannt. ",
+   "gesucht": [
+    "Mount Silverthrone Alaska Range first ascent route",
+    "1945 Silverthrone first ascent Bright Foster Army Cold Weather test Brooks Glacier American Alpine Journal",
+    "Abruf https://summitpost.org/mount-silverthrone/150663",
+    "Treffer http://www.supertopo.com/rock-climbing/Alaska-USA-Mount-Silverthrone-West-Face"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_SILVERTHRONE_NORTH_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_SILVERTHRONE_ABSTIEG",
+   "name": "Üblicher Abstieg, Nordgrat zum Brooks-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung, SummitPost nennt den Nordgrat den bei weitem sichersten und leichtesten Weg",
+   "grad_uiaa": "Fels 0, Eis 2",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "McGonagall-Pass",
+     "lat": 63.2328,
+     "lon": -150.7311,
+     "z": 1751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mündung des Brooks-Gletschers in den Muldrow (Lage aus dem Gitter)",
+     "lat": 63.1925,
+     "lon": -150.721,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brooks-Gletscher am Fuß des Anstiegs zum Sattel (Lage aus dem Gitter)",
+     "lat": 63.171,
+     "lon": -150.712,
+     "z": 2456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Silverthrone Col am Kopf des Brooks-Gletschers (Lage und Höhe aus dem Gitter)",
+     "lat": 63.146,
+     "lon": -150.716,
+     "z": 3343,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat auf rund 3.550 m (Lage aus dem Gitter)",
+     "lat": 63.124,
+     "lon": -150.69,
+     "z": 3554,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Silverthrone",
+     "lat": 63.11581,
+     "lon": -150.67631,
+     "z": 4029,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Muldrow-Gletscher vom McGonagall-Pass zur Mündung des Brooks-Gletschers",
+     "von_z": 1751,
+     "bis_z": 1780,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 3,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-silverthrone/150663"
+    },
+    {
+     "name": "Brooks-Gletscher bis zum Fuß des Anstiegs (Spalten, tiefer nasser Schnee)",
+     "von_z": 1780,
+     "bis_z": 2456,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
+    },
+    {
+     "name": "Aufstieg über den Gletscher zum Silverthrone Col",
+     "von_z": 2456,
+     "bis_z": 3343,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
+    },
+    {
+     "name": "Nordgrat und Mulde westlich davon bis zum Gipfel (beliebtes Skiziel)",
+     "von_z": 3343,
+     "bis_z": 4029,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Silverthrone",
+    "https://summitpost.org/mount-silverthrone/150663",
+    "http://www.supertopo.com/rock-climbing/Alaska-USA-Mount-Silverthrone-West-Face",
+    "https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/",
+    "https://www.nps.gov/articles/dena-wwii-training.htm"
+   ],
+   "offen": "Der Abstieg folgt dem Aufstieg über den Nordgrat und den Brooks-Gletscher (Wichelns 2016 stieg auf dem Weg ab, SummitPost nennt den Weg als Normalweg). Die Wegpunkte stehen hier in Aufstiegsrichtung wie bei der Route. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 4.018 m gegen 4.029 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach, weil das Gitter steile Flanken glättet. Das Gestein wird in keiner gelesenen Quelle genannt. ",
+   "gesucht": [
+    "Mount Silverthrone Alaska Range first ascent route",
+    "\"Silverthrone\" Alaska American Alpine Journal Bright Foster Washburn 1945 first ascent route ridge Brooks Glacier \"Silverthrone\"",
+    "Abruf https://summitpost.org/mount-silverthrone/150663",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_SILVERTHRONE_NORTH_RIDGE"
+  }
+ ]
+}
