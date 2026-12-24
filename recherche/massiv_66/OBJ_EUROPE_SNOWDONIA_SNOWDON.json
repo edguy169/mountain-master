@@ -1,0 +1,1639 @@
+{
+ "ziel": "OBJ_EUROPE_SNOWDONIA_SNOWDON",
+ "name": "Snowdon",
+ "hoehe": 1085,
+ "lat": 53.0685,
+ "lon": -4.0763,
+ "gestein": [
+  {
+   "was": "Clogwyn Du'r Arddu",
+   "gestein": "Rhyolith",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Clogwyn_Du%27r_Arddu"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Clogwyn Du'r Arddu",
+   "lat": 53.0792,
+   "lon": -4.0939,
+   "z": 700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Indian_Face"
+  },
+  {
+   "art": "scharte",
+   "name": "Bwlch Coch",
+   "lat": 53.0756,
+   "lon": -4.06,
+   "z": 860,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Crib_Goch"
+  },
+  {
+   "art": "ort",
+   "name": "Llanberis",
+   "lat": 53.1167,
+   "lon": -4.119,
+   "z": 107,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.visitsnowdonia.info/snowdon-walking-routes"
+  },
+  {
+   "art": "gipfel",
+   "name": "Snowdon",
+   "lat": 53.0685,
+   "lon": -4.0763,
+   "z": 1085,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://footsteps.bangor.ac.uk/en/location/snowdon"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_GREAT_SLAB",
+   "name": "Clogwyn Du'r Arddu, Great Slab",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "erstbegeher": "Colin Kirkus und Graham Macphee, 15. Juni 1930",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VS 4c",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westpfeiler unter dem Dach",
+     "lat": 53.0795,
+     "lon": -4.0953,
+     "z": 630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durchbruch bei den Blöcken",
+     "lat": 53.07932,
+     "lon": -4.0954,
+     "z": 655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Platte nach links",
+     "lat": 53.0791,
+     "lon": -4.0952,
+     "z": 685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg oben links",
+     "lat": 53.07875,
+     "lon": -4.095,
+     "z": 720,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Durch das Dach bei den Blöcken",
+     "von_z": 630,
+     "bis_z": 655,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockandice.com/lates-news/colin-kirkus-climbings-greatest-unknown/"
+    },
+    {
+     "name": "Querung nach links zur Platte",
+     "von_z": 655,
+     "bis_z": 685,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockandice.com/lates-news/colin-kirkus-climbings-greatest-unknown/"
+    },
+    {
+     "name": "Die grosse Platte bis zum Grat",
+     "von_z": 685,
+     "bis_z": 720,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Clogwyn Du'r Arddu climbs history Great Slab Bow Llithrig White Slab Shrike Great Wall Indian Face first ascent line description",
+    "Great Slab and Great Bow Clogwyn Du'r Arddu route description pitches where it goes West Buttress East Buttress",
+    "Great Slab Clogwyn Du'r Arddu 1930 Kirkus and Bow-shaped Slab 1941 Menlove Edwards first ascent history"
+   ],
+   "quellen": [
+    "https://rockandice.com/lates-news/colin-kirkus-climbings-greatest-unknown/",
+    "https://climbing-history.org/crag/457/clogwyn-dur-arddu",
+    "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf",
+    "https://en.wikipedia.org/wiki/Clogwyn_Du%27r_Arddu"
+   ],
+   "offen": "Fünf Seillängen. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_GREAT_BOW",
+   "name": "Clogwyn Du'r Arddu, Great-Bow Combination",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1941,
+   "erstbegeher": "Kombination aus Great Slab (Kirkus, Macphee 1930) und Bow-shaped Slab (J. M. Edwards, J. Cooper, September 1941)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "HVS 5a",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg beim rötlichen Plattenfleck",
+     "lat": 53.07948,
+     "lon": -4.09575,
+     "z": 635,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Langer Riss zum Band an der Kante",
+     "lat": 53.07925,
+     "lon": -4.0959,
+     "z": 665,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung zur Rippe",
+     "lat": 53.07905,
+     "lon": -4.0956,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Great-Bow",
+     "lat": 53.0787,
+     "lon": -4.0954,
+     "z": 722,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange Verschneidungsrinne zum Band",
+     "von_z": 635,
+     "bis_z": 665,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/great_-_bow_combination-2211"
+    },
+    {
+     "name": "Über ausgesetzte Bänder zur Rippe",
+     "von_z": 665,
+     "bis_z": 690,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/great_-_bow_combination-2211"
+    },
+    {
+     "name": "Schlüsselquerung und Ausstieg",
+     "von_z": 690,
+     "bis_z": 722,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/great_-_bow_combination-2211"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Clogwyn Du'r Arddu climbs history Great Slab Bow Llithrig White Slab Shrike Great Wall Indian Face first ascent line description",
+    "Great Slab and Great Bow Clogwyn Du'r Arddu route description pitches where it goes West Buttress East Buttress",
+    "Great Slab Clogwyn Du'r Arddu 1930 Kirkus and Bow-shaped Slab 1941 Menlove Edwards first ascent history"
+   ],
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/great_-_bow_combination-2211",
+    "https://climbing-history.org/climb/7548",
+    "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf",
+    "https://climbing-history.org/crag/457/clogwyn-dur-arddu"
+   ],
+   "offen": "Jahr der Bow-shaped Slab, eine Quelle nennt 1942. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_WHITE_SLAB",
+   "name": "Clogwyn Du'r Arddu, White Slab",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": "Ron Moseley und Morty Smith, 19. April 1956",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "E2 5c (eine Stelle künstlich)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg beim angelehnten Felszacken",
+     "lat": 53.07955,
+     "lon": -4.0962,
+     "z": 630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der weissen Platte",
+     "lat": 53.0792,
+     "lon": -4.09635,
+     "z": 670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Kante der Platte",
+     "lat": 53.079,
+     "lon": -4.0964,
+     "z": 695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg White Slab",
+     "lat": 53.07865,
+     "lon": -4.0962,
+     "z": 722,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Start über die Überhänge",
+     "von_z": 630,
+     "bis_z": 670,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106694128/white-slab"
+    },
+    {
+     "name": "Platte zur linken Kante und um sie herum",
+     "von_z": 670,
+     "bis_z": 695,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106694128/white-slab"
+    },
+    {
+     "name": "Seilwurf und oberer Teil",
+     "von_z": 695,
+     "bis_z": 722,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3687/white-slab"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Clogwyn Du'r Arddu climbs history Great Slab Bow Llithrig White Slab Shrike Great Wall Indian Face first ascent line description",
+    "Llithrig and White Slab Clogwyn Du'r Arddu pitch by pitch description line",
+    "White Slab 1956 Moseley and Llithrig 1952 Joe Brown Cloggy first ascent West Buttress East Buttress history"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/106694128/white-slab",
+    "https://climbing-history.org/climb/3687/white-slab",
+    "https://climbing-history.org/crag/457/clogwyn-dur-arddu",
+    "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+   ],
+   "offen": "Sieben Seillängen, rund 170 m. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_LLITRIG",
+   "name": "Clogwyn Du'r Arddu, Llithrig",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1952,
+   "erstbegeher": "Joe Brown, 1952",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "E1 5c",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "verschneidung",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Sunset Crack",
+     "lat": 53.07955,
+     "lon": -4.0926,
+     "z": 635,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter der Verschneidung",
+     "lat": 53.07935,
+     "lon": -4.09265,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne nach der Querung",
+     "lat": 53.0792,
+     "lon": -4.0928,
+     "z": 685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüne Galerie",
+     "lat": 53.07895,
+     "lon": -4.09285,
+     "z": 735,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse oben",
+     "lat": 53.0788,
+     "lon": -4.09285,
+     "z": 750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sunset Crack",
+     "von_z": 635,
+     "bis_z": 660,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/llithrig-2151"
+    },
+    {
+     "name": "Fussquerung nach rechts in die Rinne",
+     "von_z": 660,
+     "bis_z": 685,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/llithrig-2151"
+    },
+    {
+     "name": "Verschneidung und Riss",
+     "von_z": 685,
+     "bis_z": 735,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/llithrig-2151"
+    },
+    {
+     "name": "Kurze Wand zur Terrasse",
+     "von_z": 735,
+     "bis_z": 750,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/llithrig-2151"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Clogwyn Du'r Arddu climbs history Great Slab Bow Llithrig White Slab Shrike Great Wall Indian Face first ascent line description",
+    "Llithrig and White Slab Clogwyn Du'r Arddu pitch by pitch description line",
+    "White Slab 1956 Moseley and Llithrig 1952 Joe Brown Cloggy first ascent West Buttress East Buttress history"
+   ],
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/llithrig-2151",
+    "https://theclimbersshopjoebrownblog.co.uk/blog/joe-brown-biography",
+    "https://en.wikipedia.org/wiki/Clogwyn_Du%27r_Arddu",
+    "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+   ],
+   "offen": "Der Listenname steht ohne h, die Quellen schreiben Llithrig. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_SHRIKE",
+   "name": "Clogwyn Du'r Arddu, Shrike",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1958,
+   "erstbegeher": "Joe Brown, 25. Oktober 1958",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "E2 5c",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg beim angelehnten Pfeiler",
+     "lat": 53.07925,
+     "lon": -4.0931,
+     "z": 665,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand auf den Bändern",
+     "lat": 53.07915,
+     "lon": -4.09318,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang und Kante",
+     "lat": 53.079,
+     "lon": -4.09322,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Shrike",
+     "lat": 53.07885,
+     "lon": -4.09325,
+     "z": 750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linke Seite des Pfeilers und dünner Riss",
+     "von_z": 665,
+     "bis_z": 690,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/shrike-2130"
+    },
+    {
+     "name": "Verschneidung und Überhang",
+     "von_z": 690,
+     "bis_z": 720,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/shrike-2130"
+    },
+    {
+     "name": "Zarte Querung und Riss mit grossen Griffen",
+     "von_z": 720,
+     "bis_z": 750,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/shrike-2130"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Clogwyn Du'r Arddu climbs history Great Slab Bow Llithrig White Slab Shrike Great Wall Indian Face first ascent line description",
+    "Shrike and Great Wall Cloggy East Buttress route description pitches Joe Brown Pete Crew",
+    "Shrike 1958 and Great Wall 1962 first ascent history Clogwyn Du'r Arddu where they start"
+   ],
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/clogwyn_dur_arddu_cloggy-457/shrike-2130",
+    "https://climbing-history.org/crag/457/clogwyn-dur-arddu",
+    "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf",
+    "https://en.wikipedia.org/wiki/Clogwyn_Du%27r_Arddu"
+   ],
+   "offen": "Eine Quelle nennt 1952 als Jahr, zwei nennen 1958. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_GREAT_WALL",
+   "name": "Clogwyn Du'r Arddu, Great Wall",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "Pete Crew, gesichert von Baz Ingle, 1962",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "E4 6a (mit 6 Haken Hilfe)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Great Wall",
+     "lat": 53.07945,
+     "lon": -4.09375,
+     "z": 640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand an der grossen Wand",
+     "lat": 53.07922,
+     "lon": -4.09378,
+     "z": 682,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne der zweiten Länge",
+     "lat": 53.07903,
+     "lon": -4.09385,
+     "z": 715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Great Wall",
+     "lat": 53.07885,
+     "lon": -4.09388,
+     "z": 752,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 640,
+     "bis_z": 682,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    },
+    {
+     "name": "Rinne in der zweiten Länge",
+     "von_z": 682,
+     "bis_z": 715,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/features/pete_crew_triumph_of_the_will-16574"
+    },
+    {
+     "name": "Obere Länge",
+     "von_z": 715,
+     "bis_z": 752,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Clogwyn Du'r Arddu climbs history Great Slab Bow Llithrig White Slab Shrike Great Wall Indian Face first ascent line description",
+    "Shrike and Great Wall Cloggy East Buttress route description pitches Joe Brown Pete Crew",
+    "Shrike 1958 and Great Wall 1962 first ascent history Clogwyn Du'r Arddu where they start"
+   ],
+   "quellen": [
+    "https://climbing-history.org/climb/1762/great-wall",
+    "https://climbing-history.org/crag/457/clogwyn-dur-arddu",
+    "https://www.ukclimbing.com/articles/features/pete_crew_triumph_of_the_will-16574",
+    "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+   ],
+   "offen": "Drei grosse Seillängen. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_INDIAN_FACE",
+   "name": "Clogwyn Du'r Arddu, Indian Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "Johnny Dawes, 4. Oktober 1986",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E9 6c",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Indian Face",
+     "lat": 53.07947,
+     "lon": -4.09398,
+     "z": 640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Rinne in der Wandmitte",
+     "lat": 53.07926,
+     "lon": -4.094,
+     "z": 672,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopfwand",
+     "lat": 53.07905,
+     "lon": -4.09398,
+     "z": 715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Indian Face",
+     "lat": 53.07886,
+     "lon": -4.09396,
+     "z": 752,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil zur Rinne",
+     "von_z": 640,
+     "bis_z": 672,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Indian_Face"
+    },
+    {
+     "name": "Flache Rinne ohne Sicherung",
+     "von_z": 672,
+     "bis_z": 715,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/rachel-pearce-climbs-indian-face-deadly-climbing-route/"
+    },
+    {
+     "name": "Kopfwand",
+     "von_z": 715,
+     "bis_z": 752,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/rachel-pearce-climbs-indian-face-deadly-climbing-route/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Clogwyn Du'r Arddu climbs history Great Slab Bow Llithrig White Slab Shrike Great Wall Indian Face first ascent line description",
+    "Indian Face and Master's Wall Great Wall Cloggy where the line goes Redhead Dawes description",
+    "Indian Face 1986 and Master's Wall 1983 history Dawes Moffatt start groove Great Wall pitch"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Indian_Face",
+    "https://climbing-history.org/climb/601/indian-face",
+    "https://www.climbing.com/news/rachel-pearce-climbs-indian-face-deadly-climbing-route/"
+   ],
+   "offen": "Eigentlich eine Seillänge von 45 m an der grossen Wand, darüber wird ausgestiegen. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SNOWDON_MASTER_S_WALL",
+   "name": "Master's Wall",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": "Jerry Moffatt, 14. Juli 1983",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E7 6b",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Master's Wall",
+     "lat": 53.07946,
+     "lon": -4.09415,
+     "z": 640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt von Redhead",
+     "lat": 53.07925,
+     "lon": -4.09405,
+     "z": 674,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwachstelle rechts",
+     "lat": 53.07905,
+     "lon": -4.09425,
+     "z": 715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Master's Wall",
+     "lat": 53.07886,
+     "lon": -4.09428,
+     "z": 752,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsamer Unterteil",
+     "von_z": 640,
+     "bis_z": 674,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/713/masters-wall"
+    },
+    {
+     "name": "Ausweichen nach rechts",
+     "von_z": 674,
+     "bis_z": 715,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/rachel-pearce-climbs-indian-face-deadly-climbing-route/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 715,
+     "bis_z": 752,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/713/masters-wall"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Indian Face and Master's Wall Great Wall Cloggy where the line goes Redhead Dawes description",
+    "Indian Face 1986 and Master's Wall 1983 history Dawes Moffatt start groove Great Wall pitch",
+    "Cloggy East Buttress Great Wall hard routes Master's Wall West Indian Face Face Mecca guide description"
+   ],
+   "quellen": [
+    "https://climbing-history.org/climb/713/masters-wall",
+    "https://www.climbing.com/news/rachel-pearce-climbs-indian-face-deadly-climbing-route/",
+    "https://en.wikipedia.org/wiki/Indian_Face"
+   ],
+   "offen": "Jahr und Grad aus climbing-history und Wikipedia. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SNOWDON_WEST_INDIAN_FACE",
+   "name": "West Indian Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Johnny Dawes, 21. Mai 1988",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E8",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg West Indian Face",
+     "lat": 53.07945,
+     "lon": -4.09432,
+     "z": 640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haken von A Midsummer Night's Dream",
+     "lat": 53.07926,
+     "lon": -4.09425,
+     "z": 668,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Guter Tritt der Rite of Spring",
+     "lat": 53.07915,
+     "lon": -4.09412,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg über Indian Face",
+     "lat": 53.07886,
+     "lon": -4.094,
+     "z": 752,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Haken",
+     "von_z": 640,
+     "bis_z": 668,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/2686/west-indian-face"
+    },
+    {
+     "name": "Schräg zur Indian Face",
+     "von_z": 668,
+     "bis_z": 690,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/2686/west-indian-face"
+    },
+    {
+     "name": "Oberteil der Indian Face",
+     "von_z": 690,
+     "bis_z": 752,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/2686/west-indian-face"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "West Indian Face and Face Mecca Clogwyn Du'r Arddu first ascent 1988 1989 line description",
+    "West Indian Face 1988 Dawes and Face Mecca 1989 Dixon Crilley Midsummer Night's Dream Great Wall",
+    "Cloggy East Buttress Great Wall hard routes Master's Wall West Indian Face Face Mecca guide description"
+   ],
+   "quellen": [
+    "https://climbing-history.org/climb/2686/west-indian-face",
+    "https://www.ukclimbing.com/articles/series/indian_face/facing_the_indian_by_johnny_dawes-5754"
+   ],
+   "offen": "Nur eine Begehung verzeichnet. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SNOWDON_FACE_MECCA",
+   "name": "Face Mecca",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1989,
+   "erstbegeher": "Nick Dixon, gesichert von Darrel Crilley, Juni 1989",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E9",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Face Mecca",
+     "lat": 53.07944,
+     "lon": -4.0935,
+     "z": 642,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter der Schlüsselstelle",
+     "lat": 53.07927,
+     "lon": -4.09345,
+     "z": 668,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand Face Mecca",
+     "lat": 53.07907,
+     "lon": -4.0935,
+     "z": 710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Face Mecca",
+     "lat": 53.07887,
+     "lon": -4.09352,
+     "z": 752,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Stand",
+     "von_z": 642,
+     "bis_z": 668,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/647/face-mecca"
+    },
+    {
+     "name": "Schwere Länge mit weitem Sturz",
+     "von_z": 668,
+     "bis_z": 710,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/647/face-mecca"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 710,
+     "bis_z": 752,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/647/face-mecca"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "West Indian Face and Face Mecca Clogwyn Du'r Arddu first ascent 1988 1989 line description",
+    "West Indian Face 1988 Dawes and Face Mecca 1989 Dixon Crilley Midsummer Night's Dream Great Wall",
+    "Cloggy East Buttress Great Wall hard routes Master's Wall West Indian Face Face Mecca guide description"
+   ],
+   "quellen": [
+    "https://climbing-history.org/climb/647/face-mecca",
+    "https://www.ukclimbing.com/articles/series/indian_face/facing_the_indian_by_johnny_dawes-5754"
+   ],
+   "offen": "Nur gesagt, dass sie links der Indian Face liegt und steiler ist. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SNOWDON_CRIB_GOCH_RIDGE",
+   "name": "Crib Goch Ridge (Ostgrat und Überschreitung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Scramble Grade 1",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Pen y Pass",
+     "lat": 53.0809,
+     "lon": -4.0213,
+     "z": 360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bwlch y Moch",
+     "lat": 53.077,
+     "lon": -4.044,
+     "z": 580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spitze des Ostgrats Crib Goch",
+     "lat": 53.0755,
+     "lon": -4.0545,
+     "z": 923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bwlch Coch",
+     "lat": 53.0756,
+     "lon": -4.06,
+     "z": 860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Garnedd Ugain",
+     "lat": 53.0755,
+     "lon": -4.072,
+     "z": 1065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bwlch Glas",
+     "lat": 53.0718,
+     "lon": -4.0755,
+     "z": 993,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Snowdon",
+     "lat": 53.0685,
+     "lon": -4.0763,
+     "z": 1085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad bis zum Sattel",
+     "von_z": 360,
+     "bis_z": 580,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/snowdon-horseshoe/281385"
+    },
+    {
+     "name": "Ostgrat in leichter Kletterei",
+     "von_z": 580,
+     "bis_z": 923,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/crib-goch/296764"
+    },
+    {
+     "name": "Messerscharfer Grat und drei Zacken",
+     "von_z": 923,
+     "bis_z": 860,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Crib_Goch"
+    },
+    {
+     "name": "Crib y Ddysgl",
+     "von_z": 860,
+     "bis_z": 1065,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/snowdon-horseshoe/281385"
+    },
+    {
+     "name": "Abstieg zum Bwlch Glas",
+     "von_z": 1065,
+     "bis_z": 993,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Crib_Goch"
+    },
+    {
+     "name": "Schlussanstieg",
+     "von_z": 993,
+     "bis_z": 1085,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Crib_Goch"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Crib Goch ridge scramble route description Pen y Pass Bwlch Coch pinnacles Garnedd Ugain Snowdon summit grade 1",
+    "Crib Goch first ascent history Victorian climbers traverse Snowdon Horseshoe ridge",
+    "Crib Goch east ridge scramble guide Bwlch y Moch pinnacles Crib y Ddysgl to Snowdon summit"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Crib_Goch",
+    "https://www.summitpost.org/snowdon-horseshoe/281385",
+    "https://www.summitpost.org/crib-goch/296764",
+    "https://www.blacks.co.uk/blogs/article/crib-goch-snowdonia-scramble-guide"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Die Linie geht an den Sätteln kurz runter. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_SNOWDONIA_SNOWDON_LEICHTESTER_WEG",
+   "name": "Llanberis Path (leichtester Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Llanberis",
+     "lat": 53.1167,
+     "lon": -4.119,
+     "z": 107,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halfway House",
+     "lat": 53.0975,
+     "lon": -4.101,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Clogwyn Station",
+     "lat": 53.0835,
+     "lon": -4.0825,
+     "z": 779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bwlch Glas am Ende des Wegs",
+     "lat": 53.0718,
+     "lon": -4.0755,
+     "z": 993,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Snowdon",
+     "lat": 53.0685,
+     "lon": -4.0763,
+     "z": 1085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Weg neben der Bahn",
+     "von_z": 107,
+     "bis_z": 480,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitsnowdonia.info/snowdon-walking-routes"
+    },
+    {
+     "name": "Steilerer Weg zur Station",
+     "von_z": 480,
+     "bis_z": 779,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wikishire.co.uk/wiki/Snowdon"
+    },
+    {
+     "name": "Hang zum Bwlch Glas",
+     "von_z": 779,
+     "bis_z": 993,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wikishire.co.uk/wiki/Snowdon"
+    },
+    {
+     "name": "Letzte Stufe zum Gipfel",
+     "von_z": 993,
+     "bis_z": 1085,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitsnowdonia.info/snowdon-walking-routes"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Snowdon easiest route Llanberis Path description length ascent first recorded ascent 1639 Thomas Johnson"
+   ],
+   "quellen": [
+    "https://www.visitsnowdonia.info/snowdon-walking-routes",
+    "https://wikishire.co.uk/wiki/Snowdon",
+    "https://footsteps.bangor.ac.uk/en/location/snowdon"
+   ],
+   "offen": "Erste belegte Besteigung des Bergs 1639 durch Thomas Johnson, der Weg dabei ist nicht belegt. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_SNOWDONIA_SNOWDON_ABSTIEG",
+   "name": "Abstieg über den Llanberis Path",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Llanberis",
+     "lat": 53.1167,
+     "lon": -4.119,
+     "z": 107,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halfway House",
+     "lat": 53.0975,
+     "lon": -4.101,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Clogwyn Station",
+     "lat": 53.0835,
+     "lon": -4.0825,
+     "z": 779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bwlch Glas am Ende des Wegs",
+     "lat": 53.0718,
+     "lon": -4.0755,
+     "z": 993,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Snowdon",
+     "lat": 53.0685,
+     "lon": -4.0763,
+     "z": 1085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Weg neben der Bahn",
+     "von_z": 107,
+     "bis_z": 480,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitsnowdonia.info/snowdon-walking-routes"
+    },
+    {
+     "name": "Steilerer Weg zur Station",
+     "von_z": 480,
+     "bis_z": 779,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wikishire.co.uk/wiki/Snowdon"
+    },
+    {
+     "name": "Hang zum Bwlch Glas",
+     "von_z": 779,
+     "bis_z": 993,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wikishire.co.uk/wiki/Snowdon"
+    },
+    {
+     "name": "Letzte Stufe zum Gipfel",
+     "von_z": 993,
+     "bis_z": 1085,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitsnowdonia.info/snowdon-walking-routes"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Snowdon easiest route Llanberis Path description length ascent first recorded ascent 1639 Thomas Johnson"
+   ],
+   "quellen": [
+    "https://www.visitsnowdonia.info/snowdon-walking-routes",
+    "https://wikishire.co.uk/wiki/Snowdon"
+   ],
+   "offen": "Gleiche Linie wie der Llanberis Path, hinunter. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_SNOWDONIA_SNOWDON_LEICHTESTER_WEG"
+  }
+ ]
+}
