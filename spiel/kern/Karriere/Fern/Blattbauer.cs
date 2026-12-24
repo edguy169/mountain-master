@@ -16,6 +16,10 @@ public static class Blattbauer
     {
         var drin = new bool[g.N]; void Dazu(IEnumerable<int> l) { foreach (int f in l) if (f >= 0) drin[f] = true; }
         foreach (var r in g.Routen) Dazu(r.Felder); foreach (var l in linien) Dazu(l.Felder);
+        // Wer woanders hinuntergeht, muss unten zurück zum Ausgangspunkt (P323). Hinunter geht es auf dem leichtesten Weg oder auf einer anderen Route mit demselben Ende
+        var fuesse = new Dictionary<int, HashSet<int>>(); void Zurueck(int unten, int start) { if (unten == start) return; if (!fuesse.TryGetValue(unten, out var l)) fuesse[unten] = l = new(); l.Add(start); }
+        foreach (var gruppe in g.Routen.Where(r => r.Felder.Length > 1).GroupBy(r => r.Felder[^1])) { var ab = gruppe.OrderByDescending(r => r.LeichtesterWeg).ThenBy(r => Math.Max(r.WertFels, r.WertEis)).ThenBy(r => r.LaengeM).Take(4).Select(r => r.Felder[0]).Distinct().ToArray(); foreach (int unten in ab) foreach (var r in gruppe) Zurueck(unten, r.Felder[0]); }
+        foreach (var (unten, starts) in fuesse) foreach (var weg in Bewegung.Fussweg.Viele(g, unten, starts)) Dazu(weg);
         // Der Gipfel und die Plätze gleich daneben gehören dazu, auch wenn eine Route kurz davor aufhört
         foreach (var o in g.Orte) if (o.Feld >= 0 && !drin[o.Feld] && g.Nachbarn(o.Feld).ToArray().Any(n => drin[n])) drin[o.Feld] = true;
         var karte = Enumerable.Range(0, g.N).Where(f => drin[f]).ToArray(); int n = karte.Length; var nr = new Dictionary<int, int>(n); for (int i = 0; i < n; i++) nr[karte[i]] = i;

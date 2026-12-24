@@ -105,7 +105,7 @@ public sealed class Gefahrenlage
     {
         var schnee = _v.Schnee(tag, uhr); var (d, h) = Verhaeltnisse.Zeit(tag, uhr);
         var l = Haenge.Ueber(f).Select(x => (Hang: x, Stufe: _welt.Schnee.LawinenstufeBei(schnee.Neuschnee(Haenge.Feld(x))))).Where(x => Haenge.Trifft(x.Hang, f, x.Stufe)).Select(x => (x.Hang, P: R.VonSelbst(x.Stufe))).ToArray();
-        double u = _woher[((long)f << 24) + Wetter.TagNr(d) * 24L + (int)h] * l.Sum(x => x.P);
+        double u = _woher[((long)_g.WurfNr(f) << 24) + Wetter.TagNr(d) * 24L + (int)h] * l.Sum(x => x.P);
         foreach (var (x, p) in l) if ((u -= p) < 0) return x;
         return l.Length > 0 ? l[^1].Hang : _g.LawinenHang[f];         // wo sich keiner findet, bleibt es offen
     }
@@ -170,7 +170,7 @@ public sealed class Gefahrenlage
             {
                 double p = e.Von(was);
                 if (p <= 0) continue;
-                long stelle = (((long)f * 8 + (int)was) << 20) + Wetter.TagNr(d) * 24L + (int)h;
+                long stelle = (((long)_g.WurfNr(f) * 8 + (int)was) << 20) + Wetter.TagNr(d) * 24L + (int)h;
                 if (was != Einschlag.Stein) { if (_wurf[stelle] < p) Dann(_wann[stelle], false, -1); continue; }
                 // Nur wenn der Wurf dazwischen liegt, kommt es darauf an, ob gerade jemand darüber klettert
                 foreach (int k in kletterer) { double u = new FesterWurfZu(_wurf, k)[stelle]; if (u < Math.Min(1, p * R.ObenMal)) Dann(new FesterWurfZu(_wann, k)[stelle], u >= p, k); }

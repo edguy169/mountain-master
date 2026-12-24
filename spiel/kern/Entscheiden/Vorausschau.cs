@@ -235,7 +235,7 @@ public sealed class Vorausschau
     /// <summary>Was ihnen droht, wenn sie so lange hierbleiben.</summary>
     public double[] Bleiben(IReadOnlyList<Mitglied> leute, int feld, DateTime wann, double stunden)
     {
-        if (Schnell is { } fern) return fern.Bleiben(leute, feld, wann, stunden);
+        if (Schnell is { } fern && (Karriere.Fern.Fernblick.Test & 16) == 0) return fern.Bleiben(leute, feld, wann, stunden);
         DateOnly tag; double uhr; var g = new Geher[leute.Count]; for (int i = 0; i < g.Length; i++) g[i] = leute[i].Geher;
         IReadOnlyList<EigeneKarte>? karten = leute.All(l => l.Karte is not null) ? leute.Select(l => l.Karte!).ToArray() : null;
         // Ein Meter Weg, damit die Stunden zählen, das Auslösen beim Gehen fällt dabei nicht ins Gewicht
@@ -308,11 +308,11 @@ public sealed class Vorausschau
                 int f = x.Feld; if (k.Gefahr(f) != Wissensstufe.Grau && k.Schwierigkeit(f) >= Wissensstufe.ZiemlichSicher) continue;
                 double dx = _g.X[f] - _g.X[hier], dy = _g.Y[f] - _g.Y[hier], dz = _g.Z[f] - _g.Z[hier]; bool nah = dx * dx + dy * dy + dz * dz <= Lernen.Nah * Lernen.Nah;
                 if (!nah && !frei) continue;
-                w ??= new FesterWurf($"umsehen|{k.Kennung}|{hier}|{Wetter.TagNr(DateOnly.FromDateTime(jetzt))}");
-                double chance = erkennt * (nah ? r.GefahrNah * (frei ? 1 : .5) : r.GefahrOhneFernglas); var u = Gefahrenart.Keine; long n = _g.N; uint hang = _g.LawinenHang[f];
-                if (_g.StufeLawine[f] > 0 && w.Value[hang > 0 ? -(long)hang - 1 : f] >= chance) u |= Gefahrenart.Lawine;
-                if (_g.StufeStein[f] > 0 && w.Value[n + f] >= chance) u |= Gefahrenart.Steinschlag;
-                if (_g.StufeSerac[f] > 0 && w.Value[2 * n + f] >= chance) u |= Gefahrenart.Serac;
+                w ??= new FesterWurf($"umsehen|{k.Kennung}|{_g.WurfNr(hier)}|{Wetter.TagNr(DateOnly.FromDateTime(jetzt))}");
+                double chance = erkennt * (nah ? r.GefahrNah * (frei ? 1 : .5) : r.GefahrOhneFernglas); var u = Gefahrenart.Keine; long n = _g.WurfN, nr = _g.WurfNr(f); uint hang = _g.LawinenHang[f];
+                if (_g.StufeLawine[f] > 0 && w.Value[hang > 0 ? -(long)hang - 1 : nr] >= chance) u |= Gefahrenart.Lawine;
+                if (_g.StufeStein[f] > 0 && w.Value[n + nr] >= chance) u |= Gefahrenart.Steinschlag;
+                if (_g.StufeSerac[f] > 0 && w.Value[2 * n + nr] >= chance) u |= Gefahrenart.Serac;
                 k.Lerne(f, Wissen.Packe(nah ? 2 : 1, nah ? 2 : 1, nah, u)); neu = true;
             }
         return neu;

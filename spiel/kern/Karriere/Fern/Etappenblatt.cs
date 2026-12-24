@@ -52,7 +52,7 @@ public sealed class Etappenblatt
     public required Einblick[] Einblicke { get; init; }
 
     /// <summary>Das Gelände für den Rechenkern. Es enthält nur, was im Blatt steht, gerechnet wird darauf wie auf jeder Karte.</summary>
-    public Gelaende Gelaende => _gelaende ??= new Gelaende(Massiv.Aus(this)) { Schutz = Schutz };
+    public Gelaende Gelaende => _gelaende ??= new Gelaende(Massiv.Aus(this)) { Schutz = Schutz, VonKarte = (AufKarte, KartenN) };
     private Gelaende? _gelaende;
 
     public bool EndetInDerWand(int feld) => Array.BinarySearch(WandEnden, feld) >= 0;

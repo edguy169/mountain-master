@@ -128,7 +128,7 @@ public sealed partial class Fernblick
     private double Abzug(Kopf k, int feld) { double z = _g.Z[feld]; return z <= 6000 ? k.Abzug : k.K.Stellenabzug(z); }
 
     /// <summary>Etwas an der Ausrüstung oder am Wissen hat sich geändert, alles wird neu geschätzt.</summary>
-    public void Vergiss() { _gemerkt.Clear(); _koepfe.Clear(); }
+    public void Vergiss() { _gemerkt.Clear(); _koepfe.Clear(); NeueHaken(); _hakenZahl = -1; }
 
     // ---- Die Aussicht an einer Stelle -----------------------------------------------------------------------------------------------------------------
 
@@ -159,7 +159,8 @@ public sealed partial class Fernblick
     }
     private double _hakenZahl = -1;
     /// <summary>Statt alles zu vergessen: Neu geschätzt wird nur, wo jemand etwas anderes weiß als vorher, und bei neuen Haken.</summary>
-    internal void NeuesWissen(double haken) { if (haken != _hakenZahl) { _hakenZahl = haken; NeueHaken(); } }
+    internal static int Test = int.Parse(Environment.GetEnvironmentVariable("MM_TEST") ?? "0");
+    internal void NeuesWissen(double haken) { if ((Test & 8) != 0) { Vergiss(); NeueHaken(); return; } if (haken != _hakenZahl) { _hakenZahl = haken; NeueHaken(); } }
 
     /// <summary>Was beim Klettern selbst herauskommt, je Person.</summary>
     private sealed class Klettern

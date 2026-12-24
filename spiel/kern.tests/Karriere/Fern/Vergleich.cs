@@ -92,6 +92,33 @@ public static class Vergleich
         for (int i = 0; i < n; i++) { l[i] = MountainMaster.Kern.NeuerKletterer.AusVorlage(haupt.Anlage, kartei, w, new Vorlage(wer, (Vorlagenstufe)stufe), jahr).Fertig(kartei, w); l[i].Nummer = 1_000_000 + nr * 10 + i; } return l;
     }
 
+    public sealed record Paar(string Route, DateOnly Tag, Ausgang Nah, Ausgang Fern);
+    /// <summary>Dieselben Leute, dieselbe Route, dieselbe Welt und derselbe Würfel, einmal auf der Karte und einmal auf dem Blatt.</summary>
+    public static List<Paar> Paare(string gegend, int zahl, int jahr, double hoechstens, Action<string>? sage = null, int jeWelt = 25)
+    {
+        using var haupt = Karte(gegend); var blatt = Blattdatei.Lies(Blattdatei.Schreibe(Etappenblaetter.Baue(haupt, false))); var l = new List<Paar>(); Spielkern? fern = null; double tNah = 0, tFern = 0; var w = new Zufall("paare" + gegend);
+        var rs = blatt.Routen.Where(r => r.Felder.Length > 3 && !r.Versuch && r.Felder.Max(f => blatt.Gelaende.Z[f]) <= hoechstens).OrderBy(r => r.Id, StringComparer.Ordinal).ToArray();
+        for (int i = 0; i < zahl; i++)
+        {
+            if (i % jeWelt == 0) { long saat = 7000 + i / jeWelt; haupt.BaueWelt(jahr, saat); fern = FuerBlatt(haupt, blatt, jahr, saat); if (Environment.GetEnvironmentVariable("MM_FERN") == "genau") typeof(Vorausschau).GetProperty("Schnell", (System.Reflection.BindingFlags)(-1))!.SetValue(fern.Vorausschau, null); }
+            var r = rs[(int)w.RandRange(rs.Length)]; var tag = new DateOnly(jahr, 6, 1).AddDays((int)w.RandRange(90)); var leute = Leute(haupt, r, r.Felder.Max(f => blatt.Gelaende.Z[f]), i, w, jahr);
+            Ausgang Eine(Spielkern k) { var t = BeginneFern(k, leute, k.Gelaende!.Route(r.Id)!, tag, Zielgewicht.Gross, new Zufall(100000 + i)); t.Laufe(); var a = Werte(t); a.Ereignisse = t.Ereignisse.Count; BeendeFern(k, leute); return a; }
+            var u = Stopwatch.StartNew(); var nah = Eine(haupt); tNah += u.Elapsed.TotalMilliseconds; u.Restart(); var f2 = Eine(fern!); tFern += u.Elapsed.TotalMilliseconds; l.Add(new Paar(r.Id, tag, nah, f2));
+            if (sage is not null && (nah.Oben != f2.Oben || nah.Tote != f2.Tote || Math.Abs(nah.Stunden - f2.Stunden) > 1)) sage($"   {i,4} {r.Id} {tag:dd.MM.} oben {nah.Oben}/{f2.Oben} tot {nah.Tote}/{f2.Tote} {nah.Stunden:0.0}/{f2.Stunden:0.0} h, erstes anderes Ereignis: {Erstes(nah.Tour, f2.Tour)}");
+        }
+        sage?.Invoke($"{gegend}: {zahl} Touren, nah {tNah / zahl:0.0} ms, fern {tFern / zahl:0.0} ms je Tour"); return l;
+    }
+    private static string Erstes(Bergtour a, Bergtour b)
+    {
+        List<string> L(Bergtour t) => t.Ereignisse.Where(e => e.Art.Kennung is not ("berg.kein_zurueck" or "berg.wird_zu_heiss" or "berg.murrt" or "berg.widerspricht")).Select(e => $"{e.Art.Kennung} {e.Tag:dd.MM.} {e.Uhr:0.00}").ToList(); var la = L(a); var lb = L(b);
+        for (int i = 0; i < Math.Max(la.Count, lb.Count); i++) { string S(Bergtour t) { var x = ReferenceEquals(t, a) ? la : lb; return i < x.Count ? x[i] : "keins"; } if (S(a) != S(b)) return $"Nr. {i} {S(a)} gegen {S(b)}"; } return "keins";
+    }
+    public static void ZeigePaare(string gegend, int zahl, double hoechstens, TextWriter aus)
+    {
+        var l = Paare(gegend, zahl, 1975, hoechstens, aus.WriteLine); void Z(string was, Func<Ausgang, double> f) { double a = l.Average(x => f(x.Nah)), b = l.Average(x => f(x.Fern)); aus.WriteLine($"   {was,-22} nah {a,8:0.0000}  fern {b,8:0.0000}  Unterschied {(a == 0 ? 0 : (b / a - 1) * 100),6:0.0} %"); }
+        Z("Gipfel", x => x.Oben ? 1 : 0); Z("Stunden", x => x.Stunden); Z("Tote", x => x.Tote); Z("schwer verletzt", x => x.Schwer); Z("schwer erfroren", x => x.Frost); aus.WriteLine($"   gleich in allem: {l.Count(x => x.Nah.Oben == x.Fern.Oben && x.Nah.Tote == x.Fern.Tote && x.Nah.Schwer == x.Fern.Schwer && Math.Abs(x.Nah.Stunden - x.Fern.Stunden) < .01)} von {l.Count}");
+    }
+
     /// <summary>Eine Woche im Juli, so viele Touren an allen Bergen, für die es ein Blatt gibt.</summary>
     public static void Woche(string ordner, int zahl, TextWriter aus, int runden = 3)
     {

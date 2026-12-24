@@ -28,6 +28,10 @@ public sealed class Gelaende
     public Hoehengitter? Hoehen { get; }
     /// <summary>Wie geschützt jedes Feld liegt, wenn das Gelände aus einem Etappenblatt kommt und keine Höhen hat (WM-E), sonst null.</summary>
     internal byte[]? Schutz { get; init; }
+    /// <summary>Auf einem Etappenblatt steht hier zu jedem Feld seine Nummer auf der Karte und wie viele Felder die Karte hat. Feste Würfe nehmen immer die Nummer der Karte, damit fern derselbe Stein zur selben Minute fällt wie nah (P116).</summary>
+    internal (int[] Nummern, int N)? VonKarte { get; init; }
+    internal int WurfNr(int feld) => VonKarte is { } k ? k.Nummern[feld] : feld;
+    internal int WurfN => VonKarte?.N ?? N;
 
     // ---- Angaben je Feld, Bedeutung in FORMAT.md ------------------------------------------------------------------------------
 

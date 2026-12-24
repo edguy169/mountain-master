@@ -350,7 +350,7 @@ public sealed partial class Bergtour
     /// <summary>Sie tun, was beschlossen ist.</summary>
     private void Fuehre(Berggruppe g, Lagebild b, int nr)
     {
-        var w = b.Wahlen[nr]; g.GefragtAn = g.Stelle; var leute = g.Lebende.ToList(); if (leute.Count == 0) return;
+        PruefeKlar(b, nr); var w = b.Wahlen[nr]; g.GefragtAn = g.Stelle; var leute = g.Lebende.ToList(); if (leute.Count == 0) return;
         if (w.Was is Was.Weiter or Was.Schnell or Was.Haken or Was.Abstieg && g.Technik != w.Technik) foreach (var s in g.Seile) s.Fehlversuche = 0;
         switch (w.Was)
         {

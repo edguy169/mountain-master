@@ -61,7 +61,7 @@ public sealed class Wechten
             {
                 var (sturm, z) = Tag(stufe, t);
                 if (t <= weg) return 0;                                                    // seitdem war kein Sturm
-                if (_wurf[(long)feld * 40000 + t] < _r.WechteBricht(groesse, z)) return 0;
+                if (_wurf[(long)g.WurfNr(feld) * 40000 + t] < _r.WechteBricht(groesse, z)) return 0;
                 if (sturm) return groesse;
             }
         }

@@ -31,6 +31,18 @@ public static class Fussweg
         return null;
     }
 
+    /// <summary>Dieselben Wege von einem Feld zu vielen auf einmal, für das Werkzeug der Etappenblätter (WM-E).</summary>
+    internal static IEnumerable<int[]> Viele(Gelaende g, int von, IEnumerable<int> nach)
+    {
+        var offenZiele = nach.Where(z => z != von).ToHashSet(); var ziele = offenZiele.ToArray(); if (ziele.Length == 0) return Array.Empty<int[]>(); var b = g.Berg; var weit = new double[g.N]; Array.Fill(weit, double.PositiveInfinity); weit[von] = 0; var vor = new int[g.N]; vor[von] = -1; var fertig = new bool[g.N]; var offen = new PriorityQueue<int, double>(); offen.Enqueue(von, 0);
+        while (offenZiele.Count > 0 && offen.TryDequeue(out int f, out _))
+        {
+            if (fertig[f]) continue; fertig[f] = true; offenZiele.Remove(f); double w = weit[f], mf = Mal(g, f);
+            for (int s = b.NachbarVon[f]; s < b.NachbarVon[f + 1]; s++) { int n = b.Nachbar[s]; double neu = w + b.Stunden[s] * (mf + Mal(g, n)) / 2; if (!fertig[n] && neu < weit[n]) { weit[n] = neu; vor[n] = f; offen.Enqueue(n, neu); } }
+        }
+        return ziele.Where(z => fertig[z]).Select(z => { var l = new List<int>(); for (int x = z; x >= 0; x = vor[x]) l.Add(x); l.Reverse(); return l.ToArray(); });
+    }
+
     /// <summary>Wie ungern man dort geht. Eine Kletterstelle zählt so viel, dass man lieber weit außen herum läuft.</summary>
     private static double Mal(Gelaende g, int f)
     {

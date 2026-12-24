@@ -277,7 +277,7 @@ public sealed partial class Unterwegs
     }
 
     /// <summary>Ein fester Wurf für das, was nur erzählt wird. Der Würfel des Spiels wird davon nicht berührt.</summary>
-    private double Zeigt(Geher wer, Stelle st, DateOnly tag, double uhr, int versuch, int was) => new FesterWurf($"{_welt.Wetter.Saat}|erzählt|{wer.Wer.Nummer}|{Wetter.TagNr(tag)}")[((long)st.FeldVon * 64 + versuch % 64) * 48 + (int)uhr * 2 + was];
+    private double Zeigt(Geher wer, Stelle st, DateOnly tag, double uhr, int versuch, int was) => new FesterWurf($"{_welt.Wetter.Saat}|erzählt|{wer.Wer.Nummer}|{Wetter.TagNr(tag)}")[((long)Rechnung.G.WurfNr(st.FeldVon) * 64 + versuch % 64) * 48 + (int)uhr * 2 + was];
 
     /// <summary>Nach einem Fehlversuch fällt manchmal etwas herunter, was man gerade in der Hand hat (P125): im Fels Hammer oder Handschuh, im Eis Pickel oder Handschuh. Auf Schnee und Eis kann es auch die Brille sein (Nachtrag S4.4c).</summary>
     private void Verliert(Lauf a, int i, int feld)
