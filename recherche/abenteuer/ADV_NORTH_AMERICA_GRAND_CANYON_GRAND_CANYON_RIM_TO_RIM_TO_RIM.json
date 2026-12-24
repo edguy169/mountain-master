@@ -1,0 +1,208 @@
+{
+ "ziel": "ADV_NORTH_AMERICA_GRAND_CANYON_GRAND_CANYON_RIM_TO_RIM_TO_RIM",
+ "name": "Grand Canyon Rim-to-Rim-to-Rim",
+ "start": {
+  "name": "South Kaibab Trailhead",
+  "lat": 36.053,
+  "lon": -112.084
+ },
+ "ende": {
+  "name": "South Kaibab Trailhead, Ziel",
+  "lat": 36.053,
+  "lon": -112.084
+ },
+ "laenge_km": 68.0,
+ "wegpunkte": [
+  {
+   "name": "South Kaibab Trailhead",
+   "lat": 36.053,
+   "lon": -112.084,
+   "z": 2200,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Phantom Ranch",
+   "lat": 36.106,
+   "lon": -112.095,
+   "z": 760,
+   "km": 11.5,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Cottonwood Campground",
+   "lat": 36.17,
+   "lon": -112.041,
+   "z": 1220,
+   "km": 22.5,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "North Kaibab Trailhead",
+   "lat": 36.217,
+   "lon": -112.057,
+   "z": 2512,
+   "km": 34.0,
+   "genau": "belegt"
+  },
+  {
+   "name": "Cottonwood Campground, Rückweg",
+   "lat": 36.17,
+   "lon": -112.041,
+   "z": 1220,
+   "km": 45.5,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Phantom Ranch, Rückweg",
+   "lat": 36.106,
+   "lon": -112.095,
+   "z": 760,
+   "km": 56.5,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "South Kaibab Trailhead, Ziel",
+   "lat": 36.053,
+   "lon": -112.084,
+   "z": 2200,
+   "km": 68.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "South Kaibab hinunter",
+   "von_km": 0.0,
+   "bis_km": 11.5,
+   "boden": "Fels",
+   "hoehe_von": 2200,
+   "hoehe_bis": 760,
+   "gefahren": [
+    "Hitze",
+    "kein Wasser",
+    "steile Kehren",
+    "Maultiere"
+   ]
+  },
+  {
+   "name": "Durch die Schlucht nach Norden",
+   "von_km": 11.5,
+   "bis_km": 22.5,
+   "boden": "Geröll",
+   "hoehe_von": 760,
+   "hoehe_bis": 1220,
+   "gefahren": [
+    "Hitze",
+    "Sturzflut",
+    "Steinschlag"
+   ]
+  },
+  {
+   "name": "North Kaibab hinauf",
+   "von_km": 22.5,
+   "bis_km": 34.0,
+   "boden": "Fels",
+   "hoehe_von": 1220,
+   "hoehe_bis": 2512,
+   "gefahren": [
+    "Erschöpfung",
+    "Steinschlag",
+    "Eis im Winter"
+   ]
+  },
+  {
+   "name": "North Kaibab hinunter",
+   "von_km": 34.0,
+   "bis_km": 45.5,
+   "boden": "Fels",
+   "hoehe_von": 2512,
+   "hoehe_bis": 1220,
+   "gefahren": [
+    "Eis im Winter",
+    "Steinschlag"
+   ]
+  },
+  {
+   "name": "Zurück zur Phantom Ranch",
+   "von_km": 45.5,
+   "bis_km": 56.5,
+   "boden": "Geröll",
+   "hoehe_von": 1220,
+   "hoehe_bis": 760,
+   "gefahren": [
+    "Hitze",
+    "Sturzflut"
+   ]
+  },
+  {
+   "name": "South Kaibab hinauf",
+   "von_km": 56.5,
+   "bis_km": 68.0,
+   "boden": "Fels",
+   "hoehe_von": 760,
+   "hoehe_bis": 2200,
+   "gefahren": [
+    "Hitze",
+    "kein Wasser",
+    "Erschöpfung"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "Mai und September bis Oktober",
+  "temperatur": "unten im Sommer über 40 Grad, am Nordrand im Winter weit unter null (geschätzt)",
+  "wind": "meist schwach bis mäßig, am Rand böig (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1891,
+   "wer": "erste bekannte doppelte Querung zu Fuß, noch auf anderen Wegen, Name in der gelesenen Stelle nicht genannt",
+   "quelle": "https://ultrarunninghistory.com/grand-canyon-rim-to-rim-1/"
+  },
+  {
+   "art": "schnellster",
+   "jahr": 2016,
+   "wer": "Jim Walmsley, 5 Stunden 55 Minuten 20 Sekunden am 4.10.2016",
+   "quelle": "https://www.trailrunnermag.com/people/news/jim-walmsley-destroys-grand-canyon-r2r2r-record/"
+  }
+ ],
+ "stand_1963": "Beide Wege fertig (South Kaibab 1925, North Kaibab 1928). Querungen von Rand zu Rand in einem Tag waren bekannt, doppelte Querungen gab es schon seit 1891.",
+ "anreise": {
+  "wie": "Mit Auto oder Bahn zum Südrand (Bahn seit 1901)",
+  "ab_jahr": 1901,
+  "erlaubnis": "Für einen Tageslauf keine Erlaubnis, zum Übernachten eine Genehmigung des Nationalparks (nicht nachgeprüft)"
+ },
+ "stationen": [
+  {
+   "name": "Phantom Ranch",
+   "baujahr": 1922,
+   "lat": 36.106,
+   "lon": -112.095
+  },
+  {
+   "name": "South Kaibab Trail",
+   "baujahr": 1925,
+   "lat": 36.053,
+   "lon": -112.084
+  },
+  {
+   "name": "North Kaibab Trail",
+   "baujahr": 1928,
+   "lat": 36.217,
+   "lon": -112.057
+  }
+ ],
+ "varianten": "Bright Angel und North Kaibab statt South Kaibab (etwas länger, mehr Wasser).",
+ "quellen": [
+  "https://www.trailrunnermag.com/people/news/jim-walmsley-destroys-grand-canyon-r2r2r-record/",
+  "https://www.irunfar.com/jim-walmsleys-grand-canyon-r2r2r-and-r2r-fkt-report",
+  "https://ultrarunninghistory.com/grand-canyon-rim-to-rim-1/",
+  "https://ultrarunninghistory.com/grand-canyon-rim-to-rim-2/",
+  "https://en.wikipedia.org/wiki/North_Kaibab_Trail",
+  "https://www.outsideonline.com/2299261/rim-rim-rim-trail-diary?scope=anon",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Koordinaten, Zwischenhöhen und Kilometer geschätzt, Gesamtlänge 68 km (42 Meilen) belegt. Kein Winter oder Alleinrekord gefunden. Spätere Bestzeiten nach 2016 nicht geprüft."
+}
