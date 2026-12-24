@@ -1,0 +1,3652 @@
+{
+ "ziel": "NEU|Franconia Notch|Cannon Cliff",
+ "name": "Cannon Cliff",
+ "hoehe": 1240,
+ "lat": 44.1565,
+ "lon": -71.6984,
+ "offen": "Alle Kletterlinien sind geschätzt, die Routen enden am oberen Wandrand unter dem Gipfel. Ohne Beschreibung und nicht eingetragen: Raven Crack, Lightning Crack, Ambrosia, Consolation Prize, Condescender. Kurze Routen mit einer Seillänge (Slow and Easy, Sticky Fingers) fehlen.",
+ "gestein": [
+  {
+   "was": "ganze Wand",
+   "gestein": "Granit",
+   "fest": "brüchig",
+   "quelle": "https://www.mountainproject.com/area/107340274/cannon-cliff"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Moby Grape Einstieg",
+   "lat": 44.1584,
+   "lon": -71.68457,
+   "z": 814,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+  },
+  {
+   "art": "markant",
+   "name": "Früherer Platz des Old Man",
+   "lat": 44.1606,
+   "lon": -71.6835,
+   "z": 935,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.mountainproject.com/area/107340274/cannon-cliff"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Cannon Mountain",
+   "lat": 44.15669,
+   "lon": -71.69862,
+   "z": 1240,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_CANNON_CLIFF_WHITNEY_GILMAN",
+   "name": "Whitney Gilman Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1929,
+   "erstbegeher": "Hassler Whitney, Bradley Gilman",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Whitney Gilman Ridge, Einstieg",
+     "lat": 44.1564,
+     "lon": -71.68662,
+     "z": 845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whitney Gilman Ridge, Unter der Verschneidung",
+     "lat": 44.15655,
+     "lon": -71.68689,
+     "z": 889,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whitney Gilman Ridge, Stand 2",
+     "lat": 44.15664,
+     "lon": -71.68707,
+     "z": 916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whitney Gilman Ridge, Stand 3",
+     "lat": 44.15674,
+     "lon": -71.68726,
+     "z": 946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whitney Gilman Ridge, Stand 4",
+     "lat": 44.15689,
+     "lon": -71.68752,
+     "z": 988,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whitney Gilman Ridge, Stand 5",
+     "lat": 44.15701,
+     "lon": -71.68775,
+     "z": 1024,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whitney Gilman Ridge, Ausstieg",
+     "lat": 44.1571,
+     "lon": -71.68792,
+     "z": 1050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse an der Stirnseite, etwa 40 Meter",
+     "von_z": 845,
+     "bis_z": 889,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105872668/whitney-gilman-ridge?print=1"
+    },
+    {
+     "name": "Kante der Schuppe, dann nach links leichter",
+     "von_z": 889,
+     "bis_z": 916,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105872668/whitney-gilman-ridge?print=1"
+    },
+    {
+     "name": "Braune V Rinne mit Haken, oben nach links aus dem Steinschlag",
+     "von_z": 916,
+     "bis_z": 946,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105872668/whitney-gilman-ridge?print=1"
+    },
+    {
+     "name": "Breiter Riss am Block und ausgesetzte Pipe Länge an der Nordseite",
+     "von_z": 946,
+     "bis_z": 988,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105872668/whitney-gilman-ridge?print=1"
+    },
+    {
+     "name": "Schräge Platte und Verschneidung",
+     "von_z": 988,
+     "bis_z": 1024,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105872668/whitney-gilman-ridge?print=1"
+    },
+    {
+     "name": "Flache Verschneidung mit alten Haken",
+     "von_z": 1024,
+     "bis_z": 1050,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105872668/whitney-gilman-ridge?print=1"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cannon Cliff rock climbing routes Whitney-Gilman Ridge Moby Grape VMC Direct Direct first ascent history",
+    "Seite geöffnet https://www.mountainproject.com/route/105872668/whitney-gilman-ridge?print=1 (Whitney Gilman)"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/105872668/whitney-gilman-ridge?print=1",
+    "https://summitpost.org/cannon-mtn-climbing/489932",
+    "https://www.vftt.org/goto/post?id=329602"
+   ],
+   "offen": "3. August 1929, markanter Grat links an der Wand. Oben loser Fels. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_MOBY_GRAPE",
+   "name": "Moby Grape",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Joe Cote, Roger Martin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Moby Grape, Einstieg",
+     "lat": 44.1584,
+     "lon": -71.68436,
+     "z": 814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moby Grape, Kopf von Reppys Riss",
+     "lat": 44.15853,
+     "lon": -71.68461,
+     "z": 852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moby Grape, Dreiecksdach",
+     "lat": 44.15864,
+     "lon": -71.6848,
+     "z": 882,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moby Grape, Bogen",
+     "lat": 44.15873,
+     "lon": -71.68497,
+     "z": 908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moby Grape, Finger of Fate",
+     "lat": 44.15879,
+     "lon": -71.68509,
+     "z": 926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moby Grape, Stand 5",
+     "lat": 44.15891,
+     "lon": -71.68531,
+     "z": 960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moby Grape, The Cave",
+     "lat": 44.15895,
+     "lon": -71.68539,
+     "z": 973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moby Grape, Ausstieg",
+     "lat": 44.1591,
+     "lon": -71.68566,
+     "z": 1015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Reppys Crack, Handriss, etwa 55 Meter",
+     "von_z": 814,
+     "bis_z": 852,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105884815/moby-grape?print=1"
+    },
+    {
+     "name": "Brüchiger Fels mit Kamin, dann Risse zum Dreiecksdach",
+     "von_z": 852,
+     "bis_z": 882,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105884815/moby-grape?print=1"
+    },
+    {
+     "name": "Schuppenreihe zur gebogenen Verschneidung",
+     "von_z": 882,
+     "bis_z": 908,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105884815/moby-grape?print=1"
+    },
+    {
+     "name": "Über den Bogen zum Finger of Fate, ungesicherte Platte",
+     "von_z": 908,
+     "bis_z": 926,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105884815/moby-grape?print=1"
+    },
+    {
+     "name": "Gang, Platte und Risse bis zum gefallenen Pfeiler",
+     "von_z": 926,
+     "bis_z": 960,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105884815/moby-grape?print=1"
+    },
+    {
+     "name": "Verschneidung zum Dach",
+     "von_z": 960,
+     "bis_z": 973,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105884815/moby-grape?print=1"
+    },
+    {
+     "name": "Unterbrochene Risse und Platten",
+     "von_z": 973,
+     "bis_z": 1015,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105884815/moby-grape?print=1"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cannon Cliff rock climbing routes Whitney-Gilman Ridge Moby Grape VMC Direct Direct first ascent history",
+    "Seite geöffnet https://mountainproject.com/route/105884815/moby-grape?print=1 (Moby Grape)"
+   ],
+   "quellen": [
+    "https://mountainproject.com/route/105884815/moby-grape?print=1",
+    "https://www.mountainproject.com/v/105884815"
+   ],
+   "offen": "Mitte des Conn Pfeilers. Die erste Länge ist Reppys Crack (1965 Phil Nelson, Allen Wedgewood). Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_LAKEVIEW",
+   "name": "Lakeview",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Dan Brodien, Roger Damon, Andy Fisher",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lakeview, Einstieg",
+     "lat": 44.1594,
+     "lon": -71.68325,
+     "z": 804,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lakeview, Stand 1",
+     "lat": 44.1595,
+     "lon": -71.68345,
+     "z": 831,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lakeview, Stand 2",
+     "lat": 44.15962,
+     "lon": -71.68367,
+     "z": 863,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lakeview, Stand 3",
+     "lat": 44.15974,
+     "lon": -71.68388,
+     "z": 893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lakeview, Stand 4",
+     "lat": 44.15983,
+     "lon": -71.68406,
+     "z": 919,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lakeview, Lunch Ledge",
+     "lat": 44.15992,
+     "lon": -71.68422,
+     "z": 941,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lakeview, Stand 6",
+     "lat": 44.16,
+     "lon": -71.68437,
+     "z": 963,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lakeview, Ausstieg",
+     "lat": 44.1601,
+     "lon": -71.68455,
+     "z": 989,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte und Verschneidung, etwa 36 Meter",
+     "von_z": 804,
+     "bis_z": 831,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon"
+    },
+    {
+     "name": "Quergang über den Überhang, breiter Riss",
+     "von_z": 831,
+     "bis_z": 863,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon"
+    },
+    {
+     "name": "Ungesicherte Reibungsplatte",
+     "von_z": 863,
+     "bis_z": 893,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon"
+    },
+    {
+     "name": "Schräge Platte mit viel Querung und einer Stelle abwärts",
+     "von_z": 893,
+     "bis_z": 919,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon"
+    },
+    {
+     "name": "Lose Rinne bis Lunch Ledge",
+     "von_z": 919,
+     "bis_z": 941,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon"
+    },
+    {
+     "name": "Riss mit Gegendruck",
+     "von_z": 941,
+     "bis_z": 963,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon"
+    },
+    {
+     "name": "Reibungsplatte, Schuppe und V Kamin",
+     "von_z": 963,
+     "bis_z": 989,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cannon Cliff Old Cannon route first ascent 1928 history Black Dike 1971 Bouchard Lakeview first ascent",
+    "Cannon Cliff Lakeview 5.6 route description pitches Old Man; Duet Direct Lightning Crack Slow and Easy first ascent",
+    "Seite geöffnet https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon (Lakeview)"
+   ],
+   "quellen": [
+    "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon",
+    "https://summitpost.org/lakeview/442033",
+    "https://www.ukclimbing.com/logbook/crags/cannon_cliff-5917/lakeview-656020"
+   ],
+   "offen": "Ganz rechts an der Wand. Die ersten fünf Längen von 1962, oben die zwei letzten Längen der Route von 1933. Felssturz hat die Mitte beschädigt. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_VMC_DIRECT_DIRECT",
+   "name": "VMC Direct Direct",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": "Steve Arsenault, Sam Streibert",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10+",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "VMC Direct Direct, Einstieg",
+     "lat": 44.1578,
+     "lon": -71.68498,
+     "z": 819,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "VMC Direct Direct, Kopf des Pfeilers",
+     "lat": 44.15788,
+     "lon": -71.68512,
+     "z": 844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "VMC Direct Direct, Stand 2",
+     "lat": 44.15797,
+     "lon": -71.68529,
+     "z": 874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "VMC Direct Direct, Stand 3",
+     "lat": 44.15807,
+     "lon": -71.68547,
+     "z": 908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "VMC Direct Direct, Stand 4",
+     "lat": 44.15816,
+     "lon": -71.68565,
+     "z": 938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "VMC Direct Direct, Stand 5",
+     "lat": 44.15825,
+     "lon": -71.68581,
+     "z": 967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "VMC Direct Direct, Cows Mouth",
+     "lat": 44.15832,
+     "lon": -71.68595,
+     "z": 992,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "VMC Direct Direct, Über dem Dach",
+     "lat": 44.15837,
+     "lon": -71.68604,
+     "z": 1009,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "VMC Direct Direct, Ausstieg",
+     "lat": 44.1585,
+     "lon": -71.68628,
+     "z": 1050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plattige Verschneidung auf einen Pfeiler",
+     "von_z": 819,
+     "bis_z": 844,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106028120/vmc-direct-direct?print=1"
+    },
+    {
+     "name": "Nach rechts ziehende Verschneidung mit Untergriff",
+     "von_z": 844,
+     "bis_z": 874,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106028120/vmc-direct-direct?print=1"
+    },
+    {
+     "name": "Verschneidung und Überlappung",
+     "von_z": 874,
+     "bis_z": 908,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106028120/vmc-direct-direct?print=1"
+    },
+    {
+     "name": "Morscher Fels und Wandkletterei",
+     "von_z": 908,
+     "bis_z": 938,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106028120/vmc-direct-direct?print=1"
+    },
+    {
+     "name": "Harte Reibung, Quergang nach links",
+     "von_z": 938,
+     "bis_z": 967,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106028120/vmc-direct-direct?print=1"
+    },
+    {
+     "name": "Blockiger Aufschwung und flache Verschneidung",
+     "von_z": 967,
+     "bis_z": 992,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106028120/vmc-direct-direct?print=1"
+    },
+    {
+     "name": "Rechts aus dem Dach heraus",
+     "von_z": 992,
+     "bis_z": 1009,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106028120/vmc-direct-direct?print=1"
+    },
+    {
+     "name": "Lose, schlecht gesicherte Platten",
+     "von_z": 1009,
+     "bis_z": 1050,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106028120/vmc-direct-direct?print=1"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cannon Cliff rock climbing routes Whitney-Gilman Ridge Moby Grape VMC Direct Direct first ascent history",
+    "Cannon Cliff VMC Direct Direct, Sam's Swan Song, Vertigo, The Ghost, Labyrinth Wall route pitches first ascent",
+    "Seite geöffnet https://www.mountainproject.com/route/106028120/vmc-direct-direct?print=1 (VMC Direct Direct)"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/106028120/vmc-direct-direct?print=1",
+    "https://www.mountainproject.com/v/vmc-direct-direct/106028120",
+    "https://www.mountainproject.com/area/107340274/cannon-cliff"
+   ],
+   "offen": "7. Juni 1969 laut Bildtext. Erste freie Begehung Jeff Burns und Hans Larsen, Jahr nicht gelesen. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_BLACK_DIKE",
+   "name": "Black Dike",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "erstbegeher": "John Bouchard",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "WI4 M3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Black Dike, Einstieg",
+     "lat": 44.1567,
+     "lon": -71.6863,
+     "z": 846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Dike, Stand 1",
+     "lat": 44.15693,
+     "lon": -71.68673,
+     "z": 918,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Dike, Stand 2",
+     "lat": 44.15717,
+     "lon": -71.68716,
+     "z": 991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Dike, Ausstieg",
+     "lat": 44.1574,
+     "lon": -71.6876,
+     "z": 1063,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Eislänge",
+     "von_z": 846,
+     "bis_z": 918,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/bouchard-black-dike/?scope=anon"
+    },
+    {
+     "name": "Mixed Stelle und Eis",
+     "von_z": 918,
+     "bis_z": 991,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/bouchard-black-dike/?scope=anon"
+    },
+    {
+     "name": "Dritte Länge, nicht beschrieben",
+     "von_z": 991,
+     "bis_z": 1063,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/bouchard-black-dike/?scope=anon"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cannon Cliff Old Cannon route first ascent 1928 history Black Dike 1971 Bouchard Lakeview first ascent",
+    "Seite geöffnet https://www.climbing.com/news/bouchard-black-dike/?scope=anon (Black Dike)"
+   ],
+   "quellen": [
+    "https://www.climbing.com/news/bouchard-black-dike/?scope=anon",
+    "https://alpinist.com/video/franconia-notch-the-black-dike/"
+   ],
+   "offen": "Winterroute. 18. Dezember 1971 im Alleingang. In einem Forum steht eine Begehung im Sommer 1930, das ist nicht bestätigt. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_SAMS_SWAN_SONG",
+   "name": "Sam's Swan Song",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "Phil Nelson, Sam Streibert, Alan Wedgewood, Mike Westmacott, Sally Westmacott",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sam's Swan Song, Einstieg",
+     "lat": 44.1573,
+     "lon": -71.68557,
+     "z": 822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sam's Swan Song, Kopf des Sockelpfeilers",
+     "lat": 44.15739,
+     "lon": -71.68575,
+     "z": 856,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sam's Swan Song, Stand 2",
+     "lat": 44.15749,
+     "lon": -71.68593,
+     "z": 890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sam's Swan Song, Stand 3",
+     "lat": 44.15758,
+     "lon": -71.6861,
+     "z": 924,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sam's Swan Song, Stand 4",
+     "lat": 44.15767,
+     "lon": -71.68626,
+     "z": 954,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sam's Swan Song, Cow Pasture",
+     "lat": 44.15775,
+     "lon": -71.68641,
+     "z": 984,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sam's Swan Song, Stand 6",
+     "lat": 44.15785,
+     "lon": -71.68659,
+     "z": 1018,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sam's Swan Song, Stand 7",
+     "lat": 44.15793,
+     "lon": -71.68674,
+     "z": 1047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sam's Swan Song, Ausstieg",
+     "lat": 44.158,
+     "lon": -71.68687,
+     "z": 1073,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung oder Lightning Crack",
+     "von_z": 822,
+     "bis_z": 856,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107880132/sams-swan-song"
+    },
+    {
+     "name": "Flacher Gang",
+     "von_z": 856,
+     "bis_z": 890,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107880132/sams-swan-song"
+    },
+    {
+     "name": "Brüchige Verschneidung, durch Felsstürze verändert",
+     "von_z": 890,
+     "bis_z": 924,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107880132/sams-swan-song"
+    },
+    {
+     "name": "Weiter in der Verschneidung",
+     "von_z": 924,
+     "bis_z": 954,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107880132/sams-swan-song"
+    },
+    {
+     "name": "Leichte Bänder zur großen Nische",
+     "von_z": 954,
+     "bis_z": 984,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107880132/sams-swan-song"
+    },
+    {
+     "name": "Nach rechts ziehender Riss, Schlüsselstelle",
+     "von_z": 984,
+     "bis_z": 1018,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107880132/sams-swan-song"
+    },
+    {
+     "name": "Gerade hinauf unter das kleine Dach",
+     "von_z": 1018,
+     "bis_z": 1047,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107880132/sams-swan-song"
+    },
+    {
+     "name": "Überhängender Riss in die Vegetation",
+     "von_z": 1047,
+     "bis_z": 1073,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107880132/sams-swan-song"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cannon Cliff VMC Direct Direct, Sam's Swan Song, Vertigo, The Ghost, Labyrinth Wall route pitches first ascent",
+    "Seite geöffnet https://www.mountainproject.com/route/107880132/sams-swan-song (Sam's Swan Song)"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/107880132/sams-swan-song",
+    "https://www.mountainproject.com/route/121429380/muir"
+   ],
+   "offen": "August 1964. Linke Seite von Sam's Pfeiler. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_VERTIGO",
+   "name": "Vertigo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Paul Ross, Mike Peloquin, John Bragg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.9 A0",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vertigo, Einstieg",
+     "lat": 44.15825,
+     "lon": -71.68452,
+     "z": 814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vertigo, Langes Band",
+     "lat": 44.15835,
+     "lon": -71.6847,
+     "z": 845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vertigo, Stand 2",
+     "lat": 44.1585,
+     "lon": -71.68498,
+     "z": 892,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vertigo, Stand 3",
+     "lat": 44.15856,
+     "lon": -71.68509,
+     "z": 910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vertigo, Unter dem Half Moon Crack",
+     "lat": 44.15866,
+     "lon": -71.68528,
+     "z": 941,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vertigo, Ausstieg",
+     "lat": 44.15872,
+     "lon": -71.68539,
+     "z": 959,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung auf ein langes Band, 30 Meter",
+     "von_z": 814,
+     "bis_z": 845,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/vertigo/732096"
+    },
+    {
+     "name": "Gegendruck, Pendelzug und Verschneidung, 46 Meter",
+     "von_z": 845,
+     "bis_z": 892,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/vertigo/732096"
+    },
+    {
+     "name": "Dünner Fingerriss",
+     "von_z": 892,
+     "bis_z": 910,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/vertigo/732096"
+    },
+    {
+     "name": "Um eine Kante und Risssystem",
+     "von_z": 910,
+     "bis_z": 941,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/vertigo/732096"
+    },
+    {
+     "name": "Half Moon Crack, gebogener breiter Riss",
+     "von_z": 941,
+     "bis_z": 959,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/vertigo/732096"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cannon Cliff VMC Direct Direct, Sam's Swan Song, Vertigo, The Ghost, Labyrinth Wall route pitches first ascent",
+    "Seite geöffnet https://summitpost.org/vertigo/732096 (Vertigo)"
+   ],
+   "quellen": [
+    "https://summitpost.org/vertigo/732096",
+    "https://www.mountainproject.com/area/107340274/cannon-cliff?print=1"
+   ],
+   "offen": "Jahr und Namen aus einem Bildtext (Vorbereitung der ersten Begehung 1971, Foto Paul Ross). Endet an einem Stand knapp unter dem oberen Rand. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_THE_GHOST",
+   "name": "The Ghost",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Paul Ross, Mike Peloquin, John Bragg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.7 C2+",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "The Ghost, Einstieg",
+     "lat": 44.1576,
+     "lon": -71.68519,
+     "z": 820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Ghost, Kopf des Sockelpfeilers",
+     "lat": 44.15771,
+     "lon": -71.6854,
+     "z": 853,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Ghost, Stand 2",
+     "lat": 44.15781,
+     "lon": -71.68558,
+     "z": 882,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Ghost, Stand 3",
+     "lat": 44.15791,
+     "lon": -71.68576,
+     "z": 911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Ghost, Über der großen Überlappung",
+     "lat": 44.15801,
+     "lon": -71.68595,
+     "z": 939,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Ghost, Cow Pasture",
+     "lat": 44.15809,
+     "lon": -71.6861,
+     "z": 964,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Ghost, Ausstieg",
+     "lat": 44.1583,
+     "lon": -71.68649,
+     "z": 1026,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockige erste Länge",
+     "von_z": 820,
+     "bis_z": 853,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ryandelena.substack.com/p/the-ghost-57-c2"
+    },
+    {
+     "name": "Technisch den gebogenen Riss, dann Bohrhakenleiter",
+     "von_z": 853,
+     "bis_z": 882,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ryandelena.substack.com/p/the-ghost-57-c2"
+    },
+    {
+     "name": "Nietenleiter am weißen Streifen",
+     "von_z": 882,
+     "bis_z": 911,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ryandelena.substack.com/p/the-ghost-57-c2"
+    },
+    {
+     "name": "The Great Overlap, technisch",
+     "von_z": 911,
+     "bis_z": 939,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ryandelena.substack.com/p/the-ghost-57-c2"
+    },
+    {
+     "name": "Freikletterei zum großen Band",
+     "von_z": 939,
+     "bis_z": 964,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ryandelena.substack.com/p/the-ghost-57-c2"
+    },
+    {
+     "name": "Oben über Sam's Swan Song",
+     "von_z": 964,
+     "bis_z": 1026,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ryandelena.substack.com/p/the-ghost-57-c2"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cannon Cliff VMC Direct Direct, Sam's Swan Song, Vertigo, The Ghost, Labyrinth Wall route pitches first ascent",
+    "Seite geöffnet https://ryandelena.substack.com/p/the-ghost-57-c2 (The Ghost)"
+   ],
+   "quellen": [
+    "https://ryandelena.substack.com/p/the-ghost-57-c2",
+    "https://www.mountainproject.com/route/113453648/the-ghost",
+    "https://www.mountainproject.com/area/107340274/cannon-cliff?print=1"
+   ],
+   "offen": "Jahr und Namen aus einem Bildtext. Direkt oben über das Ghost Roof (alt A4) oder über Sam's Swan Song. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_UNION_JACK",
+   "name": "Union Jack",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "Paul Ross, Ben Wintringham, Marion Wintringham, Micheal Hartrick, Al Rubin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Union Jack, Einstieg",
+     "lat": 44.15815,
+     "lon": -71.68462,
+     "z": 818,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Union Jack, Langes Band",
+     "lat": 44.15825,
+     "lon": -71.6848,
+     "z": 848,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Union Jack, Stand 3",
+     "lat": 44.15842,
+     "lon": -71.68511,
+     "z": 899,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Union Jack, Ende",
+     "lat": 44.15855,
+     "lon": -71.68536,
+     "z": 939,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gestufte Verschneidung links der Platte",
+     "von_z": 818,
+     "bis_z": 848,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106442026"
+    },
+    {
+     "name": "Risse, links neben Vertigo",
+     "von_z": 848,
+     "bis_z": 899,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106442026"
+    },
+    {
+     "name": "Kamin",
+     "von_z": 899,
+     "bis_z": 939,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106442026"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Cannon Cliff Labyrinth Wall Direct Duet Direct Sticky Fingers Union Jack Consolation Prize route pitches FA",
+    "Seite geöffnet https://www.mountainproject.com/v/106442026 (Union Jack)"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/v/106442026",
+    "https://summitpost.org/vertigo/732096"
+   ],
+   "offen": "Die gelesene Seite nennt im Auszug den Routennamen nicht, Zuordnung von Jahr und Namen ist wahrscheinlich. Verlauf oben nicht gelesen. Linie auf der Karte geschätzt.",
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_DUET_DIRECT",
+   "name": "Duet Direct",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "erstbegeher": "Hartrich, Schwarm",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10+",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Duet Direct, Einstieg",
+     "lat": 44.1569,
+     "lon": -71.68608,
+     "z": 838,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Duet Direct, Rastplatz",
+     "lat": 44.15698,
+     "lon": -71.68624,
+     "z": 865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Duet Direct, Ende",
+     "lat": 44.15709,
+     "lon": -71.68643,
+     "z": 899,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dünne Schuppen",
+     "von_z": 838,
+     "bis_z": 865,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106269732/duet-direct"
+    },
+    {
+     "name": "Steile Verschneidung",
+     "von_z": 865,
+     "bis_z": 899,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106269732/duet-direct"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Cannon Cliff Labyrinth Wall Direct Duet Direct Sticky Fingers Union Jack Consolation Prize route pitches FA",
+    "Cannon Cliff Lakeview 5.6 route description pitches Old Man; Duet Direct Lightning Crack Slow and Easy first ascent",
+    "Seite geöffnet https://mountainproject.com/route/106269732/duet-direct (Duet Direct)"
+   ],
+   "quellen": [
+    "https://mountainproject.com/route/106269732/duet-direct",
+    "https://www.mountainproject.com/area/107340274/cannon-cliff"
+   ],
+   "offen": "Linke Seite des Duet Pfeilers, endet auf halber Höhe. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_DUET",
+   "name": "Duet",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1964,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Duet, Einstieg",
+     "lat": 44.15695,
+     "lon": -71.68602,
+     "z": 838,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Duet, Stand 1",
+     "lat": 44.15705,
+     "lon": -71.68622,
+     "z": 873,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Duet, Stand 2",
+     "lat": 44.15714,
+     "lon": -71.68638,
+     "z": 902,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Duet, Ende",
+     "lat": 44.15719,
+     "lon": -71.68647,
+     "z": 917,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Handrisse, dann blockiger Riss",
+     "von_z": 838,
+     "bis_z": 873,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106765208/duet"
+    },
+    {
+     "name": "Um die Ecke in einen großen schrägen Riss",
+     "von_z": 873,
+     "bis_z": 902,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106765208/duet"
+    },
+    {
+     "name": "Leichte Rampe",
+     "von_z": 902,
+     "bis_z": 917,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106765208/duet"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/106765208/duet",
+    "https://www.mountainproject.com/route/121429380/muir",
+    "https://mountainproject.com/route/106765208/duet?print=1"
+   ],
+   "offen": "Oberer Teil bis zum Rand gilt als lose und wird kaum geklettert. Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_MUIR",
+   "name": "Muir",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1964,
+   "erstbegeher": "L. Muir, Mary Ann Hooper, L. Story",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.7 R",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Muir, Einstieg",
+     "lat": 44.15597,
+     "lon": -71.68697,
+     "z": 832,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Muir, Unter dem Quergang",
+     "lat": 44.1562,
+     "lon": -71.6874,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Muir, Nach dem Quergang",
+     "lat": 44.15636,
+     "lon": -71.68769,
+     "z": 946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Muir, Ausstieg",
+     "lat": 44.15667,
+     "lon": -71.68827,
+     "z": 1037,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verlauf unten nicht gelesen",
+     "von_z": 832,
+     "bis_z": 900,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121429380/muir"
+    },
+    {
+     "name": "Quergang mit losen Blöcken",
+     "von_z": 900,
+     "bis_z": 946,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121429380/muir"
+    },
+    {
+     "name": "Verlauf oben nicht gelesen",
+     "von_z": 946,
+     "bis_z": 1037,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121429380/muir"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/121429380/muir",
+    "https://www.mountainproject.com/route/121429380/muir?print=1"
+   ],
+   "offen": "3. Mai 1964, südlich des Whitney Gilman Ridge. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_OLD_CANNON",
+   "name": "Old Cannon",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Old Cannon, Einstieg",
+     "lat": 44.1588,
+     "lon": -71.68393,
+     "z": 809,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Old Cannon, Old Cannon Garden",
+     "lat": 44.15908,
+     "lon": -71.68445,
+     "z": 887,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Old Cannon, Ausstieg",
+     "lat": 44.1595,
+     "lon": -71.68523,
+     "z": 1003,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 809,
+     "bis_z": 887,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/forum/message/126298222"
+    },
+    {
+     "name": "Große lose Blöcke",
+     "von_z": 887,
+     "bis_z": 1003,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/forum/message/126298222"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Cannon Cliff Old Cannon route first ascent 1928 history Black Dike 1971 Bouchard Lakeview first ascent",
+    "\"Old Cannon\" route Cannon Cliff first technical climb 1928 history North-South-West Cannonade 1964"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/forum/message/126298222",
+    "https://www.mountainproject.com/forum/message/112167155",
+    "https://www.mountainproject.com/forum/message/126262409"
+   ],
+   "offen": "Laut Forum die erste Route an der Wand, vor dem Whitney Gilman Ridge von 1929. Jahr, Erstbegeher und Grad nicht gelesen, Lage und Schwierigkeit geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_WIESSNER",
+   "name": "Wiessner Route (Wiessner's Dike)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1933,
+   "erstbegeher": "Robert Underhill, Fritz Wiessner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wiessner Route (Wiessner's Dike), Einstieg",
+     "lat": 44.1596,
+     "lon": -71.68302,
+     "z": 799,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiessner Route (Wiessner's Dike), Unter dem Hund des Old Man",
+     "lat": 44.15974,
+     "lon": -71.68329,
+     "z": 840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiessner Route (Wiessner's Dike), Lunch Ledge",
+     "lat": 44.16007,
+     "lon": -71.68389,
+     "z": 931,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiessner Route (Wiessner's Dike), Stand 6",
+     "lat": 44.16017,
+     "lon": -71.68409,
+     "z": 961,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiessner Route (Wiessner's Dike), Ausstieg",
+     "lat": 44.1603,
+     "lon": -71.68432,
+     "z": 997,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gang (Gesteinsader) bis zu einem Stand, 5.4",
+     "von_z": 799,
+     "bis_z": 840,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon"
+    },
+    {
+     "name": "Weiter am Gang, Verlauf nicht gelesen",
+     "von_z": 840,
+     "bis_z": 931,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon"
+    },
+    {
+     "name": "Riss, gemeinsam mit Lakeview",
+     "von_z": 931,
+     "bis_z": 961,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon"
+    },
+    {
+     "name": "Verschneidung links vom früheren Old Man",
+     "von_z": 961,
+     "bis_z": 997,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon (Route von 1933)"
+   ],
+   "quellen": [
+    "https://thewhitesroom.squarespace.com/home/2019/9/18/route-profile-lakeview-cannon",
+    "https://www.mountainproject.com/route/106559255/weissners-dike"
+   ],
+   "offen": "Dass Wiessner's Dike die Route von 1933 ist, ist angenommen. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_NORTH_SOUTH_WEST",
+   "name": "North South West",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1964,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "North South West, Einstieg",
+     "lat": 44.1587,
+     "lon": -71.68404,
+     "z": 811,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North South West, Unter der schweren Länge",
+     "lat": 44.15912,
+     "lon": -71.68482,
+     "z": 926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North South West, Kopf der Risslänge",
+     "lat": 44.15924,
+     "lon": -71.68505,
+     "z": 960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North South West, Ausstieg",
+     "lat": 44.1594,
+     "lon": -71.68534,
+     "z": 1003,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 811,
+     "bis_z": 926,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121429380/muir"
+    },
+    {
+     "name": "Schwere Risslänge",
+     "von_z": 926,
+     "bis_z": 960,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121429380/muir"
+    },
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 960,
+     "bis_z": 1003,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121429380/muir"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "\"Old Cannon\" route Cannon Cliff first technical climb 1928 history North-South-West Cannonade 1964"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/121429380/muir",
+    "https://www.mountainproject.com/route/109118364/magical-mystery-tour-the-girdletraverse-of-cannon-cliff"
+   ],
+   "offen": "Erstbegeher und Grad nicht gelesen, Lage und Schwierigkeit geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_CANNONADE",
+   "name": "Cannonade",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1964,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Cannonade, Einstieg",
+     "lat": 44.15575,
+     "lon": -71.6871,
+     "z": 845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cannonade, Kopf des Pfeilers",
+     "lat": 44.15614,
+     "lon": -71.68782,
+     "z": 946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cannonade, Ausstieg",
+     "lat": 44.15645,
+     "lon": -71.6884,
+     "z": 1026,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Cannonade Pfeiler, Verlauf nicht gelesen",
+     "von_z": 845,
+     "bis_z": 946,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121429380/muir"
+    },
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 946,
+     "bis_z": 1026,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121429380/muir"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "\"Old Cannon\" route Cannon Cliff first technical climb 1928 history North-South-West Cannonade 1964"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/121429380/muir",
+    "https://www.mountainproject.com/route/109118364/magical-mystery-tour-the-girdletraverse-of-cannon-cliff"
+   ],
+   "offen": "3. Mai 1964. Erstbegeher und Grad nicht gelesen, Lage und Schwierigkeit geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_ACROSS_THE_GREAT_DIVIDE",
+   "name": "Across the Great Divide",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "erstbegeher": "Peter Cole, Rick Wilcox",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.7 A4",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Across the Great Divide, Einstieg",
+     "lat": 44.1566,
+     "lon": -71.6864,
+     "z": 846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Across the Great Divide, Stand 1",
+     "lat": 44.15677,
+     "lon": -71.68671,
+     "z": 895,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Across the Great Divide, Stand 3",
+     "lat": 44.15706,
+     "lon": -71.68725,
+     "z": 980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Across the Great Divide, Am Whitney Gilman Ridge",
+     "lat": 44.1573,
+     "lon": -71.6877,
+     "z": 1050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 846,
+     "bis_z": 895,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216447"
+    },
+    {
+     "name": "Technische Kletterei an der Wand",
+     "von_z": 895,
+     "bis_z": 980,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216447"
+    },
+    {
+     "name": "Schräge Schwächezone, dann zurück zum Grat",
+     "von_z": 980,
+     "bis_z": 1050,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216447"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216447"
+   ],
+   "offen": "November 1975. Wand zwischen Whitney Gilman Ridge und Black Dike. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_LABYRINTH_WALL_DIRECT",
+   "name": "Labyrinth Wall Direct",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.11",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Labyrinth Wall Direct, Einstieg",
+     "lat": 44.158,
+     "lon": -71.68477,
+     "z": 818,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Labyrinth Wall Direct, Stand 2",
+     "lat": 44.15821,
+     "lon": -71.68517,
+     "z": 883,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Labyrinth Wall Direct, Stand 5",
+     "lat": 44.15852,
+     "lon": -71.68573,
+     "z": 977,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Labyrinth Wall Direct, Ausstieg",
+     "lat": 44.1587,
+     "lon": -71.68607,
+     "z": 1033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 818,
+     "bis_z": 883,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/107340274/cannon-cliff"
+    },
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 883,
+     "bis_z": 977,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/107340274/cannon-cliff"
+    },
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 977,
+     "bis_z": 1033,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/107340274/cannon-cliff"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Cannon Cliff VMC Direct Direct, Sam's Swan Song, Vertigo, The Ghost, Labyrinth Wall route pitches first ascent",
+    "Cannon Cliff Labyrinth Wall Direct Duet Direct Sticky Fingers Union Jack Consolation Prize route pitches FA"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/area/107340274/cannon-cliff",
+    "https://www.mountainproject.com/route/109379353",
+    "https://www.mountainproject.com/area/107340314/big-wall"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gelesen, sieben Seillängen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_BENEDICTUS_MASTERPIECE",
+   "name": "Benedictus Masterpiece",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1999,
+   "erstbegeher": "Tom Callaghan, Mark Bowen, Tom Nonis",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.11c",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Benedictus Masterpiece, Einstieg",
+     "lat": 44.15805,
+     "lon": -71.68472,
+     "z": 818,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Benedictus Masterpiece, Stand 4",
+     "lat": 44.15835,
+     "lon": -71.68527,
+     "z": 909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Benedictus Masterpiece, Stand 8",
+     "lat": 44.15859,
+     "lon": -71.68572,
+     "z": 983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Benedictus Masterpiece, Ausstieg",
+     "lat": 44.15875,
+     "lon": -71.68602,
+     "z": 1033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Die ersten vier Längen, sehr beliebt",
+     "von_z": 818,
+     "bis_z": 909,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109379353"
+    },
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 909,
+     "bis_z": 983,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109379353"
+    },
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 983,
+     "bis_z": 1033,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109379353"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/109379353",
+    "https://www.mountainproject.com/area/107340274/cannon-cliff"
+   ],
+   "offen": "Verbindung älterer Stücke, erste ganz freie Begehung Juli 1999. Start rechts von Labyrinth Wall Direct. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_THE_BRITISH_WERE_COMING",
+   "name": "The British Were Coming",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "The British Were Coming, Einstieg",
+     "lat": 44.159,
+     "lon": -71.68371,
+     "z": 794,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The British Were Coming, Stand 2",
+     "lat": 44.15923,
+     "lon": -71.68414,
+     "z": 865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The British Were Coming, Ausstieg",
+     "lat": 44.1597,
+     "lon": -71.68501,
+     "z": 1007,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Im Zickzack nach rechts über Platten zu einer Verschneidung",
+     "von_z": 794,
+     "bis_z": 865,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107376638"
+    },
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 865,
+     "bis_z": 1007,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107376638"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/v/107376638",
+    "https://www.mountainproject.com/area/107340309/duet-area-etc"
+   ],
+   "offen": "Acht Seillängen. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_GHOSTRIDER",
+   "name": "Ghostrider",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ghostrider, Einstieg",
+     "lat": 44.15765,
+     "lon": -71.68513,
+     "z": 819,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ghostrider, Kopf des Sockelpfeilers",
+     "lat": 44.15782,
+     "lon": -71.68545,
+     "z": 871,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ghostrider, Ghost Roof",
+     "lat": 44.15815,
+     "lon": -71.68605,
+     "z": 966,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ghostrider, Ausstieg",
+     "lat": 44.15835,
+     "lon": -71.68643,
+     "z": 1026,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste lange Länge wie The Ghost",
+     "von_z": 819,
+     "bis_z": 871,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109513958/ghostrider"
+    },
+    {
+     "name": "Verbindung an den Bögen und dem Ghost Dach",
+     "von_z": 871,
+     "bis_z": 966,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109513958/ghostrider"
+    },
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 966,
+     "bis_z": 1026,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109513958/ghostrider"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/109513958/ghostrider"
+   ],
+   "offen": "Verbindung mehrerer Routen ohne die Hakenleitern. Jahr, Erstbegeher und Grad nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_ONE_DROP_OF_WATER",
+   "name": "One Drop of Water",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "One Drop of Water, Einstieg",
+     "lat": 44.15785,
+     "lon": -71.68492,
+     "z": 819,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "One Drop of Water, Biwakplatz",
+     "lat": 44.158,
+     "lon": -71.6852,
+     "z": 864,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "One Drop of Water, Ausstieg",
+     "lat": 44.15855,
+     "lon": -71.68622,
+     "z": 1033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwischen VMC und Direct Direct durch die steile Wand",
+     "von_z": 819,
+     "bis_z": 864,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107700304"
+    },
+    {
+     "name": "Große obere Überhänge",
+     "von_z": 864,
+     "bis_z": 1033,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107700304"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/107700304"
+   ],
+   "offen": "Jahr, Erstbegeher und Grad nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_VITAL_PHENOMENA",
+   "name": "Vital Phenomena",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vital Phenomena, Einstieg",
+     "lat": 44.15745,
+     "lon": -71.68538,
+     "z": 820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vital Phenomena, Kopf des Sockelpfeilers",
+     "lat": 44.15765,
+     "lon": -71.68575,
+     "z": 881,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vital Phenomena, Stand 2",
+     "lat": 44.15784,
+     "lon": -71.68611,
+     "z": 942,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vital Phenomena, Ende",
+     "lat": 44.15794,
+     "lon": -71.68629,
+     "z": 972,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte erste Länge",
+     "von_z": 820,
+     "bis_z": 881,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115400864/vital-phenomena"
+    },
+    {
+     "name": "Lange anhaltende Länge",
+     "von_z": 881,
+     "bis_z": 942,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115400864/vital-phenomena"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 942,
+     "bis_z": 972,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115400864/vital-phenomena"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/115400864/vital-phenomena"
+   ],
+   "offen": "Zwischen Sam's Swan Song und Ghostrider, drei Längen. Jahr, Erstbegeher und Grad nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_MAGICAL_MYSTERY_TOUR",
+   "name": "Magical Mystery Tour (Wandquerung)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": "Paul Ross, Henry Barber",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Girdle, Einstieg Lakeview",
+     "lat": 44.1594,
+     "lon": -71.6838,
+     "z": 858,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Girdle, Bei Stand 4 von Lakeview",
+     "lat": 44.1598,
+     "lon": -71.6846,
+     "z": 978,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Girdle, Old Cannon Garden",
+     "lat": 44.1594,
+     "lon": -71.6846,
+     "z": 938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Girdle, Labyrinth Wall",
+     "lat": 44.1587,
+     "lon": -71.6857,
+     "z": 1008,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Girdle, Duet Pfeiler",
+     "lat": 44.1578,
+     "lon": -71.6866,
+     "z": 1013,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Girdle, Cannonade",
+     "lat": 44.1565,
+     "lon": -71.6875,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Girdle, Kopf des Cannonade Pfeilers",
+     "lat": 44.1564,
+     "lon": -71.6883,
+     "z": 1048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lakeview Längen 1 bis 4",
+     "von_z": 858,
+     "bis_z": 978,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109118364/magical-mystery-tour-the-girdletraverse-of-cannon-cliff"
+    },
+    {
+     "name": "Abwärts zum Old Cannon Garden",
+     "von_z": 978,
+     "bis_z": 938,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109118364/magical-mystery-tour-the-girdletraverse-of-cannon-cliff"
+    },
+    {
+     "name": "Quergang über North South West zur Big Wall",
+     "von_z": 938,
+     "bis_z": 1008,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109118364/magical-mystery-tour-the-girdletraverse-of-cannon-cliff"
+    },
+    {
+     "name": "Lange Schuppe durch die Big Wall",
+     "von_z": 1008,
+     "bis_z": 1013,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109118364/magical-mystery-tour-the-girdletraverse-of-cannon-cliff"
+    },
+    {
+     "name": "Über Cow Pasture nach links zu Cannonade",
+     "von_z": 1013,
+     "bis_z": 968,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109118364/magical-mystery-tour-the-girdletraverse-of-cannon-cliff"
+    },
+    {
+     "name": "Cannonade hinauf",
+     "von_z": 968,
+     "bis_z": 1048,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109118364/magical-mystery-tour-the-girdletraverse-of-cannon-cliff"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/109118364/magical-mystery-tour-the-girdletraverse-of-cannon-cliff"
+   ],
+   "offen": "August 1973, etwa 1800 Meter quer durch die Wand, geht zwischendurch runter. Verlauf grob geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Kinsman Ridge Trail)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "weg",
+   "wegpunkte": [
+    {
+     "name": "Kinsman Ridge Trail, Punkt 1",
+     "lat": 44.169,
+     "lon": -71.68699,
+     "z": 606,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 2",
+     "lat": 44.16762,
+     "lon": -71.6863,
+     "z": 655,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 3",
+     "lat": 44.1667,
+     "lon": -71.68778,
+     "z": 708,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 4",
+     "lat": 44.16634,
+     "lon": -71.68978,
+     "z": 754,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 5",
+     "lat": 44.16564,
+     "lon": -71.68972,
+     "z": 805,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 6",
+     "lat": 44.16452,
+     "lon": -71.69011,
+     "z": 857,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 7",
+     "lat": 44.16375,
+     "lon": -71.69037,
+     "z": 904,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 8",
+     "lat": 44.1628,
+     "lon": -71.69092,
+     "z": 957,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 9",
+     "lat": 44.16204,
+     "lon": -71.69144,
+     "z": 1010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 10",
+     "lat": 44.16114,
+     "lon": -71.6932,
+     "z": 1064,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 11",
+     "lat": 44.16011,
+     "lon": -71.69232,
+     "z": 1118,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 12",
+     "lat": 44.15892,
+     "lon": -71.69008,
+     "z": 1163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kinsman Ridge Trail, Punkt 13",
+     "lat": 44.1578,
+     "lon": -71.6969,
+     "z": 1215,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Cannon Mountain",
+     "lat": 44.15669,
+     "lon": -71.69862,
+     "z": 1240,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg 1",
+     "von_z": 606,
+     "bis_z": 655,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 2",
+     "von_z": 655,
+     "bis_z": 708,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 3",
+     "von_z": 708,
+     "bis_z": 754,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 4",
+     "von_z": 754,
+     "bis_z": 805,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 5",
+     "von_z": 805,
+     "bis_z": 857,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 6",
+     "von_z": 857,
+     "bis_z": 904,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 7",
+     "von_z": 904,
+     "bis_z": 957,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 8",
+     "von_z": 957,
+     "bis_z": 1010,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 9",
+     "von_z": 1010,
+     "bis_z": 1064,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 10",
+     "von_z": 1064,
+     "bis_z": 1118,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 11",
+     "von_z": 1118,
+     "bis_z": 1163,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 12",
+     "von_z": 1163,
+     "bis_z": 1215,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    },
+    {
+     "name": "Wanderweg 13",
+     "von_z": 1215,
+     "bis_z": 1240,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/44.1610/-71.6900"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.openstreetmap.org/#map=15/44.1610/-71.6900",
+    "https://summitpost.org/cannon-mountain-nh/climbers-log/151501/p3"
+   ],
+   "offen": "Wanderweg auf den Gipfel hinter der Wand, Jahr nicht gelesen.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_CANNON_CLIFF_ABSTIEG",
+   "name": "Abstieg nach Norden zum Profile Lake",
+   "art": "ABSTIEG",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "weg",
+   "wegpunkte": [
+    {
+     "name": "Abstieg, oberer Wandrand",
+     "lat": 44.1601,
+     "lon": -71.68455,
+     "z": 989,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg, Beim Hubschrauberplatz",
+     "lat": 44.1607,
+     "lon": -71.68375,
+     "z": 938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg, Wasserrinne",
+     "lat": 44.1635,
+     "lon": -71.6826,
+     "z": 761,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg, Nordende des Profile Lake",
+     "lat": 44.1662,
+     "lon": -71.68145,
+     "z": 628,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum See",
+     "von_z": 628,
+     "bis_z": 761,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105884815/moby-grape?print=1"
+    },
+    {
+     "name": "Wasserrinne hinab",
+     "von_z": 761,
+     "bis_z": 938,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105884815/moby-grape?print=1"
+    },
+    {
+     "name": "Wandrand entlang nach Norden",
+     "von_z": 938,
+     "bis_z": 989,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105884815/moby-grape?print=1"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://mountainproject.com/route/105884815/moby-grape?print=1"
+   ],
+   "offen": "Es geht runter. Weg oben schwer zu finden, Verlauf geschätzt.",
+   "endet_unter_gipfel": true
+  }
+ ]
+}

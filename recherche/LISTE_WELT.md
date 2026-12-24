@@ -709,7 +709,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 185.1 Franconia Notch (1 Ziele, 0 Einträge)
 
-- [ ] Cannon Cliff (1240 m), 0, `recherche/massiv_150/NEU_Franconia Notch_Cannon Cliff.json`
+- [x] Cannon Cliff (1240 m), 0, `recherche/massiv_150/NEU_Franconia Notch_Cannon Cliff.json`
 
 ### Stück 85.1 White Mountains und Maine, Mount Washington (1 Ziele, 0 Einträge)
 
