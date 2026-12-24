@@ -66,7 +66,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Gewürfelte Teams (24.12.2026, Vorschlag aus 4d, vom Betreuer übernommen, L5).** Das Können liegt höchstens 1 unter der schwersten Stelle der Route. Gebaut mit S4a (24.12.2026).
 
-**Südliches Eisfeld quer (24.12.2026, vom Auftraggeber).** `patagonien_sued` und `patagonien_sued_laengs` hatten dieselbe Strecke. Die Querung wird neu recherchiert (Fiordo Calvo bis Lago Argentino, Tilman 1955/56) und danach neu gebaut, längs bleibt 1999. In Nordpatagonien bleibt es bei der Längsroute von 1973.
+**Südliches Eisfeld quer (24.12.2026, vom Auftraggeber).** `patagonien_sued` und `patagonien_sued_laengs` hatten dieselbe Strecke. Die Querung ist neu recherchiert (Fiordo Calvo bis Lago Argentino, Tilman 1955/56, rund 48 km geschätzt) und muss noch neu gebaut werden, längs bleibt 1999. In Nordpatagonien bleibt es bei der Längsroute von 1973.
 
 **Zweite Runde RED (24.12.2026, vom Auftraggeber).** Sind S4 und S5.1 fertig, gibt es wieder zwei Prüfungen, eine für Fehler im Code, eine Konzept gegen Code.
 
