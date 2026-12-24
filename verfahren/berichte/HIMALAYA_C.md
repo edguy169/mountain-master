@@ -30,7 +30,7 @@ Programm `verfahren/landschaft/hima_c/`, was anders ist als am Everest steht dor
 
 ## 137.1 Shishapangma, Langtang und Jugal
 
-- Gebaut bis in die tiefen Täler, 1.254 statt der geschätzten 769 km², weil Langtang Lirung und Yala Peak außerhalb des Kastens der Kartenliste lagen.
+- Gebaut bis in die tiefen Täler, 1.263 statt der geschätzten 769 km², weil Langtang Lirung und Yala Peak außerhalb des Kastens der Kartenliste lagen.
 - Am Shishapangma ist die höchste Spitze südöstlich des Mittelgipfels der Hauptgipfel (Landkarte und Höhen), 220 m neben der Kartenliste. Haupt, Mittel und Westgipfel haben ihre echte Höhe.
 - Yala Peak: gebaut ist der Südgipfel mit 5.516 m, denn die Recherche nennt 5.500 m. An der Stelle der Kartenliste sind es 5.720 m.
 - 32 Wegpunkte sind neu gesetzt. Der Zugang zum Nordostpfeiler des Langtang Lirung lag auf 5.147 m statt 4.000 m, das Südlager am Dorje Lakpa auf einem Berg.
