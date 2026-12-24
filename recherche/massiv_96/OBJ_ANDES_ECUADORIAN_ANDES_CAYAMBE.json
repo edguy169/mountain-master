@@ -1,0 +1,1049 @@
+{
+ "ziel": "OBJ_ANDES_ECUADORIAN_ANDES_CAYAMBE",
+ "name": "Cayambe",
+ "hoehe": 5790,
+ "lat": 0.02516,
+ "lon": -77.98896,
+ "gestein": [
+  {
+   "was": "Berg allgemein",
+   "gestein": "Vulkangestein (Andesit und Basalt)",
+   "fest": "brüchig",
+   "quelle": "https://www.alpineinstitute.com/?p=109648"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Cayambe",
+   "lat": 0.02516,
+   "lon": -77.98896,
+   "z": 5790,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Oleas Ruales",
+   "lat": 0.00838,
+   "lon": -78.00961,
+   "z": 4600,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "see",
+   "name": "Lago San Marcos",
+   "lat": 0.115,
+   "lon": -77.97,
+   "z": 3440,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12199018600"
+  }
+ ],
+ "bemerkung_orte": "Hütte und Gipfel aus der Karte, der See geschätzt.",
+ "bemerkung_fehlend": "Weitere neue Linien nach 2012 wurden nicht gefunden.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_CAYAMBE_SOUTHWEST_GLACIER_NORMAL_ROUTE",
+   "name": "Normalweg über den Hermoso-Gletscher (Westseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1880,
+   "erstbegeher": [
+    "Edward Whymper",
+    "Jean-Antoine Carrel",
+    "Louis Carrel"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "II nach Mountain Project",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Oleas Ruales",
+     "lat": 0.00838,
+     "lon": -78.00961,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels-Übergang",
+     "lat": 0.0112,
+     "lon": -78.0075,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg auf den Gletscher",
+     "lat": 0.0135,
+     "lon": -78.0057,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Gletscher",
+     "lat": 0.018,
+     "lon": -78.0018,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nach der großen Spalte",
+     "lat": 0.0228,
+     "lon": -77.9958,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Nordgipfel",
+     "lat": 0.0265,
+     "lon": -77.992,
+     "z": 5610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cayambe",
+     "lat": 0.02516,
+     "lon": -77.98896,
+     "z": 5790,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4600,
+     "bis_z": 4650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Zum Gletscher hinab",
+     "von_z": 4650,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4800,
+     "bis_z": 5080,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Aufstieg am Felssporn vorbei",
+     "von_z": 5080,
+     "bis_z": 5420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Steilhang zum Sattel",
+     "von_z": 5420,
+     "bis_z": 5610,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5610,
+     "bis_z": 5790,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route/157420",
+    "https://www.mountainproject.com/route/108850979/standard-route",
+    "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografia_cayambe.pdf",
+    "https://www.alpineinstitute.com/?p=109648",
+    "https://en.wikipedia.org/wiki/Cayambe_(volcano)"
+   ],
+   "offen": "Jahr gilt für die Erstbesteigung. Der heutige Verlauf weicht wahrscheinlich ab. Linie geschätzt.",
+   "gesucht": [
+    "Cayambe volcano routes normal route refugio Ruales glacier description west face north side new route American Alpine Journal",
+    "Cayambe west face direct Espinoza glacier route Cumbre Máxima description",
+    "Cayambe primera ascensión 1880 ruta normal glaciar Hermoso cumbre máxima pared oeste escalada"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CAYAMBE_ARISTA_SANTA_BARBARA",
+   "name": "Arista Santa Barbara (Nordseite)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, AI4, M4+, 1100 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Oleas Ruales",
+     "lat": 0.00838,
+     "lon": -78.00961,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem Normalweg",
+     "lat": 0.018,
+     "lon": -78.0018,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der westlichen Felsrippe",
+     "lat": 0.027,
+     "lon": -77.9975,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östliche Felsrippe",
+     "lat": 0.0285,
+     "lon": -77.994,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "lat": 0.0275,
+     "lon": -77.989,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cayambe",
+     "lat": 0.02516,
+     "lon": -77.98896,
+     "z": 5790,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 4600,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/arista-santa-barbara/1015810"
+    },
+    {
+     "name": "Querung zur Rippe",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/arista-santa-barbara/1015810"
+    },
+    {
+     "name": "Felsrippen",
+     "von_z": 5300,
+     "bis_z": 5450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/arista-santa-barbara/1015810"
+    },
+    {
+     "name": "Östliche Rippe",
+     "von_z": 5450,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/arista-santa-barbara/1015810"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5700,
+     "bis_z": 5790,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/arista-santa-barbara/1015810"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/arista-santa-barbara/1015810"
+   ],
+   "offen": "Erstbegeher nicht genannt. Linie geschätzt.",
+   "gesucht": [
+    "Cayambe volcano routes normal route refugio Ruales glacier description west face north side new route American Alpine Journal",
+    "Cayambe west face direct Espinoza glacier route Cumbre Máxima description"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CAYAMBE_NORDWAND_1988",
+   "name": "Nordwand und Nordpfeiler ab Lago San Marcos",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": [
+    "Luis Gonano",
+    "Eric Lawrie",
+    "David Purdy",
+    "Phil Townsend"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscherfuß Nord",
+     "lat": 0.045,
+     "lon": -77.989,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgletscher",
+     "lat": 0.035,
+     "lon": -77.989,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 0.0315,
+     "lon": -77.989,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak im Nordpfeiler",
+     "lat": 0.0275,
+     "lon": -77.989,
+     "z": 5690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cayambe",
+     "lat": 0.02516,
+     "lon": -77.98896,
+     "z": 5790,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5100,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018600"
+    },
+    {
+     "name": "Nordwand",
+     "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018600"
+    },
+    {
+     "name": "Nordpfeiler",
+     "von_z": 5450,
+     "bis_z": 5690,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018600"
+    },
+    {
+     "name": "Gipfel",
+     "von_z": 5690,
+     "bis_z": 5790,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018600"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199018600"
+   ],
+   "offen": "Am 9. August, Zustieg vom Lago San Marcos weit unterhalb. Abstieg über den Normalweg. Linie geschätzt.",
+   "gesucht": [
+    "Cayambe volcano routes normal route refugio Ruales glacier description west face north side new route American Alpine Journal",
+    "Cayambe primera ascensión 1880 ruta normal glaciar Hermoso cumbre máxima pared oeste escalada"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CAYAMBE_ESPINOZA",
+   "name": "Direkte Route über den Espinoza-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/normal-route/157420"
+   ],
+   "ohne_linie": true,
+   "offen": "Nur der Name war zu lesen, Verlauf unbekannt.",
+   "gesucht": [
+    "Cayambe west face direct Espinoza glacier route Cumbre Máxima description"
+   ]
+  },
+  {
+   "id": "ROUTE_CAYAMBE_WEST_FACE",
+   "name": "Westwand (alte Liste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Oleas Ruales",
+     "lat": 0.00838,
+     "lon": -78.00961,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß West",
+     "lat": 0.02,
+     "lon": -78.002,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand",
+     "lat": 0.0235,
+     "lon": -77.9965,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cayambe",
+     "lat": 0.02516,
+     "lon": -77.98896,
+     "z": 5790,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4600,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Westwand",
+     "von_z": 5100,
+     "bis_z": 5380,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5380,
+     "bis_z": 5790,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/normal-route/157420",
+    "https://alpenglowexpeditions.com/wp-content/uploads/2023/08/Ecuador-Climbing-School-Open-Enrollment.pdf"
+   ],
+   "offen": "Keine eigene Beschreibung gefunden. Jahr aus der alten Liste nicht belegt. Linie geschätzt.",
+   "gesucht": [
+    "Cayambe volcano routes normal route refugio Ruales glacier description west face north side new route American Alpine Journal",
+    "Cayambe west face direct Espinoza glacier route Cumbre Máxima description",
+    "Cayambe primera ascensión 1880 ruta normal glaciar Hermoso cumbre máxima pared oeste escalada"
+   ]
+  },
+  {
+   "id": "MM_NEU_CAYAMBE_OSTGIPFEL_1974",
+   "name": "Ostgipfel, Besteigung 1974",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197720902"
+   ],
+   "ohne_linie": true,
+   "offen": "Nebengipfel. Der Weg war nicht zu lesen, Namen nicht genannt.",
+   "gesucht": [
+    "Cayambe volcano routes normal route refugio Ruales glacier description west face north side new route American Alpine Journal"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CAYAMBE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1880,
+   "erstbegeher": [
+    "Edward Whymper",
+    "Jean-Antoine Carrel",
+    "Louis Carrel"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "II nach Mountain Project",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Oleas Ruales",
+     "lat": 0.00838,
+     "lon": -78.00961,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels-Übergang",
+     "lat": 0.0112,
+     "lon": -78.0075,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg auf den Gletscher",
+     "lat": 0.0135,
+     "lon": -78.0057,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Gletscher",
+     "lat": 0.018,
+     "lon": -78.0018,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nach der großen Spalte",
+     "lat": 0.0228,
+     "lon": -77.9958,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Nordgipfel",
+     "lat": 0.0265,
+     "lon": -77.992,
+     "z": 5610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cayambe",
+     "lat": 0.02516,
+     "lon": -77.98896,
+     "z": 5790,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4600,
+     "bis_z": 4650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Zum Gletscher hinab",
+     "von_z": 4650,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4800,
+     "bis_z": 5080,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Aufstieg am Felssporn vorbei",
+     "von_z": 5080,
+     "bis_z": 5420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Steilhang zum Sattel",
+     "von_z": 5420,
+     "bis_z": 5610,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5610,
+     "bis_z": 5790,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route/157420"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "Cayambe west face direct Espinoza glacier route Cumbre Máxima description"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CAYAMBE_SOUTHWEST_GLACIER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CAYAMBE_ABSTIEG",
+   "name": "Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Oleas Ruales",
+     "lat": 0.00838,
+     "lon": -78.00961,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels-Übergang",
+     "lat": 0.0112,
+     "lon": -78.0075,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg auf den Gletscher",
+     "lat": 0.0135,
+     "lon": -78.0057,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Gletscher",
+     "lat": 0.018,
+     "lon": -78.0018,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nach der großen Spalte",
+     "lat": 0.0228,
+     "lon": -77.9958,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Nordgipfel",
+     "lat": 0.0265,
+     "lon": -77.992,
+     "z": 5610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cayambe",
+     "lat": 0.02516,
+     "lon": -77.98896,
+     "z": 5790,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück zur Hütte",
+     "von_z": 4600,
+     "bis_z": 4650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Vom Gletscher zum Fels",
+     "von_z": 4650,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Unterer Gletscher hinab",
+     "von_z": 4800,
+     "bis_z": 5080,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Gletscher hinab",
+     "von_z": 5080,
+     "bis_z": 5420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Steilhang hinab",
+     "von_z": 5420,
+     "bis_z": 5610,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    },
+    {
+     "name": "Gipfelgrat zurück",
+     "von_z": 5610,
+     "bis_z": 5790,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/157420"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route/157420",
+    "https://publications.americanalpineclub.org/articles/12199018600"
+   ],
+   "offen": "Früh absteigen, Schnee wird weich.",
+   "gesucht": [
+    "Cayambe volcano routes normal route refugio Ruales glacier description west face north side new route American Alpine Journal",
+    "Cayambe primera ascensión 1880 ruta normal glaciar Hermoso cumbre máxima pared oeste escalada"
+   ]
+  }
+ ]
+}

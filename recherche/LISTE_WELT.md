@@ -843,7 +843,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 112.1 Ecuadorian Andes, Cayambe (1 Ziele, 2 Einträge)
 
-- [ ] Cayambe (5790 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_CAYAMBE.json`
+- [x] Cayambe (5790 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_CAYAMBE.json`
 
 ### Stück 128.1 Colombian Andes, Nevado del Huila (1 Ziele, 3 Einträge)
 
