@@ -17,3 +17,9 @@ Ausgangspunkt ist die Kopie von `verfahren/landschaft/patagonien/` vom 24.12.202
 | `bau.py` | `folgt_auch` in der Konfig, doppelte Einträge derselben Linie werden Verweise | Zwei Routen dürfen nicht genau dieselben Felder haben | ja |
 | `bau.py` | Abseilabschnitt ohne eigenes Feld wird ein gewöhnlicher Abschnitt | Sonst meldet die Prüfung eine Abseilstelle ohne Feld | ja |
 | `ausschnitt.py` (neu) | Kleiner Ausschnitt mit eigenem Arbeitsordner | Schneller ausprobieren | ja |
+| `bau.py`, `recherche_alle` | In `massiv_NN_wege.json` auch Zwischenpunkte (`zusatz`) und ein Zustieg über den Gletscher (`zustieg`) | Sonst lief die gerade Linie über einen Nachbarberg, oder der Grad der Wand galt schon auf dem Gletscher | ja |
+| `bau.py`, `recherche_alle` | `stein_regel` in der Konfig: Steinschlag von Hand nur an bekannten Stellen, in Rinnen und Nordwänden | Die Recherche hat fast jeden Wandabschnitt als markant eingetragen | ja, wo das auch so ist |
+| `bau.py` | Eine bekannte Stelle mit Steinschlag gilt auch, wenn eine zweite Route mit einem ruhigen Abschnitt über dasselbe Feld geht | Das Couloir du Goûter war sonst auf einer von drei Routen harmlos | ja |
+| `bau.py` | Stücke von Routen, die durch mehrere Einheiten gehen, weichen auf einem gemeinsamen Zustieg nicht mehr aus. Fehlt nur eine leichte Stelle, bleibt die Route auf ihren Feldern und bekommt deren Wert | Der Normalweg am Dent du Géant und das Whymper-Couloir fielen sonst aus der Karte | ja |
+| `bau.py` | Der Wert einer Route wird nach `abschnitt_korrektur` neu bestimmt | Er stand sonst noch auf dem alten Stand | ja |
+| `bau.py`, `form_retten` | An den Kanten der Kacheln wird die Fläche wie in der Prüfung gerechnet | Ein Feld galt beim Bauen als breit genug, in der Prüfung nicht | ja |
