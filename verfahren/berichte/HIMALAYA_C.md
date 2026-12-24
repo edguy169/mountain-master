@@ -52,3 +52,7 @@ Programm `verfahren/landschaft/hima_c/`, was anders ist als am Everest steht dor
 1. Yala Peak: Südgipfel mit 5.516 m behalten oder Hauptgipfel mit 5.720 m? Vorschlag: Südgipfel behalten.
 2. Jannu: Der Gipfelaufbau ist nachgeformt. Vorschlag: so lassen, bis es bessere freie Höhen gibt.
 3. Die drei Karten sind größer als in der Kartenliste. Vorschlag: so lassen und die km² der Liste anpassen.
+
+## Abnahme durch den Betreuer (24.12.2026)
+
+Alle drei Karten angesehen und angenommen, Fragen wie vorgeschlagen. Damit sind alle Himalaya-Karten des Grundspiels fertig.
