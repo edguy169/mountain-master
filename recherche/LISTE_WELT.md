@@ -260,7 +260,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 136.1 Qionglai Mountains (6 Ziele, 11 Einträge)
 
-- [ ] Siguniang Shan - Yaomei Feng (6250 m), 2, `recherche/massiv_106/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_YAOMEI_FENG.json`
+- [x] Siguniang Shan - Yaomei Feng (6250 m), 2, `recherche/massiv_106/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_YAOMEI_FENG.json`
 - [ ] Pomiu (5413 m), 2, `recherche/massiv_106/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_POMIU.json`
 - [ ] Seerdengpu (5592 m), 1, `recherche/massiv_106/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SEERDENGPU.json`
 - [ ] Siguniang Shan - San Feng (5355 m), 2, `recherche/massiv_106/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_SAN_FENG.json`

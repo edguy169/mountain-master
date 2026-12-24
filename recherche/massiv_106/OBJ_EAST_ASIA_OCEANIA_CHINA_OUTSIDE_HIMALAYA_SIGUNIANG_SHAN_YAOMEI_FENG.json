@@ -1,0 +1,2463 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_YAOMEI_FENG",
+ "name": "Siguniang Shan, Yaomei Feng (幺妹峰)",
+ "hoehe": 6250,
+ "lat": 31.10653,
+ "lon": 102.90208,
+ "gestein": [
+  {
+   "was": "Wände des Gipfelstocks",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region"
+  },
+  {
+   "was": "Mittelrinne der Nordwand",
+   "gestein": "Basaltgang",
+   "fest": "normal",
+   "quelle": "https://publications.americanalpineclub.org/articles/12200316000/Siguniang"
+  },
+  {
+   "was": "Südwandrinne",
+   "gestein": "vom Wasser geschliffener dunkler Fels",
+   "fest": "brüchig",
+   "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=161"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Yaomei Feng (Siguniang)",
+   "lat": 31.10653,
+   "lon": 102.90208,
+   "z": 6250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/four-girls-fourth-girl-siguniang-yaoniangfeng/151557"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager unter der Südwand",
+   "lat": 31.0956,
+   "lon": 102.8975,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.sohu.com/a/132794253_198927"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 am Gletscher unter der Südwand",
+   "lat": 31.0992,
+   "lon": 102.9012,
+   "z": 5150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=161"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager auf den Wiesen unter der Nordwestwand",
+   "lat": 31.117,
+   "lon": 102.888,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.himalayanclub.org/hj/60/15/siguniang-sharp-and-pointed-in-inner-china/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Nordseite 2024",
+   "lat": 31.1155,
+   "lon": 102.891,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.163.com/dy/article/K5BDKA8J05249LSJ.html"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Changping-Tal 2008",
+   "lat": 31.086,
+   "lon": 102.875,
+   "z": 3500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.climbing.com/news/the-southwest-ridge-of-siguniang-6250-meters-changping-valley-sichuan-china/"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte im Nordgrat",
+   "lat": 31.1112,
+   "lon": 102.903,
+   "z": 5820,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.163.com/dy/article/K5BDKA8J05249LSJ.html"
+  },
+  {
+   "art": "markant",
+   "name": "Dreieckiges Schneefeld in der Südwand",
+   "lat": 31.104,
+   "lon": 102.9022,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=161"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen aus den Berichten, Lagen aus dem Höhengitter geschätzt. Das Gitter zeigt den scharfen Gipfel nur mit 6041 m.",
+ "bemerkung_fehlend": "Nicht einzeln aufgenommen: Versuch 1987 in Südwest- und Ostwand bis etwa 5800 m, südkoreanischer Versuch 2007 in der Südwandmitte, zweite Variante der Südwandmitte 2014 (Liu Zhixiong und Hu Jiaping, beide beim Abstieg gestorben), Versuche am Nordgrat 2019 und 2020. Die Ostwand hat keinen Gipfelerfolg. Viele Seiten ließen sich wegen des Stundenlimits nicht öffnen, die Angaben stammen aus den Suchtreffern.",
+ "routen": [
+  {
+   "id": "ROUTE_SIGUNIANG_SHAN_YAOMEI_FENG_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südwand und Südostgrat (Erstbesteigung 1981)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "Japaner, Alpenklub der Universität Doshisha, sieben Bergsteiger am Gipfel",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.0956,
+     "lon": 102.8975,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der rechten Südwand",
+     "lat": 31.0995,
+     "lon": 102.9062,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südostgrat",
+     "lat": 31.1015,
+     "lon": 102.9093,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratkante im Südosten",
+     "lat": 31.1035,
+     "lon": 102.9074,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Ostgrat",
+     "lat": 31.1056,
+     "lon": 102.9054,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher zur rechten Wandseite",
+     "von_z": 4800,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/four-girls-fourth-girl-siguniang-yaoniangfeng/151557"
+    },
+    {
+     "name": "Hang auf den Südostgrat, mit Fixseilen",
+     "von_z": 5150,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/east-of-the-himalaya-part-iii-west-sichuan-highland-yangtze-river-basin/"
+    },
+    {
+     "name": "Südostgrat bis zur Schulter",
+     "von_z": 5500,
+     "bis_z": 5900,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/en/summit/9063-yaomei-feng-siguniang-iv-china"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 5900,
+     "bis_z": 6250,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://whympr.com/en/summit/9063-yaomei-feng-siguniang-iv-china",
+    "https://www.summitpost.org/four-girls-fourth-girl-siguniang-yaoniangfeng/151557",
+    "https://americanalpineclub.org/publications/aaj/east-of-the-himalaya-part-iii-west-sichuan-highland-yangtze-river-basin/",
+    "https://explorersweb.com/chinese-climbers-bag-first-ascent-of-hellishly-difficult-route-in-sichuan/"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: Juli 1981, 16 Tage, etwa 2000 m Fixseil. Die Quellen nennen Südostgrat oder Ostgrat. Die Liste nennt Südgrat. Lager und Verlauf geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_SUEDWAND_1992",
+   "name": "Südwand über den linken Felspfeiler und Südwestgrat (1992)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "Japaner, Hiroshima Bergklub, sieben Bergsteiger am Gipfel",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.0956,
+     "lon": 102.8975,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des linken Pfeilers",
+     "lat": 31.1008,
+     "lon": 102.9004,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felspfeiler links der Mitte",
+     "lat": 31.1028,
+     "lon": 102.9,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher unter dem Südwestgrat",
+     "lat": 31.1044,
+     "lon": 102.9004,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher mit Spalten zum Lager unter der Wand",
+     "von_z": 4800,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Eleganter Felspfeiler links der Wandmitte, mit Fixseilen",
+     "von_z": 5250,
+     "bis_z": 5900,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region"
+    },
+    {
+     "name": "Schnee und Eis zum Westgrat und Gipfel",
+     "von_z": 5900,
+     "bis_z": 6250,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region",
+    "https://americanalpineclub.org/publications/aaj/east-of-the-himalaya-part-iii-west-sichuan-highland-yangtze-river-basin/",
+    "https://www.sohu.com/a/132389732_198927",
+    "https://www.summitpost.org/four-girls-fourth-girl-siguniang-yaoniangfeng/151557"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: Juni und Juli 1992, 23 Tage, etwa 600 m Fixseil, Felspfeiler links der Mitte, Ausstieg in Schnee und Eis am Westgrat. Höhen und Grad geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_FOWLER_SOLO",
+   "name": "Rechte Südwand zur Ostgratschulter (Charlie Fowler allein, 1994)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "Charlie Fowler",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.0956,
+     "lon": 102.8975,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der rechten Südwand im Alleingang",
+     "lat": 31.1005,
+     "lon": 102.9045,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Wandseite",
+     "lat": 31.1028,
+     "lon": 102.9055,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Ostgrat",
+     "lat": 31.1056,
+     "lon": 102.9054,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher mit Spalten zum Lager unter der Wand",
+     "von_z": 4800,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Eigene Linie rechts in der Südwand",
+     "von_z": 5250,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region"
+    },
+    {
+     "name": "Ostgrat der Erstbesteiger",
+     "von_z": 5900,
+     "bis_z": 6250,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region",
+    "https://explorersweb.com/chinese-climbers-bag-first-ascent-of-hellishly-difficult-route-in-sichuan/",
+    "https://www.sohu.com/a/132389732_198927"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: dritte Besteigung, allein, drei Tage, rechte Südwand zur Schulter, dann Ostgrat. Jahr 1994 nach AAJ, Fowler selbst wird im Himalayan Journal mit 1992 genannt. Höhen geschätzt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_SIGUNIANG_SHAN_YAOMEI_FENG_SOUTHWEST_RIDGE",
+   "name": "Vollständiger Südwestgrat (2008)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Chad Kellogg, Dylan Johnson",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.11 A2 AI3+ M5",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": "M5",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Changping-Tal",
+     "lat": 31.086,
+     "lon": 102.875,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Granitwand",
+     "lat": 31.0905,
+     "lon": 102.8845,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratbeginn über der Wand",
+     "lat": 31.0971,
+     "lon": 102.8921,
+     "z": 4890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sechstes Biwak am Grat",
+     "lat": 31.1003,
+     "lon": 102.8946,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Reitgrat",
+     "lat": 31.1029,
+     "lon": 102.8985,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grathöhe über den Eisabbrüchen",
+     "lat": 31.1045,
+     "lon": 102.9002,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Urwald zwischen Felsgürteln",
+     "von_z": 3500,
+     "bis_z": 4330,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/the-southwest-ridge-of-siguniang-6250-meters-changping-valley-sichuan-china/"
+    },
+    {
+     "name": "Granitwand auf den Grat",
+     "von_z": 4330,
+     "bis_z": 4890,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/the-southwest-ridge-of-siguniang-6250-meters-changping-valley-sichuan-china/"
+    },
+    {
+     "name": "Langer Felsgrat mit Biwaks ohne Wasser",
+     "von_z": 4890,
+     "bis_z": 5700,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/first-ascent-of-siguniang-southwest-ridge/"
+    },
+    {
+     "name": "Rittlings über die Gratschneide",
+     "von_z": 5700,
+     "bis_z": 5850,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/first-ascent-of-siguniang-southwest-ridge/"
+    },
+    {
+     "name": "Zwei gemischte Seillängen über die Eisabbrüche",
+     "von_z": 5850,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/first-ascent-of-siguniang-southwest-ridge/"
+    },
+    {
+     "name": "Grat mit Wechten zum Gipfel",
+     "von_z": 5950,
+     "bis_z": 6250,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/first-ascent-of-siguniang-southwest-ridge/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.climbing.com/news/the-southwest-ridge-of-siguniang-6250-meters-changping-valley-sichuan-china/",
+    "https://publications.americanalpineclub.org/articles/12200903800",
+    "https://alpinist.com/newswire/first-ascent-of-siguniang-southwest-ridge/"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: 21. bis 30. September 2008, 72 Seillängen, 1925 m, Wandfuß bei 4328 m, Biwak bei 5250 m. Die Liste führt den Südwestgrat mit 1980, ganz begangen wurde er erst 2008. Zwischenhöhen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_INSIDE_LINE",
+   "name": "Nordwand, Mittelrinne: Inside Line, Traumlinie (2002)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Mick Fowler, Paul Ramsden",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+ VII AI6 M6",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": "M6",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf den Wiesen unter der Nordwestwand",
+     "lat": 31.117,
+     "lon": 102.888,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 31.1112,
+     "lon": 102.896,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verborgene Basaltrinne unten",
+     "lat": 31.1095,
+     "lon": 102.899,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der steilen Eisrinne",
+     "lat": 31.1083,
+     "lon": 102.9003,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umgehung der Eisabbrüche",
+     "lat": 31.1076,
+     "lon": 102.901,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wiesen, Geröll und Gletscher zum Wandfuß",
+     "von_z": 4000,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/15/siguniang-sharp-and-pointed-in-inner-china/"
+    },
+    {
+     "name": "Dünnes steiles Eis in der Basaltrinne",
+     "von_z": 5000,
+     "bis_z": 5350,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 8,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200316000/Siguniang"
+    },
+    {
+     "name": "Senkrechte Stufen mit Fels und Eis",
+     "von_z": 5350,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/events/mick-fowler-and-paul-ramsden-win-12th-piolet-dor.html"
+    },
+    {
+     "name": "Querung nach rechts um die Eisabbrüche",
+     "von_z": 5750,
+     "bis_z": 5950,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/15/siguniang-sharp-and-pointed-in-inner-china/"
+    },
+    {
+     "name": "Schneehänge und kurzer Wechtengrat zum Gipfel",
+     "von_z": 5950,
+     "bis_z": 6250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/15/siguniang-sharp-and-pointed-in-inner-china/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/60/15/siguniang-sharp-and-pointed-in-inner-china/",
+    "https://publications.americanalpineclub.org/articles/12200316000/Siguniang",
+    "https://www.planetmountain.com/en/news/events/mick-fowler-and-paul-ramsden-win-12th-piolet-dor.html"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: April 2002, sechs Biwaks in der Wand, 1500 m, Abstieg in zwei Tagen über den Nordgrat. Einzelne Höhen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_RUSSISCHE_VARIANTE",
+   "name": "Nordwestwand, große russische Variante zur Inside Line (2009)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2009,
+   "erstbegeher": "vier Russen aus Moskau und St. Petersburg",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch)",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf den Wiesen unter der Nordwestwand",
+     "lat": 31.117,
+     "lon": 102.888,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 31.1112,
+     "lon": 102.896,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Variante neben der Mittelrinne",
+     "lat": 31.1098,
+     "lon": 102.8994,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der steilen Eisrinne",
+     "lat": 31.1083,
+     "lon": 102.9003,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuß",
+     "von_z": 4000,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://www.alpinist.com/doc/web09f/newswire-russian-variation-siguniang"
+    },
+    {
+     "name": "Eigener Wandteil neben der Rinne",
+     "von_z": 5000,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.alpinist.com/doc/web09f/newswire-russian-variation-siguniang"
+    },
+    {
+     "name": "Ausstieg wie Inside Line",
+     "von_z": 5750,
+     "bis_z": 6250,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "http://www.alpinist.com/doc/web09f/newswire-russian-variation-siguniang"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www.alpinist.com/doc/web09f/newswire-russian-variation-siguniang",
+    "https://www.sohu.com/a/132389732_198927"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: Herbst 2009, vier Russen am Gipfel, Schwierigkeit 6B nach russischer Skala. Verlauf, Höhen und Werte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_NI_HEN_PIAO_LIANG",
+   "name": "Nordwestwand rechts: Ni Hen Piao Liang, du bist sehr schön (2011)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2011,
+   "erstbegeher": "Dimitri Messina, Mael Baguet",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf den Wiesen unter der Nordwestwand",
+     "lat": 31.117,
+     "lon": 102.888,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg rechts in der Nordwestwand",
+     "lat": 31.1092,
+     "lon": 102.896,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Feine Rinne rechts in der Wand",
+     "lat": 31.108,
+     "lon": 102.899,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfelder in der oberen Wand",
+     "lat": 31.1073,
+     "lon": 102.9004,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum rechten Wandfuß",
+     "von_z": 4000,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12201234300/Siguniang-6250m-Northwest-Face-Ni-Hen-Piao-Liang"
+    },
+    {
+     "name": "Schönes steiles Eis, tausend Meter unter dem Ausstieg",
+     "von_z": 5000,
+     "bis_z": 5450,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12201234300/Siguniang-6250m-Northwest-Face-Ni-Hen-Piao-Liang"
+    },
+    {
+     "name": "Eisfelder",
+     "von_z": 5450,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12201234300/Siguniang-6250m-Northwest-Face-Ni-Hen-Piao-Liang"
+    },
+    {
+     "name": "Schmale Rinne und Gipfelhänge",
+     "von_z": 5850,
+     "bis_z": 6250,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12201234300/Siguniang-6250m-Northwest-Face-Ni-Hen-Piao-Liang"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12201234300/Siguniang-6250m-Northwest-Face-Ni-Hen-Piao-Liang",
+    "https://www.summitpost.org/four-girls-fourth-girl-siguniang-yaoniangfeng/151557",
+    "https://zhuanlan.zhihu.com/p/20855140"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: Oktober 2011, fünf Tage im Alpinstil, rechte Seite der Nordwestwand, Abstieg über den Nordgrat. Der Bericht nennt den Nordgipfel als Ziel des Aufstiegs. Höhen und Grad geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_FREE_SPIRITS",
+   "name": "Südwand Mitte, gerade: Free Spirits, 自由之魂 (2009)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2009,
+   "erstbegeher": "Zhou Peng, Yan Dongdong",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.0956,
+     "lon": 102.8975,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Gletscher unter der Südwand",
+     "lat": 31.0992,
+     "lon": 102.9012,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der mittleren Südwandrinne",
+     "lat": 31.1006,
+     "lon": 102.9021,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Rinne bei 5500 m",
+     "lat": 31.1022,
+     "lon": 102.9022,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dreieckiges Schneefeld in der Südwand",
+     "lat": 31.104,
+     "lon": 102.9022,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand unter dem Südgipfel",
+     "lat": 31.1051,
+     "lon": 102.9021,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher mit Spalten zum Lager unter der Wand",
+     "von_z": 4800,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Gletscherende und Randspalte",
+     "von_z": 5150,
+     "bis_z": 5250,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=161"
+    },
+    {
+     "name": "Unterer Teil der Mittelrinne, Eis und leichter Fels",
+     "von_z": 5250,
+     "bis_z": 5500,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=161"
+    },
+    {
+     "name": "Rinne am rechten Felsrand, Eisstufe",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=161"
+    },
+    {
+     "name": "Steilstufen über dem Schneefeld",
+     "von_z": 5800,
+     "bis_z": 6050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=161"
+    },
+    {
+     "name": "Gipfelgrat zum Südgipfel",
+     "von_z": 6050,
+     "bis_z": 6250,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=161"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.gviewchina.com/showtxt.asp?id1=2&id=161",
+    "https://www.sohu.com/a/132794253_198927",
+    "https://zhuanlan.zhihu.com/p/20855140"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: 23. bis 27. November 2009, Gipfel am 25. um 18.10 Uhr, Alpinstil, Lager bei 5130 m, Biwak beim Abstieg um 6130 m, etwa 1200 m Wand. Werte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_LIBERATION",
+   "name": "Südwand links zum Südwestgrat: Liberation, 解放之路 (2011)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Sun Bin, Li Zongli",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M4 AI3+ 5.9 55°",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": "M4",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.0956,
+     "lon": 102.8975,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Gletscher unter der Südwand",
+     "lat": 31.0992,
+     "lon": 102.9012,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der mittleren Südwandrinne",
+     "lat": 31.1006,
+     "lon": 102.9021,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Rinne bei 5500 m",
+     "lat": 31.1022,
+     "lon": 102.9022,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsporn",
+     "lat": 31.1031,
+     "lon": 102.9009,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher unter dem Südwestgrat",
+     "lat": 31.1044,
+     "lon": 102.9004,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher mit Spalten zum Lager unter der Wand",
+     "von_z": 4800,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Rand der Eisflanke zur Wand",
+     "von_z": 5150,
+     "bis_z": 5250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://bbs.mountainfree.cn/thread-5-1-1.html"
+    },
+    {
+     "name": "Schneerinne in der Südwandmitte",
+     "von_z": 5250,
+     "bis_z": 5500,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=237"
+    },
+    {
+     "name": "Schräg links hinauf zum Südsporn, zwei Mixedlängen",
+     "von_z": 5500,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=237"
+    },
+    {
+     "name": "Linksquerung unter dem Hängegletscher und Ausstieg auf ihn",
+     "von_z": 5700,
+     "bis_z": 5900,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=237"
+    },
+    {
+     "name": "Südwestgrat zum Gipfel",
+     "von_z": 5900,
+     "bis_z": 6250,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://bbs.mountainfree.cn/thread-5-1-1.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.gviewchina.com/showtxt.asp?id1=2&id=237",
+    "https://bbs.mountainfree.cn/thread-5-1-1.html"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: November 2011, drei Tage, 1100 m, Lager 1 bei 5200 m, ab 5500 m links zum Sporn, Lager auf dem Hängegletscher um 5900 m. Lagen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_CMDI",
+   "name": "Südwandrinne und Südwestgrat: CMDI Bergführerweg (2016)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2016,
+   "erstbegeher": "Luo Biao, Gu Qizhi",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+ M4+ AI2+ 60°",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": "M4+",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.0956,
+     "lon": 102.8975,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Gletscher unter der Südwand",
+     "lat": 31.0992,
+     "lon": 102.9012,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der mittleren Südwandrinne",
+     "lat": 31.1006,
+     "lon": 102.9021,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Rinne bei 5500 m",
+     "lat": 31.1022,
+     "lon": 102.9022,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südwestgrat",
+     "lat": 31.1041,
+     "lon": 102.9008,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Lager am Grat",
+     "lat": 31.1045,
+     "lon": 102.901,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher mit Spalten zum Lager unter der Wand",
+     "von_z": 4800,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Randspalte mit senkrechter Stufe",
+     "von_z": 5150,
+     "bis_z": 5250,
+     "baustein": "Randkluft",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Eis und Schneerinne in der Mitte",
+     "von_z": 5250,
+     "bis_z": 5500,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Rechts am Hängegletscher vorbei auf den Grat",
+     "von_z": 5500,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132389732_198927"
+    },
+    {
+     "name": "Felsgelände auf der Südseite des Grats",
+     "von_z": 5900,
+     "bis_z": 6100,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132389732_198927"
+    },
+    {
+     "name": "Gipfelgletscher und Schneehang",
+     "von_z": 6100,
+     "bis_z": 6250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sohu.com/a/132389732_198927",
+    "https://www.sohu.com/a/132794253_198927",
+    "https://m.fx361.com/news/2017/0311/1093211.html"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: 17. bis 20. November 2016, 1050 m, Lager 1 bei 5175 m, drittes Lager um 5900 m, Gipfel am 20. um 18.20 Uhr, Biwak beim Abstieg bei 6200 m. Lagen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_WU",
+   "name": "Nordwestwand links und Nordgrat: Wu, 悟 (2024)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2024,
+   "erstbegeher": "Zhou Song, Zhang Qingwei",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED VII AI4 M6+ 75°",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": "M6+",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite 2024",
+     "lat": 31.1155,
+     "lon": 102.891,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der linken Nordwestwand",
+     "lat": 31.1132,
+     "lon": 102.8968,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelteil der linken Wand",
+     "lat": 31.1122,
+     "lon": 102.9,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Nordgrat",
+     "lat": 31.1112,
+     "lon": 102.903,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am oberen Nordgrat",
+     "lat": 31.109,
+     "lon": 102.9016,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher mit Spalten und Steinschlag",
+     "von_z": 4400,
+     "bis_z": 5000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.163.com/dy/article/K5BDKA8J05249LSJ.html"
+    },
+    {
+     "name": "Linker Teil der Nordwestwand",
+     "von_z": 5000,
+     "bis_z": 5450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://finance.sina.com.cn/jjxw/2025-07-23/doc-infhmnxu1397647.shtml"
+    },
+    {
+     "name": "Tiefe Rinne und enger Schlitz zur Scharte",
+     "von_z": 5450,
+     "bis_z": 5820,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.163.com/dy/article/K5BDKA8J05249LSJ.html"
+    },
+    {
+     "name": "Schmaler Nordgrat mit verschneiten Felsquergängen",
+     "von_z": 5820,
+     "bis_z": 6100,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.163.com/dy/article/K5BDKA8J05249LSJ.html"
+    },
+    {
+     "name": "Letzte Seillängen und Firn zum Gipfel",
+     "von_z": 6100,
+     "bis_z": 6250,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.163.com/dy/article/K5BDKA8J05249LSJ.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.163.com/dy/article/K5BDKA8J05249LSJ.html",
+    "https://finance.sina.com.cn/jjxw/2025-07-23/doc-infhmnxu1397647.shtml",
+    "https://explorersweb.com/chinese-climbers-bag-first-ascent-of-hellishly-difficult-route-in-sichuan/"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: Basislager 4400 m, 16. bis 22. November 2024, Gipfel am 22. um 17 Uhr, 1400 m, Scharte um 5820 m mit M5+, Lager über 6100 m. Ein Teil ist der Abstiegsgrat früherer Teams. Lagen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_NORDPFEILER_1981",
+   "name": "Nordseite, Pfeilerversuch (1981)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": "Jack Tackle, Jim Donini, Kim Schmitz (Versuch)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf den Wiesen unter der Nordwestwand",
+     "lat": 31.117,
+     "lon": 102.888,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordpfeilers",
+     "lat": 31.1128,
+     "lon": 102.895,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Pfeiler",
+     "lat": 31.1112,
+     "lon": 102.8968,
+     "z": 5000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll und Eis an den Pfeiler",
+     "von_z": 4000,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/20855140"
+    },
+    {
+     "name": "Stützpfeiler der Nordwand",
+     "von_z": 4700,
+     "bis_z": 5000,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/20855140"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://zhuanlan.zhihu.com/p/20855140",
+    "https://www.summitpost.org/four-girls-fourth-girl-siguniang-yaoniangfeng/151557"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: Oktober 1981, sechs Tage, Alpinstil, bis etwa 5000 m. Lage und Schwierigkeit geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_FRANZOSEN_SUEDWAND_2006",
+   "name": "Südwand links zur Südwestgratkante, Versuch (2006)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2006,
+   "erstbegeher": "Französische Nachwuchsgruppe mit Philippe Batoux (Versuch)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.0956,
+     "lon": 102.8975,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Französisches Wandlager",
+     "lat": 31.1,
+     "lon": 102.9,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Fixseile",
+     "lat": 31.1025,
+     "lon": 102.8998,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratkante des Südwestgrats",
+     "lat": 31.1042,
+     "lon": 102.8999,
+     "z": 5950,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Lager unter der Wand",
+     "von_z": 4800,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-qonglai-shan-siguniang-national-park-siguniang-iv-south-face-to-southwest-ridge-not-to-summit-siguniang-north-first-ascent-southwest-face/"
+    },
+    {
+     "name": "Erste Schwierigkeiten mit 500 m Fixseil",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-qonglai-shan-siguniang-national-park-siguniang-iv-south-face-to-southwest-ridge-not-to-summit-siguniang-north-first-ascent-southwest-face/"
+    },
+    {
+     "name": "Obere Schneehänge über die Japanerroute hinweg",
+     "von_z": 5500,
+     "bis_z": 5950,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-qonglai-shan-siguniang-national-park-siguniang-iv-south-face-to-southwest-ridge-not-to-summit-siguniang-north-first-ascent-southwest-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-china-qonglai-shan-siguniang-national-park-siguniang-iv-south-face-to-southwest-ridge-not-to-summit-siguniang-north-first-ascent-southwest-face/",
+    "https://zhuanlan.zhihu.com/p/20855140"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: Oktober 2006, Lager bei 5000 m, 500 m Fixseil, Gratkante des Südwestgrats erreicht, etwa 5950 m, ohne Gipfel. Lagen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_CHEN_HUI_2020",
+   "name": "Nordwand im Alleingang, Versuch (2020)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2020,
+   "erstbegeher": "Chen Hui (Versuch)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8 AI3 M5",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": "M5",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf den Wiesen unter der Nordwestwand",
+     "lat": 31.117,
+     "lon": 102.888,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak Chen Hui",
+     "lat": 31.1105,
+     "lon": 102.8968,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Biwak Chen Hui",
+     "lat": 31.1098,
+     "lon": 102.8978,
+     "z": 5384,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 4000,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/291261239"
+    },
+    {
+     "name": "Unterste Wand bis zum ersten Biwak",
+     "von_z": 5000,
+     "bis_z": 5200,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/291261239"
+    },
+    {
+     "name": "Eisstufe, Mixedlänge, Fels und Eishang",
+     "von_z": 5200,
+     "bis_z": 5384,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/291261239"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://zhuanlan.zhihu.com/p/291261239"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Belegt: Oktober 2020, Biwaks bei 5200 m und 5384 m, Stufen 5.7 bis 5.8, AI2 bis AI3, M5. Genaue Linie in der Wand geschätzt. Nur dieser eigene Bericht gefunden",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwandrinne und Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2016,
+   "erstbegeher": "Luo Biao, Gu Qizhi",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.0956,
+     "lon": 102.8975,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Gletscher unter der Südwand",
+     "lat": 31.0992,
+     "lon": 102.9012,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der mittleren Südwandrinne",
+     "lat": 31.1006,
+     "lon": 102.9021,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Rinne bei 5500 m",
+     "lat": 31.1022,
+     "lon": 102.9022,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südwestgrat",
+     "lat": 31.1041,
+     "lon": 102.9008,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Lager am Grat",
+     "lat": 31.1045,
+     "lon": 102.901,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher mit Spalten zum Lager unter der Wand",
+     "von_z": 4800,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Randspalte mit senkrechter Stufe",
+     "von_z": 5150,
+     "bis_z": 5250,
+     "baustein": "Randkluft",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Eis und Schneerinne in der Mitte",
+     "von_z": 5250,
+     "bis_z": 5500,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Rechts am Hängegletscher vorbei auf den Grat",
+     "von_z": 5500,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132389732_198927"
+    },
+    {
+     "name": "Felsgelände auf der Südseite des Grats",
+     "von_z": 5900,
+     "bis_z": 6100,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132389732_198927"
+    },
+    {
+     "name": "Gipfelgletscher und Schneehang",
+     "von_z": 6100,
+     "bis_z": 6250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sohu.com/a/132794253_198927",
+    "https://m.fx361.com/news/2017/0311/1093211.html",
+    "https://www.sohu.com/a/132389732_198927"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Kein Normalweg vorhanden. Die am leichtesten bewertete Linie ist der CMDI Bergführerweg mit D+. Wegen Steinschlag und Gletscherschwund ändert sich die Schwierigkeit",
+   "gleich_wie": "MM_NEU_YAOMEI_FENG_CMDI",
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YAOMEI_FENG_ABSTIEG",
+   "name": "Abstieg durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2016,
+   "erstbegeher": "Luo Biao, Gu Qizhi",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.0956,
+     "lon": 102.8975,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Gletscher unter der Südwand",
+     "lat": 31.0992,
+     "lon": 102.9012,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der mittleren Südwandrinne",
+     "lat": 31.1006,
+     "lon": 102.9021,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Rinne bei 5500 m",
+     "lat": 31.1022,
+     "lon": 102.9022,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südwestgrat",
+     "lat": 31.1041,
+     "lon": 102.9008,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Lager am Grat",
+     "lat": 31.1045,
+     "lon": 102.901,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yaomei Feng",
+     "lat": 31.10653,
+     "lon": 102.90208,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher mit Spalten zum Lager unter der Wand",
+     "von_z": 4800,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Randspalte mit senkrechter Stufe",
+     "von_z": 5150,
+     "bis_z": 5250,
+     "baustein": "Randkluft",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Eis und Schneerinne in der Mitte",
+     "von_z": 5250,
+     "bis_z": 5500,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    },
+    {
+     "name": "Rechts am Hängegletscher vorbei auf den Grat",
+     "von_z": 5500,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132389732_198927"
+    },
+    {
+     "name": "Felsgelände auf der Südseite des Grats",
+     "von_z": 5900,
+     "bis_z": 6100,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132389732_198927"
+    },
+    {
+     "name": "Gipfelgletscher und Schneehang",
+     "von_z": 6100,
+     "bis_z": 6250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/132794253_198927"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sohu.com/a/132794253_198927",
+    "https://m.fx361.com/news/2017/0311/1093211.html",
+    "https://www.sohu.com/a/132389732_198927"
+   ],
+   "gesucht": [
+    "Siguniang 6250m climbing history all routes first ascent Fowler Ramsden Kellogg southwest ridge north face new route",
+    "幺妹峰 攀登史 全部路线 南壁 南山脊 西南山脊 北壁 首登 自由之魂 解放之路",
+    "AAJ Siguniang Charlie Fowler solo south face east ridge Japanese 1981 first ascent camps 1992 southwest ridge",
+    "幺妹峰攀登历史 南侧路线 1992广岛 2006法国 解放之路 CMDI向导之路 各次尝试到达高度",
+    "周松 幺妹峰北壁 悟 营地海拔 北山脊 攀登报告"
+   ],
+   "offen": "Abseilen auf der CMDI Linie. Punkte und Abschnitte in Aufstiegsrichtung",
+   "gleich_wie": "MM_NEU_YAOMEI_FENG_CMDI",
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
+  }
+ ]
+}
