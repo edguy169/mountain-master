@@ -24,6 +24,8 @@ public sealed class Aufbauplaner
 {
     private readonly double _wegTage, _unterVier, _oben, _nichtUeber, _grundKg, _jeKraft, _pechKg, _luecke, _abHoechstens = 4600, _abMindestens = 2500, _anpassungBis = 7000;
     private readonly int _vorne, _pauseNach, _pauseOben, _vorGipfel, _grossAb, _gemeinsamAb, _laeufe; private readonly double[] _bisM, _mal; private readonly (int Ab, int Nach10, int Steil)[] _ruhe;
+    /// <summary>Über dieser Höhe wird nur bei gutem Wetter getragen.</summary>
+    public double ObenAb => _oben; public double NichtUeber => _nichtUeber; public int Vorne => _vorne; public int PauseNach => _pauseNach; public int PauseOben => _pauseOben;
     public double GutUnten { get; } public double GutOben { get; }
 
     public Aufbauplaner(JsonElement expedition)

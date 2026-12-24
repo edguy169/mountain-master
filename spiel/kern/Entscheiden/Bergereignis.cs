@@ -144,6 +144,7 @@ public static class Bergereignisse
         new("berg.flasche_kaputt", Ereignisgruppe.Koerper, false, new[] { "wer" }, Keine, "Das Atemgerät geht nicht mehr"),
         new("berg.verschweigt", Ereignisgruppe.Koerper, false, new[] { "wer" }, Keine, "Dem Spieler geht es schlecht, und die anderen wissen es nicht (P175)"),
         new("berg.fliegt_auf", Ereignisgruppe.Koerper, false, new[] { "wer", "wen" }, Keine, "wer merkt, dass wen etwas verschwiegen hat"),
+        new("berg.angepasst", Ereignisgruppe.Koerper, false, new[] { "wer" }, Keine, "Jemand kommt mit der Höhe gut zurecht"),
 
         // Kopf
         new("berg.schreck", Ereignisgruppe.Kopf, false, new[] { "wer" }, Keine, "Er erschrickt und muss sich sammeln (P129)"),
@@ -155,6 +156,7 @@ public static class Bergereignisse
         new("berg.zoegert", Ereignisgruppe.Kopf, false, new[] { "wer" }, Keine, "Verfassung unter 40"),
         new("berg.will_nur_runter", Ereignisgruppe.Kopf, false, new[] { "wer" }, Keine, "Verfassung unter 10"),
         new("berg.trauert", Ereignisgruppe.Kopf, false, new[] { "wer", "wen" }, Keine, "wer trauert um wen"),
+        new("berg.mut_gemacht", Ereignisgruppe.Kopf, false, new[] { "wer", "wen" }, Keine, "Jemand macht einem anderen Mut"),
 
         // Entscheidung
         new("berg.will_weiter", Ereignisgruppe.Entscheidung, true, new[] { "wer" }, Keine, "Er will weiter"),
@@ -177,6 +179,8 @@ public static class Bergereignisse
         new("berg.teilt_sich", Ereignisgruppe.Entscheidung, false, new[] { "wer", "wen" }, Keine, "Die Gruppe teilt sich, wer geht hinauf, wen geht hinunter"),
         new("berg.allein_weiter", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, Keine, "Er geht allein weiter"),
         new("berg.vertragen", Ereignisgruppe.Entscheidung, false, new[] { "wer", "wen" }, Keine, "Der Streit ist vorbei"),
+        new("berg.streit", Ereignisgruppe.Entscheidung, false, new[] { "wer", "wen" }, Keine, "Es kracht zwischen zweien"),
+        new("berg.umkehrzeit_ausgemacht", Ereignisgruppe.Entscheidung, false, Keine, new[] { "uhr" }, "Man macht vor dem Gipfeltag eine Uhrzeit zum Umkehren aus"),
 
         // Lager
         new("berg.lager_steht", Ereignisgruppe.Lager, true, Keine, new[] { "ort" }, "Ein Lager ist aufgebaut"),
@@ -192,6 +196,8 @@ public static class Bergereignisse
         new("berg.vorrat_knapp", Ereignisgruppe.Lager, false, Keine, Keine, "Essen oder Gas reicht keinen Tag mehr"),
         new("berg.halbe_rationen", Ereignisgruppe.Lager, false, Keine, Keine, "Ab jetzt gibt es halbe Rationen"),
         new("berg.depot", Ereignisgruppe.Lager, false, Keine, new[] { "ort" }, "Sie legen ihre Last ab"),
+        new("berg.ruhetag", Ereignisgruppe.Lager, true, Keine, Keine, "Ein ruhiger Tag im Basislager, in der Hütte oder auf dem Zeltplatz"),
+        new("berg.ausruestung_geflickt", Ereignisgruppe.Lager, false, Keine, Keine, "Im Lager wird Ausrüstung geflickt"),
 
         // Leiten
         new("berg.plan_steht", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Der Leiter sagt, wie es weitergeht"),
@@ -208,6 +214,16 @@ public static class Bergereignisse
         new("berg.funk_stumm", Ereignisgruppe.Leiten, false, Keine, Keine, "Der Funk bleibt stumm"),
         new("berg.abbruch", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Der Leiter bricht ab (P181)"),
         new("berg.abbau", Ereignisgruppe.Leiten, false, Keine, new[] { "ort" }, "Ein Lager wird abgebaut"),
+        new("berg.anderes_ziel", Ereignisgruppe.Leiten, false, Keine, new[] { "ort" }, "Das Ziel geht nicht mehr, und jeder überlegt, was er jetzt macht"),
+        new("berg.arzt_rat", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Der Arzt sagt, dass jemand hinunter muss"),
+        new("berg.fernglas", Ereignisgruppe.Leiten, false, Keine, Keine, "Man hat den Berg lange mit dem Fernglas angesehen"),
+        new("berg.lasten_oben", Ereignisgruppe.Leiten, false, Keine, new[] { "ort" }, "Die Lasten sind im oberen Lager"),
+        new("berg.pause_nach_tod", Ereignisgruppe.Leiten, false, Keine, Keine, "Nach einem Todesfall ist ein paar Tage Pause"),
+        new("berg.wer_macht_weiter", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Nach einem Todesfall wird jeder gefragt, ob er weitermacht"),
+        new("berg.heimgehen", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Jemand verlässt die Tour und geht heim"),
+        new("berg.ein_hochtraeger_bleibt", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Einer der Hochträger bleibt unten, die anderen gehen"),
+        new("berg.fixseil_ausgebessert", Ereignisgruppe.Leiten, false, Keine, Keine, "Ein schlechtes Stück Fixseil ist ausgebessert"),
+        new("berg.auftrag_erledigt", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Eine Aufgabe ist gut erledigt"),
 
         // Andere
         new("berg.andere_gruppe", Ereignisgruppe.Andere, false, Keine, Keine, "Sie treffen eine andere Gruppe"),

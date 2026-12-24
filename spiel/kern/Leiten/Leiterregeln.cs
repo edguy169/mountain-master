@@ -57,6 +57,8 @@ public sealed class Leiterregeln
     public double VertrauenBeiBruchGutGegangen { get; }
     public double AufgeflogenVertrauen { get; }
     public double RedenAlleTage => 7;
+    /// <summary>So lange ruhen die, die gerade oben waren, vor dem nächsten Versuch.</summary>
+    public double Ruhetage => _ruhetage;
 
     public Leiterregeln(JsonElement leiten, JsonElement schiefgeht, Entscheidung e)
     {

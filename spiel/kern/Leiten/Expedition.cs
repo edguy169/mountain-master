@@ -1,0 +1,265 @@
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Leiten;
+
+/// <summary>Wie es um die Expedition steht.</summary>
+public enum Expeditionsstand : byte { Laeuft, Fertig, ZeitVorbei, NachUnglueckSchluss, KeinerMehrFuerDenGipfel, ZuGefaehrlich, KriseOhneAusweg, AlleTot }
+
+/// <summary>Die Leute auf dem Weg zum Gipfel.</summary>
+public sealed class Gipfelangriff
+{
+    public required int[] Leute { get; init; }
+    public required int[] Helfer { get; init; }
+    /// <summary>Lager, in denen sie unterwegs schlafen, das letzte ist das letzte Lager.</summary>
+    public required int[] Weg { get; init; }
+    public int Gewartet { get; internal set; }
+    /// <summary>Sie waren oben oder drehen um und gehen hinunter.</summary>
+    public bool Zurueck { get; internal set; }
+    public bool Geschafft { get; internal set; }
+}
+
+/// <summary>
+/// Eine Expedition Tag für Tag (P67, P78, P98, P119, P175 bis P181, Vorlage expedition_probe.py). Alle Entscheidungen kommen aus <see cref="Leiterregeln"/> und <see cref="Krisenregeln"/>, die Einteilung aus <see cref="Expeditionsplaner"/>.
+/// Gerechnet wird in Etappen von Lager zu Lager mit einem Wurf je Etappe (P117), die Körper laufen mit ihren normalen Regeln mit. Wer mit dem Spieler unterwegs ist, wird Feld für Feld gerechnet, dafür gibt es <see cref="Genau"/>.
+/// Jeder Morgen beginnt gleich: <see cref="Vorschlag"/> zeigt, wer was tun soll, und würfelt nichts. Der Leiter nimmt ihn oder stellt um, dann rechnet <see cref="Tag"/> den Tag.
+/// </summary>
+public sealed partial class Expedition
+{
+    public Expeditionsplaner P { get; }
+    public Leiterregeln L => P.Regeln; public Krisenregeln Krise => P.Regeln.Krise; public Entscheidung E => P.Regeln.E;
+    public Koerperregeln K { get; } public Gemuetsregeln G { get; } public Basislagerregeln Basislager { get; } public IExpeditionsberg Berg { get; }
+    private readonly Zufall _w;
+
+    public Expeditionsplan Plan { get; private set; }
+    public List<Expeditionsteilnehmer> Leute { get; } = new();
+    /// <summary>Das Basislager mit allem, was gekauft wurde, danach die Lager von unten nach oben.</summary>
+    public List<Expeditionslager> Lager { get; } = new();
+    public DateOnly Beginn { get; } public DateOnly Heute { get; private set; }
+    /// <summary>Wie viele Tage sie höchstens am Berg sein dürfen.</summary>
+    public int Frist { get; }
+    public int Leiter { get; private set; }
+    public int Jahr => Heute.Year;
+    public Expeditionsstand Stand { get; private set; }
+    public Gipfelangriff? Angriff { get; private set; }
+    public int Versuche { get; private set; }
+    public List<Bergereignis> Ereignisse { get; } = new(); public List<Koerpermeldung> Meldungen { get; } = new(); public List<Beziehungsfolge> Folgen { get; } = new();
+    /// <summary>Teilt der Spieler selbst ein? Dann gilt nur, was er sagt, und wer keinen Auftrag hat, ist frei.</summary>
+    public bool SelbstEinteilen { get; set; }
+    /// <summary>Die Reserve des Spielers, sonst die des Leiters.</summary>
+    public double Reserve { get; }
+    /// <summary>Was das Gelände vom letzten Lager bis zum Gipfel zulässt, danach richtet sich, wie viele zusammen gehen.</summary>
+    public Gipfelgelaende Gelaende { get; init; } = Gipfelgelaende.SteilOderUnbekannt;
+    /// <summary>Gehtage vom Basislager bis zum letzten Ort mit Straße oder Flugplatz.</summary>
+    public double Gehtage { get; init; } = 10;
+    private int _pauseBis, _arbeitstage, _ungefaehrlich, _unglueck, _letztesUnglueck = -99, _naechsterAngriff; private bool _ruhteVorDemSteilen; private readonly List<(int Wer, Todesgrund Grund)> _tote = new(); private readonly List<int> _zerstoert = new();
+
+    /// <summary>Eine Gruppe wird Feld für Feld gerechnet statt in einem Wurf. Gibt null, wenn dafür kein Weg da ist.</summary>
+    public Func<Expedition, IReadOnlyList<Expeditionsteilnehmer>, Tagesauftrag, IReadOnlyList<int>?>? Genau { get; set; }
+
+    public Expedition(Expeditionsplaner planer, Koerperregeln koerper, Gemuetsregeln gemuet, Basislagerregeln basis, IExpeditionsberg berg, Expeditionsplan plan, IEnumerable<Expeditionsteilnehmer> leute, int leiter, DateOnly beginn, int tage, int basisfeld, Func<Geplant, int> feld, Zufall wurf)
+    {
+        P = planer; K = koerper; G = gemuet; Basislager = basis; Berg = berg; Leiter = leiter; Beginn = Heute = beginn; Frist = tage; _w = wurf; Leute.AddRange(leute); Reserve = planer.Lager.ReserveAnteil(plan.Reserve);
+        // ANNAHME: Wo der Weg hoch oben vorbereitet wird, liegen dafür zusätzliche Flaschen, je Mann und Tag eine zum Arbeiten und eine halbe für die Nacht
+        if (plan.Flaschen) { var be = plan.Bedarf.ToArray(); for (int i = 1; i < be.Length; i++) if (plan.Hoehen[i] > basis.FlascheAb) { double fl = Math.Ceiling(planer.Aufbau.Wegtage(berg.Etappe(i, beginn, false).Stunden) * planer.Aufbau.Vorne * 1.5); be[i - 1] = be[i - 1] with { Flaschen = be[i - 1].Flaschen + fl, Kg = be[i - 1].Kg + fl * (be[^1].Flaschen > 0 ? (be[^1].Kg - be[^1].MaterialKg - be[^1].Rationen * planer.Lager.Regeln.RationKg) / be[^1].Flaschen : 6) }; } plan = plan with { Bedarf = be }; }
+        Plan = plan;
+        foreach (var l in Leute) if (plan.Von(l.Nummer) is { } e) (l.Rolle, l.Trupp) = (e.Rolle, e.Gruppe);
+        // Unten liegt, was hinauf soll, und dazu Essen für alle bis zum Ende
+        Lager.Add(new Expeditionslager { Feld = basisfeld, Hoehe = plan.Basis, Steht = true, Weg = 1, MaterialKg = plan.Bedarf.Sum(b => b.MaterialKg) * 1.5, Flaschen = Math.Ceiling(plan.Bedarf.Sum(b => b.Flaschen) * 1.5), Rationen = Leute.Count * tage * (1 + Reserve) });
+        for (int i = 0; i < plan.Lager.Count; i++) Lager.Add(new Expeditionslager { Feld = feld(plan.Lager[i]), Hoehe = plan.Hoehen[i] });
+    }
+    private Expedition(Expeditionsplaner planer, Koerperregeln koerper, Gemuetsregeln gemuet, Basislagerregeln basis, IExpeditionsberg berg, Expeditionsplan plan, DateOnly beginn, int frist, double reserve, Zufall wurf) { P = planer; K = koerper; G = gemuet; Basislager = basis; Berg = berg; Plan = plan; Beginn = beginn; Frist = frist; Reserve = reserve; _w = wurf; }
+
+    // ---- Nachsehen -------------------------------------------------------------------------------------------------------------------------------
+
+    public int TagNr => Heute.DayNumber - Beginn.DayNumber;
+    /// <summary>Bis zu diesem Tag ist Pause.</summary>
+    public int PauseBis => _pauseBis;
+    public int TageUebrig => Frist - TagNr;
+    public int Letztes => Lager.Count - 1;
+    public Expeditionsteilnehmer Von(int nummer) => Leute.First(l => l.Nummer == nummer);
+    public Expeditionsteilnehmer Chef => Von(Leiter);
+    public Person Jetzt(Expeditionsteilnehmer t) => t.M.Jetzt(Heute.ToDateTime(new TimeOnly(7, 0)));
+    public IEnumerable<Expeditionsteilnehmer> Da => Leute.Where(l => l.Da);
+    public IReadOnlyCollection<int> Oben => Leute.Where(l => l.WarOben).Select(l => l.Nummer).ToArray();
+    public int Schlafplaetze(int lager) => lager == 0 ? int.MaxValue : !Lager[lager].Steht ? 0 : (int)(Lager[lager].MaterialKg / P.Lager.Regeln.SchlafplatzKg + 1e-9);
+    private bool Hoch(int lager) => HoeheVon(lager) > P.Aufbau.ObenAb;
+    private double HoeheVon(int lager) => lager <= Letztes ? Lager[lager].Hoehe : Math.Max(Lager[^1].Hoehe, _gipfelhoehe);
+    /// <summary>Höhe des Gipfels, für Kälte, Energie und Anpassung.</summary>
+    public required double Gipfelhoehe { get => _gipfelhoehe; init => _gipfelhoehe = value; } private readonly double _gipfelhoehe;
+
+    /// <summary>Bis zu diesem Lager steht alles, ab dem nächsten wird noch am Weg gearbeitet. Gibt die Nummer des nächsten, oder eins mehr als das letzte.</summary>
+    public int NaechstesLager { get { for (int i = 1; i < Lager.Count; i++) if (!Lager[i].Steht) return i; return Lager.Count; } }
+
+    /// <summary>Was in dieses Lager noch hinauf muss, in Kilo, Rationen und Flaschen: was dort fehlt und was von dort noch weiter hinauf soll. Was oben zu viel ist, hilft unten nicht.</summary>
+    public (double MaterialKg, double Rationen, double Flaschen) Fehlt(int ab)
+    {
+        double m = 0, r = 0, f = 0; for (int i = Letztes; i >= ab; i--) { var b = Plan.Bedarf[i - 1]; m = Math.Max(0, b.MaterialKg - Lager[i].MaterialKg + m); r = Math.Max(0, b.Rationen - Lager[i].Rationen + r); f = Math.Max(0, b.Flaschen - Lager[i].Flaschen + f); }
+        // Was es unten nicht mehr gibt, fehlt nicht, dann muss es ohne gehen
+        double mu = 0, ru = 0, fu = 0; for (int i = 0; i < ab; i++) { var u = Uebrig_(i); mu += u.MaterialKg; ru += u.Rationen; fu += u.Flaschen; } return (Math.Min(m, mu), Math.Min(r, ru), Math.Min(f, fu));
+    }
+    /// <summary>Was man aus einem Lager weiter hinauftragen darf. Oben bleibt immer die Hälfte von dem, was dort liegen soll.</summary>
+    private (double MaterialKg, double Rationen, double Flaschen) Uebrig_(int von) { var l = Lager[von]; if (von == 0) return (l.MaterialKg, Math.Max(0, l.Rationen - Da.Count() * 5), l.Flaschen); var b = Plan.Bedarf[von - 1]; return (Math.Max(0, l.MaterialKg - b.MaterialKg / 2), Math.Max(0, l.Rationen - b.Rationen / 2), Math.Max(0, l.Flaschen - (von == Letztes ? b.Flaschen : 0))); }
+    private double FlascheKg => Plan.Bedarf.Length == 0 || Plan.Bedarf[^1].Flaschen <= 0 ? 6 : Math.Max(1, (Plan.Bedarf[^1].Kg - Plan.Bedarf[^1].MaterialKg - Plan.Bedarf[^1].Rationen * P.Lager.Regeln.RationKg) / Plan.Bedarf[^1].Flaschen);
+    private double Kg((double M, double R, double F) x) => x.M + x.R * P.Lager.Regeln.RationKg + x.F * FlascheKg;
+    /// <summary>Liegt überall, was dort liegen soll? Die Reserve darf angebrochen sein, dafür ist sie da.</summary>
+    public bool Voll { get { if (NaechstesLager <= Letztes) return false; for (int i = 1; i <= Letztes; i++) if (Kg(Fehlt(i)) > Math.Max(.1, Reserve / (1 + Reserve)) * Plan.Bedarf.Skip(i - 1).Sum(b => b.Kg)) return false; return true; } }
+
+    /// <summary>Reicht es im letzten Lager wenigstens für eine Gipfelgruppe? Dauert es länger, als der Plan im schlechten Fall vorsah, geht der Leiter damit los und wartet nicht, bis alle zu müde sind.</summary>
+    public bool GenugFuerEine { get { var l = Lager[^1]; int g = Plan.Gipfelgruppe; return Letztes > 0 && l.Steht && Schlafplaetze(Letztes) >= g && l.Rationen >= 2 * g && (!Plan.Flaschen || l.Flaschen >= 3 * g); } }
+    private bool Bereit => Voll || TagNr >= Plan.Aufbau.Bis && GenugFuerEine;
+    /// <summary>Wie krank jemand ist, soweit es der Leiter weiß.</summary>
+    private Krankenrat Rat(Expeditionsteilnehmer t) => !t.Bekannt ? Krankenrat.Nichts : L.Kranker(Jetzt(Chef), t.M.Koerper.Hoehenkrankheit, t.KrankGestern, Koerperregeln.HatOedem(t.M.Koerper), Arzt(t) is { } a ? Jetzt(a) : null);
+    private Expeditionsteilnehmer? Arzt(Expeditionsteilnehmer ausser) { Expeditionsteilnehmer? b = null; foreach (var l in Da) if (l != ausser && (b is null || l.M.Koerper.Koennen(Faehigkeit.Ueberleben) > b.M.Koerper.Koennen(Faehigkeit.Ueberleben))) b = l; return b; }
+    /// <summary>Kann er heute am Berg arbeiten?</summary>
+    private bool KannArbeiten(Expeditionsteilnehmer t) => t.Da && t.Pause <= 0 && !t.BleibtUnten && t.M.Koerper.Energie >= Math.Min(Basislager.AusruhenUnter, .85 * t.M.Koerper.Obergrenze) && t.M.Koerper.Obergrenze >= Basislager.ObergrenzeAb + (t.Wo == 0 && TageUebrig > 15 ? 8 : 0) && !Schwer(t) && (!t.Bekannt || t.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh) && t.M.Koerper.EntscheidetMit;
+    /// <summary>Reicht seine Kraft für diese Etappen, und es bleibt noch etwas übrig? Wer sich völlig verausgabt, wird krank (P65).</summary>
+    private bool Schafft(Expeditionsteilnehmer t, int von, int bis, double last, bool zurueck)
+    {
+        double e = 0; for (int i = von; i < bis; i++) { var b = Berg.Etappe(i, Heute, false); double h = b.Stunden * Tempo(t) * (1 + .34 * last); e += Kraft(t, i, i + 1, h, last, b, MitLuft(i, i + 1, 4)); if (zurueck) e += Kraft(t, i + 1, i, b.StundenHinunter * Tempo(t), 0, b); }
+        return t.M.Koerper.Energie - e >= Basislager.BleibtUebrig;
+    }
+    /// <summary>Am Weg wird sechs Stunden am Tag gearbeitet, darauf beruhen die Tage im Plan (P98). Welcher Teil der ganzen Etappe hin und zurück ist das?</summary>
+    private double Wegtag(Expeditionsteilnehmer t, int bis) { var b = Berg.Etappe(bis - 1, Heute, false); return Math.Min(1, 6 / (Tempo(t) * (b.Stunden * 1.17 + b.StundenHinunter))); }
+    /// <summary>Wie viel von einem Arbeitstag am Weg er heute noch schafft, 0 bis 1.</summary>
+    public double Wegteil(Expeditionsteilnehmer t, int bis)
+    {
+        var b = Berg.Etappe(bis - 1, Heute, false); double w = Wegtag(t, bis), e = Kraft(t, bis - 1, bis, b.Stunden * Tempo(t) * 1.17 * w, .5, b, MitLuft(bis - 1, bis, 2)) + Kraft(t, bis, bis - 1, b.StundenHinunter * Tempo(t) * w, 0, b); return Math.Clamp((t.M.Koerper.Energie - Basislager.BleibtUebrig) / Math.Max(1, e), 0, 1);
+    }
+    /// <summary>Wohin einer zum Ausruhen geht. Hoch oben erholt sich keiner, und wer schon stark abgebaut hat, muss ganz hinunter (P60).</summary>
+    private int Ausruhen(Expeditionsteilnehmer t)
+    {
+        if (t.M.Koerper.Obergrenze < Basislager.ObergrenzeAb + 10 || t.M.Koerper.Energie < 25) return 0; int r = 0; for (int i = 1; i <= t.Wo; i++) if (Lager[i].Steht && Lager[i].Hoehe <= Basislager.ErholungBis) r = i; return r;
+    }
+    /// <summary>Mittel verletzt oder ernsthaft krank, etwa eine Lungenentzündung: Der gehört hinunter.</summary>
+    private static bool Schwer(Expeditionsteilnehmer t) => t.M.Koerper.Leiden.Any(l => l.Stufe >= Stufe.Mittel && l.Art is not (Zustandsart.Hoehenkrankheit or Zustandsart.Panik or Zustandsart.Hunger or Zustandsart.Durst));
+    private bool WetterReicht(int bis) { var p = Berg.Wetter(Heute); return p == Phase.Gut || p == Phase.Schlecht && !Hoch(bis); }          // P98: bei Wind nur unter 6.800 m, bei Sturm gar nicht
+    private bool Angepasst(Expeditionsteilnehmer t, int bis) => HoeheVon(bis) - t.M.Koerper.Anpassung < Math.Max(P.Aufbau.NichtUeber, HoeheVon(bis) - HoeheVon(bis - 1) + 1);
+    /// <summary>Müsste er sich noch weiter anpassen, um beim Gipfelgang gesund zu bleiben?</summary>
+    private bool BrauchtRunde(Expeditionsteilnehmer t)
+    {
+        if (t.BleibtUnten || t.Runden >= 7 || Letztes == 0) return false; if (HoeheVon(Letztes) - t.M.Koerper.Anpassung >= P.Aufbau.NichtUeber && P.Hoehe.Ziele(Plan.Basis, Plan.Hoehen).Count > t.Runden) return true;       // so kann er oben nicht einmal arbeiten
+        return !t.Hochtraeger && !t.WarOben && P.Hoehe.BeimGipfel(t.M.Koerper, Plan.Basis, Plan.Hoehen) >= 46;
+    }
+
+    // ---- Der Vorschlag für heute (P119) -----------------------------------------------------------------------------------------------------------
+
+    /// <summary>Wer heute was tun soll. Gewürfelt wird hier nichts, man kann ihn also beliebig oft ansehen.</summary>
+    public IReadOnlyList<Tagesauftrag> Vorschlag()
+    {
+        var r = new Dictionary<int, Tagesauftrag>(); int gruppe = 0; bool klein = Leute.Count < 8; void Gib(Expeditionsteilnehmer t, Tagwerk was, int nach, int gr = 0) => r[t.Nummer] = new(t.Nummer, was, t.Wo, nach, gr);
+        bool Frei(Expeditionsteilnehmer t) => t.Da && !r.ContainsKey(t.Nummer);
+        // 1. Kranke, Verletzte und wer nicht mehr mitmacht
+        foreach (var t in Da)
+        {
+            var rat = Rat(t); bool runter = rat >= Krankenrat.Runter || Schwer(t) || t.BleibtUnten;
+            if (runter && t.Wo > 0) Gib(t, Tagwerk.Hinunter, 0, ++gruppe); else if (runter || rat == Krankenrat.NichtHoeher) Gib(t, Tagwerk.Ruhen, t.Wo);
+        }
+        var kranke = r.Values.Where(a => a.Was == Tagwerk.Hinunter).Select(a => a.Wer).ToList();
+        // Wer schwer dran ist, geht nicht allein: Einer, der mit ihm im Lager ist, begleitet ihn
+        foreach (int k in kranke) if (Von(k) is var kr && (kr.M.Koerper.Hoehenkrankheit >= 46 || Koerperregeln.Schlimmste(kr.M.Koerper) >= Stufe.Mittel) && Da.FirstOrDefault(t => Frei(t) && t.Wo == kr.Wo && t.M.Koerper.Energie > 30 && (Angriff is null || !Angriff.Leute.Contains(t.Nummer))) is { } b) Gib(b, Tagwerk.Hinunter, 0, r[k].Gruppe);
+        if (kranke.Count == 0 && Da.Any(t => t.Bekannt && t.Wo == 0) || Da.Any(t => t.Wo == 0 && t.M.Koerper.Hoehenkrankheit >= 46))
+            if (Da.Where(t => Frei(t) && t.Wo == 0 && Angriff?.Leute.Contains(t.Nummer) != true).MaxBy(t => t.M.Koerper.Koennen(Faehigkeit.Ueberleben)) is { } arzt) Gib(arzt, Tagwerk.KrankeVersorgen, 0);
+        // Wer müde ist, geht dorthin, wo er sich erholt. Bleibt es schlecht, wartet auch über dem großen Lager keiner
+        bool schlecht = Berg.Wetter(Heute) != Phase.Gut && Berg.Vorhersage(Heute, 2, Chef.M.Koerper.Koennen(Faehigkeit.Risiko))[1] != Phase.Gut;
+        foreach (var t in Da) if (Frei(t) && t.Wo > 0 && Angriff?.Leute.Contains(t.Nummer) != true && Angriff?.Helfer.Contains(t.Nummer) != true && Berg.Wetter(Heute) != Phase.Sturm && !HaeltVorne(t, schlecht) && (t.Pause >= 2 || _pauseBis - TagNr >= 2 || t.Wo > Plan.Gross + 1 && schlecht || Lager[t.Wo].Rationen < Da.Count(x => x.Wo == t.Wo) || t.M.Koerper.Energie < Math.Min(Basislager.AusruhenUnter, .7 * t.M.Koerper.Obergrenze) || t.M.Koerper.Obergrenze < Basislager.ObergrenzeAb) && (_pauseBis - TagNr >= 2 || Lager[t.Wo].Rationen < Da.Count(x => x.Wo == t.Wo) ? 0 : Ausruhen(t)) is var wohin && wohin < t.Wo) Gib(t, Tagwerk.Hinunter, wohin, 9000 + wohin);
+        // Der Gipfelgang geht vor
+        if (Angriff is { } an) GipfelAuftraege(an, r, ref gruppe);
+        // Ruht das ganze Team, arbeiten nur die weiter, die gerade über dem großen Lager sind. Dort oben erholt sich keiner
+        bool ruhe = TagNr >= _pauseBis && GemeinsameRuhe(), pause = TagNr < _pauseBis; if (ruhe) foreach (var t in Da) if (Frei(t) && t.Wo <= Plan.Gross + 1) Gib(t, Tagwerk.Ruhen, t.Wo);
+        if (!pause)
+        {
+            int s = NaechstesLager; bool Schont(Expeditionsteilnehmer t) => !klein && t.Rolle == Bergaufgabe.Gipfel && t.Trupp == 0 || Angriff?.Leute.Contains(t.Nummer) == true;
+            // 2. Der Weg zum nächsten Lager
+            if (s <= Letztes)
+            {
+                // Zwei Seilschaften gehen vorn, zwei ruhen oben und lösen sie ab, wenn dafür Platz ist
+                int betten = Math.Min(Schlafplaetze(s - 1), 2 * P.Aufbau.Vorne); var kand = Da.Where(t => Frei(t) && !t.BleibtUnten && (s == 1 || Angepasst(t, s - 1)) && !Schont(t) && (KannArbeiten(t) || s > 1 && t.Wo == s - 1 && HaeltVorne(t, false))).OrderBy(t => t.M.Koerper.Obergrenze < 75).ThenBy(t => t.Rolle == Bergaufgabe.WegVorbereiten ? 0 : t.Hochtraeger ? 2 : 1).ThenByDescending(t => Math.Max(t.M.Koerper.Koennen(Faehigkeit.Eis), t.M.Koerper.Koennen(Faehigkeit.Fels))).ToList();
+                var oben = kand.Where(t => t.Wo == s - 1).ToList(); var bereit = oben.Where(t => KannArbeiten(t) && Angepasst(t, s) && Wegteil(t, s) >= .4).Take(P.Aufbau.Vorne).ToList(); int g = ++gruppe;
+                if (bereit.Count >= 2 && WetterReicht(s)) foreach (var t in bereit) Gib(t, Tagwerk.WegVorbereiten, s, g); if (s > 1) foreach (var t in oben.Take(betten)) if (Frei(t)) Gib(t, Tagwerk.Ruhen, t.Wo);
+                int mehr = betten - Math.Min(oben.Count, betten); if (s > 1 && (mehr >= 2 || oben.Count > 0)) foreach (var t in kand.Where(t => t.Wo != s - 1).Take(mehr).ToArray()) Hin(t, s - 1, g, s - 1 > Plan.Gross + 1);
+            }
+            // 3. Lasten: Trupps pendeln auf den Etappen, auf denen am meisten fehlt
+            var etappen = Enumerable.Range(1, Letztes).Where(i => Lager[i].Steht && WetterReicht(i)).Select(i => (Bis: i, Arbeit: Kg(Fehlt(i)) / Math.Max(1, P.Aufbau.Traegt(5, (HoeheVon(i) + HoeheVon(i - 1)) / 2)))).Where(x => x.Arbeit > .5).ToList();
+            double ges = etappen.Sum(x => x.Arbeit); var traeger = Da.Where(t => Frei(t) && KannArbeiten(t) && !Schont(t)).ToList(); int zahl = traeger.Count;
+            foreach (var (bis, arbeit) in etappen.OrderByDescending(x => x.Bis))
+            {
+                int betten = bis == 1 ? 999 : Schlafplaetze(bis - 1) - r.Values.Count(a => Schlaeft(a) == bis - 1), n = Math.Max(2, Math.Min((int)Math.Ceiling(zahl * arbeit / ges), (int)Math.Ceiling(arbeit))), g = 0, im = 0;
+                foreach (var t in traeger.Where(t => Frei(t) && !(t.Wo > bis - 1 && t.Wo > Plan.Gross && HaeltVorne(t, schlecht)) && (t.Wo != bis - 1 ? Angepasst(t, Math.Max(1, bis - 1)) : Angepasst(t, bis) && Ausgeruht(t) && Schafft(t, bis - 1, bis, .3, false))).OrderByDescending(t => t.Wo == bis - 1).ThenByDescending(t => t.Wo).ThenBy(t => t.Trupp).Take(Math.Min(n, Math.Max(0, betten))).ToArray())
+                { if (im++ % Expeditionsplaner.TruppBis == 0) g = ++gruppe; if (t.Wo != bis - 1) Hin(t, bis - 1, g); else if (Hin_Zurueck(t, bis) <= Basislager.TagStunden + 1 && Schafft(t, bis - 1, bis, .8, true)) Gib(t, Tagwerk.LastenTragen, bis, g); else if (Schlafplaetze(bis) - r.Values.Count(a => Schlaeft(a) == bis) - Da.Count(x => Frei(x) && x.Wo == bis) > 0) r[t.Nummer] = new(t.Nummer, Tagwerk.ZumLager, t.Wo, bis, g, !Schafft(t, bis - 1, bis, .8, false)); }      // geht es sich an einem Tag oder mit ihrer Kraft nicht hin und zurück aus, schlafen sie oben
+            }
+            foreach (var t in Da.Where(t => Frei(t) && t.Wo > Plan.Gross + 1 && HaeltVorne(t, schlecht) && (!Ausgeruht(t) || NaechstesLager <= Letztes)).ToArray()) Gib(t, Tagwerk.Ruhen, t.Wo);
+            // 6. Wer sich noch anpassen muss, geht auf seine nächste Runde
+            var ziele = P.Hoehe.Ziele(Plan.Basis, Plan.Hoehen); int rg = ++gruppe;
+            foreach (var t in Da.Where(t => Frei(t) && KannArbeiten(t) && Angriff?.Leute.Contains(t.Nummer) != true).ToArray())
+            {
+                int ziel = t.RundeZiel > 0 ? t.RundeZiel : ziele.Count == 0 || !BrauchtRunde(t) ? -1 : ziele[Math.Min(t.Runden, ziele.Count - 1)] + 1; if (ziel < 0) continue;
+                while (ziel > 0 && (!Lager[ziel].Steht || Schlafplaetze(ziel) - r.Values.Count(a => Schlaeft(a) == ziel) - Da.Count(x => Frei(x) && x != t && x.Wo == ziel) <= 0)) ziel--; if (ziel <= 0) continue;
+                if (t.Wo == ziel) { if (t.RundeNaechte < P.Hoehe.Als(ziel - 1, HoeheVon(ziel), t.Runden).Naechte) Gib(t, Tagwerk.Runde, ziel, rg); else Gib(t, Tagwerk.Hinunter, 0, rg); }
+                else if (t.Wo < ziel && WetterReicht(ziel) && Schafft(t, t.Wo, t.Wo + 1, .5, false)) { var u = P.Hoehe.Unterwegs(Plan.Basis, Plan.Hoehen, ziel - 1).Select(x => x + 1).Append(ziel).First(x => x > t.Wo && Lager[x].Steht); Gib(t, Tagwerk.Runde, u, rg); }
+            }
+            // Hoch oben sitzt keiner herum, wer nichts zu tun hat, geht hinunter
+            foreach (var t in Da.Where(t => Frei(t) && t.Wo > Plan.Gross + 1 && Angriff?.Leute.Contains(t.Nummer) != true && Angriff?.Helfer.Contains(t.Nummer) != true).ToArray()) if (Berg.Wetter(Heute) != Phase.Sturm) Gib(t, Tagwerk.Hinunter, Plan.Gross + 1, rg);
+        }
+        // Seile prüfen, Flicken, Fernglas
+        if (!pause && NaechstesLager > 1 && WetterReicht(1) && Enumerable.Range(1, NaechstesLager - 1).FirstOrDefault(i => L.SeilePruefen(Lager[i].SeileSeit) && Hoch(i) == false) is > 0 and var pr)
+        { var zwei = Da.Where(t => Frei(t) && KannArbeiten(t) && t.Wo == pr - 1).OrderByDescending(t => t.M.Koerper.Koennen(Faehigkeit.Risiko)).Take(2).ToArray(); if (zwei.Length == 2) { gruppe++; foreach (var t in zwei) Gib(t, Tagwerk.SeilePruefen, pr, gruppe); } }
+        if (Da.Any(t => t.M.Geher.Ausstattung.Alle.Any(a => a.Geraet.Angeschlagen)) && Da.Where(t => Frei(t) && t.Wo == 0).MaxBy(t => t.M.Koerper.Koennen(Faehigkeit.Ueberleben)) is { } flickt) Gib(flickt, Tagwerk.Flicken, 0);
+        if ((TagNr < 3 || Berg.Wetter(Heute.AddDays(-1)) != Phase.Gut) && Da.Where(t => Frei(t) && t.Wo == 0 && t.M.Koerper.Energie >= Basislager.AusruhenUnter).MaxBy(t => t.M.Koerper.Koennen(Faehigkeit.Risiko)) is { } schaut) Gib(schaut, Tagwerk.Fernglas, 0);
+        // Alle anderen haben frei
+        foreach (var t in Da.Where(Frei).ToArray()) Gib(t, L.DarfTrainieren(Jetzt(t), HoeheVon(t.Wo), t.M.Koerper.Hoehenkrankheit) && t.M.Wesen.Hat(Wesen.Ehrgeizig | Wesen.Diszipliniert) && t.Pause <= 0 ? Tagwerk.Trainieren : Tagwerk.Ruhen, t.Wo);
+        // Niemand geht am Berg allein (P309), außer gesund bei gutem Wetter auf dem bekannten Weg mit seinen Seilen
+        if (Berg.Wetter(Heute) != Phase.Gut && Leute.Count > 1) foreach (var a in r.Values.Where(a => a.Von != a.Nach && Von(a.Wer).M.Koerper.Hoehenkrankheit < 46 && Lager[a.Von].Rationen >= Da.Count(x => x.Wo == a.Von)).ToArray()) if (!r.Values.Any(o => o.Wer != a.Wer && o.Von != o.Nach && Math.Min(o.Von, o.Nach) <= Math.Min(a.Von, a.Nach) && Math.Max(o.Von, o.Nach) >= Math.Max(a.Von, a.Nach))) r[a.Wer] = a with { Was = Tagwerk.Ruhen, Nach = a.Von, Gruppe = 0 };
+        return r.Values.OrderBy(a => a.Gruppe).ThenBy(a => a.Wer).ToArray();
+
+        // An einem Tag so weit hinauf, wie es Lager mit freien Betten gibt und sein Tag reicht
+        void Hin(Expeditionsteilnehmer t, int ziel, int g, bool leicht = false)
+        {
+            if (t.Wo > ziel) { Gib(t, Tagwerk.Hinunter, ziel, g); return; }
+            if (!Ausgeruht(t)) { Gib(t, Tagwerk.Ruhen, t.Wo); return; }
+            int bis = t.Wo; double h = 0; for (int i = t.Wo + 1; i <= ziel && Lager[i].Steht && WetterReicht(i) && Angepasst(t, i); i++) { h += Berg.Etappe(i - 1, Heute, false).Stunden; if (h > 9 && bis > t.Wo || !Schafft(t, t.Wo, i, .5, false)) break; if (Schlafplaetze(i) - r.Values.Count(a => Schlaeft(a) == i) > 0) bis = i; }
+            if (bis > t.Wo) r[t.Nummer] = new(t.Nummer, Tagwerk.ZumLager, t.Wo, bis, g, leicht); else Gib(t, Tagwerk.Ruhen, t.Wo);
+        }
+    }
+    /// <summary>Wer vorne am Weg arbeitet, ruht sich im obersten Lager aus und geht nicht nach jedem Tag hinunter, solange es dort etwas bringt und das Wetter hält.</summary>
+    private bool HaeltVorne(Expeditionsteilnehmer t, bool schlecht) => !schlecht && _pauseBis <= TagNr && t.Wo == Math.Min(NaechstesLager, Letztes) - 1 && t.Wo > 0 && !Bereit && t.Pause < 2 && !t.BleibtUnten && !Schwer(t) && t.M.Koerper.Energie >= 20 && t.M.Koerper.Obergrenze >= Basislager.ObergrenzeAb - 5 && t.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh && Lager[t.Wo].Rationen >= Da.Count(x => x.Wo == t.Wo);
+    private double Hin_Zurueck(Expeditionsteilnehmer t, int bis) { var b = Berg.Etappe(bis - 1, Heute, false); return Tempo(t) * (b.Stunden * 1.27 + b.StundenHinunter); }
+    /// <summary>Über dem großen Lager geht nur weiter, wer ausgeruht ist. Einmal müde, holt man das dort oben nicht mehr auf.</summary>
+    private bool Ausgeruht(Expeditionsteilnehmer t) => t.Wo <= Plan.Gross || t.M.Koerper.Energie >= .88 * t.M.Koerper.Obergrenze;
+    /// <summary>In welchem Lager er nach diesem Auftrag schläft.</summary>
+    public static int Schlaeft(in Tagesauftrag a) => a.Was is Tagwerk.ZumLager or Tagwerk.Runde or Tagwerk.Hinunter ? a.Nach : a.Von;
+
+    /// <summary>Große Teams ruhen gemeinsam, nach zehn Arbeitstagen und bevor es in den steilen Teil geht.</summary>
+    private bool GemeinsameRuhe()
+    {
+        var (nach10, steil) = P.Aufbau.Gemeinsam(Jahr, Leute.Count); if (nach10 > 0 && _arbeitstage % (10 + nach10) >= 10) return true;
+        return steil > 0 && !_ruhteVorDemSteilen && NaechstesLager > Plan.Gross + 1 && NaechstesLager <= Letztes && Kg(Fehlt(Plan.Gross + 1)) <= .1 * Plan.Bedarf.Skip(Plan.Gross).Sum(b => b.Kg);
+    }
+
+    private void GipfelAuftraege(Gipfelangriff an, Dictionary<int, Tagesauftrag> r, ref int gruppe)
+    {
+        int g = ++gruppe, h = ++gruppe; var team = an.Leute.Select(Von).Where(t => t.Da && !r.ContainsKey(t.Nummer)).ToArray(); if (team.Length == 0) return; int wo = team.Min(t => t.Wo);
+        void Alle(Tagwerk was, int nach) { foreach (var t in team) r[t.Nummer] = new(t.Nummer, was, t.Wo, nach, g, true); }
+        // Helfer tragen mit hinauf und gehen am nächsten Tag wieder hinunter
+        foreach (var t in an.Helfer.Select(Von).Where(t => t.Da && !r.ContainsKey(t.Nummer))) { bool hinauf = !an.Zurueck && t.Wo < Letztes && t.Wo <= wo && KannArbeiten(t) && t.RundeZiel != -2; int nach = hinauf ? an.Weg.FirstOrDefault(x => x > t.Wo) : 0; r[t.Nummer] = hinauf && nach > 0 && WetterReicht(nach) ? new(t.Nummer, Tagwerk.ZumLager, t.Wo, nach, h) : t.Wo > 0 ? new(t.Nummer, Tagwerk.Hinunter, t.Wo, 0, h) : new(t.Nummer, Tagwerk.Ruhen, 0, 0); }
+        if (an.Zurueck) { if (Berg.Wetter(Heute) == Phase.Sturm && wo > 0 && Lager[wo].Rationen > team.Length) Alle(Tagwerk.Ruhen, wo); else Alle(Tagwerk.Hinunter, wo > Plan.Gross + 1 ? Plan.Gross + 1 : 0); return; }
+        if (wo < Letztes) { int nach = an.Weg.First(x => x > wo); if (team.Any(t => t.Wo == wo && !Schafft(t, wo, nach, .3, false))) { Alle(Tagwerk.Ruhen, wo); return; } if (WetterReicht(nach) || Berg.Wetter(Heute) != Phase.Sturm && wo > 0) Alle(Tagwerk.ZumLager, nach); else Alle(Tagwerk.Ruhen, wo); return; }
+        Alle(Berg.Wetter(Heute) == Phase.Gut ? Tagwerk.Gipfelgang : Tagwerk.Ruhen, Berg.Wetter(Heute) == Phase.Gut ? Letztes + 1 : wo);
+    }
+
+    // ---- Ein Tag ------------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Rechnet einen Tag und den Morgen danach. Ohne Aufträge gilt der Vorschlag.</summary>
+    public void Tag(IReadOnlyList<Tagesauftrag>? auftraege = null)
+    {
+        if (Stand != Expeditionsstand.Laeuft) return; bool pause = TagNr < _pauseBis || GemeinsameRuhe(); if (GemeinsameRuhe() && P.Aufbau.Gemeinsam(Jahr, Leute.Count) is var (n10, st) && !(n10 > 0 && _arbeitstage % (10 + n10) >= 10)) { _ruhteVorDemSteilen = true; _pauseBis = TagNr + st; }
+        var heute = (auftraege ?? Vorschlag()).ToDictionary(a => a.Wer); foreach (var t in Da) if (!heute.ContainsKey(t.Nummer)) heute[t.Nummer] = new(t.Nummer, Tagwerk.Ruhen, t.Wo, t.Wo);
+        foreach (var t in Da) { t.Heute = heute[t.Nummer].Was; if (t.Pause > 0) t.Pause--; if (t.Heute is not (Tagwerk.Ruhen or Tagwerk.Frei)) t.Mitgearbeitet++; }
+        for (int i = 1; i <= Letztes; i++) if (Lager[i].Steht) Lager[i].SeileSeit++;
+        // Erst wer hinuntergeht, damit oben Betten frei werden, dann von oben nach unten
+        foreach (var gr in heute.Values.Where(a => Von(a.Wer).Da).GroupBy(a => (a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht)).OrderBy(g => g.Key.Was == Tagwerk.Hinunter ? 0 : 1).ThenByDescending(g => g.Key.Von).ThenBy(g => g.Key.Gruppe).ToArray()) Mach(gr.Select(a => Von(a.Wer)).Where(t => t.Da).ToList(), gr.First());
+        AufEigeneFaust(heute); Abend(heute);
+        if (!pause) _arbeitstage++; else if (P.Aufbau.Gemeinsam(Jahr, Leute.Count).Nach10 > 0) _arbeitstage++;
+        Heute = Heute.AddDays(1); Morgen();
+    }
+}
