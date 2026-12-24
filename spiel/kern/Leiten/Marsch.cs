@@ -115,7 +115,8 @@ public sealed class Marsch
     {
         if (Wartetage > 0) return Marschtag.Ruhen; var g = Gruppe.ToArray(); if (g.Length == 0) return Marschtag.Ruhen; var chef = Jetzt(Chef); bool starr = chef.Wesen.Hat(Wesen.Starr), krank = g.Any(Kopfweh), ernst = g.Any(x => x.M.Koerper.Hoehenkrankheit >= 46);
         if (!Heimwaerts && (ernst || krank && !starr)) return Marschtag.Ruhen;                  // ein Ruhetag mehr, bis es weg ist
-        bool fit = g.All(x => x.M.Koerper.Hoehenkrankheit <= 0 && x.M.Koerper.Energie >= 60 && Koerperregeln.Schlimmste(x.M.Koerper) <= Stufe.Leicht && K.KrankAenderung(x.M.Koerper, Math.Min(Weg.Hoehe, Hoehe(Fort + 2)), x.M.Koerper.Anpassung, false) <= 0), spaet = Verspaetung >= R.SpaetAb;
+        // ANNAHME: Gut angepasst heißt, dass alle schon so hoch angepasst sind, wie sie gerade schlafen
+        bool fit = g.All(x => x.M.Koerper.Hoehenkrankheit <= 0 && x.M.Koerper.Energie >= 60 && Koerperregeln.Schlimmste(x.M.Koerper) <= Stufe.Leicht && x.M.Koerper.Anpassung >= Hoehe(Fort)), spaet = Verspaetung >= R.SpaetAb;
         if (Ruhetage.Any(r => r <= Fort) && (starr || !fit && !(spaet && !krank))) return Marschtag.Ruhen;
         bool eilt = (spaet || !EssenReicht) && !starr && !_gestern2 && !krank && Hoehe(Fort + 2) < R.ZweiEtappenUnter && Gehtage - Fort >= 2 && g.All(x => x.M.Koerper.Energie >= 60); return eilt ? Marschtag.ZweiEtappen : Marschtag.Gehen;
     }

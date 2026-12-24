@@ -15,4 +15,4 @@ def lauf(n=400):
         z[0] = sum(g); aus.append('%s %d: %d Gehtage, %s, %s' % (name, jahr, t, ' '.join(map(str, z)), ' '.join(map(str, sorted(g)[::n // 20]))))
     return aus
 if __name__ == '__main__':
-    t0 = time.perf_counter(); e = lauf(); print(json.dumps({'ergebnis': e, 'zeit_s': time.perf_counter() - t0}, ensure_ascii=False))
+    t0 = time.perf_counter(); e = lauf(); print(json.dumps({'ergebnis': {'wege': e}, 'zeit_s': time.perf_counter() - t0}, ensure_ascii=False))
