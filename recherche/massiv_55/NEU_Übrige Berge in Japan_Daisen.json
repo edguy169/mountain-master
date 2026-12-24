@@ -91,7 +91,7 @@
    "rang_bis_1962": 6,
    "frei_bis_1962": true,
    "grad_original": "Bergweg mit felsigen Stufen (ohne Gradangabe in der Quelle)",
-   "grad_uiaa": "I",
+   "grad_uiaa": null,
    "wert_fels": 0,
    "wert_eis": 0,
    "mixed": null,
@@ -189,7 +189,7 @@
     "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/",
     "https://www.yamakei-online.com/yama-ya/detail.php?id=4669"
    ],
-   "offen": "Endet am Misen (1709 m), der höchste Punkt Kengamine (1729 m) ist wegen Einstürzen gesperrt. Baujahr des Wegs nicht gefunden, der Berg ist seit alters heilig. vor_1963 ist angenommen. Lage der Punkte geschätzt.",
+   "offen": "Endet am Misen (1709 m), der höchste Punkt Kengamine (1729 m) ist wegen Einstürzen gesperrt. Baujahr des Wegs nicht gefunden, der Berg ist seit alters heilig. vor_1963 ist angenommen. Lage der Punkte geschätzt. Kein Grad in den Quellen.",
    "gesucht": [
     "大山 夏山登山道 弥山 歴史 開設 大山寺 六合目避難小屋 標高 行者谷コース"
    ],
@@ -206,7 +206,7 @@
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Bergweg mit felsigen Stufen (ohne Gradangabe in der Quelle)",
-   "grad_uiaa": "I",
+   "grad_uiaa": null,
    "wert_fels": 0,
    "wert_eis": 0,
    "mixed": null,
@@ -342,7 +342,7 @@
    "quellen": [
     "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
    ],
-   "offen": "Lage geschätzt, Alter des Wegs nicht gefunden.",
+   "offen": "Lage geschätzt, Alter des Wegs nicht gefunden. Kein Grad in den Quellen.",
    "gesucht": [],
    "verlauf": "gelaende",
    "endet_unter_gipfel": true
