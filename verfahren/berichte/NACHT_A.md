@@ -9,6 +9,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 112.1 Cayambe | 131 km² | 20.198 | 4, 2 | 6,5 | ja, ja | 1 Route auf der falschen Seite (Arista Santa Barbara), 3 Punkte |
 | 113.1 El Altar | 71 km² | 19.263 | 2, 2 | 5,4 | ja, ja | Gipfel in der Kartenliste 2,6 km daneben, alle Linien neu gesetzt |
 | 114.1 Sangay | 120 km² | 24.059 | 4, 2 | 7,7 | ja, ja | Gipfel in der Kartenliste 250 m daneben, Lager 650 m, ein Fußpunkt 800 m |
+| 115.1 Illiniza | 97 km² | 11.241 | 13, 4 | 4,9 | ja, ja | 5 Routen falsch (Nordseite lag im Südosten, Südwestwand seitenverkehrt), 4 Punkte |
 
 ## Annahmen je Karte
 
@@ -17,6 +18,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 - **112.1 Cayambe.** Gletscher 9,5 km². Zwei Touren ohne beschriebenen Verlauf sind nicht gebaut. Verlauf der Arista Santa Barbara und der Westwand geschätzt.
 - **113.1 El Altar.** Gletscher 8,9 km², deckt sich mit dem Satellitenbild. Der Gipfel des Obispo fehlt in den freien Höhen um 133 m und ist gehoben, er wirkt deshalb runder als in Wirklichkeit. Vier Nebengipfel bleiben 20 bis 100 m zu niedrig.
 - **114.1 Sangay.** Kein Gletscher mehr, im Archiv sind es 6,4 km². Höhe 5.286 m statt 5.230. Der Krater fehlt in den freien Höhen. Satellitenbild aus 70 Aufnahmen wolkenfrei zusammengesetzt.
+- **115.1 Illiniza.** Gletscher 0,3 km², deckt sich mit dem Bild, im Archiv sind es 4,4. Die freien Höhen sind grob, der Berg ist runder als in Wirklichkeit und die Südostwand 130 m statt 200 m hoch. Acht Linien ohne Steig sind geschätzt.
 
 ## Hängt
 

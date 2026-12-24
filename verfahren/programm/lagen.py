@@ -169,7 +169,7 @@ class Lagen:
         """günstigster Weg durch die Punkte: Wege der Landkarte sind am billigsten, steiles Gelände ist teuer"""
         from skimage.graph import MCP_Geometric
         from skimage.draw import line
-        if not hasattr(s,'_w'):s._w=[np.array([s.rc(*v) for v in w['linie']]) for w in s.osm()['wege'] if w.get('art') in('path','via_ferrata','track','steps','footway','service','unclassified')]
+        if not hasattr(s,'_w'):s._w=[np.array([s.rc(*v) for v in w['linie']]) for w in s.osm()['wege'] if w.get('art') in('path','via_ferrata','track','bridleway','steps','footway','service','unclassified')]
         p=np.array([s.rc(*q) for q in P]);r=800/s.res;a=np.maximum(np.floor(p.min(0)-r),0).astype(int);b=np.minimum(np.ceil(p.max(0)+r),s.z.shape).astype(int);Z=np.array(s.z[a[0]:b[0],a[1]:b[1]]);gy,gx=np.gradient(Z,float(s.res));C=4+22*np.clip(np.hypot(gx,gy)-.5,0,None)**2
         for l in [] if frei else s._w:
             if (l.max(0)<a).any() or (l.min(0)>b).any():continue
