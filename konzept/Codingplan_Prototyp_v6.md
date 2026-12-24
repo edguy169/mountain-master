@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan Prototyp v5
+# Mountain Master Coding-Plan Prototyp v6
 
 Dec 21, 2026 · @Pascal
 
@@ -50,7 +50,7 @@ Der Prototyp hat 34 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1,
 | S1.4 | Eigene Karte | Was jeder Kletterer weiß, Spanne und Irrtum je Feld, Fernglas, Wissen lernen | P168, P179, P221 | karte, wissen\_lernen | S1.1 |
 | S2.1 | Kletterer | Zehn Fähigkeiten, Talent, Schwerpunkt, 66 Eigenschaften mit Gegensätzen | P206, Kapitel 2 | eigenschaften\_probe | S0.4 |
 | S2.2 | Neuer Kletterer | Heimat, Aussehen, Talent mit Punkten, Charakter, Zufall je Schritt | P186, P311 | namen | S2.1 |
-| S2.3 | Vorlagen und Zufallsteam | Amateur 4 bis Elite 8, Schwerpunkt auf der Stufe, Rest 2 darunter | P323 | keine | S2.1 |
+| S2.3 | Vorlagen und Zufallsteam | Amateur 4 bis Elite 8, Schwerpunkt auf der Stufe, Rest 2 darunter. Gewürfeltes Team passt zur Route, vorerst nach der schwersten Stelle | P323, P334 | keine | S2.1 |
 | S2.4 | Aussehen | Alle Angaben für den Zeichner, Frisuren je Jahrzehnt, Bart und Haare unterwegs, Alter | P310, P314, P325 | gesichter | S2.1 |
 | S3.1 | Gehen und Klettern | Gehzeit, Chance an einer Stelle, Abklettern, Tempo, Lasten | P44, P58, P71, P96 | entscheiden, etappen\_probe | S1.1, S2.1 |
 | S3.2 | Seil und Sicherung | Sichern, gehaltener Sturz, Fixseile, Abseilen, Seilschaften | P99, P124, P125, P309 | nicht\_allein | S3.1 |
@@ -58,7 +58,7 @@ Der Prototyp hat 34 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1,
 | S3.4 | Verletzt und versorgt | Verletzungen, Gehen und Klettern damit, Versorgen, Höhenmedizin | P121, P322, P326 | keine | S3.3 |
 | S3.5 | Gefahren | Lawine, Serac, Steinschlag, Spalte, Wechte, altes Seil, was man davon sieht | P101 bis P104, P114 | entscheiden | S3.1, S1.4 |
 | S3.6 | Lager und Vorräte | Zelt, Biwak, Hängematte, Lager bauen, Planer für Vorräte und Packliste | P66, P69, P98, P140, P182 | packliste, planen\_probe | S3.3 |
-| S4.1 | Entscheiden am Berg | Möglichkeiten, Gefahr, Reserve, Grenze, Stimme, Umkehr | P170, P177 | entscheiden, entscheiden\_probe | S3.1 bis S3.6 |
+| S4.1 | Entscheiden am Berg | Möglichkeiten, Gefahr, Reserve, Grenze, Stimme, Umkehr. Gewürfeltes Team danach auf die Route abstimmen | P170, P177, P334 | entscheiden, entscheiden\_probe | S3.1 bis S3.6 |
 | S4.2 | Leiten | Plan des Leiters, Gruppen, Seilschaften einteilen, umplanen | P67, P68, P225 | leiten, gruppe\_probe, umplanen\_probe | S4.1 |
 | S4.3 | Neue Linien | Linie malen, gezogene Linie zur Kette von Feldern machen und Lücken füllen, schwerste Stellen markieren, Umwege um eine Stelle, Linie selbst finden, Erkundung | P136, P333 | route\_waehlen\_probe | S4.1, S1.4 |
 | S4.4 | Notfall | Vermisste suchen, Rettung, Verirren, verschwunden, Heimweg | P178, P192, P308 | verschollen, heimweg\_probe | S4.1 |

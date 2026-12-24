@@ -1,6 +1,6 @@
 # Auftrag S2: Kletterer
 
-Stand 24.12.2026. Freigegeben vom Auftraggeber. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v5.md`) und das Konzept (`konzept/Konzept_v444.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
+Stand 24.12.2026. Freigegeben vom Auftraggeber. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v6.md`) und das Konzept (`konzept/Konzept_v445.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
 
 ## Regeln für diesen Chat
 
@@ -47,3 +47,19 @@ Dateien nur beim Start und beim Betreten einer Gegend lesen, geschrieben wird nu
 ## Bericht
 
 `spiel/BERICHT_S2.md`: je Paket fertig oder nicht, was geprüft wurde, Zeiten, Abweichungen von der Vorlage, Annahmen, Fragen mit Vorschlag. Dazu in `STAND.md` die eigene Zeile pflegen. Danach auf die nächste Freigabe warten.
+
+## Nachtrag S2.5, freigegeben am 24.12.2026
+
+Antworten auf die sieben Fragen im Bericht. Die Regeln stehen im Konzept v445 (P334).
+
+| Frage | Antwort |
+|---|---|
+| 1 Stufe beim Würfeln | Das Team passt zur gewählten Route. Niedrigste Stufe, deren Können im Schwerpunkt der schwersten Stelle der Route gewachsen ist, höchstens im Land vorn. Reicht das nicht, ist genau einer Elite, alle anderen im Land vorn. Der Schwerpunkt passt zur Route (Fels, Eis oder Höhe). Die Figur des Spielers zählt nicht mit. Der Spieler kann die Stufe selbst umstellen, dann gilt seine. Die genaue Einschätzung nach P170 kommt in S4.1, dafür eine klare Stelle anlegen |
+| 2 Alter | Vorlagen und gewürfelte Teams 20 bis 40, Elite mindestens 25. Der eigene neue Kletterer bleibt bei 18 bis 23 |
+| 3 Allrounder | So lassen, 1 unter der Stufe |
+| 4 Kleine Namenlisten | Ist eine Liste voll, wie jetzt eine andere Heimat würfeln. Namen kommen später dazu |
+| 5 Darjeeling | Gut die Hälfte Sherpas, nach den Anteilen in `daten/namen.json`. Der Spieler darf wählen |
+| 6 Südkorea | Keine Recherche nötig. Das Konzept nennt 10 Kletterer zum Start und jedes Jahr einen Neuen (Tabelle bei P152). Den Anteil daraus rechnen und so in `daten/herkunft.json` eintragen, dass jedes Jahrzehnt zusammen 100 % ergibt. Rechnung im Bericht zeigen |
+| 7 Vorlieben | Im Prototyp nur würfeln |
+
+Prüfen: Für jede Route in Yosemite und am Eiger ein Team würfeln. Nie mehr als ein Elite, der Schwerpunkt passt, bei zu leichten und zu schweren Routen gilt die Regel oben. Fehlt einer Route die schwerste Stelle, als Liste in den Bericht. Dateien außerhalb von `spiel/kern/Kletterer/` nur lesen, ausgenommen `daten/herkunft.json` und die gemeinsamen Dateien.
