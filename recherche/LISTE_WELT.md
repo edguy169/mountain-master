@@ -433,8 +433,8 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Kaikoma-ga-take (2967 m), 0, `recherche/massiv_52/NEU_Akaishi-Gebirge_Kaikoma-ga-take.json`
 - [x] Mizugaki (2230 m), 0, `recherche/massiv_55/NEU_Übrige Berge in Japan_Mizugaki.json`
-- [ ] Aka-dake (2899 m), 3, `recherche/massiv_53/OBJ_EAST_ASIA_OCEANIA_JAPAN_AKA_DAKE.json`
-- [ ] Kita-dake (3193 m), 2, `recherche/massiv_52/OBJ_EAST_ASIA_OCEANIA_JAPAN_KITA_DAKE.json`
+- [x] Aka-dake (2899 m), 3, `recherche/massiv_53/OBJ_EAST_ASIA_OCEANIA_JAPAN_AKA_DAKE.json`
+- [x] Kita-dake (3193 m), 2, `recherche/massiv_52/OBJ_EAST_ASIA_OCEANIA_JAPAN_KITA_DAKE.json`
 
 ### Stück 47.1 Übrige Berge in Japan, Myōgi (1 Ziele, 0 Einträge)
 

@@ -1,0 +1,1437 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_JAPAN_AKA_DAKE",
+ "name": "Aka-dake",
+ "hoehe": 2899,
+ "lat": 35.97083,
+ "lon": 138.37,
+ "gestein": [
+  {
+   "was": "Gipfelbau und Westwände",
+   "gestein": "Vulkangestein (Lava und Brekzie), genaue Art nicht nachgeprüft",
+   "fest": "brüchig",
+   "quelle": "https://yamap.com/magazine/75686"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Aka-dake",
+   "lat": 35.97083,
+   "lon": 138.37,
+   "z": 2899,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://yamap.com/magazine/75686"
+  },
+  {
+   "art": "huette",
+   "name": "Gyoja Hütte",
+   "lat": 35.979,
+   "lon": 138.358,
+   "z": 2340,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://yamap.com/magazine/75686"
+  },
+  {
+   "art": "huette",
+   "name": "Akadake Kosen",
+   "lat": 35.9885,
+   "lon": 138.359,
+   "z": 2220,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.yamakei.co.jp/products/62-63_4.pdf"
+  },
+  {
+   "art": "huette",
+   "name": "Akadake Tenboso",
+   "lat": 35.9748,
+   "lon": 138.3719,
+   "z": 2722,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.yamakei.co.jp/products/60-61_1.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Daidoshin Felsturm",
+   "lat": 35.9857,
+   "lon": 138.3718,
+   "z": 2715,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.dimountainphotos.com/entry/daidoushin-shoudoushin"
+  },
+  {
+   "art": "markant",
+   "name": "Shodoshin Felsturm",
+   "lat": 35.9862,
+   "lon": 138.3724,
+   "z": 2720,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.dimountainphotos.com/entry/daidoushin-shoudoushin"
+  },
+  {
+   "art": "ort",
+   "name": "Minodo",
+   "lat": 35.989,
+   "lon": 138.324,
+   "z": 1720,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://yamahack.com/5857"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_AKA_DAKE_MINOTO_GYOJA_GOYA_STANDARD_ROUTE",
+   "name": "Von Minodo über Gyoja Hütte und Bunzaburo Grat (文三郎尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Minodo",
+     "lat": 35.989,
+     "lon": 138.324,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südtal Minamisawa",
+     "lat": 35.982,
+     "lon": 138.34,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gyoja Hütte",
+     "lat": 35.979,
+     "lon": 138.358,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig Richtung Amida",
+     "lat": 35.9722,
+     "lon": 138.364,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratgabel am Bunzaburo",
+     "lat": 35.9702,
+     "lon": 138.3677,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.97083,
+     "lon": 138.37,
+     "z": 2899,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg am Bach durch das Südtal",
+     "von_z": 1720,
+     "bis_z": 2040,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei.co.jp/products/60-61_1.pdf"
+    },
+    {
+     "name": "Waldweg zur Gyoja Hütte",
+     "von_z": 2040,
+     "bis_z": 2340,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei.co.jp/products/60-61_1.pdf"
+    },
+    {
+     "name": "Steiler Waldsteig",
+     "von_z": 2340,
+     "bis_z": 2550,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei.co.jp/products/60-61_1.pdf"
+    },
+    {
+     "name": "Gittertreppen und Geröll",
+     "von_z": 2550,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei.co.jp/products/60-61_1.pdf"
+    },
+    {
+     "name": "Felsen mit Ketten zum Gipfel",
+     "von_z": 2700,
+     "bis_z": 2899,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei.co.jp/products/60-61_1.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei.co.jp/products/60-61_1.pdf",
+    "https://yamahack.com/5857",
+    "https://yamap.com/magazine/75686"
+   ],
+   "offen": "Berg mit Schrein, die Gyoja Hütte war früher Amtsraum des Schreins. Baujahr des Wegs nicht gefunden, vor_1963 ist angenommen. Lage und Zwischenhöhen geschätzt, Grad für den Sommer.",
+   "gesucht": [
+    "赤岳 文三郎尾根 地蔵尾根 開道 昭和 行者小屋 赤岳鉱泉 赤岳天望荘 創業 標高 登山道の歴史",
+    "八ヶ岳 文三郎尾根 名前の由来 開いた人 行者小屋 美濃戸 南沢コース 歴史 昭和",
+    "赤岳 文三郎尾根 阿弥陀分岐 文三郎尾根分岐 鉄網階段 コースガイド 標高"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_AKA_DAKE_JIZO_RIDGE",
+   "name": "Jizo Grat (地蔵尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten und Leitern",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Jizo Minodo",
+     "lat": 35.989,
+     "lon": 138.324,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jizo Südtal Minamisawa",
+     "lat": 35.982,
+     "lon": 138.34,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jizo Gyoja Hütte",
+     "lat": 35.979,
+     "lon": 138.358,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jizo Fuß des Gratanstiegs",
+     "lat": 35.977,
+     "lon": 138.364,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jizo Kopf mit dem Jizo Bild",
+     "lat": 35.9762,
+     "lon": 138.3721,
+     "z": 2710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jizo Hütte Tenboso",
+     "lat": 35.9748,
+     "lon": 138.3719,
+     "z": 2722,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.97083,
+     "lon": 138.37,
+     "z": 2899,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg am Bach durch das Südtal",
+     "von_z": 1720,
+     "bis_z": 2040,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    },
+    {
+     "name": "Waldweg zur Gyoja Hütte",
+     "von_z": 2040,
+     "bis_z": 2340,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    },
+    {
+     "name": "Waldsteig",
+     "von_z": 2340,
+     "bis_z": 2420,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    },
+    {
+     "name": "Ketten und Leitern am steilen Grat",
+     "von_z": 2420,
+     "bis_z": 2710,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    },
+    {
+     "name": "Gratweg zur Hütte",
+     "von_z": 2710,
+     "bis_z": 2722,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    },
+    {
+     "name": "Blockwerk und Ketten zum Gipfel",
+     "von_z": 2722,
+     "bis_z": 2899,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamap.com/activities/13369469",
+    "https://yamahack.com/5855"
+   ],
+   "offen": "Berg mit Schrein, die Gyoja Hütte war früher Amtsraum des Schreins. Baujahr des Wegs nicht gefunden, vor_1963 ist angenommen. Lage und Zwischenhöhen geschätzt, Grad für den Sommer.",
+   "gesucht": [
+    "赤岳 文三郎尾根 地蔵尾根 開道 昭和 行者小屋 赤岳鉱泉 赤岳天望荘 創業 標高 登山道の歴史",
+    "赤岳 地蔵尾根 鎖場 階段 開削 地蔵の頭 行者小屋 登山道 いつから",
+    "赤岳 地蔵尾根コース コースガイド 地蔵の頭 赤岳天望荘 標高差 鎖場"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_AKA_DAKE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (über den Bunzaburo Grat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Minodo",
+     "lat": 35.989,
+     "lon": 138.324,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südtal Minamisawa",
+     "lat": 35.982,
+     "lon": 138.34,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gyoja Hütte",
+     "lat": 35.979,
+     "lon": 138.358,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig Richtung Amida",
+     "lat": 35.9722,
+     "lon": 138.364,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratgabel am Bunzaburo",
+     "lat": 35.9702,
+     "lon": 138.3677,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.97083,
+     "lon": 138.37,
+     "z": 2899,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg am Bach durch das Südtal",
+     "von_z": 1720,
+     "bis_z": 2040,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei.co.jp/products/60-61_1.pdf"
+    },
+    {
+     "name": "Waldweg zur Gyoja Hütte",
+     "von_z": 2040,
+     "bis_z": 2340,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei.co.jp/products/60-61_1.pdf"
+    },
+    {
+     "name": "Steiler Waldsteig",
+     "von_z": 2340,
+     "bis_z": 2550,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei.co.jp/products/60-61_1.pdf"
+    },
+    {
+     "name": "Gittertreppen und Geröll",
+     "von_z": 2550,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei.co.jp/products/60-61_1.pdf"
+    },
+    {
+     "name": "Felsen mit Ketten zum Gipfel",
+     "von_z": 2700,
+     "bis_z": 2899,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei.co.jp/products/60-61_1.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamahack.com/5857",
+    "https://www.yamakei.co.jp/products/60-61_1.pdf"
+   ],
+   "offen": "Gleiche Linie wie der Weg über den Bunzaburo Grat. Wahl als leichtester Weg ist eine Einschätzung.",
+   "gesucht": [
+    "赤岳 文三郎尾根 阿弥陀分岐 文三郎尾根分岐 鉄網階段 コースガイド 標高",
+    "八ヶ岳 文三郎尾根 名前の由来 開いた人 行者小屋 美濃戸 南沢コース 歴史 昭和"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_AKA_DAKE_MINOTO_GYOJA_GOYA_STANDARD_ROUTE",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_AKA_DAKE_ABSTIEG",
+   "name": "Abstieg über den Jizo Grat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten und Leitern",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Jizo Minodo",
+     "lat": 35.989,
+     "lon": 138.324,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jizo Südtal Minamisawa",
+     "lat": 35.982,
+     "lon": 138.34,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jizo Gyoja Hütte",
+     "lat": 35.979,
+     "lon": 138.358,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jizo Fuß des Gratanstiegs",
+     "lat": 35.977,
+     "lon": 138.364,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jizo Kopf mit dem Jizo Bild",
+     "lat": 35.9762,
+     "lon": 138.3721,
+     "z": 2710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jizo Hütte Tenboso",
+     "lat": 35.9748,
+     "lon": 138.3719,
+     "z": 2722,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.97083,
+     "lon": 138.37,
+     "z": 2899,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg am Bach durch das Südtal",
+     "von_z": 1720,
+     "bis_z": 2040,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    },
+    {
+     "name": "Waldweg zur Gyoja Hütte",
+     "von_z": 2040,
+     "bis_z": 2340,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    },
+    {
+     "name": "Waldsteig",
+     "von_z": 2340,
+     "bis_z": 2420,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    },
+    {
+     "name": "Ketten und Leitern am steilen Grat",
+     "von_z": 2420,
+     "bis_z": 2710,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    },
+    {
+     "name": "Gratweg zur Hütte",
+     "von_z": 2710,
+     "bis_z": 2722,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    },
+    {
+     "name": "Blockwerk und Ketten zum Gipfel",
+     "von_z": 2722,
+     "bis_z": 2899,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/13369469"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei.co.jp/products/60-61_1.pdf"
+   ],
+   "offen": "Gleiche Linie wie der Jizo Grat, Wegpunkte in Aufstiegsrichtung. So in einem Führer als Abstieg beschrieben.",
+   "gesucht": [
+    "赤岳 地蔵尾根コース コースガイド 地蔵の頭 赤岳天望荘 標高差 鎖場"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_AKA_DAKE_JIZO_RIDGE",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_AKA_DAKE_AKA_DAKE_SHURYO_MAIN_RIDGE",
+   "name": "Akadake Hauptgrat, Westwand (赤岳主稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1. Grad, III bis IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hauptgrat Minodo",
+     "lat": 35.989,
+     "lon": 138.324,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgrat Südtal Minamisawa",
+     "lat": 35.982,
+     "lon": 138.34,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgrat Gyoja Hütte",
+     "lat": 35.979,
+     "lon": 138.358,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgrat Abzweig am Bunzaburo Grat",
+     "lat": 35.972,
+     "lon": 138.3652,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgrat Kamin mit Klemmblock",
+     "lat": 35.9716,
+     "lon": 138.3683,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgrat Wand der zweiten Länge",
+     "lat": 35.9715,
+     "lon": 138.3687,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgrat grasige Stufen",
+     "lat": 35.9714,
+     "lon": 138.369,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgrat oberer Felsgürtel",
+     "lat": 35.9712,
+     "lon": 138.3694,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.97083,
+     "lon": 138.37,
+     "z": 2899,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg am Bach durch das Südtal",
+     "von_z": 1720,
+     "bis_z": 2040,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kansai-yamanobori.com/akadake-syuryou/"
+    },
+    {
+     "name": "Waldweg zur Gyoja Hütte",
+     "von_z": 2040,
+     "bis_z": 2340,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kansai-yamanobori.com/akadake-syuryou/"
+    },
+    {
+     "name": "Steiler Steig auf dem Bunzaburo Grat",
+     "von_z": 2340,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kansai-yamanobori.com/akadake-syuryou/"
+    },
+    {
+     "name": "Querung durch die Rinne zum Einstieg",
+     "von_z": 2600,
+     "bis_z": 2720,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://kansai-yamanobori.com/akadake-syuryou/"
+    },
+    {
+     "name": "Erste Länge im Kamin",
+     "von_z": 2720,
+     "bis_z": 2750,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kansai-yamanobori.com/akadake-syuryou/"
+    },
+    {
+     "name": "Wand mit Kante",
+     "von_z": 2750,
+     "bis_z": 2780,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kansai-yamanobori.com/akadake-syuryou/"
+    },
+    {
+     "name": "Grasige Stufen und Schneegrat",
+     "von_z": 2780,
+     "bis_z": 2820,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kansai-yamanobori.com/akadake-syuryou/"
+    },
+    {
+     "name": "Obere Felswand und Ausstieg",
+     "von_z": 2820,
+     "bis_z": 2899,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kansai-yamanobori.com/akadake-syuryou/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://kansai-yamanobori.com/akadake-syuryou/",
+    "https://kyokarakimiwa.com/akadakesyuryo/",
+    "https://iwatosawa.com/akadakesyuryou/"
+   ],
+   "offen": "Winterkletterroute auf den Nordgipfel und weiter zum höchsten Punkt, Schwierigkeit 1. Grad, Seillängen III bis IV. Jahr und Erstbegeher nicht gefunden, deshalb vor_1963 offen. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "八ヶ岳 赤岳主稜 取付き ピッチ ルート解説 文三郎尾根 初登攀",
+    "大同心正面壁 雲稜ルート 初登 小同心クラック 初登攀 昭和 八ヶ岳 冬季登攀の歴史 赤岳西壁主稜",
+    "横岳西壁 大同心 小同心 初登攀者 昭和初期 1930年代 八ヶ岳 岩登り 記録 赤岳西壁 北峰リッジ 初登"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_AKA_DAKE_SHODOSHIN_CRACK",
+   "name": "Yokodake Westwand, Shodoshin Riss (小同心クラック)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III bis IV",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Shodoshin Minodo",
+     "lat": 35.989,
+     "lon": 138.324,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shodoshin Akadake Kosen Hütte",
+     "lat": 35.9885,
+     "lon": 138.359,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shodoshin Daidoshin Rippe",
+     "lat": 35.987,
+     "lon": 138.366,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shodoshin Fuß des Daidoshin",
+     "lat": 35.9862,
+     "lon": 138.371,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shodoshin Einstieg unter dem Turm",
+     "lat": 35.9866,
+     "lon": 138.3718,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shodoshin erster Stand",
+     "lat": 35.9865,
+     "lon": 138.372,
+     "z": 2675,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shodoshin Terrasse",
+     "lat": 35.9864,
+     "lon": 138.3722,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shodoshin Turmkopf",
+     "lat": 35.9862,
+     "lon": 138.3724,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shodoshin Gipfel Yokodake",
+     "lat": 35.9857,
+     "lon": 138.3732,
+     "z": 2830,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg durch das Nordtal",
+     "von_z": 1720,
+     "bis_z": 2220,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://iwatosawa.com/syoudousin/"
+    },
+    {
+     "name": "Steiler Waldsteig",
+     "von_z": 2220,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://iwatosawa.com/syoudousin/"
+    },
+    {
+     "name": "Sehr steiler Pfad auf der Rippe",
+     "von_z": 2400,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://iwatosawa.com/syoudousin/"
+    },
+    {
+     "name": "Querung über die Rinne",
+     "von_z": 2600,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://iwatosawa.com/syoudousin/"
+    },
+    {
+     "name": "Verschneidung und Kamin, 25 m",
+     "von_z": 2650,
+     "bis_z": 2675,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://iwatosawa.com/syoudousin/"
+    },
+    {
+     "name": "Tiefe Verschneidung, Schlüsselstelle",
+     "von_z": 2675,
+     "bis_z": 2700,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://iwatosawa.com/syoudousin/"
+    },
+    {
+     "name": "Zum Turmkopf",
+     "von_z": 2700,
+     "bis_z": 2720,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://iwatosawa.com/syoudousin/"
+    },
+    {
+     "name": "Grat und letzte Länge zum Yokodake",
+     "von_z": 2720,
+     "bis_z": 2830,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://iwatosawa.com/syoudousin/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://iwatosawa.com/syoudousin/",
+    "https://climb.juqcho.jp/2003/20031101.html",
+    "https://climb.juqcho.jp/2014/20140413.html",
+    "https://www.dimountainphotos.com/entry/daidoushin-shoudoushin"
+   ],
+   "offen": "Gehört zum Nachbargipfel Yokodake, hier beim Aka-dake erfasst, weil die Liste kein eigenes Ziel dafür hat. Jahr und Erstbegeher nicht gefunden. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "八ヶ岳 積雪期初登攀 大同心 小同心クラック 横岳西壁 開拓史 昭和",
+    "大同心正面壁 雲稜ルート 初登 小同心クラック 初登攀 昭和 八ヶ岳 冬季登攀の歴史 赤岳西壁主稜",
+    "横岳西壁 大同心 小同心 初登攀者 昭和初期 1930年代 八ヶ岳 岩登り 記録 赤岳西壁 北峰リッジ 初登"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AKA_DAKE_DAIDOSHIN_UNRYO",
+   "name": "Daidoshin Stirnwand, Unryo Route (大同心正面壁雲稜ルート)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV- und künstlich",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Unryo Minodo",
+     "lat": 35.989,
+     "lon": 138.324,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo Akadake Kosen Hütte",
+     "lat": 35.9885,
+     "lon": 138.359,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo Daidoshin Rippe",
+     "lat": 35.987,
+     "lon": 138.366,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo Fuß des Daidoshin",
+     "lat": 35.9862,
+     "lon": 138.371,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo Wandfuß",
+     "lat": 35.986,
+     "lon": 138.3709,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo erster Stand",
+     "lat": 35.98595,
+     "lon": 138.37105,
+     "z": 2635,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo Aufwärtsquerung zur Felsnadel",
+     "lat": 35.9859,
+     "lon": 138.3712,
+     "z": 2665,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo Verschneidung",
+     "lat": 35.98585,
+     "lon": 138.37135,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo Kopf des Daidoshin",
+     "lat": 35.9857,
+     "lon": 138.3718,
+     "z": 2715,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg durch das Nordtal",
+     "von_z": 1720,
+     "bis_z": 2220,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ota-ac.com/newsite/2015/08/12/774/"
+    },
+    {
+     "name": "Steiler Waldsteig",
+     "von_z": 2220,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ota-ac.com/newsite/2015/08/12/774/"
+    },
+    {
+     "name": "Sehr steiler Pfad auf der Rippe",
+     "von_z": 2400,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ota-ac.com/newsite/2015/08/12/774/"
+    },
+    {
+     "name": "Unter dem Wandfuß entlang",
+     "von_z": 2600,
+     "bis_z": 2610,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ota-ac.com/newsite/2015/08/12/774/"
+    },
+    {
+     "name": "Erste Länge mit kleinem Überhang",
+     "von_z": 2610,
+     "bis_z": 2635,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ota-ac.com/newsite/2015/08/12/774/"
+    },
+    {
+     "name": "Schräg rechts hinauf",
+     "von_z": 2635,
+     "bis_z": 2665,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ota-ac.com/newsite/2015/08/12/774/"
+    },
+    {
+     "name": "Verschneidung, teils mit Haken, und Querung",
+     "von_z": 2665,
+     "bis_z": 2690,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ota-ac.com/newsite/2015/08/12/774/"
+    },
+    {
+     "name": "Letzte steile Länge zum Kopf",
+     "von_z": 2690,
+     "bis_z": 2715,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ota-ac.com/newsite/2015/08/12/774/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://tokoukaikura.net/index-sankoureport/report2004/daidousinunryou/",
+    "https://ota-ac.com/newsite/2015/08/12/774/",
+    "https://yamap.com/activities/17655284",
+    "https://sankouki.mirokuyamanokai.org/2025/07/15/76747"
+   ],
+   "offen": "Felsturm unter dem Yokodake, endet auf dem Turm. 5 Seillängen, an einer Stelle mit Haken als Hilfe. Jahr und Erstbegeher nicht gefunden. Höhen und Lage geschätzt, fels 5 an den Schlüsselstellen ist geschätzt.",
+   "gesucht": [
+    "八ヶ岳 積雪期初登攀 大同心 小同心クラック 横岳西壁 開拓史 昭和",
+    "大同心正面壁 雲稜ルート 初登 小同心クラック 初登攀 昭和 八ヶ岳 冬季登攀の歴史 赤岳西壁主稜"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Nicht einzeln gesucht sind die Winterrouten Nakayama Grat (中山尾根), Sekison Grat (石尊稜), Amida Nordgrat und Südgrat, die Kenkai und Shinkyoji Grate von der Ostseite und die weiteren Daidoshin Routen (南稜, 北西稜)."
+}

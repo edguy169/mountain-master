@@ -1,0 +1,1385 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_JAPAN_KITA_DAKE",
+ "name": "Kita-dake",
+ "hoehe": 3193,
+ "lat": 35.67444,
+ "lon": 138.23889,
+ "gestein": [
+  {
+   "was": "Gipfelwand",
+   "gestein": "Hornstein (Chert)",
+   "fest": "fest mit losen Stellen",
+   "quelle": "https://climbjapan.blogspot.com/2014/10/the-kitadake-buttress.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Kita-dake",
+   "lat": 35.67444,
+   "lon": 138.23889,
+   "z": 3193,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://yamahack.com/1957"
+  },
+  {
+   "art": "huette",
+   "name": "Shiraneoike Hütte",
+   "lat": 35.6855,
+   "lon": 138.252,
+   "z": 2235,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://yamahack.com/1957"
+  },
+  {
+   "art": "huette",
+   "name": "Kata Hütte",
+   "lat": 35.679,
+   "lon": 138.2378,
+   "z": 3000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://yamahack.com/1957"
+  },
+  {
+   "art": "ort",
+   "name": "Hirogawara",
+   "lat": 35.6992,
+   "lon": 138.268,
+   "z": 1520,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://yamahack.com/1957"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KITA_DAKE_HIROGAWARA_SHIRANEOIKE_STANDARD_ROUTE",
+   "name": "Von Hirogawara über Shiraneoike und Kusasuberi (草すべり)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hirogawara",
+     "lat": 35.6992,
+     "lon": 138.268,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldrücken über Hirogawara",
+     "lat": 35.695,
+     "lon": 138.259,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shiraneoike Hütte",
+     "lat": 35.6855,
+     "lon": 138.252,
+     "z": 2235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "oberes Ende der Grashalde",
+     "lat": 35.6825,
+     "lon": 138.2392,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kata Hütte",
+     "lat": 35.679,
+     "lon": 138.2378,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.67444,
+     "lon": 138.23889,
+     "z": 3193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Waldsteig",
+     "von_z": 1520,
+     "bis_z": 1980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5019"
+    },
+    {
+     "name": "Waldweg zum Teich",
+     "von_z": 1980,
+     "bis_z": 2235,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5019"
+    },
+    {
+     "name": "Kehren durch die steile Grashalde Kusasuberi",
+     "von_z": 2235,
+     "bis_z": 2880,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5019"
+    },
+    {
+     "name": "Gratweg zur Hütte",
+     "von_z": 2880,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5019"
+    },
+    {
+     "name": "Geröll und Felsstufen zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3193,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5019"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=5019",
+    "https://www.pref.yamanashi.jp/documents/103416/34_kitadake.pdf",
+    "https://yamahack.com/1957"
+   ],
+   "offen": "Die Liste nennt eine Besteigung über Otaru Tal und Kotaro Grat schon 1902, das Baujahr dieses Wegs ist nicht gefunden und vor_1963 angenommen. Lage und Zwischenhöhen geschätzt.",
+   "gesucht": [
+    "北岳 広河原 白根御池 草すべり 大樺沢 八本歯のコル 登山道 歴史 開かれた 北岳肩の小屋 創業",
+    "北岳 草すべりコース コースガイド 白根御池小屋 小太郎尾根分岐 北岳肩の小屋 標高 コースタイム",
+    "広河原登山口 白根御池小屋 第一ベンチ 第二ベンチ 急登 北岳 登りコース解説"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KITA_DAKE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (über Shiraneoike)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hirogawara",
+     "lat": 35.6992,
+     "lon": 138.268,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldrücken über Hirogawara",
+     "lat": 35.695,
+     "lon": 138.259,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shiraneoike Hütte",
+     "lat": 35.6855,
+     "lon": 138.252,
+     "z": 2235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "oberes Ende der Grashalde",
+     "lat": 35.6825,
+     "lon": 138.2392,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kata Hütte",
+     "lat": 35.679,
+     "lon": 138.2378,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.67444,
+     "lon": 138.23889,
+     "z": 3193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Waldsteig",
+     "von_z": 1520,
+     "bis_z": 1980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5019"
+    },
+    {
+     "name": "Waldweg zum Teich",
+     "von_z": 1980,
+     "bis_z": 2235,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5019"
+    },
+    {
+     "name": "Kehren durch die steile Grashalde Kusasuberi",
+     "von_z": 2235,
+     "bis_z": 2880,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5019"
+    },
+    {
+     "name": "Gratweg zur Hütte",
+     "von_z": 2880,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5019"
+    },
+    {
+     "name": "Geröll und Felsstufen zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3193,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5019"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=5019",
+    "https://www.pref.yamanashi.jp/documents/103416/34_kitadake.pdf"
+   ],
+   "offen": "Gleiche Linie wie der Weg über Shiraneoike, derzeit der übliche Weg, weil der Weg durch das Tal abgerutscht ist.",
+   "gesucht": [
+    "北岳 草すべりコース コースガイド 白根御池小屋 小太郎尾根分岐 北岳肩の小屋 標高 コースタイム",
+    "広河原登山口 白根御池小屋 第一ベンチ 第二ベンチ 急登 北岳 登りコース解説"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_KITA_DAKE_HIROGAWARA_SHIRANEOIKE_STANDARD_ROUTE",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KITA_DAKE_ABSTIEG",
+   "name": "Abstieg über Happonba und Okanba Tal (大樺沢)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Schneerest",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Tal Hirogawara",
+     "lat": 35.6992,
+     "lon": 138.268,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tal Gabelung Futamata",
+     "lat": 35.682,
+     "lon": 138.2525,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tal unter der Gipfelwand",
+     "lat": 35.674,
+     "lon": 138.2475,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tal Sattel Happonba",
+     "lat": 35.671,
+     "lon": 138.2415,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.67444,
+     "lon": 138.23889,
+     "z": 3193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg im Okanba Tal",
+     "von_z": 1520,
+     "bis_z": 2230,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/1957"
+    },
+    {
+     "name": "Firnrest und Geröll im oberen Tal",
+     "von_z": 2230,
+     "bis_z": 2600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/1957"
+    },
+    {
+     "name": "Leitern und Blockwerk zum Sattel",
+     "von_z": 2600,
+     "bis_z": 2880,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/1957"
+    },
+    {
+     "name": "Felsiger Gratweg zum Gipfel",
+     "von_z": 2880,
+     "bis_z": 3193,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/1957"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamahack.com/1957",
+    "https://www.minami-alps-br.org/img/data_center/data/04_1_MA_tozanshi.pdf"
+   ],
+   "offen": "Laut Präfektur 2022 wegen Abbruch gesperrt. Schon 1902 wurde der Berg durch dieses Tal erreicht. Lage geschätzt, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "北岳 広河原 白根御池 草すべり 大樺沢 八本歯のコル 登山道 歴史 開かれた 北岳肩の小屋 創業"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_KITA_DAKE_BUTTRESS_ROUTE_KITA_DAKE_BUTTRESS",
+   "name": "Buttress, vierte Rippe (第四尾根主稜)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alpin 3. Grad, V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rippe Vier Hirogawara",
+     "lat": 35.6992,
+     "lon": 138.268,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Vier Futamata",
+     "lat": 35.682,
+     "lon": 138.2525,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Vier Abzweig zur Wand",
+     "lat": 35.6755,
+     "lon": 138.2474,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Vier Fuß der unteren Wand",
+     "lat": 35.6742,
+     "lon": 138.2437,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Vier Querband über der unteren Wand",
+     "lat": 35.6742,
+     "lon": 138.2425,
+     "z": 2810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Vier Einstieg der vierten Rippe",
+     "lat": 35.6743,
+     "lon": 138.2414,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Vier Dreieckswand",
+     "lat": 35.6743,
+     "lon": 138.2408,
+     "z": 2970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Vier Matchschachtel",
+     "lat": 35.6744,
+     "lon": 138.2402,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Vier Felsenburg",
+     "lat": 35.6744,
+     "lon": 138.2397,
+     "z": 3110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.67444,
+     "lon": 138.23889,
+     "z": 3193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg im Okanba Tal",
+     "von_z": 1520,
+     "bis_z": 2230,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Weiter im Tal",
+     "von_z": 2230,
+     "bis_z": 2500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Pfad zum Wandfuß",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Untere Wand über den Fuß der fünften Rippe",
+     "von_z": 2700,
+     "bis_z": 2810,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Rinne Ce und Hidden Platte",
+     "von_z": 2810,
+     "bis_z": 2900,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Riss und Wandstufe",
+     "von_z": 2900,
+     "bis_z": 2970,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Grat zur Matchschachtel",
+     "von_z": 2970,
+     "bis_z": 3040,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Überhängende Stelle an der Burg",
+     "von_z": 3040,
+     "bis_z": 3110,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3110,
+     "bis_z": 3193,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014",
+    "https://climbjapan.blogspot.com/2014/10/the-kitadake-buttress.html",
+    "https://npo.mirokuyamanokai.org/2017/09/22/10078"
+   ],
+   "offen": "Klassiker der Gipfelwand. Jahr 1934 nur aus einem englischen Bericht, erste Winterbegehung der ersten und vierten Rippe im Winter 1936/37 durch 小谷部全助 und 森川真三郎. Höhen und Lage geschätzt, der Zustieg geht seit Felsstürzen anders als früher.",
+   "gesucht": [
+    "北岳バットレス 初登攀 第五尾根 1927 第四尾根 第一尾根 中央稜 松波明 登攀史",
+    "北岳バットレス 第四尾根主稜 ピッチ グレード 取付き 下部岩壁 マッチ箱 ルート解説",
+    "北岳バットレス 第四尾根 初登攀 1934年 昭和9年 誰が"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_KITA_DAKE_CHUORYO",
+   "name": "Buttress, Mittelrippe (中央稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1942,
+   "erstbegeher": [
+    "松涛明"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alpin 4- , IV+",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Mittelrippe Hirogawara",
+     "lat": 35.6992,
+     "lon": 138.268,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelrippe Futamata",
+     "lat": 35.682,
+     "lon": 138.2525,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelrippe Abzweig zur Wand",
+     "lat": 35.6755,
+     "lon": 138.2474,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelrippe Fuß der unteren Wand",
+     "lat": 35.6742,
+     "lon": 138.2437,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelrippe Querband",
+     "lat": 35.6744,
+     "lon": 138.2424,
+     "z": 2810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelrippe Einstieg unter dem steilen Pfeiler",
+     "lat": 35.6746,
+     "lon": 138.2408,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelrippe Wandmitte",
+     "lat": 35.6746,
+     "lon": 138.2402,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelrippe große Überhänge",
+     "lat": 35.6745,
+     "lon": 138.2397,
+     "z": 3110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.67444,
+     "lon": 138.23889,
+     "z": 3193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg im Okanba Tal",
+     "von_z": 1520,
+     "bis_z": 2230,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Weiter im Tal",
+     "von_z": 2230,
+     "bis_z": 2500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Pfad zum Wandfuß",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2700,
+     "bis_z": 2810,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Über Rinnen und Stufen zum Pfeiler",
+     "von_z": 2810,
+     "bis_z": 2960,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Steile Kante",
+     "von_z": 2960,
+     "bis_z": 3040,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Platten und Risse",
+     "von_z": 3040,
+     "bis_z": 3110,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3110,
+     "bis_z": 3193,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamareco.com/modules/yamareco/showfile.php?fid=4014",
+    "https://www.minami-alps-br.org/img/data_center/data/04_1_MA_tozanshi.pdf",
+    "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B2%B3",
+    "https://www.minamialps-net.jp/post_detail/1058"
+   ],
+   "offen": "Erste Begehung Ende Juli 1942 durch 松涛明 (Quellen nennen 29. oder 30. Juli). Winter erst 1958 durch 奥山章 und 芳野満彦. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "北岳バットレス 初登攀 第五尾根 1927 第四尾根 第一尾根 中央稜 松波明 登攀史",
+    "北岳バットレス中央稜 ピッチ グレード 大ハング 取付き ルート解説 Dガリー奥壁"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KITA_DAKE_DAIGO_ONE",
+   "name": "Buttress, fünfte Rippe (第五尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1927,
+   "erstbegeher": [
+    "高橋健治"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rippe Fünf Hirogawara",
+     "lat": 35.6992,
+     "lon": 138.268,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Fünf Futamata",
+     "lat": 35.682,
+     "lon": 138.2525,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Fünf Abzweig zur Wand",
+     "lat": 35.6755,
+     "lon": 138.2474,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Fünf Fuß der unteren Wand",
+     "lat": 35.6742,
+     "lon": 138.2437,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Fünf unteres Rippenende",
+     "lat": 35.6737,
+     "lon": 138.2425,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Fünf Rippenmitte",
+     "lat": 35.6736,
+     "lon": 138.2412,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Fünf oberes Rippenende",
+     "lat": 35.6737,
+     "lon": 138.24,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.67444,
+     "lon": 138.23889,
+     "z": 3193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg im Okanba Tal",
+     "von_z": 1520,
+     "bis_z": 2230,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.minami-alps-br.org/img/data_center/data/04_1_MA_tozanshi.pdf"
+    },
+    {
+     "name": "Weiter im Tal",
+     "von_z": 2230,
+     "bis_z": 2500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.minami-alps-br.org/img/data_center/data/04_1_MA_tozanshi.pdf"
+    },
+    {
+     "name": "Pfad zum Wandfuß",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.minami-alps-br.org/img/data_center/data/04_1_MA_tozanshi.pdf"
+    },
+    {
+     "name": "Untere Stufe",
+     "von_z": 2700,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.minami-alps-br.org/img/data_center/data/04_1_MA_tozanshi.pdf"
+    },
+    {
+     "name": "Gestufte Rippe",
+     "von_z": 2800,
+     "bis_z": 2930,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.minami-alps-br.org/img/data_center/data/04_1_MA_tozanshi.pdf"
+    },
+    {
+     "name": "Obere Rippe",
+     "von_z": 2930,
+     "bis_z": 3060,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.minami-alps-br.org/img/data_center/data/04_1_MA_tozanshi.pdf"
+    },
+    {
+     "name": "Ausstieg über Blockwerk",
+     "von_z": 3060,
+     "bis_z": 3193,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.minami-alps-br.org/img/data_center/data/04_1_MA_tozanshi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.minami-alps-br.org/img/data_center/data/04_1_MA_tozanshi.pdf",
+    "https://www.minamialps-net.jp/post_detail/1058",
+    "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B2%B3"
+   ],
+   "offen": "Erste Begehung der Gipfelwand überhaupt, 18. Juli 1927, vier Leute der Universität Kyoto. Verlauf im Einzelnen nicht gefunden, Linie nach der Lage der Rippe geschätzt, Grad nicht genannt.",
+   "gesucht": [
+    "北岳バットレス 初登攀 第五尾根 1927 第四尾根 第一尾根 中央稜 松波明 登攀史"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KITA_DAKE_DAIICHI_ONE",
+   "name": "Buttress, erste Rippe (第一尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1936,
+   "erstbegeher": [
+    "小谷部全助",
+    "森川真三郎"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rippe Eins Hirogawara",
+     "lat": 35.6992,
+     "lon": 138.268,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Eins Futamata",
+     "lat": 35.682,
+     "lon": 138.2525,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Eins Abzweig zur Wand",
+     "lat": 35.6755,
+     "lon": 138.2474,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Eins Fuß der unteren Wand",
+     "lat": 35.6742,
+     "lon": 138.2437,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Eins Fuß der ersten Rippe",
+     "lat": 35.6757,
+     "lon": 138.243,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Eins unterer Aufschwung",
+     "lat": 35.6755,
+     "lon": 138.2416,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe Eins oberer Aufschwung",
+     "lat": 35.6752,
+     "lon": 138.2403,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 35.67444,
+     "lon": 138.23889,
+     "z": 3193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg im Okanba Tal",
+     "von_z": 1520,
+     "bis_z": 2230,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.minamialps-net.jp/post_detail/1058"
+    },
+    {
+     "name": "Weiter im Tal",
+     "von_z": 2230,
+     "bis_z": 2500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.minamialps-net.jp/post_detail/1058"
+    },
+    {
+     "name": "Pfad zum Wandfuß",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.minamialps-net.jp/post_detail/1058"
+    },
+    {
+     "name": "Einstieg in die Rippe",
+     "von_z": 2700,
+     "bis_z": 2750,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.minamialps-net.jp/post_detail/1058"
+    },
+    {
+     "name": "Erster Aufschwung",
+     "von_z": 2750,
+     "bis_z": 2880,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.minamialps-net.jp/post_detail/1058"
+    },
+    {
+     "name": "Zweiter Aufschwung",
+     "von_z": 2880,
+     "bis_z": 3020,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.minamialps-net.jp/post_detail/1058"
+    },
+    {
+     "name": "Gratrücken zum Gipfel",
+     "von_z": 3020,
+     "bis_z": 3193,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.minamialps-net.jp/post_detail/1058"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.minamialps-net.jp/post_detail/1058",
+    "https://www.minami-alps-br.org/img/data_center/data/04_1_MA_tozanshi.pdf"
+   ],
+   "offen": "Erste Begehung 8. September 1936, 小谷部全助 und 森川真三郎, Winter am 2. Januar 1937. Verlauf im Einzelnen nicht gefunden, Linie und Grad geschätzt.",
+   "gesucht": [
+    "北岳バットレス 初登攀 第五尾根 1927 第四尾根 第一尾根 中央稜 松波明 登攀史",
+    "北岳バットレス 第一尾根 登攀 ピッチ グレード 取付き 小谷部全助"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ],
+ "bemerkung_fehlend": "Nicht erfasst sind zweite und dritte Rippe, Ostrücken (東北尾根), Dreieckswand Flanken, D Rinne Rückwand (Dガリー奥壁) und die Pyramidenwand."
+}
