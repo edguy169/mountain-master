@@ -156,7 +156,7 @@
      "name": "Gletschereinstieg unter dem Bärenloch",
      "lat": 46.52083,
      "lon": 10.54194,
-     "z": 3138,
+     "z": 3180,
      "genau": "geschätzt"
     },
     {
@@ -183,25 +183,41 @@
    ],
    "abschnitte": [
     {
-     "name": "Schrofen und Steigspuren in der Flanke der Tabarettaspitze",
+     "name": "Steig in der Nordwestflanke der Tabarettaspitze über zwei Scharten zu einem erdigen Sattel",
      "von_z": 3029,
      "bis_z": 3095,
      "baustein": "Leichter Fels",
-     "fels": 1,
+     "fels": 2,
      "eis": 0,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
+     "quelle": "https://www.gulliver.it/?p=344397"
     },
     {
-     "name": "Wandl mit Ketten und Grat mit kurzer Stelle 3+",
+     "name": "Rund 60 m fast senkrechtes Wandl an Ketten (2)",
      "von_z": 3095,
-     "bis_z": 3138,
+     "bis_z": 3145,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=344397"
+    },
+    {
+     "name": "Ausgesetzter Grat, kurze Stelle 3+ an zwei Ringen, Quergang und an der Kette hinab auf den Gletscher",
+     "von_z": 3145,
+     "bis_z": 3180,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
@@ -215,10 +231,43 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
     },
     {
-     "name": "Gletscher unter dem Bärenloch, rechts der Felsen steil hinauf, Seracs",
-     "von_z": 3138,
-     "bis_z": 3316,
+     "name": "Gletscher, stark spaltig und mäßig steil, unter den Seracs des Bärenlochs",
+     "von_z": 3180,
+     "bis_z": 3290,
      "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=344397"
+    },
+    {
+     "name": "Stufe unter dem Lombardi-Biwak: rechts 20 m Firn oder Eis mit 40 Grad, links 10 m Fels (2 bis 3)",
+     "von_z": 3290,
+     "bis_z": 3316,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=344397",
+     "laenge_m": 20
+    },
+    {
+     "name": "Über dem Biwak steil nach rechts ansteigen, kurz 45 bis 50 Grad, bis zum oberen Ortlerplateau",
+     "von_z": 3316,
+     "bis_z": 3601,
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
      "steil_grad": 45,
@@ -226,33 +275,17 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
-    },
-    {
-     "name": "Firnrücken oberhalb des Biwaks, spaltenreich, bis 40 Grad",
-     "von_z": 3316,
-     "bis_z": 3601,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
     },
     {
-     "name": "Oberer Ortlerferner im weiten Bogen zum Gipfel",
+     "name": "Flaches Plateau mit großen Spalten im weiten Rechtsbogen, letzter Teil über die Westflanke zum Gipfel",
      "von_z": 3601,
      "bis_z": 3905,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 2,
+     "eis": 1,
      "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
@@ -260,25 +293,22 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
+     "quelle": "https://www.gulliver.it/?p=344397"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Ortler",
     "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/",
+    "https://www.gulliver.it/?p=344397",
+    "https://de.wikipedia.org/wiki/Ortler",
     "https://www.summitpost.org/ortler-ortles/150723"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortler Normalweg Payerhütte Nordgrat Routenbeschreibung Tabarettaspitze Bärenloch Lombardi Biwak Höhenmeter",
+    "Ortles via normale rifugio Payer relazione Lombardi Orso vedretta",
+    "Ortler normal route summitpost Payer hut Tschierfeck Bärenloch route description"
    ],
-   "offen": "4. September 1865 auf einer Variante des am 7. Juli 1865 zuerst begangenen Wegs. Scharten sind geschätzt."
+   "offen": "4. September 1865 auf einer Variante des am 7. Juli 1865 zuerst begangenen Wegs. Laut bergsteigen seit 2026 eine neuere direktere Felsvariante links vom Bärenloch zum Biwak. Höhen der Scharten geschätzt."
   },
   {
    "id": "MM_NEU_ORTLER_LEICHTESTER_WEG",
@@ -316,7 +346,7 @@
      "name": "Gletschereinstieg unter dem Bärenloch",
      "lat": 46.52083,
      "lon": 10.54194,
-     "z": 3138,
+     "z": 3180,
      "genau": "geschätzt"
     },
     {
@@ -343,25 +373,41 @@
    ],
    "abschnitte": [
     {
-     "name": "Schrofen und Steigspuren in der Flanke der Tabarettaspitze",
+     "name": "Steig in der Nordwestflanke der Tabarettaspitze über zwei Scharten zu einem erdigen Sattel",
      "von_z": 3029,
      "bis_z": 3095,
      "baustein": "Leichter Fels",
-     "fels": 1,
+     "fels": 2,
      "eis": 0,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
+     "quelle": "https://www.gulliver.it/?p=344397"
     },
     {
-     "name": "Wandl mit Ketten und Grat mit kurzer Stelle 3+",
+     "name": "Rund 60 m fast senkrechtes Wandl an Ketten (2)",
      "von_z": 3095,
-     "bis_z": 3138,
+     "bis_z": 3145,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=344397"
+    },
+    {
+     "name": "Ausgesetzter Grat, kurze Stelle 3+ an zwei Ringen, Quergang und an der Kette hinab auf den Gletscher",
+     "von_z": 3145,
+     "bis_z": 3180,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
@@ -375,10 +421,43 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
     },
     {
-     "name": "Gletscher unter dem Bärenloch, rechts der Felsen steil hinauf, Seracs",
-     "von_z": 3138,
-     "bis_z": 3316,
+     "name": "Gletscher, stark spaltig und mäßig steil, unter den Seracs des Bärenlochs",
+     "von_z": 3180,
+     "bis_z": 3290,
      "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=344397"
+    },
+    {
+     "name": "Stufe unter dem Lombardi-Biwak: rechts 20 m Firn oder Eis mit 40 Grad, links 10 m Fels (2 bis 3)",
+     "von_z": 3290,
+     "bis_z": 3316,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=344397",
+     "laenge_m": 20
+    },
+    {
+     "name": "Über dem Biwak steil nach rechts ansteigen, kurz 45 bis 50 Grad, bis zum oberen Ortlerplateau",
+     "von_z": 3316,
+     "bis_z": 3601,
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
      "steil_grad": 45,
@@ -386,33 +465,17 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
-    },
-    {
-     "name": "Firnrücken oberhalb des Biwaks, spaltenreich, bis 40 Grad",
-     "von_z": 3316,
-     "bis_z": 3601,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
     },
     {
-     "name": "Oberer Ortlerferner im weiten Bogen zum Gipfel",
+     "name": "Flaches Plateau mit großen Spalten im weiten Rechtsbogen, letzter Teil über die Westflanke zum Gipfel",
      "von_z": 3601,
      "bis_z": 3905,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 2,
+     "eis": 1,
      "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
@@ -420,22 +483,19 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
+     "quelle": "https://www.gulliver.it/?p=344397"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Ortler",
-    "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
+    "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/",
+    "https://www.gulliver.it/?p=344397",
+    "https://de.wikipedia.org/wiki/Ortler"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortler Normalweg Payerhütte Nordgrat Routenbeschreibung Tabarettaspitze Bärenloch Lombardi Biwak Höhenmeter",
+    "Ortles via normale rifugio Payer relazione Lombardi Orso vedretta",
+    "Ortler normal route summitpost Payer hut Tschierfeck Bärenloch route description"
    ],
    "offen": "Gleiche Linie wie der Normalweg.",
    "gleich_wie": "ROUTE_ORTLER_NORMAL_ROUTE_VIA_PAYERHUETTE_NORTH_RIDGE"
@@ -490,7 +550,7 @@
      "name": "Signalkopf, linke Umgehung",
      "lat": 46.5081,
      "lon": 10.5485,
-     "z": 3720,
+     "z": 3725,
      "genau": "geschätzt"
     },
     {
@@ -503,23 +563,39 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und Schotterrinne zum Grat beim unteren Knott",
+     "name": "Moräne und steiles Schuttkar von der Hintergrathütte",
      "von_z": 2661,
-     "bis_z": 3212,
+     "bis_z": 3000,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Ortler"
+     "quelle": "https://www.almenrausch.at/touren/detail/ortler-3905-m-ueber-den-hintergrat/"
     },
     {
-     "name": "Gestufter Fels zum oberen Knott",
+     "name": "Schuttrinne, kurze Verschneidung und Kamin (2), Felsen zum Grat",
+     "von_z": 3000,
+     "bis_z": 3212,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/ortles-hintergrat-o-cresta-del-coston/2008/06/28/159717/"
+    },
+    {
+     "name": "Gestufter Fels und Schotter zum Oberen Knott (1 bis 2)",
      "von_z": 3212,
      "bis_z": 3463,
      "baustein": "Leichter Fels",
@@ -532,13 +608,13 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/"
+     "quelle": "https://www.almenrausch.at/touren/detail/ortler-3905-m-ueber-den-hintergrat/"
     },
     {
-     "name": "Erstes Eisfeld und leichte Verschneidung zum Grat",
+     "name": "Breiter spaltiger Firngrat, links halten, dann Felsgrat bis unter den Signalkopf",
      "von_z": 3463,
-     "bis_z": 3550,
-     "baustein": "Firnhang",
+     "bis_z": 3640,
+     "baustein": "Firngrat",
      "fels": 2,
      "eis": 2,
      "steil_grad": 40,
@@ -546,30 +622,31 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/"
+     "quelle": "https://www.almenrausch.at/touren/detail/ortler-3905-m-ueber-den-hintergrat/"
     },
     {
-     "name": "Grat und Firnrücken, Signalkopf links umgehen und auf Band zurück",
-     "von_z": 3550,
+     "name": "Signalkopf links umgehen: rund 20 m schräg durch eine Rinne ab (Abseilhaken), auf schmalem Band zurück zum Grat (3)",
+     "von_z": 3640,
      "bis_z": 3725,
      "baustein": "Quergang",
      "fels": 3,
-     "eis": 1,
-     "steil_grad": 45,
+     "eis": 0,
+     "steil_grad": 60,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/"
+     "quelle": "https://www.alpenverein.de/artikel/so-geht-s-ortler-hintergrat_24154d0e-4d04-40f7-9799-25c18105b6e3",
+     "laenge_m": 20
     },
     {
-     "name": "Glatte Verschneidung von 4 m und Riss",
+     "name": "Erste Schlüsselstelle: Felsstufe mit Verschneidung, Haken und Kette (4 minus)",
      "von_z": 3725,
-     "bis_z": 3745,
+     "bis_z": 3750,
      "baustein": "Verschneidung",
      "fels": 4,
      "eis": 0,
@@ -580,12 +657,28 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/"
+     "quelle": "https://www.bergwelten.com/t/b/36862"
     },
     {
-     "name": "Zweites Firnfeld, 35 bis 40 Grad",
-     "von_z": 3745,
-     "bis_z": 3840,
+     "name": "Kamin (3) und ausgesetzter Grat",
+     "von_z": 3750,
+     "bis_z": 3790,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.giovanemontagna.org/public/files/articoli/2019-2-08-montagne_di_vie.pdf"
+    },
+    {
+     "name": "Steiles Firnfeld, etwa 40 Grad",
+     "von_z": 3790,
+     "bis_z": 3830,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
@@ -596,57 +689,58 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/"
+     "quelle": "https://www.gulliver.it/itinerari/ortles-hintergrat-o-cresta-del-coston/2008/06/28/159717/"
     },
     {
-     "name": "Wandstelle von 25 m und kurzer überhängender Gratzacken",
-     "von_z": 3840,
-     "bis_z": 3875,
+     "name": "Zweite Schlüsselstelle: steile Felsstufe mit Haken (4 minus)",
+     "von_z": 3830,
+     "bis_z": 3860,
      "baustein": "Steile Wand",
      "fels": 4,
      "eis": 0,
-     "steil_grad": 85,
+     "steil_grad": 80,
      "griffe": 2,
      "haken": 0,
      "fest": "fest",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/"
+     "quelle": "https://www.almenrausch.at/touren/detail/ortler-3905-m-ueber-den-hintergrat/"
     },
     {
-     "name": "Gipfelgrat",
-     "von_z": 3875,
+     "name": "Kurzes Firnfeld, scharfer Grat, Rinne und Rücken zum Gipfel (2 bis 3)",
+     "von_z": 3860,
      "bis_z": 3905,
      "baustein": "Firngrat",
-     "fels": 0,
+     "fels": 2,
      "eis": 2,
-     "steil_grad": 30,
-     "griffe": 0,
+     "steil_grad": 40,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/"
+     "quelle": "https://www.giovanemontagna.org/public/files/articoli/2019-2-08-montagne_di_vie.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.alpenverein.de/artikel/so-geht-s-ortler-hintergrat_24154d0e-4d04-40f7-9799-25c18105b6e3",
+    "https://www.almenrausch.at/touren/detail/ortler-3905-m-ueber-den-hintergrat/",
+    "https://www.bergwelten.com/t/b/36862",
+    "https://www.gulliver.it/itinerari/ortles-hintergrat-o-cresta-del-coston/2008/06/28/159717/",
+    "https://www.giovanemontagna.org/public/files/articoli/2019-2-08-montagne_di_vie.pdf",
     "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/",
     "https://de.wikipedia.org/wiki/Ortler",
     "https://www.summitpost.org/ortler-ortles/150723"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortler Hintergrat Tourenbericht Routenbeschreibung unterer Knott oberer Knott Signalkopf Seillängen",
+    "Ortles cresta del Coston Hintergrat relazione tiri Signalkopf camino",
+    "Ortler Hintergrat summitpost route page pitches Signalkopf crux description"
    ],
-   "offen": "August 1805. Höhen außer Signalkopf und Gratbeginn geschätzt."
+   "offen": "August 1805. Reihenfolge der Stellen nach den Berichten, Höhen außer Signalkopf und Gratbeginn geschätzt."
   },
   {
    "id": "ROUTE_ORTLER_MARLTGRAT",
@@ -787,18 +881,15 @@
    "stufe": "B",
    "quellen": [
     "https://de.wikipedia.org/wiki/Ortler",
-    "https://austria-forum.org/af/AustriaWiki/Ortler"
+    "https://austria-forum.org/af/AustriaWiki/Ortler",
+    "https://www.planetmountain.com/it/itinerari/marltgrat-ortles-ortler-3905m.html"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortles cresta di Marlt Marltgrat relazione salita quota bivacco torrioni",
+    "Ortler Marltgrat Tourenbericht Einstieg Rinne Türme Schneide Stunden",
+    "Ortler Marlt ridge Marltgrat climb report pitches towers Schneeglocke"
    ],
-   "offen": "22. August 1889, Grad und Neigung belegt. Eine Seillängenfolge wurde nicht gefunden, Gliederung und Höhen geschätzt."
+   "offen": "22. August 1889. Keine Quelle nennt den Verlauf Länge für Länge, nur den Grat mit Türmen, die man überklettern oder umgehen kann, eine Rinne links mit Steinschlag und die Grade. Gliederung und Höhen geschätzt."
   },
   {
    "id": "ROUTE_ORTLER_MINNIGERODE_COULOIR",
@@ -956,18 +1047,15 @@
    "quellen": [
     "https://de.wikipedia.org/wiki/Ortler",
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=29085",
-    "https://austria-forum.org/af/AustriaWiki/Ortler"
+    "https://austria-forum.org/af/AustriaWiki/Ortler",
+    "https://powderguide.com/en/conditions-report/snow-report-sulden-ortler-04-13-2019"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortler Minnigeroderinne Tourenbericht Skitour Couloir Höhenmeter Ausstieg Hintergrat",
+    "Ortles canalone Minnigerode relazione salita pendenza 450 m",
+    "Ortler Minnigerode couloir ski descent report bergschrund exit 3905 slope degrees"
    ],
-   "offen": "Das Jahr ist wahrscheinlich 1878, Quellen nennen auch 1879 und nennen die Rinne von 1878 teils Südwestrinne. Der direkte Ausstieg wurde im September 1881 begangen."
+   "offen": "Das Jahr ist wahrscheinlich 1878, Quellen nennen auch 1879 und nennen die Rinne von 1878 teils Südwestrinne. Der direkte Ausstieg wurde im September 1881 begangen. Quellen nennen nur Länge (450 bis 650 m), Neigung 45 bis 50 Grad und eine Engstelle weit unten. Keine Quelle nennt den Verlauf Länge für Länge."
   },
   {
    "id": "ROUTE_ORTLER_HOCHJOCHGRAT",
@@ -1096,15 +1184,11 @@
     "https://de.wikipedia.org/wiki/Hochjochbiwak"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortler Hochjochgrat Tourenbericht Biwak Zacken Abseilstellen Thurwieser Gipfelplateau Seillängen",
+    "Ortles cresta Hochjoch Hochjochgrat relazione torrioni bivacco Città di Cantù",
+    "Ortler Hochjochgrat Überschreitung Bericht vom Hochjochbiwak Kletterstellen Gipfel Stunden"
    ],
-   "offen": "Erste durchgehende Begehung am 15. Juni 1875. Lage der Stellen am Grat geschätzt."
+   "offen": "Erste durchgehende Begehung am 15. Juni 1875. Quellen nennen nur langen Grat (2 bis 3) mit einzelnen Stellen 4 bis 5, Abseilringe und das Gletscherplateau. Keine Quelle nennt den Verlauf Länge für Länge, Lage der Stellen geschätzt."
   },
   {
    "id": "ROUTE_ORTLER_HINTERE_WANDLEN_PICHLER_ROUTE",
@@ -1252,18 +1336,15 @@
    "stufe": "B",
    "quellen": [
     "https://de.wikipedia.org/wiki/Ortler",
-    "https://austria-forum.org/af/AustriaWiki/Ortler"
+    "https://austria-forum.org/af/AustriaWiki/Ortler",
+    "https://www.bergsteigen.com/news/neuigkeiten/ortler-erstbesteigung-vor-200-jahren-neue-route-von-r-messner/"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortles 1804 Pichler Hintere Wandlen Trafoi percorso prima salita descrizione",
+    "Ortler Hintere Wandln Messner 2004 Weg der Erstbesteiger Route Beschreibung Trafoi Fels",
+    "Ortler Erstbesteigung 1804 Pichler Route Hintere Wandlen Unterer Ortlerferner Anstieg Verlauf"
    ],
-   "offen": "27. September 1804. Wird heute nicht mehr begangen, Verlauf und Höhen nur grob bekannt."
+   "offen": "27. September 1804. Wird heute nicht mehr begangen, Verlauf und Höhen nur grob bekannt. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "ROUTE_ORTLER_MERANER_PLEISSHORNGRAT",
@@ -1911,15 +1992,11 @@
     "https://de.wikipedia.org/wiki/Ortler"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortler Hollweg Holl Witt 1963 Nordwand Routenverlauf Seillängen",
+    "Ortles parete nord via Holl Witt 1963 relazione nervature rocciose percorso",
+    "Ortles north face Holl-Witt route 1963 description rock ribs ice fields"
    ],
-   "offen": "3. und 4. Juli 1963, Ausstieg etwa 200 m rechts vom Ertlweg. Punkte in der Wand geschätzt."
+   "offen": "3. und 4. Juli 1963, Ausstieg etwa 200 m rechts vom Ertlweg. Punkte in der Wand geschätzt. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "ROUTE_ORTLER_TRINITAS",
@@ -2059,19 +2136,16 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.planetmountain.com/en/news/alpinism/ortler-trinitas-riegler-brothers-complete-their-south-tyrolean-trilogy.html"
+    "https://www.planetmountain.com/en/news/alpinism/ortler-trinitas-riegler-brothers-complete-their-south-tyrolean-trilogy.html",
+    "https://www.bergsteigen.com/news/neuigkeiten/ortler-trilogie/"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung",
-    "Ortler Trinitas Riegler Nordwestwand 27.12.2015"
+    "Ortler Trinitas Riegler 2015 pitches WI4 M5 line description serac ridge 3700",
+    "Ortles via Trinitas Riegler parete nord-ovest 2015 tiri ghiaccio seracco relazione",
+    "Ortler Trinitas Riegler Brüder Nordwestwand neue Route Serac Eisstreifen Umkehr Meraner Weg Bericht",
+    "Trinitas Ortler Florian Riegler story three acts thin ice strip serac climb summit ridge"
    ],
-   "offen": "27. Dezember 2015. Die Seilschaft kehrte rund 200 m unter dem Gipfel um und stieg über den Meraner Weg ab.",
+   "offen": "27. Dezember 2015. Die Seilschaft kehrte rund 200 m unter dem Gipfel um und stieg über den Meraner Weg ab. Die Berichte nennen nur eine feine Eisspur rechts unter den Seracs, gemischtes Gelände, einen Eisvorhang am Wandausstieg und ein Spaltenfeld. Keine Quelle nennt Höhen oder Längen.",
    "endet_unter_gipfel": true
   },
   {
@@ -2144,73 +2218,58 @@
    ],
    "abschnitte": [
     {
-     "name": "Von der Tabarettahütte zum Wandfuß",
+     "name": "Von der Tabarettahütte über Schutt zum Marltferner",
      "von_z": 2556,
-     "bis_z": 2703,
+     "bis_z": 2705,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/eisklettern/ortler-nordwand/"
+     "quelle": "https://summitpost.org/ortler-north-face/518336"
     },
     {
-     "name": "Zunehmend steiler Firn, von Eisschlag bedroht",
-     "von_z": 2703,
-     "bis_z": 2950,
+     "name": "Lawinenkegel mit Randklüften unter der ersten Engstelle",
+     "von_z": 2705,
+     "bis_z": 2850,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "serac",
+     "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/eisklettern/ortler-nordwand/"
+     "quelle": "https://summitpost.org/ortler-north-face/518336"
     },
     {
-     "name": "Erste Engstelle",
-     "von_z": 2950,
-     "bis_z": 3100,
+     "name": "Rund 400 m Rinne mit Lawinenrunsen, von 50 auf 55 Grad steiler",
+     "von_z": 2850,
+     "bis_z": 3250,
      "baustein": "Rinne",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 60,
+     "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "serac",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/ortler-ortles/150723"
+     "quelle": "https://summitpost.org/ortler-north-face/518336",
+     "laenge_m": 400
     },
     {
-     "name": "Drei Eisstufen, mehrere Varianten",
-     "von_z": 3100,
-     "bis_z": 3350,
-     "baustein": "Eiswand",
-     "fels": 0,
-     "eis": 5,
-     "steil_grad": 70,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/eisklettern/ortler-nordwand/"
-    },
-    {
-     "name": "Zweite Engstelle",
-     "von_z": 3350,
-     "bis_z": 3500,
+     "name": "Zweite Engstelle, 60 m Eis mit etwa 70 Grad",
+     "von_z": 3250,
+     "bis_z": 3310,
      "baustein": "Steiles und dünnes Eis",
      "fels": 0,
      "eis": 5,
@@ -2221,12 +2280,29 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/ortler-ortles/150723"
+     "quelle": "https://summitpost.org/ortler-north-face/518336",
+     "laenge_m": 60
     },
     {
-     "name": "Oberer Eishang zum Plateau",
-     "von_z": 3500,
-     "bis_z": 3643,
+     "name": "Zwischen Seracwülsten mit 60 Grad und zwei bis drei Längen mit 70 Grad (AI3)",
+     "von_z": 3310,
+     "bis_z": 3640,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ortler-north-face/518336"
+    },
+    {
+     "name": "Oberer Eishang, links oder in der Mitte hinaus auf den Marltgrat",
+     "von_z": 3640,
+     "bis_z": 3780,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
@@ -2235,42 +2311,38 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/eisklettern/ortler-nordwand/"
+     "quelle": "https://summitpost.org/ortler-north-face/518336"
     },
     {
-     "name": "Plateau zum Gipfel",
-     "von_z": 3643,
+     "name": "Scharfe Firnschneide des Marltgrats, rund 200 m zum Gipfel",
+     "von_z": 3780,
      "bis_z": 3905,
-     "baustein": "Flacher Gletscher",
+     "baustein": "Firngrat",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 20,
+     "eis": 3,
+     "steil_grad": 40,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "spalten",
+     "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Ortler"
+     "quelle": "https://summitpost.org/ortler-north-face/518336",
+     "laenge_m": 200
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/ortler-north-face/518336",
     "https://de.wikipedia.org/wiki/Ortler",
     "https://www.bergsteigen.com/touren/eisklettern/ortler-nordwand/",
     "https://www.summitpost.org/ortler-ortles/150723",
     "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29066"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortler Nordwand Ertlweg Verlauf Eisschlauch Engstellen Höhenmeter Grad Beschreibung"
    ],
    "offen": "22. Juni 1931 in 17 Stunden, zweite Begehung erst 1956. Die Wand ist rund 1200 m hoch. Durch den Gletscherschwund verändert."
   },
@@ -2337,7 +2409,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Über den Marltferner zum Fuß des Seitengrats",
+     "name": "Von der Tabarettahütte über den Marltferner zum Fuß der Rippe",
      "von_z": 2556,
      "bis_z": 2800,
      "baustein": "Flacher Gletscher",
@@ -2350,46 +2422,62 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Ortler"
+     "quelle": "https://www.planetmountain.com/it/itinerari/rothbockgrat-ortles-ortler-3905m.html"
     },
     {
-     "name": "Steiler Nordnordostgrat (IV)",
+     "name": "Steile Felsrippe links der vereisten Ertl-Rinne (3 bis 4)",
      "von_z": 2800,
-     "bis_z": 3113,
+     "bis_z": 3050,
      "baustein": "Felsgrat",
      "fels": 4,
      "eis": 1,
-     "steil_grad": 55,
+     "steil_grad": 70,
      "griffe": 2,
      "haken": 0,
      "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Ortler"
+     "quelle": "https://www.planetmountain.com/it/itinerari/rothbockgrat-ortles-ortler-3905m.html"
     },
     {
-     "name": "Oberer Seitengrat bis zum Marltgrat",
-     "von_z": 3113,
-     "bis_z": 3349,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 3,
-     "steil_grad": 50,
+     "name": "Kamin auf der Gratschneide mit Haken, Schlüsselstelle (4+)",
+     "von_z": 3050,
+     "bis_z": 3090,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/Ortler"
+     "quelle": "https://www.planetmountain.com/it/itinerari/rothbockgrat-ortles-ortler-3905m.html"
     },
     {
-     "name": "Marltgrat mit Firnschneide",
+     "name": "Firn und Fels zur Scharte unter dem dreieckigen Turm",
+     "von_z": 3090,
+     "bis_z": 3349,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/itinerari/rothbockgrat-ortles-ortler-3905m.html"
+    },
+    {
+     "name": "Marltgrat mit Türmen und Firnschneiden",
      "von_z": 3349,
      "bis_z": 3750,
      "baustein": "Firngrat",
-     "fels": 2,
+     "fels": 3,
      "eis": 3,
      "steil_grad": 50,
      "griffe": 2,
@@ -2398,7 +2486,7 @@
      "markant": true,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Ortler"
+     "quelle": "https://www.planetmountain.com/it/itinerari/rothbockgrat-ortles-ortler-3905m.html"
     },
     {
      "name": "Gipfelfelsen",
@@ -2414,22 +2502,17 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Ortler"
+     "quelle": "https://www.planetmountain.com/it/itinerari/rothbockgrat-ortles-ortler-3905m.html"
     }
    ],
    "stufe": "C",
    "quellen": [
+    "https://www.planetmountain.com/it/itinerari/rothbockgrat-ortles-ortler-3905m.html",
     "https://de.wikipedia.org/wiki/Ortler",
     "https://austria-forum.org/af/AustriaWiki/Ortler"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortler Rothböckgrat Tourenbericht Kamin Marltgrat Turm"
    ],
    "offen": "30. Juni 1904, eine andere Quelle nennt 1909. Abschnitte und Punkte geschätzt."
   },
@@ -2572,18 +2655,13 @@
    "stufe": "C",
    "quellen": [
     "https://de.wikipedia.org/wiki/Ortler",
-    "https://austria-forum.org/af/AustriaWiki/Ortler"
+    "https://austria-forum.org/af/AustriaWiki/Ortler",
+    "https://www.bergzeit.de/magazin/ortler-skitour-hochtour-schueckrinne/"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortles Schückrinne canalone est relazione pendenza strettoia quota"
    ],
-   "offen": "1879. Heute wegen Ausaperung nur im Winterhalbjahr begehbar. Gliederung und Punkte geschätzt."
+   "offen": "1879. Heute wegen Ausaperung nur im Winterhalbjahr begehbar. Die Quelle nennt Randkluft, steile Runsen mit zwei Engstellen und 45 bis 55 Grad, aber keine Höhen. Gliederung und Punkte geschätzt."
   },
   {
    "id": "MM_NEU_ORTLER_SW_WAND_TOMASSON",
@@ -2712,15 +2790,9 @@
     "https://www.inalto.org/en/points-of-interest/ortles"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortler Südwestwand Tomasson Pinggera 1898 Route Unterer Ortlerferner Verlauf"
    ],
-   "offen": "1898, erste Durchsteigung der Südwestwand. Verlauf in der Wand geschätzt."
+   "offen": "1898, erste Durchsteigung der Südwestwand. Verlauf in der Wand geschätzt. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "MM_NEU_ORTLER_ABSTIEG",
@@ -2734,7 +2806,7 @@
    "frei_bis_1962": true,
    "grad_original": "Abseilen, Stelle III",
    "grad_uiaa": 3,
-   "wert_fels": 1,
+   "wert_fels": 3,
    "wert_eis": 3,
    "mixed": false,
    "linie_art": "grat",
@@ -2758,7 +2830,7 @@
      "name": "Gletschereinstieg unter dem Bärenloch",
      "lat": 46.52083,
      "lon": 10.54194,
-     "z": 3138,
+     "z": 3180,
      "genau": "geschätzt"
     },
     {
@@ -2785,42 +2857,59 @@
    ],
    "abschnitte": [
     {
-     "name": "Schrofen und Steigspuren zur Payerhütte",
+     "name": "Vom Sattel über Schrofen und Steigspuren zur Payerhütte",
      "von_z": 3029,
      "bis_z": 3095,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
     },
     {
-     "name": "Abseilen am Grat über dem Wandl",
+     "name": "Tschierfeck-Wandl, rund 70 m an Ketten und Eisenstiften hinab (3+)",
      "von_z": 3095,
-     "bis_z": 3120,
+     "bis_z": 3145,
      "baustein": "Steile Wand",
-     "fels": 0,
+     "fels": 3,
      "eis": 0,
      "steil_grad": 75,
-     "griffe": 0,
+     "griffe": 2,
      "haken": 0,
      "fest": "fest",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/",
+     "quelle": "https://www.giovanemontagna.org/public/files/articoli/2019-2-08-montagne_di_vie.pdf",
+     "laenge_m": 70
+    },
+    {
+     "name": "Abseilstelle am Felsgrat, 25 m",
+     "von_z": 3145,
+     "bis_z": 3180,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.giovanemontagna.org/public/files/articoli/2019-2-08-montagne_di_vie.pdf",
      "abseilen": true,
      "hoehe_m": 25
     },
     {
-     "name": "Grat mit Ketten bis zum Gletscherrand",
-     "von_z": 3120,
+     "name": "Gletscher mit Seracs an der Eisrinne, bei Bedarf 12 m abseilen",
+     "von_z": 3180,
      "bis_z": 3300,
      "baustein": "Gletscherbruch",
      "fels": 0,
@@ -2832,7 +2921,7 @@
      "markant": true,
      "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/"
+     "quelle": "https://www.giovanemontagna.org/public/files/articoli/2019-2-08-montagne_di_vie.pdf"
     },
     {
      "name": "Abseilen vom Lombardi-Biwak ins Bärenloch",
@@ -2848,7 +2937,7 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/",
+     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/",
      "abseilen": true,
      "hoehe_m": 15
     },
@@ -2866,7 +2955,7 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
     },
     {
      "name": "Ortlerplateau vom Gipfel nach Nordwesten",
@@ -2882,25 +2971,23 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.giovanemontagna.org/public/files/articoli/2019-2-08-montagne_di_vie.pdf",
     "https://www.bergsteigen.com/touren/klettern/ortler-hintergrat/",
     "https://www.almenrausch.at/touren/detail/ortler-3905-m-ueber-den-hintergrat/",
     "https://www.bergsteigen.com/touren/klettern/ortler-normalweg-ortles-via-normale/"
    ],
    "gesucht": [
-    "Ortler Nordwand Ertl Schmid 1931 Verlauf; Ortler Hintergrat Routenbeschreibung Signalkopf; Marltgrat Schneeglocke",
-    "Ortler Minnigeroderinne Hochjochgrat Solda Route Suedwestwand Meraner Weg Pleisshorn Hintere Wandln Beschreibung",
-    "Ortler Normalweg Payerhuette Tabarettascharte Baerenloch Tschierfeck Lombardi Biwak Beschreibung",
-    "Ortler Nordwand Ertlweg Beschreibung; Holl-Witt 1963 Ortler; Marltgrat; Hochjochgrat Beschreibung",
-    "Ortler Trinitas 2015 Suedwestwand Solda 1934; Messner 1976 Suedwestpfeiler Ortler",
-    "Ortler Marltgrat Route Beschreibung; Hochjochgrat Bivacco Citta di Cantu Aufstieg; Rothboeckgrat",
-    "Ortler Minnigeroderinne Erstbegehung 1878; Meraner Weg Erstbegehung; Solda 1934 Pirovano Erstbegehung"
+    "Ortler Normalweg Payerhütte Nordgrat Routenbeschreibung Tabarettaspitze Bärenloch Lombardi Biwak Höhenmeter",
+    "Ortles via normale rifugio Payer relazione Lombardi Orso vedretta",
+    "Ortler normal route summitpost Payer hut Tschierfeck Bärenloch route description",
+    "Ortler Hintergrat Tourenbericht Routenbeschreibung unterer Knott oberer Knott Signalkopf Seillängen"
    ],
-   "offen": "Wird von oben nach unten begangen. Abseilstellen nach bergsteigen und almenrausch, Höhen geschätzt."
+   "offen": "Wird von oben nach unten begangen. Abseilstellen nach Giovane Montagna, bergsteigen und almenrausch, Höhen geschätzt."
   }
  ],
  "bemerkung_orte": "Hütten und Punkte sind aus dem Höhenmodell geschätzt, nur das Hochjochbiwak hat belegte Koordinaten.",
