@@ -1,0 +1,1659 @@
+{
+ "nr": 3,
+ "name": "Baltoro, K2",
+ "ordner": "massiv_03_k2",
+ "stueck": "2.2",
+ "art": "Massiv",
+ "welle": 1,
+ "nummer": 3,
+ "recherche": [
+  3,
+  4,
+  167
+ ],
+ "massivliste_nr": 3,
+ "grenzen": null,
+ "epsg": 32643,
+ "res": 10,
+ "hoehen": "hma",
+ "hoehen_name": "NASA HMA 8 m (Kacheln 370, 371, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "rgi": 14,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 259,
+ "baumgrenze": 3500,
+ "schneegrenze": 5200,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "K2, unterer und mittlerer Teil",
+    "gestein": "Gneis",
+    "fest": 2,
+    "umkreis": [
+     35.881,
+     76.513,
+     5000
+    ]
+   },
+   {
+    "name": "Trango-Gruppe",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     35.768,
+     76.19,
+     4500
+    ]
+   },
+   {
+    "name": "Uli Biaho und Shipton Spire",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     35.752,
+     76.128,
+     4000
+    ]
+   },
+   {
+    "name": "Muztagh Tower",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     35.828,
+     76.36,
+     4000
+    ]
+   },
+   {
+    "name": "Masherbrum",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     35.643,
+     76.307,
+     6000
+    ]
+   },
+   {
+    "name": "Laila Peak",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     35.591,
+     76.412,
+     3000
+    ]
+   }
+  ],
+  "text": "Kreise geschätzt nach den Gesteinsangaben der Recherche, keine geologische Karte"
+ },
+ "gipfel": [
+  {
+   "name": "K2",
+   "lat": 35.88143,
+   "lon": 76.51326,
+   "z": 8611,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_K2",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt"
+  },
+  {
+   "name": "Masherbrum",
+   "lat": 35.64331,
+   "lon": 76.30741,
+   "z": 7821,
+   "id": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_MASHERBRUM",
+   "suche_m": 40,
+   "lage": "OpenStreetMap und gemessene Höhen, in der Kartenliste lag der Gipfel daneben"
+  },
+  {
+   "name": "Skyang Kangri",
+   "lat": 35.9259,
+   "lon": 76.5673,
+   "z": 7545,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_SKYANG_KANGRI",
+   "suche_m": 40,
+   "lage": "OpenStreetMap und gemessene Höhen, in der Kartenliste lag der Gipfel daneben"
+  },
+  {
+   "name": "Skil Brum",
+   "lat": 35.85164,
+   "lon": 76.42809,
+   "z": 7410,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_SKIL_BRUM",
+   "suche_m": 40,
+   "lage": "OpenStreetMap und gemessene Höhen, in der Kartenliste lag der Gipfel daneben"
+  },
+  {
+   "name": "Muztagh Tower",
+   "lat": 35.82836,
+   "lon": 76.36014,
+   "z": 7276,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_MUZTAGH_TOWER",
+   "suche_m": 40,
+   "lage": "OpenStreetMap und gemessene Höhen, in der Kartenliste lag der Gipfel daneben"
+  },
+  {
+   "name": "Great Trango Tower",
+   "lat": 35.75747,
+   "lon": 76.20148,
+   "z": 6286,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GREAT_TRANGO_TOWER",
+   "suche_m": 120,
+   "lage": "OpenStreetMap und gemessene Höhen, in der Kartenliste lag der Gipfel daneben und war mit dem Nameless Tower vertauscht"
+  },
+  {
+   "name": "Nameless Tower",
+   "lat": 35.77088,
+   "lon": 76.1907,
+   "z": 6239,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_NAMELESS_TOWER",
+   "suche_m": 40,
+   "lage": "OpenStreetMap und gemessene Höhen, in der Kartenliste lag der Gipfel daneben und war mit dem Great Trango vertauscht"
+  },
+  {
+   "name": "Uli Biaho Tower",
+   "lat": 35.74056,
+   "lon": 76.14793,
+   "z": 6109,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_ULI_BIAHO_TOWER",
+   "suche_m": 40,
+   "lage": "OpenStreetMap und gemessene Höhen, in der Kartenliste lag der Gipfel daneben"
+  },
+  {
+   "name": "Laila Peak",
+   "lat": 35.59137,
+   "lon": 76.41208,
+   "z": 6096,
+   "id": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_LAILA_PEAK",
+   "suche_m": 40,
+   "lage": "OpenStreetMap und gemessene Höhen, in der Kartenliste lag der Gipfel daneben"
+  },
+  {
+   "name": "Shipton Spire",
+   "lat": 35.7614,
+   "lon": 76.112,
+   "z": 5885,
+   "id": "OBJ_KARAKORAM_TRANGO_GROUP_SHIPTON_SPIRE",
+   "suche_m": 40,
+   "lage": "OpenStreetMap und gemessene Höhen, in der Kartenliste lag der Gipfel daneben"
+  },
+  {
+   "name": "Mitre Peak",
+   "lat": 35.72326,
+   "lon": 76.50208,
+   "z": 6010,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_MITRE_PEAK",
+   "suche_m": 40,
+   "lage": "OpenStreetMap und gemessene Höhen, in der Kartenliste lag er 3 km daneben im Tal"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {
+  "Nameless Tower, Südwand": 7,
+  "Great Trango Tower, Nordwestwand": 5,
+  "e04a320": 5,
+  "K2, Südwestwand 2": 3,
+  "K2, Südwestwand 5": 3,
+  "e05a107": 4,
+  "e05a167": 4,
+  "e05a193": 4,
+  "e05a253": 3
+ },
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.14
+ ],
+ "grenze_aussen": [
+  [
+   35.7689,
+   76.0623
+  ],
+  [
+   35.6896,
+   76.0314
+  ],
+  [
+   35.5592,
+   76.2601
+  ],
+  [
+   35.526,
+   76.2616
+  ],
+  [
+   35.5192,
+   76.2843
+  ],
+  [
+   35.5929,
+   76.2229
+  ],
+  [
+   35.985,
+   76.4
+  ],
+  [
+   36.0,
+   76.41
+  ]
+ ],
+ "grenze_dazu": [
+  [
+   35.912,
+   76.428
+  ],
+  [
+   35.953,
+   76.505
+  ],
+  [
+   35.844,
+   76.3
+  ],
+  [
+   35.812,
+   76.16
+  ],
+  [
+   35.785,
+   76.178
+  ]
+ ],
+ "ziel_nah_m": 2000,
+ "bild_teile": 12,
+ "bild_anzahl": 4,
+ "hma_kacheln": [
+  370,
+  371
+ ],
+ "grat_nachformen": [],
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "einheit_km2": 170,
+ "wegpunkte_berichtigt": {
+  "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_NORWEGIAN_ROUTE|Fuß der Ostwand, Norwegerroute (4707 m, abgeleitet aus 5000 Fuß unter dem Ostgipfel)": [
+   35.76062,
+   76.21143,
+   4707
+  ],
+  "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_NORWEGIAN_ROUTE|Kopf des unteren Pfeilers, Norwegerroute (5607 m, 900 m über dem Wandfuß)": [
+   35.75951,
+   76.20489,
+   5607
+  ],
+  "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_NORWEGIAN_ROUTE|Rand der Gipfelpyramide (6033 m, abgeleitet aus 20 444 Fuß minus 650 Fuß)": [
+   35.75926,
+   76.20323,
+   6033
+  ],
+  "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_NORWEGIAN_ROUTE|Gipfel Great Trango Tower (Ostgipfel)": [
+   35.75909,
+   76.20201,
+   6231
+  ],
+  "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_THE_GRAND_VOYAGE|Lager I, „the Beach“ (13 500 Fuß, 4115 m)": [
+   35.76816,
+   76.2236,
+   4184
+  ],
+  "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_THE_GRAND_VOYAGE|Lager II am Fuß der Route (16 000 Fuß, 4877 m)": [
+   35.76156,
+   76.20791,
+   4877
+  ],
+  "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_THE_GRAND_VOYAGE|Snowledge, rund 2500 Fuß über dem Start (5639 m, abgeleitet)": [
+   35.75997,
+   76.20401,
+   5639
+  ],
+  "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_THE_GRAND_VOYAGE|Lager mit der Portaledge „Yellow Submarine“ (19 500 Fuß, 5944 m)": [
+   35.75962,
+   76.20323,
+   5944
+  ],
+  "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_THE_GRAND_VOYAGE|Rand der Gipfelpyramide (6033 m, abgeleitet aus 20 444 Fuß minus 650 Fuß)": [
+   35.75953,
+   76.20301,
+   6033
+  ],
+  "ROUTE_GREAT_TRANGO_TOWER_EAST_FACE_THE_GRAND_VOYAGE|Gipfel Great Trango Tower (Ostgipfel)": [
+   35.75909,
+   76.20201,
+   6231
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_SUEDWAND_VON_WESTEN_1977|Basislager 1977 auf dem Trango-Gletscher gegenüber dem Berg (13 500 Fuß, 4115 m)": [
+   35.7519,
+   76.18188,
+   4115
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_SUEDWAND_VON_WESTEN_1977|Scharte zwischen dem niedrigsten Gipfel und dem Great Trango Tower (Höhe geschätzt, 5400 m)": [
+   35.75495,
+   76.19265,
+   5400
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_SUEDWAND_VON_WESTEN_1977|Fuß der oberen Südwand (Höhe geschätzt, 5900 m)": [
+   35.75622,
+   76.20075,
+   5900
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_SUEDWAND_VON_WESTEN_1977|Gipfel Great Trango Tower (Hauptgipfel)": [
+   35.75748,
+   76.20143,
+   6286
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_NORDWAND_SELTERS_WOOLUMS_1984|Einstieg in der Rinne westlich unter dem Nameless Tower (Höhe geschätzt, 4400 m)": [
+   35.76068,
+   76.18732,
+   4648
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_NORDWAND_SELTERS_WOOLUMS_1984|Obere Rinne (Höhe geschätzt, 5200 m)": [
+   35.76171,
+   76.19275,
+   5200
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_NORDWAND_SELTERS_WOOLUMS_1984|Fuß der Eisaufschwünge (Höhe geschätzt, 5800 m)": [
+   35.75984,
+   76.19903,
+   5800
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_NORDWAND_SELTERS_WOOLUMS_1984|Oberer Grat unter dem Gipfel (Höhe geschätzt, 6150 m)": [
+   35.75802,
+   76.20099,
+   6150
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_NORDWAND_SELTERS_WOOLUMS_1984|Gipfel Great Trango Tower (Hauptgipfel)": [
+   35.75748,
+   76.20143,
+   6286
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_AZEEM_RIDGE_2004|Fuß des Südwestpfeilers (Höhe geschätzt, 4400 m)": [
+   35.74741,
+   76.18878,
+   4400
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_AZEEM_RIDGE_2004|Kopf des Pfeilers (Höhe geschätzt, 5300 m)": [
+   35.75186,
+   76.19449,
+   5300
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_AZEEM_RIDGE_2004|Südwestgrat (Höhe geschätzt, 5900 m)": [
+   35.75623,
+   76.19997,
+   5900
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_AZEEM_RIDGE_2004|Gipfel Great Trango Tower (Westgipfel, Südwestgipfel)": [
+   35.75721,
+   76.20109,
+   6237
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_PARALLELNIY_MIR_2011|Einstieg der Nordwestwand (Höhe geschätzt, 4400 m)": [
+   35.76158,
+   76.188,
+   4723
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_PARALLELNIY_MIR_2011|Ende des ersten Frei-Abschnitts nach 18 Längen (Höhe geschätzt, 5000 m)": [
+   35.76155,
+   76.19098,
+   5000
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_PARALLELNIY_MIR_2011|Ende des Hilfsabschnitts nach rund 20 Längen (Höhe geschätzt, 5600 m)": [
+   35.75968,
+   76.19693,
+   5600
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_PARALLELNIY_MIR_2011|Ende des zweiten Frei-Abschnitts (Höhe geschätzt, 5900 m)": [
+   35.7583,
+   76.19967,
+   5900
+  ],
+  "MM_NEU_GREAT_TRANGO_TOWER_PARALLELNIY_MIR_2011|Gipfel Great Trango Tower (Westgipfel, Südwestgipfel)": [
+   35.75766,
+   76.2011,
+   6237
+  ],
+  "ROUTE_NAMELESS_TOWER_BRITISH_ROUTE_SOUTHWEST_WALL|Fuß der Südwestwand, hier beginnt das Seilklettern (5000 m)": [
+   35.76336,
+   76.18116,
+   5000
+  ],
+  "ROUTE_NAMELESS_TOWER_BRITISH_ROUTE_SOUTHWEST_WALL|Schneefeld in Wandmitte der Südwestwand mit Eishöhle (Höhe geschätzt, 5700 m)": [
+   35.76986,
+   76.18945,
+   5700
+  ],
+  "ROUTE_NAMELESS_TOWER_BRITISH_ROUTE_SOUTHWEST_WALL|Kleines Schneefeld unter dem Gipfelfirnfeld (Höhe geschätzt, 6150 m)": [
+   35.77048,
+   76.19023,
+   6150
+  ],
+  "ROUTE_NAMELESS_TOWER_BRITISH_ROUTE_SOUTHWEST_WALL|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "ROUTE_NAMELESS_TOWER_SLOVENIAN_ROUTE_SOUTHEAST_FACE|Südcol am Fuß der Südwand (Höhe geschätzt, 5000 m)": [
+   35.74965,
+   76.19987,
+   5000
+  ],
+  "ROUTE_NAMELESS_TOWER_SLOVENIAN_ROUTE_SOUTHEAST_FACE|Schneeband am Turm (Höhe geschätzt, 5500 m)": [
+   35.76939,
+   76.19132,
+   5500
+  ],
+  "ROUTE_NAMELESS_TOWER_SLOVENIAN_ROUTE_SOUTHEAST_FACE|Beginn der gemeinsamen letzten vier Seillängen der Südroute (Höhe geschätzt, 6060 m)": [
+   35.77047,
+   76.19089,
+   6060
+  ],
+  "ROUTE_NAMELESS_TOWER_SLOVENIAN_ROUTE_SOUTHEAST_FACE|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "ROUTE_NAMELESS_TOWER_EAST_WALL_LORETAN_KURTYKA|Fuß der Ostwand (Höhe geschätzt, 5200 m)": [
+   35.77062,
+   76.19421,
+   5200
+  ],
+  "ROUTE_NAMELESS_TOWER_EAST_WALL_LORETAN_KURTYKA|Schneeband am Turm, Ostseite (Höhe geschätzt, 5500 m)": [
+   35.77072,
+   76.19311,
+   5500
+  ],
+  "ROUTE_NAMELESS_TOWER_EAST_WALL_LORETAN_KURTYKA|Wandmitte der Ostwand (Höhe geschätzt, 5900 m)": [
+   35.77073,
+   76.192,
+   5900
+  ],
+  "ROUTE_NAMELESS_TOWER_EAST_WALL_LORETAN_KURTYKA|Ostgrat unter dem Gipfel (Höhe geschätzt, 6160 m)": [
+   35.77083,
+   76.19123,
+   6160
+  ],
+  "ROUTE_NAMELESS_TOWER_EAST_WALL_LORETAN_KURTYKA|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "ROUTE_NAMELESS_TOWER_ETERNAL_FLAME|Südcol am Fuß der Südwand (Höhe geschätzt, 5000 m)": [
+   35.76425,
+   76.19091,
+   5000
+  ],
+  "ROUTE_NAMELESS_TOWER_ETERNAL_FLAME|Schulter am Südgrat (Höhe geschätzt, 5400 m)": [
+   35.7693,
+   76.19077,
+   5400
+  ],
+  "ROUTE_NAMELESS_TOWER_ETERNAL_FLAME|Mitte der Südkante (Höhe geschätzt, 5800 m)": [
+   35.76984,
+   76.19077,
+   5800
+  ],
+  "ROUTE_NAMELESS_TOWER_ETERNAL_FLAME|Obere Südkante (Höhe geschätzt, 6100 m)": [
+   35.77047,
+   76.19067,
+   6100
+  ],
+  "ROUTE_NAMELESS_TOWER_ETERNAL_FLAME|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "ROUTE_NAMELESS_TOWER_GRAND_DI_DRE_WEST_PILLAR|Fuß der Westwand (Höhe geschätzt, 5000 m)": [
+   35.76968,
+   76.17108,
+   5000
+  ],
+  "ROUTE_NAMELESS_TOWER_GRAND_DI_DRE_WEST_PILLAR|Erste natürliche Absätze der Westwand (rund 600 m über dem Einstieg, 5600 m)": [
+   35.77076,
+   76.18891,
+   5600
+  ],
+  "ROUTE_NAMELESS_TOWER_GRAND_DI_DRE_WEST_PILLAR|Westschulter unter der oberen Kopfwand (Höhe geschätzt, 6000 m)": [
+   35.77084,
+   76.18979,
+   6000
+  ],
+  "ROUTE_NAMELESS_TOWER_GRAND_DI_DRE_WEST_PILLAR|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "ROUTE_NAMELESS_TOWER_SPANISH_ROUTE|Fuß der Südwestwand, hier beginnt das Seilklettern (5000 m)": [
+   35.76224,
+   76.18491,
+   5000
+  ],
+  "ROUTE_NAMELESS_TOWER_SPANISH_ROUTE|Steiles Eisfeld über sechs Seillängen (Höhe geschätzt, 5700 m)": [
+   35.76976,
+   76.19,
+   5700
+  ],
+  "ROUTE_NAMELESS_TOWER_SPANISH_ROUTE|Westschulter unter der oberen Kopfwand (Höhe geschätzt, 6000 m)": [
+   35.7703,
+   76.19034,
+   6000
+  ],
+  "ROUTE_NAMELESS_TOWER_SPANISH_ROUTE|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "ROUTE_NAMELESS_TOWER_CLAIR_DE_LUNE|Fuß der Südwestwand, hier beginnt das Seilklettern (5000 m)": [
+   35.76499,
+   76.18893,
+   5000
+  ],
+  "ROUTE_NAMELESS_TOWER_CLAIR_DE_LUNE|Beginn der zentralen A3-Wand (Höhe geschätzt, 5500 m)": [
+   35.76967,
+   76.19033,
+   5500
+  ],
+  "ROUTE_NAMELESS_TOWER_CLAIR_DE_LUNE|Obere Südwestwand (Höhe geschätzt, 5850 m)": [
+   35.77003,
+   76.19044,
+   5850
+  ],
+  "ROUTE_NAMELESS_TOWER_CLAIR_DE_LUNE|Oberer Aufbau unter dem Gipfel (Höhe geschätzt, 6100 m)": [
+   35.77039,
+   76.19056,
+   6100
+  ],
+  "ROUTE_NAMELESS_TOWER_CLAIR_DE_LUNE|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "ROUTE_NAMELESS_TOWER_BOOK_OF_SHADOWS_NORTH_FACE|Fuß der Nordwand (Höhe geschätzt, 5050 m)": [
+   35.78102,
+   76.19083,
+   5050
+  ],
+  "ROUTE_NAMELESS_TOWER_BOOK_OF_SHADOWS_NORTH_FACE|Einstieg in die große Nordwand-Verschneidung (Höhe geschätzt, 5400 m)": [
+   35.77309,
+   76.19071,
+   5400
+  ],
+  "ROUTE_NAMELESS_TOWER_BOOK_OF_SHADOWS_NORTH_FACE|Oberes Schnee- und Eisplateau (Höhe geschätzt, 6000 m)": [
+   35.77147,
+   76.19069,
+   6000
+  ],
+  "ROUTE_NAMELESS_TOWER_BOOK_OF_SHADOWS_NORTH_FACE|Letzter Granitkegel (Höhe geschätzt, 6150 m)": [
+   35.7712,
+   76.19068,
+   6150
+  ],
+  "ROUTE_NAMELESS_TOWER_BOOK_OF_SHADOWS_NORTH_FACE|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "ROUTE_NAMELESS_TOWER_CHILD_WILFORD_SOUTHEAST_FACE|Fuß der Südostwand (Höhe geschätzt, 5200 m)": [
+   35.76664,
+   76.19581,
+   5200
+  ],
+  "ROUTE_NAMELESS_TOWER_CHILD_WILFORD_SOUTHEAST_FACE|Dreieckiges Schneefeld der Südostwand (Höhe geschätzt, 5700 m)": [
+   35.77001,
+   76.19166,
+   5700
+  ],
+  "ROUTE_NAMELESS_TOWER_CHILD_WILFORD_SOUTHEAST_FACE|Beginn der gemeinsamen letzten vier Seillängen der Südroute (Höhe geschätzt, 6060 m)": [
+   35.77056,
+   76.19112,
+   6060
+  ],
+  "ROUTE_NAMELESS_TOWER_CHILD_WILFORD_SOUTHEAST_FACE|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "ATTEMPT_NAMELESS_TOWER_1975_058|Fuß der Südwestwand, hier beginnt das Seilklettern (5000 m)": [
+   35.76462,
+   76.18129,
+   5000
+  ],
+  "ATTEMPT_NAMELESS_TOWER_1975_058|Schneefeld in Wandmitte der Südwestwand mit Eishöhle (Höhe geschätzt, 5700 m)": [
+   35.76995,
+   76.18934,
+   5700
+  ],
+  "ATTEMPT_NAMELESS_TOWER_1975_058|Höchster Punkt 1975, rund 250 m unter dem Gipfel (5990 m, aus der Angabe abgeleitet)": [
+   35.7703,
+   76.18978,
+   5990
+  ],
+  "MM_NEU_NAMELESS_TOWER_SUEDWESTWAND_VERSUCH_1984|Fuß der Südwestwand weit unter dem Rampeneinstieg (Höhe geschätzt, 4800 m)": [
+   35.76316,
+   76.17375,
+   4800
+  ],
+  "MM_NEU_NAMELESS_TOWER_SUEDWESTWAND_VERSUCH_1984|Schneefeld in Wandmitte der Südwestwand mit Eishöhle (Höhe geschätzt, 5700 m)": [
+   35.77013,
+   76.18912,
+   5700
+  ],
+  "MM_NEU_NAMELESS_TOWER_SUEDWESTWAND_VERSUCH_1984|Kleines Schneefeld unter dem Gipfelfirnfeld (Höhe geschätzt, 6150 m)": [
+   35.77057,
+   76.19001,
+   6150
+  ],
+  "MM_NEU_NAMELESS_TOWER_STEPPENWOLF_OSTWAND_1990|Fuß der Ostwand (Höhe geschätzt, 5200 m)": [
+   35.77171,
+   76.1939,
+   5200
+  ],
+  "MM_NEU_NAMELESS_TOWER_STEPPENWOLF_OSTWAND_1990|Wandmitte der Steppenwolf-Linie (Höhe geschätzt, 5800 m)": [
+   35.77118,
+   76.19201,
+   5800
+  ],
+  "MM_NEU_NAMELESS_TOWER_STEPPENWOLF_OSTWAND_1990|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "MM_NEU_NAMELESS_TOWER_INSUMISIOA_NORDWESTWAND_1995|Fuß der Nordwestwand (Höhe geschätzt, 5340 m)": [
+   35.77448,
+   76.18686,
+   5488
+  ],
+  "MM_NEU_NAMELESS_TOWER_INSUMISIOA_NORDWESTWAND_1995|Mitte der Nordwestwand (Höhe geschätzt, 5800 m)": [
+   35.77147,
+   76.19002,
+   5800
+  ],
+  "MM_NEU_NAMELESS_TOWER_INSUMISIOA_NORDWESTWAND_1995|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "MM_NEU_NAMELESS_TOWER_NO_FEAR_NORDWESTWAND_2011|Fuß der Nordwestwand der Russen (Höhe geschätzt, 5120 m)": [
+   35.77981,
+   76.1678,
+   5400
+  ],
+  "MM_NEU_NAMELESS_TOWER_NO_FEAR_NORDWESTWAND_2011|Wandmitte der Route No Fear (Höhe geschätzt, 5700 m)": [
+   35.77139,
+   76.18947,
+   5700
+  ],
+  "MM_NEU_NAMELESS_TOWER_NO_FEAR_NORDWESTWAND_2011|Gipfel Nameless Tower": [
+   35.77084,
+   76.19068,
+   6239
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_EAST_FACE_EAST_PILLAR_AMERICAN_ROUTE|Fuß der Schlucht auf dem Trango-Gletscher (4280 m, abgeleitet aus 2500 Fuß unter dem Wandfuß)": [
+   35.73845,
+   76.17438,
+   4280
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_EAST_FACE_EAST_PILLAR_AMERICAN_ROUTE|Fuß der Ostwand (5042 m, abgeleitet aus 3500 Fuß unter dem Gipfel)": [
+   35.73938,
+   76.16245,
+   5042
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_EAST_FACE_EAST_PILLAR_AMERICAN_ROUTE|Beginn der Eiskorken und Eispilze (Höhe geschätzt, 5900 m)": [
+   35.7405,
+   76.14853,
+   5900
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_EAST_FACE_EAST_PILLAR_AMERICAN_ROUTE|Gipfel Uli Biaho Tower": [
+   35.7406,
+   76.14798,
+   6109
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_SOUTHEAST_BUTTRESS_ITALIAN_ROUTE|Basislager 1988 auf dem Trango-Gletscher (4300 m)": [
+   35.72312,
+   76.16542,
+   4742
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_SOUTHEAST_BUTTRESS_ITALIAN_ROUTE|Fuß der Südwand (5309 m, abgeleitet aus 800 m Wandhöhe)": [
+   35.73805,
+   76.15038,
+   5309
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_SOUTHEAST_BUTTRESS_ITALIAN_ROUTE|Gipfel Uli Biaho Tower": [
+   35.7406,
+   76.14798,
+   6109
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_SOUTH_PILLAR_SPECK|Fuß der Zustiegsrinne auf dem Gletscher (Höhe geschätzt, 4300 m)": [
+   35.72682,
+   76.14624,
+   4300
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_SOUTH_PILLAR_SPECK|Fuß der Wand, 500 m unter dem Gipfel (5609 m, abgeleitet)": [
+   35.73907,
+   76.14774,
+   5609
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_SOUTH_PILLAR_SPECK|Biwak auf einem geneigten Absatz, etwa zwei Drittel der Wand (5942 m, abgeleitet)": [
+   35.73979,
+   76.14786,
+   5942
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_SOUTH_PILLAR_SPECK|Gipfel Uli Biaho Tower": [
+   35.7406,
+   76.14798,
+   6109
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_NORTH_FACE_DRASTISSIMA|Start der Rinne auf dem Gletscher (4209 m, abgeleitet aus 1900 m Routenlänge)": [
+   35.75807,
+   76.15011,
+   4209
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_NORTH_FACE_DRASTISSIMA|Scharte unter der Wand (5209 m, abgeleitet aus 1000 m ab dem Start)": [
+   35.74699,
+   76.14874,
+   5209
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_NORTH_FACE_DRASTISSIMA|Gipfel Uli Biaho Tower": [
+   35.7406,
+   76.14798,
+   6109
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_EAST_FACE_RUSSIAN_ROULETTE|Start am Fuß der Ostwand (4209 m, abgeleitet aus 1900 m Routenlänge)": [
+   35.7446,
+   76.17248,
+   4209
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_EAST_FACE_RUSSIAN_ROULETTE|Mitte der Wand (Höhe geschätzt, 5200 m)": [
+   35.7423,
+   76.15829,
+   5200
+  ],
+  "ROUTE_ULI_BIAHO_TOWER_EAST_FACE_RUSSIAN_ROULETTE|Gipfel Uli Biaho Tower": [
+   35.7406,
+   76.14798,
+   6109
+  ],
+  "ROUTE_SHIPTON_SPIRE_SHIP_OF_FOOLS|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.7592,
+   76.11628,
+   4600
+  ],
+  "ROUTE_SHIPTON_SPIRE_SHIP_OF_FOOLS|Crow's Nest, Absatz drei Seillängen über dem Einstieg (Höhe geschätzt, 4720 m)": [
+   35.75956,
+   76.11563,
+   4720
+  ],
+  "ROUTE_SHIPTON_SPIRE_SHIP_OF_FOOLS|Fantasy Island, grasiges Band bei Seillänge 7 (Höhe geschätzt, 4880 m)": [
+   35.75975,
+   76.11519,
+   4880
+  ],
+  "ROUTE_SHIPTON_SPIRE_SHIP_OF_FOOLS|Notch unter dem Gipfelgrat, Einmündung von Ship of Fools (ca. 5300 m nach Alpinist)": [
+   35.76012,
+   76.11442,
+   5232
+  ],
+  "ROUTE_SHIPTON_SPIRE_SHIP_OF_FOOLS|Eisflanke unter dem Gipfelturm (Höhe geschätzt, 5700 m)": [
+   35.76076,
+   76.11321,
+   5700
+  ],
+  "ROUTE_SHIPTON_SPIRE_SHIP_OF_FOOLS|Gipfel Shipton Spire": [
+   35.7614,
+   76.112,
+   5885
+  ],
+  "ROUTE_SHIPTON_SPIRE_INSHALLAH|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.7583,
+   76.1155,
+   4680
+  ],
+  "ROUTE_SHIPTON_SPIRE_INSHALLAH|Kopf des Footstool, eines 1000 Fuß hohen Pfeilers am Wandfuß (Höhe geschätzt, 4900 m)": [
+   35.75912,
+   76.11451,
+   4900
+  ],
+  "ROUTE_SHIPTON_SPIRE_INSHALLAH|M-förmige Dachzone (Höhe geschätzt, 5200 m)": [
+   35.75967,
+   76.11397,
+   5200
+  ],
+  "ROUTE_SHIPTON_SPIRE_INSHALLAH|Gipfel Shipton Spire": [
+   35.7614,
+   76.112,
+   5885
+  ],
+  "ROUTE_SHIPTON_SPIRE_KANADAHN_BUTTRESS|Fuß des Südpfeilers (Höhe geschätzt, 4600 m)": [
+   35.7559,
+   76.11215,
+   4843
+  ],
+  "ROUTE_SHIPTON_SPIRE_KANADAHN_BUTTRESS|Breitriss unter Seillänge 13 am Südpfeiler (Höhe geschätzt, 5100 m)": [
+   35.75815,
+   76.11207,
+   5100
+  ],
+  "ROUTE_SHIPTON_SPIRE_KANADAHN_BUTTRESS|Schneefeld unter dem Gipfel (Höhe geschätzt, 5700 m)": [
+   35.76041,
+   76.11199,
+   5700
+  ],
+  "ROUTE_SHIPTON_SPIRE_KANADAHN_BUTTRESS|Gipfel Shipton Spire": [
+   35.7614,
+   76.112,
+   5885
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_1992_006|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.75816,
+   76.12069,
+   4600
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_1992_006|Absatz auf dem Turm der amerikanischen Linie (Höhe geschätzt, 5000 m)": [
+   35.7602,
+   76.11519,
+   5000
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_1992_006|Höchster Punkt 1992, rund 800 Fuß unter dem Gipfel (5640 m, aus der Angabe abgeleitet)": [
+   35.76075,
+   76.11365,
+   5640
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_1995_007|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.75875,
+   76.11583,
+   4600
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_1995_007|Transportsäcke von Taniguchi, rund 13 Seillängen über dem Einstieg (Höhe geschätzt, 5100 m)": [
+   35.75976,
+   76.11441,
+   5100
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_1995_007|Höchster Punkt Taniguchi, rund 2000 Fuß über dem Einstieg (5210 m, abgeleitet)": [
+   35.75985,
+   76.11419,
+   5210
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2000_008|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.76099,
+   76.11697,
+   4600
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2000_008|Ende der 300 m Fixseile an der Linie von 1992 (Höhe geschätzt, 4900 m)": [
+   35.7611,
+   76.11576,
+   4900
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2000_008|Mitte der Ostwand der Basken (Höhe geschätzt, 5300 m)": [
+   35.7611,
+   76.1152,
+   5237
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2000_008|Oberer Wandrand am Gipfelgrat, höchster Punkt 2000 (Höhe geschätzt, 5700 m)": [
+   35.7613,
+   76.11366,
+   5700
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2001_009|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.76054,
+   76.11686,
+   4600
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2001_009|Bed and Breakfast, Absatz nach 14 Seillängen für zwei Portaledges (Höhe geschätzt, 5100 m)": [
+   35.76074,
+   76.11542,
+   5031
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2001_009|Kamm, wo Women and Chalk auf Ship of Fools trifft (Höhe geschätzt, 5560 m)": [
+   35.76102,
+   76.11432,
+   5560
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2004_010|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.76163,
+   76.11665,
+   4600
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2004_010|Seillänge 12, Steinschlag traf Mrava (Höhe geschätzt, 5000 m)": [
+   35.76155,
+   76.11565,
+   5000
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2004_010|Anschluss an Akelarre nach 17 Seillängen (Höhe geschätzt, 5600 m)": [
+   35.76147,
+   76.11432,
+   5600
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2005_011|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.76398,
+   76.11591,
+   4600
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2005_011|Großes W-förmiges Dach nach zehn Fixseillängen (Höhe geschätzt, 5000 m)": [
+   35.76345,
+   76.11502,
+   5000
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2005_011|Biwakband zwei Drittel der Wand (Höhe geschätzt, 5200 m)": [
+   35.76327,
+   76.11479,
+   5200
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2005_011|Notch unter dem Gipfelgrat, Einmündung von Ship of Fools (ca. 5300 m nach Alpinist)": [
+   35.76318,
+   76.11457,
+   5300
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2005_011|Höchster Punkt 2005, rund 80 m unter dem Gipfel (5805 m, abgeleitet)": [
+   35.76176,
+   76.11245,
+   5805
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2013_012|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.75916,
+   76.12004,
+   4600
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2013_012|Wandmitte (Höhe geschätzt, 5200 m)": [
+   35.76056,
+   76.11509,
+   5200
+  ],
+  "ATTEMPT_SHIPTON_SPIRE_2013_012|Höchster Punkt (Höhe unbekannt, geschätzt 5500 m)": [
+   35.76075,
+   76.11442,
+   5500
+  ],
+  "MM_NEU_SHIPTON_SPIRE_BALTESE_FALCON_1996|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.75678,
+   76.11426,
+   4793
+  ],
+  "MM_NEU_SHIPTON_SPIRE_BALTESE_FALCON_1996|Kopf des Footstool, eines 1000 Fuß hohen Pfeilers am Wandfuß (Höhe geschätzt, 4900 m)": [
+   35.75787,
+   76.11372,
+   4900
+  ],
+  "MM_NEU_SHIPTON_SPIRE_BALTESE_FALCON_1996|Wulstpfeiler in der Mitte der Südwand (Höhe geschätzt, 5400 m)": [
+   35.7595,
+   76.11297,
+   5400
+  ],
+  "MM_NEU_SHIPTON_SPIRE_BALTESE_FALCON_1996|Höchster Punkt 1996, rund 9 m unter dem Gipfel (5876 m, aus 30 Fuß abgeleitet)": [
+   35.76131,
+   76.11211,
+   5876
+  ],
+  "MM_NEU_SHIPTON_SPIRE_RUSSEN_SUEDOSTWAND_2007|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.75759,
+   76.11516,
+   4729
+  ],
+  "MM_NEU_SHIPTON_SPIRE_RUSSEN_SUEDOSTWAND_2007|Mitte der Südostwand der Russen (Höhe geschätzt, 5200 m)": [
+   35.7594,
+   76.11363,
+   5200
+  ],
+  "MM_NEU_SHIPTON_SPIRE_RUSSEN_SUEDOSTWAND_2007|Oberer Wandteil der Südostwand (Höhe geschätzt, 5600 m)": [
+   35.76022,
+   76.11298,
+   5600
+  ],
+  "MM_NEU_SHIPTON_SPIRE_RUSSEN_SUEDOSTWAND_2007|Gipfel Shipton Spire": [
+   35.7614,
+   76.112,
+   5885
+  ],
+  "MM_NEU_SHIPTON_SPIRE_LIFE_IS_LILAC_NORDOSTSAEULE_2007|Fuß der Wand am Gletscher (Höhe geschätzt, 4600 m)": [
+   35.76317,
+   76.11623,
+   4600
+  ],
+  "MM_NEU_SHIPTON_SPIRE_LIFE_IS_LILAC_NORDOSTSAEULE_2007|Mitte der Nordostsäule (Höhe geschätzt, 4950 m)": [
+   35.7629,
+   76.11545,
+   4950
+  ],
+  "MM_NEU_SHIPTON_SPIRE_LIFE_IS_LILAC_NORDOSTSAEULE_2007|Notch unter dem Gipfelgrat, Einmündung von Ship of Fools (ca. 5300 m nach Alpinist)": [
+   35.76264,
+   76.11489,
+   5300
+  ],
+  "MM_NEU_SHIPTON_SPIRE_NORDWAND_VERSUCH_2006|Fuß der Nordwand (Höhe geschätzt, 4900 m)": [
+   35.76429,
+   76.11204,
+   4900
+  ],
+  "MM_NEU_SHIPTON_SPIRE_NORDWAND_VERSUCH_2006|Mitte des Rückzugs nach 500 m (Höhe geschätzt, 5200 m)": [
+   35.76356,
+   76.11203,
+   5200
+  ],
+  "MM_NEU_SHIPTON_SPIRE_NORDWAND_VERSUCH_2006|Höchster Punkt 2006 an der Nordwand (Höhe geschätzt, 5400 m)": [
+   35.76311,
+   76.11202,
+   5400
+  ],
+  "Basislager am Godwin-Austen-Gletscher": [
+   35.83797,
+   76.50667,
+   4993
+  ],
+  "Lager 1 auf dem Schuttkegel am Fuß des Sporns (5400 m)": [
+   35.85785,
+   76.53152,
+   5400
+  ],
+  "Lager 2 auf dem Schneesattel links der Rippe (5880 m)": [
+   35.8628,
+   76.53206,
+   5880
+  ],
+  "Lager 3 auf dem Felssattel (6310 m)": [
+   35.86512,
+   76.52723,
+   6310
+  ],
+  "Lager 4 unter dem House-Kamin (6550 m)": [
+   35.86711,
+   76.52661,
+   6550
+  ],
+  "Lager 5 über dem House-Kamin (6700 m)": [
+   35.86793,
+   76.52585,
+   6700
+  ],
+  "Lager 6 am Fuß der Black Pyramid (7000 m, 1954)": [
+   35.87092,
+   76.52435,
+   7000
+  ],
+  "Lager 7 über der Black Pyramid (7350 m, 1954)": [
+   35.87231,
+   76.5215,
+   7350
+  ],
+  "Lager 8 unter der Eisstufe der Schulter (7740 m, 1954)": [
+   35.8747,
+   76.51811,
+   7740
+  ],
+  "Lager 9 in den Felsen links des Couloirs (8050 m, 1954)": [
+   35.87742,
+   76.51672,
+   8050
+  ],
+  "Einstieg in den Flaschenhals (8180 m)": [
+   35.8786,
+   76.51597,
+   8180
+  ],
+  "Ausgang des Flaschenhalses unter dem Eisbalkon (8350 m, geschätzt)": [
+   35.87989,
+   76.51422,
+   8350
+  ],
+  "Einstieg der Česen-Route am Godwin-Austen-Gletscher (5130 m)": [
+   35.84879,
+   76.52094,
+   5130
+  ],
+  "Lager 1 der Basken auf dem Pfeiler (6400 m)": [
+   35.86378,
+   76.51912,
+   6400
+  ],
+  "Lager 2 der Basken (7100 m)": [
+   35.87109,
+   76.51826,
+   7100
+  ],
+  "Schulter des Abruzzi-Sporns (7750 m)": [
+   35.8747,
+   76.518,
+   7750
+  ],
+  "Lager 1 der Japaner auf der Nordseite (5800 m)": [
+   35.90202,
+   76.51077,
+   5800
+  ],
+  "Lager 2 der Japaner (6600 m)": [
+   35.89674,
+   76.50779,
+   6600
+  ],
+  "Negrotto-Sattel (6300 m)": [
+   35.85655,
+   76.49916,
+   6300
+  ],
+  "Lager 2 beim kleinen Gratgipfel (6950 m)": [
+   35.8678,
+   76.50779,
+   6950
+  ],
+  "Lager 3 auf dem pilzförmigen Gratgletscher (7500 m)": [
+   35.87312,
+   76.50723,
+   7500
+  ],
+  "Biwak 1 der Polen auf dem Südsüdwestgrat (8000 m)": [
+   35.87781,
+   76.50754,
+   8000
+  ],
+  "Biwak 2 der Polen (8400 m)": [
+   35.87975,
+   76.51045,
+   8400
+  ],
+  "Lager 1 auf dem Südwandrücken (6000 m)": [
+   35.85363,
+   76.50907,
+   5551
+  ],
+  "Lager 2 an der Südwand (6400 m)": [
+   35.85883,
+   76.51128,
+   5742
+  ],
+  "Biwak 1 (7200 m)": [
+   35.86849,
+   76.50969,
+   7200
+  ],
+  "Biwak 2 im Couloir (7800 m)": [
+   35.87489,
+   76.51003,
+   7800
+  ],
+  "Biwak 3 unter der Felsstufe (8200 m)": [
+   35.87859,
+   76.50988,
+   8200
+  ],
+  "Schneehöhle über der Felsstufe (8300 m)": [
+   35.8793,
+   76.51033,
+   8300
+  ],
+  "Basislager am Savoia-Gletscher": [
+   35.86229,
+   76.47214,
+   5529
+  ],
+  "Lager 1 am Fuß der 45 bis 50 Grad steilen Schneeflanke (5800 m)": [
+   35.87247,
+   76.48041,
+   5800
+  ],
+  "Lager 2 auf dem Sattel der Gratkante (6590 m)": [
+   35.87675,
+   76.49134,
+   6590
+  ],
+  "Lager 3 auf schmalem Band unter einem Überhang (7100 m)": [
+   35.87668,
+   76.49655,
+   7100
+  ],
+  "Lager 4 auf dem Südwestgrat (7650 m)": [
+   35.87924,
+   76.50081,
+   7650
+  ],
+  "Lager 5 an der Gabelung des Couloirs (8050 m)": [
+   35.87982,
+   76.50525,
+   8050
+  ],
+  "Ausstieg auf den Südsüdwestgrat (8300 m)": [
+   35.88004,
+   76.50891,
+   8300
+  ],
+  "Schneehöhle auf dem Südsüdwestgrat (8450 m)": [
+   35.8802,
+   76.51046,
+   8450
+  ],
+  "Lager 1 am Fuß des Seitengrats (5600 m)": [
+   35.88681,
+   76.55102,
+   5600
+  ],
+  "Lager 2 auf dem Seitengrat (6150 m)": [
+   35.89089,
+   76.549,
+   5719
+  ],
+  "Lager 3 am Eiswulst nahe dem Gratgipfel (6750 m)": [
+   35.89915,
+   76.53775,
+   6750
+  ],
+  "Lager 4 auf dem Nordostgrat (6950 m)": [
+   35.89686,
+   76.53349,
+   6950
+  ],
+  "Lager 5 auf dem Schneedom (7700 m)": [
+   35.88048,
+   76.52465,
+   7700
+  ],
+  "Lager 6 auf der Abruzzi-Route (7870 m)": [
+   35.88214,
+   76.52102,
+   7870
+  ],
+  "Fuß der Nordostseite am Godwin-Austen-Gletscher (5000 m, geschätzt)": [
+   35.86701,
+   76.55562,
+   5379
+  ],
+  "Nordostgrat in mittlerer Höhe (5800 m, geschätzt)": [
+   35.88641,
+   76.54714,
+   5800
+  ],
+  "Höchster Punkt 1902 auf dem Nordostgrat (6600 m)": [
+   35.89957,
+   76.54008,
+   6600
+  ],
+  "Höchster Punkt 1909 auf dem Südostsporn (6000 m)": [
+   35.86382,
+   76.52987,
+   6000
+  ],
+  "Vorgeschobenes Basislager gegenüber der Ostwand (4. Juli, Höhe nicht genannt, geschätzt 5400 m)": [
+   35.865,
+   76.55082,
+   5400
+  ],
+  "Höchster Punkt auf Ski unter der Ostwand (6500 m)": [
+   35.8758,
+   76.53796,
+   6500
+  ],
+  "Lager 1 am Westgrat (6000 m, 4. Juni 1978)": [
+   35.87213,
+   76.4855,
+   6000
+  ],
+  "Lager 2 unter der Randkluft vor dem Birnenpfeiler (6500 m, 7. Juni 1978)": [
+   35.87667,
+   76.49057,
+   6500
+  ],
+  "Höchster Punkt 1978 am Westgrat (rund 6700 m)": [
+   35.87619,
+   76.493,
+   6700
+  ],
+  "Lager 6 am Fuß der Black Pyramid (7100 m, 1938 bis 1953)": [
+   35.87146,
+   76.52447,
+   7100
+  ],
+  "Lager 7 auf der Schneeplattform an der Black Pyramid (7530 m, 1938 und 1939)": [
+   35.87414,
+   76.51932,
+   7530
+  ],
+  "Höchster Punkt 1938 (7925 m)": [
+   35.87615,
+   76.51736,
+   7925
+  ],
+  "Lager 8 unter der Schulter (7710 m, 1939)": [
+   35.87461,
+   76.51822,
+   7710
+  ],
+  "Lager 9 nach der Linksquerung in den Felsen (7990 m, 1939)": [
+   35.87652,
+   76.51671,
+   7990
+  ],
+  "Fels links des Couloirs (8300 m, 19. Juli 1939)": [
+   35.8797,
+   76.51499,
+   8300
+  ],
+  "Höchster Punkt 1939 nach dem überhängenden Kamin (8380 m)": [
+   35.88007,
+   76.51401,
+   8380
+  ],
+  "Lager 7 am Rand der Black Pyramid (7300 m, 1953)": [
+   35.87213,
+   76.52194,
+   7300
+  ],
+  "Lager 8 unter der Schulter (7700 m, 1953)": [
+   35.87452,
+   76.51822,
+   7700
+  ],
+  "Materialdepot auf dem Nordostgrat (7300 m)": [
+   35.89151,
+   76.52918,
+   7300
+  ],
+  "Lager 6 neben der Gipfelpyramide (8000 m)": [
+   35.88326,
+   76.51872,
+   8000
+  ],
+  "Höchster Punkt 1976 (8400 m)": [
+   35.88393,
+   76.51496,
+   8400
+  ],
+  "Biwakzelt auf dem Westnordwestgrat (6900 m)": [
+   35.88762,
+   76.49454,
+   6900
+  ],
+  "Einstieg auf den Nordnordwestgrat (7800 m)": [
+   35.88694,
+   76.50538,
+   7800
+  ],
+  "Vorgeschobenes Basislager am Savoia-Gletscher (5600 m)": [
+   35.87965,
+   76.47534,
+   5797
+  ],
+  "Lager 1 über der zweiten Gletscherstufe (6200 m)": [
+   35.88382,
+   76.4804,
+   6200
+  ],
+  "Lager 2 am Fuß der Felswand (6500 m)": [
+   35.88122,
+   76.48678,
+   6088
+  ],
+  "Lager 3 (6850 m)": [
+   35.88207,
+   76.49111,
+   6308
+  ],
+  "Lager 4 (7200 m)": [
+   35.88081,
+   76.49818,
+   7200
+  ],
+  "Lager 5 (7500 m)": [
+   35.88106,
+   76.49996,
+   7500
+  ],
+  "Lager 6 (8100 m)": [
+   35.88161,
+   76.50661,
+   8100
+  ],
+  "Lager 7 (8400 m)": [
+   35.88148,
+   76.50949,
+   8400
+  ],
+  "Felsstufe unter der Umkehrstelle vom 10. August (8500 m)": [
+   35.88146,
+   76.51082,
+   8500
+  ],
+  "Lager 5 der Japaner 1997 (8000 m)": [
+   35.88099,
+   76.50516,
+   8000
+  ],
+  "Querung auf den Nordnordwestgrat (8200 m)": [
+   35.8815,
+   76.50783,
+   8200
+  ],
+  "Russen 2012: Basislager (4600 m)": [
+   35.83577,
+   76.38241,
+   5186
+  ],
+  "Russen 2012: Bergschrund am Einstieg (5250 m)": [
+   35.83435,
+   76.37286,
+   5250
+  ],
+  "Russen 2012: Biwak nach einer Woche Schnee (rund 6200 m)": [
+   35.83208,
+   76.36585,
+   6200
+  ],
+  "Russen 2012: Biwak in einer Spalte, rund 300 m unter dem Gipfel (6976 m, abgeleitet)": [
+   35.82986,
+   76.36271,
+   6976
+  ],
+  "Beginn des Couloirs (ca. 5400 m, Tagebuch)": [
+   35.83917,
+   76.46053,
+   5400
+  ],
+  "Mittagsrast in einer Spalte (ca. 5660 m, Tagebuch)": [
+   35.83736,
+   76.45363,
+   5660
+  ],
+  "Erstes Hochlager am Ostgrat (Höhe geschätzt, 6300 m)": [
+   35.91001,
+   76.58971,
+   5770
+  ],
+  "Zweites Hochlager am Ostgrat (Höhe geschätzt, 6700 m)": [
+   35.91716,
+   76.58775,
+   6129
+  ],
+  "Drittes Hochlager am Ostgrat (Höhe geschätzt, 7000 m)": [
+   35.9233,
+   76.58698,
+   6134
+  ],
+  "Viertes Hochlager am Ostgrat (Höhe geschätzt, 7250 m)": [
+   35.92833,
+   76.58165,
+   6944
+  ],
+  "Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (Höhe geschätzt, 4600 m)": [
+   35.73276,
+   76.50679,
+   4600
+  ],
+  "Kleiner Felsen in der Rinne nach 800 m (geschätzt, 5400 m)": [
+   35.72631,
+   76.50379,
+   5400
+  ],
+  "Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (geschätzt, 5710 m)": [
+   35.72137,
+   76.50193,
+   5710
+  ],
+  "Fuß der Gipfelwand (geschätzt, 5960 m)": [
+   35.72282,
+   76.50174,
+   5927
+  ],
+  "Fuß der Südwestseite (geschätzt, 4500 m)": [
+   35.72389,
+   76.48783,
+   4500
+  ],
+  "Westgrat (geschätzt, 5500 m)": [
+   35.72249,
+   76.49886,
+   5500
+  ],
+  "Höchster Punkt (unbekannt, geschätzt, 5800 m)": [
+   35.72301,
+   76.50086,
+   5800
+  ],
+  "Gipfel Mitre Peak (Lage aus dem Höhengitter, Höchstpunkt 1,7 km südwestlich der Listenkoordinate)": [
+   35.72326,
+   76.50208,
+   6010
+  ]
+ },
+ "orte_zusatz": [],
+ "lager_ohne_wert": 2,
+ "schnee_ab": 4600,
+ "waende_auto": {
+  "steil": 65,
+  "hoch": 80,
+  "stueck": 12
+ },
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zwischenpunkte": [
+  {
+   "von": "Basislager am Godwin-Austen-Gletscher",
+   "nach": "Lager 1 am Fuß des Seitengrats (5600 m)",
+   "punkte": [
+    [
+     "Godwin-Austen-Gletscher 1",
+     35.84246,
+     76.52237,
+     5044
+    ],
+    [
+     "Godwin-Austen-Gletscher 2",
+     35.85271,
+     76.53895,
+     5138
+    ],
+    [
+     "Godwin-Austen-Gletscher 3",
+     35.85897,
+     76.54982,
+     5329
+    ],
+    [
+     "Godwin-Austen-Gletscher 4",
+     35.87283,
+     76.55153,
+     5440
+    ]
+   ]
+  },
+  {
+   "von": "Basislager am Godwin-Austen-Gletscher",
+   "nach": "Lager 1 auf dem Schuttkegel am Fuß des Sporns (5400 m)",
+   "punkte": [
+    [
+     "Godwin-Austen-Gletscher unter dem Südsporn",
+     35.84478,
+     76.52463,
+     5066
+    ]
+   ]
+  }
+ ],
+ "lawine_faktor": 0.5,
+ "lawine_faktor_grund": "Annahme: im Karakorum wird im Sommer gestiegen, der Schnee fällt dort zum größten Teil im Winter und Frühjahr. Gilt nur für die Stufe der Anzeige, die Zahl der Hänge je Feld bleibt",
+ "luecke_glatt": [],
+ "wege_bis_z": 5200,
+ "namen_umschrift": {},
+ "eisbruch_ab_grad": 11,
+ "eisbruch_wert": 3,
+ "tuerme": [
+  {
+   "name": "Nameless Tower",
+   "lat": 35.77088,
+   "lon": 76.1907,
+   "z": 6239,
+   "flanke": 79,
+   "grat_m": 80,
+   "grat_grad": 60
+  },
+  {
+   "name": "Uli Biaho Tower",
+   "lat": 35.74056,
+   "lon": 76.14793,
+   "z": 6109,
+   "flanke": 77,
+   "grat_m": 60,
+   "grat_grad": 20
+  },
+  {
+   "name": "Great Trango Tower",
+   "lat": 35.75747,
+   "lon": 76.20148,
+   "z": 6286,
+   "flanke": 72,
+   "grat_m": 60,
+   "grat_grad": 20
+  },
+  {
+   "name": "Great Trango, Nordostgipfel",
+   "lat": 35.75908,
+   "lon": 76.20198,
+   "z": 6231,
+   "flanke": 74,
+   "grat_m": 80,
+   "grat_grad": 60
+  },
+  {
+   "name": "Trango Monk",
+   "lat": 35.76707,
+   "lon": 76.18404,
+   "z": 5850,
+   "flanke": 77,
+   "grat_m": 30
+  }
+ ],
+ "leichteste_frei_grund": {
+  "Nameless Tower, Südwand": "Die Route „Britische Route über die Südwestwand zum Gipfel“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Great Trango Tower, Nordwestwand": "Die Route „Nordwand (Nordnordwestflanke), Selters und Woolums 1984, übliche Route“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a320": "Die Route „Nordwestwand, Parallelniy Mir 2011“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "K2, Südwestwand 2": "Die Route „Nordwestgrat und Nordgrat, Béghin und Profit 1991“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "K2, Südwestwand 5": "Die Route „Magic Line (Südsüdwestpfeiler) über den Negrotto-Sattel, Polen und Slowaken 1986“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a107": "Die Routen „Magic Line (Südsüdwestpfeiler) über den Negrotto-Sattel, Polen und Slowaken 1986“, „Südwand (Polnische Linie, mittlere Rippe), Kukuczka und Piotrowski 1986“, „Südwestgrat mit Querung der Westwand zum Südsüdwestgrat, Japaner 1981“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a167": "Die Route „Nordwestgrat und Nordgrat, Béghin und Profit 1991“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a193": "Die Route „Südwestgrat mit Querung der Westwand zum Südsüdwestgrat, Japaner 1981“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a253": "Die Route „Südwestgrat bis 7650 m, dann Querung der Westwand zum Nordnordwestgrat und Nordgrat, Japaner 1997“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e04a053": 7,
+  "e04a067": 5,
+  "e04a320": 5,
+  "e05a044": 3,
+  "e05a061": 3,
+  "e05a107": 4,
+  "e05a167": 4,
+  "e05a193": 4,
+  "e05a253": 3
+ }
+}

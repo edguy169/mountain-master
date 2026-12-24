@@ -525,14 +525,15 @@ if __name__=='__main__':
             L_=[e for e in range(1,len(json.load(open(arbeit(nr)+'einheiten.json')))+1) if neu or not os.path.exists(arbeit(nr)+'einheit_%02d.pkl'%e)];lauf={};par=int(os.environ.get('MM_PAR','2'))      # zwei Einheiten nebeneinander, so weit der Speicher reicht
             while L_ or lauf:
                 frei_mb=int(next(l for l in open('/proc/meminfo') if l.startswith('MemAvailable')).split()[1])//1024
-                if L_ and len(lauf)<par and frei_mb>(2200 if not lauf else 0) and (not lauf or frei_mb>int(os.environ.get('MM_FREI','4200'))):
+                if L_ and len(lauf)<par and frei_mb>(3000 if not lauf else 0) and (not lauf or frei_mb>int(os.environ.get('MM_FREI','4200'))):
                     e=L_.pop(0);lauf[e]=(subprocess.Popen([sys.executable,os.path.abspath(__file__),str(nr),'bau',str(e)],stdout=open(arbeit(nr)+'bau_%02d.log'%e,'w'),stderr=subprocess.STDOUT),time.time())
                 time.sleep(20 if len(lauf)<2 else 5)
                 for e,(p,t) in list(lauf.items()):
                     if p.poll() is None:continue
                     del lauf[e];print('Einheit',e,'gebaut' if p.returncode==0 else 'FEHLER %d'%p.returncode,round(time.time()-t),'s',flush=True)
                     if p.returncode and lauf:L_.append(e);os.environ['MM_FREI']=str(int(os.environ.get('MM_FREI','4200'))+700)      # vermutlich der Speicher: einzeln noch einmal
-                    elif p.returncode==-9 and os.environ.get('MM_NOCH','')!=str(e):L_.insert(0,e);os.environ['MM_NOCH']=str(e);time.sleep(60)      # vom System wegen Speicher beendet: einmal wiederholen
+                    elif p.returncode==-9 and int(os.environ.get('MM_NOCH_%d'%e,'0'))<6:      # vom System wegen Speicher beendet: warten, bis genug frei ist, und wiederholen
+                        L_.insert(0,e);os.environ['MM_NOCH_%d'%e]=str(int(os.environ.get('MM_NOCH_%d'%e,'0'))+1);time.sleep(60)
                     elif p.returncode:sys.exit(1)
             neu=False
             if not grenzreste(nr):break

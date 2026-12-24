@@ -1,0 +1,230 @@
+{
+ "nr": 13,
+ "name": "Nanga Parbat",
+ "ordner": "massiv_13_nanga_parbat",
+ "stueck": "9.1",
+ "art": "Massiv",
+ "welle": 1,
+ "nummer": 13,
+ "recherche": [
+  13
+ ],
+ "massivliste_nr": 13,
+ "grenzen": null,
+ "epsg": 32643,
+ "res": 10,
+ "hoehen": "hma",
+ "hoehen_name": "NASA HMA 8 m (Kacheln 369, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "rgi": 14,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 261,
+ "baumgrenze": 3800,
+ "schneegrenze": 4800,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Rupalwand",
+    "gestein": "Gneis",
+    "fest": 2,
+    "umkreis": [
+     35.215,
+     74.6,
+     3200
+    ]
+   }
+  ],
+  "text": "Gneis nach allgemeiner Kenntnis des Bergs, die Recherche nennt keine Gesteinsart. Rupalwand brüchiger geschätzt wegen des Steinschlags in den Berichten"
+ },
+ "gipfel": [
+  {
+   "name": "Nanga Parbat",
+   "lat": 35.23855,
+   "lon": 74.58933,
+   "z": 8126,
+   "id": "OBJ_HIMALAYA_OUTSIDE_NEPAL_WESTERN_HIMALAYA_NANGA_PARBAT",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 92 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {
+  "Nanga Parbat, Südostwand": 4,
+  "e02a230": 3
+ },
+ "grob_rand": [
+  0.14,
+  0.2,
+  0.2,
+  0.25
+ ],
+ "grenze_aussen": [
+  [
+   35.313,
+   74.4596
+  ],
+  [
+   35.3481,
+   74.5267
+  ],
+  [
+   35.3149,
+   74.5378
+  ],
+  [
+   35.329,
+   74.41
+  ],
+  [
+   35.2866,
+   74.3836
+  ],
+  [
+   35.3401,
+   74.5456
+  ],
+  [
+   35.3998,
+   74.7245
+  ],
+  [
+   35.3082,
+   74.7714
+  ],
+  [
+   35.4787,
+   74.8651
+  ],
+  [
+   35.375,
+   74.7
+  ],
+  [
+   35.4,
+   74.635
+  ]
+ ],
+ "grenze_dazu": [
+  [
+   35.325,
+   74.673
+  ]
+ ],
+ "ziel_nah_m": 2500,
+ "bild_teile": 12,
+ "bild_anzahl": 4,
+ "hma_kacheln": [
+  369
+ ],
+ "grat_nachformen": [],
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "einheit_km2": 170,
+ "wegpunkte_berichtigt": {
+  "Fuß der Mummery-Rippe am Diamir-Gletscher (Höhe nach den Lagern von 1961 geschätzt)": [
+   35.24951,
+   74.52992,
+   4321
+  ],
+  "Mitte der Rippe (Zwischenpunkt, Höhe und Lage nicht belegt)": [
+   35.24563,
+   74.55281,
+   5200
+  ],
+  "Kopf der Mummery-Rippe (20. August 1895)": [
+   35.24217,
+   74.56623,
+   6100
+  ],
+  "Biwak 1 am 6. August zwischen Diama- und Diamir-Gletscher unter einem Felsblock": [
+   35.24108,
+   74.53986,
+   4800
+  ],
+  "Biwak 2 am 7. August unter einer Eiswand auf der oberen Gletscherterrasse": [
+   35.23965,
+   74.56878,
+   6400
+  ],
+  "Biwak 3 am 8. August an einem geschützten Platz unter dem Gipfeltrapez": [
+   35.2387,
+   74.58087,
+   7400
+  ],
+  "Lager 5 1953 am Grat hinter dem Mohrenkopf (Juli)": [
+   35.25622,
+   74.61497,
+   6900
+  ],
+  "Silbersattel (3. Juli, gegen 7 Uhr)": [
+   35.25484,
+   74.6075,
+   7450
+  ],
+  "Basislager Rupalseite (Höhe nicht belegt, nach 2025 rund 3500 m)": [
+   35.19356,
+   74.61889,
+   3573
+  ],
+  "Basislager 1985 an der Rupalwand (Höhe nicht belegt, nach der Lage der Lager geschätzt)": [
+   35.19256,
+   74.61571,
+   3600
+  ]
+ },
+ "orte_zusatz": [],
+ "lager_ohne_wert": 2,
+ "schnee_ab": 4000,
+ "waende_auto": {
+  "steil": 65,
+  "hoch": 80,
+  "stueck": 12
+ },
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zwischenpunkte": [],
+ "lawine_faktor": 1,
+ "lawine_faktor_grund": "Am Nanga Parbat reicht der Monsun bis an den Berg, in der Kletterzeit von Juni bis August fällt viel Schnee. Deshalb wie in den Alpen gezählt",
+ "luecke_glatt": [],
+ "wege_bis_z": 5200,
+ "namen_umschrift": {},
+ "eisbruch_ab_grad": 11,
+ "eisbruch_wert": 3,
+ "gipfel_dazu": [
+  {
+   "name": "Südgipfel",
+   "lat": 35.23434,
+   "lon": 74.58582,
+   "z": 8042,
+   "suche_m": 100
+  }
+ ],
+ "leichteste_frei_grund": {
+  "Nanga Parbat, Südostwand": "Die Route „Rupalwand, Südostpfeiler, Erstbegehung (polnisch-mexikanische Expedition, 13. Juli 1985)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a230": "Die Routen „Mummery-Rippe an der Diamirflanke, Versuch (Mummery und Ragobir Thapa, bis rund 6100 m, 20. August 1895)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e02a002": 4,
+  "e02a230": 3
+ },
+ "offen_text": [
+  "**Grenze.** Die Liste nennt 113 km² direkt um den Gipfel. Die Rakhiot-Seite mit ihrem Gletscher, Diamir und Rupal gehören dazu, deshalb ist das Stück 716 km² groß.",
+  "**Seiten geprüft.** Alle 11 Routen liegen auf der Seite, die ihr Name nennt. Zwei lagen falsch und sind versetzt (Mummery-Rippe und der Alleingang von 1978, beide standen zu weit nördlich)."
+ ]
+}

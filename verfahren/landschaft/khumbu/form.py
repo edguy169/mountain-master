@@ -113,7 +113,7 @@ def retten(lab,X,Y,Z,zlo,zhi,area,n,frei,freih):
         i,j=p;S,_,_=summen(np.zeros(len(i),np.int64),X[i,j],Y[i,j],Z[i,j],area[i,j],1);return masse(S,np.array([float(zlo[i,j].min())]),np.array([float(zhi[i,j].max())]))
     def gut(p):
         if len(p[0])<2:return False
-        M=mess(p);return M['W'][0]>=BREIT+.1 and M['L'][0]/M['W'][0]<=LANG-.05 and M['H'][0]<=HOCH-.3
+        M=mess(p);kn=len(p[0])<=8;return M['W'][0]>=BREIT+(.8 if kn else .1) and M['L'][0]/M['W'][0]<=LANG-(.3 if kn else .05) and M['H'][0]<=HOCH-.3
     def ganz(p):
         i,j=p;b=np.zeros((int(np.ptp(i))+1,int(np.ptp(j))+1),bool);b[i-i.min(),j-j.min()]=True;return ndi.label(b)[1]==1
     def teilungen(p):
@@ -132,7 +132,8 @@ def retten(lab,X,Y,Z,zlo,zhi,area,n,frei,freih):
                 for _ in range(12):
                     b=((Q[:,None]-c[None])**2).sum(2).argmin(1);c=np.stack([Q[b==q].mean(0) if (b==q).any() else c[q] for q in range(k)])
                 yield [(i[b==q],j[b==q]) for q in range(k)]
-    g=lab>=0;l=lab[g];S,_,_=summen(l,X[g],Y[g],Z[g],area[g],n);lo,hi=spanne(l,zlo[g],zhi[g],n);eng,hoch=verstoss(masse(S,lo,hi),frei,freih);off=[];geloest=0;neu=n;kaesten=ndi.find_objects(lab+1,max_label=n) if (eng|hoch).any() else []
+    g=lab>=0;l=lab[g];S,_,_=summen(l,X[g],Y[g],Z[g],area[g],n);lo,hi=spanne(l,zlo[g],zhi[g],n);M0=masse(S,lo,hi);eng,hoch=verstoss(M0,frei,freih);eng|=(M0['N']>0)&(M0['N']<=8)&~frei&((M0['W']<BREIT+.8)|(M0['L']/np.maximum(M0['W'],1e-6)>LANG-.3));off=[]      # Felder aus wenigen Punkten misst die Prüfung aus den gespeicherten Höhen bis 10 Prozent anders
+    geloest=0;neu=n;kaesten=ndi.find_objects(lab+1,max_label=n) if (eng|hoch).any() else []
     kasten={}
     def punkte(f):
         o=kasten.get(f) or (kaesten[f] if f<n else None)
@@ -166,7 +167,9 @@ def retten(lab,X,Y,Z,zlo,zhi,area,n,frei,freih):
                         u2=tuple(np.concatenate(x) for x in zip(u,punkte(q2)));fertig=versuch(u2)
                         if fertig:weg=[q,q2];break
                     if fertig:break
-        if not fertig:off.append(p);continue
+        if not fertig:
+            if len(p[0])>8 or verstoss(mess(p),np.zeros(1,bool))[0][0] or verstoss(mess(p),np.zeros(1,bool))[1][0]:off.append(p)      # nur knapp an der Grenze zählt nicht als offen
+            continue
         nr=[f]+weg
         for k,t in enumerate(fertig):
             if k<len(nr):setz(t,nr[k])

@@ -1,0 +1,505 @@
+{
+ "nr": 903,
+ "name": "Baltoro, Broad Peak und Gasherbrum",
+ "ordner": "massiv_03_broad_peak",
+ "stueck": "2.1",
+ "art": "Massiv",
+ "welle": 1,
+ "nummer": 3,
+ "recherche": [
+  3,
+  167
+ ],
+ "massivliste_nr": 3,
+ "grenzen": null,
+ "epsg": 32643,
+ "res": 10,
+ "hoehen": "hma",
+ "hoehen_name": "NASA HMA 8 m (Kacheln 370, 371, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "rgi": 14,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 259,
+ "baumgrenze": 3500,
+ "schneegrenze": 5200,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 2,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Broad Peak",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     35.815,
+     76.565,
+     5000
+    ]
+   },
+   {
+    "name": "Gasherbrum IV, Shining Wall",
+    "gestein": "Marmor",
+    "fest": 1,
+    "umkreis": [
+     35.76,
+     76.616,
+     2000
+    ]
+   },
+   {
+    "name": "Gasherbrum I, Hidden Peak",
+    "gestein": "Kalk",
+    "fest": 2,
+    "umkreis": [
+     35.725,
+     76.697,
+     4000
+    ]
+   },
+   {
+    "name": "Chogolisa und Baltoro Kangri",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     35.63,
+     76.62,
+     9000
+    ]
+   }
+  ],
+  "text": "Kreise geschätzt, keine geologische Karte"
+ },
+ "gipfel": [
+  {
+   "name": "Gasherbrum I",
+   "lat": 35.72499,
+   "lon": 76.69802,
+   "z": 8080,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_I",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben"
+  },
+  {
+   "name": "Broad Peak",
+   "lat": 35.81056,
+   "lon": 76.56806,
+   "z": 8051,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_BROAD_PEAK",
+   "suche_m": 60,
+   "lage": "Lage der Kartenliste"
+  },
+  {
+   "name": "Gasherbrum II",
+   "lat": 35.75762,
+   "lon": 76.65292,
+   "z": 8035,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_II",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben"
+  },
+  {
+   "name": "Broad Peak Central",
+   "lat": 35.81927,
+   "lon": 76.5662,
+   "z": 8011,
+   "id": "OBJ_KARAKORAM_BALTORO_CENTRAL_KARAKORAM_BROAD_PEAK_CENTRAL",
+   "suche_m": 30,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben"
+  },
+  {
+   "name": "Gasherbrum III",
+   "lat": 35.75957,
+   "lon": 76.6419,
+   "z": 7946,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_III",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben"
+  },
+  {
+   "name": "Gasherbrum IV",
+   "lat": 35.76046,
+   "lon": 76.61593,
+   "z": 7932,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_IV",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben"
+  },
+  {
+   "name": "Chogolisa I",
+   "lat": 35.61297,
+   "lon": 76.57397,
+   "z": 7668,
+   "id": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_I",
+   "suche_m": 120,
+   "lage": "OpenStreetMap und gemessene Höhen"
+  },
+  {
+   "name": "Chogolisa II",
+   "lat": 35.61527,
+   "lon": 76.57855,
+   "z": 7654,
+   "id": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_CHOGOLISA_II",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben"
+  },
+  {
+   "name": "Baltoro Kangri",
+   "lat": 35.64548,
+   "lon": 76.66519,
+   "z": 7312,
+   "id": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_BALTORO_KANGRI",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben"
+  },
+  {
+   "name": "Gasherbrum V",
+   "lat": 35.72861,
+   "lon": 76.61794,
+   "z": 7147,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_V",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben"
+  },
+  {
+   "name": "Gasherbrum VI",
+   "lat": 35.70878,
+   "lon": 76.63124,
+   "z": 6979,
+   "id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_VI",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben"
+  },
+  {
+   "name": "Pioneer Peak",
+   "lat": 35.66158,
+   "lon": 76.66143,
+   "z": 6501,
+   "id": "OBJ_KARAKORAM_BALTORO_CENTRAL_KARAKORAM_PIONEER_PEAK",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {},
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.14
+ ],
+ "grenze_aussen": [
+  [
+   35.558,
+   76.7532
+  ],
+  [
+   35.619,
+   76.8996
+  ],
+  [
+   35.52,
+   76.665
+  ],
+  [
+   35.548,
+   76.655
+  ],
+  [
+   35.49,
+   76.67
+  ]
+ ],
+ "grenze_dazu": [
+  [
+   35.6201,
+   76.4723
+  ],
+  [
+   35.889,
+   76.588
+  ]
+ ],
+ "ziel_nah_m": 2500,
+ "bild_teile": 12,
+ "bild_anzahl": 4,
+ "hma_kacheln": [
+  370,
+  371
+ ],
+ "grat_nachformen": [],
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "einheit_km2": 170,
+ "wegpunkte_berichtigt": {
+  "Lager 1 der Normalroute auf kleiner Verebnung": [
+   35.80129,
+   76.5342,
+   5500
+  ],
+  "Lager 2 der Normalroute im Hang": [
+   35.80274,
+   76.54751,
+   6100
+  ],
+  "Lager 3 der Normalroute unter dem Sattel": [
+   35.81065,
+   76.55696,
+   6900
+  ],
+  "Sattel zwischen Mittelgipfel und Vorgipfel (Broad-Peak-Sattel)": [
+   35.81693,
+   76.56627,
+   7800
+  ],
+  "Vorgipfel (Rocky Summit)": [
+   35.81405,
+   76.56566,
+   8028
+  ],
+  "Lager 1 1957 am Felszahn des Westsporns": [
+   35.80549,
+   76.53749,
+   5800
+  ],
+  "Lager 2 1957 auf dem Plateau unter der Wächte": [
+   35.80695,
+   76.54991,
+   6350
+  ],
+  "Lager 3 1957 auf dem Absatz in der Westwand": [
+   35.81091,
+   76.5574,
+   6950
+  ],
+  "Vorgipfel 1957 (Rocky Summit, 8035 m bei Seyfferth, 8028 m anderswo)": [
+   35.81405,
+   76.56566,
+   8035
+  ],
+  "Erstes Biwak am Nordwestgrat des Nordgipfels (13. Juli)": [
+   35.8266,
+   76.54985,
+   6300
+  ],
+  "Nordgipfel Broad Peak North": [
+   35.83274,
+   76.55617,
+   7490
+  ],
+  "Sattel zwischen Nord- und Mittelgipfel (runter vom Nordgipfel)": [
+   35.82681,
+   76.56148,
+   7350
+  ],
+  "Biwak am Westcouloir auf rund 6300 m (16./17. Juli)": [
+   35.82427,
+   76.54936,
+   6300
+  ],
+  "Nordgipfel Broad Peak North (Südgrat, Abstecher)": [
+   35.83128,
+   76.55747,
+   7326
+  ],
+  "Sporn über einem türkisfarbenen See am Plateau": [
+   35.79682,
+   76.54551,
+   5600
+  ],
+  "Schneedom P 6230 auf dem Plateau (Biwak)": [
+   35.80404,
+   76.55163,
+   6230
+  ],
+  "Biwak auf dem Sporn der Westwand": [
+   35.80774,
+   76.55889,
+   7000
+  ],
+  "Biwak auf einem Felsblock unter einem kleinen Sattel nahe dem Vorgipfel": [
+   35.81207,
+   76.5654,
+   7950
+  ],
+  "Lager 3 der Normalroute (hier 7000 m, Abzweig der Iranischen Route)": [
+   35.8109,
+   76.55796,
+   7000
+  ],
+  "Erstes Biwak der Iraner am kleinen Sattel nach der Querung": [
+   35.81035,
+   76.55883,
+   7050
+  ],
+  "Zweites Biwak der Iraner auf der Schneeplattform": [
+   35.81069,
+   76.56028,
+   7250
+  ],
+  "Westwand-Felszone nach der Plattform (technische Schwierigkeiten bis hier)": [
+   35.80996,
+   76.56137,
+   7350
+  ],
+  "Lager am Westrand des Broad-Peak-Gletschers": [
+   35.79696,
+   76.53489,
+   5400
+  ],
+  "Lager am Rand der Hochfläche (rund 6300 m)": [
+   35.80641,
+   76.54957,
+   6300
+  ],
+  "Höchster Punkt 1954 (5. November)": [
+   35.8107,
+   76.55984,
+   7200
+  ],
+  "Felssporn am Einstieg der Rinnen (5500 m)": [
+   35.80724,
+   76.53398,
+   5500
+  ],
+  "Lager 1 1975 (5800 m)": [
+   35.80809,
+   76.5382,
+   5800
+  ],
+  "Lager 2 1975 (6550 m)": [
+   35.80792,
+   76.55181,
+   6550
+  ],
+  "Lager 3 1975 (7200 m)": [
+   35.8127,
+   76.55832,
+   7200
+  ],
+  "Broad Col (7840 m)": [
+   35.81693,
+   76.56616,
+   7840
+  ],
+  "Lager 2 knapp über dem Gasherbrum La (6450 m)": [
+   35.73782,
+   76.68259,
+   6450
+  ],
+  "Lager 2 1983 knapp unter dem Gipfel des Gasherbrum Ost": [
+   35.75409,
+   76.66711,
+   7650
+  ],
+  "Gasherbrum Ost (P 7772)": [
+   35.75508,
+   76.66725,
+   7772
+  ],
+  "Bergschrund unter der Westwand (5650 m)": [
+   35.75462,
+   76.60132,
+   5650
+  ],
+  "Lager 1 1997 (5500 m)": [
+   35.7564,
+   76.59627,
+   5500
+  ],
+  "Fuß der Westwand (geschätzt 5600 m)": [
+   35.75499,
+   76.60044,
+   5600
+  ],
+  "Höchster Punkt unbekannt (geschätzt 6000 m)": [
+   35.75649,
+   76.60324,
+   6000
+  ],
+  "Lager 1 1958 im Eisbruch (5600 m)": [
+   35.71899,
+   76.64295,
+   5769
+  ],
+  "Lager 2 1958 (6100 m)": [
+   35.74436,
+   76.64026,
+   6100
+  ],
+  "Depot 1957 (5486 m)": [
+   35.63574,
+   76.60557,
+   5486
+  ],
+  "Lager 1 1957 (6350 m)": [
+   35.61364,
+   76.61352,
+   6350
+  ],
+  "Lager 2 1957 im Sattel am Südostgrat (6706 m)": [
+   35.61221,
+   76.60565,
+   6706
+  ],
+  "Umkehrpunkt 1957 am Südostgrat (7315 m)": [
+   35.61352,
+   76.58835,
+   6991
+  ]
+ },
+ "orte_zusatz": [],
+ "lager_ohne_wert": 2,
+ "schnee_ab": 4600,
+ "waende_auto": {
+  "steil": 65,
+  "hoch": 80,
+  "stueck": 12
+ },
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zwischenpunkte": [],
+ "lawine_faktor": 0.5,
+ "lawine_faktor_grund": "Annahme: im Karakorum wird im Sommer gestiegen, der Schnee fällt dort zum größten Teil im Winter und Frühjahr. Gilt nur für die Stufe der Anzeige, die Zahl der Hänge je Feld bleibt",
+ "luecke_glatt": [],
+ "wege_bis_z": 5200,
+ "namen_umschrift": {},
+ "eisbruch_ab_grad": 11,
+ "eisbruch_wert": 3,
+ "gipfel_dazu": [
+  {
+   "name": "Broad Peak Vorgipfel",
+   "lat": 35.81405,
+   "lon": 76.56566,
+   "z": 8028,
+   "suche_m": 60
+  },
+  {
+   "name": "Broad Peak Nordgipfel",
+   "lat": 35.83209,
+   "lon": 76.55635,
+   "z": 7490,
+   "suche_m": 100
+  },
+  {
+   "name": "Gasherbrum II Ost",
+   "lat": 35.75459,
+   "lon": 76.66795,
+   "z": 7772,
+   "suche_m": 100
+  }
+ ]
+}
