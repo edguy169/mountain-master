@@ -53,5 +53,11 @@ Aufruf jetzt `sh verfahren/landschaft/khumbu/bau.sh NN`, der Everest ist die 1. 
 | seiten.py (neu) | Himmelsrichtung im Namen gegen die gebaute Linie | Nachtrag vom 24.12.2026 | allgemein |
 | gipfellage.py, gipfelliste.py, grenzbild.py, lage.py, routenbericht.py, fotos.py, bilder.py, offen.py, stand.py, veroeffentlichen.py (neu) | Prüfen, Bilder, Bericht, Veröffentlichen | | allgemein |
 | index_eintrag.py (neu) | Eintrag in `index.json` des Kartenprojekts auf den Stand der anderen gesetzt, auch nach einem Konflikt beim Hochladen | mehrere Chats laden gleichzeitig hoch | allgemein |
+| bau.py, `pruefflaeche` | Die Form der Felder wird im Bau genau wie in der Prüfung gemessen, auch auf den Grenzen der Kacheln | am K2 blieb ein Feld aus vier Punkten übrig, das nur die Prüfung zu schmal fand | allgemein, Fehler |
+| form.py | Felder bis acht Punkte werden etwas strenger geformt | sie liegen sonst knapp an der Grenze | allgemein |
+| stueck.py, zusammen | Satellitenbild in Streifen statt auf einmal | brach bei großen Karten am Speicher ab | allgemein |
+| stueck.py, alle | Einheiten, die das System wegen Speicher beendet, werden bis zu sechsmal wiederholt | mehrere Arbeiten auf einem Rechner | allgemein |
+| grenze.py | Randlinie immer geschlossen, auch wenn das Stück den Rand des groben Ausschnitts berührt | Nanga Parbat | allgemein, Fehler |
+| hochladen.sh (neu) | beide Projekte hochladen, Prüfungen aus dem Protokoll von bau.sh | | allgemein |
 
 Ablauf für eine neue Karte: `anlegen.py`, `laden.py NN z eis`, `grenzbild.py` (Grenze ansehen, `grenze_dazu` und `grenze_aussen` aus `gipfelliste.py`), dann `laden.py`, `hoehen_putzen.py`, `gipfellage.py` (Gipfel gegen OpenStreetMap), `lage.py NN bild` (Wegpunkte ansehen, mit `k.py` setzen), `hoehen_putzen.py NN nurform`, `bau.sh NN gefahren`, `seiten.py`, `routenbericht.py`, `lage.py NN bild still fertig`, `bilder.py`, `offen.py`, `veroeffentlichen.py`, `stand.py`. Nach geänderten Wegpunkten genügt `stueck.py NN routen` und `bau.sh NN zusammen`, das Rechnen der Routen dauert nur Sekunden.

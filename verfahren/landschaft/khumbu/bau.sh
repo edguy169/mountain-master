@@ -13,7 +13,7 @@ S=${2:-daten}
 if [ $S = daten ]; then frei 4500; python3 $L/laden.py $N; frei 4000; python3 $L/hoehen_putzen.py $N; S=gefahren; fi
 if [ $S = gefahren ]; then frei 5000; python3 $L/gefahren.py $N; python3 $L/stueck.py $N einheiten; python3 $L/stueck.py $N alle neu; S=zusammen; fi
 if [ $S = einheiten ]; then python3 $L/stueck.py $N alle; S=zusammen; fi
-if [ $S = zusammen ]; then frei 4500; python3 $L/stueck.py $N zusammen; S=pruefen; fi
+if [ $S = zusammen ]; then frei 2800; python3 $L/stueck.py $N zusammen; S=pruefen; fi
 P=0
 frei 3500
 python3 verfahren/pruefen.py $N || P=1

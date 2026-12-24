@@ -449,10 +449,14 @@ def zusammen(nr,nur=None):
         ng_out.append(dict(name=r['name'],hoehe=round(r['z']),lat=round(float(la_),6),lon=round(float(lo_),6),nebengipfel_von=r['von'],schartenhoehe=r['schartenhoehe'],benannt=r['benannt'],feld=f))
     json.dump(ng_out,open(A+'nebengipfel.json','w'),ensure_ascii=False);print('Nebengipfel',len(NGL),'davon mit Namen',sum(r['benannt'] for r in NGL),flush=True)
     # 5. Gelaende: Kacheln nur dort, wo das Stueck oder sein Streifen liegt
-    KA_=AU.KACHEL;ids=G.astype(np.int64);ids[G<0]=0xFFFFFFFF;ids=ids.astype(np.uint32);del G;nst=PK.stufen_zahl(nx,ny);bis=max(nst-2,0);img=None;kb=int(K.get('bild_res',res)/res)
+    KA_=AU.KACHEL;ids=G.astype(np.uint32);del G;nst=PK.stufen_zahl(nx,ny);bis=max(nst-2,0);img=None;kb=int(K.get('bild_res',res)/res)
     if os.path.exists(A+'bild.npy'):
-        b=np.load(A+'bild.npy').astype('f4');zb=z[::kb,::kb][:b.shape[0],:b.shape[1]];gy,gx=np.gradient(zb,res*kb);nz=1/np.sqrt(1+gx*gx+gy*gy);sch=np.clip(-gx*nz*.25-gy*nz*.45+nz*.86,0,1);b/=(.45+.55*ndi.gaussian_filter(sch,2/kb))[...,None];p995=float(np.percentile(b[::7,::7],99.5))
-        b=b/p995*.97;np.clip(b,0,1,out=b);img=(b**.8*255).astype('u1')[...,::-1];del b,gx,gy,nz,sch
+        bm=np.load(A+'bild.npy',mmap_mode='r');hb,wb=bm.shape[:2];img=np.empty((hb,wb,3),'u1');RB=64;ST=600      # in Streifen mit Rand, das ganze Bild auf einmal braucht über 2 GB
+        def hell(r0,r1):
+            a0,a1=max(r0-RB,0),min(r1+RB,hb);zb=np.asarray(z[::kb,::kb][a0:a1,:wb]);gy,gx=np.gradient(zb,res*kb);nz=1/np.sqrt(1+gx*gx+gy*gy);sch=np.clip(-gx*nz*.25-gy*nz*.45+nz*.86,0,1);return (np.asarray(bm[r0:r1],'f4')/(.45+.55*ndi.gaussian_filter(sch,2/kb))[r0-a0:r1-a0][...,None]).astype('f4')
+        pr=[hell(r0,min(r0+ST,hb))[(-r0)%7::7,::7] for r0 in range(0,hb,ST)];p995=float(np.percentile(np.concatenate(pr),99.5));del pr
+        for r0 in range(0,hb,ST):
+            r1=min(r0+ST,hb);img[r0:r1]=(np.clip(hell(r0,r1)/p995*.97,0,1)**.8*255).astype('u1')[...,::-1]
     felsfarbe=None
     if ff:
         c=np.average(np.array([f[0] for f in ff]),axis=0,weights=[f[1] for f in ff]);felsfarbe=[round(float(v),3) for v in np.clip(np.clip(c,0,1)**.92*1.08,0,1)]

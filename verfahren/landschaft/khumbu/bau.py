@@ -974,7 +974,7 @@ class Massiv:
         """Weitab grosse Felder: benachbarte Felder weitab mit gleichem Untergrund paarweise zusammenlegen, solange das neue Feld hoechstens rund 300 mal 300 m gross,
         hoechstens 100 m hoch und nicht zu lang ist. Mehrere Runden, jede Runde hoechstens ein Partner je Feld."""
         if not s.weitab.any():return
-        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4');s.lab[s.maske]=-1
+        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=s.pruefflaeche();s.lab[s.maske]=-1
         for runde in range(9):
             n=form.cc(s.lab);g=s.lab>=0;l=s.lab[g];S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);N=np.maximum(S[:,0],1)
             wt=np.bincount(l,s.weitab[g],n)/N>.5;bo=np.array([np.bincount(l,(s.boden[g]==c),n) for c in range(9)]).argmax(0);P=[]
@@ -990,7 +990,7 @@ class Massiv:
             s.lab[g]=ziel[l].astype(np.int32)
         print('weitab zusammengelegt, Felder weitab jetzt',int(wt.sum()),flush=True)
     def rand_an_netz(s):
-        res=s.res;n=s.n0;g=~s.maske;l=s.lab[g];xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4')
+        res=s.res;n=s.n0;g=~s.maske;l=s.lab[g];xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=s.pruefflaeche()
         S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);F=s.F;frei=(F['grat'][:n]==1)|(F['art'][:n]==3)|(F['art'][:n]==0);freih=F['art'][:n]==3
         ort=[o['feld'] for o in s.orte if o['art']!='gipfel' and o['feld']<n];frei[ort]=True;freih[ort]=True;eng,hoch=form.verstoss(form.masse(S,lo,hi),frei,freih)
         an=np.zeros(n,bool);m=(s.P[:,0]<n)&(s.P[:,1]>=n);an[s.P[m,0]]=True;ohne=np.ones(n,bool);m2=(s.P[:,0]<n)&(s.P[:,1]<n);ohne[s.P[m2,0]]=False;ohne[s.P[m2,1]]=False;weg=(eng|hoch)&an&((F['steil'][:n]>=40)|ohne)      # steil oder ganz ohne Nachbarn im Gelaende
@@ -1000,7 +1000,7 @@ class Massiv:
         """Letzter Schritt der Form. Felder im Gelaende, die nach allen Runden noch zu schmal, zu lang oder zu hoch sind, werden Punkt fuer Punkt an die Felder daneben gegeben.
         Ein Punkt kommt zu dem Nachbarfeld, an das er am staerksten grenzt und das mit ihm zusammen unter der groessten Hoehe bleibt. Wasser kommt nur zu Wasser, Weg nur zu Weg,
         Grate und die Orte der Recherche bleiben, wie sie sind. Was so nicht unterkommt, bleibt stehen und faellt in der Pruefung auf."""
-        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4');lab=s.lab;lab[s.maske]=-1;etwas=False
+        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=s.pruefflaeche();lab=s.lab;lab[s.maske]=-1;etwas=False
         for runde in range(runden):
             n=s.n0;g=lab>=0;l=lab[g];S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);F=s.F;frei=(F['grat'][:n]==1)|(F['art'][:n]==3)|(F['art'][:n]==0);freih=F['art'][:n]==3
             ort=[o['feld'] for o in s.orte if o['art']!='gipfel' and o['feld']<n];frei[ort]=True;freih[ort]=True;M_=form.masse(S,lo,hi);eng,hoch=form.verstoss(M_,frei,freih);eng|=(M_['N']>0)&~frei&((M_['W']<form.BREIT+.8)|(M_['L']/M_['W']>form.LANG-.35));fest=(F['grat'][:n]==1);fest[ort]=True;nurort=np.zeros(n,bool);nurort[ort]=True
@@ -1070,7 +1070,7 @@ class Massiv:
     def form_retten(s):
         """Schlussschritt der Form (Schritt 4c), nach rest_aufloesen: was nach dem Mass der Pruefung noch zu schmal, zu lang oder zu hoch ist, kommt mit einem Nachbarn zusammen,
         und beide zusammen werden so geteilt, dass jedes Stueck die Regeln haelt (form.retten). Gelaende und selbst gefundene Wandnetze, Wasser, Wege, Grate und Orte bleiben"""
-        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res*np.sqrt(1+(s.n[0]/np.maximum(s.n[2],.05))**2+(s.n[1]/np.maximum(s.n[2],.05))**2)).astype('f4');F=s.F;n=s.n0
+        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=s.pruefflaeche();F=s.F;n=s.n0
         s.lab[s.maske]=-1;ort=[o['feld'] for o in s.orte if o['art']!='gipfel'];o_=np.zeros(s.nf,bool);o_[[f for f in ort if f<s.nf]]=True
         frei=(F['grat']==1)|(F['art']==3)|(F['art']==0)|o_;freih=(F['art']==3)|o_;ge,off=form.retten(s.lab,xx,yy,s.z,s.zlo,s.zhi,area,n,frei[:n],freih[:n])
         # was an der Grenze der Einheit haengt und hier nicht passt, meldet stueck.py weiter: der Zipfel kommt zur Einheit daneben
@@ -1081,7 +1081,7 @@ class Massiv:
         print('Form gerettet: Felder',ge,'ohne Loesung',off,flush=True);return ge>0
     def formen(s,teilen,runden=44):
         # Formregeln (form.py): keine schmalen Streifen, hoechstens rund 100 m hoch
-        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4')
+        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=s.pruefflaeche()
         s.lab[s.maske]=-1;fp=np.where(s.boden==7,2,np.where(s.boden==8,3,s.grat.astype('u1'))).astype('u1');s.n0=form.formen(s.lab,xx,yy,s.z,area,s.steil,fp,teilen=teilen,runden=runden,zr=(s.zlo,s.zhi));s.grat=fp==1;s.boden[fp==3]=8
         for w in s.W:
             pk=[]
@@ -1333,6 +1333,12 @@ class Massiv:
             if r>15:her='geschätzt'
             ii,jj=max(i-r,0)+di,max(j-r,0)+dj;sub=s.z[ii:ii+1,jj:jj+1]
             if not any(o['name']==gp['name'] for o in s.orte):s.orte.append(dict(art='gipfel',name=gp['name'],x=jj*res,y=ii*res,z=gp['z'],feld=int(s.feld_bei(ii,jj)),hoehe_echt=gp['z'],hoehe_modell=round(float(sub.max())),baujahr=None,lager=None,quelle='Massivliste',herkunft=her))
+    def pruefflaeche(s):
+        """Fläche je Punkt genau wie in pruefen.py: dort wird je Kachel (512 Punkte) gerechnet, in der ersten Zeile und Spalte jeder Kachel zählt nur die Steigung nach innen. Ein Feld aus wenigen Punkten auf einer Kachelgrenze hatte sonst im Bau eine andere Breite als in der Prüfung"""
+        z=s.z.astype('f8');gy,gx=np.gradient(z,s.res);i0,j0=(s.fen[0],s.fen[2]) if s.fen else (0,0)
+        for i in range((-i0)%512,s.ny-1,512):gy[i]=(z[i+1]-z[i])/s.res
+        for j in range((-j0)%512,s.nx-1,512):gx[:,j]=(z[:,j+1]-z[:,j])/s.res
+        return (s.res*s.res*np.sqrt(1+gx*gx+gy*gy)).astype('f4')
     def recherche_alle(s):      # alle Recherchedateien des Massivs
         if not hasattr(s,'_rech'):
             import glob
