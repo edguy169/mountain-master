@@ -189,7 +189,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 5.2 Tuolumne, The Incredible Hulk (5 Ziele, 16 Einträge)
 
 - [x] The Incredible Hulk (3444 m), 5, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_THE_INCREDIBLE_HULK.json`
-- [ ] Mount Conness (3837 m), 4, `recherche/massiv_39/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_CONNESS.json`
+- [x] Mount Conness (3837 m), 4, `recherche/massiv_39/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_CONNESS.json`
 - [ ] Mount Ritter (4006 m), 3, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_RITTER.json`
 - [ ] Cathedral Peak (3326 m), 3, `recherche/massiv_39/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_CATHEDRAL_PEAK.json`
 - [ ] Matthes Crest (3201 m), 1, `recherche/massiv_39/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MATTHES_CREST.json`
