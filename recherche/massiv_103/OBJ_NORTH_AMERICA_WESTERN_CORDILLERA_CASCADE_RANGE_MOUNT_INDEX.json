@@ -1,0 +1,1634 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_INDEX",
+ "name": "Mount Index",
+ "hoehe": 1826,
+ "lat": 47.77448,
+ "lon": -121.5807,
+ "gestein": [
+  {
+   "was": "Wände und Grate der drei Gipfel",
+   "gestein": "Granitartiges Gestein mit viel Bewuchs (Zuordnung geschätzt)",
+   "fest": "brüchig",
+   "quelle": "https://www.mountainproject.com/area/117259628/mount-index"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Index (Main Peak)",
+   "lat": 47.7745,
+   "lon": -121.5805,
+   "z": 1825,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Index"
+  },
+  {
+   "art": "gipfel",
+   "name": "North Peak",
+   "lat": 47.78264,
+   "lon": -121.58245,
+   "z": 1621,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Index"
+  },
+  {
+   "art": "gipfel",
+   "name": "Middle Peak",
+   "lat": 47.77968,
+   "lon": -121.58171,
+   "z": 1678,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascades-mount-index-middle-peak-west-face/"
+  },
+  {
+   "art": "markant",
+   "name": "Lake Serene",
+   "lat": 47.7815,
+   "lon": -121.5718,
+   "z": 770,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountaineers.org/activities/routes-places/mount-index-east-route"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_INDEX_NORTH_PEAK_NORTHEAST_CORNER",
+   "name": "North Peak Northeast Corner (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1929,
+   "erstbegeher": "Lionel Chute, Victor Kaartinen",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5.6 bis 5.7, etwa 730 m",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Lake Serene Trail",
+     "lat": 47.809,
+     "lon": -121.5737,
+     "z": 173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lake Serene",
+     "lat": 47.7835,
+     "lon": -121.571,
+     "z": 770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 47.7848,
+     "lon": -121.5785,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Buschrampen",
+     "lat": 47.7843,
+     "lon": -121.58,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Kessel",
+     "lat": 47.7837,
+     "lon": -121.581,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrippe",
+     "lat": 47.7833,
+     "lon": -121.5818,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel am North Peak",
+     "lat": 47.7829,
+     "lon": -121.5822,
+     "z": 1570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North Peak",
+     "lat": 47.78264,
+     "lon": -121.58245,
+     "z": 1621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lake Serene Trail",
+     "von_z": 173,
+     "bis_z": 770,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Blockfeld um den See zur Nordseite",
+     "von_z": 770,
+     "bis_z": 900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Rampen mit Büschen um die Kante",
+     "von_z": 900,
+     "bis_z": 1100,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Verdeckte Bänder und kurze Stufe am Block",
+     "von_z": 1100,
+     "bis_z": 1280,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Rinne neben dem Kessel",
+     "von_z": 1280,
+     "bis_z": 1430,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Seillängen an der Nordrippe",
+     "von_z": 1430,
+     "bis_z": 1570,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Grat mit Heide zum North Peak",
+     "von_z": 1570,
+     "bis_z": 1621,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195515000",
+    "https://publications.americanalpineclub.org/articles/12194604300/Cascade-Climbs-1945",
+    "https://www.summitpost.org/north-face-of-north-peak/158148",
+    "https://en.wikipedia.org/wiki/Mount_Index"
+   ],
+   "gesucht": [
+    "Mount Index North Peak first ascent 1929 Lionel Chute northeast corner route",
+    "Mount Index North Peak North Face standard route Lake Serene pitches open bowl 5.6 description",
+    "North Index east face 1951 first ascent Beckey guide Cascade Alpine Guide Bowman pitons fixed ropes"
+   ],
+   "offen": "Ein Historiker meint, Chute sei 1927 nur bis zum Vorgipfel gekommen, andere Quellen nennen 1929 bis zum Gipfel. Punkte geschätzt",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_INDEX_THREE_PEAK_TRAVERSE",
+   "name": "Three Peak Traverse",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1950,
+   "erstbegeher": "Fred Beckey, Pete Schoening",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5.7+",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Lake Serene Trail",
+     "lat": 47.809,
+     "lon": -121.5737,
+     "z": 173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lake Serene",
+     "lat": 47.7835,
+     "lon": -121.571,
+     "z": 770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 47.7848,
+     "lon": -121.5785,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Buschrampen",
+     "lat": 47.7843,
+     "lon": -121.58,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Kessel",
+     "lat": 47.7837,
+     "lon": -121.581,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrippe",
+     "lat": 47.7833,
+     "lon": -121.5818,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel am North Peak",
+     "lat": 47.7829,
+     "lon": -121.5822,
+     "z": 1570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North Peak",
+     "lat": 47.78264,
+     "lon": -121.58245,
+     "z": 1621,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen North und Middle Peak",
+     "lat": 47.7812,
+     "lon": -121.582,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": 47.77968,
+     "lon": -121.58171,
+     "z": 1678,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Middle und Main Peak",
+     "lat": 47.7775,
+     "lon": -121.5815,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin unter dem Main Peak",
+     "lat": 47.776,
+     "lon": -121.581,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Index",
+     "lat": 47.7745,
+     "lon": -121.5805,
+     "z": 1825,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lake Serene Trail",
+     "von_z": 173,
+     "bis_z": 770,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500"
+    },
+    {
+     "name": "Blockfeld um den See zur Nordseite",
+     "von_z": 770,
+     "bis_z": 900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500"
+    },
+    {
+     "name": "Rampen mit Büschen um die Kante",
+     "von_z": 900,
+     "bis_z": 1100,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500"
+    },
+    {
+     "name": "Verdeckte Bänder und kurze Stufe am Block",
+     "von_z": 1100,
+     "bis_z": 1280,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500"
+    },
+    {
+     "name": "Rinne neben dem Kessel",
+     "von_z": 1280,
+     "bis_z": 1430,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500"
+    },
+    {
+     "name": "Seillängen an der Nordrippe",
+     "von_z": 1430,
+     "bis_z": 1570,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500"
+    },
+    {
+     "name": "Grat mit Heide zum North Peak",
+     "von_z": 1570,
+     "bis_z": 1621,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500"
+    },
+    {
+     "name": "Abklettern und Abseilen in die Scharte",
+     "von_z": 1621,
+     "bis_z": 1500,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500",
+     "abseilen": true,
+     "hoehe_m": 60
+    },
+    {
+     "name": "Ausgesetzter Grat auf den Middle Peak",
+     "von_z": 1500,
+     "bis_z": 1678,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500"
+    },
+    {
+     "name": "Abseilen und Querungen in die zweite Scharte",
+     "von_z": 1678,
+     "bis_z": 1500,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500",
+     "abseilen": true,
+     "hoehe_m": 80
+    },
+    {
+     "name": "Wand, Rinne und Kamin von 30 m",
+     "von_z": 1500,
+     "bis_z": 1700,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500"
+    },
+    {
+     "name": "Schrofen zum höchsten Punkt",
+     "von_z": 1700,
+     "bis_z": 1825,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195117500"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195117500",
+    "https://www.mountainproject.com/route/120466607/traverse-of-mount-index",
+    "https://cascadeclimbers.com/forum/topic/74763-tr-mt-index-traverse-north-gt-middle-gt-main/"
+   ],
+   "gesucht": [
+    "Mount Index traverse 1950 first traverse North Middle Main Peak Beckey Schoening route",
+    "Index traverse trip report North Peak notch Middle Peak rappels Main Peak chimney 2400 ft cascadeclimbers",
+    "Mount Index North Peak North Face standard route Lake Serene pitches open bowl 5.6 description"
+   ],
+   "offen": "Erstbegehung 12. und 13.8.1950 mit zwei Biwaks. runter in die beiden Scharten. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_INDEX_NORTH_PEAK_EAST_FACE",
+   "name": "North Peak East Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1951,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Lake Serene Trail",
+     "lat": 47.809,
+     "lon": -121.5737,
+     "z": 173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lake Serene",
+     "lat": 47.7835,
+     "lon": -121.571,
+     "z": 770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt unter der Ostwand",
+     "lat": 47.7827,
+     "lon": -121.5775,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Ostwand",
+     "lat": 47.7826,
+     "lon": -121.579,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Ost",
+     "lat": 47.7826,
+     "lon": -121.5805,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North Peak",
+     "lat": 47.78264,
+     "lon": -121.58245,
+     "z": 1621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lake Serene Trail",
+     "von_z": 173,
+     "bis_z": 770,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Blockfeld unter die Wand",
+     "von_z": 770,
+     "bis_z": 950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 950,
+     "bis_z": 1150,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Steiler Mittelteil",
+     "von_z": 1150,
+     "bis_z": 1350,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Ausstieg zum North Peak",
+     "von_z": 1350,
+     "bis_z": 1621,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195515000",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/"
+   ],
+   "gesucht": [
+    "Mount Index North Peak East Face 1951 first ascent Beckey Schoening pitches",
+    "\"Index\" North Peak \"east face\" 1951 first ascent Seattle climbers Mount Index new route",
+    "North Index east face 1951 first ascent Beckey guide Cascade Alpine Guide Bowman pitons fixed ropes",
+    "\"west face of the North Peak of Mount Index\" 1954 ascent gully ridge climbers",
+    "Mount Index North Peak first ascent 1929 Lionel Chute northeast corner route"
+   ],
+   "offen": "Die Quelle nennt nur eine harte Begehung der Ostwand 1951, mit Fixseilen. Namen, Verlauf und Grade nicht belegt, Linie und Werte grob geschätzt",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_INDEX_NORTH_PEAK_WEST_FACE",
+   "name": "North Peak West Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1954,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ende der Forststraße im Nordwesten",
+     "lat": 47.7865,
+     "lon": -121.592,
+     "z": 496,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westseite",
+     "lat": 47.7838,
+     "lon": -121.588,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite große Rippe",
+     "lat": 47.7832,
+     "lon": -121.586,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Westrippe",
+     "lat": 47.7829,
+     "lon": -121.5845,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Westrippe",
+     "lat": 47.7827,
+     "lon": -121.5833,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "North Peak",
+     "lat": 47.78264,
+     "lon": -121.58245,
+     "z": 1621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Busch und Geröll zur Nordwestecke",
+     "von_z": 496,
+     "bis_z": 950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Querung unter der ersten Rippe",
+     "von_z": 950,
+     "bis_z": 1150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Rippe nördlich der großen Rinne",
+     "von_z": 1150,
+     "bis_z": 1350,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Rippe mit Bäumen und Stufen",
+     "von_z": 1350,
+     "bis_z": 1520,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    },
+    {
+     "name": "Schlussgrat zum North Peak",
+     "von_z": 1520,
+     "bis_z": 1621,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195515000"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195515000",
+    "https://en.wikipedia.org/wiki/Mount_Index"
+   ],
+   "gesucht": [
+    "Mount Index North Peak North Norwegian Buttress West Face 1954 first ascent AAJ",
+    "\"west face of the North Peak of Mount Index\" 1954 ascent gully ridge climbers",
+    "Mount Index North Peak first ascent 1929 Lionel Chute northeast corner route",
+    "Mount Index North Peak East Face 1951 first ascent Beckey Schoening pitches",
+    "North Index east face 1951 first ascent Beckey guide Cascade Alpine Guide Bowman pitons fixed ropes"
+   ],
+   "offen": "Erstbegeher in der gelesenen Stelle nicht genannt. Grade geschätzt, Punkte geschätzt",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_INDEX_MIDDLE_PEAK_WEST_FACE",
+   "name": "Middle Peak West Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1960,
+   "erstbegeher": "Fred Beckey, Don Gordon (Claunch)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad genannt, etwa 850 m",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ende der Forststraße im Nordwesten",
+     "lat": 47.7865,
+     "lon": -121.592,
+     "z": 496,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß West unter dem Middle Peak",
+     "lat": 47.7798,
+     "lon": -121.589,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselrinne",
+     "lat": 47.7798,
+     "lon": -121.587,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Morsche Steilwand",
+     "lat": 47.77975,
+     "lon": -121.585,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlusswand links vom tiefen Kamin",
+     "lat": 47.7797,
+     "lon": -121.5832,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratbogen zum Vorgipfel",
+     "lat": 47.7799,
+     "lon": -121.5822,
+     "z": 1620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": 47.77968,
+     "lon": -121.58171,
+     "z": 1678,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Busch unter die Westwand",
+     "von_z": 496,
+     "bis_z": 900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascades-mount-index-middle-peak-west-face/"
+    },
+    {
+     "name": "Fast senkrechter Bewuchs und Schlüsselrinne",
+     "von_z": 900,
+     "bis_z": 1100,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascades-mount-index-middle-peak-west-face/"
+    },
+    {
+     "name": "Sehr morsche Steilwand und überhängende Erlen",
+     "von_z": 1100,
+     "bis_z": 1280,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascades-mount-index-middle-peak-west-face/"
+    },
+    {
+     "name": "Gute Kletterabschnitte",
+     "von_z": 1280,
+     "bis_z": 1480,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascades-mount-index-middle-peak-west-face/"
+    },
+    {
+     "name": "Platte und mehrere Seillängen",
+     "von_z": 1480,
+     "bis_z": 1620,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascades-mount-index-middle-peak-west-face/"
+    },
+    {
+     "name": "Grat zum Middle Peak",
+     "von_z": 1620,
+     "bis_z": 1678,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascades-mount-index-middle-peak-west-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascades-mount-index-middle-peak-west-face/",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/"
+   ],
+   "gesucht": [
+    "\"west face of the North Peak of Mount Index\" 1954 ascent gully ridge climbers",
+    "Index traverse trip report North Peak notch Middle Peak rappels Main Peak chimney 2400 ft cascadeclimbers"
+   ],
+   "offen": "12.6.1960. Grade geschätzt, Punkte geschätzt",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_INDEX_MIDDLE_PEAK_EAST_FACE",
+   "name": "Middle Peak East Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1961,
+   "erstbegeher": "Ed Cooper, Eric Bjornstad",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Class 5 und Kunstkletterei, etwa 900 m",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Lake Serene Trail",
+     "lat": 47.809,
+     "lon": -121.5737,
+     "z": 173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lake Serene",
+     "lat": 47.7835,
+     "lon": -121.571,
+     "z": 770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südrand der North Peak Ostwand",
+     "lat": 47.7813,
+     "lon": -121.5785,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zwischen North und Middle",
+     "lat": 47.7807,
+     "lon": -121.58,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felspfeiler links der Rinne",
+     "lat": 47.7801,
+     "lon": -121.5805,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakstufe an der Rippe",
+     "lat": 47.77985,
+     "lon": -121.581,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwei Türme an der Rippe",
+     "lat": 47.77975,
+     "lon": -121.5814,
+     "z": 1590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": 47.77968,
+     "lon": -121.58171,
+     "z": 1678,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Middle und Main Peak",
+     "lat": 47.7775,
+     "lon": -121.5815,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Index",
+     "lat": 47.7745,
+     "lon": -121.5805,
+     "z": 1825,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lake Serene Trail",
+     "von_z": 173,
+     "bis_z": 770,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/"
+    },
+    {
+     "name": "Um den See und seilfrei am Wandrand hinauf",
+     "von_z": 770,
+     "bis_z": 1050,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/"
+    },
+    {
+     "name": "Zwei Seillängen bis in die große Rinne",
+     "von_z": 1050,
+     "bis_z": 1180,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/"
+    },
+    {
+     "name": "Buschiger Felspfeiler, 180 m am Seil",
+     "von_z": 1180,
+     "bis_z": 1330,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/"
+    },
+    {
+     "name": "Kurze sehr harte Stufe",
+     "von_z": 1330,
+     "bis_z": 1450,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/"
+    },
+    {
+     "name": "Um die Türme, morsche Kletterei mit Haken",
+     "von_z": 1450,
+     "bis_z": 1590,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/"
+    },
+    {
+     "name": "Rippe zum Middle Peak",
+     "von_z": 1590,
+     "bis_z": 1678,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/"
+    },
+    {
+     "name": "Abstieg in die Scharte",
+     "von_z": 1678,
+     "bis_z": 1500,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/",
+     "abseilen": true,
+     "hoehe_m": 80
+    },
+    {
+     "name": "Nordwand des Main Peak",
+     "von_z": 1500,
+     "bis_z": 1825,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascade-mountains-mount-index-east-face-of-the-middle-peak/",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-washington-cascades-mount-index-middle-peak-west-face/"
+   ],
+   "gesucht": [
+    "Mount Index traverse 1950 first traverse North Middle Main Peak Beckey Schoening route",
+    "\"west face of the North Peak of Mount Index\" 1954 ascent gully ridge climbers"
+   ],
+   "offen": "18.8. mit zwei Biwaks. Grade geschätzt. runter in die Scharte. Punkte geschätzt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_INDEX_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (East Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Class 4, einzelne Stellen bis niedrig Class 5",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Lake Serene Trail",
+     "lat": 47.809,
+     "lon": -121.5737,
+     "z": 173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lake Serene",
+     "lat": 47.7835,
+     "lon": -121.571,
+     "z": 770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südende des Lake Serene",
+     "lat": 47.7785,
+     "lon": -121.5705,
+     "z": 780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Steilrinne",
+     "lat": 47.775,
+     "lon": -121.574,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Rinne",
+     "lat": 47.7742,
+     "lon": -121.5778,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Index",
+     "lat": 47.7745,
+     "lon": -121.5805,
+     "z": 1825,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lake Serene Trail",
+     "von_z": 173,
+     "bis_z": 770,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-index-east-route"
+    },
+    {
+     "name": "Über Blöcke zum Südende des Sees",
+     "von_z": 770,
+     "bis_z": 780,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-index-east-route"
+    },
+    {
+     "name": "Schrofen und Schnee zur Rinne",
+     "von_z": 780,
+     "bis_z": 1150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-index-east-route"
+    },
+    {
+     "name": "Steile Rinne durch die Wände",
+     "von_z": 1150,
+     "bis_z": 1600,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-index-east-route"
+    },
+    {
+     "name": "Rücken zum höchsten Punkt",
+     "von_z": 1600,
+     "bis_z": 1825,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-index-east-route"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountaineers.org/activities/routes-places/mount-index-east-route",
+    "https://www.summitpost.org/mount-index/climbers-log/150645/d-24891"
+   ],
+   "gesucht": [
+    "Mount Index North Peak North Face standard route Lake Serene pitches open bowl 5.6 description",
+    "Index traverse trip report North Peak notch Middle Peak rappels Main Peak chimney 2400 ft cascadeclimbers"
+   ],
+   "offen": "Erstbegehung nicht belegt, der Hauptgipfel wurde spätestens 1911 bestiegen. Punkte geschätzt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_INDEX_ABSTIEG",
+   "name": "Üblicher Abstieg (East Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Class 4, einzelne Stellen bis niedrig Class 5",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Lake Serene Trail",
+     "lat": 47.809,
+     "lon": -121.5737,
+     "z": 173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lake Serene",
+     "lat": 47.7835,
+     "lon": -121.571,
+     "z": 770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südende des Lake Serene",
+     "lat": 47.7785,
+     "lon": -121.5705,
+     "z": 780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Steilrinne",
+     "lat": 47.775,
+     "lon": -121.574,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Rinne",
+     "lat": 47.7742,
+     "lon": -121.5778,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Index",
+     "lat": 47.7745,
+     "lon": -121.5805,
+     "z": 1825,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lake Serene Trail",
+     "von_z": 173,
+     "bis_z": 770,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-index-east-route"
+    },
+    {
+     "name": "Über Blöcke zum Südende des Sees",
+     "von_z": 770,
+     "bis_z": 780,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-index-east-route"
+    },
+    {
+     "name": "Schrofen und Schnee zur Rinne",
+     "von_z": 780,
+     "bis_z": 1150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-index-east-route"
+    },
+    {
+     "name": "Steile Rinne durch die Wände",
+     "von_z": 1150,
+     "bis_z": 1600,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-index-east-route"
+    },
+    {
+     "name": "Rücken zum höchsten Punkt",
+     "von_z": 1600,
+     "bis_z": 1825,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountaineers.org/activities/routes-places/mount-index-east-route"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountaineers.org/activities/routes-places/mount-index-east-route",
+    "https://www.summitpost.org/mount-index/climbers-log/150645/d-24891"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg wie Aufstieg, mit kurzem Abseilen und Halten an Büschen. runter",
+   "gleich_wie": "MM_NEU_MOUNT_INDEX_LEICHTESTER_WEG"
+  }
+ ]
+}

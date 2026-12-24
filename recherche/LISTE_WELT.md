@@ -627,7 +627,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 133.1 Central Washington Cascades, Mount Index (2 Ziele, 8 Einträge)
 
-- [ ] Mount Index (1826 m), 4, `recherche/massiv_103/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_INDEX.json`
+- [x] Mount Index (1826 m), 4, `recherche/massiv_103/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_INDEX.json`
 - [ ] Index Town Wall (549 m), 4, `recherche/massiv_103/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_INDEX_TOWN_WALL.json`
 
 ### Stück 75.1 North Cascades, Early Winters Spires (5 Ziele, 22 Einträge)
