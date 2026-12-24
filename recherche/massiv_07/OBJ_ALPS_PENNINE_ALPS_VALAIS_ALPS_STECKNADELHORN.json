@@ -57,8 +57,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD (Bielefeldt), ZS (saas-fee.ch für die Überschreitung), II mit III-Stelle (SummitPost, Alpenverein)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -210,16 +210,19 @@
     "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/stecknadelhorn",
     "https://zermatt.swiss/en/p/stecknadelhorn-01tVj000005DoHBIA0",
     "https://www.summitpost.org/mountain/rock/152345/stecknadelhorn.html",
-    "https://www.refuges.info/point/1493/refuge-garde/mischabelhtte/en/geo:46.10937,7.88887"
+    "https://www.refuges.info/point/1493/refuge-garde/mischabelhtte/en/geo:46.10937,7.88887",
+    "https://de.wikipedia.org/wiki/Nadelgrat"
    ],
-   "offen": "Über das Nadelhorn zum Stecknadelhorn von der Mischabelhütte (SummitPost-Nadelgrat: Windjoch bis Mischabelhütte 1 h, 520 Hm Abstieg; Nadelhorn bis Windjoch I, Eis und Schnee, 1 1/4 h, 480 Hm Abstieg; Stecknadelhorn bis Nadelhorn II (Stellen), Eis und Schnee, 1 h, 120 Hm Abstieg, 200 Hm Aufstieg; Alpenverein: Stecknadeljoch (4212 m) bis Nadelhorn etwa 45 Minuten mit einem kleinen plattigen Turm (III), dann die Ostflanke, Stecknadelhorn bis Stecknadeljoch etwa 15 Minuten über einen Firngrat; Bergwelten: vom Nadelhorn wenige Meter über einfachen Fels hinunter, dann Firngrat, der wieder in Fels übergeht, ein Gendarm (III) mit kräftigem Zug; Bielefeldt: Stecknadelhorn PD, am Gipfel eine kurze Felspartie I bis II, bei guten Verhältnissen führt eine Spur von der Nadelhorn-Normalroute aus quer über den Hang bei etwa 4230 m). Der Weg geht vom Nadelhorn zum Stecknadeljoch runter (4327 auf 4212 m, SummitPost nennt 120 Hm Abstieg und 200 Hm Aufstieg zwischen Stecknadelhorn und Nadelhorn, die hier gesetzten Werte folgen Alpenverein). Erstbesteigung am 8. August 1887 durch Oscar Eckenstein und Matthias Zurbriggen (Wikipedia, zermatt.swiss, saas-fee.ch), nach SummitPost kamen sie vom Hohbergjoch und gingen nach Saas-Fee zurück, welches Joch gemeint ist und welche Route sie nahmen, ist offen, deshalb Jahr, Begeher und Rang dieser Route leer. Die Platzhalter-ID spricht von der Nadelgrat-Überschreitung über das Stecknadelhorn, hier ist die Verbindung ab dem Nadelhorn aufgenommen, der Rest des Grats steht bei den anderen Gipfeln. Höhe 4240 m (Massivliste, Wikipedia, Alpenverein-Zusammenfassung), 4241 m (zermatt.swiss, saas-fee.ch, SummitPost). Stecknadeljoch 4212 m (Alpenverein), die Höhe 4300 m des Gendarmenansatzes und die Neigungen sind geschätzt. Windjoch 3850 m wie in der Nadelhorn-Datei (andere Quellen 3847 m und 3880 m), Mischabelhütte 3330 m (refuges.info, SummitPost 3329 m, saas-fee.ch 3340 m).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Über das Nadelhorn zum Stecknadelhorn von der Mischabelhütte (SummitPost-Nadelgrat: Windjoch bis Mischabelhütte 1 h, 520 Hm Abstieg; Nadelhorn bis Windjoch I, Eis und Schnee, 1 1/4 h, 480 Hm Abstieg; Stecknadelhorn bis Nadelhorn II (Stellen), Eis und Schnee, 1 h, 120 Hm Abstieg, 200 Hm Aufstieg; Alpenverein: Stecknadeljoch (4212 m) bis Nadelhorn etwa 45 Minuten mit einem kleinen plattigen Turm (III), dann die Ostflanke, Stecknadelhorn bis Stecknadeljoch etwa 15 Minuten über einen Firngrat; Bergwelten: vom Nadelhorn wenige Meter über einfachen Fels hinunter, dann Firngrat, der wieder in Fels übergeht, ein Gendarm (III) mit kräftigem Zug; Bielefeldt: Stecknadelhorn PD, am Gipfel eine kurze Felspartie I bis II, bei guten Verhältnissen führt eine Spur von der Nadelhorn-Normalroute aus quer über den Hang bei etwa 4230 m). Der Weg geht vom Nadelhorn zum Stecknadeljoch runter (4327 auf 4212 m, SummitPost nennt 120 Hm Abstieg und 200 Hm Aufstieg zwischen Stecknadelhorn und Nadelhorn, die hier gesetzten Werte folgen Alpenverein). Die Platzhalter-ID spricht von der Nadelgrat-Überschreitung über das Stecknadelhorn, hier ist die Verbindung ab dem Nadelhorn aufgenommen, der Rest des Grats steht bei den anderen Gipfeln. Höhe 4240 m (Massivliste, Wikipedia, Alpenverein-Zusammenfassung), 4241 m (zermatt.swiss, saas-fee.ch, SummitPost). Stecknadeljoch 4212 m (Alpenverein), die Höhe 4300 m des Gendarmenansatzes und die Neigungen sind geschätzt. Windjoch 3850 m wie in der Nadelhorn-Datei (andere Quellen 3847 m und 3880 m), Mischabelhütte 3330 m (refuges.info, SummitPost 3329 m, saas-fee.ch 3340 m).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil Mazlam und Knubel im Juni 1916 den ganzen Nadelgrat von Südosten überschritten. Die Erstbesteigung 1887 (Eckenstein, Zurbriggen) kam vom Hohbergjoch, deshalb kein Jahr.",
    "gesucht": [
     "Stecknadelhorn 4241 Nadelgrat Erstbesteigung 1887 Normalweg Mischabelhütte",
     "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
     "Abruf https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
-    "Abruf https://en.wikipedia.org/wiki/Stecknadelhorn"
+    "Abruf https://en.wikipedia.org/wiki/Stecknadelhorn",
+    "Nadelgrat Stecknadelhorn Hohberghorn Dürrenhorn erste Gesamtüberschreitung 1916 Geschichte Erstbegehung Nadelgrat Jahr",
+    "Eckenstein Zurbriggen 1887 Stecknadelhorn route Hohberghorn Dirrujoch first ascent account Nadelgrat"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_STECKNADELHORN_NADELGRAT_VOM_HOHBAERGHORN",
@@ -228,8 +231,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "II bis III (Alpenverein)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -392,15 +395,18 @@
     "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
     "https://bielefeldt.de/nadelgrate.htm",
     "https://summitpost.org/stecknadelhorn/climbers-log/152345",
-    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989"
+    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989",
+    "https://de.wikipedia.org/wiki/Nadelgrat"
    ],
-   "offen": "Nadelgrat-Verbindung vom Hohbärghorn zum Stecknadelhorn über das Hohbärgjoch (Alpenverein: Hohbärgjoch (4144 m) bis Stecknadelhorn wenige Minuten zum Joch, dann etwa 45 Minuten über einen scharfen Felsgrat mit Stellen II bis III; Bergwelten: Hohbärghorn, kurz hinunter zum Hohbärgjoch, dann meist leichte Kletterei auf oder nahe dem Grat zum Stecknadelhorn; ein SummitPost-Tourenbucheintrag nennt heikles Abklettern kurz unter dem Gipfel Richtung Hohberghorn). Der Zugang von der Bordierhütte zum Dirrujoch und zum Hohbärghorn ist wie bei der Route auf das Hohbärghorn gesetzt (Bergwelten, Alpenverein, SummitPost, Bielefeldt). Wer diese Linie zuerst gegangen ist, steht in keiner gelesenen Quelle, deshalb Jahr, Begeher und Rang leer. Der Weg geht vom Hohbärghorn zum Hohbärgjoch runter (4218 auf 4144 m). Lagen und die Einteilung des Zugangs sind geschätzt.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Nadelgrat-Verbindung vom Hohbärghorn zum Stecknadelhorn über das Hohbärgjoch (Alpenverein: Hohbärgjoch (4144 m) bis Stecknadelhorn wenige Minuten zum Joch, dann etwa 45 Minuten über einen scharfen Felsgrat mit Stellen II bis III; Bergwelten: Hohbärghorn, kurz hinunter zum Hohbärgjoch, dann meist leichte Kletterei auf oder nahe dem Grat zum Stecknadelhorn; ein SummitPost-Tourenbucheintrag nennt heikles Abklettern kurz unter dem Gipfel Richtung Hohberghorn). Der Zugang von der Bordierhütte zum Dirrujoch und zum Hohbärghorn ist wie bei der Route auf das Hohbärghorn gesetzt (Bergwelten, Alpenverein, SummitPost, Bielefeldt). Der Weg geht vom Hohbärghorn zum Hohbärgjoch runter (4218 auf 4144 m). Lagen und die Einteilung des Zugangs sind geschätzt.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil eine Seilschaft mit Christian Klucker 1892 vom Hohberghorn über den Grat bis zur Lenzspitze ging. Ob das die erste Begehung war, bleibt offen.",
    "gesucht": [
     "Stecknadelhorn 4241 Nadelgrat Erstbesteigung 1887 Normalweg Mischabelhütte",
     "Abruf https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
-    "Abruf https://www.bergwelten.com/t/b/44002"
+    "Abruf https://www.bergwelten.com/t/b/44002",
+    "Nadelgrat Stecknadelhorn Hohberghorn Dürrenhorn erste Gesamtüberschreitung 1916 Geschichte Erstbegehung Nadelgrat Jahr",
+    "Eckenstein Zurbriggen 1887 Stecknadelhorn route Hohberghorn Dirrujoch first ascent account Nadelgrat"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_STECKNADELHORN_LEICHTESTER_WEG",
