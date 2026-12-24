@@ -1,0 +1,797 @@
+{
+ "ziel": "OBJ_HIMALAYA_BHUTAN_HIMALAYA_KULA_KANGRI",
+ "name": "Kula Kangri",
+ "hoehe": 7538,
+ "lat": 28.22722,
+ "lon": 90.61528,
+ "gestein": [
+  {
+   "was": "Massiv",
+   "gestein": "Leukogranit",
+   "fest": null,
+   "quelle": "https://www.atmos.albany.edu/facstaff/wkidd/Edwards_etal96TPhys.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 1986 (4450 m)",
+   "lat": 28.34243,
+   "lon": 90.58956,
+   "z": 4450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Basislager",
+   "lat": 28.28581,
+   "lon": 90.58469,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1",
+   "lat": 28.22651,
+   "lon": 90.58723,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2",
+   "lat": 28.2316,
+   "lon": 90.5945,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3",
+   "lat": 28.2332,
+   "lon": 90.605,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4",
+   "lat": 28.2296,
+   "lon": 90.6085,
+   "z": 7100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+  },
+  {
+   "art": "gipfel",
+   "name": "Kula Kangri",
+   "lat": 28.22722,
+   "lon": 90.61528,
+   "z": 7538,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Kula_Kangri"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KULA_KANGRI_JAPANESE_1986_ROUTE",
+   "name": "Nordflanke und Westgrat (Erstbesteigung 1986)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "C. Itani, J. Sakamoto, H. Ozaki, E. Ohtani (Universität Kobe), 21. April",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eiswand stellenweise 70°, Gipfelhang 40°",
+   "grad_uiaa": "Eis WI3",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager am gefrorenen See (5300 m)",
+     "lat": 28.28583,
+     "lon": 90.58472,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im oberen Gletscherbecken (5700 m)",
+     "lat": 28.22639,
+     "lon": 90.58722,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Westgrat (6200 m)",
+     "lat": 28.23139,
+     "lon": 90.59444,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6800 m)",
+     "lat": 28.23306,
+     "lon": 90.605,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung unter der Felswand (7000 m)",
+     "lat": 28.22889,
+     "lon": 90.60778,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (7100 m)",
+     "lat": 28.22944,
+     "lon": 90.60861,
+     "z": 7100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kula Kangri",
+     "lat": 28.22722,
+     "lon": 90.61528,
+     "z": 7538,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Marsch über den Gletscher",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    },
+    {
+     "name": "400 m hohe Eiswand aus der Nordflanke auf den Grat",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    },
+    {
+     "name": "Stufiger Westgrat mit Abbrüchen und Spalten",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    },
+    {
+     "name": "Grat bis unter die 70 m hohe Felswand",
+     "von_z": 6800,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    },
+    {
+     "name": "Querung auf der Bhutanseite um die Felswand, dann steile Schneerinne",
+     "von_z": 7000,
+     "bis_z": 7100,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198729502"
+    },
+    {
+     "name": "Eishang und scharfer Gipfelgrat unter großer Wechte",
+     "von_z": 7100,
+     "bis_z": 7538,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet",
+    "https://publications.americanalpineclub.org/articles/12198729502",
+    "https://publications.americanalpineclub.org/articles/12199529903/Asia-Tibet-Kula-Kangri-Second-Ascent"
+   ],
+   "offen": "Basislager 4450 m, Lage aller Lager am Höhenraster geschätzt. Am 22. April folgten Morinaga und Hasegawa. 1994 (Österreicher, Ebner am 1. Mai) und 1997 (Spanier) gleiche Linie; die Österreicher umgingen bei 7100 m den Vorgipfel in der Südflanke.",
+   "gesucht": [
+    "Seite geöffnet https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet (Erstbesteigung 1986)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198729502 (Kobe 1986)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199529903/Asia-Tibet-Kula-Kangri-Second-Ascent (1994 Westgrat)",
+    "Kula Kangri second ascent new route after 1986 expedition south face OR north ridge attempt"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KULA_KANGRI_WEST_RIDGE_DIRECT_2004",
+   "name": "Westgrat vom Fuß an (2004, bis 6200 m)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Japanische Expedition",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager",
+     "lat": 28.28583,
+     "lon": 90.58472,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": 28.23806,
+     "lon": 90.5875,
+     "z": 5905,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": 28.23,
+     "lon": 90.59111,
+     "z": 6042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Grat (6200 m)",
+     "lat": 28.23139,
+     "lon": 90.59444,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 5300,
+     "bis_z": 5905,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200544701"
+    },
+    {
+     "name": "Steiler unterster Grat",
+     "von_z": 5905,
+     "bis_z": 6042,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200544701"
+    },
+    {
+     "name": "Grat bis zur Stelle, wo die Route von 1986 dazukommt",
+     "von_z": 6042,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200544701"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200544701"
+   ],
+   "offen": "Belegt ist nur, dass 2004 der erste steile Gratabschnitt bis zu einem Lager auf 6200 m eröffnet wurde. Gleichzeitig versuchten Franzosen und Dänen den Westgrat (Dänen bis etwa 6500 m). Verlauf geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200544701 (Westgrat 2004)",
+    "Kula Kangri 2004 west ridge attempt Japanese direct lower ridge"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_KULA_KANGRI_SOUTHEAST_SPUR_1937_CLAIMED_ROUTE",
+   "name": "Südostsporn (Listeneintrag \"1937\", nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Unbekannt",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gletscher südöstlich",
+     "lat": 28.2,
+     "lon": 90.625,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Sporns",
+     "lat": 28.21,
+     "lon": 90.62,
+     "z": 5520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Sporns",
+     "lat": 28.22,
+     "lon": 90.62,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kula Kangri",
+     "lat": 28.22722,
+     "lon": 90.61528,
+     "z": 7538,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5300,
+     "bis_z": 5520,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kula_Kangri"
+    },
+    {
+     "name": "Steiler Sporn (geschätzt)",
+     "von_z": 5520,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kula_Kangri"
+    },
+    {
+     "name": "Südwand unter dem Gipfel (geschätzt)",
+     "von_z": 6400,
+     "bis_z": 7538,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kula_Kangri"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Kula_Kangri",
+    "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+   ],
+   "offen": "Für eine Besteigung oder einen Versuch 1937 am Kula Kangri fand sich keine Quelle. Vermutlich eine Verwechslung mit dem Chomolhari, den F. Spencer Chapman 1937 über den Südostsporn bestieg. Die Linie ist vollständig geschätzt, nur die Seite stammt aus dem Listennamen.",
+   "gesucht": [
+    "Kula Kangri 1937 Spencer Chapman claim southeast spur first ascent",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Kula_Kangri (keine Angabe zu 1937)",
+    "Seite geöffnet https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet (frühere Erkundungen)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KULA_KANGRI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat (Route von 1986)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Siehe Route von 1986",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eiswand stellenweise 70°",
+   "grad_uiaa": "Eis WI3",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager am gefrorenen See (5300 m)",
+     "lat": 28.28583,
+     "lon": 90.58472,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im oberen Gletscherbecken (5700 m)",
+     "lat": 28.22639,
+     "lon": 90.58722,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Westgrat (6200 m)",
+     "lat": 28.23139,
+     "lon": 90.59444,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6800 m)",
+     "lat": 28.23306,
+     "lon": 90.605,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung unter der Felswand (7000 m)",
+     "lat": 28.22889,
+     "lon": 90.60778,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (7100 m)",
+     "lat": 28.22944,
+     "lon": 90.60861,
+     "z": 7100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kula Kangri",
+     "lat": 28.22722,
+     "lon": 90.61528,
+     "z": 7538,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Marsch über den Gletscher",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    },
+    {
+     "name": "400 m hohe Eiswand aus der Nordflanke auf den Grat",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    },
+    {
+     "name": "Stufiger Westgrat mit Abbrüchen und Spalten",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    },
+    {
+     "name": "Grat bis unter die 70 m hohe Felswand",
+     "von_z": 6800,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    },
+    {
+     "name": "Querung auf der Bhutanseite um die Felswand, dann steile Schneerinne",
+     "von_z": 7000,
+     "bis_z": 7100,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198729502"
+    },
+    {
+     "name": "Eishang und scharfer Gipfelgrat unter großer Wechte",
+     "von_z": 7100,
+     "bis_z": 7538,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet",
+    "https://publications.americanalpineclub.org/articles/12199529903/Asia-Tibet-Kula-Kangri-Second-Ascent"
+   ],
+   "offen": "Laut den Österreichern 1994 der einzige nicht von selbst gefährliche Weg.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199529903/Asia-Tibet-Kula-Kangri-Second-Ascent (üblicher Weg)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_KULA_KANGRI_JAPANESE_1986_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KULA_KANGRI_ABSTIEG",
+   "name": "Abstieg über Westgrat und Nordflanke",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Siehe Aufstieg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein eigener Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager",
+     "lat": 28.28583,
+     "lon": 90.58472,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": 28.22639,
+     "lon": 90.58722,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 28.23139,
+     "lon": 90.59444,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 28.23306,
+     "lon": 90.605,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kula Kangri",
+     "lat": 28.22722,
+     "lon": 90.61528,
+     "z": 7538,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher hinaus",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    },
+    {
+     "name": "Eiswand an Fixseilen abseilen",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet",
+     "abseilen": true,
+     "hoehe_m": 400
+    },
+    {
+     "name": "Stufiger Grat",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    },
+    {
+     "name": "Gipfelgrat, Querung und Lager 4",
+     "von_z": 6800,
+     "bis_z": 7538,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
+   ],
+   "offen": "Abstieg auf dem Aufstiegsweg. Lagen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet (Rückweg)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
