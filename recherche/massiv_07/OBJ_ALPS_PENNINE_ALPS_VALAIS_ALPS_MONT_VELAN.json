@@ -78,10 +78,10 @@
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "erstbegeher": "nicht bekannt (SAC: unbekannt, wer die Route zuerst ging)",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD, 2a (SAC), PD 2 (UKC), 4,5 bis 5 Stunden, 1173 m Aufstieg und 86 m Abstieg (SAC)",
    "grad_uiaa": "Fels II, Eis 40 Grad, geschätzt",
    "wert_fels": 2,
@@ -214,14 +214,18 @@
     "https://summitpost.org/normal-route-cab-du-velan/161214",
     "https://www.ukclimbing.com/logbook/c.php?i=203569",
     "https://summitpost.org/mont-velan-all-northern-routes-from-east-northeast/1047414",
-    "https://summitpost.org/mont-v-lan/152711"
+    "https://summitpost.org/mont-v-lan/152711",
+    "https://www.velan.ch/historique-de-la-cabane-du-velan-fr107.html",
+    "https://www.summitpost.org/mont-velan-or-v-lan-3734m-seven-routes-for-four-valleys-4-normals-3-standards/948056"
    ],
    "gesucht": [
     "Mont Vélan normal route Cabane de Valsorey Cabane Vélan first ascent 1779 Murith Glacier de Valsorey grade PD",
     "Mont Vélan Col d'Annibal Murith 1779 west face route description Italian side Menouve Hannibal Col",
-    "Mont Vélan north face Tseudet glacier central spur Cabane de Valsorey grade AD 1939 route"
+    "Mont Vélan north face Tseudet glacier central spur Cabane de Valsorey grade AD 1939 route",
+    "Mont Vélan voie normale cabane du Vélan col de la Gouille première ascension versant nord-est histoire Murith 1779 1946 cabane",
+    "Cabane du Vélan historique 1944 construction voie normale col de la Gouille 1824 Gran Plan itinéraire Valsorey histoire"
    ],
-   "offen": "Der Dateneintrag heißt Südwestgrat, die Normalroute ist aber die Nordostflanke über den Col de la Gouille, so steht sie bei SAC. Sie wird dem Eintrag zugeordnet. Die Hütte stand nach SummitPost erst nach 1945, die alte Route von 1824 und 1826 lief von Gran Plan über den Valsorey-Gletscher auf dieselbe Linie. Der Abstieg von 50 m am Col (86 m insgesamt nach SAC) ist nicht als eigener Abschnitt eingetragen. Höhen: Hütte 2642 m (SAC, SummitPost nennt 2569 m), Col 3148 m (SAC) und 3149 m (SummitPost), Gipfel 3720 m (SAC-Text), 3722 m (SAC-Titel), 3727 m (Wikipedia) und 3734 m (SummitPost), die Liste führt 3765 m. Lage der Wegpunkte aus dem Höhengitter geschätzt, die Namen Tête de Riondet und Col des Chamois sind nicht als Wegpunkte eingetragen."
+   "offen": "Der Dateneintrag heißt Südwestgrat, die Normalroute ist aber die Nordostflanke über den Col de la Gouille, so steht sie bei SAC. Sie wird dem Eintrag zugeordnet. Die Hütte stand nach SummitPost erst nach 1945, die alte Route von 1824 und 1826 lief von Gran Plan über den Valsorey-Gletscher auf dieselbe Linie. Der Abstieg von 50 m am Col (86 m insgesamt nach SAC) ist nicht als eigener Abschnitt eingetragen. Höhen: Hütte 2642 m (SAC, SummitPost nennt 2569 m), Col 3148 m (SAC) und 3149 m (SummitPost), Gipfel 3720 m (SAC-Text), 3722 m (SAC-Titel), 3727 m (Wikipedia) und 3734 m (SummitPost), die Liste führt 3765 m. Lage der Wegpunkte aus dem Höhengitter geschätzt, die Namen Tête de Riondet und Col des Chamois sind nicht als Wegpunkte eingetragen. Nachtrag 1963. vor_1963 true: Der obere Teil über den Valsorey-Gletscher wurde schon 1824 und 1826 begangen, und die Cabane du Vélan, Ausgangspunkt des Wegs über den Col de la Gouille, wurde im September 1944 eingeweiht. Wann zuerst über den Col gegangen wurde, ist nicht gefunden."
   },
   {
    "id": "ROUTE_MONT_V_LAN_NORTH_FACE",

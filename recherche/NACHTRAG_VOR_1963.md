@@ -27,7 +27,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Couloir de la Table vom Refuge Albert Premier zum Col Purtscheller und zum Gipfel (`ROUTE_AIGUILLE_DU_TOUR_COULOIR_DE_LA_TABLE`)
 - [x] Aiguille de Bionnassay, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BIONNASSAY.json`
   - Überschreitung Bionnassay bis Mont Blanc (Aufstieg über den Südgrat) (`ROUTE_AIGUILLE_DE_BIONNASSAY_BIONNASSAYMONT_BLANC_TRAVERSE`)
-- [ ] Mont Vélan, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_VELAN.json`
+- [x] Mont Vélan, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_VELAN.json`
   - Normalweg Nordostflanke von der Cabane du Vélan über den Col de la Gouille (`ROUTE_MONT_V_LAN_SOUTHWEST_RIDGE_NORMAL_ROUTE`)
 - [ ] Dômes de Miage, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOMES_DE_MIAGE.json`
   - Vollständige Überschreitung der Dômes, Ostende von der Durier-Hütte zum Hauptdom (`ROUTE_DOMES_DE_MIAGE_COMPLETE_DOMES_DE_MIAGE_TRAVERSE_TO_REFUGE_DURIER`)
