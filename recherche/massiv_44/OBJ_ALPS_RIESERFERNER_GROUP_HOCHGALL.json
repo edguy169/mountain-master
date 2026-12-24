@@ -67,6 +67,27 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Abzweig vom Hartdegen-Weg",
+     "lat": 46.922,
+     "lon": 12.116,
+     "z": 2311,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "See in der Geröllmulde",
+     "lat": 46.918,
+     "lon": 12.126,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat des Grauen Nöckls",
+     "lat": 46.9148,
+     "lon": 12.1335,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Graues Nöckl",
      "lat": 46.914,
      "lon": 12.1365,
@@ -81,10 +102,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Nordwestgrat",
-     "lat": 46.9124,
-     "lon": 12.1395,
-     "z": 3250,
+     "name": "Beginn der Platten",
+     "lat": 46.9121,
+     "lon": 12.1398,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher oberer Grat",
+     "lat": 46.9117,
+     "lon": 12.1406,
+     "z": 3410,
      "genau": "geschätzt"
     },
     {
@@ -92,28 +120,76 @@
      "lat": 46.91142,
      "lon": 12.14117,
      "z": 3436,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg und Westgrat des Nöckls",
+     "name": "Hartdegen-Weg bis zum Taleinschnitt",
      "von_z": 2276,
-     "bis_z": 3084,
-     "baustein": "Leichter Fels",
-     "fels": 2,
+     "bis_z": 2311,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf"
+    },
+    {
+     "name": "Steigspuren über Wiesen und Gletscherschliff",
+     "von_z": 2311,
+     "bis_z": 2560,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf"
+    },
+    {
+     "name": "Steile Schutthänge und Blöcke",
+     "von_z": 2560,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochgall"
+     "quelle": "https://www.gulliver.it/?p=493994"
     },
     {
-     "name": "Abstieg in die Scharte",
+     "name": "Blockgrat mit Kletterstellen I bis II",
+     "von_z": 2900,
+     "bis_z": 3084,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf"
+    },
+    {
+     "name": "Ausgesetzt hinunter, Drahtseil oder 35 m Abseilen",
      "von_z": 3084,
      "bis_z": 3050,
      "baustein": "Felsgrat",
@@ -121,56 +197,74 @@
      "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
-     "haken": 2,
+     "haken": 4,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochgall"
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
     },
     {
-     "name": "Grat unten",
+     "name": "Gratschneide oder rechts davon, I bis II, lose Blöcke",
      "von_z": 3050,
-     "bis_z": 3250,
+     "bis_z": 3330,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochgall"
-    },
-    {
-     "name": "Platten unter dem höchsten Punkt",
-     "von_z": 3250,
-     "bis_z": 3436,
-     "baustein": "Platte",
-     "fels": 3,
-     "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 2,
      "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
+    },
+    {
+     "name": "Glatte Platten mit Drahtseil",
+     "von_z": 3330,
+     "bis_z": 3410,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochgall"
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
+    },
+    {
+     "name": "Flacher schmaler Grat",
+     "von_z": 3410,
+     "bis_z": 3436,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Hochgall",
     "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf",
+    "https://www.gulliver.it/?p=493994",
+    "https://de.wikipedia.org/wiki/Hochgall",
     "https://summitpost.org/mountain/152740"
    ],
-   "offen": "Hinter dem Grauen Nöckl geht es runter. Punkte geschätzt",
+   "offen": "Das alte Seil am Grauen Nöckl wurde 2025 entfernt. Die Platten sind frei etwa IV-, mit Drahtseil leichter. Lage und einige Höhen geschätzt. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Hochgall Nordwestgrat Normalweg Erstbesteigung 1854 Hermann von Acken Nordwand Erstbegehung Barmer Hütte",
-    "Hochgall Nordwand Erstbegehung Eiswand Barmer Hütte Nordostgrat Schwierigkeit",
+    "Hochgall Nordwestgrat Kasseler Hütte Graues Nöckl Scharte Platten Beschreibung Höhenmeter",
+    "Collalto Hochgall cresta nord-ovest rifugio Roma Kasseler Grauer Nöckl via normale descrizione",
     "Hochgall Barmer Hütte Normalweg Ostflanke Nordostgrat Kasseler Hütte Graues Nöckl Gehzeit"
    ],
    "vor_1963": true,
@@ -200,6 +294,27 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Abzweig vom Hartdegen-Weg",
+     "lat": 46.922,
+     "lon": 12.116,
+     "z": 2311,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "See in der Geröllmulde",
+     "lat": 46.918,
+     "lon": 12.126,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat des Grauen Nöckls",
+     "lat": 46.9148,
+     "lon": 12.1335,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Graues Nöckl",
      "lat": 46.914,
      "lon": 12.1365,
@@ -214,10 +329,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Nordwestgrat",
-     "lat": 46.9124,
-     "lon": 12.1395,
-     "z": 3250,
+     "name": "Beginn der Platten",
+     "lat": 46.9121,
+     "lon": 12.1398,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher oberer Grat",
+     "lat": 46.9117,
+     "lon": 12.1406,
+     "z": 3410,
      "genau": "geschätzt"
     },
     {
@@ -225,28 +347,76 @@
      "lat": 46.91142,
      "lon": 12.14117,
      "z": 3436,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg und Westgrat des Nöckls",
+     "name": "Hartdegen-Weg bis zum Taleinschnitt",
      "von_z": 2276,
-     "bis_z": 3084,
-     "baustein": "Leichter Fels",
-     "fels": 2,
+     "bis_z": 2311,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf"
+    },
+    {
+     "name": "Steigspuren über Wiesen und Gletscherschliff",
+     "von_z": 2311,
+     "bis_z": 2560,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf"
+    },
+    {
+     "name": "Steile Schutthänge und Blöcke",
+     "von_z": 2560,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochgall"
+     "quelle": "https://www.gulliver.it/?p=493994"
     },
     {
-     "name": "Abstieg in die Scharte",
+     "name": "Blockgrat mit Kletterstellen I bis II",
+     "von_z": 2900,
+     "bis_z": 3084,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf"
+    },
+    {
+     "name": "Ausgesetzt hinunter, Drahtseil oder 35 m Abseilen",
      "von_z": 3084,
      "bis_z": 3050,
      "baustein": "Felsgrat",
@@ -254,59 +424,79 @@
      "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
-     "haken": 2,
+     "haken": 4,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochgall"
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
     },
     {
-     "name": "Grat unten",
+     "name": "Gratschneide oder rechts davon, I bis II, lose Blöcke",
      "von_z": 3050,
-     "bis_z": 3250,
+     "bis_z": 3330,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochgall"
-    },
-    {
-     "name": "Platten unter dem höchsten Punkt",
-     "von_z": 3250,
-     "bis_z": 3436,
-     "baustein": "Platte",
-     "fels": 3,
-     "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 2,
      "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
+    },
+    {
+     "name": "Glatte Platten mit Drahtseil",
+     "von_z": 3330,
+     "bis_z": 3410,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hochgall"
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
+    },
+    {
+     "name": "Flacher schmaler Grat",
+     "von_z": 3410,
+     "bis_z": 3436,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Hochgall",
-    "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
+    "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf",
+    "https://www.gulliver.it/?p=493994",
+    "https://summitpost.org/mountain/152740"
    ],
    "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt. Hinter dem Grauen Nöckl geht es runter",
    "gesucht": [
-    "Hochgall Nordwestgrat Normalweg Erstbesteigung 1854 Hermann von Acken Nordwand Erstbegehung Barmer Hütte",
-    "Hochgall Nordwand Erstbegehung Eiswand Barmer Hütte Nordostgrat Schwierigkeit",
+    "Hochgall Nordwestgrat Kasseler Hütte Graues Nöckl Scharte Platten Beschreibung Höhenmeter",
+    "Collalto Hochgall cresta nord-ovest rifugio Roma Kasseler Grauer Nöckl via normale descrizione",
     "Hochgall Barmer Hütte Normalweg Ostflanke Nordostgrat Kasseler Hütte Graues Nöckl Gehzeit"
    ],
    "vor_1963": true,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_HOCHGALL_NORTHWEST_RIDGE"
   },
   {
    "id": "MM_NEU_HOCHGALL_ABSTIEG",
@@ -332,6 +522,27 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Abzweig vom Hartdegen-Weg",
+     "lat": 46.922,
+     "lon": 12.116,
+     "z": 2311,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "See in der Geröllmulde",
+     "lat": 46.918,
+     "lon": 12.126,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat des Grauen Nöckls",
+     "lat": 46.9148,
+     "lon": 12.1335,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Graues Nöckl",
      "lat": 46.914,
      "lon": 12.1365,
@@ -346,10 +557,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Nordwestgrat",
-     "lat": 46.9124,
-     "lon": 12.1395,
-     "z": 3250,
+     "name": "Beginn der Platten",
+     "lat": 46.9121,
+     "lon": 12.1398,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher oberer Grat",
+     "lat": 46.9117,
+     "lon": 12.1406,
+     "z": 3410,
      "genau": "geschätzt"
     },
     {
@@ -357,28 +575,76 @@
      "lat": 46.91142,
      "lon": 12.14117,
      "z": 3436,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg und Westgrat des Nöckls",
+     "name": "Hartdegen-Weg bis zum Taleinschnitt",
      "von_z": 2276,
-     "bis_z": 3084,
-     "baustein": "Leichter Fels",
-     "fels": 2,
+     "bis_z": 2311,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf"
+    },
+    {
+     "name": "Steigspuren über Wiesen und Gletscherschliff",
+     "von_z": 2311,
+     "bis_z": 2560,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf"
+    },
+    {
+     "name": "Steile Schutthänge und Blöcke",
+     "von_z": 2560,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
+     "quelle": "https://www.gulliver.it/?p=493994"
     },
     {
-     "name": "Abstieg in die Scharte",
+     "name": "Blockgrat mit Kletterstellen I bis II",
+     "von_z": 2900,
+     "bis_z": 3084,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf"
+    },
+    {
+     "name": "Ausgesetzt hinunter, Drahtseil oder 35 m Abseilen",
      "von_z": 3084,
      "bis_z": 3050,
      "baustein": "Felsgrat",
@@ -386,7 +652,7 @@
      "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
-     "haken": 2,
+     "haken": 4,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
@@ -394,34 +660,50 @@
      "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
     },
     {
-     "name": "Grat unten",
+     "name": "Gratschneide oder rechts davon, I bis II, lose Blöcke",
      "von_z": 3050,
-     "bis_z": 3250,
+     "bis_z": 3330,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 2,
-     "haken": 1,
+     "haken": 2,
      "fest": "normal",
      "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
+    },
+    {
+     "name": "Glatte Platten mit Drahtseil",
+     "von_z": 3330,
+     "bis_z": 3410,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
     },
     {
-     "name": "Platten unter dem höchsten Punkt",
-     "von_z": 3250,
+     "name": "Flacher schmaler Grat",
+     "von_z": 3410,
      "bis_z": 3436,
-     "baustein": "Platte",
-     "fels": 3,
+     "baustein": "Felsgrat",
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 2,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
      "fest": "normal",
-     "markant": true,
-     "gefahr": null,
+     "markant": false,
+     "gefahr": "wechte",
      "alle_tage": null,
      "quelle": "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b"
     }
@@ -429,12 +711,16 @@
    "stufe": "A",
    "quellen": [
     "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b",
-    "https://planetoutdoor.de/touren/hochtouren/hochgall"
+    "https://planetoutdoor.de/touren/hochtouren/hochgall",
+    "https://de.wikipedia.org/wiki/Hochgall",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/8nRgKCn0imdext0KYlS8FA/hochgall.pdf",
+    "https://www.gulliver.it/?p=493994",
+    "https://summitpost.org/mountain/152740"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Hochgall Nordwestgrat Normalweg Erstbesteigung 1854 Hermann von Acken Nordwand Erstbegehung Barmer Hütte",
-    "Hochgall Nordwand Erstbegehung Eiswand Barmer Hütte Nordostgrat Schwierigkeit",
+    "Hochgall Nordwestgrat Kasseler Hütte Graues Nöckl Scharte Platten Beschreibung Höhenmeter",
+    "Collalto Hochgall cresta nord-ovest rifugio Roma Kasseler Grauer Nöckl via normale descrizione",
     "Hochgall Barmer Hütte Normalweg Ostflanke Nordostgrat Kasseler Hütte Graues Nöckl Gehzeit"
    ],
    "vor_1963": null,
@@ -449,7 +735,7 @@
    "erstbegeher": "A. von Böhm, von Schneider-Ernstheim, J. und B. Außerhofer (8. August 1876)",
    "rang_bis_1962": 2,
    "frei_bis_1962": true,
-   "grad_original": "III-, Eis bis 45 Grad",
+   "grad_original": "III-, Eis bis 42 Grad",
    "grad_uiaa": "III",
    "wert_fels": 3,
    "wert_eis": 2,
@@ -464,24 +750,38 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Gletscherrest unter der Ostflanke",
-     "lat": 46.914,
-     "lon": 12.152,
-     "z": 3000,
+     "name": "Kurz vor der Riepenscharte",
+     "lat": 46.9155,
+     "lon": 12.156,
+     "z": 2900,
      "genau": "geschätzt"
     },
     {
-     "name": "Ostflanke",
-     "lat": 46.9125,
-     "lon": 12.147,
-     "z": 3200,
+     "name": "Randkluft unter der großen Rinne",
+     "lat": 46.9137,
+     "lon": 12.15,
+     "z": 3050,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordostgrat",
-     "lat": 46.9122,
-     "lon": 12.1435,
-     "z": 3330,
+     "name": "Ende der Rinne links von Punkt 3354",
+     "lat": 46.9124,
+     "lon": 12.1452,
+     "z": 3354,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Erhebung im Firngrat",
+     "lat": 46.912,
+     "lon": 12.1428,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefe schmale Scharte",
+     "lat": 46.9118,
+     "lon": 12.1422,
+     "z": 3380,
      "genau": "geschätzt"
     },
     {
@@ -489,85 +789,118 @@
      "lat": 46.91142,
      "lon": 12.14117,
      "z": 3436,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Markierter Weg Richtung Riepenscharte",
      "von_z": 2610,
-     "bis_z": 3000,
+     "bis_z": 2900,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/mountain/152740"
+     "quelle": "https://summitpost.org/austrian-normal-route/161282"
     },
     {
-     "name": "Firn zur Flanke",
-     "von_z": 3000,
-     "bis_z": 3200,
-     "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
+     "name": "Patscher Kees an der rechten Seite",
+     "von_z": 2900,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/austrian-normal-route/161282"
+    },
+    {
+     "name": "Randkluft und breite Rinne bis 42 Grad",
+     "von_z": 3050,
+     "bis_z": 3354,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/mountain/152740"
+     "quelle": "https://summitpost.org/austrian-normal-route/161282"
     },
     {
-     "name": "Eisrinnen und Fels",
-     "von_z": 3200,
-     "bis_z": 3330,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
+     "name": "Scharfer Firngrat, Wechten rechts",
+     "von_z": 3354,
+     "bis_z": 3400,
+     "baustein": "Firngrat",
+     "fels": 0,
      "eis": 2,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/mountain/152740"
+     "quelle": "https://summitpost.org/austrian-normal-route/161282"
     },
     {
-     "name": "Nordostgrat",
-     "von_z": 3330,
-     "bis_z": 3436,
+     "name": "Rund 20 m hinab in die Scharte, III-",
+     "von_z": 3400,
+     "bis_z": 3380,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 60,
      "griffe": 2,
-     "haken": 1,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/mountain/152740"
+     "quelle": "https://summitpost.org/austrian-normal-route/161282"
+    },
+    {
+     "name": "Fels II und oberer Grat",
+     "von_z": 3380,
+     "bis_z": 3436,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/austrian-normal-route/161282"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/austrian-normal-route/161282",
     "https://summitpost.org/mountain/152740",
     "https://planetoutdoor.de/touren/hochtouren/hochgall"
    ],
-   "offen": "Punkte geschätzt",
+   "offen": "Die Quelle von summitpost nennt 42 Grad in der Rinne. Lage und einige Höhen geschätzt. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Hochgall Nordwestgrat Normalweg Erstbesteigung 1854 Hermann von Acken Nordwand Erstbegehung Barmer Hütte",
-    "Hochgall Nordwand Erstbegehung Eiswand Barmer Hütte Nordostgrat Schwierigkeit",
-    "Hochgall Barmer Hütte Normalweg Ostflanke Nordostgrat Kasseler Hütte Graues Nöckl Gehzeit"
+    "Hochgall Nordostgrat Barmer Hütte Ostflanke Anstieg Beschreibung Kletterstellen",
+    "Hochgall Barmer Hütte Normalweg Ostflanke Nordostgrat Kasseler Hütte Graues Nöckl Gehzeit",
+    "Hochgall Nordwand Erstbegehung Eiswand Barmer Hütte Nordostgrat Schwierigkeit"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -583,8 +916,8 @@
    "frei_bis_1962": true,
    "grad_original": "50 bis 55 Grad, 300 m",
    "grad_uiaa": "II",
-   "wert_fels": 2,
-   "wert_eis": 4,
+   "wert_fels": 1,
+   "wert_eis": 3,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -596,7 +929,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Gletscher unter der Nordwand",
+     "name": "Spaltenzone unter der Wand",
      "lat": 46.917,
      "lon": 12.137,
      "z": 2900,
@@ -610,10 +943,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte",
-     "lat": 46.913,
-     "lon": 12.1408,
-     "z": 3270,
+     "name": "Ausstiegsrinne am oberen Grat",
+     "lat": 46.9118,
+     "lon": 12.141,
+     "z": 3400,
      "genau": "geschätzt"
     },
     {
@@ -621,71 +954,72 @@
      "lat": 46.91142,
      "lon": 12.14117,
      "z": 3436,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Gewelltes Gelände dem Berg entgegen",
      "von_z": 2276,
      "bis_z": 2900,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/hochgall-nordwand/"
     },
     {
-     "name": "Gletscher",
+     "name": "Spaltenzone weit links umgehen",
      "von_z": 2900,
      "bis_z": 3100,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 25,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/hochgall-nordwand/"
     },
     {
-     "name": "Untere Eiswand",
+     "name": "Randkluft und Wand 50 bis 55 Grad, oben Rinne",
      "von_z": 3100,
-     "bis_z": 3270,
+     "bis_z": 3400,
      "baustein": "Eiswand",
-     "fels": 2,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 2,
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/eisklettern/hochgall-nordwand/"
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/hochgall-nordwand/",
+     "laenge_m": 300
     },
     {
-     "name": "Obere Eiswand",
-     "von_z": 3270,
+     "name": "Schmaler Grat mit wenigen Schritten",
+     "von_z": 3400,
      "bis_z": 3436,
-     "baustein": "Eiswand",
-     "fels": 2,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 2,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "lawine",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/hochgall-nordwand/"
     }
@@ -693,13 +1027,12 @@
    "stufe": "B",
    "quellen": [
     "https://www.bergsteigen.com/touren/eisklettern/hochgall-nordwand/",
+    "https://www.alpenverein.de/artikel/klassiker-hochgall-nordwestgrat_718217a1-68c6-471d-a35f-245d5a085c4b",
     "https://www.ukclimbing.com/logbook/crag.php?id=29080"
    ],
-   "offen": "Jahr nicht gefunden, heute weitgehend ausgeapert. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Die Ausstiegsrinne ist oft ausgeapert, nach Alpenvereinsbericht ist die ganze Wand weitgehend ausgeapert. Lage der Punkte geschätzt",
    "gesucht": [
-    "Hochgall Nordwestgrat Normalweg Erstbesteigung 1854 Hermann von Acken Nordwand Erstbegehung Barmer Hütte",
-    "Hochgall Nordwand Erstbegehung Eiswand Barmer Hütte Nordostgrat Schwierigkeit",
-    "Hochgall Barmer Hütte Normalweg Ostflanke Nordostgrat Kasseler Hütte Graues Nöckl Gehzeit"
+    "Hochgall Nordwand Eiswand Kasseler Hütte Einstieg Ausstieg Tourenbericht"
    ],
    "vor_1963": true
   }
