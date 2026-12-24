@@ -1,3 +1,4 @@
+using System.Text.Json.Nodes;
 using MountainMaster.Kern;
 using MountainMaster.Kern.Entscheiden;
 using MountainMaster.Kern.Leiten;
@@ -71,40 +72,66 @@ public static class ExpeditionTests
 
     /// <summary>Plätze, an denen am Everest wirklich Lager standen (daten der Vorlage lagerzahl.py).</summary>
     public static readonly double[] Plaetze = { 6060, 6400, 6950, 7250, 7450, 8000 };
-    public static Expedition Neu(int nr, int kletterer, int traeger, Wesen leiter = Wesen.Keines, int tage = 75, int koennen = 6, double gefahr = 1, bool flasche = true, Zielgewicht ziel = Zielgewicht.Gross, int spieler = -1, double basis = 5300, double gipfel = 8850)
+    public static Expedition Neu(int nr, int kletterer, int traeger, Wesen leiter = Wesen.Keines, int tage = 75, int koennen = 6, double gefahr = 1, bool flasche = true, Zielgewicht ziel = Zielgewicht.Gross, int spieler = -1, double basis = 5300, double gipfel = 8850) => Baue(nr, kletterer, traeger, leiter, tage, koennen, gefahr, flasche, ziel, spieler, basis, gipfel).E;
+    public static (Expedition E, Testberg Berg, Zufall Wurf) Baue(int nr, int kletterer, int traeger, Wesen leiter = Wesen.Keines, int tage = 75, int koennen = 6, double gefahr = 1, bool flasche = true, Zielgewicht ziel = Zielgewicht.Gross, int spieler = -1, double basis = 5300, double gipfel = 8850)
     {
         var w = new Zufall($"expedition|{nr}"); var kern = KletterHilfe.Kern; var alle = kern.Eigenschaften; var beginn = new DateOnly(1963, 3, 21); var t = Team(kletterer, traeger, w, koennen, ziel, leiter);
         var teil = t.Select(m => { var ko = new Koerper(m.Wer, KoerperHilfe.Regeln); KoerperHilfe.Regeln.BeginneTour(ko, w, beginn, basis); double[] v = Enumerable.Range(0, 200).Select(_ => Math.Clamp(w.Gauss(60, 11), 0, 100)).ToArray(); return new Expeditionsteilnehmer(new Mitglied(new MountainMaster.Kern.Bewegung.Geher(m.Wer, ko), m.Person.Wesen) { Ziel = ziel, Vertraut = i => v[i], Mag = i => v[199 - i], Spieler = m.Nummer == spieler }) { Hochtraeger = m.Hochtraeger }; }).ToList();
         var plan = Planer.Value.Plane(t[0].Person, t, basis == 5300 ? Everest(5, flasche, nur: Plaetze) : Everest(5, flasche, basis, gipfel, 1.3, Gipfelgelaende.GratUndFirn), 1963, flasche)!; var berg = new Testberg(plan.Hoehen.Prepend(basis).ToArray(), gipfel, beginn, w, gefahr);
-        return new Expedition(Planer.Value, KoerperHilfe.Regeln, Umkehrtouren.G.Value, new Basislagerregeln(JahrTests.Daten["expedition"]), berg, plan, teil, 1, beginn, tage, 0, g => g.Platz, w) { Gipfelhoehe = gipfel, Gehtage = 18 };
+        return (new Expedition(Planer.Value, KoerperHilfe.Regeln, Umkehrtouren.G.Value, new Basislagerregeln(JahrTests.Daten["expedition"]), berg, plan, teil, 1, beginn, tage, 0, g => g.Platz, w) { Gipfelhoehe = gipfel, Gehtage = 18 }, berg, w);
     }
 
+    /// <summary>Everest 1963 mit 12 Kletterern und 20 Hochträgern: Der Vorschlag würfelt nicht, jeder hat genau einen Auftrag, niemand sitzt ohne Essen oder ausgekühlt oben herum, und niemand steht in einem Lager ohne Zelte.</summary>
     [Pruefung]
     public static void Eine_Expedition_Tag_fuer_Tag()
     {
-        var e = Neu(1, 12, 20); int gemeldet = 0; e.Diag = q => Console.WriteLine("          GIPFEL " + q);
-        while (e.Stand == Expeditionsstand.Laeuft)
+        for (int nr = 1; nr <= 6; nr++)
         {
-            var tag = e.TagNr; var a = e.Vorschlag(); if (e.Angriff is { } an) Console.WriteLine($"          ANGRIFF Tag {tag + 1} {e.Berg.Wetter(e.Heute)} zurueck {an.Zurueck} gewartet {an.Gewartet} Weg {string.Join(",", an.Weg)} Gipfeletappe {e.Berg.Etappe(e.Letztes, e.Heute, true).Stunden:0.0} h: " + string.Join(" | ", an.Leute.Select(e.Von).Select(x => $"{x.Nummer}@{x.Wo} E{x.M.Koerper.Energie:0}/{x.M.Koerper.Obergrenze:0} K{x.M.Koerper.Hoehenkrankheit:0} A{x.M.Koerper.Anpassung:0} {(x.Da ? a.First(q => q.Wer == x.Nummer).Was.ToString() + a.First(q => q.Wer == x.Nummer).Nach : "weg")}"))); if (e.Lager[^2].Steht) Console.WriteLine($"          DIAG Tag {tag + 1} {e.Berg.Wetter(e.Heute)} Pause {e.PauseBis - tag} Weg {e.Lager[^1].Weg:0.0} Fl {e.Lager[^2].Flaschen:0.0} Essen {e.Lager[^2].Rationen:0} " + string.Join(" | ", e.Da.Where(x => x.Wo == e.Letztes - 1).Select(x => $"{x.Nummer}@{x.Wo} E{x.M.Koerper.Energie:0}/{x.M.Koerper.Obergrenze:0} P{x.Pause} A{x.M.Koerper.Anpassung:0} t{e.Wegteil(x, x.Wo + 1):0.0} {a.First(q => q.Wer == x.Nummer).Was}{a.First(q => q.Wer == x.Nummer).Nach}"))); Ist.Wahr(a.SequenceEqual(e.Vorschlag()), "der Vorschlag ist beim zweiten Ansehen derselbe"); Ist.Gleich(e.Da.Count(), a.Select(x => x.Wer).Distinct().Count(), "jeder hat genau einen Auftrag"); e.Tag();
-            Console.WriteLine($"       Tag {tag + 1,2} {e.Berg.Wetter(e.Heute.AddDays(-1)),-8} " + string.Join(" ", e.Lager.Skip(1).Select(l => $"{(l.Steht ? "" : "-")}{l.MaterialKg + l.Rationen + l.Flaschen * 6:0}")) + " | " + string.Join(", ", a.GroupBy(x => (x.Was, x.Von, x.Nach)).OrderBy(g => g.Key).Select(g => $"{g.Count()} {g.Key.Was} {g.Key.Von}>{g.Key.Nach}")) + " | " + string.Join(" ", e.Ereignisse.Skip(gemeldet).Select(x => x.Kennung[5..]).GroupBy(x => x).Select(g => g.Count() > 1 ? g.Key + "x" + g.Count() : g.Key))); gemeldet = e.Ereignisse.Count;
+            var e = Neu(nr, 12, 20); long gelesen = Dateizugriff.Gelesen + Dateizugriff.Geschrieben; var kalt = new Dictionary<int, int>();
+            while (e.Stand == Expeditionsstand.Laeuft)
+            {
+                var a = e.Vorschlag(); Ist.Wahr(a.SequenceEqual(e.Vorschlag()), "der Vorschlag ist beim zweiten Ansehen derselbe"); Ist.Gleich(e.Da.Count(), a.Select(x => x.Wer).Distinct().Count(), "jeder hat genau einen Auftrag"); Ist.Gleich(a.Count, a.Select(x => x.Wer).Distinct().Count(), "keiner hat zwei"); e.Tag();
+                foreach (var x in e.Da.Where(x => x.Wo > 0)) { Ist.Wahr(x.OhneEssen <= 3, $"Nr. {x.Nummer} hungert nicht tagelang"); kalt[x.Nummer] = x.M.Koerper.Wie(Zustandsart.Unterkuehlung) >= Stufe.Mittel ? kalt.GetValueOrDefault(x.Nummer) + 1 : 0; Ist.Wahr(kalt[x.Nummer] <= 5, $"Nr. {x.Nummer} bleibt nicht ausgekühlt oben"); }
+            }
+            Ist.Gleich(gelesen, Dateizugriff.Gelesen + Dateizugriff.Geschrieben, "keine Dateizugriffe beim Rechnen");
+            Console.WriteLine($"       Lauf {nr}: {e.Stand} an Tag {e.TagNr}, Versuche {e.Versuche}, oben {e.Oben.Count} ({string.Join(" ", e.Gipfel.Select(g => $"Tag {g.Tag.DayNumber - e.Beginn.DayNumber + 1}: {g.Leute.Length}"))}), Tote {e.Leute.Count(l => !l.M.Lebt)}, heim {e.Leute.Count(l => l.Heim)}, Ereignisse {e.Ereignisse.Count}");
         }
-        foreach (var x in e.Leute.Where(l => l.Heim || l.BleibtUnten)) Console.WriteLine($"       heim {x.Nummer} unten {x.BleibtUnten} " + string.Join(", ", x.M.Koerper.Leiden.Select(l => $"{l.Art} {l.Stufe}"))); foreach (var x in e.Leute.Where(l => !l.M.Lebt)) Console.WriteLine($"       tot {x.Nummer} {x.M.Koerper.Ursache}"); for (int q = 0; q < e.Lager.Count; q++) Console.WriteLine($"       Lager {q} {e.Lager[q].Hoehe} m, Etappe {e.Berg.Etappe(q, e.Heute, false).Stunden:0.0} h: " + string.Join(" ", e.Da.Where(l => l.Wo == q).Select(l => $"{l.M.Koerper.Energie:0}/{l.M.Koerper.Obergrenze:0} A{l.M.Koerper.Anpassung:0} Kr{l.M.Koerper.Hoehenkrankheit:0}")));
-        foreach (var h in new[] { (5300.0, 6150.0, 4.0), (6150, 6700, 3), (6700, 7300, 4.6), (7300, 7750, 4.3) }) { var ko = new Koerper(KoerperHilfe.Mensch(6), KoerperHilfe.Regeln); var st = new MountainMaster.Kern.Bewegung.Stueck { Kletterer = 1, Tag = e.Heute, Uhr = 8, Stunden = h.Item3, FeldVon = 0, FeldBis = 0, HoeheVon = h.Item1, HoeheBis = h.Item2, Art = MountainMaster.Kern.Bewegung.Stueckart.Gehen, Schnee = Schneestufe.Knoecheltief, FertigeSpur = true, LastAnteil = .8 }; Console.WriteLine($"       {h}: Last {KoerperHilfe.Regeln.Kosten(ko, st, false):0}, ohne Last {KoerperHilfe.Regeln.Kosten(ko, st with { LastAnteil = 0 }, false):0}, am Fixseil {KoerperHilfe.Regeln.Kosten(ko, st with { AmFixseil = true }, false):0}, mit Flasche {KoerperHilfe.Regeln.Kosten(ko, st, true):0}, Nacht im Zelt {KoerperHilfe.Regeln.NachtBringt(ko, 9, new Rastplatz(Platzart.Zelt), e.Berg.Luft(h.Item2, e.Heute, 2), false):0}"); }
-        Console.WriteLine("       fehlt " + string.Join(" | ", Enumerable.Range(1, e.Letztes).Select(q => { var f = e.Fehlt(q); return $"{q}: {f.MaterialKg:0} kg {f.Rationen:0} Essen {f.Flaschen:0} Fl, da {e.Lager[q].MaterialKg:0} {e.Lager[q].Rationen:0} {e.Lager[q].Flaschen:0}"; })));
-        Console.WriteLine($"       {e.Stand}, Versuche {e.Versuche}, oben {e.Oben.Count}, Tote {e.Leute.Count(l => !l.M.Lebt)}");
     }
 
+    /// <summary>Mitten in der Expedition speichern und laden, danach geht es genau gleich weiter.</summary>
     [Pruefung]
-    public static void Kalt_Tot()
+    public static void Speichern_und_laden()
     {
-        foreach (var (kl, tr, k) in new[] { (12, 20, 8), (4, 0, 8) }) for (int i = 0; i < 40; i++) { var e = Neu(i, kl, tr, Wesen.Keines, 80, k); var alt = new Dictionary<int, string>(); while (e.Stand == Expeditionsstand.Laeuft) { var lebt = e.Leute.Where(x => x.M.Lebt).ToList(); var w = e.Berg.Wetter(e.Heute); var vor = lebt.ToDictionary(x => x.Nummer, x => $"@{x.Wo} E{x.M.Koerper.Energie:0} UK{x.M.Koerper.Unterkuehlung:0} Hu{x.M.Koerper.Hunger:0.0} Du{x.M.Koerper.Durst:0.0} Es{e.Lager[x.Wo].Rationen:0} {string.Join("+", x.M.Koerper.Leiden.Select(l => l.Art + " " + l.Stufe))}"); int m = e.Meldungen.Count; e.Tag(); foreach (var x in lebt.Where(x => !x.M.Lebt && x.M.Koerper.Ursache.ToString() is "Kaelte" or "Durst")) if (!x.M.Lebt) Console.WriteLine($"  {i} Tag {e.TagNr} {w} {x.Nummer} {x.Heute} {vor[x.Nummer]} {x.M.Koerper.Ursache} | gestern {alt.GetValueOrDefault(x.Nummer)}"); foreach (var x in lebt) alt[x.Nummer] = w + " " + x.Heute + " " + vor[x.Nummer]; } }
+        foreach (int tage in new[] { 8, 30, 47, 60 })
+        {
+            var (e, berg, w) = Baue(1, 12, 20); for (int i = 0; i < tage && e.Stand == Expeditionsstand.Laeuft; i++) e.Tag(); var leute = e.Leute.ToDictionary(l => l.Nummer);
+            JsonObject Rein(Mitglied m) => new() { ["nr"] = m.Nummer, ["k"] = m.Koerper.Speichern(), ["g"] = m.Gemuet.Speichern() };
+            Mitglied Raus(JsonObject o) { var alt = leute[o["nr"]!.GetValue<int>()].M; return new Mitglied(new MountainMaster.Kern.Bewegung.Geher(alt.Wer, Koerper.Laden(o["k"]!.AsObject(), alt.Wer, KoerperHilfe.Regeln)), alt.Wesen) { Gemuet = Gemuet.Laden(o["g"]!.AsObject()), Ziel = alt.Ziel, Vertraut = alt.Vertraut, Mag = alt.Mag }; }
+            string text = e.Speichern(Rein).ToJsonString(); var wurf = new Zufall(0); wurf.SetzeZustand(w.Zustand);
+            var f = Expedition.Laden(JsonNode.Parse(text)!.AsObject(), Planer.Value, KoerperHilfe.Regeln, Umkehrtouren.G.Value, e.Basislager, berg, wurf, Raus); Ist.Gleich(text, f.Speichern(Rein).ToJsonString(), $"Tag {tage}: geladen und wieder gespeichert ist dasselbe");
+            while (e.Stand == Expeditionsstand.Laeuft) e.Tag(); while (f.Stand == Expeditionsstand.Laeuft) f.Tag(); Ist.Gleich(e.Speichern(Rein).ToJsonString(), f.Speichern(Rein).ToJsonString(), $"Tag {tage}: geht genau gleich weiter");
+            Console.WriteLine($"       nach Tag {tage} gespeichert, {text.Length / 1024} KB, danach gleich bis Tag {e.TagNr}, {e.Stand}");
+        }
     }
 
+    /// <summary>Ein Lager verschwindet: Der Leiter wählt einen Ausweg und es geht weiter. Leitet der Spieler, wird er gefragt.</summary>
     [Pruefung]
-    public static void Klein_Tag()
+    public static void Ein_Lager_ist_weg()
     {
-        foreach (var (kl, g, b) in new[] { (2, 6500.0, 4500.0), (4, 7200, 4600) }) { var e = Neu(2, kl, 0, Wesen.Keines, 45, 6, 1, false, Zielgewicht.Gross, -1, b, g); e.Diag = q => Console.WriteLine("          GIPFEL " + q); Console.WriteLine($"  {g}: Lager {string.Join(" ", e.Plan.Hoehen)} Gross {e.Plan.Gross}, Etappen {string.Join(" ", Enumerable.Range(0, e.Letztes + 1).Select(i => e.Berg.Etappe(i, e.Heute, false).Stunden.ToString("0.0")))}, Bedarf {string.Join(" | ", e.Plan.Bedarf.Select(q => $"{q.MaterialKg:0} {q.Rationen:0}"))} Tage {e.Plan.Tage:0}"); int gem = 0;
-            while (e.Stand == Expeditionsstand.Laeuft) { var a = e.Vorschlag(); Console.WriteLine($"   {e.TagNr + 1,2} {e.Berg.Wetter(e.Heute),-8} W {string.Join(" ", e.Lager.Skip(1).Select(l => $"{(l.Steht ? "+" : "-")}{l.Weg:0.0}/{l.MaterialKg:0}/{l.Rationen:0}"))} | " + string.Join(" | ", e.Da.Select(x => $"@{x.Wo} E{x.M.Koerper.Energie:0}/{x.M.Koerper.Obergrenze:0} P{x.Pause} K{x.M.Koerper.Hoehenkrankheit:0} A{x.M.Koerper.Anpassung:0} R{x.Runden} {a.First(q => q.Wer == x.Nummer).Was}{a.First(q => q.Wer == x.Nummer).Nach}"))); e.Tag(); gem = e.Ereignisse.Count; } }
+        int weiter = 0, schluss = 0; for (int i = 0; i < 20; i++) { var (e, berg, _) = Baue(i, 12, 20); berg.Weg = 25; while (e.Stand == Expeditionsstand.Laeuft && e.TagNr < 26) e.Tag(); if (e.Ereignisse.Any(x => x.Kennung == "berg.lager_weg")) if (e.Stand == Expeditionsstand.Laeuft) weiter++; else schluss++; }
+        Console.WriteLine($"       Lager weg an Tag 25: {weiter} machen weiter, {schluss} hören auf"); Ist.Wahr(weiter > 10, "die meisten machen weiter");
+        var (s, b, _) = Baue(3, 12, 20, spieler: 1); b.Weg = 25; while (s.Stand == Expeditionsstand.Laeuft && s.LagerFrage is null && s.TagNr < 40) s.Tag(); Ist.Wahr(s.LagerFrage is not null, "der Spieler wird gefragt"); int lager = s.Letztes; var kurz = s.LagerFrage!.Value.Wege.Any(x => x.Art == MountainMaster.Kern.Leiten.Auswegart.WenigerLager); s.Waehle(s.LagerFrage.Value.Lager, s.LagerFrage.Value.Wege[kurz ? 1 : 0]); Ist.Gleich(kurz ? lager - 1 : lager, s.Letztes, "sein Ausweg gilt"); for (int i = 0; i < 5; i++) s.Tag();
+        Ist.Wahr(s.LagerFrage is null, "die Frage ist beantwortet");
+    }
+
+    /// <summary>Der Spieler geht mit, leitet aber nicht (P68): Er bekommt Aufträge, meldet sich für den Gipfel oder lehnt ab.</summary>
+    [Pruefung]
+    public static void Der_Spieler_als_Mitglied()
+    {
+        var (e, _, _) = Baue(1, 12, 20, spieler: 5); for (int i = 0; i < 12; i++) e.Tag(); Ist.Wahr(e.Vorschlag().Any(a => a.Wer == 5), "er hat einen Auftrag");
+        var erste = e.MeldetSich(5, 10); Ist.Gleich(erste, e.MeldetSich(5, 10), "zweimal am selben Tag fragen ändert nichts"); int folgen = e.Folgen.Count; bool grund = e.LehntAb(5); Ist.Wahr(grund || e.Folgen.Count == folgen + 1 && e.Folgen[^1].Art == Folgeart.EgoistischGehandelt, "ohne guten Grund merkt sich der Leiter das"); Console.WriteLine($"       meldet sich: {erste.Ja} {erste.Grund}, lehnt ab mit gutem Grund: {grund}");
+        // Leitet er selbst und teilt selbst ein, passiert nur, was er sagt
+        var (s, _, _) = Baue(1, 12, 20, spieler: 1); s.SelbstEinteilen = true; for (int i = 0; i < 15; i++) s.Tag(Array.Empty<Tagesauftrag>()); Ist.Gleich(1, s.NaechstesLager, "ohne Aufträge baut keiner ein Lager"); Ist.Wahr(s.Da.All(x => x.Wo == 0), "alle bleiben unten"); Ist.Wahr(s.Angriff is null, "zum Gipfel geht es nur, wenn er es sagt");
     }
 
     /// <summary>Was viele Expeditionen im Schnitt ergeben.</summary>
@@ -118,10 +145,13 @@ public static class ExpeditionTests
         Console.WriteLine($"       {name}: Gipfel {b.GipfelProzent:0} %, im Schnitt {b.Oben:0.0} oben, mit Toten {b.MitTotenProzent:0} %, Tote je 100 Leute {b.ToteJeHundert:0.0}, Lager voll Tag {b.Voll}, erster Gipfel Tag {b.Erster}, Ende Tag {b.Ende}, Versuche {b.Umgekehrt:0.0}; " + string.Join(", ", l.GroupBy(x => x.Stand).OrderByDescending(g => g.Count()).Select(g => $"{g.Key} {g.Count()}")) + $"; {string.Join(" ", l.SelectMany(x => x.Woran.Split(',')).Where(x => x != "").GroupBy(x => x).Select(g => $"{g.Key} {g.Count()}"))}, erschöpft {l.Average(x => x.Erschoepft):0.0}; {b.MsJeTag:0.0} ms je Tag"); return b;
     }
 
+    /// <summary>Je Team und Berg viele Expeditionen, damit man sieht, ob es zusammenpasst. Die Grenzen sind weit, geeicht wird später.</summary>
     [Pruefung]
     public static void Viele_Expeditionen()
     {
-        foreach (var (kl, tr, wesen, k) in new[] { (12, 20, Wesen.Keines, 6), (12, 20, Wesen.Keines, 8), (12, 20, Wesen.Keines, 4), (12, 20, Wesen.Waghalsig, 6), (12, 20, Wesen.Vorsichtig, 6), (8, 4, Wesen.Keines, 6), (8, 4, Wesen.Keines, 8), (4, 0, Wesen.Keines, 8) }) Viele($"Everest {kl}+{tr} {wesen} Können {k}", 40, i => Neu(i, kl, tr, wesen, 80, k));
-        foreach (var (kl, k, g, b) in new[] { (4, 6, 7200.0, 4600.0), (4, 4, 7200, 4600), (2, 6, 6500, 4500), (2, 4, 6500, 4500), (4, 3, 6500, 4500) }) Viele($"{g} m zu {kl} Können {k}", 40, i => Neu(i, kl, 0, Wesen.Keines, 45, k, 1, false, Zielgewicht.Gross, -1, b, g));
+        var b = new Dictionary<string, Bilanz>(); foreach (var (kl, tr, wesen, k) in new[] { (12, 20, Wesen.Keines, 6), (12, 20, Wesen.Keines, 8), (12, 20, Wesen.Keines, 4), (12, 20, Wesen.Waghalsig, 6), (12, 20, Wesen.Vorsichtig, 6), (8, 4, Wesen.Keines, 6), (8, 4, Wesen.Keines, 8), (4, 0, Wesen.Keines, 8) }) b[$"E{kl}+{tr} {wesen} {k}"] = Viele($"Everest {kl}+{tr} {wesen} Können {k}", 60, i => Neu(i, kl, tr, wesen, 80, k));
+        foreach (var (kl, k, g, u) in new[] { (4, 6, 7200.0, 4600.0), (4, 4, 7200, 4600), (2, 6, 6500, 4500), (2, 4, 6500, 4500), (4, 3, 6500, 4500) }) b[$"{g} {kl} {k}"] = Viele($"{g} m zu {kl} Können {k}", 60, i => Neu(i, kl, 0, Wesen.Keines, 45, k, 1, false, Zielgewicht.Gross, -1, u, g));
+        Ist.Wahr(b["E12+20 Keines 8"].GipfelProzent > b["E12+20 Keines 6"].GipfelProzent && b["E12+20 Keines 6"].GipfelProzent > b["E12+20 Keines 4"].GipfelProzent, "wer mehr kann, kommt öfter hinauf"); Ist.Wahr(b["E12+20 Keines 6"].GipfelProzent >= 20, "ein gutes großes Team kommt am Everest manchmal hinauf"); Ist.Wahr(b["7200 4 6"].GipfelProzent >= 70 && b["6500 2 6"].GipfelProzent >= 70, "an kleineren Bergen meistens");
+        foreach (var (n, x) in b) { Ist.Wahr(x.ToteJeHundert < 6, $"{n}: nicht mehr als sechs von hundert sterben"); Ist.Wahr(x.MsJeTag < 20, $"{n}: ein Tag ist schnell gerechnet"); }
     }
 }

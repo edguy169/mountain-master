@@ -145,7 +145,6 @@ public sealed partial class Expedition
 
     // ---- Gipfeltag (P177) -----------------------------------------------------------------------------------------------------------------------------------
 
-    public Action<string>? Diag;
     private void Gipfelgang(List<Expeditionsteilnehmer> t)
     {
         if (Angriff is not { } an) return; var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen && Lager[Letztes].Flaschen >= t.Count); bool luft = Plan.Flaschen && Lager[Letztes].Flaschen >= t.Count;
@@ -159,7 +158,6 @@ public sealed partial class Expedition
         {
             pers = t.Where(x => x.M.Lebt).Select(Jetzt).ToArray(); if (pers.Length == 0) { Schluss(false); return; } double rest = halb == 0 ? hinauf : hinauf / 2;
             var wege = pers.Select(p => { var x = Von(p.Nummer); double kosten = Kosten(x, rest, hinunter, b); return (IReadOnlyList<Moeglichkeit>)new[] { Sicht(b, p, kosten <= 0 ? 9 : x.M.Koerper.Energie / kosten) with { Stunden = rest, Chance = b.Chance * (halb == 0 ? 1 : .6) }, new Moeglichkeit(Was.Umkehren) { Stunden = hinunter * halb / 2, Chance = b.Chance * .2 * halb, ZumZiel = false } }; }).ToArray();
-            if (Diag is not null) Diag($"halb {halb} Std {rest:0.0} hinunter {hinunter:0.0} E {string.Join(",", pers.Select(p => $"{Von(p.Nummer).M.Koerper.Energie:0}"))} Kosten {string.Join(",", pers.Select(p => $"{Kosten(Von(p.Nummer), rest, hinunter, b):0}"))} Gefahr {string.Join(",", pers.Select((p, i) => $"{E.Gefahr(p, wege[i][0]):0}/{E.Grenze(p, new Zielumstand(Von(p.Nummer).M.Ziel, MehrAlsHalb: halb > 0)):0}"))} luft {luft}");
             var be = E.Einigen(pers, wege, pers.Select(p => E.Grenze(p, new Zielumstand(Von(p.Nummer).M.Ziel, MehrAlsHalb: halb > 0))).ToArray(), Lagenart.NeueStelle, pers.FirstOrDefault(p => p.Nummer == fuehrer.Nummer), Gruppenart.Expedition, auftrag: true, eis: b.Eis);
             if (be.Plan != 0 || be.Haltungen.Any(h => h == Haltung.WeigertSich)) { if (halb == 0) { foreach (var x in t) x.M.Koerper.Flasche = false; if (luft) Lager[Letztes].Flaschen += je * t.Count; /* noch nicht wieder bei Kräften: eine Nacht mehr, wenn die Höhe es zulässt, sonst hinunter */ if (WartetOben(an, t.Count)) { Melde("berg.ruhetag", los, Letztes, dazu: Nr(t)); return; } Schluss(false); Melde("berg.umkehr", los, Letztes, werte: new[] { Ort(Letztes) }, dazu: Nr(t)); } else Um(los + hinauf / 2); return; }
             foreach (var x in t.Where(x => x.M.Lebt).ToArray()) { Geht(x, Letztes, Letztes + 1, hinauf / 2, Math.Max(0, los) + halb * hinauf / 2, .3, b); Trifft(x, b, 9 + halb * 3, t, .3); }
