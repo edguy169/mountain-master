@@ -1,0 +1,467 @@
+{
+ "nr": 160,
+ "name": "Shawangunks",
+ "ordner": "massiv_160_shawangunks",
+ "stueck": "194.1",
+ "art": "Klettergarten",
+ "welle": 3,
+ "landschaft": "klettergarten",
+ "epsg": 32618,
+ "halbkugel": "N",
+ "hoehen_name": "3D Elevation Program, Laserscan 1 m, U.S. Geological Survey",
+ "hinweise_hoehen": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program (gemeinfrei)"
+ ],
+ "hauptwind_grad": 277,
+ "baumgrenze": 2600,
+ "gestein": {
+  "standard": "Quarzkonglomerat",
+  "fest": 0
+ },
+ "felsfarbe": [
+  0.8,
+  0.78,
+  0.74
+ ],
+ "gipfel": [
+  {
+   "id": "NEU|Shawangunks|The Trapps",
+   "name": "The Trapps",
+   "lat": 41.742391,
+   "lon": -74.181472,
+   "z": 382
+  }
+ ],
+ "wege_zwischen": [],
+ "felsen": [
+  {
+   "kurz": "the_trapps",
+   "name": "The Trapps",
+   "nullpunkt": [
+    568255,
+    4621761
+   ],
+   "umkreis_m": 60,
+   "recherche": "NEU_Shawangunks_The Trapps",
+   "netz_m": 1,
+   "feld_min_m": 10.2,
+   "breite_m": 9.3,
+   "hoehe_m": 15.4,
+   "tiefe": 33,
+   "absatz_m": 8,
+   "glatt": 5,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "fuss": [
+    [
+     -284.2,
+     -423.9
+    ],
+    [
+     -280.3,
+     -420.7
+    ],
+    [
+     -276.5,
+     -417.4
+    ],
+    [
+     -272.9,
+     -413.8
+    ],
+    [
+     -269.6,
+     -410.0
+    ],
+    [
+     -266.3,
+     -406.2
+    ],
+    [
+     -263.0,
+     -402.4
+    ],
+    [
+     -259.7,
+     -398.5
+    ],
+    [
+     -256.9,
+     -394.4
+    ],
+    [
+     -253.9,
+     -390.3
+    ],
+    [
+     -251.1,
+     -386.1
+    ],
+    [
+     -247.6,
+     -382.4
+    ],
+    [
+     -244.0,
+     -379.0
+    ],
+    [
+     -240.4,
+     -375.3
+    ],
+    [
+     -237.2,
+     -371.5
+    ],
+    [
+     -234.1,
+     -367.5
+    ],
+    [
+     -230.9,
+     -363.6
+    ],
+    [
+     -227.6,
+     -359.7
+    ],
+    [
+     -224.5,
+     -355.8
+    ],
+    [
+     -221.9,
+     -351.4
+    ],
+    [
+     -219.1,
+     -347.3
+    ],
+    [
+     -215.8,
+     -343.4
+    ],
+    [
+     -212.3,
+     -339.8
+    ],
+    [
+     -208.3,
+     -336.8
+    ],
+    [
+     -204.2,
+     -333.9
+    ],
+    [
+     -200.8,
+     -330.2
+    ],
+    [
+     -196.0,
+     -325.0
+    ]
+   ],
+   "oben": [
+    [
+     -294.2,
+     -411.5
+    ],
+    [
+     -291.4,
+     -408.0
+    ],
+    [
+     -288.7,
+     -403.8
+    ],
+    [
+     -285.6,
+     -399.8
+    ],
+    [
+     -282.0,
+     -396.4
+    ],
+    [
+     -278.6,
+     -392.6
+    ],
+    [
+     -275.1,
+     -389.1
+    ],
+    [
+     -271.9,
+     -385.2
+    ],
+    [
+     -269.1,
+     -381.0
+    ],
+    [
+     -267.0,
+     -376.6
+    ],
+    [
+     -263.7,
+     -373.5
+    ],
+    [
+     -259.2,
+     -371.3
+    ],
+    [
+     -256.1,
+     -367.5
+    ],
+    [
+     -253.2,
+     -363.4
+    ],
+    [
+     -250.0,
+     -359.5
+    ],
+    [
+     -246.6,
+     -355.7
+    ],
+    [
+     -242.9,
+     -352.3
+    ],
+    [
+     -239.5,
+     -348.6
+    ],
+    [
+     -236.0,
+     -345.0
+    ],
+    [
+     -232.2,
+     -341.7
+    ],
+    [
+     -228.6,
+     -338.2
+    ],
+    [
+     -225.3,
+     -334.4
+    ],
+    [
+     -222.8,
+     -330.0
+    ],
+    [
+     -221.0,
+     -325.3
+    ],
+    [
+     -219.3,
+     -320.6
+    ],
+    [
+     -217.6,
+     -315.9
+    ],
+    [
+     -213.9,
+     -310.6
+    ]
+   ],
+   "ziel": "NEU|Shawangunks|The Trapps",
+   "umriss": "gerechnet",
+   "streifen": [
+    {
+     "name": "MM_NEU_THE_TRAPPS_THREE_PINES",
+     "bei": [
+      -281.1,
+      -421.3
+     ]
+    },
+    {
+     "name": "MM_NEU_THE_TRAPPS_HORSEMAN",
+     "bei": [
+      -273.9,
+      -414.8
+     ]
+    },
+    {
+     "name": "MM_NEU_THE_TRAPPS_THE_CEILING",
+     "bei": [
+      -267.4,
+      -407.5
+     ]
+    },
+    {
+     "name": "MM_NEU_THE_TRAPPS_MF",
+     "bei": [
+      -261.0,
+      -400.1
+     ]
+    },
+    {
+     "name": "MM_NEU_THE_TRAPPS_LEICHTESTER_WEG",
+     "bei": [
+      -255.3,
+      -392.2
+     ]
+    },
+    {
+     "name": "MM_NEU_THE_TRAPPS_MADAME_GS",
+     "bei": [
+      -240.4,
+      -375.3
+     ]
+    },
+    {
+     "name": "MM_NEU_THE_TRAPPS_HIGH_EXPOSURE",
+     "bei": [
+      -224.9,
+      -356.4
+     ]
+    },
+    {
+     "name": "MM_NEU_THE_TRAPPS_BONNIES_ROOF",
+     "bei": [
+      -219.7,
+      -348.1
+     ]
+    },
+    {
+     "name": "MM_NEU_THE_TRAPPS_DIRECTISSIMA",
+     "bei": [
+      -213.3,
+      -340.8
+     ]
+    },
+    {
+     "name": "MM_NEU_THE_TRAPPS_CCK",
+     "bei": [
+      -205.6,
+      -334.8
+     ]
+    },
+    {
+     "name": "MM_NEU_THE_TRAPPS_THE_STAND",
+     "bei": [
+      -198.7,
+      -327.9
+     ]
+    }
+   ]
+  }
+ ],
+ "linien": {
+  "MM_NEU_THE_TRAPPS_THREE_PINES": {
+   "wand": "the_trapps",
+   "bei": [
+    [
+     -281.1,
+     -421.3
+    ]
+   ]
+  },
+  "MM_NEU_THE_TRAPPS_HORSEMAN": {
+   "wand": "the_trapps",
+   "bei": [
+    [
+     -273.9,
+     -414.8
+    ]
+   ]
+  },
+  "MM_NEU_THE_TRAPPS_HIGH_EXPOSURE": {
+   "wand": "the_trapps",
+   "bei": [
+    [
+     -224.9,
+     -356.4
+    ]
+   ]
+  },
+  "MM_NEU_THE_TRAPPS_MADAME_GS": {
+   "wand": "the_trapps",
+   "bei": [
+    [
+     -240.4,
+     -375.3
+    ]
+   ]
+  },
+  "MM_NEU_THE_TRAPPS_THE_CEILING": {
+   "wand": "the_trapps",
+   "bei": [
+    [
+     -267.4,
+     -407.5
+    ]
+   ]
+  },
+  "MM_NEU_THE_TRAPPS_BONNIES_ROOF": {
+   "wand": "the_trapps",
+   "bei": [
+    [
+     -219.7,
+     -348.1
+    ]
+   ]
+  },
+  "MM_NEU_THE_TRAPPS_DIRECTISSIMA": {
+   "wand": "the_trapps",
+   "bei": [
+    [
+     -213.3,
+     -340.8
+    ]
+   ]
+  },
+  "MM_NEU_THE_TRAPPS_MF": {
+   "wand": "the_trapps",
+   "bei": [
+    [
+     -261.0,
+     -400.1
+    ]
+   ]
+  },
+  "MM_NEU_THE_TRAPPS_CCK": {
+   "wand": "the_trapps",
+   "bei": [
+    [
+     -205.6,
+     -334.8
+    ]
+   ]
+  },
+  "MM_NEU_THE_TRAPPS_THE_STAND": {
+   "wand": "the_trapps",
+   "bei": [
+    [
+     -198.7,
+     -327.9
+    ]
+   ]
+  },
+  "MM_NEU_THE_TRAPPS_LEICHTESTER_WEG": {
+   "wand": "the_trapps",
+   "bei": [
+    [
+     -255.3,
+     -392.2
+    ]
+   ]
+  },
+  "MM_NEU_THE_TRAPPS_ABSTIEG": "folgt:MM_NEU_THE_TRAPPS_LEICHTESTER_WEG"
+ },
+ "laserscan": [
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/NY_SouthEast4County_A22/TIFF/USGS_1M_18_x56y463_NY_SouthEast4County_A22.tif",
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/NY_SouthEast4County_A22/TIFF/USGS_1M_18_x56y462_NY_SouthEast4County_A22.tif"
+ ],
+ "offen_punkte": [
+  "Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt."
+ ]
+}

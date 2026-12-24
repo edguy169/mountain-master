@@ -283,7 +283,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 193.1 Pfälzer Felsenland | 3 | Felsen | Copernicus 30 m |
 | [x] | 175.1 Adersbach und Teplitz | 1 | Felsen | Copernicus 30 m |
 | [x] | 178.1 Böhmisches Paradies | 1 | Felsen | Copernicus 30 m |
-| [ ] | 168.1 Meteora | 1 | Felsen | Copernicus 30 m |
+| [x] | 168.1 Meteora | 1 | Felsen | Copernicus 30 m |
 | [ ] | 180.1 Cornwall | 2 | Felsen | Copernicus 30 m |
 | [x] | 195.1 Stolby bei Krasnojarsk | 1 | Felsen | Copernicus 30 m |
 | [ ] | 194.1 Shawangunks | 1 | Felsen | USGS 3DEP 10 m, oft 1 m |

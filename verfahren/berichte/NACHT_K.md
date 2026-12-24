@@ -26,6 +26,7 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | 176.1 | Mount Arapiles | 1.044 | 12 | Beide Prüfungen ja. Sieben Wände nachgebaut. The Bard lag 330 m daneben, berichtigt. Watchtower, Pinnacle Face und Kachoong geschätzt. |
 | 196.1 | Suesca | 543 | 12 | Beide Prüfungen ja. Wände nachgebaut, keine feinen Höhen frei erreichbar. |
 | 190.1 | Nideggen in der Eifel | 214 | 8 | Beide Prüfungen ja. Felsen nachgebaut, die feinen Höhen des Landes sind von diesem Rechner aus nicht erreichbar. |
+| 168.1 | Meteora | 1.157 | 13 | Beide Prüfungen ja. Türme nach den Umrissen der Landkarte nachgebaut, Recherche lag bis 540 m daneben. Turmformen und Routenverlauf geschätzt, eine Route ohne Linie. |
 
 ## Hängt
 

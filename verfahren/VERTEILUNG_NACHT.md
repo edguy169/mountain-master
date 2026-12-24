@@ -300,7 +300,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 193.1 Pfälzer Felsenland, Felsen
 - [x] 175.1 Adersbach und Teplitz, Felsen
 - [x] 178.1 Böhmisches Paradies, Felsen
-- [ ] 168.1 Meteora, Felsen
+- [x] 168.1 Meteora, Felsen
 - [ ] 180.1 Cornwall, Felsen, Land’s End ohne Lage, Bosigran ohne Lage
 - [x] 195.1 Stolby bei Krasnojarsk, Felsen
 - [ ] 194.1 Shawangunks, Felsen, The Trapps ohne Lage
