@@ -213,7 +213,7 @@ public sealed partial class Szenenfolge
         // Was jemand sagte, steht mit seinem Bild über der Auswahl, als sagte er es jetzt. Ist es länger her, gehört es nicht mehr dorthin
         _wartet.RemoveAll(s => s.Gesprochen && s.Zeit < jetztUm.AddHours(-_r.RedeGiltStunden));
         // "Hier könntest du bleiben" stimmt nur, solange sie dort sind. Der Kopf der Szene nennt den Ort von jetzt
-        _wartet.RemoveAll(s => s.Kennung is "berg.platz_erreicht" or "berg.markante_stelle" && s.Ort is { } dort && !AmOrt(dort, hier));
+        _wartet.RemoveAll(s => s.Kennung is "berg.platz_erreicht" or "berg.markante_stelle" && s.Ort is { } dort && !AmOrt(dort, s.Feld, hier));
         if (_wartet.Count == 0 && not is null && g.Lebende.Any()) Notdurft(g, f, gesagt.Count > 0);
         var da = _wartet.Select(s => s.Kennung).ToHashSet(StringComparer.Ordinal); foreach (var (wenn, weg) in Verdraengt) if (da.Contains(wenn)) foreach (string w in weg) _wartet.RemoveAll(s => s.Kennung == w);
         // Wo jemand stirbt, steht nichts anderes daneben
@@ -231,10 +231,13 @@ public sealed partial class Szenenfolge
         var vorher = nimmt.Where(s => s.Kennung.Length > 0 && Davor(s)).OrderBy(s => s.Zeit).ToArray(); var jetzt = nimmt.Where(s => !vorher.Contains(s)).OrderBy(s => _r.IstSzene(s.Kennung) ? 0 : 1).ThenBy(s => s.Zeit).ThenBy(s => folge.IndexOf(s)).ToArray(); if (jetzt.Length == 0 && gesagt.Count == 0) (vorher, jetzt) = (vorher[..^1], vorher[^1..]);
         foreach (var s in vorher.Concat(jetzt).Concat(gesagt)) Erzaehler.Gelesen(s); _wartet.Clear(); var o = _k.Gelaende!.OrteAmFeld(hier).Where(x => g.WarOben || _k.Gelaende.Orte[x].Art != "gipfel").OrderBy(x => nimmt.Any(s => s.Ort == x) ? 0 : 1).ToArray();
         var ganzOben = nimmt.FirstOrDefault(s => s.Kennung is "berg.gipfel" or "berg.route_zu_ende");       // von dort geht es gleich auf einem anderen Weg hinunter
-        return new Szene { Nr = Tagebuch.Count, Tag = tag, Uhr = uhr, Feld = ganzOben?.Ort is < 0 and { } z ? -1 - z : hier, Ort = ganzOben?.Ort ?? (o.Length > 0 ? o[0] : -1 - hier), Ergebnis = vorher, Jetzt = jetzt, Gesagt = gesagt, Notfall = not is not null || vorher.Concat(jetzt).Any(s => _r.IstNotfall(s.Kennung)), Uebersprungen = uebersprungen, Wahlen = not is not null ? Knoepfe(not) : team is not null ? Knoepfe(team) : f is null ? Array.Empty<Szenenwahl>() : Knoepfe(g, f) };
+        return new Szene { Nr = Tagebuch.Count, Tag = tag, Uhr = uhr, Feld = ganzOben?.Ort is < 0 and { } z ? -1 - z : hier, Ort = ganzOben?.Ort ?? (o.Length > 0 ? o[0] : nimmt.FirstOrDefault(s => s.Kennung is "berg.platz_erreicht" or "berg.markante_stelle" && s.Feld == hier && s.Ort is >= 0)?.Ort ?? -1 - hier), Ergebnis = vorher, Jetzt = jetzt, Gesagt = gesagt, Notfall = not is not null || vorher.Concat(jetzt).Any(s => _r.IstNotfall(s.Kennung)), Uebersprungen = uebersprungen, Wahlen = not is not null ? Knoepfe(not) : team is not null ? Knoepfe(team) : f is null ? Array.Empty<Szenenwahl>() : Knoepfe(g, f) };
     }
-    /// <summary>Stehen sie an diesem Ort?</summary>
-    private bool AmOrt(int ort, int feld) => ort < 0 ? -1 - ort == feld : _k.Gelaende!.Orte[ort].Feld == feld || _k.Gelaende.OrteAmFeld(feld).Contains(ort);
+    /// <summary>Stehen sie noch an dem Ort, von dem der Satz redet? Ein Absatz in der Wand liegt oft ein Stück neben dem Ende der Seillänge. Hat dieses Ende selbst einen Namen, sind sie dort und nicht mehr am Absatz.</summary>
+    private bool AmOrt(int ort, int satz, int feld)
+    {
+        if (ort < 0) return -1 - ort == feld; var g = _k.Gelaende!; var da = g.OrteAmFeld(feld); return g.Orte[ort].Feld == feld || da.Contains(ort) || satz == feld && da.All(o => g.Orte[o].Art == "gipfel");
+    }
     private static Ereignisgruppe Gruppe(Satz s) => s.Kennung.StartsWith("berg.", StringComparison.Ordinal) ? Bergereignisse.Hole(s.Kennung).Gruppe : Ereignisgruppe.Not;
 
     private static Szenenwahl[] Knoepfe(Teamfrage f) => f.Art == Teamfragenart.Zusammen ? new[] { new Szenenwahl(0, Was.Weiter, "szene.zusammen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.zusammen_nein", null, null, Ja: false) }
