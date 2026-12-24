@@ -1333,7 +1333,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 215.1 Selkirk Mountains (1 Ziele, 4 Einträge)
 
-- [ ] Mount Sir Donald (3284 m), 4, `recherche/massiv_175/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SELKIRK_MOUNTAINS_MOUNT_SIR_DONALD.json`
+- [x] Mount Sir Donald (3284 m), 4, `recherche/massiv_175/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SELKIRK_MOUNTAINS_MOUNT_SIR_DONALD.json`
 
 ### Stück 229.1 Central Mexican Volcanoes, Pico de Orizaba (1 Ziele, 3 Einträge)
 

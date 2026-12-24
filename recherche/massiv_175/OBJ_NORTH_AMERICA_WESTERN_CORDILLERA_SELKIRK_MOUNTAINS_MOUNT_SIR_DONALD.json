@@ -1,0 +1,2204 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SELKIRK_MOUNTAINS_MOUNT_SIR_DONALD",
+ "name": "Mount Sir Donald",
+ "hoehe": 3284,
+ "lat": 51.26333,
+ "lon": -117.43125,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Quarzit, blockig, waagrecht gebändert, kleine gute Griffe; nass durch schwarze Flechten sehr rutschig",
+   "fest": "normal",
+   "quelle": "https://publications.americanalpineclub.org/articles/12196223902/North-America-Canada-Interior-Ranges-Selkirk-Mountains-Mount-Sir-Donald-North-Face"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Sir Donald",
+   "lat": 51.26333,
+   "lon": -117.43125,
+   "z": 3284,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Sir_Donald"
+  },
+  {
+   "art": "scharte",
+   "name": "Uto-Sir-Donald-Scharte (hohes Biwak)",
+   "lat": 51.26839,
+   "lon": -117.44268,
+   "z": 2535,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "http://parkscanadahistory.com/publications/glacier/brochures/climbers-sirdonald-e-2012.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Unteres Biwak unter der Uto-Südwand",
+   "lat": 51.26444,
+   "lon": -117.45042,
+   "z": 2240,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://pizbube.ch/wp-content/uploads/attachments/a_001/003E1230C645946E298F5E5E2A057DED.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Terminal-Sir-Donald-Scharte",
+   "lat": 51.25861,
+   "lon": -117.42917,
+   "z": 2877,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+  },
+  {
+   "art": "huette",
+   "name": "A.-O.-Wheeler-Hütte (ACC)",
+   "lat": 51.26333,
+   "lon": -117.49,
+   "z": 1250,
+   "genau": "belegt",
+   "baujahr": 1947,
+   "lager": 3,
+   "quelle": "https://en.wikipedia.org/wiki/Arthur_O._Wheeler_hut"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_SIR_DONALD_NORTHWEST_RIDGE_ARETE",
+   "name": "Nordwestgrat (Northwest Arête)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1903,
+   "erstbegeher": "Eduard Feuz sen., Christian Bohren, E. Tewes (3. September 1903, oberes Drittel umgangen); ganzer Grat 18. August 1909 A. M. Bartleet, Val Fynn",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5.4 (YDS), Gesamt D-, auch 5.2",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Uto-Sir-Donald-Scharte",
+     "lat": 51.26839,
+     "lon": -117.44268,
+     "z": 2535,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestgrat über der Scharte",
+     "lat": 51.26619,
+     "lon": -117.44009,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat am ersten Absatz auf halber Höhe",
+     "lat": 51.26505,
+     "lon": -117.43704,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Aufsteilung",
+     "lat": 51.26457,
+     "lon": -117.43537,
+     "z": 3015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat am Gipfelaufbau",
+     "lat": 51.264,
+     "lon": -117.43384,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockstufen und erste Platten über der Uto-Sir-Donald-Scharte",
+     "von_z": 2535,
+     "bis_z": 2880,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-ridge-iii-5-4/319779"
+    },
+    {
+     "name": "Platten und Verschneidungen am Grat zwischen dem ersten und zweiten Absatz",
+     "von_z": 2880,
+     "bis_z": 3015,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-ridge-iii-5-4/319779"
+    },
+    {
+     "name": "Aufsteilung des Grats bei der Abseilstation 4",
+     "von_z": 3015,
+     "bis_z": 3180,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/bc/glacier/activ/alpinisme-climbing/descente-descent-sir-donald"
+    },
+    {
+     "name": "Flacher werdender Gipfelgrat mit Ausweichmöglichkeit in die Westwand",
+     "von_z": 3180,
+     "bis_z": 3284,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-ridge-iii-5-4/319779"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/northwest-ridge-iii-5-4/319779",
+    "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html",
+    "https://parks.canada.ca/pn-np/bc/glacier/activ/alpinisme-climbing/descente-descent-sir-donald",
+    "http://parkscanadahistory.com/publications/glacier/brochures/climbers-sirdonald-e-2012.pdf",
+    "https://publications.americanalpineclub.org/articles/12194541600/Edward-Feuz-Sr-1859-1944",
+    "https://alpinejournal.org.uk/Contents/Contents_1910_files/AJ%201910%20Vol%2025%2091-94%20Alpine%20Notes.pdf"
+   ],
+   "offen": "Jahr: Das Alpine Journal 1910 nennt 1902 für Tewes, der Nachruf auf Feuz im AAJ 1945 und spätere Führer nennen 1903. Höhen der Zwischenpunkte am Höhenraster gesetzt, die Grenzen der Gelände-Abschnitte sind geschätzt. 1903 bog die Gruppe über der Schulter in die Westwand aus und erreichte den Gipfel durch ein Couloir.",
+   "gesucht": [
+    "Mount Sir Donald climbing routes summitpost",
+    "Seite geöffnet: https://summitpost.org/northwest-ridge-iii-5-4/319779 (Northwest Ridge)",
+    "Seite geöffnet: https://parks.canada.ca/pn-np/bc/glacier/activ/alpinisme-climbing/descente-descent-sir-donald (Abstieg am Nordwestgrat)",
+    "Seite geöffnet: https://alpinejournal.org.uk/Contents/Contents_1910_files/AJ%201910%20Vol%2025%2091-94%20Alpine%20Notes.pdf (N.W. arete)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_SIR_DONALD_NORTH_FACE_BECKEY_CHOUINARD",
+   "name": "Nordwand (Beckey, Chouinard)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Fred Beckey, Yvon Chouinard (1. August 1961)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5.7, D+",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Uto-Sir-Donald-Scharte",
+     "lat": 51.26839,
+     "lon": -117.44268,
+     "z": 2535,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uto-Gletscher am Fuß der Nordwand",
+     "lat": 51.26783,
+     "lon": -117.434,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe rechts neben dem großen Eisfeld",
+     "lat": 51.2664,
+     "lon": -117.4333,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des schrägen Kamins unter der nassen Steilstufe",
+     "lat": 51.2648,
+     "lon": -117.4325,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleine Couloirs über dem Überhang",
+     "lat": 51.2639,
+     "lon": -117.4321,
+     "z": 3140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat 60 m westlich des höchsten Punkts",
+     "lat": 51.2635,
+     "lon": -117.43205,
+     "z": 3270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg von der Scharte auf den Uto-Gletscher und Querung zum Wandfuß",
+     "von_z": 2535,
+     "bis_z": 2540,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196223902/North-America-Canada-Interior-Ranges-Selkirk-Mountains-Mount-Sir-Donald-North-Face"
+    },
+    {
+     "name": "Schwache Rippe rechts neben dem großen Eishang",
+     "von_z": 2540,
+     "bis_z": 2750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196223902/North-America-Canada-Interior-Ranges-Selkirk-Mountains-Mount-Sir-Donald-North-Face"
+    },
+    {
+     "name": "Lange nach links ansteigende Kaminreihe",
+     "von_z": 2750,
+     "bis_z": 3000,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196223902/North-America-Canada-Interior-Ranges-Selkirk-Mountains-Mount-Sir-Donald-North-Face"
+    },
+    {
+     "name": "Seillängen nach rechts um die nasse senkrechte Wand",
+     "von_z": 3000,
+     "bis_z": 3080,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196223902/North-America-Canada-Interior-Ranges-Selkirk-Mountains-Mount-Sir-Donald-North-Face"
+    },
+    {
+     "name": "Kurzer Überhang mit losen Blöcken (schwerste Länge)",
+     "von_z": 3080,
+     "bis_z": 3110,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196223902/North-America-Canada-Interior-Ranges-Selkirk-Mountains-Mount-Sir-Donald-North-Face"
+    },
+    {
+     "name": "Flachere kleine Couloirs und Rippen zum Gipfelgrat",
+     "von_z": 3110,
+     "bis_z": 3270,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196223902/North-America-Canada-Interior-Ranges-Selkirk-Mountains-Mount-Sir-Donald-North-Face"
+    },
+    {
+     "name": "Gipfelgrat von Westen",
+     "von_z": 3270,
+     "bis_z": 3284,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196223902/North-America-Canada-Interior-Ranges-Selkirk-Mountains-Mount-Sir-Donald-North-Face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196223902/North-America-Canada-Interior-Ranges-Selkirk-Mountains-Mount-Sir-Donald-North-Face",
+    "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html",
+    "https://americanalpineclub.org/publications/aaj/mt-sir-donald-north-face-sashimi-don/",
+    "https://colinhaley.com/mt-sir-donald"
+   ],
+   "offen": "Wandfuß und Lage der Rippe am Raster geschätzt. AAJ nennt nur den 1. August, das Jahr 1961 kommt aus dem AAJ-Band 1962 und dem AAJ-Bericht zu Sashimi Don. Gebänderter Quarzit, kleine Griffe.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12196223902/North-America-Canada-Interior-Ranges-Selkirk-Mountains-Mount-Sir-Donald-North-Face (Beckey-Chouinard Nordwand)",
+    "Mount Sir Donald north face east face first ascent route history AAJ",
+    "Seite geöffnet: https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html (North Face)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_SIR_DONALD_NORTHEAST_BUTTRESS",
+   "name": "Nordostpfeiler (Northeast Buttress)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "R. Cox, R. DeBeyer, K. Sellers",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.8+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Uto-Sir-Donald-Scharte",
+     "lat": 51.26839,
+     "lon": -117.44268,
+     "z": 2535,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uto-Gletscher östlich der Nordwand",
+     "lat": 51.2694,
+     "lon": -117.435,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostpfeilers",
+     "lat": 51.2675,
+     "lon": -117.42708,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkante auf halber Höhe",
+     "lat": 51.26587,
+     "lon": -117.42719,
+     "z": 2794,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 51.2643,
+     "lon": -117.4296,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Uto-Gletscher unter der Nordseite bis zum Pfeilerfuß",
+     "von_z": 2420,
+     "bis_z": 2430,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-sir-donald-north-face-sashimi-don/"
+    },
+    {
+     "name": "Unterer Pfeilersockel aus steilen Quarzitstufen",
+     "von_z": 2430,
+     "bis_z": 2794,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-sir-donald-north-face-sashimi-don/"
+    },
+    {
+     "name": "Mittlere Pfeilerkante, die linke Silhouette der Nordseite",
+     "von_z": 2794,
+     "bis_z": 3060,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-sir-donald-north-face-sashimi-don/"
+    },
+    {
+     "name": "Ausstiegsstufen am Kopf des Pfeilers (letzte 75 m auch von Sashimi Don benutzt)",
+     "von_z": 3060,
+     "bis_z": 3284,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://colinhaley.com/mt-sir-donald"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200124800",
+    "https://americanalpineclub.org/publications/aaj/mt-sir-donald-north-face-sashimi-don/",
+    "https://colinhaley.com/mt-sir-donald"
+   ],
+   "offen": "Name, Jahr, Erstbegeher und Grad belegt. Die Linie führt von der Scharte zuerst runter auf den Uto-Gletscher. Der Verlauf ist geschätzt (Pfeiler auf der Nordostseite), Seillängen und Einstieg nicht beschrieben.",
+   "gesucht": [
+    "Mount Sir Donald Northeast Buttress first ascent 1996 AAJ",
+    "Sir Donald Northeast Buttress 5.8 climb trip report pitches Cox DeBeyer Sellers",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/mt-sir-donald-north-face-sashimi-don/ (Northeast Buttress)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_SIR_DONALD_SASHIMI_DON",
+   "name": "Sashimi Don (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2014,
+   "erstbegeher": "Colin Haley, Sarah Hart (18. Juni)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M5 R, Eis bis 85 Grad, 850 bis 900 m",
+   "grad_uiaa": "M5",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Uto-Sir-Donald-Scharte",
+     "lat": 51.26839,
+     "lon": -117.44268,
+     "z": 2535,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uto-Gletscher unter dem geraden Couloir",
+     "lat": 51.2676,
+     "lon": -117.4308,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des geraden Couloirs",
+     "lat": 51.2658,
+     "lon": -117.4303,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Rampe nach rechts",
+     "lat": 51.2647,
+     "lon": -117.4307,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mixed-Rippe unter dem Nordostpfeiler",
+     "lat": 51.264,
+     "lon": -117.4305,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abklettern von der Scharte und Querung zum Couloirfuß",
+     "von_z": 2460,
+     "bis_z": 2470,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://colinhaley.com/mt-sir-donald"
+    },
+    {
+     "name": "Gerades Couloir mit 60 Grad Schnee und Eis",
+     "von_z": 2470,
+     "bis_z": 2850,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://colinhaley.com/mt-sir-donald"
+    },
+    {
+     "name": "Markante Rampe und Spalte in der Wand",
+     "von_z": 2850,
+     "bis_z": 3040,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://colinhaley.com/mt-sir-donald"
+    },
+    {
+     "name": "Mixed-Rippe aus blockigem Quarzit mit Eisstufen und der Schlüssellänge",
+     "von_z": 3040,
+     "bis_z": 3210,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://colinhaley.com/mt-sir-donald"
+    },
+    {
+     "name": "Letzte 75 m auf dem Nordostpfeiler",
+     "von_z": 3210,
+     "bis_z": 3284,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://colinhaley.com/mt-sir-donald"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://colinhaley.com/mt-sir-donald",
+    "https://gripped.com/?p=8639",
+    "https://americanalpineclub.org/publications/aaj/mt-sir-donald-north-face-sashimi-don/"
+   ],
+   "offen": "Die Linie führt von der Scharte zuerst runter auf den Uto-Gletscher. Jahr 2014 nach Gripped (26. Juni 2014); der AAJ-Text lässt 2013 vermuten. Lage des Couloirs am Raster geschätzt, östlich der Beckey-Chouinard-Linie.",
+   "gesucht": [
+    "Seite geöffnet: https://colinhaley.com/mt-sir-donald (Sashimi Don)",
+    "Seite geöffnet: https://gripped.com/?p=8639 (Sashimi Don)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/mt-sir-donald-north-face-sashimi-don/ (Sashimi Don)"
+   ]
+  },
+  {
+   "id": "MM_NEU_SIRDONALD_SUEDWESTWAND_1890",
+   "name": "Südwestwand (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1890,
+   "erstbegeher": "Emil Huber, Carl Sulzer, Träger Harry Cooper (26. Juli 1890)",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, 5.0",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Vaux-Gletscher unter der Südwestwand",
+     "lat": 51.2596,
+     "lon": -117.4375,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Felsbänder rechts der Großen Rinne",
+     "lat": 51.2605,
+     "lon": -117.435,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Südwestwand",
+     "lat": 51.2615,
+     "lon": -117.4334,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flanke unter dem höchsten Punkt von Südwesten",
+     "lat": 51.2626,
+     "lon": -117.4322,
+     "z": 3160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Firn vom Vaux-Gletscher an den Wandfuß",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    },
+    {
+     "name": "Gebänderte Felsstufen rechts der Großen Rinne",
+     "von_z": 2650,
+     "bis_z": 2980,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    },
+    {
+     "name": "Lose Rinnen und Bänder in der oberen Wand",
+     "von_z": 2980,
+     "bis_z": 3160,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    },
+    {
+     "name": "Gipfelflanke",
+     "von_z": 3160,
+     "bis_z": 3284,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html",
+    "https://bivouac.com/MtnPg.asp?MtnId=2377",
+    "https://mountainproject.com/area/106089007/mount-sir-donald"
+   ],
+   "offen": "Erstbesteigung und Grad belegt, Lage in der Wand (rechts der Großen Rinne) belegt, genaue Linie geschätzt. Sehr steinschlägig.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html (Southwest Face)",
+    "Sir Donald Great Couloir first ascent Vaux route 1890s Sir Donald Glacier House guides south-west face history",
+    "Seite geöffnet: https://bivouac.com/MtnPg.asp?MtnId=2377 (Southwest Face 1890)"
+   ]
+  },
+  {
+   "id": "MM_NEU_SIRDONALD_VAUX_ROUTE",
+   "name": "Vaux Route (Südwestwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1900,
+   "erstbegeher": "Eduard Feuz sen. (1900 als Route eingerichtet)",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, 5.0",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Vaux-Gletscher am Bergschrund",
+     "lat": 51.2594,
+     "lon": -117.4369,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Kehre nach links",
+     "lat": 51.2606,
+     "lon": -117.4356,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Kehre nach rechts",
+     "lat": 51.2611,
+     "lon": -117.4334,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Zickzack",
+     "lat": 51.2622,
+     "lon": -117.4333,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bergschrund am Vaux-Gletscher",
+     "von_z": 2580,
+     "bis_z": 2620,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    },
+    {
+     "name": "Zickzack über die besseren Felsrippen der unteren Südwestwand",
+     "von_z": 2620,
+     "bis_z": 2930,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    },
+    {
+     "name": "Oberes Zickzack in der Vaux-Kaminzone",
+     "von_z": 2930,
+     "bis_z": 3150,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194541600/Edward-Feuz-Sr-1859-1944"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3150,
+     "bis_z": 3284,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html",
+    "https://publications.americanalpineclub.org/articles/12194541600/Edward-Feuz-Sr-1859-1944",
+    "https://pizbube.ch/wp-content/uploads/attachments/a_001/003E1230C645946E298F5E5E2A057DED.pdf",
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-selkirks-mount-sir-donald-first-winter-ascent/"
+   ],
+   "offen": "Jahr aus dem Nachruf auf Feuz (AAJ 1945), Grad und Zickzack aus SummitPost, Linie geschätzt. Am 5. September 1904 in 4 h 27 min begangen (John Duke Smith, Christian Bohren).",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html (Vaux Route)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12194541600/Edward-Feuz-Sr-1859-1944 (Vaux route 1900)",
+    "Seite geöffnet: https://pizbube.ch/wp-content/uploads/attachments/a_001/003E1230C645946E298F5E5E2A057DED.pdf (Vaux Route)"
+   ]
+  },
+  {
+   "id": "MM_NEU_SIRDONALD_FEUZ_KAMIN",
+   "name": "Feuz-Kamin (Südwestseite)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1908,
+   "erstbegeher": "J. P. Forde mit Eduard Feuz sen. (Weg, der die Steinschläge des Vaux-Kamins meidet)",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD, 5.3",
+   "grad_uiaa": "III+",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Ende des Sir-Donald-Wegs im Becken",
+     "lat": 51.25697,
+     "lon": -117.44141,
+     "z": 2293,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder am Fuß der Felsbarriere",
+     "lat": 51.2585,
+     "lon": -117.435,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Feuz-Kamin",
+     "lat": 51.2584,
+     "lon": -117.4325,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Band nach Norden",
+     "lat": 51.2595,
+     "lon": -117.4306,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stufen zum Südgrat",
+     "lat": 51.26099,
+     "lon": -117.42909,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Geröll und Firn des Vaux-Beckens",
+     "von_z": 2293,
+     "bis_z": 2580,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+    },
+    {
+     "name": "Bänder unter der Felsbarriere",
+     "von_z": 2580,
+     "bis_z": 2700,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+    },
+    {
+     "name": "Feuz-Kamin durch die Felsstufe",
+     "von_z": 2700,
+     "bis_z": 2830,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    },
+    {
+     "name": "Band nach Norden und Stufen zum Südgrat",
+     "von_z": 2830,
+     "bis_z": 3080,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+    },
+    {
+     "name": "Südgrat mit Steilstufe zum Gipfel",
+     "von_z": 3080,
+     "bis_z": 3284,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html",
+    "https://bivouac.com/MtnPg.asp?MtnId=2377",
+    "https://publications.americanalpineclub.org/articles/12194541600/Edward-Feuz-Sr-1859-1944",
+    "https://archive.org/stream/canadianalpinejo02alpiuoft/canadianalpinejo02alpiuoft_djvu.txt"
+   ],
+   "offen": "Zuordnung des Wegs von 1908 zum Feuz-Kamin ist eine Schlussfolgerung (AAJ: neuer Weg meidet den Steinschlag des Vaux-Kamins; SummitPost: Feuz-Kamin meidet den Steinschlag). Verlauf nach Bivouac, Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html (Feuz Chimney)",
+    "Sir Donald 1908 new route Forde Edward Feuz chimney avoids Vaux chimney stonefall",
+    "Seite geöffnet: https://bivouac.com/MtnPg.asp?MtnId=2377 (Feuz chimney)"
+   ]
+  },
+  {
+   "id": "MM_NEU_SIRDONALD_SUEDGRAT",
+   "name": "Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1899,
+   "erstbegeher": "Heinrich Cordes (26. Juli 1899), geführt von Eduard Feuz sen.",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, 5.2",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vaux-Gletscher unter der Terminal-Sir-Donald-Scharte",
+     "lat": 51.2569,
+     "lon": -117.4345,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terminal-Sir-Donald-Scharte",
+     "lat": 51.25861,
+     "lon": -117.42917,
+     "z": 2877,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe über der Scharte",
+     "lat": 51.25973,
+     "lon": -117.42914,
+     "z": 2974,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat",
+     "lat": 51.26099,
+     "lon": -117.42909,
+     "z": 3086,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufbau unter dem höchsten Punkt von Süden",
+     "lat": 51.26193,
+     "lon": -117.42996,
+     "z": 3140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn und Schutt zur Scharte",
+     "von_z": 2600,
+     "bis_z": 2877,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+    },
+    {
+     "name": "Markante 25-m-Steilstufe über der Scharte",
+     "von_z": 2877,
+     "bis_z": 2905,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+    },
+    {
+     "name": "Mäßiger Gratfels mit losem Gestein",
+     "von_z": 2905,
+     "bis_z": 3140,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    },
+    {
+     "name": "Gipfelaufbau mit senkrechter Stufe nahe dem Gipfel",
+     "von_z": 3140,
+     "bis_z": 3284,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bivouac.com/MtnPg.asp?MtnId=2377",
+    "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html",
+    "https://publications.americanalpineclub.org/articles/12194541600/Edward-Feuz-Sr-1859-1944"
+   ],
+   "offen": "Datum und Cordes aus Bivouac; der AAJ-Nachruf beschreibt 1899 eine umständliche Route von Green's Peak mit Cordes und Le Prince-Ringuet, die kaum mit dem heutigen Südgrat deckungsgleich sein muss. Stufenhöhe 25 m belegt, Rest geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://bivouac.com/MtnPg.asp?MtnId=2377 (South Ridge 1899)",
+    "Sir Donald \"South Ridge\" couloir 25m step climbing description ledge southwest face Feuz chimney route",
+    "Seite geöffnet: https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html (South Ridge)"
+   ]
+  },
+  {
+   "id": "MM_NEU_SIRDONALD_GROSSE_RINNE",
+   "name": "Große Rinne (Great Couloir)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt; alter Führerweg, 1960er Jahre im ersten Winteraufstieg (Liska, Beckstead, Bertulis u. a.) benutzt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, 4.0",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Vaux-Gletscher unter der Großen Rinne",
+     "lat": 51.2602,
+     "lon": -117.4385,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Große Rinne",
+     "lat": 51.2613,
+     "lon": -117.436,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Große Rinne",
+     "lat": 51.2618,
+     "lon": -117.4335,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung zum Südostgrat",
+     "lat": 51.262,
+     "lon": -117.431,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Falscher Südgipfel",
+     "lat": 51.2629,
+     "lon": -117.431,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange Große Rinne (rund 300 m) an der linken Seite der Südwestwand",
+     "von_z": 2560,
+     "bis_z": 2950,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-selkirks-mount-sir-donald-first-winter-ascent/"
+    },
+    {
+     "name": "Ansteigende Querung nach rechts zum Südostgrat mit drei steilen Seillängen",
+     "von_z": 2950,
+     "bis_z": 3220,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-selkirks-mount-sir-donald-first-winter-ascent/"
+    },
+    {
+     "name": "Verwechteter Grat zum höchsten Punkt",
+     "von_z": 3220,
+     "bis_z": 3284,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-selkirks-mount-sir-donald-first-winter-ascent/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html",
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-selkirks-mount-sir-donald-first-winter-ascent/"
+   ],
+   "offen": "Rinne liegt nach SummitPost an der westlichsten Seite der Südwestwand, im Winter lawinengefährdet, im Sommer steinschlägig. Jahr der Erstbegehung unbekannt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html (Great Couloir)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-canada-selkirks-mount-sir-donald-first-winter-ascent/ (Great couloir Winter)",
+    "Sir Donald Great Couloir first ascent Vaux route 1890s Sir Donald Glacier House guides south-west face history"
+   ]
+  },
+  {
+   "id": "MM_NEU_SIRDONALD_WESTWAND_1923",
+   "name": "Westwand (McIntyre, Feuz)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1923,
+   "erstbegeher": "Paul R. McIntyre, Ernest Feuz (4. September 1923)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D-, 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Geröllfächer unter der Westwand",
+     "lat": 51.26194,
+     "lon": -117.43917,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt der Schutthalde unter dem Gipfel",
+     "lat": 51.26294,
+     "lon": -117.4378,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Westwand",
+     "lat": 51.26302,
+     "lon": -117.4358,
+     "z": 2940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausbruchzone des Felssturzes von 1983",
+     "lat": 51.2632,
+     "lon": -117.4337,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutthalden bis an den höchsten Punkt unter dem Gipfel",
+     "von_z": 2600,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+    },
+    {
+     "name": "Direkte Linie durch die Mitte der Westwand",
+     "von_z": 2750,
+     "bis_z": 3100,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    },
+    {
+     "name": "Vom Felssturz 1983 veränderte obere Wand",
+     "von_z": 3100,
+     "bis_z": 3284,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bivouac.com/MtnPg.asp?MtnId=2377",
+    "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html",
+    "https://publications.americanalpineclub.org/articles/13198501602/Falling-Rock-British-Columbia-Selkirk-Mountains-Sir-Donald-Meadows"
+   ],
+   "offen": "Datum, Erstbegeher, Grad und Lage (Wandmitte unter dem Gipfel) belegt, Linie geschätzt. Am 22. August 1983 brach oben ein großes Stück aus und schrammte rund 20 Prozent der Wand frei.",
+   "gesucht": [
+    "Seite geöffnet: https://bivouac.com/MtnPg.asp?MtnId=2377 (West Face 1923)",
+    "\"Sir Donald\" West Face 1923 Feuz McIntyre Odell Ridge 1930 South Ridge climbing description",
+    "Seite geöffnet: https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html (West Face)"
+   ]
+  },
+  {
+   "id": "MM_NEU_SIRDONALD_WESTWAND_Y",
+   "name": "Westwand, Y-Route (Fynn, Häsler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1924,
+   "erstbegeher": "Val A. Fynn, Christian Häsler",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben (nach Nachbarrouten etwa IV)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Gipfelpyramide, Westseite",
+     "lat": 51.2626,
+     "lon": -117.439,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gabelung des Y",
+     "lat": 51.2627,
+     "lon": -117.4364,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Ast des Y",
+     "lat": 51.262,
+     "lon": -117.4345,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den gewöhnlichen Weg",
+     "lat": 51.2624,
+     "lon": -117.4325,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandmitte bis zur Gabelung",
+     "von_z": 2640,
+     "bis_z": 2830,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1925_files/AJ%201925%20Vol%2037%2086-89%20Canadian%20Alps%201924%20Hall.pdf"
+    },
+    {
+     "name": "Rechter Ast schräg aufwärts",
+     "von_z": 2830,
+     "bis_z": 3150,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1925_files/AJ%201925%20Vol%2037%2086-89%20Canadian%20Alps%201924%20Hall.pdf"
+    },
+    {
+     "name": "Gewöhnlicher Weg und Gipfelgrat",
+     "von_z": 3150,
+     "bis_z": 3284,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1925_files/AJ%201925%20Vol%2037%2086-89%20Canadian%20Alps%201924%20Hall.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1925_files/AJ%201925%20Vol%2037%2086-89%20Canadian%20Alps%201924%20Hall.pdf",
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1924.pdf"
+   ],
+   "offen": "AJ 1925 beschreibt die Linie als Buchstabe Y auf der Westwand, Aufstieg in der Mitte, dann rechts zum gewöhnlichen Weg. Grad und Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.alpinejournal.org.uk/Contents/Contents_1925_files/AJ%201925%20Vol%2037%2086-89%20Canadian%20Alps%201924%20Hall.pdf (Y-Route Westwand)",
+    "\"Sir Donald\" West Face 1923 Feuz McIntyre Odell Ridge 1930 South Ridge climbing description",
+    "Sir Donald West Face original route rockslide 1983 Feuz chimney Vaux route southwest face description"
+   ]
+  },
+  {
+   "id": "MM_NEU_SIRDONALD_ODELL_GRAT",
+   "name": "Odell-Grat (Ostsüdostgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "erstbegeher": "Noel Odell, Colin G. Crawford, Lady Rosemary Baring (5. September 1930)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD+, 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Uto-Sir-Donald-Scharte",
+     "lat": 51.26839,
+     "lon": -117.44268,
+     "z": 2535,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uto-Gletscher rund 2 km unter der Scharte, östlich des Bergs",
+     "lat": 51.266,
+     "lon": -117.421,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherterrasse auf der Ostseite",
+     "lat": 51.263,
+     "lon": -117.422,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kuppe des scheinbaren Ostgrats",
+     "lat": 51.26076,
+     "lon": -117.42068,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostsüdostgrat",
+     "lat": 51.2614,
+     "lon": -117.4254,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufbau unter dem höchsten Punkt von Osten",
+     "lat": 51.2626,
+     "lon": -117.4294,
+     "z": 3140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg über den Uto-Gletscher um die Nordflanke",
+     "von_z": 2350,
+     "bis_z": 2352,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193126800"
+    },
+    {
+     "name": "90 m hohe brüchige Wand zur Gletscherterrasse",
+     "von_z": 2352,
+     "bis_z": 2450,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193126800"
+    },
+    {
+     "name": "Gletscherterrasse und Stufenschlagen zur Pfeilerkuppe bei 2650 m",
+     "von_z": 2450,
+     "bis_z": 2650,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193126800"
+    },
+    {
+     "name": "Loser Fels, Pfeiler und Schutthang zum Ostsüdostgrat bei rund 3020 m mit Abseilen in eine Lücke",
+     "von_z": 2650,
+     "bis_z": 3020,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193126800"
+    },
+    {
+     "name": "Ostsüdostgrat zum Gipfel",
+     "von_z": 3020,
+     "bis_z": 3284,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193126800"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12193126800",
+    "https://bivouac.com/MtnPg.asp?MtnId=2377",
+    "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+   ],
+   "offen": "Die Linie führt von der Scharte zuerst runter auf den Uto-Gletscher. Verlauf aus Odells Bericht (8700 ft = 2650 m, 9900 ft = 3020 m), Koordinaten am Raster geschätzt. Aufstieg 8 h 45 min vom Uto-Gletscher.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12193126800 (Odell Ostseite)",
+    "Mount Sir Donald East Face first ascent West Face Direct Odell ridge South Ridge first ascent",
+    "Seite geöffnet: https://bivouac.com/MtnPg.asp?MtnId=2377 (Odell Ridge)"
+   ]
+  },
+  {
+   "id": "MM_NEU_SIRDONALD_OSTWAND",
+   "name": "Ostwand (Fairley, Mutch)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Bruce Fairley, Hamish Mutch (20. und 21. August 1983)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.8, Schnee, Eis, Gletscher; D+",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Uto-Sir-Donald-Scharte",
+     "lat": 51.26839,
+     "lon": -117.44268,
+     "z": 2535,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uto-Gletscher unter dem Eisbruch",
+     "lat": 51.267,
+     "lon": -117.423,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 51.2644,
+     "lon": -117.425,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Ostwand",
+     "lat": 51.2639,
+     "lon": -117.4272,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostwandbereich unter dem Gipfel",
+     "lat": 51.2636,
+     "lon": -117.4298,
+     "z": 3130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Uto-Gletscher bis zum Fuß des Eisbruchs",
+     "von_z": 2360,
+     "bis_z": 2420,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+    },
+    {
+     "name": "Eisbruch und Gletscherhang zum Wandfuß",
+     "von_z": 2420,
+     "bis_z": 2620,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=2377"
+    },
+    {
+     "name": "Ostwand mit Stein- und Eisschlag (rund 800 m Gesamthöhe)",
+     "von_z": 2620,
+     "bis_z": 3130,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    },
+    {
+     "name": "Ausstiegsrinnen zum Gipfel",
+     "von_z": 3130,
+     "bis_z": 3284,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bivouac.com/MtnPg.asp?MtnId=2377",
+    "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html",
+    "https://pizbube.ch/wp-content/uploads/attachments/a_001/003E1230C645946E298F5E5E2A057DED.pdf"
+   ],
+   "offen": "Die Linie führt von der Scharte zuerst runter auf den Uto-Gletscher. Erstbegeher, Datum, Grad und Gefahren belegt, der Zustieg unter den Eisbruch ist beschrieben, die Linie in der Wand ist geschätzt.",
+   "gesucht": [
+    "Sir Donald East Face 1983 Bruce Fairley Hamish Mutch route Canadian Alpine Journal",
+    "bivouac Sir Donald \"West Face\" route \"Odell Ridge\" \"East Face\" 1983 Fairley Mutch description",
+    "Seite geöffnet: https://bivouac.com/MtnPg.asp?MtnId=2377 (East Face 1983)"
+   ]
+  },
+  {
+   "id": "MM_NEU_SIRDONALD_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1903,
+   "erstbegeher": "wie Nordwestgrat",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5.4, D-",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Uto-Sir-Donald-Scharte",
+     "lat": 51.26839,
+     "lon": -117.44268,
+     "z": 2535,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestgrat über der Scharte",
+     "lat": 51.26619,
+     "lon": -117.44009,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat am ersten Absatz auf halber Höhe",
+     "lat": 51.26505,
+     "lon": -117.43704,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat, Aufsteilung",
+     "lat": 51.26457,
+     "lon": -117.43537,
+     "z": 3015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat am Gipfelaufbau",
+     "lat": 51.264,
+     "lon": -117.43384,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockstufen und erste Platten über der Uto-Sir-Donald-Scharte",
+     "von_z": 2535,
+     "bis_z": 2880,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-ridge-iii-5-4/319779"
+    },
+    {
+     "name": "Platten und Verschneidungen am Grat zwischen dem ersten und zweiten Absatz",
+     "von_z": 2880,
+     "bis_z": 3015,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-ridge-iii-5-4/319779"
+    },
+    {
+     "name": "Aufsteilung des Grats bei der Abseilstation 4",
+     "von_z": 3015,
+     "bis_z": 3180,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/bc/glacier/activ/alpinisme-climbing/descente-descent-sir-donald"
+    },
+    {
+     "name": "Flacher werdender Gipfelgrat mit Ausweichmöglichkeit in die Westwand",
+     "von_z": 3180,
+     "bis_z": 3284,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-ridge-iii-5-4/319779"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/northwest-ridge-iii-5-4/319779",
+    "https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html",
+    "https://stevensong.com/coastal-interior-bc/selkirk-mountains/mount-sir-donald/"
+   ],
+   "offen": "Der Nordwestgrat gilt als beliebtester und wahrscheinlich leichtester Anstieg. Die Südwestwand ist klettertechnisch leichter (III), aber wegen Steinschlag nicht üblich.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/northwest-ridge-iii-5-4/319779 (Northwest Ridge)",
+    "Seite geöffnet: https://www.summitpost.org/mountain/rock/150654/Mt-Sir-Donald.html (Northwest Ridge)"
+   ],
+   "gleich_wie": "ROUTE_MOUNT_SIR_DONALD_NORTHWEST_RIDGE_ARETE"
+  },
+  {
+   "id": "MM_NEU_SIRDONALD_ABSTIEG",
+   "name": "Abstieg: Nordwestgrat und Abseilpiste über die Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Abseilstände von 2002 und 2004; Weg selbst alt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen, Stufen bis IV beim Abklettern",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Unteres Biwak im Kar unter der Uto-Südwand",
+     "lat": 51.26444,
+     "lon": -117.45042,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt und Steig unter der Uto-Sir-Donald-Scharte",
+     "lat": 51.2672,
+     "lon": -117.4419,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Abseilpiste in der Westwand",
+     "lat": 51.2656,
+     "lon": -117.4383,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Gratstationen (Station 7)",
+     "lat": 51.26505,
+     "lon": -117.43704,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Station 4, Aufsteilung des Grats",
+     "lat": 51.26457,
+     "lon": -117.43537,
+     "z": 3180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Sir Donald",
+     "lat": 51.26333,
+     "lon": -117.43125,
+     "z": 3284,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Bänder vom Biwak zum Fuß der Abseilpiste",
+     "von_z": 2240,
+     "bis_z": 2720,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/bc/glacier/activ/alpinisme-climbing/descente-descent-sir-donald"
+    },
+    {
+     "name": "Abseilen über Platten der Westwand, Stationen 8 bis 15",
+     "von_z": 2720,
+     "bis_z": 2880,
+     "baustein": "Platte",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/bc/glacier/activ/alpinisme-climbing/descente-descent-sir-donald",
+     "abseilen": true,
+     "hoehe_m": 200
+    },
+    {
+     "name": "Abseilen und Abklettern am Grat, Stationen 1 bis 7",
+     "von_z": 2880,
+     "bis_z": 3180,
+     "baustein": "Felsgrat",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/bc/glacier/activ/alpinisme-climbing/descente-descent-sir-donald",
+     "abseilen": true,
+     "hoehe_m": 175
+    },
+    {
+     "name": "Umgehung über den Gipfelaufbau zum ersten Stand",
+     "von_z": 3180,
+     "bis_z": 3284,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/bc/glacier/activ/alpinisme-climbing/descente-descent-sir-donald"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://parks.canada.ca/pn-np/bc/glacier/activ/alpinisme-climbing/descente-descent-sir-donald",
+    "http://parkscanadahistory.com/publications/glacier/brochures/climbers-sirdonald-e-2012.pdf",
+    "https://summitpost.org/northwest-ridge-iii-5-4/319779"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung. Die Zahl der Stände und die Höhen der Wechselpunkte sind aus der Parks-Canada-Beschreibung und dem Raster abgeschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://parks.canada.ca/pn-np/bc/glacier/activ/alpinisme-climbing/descente-descent-sir-donald (Abstieg)",
+    "Seite geöffnet: https://summitpost.org/northwest-ridge-iii-5-4/319779 (Abstieg)",
+    "Mount Sir Donald climbing routes summitpost"
+   ],
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_orte": "Höhenraster (Copernicus 30 m) kommt am Gipfel nur auf 3212 m, beim Bauen nachformen. SummitPost nennt 3297 m."
+}
