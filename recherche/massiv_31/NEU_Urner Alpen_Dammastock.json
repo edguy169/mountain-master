@@ -109,8 +109,24 @@
    ],
    "abschnitte": [
     {
-     "name": "Eisgrotte und unterer Rhonegletscher",
+     "name": "Vom Belvédère am Andenkenladen vorbei, Steg zur Eisgrotte, Steigeisen an (Steinschlag)",
      "von_z": 2271,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
+    },
+    {
+     "name": "Unterer Rhonegletscher bis etwa 2520 m, dort an den Ostrand",
+     "von_z": 2300,
      "bis_z": 2520,
      "baustein": "Flacher Gletscher",
      "fels": 0,
@@ -118,14 +134,14 @@
      "steil_grad": 10,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
+     "fest": "normal",
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
     },
     {
-     "name": "Spuren und Steinmänner neben dem Gletscher zu P. 2769",
+     "name": "Steigspuren und Steinmänner an der Spaltenzone um 2700 m vorbei zu P. 2769",
      "von_z": 2520,
      "bis_z": 2769,
      "baustein": "Weg und Geröll",
@@ -135,14 +151,30 @@
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
     },
     {
-     "name": "Weiter Firn des oberen Rhonegletschers",
+     "name": "Wieder Gletscher, rechts haltend an den Eisbrüchen unter dem Galenstock vorbei zum Grossfirn",
      "von_z": 2769,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
+    },
+    {
+     "name": "Nordwärts Richtung Limistock ins obere Becken",
+     "von_z": 3150,
      "bis_z": 3400,
      "baustein": "Flacher Gletscher",
      "fels": 0,
@@ -150,14 +182,14 @@
      "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
+     "fest": "normal",
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
     },
     {
-     "name": "Vergletscherte Westflanke zum Gipfel",
+     "name": "In Bogen nach Osten über die steiler werdende Westflanke zum Gipfel",
      "von_z": 3400,
      "bis_z": 3630,
      "baustein": "Firnhang",
@@ -166,9 +198,9 @@
      "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
     }
@@ -177,13 +209,12 @@
    "quellen": [
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433",
     "https://en.wikipedia.org/wiki/Dammastock",
-    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/archive"
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/archive",
+    "https://www.gulliver.it/?p=504954"
    ],
-   "offen": "Jahr und Namen nach Wikipedia. Dass die Erstbesteiger über den Rhonegletscher kamen, ist angenommen. Zwischenhöhen geschätzt, P. 2769 und Start belegt. Der Abstieg zur Eisgrotte geht ein Stück bergab (Belvédère 2271 m, Gletscher rund 2200 m).",
+   "offen": "Verlauf nach SAC (PD-, 5 bis 6 Stunden ab Belvédère) und Gulliver. Belegt sind 2271, 2520 und 2769 m, die übrigen Höhen sind geschätzt. Dass die Erstbesteiger 1864 über den Rhonegletscher kamen, ist angenommen. Der Weg zur Eisgrotte geht ein Stück bergab.",
    "gesucht": [
-    "Dammastock Normalroute Rhonegletscher Erstbesteigung 1864 Hoffmann-Burckhardt Dammahütte Ostwand Route",
-    "Dammastock Ostwand Ostrippe Kletterroute Dammagletscher Erstbegehung 1932 Winterberg Ostpfeiler Alpinklettern",
-    "Abruf SAC-Tourenportal Dammastock Archiv"
+    "Dammastock Normalweg Rhonegletscher Tourenbericht Eisgrotte Belvedere Route Höhen Beschreibung"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
@@ -249,8 +280,24 @@
    ],
    "abschnitte": [
     {
-     "name": "Eisgrotte und unterer Rhonegletscher",
+     "name": "Vom Belvédère am Andenkenladen vorbei, Steg zur Eisgrotte, Steigeisen an (Steinschlag)",
      "von_z": 2271,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
+    },
+    {
+     "name": "Unterer Rhonegletscher bis etwa 2520 m, dort an den Ostrand",
+     "von_z": 2300,
      "bis_z": 2520,
      "baustein": "Flacher Gletscher",
      "fels": 0,
@@ -258,14 +305,14 @@
      "steil_grad": 10,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
+     "fest": "normal",
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
     },
     {
-     "name": "Spuren und Steinmänner neben dem Gletscher zu P. 2769",
+     "name": "Steigspuren und Steinmänner an der Spaltenzone um 2700 m vorbei zu P. 2769",
      "von_z": 2520,
      "bis_z": 2769,
      "baustein": "Weg und Geröll",
@@ -275,14 +322,30 @@
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
     },
     {
-     "name": "Weiter Firn des oberen Rhonegletschers",
+     "name": "Wieder Gletscher, rechts haltend an den Eisbrüchen unter dem Galenstock vorbei zum Grossfirn",
      "von_z": 2769,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
+    },
+    {
+     "name": "Nordwärts Richtung Limistock ins obere Becken",
+     "von_z": 3150,
      "bis_z": 3400,
      "baustein": "Flacher Gletscher",
      "fels": 0,
@@ -290,14 +353,14 @@
      "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
+     "fest": "normal",
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
     },
     {
-     "name": "Vergletscherte Westflanke zum Gipfel",
+     "name": "In Bogen nach Osten über die steiler werdende Westflanke zum Gipfel",
      "von_z": 3400,
      "bis_z": 3630,
      "baustein": "Firnhang",
@@ -306,9 +369,9 @@
      "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433"
     }
@@ -317,13 +380,12 @@
    "quellen": [
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/alpinism/via-the-rhonegletscher-and-the-west-flank-433",
     "https://en.wikipedia.org/wiki/Dammastock",
-    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/archive"
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/archive",
+    "https://www.gulliver.it/?p=504954"
    ],
    "offen": "Laut SAC auf demselben Weg, 3 bis 4 Stunden. SummitPost nennt als anderen Abstieg die Ostrippe mit Abseilen.",
    "gesucht": [
-    "Dammastock Normalroute Rhonegletscher Erstbesteigung 1864 Hoffmann-Burckhardt Dammahütte Ostwand Route",
-    "Dammastock Ostwand Ostrippe Kletterroute Dammagletscher Erstbegehung 1932 Winterberg Ostpfeiler Alpinklettern",
-    "Abruf SAC-Tourenportal Dammastock Archiv"
+    "Dammastock Normalweg Rhonegletscher Tourenbericht Eisgrotte Belvedere Route Höhen Beschreibung"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
@@ -403,7 +465,7 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/e-rib/159432"
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2094"
     },
     {
      "name": "Untere Felsrippe",
@@ -441,14 +503,11 @@
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2094",
-    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/archive",
-    "https://summitpost.org/e-rib/159432"
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/archive"
    ],
-   "offen": "Grad nach SAC-Archiv (ZS) und SummitPost (III). Jahr und Erstbegeher in drei Suchen nicht gefunden. Eine Ostwandroute dieser Art ist in den alten SAC-Führern geführt (Ausgabe 1996), ob vor 1963 begangen, ist offen. Verlauf und alle Zwischenpunkte geschätzt.",
+   "offen": "Keine Quelle nennt den Verlauf. Belegt sind nur Grad ZS (SAC-Archiv), III und Abseilen beim Abstieg (SummitPost). Die SummitPost Seite E-rib beschreibt eine andere Linie über die Eggstock Ostwand und ist deshalb nicht mehr Quelle. Jahr und Erstbegeher nicht gefunden. Abschnitte und Wegpunkte bleiben grob geschätzt.",
    "gesucht": [
-    "Dammastock Normalroute Rhonegletscher Erstbesteigung 1864 Hoffmann-Burckhardt Dammahütte Ostwand Route",
-    "Dammastock Ostwand Ostrippe Kletterroute Dammagletscher Erstbegehung 1932 Winterberg Ostpfeiler Alpinklettern",
-    "Abruf SAC-Tourenportal Dammastock Archiv"
+    "Dammastock Ostrippe Dammahütte Kletterroute Beschreibung Seillängen Topo"
    ],
    "vor_1963": null
   },
@@ -536,11 +595,7 @@
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dammastock-481/archive"
    ],
    "offen": "Nur der Name ist belegt. Grad WS aus dem SAC-Archiv, Zustieg und Verlauf vollständig geschätzt.",
-   "gesucht": [
-    "Dammastock Normalroute Rhonegletscher Erstbesteigung 1864 Hoffmann-Burckhardt Dammahütte Ostwand Route",
-    "Dammastock Ostwand Ostrippe Kletterroute Dammagletscher Erstbegehung 1932 Winterberg Ostpfeiler Alpinklettern",
-    "Abruf SAC-Tourenportal Dammastock Archiv"
-   ],
+   "gesucht": [],
    "vor_1963": null
   }
  ],
