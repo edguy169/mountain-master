@@ -18,8 +18,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 30 | Quo Vadis | 5.9 A4+ | J. Czyż, 11/2002 | MP 106683500/quo-vadis |
 | 50 | Disorderly Conduct | 5.9 A4+ | Hollinger, Smart, Groendycke, 05/1998 | |
 | 55 | Martyr's Brigade | 5.11 A5 | J. Beyer, 05/2002 | |
-| 61 | Atlantis | 5.8 A4 | D. Turner, 09/2005 | |
-| 62 | Block Party | 5.9 A4 | D. Turner, 06/2005 | |
 | 67 | Ring of Fire | 5.10 A5 | M. Smith, R. Jensen, 08/1996 | |
 | 69 | Nightmare on California Street | 5.10 A5 | Gardner, Hollinger, 07/1998 | climbing-history.org/climb/6700 |
 | 70 | Wyoming Sheep Ranch | 5.8 A4 | Barbella, Slater, 08/1984 | MP 201938266/wyoming-sheep-ranch, am 24.12. wegen Zugriffsgrenze nicht gelesen |
@@ -39,7 +37,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 106 | Pressure Cooker | 5.10 A4 | E. Kohl, 07/1992 (SummitPost 1990) | |
 | 107 | Get Whacked | 5.10 A5 | E. Kohl, 06/1992 | |
 | 108 | Chinese Water Torture | 5.11 A4 | McConachie, J. Smith, 07/1981 | |
-| 110 | Dark Star | 5.10 A5 | Bridwell, Groaz, 11/1999 | |
 | | Waterfall Route | offen | Teske, Polk, 1975 | |
 | | Snake | offen | Franek, Walace, 1983 | |
 | | Iron-Son | offen | Variante | |

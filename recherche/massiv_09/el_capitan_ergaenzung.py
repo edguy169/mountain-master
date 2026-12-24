@@ -415,4 +415,26 @@ R('EVERY_MAN_FOR_HIMSELF','Every Man for Himself',1999,'Mark Bowling, Steve Gerb
   'Belegt: beginnt rechts von Gollum und schlängelt sich durch Pacific Ocean Wall und North America Wall. Welche Längen wo liegen, ist geschätzt. Die Routenlisten nennen 5.9 A4.',
   ['Allied Forces El Capitan Wiik 1999 new route','Gerberding El Capitan new route Gulf Stream Kaos Heavy Metal and Tinker Toys Every Man for Himself AAJ'],stufe='C')
 
-F('Allied Forces','VI 5.9 A3, Bowling, Gerberding und Swanson 1999','das Jahrbuch nennt die Begehung, aber keine Lage an der Wand')
+
+R('ATLANTIS','Atlantis',2005,'David Turner (allein)','VI 5.9 A4',"A3+",
+  [('Einstieg in der Nische links der Block Party',228,'F'),('Oberkante der Nische nach zwei Längen',228,1430)]+von('SOUTH_SEAS',ab='The Great White',bis='The Great White')+von('SPACE',ab='Molar',bis='Molar')+[('Bobo Ledge',190,1840)]+von('PACIFIC_OCEAN_WALL',ab='Island',bis='Island')+[('Links am Black Tower',264,2030)]+von('PACIFIC_OCEAN_WALL',ab='Ausstieg'),
+  [S('Aus der Nische',1430,'Verschneidung',8,90,4,2),S('Bis unter den Great White Shark',1640,'Steile Wand',8,92,4,2),S('Schlüsselstelle nach links und drei Längen mit Space',1660,'Quergang',8,95,4,2,markant=True),S('Neues Gelände zum Bobo Ledge',1840,'Steile Wand',8,92,4,2),S('Zur Island in the Sky und links am Black Tower hinaus','T','Riss',8,90,4,2)],
+  ['https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-valley-el-capitan-atlantis-porcelain-wall-house-of-cards/'],
+  'Belegt: Start in der Nische links der Block Party, unter dem Great White Shark der South Seas nach links zu Space, drei Längen dort, Bobo Ledge bei zwei Dritteln, Island in the Sky, links am Black Tower hinaus. Teilt auch einige Längen mit Tempest, welche ist nicht genannt. Lage dazwischen geschätzt.',
+  ['Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-valley-el-capitan-atlantis-porcelain-wall-house-of-cards/ (Atlantis)'],stufe='B')
+
+F('Block Party','VI 5.9 A4, David Turner 2005','bekannt ist nur, dass sie in der Nische rechts neben Atlantis liegt')
+
+R('ALLIED_FORCES','Allied Forces',1999,'Mark Bowling, Steve Gerberding, Al Swanson','VI 5.9 A3',"A2",
+  [('Einstieg links der Mirage in der El Cap Gully',-712,'F'),('Untere eigene Längen',-708,1800)]+von('MIRAGE',ab='Dach und',bis='Dach und')+[('Gerade hinauf, nun rechts der Mirage',-678,2040),('Ausstieg',-680,'T')],
+  [S('Eigene Längen links der Mirage',1900,'Platte',7,82,4,2),S('Rund 30 m gemeinsam mit der Mirage',1945,'Verschneidung',7,88,3,1),S('Gerade zum Ausstieg','T','Steile Wand',7,85,3,2)],
+  ['https://americanalpineclub.org/publications/aaj/north-america-contiguous-united-states-california-yosemite-valley-various-activity/'],
+  'Belegt: beginnt links der Mirage, teilt hoch oben rund 100 Fuß mit ihr, geht dann gerade hinauf und endet rechts davon. Maße geschätzt.',
+  ['Allied Forces El Capitan Wiik 1999 new route','Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-contiguous-united-states-california-yosemite-valley-various-activity/ (Allied Forces)'],stufe='B')
+
+R('DARK_STAR','Dark Star',1999,'Jim Bridwell, Giovanni Groaz','VI 5.10 A5, 10 Seillängen',"A3+",
+  [('Einstieg zwischen Chinese Water Torture und East Buttress',860,'F'),('Mittlere Längen',865,1700),('Ausstieg',870,'T')],
+  [S('Erste Länge, die Schlüsselstelle',1560,'Steile Wand',8,88,5,2,markant=True),S('Weitere Längen rechts an der Wand','T','Riss',8,85,4,2)],
+  ['https://americanalpineclub.org/publications/aaj/north-america-contiguous-united-states-california-yosemite-valley-various-activity/'],
+  'Belegt: zehn Längen zwischen Chinese Water Torture und East Buttress, die erste Länge ist die schwerste. Wo genau dazwischen die Linie liegt, ist geschätzt.',
+  ['Dark Star El Capitan Bridwell Groaz 1999','Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-contiguous-united-states-california-yosemite-valley-various-activity/ (Dark Star)'],stufe='C')
