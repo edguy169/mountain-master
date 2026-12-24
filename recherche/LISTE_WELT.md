@@ -1242,7 +1242,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 258.1 Pirin (2 Ziele, 5 Einträge)
 
 - [x] Sinanitsa (2516 m), 1, `recherche/massiv_206/OBJ_EUROPE_OUTSIDE_ALPS_PIRIN_SINANITSA.json`
-- [ ] Vihren (2914 m), 4, `recherche/massiv_206/OBJ_EUROPE_OUTSIDE_ALPS_PIRIN_VIHREN.json`
+- [x] Vihren (2914 m), 4, `recherche/massiv_206/OBJ_EUROPE_OUTSIDE_ALPS_PIRIN_VIHREN.json`
 
 ### Stück 265.1 Rila (2 Ziele, 4 Einträge)
 
