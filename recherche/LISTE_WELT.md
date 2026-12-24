@@ -214,7 +214,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 134.1 Rakaposhi-Haramosh Mountains, Rakaposhi (5 Ziele, 13 Einträge)
 
 - [x] Rakaposhi (7788 m), 5, `recherche/massiv_104/OBJ_KARAKORAM_RAKAPOSHI_HARAMOSH_MOUNTAINS_RAKAPOSHI.json`
-- [ ] Diran (7266 m), 2, `recherche/massiv_104/OBJ_KARAKORAM_RAKAPOSHI_HARAMOSH_MOUNTAINS_DIRAN.json`
+- [x] Diran (7266 m), 2, `recherche/massiv_104/OBJ_KARAKORAM_RAKAPOSHI_HARAMOSH_MOUNTAINS_DIRAN.json`
 - [ ] Haramosh Peak (7409 m), 3, `recherche/massiv_104/OBJ_KARAKORAM_RAKAPOSHI_HARAMOSH_MOUNTAINS_HARAMOSH_PEAK.json`
 - [ ] Malubiting (7458 m), 2, `recherche/massiv_104/OBJ_KARAKORAM_RAKAPOSHI_HARAMOSH_MOUNTAINS_MALUBITING.json`
 - [ ] Spantik (7027 m), 1, `recherche/massiv_248/OBJ_KARAKORAM_SPANTIK_SOSBUN_MOUNTAINS_SPANTIK.json`

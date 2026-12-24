@@ -1,0 +1,982 @@
+{
+ "ziel": "OBJ_KARAKORAM_RAKAPOSHI_HARAMOSH_MOUNTAINS_DIRAN",
+ "name": "Diran",
+ "hoehe": 7266,
+ "lat": 36.121,
+ "lon": 74.66,
+ "gestein": [
+  {
+   "was": "Turm unter dem Schlusshang",
+   "gestein": "Fels, Gesteinsart nicht genannt",
+   "fest": "normal",
+   "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Diran",
+   "lat": 36.121,
+   "lon": 74.66,
+   "z": 7266,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Diran"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Minapin-Gletscher (3900 m)",
+   "lat": 36.16194,
+   "lon": 74.61,
+   "z": 3900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 auf rund 4800 m in der Wand",
+   "lat": 36.12056,
+   "lon": 74.62528,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+  },
+  {
+   "art": "scharte",
+   "name": "Westsattel, Lager 2 (5700 m)",
+   "lat": 36.11361,
+   "lon": 74.64361,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 am Westgrat (6200 m)",
+   "lat": 36.11611,
+   "lon": 74.64889,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+  },
+  {
+   "art": "markant",
+   "name": "Felsturm am Fuß des Schlusshangs (6850 m)",
+   "lat": 36.11944,
+   "lon": 74.65472,
+   "z": 6850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 auf dem Nordgrat (5300 m)",
+   "lat": 36.14583,
+   "lon": 74.66917,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-diran-north-ridge-2/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 auf dem Nordgrat (6100 m)",
+   "lat": 36.13444,
+   "lon": 74.66639,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-diran-north-ridge-2/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_DIRAN_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwestflanke und Westgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Rainer Göschl, Rudolf Pischinger und Hanns Schell (Österreich), 17.8.1968",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee und Eis, Hänge mindestens 45 Grad",
+   "grad_uiaa": "Eis 45 bis 50 Grad",
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Minapin-Gletscher (3900 m)",
+     "lat": 36.16194,
+     "lon": 74.61,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwestwand",
+     "lat": 36.15833,
+     "lon": 74.63111,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf rund 4800 m in der Wand",
+     "lat": 36.12056,
+     "lon": 74.62528,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel, Lager 2 (5700 m)",
+     "lat": 36.11361,
+     "lon": 74.64361,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Westgrat (6200 m)",
+     "lat": 36.11611,
+     "lon": 74.64889,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsturm am Fuß des Schlusshangs (6850 m)",
+     "lat": 36.11944,
+     "lon": 74.65472,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Diran",
+     "lat": 36.121,
+     "lon": 74.66,
+     "z": 7266,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Minapin-Gletscher zum Wandfuß",
+     "von_z": 3900,
+     "bis_z": 3960,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    },
+    {
+     "name": "Unterer Teil der Nordwestwand",
+     "von_z": 3960,
+     "bis_z": 4800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+    },
+    {
+     "name": "Umgehung der großen Spalte durch Eistrümmer in den Westsattel",
+     "von_z": 4800,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    },
+    {
+     "name": "Querung in der Südflanke an einer steilen Stufe und Wechtengrat",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    },
+    {
+     "name": "Breiter steiler Hang zum Felsturm",
+     "von_z": 6200,
+     "bis_z": 6850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    },
+    {
+     "name": "Schlusshang und Gipfelplateau mit tiefem Schnee",
+     "von_z": 6850,
+     "bis_z": 7266,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayanclub.org/hj/29/8/diran-1968/",
+    "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2000_files/AJ%202000%20190-199%20Inouye%20Diran.pdf"
+   ],
+   "offen": "Erstbesteigung. Briten (1958), Deutsche (1959), Österreicher (1964) und Japaner (1965) kamen auf dieser Seite vorher hoch, aber nicht zum Gipfel.",
+   "gesucht": [
+    "Diran peak 7266 routes first ascent 1968 west ridge north face 1959 attempt new route Minapin camps",
+    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese",
+    "AAJ Diran North Ridge 1990 und 1995, AJ 2000 Inouye Diran (gelesen)"
+   ]
+  },
+  {
+   "id": "ROUTE_DIRAN_NORTH_FACE_NORTH_RIDGE",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "Expedition des Alpenclubs der Universität Hirosaki (Ken Takahashi u. a.), 11.7.",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "geschätzt Fels II, Eis 45 bis 50 Grad",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Minapin-Gletscher (3900 m)",
+     "lat": 36.16194,
+     "lon": 74.61,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordgrats am Minapin-Gletscher",
+     "lat": 36.16083,
+     "lon": 74.64833,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat auf 4600 m",
+     "lat": 36.15611,
+     "lon": 74.66194,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf dem Nordgrat (5300 m)",
+     "lat": 36.14583,
+     "lon": 74.66917,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 auf dem Nordgrat (6100 m)",
+     "lat": 36.13444,
+     "lon": 74.66639,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat auf 6700 m",
+     "lat": 36.12778,
+     "lon": 74.6625,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Diran",
+     "lat": 36.121,
+     "lon": 74.66,
+     "z": 7266,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-diran-north-ridge-2/"
+    },
+    {
+     "name": "Aufschwung auf den Grat",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-diran-north-ridge-2/"
+    },
+    {
+     "name": "Langer unterer Nordgrat",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-diran-north-ridge-2/"
+    },
+    {
+     "name": "Mittlerer Grat zum letzten Lager",
+     "von_z": 5300,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-diran-north-ridge-2/"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 6100,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/the-french-trio-climbed-dirans-north-ridge-alpine-style-but-no-skis/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6700,
+     "bis_z": 7266,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/the-french-trio-climbed-dirans-north-ridge-alpine-style-but-no-skis/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-diran-north-ridge/",
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-diran-north-ridge-2/",
+    "https://explorersweb.com/the-french-trio-climbed-dirans-north-ridge-alpine-style-but-no-skis/"
+   ],
+   "offen": "Jahr aus der AAJ-Ausgabe 1990 erschlossen. Laut AAJ vorher 1985 schon im Abstieg begangen. Eine koreanische Expedition wiederholte ihn mit Lagern auf 3800, 4600, 5300 und 6100 m.",
+   "gesucht": [
+    "Diran peak 7266 routes first ascent 1968 west ridge north face 1959 attempt new route Minapin camps",
+    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese",
+    "AAJ Diran North Ridge 1990 und 1995, AJ 2000 Inouye Diran (gelesen)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_DIRAN_SUEDSEITE_BAGROT",
+   "name": "Südseite von Bagrot und Westgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "erstbegeher": "Iwazaki und Suzuki (Japan), 24.7.1996, Alpinstil",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "geschätzt Fels II, Eis 45 bis 50 Grad",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager oberhalb von Bagrot im Süden",
+     "lat": 36.06306,
+     "lon": 74.64,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke auf 4600 m",
+     "lat": 36.09972,
+     "lon": 74.62444,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke unter dem Westgrat (5300 m)",
+     "lat": 36.09889,
+     "lon": 74.64,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel, Lager 2 (5700 m)",
+     "lat": 36.11361,
+     "lon": 74.64361,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Westgrat (6200 m)",
+     "lat": 36.11611,
+     "lon": 74.64889,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsturm am Fuß des Schlusshangs (6850 m)",
+     "lat": 36.11944,
+     "lon": 74.65472,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Diran",
+     "lat": 36.121,
+     "lon": 74.66,
+     "z": 7266,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Moränen von Süden",
+     "von_z": 3600,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2000_files/AJ%202000%20190-199%20Inouye%20Diran.pdf"
+    },
+    {
+     "name": "Südflanke",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2000_files/AJ%202000%20190-199%20Inouye%20Diran.pdf"
+    },
+    {
+     "name": "Ausstieg in den Westsattel",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2000_files/AJ%202000%20190-199%20Inouye%20Diran.pdf"
+    },
+    {
+     "name": "Westgrat bis 6200 m",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2000_files/AJ%202000%20190-199%20Inouye%20Diran.pdf"
+    },
+    {
+     "name": "Steiler Hang zum Felsturm",
+     "von_z": 6200,
+     "bis_z": 6850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2000_files/AJ%202000%20190-199%20Inouye%20Diran.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6850,
+     "bis_z": 7266,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2000_files/AJ%202000%20190-199%20Inouye%20Diran.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2000_files/AJ%202000%20190-199%20Inouye%20Diran.pdf"
+   ],
+   "offen": "Belegt sind Seite, Dorf, Jahr, Namen und dass der Westgrat erreicht wurde. Verlauf in der Südflanke geschätzt.",
+   "gesucht": [
+    "Diran peak 7266 routes first ascent 1968 west ridge north face 1959 attempt new route Minapin camps",
+    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese",
+    "AAJ Diran North Ridge 1990 und 1995, AJ 2000 Inouye Diran (gelesen)"
+   ]
+  },
+  {
+   "id": "MM_NEU_DIRAN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwestflanke und Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Rainer Göschl, Rudolf Pischinger und Hanns Schell (Österreich), 17.8.1968",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee und Eis, Hänge mindestens 45 Grad",
+   "grad_uiaa": "Eis 45 bis 50 Grad",
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Minapin-Gletscher (3900 m)",
+     "lat": 36.16194,
+     "lon": 74.61,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwestwand",
+     "lat": 36.15833,
+     "lon": 74.63111,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf rund 4800 m in der Wand",
+     "lat": 36.12056,
+     "lon": 74.62528,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel, Lager 2 (5700 m)",
+     "lat": 36.11361,
+     "lon": 74.64361,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Westgrat (6200 m)",
+     "lat": 36.11611,
+     "lon": 74.64889,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsturm am Fuß des Schlusshangs (6850 m)",
+     "lat": 36.11944,
+     "lon": 74.65472,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Diran",
+     "lat": 36.121,
+     "lon": 74.66,
+     "z": 7266,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Minapin-Gletscher zum Wandfuß",
+     "von_z": 3900,
+     "bis_z": 3960,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    },
+    {
+     "name": "Unterer Teil der Nordwestwand",
+     "von_z": 3960,
+     "bis_z": 4800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+    },
+    {
+     "name": "Umgehung der großen Spalte durch Eistrümmer in den Westsattel",
+     "von_z": 4800,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    },
+    {
+     "name": "Querung in der Südflanke an einer steilen Stufe und Wechtengrat",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    },
+    {
+     "name": "Breiter steiler Hang zum Felsturm",
+     "von_z": 6200,
+     "bis_z": 6850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    },
+    {
+     "name": "Schlusshang und Gipfelplateau mit tiefem Schnee",
+     "von_z": 6850,
+     "bis_z": 7266,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayanclub.org/hj/29/8/diran-1968/",
+    "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2000_files/AJ%202000%20190-199%20Inouye%20Diran.pdf"
+   ],
+   "offen": "Heute übliche Route vom Minapin-Gletscher. Viele verdeckte Spalten.",
+   "gesucht": [
+    "Diran peak 7266 routes first ascent 1968 west ridge north face 1959 attempt new route Minapin camps",
+    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese",
+    "AAJ Diran North Ridge 1990 und 1995, AJ 2000 Inouye Diran (gelesen)"
+   ],
+   "gleich_wie": "ROUTE_DIRAN_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_DIRAN_ABSTIEG",
+   "name": "Abstieg: Westgrat und Nordwestflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Linie des Aufstiegs",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abklettern, ein Abseilen im Eisbruch",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Minapin-Gletscher (3900 m)",
+     "lat": 36.16194,
+     "lon": 74.61,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordwestwand",
+     "lat": 36.15833,
+     "lon": 74.63111,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf rund 4800 m in der Wand",
+     "lat": 36.12056,
+     "lon": 74.62528,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel, Lager 2 (5700 m)",
+     "lat": 36.11361,
+     "lon": 74.64361,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Westgrat (6200 m)",
+     "lat": 36.11611,
+     "lon": 74.64889,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsturm am Fuß des Schlusshangs (6850 m)",
+     "lat": 36.11944,
+     "lon": 74.65472,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Diran",
+     "lat": 36.121,
+     "lon": 74.66,
+     "z": 7266,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zurück ins Basislager",
+     "von_z": 3900,
+     "bis_z": 3960,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://karakoramventure.com/diran-peak-expedition-7266m-minapin-route-2026/"
+    },
+    {
+     "name": "Unterer Wandteil hinab",
+     "von_z": 3960,
+     "bis_z": 4800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+    },
+    {
+     "name": "Abseilen durch die Eistrümmer",
+     "von_z": 4800,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/",
+     "abseilen": true,
+     "hoehe_m": 200
+    },
+    {
+     "name": "Westgrat hinab",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    },
+    {
+     "name": "Gipfelhang hinab",
+     "von_z": 6200,
+     "bis_z": 7266,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/29/8/diran-1968/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/29/8/diran-1968/",
+    "https://karakoramventure.com/diran-peak-expedition-7266m-minapin-route-2026/"
+   ],
+   "offen": "Abseilstrecke geschätzt.",
+   "gesucht": [
+    "Diran peak 7266 routes first ascent 1968 west ridge north face 1959 attempt new route Minapin camps",
+    "American Alpine Journal Diran first ascent 1968 Schell Göschl Pischinger ridge Minapin camp account; Diran north face north ridge ascent Japanese",
+    "AAJ Diran North Ridge 1990 und 1995, AJ 2000 Inouye Diran (gelesen)"
+   ]
+  }
+ ]
+}
