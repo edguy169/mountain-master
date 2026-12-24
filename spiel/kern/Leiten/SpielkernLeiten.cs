@@ -114,14 +114,16 @@ public sealed partial class Spielkern
     /// <summary>
     /// Rechnet den Tag für alle. Ist der Spieler mit einer Gruppe unterwegs, muss seine Etappe vorher zu Ende sein. Kam sie erst an einem späteren Tag an, laufen im Rest der Expedition so viele Tage weiter.
     /// </summary>
-    public void RechneTag(IReadOnlyList<Tagesauftrag>? auftraege = null) { RechneTagMitNotfall(auftraege); NachEntscheidung(); }
-    /// <summary>Der Tag selbst. Das ruft nur <see cref="RechneTagMitNotfall"/>, das die Liste vorher fertig macht. Gespeichert wird erst danach.</summary>
+    public void RechneTag(IReadOnlyList<Tagesauftrag>? auftraege = null) { _speichertDanach = true; try { RechneTagMitNotfall(auftraege); } finally { _speichertDanach = false; } NachEntscheidung(); }
+    private bool _speichertDanach;
+    /// <summary>Der Tag selbst. Das ruft nur <see cref="RechneTagMitNotfall"/>, das die Liste vorher fertig macht. Über <see cref="RechneTag(IReadOnlyList{Tagesauftrag}?)"/> wird erst danach gespeichert, wenn auch der Notfall fertig ist, sonst hier.</summary>
     private void RechneTag(List<Tagesauftrag> auftraege)
     {
         var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); if (_etappe is { Fertig: false }) throw new InvalidOperationException("Die Etappe des Spielers ist noch nicht zu Ende"); var ende = _etappe is { } t ? DateOnly.FromDateTime(t.Gruppen.Max(g => g.Jetzt).AddHours(-4)) : x.Heute;
         var mit = _etappe?.Gruppen.SelectMany(g => g.Leute).Select(m => m.Nummer).ToHashSet() ?? new(); var totgeglaubt = Totgeglaubte(_etappe); void Gilt() { foreach (var (nr, tag) in totgeglaubt) if (tag <= x.Heute) x.HaeltFuerTot(nr); }
         x.Tag(auftraege); if (_etappe is { } fertig) x.Lager[0].Medizin += fertig.Gruppen.Sum(g => g.Medizin); _etappe = null; _etappenauftrag = null; if (Bergtour is { Fertig: true }) BeendeTour(); while (x.Heute <= ende && x.Stand == Expeditionsstand.Laeuft) { Gilt(); x.Tag(x.Vorschlag().Select(q => mit.Contains(q.Wer) ? q with { Was = Tagwerk.Ruhen, Nach = q.Von, Gruppe = 0 } : q).ToArray()); }          // wer mit ihm unterwegs war, kommt erst an
         double reste = Math.Max(0, x.Lager[0].Rationen - x.Da.Count() * x.Gehtage); foreach (int nr in totgeglaubt.Keys) if (x.Von(nr).M.Lebt && !x.TrifftSieNoch(nr, ende)) GehtAusDemLeerenLager(x, nr, ende, ref reste);
+        if (!_speichertDanach) NachEntscheidung();
     }
     private IReadOnlyList<int>? NimmEtappe(Expedition x, IReadOnlyList<Expeditionsteilnehmer> leute, Tagesauftrag a)
     {
