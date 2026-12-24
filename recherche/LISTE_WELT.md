@@ -1326,7 +1326,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 198.1 Bugaboos (3 Ziele, 20 Einträge)
 
 - [x] Snowpatch Spire (3084 m), 9, `recherche/massiv_164/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_SNOWPATCH_SPIRE.json`
-- [ ] Howser Spire (3412 m), 6, `recherche/massiv_164/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_HOWSER_SPIRE.json`
+- [x] Howser Spire (3412 m), 6, `recherche/massiv_164/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_HOWSER_SPIRE.json`
 - [ ] Bugaboo Spire (3204 m), 5, `recherche/massiv_164/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_BUGABOO_SPIRE.json`
 
 ## Block M26 Nordamerika und Arktis 2 und Ozeanien (Phase 3: 23 Stücke, 34 Ziele, 74 Einträge)

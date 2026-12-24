@@ -1,0 +1,2640 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_HOWSER_SPIRE",
+ "name": "Howser Spire",
+ "hoehe": 3412,
+ "lat": 50.72975,
+ "lon": -116.81327,
+ "gestein": [
+  "Granit"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Howser Spire",
+   "lat": 50.72975,
+   "lon": -116.81327,
+   "z": 3412,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Howser_Spire"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_HOWSER_SPIRE_SOUTH_HOWSER_BECKEY_CHOUINARD_ROUTE",
+   "name": "South Howser – Beckey-Chouinard (Westpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Fred Beckey",
+    "Yvon Chouinard"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.10 (1961 mit A2)",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westpfeilers",
+     "lat": 50.7255,
+     "lon": -116.8165,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandige Bänder auf halber Höhe",
+     "lat": 50.72575,
+     "lon": -116.8135,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große weiße Gipfelwand",
+     "lat": 50.726,
+     "lon": -116.811,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südturm",
+     "lat": 50.7262,
+     "lon": -116.809,
+     "z": 3292,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse und Verschneidungen am Pfeiler",
+     "von_z": 2650,
+     "bis_z": 2930,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196205700/West-Face-of-the-South-Tower-of-Howser-Spire"
+    },
+    {
+     "name": "Große weiße Wand, Schlüsselstelle",
+     "von_z": 2930,
+     "bis_z": 3120,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196205700/West-Face-of-the-South-Tower-of-Howser-Spire"
+    },
+    {
+     "name": "Kamin und kurzes Kraxeln",
+     "von_z": 3120,
+     "bis_z": 3292,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196205700/West-Face-of-the-South-Tower-of-Howser-Spire"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196205700/West-Face-of-the-South-Tower-of-Howser-Spire",
+    "https://en.wikipedia.org/wiki/West_Buttress_(South_Howser_Tower)"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196205700/West-Face-of-the-South-Tower-of-Howser-Spire (AAJ 1962)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/West_Buttress_(South_Howser_Tower) (Route)",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice"
+   ],
+   "offen": "Belegt: Ankunft am Gipfel am 16. August 1961, rund 135 Haken, ein Biwak; erstmals frei 1975 durch Sorenson und Accomazzo, 5.10. Endet am Südturm, nicht am höchsten Punkt. Zwischenpunkte und Höhen sind geschätzt. Spielliste nennt Yves Chardon und Frederick Beckett.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_HOWSER_SPIRE_SOUTH_TOWER_EAST_FACE",
+   "name": "South Tower – direkte Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Fred Beckey",
+    "Yvon Chouinard"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Randspalte unter der Ostwand",
+     "lat": 50.7264,
+     "lon": -116.8048,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Ost",
+     "lat": 50.7263,
+     "lon": -116.807,
+     "z": 3140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südturm",
+     "lat": 50.7262,
+     "lon": -116.809,
+     "z": 3292,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn zur Wand",
+     "von_z": 2990,
+     "bis_z": 3140,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196205700/West-Face-of-the-South-Tower-of-Howser-Spire"
+    },
+    {
+     "name": "Granitwand",
+     "von_z": 3140,
+     "bis_z": 3292,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196205700/West-Face-of-the-South-Tower-of-Howser-Spire"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196205700/West-Face-of-the-South-Tower-of-Howser-Spire"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196205700/West-Face-of-the-South-Tower-of-Howser-Spire (AAJ 1962)",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)",
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent"
+   ],
+   "offen": "Belegt: 1961, wenige Tage vor dem Westpfeiler, Beckey und Chouinard über die Ostwand auf den Südturm. Grad und genaue Linie sind geschätzt. Spielliste nennt James Harrison.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_HOWSER_SPIRE_SOUTH_HOWSER_NORTHEAST_BUTTRESS",
+   "name": "South Howser – Northeast Buttress (nur Spielliste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordostpfeilers",
+     "lat": 50.7274,
+     "lon": -116.8056,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 50.7268,
+     "lon": -116.8079,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südturm",
+     "lat": 50.7262,
+     "lon": -116.809,
+     "z": 3292,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler",
+     "von_z": 2980,
+     "bis_z": 3200,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Howser_Spire"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3200,
+     "bis_z": 3292,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Howser_Spire"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Howser_Spire"
+   ],
+   "gesucht": [
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Howser_Spire (Überblick)",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Nur der Name ist belegt, und zwar nur durch die Spielliste. Verlauf ganz geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_HOWSER_SPIRE_MAIN_HOWSER_WEST_BUTTRESS",
+   "name": "Main Howser – West Buttress (nur Spielliste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westsporns am Nordturm",
+     "lat": 50.729,
+     "lon": -116.8198,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn Mitte",
+     "lat": 50.7293,
+     "lon": -116.817,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Sporn",
+     "von_z": 2620,
+     "bis_z": 3000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105871722/howser-towers"
+    },
+    {
+     "name": "Oberer Sporn",
+     "von_z": 3000,
+     "bis_z": 3412,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105871722/howser-towers"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/105871722/howser-towers"
+   ],
+   "gesucht": [
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent",
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Howser_Spire (Überblick)"
+   ],
+   "offen": "Nur der Name ist belegt, und zwar nur durch die Spielliste. Main Howser ist als Nordturm verstanden. Verlauf ganz geschätzt."
+  },
+  {
+   "id": "ROUTE_HOWSER_SPIRE_MAIN_HOWSER_WEST_FACE",
+   "name": "Main Howser – Westwand (The Seventh Rifle)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Chris Jones",
+    "Galen Rowell",
+    "Tony Qamar"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.11-",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Breiter Riss links vom tiefsten Punkt",
+     "lat": 50.7301,
+     "lon": -116.8206,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakband am stumpfen Sporn",
+     "lat": 50.73,
+     "lon": -116.8175,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schrofen unter dem Gipfelgrat",
+     "lat": 50.7299,
+     "lon": -116.8148,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Riss in einer Ecke",
+     "von_z": 2520,
+     "bis_z": 2900,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109335392/the-seventh-rifle"
+    },
+    {
+     "name": "Lose Rinnen der Wandmitte",
+     "von_z": 2900,
+     "bis_z": 3300,
+     "baustein": "Rinne",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109335392/the-seventh-rifle"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3300,
+     "bis_z": 3412,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109335392/the-seventh-rifle"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/109335392/the-seventh-rifle"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/109335392/the-seventh-rifle (The Seventh Rifle)",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: Juli 1971, erste Route durch die Westwand des Nordturms, rund 900 m, VI 5.11-, Breitriss und kurze Hakenstelle. Spielliste spricht nur von der Westwand. Zwischenpunkte und Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_HOWSER_SPIRE_THE_WARRIOR",
+   "name": "The Warrior",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1973,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Hugh Burton",
+    "Steve Sutton"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.9 A3",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der großen Verschneidung",
+     "lat": 50.7294,
+     "lon": -116.8203,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakband der Warrior",
+     "lat": 50.7295,
+     "lon": -116.8175,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Gipfelgrat",
+     "lat": 50.7296,
+     "lon": -116.8145,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse zum Band",
+     "von_z": 2540,
+     "bis_z": 2880,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57129"
+    },
+    {
+     "name": "Riesige Verschneidung",
+     "von_z": 2880,
+     "bis_z": 3340,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57129"
+    },
+    {
+     "name": "Grat",
+     "von_z": 3340,
+     "bis_z": 3412,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57129"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinist.com/?p=57129"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=57129 (alpinist Warrior)",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice"
+   ],
+   "offen": "Belegt: 1973, VI 5.9 A3, 34 Seillängen, Westwand; folgt laut Führer meist einer großen Verschneidung. Zwischenpunkte und Höhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_SOUTH_TOWER_1941",
+   "name": "South Tower – Nordostwand (Erstbesteigung 1941)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1941,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Lloyd Anderson",
+    "Helmy Beckey",
+    "Lyman Boyer",
+    "Tom Campbell"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Randkluft im Nordosten",
+     "lat": 50.7272,
+     "lon": -116.8048,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin am Eisfinger",
+     "lat": 50.7269,
+     "lon": -116.8063,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakschulter 1941",
+     "lat": 50.72665,
+     "lon": -116.8073,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südturm",
+     "lat": 50.7262,
+     "lon": -116.809,
+     "z": 3292,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und Eishang von 60 Grad",
+     "von_z": 2960,
+     "bis_z": 3060,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-last-of-the-bugaboos/"
+    },
+    {
+     "name": "Felskamin neben dem Eis",
+     "von_z": 3060,
+     "bis_z": 3150,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-last-of-the-bugaboos/"
+    },
+    {
+     "name": "Rinne, Riss, Gipfelwand mit Haken",
+     "von_z": 3150,
+     "bis_z": 3292,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-last-of-the-bugaboos/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-last-of-the-bugaboos/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-last-of-the-bugaboos/ (The Last of the Bugaboos)",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Howser_Spire (Überblick)"
+   ],
+   "offen": "Belegt: 5. August 1941, letzter unbestiegener Hauptgipfel der Bugaboos; Randkluft, 60 Grad Eis, Kamin, Biwak, eine technische Wandstufe. Grad und Höhen sind geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_NORTH_TOWER_1916",
+   "name": "North Tower – Erstbesteigung 1916",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1916,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Conrad Kain",
+    "Albert MacCarthy",
+    "E. MacCarthy",
+    "John Vincent",
+    "Henry Frind"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vowell Glacier Ost",
+     "lat": 50.7305,
+     "lon": -116.805,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grateinschnitt unter dem Nordturm",
+     "lat": 50.73,
+     "lon": -116.8105,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn",
+     "von_z": 2990,
+     "bis_z": 3220,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Howser_Spire"
+    },
+    {
+     "name": "Fels und Firn zum Gipfel",
+     "von_z": 3220,
+     "bis_z": 3412,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Howser_Spire"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Howser_Spire"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Howser_Spire (Erstbesteigung)",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt sind nur Monat (August 1916) und Seilschaft. Verlauf ganz geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_NORTHEAST_RIDGE_1946",
+   "name": "North Tower – Northeast Ridge (1946)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Fred Ayres",
+    "J. C. Oberlin",
+    "Edward Little",
+    "D. M. Woods"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Randspalte der Ostflanke",
+     "lat": 50.7315,
+     "lon": -116.8075,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verwächteter Schneegrat",
+     "lat": 50.7314,
+     "lon": -116.8105,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Gratturm",
+     "lat": 50.7306,
+     "lon": -116.8122,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und Hang",
+     "von_z": 2980,
+     "bis_z": 3200,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+    },
+    {
+     "name": "Steiler Schneegrat mit Wächten",
+     "von_z": 3200,
+     "bis_z": 3330,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+    },
+    {
+     "name": "Felsturm mit zwei schweren Längen",
+     "von_z": 3330,
+     "bis_z": 3412,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/ (AAJ 1947)",
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Howser_Spire (Überblick)"
+   ],
+   "offen": "Belegt: 23. Juli 1946, Nordostgrat mit Schneeschneide, dunklem Felsturm und großem Zacken, zwei Abseilstellen im Abstieg. Grad und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_NORTH_RIDGE_1946",
+   "name": "North Tower – North Ridge und Westseite (1946)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Rex Gibson",
+    "Tom Johnston",
+    "Dave Wessel",
+    "Alan Styles",
+    "Ethne Gale",
+    "Margaret Finlay"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": 50.7338,
+     "lon": -116.8133,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung zur Westseite",
+     "lat": 50.7315,
+     "lon": -116.8138,
+     "z": 3270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasser Kamin",
+     "lat": 50.7305,
+     "lon": -116.8139,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordgrat",
+     "von_z": 3050,
+     "bis_z": 3270,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+    },
+    {
+     "name": "Querung in die Westflanke",
+     "von_z": 3270,
+     "bis_z": 3350,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+    },
+    {
+     "name": "Nasser Kamin, 6 m, und Gipfelgrat",
+     "von_z": 3350,
+     "bis_z": 3412,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/ (AAJ 1947)",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Howser_Spire (Überblick)"
+   ],
+   "offen": "Belegt: 24. Juli 1946 über den Nordgrat, Querung in die Westwand des Nordturms und einen nassen Kamin. Grad und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_SOUTH_TOWER_NORTH_FACE",
+   "name": "South Tower – direkte Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Eric Rayson",
+    "Jock Lang",
+    "Yvon Chouinard",
+    "Douglas Tompkins"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Scharte zwischen Mittel- und Südturm",
+     "lat": 50.7272,
+     "lon": -116.8095,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Haken in der Nordwand",
+     "lat": 50.7267,
+     "lon": -116.8092,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südturm",
+     "lat": 50.7262,
+     "lon": -116.809,
+     "z": 3292,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordwand",
+     "von_z": 3100,
+     "bis_z": 3200,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196603800/First-Traverse-of-the-Howser-Spires-Bugaboos"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 3200,
+     "bis_z": 3292,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196603800/First-Traverse-of-the-Howser-Spires-Bugaboos"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196603800/First-Traverse-of-the-Howser-Spires-Bugaboos"
+   ],
+   "gesucht": [
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Howser_Spire (Überblick)"
+   ],
+   "offen": "Belegt: August 1965, erste Begehung der direkten Nordwand, im Zug der ersten Überschreitung aller Howser-Türme. Grad und Linie sind geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_DIRECT_WEST_FACE",
+   "name": "North Tower – Direct West Face (1967)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Gay Campbell",
+    "Bill Knowler",
+    "Peter Zvengrowski"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.8 A2",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bergschrund am Westwandfuß",
+     "lat": 50.7305,
+     "lon": -116.821,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserfall und Schneefelder",
+     "lat": 50.7305,
+     "lon": -116.819,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang unter dem Grat",
+     "lat": 50.7303,
+     "lon": -116.815,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fels am Wasserfall und Firnfelder",
+     "von_z": 2500,
+     "bis_z": 2750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196817400/North-America-Canada-Purcell-Range-North-Howser-Tower-Direct-West-Face"
+    },
+    {
+     "name": "180-m-Wand in der Mitte",
+     "von_z": 2750,
+     "bis_z": 3250,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196817400/North-America-Canada-Purcell-Range-North-Howser-Tower-Direct-West-Face"
+    },
+    {
+     "name": "Technisch unter dem Überhang",
+     "von_z": 3250,
+     "bis_z": 3412,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196817400/North-America-Canada-Purcell-Range-North-Howser-Tower-Direct-West-Face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196817400/North-America-Canada-Purcell-Range-North-Howser-Tower-Direct-West-Face"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196817400/North-America-Canada-Purcell-Range-North-Howser-Tower-Direct-West-Face (AAJ 1968)",
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: 5. August, veröffentlicht 1968 (also 1967), rund 760 m, NCCS V, F8, A2, ein Biwak. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_ALL_ALONG_THE_WATCHTOWER",
+   "name": "All Along the Watchtower",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Ward Robinson",
+    "Jim Walseth"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.11 C2",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bänder am vorspringenden Wandfuß",
+     "lat": 50.73041,
+     "lon": -116.82,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakband unter der weißen Ecke",
+     "lat": 50.7306,
+     "lon": -116.8175,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Hauptverschneidung",
+     "lat": 50.7306,
+     "lon": -116.815,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse und Verschneidungen der Unterwand",
+     "von_z": 2540,
+     "bis_z": 2850,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105960981/all-along-the-watchtower"
+    },
+    {
+     "name": "Nordwestliche weiße Verschneidung",
+     "von_z": 2850,
+     "bis_z": 3200,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105960981/all-along-the-watchtower"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3200,
+     "bis_z": 3412,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105960981/all-along-the-watchtower"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105960981/all-along-the-watchtower"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/105960981/all-along-the-watchtower (All Along the Watchtower)",
+    "North Howser Tower All Along the Watchtower first ascent 1981; Young Men on Fire first ascent; Spicy Red Beans and Rice first ascent 1997; Catalonia route South Howser; Chocolate Fudge Brownie",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: August 1981, VI, 32 Seillängen, Schlüsselstelle C2 oder frei 5.12. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_SHOOTING_GALLERY",
+   "name": "The Shooting Gallery",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [
+    "Mark Synnott"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.10 A2+",
+   "grad_uiaa": "7",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Eröffnungsverschneidung",
+     "lat": 50.7312,
+     "lon": -116.8205,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seventh-Rifle-Rinne",
+     "lat": 50.7307,
+     "lon": -116.8178,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange Anfangsverschneidung",
+     "von_z": 2530,
+     "bis_z": 2880,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52014"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2880,
+     "bis_z": 3412,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52014"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=52014",
+    "https://mountainproject.com/route/110438385/under-fire"
+   ],
+   "gesucht": [
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "North Howser Tower All Along the Watchtower first ascent 1981; Young Men on Fire first ascent; Spicy Red Beans and Rice first ascent 1997; Catalonia route South Howser; Chocolate Fudge Brownie",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: VI 5.10 A2+, 34 Seillängen, Westwand; ein Kletterportal nennt Synnott. Jahr unbekannt, Linie geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_YOUNG_MEN_ON_FIRE",
+   "name": "Young Men on Fire",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [
+    "Hollinger",
+    "Gore"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.11- A4",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der rechten Westwandrisse",
+     "lat": 50.7289,
+     "lon": -116.82,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Risse rechts",
+     "lat": 50.7292,
+     "lon": -116.8165,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Technische Unterwand",
+     "von_z": 2560,
+     "bis_z": 3000,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53985"
+    },
+    {
+     "name": "Obere Verschneidungen",
+     "von_z": 3000,
+     "bis_z": 3412,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53985"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=53985",
+    "https://mountainproject.com/route/110438385/under-fire"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=53985 (alpinist Simulator)",
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "North Howser Tower All Along the Watchtower first ascent 1981; Young Men on Fire first ascent; Spicy Red Beans and Rice first ascent 1997; Catalonia route South Howser; Chocolate Fudge Brownie",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: VI 5.11- A4, Westwand; ein Kletterportal nennt Hollinger und Gore. Jahr unbekannt, Linie geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_SPICY_RED_BEANS",
+   "name": "Spicy Red Beans and Rice",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.12- A1",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß links der Prow",
+     "lat": 50.7309,
+     "lon": -116.8203,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prow Mitte",
+     "lat": 50.7305,
+     "lon": -116.817,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2540,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52014"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2950,
+     "bis_z": 3412,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52014"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=52014"
+   ],
+   "gesucht": [
+    "North Howser Tower All Along the Watchtower first ascent 1981; Young Men on Fire first ascent; Spicy Red Beans and Rice first ascent 1997; Catalonia route South Howser; Chocolate Fudge Brownie",
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt sind Name, Grad VI 5.12- A1 und 32 Seillängen in der Westwand. Erstbegeher und Verlauf unbekannt, Linie ganz geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_SOUL_CINDERS",
+   "name": "South Tower – Soul Cinders",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Nick Martino",
+    "Ozturk"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.11 R C2",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Soul Cinders",
+     "lat": 50.7252,
+     "lon": -116.8156,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lange Fingerriss-Ecke",
+     "lat": 50.7256,
+     "lon": -116.812,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südturm",
+     "lat": 50.7262,
+     "lon": -116.809,
+     "z": 3292,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unabgesicherte Risse",
+     "von_z": 2660,
+     "bis_z": 3050,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57879"
+    },
+    {
+     "name": "60-m-Fingerecke und Ausstieg",
+     "von_z": 3050,
+     "bis_z": 3292,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57879"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=57879"
+   ],
+   "gesucht": [
+    "North Howser Tower All Along the Watchtower first ascent 1981; Young Men on Fire first ascent; Spicy Red Beans and Rice first ascent 1997; Catalonia route South Howser; Chocolate Fudge Brownie",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: 2003, V 5.11 R C2, 20 Seillängen am Südturm, neue Linie in einem Zug. Wandseite und Verlauf geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_LOST_IN_THE_TALUS",
+   "name": "South Tower – Lost in the Talus",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Chris Weidner",
+    "Bruce Miller"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.11-",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wand rechts der Beckey-Chouinard",
+     "lat": 50.725,
+     "lon": -116.8158,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Treffpunkt Beckey-Chouinard",
+     "lat": 50.72565,
+     "lon": -116.8135,
+     "z": 2910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südturm",
+     "lat": 50.7262,
+     "lon": -116.809,
+     "z": 3292,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile strukturierte Wand, 240 m",
+     "von_z": 2660,
+     "bis_z": 2910,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200621502"
+    },
+    {
+     "name": "Weiter auf der Beckey-Chouinard",
+     "von_z": 2910,
+     "bis_z": 3292,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200621502"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200621502",
+    "https://alpinist.com/climbing-notes/bugaboos/"
+   ],
+   "gesucht": [
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "North Howser Tower All Along the Watchtower first ascent 1981; Young Men on Fire first ascent; Spicy Red Beans and Rice first ascent 1997; Catalonia route South Howser; Chocolate Fudge Brownie",
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: 2005, V 5.11-, rund 240 m neu rechts der Beckey-Chouinard, zwischen deren 5. und 6. Länge einmündend. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_HEY_KOOL_AID",
+   "name": "North Tower – Hey Kool-Aid!",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2005,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Chris Weidner",
+    "Bruce Miller"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10 und schwerer",
+   "grad_uiaa": "7",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Hey Kool-Aid",
+     "lat": 50.7292,
+     "lon": -116.8204,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemeinsame Längen mit Young Men on Fire",
+     "lat": 50.72935,
+     "lon": -116.8158,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Neue Risse der Unterwand",
+     "von_z": 2560,
+     "bis_z": 3100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200621502"
+    },
+    {
+     "name": "Obere Wand mit kurzer Schlüsselstelle",
+     "von_z": 3100,
+     "bis_z": 3412,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200621502"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200621502"
+   ],
+   "gesucht": [
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "North Howser Tower All Along the Watchtower first ascent 1981; Young Men on Fire first ascent; Spicy Red Beans and Rice first ascent 1997; Catalonia route South Howser; Chocolate Fudge Brownie",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: 2005, Westwand, oben teils mit Young Men on Fire gemeinsam, viel 5.10 und eine kurze Schlüsselstelle; erster freier Tagesaufstieg. Grad der Schlüsselstelle und Linie geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_REAL_MESCALITO",
+   "name": "The Real Mescalito",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2007,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Joshua Lavigne",
+    "Crosby Johnston"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.11+ C1",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Shooting-Gallery-Ecke unten",
+     "lat": 50.7311,
+     "lon": -116.82045,
+     "z": 2532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kreuzung der Seventh-Rifle-Rinne",
+     "lat": 50.7304,
+     "lon": -116.8177,
+     "z": 2890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Risse der Direttissima",
+     "lat": 50.7301,
+     "lon": -116.8152,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eckensystem",
+     "von_z": 2532,
+     "bis_z": 2890,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56098"
+    },
+    {
+     "name": "Gerade hinauf in Rissen",
+     "von_z": 2890,
+     "bis_z": 3230,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56098"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3230,
+     "bis_z": 3412,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56098"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinist.com/?p=56098"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=56098 (alpinist Real Mescalito)",
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: 13. August (Meldung vom Oktober 2007), ED2 5.11+ C1, 18 Seillängen, unten Shooting Gallery, dann gerade hinauf. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_DODGING_DEANNA",
+   "name": "Dodging Deanna",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2014,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Nathan MacDonald",
+    "Tony McLane"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.10",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Shooting-Gallery-Ecke unten",
+     "lat": 50.7311,
+     "lon": -116.82045,
+     "z": 2532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin rechts der Prow",
+     "lat": 50.7307,
+     "lon": -116.8168,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dünne Schuppen an der Prow",
+     "lat": 50.7303,
+     "lon": -116.8152,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über die Shooting Gallery und die Rinne",
+     "von_z": 2532,
+     "bis_z": 2990,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52014"
+    },
+    {
+     "name": "Zehn neue Längen an der Prow",
+     "von_z": 2990,
+     "bis_z": 3220,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52014"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3220,
+     "bis_z": 3412,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52014"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinist.com/?p=52014"
+   ],
+   "gesucht": [
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: 28. Juli 2014, zehn neue Seillängen ab halber Wandhöhe, frei 5.10, ohne Haken und Bohrhaken. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_VOODOO_CHILE",
+   "name": "Voodoo Chile",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2020,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Uisdean Hawthorn",
+    "Alik Berg"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11+",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rücken 400 m über dem Wandfuß",
+     "lat": 50.7288,
+     "lon": -116.8162,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Schlusswand",
+     "lat": 50.7293,
+     "lon": -116.8145,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechte Westwand",
+     "von_z": 2950,
+     "bis_z": 3300,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-howser-tower-west-face-voodoo-chile/"
+    },
+    {
+     "name": "Schlüsselstelle an der oberen Wand",
+     "von_z": 3300,
+     "bis_z": 3412,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-howser-tower-west-face-voodoo-chile/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-howser-tower-west-face-voodoo-chile/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-howser-tower-west-face-voodoo-chile/ (AAJ 2021)",
+    "North Howser Tower All Along the Watchtower first ascent 1981; Young Men on Fire first ascent; Spicy Red Beans and Rice first ascent 1997; Catalonia route South Howser; Chocolate Fudge Brownie",
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: 2020, rechteste Route der Westwand, 500 m, 11 Seillängen, 5.11+. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_SIMULATOR",
+   "name": "The Simulator (Versuch, knapp unter dem Gipfel)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 2010,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Chad Kellogg",
+    "Dylan Johnson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11 C2",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Direkteinstieg rechts von Young Men on Fire",
+     "lat": 50.7287,
+     "lon": -116.8198,
+     "z": 2570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an die Südwestwand",
+     "lat": 50.7292,
+     "lon": -116.8165,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt am Gipfelzacken",
+     "lat": 50.72965,
+     "lon": -116.81335,
+     "z": 3405,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwölf neue Längen",
+     "von_z": 2570,
+     "bis_z": 3020,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53985"
+    },
+    {
+     "name": "Obere Südwestwand",
+     "von_z": 3020,
+     "bis_z": 3405,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53985"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinist.com/?p=53985"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=53985 (alpinist Simulator)",
+    "North Howser Tower Shooting Gallery, Young Men on Fire, Spicy Red Beans and Rice first ascent year climbers; north-northwest face 1967 Campbell Knowler",
+    "North Howser Tower All Along the Watchtower first ascent 1981; Young Men on Fire first ascent; Spicy Red Beans and Rice first ascent 1997; Catalonia route South Howser; Chocolate Fudge Brownie",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: 11. bis 13. August 2010, 5.11 C2, 19 Seillängen; später zeigte sich, dass rund 6 m zum höchsten Punkt fehlten. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_EAST_FACE_BUTTRESS",
+   "name": "South Tower – Pfeiler der Ostwand (Turk-Thompson)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [
+    "Jon Turk",
+    "Gray Thompson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.10R",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Eis über der Randspalte Ost",
+     "lat": 50.7261,
+     "lon": -116.805,
+     "z": 2970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linksgerichtete Verschneidung",
+     "lat": 50.72612,
+     "lon": -116.8068,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südturm",
+     "lat": 50.7262,
+     "lon": -116.809,
+     "z": 3292,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eis, Quergang und Handriss",
+     "von_z": 2970,
+     "bis_z": 3120,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mountaineering-club-of-alaska-17/"
+    },
+    {
+     "name": "150-m-Verschneidung und Ausstieg",
+     "von_z": 3120,
+     "bis_z": 3292,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mountaineering-club-of-alaska-17/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mountaineering-club-of-alaska-17/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mountaineering-club-of-alaska-17/ (AAJ 1991)",
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent",
+    "Howser Spire South Tower 1941 first ascent Beckey east face; North Howser Tower Seventh Rifle first ascent; Young Men on Fire 1990s; Warrior Howser first ascent",
+    "North Howser Tower All Along the Watchtower first ascent 1981; Young Men on Fire first ascent; Spicy Red Beans and Rice first ascent 1997; Catalonia route South Howser; Chocolate Fudge Brownie",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: Pfeiler links der Abstiegsrinne von 1961, 7 Seillängen, IV 5.10, begangen an einem 7. August; veröffentlicht 1991, das Jahr steht nicht dabei. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordgrat und Westseite)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Rex Gibson",
+    "Tom Johnston",
+    "Dave Wessel",
+    "Alan Styles",
+    "Ethne Gale",
+    "Margaret Finlay"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": 50.7338,
+     "lon": -116.8133,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung zur Westseite",
+     "lat": 50.7315,
+     "lon": -116.8138,
+     "z": 3270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasser Kamin",
+     "lat": 50.7305,
+     "lon": -116.8139,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordgrat",
+     "von_z": 3050,
+     "bis_z": 3270,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+    },
+    {
+     "name": "Querung in die Westflanke",
+     "von_z": 3270,
+     "bis_z": 3350,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+    },
+    {
+     "name": "Nasser Kamin, 6 m, und Gipfelgrat",
+     "von_z": 3350,
+     "bis_z": 3412,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-howser-spire-new-routes/ (AAJ 1947)",
+    "Howser Spire North Central South Tower first ascent Becky-Chouinard 1961 All Along the Watchtower routes history",
+    "Howser Spire North Tower 1916 route Kain south ridge; South Howser east face northeast buttress; North Howser northwest face first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Howser_Spire (Überblick)"
+   ],
+   "offen": "Angenommen: der Nordgrat von 1946 gilt hier als leichtester Weg, eine Quelle dafür gibt es nicht. Grad und Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_HOWSER_SPIRE_NORTH_RIDGE_1946"
+  },
+  {
+   "id": "MM_NEU_HOWSER_SPIRE_ABSTIEG",
+   "name": "Üblicher Abstieg (Abseilen durch die Ostflanke)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vowell Glacier beim Abstieg",
+     "lat": 50.7308,
+     "lon": -116.8045,
+     "z": 2970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randspalte unter der Ostflanke",
+     "lat": 50.7304,
+     "lon": -116.8085,
+     "z": 3070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Howser Spire Nordturm",
+     "lat": 50.72975,
+     "lon": -116.81327,
+     "z": 3412,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 2970,
+     "bis_z": 3070,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105960981/all-along-the-watchtower"
+    },
+    {
+     "name": "Abseilen über Randkluft und Ostwand",
+     "von_z": 3070,
+     "bis_z": 3412,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105960981/all-along-the-watchtower",
+     "abseilen": true,
+     "hoehe_m": 330
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105960981/all-along-the-watchtower",
+    "https://en.wikipedia.org/wiki/West_Buttress_(South_Howser_Tower)"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/105960981/all-along-the-watchtower (All Along the Watchtower)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/West_Buttress_(South_Howser_Tower) (West Buttress)",
+    "North Howser Tower All Along the Watchtower first ascent 1981; Young Men on Fire first ascent; Spicy Red Beans and Rice first ascent 1997; Catalonia route South Howser; Chocolate Fudge Brownie",
+    "Howser Towers routes West Buttress Beckey-Chouinard, North Howser west face routes first ascent Seventh Rifle, Young Men on Fire, Spicy Red Beans and Rice",
+    "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
+   ],
+   "offen": "Belegt: vom Nordturm mehrere Abseillängen (4 bis 6) durch die Ostwand, dann über die Randkluft auf den Gletscher. Länge und Lage geschätzt."
+  }
+ ]
+}
