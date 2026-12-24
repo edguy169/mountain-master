@@ -1,0 +1,2872 @@
+{
+ "ziel": "OBJ_PAMIR_SHAKHDARA_RANGE_ENGELS_PEAK",
+ "name": "Engels Peak",
+ "hoehe": 6510,
+ "lat": 37.17181,
+ "lon": 72.51941,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Engels Peak",
+   "lat": 37.17181,
+   "lon": 72.51941,
+   "z": 6510,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 37.17181,
+   "lon": 72.51941,
+   "z": 6510,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Kischty-Dscharob-Gletscher",
+   "lat": 37.14278,
+   "lon": 72.53333,
+   "z": 4850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769132"
+  },
+  {
+   "art": "lager",
+   "name": "Sturmlager 4800 im Schaboi-Tal",
+   "lat": 37.18528,
+   "lon": 72.50694,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769124"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter dem Nespar-Pass",
+   "lat": 37.18139,
+   "lon": 72.54944,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769253"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Südrinne",
+   "lat": 37.15361,
+   "lon": 72.51306,
+   "z": 5350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "In der Südrinne",
+   "lat": 37.1625,
+   "lon": 72.51194,
+   "z": 5850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Ausstieg auf den Westgrat",
+   "lat": 37.16833,
+   "lon": 72.51417,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Südostgrats",
+   "lat": 37.14861,
+   "lon": 72.52917,
+   "z": 4950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südostgrat Mitte",
+   "lat": 37.16111,
+   "lon": 72.52222,
+   "z": 5550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schneepolster auf 6300",
+   "lat": 37.17167,
+   "lon": 72.52,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769253"
+  },
+  {
+   "art": "pass",
+   "name": "Sattel am Nordgrat",
+   "lat": 37.18139,
+   "lon": 72.51583,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpfederation.ru/mountainroute/2327/"
+  },
+  {
+   "art": "markant",
+   "name": "Wandstufe im Nordgrat",
+   "lat": 37.17528,
+   "lon": 72.51944,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Vorgipfelschulter Nord",
+   "lat": 37.1725,
+   "lon": 72.51972,
+   "z": 6350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Grat über dem Nespar-Pass",
+   "lat": 37.175,
+   "lon": 72.54194,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769253"
+  },
+  {
+   "art": "markant",
+   "name": "Erste Wandstufe",
+   "lat": 37.17306,
+   "lon": 72.53306,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Dritte Wandstufe",
+   "lat": 37.17083,
+   "lon": 72.52778,
+   "z": 5750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schneepolster Ost",
+   "lat": 37.17194,
+   "lon": 72.52083,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769253"
+  },
+  {
+   "art": "lager",
+   "name": "Plateau unter der Ostwand",
+   "lat": 37.165,
+   "lon": 72.53139,
+   "z": 5150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769155"
+  },
+  {
+   "art": "markant",
+   "name": "Kante der Bastion",
+   "lat": 37.16917,
+   "lon": 72.52806,
+   "z": 5560,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769155"
+  },
+  {
+   "art": "markant",
+   "name": "Graue Gürtel",
+   "lat": 37.16972,
+   "lon": 72.52361,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769155"
+  },
+  {
+   "art": "markant",
+   "name": "Rote Gürtel",
+   "lat": 37.17056,
+   "lon": 72.52278,
+   "z": 5950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769155"
+  },
+  {
+   "art": "markant",
+   "name": "Turm unter dem Ostgrat",
+   "lat": 37.17111,
+   "lon": 72.52139,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769155"
+  },
+  {
+   "art": "markant",
+   "name": "Gendarmengrat",
+   "lat": 37.17139,
+   "lon": 72.51861,
+   "z": 6350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769155"
+  },
+  {
+   "art": "markant",
+   "name": "1970: Wandfuß",
+   "lat": 37.17972,
+   "lon": 72.51361,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "1970: Sattel vor dem zweiten Granitband",
+   "lat": 37.17361,
+   "lon": 72.51583,
+   "z": 5850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "1970: steile Mittelwand",
+   "lat": 37.17278,
+   "lon": 72.51833,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Gaas: Wandfuß",
+   "lat": 37.17583,
+   "lon": 72.51194,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Gaas: Wandmitte",
+   "lat": 37.17306,
+   "lon": 72.515,
+   "z": 5850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Gaas: oberer Wandteil",
+   "lat": 37.17194,
+   "lon": 72.51667,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Tschunowkin: Wandfuß",
+   "lat": 37.17778,
+   "lon": 72.52639,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Tschunowkin: Pfeilermitte",
+   "lat": 37.175,
+   "lon": 72.52222,
+   "z": 5750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Tschunowkin: Pfeilerkopf",
+   "lat": 37.17278,
+   "lon": 72.52056,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Jefimow: Wandfuß",
+   "lat": 37.17889,
+   "lon": 72.52333,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Jefimow: Wandmitte",
+   "lat": 37.17639,
+   "lon": 72.52167,
+   "z": 5750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Jefimow: unter dem Grat",
+   "lat": 37.17333,
+   "lon": 72.52,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Romanow: Bergschrund",
+   "lat": 37.15889,
+   "lon": 72.52278,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769132"
+  },
+  {
+   "art": "markant",
+   "name": "Romanow: Innenwinkel und Schneedach",
+   "lat": 37.16556,
+   "lon": 72.52139,
+   "z": 5650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769132"
+  },
+  {
+   "art": "markant",
+   "name": "Romanow: Marmorgürtel",
+   "lat": 37.16889,
+   "lon": 72.51944,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769132"
+  },
+  {
+   "art": "markant",
+   "name": "Romanow: Ausstieg auf den Hauptkamm",
+   "lat": 37.17139,
+   "lon": 72.51861,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769132"
+  },
+  {
+   "art": "lager",
+   "name": "Kawunenko: Beobachterlager unter der Wand",
+   "lat": 37.15972,
+   "lon": 72.52361,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769051"
+  },
+  {
+   "art": "markant",
+   "name": "Kawunenko: Wandbiwaks",
+   "lat": 37.165,
+   "lon": 72.52111,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Kawunenko: Gürtel im oberen Wandteil",
+   "lat": 37.16944,
+   "lon": 72.51944,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 4200 im Norden",
+   "lat": 37.19778,
+   "lon": 72.52694,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769330"
+  },
+  {
+   "art": "markant",
+   "name": "Nebengipfel 6318",
+   "lat": 37.165,
+   "lon": 72.50778,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769330"
+  },
+  {
+   "art": "pass",
+   "name": "Sattel zum Engels",
+   "lat": 37.16639,
+   "lon": 72.50917,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769330"
+  },
+  {
+   "art": "markant",
+   "name": "Nepomnjaschtschi: Wandfuß",
+   "lat": 37.17833,
+   "lon": 72.52528,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nepomnjaschtschi: Wandmitte",
+   "lat": 37.17528,
+   "lon": 72.52194,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nepomnjaschtschi: oben",
+   "lat": 37.17306,
+   "lon": 72.52,
+   "z": 6250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schacht: Wandfuß",
+   "lat": 37.15583,
+   "lon": 72.5125,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schacht: Mitte",
+   "lat": 37.16417,
+   "lon": 72.52,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schacht: oben",
+   "lat": 37.17083,
+   "lon": 72.5175,
+   "z": 6250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager im Westen am Gletscher",
+   "lat": 37.17389,
+   "lon": 72.49028,
+   "z": 4700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Surgwand-Pass",
+   "lat": 37.16639,
+   "lon": 72.50694,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64768202"
+  },
+  {
+   "art": "markant",
+   "name": "Westschulter",
+   "lat": 37.16889,
+   "lon": 72.5125,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_ENGELS_PEAK_1954_GEORGIAN_FIRST_ASCENT_ROUTE",
+   "name": "Südwandrinne und Westgrat (Erstbesteigung 1954)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "M. Gwarliani und georgische Mannschaft",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "5A",
+   "grad_uiaa": 5,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Kischty-Dscharob-Gletscher",
+     "lat": 37.14278,
+     "lon": 72.53333,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südrinne",
+     "lat": 37.15361,
+     "lon": 72.51306,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "In der Südrinne",
+     "lat": 37.1625,
+     "lon": 72.51194,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 37.16833,
+     "lon": 72.51417,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4850,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    },
+    {
+     "name": "Rinne unten",
+     "von_z": 5350,
+     "bis_z": 5850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    },
+    {
+     "name": "Rinne oben",
+     "von_z": 5850,
+     "bis_z": 6100,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6100,
+     "bis_z": 6510,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/peak-engels",
+    "https://summitx.info/en/articles/64769142",
+    "https://travelask.ru/articles/pik-engelsa"
+   ],
+   "offen": "Belegt: aus der Schlucht Kischty-Dscharob, Rinne in der Südwand zum Westgrat, 5.9.1954, georgische Mannschaft unter M. Gwarliani, 5A. Geschätzt: Lage der Punkte, Bausteine.",
+   "gesucht": [
+    "пик Энгельса 6507 маршруты первовосхождение 1954 грузинские альпинисты северная стена Шахдаринский хребет",
+    "Peak Karl Marx first ascent 1946 Beletsky route north ridge Nishgar glacier; Peak Engels 1954 Kuzmin couloir south wall 5A",
+    "Seite geöffnet https://silkadv.com/en/content/peak-engels (Engels 1954)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ENGELS_PEAK_NORTH_FACE",
+   "name": "Südostgrat (Armeesportklub 1963)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "erstbegeher": "P. Budanow, B. Kletsko, G. Iljinski, G. Agranowski, K. Konoplew, Ju. Ustinow, W. Owsjannikow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Kischty-Dscharob-Gletscher",
+     "lat": 37.14278,
+     "lon": 72.53333,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": 37.14861,
+     "lon": 72.52917,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat Mitte",
+     "lat": 37.16111,
+     "lon": 72.52222,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneepolster auf 6300",
+     "lat": 37.17167,
+     "lon": 72.52,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4850,
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769142"
+    },
+    {
+     "name": "Grat unten",
+     "von_z": 4950,
+     "bis_z": 5550,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769142"
+    },
+    {
+     "name": "Grat Mitte",
+     "von_z": 5550,
+     "bis_z": 6300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769142"
+    },
+    {
+     "name": "Vorgipfelgrat",
+     "von_z": 6300,
+     "bis_z": 6510,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769253"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://silkadv.com/en/content/peak-engels",
+    "https://summitx.info/en/articles/64769142",
+    "https://summitx.info/en/articles/64769253",
+    "https://summitx.info/en/articles/64768202"
+   ],
+   "offen": "Belegt: Südostgrat der Mannschaft des Armeesportklubs unter W. Nekrasow, sie erreichte 1963 das Schneepolster unter dem Vorgipfelgrat, am 18.8.1963 stand eine Armeemannschaft mit Budanow oben. Zuordnung von Gipfeltag und Grat von mir, bitte prüfen. Alle Punkte, Bausteine und Grade geschätzt.",
+   "gesucht": [
+    "пик Энгельса 6507 маршруты первовосхождение 1954 грузинские альпинисты северная стена Шахдаринский хребет",
+    "Peak Karl Marx first ascent 1946 Beletsky route north ridge Nishgar glacier; Peak Engels 1954 Kuzmin couloir south wall 5A",
+    "пик Энгельса по юго-восточному гребню 1963 Буданов команда Вооруженных Сил первовосхождение",
+    "Seite geöffnet https://silkadv.com/en/content/peak-engels (Engels 1963)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_NORDGRAT_1964",
+   "name": "Nordgrat vom Schaboi-Gletscher (Budanow 1964)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "Pjotr Budanow und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": 7,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sturmlager 4800 im Schaboi-Tal",
+     "lat": 37.18528,
+     "lon": 72.50694,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Nordgrat",
+     "lat": 37.18139,
+     "lon": 72.51583,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandstufe im Nordgrat",
+     "lat": 37.17528,
+     "lon": 72.51944,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfelschulter Nord",
+     "lat": 37.1725,
+     "lon": 72.51972,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Sattel",
+     "von_z": 4800,
+     "bis_z": 5450,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/2327/"
+    },
+    {
+     "name": "Nordgrat unten",
+     "von_z": 5450,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/2327/"
+    },
+    {
+     "name": "Wandstufe mit Überhang",
+     "von_z": 5900,
+     "bis_z": 6350,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/2327/"
+    },
+    {
+     "name": "Vorgipfelgrat",
+     "von_z": 6350,
+     "bis_z": 6510,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/2327/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpfederation.ru/mountainroute/2327/",
+    "https://summitx.info/en/articles/64769101",
+    "http://www.alpklubspb.ru/zm.htm"
+   ],
+   "offen": "Belegt: Nordgrat vom Schaboi-Gletscher, 6A im Verzeichnis, 1964 unter Pjotr Budanow, Gipfel 18.8., Sturm ab 5600, Wand bei 6200, Vorgipfelgrat ab 6350. Geschätzt: Lage der Punkte, Zuordnung der Bausteine.",
+   "gesucht": [
+    "перечень классифицированных маршрутов Шахдаринский хребет пик Энгельса по северной стене 6Б пик Маркса по юго-западной стене",
+    "пик Энгельса классификатор маршрутов 4.11 по восточному гребню 6А Кустовский; центру В стены Мальцев 1972; СВ стене 6Б 1964; по южной стене Кавуненко",
+    "пик Энгельса по северному гребню с ледника Шабой Буданов 1964 маршрут 6А",
+    "Seite geöffnet https://alpfederation.ru/mountainroute/2327/ (Engels Nordgrat)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_OSTGRAT_1964",
+   "name": "Nordostwand des Ostgrats (Kustowski 1964)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "A. Kustowski, K. Klezko, W. Tscherewko, G. Schalajew, Ju. Jakowenko, W. Jakowina",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": 7,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager unter dem Nespar-Pass",
+     "lat": 37.18139,
+     "lon": 72.54944,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über dem Nespar-Pass",
+     "lat": 37.175,
+     "lon": 72.54194,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Wandstufe",
+     "lat": 37.17306,
+     "lon": 72.53306,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Wandstufe",
+     "lat": 37.17083,
+     "lon": 72.52778,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneepolster Ost",
+     "lat": 37.17194,
+     "lon": 72.52083,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat vom Pass",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769253"
+    },
+    {
+     "name": "Platten unter der ersten Stufe",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769253"
+    },
+    {
+     "name": "Wand mit drei Stufen",
+     "von_z": 5600,
+     "bis_z": 6300,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769253"
+    },
+    {
+     "name": "Vorgipfelgrat",
+     "von_z": 6300,
+     "bis_z": 6510,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769253"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64769253",
+    "https://www.mountain.ru/legacy-material.php?article_id=1409",
+    "http://www.alpklubspb.ru/zm.htm"
+   ],
+   "offen": "Belegt: Start unter dem Nespar-Pass auf 5000, Grat rund 300 m, Wand mit drei Stufen rund 750 m bis etwa 6300, Vorgipfelgrat, Gipfel 25.8.1964, 1050 m Höhe, bis 90 Grad. Im Petersburger Verzeichnis als Ost- beziehungsweise Nordostroute mit 6A. Lage der Punkte auf der Karte nach dem Bericht geschätzt.",
+   "gesucht": [
+    "пик Энгельса классификатор маршрутов 4.11 по восточному гребню 6А Кустовский; центру В стены Мальцев 1972; СВ стене 6Б 1964; по южной стене Кавуненко",
+    "Seite geöffnet https://www.mountain.ru/legacy-material.php?article_id=1409 (Engels Ostgrat)",
+    "Seite geöffnet https://summitx.info/en/articles/64769253 (Engels Kustowski)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_OSTWAND_MALZEW_1972",
+   "name": "Ostwand über die Bastion (Malzew 1972)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "W. F. Malzew, M. F. Owtschinnikow und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": 7,
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Plateau unter der Ostwand",
+     "lat": 37.165,
+     "lon": 72.53139,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante der Bastion",
+     "lat": 37.16917,
+     "lon": 72.52806,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Graue Gürtel",
+     "lat": 37.16972,
+     "lon": 72.52361,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rote Gürtel",
+     "lat": 37.17056,
+     "lon": 72.52278,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm unter dem Ostgrat",
+     "lat": 37.17111,
+     "lon": 72.52139,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarmengrat",
+     "lat": 37.17139,
+     "lon": 72.51861,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bastion",
+     "von_z": 5150,
+     "bis_z": 5560,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769155"
+    },
+    {
+     "name": "Hauptwand",
+     "von_z": 5560,
+     "bis_z": 5800,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769155"
+    },
+    {
+     "name": "Rote Gürtel mit Dach",
+     "von_z": 5800,
+     "bis_z": 6100,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769155"
+    },
+    {
+     "name": "Eisbruch über dem Turm",
+     "von_z": 6100,
+     "bis_z": 6350,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769155"
+    },
+    {
+     "name": "Eisgrat",
+     "von_z": 6350,
+     "bis_z": 6510,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769155"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64769155",
+    "https://travelask.ru/articles/pik-engelsa"
+   ],
+   "offen": "Belegt: vom Plateau auf 5100 bis 5200 über die Bastion, graue und rote Gürtel, Gipfelturm, Eisbruch und Grat mit Gendarmen, Biwaks von 5320 bis 6500, rund 1400 m Höhe, im Mittel 80 Grad, Gipfel 10.8.1972, Kapitän W. F. Malzew, 6A. Lage der Punkte auf der Karte geschätzt.",
+   "gesucht": [
+    "пик Энгельса классификатор маршрутов 4.11 по восточному гребню 6А Кустовский; центру В стены Мальцев 1972; СВ стене 6Б 1964; по южной стене Кавуненко",
+    "Report first ascent Peak Engels North face 1970 Zaid; 1972 Maltsev center of east wall; 1974 Gaas north wall; Efimov northeast wall 1982 summitx",
+    "Мальцев 1972 пик Энгельса по центру восточной стены 6А первопрохождение",
+    "Seite geöffnet https://summitx.info/en/articles/64769155 (Engels Malzew)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_NORDWAND_1970",
+   "name": "Nordwand mit Überschreitung zum Marx (Spartak 1970)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "Oleg Abalakow, N. Schalpegin, Ju. Piskulow, W. Koprow, D. Filippow, Pawel Sajd",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sturmlager 4800 im Schaboi-Tal",
+     "lat": 37.18528,
+     "lon": 72.50694,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "1970: Wandfuß",
+     "lat": 37.17972,
+     "lon": 72.51361,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "1970: Sattel vor dem zweiten Granitband",
+     "lat": 37.17361,
+     "lon": 72.51583,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "1970: steile Mittelwand",
+     "lat": 37.17278,
+     "lon": 72.51833,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Nordwand",
+     "von_z": 4800,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769124"
+    },
+    {
+     "name": "Unterwand",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769124"
+    },
+    {
+     "name": "Mittelwand mit Bohrhaken",
+     "von_z": 5850,
+     "bis_z": 6200,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769124"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6200,
+     "bis_z": 6510,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769124"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64769124",
+    "http://www.alpklubspb.ru/zm.htm"
+   ],
+   "offen": "Belegt: 23.7. bis 3.8.1970, Kapitän Oleg Abalakow, Sturmlager 4800, Nordwand, Gipfel 31.7., weiter zum Pik Marx. Ob die Linie neu war, sagt der Bericht nicht klar. Geschätzt: Lage der Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Report first ascent Peak Engels North face 1970 Zaid; 1972 Maltsev center of east wall; 1974 Gaas north wall; Efimov northeast wall 1982 summitx",
+    "перечень классифицированных маршрутов Шахдаринский хребет пик Энгельса по северной стене 6Б пик Маркса по юго-западной стене",
+    "Seite geöffnet https://summitx.info/en/articles/64769124 (Engels 1970)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_NORDWAND_GAAS_1974",
+   "name": "Nordwand, Route Gaas 1974",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "Artur Gaas und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sturmlager 4800 im Schaboi-Tal",
+     "lat": 37.18528,
+     "lon": 72.50694,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gaas: Wandfuß",
+     "lat": 37.17583,
+     "lon": 72.51194,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gaas: Wandmitte",
+     "lat": 37.17306,
+     "lon": 72.515,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gaas: oberer Wandteil",
+     "lat": 37.17194,
+     "lon": 72.51667,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Nordwand",
+     "von_z": 4800,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/ja/routes/58832335/about"
+    },
+    {
+     "name": "Eisfelder",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/ja/routes/58832335/about"
+    },
+    {
+     "name": "Innenwinkel",
+     "von_z": 5850,
+     "bis_z": 6200,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/ja/routes/58832335/about"
+    },
+    {
+     "name": "Überhänge",
+     "von_z": 6200,
+     "bis_z": 6510,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/ja/routes/58832335/about"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/ja/routes/58832335/about",
+    "https://alpfederation.ru/mountainroute/2331/",
+    "https://www.mountain.ru/legacy-news.php?article_id=5635"
+   ],
+   "offen": "Belegt: Nordwand 6B, 1974 unter A. Gaas, 2305 m Länge, 1950 m Höhe, bis 80 Grad, Innenwinkel und Überhänge. Geschätzt: Lage der Linie, Bausteine.",
+   "gesucht": [
+    "alpfederation mountainroute Энгельса паспорт С стене Гаас 1974; по центру В стены Мальцев 1972; Непомнящий 1973; по кулуару южной стены 5А Гварлиани",
+    "Seite geöffnet https://summitx.info/ja/routes/58832335/about (Engels Nordwand)",
+    "Seite geöffnet https://www.mountain.ru/legacy-news.php?article_id=5635 (Engels Gaas)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_NOWAND_CHUNOWKIN_1971",
+   "name": "Mittelpfeiler der Nordostwand (Tschunowkin 1971)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "G. Tschunowkin und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager unter dem Nespar-Pass",
+     "lat": 37.18139,
+     "lon": 72.54944,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschunowkin: Wandfuß",
+     "lat": 37.17778,
+     "lon": 72.52639,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschunowkin: Pfeilermitte",
+     "lat": 37.175,
+     "lon": 72.52222,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschunowkin: Pfeilerkopf",
+     "lat": 37.17278,
+     "lon": 72.52056,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5000,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 5200,
+     "bis_z": 5750,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Kamin im Pfeiler",
+     "von_z": 5750,
+     "bis_z": 6200,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6200,
+     "bis_z": 6510,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountain.ru/legacy-news.php?article_id=5635",
+    "https://alp.org.ua/archives/73346",
+    "https://travelask.ru/articles/pik-engelsa"
+   ],
+   "offen": "Belegt: Mittelpfeiler beziehungsweise Mittelkamin der Nordostwand, 6B, G. Tschunowkin 1971, Meisterschaftsroute, 2007 wiederholt. Geschätzt: Lage der Linie, Bausteine und Grade.",
+   "gesucht": [
+    "Энгельса северо-восточная стена Чуновкин 1971 чемпионат СССР; Ефимов 1982 СВ стена пика Энгельса маршрут",
+    "Seite geöffnet https://www.mountain.ru/legacy-news.php?article_id=5635 (Engels Tschunowkin)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_NOWAND_EFIMOW_1982",
+   "name": "Nordostwand, Route Jefimow 1982",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "S. Jefimow und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager unter dem Nespar-Pass",
+     "lat": 37.18139,
+     "lon": 72.54944,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jefimow: Wandfuß",
+     "lat": 37.17889,
+     "lon": 72.52333,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jefimow: Wandmitte",
+     "lat": 37.17639,
+     "lon": 72.52167,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jefimow: unter dem Grat",
+     "lat": 37.17333,
+     "lon": 72.52,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5000,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Eiswand unten",
+     "von_z": 5200,
+     "bis_z": 5750,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Felswand",
+     "von_z": 5750,
+     "bis_z": 6200,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6200,
+     "bis_z": 6510,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountain.ru/legacy-news.php?article_id=5635",
+    "https://alpfederation.ru/blog/stranitsy-istorii/iz-istorii-otechestvennogo-alpinizma-chast-4/"
+   ],
+   "offen": "Belegt: Nordostwand 6B, S. Jefimow 1982. Geschätzt: Lage der Linie, Bausteine und Grade.",
+   "gesucht": [
+    "Энгельса северо-восточная стена Чуновкин 1971 чемпионат СССР; Ефимов 1982 СВ стена пика Энгельса маршрут",
+    "Report first ascent Peak Engels North face 1970 Zaid; 1972 Maltsev center of east wall; 1974 Gaas north wall; Efimov northeast wall 1982 summitx",
+    "Seite geöffnet https://www.mountain.ru/legacy-news.php?article_id=5635 (Engels Jefimow)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_SUEDWAND_ROMANOW",
+   "name": "Südwand, Route Romanow (1968)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "B. Romanow, W. Romanow, W. Onischtschenko, W. Gerken, B. Korschunow, L. Pawlitschenko",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 9,
+   "wert_fels": 9,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Kischty-Dscharob-Gletscher",
+     "lat": 37.14278,
+     "lon": 72.53333,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Romanow: Bergschrund",
+     "lat": 37.15889,
+     "lon": 72.52278,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Romanow: Innenwinkel und Schneedach",
+     "lat": 37.16556,
+     "lon": 72.52139,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Romanow: Marmorgürtel",
+     "lat": 37.16889,
+     "lon": 72.51944,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Romanow: Ausstieg auf den Hauptkamm",
+     "lat": 37.17139,
+     "lon": 72.51861,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4850,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769132"
+    },
+    {
+     "name": "Innenwinkel und Schneedach",
+     "von_z": 5300,
+     "bis_z": 5650,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769132"
+    },
+    {
+     "name": "Gratstück mit Schneepfeiler",
+     "von_z": 5650,
+     "bis_z": 6050,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769142"
+    },
+    {
+     "name": "Marmorgürtel",
+     "von_z": 6050,
+     "bis_z": 6400,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 3,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769142"
+    },
+    {
+     "name": "Hauptkamm",
+     "von_z": 6400,
+     "bis_z": 6510,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769132"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64769132",
+    "https://summitx.info/en/articles/64769142"
+   ],
+   "offen": "Belegt: Verein Trud 1968 mit B. und W. Romanow, Sturmlager 4850, Gletscher Kischty-Dscharob, Bergschrund, Innenwinkel, Schneedach, Grat, Schneepfeiler, Marmorgürtel, Ausstieg zwischen Vorgipfel und Gipfel, Gipfel 3.8., 1660 m Höhe, über 75 Grad, 1971 von Swerdlowskern wiederholt. Lage der Punkte auf der Karte geschätzt.",
+   "gesucht": [
+    "alpfederation mountainroute Энгельса паспорт С стене Гаас 1974; по центру В стены Мальцев 1972; Непомнящий 1973; по кулуару южной стены 5А Гварлиани",
+    "перечень классифицированных маршрутов Шахдаринский хребет пик Энгельса по северной стене 6Б пик Маркса по юго-западной стене",
+    "пик Энгельса южная стена маршрут Романова 1968 команда Труд восхождение",
+    "Seite geöffnet https://summitx.info/en/articles/64769132 (Engels Romanow)",
+    "Seite geöffnet https://summitx.info/en/articles/64769142 (Engels Romanow)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_SUEDWAND_KAWUNENKO_1971",
+   "name": "Südwand direkt (Kawunenko 1971)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "W. D. Kawunenko, W. M. Koprow, E. G. Smirnow, P. S. Sajd",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 9,
+   "wert_fels": 9,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Kischty-Dscharob-Gletscher",
+     "lat": 37.14278,
+     "lon": 72.53333,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kawunenko: Beobachterlager unter der Wand",
+     "lat": 37.15972,
+     "lon": 72.52361,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kawunenko: Wandbiwaks",
+     "lat": 37.165,
+     "lon": 72.52111,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kawunenko: Gürtel im oberen Wandteil",
+     "lat": 37.16944,
+     "lon": 72.51944,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Bergschrund",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769051"
+    },
+    {
+     "name": "Brüchige Wände",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769051"
+    },
+    {
+     "name": "Innenwinkel mit Leitern",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Verschneidung",
+     "fels": 9,
+     "eis": 4,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769051"
+    },
+    {
+     "name": "Marmorgürtel und Dächer",
+     "von_z": 6100,
+     "bis_z": 6510,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 4,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769051"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64769051",
+    "https://travelask.ru/articles/pik-engelsa"
+   ],
+   "offen": "Belegt: 17.7. bis 2.8.1971, Moskauer Mannschaft mit W. Kawunenko, rund 1700 m Südwand, 1350 m Höhe, über 80 Grad im Fels, dann weiter über den Kamm. Geschätzt: Lage der Punkte, Zuordnung der Bausteine.",
+   "gesucht": [
+    "пик Энгельса классификатор маршрутов 4.11 по восточному гребню 6А Кустовский; центру В стены Мальцев 1972; СВ стене 6Б 1964; по южной стене Кавуненко",
+    "Peak Karl Marx first ascent 1946 Beletsky route north ridge Nishgar glacier; Peak Engels 1954 Kuzmin couloir south wall 5A",
+    "Seite geöffnet https://summitx.info/en/articles/64769051 (Engels Kawunenko)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_UEBERSCHREITUNG_6318_1972",
+   "name": "Überschreitung vom Gipfel 6318 (Sapadniwand, Dnipro 1972)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "M. Walik und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 4200 im Norden",
+     "lat": 37.19778,
+     "lon": 72.52694,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nebengipfel 6318",
+     "lat": 37.165,
+     "lon": 72.50778,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Engels",
+     "lat": 37.16639,
+     "lon": 72.50917,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westwand zum Gipfel 6318",
+     "von_z": 4600,
+     "bis_z": 6200,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769330"
+    },
+    {
+     "name": "runter in den Sattel",
+     "von_z": 6200,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769330"
+    },
+    {
+     "name": "Grat zum Engels",
+     "von_z": 5900,
+     "bis_z": 6510,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769330"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64769330"
+   ],
+   "offen": "Belegt: Mannschaft aus Dnipropetrowsk (Zenit) unter M. Walik, Westwand des Gipfels 6318 und Überschreitung, Engels am 12.8.1972, 5B. Der Weg geht erst rauf, dann runter und wieder rauf. Alle Punkte, Bausteine und Grade geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64769330 (Engels Überschreitung)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_NOWAND_NEPOMNJASCHTSCHI_1973",
+   "name": "Mitte der Nordostwand (Nepomnjaschtschi 1973)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": "A. Nepomnjaschtschi und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager unter dem Nespar-Pass",
+     "lat": 37.18139,
+     "lon": 72.54944,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nepomnjaschtschi: Wandfuß",
+     "lat": 37.17833,
+     "lon": 72.52528,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nepomnjaschtschi: Wandmitte",
+     "lat": 37.17528,
+     "lon": 72.52194,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nepomnjaschtschi: oben",
+     "lat": 37.17306,
+     "lon": 72.52,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5000,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://travelask.ru/articles/pik-engelsa"
+    },
+    {
+     "name": "Wand unten",
+     "von_z": 5200,
+     "bis_z": 5800,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://travelask.ru/articles/pik-engelsa"
+    },
+    {
+     "name": "Wand Mitte",
+     "von_z": 5800,
+     "bis_z": 6250,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://travelask.ru/articles/pik-engelsa"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6250,
+     "bis_z": 6510,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://travelask.ru/articles/pik-engelsa"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://travelask.ru/articles/pik-engelsa"
+   ],
+   "offen": "Nur der Name ist belegt. Meisterschaftsroute 6A, A. Nepomnjaschtschi 1973, Mitte der Nordostwand. Alle Punkte, Bausteine und Grade geschätzt.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_SUEDWAND_KOLODEZ",
+   "name": "Südwand durch den Schacht",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Kischty-Dscharob-Gletscher",
+     "lat": 37.14278,
+     "lon": 72.53333,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schacht: Wandfuß",
+     "lat": 37.15583,
+     "lon": 72.5125,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schacht: Mitte",
+     "lat": 37.16417,
+     "lon": 72.52,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schacht: oben",
+     "lat": 37.17083,
+     "lon": 72.5175,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4850,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12465317/materials?page=6"
+    },
+    {
+     "name": "Schacht unten",
+     "von_z": 5300,
+     "bis_z": 5800,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12465317/materials?page=6"
+    },
+    {
+     "name": "Schacht oben",
+     "von_z": 5800,
+     "bis_z": 6250,
+     "baustein": "Rinne",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12465317/materials?page=6"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6250,
+     "bis_z": 6510,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12465317/materials?page=6"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/objects/ranges/12465317/materials?page=6"
+   ],
+   "offen": "Nur der Name ist belegt. Erstbegehung durch den \"Schacht\" der Südwand, als 6B vorgeschlagen, 1160 m Höhe, 2382 m Länge. Jahr und Erstbegeher habe ich nicht gefunden. Alle Punkte, Bausteine und Grade geschätzt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_ZURGWAND",
+   "name": "Vom Surgwand-Pass",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager im Westen am Gletscher",
+     "lat": 37.17389,
+     "lon": 72.49028,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Surgwand-Pass",
+     "lat": 37.16639,
+     "lon": 72.50694,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter",
+     "lat": 37.16889,
+     "lon": 72.5125,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pass",
+     "von_z": 4700,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64768202"
+    },
+    {
+     "name": "Flanke über dem Pass",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64768202"
+    },
+    {
+     "name": "Westseite zum Gipfel",
+     "von_z": 6000,
+     "bis_z": 6510,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64768202"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64768202"
+   ],
+   "offen": "Nur der Name ist belegt. 5B vom Surgwand-Pass, bis 1967 begangen, Jahr und Erstbegeher unbekannt. Alle Punkte, Bausteine und Grade geschätzt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwandrinne und Westgrat (Erstbesteigung 1954)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "M. Gwarliani und georgische Mannschaft",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "5A",
+   "grad_uiaa": 5,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Kischty-Dscharob-Gletscher",
+     "lat": 37.14278,
+     "lon": 72.53333,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südrinne",
+     "lat": 37.15361,
+     "lon": 72.51306,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "In der Südrinne",
+     "lat": 37.1625,
+     "lon": 72.51194,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 37.16833,
+     "lon": 72.51417,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4850,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    },
+    {
+     "name": "Rinne unten",
+     "von_z": 5350,
+     "bis_z": 5850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    },
+    {
+     "name": "Rinne oben",
+     "von_z": 5850,
+     "bis_z": 6100,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6100,
+     "bis_z": 6510,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/peak-engels",
+    "https://summitx.info/en/articles/64769142",
+    "https://travelask.ru/articles/pik-engelsa"
+   ],
+   "offen": "Für den Abstieg wird auch eine 5A-Route vom Gipfelplateau Richtung Pik Marx beziehungsweise über den Westgrat genannt. Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: aus der Schlucht Kischty-Dscharob, Rinne in der Südwand zum Westgrat, 5.9.1954, georgische Mannschaft unter M. Gwarliani, 5A. Geschätzt: Lage der Punkte, Bausteine.",
+   "gesucht": [
+    "пик Энгельса 6507 маршруты первовосхождение 1954 грузинские альпинисты северная стена Шахдаринский хребет",
+    "Peak Karl Marx first ascent 1946 Beletsky route north ridge Nishgar glacier; Peak Engels 1954 Kuzmin couloir south wall 5A",
+    "Seite geöffnet https://silkadv.com/en/content/peak-engels (Engels 1954)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ENGELS_PEAK_1954_GEORGIAN_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ENGELS_PEAK_ABSTIEG",
+   "name": "Üblicher Abstieg: Südwandrinne und Westgrat (Erstbesteigung 1954)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "M. Gwarliani und georgische Mannschaft",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "5A",
+   "grad_uiaa": 5,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Kischty-Dscharob-Gletscher",
+     "lat": 37.14278,
+     "lon": 72.53333,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südrinne",
+     "lat": 37.15361,
+     "lon": 72.51306,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "In der Südrinne",
+     "lat": 37.1625,
+     "lon": 72.51194,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 37.16833,
+     "lon": 72.51417,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4850,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    },
+    {
+     "name": "Rinne unten",
+     "von_z": 5350,
+     "bis_z": 5850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    },
+    {
+     "name": "Rinne oben",
+     "von_z": 5850,
+     "bis_z": 6100,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6100,
+     "bis_z": 6510,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-engels"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/peak-engels",
+    "https://summitx.info/en/articles/64769142",
+    "https://travelask.ru/articles/pik-engelsa"
+   ],
+   "offen": "Für den Abstieg wird auch eine 5A-Route vom Gipfelplateau Richtung Pik Marx beziehungsweise über den Westgrat genannt. Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: aus der Schlucht Kischty-Dscharob, Rinne in der Südwand zum Westgrat, 5.9.1954, georgische Mannschaft unter M. Gwarliani, 5A. Geschätzt: Lage der Punkte, Bausteine.",
+   "gesucht": [
+    "пик Энгельса 6507 маршруты первовосхождение 1954 грузинские альпинисты северная стена Шахдаринский хребет",
+    "Peak Karl Marx first ascent 1946 Beletsky route north ridge Nishgar glacier; Peak Engels 1954 Kuzmin couloir south wall 5A",
+    "Seite geöffnet https://silkadv.com/en/content/peak-engels (Engels 1954)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ENGELS_PEAK_1954_GEORGIAN_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
