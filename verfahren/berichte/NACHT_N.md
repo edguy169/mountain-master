@@ -4,6 +4,16 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 
 **NASA-Schlüssel:** Die Datei kam mit dem Auftrag nicht an, danach ist gefragt. Bis dahin werden die Lagen geprüft und gesetzt, sie gelten danach unverändert weiter. Alle 16 Karten liegen im Gebiet der NASA-Höhen, die Kacheln stehen schon in den Konfigs.
 
+**Wie viel hat die NASA gemessen?** Aus ihren öffentlichen Vorschaubildern geschätzt (Weg von Liste O).
+
+| Karte | gemessen | |
+|---|---|---|
+| 136.1, 297.1 | am Berg 0 % | brauchen den Schlüssel nicht, werden zuerst gebaut |
+| 135.1 | 31 %, an Minya Konka und Mount Edgar 0 % | |
+| 263.1 | 54 %, am Kawagebo 0 % | |
+| 261.1, 262.1 | 86 bis 90 % | |
+| alle übrigen | 96 bis 99 % | |
+
 | Karte | Höhen | Fläche | Felder | Routen, Verweise | MB | `pruefen.py`, `widerspruch.py` | Falsche Lagen, berichtigt |
 |---|---|---|---|---|---|---|---|
 
@@ -24,6 +34,8 @@ Alle 54 Ziele an den Höhen und an der Landkarte nachgemessen. Berichtigt in `da
 Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.000 m zu niedrig.
 
 ## Annahmen je Karte
+
+- Agenten laufen mit Fable 5.2, dem stärksten Modell, das hier zur Wahl steht.
 
 ## Hängt
 
