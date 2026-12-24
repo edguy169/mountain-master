@@ -125,24 +125,38 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Große Spalte",
-     "lat": -0.6725,
-     "lon": -78.4375,
-     "z": 5340,
+     "name": "Leiter über die tiefe Spalte",
+     "lat": -0.6714,
+     "lon": -78.4376,
+     "z": 5300,
      "genau": "geschätzt"
     },
     {
-     "name": "Flachstück unter der Yanasacha",
-     "lat": -0.6752,
-     "lon": -78.4385,
+     "name": "Spalte bei 5400 m",
+     "lat": -0.6732,
+     "lon": -78.4376,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spalte bei 5500 m",
+     "lat": -0.675,
+     "lon": -78.44,
      "z": 5500,
      "genau": "geschätzt"
     },
     {
-     "name": "Rechts neben der Yanasacha",
-     "lat": -0.6776,
-     "lon": -78.4398,
-     "z": 5660,
+     "name": "Fläche rechts der Yanasacha",
+     "lat": -0.6768,
+     "lon": -78.44,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Rinnen",
+     "lat": -0.6796,
+     "lon": -78.4402,
+     "z": 5840,
      "genau": "geschätzt"
     },
     {
@@ -167,13 +181,29 @@
      "fest": "fest",
      "markant": false,
      "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/cotopaxi/150311"
+     "alle_tage": false,
+     "quelle": "https://summitpost.org/mountain/150311"
     },
     {
-     "name": "Spalten und Eistürme bis zur Fläche unter der Yanasacha",
+     "name": "Spalten und Eistürme bis zur großen Leiter",
      "von_z": 5100,
-     "bis_z": 5500,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": false,
+     "quelle": "https://summitpost.org/mountain/150311"
+    },
+    {
+     "name": "Leiter und Querung zur nächsten Spalte",
+     "von_z": 5300,
+     "bis_z": 5400,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
@@ -182,58 +212,89 @@
      "haken": 0,
      "fest": "fest",
      "markant": true,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/cotopaxi/150311"
+     "gefahr": "spalten",
+     "alle_tage": false,
+     "quelle": "https://summitpost.org/mountain/150311"
     },
     {
-     "name": "Rechts an der schwarzen Wand hinauf",
-     "von_z": 5500,
-     "bis_z": 5660,
-     "baustein": "Firnhang",
+     "name": "Unter den hängenden Eistürmen zur dritten Spalte",
+     "von_z": 5400,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
      "fels": 0,
-     "eis": 2,
+     "eis": 3,
      "steil_grad": 40,
      "griffe": 0,
      "haken": 0,
      "fest": "fest",
      "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/cotopaxi/150311"
+     "gefahr": "serac",
+     "alle_tage": false,
+     "quelle": "https://summitpost.org/mountain/150311"
     },
     {
-     "name": "Letzter Hang zum Kraterrand",
-     "von_z": 5660,
-     "bis_z": 5897,
-     "baustein": "Firnhang",
+     "name": "Nach Westen auf die Fläche neben der Yanasacha",
+     "von_z": 5500,
+     "bis_z": 5600,
+     "baustein": "Quergang",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 38,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "fest",
      "markant": false,
+     "gefahr": null,
+     "alle_tage": false,
+     "quelle": "https://summitpost.org/mountain/150311"
+    },
+    {
+     "name": "Steiler Hang und Schneerinnen",
+     "von_z": 5600,
+     "bis_z": 5840,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
      "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/cotopaxi/150311"
+     "alle_tage": false,
+     "quelle": "https://summitpost.org/mountain/150311"
+    },
+    {
+     "name": "Lange leichte Querung nach Süden zum Gipfel",
+     "von_z": 5840,
+     "bis_z": 5897,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": false,
+     "quelle": "https://summitpost.org/mountain/150311"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/cotopaxi/150311",
     "https://optur.org/wp-content/uploads/2017/11/infograf%C3%ADa_cotopaxi.pdf",
-    "https://www.sac-cas.ch/de/die-alpen/cotopaxi-6419/"
+    "https://www.sac-cas.ch/de/die-alpen/cotopaxi-6419/",
+    "https://summitpost.org/mountain/150311",
+    "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1881_files/AJ%201881%20Vol%2010%20113-122%20Whymper%20Ecuador.pdf"
    ],
-   "offen": "Jahr 1880 laut daten/routen.json (Whymper). Belegt ist nur, dass Whymper 1880 oben war und von Machachi aus kam, nicht dass er genau diese Linie ging. Laut SummitPost wegen Eisschlag nicht mehr begangen. Die Länge ab der Hütte wird mit 4,4 km angegeben. Wegpunkte geschätzt.",
+   "offen": "Jahr 1880 laut daten/routen.json (Whymper). Whymper selbst ging laut Alpine Journal eine andere Linie: Lager über 4600 m auf der Westseite, dann dem Rücken Richtung Rumiñahui folgend, am 18. Februar 1880 mittags oben. Die Abschnitte hier beschreiben die alte Normalroute von der Hütte (SummitPost), die wegen Eisschlag zeitweise nicht begangen wird. Höhen der drei Spalten belegt, Steilheiten und das obere Ende der Rinnen geschätzt.",
    "gesucht": [
-    "Cotopaxi climbing history 1872 Reiss first ascent route Stübel 1873 Wolf 1877 Whymper 1880 south west side",
-    "Cotopaxi Rompe Corazones route summitpost Yanasacha north face south route Cara Sur Morurco",
     "Cotopaxi ruta normal refugio José Rivas 4864 Yanasacha cumbre grados pendiente grietas descripción",
-    "Cotopaxi historia andinismo rutas cara sur cara este primera ascensión Yanasacha escalada Montaña Ecuador 1972 1993",
-    "huellasandinas 1960-1969 Cotopaxi ruta Rompecorazones nueva ruta cara norte 1968",
-    "Cotopaxi Cara Sur route refugio Morurco south face climb grade first ascent South Peak",
-    "Refugio José Rivas Cotopaxi coordenadas latitud longitud 4864 glaciar Yanasacha 5600 pendiente grados grietas rampa"
+    "Cotopaxi ruta antigua cara norte Yanasacha historia ascensos años 1940 1950 andinistas ecuatorianos",
+    "Whymper 1880 Cotopaxi ascent route from Machachi camp cone 15,000 feet night on summit description"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
@@ -265,7 +326,7 @@
      "name": "Fuß der Rompecorazones-Rampe",
      "lat": -0.6682,
      "lon": -78.4408,
-     "z": 5050,
+     "z": 5100,
      "genau": "geschätzt"
     },
     {
@@ -306,9 +367,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Geröll und Sand von der Hütte zum Gletscher",
+     "name": "Schräg über steiles Geröll zum Gletscher",
      "von_z": 4864,
-     "bis_z": 5050,
+     "bis_z": 5100,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -318,12 +379,12 @@
      "fest": "fest",
      "markant": false,
      "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/"
+     "alle_tage": false,
+     "quelle": "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
     },
     {
-     "name": "Steile Gletscherrampe Rompecorazones",
-     "von_z": 5050,
+     "name": "Rampe Rompecorazones, langer steiler Firnhang",
+     "von_z": 5100,
      "bis_z": 5500,
      "baustein": "Firnhang",
      "fels": 0,
@@ -334,12 +395,28 @@
      "fest": "fest",
      "markant": false,
      "gefahr": "spalten",
-     "alle_tage": null,
+     "alle_tage": false,
      "quelle": "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/"
     },
     {
-     "name": "Rampe an der Yanasacha vorbei, steilstes Stück",
+     "name": "Große Spalte und Yanasacha-Grat",
      "von_z": 5500,
+     "bis_z": 5550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": false,
+     "quelle": "https://summitpost.org/mountain/150311"
+    },
+    {
+     "name": "Yanasacha-Rampe, steilstes Stück",
+     "von_z": 5550,
      "bis_z": 5800,
      "baustein": "Firnhang",
      "fels": 0,
@@ -350,8 +427,8 @@
      "fest": "fest",
      "markant": true,
      "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/"
+     "alle_tage": false,
+     "quelle": "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
     },
     {
      "name": "Gipfelhang zum Kraterrand",
@@ -366,8 +443,8 @@
      "fest": "fest",
      "markant": false,
      "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/cotopaxi/150311"
+     "alle_tage": false,
+     "quelle": "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
     }
    ],
    "stufe": "B",
@@ -375,17 +452,15 @@
     "https://optur.org/wp-content/uploads/2017/11/infograf%C3%ADa_cotopaxi.pdf",
     "https://www.summitpost.org/cotopaxi/150311",
     "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/",
-    "https://armchairmountaineer.com/cotopaxi-volcano"
+    "https://armchairmountaineer.com/cotopaxi-volcano",
+    "https://summitpost.org/mountain/150311",
+    "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
    ],
-   "offen": "Jahr 1968 aus daten/routen.json. Belegt ist nur, dass im Mai 1968 eine Seilschaft um Rómulo Pazmiño links der Yanasacha aufstieg, der Name fällt dabei nicht. Die Höhen der Rampen sind geschätzt. Spalte bei 5500 m zeitweise unpassierbar.",
+   "offen": "Jahr 1968 aus daten/routen.json. Belegt ist nur, dass im Mai 1968 eine Seilschaft um Rómulo Pazmiño links der Yanasacha aufstieg, der Name fällt dabei nicht. Reihenfolge Rampe, Yanasacha-Grat, Yanasacha-Rampe aus der Karte des Tourismusministeriums. Teilhöhen und Steilheiten teils geschätzt.",
    "gesucht": [
-    "Cotopaxi climbing history 1872 Reiss first ascent route Stübel 1873 Wolf 1877 Whymper 1880 south west side",
-    "Cotopaxi Rompe Corazones route summitpost Yanasacha north face south route Cara Sur Morurco",
-    "Cotopaxi ruta normal refugio José Rivas 4864 Yanasacha cumbre grados pendiente grietas descripción",
-    "Cotopaxi historia andinismo rutas cara sur cara este primera ascensión Yanasacha escalada Montaña Ecuador 1972 1993",
-    "huellasandinas 1960-1969 Cotopaxi ruta Rompecorazones nueva ruta cara norte 1968",
-    "Cotopaxi Cara Sur route refugio Morurco south face climb grade first ascent South Peak",
-    "Refugio José Rivas Cotopaxi coordenadas latitud longitud 4864 glaciar Yanasacha 5600 pendiente grados grietas rampa"
+    "Cotopaxi ruta normal Rompe Corazones descripción refugio glaciar Yanasacha cumbre horas altitud",
+    "Cotopaxi Rompe Corazones route description glacier 5,100 m Yanasacha 5,600 m slope degrees traverse",
+    "huellasandinas 1960-1969 Cotopaxi ruta Rompecorazones nueva ruta cara norte 1968"
    ],
    "vor_1963": false,
    "jahr_genau": "wahrscheinlich"
@@ -417,17 +492,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lavamoränen",
-     "lat": -0.6943,
-     "lon": -78.4476,
-     "z": 5070,
+     "name": "Oberes Ende der Lava",
+     "lat": -0.6872,
+     "lon": -78.443,
+     "z": 5560,
      "genau": "geschätzt"
     },
     {
-     "name": "Oberer Südwesthang",
-     "lat": -0.6874,
-     "lon": -78.4428,
-     "z": 5550,
+     "name": "Felsen unter dem Kraterrand",
+     "lat": -0.6848,
+     "lon": -78.4414,
+     "z": 5712,
      "genau": "geschätzt"
     },
     {
@@ -440,52 +515,52 @@
    ],
    "abschnitte": [
     {
-     "name": "Über Lavamoränen und Fels",
+     "name": "Über Lavablöcke wie über eine Leiter",
      "von_z": 4627,
-     "bis_z": 5070,
-     "baustein": "Weg und Geröll",
-     "fels": 0,
-     "eis": 0,
-     "steil_grad": 30,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "fest",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/die-alpen/cotopaxi-6419/"
-    },
-    {
-     "name": "Südwesthang aus Schutt und Fels",
-     "von_z": 5070,
-     "bis_z": 5550,
+     "bis_z": 5560,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 32,
      "griffe": 3,
      "haken": 0,
      "fest": "brüchig",
      "markant": false,
      "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/die-alpen/cotopaxi-6419/"
+     "alle_tage": false,
+     "quelle": "https://history.state.gov/historicaldocuments/frus1873p1v1/d92"
     },
     {
-     "name": "Oberer Hang zum Kraterrand",
-     "von_z": 5550,
+     "name": "Steiler Sandhang zwischen Schnee und Eis",
+     "von_z": 5560,
+     "bis_z": 5712,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": false,
+     "quelle": "https://history.state.gov/historicaldocuments/frus1873p1v1/d92"
+    },
+    {
+     "name": "Querung mit geschlagenen Stufen im blanken Eis",
+     "von_z": 5712,
      "bis_z": 5870,
-     "baustein": "Firnhang",
+     "baustein": "Quergang",
      "fels": 0,
      "eis": 2,
      "steil_grad": 38,
      "griffe": 0,
      "haken": 0,
      "fest": "fest",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/die-alpen/cotopaxi-6419/"
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": false,
+     "quelle": "https://history.state.gov/historicaldocuments/frus1873p1v1/d92"
     }
    ],
    "stufe": "B",
@@ -493,17 +568,13 @@
     "https://www.sac-cas.ch/de/die-alpen/cotopaxi-6419/",
     "https://armchairmountaineer.com/cotopaxi-volcano",
     "https://www.summitpost.org/cotopaxi/150311",
-    "https://en.wikipedia.org/wiki/Cotopaxi"
+    "https://en.wikipedia.org/wiki/Cotopaxi",
+    "https://history.state.gov/historicaldocuments/frus1873p1v1/d92"
    ],
-   "offen": "Erste Besteigung des Bergs am 27. oder 28. November 1872, die Quellen nennen beide Tage. Endet am südwestlichen Kraterrand. Steilheit und Aufteilung geschätzt. Seit dem Hüttenbau im Norden 1971 kaum begangen.",
+   "offen": "Erste Besteigung des Bergs am 27. oder 28. November 1872, die Quellen nennen beide Tage. Verlauf nach dem Bericht von Reiss. Seine Höhen liegen oben wohl zu hoch (Gipfel 5993 m statt 5897 m). Endet am südwestlichen Kraterrand.",
    "gesucht": [
     "Cotopaxi climbing history 1872 Reiss first ascent route Stübel 1873 Wolf 1877 Whymper 1880 south west side",
-    "Cotopaxi Rompe Corazones route summitpost Yanasacha north face south route Cara Sur Morurco",
-    "Cotopaxi ruta normal refugio José Rivas 4864 Yanasacha cumbre grados pendiente grietas descripción",
-    "Cotopaxi historia andinismo rutas cara sur cara este primera ascensión Yanasacha escalada Montaña Ecuador 1972 1993",
-    "huellasandinas 1960-1969 Cotopaxi ruta Rompecorazones nueva ruta cara norte 1968",
-    "Cotopaxi Cara Sur route refugio Morurco south face climb grade first ascent South Peak",
-    "Refugio José Rivas Cotopaxi coordenadas latitud longitud 4864 glaciar Yanasacha 5600 pendiente grados grietas rampa"
+    "Reiss Escobar 1872 Cotopaxi ascenso ruta suroeste campamento lava arenal cumbre descripción"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt",
@@ -525,7 +596,7 @@
    "grad_original": "",
    "grad_uiaa": "",
    "wert_fels": 0,
-   "wert_eis": 2,
+   "wert_eis": 3,
    "mixed": null,
    "linie_art": "flanke",
    "wegpunkte": [
@@ -546,8 +617,15 @@
     {
      "name": "Biwak an der Yanasacha",
      "lat": -0.6772,
-     "lon": -78.4375,
+     "lon": -78.4374,
      "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Links an der Yanasacha vorbei",
+     "lat": -0.6778,
+     "lon": -78.4374,
+     "z": 5665,
      "genau": "geschätzt"
     },
     {
@@ -572,11 +650,11 @@
      "fest": "fest",
      "markant": false,
      "gefahr": null,
-     "alle_tage": null,
+     "alle_tage": false,
      "quelle": "https://huellasandinas.org/1970-1979/"
     },
     {
-     "name": "Gletscher auf der Nordostseite",
+     "name": "Gletscher auf der Nordostseite bis zum Biwak",
      "von_z": 4910,
      "bis_z": 5600,
      "baustein": "Firnhang",
@@ -588,12 +666,28 @@
      "fest": "fest",
      "markant": false,
      "gefahr": "spalten",
-     "alle_tage": null,
+     "alle_tage": false,
      "quelle": "https://huellasandinas.org/1970-1979/"
     },
     {
-     "name": "Von der Yanasacha zum Gipfel",
+     "name": "Links an der Yanasacha vorbei",
      "von_z": 5600,
+     "bis_z": 5665,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": false,
+     "quelle": "https://www.fundacionpfizer.org/sites/default/files/ars_medica_2004_vol01_num05_151_155_perez.pdf"
+    },
+    {
+     "name": "Oberer Hang zum Gipfel",
+     "von_z": 5665,
      "bis_z": 5897,
      "baustein": "Firnhang",
      "fels": 0,
@@ -603,24 +697,19 @@
      "haken": 0,
      "fest": "fest",
      "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://huellasandinas.org/1970-1979/"
+     "gefahr": "lawine",
+     "alle_tage": false,
+     "quelle": "https://www.fundacionpfizer.org/sites/default/files/ars_medica_2004_vol01_num05_151_155_perez.pdf"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://huellasandinas.org/1970-1979/"
+    "https://huellasandinas.org/1970-1979/",
+    "https://www.fundacionpfizer.org/sites/default/files/ars_medica_2004_vol01_num05_151_155_perez.pdf"
    ],
-   "offen": "Januar 1972, Biwak an der Yanasacha. Belegt sind nur Seite, Biwak, Namen und Jahr, Verlauf und Schwierigkeit sind ganz geschätzt.",
+   "offen": "Anfang 1972, neue Route links an der Yanasacha (Pérez de Tudela selbst), Biwak an der Yanasacha. Mehr zum Verlauf nennt keine Quelle. Höhen, Steilheit und Schwierigkeit geschätzt.",
    "gesucht": [
-    "Cotopaxi climbing history 1872 Reiss first ascent route Stübel 1873 Wolf 1877 Whymper 1880 south west side",
-    "Cotopaxi Rompe Corazones route summitpost Yanasacha north face south route Cara Sur Morurco",
-    "Cotopaxi ruta normal refugio José Rivas 4864 Yanasacha cumbre grados pendiente grietas descripción",
-    "Cotopaxi historia andinismo rutas cara sur cara este primera ascensión Yanasacha escalada Montaña Ecuador 1972 1993",
-    "huellasandinas 1960-1969 Cotopaxi ruta Rompecorazones nueva ruta cara norte 1968",
-    "Cotopaxi Cara Sur route refugio Morurco south face climb grade first ascent South Peak",
-    "Refugio José Rivas Cotopaxi coordenadas latitud longitud 4864 glaciar Yanasacha 5600 pendiente grados grietas rampa"
+    "Cotopaxi 1972 Pérez de Tudela Navarrete Reinoso vivac Yanasacha cara nororiental"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -657,7 +746,7 @@
      "name": "Fuß der Rompecorazones-Rampe",
      "lat": -0.6682,
      "lon": -78.4408,
-     "z": 5050,
+     "z": 5100,
      "genau": "geschätzt"
     },
     {
@@ -744,15 +833,9 @@
     "https://americanalpineclub.org/publications/aaj/south-america-ecuador-cayambe-north-side-cotopaxi-yanasacha-wall-and-tungurahua-southwest-flank-and-south-ridge/",
     "https://andinismouce.com/nuestra-historia/"
    ],
-   "offen": "Erstbegehung 1. Mai 1989. Wand rund 105 m hoch, laut American Alpine Journal recht schwierig wegen losem Gestein, darüber nur Eis. Kein Grad angegeben, Felswert 5 ist geschätzt.",
+   "offen": "Erstbegehung 1. Mai 1989. Wand rund 105 m hoch, laut American Alpine Journal recht schwierig wegen losem Gestein, darüber nur Eis. Keine Quelle nennt die Linie in der Wand, den Zustieg oder einen Grad, deshalb bleibt der Verlauf grob. Felswert 5 geschätzt.",
    "gesucht": [
-    "Cotopaxi climbing history 1872 Reiss first ascent route Stübel 1873 Wolf 1877 Whymper 1880 south west side",
-    "Cotopaxi Rompe Corazones route summitpost Yanasacha north face south route Cara Sur Morurco",
-    "Cotopaxi ruta normal refugio José Rivas 4864 Yanasacha cumbre grados pendiente grietas descripción",
-    "Cotopaxi historia andinismo rutas cara sur cara este primera ascensión Yanasacha escalada Montaña Ecuador 1972 1993",
-    "huellasandinas 1960-1969 Cotopaxi ruta Rompecorazones nueva ruta cara norte 1968",
-    "Cotopaxi Cara Sur route refugio Morurco south face climb grade first ascent South Peak",
-    "Refugio José Rivas Cotopaxi coordenadas latitud longitud 4864 glaciar Yanasacha 5600 pendiente grados grietas rampa"
+    "Cotopaxi pared de Yanasacha primera escalada 1989 Salgado Peñafiel Agama Mayorga ruta Ingeniería"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -786,7 +869,7 @@
      "name": "Fuß der Rompecorazones-Rampe",
      "lat": -0.6682,
      "lon": -78.4408,
-     "z": 5050,
+     "z": 5100,
      "genau": "geschätzt"
     },
     {
@@ -870,18 +953,13 @@
    ],
    "stufe": "C",
    "quellen": [
-    "https://huellasandinas.org/2000-2009/"
+    "https://huellasandinas.org/2000-2009/",
+    "https://derechoecuador.com/la-verdadera-historia-la-denuncia-de-un-imposible-olvido/"
    ],
-   "offen": "Nur der Name ist belegt. Santiago Quintero im Alleingang, Jahr 2000. Linie, Grad und alle Werte sind geschätzt.",
+   "offen": "Santiago Quintero im Alleingang an der Yanasacha, 18. November 2000. Keine Quelle nennt Linie oder Grad, alle Werte sind geschätzt.",
    "gesucht": [
-    "Cotopaxi climbing history 1872 Reiss first ascent route Stübel 1873 Wolf 1877 Whymper 1880 south west side",
-    "Cotopaxi Rompe Corazones route summitpost Yanasacha north face south route Cara Sur Morurco",
-    "Cotopaxi ruta normal refugio José Rivas 4864 Yanasacha cumbre grados pendiente grietas descripción",
-    "Cotopaxi historia andinismo rutas cara sur cara este primera ascensión Yanasacha escalada Montaña Ecuador 1972 1993",
-    "huellasandinas 1960-1969 Cotopaxi ruta Rompecorazones nueva ruta cara norte 1968",
-    "Cotopaxi Cara Sur route refugio Morurco south face climb grade first ascent South Peak",
-    "Refugio José Rivas Cotopaxi coordenadas latitud longitud 4864 glaciar Yanasacha 5600 pendiente grados grietas rampa",
-    "Santiago Quintero Cotopaxi Yanasacha 2000 nueva ruta solo"
+    "Santiago Quintero Cotopaxi Yanasacha 2000 nueva ruta solo",
+    "Santiago Quintero Yanashacha solitario noviembre 2000 Cotopaxi nueva ruta pared"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -910,17 +988,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Südgletscher unten",
-     "lat": -0.697,
-     "lon": -78.4376,
-     "z": 5140,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Südgletscher oben",
-     "lat": -0.6888,
-     "lon": -78.4378,
-     "z": 5673,
+     "name": "Beginn des Südgletschers",
+     "lat": -0.6988,
+     "lon": -78.4375,
+     "z": 5060,
      "genau": "geschätzt"
     },
     {
@@ -933,40 +1004,24 @@
    ],
    "abschnitte": [
     {
-     "name": "Schutt zum Gletscher",
+     "name": "Loser Fels und Schutt zum Gletscher",
      "von_z": 4750,
-     "bis_z": 5140,
+     "bis_z": 5060,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
      "steil_grad": 32,
      "griffe": 3,
      "haken": 0,
-     "fest": "fest",
+     "fest": "brüchig",
      "markant": false,
      "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://proturec.wixsite.com/guia-tour-ecuador/climb-cotopaxi-cara-sur"
+     "alle_tage": false,
+     "quelle": "https://summitpost.org/cotopaxi/climbers-log/150311/p3"
     },
     {
-     "name": "Südgletscher mit Spalten",
-     "von_z": 5140,
-     "bis_z": 5673,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "fest",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.campus-adventures.com/blog/complete-guide-to-cotopaxi-climbing-routes-permits-and-safety/"
-    },
-    {
-     "name": "Letzter Hang zum Südrand",
-     "von_z": 5673,
+     "name": "Zickzack über den Südgletscher mit großer Spalte",
+     "von_z": 5060,
      "bis_z": 5815,
      "baustein": "Firnhang",
      "fels": 0,
@@ -976,26 +1031,24 @@
      "haken": 0,
      "fest": "fest",
      "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://proturec.wixsite.com/guia-tour-ecuador/climb-cotopaxi-cara-sur"
+     "gefahr": "spalten",
+     "alle_tage": false,
+     "quelle": "https://www.travelblog.org/South-America/Ecuador/Centre/Cotopaxi/blog-725388.html"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://proturec.wixsite.com/guia-tour-ecuador/climb-cotopaxi-cara-sur",
     "https://www.campus-adventures.com/blog/complete-guide-to-cotopaxi-climbing-routes-permits-and-safety/",
-    "https://www.alltrails.com/en-gb/parks/ecuador/cotopaxi/cotopaxi-national-park"
+    "https://www.alltrails.com/en-gb/parks/ecuador/cotopaxi/cotopaxi-national-park",
+    "https://summitpost.org/cotopaxi/climbers-log/150311/p3",
+    "https://www.travelblog.org/South-America/Ecuador/Centre/Cotopaxi/blog-725388.html"
    ],
-   "offen": "Endet am Südgipfel (Führerseite nennt 5880 m, das Höhenraster am Südrand rund 5815 m). Erstbegehung unbekannt. Steilheit 45 bis 50 Grad nur aus einem Nutzerbericht, Verlauf geschätzt.",
+   "offen": "Endet am Südgipfel (Führerseite nennt 5880 m, das Höhenraster am Südrand rund 5815 m). Erstbegehung unbekannt. Gletscherbeginn bei rund 5060 m belegt. Ein Bericht nennt nach einer großen Spalte eine Stufe von etwa 60 Grad, Ort nicht angegeben. Sonst nennt keine Quelle Abschnitte im Gletscher.",
    "gesucht": [
-    "Cotopaxi climbing history 1872 Reiss first ascent route Stübel 1873 Wolf 1877 Whymper 1880 south west side",
-    "Cotopaxi Rompe Corazones route summitpost Yanasacha north face south route Cara Sur Morurco",
-    "Cotopaxi ruta normal refugio José Rivas 4864 Yanasacha cumbre grados pendiente grietas descripción",
-    "Cotopaxi historia andinismo rutas cara sur cara este primera ascensión Yanasacha escalada Montaña Ecuador 1972 1993",
-    "huellasandinas 1960-1969 Cotopaxi ruta Rompecorazones nueva ruta cara norte 1968",
     "Cotopaxi Cara Sur route refugio Morurco south face climb grade first ascent South Peak",
-    "Refugio José Rivas Cotopaxi coordenadas latitud longitud 4864 glaciar Yanasacha 5600 pendiente grados grietas rampa"
+    "Cotopaxi Cara Sur ruta campo alto Morurco glaciar pendiente cumbre sur descripción",
+    "Cotopaxi south route climb high camp 4,780 glacier 5,000 south summit slope 40 degrees description trip report"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -1027,7 +1080,7 @@
      "name": "Fuß der Rompecorazones-Rampe",
      "lat": -0.6682,
      "lon": -78.4408,
-     "z": 5050,
+     "z": 5100,
      "genau": "geschätzt"
     },
     {
@@ -1068,9 +1121,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Geröll und Sand von der Hütte zum Gletscher",
+     "name": "Schräg über steiles Geröll zum Gletscher",
      "von_z": 4864,
-     "bis_z": 5050,
+     "bis_z": 5100,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -1080,12 +1133,12 @@
      "fest": "fest",
      "markant": false,
      "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/"
+     "alle_tage": false,
+     "quelle": "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
     },
     {
-     "name": "Steile Gletscherrampe Rompecorazones",
-     "von_z": 5050,
+     "name": "Rampe Rompecorazones, langer steiler Firnhang",
+     "von_z": 5100,
      "bis_z": 5500,
      "baustein": "Firnhang",
      "fels": 0,
@@ -1096,12 +1149,28 @@
      "fest": "fest",
      "markant": false,
      "gefahr": "spalten",
-     "alle_tage": null,
+     "alle_tage": false,
      "quelle": "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/"
     },
     {
-     "name": "Rampe an der Yanasacha vorbei, steilstes Stück",
+     "name": "Große Spalte und Yanasacha-Grat",
      "von_z": 5500,
+     "bis_z": 5550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": false,
+     "quelle": "https://summitpost.org/mountain/150311"
+    },
+    {
+     "name": "Yanasacha-Rampe, steilstes Stück",
+     "von_z": 5550,
      "bis_z": 5800,
      "baustein": "Firnhang",
      "fels": 0,
@@ -1112,8 +1181,8 @@
      "fest": "fest",
      "markant": true,
      "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/"
+     "alle_tage": false,
+     "quelle": "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
     },
     {
      "name": "Gipfelhang zum Kraterrand",
@@ -1128,8 +1197,8 @@
      "fest": "fest",
      "markant": false,
      "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/cotopaxi/150311"
+     "alle_tage": false,
+     "quelle": "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
     }
    ],
    "stufe": "B",
@@ -1137,17 +1206,15 @@
     "https://optur.org/wp-content/uploads/2017/11/infograf%C3%ADa_cotopaxi.pdf",
     "https://www.summitpost.org/cotopaxi/150311",
     "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/",
-    "https://armchairmountaineer.com/cotopaxi-volcano"
+    "https://armchairmountaineer.com/cotopaxi-volcano",
+    "https://summitpost.org/mountain/150311",
+    "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
    ],
    "offen": "Heute üblicher und leichtester Aufstieg von der Hütte. Vor 1963 ging man andere Linien.",
    "gesucht": [
-    "Cotopaxi climbing history 1872 Reiss first ascent route Stübel 1873 Wolf 1877 Whymper 1880 south west side",
-    "Cotopaxi Rompe Corazones route summitpost Yanasacha north face south route Cara Sur Morurco",
-    "Cotopaxi ruta normal refugio José Rivas 4864 Yanasacha cumbre grados pendiente grietas descripción",
-    "Cotopaxi historia andinismo rutas cara sur cara este primera ascensión Yanasacha escalada Montaña Ecuador 1972 1993",
-    "huellasandinas 1960-1969 Cotopaxi ruta Rompecorazones nueva ruta cara norte 1968",
-    "Cotopaxi Cara Sur route refugio Morurco south face climb grade first ascent South Peak",
-    "Refugio José Rivas Cotopaxi coordenadas latitud longitud 4864 glaciar Yanasacha 5600 pendiente grados grietas rampa"
+    "Cotopaxi ruta normal Rompe Corazones descripción refugio glaciar Yanasacha cumbre horas altitud",
+    "Cotopaxi Rompe Corazones route description glacier 5,100 m Yanasacha 5,600 m slope degrees traverse",
+    "huellasandinas 1960-1969 Cotopaxi ruta Rompecorazones nueva ruta cara norte 1968"
    ],
    "vor_1963": false,
    "jahr_genau": "wahrscheinlich",
@@ -1180,7 +1247,7 @@
      "name": "Fuß der Rompecorazones-Rampe",
      "lat": -0.6682,
      "lon": -78.4408,
-     "z": 5050,
+     "z": 5100,
      "genau": "geschätzt"
     },
     {
@@ -1221,9 +1288,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Geröll und Sand von der Hütte zum Gletscher",
+     "name": "Schräg über steiles Geröll zum Gletscher",
      "von_z": 4864,
-     "bis_z": 5050,
+     "bis_z": 5100,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -1233,12 +1300,12 @@
      "fest": "fest",
      "markant": false,
      "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/"
+     "alle_tage": false,
+     "quelle": "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
     },
     {
-     "name": "Steile Gletscherrampe Rompecorazones",
-     "von_z": 5050,
+     "name": "Rampe Rompecorazones, langer steiler Firnhang",
+     "von_z": 5100,
      "bis_z": 5500,
      "baustein": "Firnhang",
      "fels": 0,
@@ -1249,12 +1316,28 @@
      "fest": "fest",
      "markant": false,
      "gefahr": "spalten",
-     "alle_tage": null,
+     "alle_tage": false,
      "quelle": "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/"
     },
     {
-     "name": "Rampe an der Yanasacha vorbei, steilstes Stück",
+     "name": "Große Spalte und Yanasacha-Grat",
      "von_z": 5500,
+     "bis_z": 5550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": false,
+     "quelle": "https://summitpost.org/mountain/150311"
+    },
+    {
+     "name": "Yanasacha-Rampe, steilstes Stück",
+     "von_z": 5550,
      "bis_z": 5800,
      "baustein": "Firnhang",
      "fels": 0,
@@ -1265,8 +1348,8 @@
      "fest": "fest",
      "markant": true,
      "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/"
+     "alle_tage": false,
+     "quelle": "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
     },
     {
      "name": "Gipfelhang zum Kraterrand",
@@ -1281,8 +1364,8 @@
      "fest": "fest",
      "markant": false,
      "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/cotopaxi/150311"
+     "alle_tage": false,
+     "quelle": "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
     }
    ],
    "stufe": "B",
@@ -1290,17 +1373,13 @@
     "https://optur.org/wp-content/uploads/2017/11/infograf%C3%ADa_cotopaxi.pdf",
     "https://www.summitpost.org/cotopaxi/150311",
     "https://www.outdooractive.com/en/route/alpine-route/ecuador/cotopaxi-glacier-route-at-5897-meters/123922322/",
-    "https://armchairmountaineer.com/cotopaxi-volcano"
+    "https://armchairmountaineer.com/cotopaxi-volcano",
+    "https://summitpost.org/mountain/150311",
+    "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografi%CC%81a_cotopaxi.pdf"
    ],
-   "offen": "Üblich ist der Abstieg auf dem Aufstiegsweg zur Hütte. Wegpunkte in Aufstiegsrichtung.",
+   "offen": "Keine Quelle beschreibt eine eigene Abstiegslinie. Üblich ist der Abstieg auf dem Aufstiegsweg zur Hütte. Wegpunkte in Aufstiegsrichtung.",
    "gesucht": [
-    "Cotopaxi climbing history 1872 Reiss first ascent route Stübel 1873 Wolf 1877 Whymper 1880 south west side",
-    "Cotopaxi Rompe Corazones route summitpost Yanasacha north face south route Cara Sur Morurco",
-    "Cotopaxi ruta normal refugio José Rivas 4864 Yanasacha cumbre grados pendiente grietas descripción",
-    "Cotopaxi historia andinismo rutas cara sur cara este primera ascensión Yanasacha escalada Montaña Ecuador 1972 1993",
-    "huellasandinas 1960-1969 Cotopaxi ruta Rompecorazones nueva ruta cara norte 1968",
-    "Cotopaxi Cara Sur route refugio Morurco south face climb grade first ascent South Peak",
-    "Refugio José Rivas Cotopaxi coordenadas latitud longitud 4864 glaciar Yanasacha 5600 pendiente grados grietas rampa"
+    "Cotopaxi descenso desde la cumbre al refugio José Rivas bajada ruta tiempo grietas"
    ],
    "vor_1963": null,
    "gleich_wie": "ROUTE_COTOPAXI_ROMPE_CORAZONES_ROUTE"
