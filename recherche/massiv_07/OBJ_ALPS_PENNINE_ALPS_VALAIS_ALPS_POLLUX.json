@@ -83,10 +83,10 @@
    "name": "Südwestgrat (Normalroute) von der Bergstation Klein Matterhorn",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1864,
+   "erstbegeher": "Jules Jacot mit Josef-Marie Perren und Peter Taugwalder am 1. August 1864",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD+, 3a (SAC), PD+ (SummitPost), WS+ (Bergwelten)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -232,16 +232,21 @@
     "https://www.summitpost.org/pollux-polluce/150545",
     "https://www.bergwelten.com/a/bergportrait-pollux-4-092-m",
     "https://en.wikipedia.org/wiki/Pollux_(mountain)",
-    "https://www.zermatt.ch/cn/Media/Attractions/Pollux"
+    "https://www.zermatt.ch/cn/Media/Attractions/Pollux",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580/",
+    "https://www.thomascrauwels.ch/en/blog/portrait-montagne-castor-pollux/"
    ],
-   "offen": "SAC: Normalroute von der Bergstation Klein Matterhorn, PD+, 3a, Aufstieg 3:30 bis 4 Stunden, 426 Hm, Abstieg 212 m über die Aufstiegsroute; Schwarztor 3725 m, Madonna auf der Schulter auf etwa 3900 m, Gipfel 4090 m. SummitPost PD+, Stellen bis UIAA III (meist II und I), am Ende steht eine Madonnenstatue, der eigentliche Gipfel liegt rund 100 m höher; ein Kommentar nennt Kettenstellen. SAC-Führer: SW-Grat Via classica S+/5a (2009, 2015), D+/5a (2017), das ist die Via-classica-Variante, nicht der Normalweg. Der Weg geht erst vom Breithornpass (3824 m) runter zum Schwarztor (3725 m, SAC). Neigungen sind nicht angegeben und geschätzt, die Zwischenhöhen 3800 und 3860 m sind geschätzt. Erstbesteigung am 1. August 1864 durch Jules Jacot mit Josef-Marie Perren und Peter Taugwalder, über das Schwarztor, ohne dass die Quellen nennen, ob über den Südwestgrat oder die Westflanke, deshalb kein Jahr bei dieser Route. Das Schwarztor wurde 1845 von John Ball und Gabriel Zumtaugwald erstmals überschritten (Wikipedia, SummitPost). Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "SAC: Normalroute von der Bergstation Klein Matterhorn, PD+, 3a, Aufstieg 3:30 bis 4 Stunden, 426 Hm, Abstieg 212 m über die Aufstiegsroute; Schwarztor 3725 m, Madonna auf der Schulter auf etwa 3900 m, Gipfel 4090 m. SummitPost PD+, Stellen bis UIAA III (meist II und I), am Ende steht eine Madonnenstatue, der eigentliche Gipfel liegt rund 100 m höher; ein Kommentar nennt Kettenstellen. SAC-Führer: SW-Grat Via classica S+/5a (2009, 2015), D+/5a (2017), das ist die Via-classica-Variante, nicht der Normalweg. Der Weg geht erst vom Breithornpass (3824 m) runter zum Schwarztor (3725 m, SAC). Neigungen sind nicht angegeben und geschätzt, die Zwischenhöhen 3800 und 3860 m sind geschätzt. Das Schwarztor wurde 1845 von John Ball und Gabriel Zumtaugwald erstmals überschritten (Wikipedia, SummitPost). Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Das SAC-Tourenportal führt unter dem Südwestgrat als Geschichte die Erstbesteigung am 1. August 1864. Einzelne Seiten nennen die Westflanke.",
    "gesucht": [
     "Pollux 4092 Südwestgrat Normalroute Nordgrat Westwand Nordwand Erstbesteigung 1864 Jacot Route Schwarztor",
     "Pollux Nordwestgrat Nordnordwestwand Schwarztor Pollux north-west ridge north face first ascent Monte Rosa Hütte",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580",
-    "Abruf https://www.summitpost.org/pollux-polluce/150545"
+    "Abruf https://www.summitpost.org/pollux-polluce/150545",
+    "Pollux Zwillinge Erstbesteigung 1864 Jacot Route Südwestgrat Westwand Schwarztor Erstbegehung",
+    "Pollux 1864 Jacot Aufstieg vom Schwarztor Westflanke Route der Erstbesteiger Taugwalder Perren"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_POLLUX_NORTH_RIDGE",
@@ -425,8 +430,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD (SummitPost), Eis bis etwa 50 Grad",
    "grad_uiaa": "II",
    "wert_fels": 0,
@@ -563,16 +568,21 @@
    "quellen": [
     "https://www.summitpost.org/pollux-polluce/150545",
     "https://en.wikipedia.org/wiki/Pollux_(mountain)",
-    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580",
+    "http://www.mountwiki.com/wiki/view/Pollux",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580/"
    ],
-   "offen": "Westflanke (Westwand), vom Schwarztor. SummitPost: PD, bei guten Verhältnissen die einfachste Route des Pollux, rein Schnee und Eis, Neigung unten etwa 40 Grad, oben etwa 50 Grad (Übersicht pauschal 45 Grad), die Route ist oft nicht in Verhältnissen und später am Tag steinschlaggefährdet; ein Kommentar von 2008 empfiehlt die Westflanke nicht spät am Tag zum Abstieg. Der Zugang entspricht dem Südwestgrat, vom Breithornpass runter zum Schwarztor. Erstbegeher und Jahr sind nicht genannt, die Erstbesteigung 1864 lief über das Schwarztor, die genaue Linie ist nicht belegt. Zwischenhöhen und die Lage des Flankenfußes sind geschätzt. Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Westflanke (Westwand), vom Schwarztor. SummitPost: PD, bei guten Verhältnissen die einfachste Route des Pollux, rein Schnee und Eis, Neigung unten etwa 40 Grad, oben etwa 50 Grad (Übersicht pauschal 45 Grad), die Route ist oft nicht in Verhältnissen und später am Tag steinschlaggefährdet; ein Kommentar von 2008 empfiehlt die Westflanke nicht spät am Tag zum Abstieg. Der Zugang entspricht dem Südwestgrat, vom Breithornpass runter zum Schwarztor. Erstbegeher und Jahr sind nicht genannt, die Erstbesteigung 1864 lief über das Schwarztor, die genaue Linie ist nicht belegt. Zwischenhöhen und die Lage des Flankenfußes sind geschätzt. Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true als kurze Schnee- und Eisflanke direkt über dem Schwarztor, dem Ausgang der Erstbesteigung von 1864. Mount Wiki schreibt die Erstbesteigung sogar der Westflanke zu, das SAC-Portal dem Südwestgrat, deshalb kein Jahr.",
    "gesucht": [
     "Pollux 4092 Südwestgrat Normalroute Nordgrat Westwand Nordwand Erstbesteigung 1864 Jacot Route Schwarztor",
     "Pollux Nordwestgrat Nordnordwestwand Schwarztor Pollux north-west ridge north face first ascent Monte Rosa Hütte",
     "Abruf https://www.summitpost.org/pollux-polluce/150545",
-    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580"
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/pollux-1433/alpinism/from-the-station-klein-matterhorn-via-the-southwest-ridge-580",
+    "Pollux Zwillinge Erstbesteigung 1864 Jacot Route Südwestgrat Westwand Schwarztor Erstbegehung",
+    "Pollux Westflanke Westwand Erstbegehung Jahr erstmals durchstiegen Polluce parete ovest prima salita",
+    "Pollux 1864 Jacot Aufstieg vom Schwarztor Westflanke Route der Erstbesteiger Taugwalder Perren"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "ROUTE_POLLUX_NNW_FACE_NORTHWEST_RIDGE",

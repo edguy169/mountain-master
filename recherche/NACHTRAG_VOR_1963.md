@@ -68,7 +68,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [ ] Castor, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_CASTOR.json`
   - WNW-Flanke über das Zwillingsjoch (Normalroute von Klein Matterhorn) (`ROUTE_CASTOR_WNW_FLANK_NORMAL_ROUTE_VIA_ZWILLINGSJOCH`)
   - Nordwestgrat (Grenzgrat) über das Zwillingsjoch (`ROUTE_CASTOR_NORTHWEST_RIDGE`)
-- [ ] Pollux, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX.json`
+- [x] Pollux, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX.json`
   - Südwestgrat (Normalroute) von der Bergstation Klein Matterhorn (`ROUTE_POLLUX_SOUTHWEST_RIDGE_NORMAL_ROUTE`)
   - Westflanke vom Schwarztor (`ROUTE_POLLUX_WEST_FACE`)
 - [ ] Dufourspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DUFOURSPITZE_MONTE_ROSA.json`
