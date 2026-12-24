@@ -1,0 +1,1396 @@
+{
+ "ziel": "OBJ_ALPS_BERNINA_RANGE_PIZ_ROSEG",
+ "name": "Piz Roseg",
+ "hoehe": 3937,
+ "lat": 46.37375,
+ "lon": 9.88308,
+ "gestein": [
+  {
+   "was": "Nordwand mit Eisbalkonen und Hängegletschern auf dunklem Felssockel, Fels oft schlecht",
+   "gestein": "Gneis",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/piz-roseg/150740"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Chamanna da Tschierva",
+   "lat": 46.3958,
+   "lon": 9.8815,
+   "z": 2583,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/b/44177"
+  },
+  {
+   "art": "huette",
+   "name": "Chamanna Coaz",
+   "lat": 46.386,
+   "lon": 9.852,
+   "z": 2610,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Piz_Roseg"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Marinelli",
+   "lat": 46.3615,
+   "lon": 9.901,
+   "z": 2813,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/piz-roseg/150740"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PIZ_ROSEG_ESELSGRAT_NORTHEAST_RIDGE",
+   "name": "Eselsgrat (Nordnordwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1876,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Henri Cordier und Thomas Middlemore mit Johann Jaun und Kaspar Maurer",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS-, III",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Eselsgrat",
+     "lat": 46.386,
+     "lon": 9.877,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosser Felsaufschwung",
+     "lat": 46.383,
+     "lon": 9.877,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter",
+     "lat": 46.379,
+     "lon": 9.878,
+     "z": 3598,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekuppe",
+     "lat": 46.3755,
+     "lon": 9.88,
+     "z": 3917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Roseg",
+     "lat": 46.37375,
+     "lon": 9.88308,
+     "z": 3937,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Einstieg",
+     "von_z": 2583,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Felsaufschwung und Kamin",
+     "von_z": 3250,
+     "bis_z": 3400,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Firngrat zur Schulter",
+     "von_z": 3400,
+     "bis_z": 3598,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Firnhänge zur Schneekuppe",
+     "von_z": 3598,
+     "bis_z": 3917,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Sattel und ausgesetzter Fels zum Hauptgipfel",
+     "von_z": 3917,
+     "bis_z": 3937,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/piz-roseg/150740",
+    "https://www.bergwelten.com/t/b/44177",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
+   ],
+   "gesucht": [
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
+    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+   ],
+   "offen": "1876 laut SummitPost. Die Liste führt 1865 und Nordostgrat, 1865 ist die erste Besteigung des Berges. Seit dem Bergsturz 2024 nicht begehbar."
+  },
+  {
+   "id": "MM_NEU_PIZ_ROSEG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Eselsgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1876,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Cordier, Middlemore und Führer",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS-",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Eselsgrat",
+     "lat": 46.386,
+     "lon": 9.877,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosser Felsaufschwung",
+     "lat": 46.383,
+     "lon": 9.877,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter",
+     "lat": 46.379,
+     "lon": 9.878,
+     "z": 3598,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekuppe",
+     "lat": 46.3755,
+     "lon": 9.88,
+     "z": 3917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Roseg",
+     "lat": 46.37375,
+     "lon": 9.88308,
+     "z": 3937,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Einstieg",
+     "von_z": 2583,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Felsaufschwung und Kamin",
+     "von_z": 3250,
+     "bis_z": 3400,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Firngrat zur Schulter",
+     "von_z": 3400,
+     "bis_z": 3598,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Firnhänge zur Schneekuppe",
+     "von_z": 3598,
+     "bis_z": 3917,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Sattel und ausgesetzter Fels zum Hauptgipfel",
+     "von_z": 3917,
+     "bis_z": 3937,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/44177",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
+   ],
+   "gesucht": [
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
+    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+   ],
+   "offen": "Gleiche Linie wie der Eselsgrat. Stand vor dem Bergsturz 2024.",
+   "gleich_wie": "ROUTE_PIZ_ROSEG_ESELSGRAT_NORTHEAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_PIZ_ROSEG_ABSTIEG",
+   "name": "Abstieg über den Eselsgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1876,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Cordier, Middlemore und Führer",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS-",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Eselsgrat",
+     "lat": 46.386,
+     "lon": 9.877,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosser Felsaufschwung",
+     "lat": 46.383,
+     "lon": 9.877,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter",
+     "lat": 46.379,
+     "lon": 9.878,
+     "z": 3598,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekuppe",
+     "lat": 46.3755,
+     "lon": 9.88,
+     "z": 3917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Roseg",
+     "lat": 46.37375,
+     "lon": 9.88308,
+     "z": 3937,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Einstieg",
+     "von_z": 2583,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Felsaufschwung und Kamin",
+     "von_z": 3250,
+     "bis_z": 3400,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Firngrat zur Schulter",
+     "von_z": 3400,
+     "bis_z": 3598,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Firnhänge zur Schneekuppe",
+     "von_z": 3598,
+     "bis_z": 3917,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Sattel und ausgesetzter Fels zum Hauptgipfel",
+     "von_z": 3917,
+     "bis_z": 3937,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergwelten.com/t/b/44177",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
+   ],
+   "gesucht": [
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
+    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+   ],
+   "offen": "Gleiche Linie, in Aufstiegsrichtung gespeichert. Unten vier Abseilstellen neben dem Grat.",
+   "gleich_wie": "ROUTE_PIZ_ROSEG_ESELSGRAT_NORTHEAST_RIDGE"
+  },
+  {
+   "id": "ROUTE_PIZ_ROSEG_NORTH_FACE",
+   "name": "Nordostwand (Klucker und Norman-Neruda)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1890,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Christian Klucker und Ludwig Norman-Neruda",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "S+, 52 Grad",
+   "grad_uiaa": 4,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Nordostwand",
+     "lat": 46.3775,
+     "lon": 9.889,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Felsriegel",
+     "lat": 46.3765,
+     "lon": 9.8875,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serakband",
+     "lat": 46.3752,
+     "lon": 9.8855,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Roseg",
+     "lat": 46.37375,
+     "lon": 9.88308,
+     "z": 3937,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Um den Piz Umur zum Wandfuss",
+     "von_z": 2583,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/5002-piz-roseg-3937m-no-wand"
+    },
+    {
+     "name": "Firnzunge und brüchiger Felsriegel II bis III",
+     "von_z": 3250,
+     "bis_z": 3450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/5002-piz-roseg-3937m-no-wand"
+    },
+    {
+     "name": "Eiswand unter den Seraks",
+     "von_z": 3450,
+     "bis_z": 3700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Roseg"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 3700,
+     "bis_z": 3937,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Roseg"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Piz_Roseg",
+    "https://de.wikipedia.org/wiki/Piz_Roseg",
+    "https://www.gipfelbuch.ch/routen/5002-piz-roseg-3937m-no-wand"
+   ],
+   "gesucht": [
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
+    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+   ],
+   "offen": "16. Juli 1890, Wikipedia deutsch nennt den 16. Juni. 700 Meter. Die Liste führt Nordwand 1930, das ist nicht belegt."
+  },
+  {
+   "id": "MM_NEU_PIZ_ROSEG_DIEMBERGER",
+   "name": "Direkte Nordostwand (Diemberger und Schönthaler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Kurt Diemberger und Karl Schönthaler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "SS, bis TD+ mit Eis 90 Grad",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg unter dem Gipfel",
+     "lat": 46.3765,
+     "lon": 9.887,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Serak",
+     "lat": 46.3755,
+     "lon": 9.8855,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Serak",
+     "lat": 46.3745,
+     "lon": 9.884,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Roseg",
+     "lat": 46.37375,
+     "lon": 9.88308,
+     "z": 3937,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuss",
+     "von_z": 2583,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=776"
+    },
+    {
+     "name": "Untere Wand mit Felsstellen IV+",
+     "von_z": 3300,
+     "bis_z": 3550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=776"
+    },
+    {
+     "name": "Steilstufe unter dem Serak",
+     "von_z": 3550,
+     "bis_z": 3750,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=776"
+    },
+    {
+     "name": "Gipfeleis",
+     "von_z": 3750,
+     "bis_z": 3937,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=776"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/piz-roseg/150740",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/",
+    "http://on-ice.it/onice/onice_view_report.php?type=4&id=776"
+   ],
+   "gesucht": [
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
+    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+   ],
+   "offen": "1958. Die heute meist begangene Linie. Gradangaben aus einer Begehung mit Variante."
+  },
+  {
+   "id": "ROUTE_PIZ_ROSEG_WEST_RIDGE",
+   "name": "Westgrat über die Schulter",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1871,
+   "jahr_genau": "belegt",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "S bis S+",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna Coaz",
+     "lat": 46.386,
+     "lon": 9.852,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Westgrats",
+     "lat": 46.382,
+     "lon": 9.868,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter",
+     "lat": 46.379,
+     "lon": 9.878,
+     "z": 3598,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekuppe",
+     "lat": 46.3755,
+     "lon": 9.88,
+     "z": 3917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Roseg",
+     "lat": 46.37375,
+     "lon": 9.88308,
+     "z": 3937,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Chamanna Coaz zum Grat",
+     "von_z": 2610,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3250,
+     "bis_z": 3598,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
+    },
+    {
+     "name": "Firn zur Schneekuppe",
+     "von_z": 3598,
+     "bis_z": 3917,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Übergang zum Hauptgipfel",
+     "von_z": 3917,
+     "bis_z": 3937,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/",
+    "https://www.summitpost.org/piz-roseg/150740"
+   ],
+   "gesucht": [
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
+    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr aus der Liste, nicht bestätigt."
+  },
+  {
+   "id": "MM_NEU_PIZ_ROSEG_MARINELLI_COULOIR",
+   "name": "Marinelli Couloir (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, 55 Grad",
+   "grad_uiaa": 4,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marinelli",
+     "lat": 46.3615,
+     "lon": 9.901,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lawinenkegel unter der Südwand",
+     "lat": 46.369,
+     "lon": 9.883,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe in Wandmitte",
+     "lat": 46.371,
+     "lon": 9.882,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Roseg Pitschen",
+     "lat": 46.3725,
+     "lon": 9.884,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Roseg",
+     "lat": 46.37375,
+     "lon": 9.88308,
+     "z": 3937,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Scerscengletscher zum Kegel",
+     "von_z": 2813,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/roseg-piz-canalone-marinelli/"
+    },
+    {
+     "name": "Enger Couloirteil, 45 bis 50 Grad",
+     "von_z": 3250,
+     "bis_z": 3400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/25567-piz-roseg3937m-marinelli-couloir"
+    },
+    {
+     "name": "Versteckte Rampe, 50 Grad",
+     "von_z": 3400,
+     "bis_z": 3550,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/25567-piz-roseg3937m-marinelli-couloir"
+    },
+    {
+     "name": "Breiteres oberes Couloir",
+     "von_z": 3550,
+     "bis_z": 3820,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/25567-piz-roseg3937m-marinelli-couloir"
+    },
+    {
+     "name": "Gipfelfels II bis III",
+     "von_z": 3820,
+     "bis_z": 3937,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/roseg-piz-canalone-marinelli/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.gulliver.it/itinerari/roseg-piz-canalone-marinelli/",
+    "https://www.gipfelbuch.ch/routen/25567-piz-roseg3937m-marinelli-couloir",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
+   ],
+   "gesucht": [
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
+    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+   ],
+   "offen": "Jahr unbekannt. Wegen Steinschlag gefürchtet."
+  },
+  {
+   "id": "MM_NEU_PIZ_ROSEG_ENE_GRAT",
+   "name": "Ostnordostgrat von der Porta da Roseg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS+, IV, schlechter Fels",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Porta da Roseg",
+     "lat": 46.37361,
+     "lon": 9.889,
+     "z": 3522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratmitte",
+     "lat": 46.3737,
+     "lon": 9.886,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Roseg",
+     "lat": 46.37375,
+     "lon": 9.88308,
+     "z": 3937,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Porta da Roseg, steiler Eishang",
+     "von_z": 2583,
+     "bis_z": 3522,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Piz_Roseg"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 3522,
+     "bis_z": 3720,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-roseg/150740"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3720,
+     "bis_z": 3937,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-roseg/150740"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/piz-roseg/150740",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
+   ],
+   "gesucht": [
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
+    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+   ],
+   "offen": "Jahr unbekannt. Die Porta selbst wurde 1872 von Güssfeldt erstiegen."
+  },
+  {
+   "id": "MM_NEU_PIZ_ROSEG_SSO_GRAT",
+   "name": "Südsüdostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marinelli",
+     "lat": 46.3615,
+     "lon": 9.901,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratfuss bei Punkt 3099",
+     "lat": 46.368,
+     "lon": 9.889,
+     "z": 3099,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roseg Pitschen Flanke",
+     "lat": 46.371,
+     "lon": 9.8855,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Roseg",
+     "lat": 46.37375,
+     "lon": 9.88308,
+     "z": 3937,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Rifugio Marinelli zum Gratfuss",
+     "von_z": 2813,
+     "bis_z": 3099,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-roseg/150740"
+    },
+    {
+     "name": "Unterer Felsgrat",
+     "von_z": 3099,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-roseg/150740"
+    },
+    {
+     "name": "Oberer Felsgrat",
+     "von_z": 3600,
+     "bis_z": 3937,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-roseg/150740"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/piz-roseg/150740",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
+   ],
+   "gesucht": [
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
+    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+   ],
+   "offen": "Jahr unbekannt. Höhen und Lage geschätzt."
+  },
+  {
+   "id": "MM_NEU_PIZ_ROSEG_DE_ANGELI",
+   "name": "Nordostwand (De Angeli und Mozzanica)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "De Angeli und Mozzanica",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SS",
+   "grad_uiaa": 5,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuss Nordostwand (De Angeli und Mozzanica)",
+     "lat": 46.377500000000005,
+     "lon": 9.8885,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordostwand (De Angeli und Mozzanica)",
+     "lat": 46.376000000000005,
+     "lon": 9.886,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Roseg",
+     "lat": 46.37375,
+     "lon": 9.88308,
+     "z": 3937,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuss",
+     "von_z": 2583,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 3300,
+     "bis_z": 3600,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3600,
+     "bis_z": 3937,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/",
+    "https://www.hikr.org/dir/Piz_Roseg_4209/"
+   ],
+   "gesucht": [
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
+    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+   ],
+   "offen": "Nur der Name ist belegt, dazu Grad SS. Linie angenommen."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Bouvard und Gabarrou, Alippi und Bertone, Heider und Schmid und weitere Linien nur als Name in der SAC Liste, nicht aufgenommen."
+}
