@@ -532,7 +532,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 182.1 Donautal und Battert, Stuhlfels (2 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Stuhlfels, 0, `recherche/massiv_147/NEU_Donautal und Battert_Stuhlfels.json`
+- [x] Stuhlfels, 0, `recherche/massiv_147/NEU_Donautal und Battert_Stuhlfels.json`
 - [ ] Schaufelsen, 0, `recherche/massiv_147/NEU_Donautal und Battert_Schaufelsen.json`
 
 ### Stück 184.1 Fontainebleau (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
