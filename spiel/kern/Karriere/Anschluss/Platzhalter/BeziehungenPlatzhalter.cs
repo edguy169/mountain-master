@@ -9,7 +9,7 @@ public class BeziehungenPlatzhalter : Thema, IBeziehungen
 
     /// <summary>So viele kennt hier jeder höchstens, die ältesten fallen heraus. Die echte Grenze gehört zu WM2.2.</summary>
     private const int Hoechstens = 30;
-    private const double Grundwert = 50;
+    private const double Grundwert = 50, FesterPartnerAb = 70;
 
     private sealed class Bekannter { public int Wer; public double Vertrauen = Grundwert, Sympathie = Grundwert; }
     private Angaben<List<Bekannter>> _kennt = null!;
@@ -37,6 +37,8 @@ public class BeziehungenPlatzhalter : Thema, IBeziehungen
             if (!nr.TryGetValue(p.GetProperty("a").GetString()!, out int a) || !nr.TryGetValue(p.GetProperty("b").GetString()!, out int b)) continue;
             Setze(a, b, p.GetProperty("a_zu_b")[0].GetDouble(), p.GetProperty("a_zu_b")[1].GetDouble());
             Setze(b, a, p.GetProperty("b_zu_a")[0].GetDouble(), p.GetProperty("b_zu_a")[1].GetDouble());
+            // ANNAHME: Wer 1963 beiderseits eng befreundet ist (Vertrauen und Sympathie ab 70, wie ein fester Partner nach P204), gilt gleich als fester Seilpartner
+            if (Math.Min(Math.Min(Vertrauen(a, b), Sympathie(a, b)), Math.Min(Vertrauen(b, a), Sympathie(b, a))) >= FesterPartnerAb) K.Kern.Seilpartner.BeginneFest(a, b);
         }
     }
 

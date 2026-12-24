@@ -56,7 +56,7 @@ namespace MountainMaster.Kern
                 { int i = liste.FindIndex(a => a.Wer == nr); if (i >= 0 && !(liste[i].Was == mein.Was && liste[i].Von == mein.Von && liste[i].Nach == mein.Nach && liste[i].Gruppe == mein.Gruppe)) liste[i] = liste[i] with { Was = Tagwerk.Ruhen, Nach = liste[i].Von, Gruppe = 0 }; }
             }
             BringeAusDenLagern(x, liste, geholt); var vorher = x.Da.Select(l => l.Nummer).ToHashSet(); RechneTag(liste);
-            foreach (int nr in geholt) if (x.Leute.FirstOrDefault(l => l.Nummer == nr) is { M.Lebt: true } l) l.Heim = true;
+            foreach (int nr in geholt) if (x.Leute.FirstOrDefault(l => l.Nummer == nr) is { M.Lebt: true } l) l.Heim = true; if (geholt.Count > 0) x.NachAbholung();
             // Wer liegt und im Basislager ankam, wird von dort geholt, wo ein Hubschrauber hinkommt (P151, Beispiel Everest 1980)
             var d = Rettungsdienst; foreach (var l in x.Leute) if (vorher.Contains(l.Nummer) && l.Heim && l.M.Lebt && !geholt.Contains(l.Nummer) && l.M.Koerper.Gehen.Kann != Kann.Selbst && d.Hubschrauber && x.Lager[0].Hoehe <= d.HubschrauberBisM) Einsaetze.Add(new(x.Heute, d.Region, d.Stufe, 1, d.Kosten(1), new[] { l.Nummer }, true, 0));
             foreach (int nr in _lagernot.Keys.ToArray()) if (x.Leute.FirstOrDefault(l => l.Nummer == nr) is not { Da: true, Wo: > 0 } l || l.M.Koerper.Gehen.Kann == Kann.Selbst) _lagernot.Remove(nr); foreach (int nr in _getragen.Keys.ToArray()) if (x.Leute.FirstOrDefault(l => l.Nummer == nr) is not { Da: true, Wo: > 0 }) _getragen.Remove(nr);

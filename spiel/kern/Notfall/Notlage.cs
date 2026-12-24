@@ -28,6 +28,8 @@ public enum Nothandlung : byte
     HilfeHolen,
     /// <summary>Gehen, ohne dass noch Hilfe möglich ist.</summary>
     Weggehen,
+    /// <summary>Ihm eine eigene Flasche geben. Danach entscheidet er weiter, was er tut.</summary>
+    SauerstoffGeben,
 }
 
 /// <summary>Eine Möglichkeit mit der Einschätzung des eigenen Kletterers.</summary>

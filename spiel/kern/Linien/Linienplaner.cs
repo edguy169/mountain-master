@@ -233,7 +233,7 @@ public sealed class Linienplaner
 
     private Vorschlag Mach(int[] felder, int von)
     {
-        var linie = Linie.Neu(_g, _buch.NeueId(), Linienart.Gesucht, felder, null, von);
+        var linie = Linie.Neu(_g, Linienbuch.Suchkennung(felder, von), Linienart.Gesucht, felder, null, von);
         var (route, neu) = Neuheit.Aehnlichste(_g, felder, r => _welt.Jahr.Kennt(r.Nr));
         if (neu >= Regeln.NeuAb) route = null;
         bool klettert = Neuheit.Klettert(_g, felder, _bewegung.KletternAb);
@@ -464,7 +464,7 @@ public sealed class Linienplaner
         int gliedVon = a + von, gliedBis = b - hinten;
         var felder = alt.Felder.Take(gliedVon).Concat(neu).Concat(alt.Felder.Skip(gliedBis + 1)).ToArray();
         var ergaenzt = Enumerable.Range(0, gliedVon).Select(alt.Ergaenzt).Concat(neu.Select(_ => false)).Concat(Enumerable.Range(gliedBis + 1, alt.Anzahl - gliedBis - 1).Select(alt.Ergaenzt)).ToArray();
-        var linie = Linie.Neu(_g, _buch.NeueId(), alt.Art == Linienart.Route ? Linienart.Gesucht : alt.Art, felder, ergaenzt, alt.Von);
+        var linie = Linie.Neu(_g, Linienbuch.Suchkennung(felder, alt.Von), alt.Art == Linienart.Route ? Linienart.Gesucht : alt.Art, felder, ergaenzt, alt.Von);
         var vorher = alt.Felder.Skip(gliedVon - 1).Take(gliedBis - gliedVon + 3).ToArray(); var nachher = felder.Skip(gliedVon - 1).Take(neu.Length + 2).ToArray();
         double mehr = _bild.Stunden(nachher, _welt.Jahr.Jahr, _steckt) - _bild.Stunden(vorher, _welt.Jahr.Jahr, _steckt);
         double schwer = neu.Max(_bild.Wert), gefahr = neu.Max(f => _bild.Gefahr[f]);

@@ -98,7 +98,7 @@ public sealed partial class Expedition
         for (int i = 0; i < plan.Lager.Count; i++) { int f = neu.Feld(plan.Lager[i]); Lager.Add(alt.Skip(1).FirstOrDefault(l => l.Feld == f) ?? new Expeditionslager { Feld = f, Hoehe = plan.Hoehen[i] }); }
         // Wo unterwegs ein neuer Abschnitt dazwischenliegt, ist der Weg zu den Lagern darüber noch nicht vorbereitet
         bool fehlt = false; foreach (var l in Lager.Skip(1)) { if (fehlt && l.Steht) { l.Steht = false; l.Weg = 0; } fehlt |= !l.Steht; }
-        foreach (var x in Leute) { int wo = 0; for (int i = Math.Min(x.Wo, alt.Length - 1); i > 0 && wo == 0; i--) wo = Math.Max(0, Lager.FindIndex(l => ReferenceEquals(l, alt[i]) && l.Steht)); x.Wo = wo; x.RundeZiel = -1; x.RundeNaechte = 0; }
+        foreach (var x in Leute) { int wo = 0; for (int i = Math.Min(x.Wo, alt.Length - 1); i > 0 && wo == 0; i--) wo = Math.Max(0, Lager.FindIndex(l => ReferenceEquals(l, alt[i]) && l.Steht)); x.Wo = wo; x.GemeldetWo = Math.Min(x.GemeldetWo, Letztes); if (x.Vermisst is { } v && v.Von > wo) x.Vermisst = v with { Von = wo }; x.RundeZiel = -1; x.RundeNaechte = 0; }
         (Neuland, Rekord) = (neu.Neuland, neu.Rekord); Plan = plan; Angriff = null; LagerFrage = null; _zerstoert.Clear(); _ungefaehrlich = 0; foreach (var l in Leute) if (plan.Von(l.Nummer) is { } e) (l.Rolle, l.Trupp) = (e.Rolle, e.Gruppe); Melde("berg.plan_geaendert", 9, 0, new[] { Leiter });
     }
     private Expedition(Expeditionsplaner planer, Koerperregeln koerper, Gemuetsregeln gemuet, Basislagerregeln basis, IExpeditionsberg berg, Expeditionsplan plan, DateOnly beginn, int frist, double reserve, Zufall wurf) { P = planer; K = koerper; G = gemuet; Basislager = basis; Berg = berg; Plan = plan; Beginn = beginn; Frist = frist; Reserve = reserve; _w = wurf; }
@@ -191,6 +191,7 @@ public sealed partial class Expedition
     /// <summary>Wer heute was tun soll. Gewürfelt wird hier nichts, man kann ihn also beliebig oft ansehen.</summary>
     public IReadOnlyList<Tagesauftrag> Vorschlag()
     {
+        if (ZiehtAb) return Abzug();
         var r = new Dictionary<int, Tagesauftrag>(); int gruppe = 0; bool klein = Leute.Count < 8; void Gib(Expeditionsteilnehmer t, Tagwerk was, int nach, int gr = 0) => r[t.Nummer] = new(t.Nummer, was, t.Wo, nach, gr);
         bool Frei(Expeditionsteilnehmer t) => t.Da && !r.ContainsKey(t.Nummer);
         // 1. Kranke, Verletzte und wer nicht mehr mitmacht. Wer auf Erkundung ist, ist nicht da
@@ -311,14 +312,15 @@ public sealed partial class Expedition
     public void Tag(IReadOnlyList<Tagesauftrag>? auftraege = null)
     {
         if (Stand != Expeditionsstand.Laeuft) return; bool pause = TagNr < _pauseBis || GemeinsameRuhe(); if (GemeinsameRuhe() && P.Aufbau.Gemeinsam(Jahr, Leute.Count) is var (n10, st) && !(n10 > 0 && _arbeitstage % (10 + n10) >= 10)) { _ruhteVorDemSteilen = true; _pauseBis = TagNr + st; }
-        Folgen.Clear(); var heute = (auftraege ?? Vorschlag()).ToDictionary(a => a.Wer); int null_ = 0; foreach (var t in Da) if (!heute.ContainsKey(t.Nummer)) heute[t.Nummer] = SelbstEinteilen ? Freizeit(t, ref null_) : new(t.Nummer, Tagwerk.Ruhen, t.Wo, t.Wo); SagtAn(heute); MerkeRat(heute); var morgens = Da.ToDictionary(t => t.Nummer, t => t.Wo);
+        Folgen.Clear(); var heute = (auftraege ?? Vorschlag()).ToDictionary(a => a.Wer); if (ZiehtAb) foreach (var a in Abzug()) if (!heute.TryGetValue(a.Wer, out var er) || er.Nach > er.Von || er.Was == Tagwerk.Gipfelgang) heute[a.Wer] = a;          // beim Abzug geht keiner mehr hinauf
+        int null_ = 0; foreach (var t in Da) if (!heute.ContainsKey(t.Nummer)) heute[t.Nummer] = SelbstEinteilen ? Freizeit(t, ref null_) : new(t.Nummer, Tagwerk.Ruhen, t.Wo, t.Wo); SagtAn(heute); MerkeRat(heute); var morgens = Da.ToDictionary(t => t.Nummer, t => t.Wo);
         foreach (var t in Da) { t.Heute = heute[t.Nummer].Was; if (t.Pause > 0) t.Pause--; if (t.Heute is not (Tagwerk.Ruhen or Tagwerk.Frei) && !heute[t.Nummer].Frei) t.Mitgearbeitet++; }
         for (int i = 1; i <= Letztes; i++) if (Lager[i].Steht) Lager[i].SeileSeit++;
         BrichtAuf(heute); foreach (var t in Da) if (heute.TryGetValue(t.Nummer, out var er) && er.Was == Tagwerk.Erkunden) t.Heute = Tagwerk.Erkunden;
         foreach (var t in Da.ToArray()) if (t.M.Lebt && ImLager(t, heute[t.Nummer])) heute[t.Nummer] = heute[t.Nummer] with { Was = Tagwerk.Frei };
         // Erst wer hinuntergeht, damit oben Betten frei werden, dann von oben nach unten
         foreach (var gr in heute.Values.Where(a => Von(a.Wer).Da).GroupBy(a => (a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht)).OrderBy(g => g.Key.Was == Tagwerk.Hinunter ? 0 : 1).ThenByDescending(g => g.Key.Von).ThenBy(g => g.Key.Gruppe).ToArray()) Mach(gr.Select(a => Von(a.Wer)).Where(t => t.Da).ToList(), gr.First());
-        AufEigeneFaust(heute); Abend(heute); Zelte(morgens); NachtDraussen(); Melden(morgens); _sturmAntwort = null;
+        AufEigeneFaust(heute); Abend(heute); Zelte(morgens); NachtDraussen(); OhneMeldung(); Melden(morgens); _sturmAntwort = null;
         if (!pause) _arbeitstage++; else if (P.Aufbau.Gemeinsam(Jahr, Leute.Count).Nach10 > 0) _arbeitstage++;
         Heute = Heute.AddDays(1); Morgen(); MerkeAusgang();
     }

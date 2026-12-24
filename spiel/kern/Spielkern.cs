@@ -148,7 +148,7 @@ public sealed partial class Spielkern : IDisposable
             LadeKarriere(s.Stand);
             LadeSeiten(s.Stand);
             OeffneModus();
-            Wuerfel = wuerfel;
+            Wuerfel = wuerfel; Bergtour?.StelleFrageWieder();
         }
         catch (Exception e) when (e is not OutOfMemoryException)
         {

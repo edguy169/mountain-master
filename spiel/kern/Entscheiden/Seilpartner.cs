@@ -25,6 +25,8 @@ public sealed class Seilpartner
         string ziel = v.Ziellinie ?? "gipfel|" + v.Gegend + "|" + v.Zielgipfel;
         foreach (var p in zusammen) { var (n, z) = _paare.TryGetValue(p, out var da) ? da : (0, new SortedSet<string>(StringComparer.Ordinal)); if (z.Count < AbProjekten) z.Add(ziel); _paare[p] = (n + 1, z); }
     }
+    /// <summary>Die beiden beginnen das Spiel als feste Partner (P204), sie waren also vorher schon oft genug am selben Seil.</summary>
+    public void BeginneFest(int a, int b) { if (a != b) _paare[Paar(a, b)] = (AbTouren, new SortedSet<string>(Enumerable.Range(1, AbProjekten).Select(i => "vorher|" + i), StringComparer.Ordinal)); }
     public void Vergiss(int nummer) { foreach (var p in _paare.Keys.Where(p => p.Item1 == nummer || p.Item2 == nummer).ToArray()) _paare.Remove(p); }
 
     public bool Leer => _paare.Count == 0;

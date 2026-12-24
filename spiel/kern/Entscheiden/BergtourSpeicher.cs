@@ -15,7 +15,7 @@ public sealed partial class Bergtour
 
     public JsonObject Speichern() => new()
     {
-        ["zusammenhalt"] = Zusammenhalt.Speichern(), ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["rekord"] = BringtRekord, ["erst_anders"] = ErstEinenAnderenWeg, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) ? Frage!.Lage : null)).ToArray()),
+        ["zusammenhalt"] = Zusammenhalt.Speichern(), ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["rekord"] = BringtRekord, ["erst_anders"] = ErstEinenAnderenWeg, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) ? Frage!.Lage : null, ReferenceEquals(_notOffen?.G, g))).ToArray()),
     };
 
     internal static JsonObject Speichern(Mitglied l)
@@ -52,7 +52,7 @@ public sealed partial class Bergtour
     private static Streckenplan LadePlan(JsonNode? n, Weg w) => new() { Weg = w, Wer = Nummern(n!["wer"]), StundenAb = Zahlen(n["h"]), EnergieAb = n["e"]!.AsArray().Select(Zahlen).ToArray() };
 
     /// <param name="offen">Worüber diese Gruppe gerade redet, während der Spieler überlegt.</param>
-    private static JsonObject Speichern(Berggruppe g, Lagenart? offen)
+    private static JsonObject Speichern(Berggruppe g, Lagenart? offen, bool notOffen)
     {
         var wege = new[] { g.Auf, g.Ab, g.Auf.Zurueck() };
         var o = new JsonObject
@@ -63,6 +63,7 @@ public sealed partial class Bergtour
             ["schlafplatz"] = new JsonArray(wege.Select(w => (JsonNode?)string.Concat(Enumerable.Range(0, w.Stellen.Count).Select(i => g.Schlafplatz.TryGetValue((w, i), out bool ja) ? ja ? '1' : '0' : '-'))).ToArray()),
             ["seile"] = new JsonArray(g.Seile.Select(s => (JsonNode?)new JsonObject { ["wer"] = Feld(s.Leute.Select(l => l.Nummer)), ["drueber"] = s.Drueber, ["fehl"] = s.Fehlversuche, ["oben"] = Feld(s.Leute.Where(l => s.Lauf.IstOben(l.Geher)).Select(l => l.Nummer)), ["verfehlt"] = s.Lauf.Verfehlt, ["versuche"] = s.Lauf.Versuche, ["fortschritt"] = s.Lauf.Fortschritt, ["ueber_boden"] = s.Lauf.UeberBoden, ["vorn"] = s.Vorn }).ToArray()),
         };
+        if (offen is not null || g.FrageOffen) o["frage"] = 1; else if (notOffen || g.NotfrageOffen) o["frage"] = 2;
         if (g.Fuehrer is { } f) o["fuehrer"] = f.Nummer; if (g.Umkehrzeit is { } u) o["umkehrzeit"] = u; if (g.ObenUm is { } ob) o["oben_um"] = ob; if (g.Hilflos is { } h) o["hilflos"] = h;
         if (g.Gedacht is { } gd) o["gedacht"] = Feld(gd); if (g.Angesagt is { } an) o["angesagt"] = Feld(an); if (g.GlaubtenSeit is { } gs) o["glaubten_seit"] = gs; SpeichereNot(o, g); return o;
     }
@@ -91,6 +92,6 @@ public sealed partial class Bergtour
             var s = new Seilschaft { Drueber = y!["drueber"]!.GetValue<bool>(), Fehlversuche = y["fehl"]!.GetValue<int>(), Vorn = y["vorn"]?.GetValue<int>(), Lauf = new Stellenlauf { UeberBoden = y["ueber_boden"]!.GetValue<double>(), Verfehlt = y["verfehlt"]?.GetValue<bool>(), Versuche = y["versuche"]!.GetValue<int>(), Fortschritt = y["fortschritt"]!.GetValue<double>() } };
             s.Leute.AddRange(Nummern(y["wer"]).Select(Wer)); foreach (int nr in Nummern(y["oben"])) s.Lauf.Oben.Add(Wer(nr).Geher); g.Seile.Add(s);
         }
-        if (x["fuehrer"] is { } f) g.Fuehrer = Wer(f.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); LadeNot(x, g); return g;
+        if (x["fuehrer"] is { } f) g.Fuehrer = Wer(f.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); if (x["frage"]?.GetValue<int>() is { } fr) (g.FrageOffen, g.NotfrageOffen) = (fr == 1, fr == 2); LadeNot(x, g); return g;
     }
 }

@@ -71,7 +71,8 @@ public sealed class Berggruppe
     /// <summary>Eine Etappe hinunter: Sie beginnt oben, und <see cref="Ab"/> ist der ganze Weg.</summary>
     public bool NurHinunter { get; init; }
     /// <summary>Haben sie ein Zelt dabei?</summary>
-    public bool Zelt { get; init; }
+    public bool Zelt { get => ZeltDabei; init => ZeltDabei = value; }
+    internal bool ZeltDabei;
     /// <summary>Wollen sie die Route frei klettern (P126)? Dann sind Haken zum Hochziehen nur eine Notlösung.</summary>
     /// <remarks>Wer sich einmal hochzieht, für den ist frei für den Rest der Tour vorbei, eine zweite Frage gibt es nicht (P126).</remarks>
     public bool Frei { get => _frei && !Hochgezogen; init => _frei = value; }
@@ -118,6 +119,8 @@ public sealed class Berggruppe
     public bool Gipfeltag { get; init; }
     /// <summary>Sie sind nicht mehr auf der Linie. Ob sie es schon gemerkt haben, steht daneben (P170, Den Weg wiederfinden).</summary>
     internal bool Verirrt, VerirrtGemerkt, HalbeRationen;
+    /// <summary>Beim Speichern war eine Frage offen. Nach dem Laden kommt genau sie wieder, ohne dass vorher noch einmal gewürfelt wird.</summary>
+    internal bool FrageOffen, NotfrageOffen;
     /// <summary>Wissen sie, dass sie sich verirrt haben?</summary>
     public bool WeissVerirrt => Verirrt && VerirrtGemerkt;
 

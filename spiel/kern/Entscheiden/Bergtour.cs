@@ -127,6 +127,9 @@ public sealed partial class Bergtour
         return Frage is null && Notfrage is null && !Fertig;
     }
 
+    /// <summary>Nach dem Laden: War eine Frage offen, steht sie gleich wieder da, bevor sich sonst etwas ändern kann.</summary>
+    internal void StelleFrageWieder() { foreach (var g in Gruppen) if (g.Stand == Gruppenstand.Unterwegs && (g.FrageOffen || g.NotfrageOffen)) { Mach(g); return; } }
+
     /// <summary>Wer nicht oben war, kommt von einer gescheiterten Tour (P297). Eine Erkundung ist keine, und bei einer Expedition zählt nicht die einzelne Etappe.</summary>
     private void MerkeAusgang() { if (Verlauf.Expedition) return; foreach (var g in Gruppen) if (!g.SchautOben && !g.NurHin && !g.NurHinunter) foreach (var l in g.Lebende) l.Koerper.NachScheitern = !g.WarOben; }
 
@@ -134,6 +137,7 @@ public sealed partial class Bergtour
     {
         var leute = g.Lebende.ToList();
         if (leute.Count == 0) { g.Stand = Gruppenstand.AlleTot; return; }
+        if (g.FrageOffen) { g.FrageOffen = g.NeuEntscheiden = false; Entscheide(g, leute, g.Anlass); return; }
         if ((g.Jetzt - g.Beginn).TotalDays > HoechstensTage) { g.Stand = Gruppenstand.SitztFest; return; }
         // Einer ist kaum noch ansprechbar: Er wäre fast gestorben, und das trifft die anderen (P54)
         foreach (var l in leute) if (!l.FastTot && l.Koerper.KaumAnsprechbar) { l.FastTot = true; foreach (var o in leute) if (!ReferenceEquals(o, l)) Erlebe(g, o, Erlebnis.FastGestorben, 0, l); }

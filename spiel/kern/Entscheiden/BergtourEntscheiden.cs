@@ -369,7 +369,9 @@ public sealed partial class Bergtour
     /// <summary>Diese Leute gehen ab jetzt für sich.</summary>
     private Berggruppe Spalte(Berggruppe g, IReadOnlyList<Mitglied> leute)
     {
-        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, Funk = false, Zelt = g.Zelt && leute.Count >= g.Lebende.Count() / 2.0, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen };
+        // Bis zu vier Leute haben ein Zelt zusammen: Es bleibt bei dem, der Hilfe braucht, sonst beim größeren Teil. ANNAHME: Mehr Leute haben mehrere, dann nimmt jeder Teil ab zweien eines mit
+        int lebend = g.Lebende.Count(), gehen = leute.Count(l => l.Lebt), bleiben = lebend - gehen; bool eines = lebend <= 4, nimmtZelt = g.Zelt && (eines ? bleiben == 0 || g.Not is null && gehen > bleiben : gehen >= 2); if (g.Zelt && (eines ? nimmtZelt : bleiben < 2)) g.ZeltDabei = false;
+        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, Funk = false, Zelt = nimmtZelt, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen };
         if (g.Medizin > 0) { n.Medizin = (int)Math.Round(g.Medizin * (double)leute.Count / Math.Max(1, g.Leute.Count), MidpointRounding.AwayFromZero); g.Medizin -= n.Medizin; }          // jeder behält, was er im Rucksack hat
         n.Nr = Gruppen.Count; n.Leute.AddRange(leute); foreach (var l in leute) g.Leute.Remove(l); g.Seile.Clear(); if (g.Fuehrer is { } f && leute.Contains(f)) { n.Fuehrer = f; g.Fuehrer = null; }
         n.Weg = g.Weg; n.Stelle = g.Stelle; n.Abwaerts = g.Abwaerts; n.Umgekehrt = g.Umgekehrt; n.ObenUm = g.ObenUm; n.Jetzt = g.Jetzt; n.TagFertig = g.TagFertig; n.LetztesWetter = g.LetztesWetter; n.PlanAuf = g.PlanAuf; n.PlanAb = g.PlanAb; n.PlanZurueck = g.PlanZurueck; n.Gut = g.Gut; n.Verirrt = g.Verirrt; n.VerirrtGemerkt = g.VerirrtGemerkt; g.Angesagt = null;          // wer sich trennt, sagt einander, wohin er geht
@@ -395,7 +397,7 @@ public sealed partial class Bergtour
             case Was.Umweg:
                 Melde(g, "berg.umweg", new[] { leute[0].Nummer }); g.Angesagt ??= g.Linie.ToArray(); bool seilt = g.SeiltAb; (g.Auf, g.Stelle) = w.Neu!.Value; g.Weg = g.Auf; if (seilt) { g.Ab = g.Auf.Abgeseilt(); g.PlanAb = null; } g.PlanAuf = g.PlanZurueck = null; g.Gedacht = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = g.Stelle; break;
             case Was.Suchen:
-                foreach (var l in leute) _k.Arbeite(l.Koerper, 1, Um(g.Feld, g.Jetzt), _w, Meldungen);
+                Arbeiten(g, leute, 1, Um(g.Feld, g.Jetzt)); leute = leute.Where(l => l.Lebt).ToList(); if (leute.Count == 0) { Vor(g, 1); break; }
                 var wetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); bool nachts = V.Lage(g.Feld, g.Jetzt).Dunkel; double findet = leute.Max(l => E.R.FindetWeg(l.Koerper.Koennen(Faehigkeit.Orientierung), 8 * Wissen(g, l), 1, wetter, nachts)); Vor(g, 1);
                 if (_w.Random() < findet) { g.Verirrt = g.VerirrtGemerkt = false; Melde(g, "berg.weg_gefunden", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer }); } else { g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; } break;
             case Was.Flasche: foreach (var l in leute) if (!l.Koerper.Flasche && l.HatLuft) Flasche(g, l); g.Technik = Technik.Ueblich; Gehe(g, leute); break;

@@ -92,6 +92,9 @@ public sealed partial class Expedition
         Gib(BrauchtLuft, 0); Gib(Gipfel_, 0); if (!Plan.Flaschen) return wer; bool vorne = lager == Math.Min(NaechstesLager, Letztes) - 1; double fuerOben = Angriff is { Zurueck: false } a && lager == Letztes ? 2 * a.Leute.Count(n => Von(n).Da) : 0;
         Gib(x => vorne || Angriff?.Helfer.Contains(x.Nummer) == true, fuerOben); return wer;
     }
+    /// <summary>Wer in einem Lager ankommt, legt seine Flaschen dort ab, angebrochene bleiben angebrochen. Jede Flasche gibt es also nur einmal, im Lager oder am Körper.</summary>
+    private void LegtFlaschenAb(Expeditionsteilnehmer x) { var k = x.M.Koerper; if (k.Sauerstoff.Teile.Count == 0) { k.Flasche = false; return; } if (k.Tot) return; Lager[Math.Clamp(x.Wo, 0, Letztes)].Flaschen += k.Sauerstoff.Summe / Sauerstoff.Voll; Leere(k); k.Flasche = false; }
+    private static void Leere(Koerper k) { while (k.Sauerstoff.Teile.Count > 0) k.Sauerstoff.Ablegen(0); }
     private const double JeNacht = Sauerstoff.JeStundeSchlaf * 8.0 / Sauerstoff.Voll;
     /// <summary>Muss einer krank oder verletzt hinunter, nimmt er hoch oben eine Flasche mit, wenn eine da ist.</summary>
     private void NimmtFlasche(Expeditionsteilnehmer x, int lager) { if (HoeheVon(lager) > Basislager.FlascheAb && BrauchtLuft(x) && Lager[lager].Flaschen >= 1) { Lager[lager].Flaschen--; x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; } }

@@ -37,6 +37,7 @@ public sealed partial class Bergtour
     /// <summary>Ein Schritt im Notfall. Falsch, wenn die Gruppe normal weitergehen kann.</summary>
     private bool NotfallSchritt(Berggruppe g, List<Mitglied> leute)
     {
+        if (g.NotfrageOffen) { g.NotfrageOffen = false; if (g.Not is { } da && g.Leute.FirstOrDefault(l => l.Nummer == da.Wer) is { Lebt: true } wem) { if (!EntscheideNot(g, da, wem) || da.Unterwegs || g.Not is null) return true; Ruhe(g, WarteStunden(g, da), true); return true; } }
         if (g.ToteBesprochen < g.Leute.Count(l => !l.Lebt)) { g.ToteBesprochen = g.Leute.Count(l => !l.Lebt); BringenSieDenToten(g, leute); }
         Vermissen(g); if (g.Not is null) Begleite(g, leute); if (g.Not is not { } n) return false;
         if (n.Art == Notart.Toter) { if (g.Stelle >= g.Weg.Stellen.Count) { g.Geborgen.Add(n.Wer); g.Not = null; return false; } BringeWeiter(g, n); return true; }
@@ -128,9 +129,13 @@ public sealed partial class Bergtour
     /// </summary>
     private bool TeiltLuft(Berggruppe g, Mitglied opfer)
     {
-        if (opfer.HatLuft || opfer.GeraetKaputt || !opfer.Lebt || _g.Z[g.Feld] <= 7000 && !Koerperregeln.HatOedem(opfer.Koerper)) return false; Mitglied? gibt = null;
-        foreach (var l in g.Leute) if (l != opfer && l.Lebt && l.Koerper.EntscheidetMit && l.Koerper.Sauerstoff.Summe > 0 && EntscheidetSelbst(l) && (gibt is null || l.Koerper.Sauerstoff.Summe > gibt.Koerper.Sauerstoff.Summe)) gibt = l; if (gibt is null) return false;
-        var s = gibt.Koerper.Sauerstoff; int voll = 0; for (int i = 1; i < s.Teile.Count; i++) if (s.Teile[i] > s.Teile[voll]) voll = i; opfer.Koerper.Sauerstoff.Lade(s.Ablegen(voll)); if (s.Summe <= 1e-9) gibt.Koerper.Flasche = false; HatGeholfen?.Invoke(gibt, opfer); return true;
+        if (!BrauchtLuft(g, opfer)) return false; Mitglied? gibt = null;
+        foreach (var l in g.Leute) if (l != opfer && l.Lebt && l.Koerper.EntscheidetMit && l.Koerper.Sauerstoff.Summe > 0 && EntscheidetSelbst(l) && (gibt is null || l.Koerper.Sauerstoff.Summe > gibt.Koerper.Sauerstoff.Summe)) gibt = l; if (gibt is null) return false; GibtLuft(gibt, opfer); return true;
+    }
+    private bool BrauchtLuft(Berggruppe g, Mitglied opfer) => !opfer.HatLuft && !opfer.GeraetKaputt && opfer.Lebt && (_g.Z[g.Feld] > 7000 || Koerperregeln.HatOedem(opfer.Koerper));
+    private void GibtLuft(Mitglied gibt, Mitglied opfer)
+    {
+        var s = gibt.Koerper.Sauerstoff; int voll = 0; for (int i = 1; i < s.Teile.Count; i++) if (s.Teile[i] > s.Teile[voll]) voll = i; opfer.Koerper.Sauerstoff.Lade(s.Ablegen(voll)); if (s.Summe <= 1e-9) gibt.Koerper.Flasche = false; HatGeholfen?.Invoke(gibt, opfer);
     }
     /// <summary>Dasselbe für einen, der schwer krank oder verletzt ist und noch selbst geht.</summary>
     private void TeilenLuft(Berggruppe g, List<Mitglied> leute)
@@ -191,8 +196,9 @@ public sealed partial class Bergtour
         if (Rettung!.Andere.Count == 0) return; var weg = Hinauf(g, null); if (weg is null) return; double haelt = Haelt(g, n, opfer, g.Lebende);
         foreach (var a in Rettung.Andere) foreach (var h in a.Helfer(this, g, g.Jetzt))
         {
+            var schon = Gruppen.Where(x => x.Not is not null).SelectMany(x => x.Not!.Kommen).SelectMany(k => k.Wer).ToHashSet();          // wer schon zu einem anderen unterwegs ist, kann nicht auch hierher
             var aussicht = Entscheidung.Aussicht(haelt * 24, (h.Da - g.Jetzt).TotalHours * 1.5); var gehen = new List<Mitglied>();
-            foreach (var m in h.Leute) { var p = m.Jetzt(g.Jetzt); if (E.Gefahr(p, Moeglich(weg, g, p)) <= E.GrenzeRettung(p, m.Naehe(n.Wer), Zielgewicht.Normal, aussicht) && aussicht != HilfeAussicht.Keine) gehen.Add(m); }
+            foreach (var m in h.Leute) { if (schon.Contains(m.Nummer)) continue; var p = m.Jetzt(g.Jetzt); if (E.Gefahr(p, Moeglich(weg, g, p)) <= E.GrenzeRettung(p, m.Naehe(n.Wer), Zielgewicht.Normal, aussicht) && aussicht != HilfeAussicht.Keine) gehen.Add(m); }
             if (gehen.Count < 2) continue; n.Kommen.Add((h.Da, gehen.Select(m => m.Nummer).ToArray())); Sage("notfall.helfer_brechen_auf", g, gehen[0].Nummer, n.Wer);
         }
     }
@@ -200,7 +206,7 @@ public sealed partial class Bergtour
     {
         for (int i = n.Kommen.Count - 1; i >= 0; i--)
         {
-            if (n.Kommen[i].Da > g.Jetzt) continue; var da = n.Kommen[i].Wer.Select(nr => Rettung!.Andere.Select(a => a.Finde(nr)).FirstOrDefault(m => m is not null)).Where(m => m is { Lebt: true } && !g.Leute.Contains(m)).Select(m => m!).ToArray(); n.Kommen.RemoveAt(i); if (da.Length == 0) continue;
+            if (n.Kommen[i].Da > g.Jetzt) continue; var da = n.Kommen[i].Wer.Select(nr => Rettung!.Andere.Select(a => a.Finde(nr)).FirstOrDefault(m => m is not null)).Where(m => m is { Lebt: true } && !Gruppen.Any(x => x.Leute.Any(l => l.Nummer == m.Nummer))).Select(m => m!).ToArray(); n.Kommen.RemoveAt(i); if (da.Length == 0) continue;
             g.Leute.AddRange(da); foreach (var m in da) if (Verlauf.Teilnehmer.All(t => t.Kletterer != m.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(m.Nummer, m.Wer.Hochtraeger is null ? Tourrolle.Teilnehmer : Tourrolle.Hochtraeger));
             g.Seile.Clear(); g.LetzterKoerper = Koerperstand(g); n.Entschieden = false; Sage("notfall.helfer_da", g, da[0].Nummer, n.Wer);
         }
@@ -374,6 +380,8 @@ public sealed partial class Bergtour
         {
             var y = x[sp]; var m = new List<Notwahl>(); if (genug) m.Add(new(Nothandlung.Hinunterbringen, y.Tragen, y.Grenze, ganz.Stunden, ganz.Helfer)); else if (ab.Geht && helfer.Count >= ab.Helfer) m.Add(new(Nothandlung.Hinunterbringen, y.Tragen, y.Grenze, ab.Stunden, ab.Helfer));
             m.Add(new(Nothandlung.Dableiben, y.Bleiben, y.Grenze, haelt * 24, 0)); m.Add(new(kannRufen && n.Gemeldet is null && !funk && n.Boten.Count == 0 ? Nothandlung.HilfeHolen : Nothandlung.Weggehen, y.Gehen, y.Grenze, plan, 0)); int rat = m[0].Was == Nothandlung.Hinunterbringen && y.Traegt ? 0 : m.FindIndex(z => z.Was == (kannRufen && helfer.Count == 1 && m[^1].Was == Nothandlung.HilfeHolen && y.Gehen <= y.Grenze || !y.Bleibt ? m[^1].Was : Nothandlung.Dableiben));
+            // Neben dem, was er tut, kann er ihm eine seiner Flaschen geben. Danach wird er wieder gefragt
+            if (BrauchtLuft(g, opfer) && y.L.Koerper.Sauerstoff.Summe > 0) m.Add(new(Nothandlung.SauerstoffGeben, y.Bleiben, y.Grenze, 0, 0));
             _notOffen = (g, m); Notfrage = new Notfallfrage(g, y.L, opfer, aussicht, m, rat); n.Entschieden = false; return false;
         }
         var wahl = n.Wahl; n.Wahl = null; if (sp >= 0 && wahl is { } wa) { var y = x[sp]; x[sp] = y with { Traegt = wa == Nothandlung.Hinunterbringen, Bleibt = wa is Nothandlung.Hinunterbringen or Nothandlung.Dableiben }; }
@@ -411,7 +419,8 @@ public sealed partial class Bergtour
     /// <summary>Der Spieler hat gewählt, eine Nummer aus <see cref="Notfallfrage.Moeglich"/>.</summary>
     public void AntworteNotfall(int nr)
     {
-        if (Notfrage is null || _notOffen is not var (g, m)) throw new InvalidOperationException("Es ist nichts zu entscheiden"); if (nr < 0 || nr >= m.Count) throw new ArgumentOutOfRangeException(nameof(nr)); g.Not!.Wahl = m[nr].Was; Notfrage = null; _notOffen = null;
+        if (Notfrage is null || _notOffen is not var (g, m)) throw new InvalidOperationException("Es ist nichts zu entscheiden"); if (nr < 0 || nr >= m.Count) throw new ArgumentOutOfRangeException(nameof(nr)); var wahl = m[nr].Was; var frage = Notfrage; Notfrage = null; _notOffen = null;
+        if (wahl == Nothandlung.SauerstoffGeben) { GibtLuft(frage.Wer, frage.Opfer); if (!frage.Opfer.Koerper.Flasche) Flasche(g, frage.Opfer); g.Not!.Entschieden = false; } else g.Not!.Wahl = wahl;
     }
 
     // ---- Spielstand -------------------------------------------------------------------------------------------------------------------------------------------

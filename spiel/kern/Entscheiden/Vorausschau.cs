@@ -251,7 +251,7 @@ public sealed class Vorausschau
     public DateTime GuteZeit(DateTime wann, double hoehe)
     {
         for (int i = 0; i <= 60; i++)
-            foreach (int v in i == 0 ? new[] { 0 } : new[] { i, -i }) { var t = wann.Date.AddDays(v); if (Wetter.GuterTag(_wetter.Tag(_zone, hoehe, DateOnly.FromDateTime(t)))) return t.AddHours(9); }
+            foreach (int v in i == 0 ? new[] { 0 } : new[] { i, -i }) { var t = wann.Date.AddDays(v); if (DateOnly.FromDateTime(t) < Wetter.Weltbeginn) continue; if (Wetter.GuterTag(_wetter.Tag(_zone, hoehe, DateOnly.FromDateTime(t)))) return t.AddHours(9); }
         return wann.Date.AddHours(9);
     }
 

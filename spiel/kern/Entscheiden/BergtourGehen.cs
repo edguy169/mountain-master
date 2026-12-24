@@ -144,6 +144,8 @@ public sealed partial class Bergtour
         Pruefe(g, m, vorher, danach);
     }
 
+    /// <summary>Alle packen mit an. Wer dabei stirbt oder sich verletzt, dem ist es passiert wie jedem anderen auch.</summary>
+    private void Arbeiten(Berggruppe g, IReadOnlyList<Mitglied> leute, double stunden, Umgebung u) { foreach (var l in leute) { int vorher = Verletzt(l.Koerper); _k.Arbeite(l.Koerper, stunden, u, _w, Meldungen); Pruefe(g, l, vorher, null); } }
     /// <summary>Ist er tot oder schwerer verletzt als vorher, steht es im Verlauf, und die anderen erleben es mit.</summary>
     private void Pruefe(Berggruppe g, Mitglied m, int vorher, List<Action>? danach)
     {
@@ -198,10 +200,12 @@ public sealed partial class Bergtour
 
     // ---- Rasten, schlafen, Tage -------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Warten sie gerade am Ausgangspunkt? Dort essen sie, was unten liegt, nicht aus dem Rucksack.</summary>
+    private bool _amAusgangspunkt;
     /// <summary>Sie bleiben, wo sie sind. In der Nacht wird geschlafen, höchstens acht Stunden, davor und am Tag gerastet.</summary>
     private void Ruhe(Berggruppe g, double stunden, bool lager, bool basis = false)
     {
-        bool imWinter = false; var gewaermt = new HashSet<int>(); if (lager && g.Medizin > 0) Hoehenmedizin(g);
+        _amAusgangspunkt = basis; bool imWinter = false; var gewaermt = new HashSet<int>(); if (lager && g.Medizin > 0) Hoehenmedizin(g);
         while (stunden > .01)
         {
             var leute = g.Lebende.ToList(); if (leute.Count == 0) return; int feld = g.Feld;
@@ -212,7 +216,7 @@ public sealed partial class Bergtour
             var (hellVon, dunkel) = V.Hell(g.Jetzt); bool nachts = g.Jetzt >= dunkel || g.Jetzt < hellVon; double bis = nachts ? ((g.Jetzt >= dunkel ? V.Hell(g.Jetzt.AddDays(1)).Von : hellVon) - g.Jetzt).TotalHours : (dunkel - g.Jetzt).TotalHours;
             double h = Math.Min(stunden, Math.Max(.05, bis)); bool schlaf = lager && h >= 3 && (nachts || stunden <= 12); if (!schlaf) h = Math.Min(h, 4); else if (h > 8.5) h -= 8;       // erst wach, dann acht Stunden Schlaf bis zum Morgen
             if (schlaf && Math.Min(stunden, Math.Max(.05, bis)) > 8.5) schlaf = false;
-            if (lager && bauen > 0 && !g.Gebaut) { g.Gebaut = true; h = Math.Min(stunden, bauen); foreach (var l in leute) _k.Arbeite(l.Koerper, h, Um(feld, g.Jetzt), _w, Meldungen); Vor(g, h); stunden -= h; continue; }
+            if (lager && bauen > 0 && !g.Gebaut) { g.Gebaut = true; h = Math.Min(stunden, bauen); Arbeiten(g, leute, h, Um(feld, g.Jetzt)); Vor(g, h); stunden -= h; continue; }
             var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var e = _u.Warte(leute.Select(l => l.Geher).ToArray(), feld, tag, uhr, h, _w, schlaf && nachts ? l => l.Koerper.WachtRechtzeitigAuf : null); var u = Um(feld, g.Jetzt, nass); var danach = new List<Action>();
             for (int i = 0; i < leute.Count; i++)
             {
@@ -242,8 +246,8 @@ public sealed partial class Bergtour
             foreach (var l in g.Lebende.ToArray())
             {
                 // Reicht es nicht bis einen Tag nach dem geplanten Ende, gibt es halbe Rationen (P170)
-                double isst = V.L.RationJeTag(l.Rationen, 1, (g.Plan.StundenAb[Math.Min(g.Stelle, g.Plan.StundenAb.Length - 1)] + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) / 10, teilt); if (isst is > 0 and < 1 && !g.HalbeRationen) { g.HalbeRationen = true; Melde(g, "berg.halbe_rationen"); }
-                double ab = Math.Min(l.Rationen, V.L.Verbrauch(1, 1, isst, teilt)); if (l.Rationen <= 0) isst = 0; l.Rationen -= ab; int vorher = Verletzt(l.Koerper);
+                double isst = _amAusgangspunkt ? 1 : V.L.RationJeTag(l.Rationen, 1, (g.Plan.StundenAb[Math.Min(g.Stelle, g.Plan.StundenAb.Length - 1)] + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) / 10, teilt); if (isst is > 0 and < 1 && !g.HalbeRationen) { g.HalbeRationen = true; Melde(g, "berg.halbe_rationen"); }
+                double ab = _amAusgangspunkt ? 0 : Math.Min(l.Rationen, V.L.Verbrauch(1, 1, isst, teilt)); if (_amAusgangspunkt) g.HalbeRationen = false; else if (l.Rationen <= 0) isst = 0; l.Rationen -= ab; int vorher = Verletzt(l.Koerper);
                 // ANNAHME: Solange er Gas und Essen hat, hat er auch Wasser
                 if (l.Koerper.Flasche) Atemgeraet(g, l); int schon = Meldungen.Count;
                 _k.Tagesende(l.Koerper, new Tageslage(g.TagFertig, hoehe, Rationen: isst, Wasser: isst > 0 || _g.Z[g.Feld] < 2500, Bergtag: true), _w, Meldungen);

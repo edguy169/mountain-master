@@ -24,6 +24,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
     }
     /// <summary>Welche Stellen Lager sind, vom untersten zum obersten.</summary>
     public void Setze(IReadOnlyList<int> lager) { Lager = lager.Prepend(0).Append(Hinauf.Stellen.Count).ToArray(); _heute.Clear(); }
+    public void OhneLager(int lager) => Setze(Lager[1..^1].Where((_, i) => i != lager - 1).ToArray());
     public int Feld(int lager) => Lager[lager] == 0 ? Hinauf.Stellen[0].FeldVon : Hinauf.Stellen[Lager[lager] - 1].FeldBis;
     /// <summary>Die Felder einer Etappe hinauf, samt Anfang und Ende.</summary>
     /// <param name="teil">Wer am Weg arbeitet, geht nur bis dorthin, wo er heute fertig wird, 0 bis 1.</param>
@@ -100,7 +101,8 @@ public sealed class Expeditionskarte : IExpeditionsberg
     public Func<Lagerbuch>? Buch { get; init; }
     /// <summary>Wem die Lager gehören.</summary>
     public const int Besitzer = -1;
-    private Kern.Lager? Eigenes(int feld, DateOnly tag) { if (Buch is null) return null; foreach (var l in Buch().An(feld, tag)) if (l.Besitzer == Besitzer && l.TourLaeuft) return l; return null; }
+    private Kern.Lager? Eigenes(int feld, DateOnly tag) { if (Buch is null) return null; foreach (var l in Buch().An(feld, tag)) if (l.Besitzer == Besitzer && l.TourLaeuft && !l.Weg) return l; return null; }
+    public bool Verschuettet(int feld, DateOnly tag) { if (Buch is null) return false; bool weg = false; foreach (var l in Buch().An(feld, tag)) if (l.Besitzer == Besitzer && l.TourLaeuft && l.Weg) { weg = true; Buch().Vergiss(l); } return weg; }
     private static Zeltstand Als(Kern.Lager l) => new(l.Zelte.Count(z => z == Geraetezustand.Angeschlagen), l.Zelte.Count(z => z == Geraetezustand.Kaputt), l.BrauchbareZelte, l.SchneeCm, l.Weg);
     public Zeltstand? Zelte(int feld, DateOnly tag) => Eigenes(feld, tag) is { } l ? Als(l) : null;
     public (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach, bool gesichert = true)

@@ -117,7 +117,7 @@ public sealed partial class Expedition
     /// <summary>Alle zwei Wochen rechnet der Leiter nach. Reicht die Zeit nach seiner Schätzung nicht mehr für den Gipfel, sucht er ein kleineres Ziel oder bricht ab. Wie gut er schätzt, hängt an seiner Führung.</summary>
     private void RechneNach()
     {
-        if (TagNr == 0 || TagNr % NachrechnenAlle != 0 || Letztes == 0 || Angriff is not null || Bereit || Leute.Any(l => l.WarOben)) return;
+        if (Endet || TagNr == 0 || TagNr % NachrechnenAlle != 0 || Letztes == 0 || Angriff is not null || Bereit || Leute.Any(l => l.WarOben)) return;
         var n = new Nachrechnung(TagNr, RestTage() * P.Lager.Irrtum(Chef.M.Koerper.Koennen(Faehigkeit.Fuehrung), _w.Uniform(-1, 1)), TageUebrig); Nachgerechnet = n; if (n.Reicht || Chef.M.Spieler) return;
         GibAuf(KleineresZiel?.Invoke(this));
     }
@@ -125,7 +125,7 @@ public sealed partial class Expedition
     public void GibAuf(Zweitesziel? neu)
     {
         if (neu is null) { Schluss(Expeditionsstand.ZeitReichtNicht); return; }
-        if (Stand != Expeditionsstand.Laeuft) return; Neuesziel = neu; Stand = Expeditionsstand.KleineresZiel; Angriff = null; Ereignisse.Add(Bergereignis.Neu("berg.anderes_ziel", Heute, 8, Lager[0].Feld, werte: new object[] { -1 - neu.Feld }));
+        if (Endet) return; Neuesziel = neu; ZiehAb(Expeditionsstand.KleineresZiel); Ereignisse.Add(Bergereignis.Neu("berg.anderes_ziel", Heute, 8, Lager[0].Feld, werte: new object[] { -1 - neu.Feld })); Abschluss();
     }
 
     private JsonNode SpeichereSpaehen() => new JsonObject { ["geschaut"] = new JsonArray(_geschaut.Order().Select(x => (JsonNode?)x).ToArray()), ["fuer"] = new JsonArray(_spaehtFuer, _spaeht, _erkundet ? 1 : 0), ["rechnung"] = Nachgerechnet is { } n ? new JsonArray(n.Tag, n.Rest, n.Uebrig) : null, ["neu"] = Neuesziel?.Speichern() };

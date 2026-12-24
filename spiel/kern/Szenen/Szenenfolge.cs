@@ -248,7 +248,7 @@ public sealed partial class Szenenfolge
     {
         var ich = n.Wer.Jetzt(n.Gruppe.Jetzt); return n.Moeglich.Select((m, i) =>
         {
-            var dauer = m.Was == Nothandlung.Dableiben ? null : Dauer(m.Stunden, false);
+            var dauer = m.Was is Nothandlung.Dableiben or Nothandlung.SauerstoffGeben ? null : Dauer(m.Stunden, false);
             string meinung = m.Gefahr <= m.Grenze - _t.E.Abstand(ich) ? "entscheiden.meinung_wohl" : m.Gefahr <= m.Grenze ? "entscheiden.meinung_zu_heiss" : "entscheiden.meinung_zu_gefaehrlich"; return new Szenenwahl(i, Was.Bleiben, Notfalltexte.Schluessel(m.Was), dauer, meinung, i == n.Rat, null, m.Was);
         }).ToArray();
     }

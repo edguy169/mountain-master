@@ -138,7 +138,7 @@ public sealed partial class Bergtour
     {
         if (g.Hoehle == feld || g.HoehleMisslang == feld || was is not (Unterkunft.Biwaksack or Unterkunft.OhneSchutz) || leute.Any(l => l.Koerper.Energie <= 10) || V.KannSchlafen(leute, feld, g.Zelt, g.Jetzt)) return 0; var (d, h) = Vorausschau.Zeit(g.Jetzt); var platz = V.L.Moeglich(_u.Rechnung, feld, _u.Rechnung.V.Schnee(d, h).Cm(feld)).FirstOrDefault(x => x.Was == Unterkunft.Schneehoehle); if (platz.Was != Unterkunft.Schneehoehle) return 0;
         var kann = leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Ueberleben))!; double u = kann.Koerper.Koennen(Faehigkeit.Ueberleben); bool sturm = V.Lage(feld, g.Jetzt).Sturm; if (g.Not is null && V.L.Baustunden(platz, leute.Count, _g.Z[feld], sturm, u) + 3 > stunden) return 0;
-        var (dauer, steht) = V.L.Baue(platz, leute.Count, _g.Z[feld], sturm, u, _w); foreach (var l in leute) _k.Arbeite(l.Koerper, dauer, Um(feld, g.Jetzt), _w, Meldungen); if (steht) g.Hoehle = feld; else g.HoehleMisslang = feld; Vor(g, dauer); if (g.Lebende.Any()) Melde(g, steht ? "berg.schneehoehle" : "berg.schneehoehle_misslingt", new[] { kann.Nummer }); return dauer;
+        var (dauer, steht) = V.L.Baue(platz, leute.Count, _g.Z[feld], sturm, u, _w); Arbeiten(g, leute, dauer, Um(feld, g.Jetzt)); if (steht) g.Hoehle = feld; else g.HoehleMisslang = feld; Vor(g, dauer); if (g.Lebende.Any()) Melde(g, steht ? "berg.schneehoehle" : "berg.schneehoehle_misslingt", new[] { kann.Nummer }); return dauer;
     }
 
     /// <summary>Im Winter sind Hütten meistens zu, offen bleibt ein kleiner Raum (P169). ANNAHME: Zu sind sie alle, von Dezember bis Februar, im Süden von Juni bis August.</summary>

@@ -77,10 +77,10 @@ public static class SpaehenTests
     [Pruefung]
     public static void Alle_zwei_Wochen_nachrechnen()
     {
-        int zu = 0; for (int nr = 1; nr <= 10; nr++) { var e = ExpeditionTests.Neu(nr, 4, 0, koennen: 8); while (e.Stand == Expeditionsstand.Laeuft) e.Tag(); if (e.Stand == Expeditionsstand.ZeitReichtNicht) { zu++; Ist.Gleich(0, e.TagNr % 14, "nur alle zwei Wochen"); Ist.Wahr(e.Nachgerechnet is { Reicht: false }, "er hat es ausgerechnet"); } }
+        int zu = 0; for (int nr = 1; nr <= 10; nr++) { var e = ExpeditionTests.Neu(nr, 4, 0, koennen: 8); while (e.Stand == Expeditionsstand.Laeuft) e.Tag(); if (e.Stand == Expeditionsstand.ZeitReichtNicht) { zu++; Ist.Gleich(0, e.Nachgerechnet!.Value.Tag % 14, "nur alle zwei Wochen"); Ist.Wahr(e.Nachgerechnet is { Reicht: false }, "er hat es ausgerechnet"); } }
         Ist.Wahr(zu >= 7, $"zu viert am Everest merken es {zu} von 10"); var k = ExpeditionTests.Neu(2, 4, 0, koennen: 8); var ziel = new Zweitesziel("Kleiner Gipfel", 5, new[] { 1, 5 }, 2, new[] { 1, 2 }); k.KleineresZiel = _ => ziel; while (k.Stand == Expeditionsstand.Laeuft) k.Tag();
         Gleich(Expeditionsstand.KleineresZiel, k.Stand); Ist.Wahr(ReferenceEquals(ziel, k.Neuesziel) && k.Ereignisse.Any(x => x.Kennung == "berg.anderes_ziel"), "das neue Ziel steht fest");
-        for (int nr = 1; nr <= 10; nr++) { var s = ExpeditionTests.Neu(nr, 4, 0, koennen: 8, spieler: 1); if (!s.Chef.M.Spieler) throw new PruefungFehlt("der Spieler leitet"); while (s.Stand == Expeditionsstand.Laeuft && s.TagNr < 60) { var (g, _) = s.Weiter(true); if (!g.Contains(Haltegrund.ZeitReichtNicht)) continue; Ist.Gleich(Expeditionsstand.Laeuft, s.Stand, "er entscheidet selbst"); s.GibAuf(null); Gleich(Expeditionsstand.ZeitReichtNicht, s.Stand); return; } }
+        for (int nr = 1; nr <= 10; nr++) { var s = ExpeditionTests.Neu(nr, 4, 0, koennen: 8, spieler: 1); if (!s.Chef.M.Spieler) throw new PruefungFehlt("der Spieler leitet"); while (s.Stand == Expeditionsstand.Laeuft && s.TagNr < 60) { var (g, _) = s.Weiter(true); if (!g.Contains(Haltegrund.ZeitReichtNicht)) continue; Ist.Gleich(Expeditionsstand.Laeuft, s.Stand, "er entscheidet selbst"); s.GibAuf(null); while (s.ZiehtAb) s.Tag(); Gleich(Expeditionsstand.ZeitReichtNicht, s.Stand); return; } }
         throw new PruefungFehlt("der Spieler wurde nie gefragt");
     }
 

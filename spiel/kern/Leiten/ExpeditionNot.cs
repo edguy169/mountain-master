@@ -23,7 +23,10 @@ public sealed partial class Expedition
     /// <summary>Kann von dieser Gruppe niemand mehr gehen, erfährt es heute keiner. Wer noch lebt, liegt dort draußen, bis ihn jemand findet.</summary>
     private void FehltEiner(IReadOnlyList<Expeditionsteilnehmer> losgegangen)
     {
-        if (_schon is not null || losgegangen.Count == 0 || losgegangen.Any(Geht) || losgegangen.All(x => !x.M.Lebt && x.Vermisst is null && !_stumm.Contains(x.Nummer))) return;
+        if (_schon is not null || losgegangen.Count == 0) return;
+        // Kamen andere zurück, fehlt nur der, den keiner mehr gesehen hat
+        if (losgegangen.Any(Geht)) { foreach (var x in losgegangen) if (_stumm.Contains(x.Nummer) && x.Vermisst is null) x.Vermisst = new(Math.Clamp(x.Wo, 0, Letztes), TagNr); return; }
+        if (losgegangen.All(x => !x.M.Lebt && x.Vermisst is null && !_stumm.Contains(x.Nummer))) return;
         int von = Math.Clamp(losgegangen.Min(x => x.Wo), 0, Letztes); foreach (var x in losgegangen) if (!x.M.Spieler && (x.M.Lebt || _stumm.Contains(x.Nummer))) x.Vermisst = new(von, TagNr);
     }
     private readonly HashSet<int> _stumm = new();         // gestorben, ohne dass es jemand weiß
@@ -45,17 +48,17 @@ public sealed partial class Expedition
             var sicht = wetter == Phase.Gut ? Bergwetter.Gut : Bergwetter.Schnee; bool Traut(Expeditionsteilnehmer o) { var p = Jetzt(o); return E.Gefahr(p, Sicht(b, p, 2, true) with { ZumZiel = false }) <= E.GrenzeRettung(p, weg.Max(x => o.M.Naehe(x.Nummer)), o.M.Ziel, aussicht); }
             var sucher = Da.Where(o => !o.M.Spieler && Math.Abs(o.Wo - von) <= 1 && Kern.Notfall.Lagerhelfer.Taugt(o) && Traut(o)).OrderBy(o => Math.Abs(o.Wo - von)).ThenByDescending(o => o.M.Koerper.Koennen(Faehigkeit.Orientierung)).Take(4).ToArray();
             if (sucher.Length < 2) { if (aussicht == HilfeAussicht.Keine) SuchtNichtMehr(weg); continue; }
-            Melde("berg.suche", 8, von, new[] { sucher[0].Nummer, weg[0].Nummer }); foreach (var o in sucher) { Geht(o, von, von + 1, b.Stunden * Tempo(o), 8, .2, b); if (o.M.Lebt) Geht(o, von + 1, von, b.StundenHinunter * Tempo(o), 13, 0, b); if (o.M.Lebt) Trifft(o, b, 11, sucher); o.Pause = Math.Max(o.Pause, 1); }
+            Melde("berg.suche", 8, von, new[] { sucher[0].Nummer, weg[0].Nummer }); foreach (var o in sucher) { Geht(o, von, von + 1, b.Stunden * Tempo(o), 8, .2, b); if (o.M.Lebt) Geht(o, von + 1, von, b.StundenHinunter * Tempo(o), 13, 0, b); Trifft(o, b, 11, sucher); o.Pause = Math.Max(o.Pause, 1); }
             double findet = E.R.FindetVermissten(sucher.Max(o => o.M.Koerper.Koennen(Faehigkeit.Orientierung)), sucher.Max(o => o.M.Koerper.Koennen(Faehigkeit.Ueberleben)), PlanBekannt, Math.Max(1, b.Stunden), sicht);
             if (sucher.Count(o => o.M.Lebt) < 2 || _w.Random() >= findet) { if (aussicht == HilfeAussicht.Keine) SuchtNichtMehr(weg); continue; }
-            int wer = sucher.First(o => o.M.Lebt).Nummer; foreach (var x in weg) { x.Vermisst = null; x.Wo = von; Melde(x.M.Lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", 12, von, new[] { wer, x.Nummer }); if (x.M.Lebt) Hilft(Von(wer), x); else Bekannt(x, 12); }
+            int wer = sucher.First(o => o.M.Lebt).Nummer; foreach (var x in weg) { x.Vermisst = null; x.Wo = von; Melde(x.M.Lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", 12, von, new[] { wer, x.Nummer }); if (x.M.Lebt) Hilft(Von(wer), x); else { x.TotBekannt = true; Bekannt(x, 12); } }
         }
     }
     private const double PlanBekannt = .7;                 // P170: Plan und letzte Meldung bekannt
     /// <summary>Jetzt wissen es alle.</summary>
     private void Bekannt(Expeditionsteilnehmer x, double uhr) { if (!_stumm.Remove(x.Nummer)) return; _tote.Add((x.Nummer, x.M.Koerper.Ursache == Todesursache.Sturz ? Todesgrund.Fehler : Todesgrund.Route)); foreach (var o in Da) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, Erlebnis.TodGehoert, Uhr(uhr), _w, naehe: o.M.Naehe(x.Nummer), sicher: true); SchwererTag(Tourlage.VerletztOderTot, Da); }
     /// <summary>Es gibt keine Aussicht mehr. Für die anderen ist er tot, auch wenn er noch lebt (P191).</summary>
-    private void SuchtNichtMehr(IReadOnlyList<Expeditionsteilnehmer> weg) { foreach (var x in weg) { x.Vermisst = x.Vermisst! with { Aufgegeben = true }; _stumm.Add(x.Nummer); Bekannt(x, 9); } }
+    private void SuchtNichtMehr(IReadOnlyList<Expeditionsteilnehmer> weg) { foreach (var x in weg) { x.Vermisst = x.Vermisst! with { Aufgegeben = true }; _stumm.Add(x.Nummer); if (!x.M.Lebt) x.TotBekannt = true; Bekannt(x, 9); } }
 
     /// <summary>Die Nacht dort draußen, ohne Zelt, Essen und Wasser. Wer für tot gehalten wird und wieder gehen kann, kommt von selbst herunter (P192).</summary>
     private void NachtDraussen() { foreach (var x in Leute.Where(x => x.Vermisst is not null && x.M.Lebt && !x.Heim && !_aufTour.Contains(x.Nummer)).ToArray()) { EineNacht(x, Heute); if (x.M.Lebt && x.Vermisst!.Aufgegeben && Geht(x)) IstZurueck(x); } }
@@ -85,6 +88,8 @@ public sealed partial class Expedition
     /// </summary>
     private void Zelte(IReadOnlyDictionary<int, int> morgens)
     {
+        // Hat eine Gruppe am Berg heute eine Lawine oder Eis losgetreten, ist auch das Lager darunter weg, mit allem, was darin war
+        var getroffen = new List<int>(); for (int i = 1; i <= Letztes; i++) if (Berg.Verschuettet(Lager[i].Feld, Heute) && Lager[i].Steht) { var l = Lager[i]; l.Steht = false; l.MaterialKg = l.Rationen = l.Flaschen = 0; _zerstoert.Add(i); getroffen.Add(i); Melde("berg.lager_weg", 15, i, werte: new[] { Ort(i) }); } foreach (int i in getroffen) Raeume(i);
         for (int i = 1; i <= Letztes; i++)
         {
             var l = Lager[i]; if (!l.Steht) continue; var hier = Da.Where(x => x.Wo == i).ToArray(); bool sturm = Berg.Wetter(Heute) == Phase.Sturm;
@@ -96,7 +101,7 @@ public sealed partial class Expedition
             var sichert = sturm ? WerSichert(l, hier) : null; var (alt, neu) = Berg.Nacht(l.Feld, Heute, hier.Select(x => x.M.Koerper).ToArray(), flach, !sturm || sichert is not null); if (neu is not { } n || alt is not { } a) continue;
             if (n.Angeschlagen > a.Angeschlagen) Melde("berg.zelt_beschaedigt", 3, i); if (n.Kaputt > a.Kaputt) { Melde("berg.zelt_kaputt", 3, i, werte: new[] { Ort(i) }); GibtNach(l, hier, a.Brauchbar, n.Kaputt - a.Kaputt); l.MaterialKg = Math.Max(0, l.MaterialKg - 2 * P.Lager.Regeln.SchlafplatzKg * (n.Kaputt - a.Kaputt)); }
             else if (sichert is not null && Berg.Wetter(Heute.AddDays(-1)) != Phase.Sturm && n.Angeschlagen == a.Angeschlagen) Melde("berg.zelt_gesichert", 22, i, new[] { sichert.Nummer });
-            if (n.Brauchbar == 0 && a.Brauchbar > 0) { l.Steht = false; _zerstoert.Add(i); Melde("berg.lager_weg", 4, i, werte: new[] { Ort(i) }); foreach (var x in hier) x.Wo = i - 1; }
+            if (n.Brauchbar == 0 && a.Brauchbar > 0) { l.Steht = false; _zerstoert.Add(i); Melde("berg.lager_weg", 4, i, werte: new[] { Ort(i) }); Raeume(i); }
             else if (n.Angeschlagen > 0 && hier.Where(x => x.Heute is Tagwerk.Ruhen or Tagwerk.Frei).MaxBy(x => x.M.Koerper.Koennen(Faehigkeit.Ueberleben)) is { } fl && P.Lager.Regeln.KannFlicken(fl.M.Koerper.Koennen(Faehigkeit.Ueberleben))) Berg.FlickeZelt(l.Feld, fl.M.Koerper.Koennen(Faehigkeit.Ueberleben));
         }
     }
