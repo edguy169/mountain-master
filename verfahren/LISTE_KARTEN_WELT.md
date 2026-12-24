@@ -94,7 +94,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
-| [ ] | 95.1 Cordillera Blanca, Huascarán Sur | 10 | 732 | Copernicus 30 m |
+| [x] | 95.1 Cordillera Blanca, Huascarán Sur | 10 | 732 | Copernicus 30 m |
 | [ ] | 96.1 Cordillera Blanca, Ranrapalca | 4 | 245 | Copernicus 30 m |
 | [x] | 197.1 Cordillera Huayhuash | 3 | 172 | Copernicus 30 m |
 | [ ] | 117.1 Cordillera Real, Illimani | 1 | 113 | Copernicus 30 m |

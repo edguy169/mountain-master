@@ -1,0 +1,5079 @@
+{
+ "nr": 88,
+ "name": "Cordillera Blanca, Huascarán Sur",
+ "ordner": "massiv_88_cordillera_blanca_huascaran_sur",
+ "stueck": "95.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  88
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32718,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "bild_monate": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "baumgrenze": 4200,
+ "schneegrenze": 5000,
+ "hauptwind_grad": 62,
+ "gestein": {
+  "standard": "Granodiorit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Huascarán Sur",
+   "lat": -9.12071,
+   "lon": -77.60505,
+   "z": 6768,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_HUASCARAN_SUR",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt"
+  },
+  {
+   "name": "Huandoy",
+   "lat": -9.0282,
+   "lon": -77.66519,
+   "z": 6395,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_HUANDOY",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt"
+  },
+  {
+   "name": "Chopicalqui",
+   "lat": -9.08876,
+   "lon": -77.57472,
+   "z": 6354,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_CHOPICALQUI",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt"
+  },
+  {
+   "name": "Santa Cruz",
+   "lat": -8.89433,
+   "lon": -77.70937,
+   "z": 6259,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_SANTA_CRUZ",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt"
+  },
+  {
+   "name": "Chacraraju",
+   "lat": -8.99341,
+   "lon": -77.61531,
+   "z": 6112,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_CHACRARAJU",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt"
+  },
+  {
+   "name": "Quitaraju",
+   "lat": -8.89465,
+   "lon": -77.66558,
+   "z": 6036,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_QUITARAJU",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt"
+  },
+  {
+   "name": "Artesonraju",
+   "lat": -8.95163,
+   "lon": -77.63282,
+   "z": 6025,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_ARTESONRAJU",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt"
+  },
+  {
+   "name": "Alpamayo",
+   "lat": -8.87855,
+   "lon": -77.65465,
+   "z": 5947,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_ALPAMAYO",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt"
+  },
+  {
+   "name": "Taulliraju",
+   "lat": -8.89346,
+   "lon": -77.57825,
+   "z": 5830,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_TAULLIRAJU",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt"
+  },
+  {
+   "name": "Pisco",
+   "lat": -9.01081,
+   "lon": -77.63407,
+   "z": 5752,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_PISCO",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Huandoy, Nordwestwand": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 10,
+ "bild_res": 10,
+ "kachel_rand_km": 2.5,
+ "einheit_klein_km2": 60,
+ "einheit_gross_km2": 260,
+ "lager_ohne_wert": 2,
+ "waende_auto": {
+  "steil": 65,
+  "hoch": 80,
+  "stueck": 12
+ },
+ "lawine_faktor": 0.5,
+ "offen_punkte": [
+  "Gerechnet auf 10 m statt 5 m, weil die Karte sehr groß ist und es nur 30-m-Höhen gibt.",
+  "Baumgrenze 4200 m (Polylepis-Wälder), Schneegrenze 5000 m, Gestein Granodiorit des Batholiths der Cordillera Blanca, alles nachgeschlagen und gerundet.",
+  "Alle zehn Gipfel sind auf die höchste Stelle der gemessenen Höhen gerückt (36 bis 310 m neben der Liste). Die Höhen von Copernicus zeigen die spitzen Gipfel 30 bis 360 m zu niedrig, sie sind auf ihre echte Höhe gehoben.",
+  "Der Huandoy steht dort, wo ihn die Kartenliste hat, die Lage der Recherche (321 m daneben) liegt nicht auf dem höchsten Punkt.",
+  "Der lange Ausläufer östlich des Huaripampa-Tals hat kein Ziel und ist im Talgrund und am Pass Alto de Pucaraju abgeschnitten. Im Westen reicht die Karte bis zum Río Santa.",
+  "Fünf Nebengipfel sind auf ihre echte Höhe gehoben (Huandoy Sur, Oeste und Este, Chacraraju Este, Huascarán Norte). Am Huandoy Este fehlen in den Höhen 400 m, seine Form ist geschätzt.",
+  "Der Pucajirca ist kein Ziel, gehört aber zur Karte, weil sonst das Basislager Arhuaycocha und das Lager Taullipampa am Kartenrand lägen.",
+  "Die Wegpunkte nahe an den Gipfeln sind in der Richtung der Recherche vom gerückten Gipfel aus auf ihre Höhe gelegt, Lager und Hütten bleiben auf der Lage der Landkarte.",
+  "Am Chacraraju liegt das Basislager der Nordwandrouten im Paróntal statt bei Paria, die Lage der Recherche lag 700 m zu hoch auf dem Grat zur Pirámide.",
+  "Am Huandoy liegt der Sattel zwischen Nord- und Ostgipfel auf dem tiefsten Punkt des Kamms, er hat im Modell 5869 m statt 5765 m.",
+  "Die Turbera am Huascarán führt vom Lager 1 über die Garganta zum Wandfuß, die Recherche nennt keinen Zustieg.",
+  "Zwei Routen haben keine Linie, weil ihre Bergseite nicht belegt ist (Italienische Route am Taulliraju, zweiter Grat am Pisco).",
+  "Die Südwestwand des Alpamayo ist im Modell zu flach und ohne Rinnen, weil es nur 30-m-Höhen gibt. Die Linien der Rinnen liegen nebeneinander, aber nicht in sichtbaren Rinnen.",
+  "Der Ostpfeiler von Sykes und Clay am Taulliraju liegt richtig auf der Südseite, gemeint ist der östliche Pfeiler der Südwestwand."
+ ],
+ "grob_rand": [
+  0.13,
+  0.13,
+  0.12,
+  0.09
+ ],
+ "grenze_linien": [
+  [
+   [
+    -8.862,
+    -77.553
+   ],
+   [
+    -8.9,
+    -77.54
+   ],
+   [
+    -8.935,
+    -77.562
+   ],
+   [
+    -8.96,
+    -77.556
+   ],
+   [
+    -8.98,
+    -77.5556
+   ],
+   [
+    -8.99,
+    -77.548
+   ],
+   [
+    -8.9995,
+    -77.532
+   ],
+   [
+    -9.005,
+    -77.516
+   ],
+   [
+    -9.007,
+    -77.497
+   ],
+   [
+    -9.013,
+    -77.486
+   ],
+   [
+    -9.03,
+    -77.487
+   ]
+  ]
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Huandoy Sur",
+   "lat": -9.04164,
+   "lon": -77.65674,
+   "z": 6160,
+   "suche_m": 40
+  },
+  {
+   "name": "Huandoy Oeste",
+   "lat": -9.03512,
+   "lon": -77.67042,
+   "z": 6356,
+   "suche_m": 40
+  },
+  {
+   "name": "Huandoy Este",
+   "lat": -9.01918,
+   "lon": -77.65587,
+   "z": 6070,
+   "suche_m": 100
+  },
+  {
+   "name": "Chacraraju Este",
+   "lat": -8.99525,
+   "lon": -77.61014,
+   "z": 6001,
+   "suche_m": 40
+  },
+  {
+   "name": "Huascarán Norte",
+   "lat": -9.0999,
+   "lon": -77.62153,
+   "z": 6655,
+   "suche_m": 40
+  }
+ ],
+ "wegpunkte_berichtigt": {
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_FRENCH_DIRECT|Basislager Laguna Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4312
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_FRENCH_DIRECT|Moränenlager": [
+   -8.890208,
+   -77.648601,
+   5000
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_FRENCH_DIRECT|Gletscher unter dem Sattel": [
+   -8.88678,
+   -77.6534,
+   5306
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_FRENCH_DIRECT|Hochlager im Sattel": [
+   -8.884195,
+   -77.655463,
+   5450
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_FRENCH_DIRECT|Tiefster Punkt der Randkluft": [
+   -8.881699,
+   -77.656434,
+   5560
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_FRENCH_DIRECT|Direkte Rinne": [
+   -8.880086,
+   -77.655518,
+   5750
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_FRENCH_DIRECT|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_CENTRAL_COULOIR_FERRARI_ROUTE|Basislager Laguna Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4312
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_CENTRAL_COULOIR_FERRARI_ROUTE|Moränenlager": [
+   -8.890208,
+   -77.648601,
+   5000
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_CENTRAL_COULOIR_FERRARI_ROUTE|Gletscher unter dem Sattel": [
+   -8.88678,
+   -77.6534,
+   5306
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_CENTRAL_COULOIR_FERRARI_ROUTE|Hochlager im Sattel": [
+   -8.884195,
+   -77.655463,
+   5450
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_CENTRAL_COULOIR_FERRARI_ROUTE|Randkluft links": [
+   -8.88065,
+   -77.657148,
+   5550
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_CENTRAL_COULOIR_FERRARI_ROUTE|Mittlere Rinne": [
+   -8.879297,
+   -77.655895,
+   5750
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_CENTRAL_COULOIR_FERRARI_ROUTE|Grat links vom höchsten Punkt": [
+   -8.878512,
+   -77.655194,
+   5900
+  ],
+  "ROUTE_ALPAMAYO_SOUTHWEST_FACE_CENTRAL_COULOIR_FERRARI_ROUTE|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "MM_NEU_ALPAMAYO_LEICHTESTER_WEG|Basislager Laguna Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4312
+  ],
+  "MM_NEU_ALPAMAYO_LEICHTESTER_WEG|Moränenlager": [
+   -8.890208,
+   -77.648601,
+   5000
+  ],
+  "MM_NEU_ALPAMAYO_LEICHTESTER_WEG|Gletscher unter dem Sattel": [
+   -8.88678,
+   -77.6534,
+   5306
+  ],
+  "MM_NEU_ALPAMAYO_LEICHTESTER_WEG|Hochlager im Sattel": [
+   -8.884195,
+   -77.655463,
+   5450
+  ],
+  "MM_NEU_ALPAMAYO_LEICHTESTER_WEG|Randkluft links": [
+   -8.88065,
+   -77.657148,
+   5550
+  ],
+  "MM_NEU_ALPAMAYO_LEICHTESTER_WEG|Mittlere Rinne": [
+   -8.879297,
+   -77.655895,
+   5750
+  ],
+  "MM_NEU_ALPAMAYO_LEICHTESTER_WEG|Grat links vom höchsten Punkt": [
+   -8.878512,
+   -77.655194,
+   5900
+  ],
+  "MM_NEU_ALPAMAYO_LEICHTESTER_WEG|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "MM_NEU_ALPAMAYO_ABSTIEG|Basislager Laguna Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4312
+  ],
+  "MM_NEU_ALPAMAYO_ABSTIEG|Moränenlager": [
+   -8.890208,
+   -77.648601,
+   5000
+  ],
+  "MM_NEU_ALPAMAYO_ABSTIEG|Gletscher unter dem Sattel": [
+   -8.88678,
+   -77.6534,
+   5306
+  ],
+  "MM_NEU_ALPAMAYO_ABSTIEG|Hochlager im Sattel": [
+   -8.884195,
+   -77.655463,
+   5450
+  ],
+  "MM_NEU_ALPAMAYO_ABSTIEG|Randkluft unter der Wand": [
+   -8.881778,
+   -77.656478,
+   5550
+  ],
+  "MM_NEU_ALPAMAYO_ABSTIEG|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "MM_NEU_ALPAMAYO_SENSATIONS_OF_HISTORY|Basislager Laguna Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4312
+  ],
+  "MM_NEU_ALPAMAYO_SENSATIONS_OF_HISTORY|Moränenlager": [
+   -8.890208,
+   -77.648601,
+   5000
+  ],
+  "MM_NEU_ALPAMAYO_SENSATIONS_OF_HISTORY|Gletscher unter dem Sattel": [
+   -8.88678,
+   -77.6534,
+   5306
+  ],
+  "MM_NEU_ALPAMAYO_SENSATIONS_OF_HISTORY|Hochlager im Sattel": [
+   -8.884195,
+   -77.655463,
+   5450
+  ],
+  "MM_NEU_ALPAMAYO_SENSATIONS_OF_HISTORY|Randkluft unter der neuen Rinne": [
+   -8.881488,
+   -77.656687,
+   5558
+  ],
+  "MM_NEU_ALPAMAYO_SENSATIONS_OF_HISTORY|Senkrechte Rinne": [
+   -8.879833,
+   -77.655728,
+   5750
+  ],
+  "MM_NEU_ALPAMAYO_SENSATIONS_OF_HISTORY|Ausstieg am Grat": [
+   -8.878775,
+   -77.654991,
+   5910
+  ],
+  "MM_NEU_ALPAMAYO_SENSATIONS_OF_HISTORY|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "ROUTE_ALPAMAYO_NORTH_RIDGE_ORIGINAL_ROUTE|Basislager Nordseite": [
+   -8.86347,
+   -77.67998,
+   4511
+  ],
+  "ROUTE_ALPAMAYO_NORTH_RIDGE_ORIGINAL_ROUTE|Gletscherrand Nordseite": [
+   -8.865736,
+   -77.671865,
+   4800
+  ],
+  "ROUTE_ALPAMAYO_NORTH_RIDGE_ORIGINAL_ROUTE|Plateau unter dem Westgrat": [
+   -8.875692,
+   -77.661227,
+   5200
+  ],
+  "ROUTE_ALPAMAYO_NORTH_RIDGE_ORIGINAL_ROUTE|Nordsattel": [
+   -8.869926,
+   -77.654452,
+   5300
+  ],
+  "ROUTE_ALPAMAYO_NORTH_RIDGE_ORIGINAL_ROUTE|Felsen am Nordgrat": [
+   -8.871899,
+   -77.655693,
+   5400
+  ],
+  "ROUTE_ALPAMAYO_NORTH_RIDGE_ORIGINAL_ROUTE|Querung in die Südostseite": [
+   -8.874718,
+   -77.654902,
+   5550
+  ],
+  "ROUTE_ALPAMAYO_NORTH_RIDGE_ORIGINAL_ROUTE|Oberer Nordgrat": [
+   -8.876152,
+   -77.655103,
+   5720
+  ],
+  "ROUTE_ALPAMAYO_NORTH_RIDGE_ORIGINAL_ROUTE|Nordgipfel": [
+   -8.877649,
+   -77.655072,
+   5890
+  ],
+  "ROUTE_ALPAMAYO_NORTH_RIDGE_ORIGINAL_ROUTE|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "MM_NEU_ALPAMAYO_NORDWESTWAND_WESTGRAT_1966|Basislager Nordseite": [
+   -8.86347,
+   -77.67998,
+   4511
+  ],
+  "MM_NEU_ALPAMAYO_NORDWESTWAND_WESTGRAT_1966|Gletscherrand Nordseite": [
+   -8.865736,
+   -77.671865,
+   4800
+  ],
+  "MM_NEU_ALPAMAYO_NORDWESTWAND_WESTGRAT_1966|Plateau unter dem Westgrat": [
+   -8.875692,
+   -77.661227,
+   5200
+  ],
+  "MM_NEU_ALPAMAYO_NORDWESTWAND_WESTGRAT_1966|Nordsattel": [
+   -8.869926,
+   -77.654452,
+   5300
+  ],
+  "MM_NEU_ALPAMAYO_NORDWESTWAND_WESTGRAT_1966|Nordwestwand": [
+   -8.873495,
+   -77.656971,
+   5480
+  ],
+  "MM_NEU_ALPAMAYO_NORDWESTWAND_WESTGRAT_1966|Westgrat": [
+   -8.8781,
+   -77.656829,
+   5700
+  ],
+  "MM_NEU_ALPAMAYO_NORDWESTWAND_WESTGRAT_1966|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "ROUTE_ALPAMAYO_1957_FIRST_ASCENT_ROUTE|Basislager Nordseite": [
+   -8.86347,
+   -77.67998,
+   4511
+  ],
+  "ROUTE_ALPAMAYO_1957_FIRST_ASCENT_ROUTE|Gletscherrand Nordseite": [
+   -8.865736,
+   -77.671865,
+   4800
+  ],
+  "ROUTE_ALPAMAYO_1957_FIRST_ASCENT_ROUTE|Plateau unter dem Westgrat": [
+   -8.875692,
+   -77.661227,
+   5200
+  ],
+  "ROUTE_ALPAMAYO_1957_FIRST_ASCENT_ROUTE|Hochlager im Sattel": [
+   -8.884195,
+   -77.655463,
+   5450
+  ],
+  "ROUTE_ALPAMAYO_1957_FIRST_ASCENT_ROUTE|Fuß des Südgrats": [
+   -8.882446,
+   -77.655821,
+   5540
+  ],
+  "ROUTE_ALPAMAYO_1957_FIRST_ASCENT_ROUTE|Südgrat": [
+   -8.880955,
+   -77.655277,
+   5680
+  ],
+  "ROUTE_ALPAMAYO_1957_FIRST_ASCENT_ROUTE|Oberer Südgrat": [
+   -8.879773,
+   -77.654975,
+   5820
+  ],
+  "ROUTE_ALPAMAYO_1957_FIRST_ASCENT_ROUTE|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "MM_NEU_ALPAMAYO_OSTGRAT_1969|Basislager Laguna Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4312
+  ],
+  "MM_NEU_ALPAMAYO_OSTGRAT_1969|Moränenlager": [
+   -8.890208,
+   -77.648601,
+   5000
+  ],
+  "MM_NEU_ALPAMAYO_OSTGRAT_1969|Südgletscher": [
+   -8.884149,
+   -77.65123,
+   5300
+  ],
+  "MM_NEU_ALPAMAYO_OSTGRAT_1969|Sattel im Ostgrat": [
+   -8.879398,
+   -77.650605,
+   5450
+  ],
+  "MM_NEU_ALPAMAYO_OSTGRAT_1969|Ostgrat": [
+   -8.87897,
+   -77.652929,
+   5700
+  ],
+  "MM_NEU_ALPAMAYO_OSTGRAT_1969|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "MM_NEU_ALPAMAYO_NORDOSTWAND_1970|Basis Quebrada Tayapampa": [
+   -8.865682,
+   -77.641247,
+   4700
+  ],
+  "MM_NEU_ALPAMAYO_NORDOSTWAND_1970|Gletscher unter der Nordostwand": [
+   -8.874678,
+   -77.651032,
+   5300
+  ],
+  "MM_NEU_ALPAMAYO_NORDOSTWAND_1970|Nordostwand": [
+   -8.877012,
+   -77.652805,
+   5650
+  ],
+  "MM_NEU_ALPAMAYO_NORDOSTWAND_1970|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "MM_NEU_ALPAMAYO_KRANJ_SUEDOSTWAND_1979|Basislager Laguna Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4312
+  ],
+  "MM_NEU_ALPAMAYO_KRANJ_SUEDOSTWAND_1979|Moränenlager": [
+   -8.890208,
+   -77.648601,
+   5000
+  ],
+  "MM_NEU_ALPAMAYO_KRANJ_SUEDOSTWAND_1979|Fuß der Südostwand": [
+   -8.882151,
+   -77.648558,
+   5150
+  ],
+  "MM_NEU_ALPAMAYO_KRANJ_SUEDOSTWAND_1979|Südostwand": [
+   -8.880552,
+   -77.651409,
+   5500
+  ],
+  "MM_NEU_ALPAMAYO_KRANJ_SUEDOSTWAND_1979|Obere Südostwand": [
+   -8.879236,
+   -77.653474,
+   5800
+  ],
+  "MM_NEU_ALPAMAYO_KRANJ_SUEDOSTWAND_1979|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "ROUTE_ALPAMAYO_SOUTH_FACE_DIRECT|Basislager Laguna Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4312
+  ],
+  "ROUTE_ALPAMAYO_SOUTH_FACE_DIRECT|Moränenlager": [
+   -8.890208,
+   -77.648601,
+   5000
+  ],
+  "ROUTE_ALPAMAYO_SOUTH_FACE_DIRECT|Fuß der Südwand": [
+   -8.883557,
+   -77.653918,
+   5500
+  ],
+  "ROUTE_ALPAMAYO_SOUTH_FACE_DIRECT|Südwand": [
+   -8.880901,
+   -77.654195,
+   5720
+  ],
+  "ROUTE_ALPAMAYO_SOUTH_FACE_DIRECT|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "ROUTE_ALPAMAYO_FAR_LEFT_SOUTHWEST_FACE_TO_WEST_RIDGE|Basislager Laguna Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4312
+  ],
+  "ROUTE_ALPAMAYO_FAR_LEFT_SOUTHWEST_FACE_TO_WEST_RIDGE|Moränenlager": [
+   -8.890208,
+   -77.648601,
+   5000
+  ],
+  "ROUTE_ALPAMAYO_FAR_LEFT_SOUTHWEST_FACE_TO_WEST_RIDGE|Gletscher unter dem Sattel": [
+   -8.88678,
+   -77.6534,
+   5306
+  ],
+  "ROUTE_ALPAMAYO_FAR_LEFT_SOUTHWEST_FACE_TO_WEST_RIDGE|Hochlager im Sattel": [
+   -8.884195,
+   -77.655463,
+   5450
+  ],
+  "ROUTE_ALPAMAYO_FAR_LEFT_SOUTHWEST_FACE_TO_WEST_RIDGE|Linker Wandfuß": [
+   -8.879687,
+   -77.657666,
+   5540
+  ],
+  "ROUTE_ALPAMAYO_FAR_LEFT_SOUTHWEST_FACE_TO_WEST_RIDGE|Westgrat oben": [
+   -8.878339,
+   -77.656683,
+   5720
+  ],
+  "ROUTE_ALPAMAYO_FAR_LEFT_SOUTHWEST_FACE_TO_WEST_RIDGE|Gipfel Alpamayo": [
+   -8.87855,
+   -77.65465,
+   5947
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHEAST_FACE_NORMAL_ROUTE|Laguna Artesoncocha": [
+   -8.97728,
+   -77.64491,
+   4280
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHEAST_FACE_NORMAL_ROUTE|Moränenlager Paron": [
+   -8.970551,
+   -77.633913,
+   4850
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHEAST_FACE_NORMAL_ROUTE|Paron Gletscher": [
+   -8.958188,
+   -77.629763,
+   5200
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHEAST_FACE_NORMAL_ROUTE|Randkluft der Südostwand": [
+   -8.955162,
+   -77.628623,
+   5350
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHEAST_FACE_NORMAL_ROUTE|Mitte der Südostwand": [
+   -8.953205,
+   -77.630657,
+   5700
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHEAST_FACE_NORMAL_ROUTE|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "MM_NEU_ARTESONRAJU_LEICHTESTER_WEG|Laguna Artesoncocha": [
+   -8.97728,
+   -77.64491,
+   4280
+  ],
+  "MM_NEU_ARTESONRAJU_LEICHTESTER_WEG|Moränenlager Paron": [
+   -8.970551,
+   -77.633913,
+   4850
+  ],
+  "MM_NEU_ARTESONRAJU_LEICHTESTER_WEG|Paron Gletscher": [
+   -8.958188,
+   -77.629763,
+   5200
+  ],
+  "MM_NEU_ARTESONRAJU_LEICHTESTER_WEG|Randkluft der Südostwand": [
+   -8.955162,
+   -77.628623,
+   5350
+  ],
+  "MM_NEU_ARTESONRAJU_LEICHTESTER_WEG|Mitte der Südostwand": [
+   -8.953205,
+   -77.630657,
+   5700
+  ],
+  "MM_NEU_ARTESONRAJU_LEICHTESTER_WEG|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "MM_NEU_ARTESONRAJU_ABSTIEG|Laguna Artesoncocha": [
+   -8.97728,
+   -77.64491,
+   4280
+  ],
+  "MM_NEU_ARTESONRAJU_ABSTIEG|Moränenlager Paron": [
+   -8.970551,
+   -77.633913,
+   4850
+  ],
+  "MM_NEU_ARTESONRAJU_ABSTIEG|Paron Gletscher": [
+   -8.958188,
+   -77.629763,
+   5200
+  ],
+  "MM_NEU_ARTESONRAJU_ABSTIEG|Randkluft der Südostwand": [
+   -8.955162,
+   -77.628623,
+   5350
+  ],
+  "MM_NEU_ARTESONRAJU_ABSTIEG|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "ROUTE_ARTESONRAJU_NORTH_RIDGE|Lager Seite Santa Cruz": [
+   -8.926637,
+   -77.621057,
+   4500
+  ],
+  "ROUTE_ARTESONRAJU_NORTH_RIDGE|Nordgletscher": [
+   -8.93823,
+   -77.630136,
+   5100
+  ],
+  "ROUTE_ARTESONRAJU_NORTH_RIDGE|Unterer Nordgrat": [
+   -8.94495,
+   -77.632521,
+   5450
+  ],
+  "ROUTE_ARTESONRAJU_NORTH_RIDGE|Felsband am Nordgrat": [
+   -8.948422,
+   -77.632848,
+   5750
+  ],
+  "ROUTE_ARTESONRAJU_NORTH_RIDGE|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHWEST_FACE|Laguna Artesoncocha": [
+   -8.97728,
+   -77.64491,
+   4280
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHWEST_FACE|Moränenlager Paron": [
+   -8.970551,
+   -77.633913,
+   4850
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHWEST_FACE|Gletscher unter der Südwestwand": [
+   -8.956755,
+   -77.63561,
+   5200
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHWEST_FACE|Wandfuß Südwest": [
+   -8.955184,
+   -77.63598,
+   5350
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHWEST_FACE|Seracriegel": [
+   -8.95341,
+   -77.634691,
+   5700
+  ],
+  "ROUTE_ARTESONRAJU_SOUTHWEST_FACE|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTGRAT|Laguna Artesoncocha": [
+   -8.97728,
+   -77.64491,
+   4280
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTGRAT|Moränenlager Paron": [
+   -8.970551,
+   -77.633913,
+   4850
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTGRAT|Paron Gletscher": [
+   -8.958188,
+   -77.629763,
+   5200
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTGRAT|Kerbe im Südostgrat": [
+   -8.953641,
+   -77.630077,
+   5560
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTGRAT|Schneegrat der Gipfelpyramide": [
+   -8.952795,
+   -77.631144,
+   5800
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTGRAT|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTKANTE_VARIANTE_2007|Laguna Artesoncocha": [
+   -8.97728,
+   -77.64491,
+   4280
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTKANTE_VARIANTE_2007|Moränenlager Paron": [
+   -8.970551,
+   -77.633913,
+   4850
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTKANTE_VARIANTE_2007|Paron Gletscher": [
+   -8.958188,
+   -77.629763,
+   5200
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTKANTE_VARIANTE_2007|Schneekegel über dem Felsband": [
+   -8.955252,
+   -77.628763,
+   5350
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTKANTE_VARIANTE_2007|Vereister Kamin": [
+   -8.953495,
+   -77.630195,
+   5600
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDOSTKANTE_VARIANTE_2007|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "MM_NEU_ARTESONRAJU_OSTGRAT_1971|Laguna Artesoncocha": [
+   -8.97728,
+   -77.64491,
+   4280
+  ],
+  "MM_NEU_ARTESONRAJU_OSTGRAT_1971|Moränenlager Paron": [
+   -8.970551,
+   -77.633913,
+   4850
+  ],
+  "MM_NEU_ARTESONRAJU_OSTGRAT_1971|Paron Gletscher": [
+   -8.958188,
+   -77.629763,
+   5200
+  ],
+  "MM_NEU_ARTESONRAJU_OSTGRAT_1971|Flanke unter dem Ostgrat": [
+   -8.953419,
+   -77.627721,
+   5360
+  ],
+  "MM_NEU_ARTESONRAJU_OSTGRAT_1971|Ostgrat": [
+   -8.951719,
+   -77.629868,
+   5650
+  ],
+  "MM_NEU_ARTESONRAJU_OSTGRAT_1971|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "MM_NEU_ARTESONRAJU_NORDOSTRINNE_1965|Lager Seite Santa Cruz": [
+   -8.926637,
+   -77.621057,
+   4500
+  ],
+  "MM_NEU_ARTESONRAJU_NORDOSTRINNE_1965|Schneehänge im Nordosten": [
+   -8.945809,
+   -77.627575,
+   5200
+  ],
+  "MM_NEU_ARTESONRAJU_NORDOSTRINNE_1965|Mitte der Rinne": [
+   -8.948913,
+   -77.630355,
+   5550
+  ],
+  "MM_NEU_ARTESONRAJU_NORDOSTRINNE_1965|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "MM_NEU_ARTESONRAJU_NORDOSTWAND_2000|Lager Seite Santa Cruz": [
+   -8.926637,
+   -77.621057,
+   4500
+  ],
+  "MM_NEU_ARTESONRAJU_NORDOSTWAND_2000|Schneehänge im Nordosten": [
+   -8.945809,
+   -77.627575,
+   5200
+  ],
+  "MM_NEU_ARTESONRAJU_NORDOSTWAND_2000|Felsrippe links der Rinne": [
+   -8.949558,
+   -77.629897,
+   5550
+  ],
+  "MM_NEU_ARTESONRAJU_NORDOSTWAND_2000|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDWAND_1980|Laguna Artesoncocha": [
+   -8.97728,
+   -77.64491,
+   4280
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDWAND_1980|Moränenlager Paron": [
+   -8.970551,
+   -77.633913,
+   4850
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDWAND_1980|Paron Gletscher": [
+   -8.958188,
+   -77.629763,
+   5200
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDWAND_1980|Wandfuß Süd": [
+   -8.956453,
+   -77.632078,
+   5350
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDWAND_1980|Mitte der Südwand": [
+   -8.954159,
+   -77.632129,
+   5700
+  ],
+  "MM_NEU_ARTESONRAJU_SUEDWAND_1980|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "MM_NEU_ARTESONRAJU_RICHERMOZ_POUYE_1980|Laguna Artesoncocha": [
+   -8.97728,
+   -77.64491,
+   4280
+  ],
+  "MM_NEU_ARTESONRAJU_RICHERMOZ_POUYE_1980|Moränenlager Paron": [
+   -8.970551,
+   -77.633913,
+   4850
+  ],
+  "MM_NEU_ARTESONRAJU_RICHERMOZ_POUYE_1980|Paron Gletscher": [
+   -8.958188,
+   -77.629763,
+   5200
+  ],
+  "MM_NEU_ARTESONRAJU_RICHERMOZ_POUYE_1980|Wandfuß Süd": [
+   -8.955843,
+   -77.630085,
+   5350
+  ],
+  "MM_NEU_ARTESONRAJU_RICHERMOZ_POUYE_1980|Biwak": [
+   -8.953196,
+   -77.630651,
+   5700
+  ],
+  "MM_NEU_ARTESONRAJU_RICHERMOZ_POUYE_1980|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "MM_NEU_ARTESONRAJU_TORDOYA_MORALES|Laguna Artesoncocha": [
+   -8.97728,
+   -77.64491,
+   4280
+  ],
+  "MM_NEU_ARTESONRAJU_TORDOYA_MORALES|Moränenlager Paron": [
+   -8.970551,
+   -77.633913,
+   4850
+  ],
+  "MM_NEU_ARTESONRAJU_TORDOYA_MORALES|Paron Gletscher": [
+   -8.958188,
+   -77.629763,
+   5200
+  ],
+  "MM_NEU_ARTESONRAJU_TORDOYA_MORALES|Wandfuß Süd": [
+   -8.956051,
+   -77.633955,
+   5350
+  ],
+  "MM_NEU_ARTESONRAJU_TORDOYA_MORALES|Hartes Blaueis": [
+   -8.953969,
+   -77.63379,
+   5700
+  ],
+  "MM_NEU_ARTESONRAJU_TORDOYA_MORALES|Gipfel Artesonraju": [
+   -8.95163,
+   -77.63282,
+   6025
+  ],
+  "ROUTE_CHACRARAJU_WEST_PEAK_NORTHEAST_FACE_FIRST_ASCENT_ROUTE|Basislager Huaripampa": [
+   -8.973461,
+   -77.593037,
+   4500
+  ],
+  "ROUTE_CHACRARAJU_WEST_PEAK_NORTHEAST_FACE_FIRST_ASCENT_ROUTE|Lager 1 auf dem Nordostgletscher": [
+   -8.98839,
+   -77.603141,
+   5105
+  ],
+  "ROUTE_CHACRARAJU_WEST_PEAK_NORTHEAST_FACE_FIRST_ASCENT_ROUTE|Lager 2 in der Nordostwand": [
+   -8.991796,
+   -77.610582,
+   5486
+  ],
+  "ROUTE_CHACRARAJU_WEST_PEAK_NORTHEAST_FACE_FIRST_ASCENT_ROUTE|Sattel zwischen Ost und West": [
+   -8.993854,
+   -77.612666,
+   5900
+  ],
+  "ROUTE_CHACRARAJU_WEST_PEAK_NORTHEAST_FACE_FIRST_ASCENT_ROUTE|Felswand unter dem Gipfel": [
+   -8.993525,
+   -77.614638,
+   6050
+  ],
+  "ROUTE_CHACRARAJU_WEST_PEAK_NORTHEAST_FACE_FIRST_ASCENT_ROUTE|Gipfel Chacraraju Oeste": [
+   -8.99341,
+   -77.61531,
+   6112
+  ],
+  "MM_NEU_CHACRARAJU_LEICHTESTER_WEG|Basislager Huaripampa": [
+   -8.973461,
+   -77.593037,
+   4500
+  ],
+  "MM_NEU_CHACRARAJU_LEICHTESTER_WEG|Lager 1 auf dem Nordostgletscher": [
+   -8.98839,
+   -77.603141,
+   5105
+  ],
+  "MM_NEU_CHACRARAJU_LEICHTESTER_WEG|Lager 2 in der Nordostwand": [
+   -8.991796,
+   -77.610582,
+   5486
+  ],
+  "MM_NEU_CHACRARAJU_LEICHTESTER_WEG|Sattel zwischen Ost und West": [
+   -8.993854,
+   -77.612666,
+   5900
+  ],
+  "MM_NEU_CHACRARAJU_LEICHTESTER_WEG|Felswand unter dem Gipfel": [
+   -8.993525,
+   -77.614638,
+   6050
+  ],
+  "MM_NEU_CHACRARAJU_LEICHTESTER_WEG|Gipfel Chacraraju Oeste": [
+   -8.99341,
+   -77.61531,
+   6112
+  ],
+  "MM_NEU_CHACRARAJU_ABSTIEG|Basislager Huaripampa": [
+   -8.973461,
+   -77.593037,
+   4500
+  ],
+  "MM_NEU_CHACRARAJU_ABSTIEG|Lager 1 auf dem Nordostgletscher": [
+   -8.98839,
+   -77.603141,
+   5105
+  ],
+  "MM_NEU_CHACRARAJU_ABSTIEG|Sattel zwischen Ost und West": [
+   -8.993854,
+   -77.612666,
+   5900
+  ],
+  "MM_NEU_CHACRARAJU_ABSTIEG|Gipfel Chacraraju Oeste": [
+   -8.99341,
+   -77.61531,
+   6112
+  ],
+  "ROUTE_CHACRARAJU_EAST_PEAK_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Laguna Tintacocha": [
+   -8.97997,
+   -77.5805,
+   4144
+  ],
+  "ROUTE_CHACRARAJU_EAST_PEAK_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Gletscher unter der Ostwand": [
+   -8.991016,
+   -77.598005,
+   5000
+  ],
+  "ROUTE_CHACRARAJU_EAST_PEAK_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Nordostgrat": [
+   -8.993639,
+   -77.607039,
+   5500
+  ],
+  "ROUTE_CHACRARAJU_EAST_PEAK_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Oberer Teil der Ostwand": [
+   -8.994494,
+   -77.608954,
+   5800
+  ],
+  "ROUTE_CHACRARAJU_EAST_PEAK_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Chacraraju Este": [
+   -8.995206,
+   -77.61037,
+   6001
+  ],
+  "ROUTE_CHACRARAJU_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Gletscher unter der Ostwand": [
+   -8.991016,
+   -77.598005,
+   5000
+  ],
+  "ROUTE_CHACRARAJU_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Nordostgrat": [
+   -8.993639,
+   -77.607039,
+   5500
+  ],
+  "ROUTE_CHACRARAJU_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Oberer Teil der Ostwand": [
+   -8.994494,
+   -77.608954,
+   5800
+  ],
+  "ROUTE_CHACRARAJU_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Chacraraju Este": [
+   -8.995206,
+   -77.61037,
+   6001
+  ],
+  "ROUTE_CHACRARAJU_EAST_FACE|Laguna Tintacocha": [
+   -8.97997,
+   -77.5805,
+   4144
+  ],
+  "ROUTE_CHACRARAJU_EAST_FACE|Gletscher unter der Ostwand": [
+   -8.991016,
+   -77.598005,
+   5000
+  ],
+  "ROUTE_CHACRARAJU_EAST_FACE|Rampe am Wandfuß": [
+   -8.994707,
+   -77.603072,
+   5450
+  ],
+  "ROUTE_CHACRARAJU_EAST_FACE|Fuß der Gipfelwand": [
+   -8.995265,
+   -77.60805,
+   5750
+  ],
+  "ROUTE_CHACRARAJU_EAST_FACE|Chacraraju Este": [
+   -8.995206,
+   -77.61037,
+   6001
+  ],
+  "MM_NEU_CHACRARAJU_SLOWENEN_2000|Laguna Tintacocha": [
+   -8.97997,
+   -77.5805,
+   4144
+  ],
+  "MM_NEU_CHACRARAJU_SLOWENEN_2000|Gletscher unter der Ostwand": [
+   -8.991016,
+   -77.598005,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_SLOWENEN_2000|Rampe am Wandfuß": [
+   -8.995742,
+   -77.603114,
+   5450
+  ],
+  "MM_NEU_CHACRARAJU_SLOWENEN_2000|Wandmitte links": [
+   -8.995763,
+   -77.608161,
+   5750
+  ],
+  "MM_NEU_CHACRARAJU_SLOWENEN_2000|Chacraraju Este": [
+   -8.995206,
+   -77.61037,
+   6001
+  ],
+  "MM_NEU_CHACRARAJU_DEVILS_REACH|Laguna Tintacocha": [
+   -8.97997,
+   -77.5805,
+   4144
+  ],
+  "MM_NEU_CHACRARAJU_DEVILS_REACH|Gletscher unter der Ostwand": [
+   -8.991016,
+   -77.598005,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_DEVILS_REACH|Einstieg wie Nordostgrat": [
+   -8.99302,
+   -77.604284,
+   5450
+  ],
+  "MM_NEU_CHACRARAJU_DEVILS_REACH|Mitte der Gipfelwand": [
+   -8.994809,
+   -77.608565,
+   5800
+  ],
+  "MM_NEU_CHACRARAJU_DEVILS_REACH|Chacraraju Este": [
+   -8.995206,
+   -77.61037,
+   6001
+  ],
+  "MM_NEU_CHACRARAJU_COROMINAS_BARO|Laguna Tintacocha": [
+   -8.97997,
+   -77.5805,
+   4144
+  ],
+  "MM_NEU_CHACRARAJU_COROMINAS_BARO|Gletscher unter der Ostwand": [
+   -8.991016,
+   -77.598005,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_COROMINAS_BARO|Nordostwand": [
+   -8.992517,
+   -77.607492,
+   5400
+  ],
+  "MM_NEU_CHACRARAJU_COROMINAS_BARO|Grat unter dem Gipfel": [
+   -8.994439,
+   -77.609486,
+   5850
+  ],
+  "MM_NEU_CHACRARAJU_COROMINAS_BARO|Chacraraju Este": [
+   -8.995206,
+   -77.61037,
+   6001
+  ],
+  "ROUTE_CHACRARAJU_SOUTH_FACE|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "ROUTE_CHACRARAJU_SOUTH_FACE|Südgletscher": [
+   -9.002533,
+   -77.612377,
+   5000
+  ],
+  "ROUTE_CHACRARAJU_SOUTH_FACE|Randkluft": [
+   -8.998919,
+   -77.615477,
+   5300
+  ],
+  "ROUTE_CHACRARAJU_SOUTH_FACE|Felsbänder mit Eis": [
+   -8.99684,
+   -77.615464,
+   5700
+  ],
+  "ROUTE_CHACRARAJU_SOUTH_FACE|Gipfel Chacraraju Oeste": [
+   -8.99341,
+   -77.61531,
+   6112
+  ],
+  "MM_NEU_CHACRARAJU_ASTIER_1979|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_ASTIER_1979|Südgletscher": [
+   -9.002533,
+   -77.612377,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_ASTIER_1979|Randkluft": [
+   -8.998993,
+   -77.614194,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_ASTIER_1979|Rinne": [
+   -8.996894,
+   -77.614563,
+   5700
+  ],
+  "MM_NEU_CHACRARAJU_ASTIER_1979|Gipfel Chacraraju Oeste": [
+   -8.99341,
+   -77.61531,
+   6112
+  ],
+  "MM_NEU_CHACRARAJU_JUGOSLAWEN_1982|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_JUGOSLAWEN_1982|Südgletscher": [
+   -9.002533,
+   -77.612377,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_JUGOSLAWEN_1982|Randkluft": [
+   -8.999203,
+   -77.613118,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_JUGOSLAWEN_1982|Rechter Wandteil": [
+   -8.996928,
+   -77.612837,
+   5700
+  ],
+  "MM_NEU_CHACRARAJU_JUGOSLAWEN_1982|Östlicher Vorgipfel": [
+   -8.993249,
+   -77.614742,
+   6070
+  ],
+  "MM_NEU_CHACRARAJU_FRENCH_DIRECT|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_FRENCH_DIRECT|Südgletscher": [
+   -9.002533,
+   -77.612377,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_FRENCH_DIRECT|Randkluft": [
+   -8.998717,
+   -77.616969,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_FRENCH_DIRECT|Linker Wandteil": [
+   -8.996785,
+   -77.616733,
+   5700
+  ],
+  "MM_NEU_CHACRARAJU_FRENCH_DIRECT|Gipfel Chacraraju Oeste": [
+   -8.99341,
+   -77.61531,
+   6112
+  ],
+  "MM_NEU_CHACRARAJU_CHILENEN_2007|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_CHILENEN_2007|Südgletscher": [
+   -9.002533,
+   -77.612377,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_CHILENEN_2007|Randkluft": [
+   -8.998832,
+   -77.616308,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_CHILENEN_2007|Zwischen Bouchard und Direktroute": [
+   -8.996783,
+   -77.616166,
+   5700
+  ],
+  "MM_NEU_CHACRARAJU_CHILENEN_2007|Gipfelgrat": [
+   -8.993933,
+   -77.616617,
+   6000
+  ],
+  "MM_NEU_CHACRARAJU_VARCO_MOFFAT|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_VARCO_MOFFAT|Südgletscher": [
+   -9.002533,
+   -77.612377,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_VARCO_MOFFAT|Randkluft": [
+   -8.999465,
+   -77.612248,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_VARCO_MOFFAT|Rechts der jugoslawischen Route": [
+   -8.996828,
+   -77.612201,
+   5700
+  ],
+  "MM_NEU_CHACRARAJU_VARCO_MOFFAT|Sattel zwischen den Westgipfeln": [
+   -8.993171,
+   -77.614433,
+   6040
+  ],
+  "MM_NEU_CHACRARAJU_SHUMAQ_WARMI|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_SHUMAQ_WARMI|Südgletscher": [
+   -9.002533,
+   -77.612377,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_SHUMAQ_WARMI|Höhle am Wandfuß": [
+   -8.998953,
+   -77.61491,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_SHUMAQ_WARMI|Eisschlüsselstelle": [
+   -8.997112,
+   -77.614468,
+   5650
+  ],
+  "MM_NEU_CHACRARAJU_SHUMAQ_WARMI|Schulter unter dem Gipfel": [
+   -8.993702,
+   -77.614851,
+   6060
+  ],
+  "MM_NEU_CHACRARAJU_SHUMAQ_WARMI|Gipfel Chacraraju Oeste": [
+   -8.99341,
+   -77.61531,
+   6112
+  ],
+  "MM_NEU_CHACRARAJU_SENOR_DE_LAS_TORRES|Basislager Paria": [
+   -8.9846,
+   -77.6304,
+   4600
+  ],
+  "MM_NEU_CHACRARAJU_SENOR_DE_LAS_TORRES|Gletscher unter der Nordwand": [
+   -8.98435,
+   -77.621135,
+   5150
+  ],
+  "MM_NEU_CHACRARAJU_SENOR_DE_LAS_TORRES|Wandfuß links vom Pfeiler": [
+   -8.984947,
+   -77.619205,
+   5350
+  ],
+  "MM_NEU_CHACRARAJU_SENOR_DE_LAS_TORRES|Eisfeld rechts": [
+   -8.98809,
+   -77.617215,
+   5650
+  ],
+  "MM_NEU_CHACRARAJU_SENOR_DE_LAS_TORRES|Gemischter Grat": [
+   -8.99153,
+   -77.615802,
+   5950
+  ],
+  "MM_NEU_CHACRARAJU_SENOR_DE_LAS_TORRES|Mittelgipfel": [
+   -8.9935,
+   -77.614818,
+   6070
+  ],
+  "MM_NEU_CHACRARAJU_TSCHECHEN_NORDWAND|Basislager Paria": [
+   -8.9846,
+   -77.6304,
+   4600
+  ],
+  "MM_NEU_CHACRARAJU_TSCHECHEN_NORDWAND|Gletscher unter der Nordwand": [
+   -8.984818,
+   -77.621269,
+   5150
+  ],
+  "MM_NEU_CHACRARAJU_TSCHECHEN_NORDWAND|Wandfuß Mitte": [
+   -8.987943,
+   -77.619102,
+   5350
+  ],
+  "MM_NEU_CHACRARAJU_TSCHECHEN_NORDWAND|Wandmitte": [
+   -8.989677,
+   -77.617619,
+   5650
+  ],
+  "MM_NEU_CHACRARAJU_TSCHECHEN_NORDWAND|Nordgrat": [
+   -8.991622,
+   -77.61595,
+   5950
+  ],
+  "ROUTE_CHACRARAJU_WEST_FACE|Westgletscher": [
+   -8.991945,
+   -77.630873,
+   4900
+  ],
+  "ROUTE_CHACRARAJU_WEST_FACE|Fuß der Westwand": [
+   -8.993801,
+   -77.620202,
+   5450
+  ],
+  "ROUTE_CHACRARAJU_WEST_FACE|Westgrat": [
+   -8.99369,
+   -77.617427,
+   5850
+  ],
+  "ROUTE_CHACRARAJU_WEST_FACE|Gipfel Chacraraju Oeste": [
+   -8.99341,
+   -77.61531,
+   6112
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAEGER_1978|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAEGER_1978|Südgletscher": [
+   -9.002617,
+   -77.612325,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAEGER_1978|Randkluft Ost": [
+   -8.999038,
+   -77.610376,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAEGER_1978|Schneekessel": [
+   -8.996199,
+   -77.610147,
+   5850
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAEGER_1978|Chacraraju Este": [
+   -8.995206,
+   -77.61037,
+   6001
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_RICHEY_BREWER_1978|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_RICHEY_BREWER_1978|Südgletscher": [
+   -9.002617,
+   -77.612325,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_RICHEY_BREWER_1978|Randkluft Ost": [
+   -8.999294,
+   -77.611287,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_RICHEY_BREWER_1978|Steile Eisrinnen": [
+   -8.996768,
+   -77.610727,
+   5700
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_RICHEY_BREWER_1978|Chacraraju Este": [
+   -8.995206,
+   -77.61037,
+   6001
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAPANER_1976|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAPANER_1976|Südgletscher": [
+   -9.002617,
+   -77.612325,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAPANER_1976|Randkluft Ost": [
+   -8.999834,
+   -77.607402,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAPANER_1976|Fuß der Gipfelwand am Südostgrat": [
+   -8.996776,
+   -77.608859,
+   5700
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAPANER_1976|Chacraraju Este": [
+   -8.995206,
+   -77.61037,
+   6001
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_KOCHI_TANAKA_1972|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_KOCHI_TANAKA_1972|Südgletscher": [
+   -9.002617,
+   -77.612325,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_KOCHI_TANAKA_1972|Randkluft Ost": [
+   -8.99883,
+   -77.609377,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_KOCHI_TANAKA_1972|Obere Wand": [
+   -8.996657,
+   -77.609744,
+   5700
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_KOCHI_TANAKA_1972|Wächte am Gipfelgrat": [
+   -8.995461,
+   -77.609968,
+   5960
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_PERU_SPANIEN_1984|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_PERU_SPANIEN_1984|Südgletscher": [
+   -9.002617,
+   -77.612325,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_PERU_SPANIEN_1984|Randkluft Ost": [
+   -8.999034,
+   -77.609854,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_PERU_SPANIEN_1984|Mixedlinie im oberen Teil": [
+   -8.996673,
+   -77.609881,
+   5700
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_PERU_SPANIEN_1984|Chacraraju Este": [
+   -8.995206,
+   -77.61037,
+   6001
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_EN_EL_ALTO|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_EN_EL_ALTO|Südgletscher": [
+   -9.002617,
+   -77.612325,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_EN_EL_ALTO|Randkluft Ost": [
+   -8.999498,
+   -77.612052,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_EN_EL_ALTO|Linker Teil der Südwand": [
+   -8.996817,
+   -77.611045,
+   5700
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_EN_EL_ALTO|Chacraraju Este": [
+   -8.995206,
+   -77.61037,
+   6001
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAEGER_DIREKTAUSSTIEG|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAEGER_DIREKTAUSSTIEG|Südgletscher": [
+   -9.002617,
+   -77.612325,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAEGER_DIREKTAUSSTIEG|Randkluft Ost": [
+   -8.999075,
+   -77.610484,
+   5300
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAEGER_DIREKTAUSSTIEG|Schneekessel": [
+   -8.996199,
+   -77.610147,
+   5850
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_JAEGER_DIREKTAUSSTIEG|Ende des Ausstiegs": [
+   -8.995813,
+   -77.610519,
+   5940
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_SUEDOSTGRAT_2004|Laguna 69": [
+   -9.01172,
+   -77.61032,
+   4604
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_SUEDOSTGRAT_2004|Südlicher Gletscher Ost": [
+   -9.003824,
+   -77.602884,
+   5000
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_SUEDOSTGRAT_2004|Schneesattel": [
+   -8.998529,
+   -77.605239,
+   5350
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_SUEDOSTGRAT_2004|Biwak auf dem Grat": [
+   -8.99678,
+   -77.608,
+   5650
+  ],
+  "MM_NEU_CHACRARAJU_ESTE_SUEDOSTGRAT_2004|Höchster Punkt des Versuchs": [
+   -8.996435,
+   -77.608649,
+   5750
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE|Basislager Chopicalqui": [
+   -9.06987,
+   -77.5963,
+   4360
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE|Moränenlager": [
+   -9.08183,
+   -77.589539,
+   4900
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE|Hochlager auf dem Plateau": [
+   -9.093693,
+   -77.582064,
+   5600
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE|Plateau vor der Schlüsselstelle": [
+   -9.091146,
+   -77.577572,
+   5950
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE|Großes Gipfelplateau": [
+   -9.090117,
+   -77.576243,
+   6150
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE|Gipfel Chopicalqui": [
+   -9.08876,
+   -77.57472,
+   6354
+  ],
+  "ROUTE_CHOPICALQUI_WEST_RIDGE_NORMAL_ROUTE|Moränenlager": [
+   -9.08183,
+   -77.589539,
+   4900
+  ],
+  "ROUTE_CHOPICALQUI_WEST_RIDGE_NORMAL_ROUTE|Hochlager auf dem Plateau": [
+   -9.093693,
+   -77.582064,
+   5600
+  ],
+  "ROUTE_CHOPICALQUI_WEST_RIDGE_NORMAL_ROUTE|Plateau vor der Schlüsselstelle": [
+   -9.091146,
+   -77.577572,
+   5950
+  ],
+  "ROUTE_CHOPICALQUI_WEST_RIDGE_NORMAL_ROUTE|Großes Gipfelplateau": [
+   -9.090117,
+   -77.576243,
+   6150
+  ],
+  "ROUTE_CHOPICALQUI_WEST_RIDGE_NORMAL_ROUTE|Gipfel Chopicalqui": [
+   -9.08876,
+   -77.57472,
+   6354
+  ],
+  "MM_NEU_CHOPICALQUI_LEICHTESTER_WEG|Basislager Chopicalqui": [
+   -9.06987,
+   -77.5963,
+   4360
+  ],
+  "MM_NEU_CHOPICALQUI_LEICHTESTER_WEG|Moränenlager": [
+   -9.08183,
+   -77.589539,
+   4900
+  ],
+  "MM_NEU_CHOPICALQUI_LEICHTESTER_WEG|Hochlager auf dem Plateau": [
+   -9.093693,
+   -77.582064,
+   5600
+  ],
+  "MM_NEU_CHOPICALQUI_LEICHTESTER_WEG|Plateau vor der Schlüsselstelle": [
+   -9.091146,
+   -77.577572,
+   5950
+  ],
+  "MM_NEU_CHOPICALQUI_LEICHTESTER_WEG|Großes Gipfelplateau": [
+   -9.090117,
+   -77.576243,
+   6150
+  ],
+  "MM_NEU_CHOPICALQUI_LEICHTESTER_WEG|Gipfel Chopicalqui": [
+   -9.08876,
+   -77.57472,
+   6354
+  ],
+  "MM_NEU_CHOPICALQUI_ABSTIEG|Basislager Chopicalqui": [
+   -9.06987,
+   -77.5963,
+   4360
+  ],
+  "MM_NEU_CHOPICALQUI_ABSTIEG|Moränenlager": [
+   -9.08183,
+   -77.589539,
+   4900
+  ],
+  "MM_NEU_CHOPICALQUI_ABSTIEG|Hochlager auf dem Plateau": [
+   -9.093693,
+   -77.582064,
+   5600
+  ],
+  "MM_NEU_CHOPICALQUI_ABSTIEG|Gipfel Chopicalqui": [
+   -9.08876,
+   -77.57472,
+   6354
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHEAST_RIDGE|Ulta Tal": [
+   -9.121939,
+   -77.547109,
+   4270
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHEAST_RIDGE|Felsbiwak an der Schneegrenze": [
+   -9.100471,
+   -77.560306,
+   4900
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHEAST_RIDGE|Lager in der Schneemulde": [
+   -9.096655,
+   -77.563189,
+   5180
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHEAST_RIDGE|Große Schneestufe": [
+   -9.093087,
+   -77.570078,
+   5640
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHEAST_RIDGE|Felsturm im Südostgrat": [
+   -9.091661,
+   -77.571789,
+   5900
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHEAST_RIDGE|Eislochbiwak": [
+   -9.090278,
+   -77.573292,
+   6100
+  ],
+  "ROUTE_CHOPICALQUI_SOUTHEAST_RIDGE|Gipfel Chopicalqui": [
+   -9.08876,
+   -77.57472,
+   6354
+  ],
+  "ROUTE_CHOPICALQUI_EAST_FACE_DIRECT|Basis Ost": [
+   -9.086578,
+   -77.557026,
+   5200
+  ],
+  "ROUTE_CHOPICALQUI_EAST_FACE_DIRECT|Wandfuß Ost": [
+   -9.088404,
+   -77.565363,
+   5400
+  ],
+  "ROUTE_CHOPICALQUI_EAST_FACE_DIRECT|Mitte der Ostwand": [
+   -9.088474,
+   -77.570776,
+   5750
+  ],
+  "ROUTE_CHOPICALQUI_EAST_FACE_DIRECT|Gipfel Chopicalqui": [
+   -9.08876,
+   -77.57472,
+   6354
+  ],
+  "MM_NEU_CHOPICALQUI_NORDWESTGRAT_VORGIPFEL_1968|Portachuelo de Llanganuco": [
+   -9.05373,
+   -77.589156,
+   4767
+  ],
+  "MM_NEU_CHOPICALQUI_NORDWESTGRAT_VORGIPFEL_1968|Vorgeschobenes Lager am Gletscher": [
+   -9.066031,
+   -77.587516,
+   4950
+  ],
+  "MM_NEU_CHOPICALQUI_NORDWESTGRAT_VORGIPFEL_1968|Lager am Nordwestgrat": [
+   -9.074181,
+   -77.585029,
+   5200
+  ],
+  "MM_NEU_CHOPICALQUI_NORDWESTGRAT_VORGIPFEL_1968|Oberes Lager am Nordwestgrat": [
+   -9.082618,
+   -77.579943,
+   5750
+  ],
+  "MM_NEU_CHOPICALQUI_NORDWESTGRAT_VORGIPFEL_1968|Vorgipfelturm": [
+   -9.08675,
+   -77.576747,
+   6096
+  ],
+  "MM_NEU_CHOPICALQUI_NORDWESTGRAT_1980|Portachuelo de Llanganuco": [
+   -9.05373,
+   -77.589156,
+   4767
+  ],
+  "MM_NEU_CHOPICALQUI_NORDWESTGRAT_1980|Vorgeschobenes Lager am Gletscher": [
+   -9.066031,
+   -77.587516,
+   4950
+  ],
+  "MM_NEU_CHOPICALQUI_NORDWESTGRAT_1980|Lager am Nordwestgrat": [
+   -9.074181,
+   -77.585029,
+   5200
+  ],
+  "MM_NEU_CHOPICALQUI_NORDWESTGRAT_1980|Oberes Lager am Nordwestgrat": [
+   -9.082618,
+   -77.579943,
+   5750
+  ],
+  "MM_NEU_CHOPICALQUI_NORDWESTGRAT_1980|Vorgipfelturm": [
+   -9.08675,
+   -77.576747,
+   6096
+  ],
+  "MM_NEU_CHOPICALQUI_NORDWESTGRAT_1980|Gipfel Chopicalqui": [
+   -9.08876,
+   -77.57472,
+   6354
+  ],
+  "MM_NEU_CHOPICALQUI_WESTNORDWESTSPORN|Basislager Chopicalqui": [
+   -9.06987,
+   -77.5963,
+   4360
+  ],
+  "MM_NEU_CHOPICALQUI_WESTNORDWESTSPORN|Bergschrund am Sporn": [
+   -9.085027,
+   -77.584743,
+   5150
+  ],
+  "MM_NEU_CHOPICALQUI_WESTNORDWESTSPORN|Biwak auf dem Sporn": [
+   -9.087486,
+   -77.578986,
+   5715
+  ],
+  "MM_NEU_CHOPICALQUI_WESTNORDWESTSPORN|Oberes Biwak unter dem Grat": [
+   -9.087159,
+   -77.577213,
+   6000
+  ],
+  "MM_NEU_CHOPICALQUI_WESTNORDWESTSPORN|Gipfel Chopicalqui": [
+   -9.08876,
+   -77.57472,
+   6354
+  ],
+  "MM_NEU_CHOPICALQUI_SUEDWAND_1979|Mátara Gletscher": [
+   -9.107958,
+   -77.574998,
+   4900
+  ],
+  "MM_NEU_CHOPICALQUI_SUEDWAND_1979|Wandfuß Süd": [
+   -9.098574,
+   -77.573021,
+   5200
+  ],
+  "MM_NEU_CHOPICALQUI_SUEDWAND_1979|Biwak an der Eisrinne": [
+   -9.092636,
+   -77.573642,
+   5950
+  ],
+  "MM_NEU_CHOPICALQUI_SUEDWAND_1979|Ausstieg auf den Südostgrat": [
+   -9.091394,
+   -77.573413,
+   6100
+  ],
+  "MM_NEU_CHOPICALQUI_SUEDWAND_1979|Gratvereinigung": [
+   -9.090201,
+   -77.575107,
+   6250
+  ],
+  "MM_NEU_CHOPICALQUI_SUEDWAND_1979|Gipfel Chopicalqui": [
+   -9.08876,
+   -77.57472,
+   6354
+  ],
+  "MM_NEU_CHOPICALQUI_MIRTON_NOVICE_EXTREME|Portachuelo de Llanganuco": [
+   -9.05373,
+   -77.589156,
+   4767
+  ],
+  "MM_NEU_CHOPICALQUI_MIRTON_NOVICE_EXTREME|Gletscher unter dem Nordwestgrat": [
+   -9.070025,
+   -77.585,
+   5100
+  ],
+  "MM_NEU_CHOPICALQUI_MIRTON_NOVICE_EXTREME|Wandmitte unten": [
+   -9.078266,
+   -77.582422,
+   5300
+  ],
+  "MM_NEU_CHOPICALQUI_MIRTON_NOVICE_EXTREME|Ende der Rampe": [
+   -9.08159,
+   -77.580761,
+   5650
+  ],
+  "MM_NEU_CHOPICALQUI_MIRTON_NOVICE_EXTREME|Pfeiler zum Vorgipfel": [
+   -9.084753,
+   -77.578189,
+   5850
+  ],
+  "MM_NEU_CHOPICALQUI_MIRTON_NOVICE_EXTREME|Chopicalqui Norte": [
+   -9.086486,
+   -77.576932,
+   6050
+  ],
+  "MM_NEU_CHOPICALQUI_OSTGRAT_VERSUCH|Basis Ost": [
+   -9.086578,
+   -77.557026,
+   5200
+  ],
+  "MM_NEU_CHOPICALQUI_OSTGRAT_VERSUCH|Beginn des Ostgrats": [
+   -9.085191,
+   -77.561471,
+   5400
+  ],
+  "MM_NEU_CHOPICALQUI_OSTGRAT_VERSUCH|Grat der Schneepilze": [
+   -9.087867,
+   -77.56994,
+   5650
+  ],
+  "MM_NEU_CHOPICALQUI_OSTGRAT_VERSUCH|Umkehrpunkt am Ostgrat": [
+   -9.088167,
+   -77.571919,
+   5940
+  ],
+  "ROUTE_HUANDOY_HUANDOY_NORTE_SOUTH_SLOPES_PLATEAU_ROUTE|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "ROUTE_HUANDOY_HUANDOY_NORTE_SOUTH_SLOPES_PLATEAU_ROUTE|Östliche Rinne": [
+   -9.031427,
+   -77.65017,
+   5000
+  ],
+  "ROUTE_HUANDOY_HUANDOY_NORTE_SOUTH_SLOPES_PLATEAU_ROUTE|Gletscherbecken": [
+   -9.032377,
+   -77.656722,
+   5500
+  ],
+  "ROUTE_HUANDOY_HUANDOY_NORTE_SOUTH_SLOPES_PLATEAU_ROUTE|Südhänge des Nordgipfels": [
+   -9.033822,
+   -77.663646,
+   5950
+  ],
+  "ROUTE_HUANDOY_HUANDOY_NORTE_SOUTH_SLOPES_PLATEAU_ROUTE|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_LEICHTESTER_WEG|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_HUANDOY_LEICHTESTER_WEG|Östliche Rinne": [
+   -9.031427,
+   -77.65017,
+   5000
+  ],
+  "MM_NEU_HUANDOY_LEICHTESTER_WEG|Gletscherbecken": [
+   -9.032377,
+   -77.656722,
+   5500
+  ],
+  "MM_NEU_HUANDOY_LEICHTESTER_WEG|Südhänge des Nordgipfels": [
+   -9.033822,
+   -77.663646,
+   5950
+  ],
+  "MM_NEU_HUANDOY_LEICHTESTER_WEG|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_ABSTIEG|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_HUANDOY_ABSTIEG|Östliche Rinne": [
+   -9.031427,
+   -77.65017,
+   5000
+  ],
+  "MM_NEU_HUANDOY_ABSTIEG|Gletscherbecken": [
+   -9.032377,
+   -77.656722,
+   5500
+  ],
+  "MM_NEU_HUANDOY_ABSTIEG|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_NORDWEST_1954|Laguna Parón": [
+   -8.997924,
+   -77.684825,
+   4341
+  ],
+  "MM_NEU_HUANDOY_NORDWEST_1954|Moräne unter der Nordwestwand": [
+   -9.012,
+   -77.673,
+   4662
+  ],
+  "MM_NEU_HUANDOY_NORDWEST_1954|Wandfuß Nordwest": [
+   -9.022887,
+   -77.673961,
+   5200
+  ],
+  "MM_NEU_HUANDOY_NORDWEST_1954|Linke Rippe": [
+   -9.026025,
+   -77.669277,
+   5700
+  ],
+  "MM_NEU_HUANDOY_NORDWEST_1954|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_SCHWEIZER_1959|Laguna Parón": [
+   -8.997924,
+   -77.684825,
+   4341
+  ],
+  "MM_NEU_HUANDOY_SCHWEIZER_1959|Moräne unter der Nordwestwand": [
+   -9.012,
+   -77.673,
+   4662
+  ],
+  "MM_NEU_HUANDOY_SCHWEIZER_1959|Wandfuß Nordwest": [
+   -9.022887,
+   -77.673961,
+   5200
+  ],
+  "MM_NEU_HUANDOY_SCHWEIZER_1959|Rechter Wandteil": [
+   -9.027904,
+   -77.670089,
+   5800
+  ],
+  "MM_NEU_HUANDOY_SCHWEIZER_1959|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_MEXIKANER_1985|Laguna Parón": [
+   -8.997924,
+   -77.684825,
+   4341
+  ],
+  "MM_NEU_HUANDOY_MEXIKANER_1985|Moräne unter der Nordwestwand": [
+   -9.012,
+   -77.673,
+   4662
+  ],
+  "MM_NEU_HUANDOY_MEXIKANER_1985|Wandfuß Nordwest": [
+   -9.022887,
+   -77.673961,
+   5200
+  ],
+  "MM_NEU_HUANDOY_MEXIKANER_1985|Wandmitte": [
+   -9.027039,
+   -77.669863,
+   5750
+  ],
+  "MM_NEU_HUANDOY_MEXIKANER_1985|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_AMERIKANER_BRITEN_1985|Laguna Parón": [
+   -8.997924,
+   -77.684825,
+   4341
+  ],
+  "MM_NEU_HUANDOY_AMERIKANER_BRITEN_1985|Moräne unter der Nordwestwand": [
+   -9.012,
+   -77.673,
+   4662
+  ],
+  "MM_NEU_HUANDOY_AMERIKANER_BRITEN_1985|Wandfuß Nordwest": [
+   -9.022887,
+   -77.673961,
+   5200
+  ],
+  "MM_NEU_HUANDOY_AMERIKANER_BRITEN_1985|Linker Wandteil": [
+   -9.026845,
+   -77.669478,
+   5780
+  ],
+  "MM_NEU_HUANDOY_AMERIKANER_BRITEN_1985|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_HEALD_2017|Laguna Parón": [
+   -8.997924,
+   -77.684825,
+   4341
+  ],
+  "MM_NEU_HUANDOY_HEALD_2017|Moräne unter der Nordwestwand": [
+   -9.012,
+   -77.673,
+   4662
+  ],
+  "MM_NEU_HUANDOY_HEALD_2017|Wandfuß Nordwest": [
+   -9.022887,
+   -77.673961,
+   5200
+  ],
+  "MM_NEU_HUANDOY_HEALD_2017|Durchschlupf durch die Seracs": [
+   -9.026685,
+   -77.66869,
+   5850
+  ],
+  "MM_NEU_HUANDOY_HEALD_2017|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_NORDAMERIKANER_1971|Laguna Parón": [
+   -8.997924,
+   -77.684825,
+   4341
+  ],
+  "MM_NEU_HUANDOY_NORDAMERIKANER_1971|Moräne unter der Nordwestwand": [
+   -9.012,
+   -77.673,
+   4662
+  ],
+  "MM_NEU_HUANDOY_NORDAMERIKANER_1971|Wandfuß Nord": [
+   -9.020869,
+   -77.666267,
+   5200
+  ],
+  "MM_NEU_HUANDOY_NORDAMERIKANER_1971|Wandmitte Nord": [
+   -9.023877,
+   -77.665543,
+   5750
+  ],
+  "MM_NEU_HUANDOY_NORDAMERIKANER_1971|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_SLOWENEN_1987|Laguna Parón": [
+   -8.997924,
+   -77.684825,
+   4341
+  ],
+  "MM_NEU_HUANDOY_SLOWENEN_1987|Moräne unter der Nordwestwand": [
+   -9.012,
+   -77.673,
+   4662
+  ],
+  "MM_NEU_HUANDOY_SLOWENEN_1987|Wandfuß Nord": [
+   -9.020869,
+   -77.666267,
+   5200
+  ],
+  "MM_NEU_HUANDOY_SLOWENEN_1987|Große Verschneidung": [
+   -9.024323,
+   -77.667433,
+   5700
+  ],
+  "MM_NEU_HUANDOY_SLOWENEN_1987|Ausstieg der Verschneidung": [
+   -9.026295,
+   -77.666865,
+   6100
+  ],
+  "MM_NEU_HUANDOY_SLOWENEN_1987|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_ROURKE_VARIANTE|Laguna Parón": [
+   -8.997924,
+   -77.684825,
+   4341
+  ],
+  "MM_NEU_HUANDOY_ROURKE_VARIANTE|Moräne unter der Nordwestwand": [
+   -9.012,
+   -77.673,
+   4662
+  ],
+  "MM_NEU_HUANDOY_ROURKE_VARIANTE|Wandfuß Nordwest": [
+   -9.022887,
+   -77.673961,
+   5200
+  ],
+  "MM_NEU_HUANDOY_ROURKE_VARIANTE|Felsstrebe": [
+   -9.025029,
+   -77.668166,
+   5700
+  ],
+  "MM_NEU_HUANDOY_ROURKE_VARIANTE|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_POLEN_1976|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_HUANDOY_POLEN_1976|Östliche Rinne": [
+   -9.031427,
+   -77.65017,
+   5000
+  ],
+  "MM_NEU_HUANDOY_POLEN_1976|Wandfuß Ost": [
+   -9.031386,
+   -77.657812,
+   5550
+  ],
+  "MM_NEU_HUANDOY_POLEN_1976|Mitte der Ostwand": [
+   -9.029686,
+   -77.661628,
+   5950
+  ],
+  "MM_NEU_HUANDOY_POLEN_1976|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_HOLECEK_GROH_2019|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_HUANDOY_HOLECEK_GROH_2019|Östliche Rinne": [
+   -9.031427,
+   -77.65017,
+   5000
+  ],
+  "MM_NEU_HUANDOY_HOLECEK_GROH_2019|Wandfuß Ostwand Mitte": [
+   -9.02745,
+   -77.657319,
+   5520
+  ],
+  "MM_NEU_HUANDOY_HOLECEK_GROH_2019|Mittlere Ostwand": [
+   -9.027663,
+   -77.661503,
+   5900
+  ],
+  "MM_NEU_HUANDOY_HOLECEK_GROH_2019|Oberer Aufschwung": [
+   -9.027985,
+   -77.663477,
+   6200
+  ],
+  "MM_NEU_HUANDOY_HOLECEK_GROH_2019|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "MM_NEU_HUANDOY_NORDOSTWAND_ORTAS|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_HUANDOY_NORDOSTWAND_ORTAS|Rinne zum Nordsattel": [
+   -9.024051,
+   -77.653458,
+   5400
+  ],
+  "MM_NEU_HUANDOY_NORDOSTWAND_ORTAS|Sattel Nord Ost": [
+   -9.025839,
+   -77.660673,
+   5765
+  ],
+  "MM_NEU_HUANDOY_NORDOSTWAND_ORTAS|Biwak unter dem Gipfel": [
+   -9.027509,
+   -77.664349,
+   6300
+  ],
+  "MM_NEU_HUANDOY_NORDOSTWAND_ORTAS|Gipfel Huandoy Norte": [
+   -9.0282,
+   -77.66519,
+   6395
+  ],
+  "ROUTE_HUANDOY_HUANDOY_ESTE_NORTHEAST_FACE_SIRI_STECK|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "ROUTE_HUANDOY_HUANDOY_ESTE_NORTHEAST_FACE_SIRI_STECK|Wandfuß Nordost": [
+   -9.015466,
+   -77.651352,
+   5450
+  ],
+  "ROUTE_HUANDOY_HUANDOY_ESTE_NORTHEAST_FACE_SIRI_STECK|Mitte der Nordostwand": [
+   -9.017201,
+   -77.653627,
+   5750
+  ],
+  "ROUTE_HUANDOY_HUANDOY_ESTE_NORTHEAST_FACE_SIRI_STECK|Huandoy Este": [
+   -9.019452,
+   -77.656717,
+   6070
+  ],
+  "ROUTE_HUANDOY_HUANDOY_ESTE_NORTH_RIDGE_HOESSLY_HOYT|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "ROUTE_HUANDOY_HUANDOY_ESTE_NORTH_RIDGE_HOESSLY_HOYT|Sattel Pisco Huandoy Este": [
+   -9.014576,
+   -77.646449,
+   5324
+  ],
+  "ROUTE_HUANDOY_HUANDOY_ESTE_NORTH_RIDGE_HOESSLY_HOYT|Brüchige Felsen am Nordgrat": [
+   -9.016803,
+   -77.652953,
+   5650
+  ],
+  "ROUTE_HUANDOY_HUANDOY_ESTE_NORTH_RIDGE_HOESSLY_HOYT|Scharfer Schneegrat": [
+   -9.017536,
+   -77.654518,
+   5850
+  ],
+  "ROUTE_HUANDOY_HUANDOY_ESTE_NORTH_RIDGE_HOESSLY_HOYT|Huandoy Este": [
+   -9.019452,
+   -77.656717,
+   6070
+  ],
+  "MM_NEU_HUANDOY_ESTE_NORDOSTGRAT_1975|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_HUANDOY_ESTE_NORDOSTGRAT_1975|Sattel Pisco Huandoy Este": [
+   -9.014576,
+   -77.646449,
+   5324
+  ],
+  "MM_NEU_HUANDOY_ESTE_NORDOSTGRAT_1975|Unterer Nordostgrat": [
+   -9.016756,
+   -77.651982,
+   5600
+  ],
+  "MM_NEU_HUANDOY_ESTE_NORDOSTGRAT_1975|Oberer Nordostgrat": [
+   -9.018621,
+   -77.654831,
+   5900
+  ],
+  "MM_NEU_HUANDOY_ESTE_NORDOSTGRAT_1975|Huandoy Este": [
+   -9.019452,
+   -77.656717,
+   6070
+  ],
+  "MM_NEU_HUANDOY_ESTE_OSTGRAT_1975|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_HUANDOY_ESTE_OSTGRAT_1975|Fuß des Ostgrats": [
+   -9.020689,
+   -77.650302,
+   5300
+  ],
+  "MM_NEU_HUANDOY_ESTE_OSTGRAT_1975|Biwak am Ostgrat": [
+   -9.019483,
+   -77.654775,
+   5870
+  ],
+  "MM_NEU_HUANDOY_ESTE_OSTGRAT_1975|Huandoy Este": [
+   -9.019452,
+   -77.656717,
+   6070
+  ],
+  "MM_NEU_HUANDOY_ESTE_NORDWAND_1985|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_HUANDOY_ESTE_NORDWAND_1985|Sattel Pisco Huandoy Este": [
+   -9.014576,
+   -77.646449,
+   5324
+  ],
+  "MM_NEU_HUANDOY_ESTE_NORDWAND_1985|Wandfuß Nordwand": [
+   -9.013811,
+   -77.654838,
+   5500
+  ],
+  "MM_NEU_HUANDOY_ESTE_NORDWAND_1985|Mitte der Nordwand": [
+   -9.016432,
+   -77.655663,
+   5800
+  ],
+  "MM_NEU_HUANDOY_ESTE_NORDWAND_1985|Huandoy Este": [
+   -9.019452,
+   -77.656717,
+   6070
+  ],
+  "MM_NEU_HUANDOY_ESTE_SUDOR_PERUANO|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_HUANDOY_ESTE_SUDOR_PERUANO|Einstieg Sudor Peruano": [
+   -9.019613,
+   -77.652673,
+   5590
+  ],
+  "MM_NEU_HUANDOY_ESTE_SUDOR_PERUANO|Gemischte Schlüsselstelle": [
+   -9.019441,
+   -77.654579,
+   5850
+  ],
+  "MM_NEU_HUANDOY_ESTE_SUDOR_PERUANO|Huandoy Este": [
+   -9.019452,
+   -77.656717,
+   6070
+  ],
+  "ROUTE_HUANDOY_HUANDOY_OESTE_NORTHEAST_RIDGE|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "ROUTE_HUANDOY_HUANDOY_OESTE_NORTHEAST_RIDGE|Östliche Rinne": [
+   -9.031427,
+   -77.65017,
+   5000
+  ],
+  "ROUTE_HUANDOY_HUANDOY_OESTE_NORTHEAST_RIDGE|Schneeplattform": [
+   -9.0318,
+   -77.6572,
+   5517
+  ],
+  "ROUTE_HUANDOY_HUANDOY_OESTE_NORTHEAST_RIDGE|Plateaulager": [
+   -9.032564,
+   -77.661324,
+   5850
+  ],
+  "ROUTE_HUANDOY_HUANDOY_OESTE_NORTHEAST_RIDGE|Hang unter dem Westgipfel": [
+   -9.03423,
+   -77.667273,
+   6100
+  ],
+  "ROUTE_HUANDOY_HUANDOY_OESTE_NORTHEAST_RIDGE|Huandoy Oeste": [
+   -9.03512,
+   -77.67042,
+   6356
+  ],
+  "ROUTE_HUANDOY_HUANDOY_SUR_NORTHWEST_FACE|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "ROUTE_HUANDOY_HUANDOY_SUR_NORTHWEST_FACE|Östliche Rinne": [
+   -9.031427,
+   -77.65017,
+   5000
+  ],
+  "ROUTE_HUANDOY_HUANDOY_SUR_NORTHWEST_FACE|Gletscherbecken": [
+   -9.03,
+   -77.657,
+   5500
+  ],
+  "ROUTE_HUANDOY_HUANDOY_SUR_NORTHWEST_FACE|Sattel Nord Süd": [
+   -9.037678,
+   -77.658003,
+   5800
+  ],
+  "ROUTE_HUANDOY_HUANDOY_SUR_NORTHWEST_FACE|Nordwestflanke": [
+   -9.039362,
+   -77.657847,
+   5950
+  ],
+  "ROUTE_HUANDOY_HUANDOY_SUR_NORTHWEST_FACE|Huandoy Sur": [
+   -9.04164,
+   -77.65674,
+   6160
+  ],
+  "MM_NEU_HUANDOY_SUR_WEST_1964|Lager westlich": [
+   -9.049861,
+   -77.674847,
+   4900
+  ],
+  "MM_NEU_HUANDOY_SUR_WEST_1964|Rinne zum Hängegletscher": [
+   -9.044826,
+   -77.66382,
+   5300
+  ],
+  "MM_NEU_HUANDOY_SUR_WEST_1964|Westschulter": [
+   -9.042581,
+   -77.660532,
+   5750
+  ],
+  "MM_NEU_HUANDOY_SUR_WEST_1964|Huandoy Sur": [
+   -9.04164,
+   -77.65674,
+   6160
+  ],
+  "MM_NEU_HUANDOY_SUR_SUED_1972|Llanganuco": [
+   -9.07,
+   -77.655,
+   4613
+  ],
+  "MM_NEU_HUANDOY_SUR_SUED_1972|Lager 1 unter der Südwand": [
+   -9.055053,
+   -77.656706,
+   4980
+  ],
+  "MM_NEU_HUANDOY_SUR_SUED_1972|Wandfuß Süd": [
+   -9.045815,
+   -77.654672,
+   5230
+  ],
+  "MM_NEU_HUANDOY_SUR_SUED_1972|Stufe im Ostgrat": [
+   -9.04318,
+   -77.654013,
+   5750
+  ],
+  "MM_NEU_HUANDOY_SUR_SUED_1972|Huandoy Sur": [
+   -9.04164,
+   -77.65674,
+   6160
+  ],
+  "MM_NEU_HUANDOY_SUR_JAPANER_1976|Llanganuco": [
+   -9.07,
+   -77.655,
+   4613
+  ],
+  "MM_NEU_HUANDOY_SUR_JAPANER_1976|Lager 1 unter der Südwand": [
+   -9.055053,
+   -77.656706,
+   4980
+  ],
+  "MM_NEU_HUANDOY_SUR_JAPANER_1976|Wandfuß Süd": [
+   -9.046783,
+   -77.655996,
+   5230
+  ],
+  "MM_NEU_HUANDOY_SUR_JAPANER_1976|Untere Felswand": [
+   -9.043744,
+   -77.65621,
+   5700
+  ],
+  "MM_NEU_HUANDOY_SUR_JAPANER_1976|Oberes Gemischtgelände": [
+   -9.042888,
+   -77.656339,
+   5960
+  ],
+  "MM_NEU_HUANDOY_SUR_JAPANER_1976|Huandoy Sur": [
+   -9.04164,
+   -77.65674,
+   6160
+  ],
+  "MM_NEU_HUANDOY_SUR_CASAROTTO_1976|Llanganuco": [
+   -9.07,
+   -77.655,
+   4613
+  ],
+  "MM_NEU_HUANDOY_SUR_CASAROTTO_1976|Lager 1 unter der Südwand": [
+   -9.055053,
+   -77.656706,
+   4980
+  ],
+  "MM_NEU_HUANDOY_SUR_CASAROTTO_1976|Wandfuß Süd": [
+   -9.049337,
+   -77.658557,
+   5230
+  ],
+  "MM_NEU_HUANDOY_SUR_CASAROTTO_1976|Wandpfeiler links": [
+   -9.044747,
+   -77.658598,
+   5700
+  ],
+  "MM_NEU_HUANDOY_SUR_CASAROTTO_1976|Anschluss an den Südwestgrat": [
+   -9.042829,
+   -77.658399,
+   5960
+  ],
+  "MM_NEU_HUANDOY_SUR_CASAROTTO_1976|Huandoy Sur": [
+   -9.04164,
+   -77.65674,
+   6160
+  ],
+  "MM_NEU_HUANDOY_SUR_DESMAISON_1976|Llanganuco": [
+   -9.07,
+   -77.655,
+   4613
+  ],
+  "MM_NEU_HUANDOY_SUR_DESMAISON_1976|Lager 1 unter der Südwand": [
+   -9.055053,
+   -77.656706,
+   4980
+  ],
+  "MM_NEU_HUANDOY_SUR_DESMAISON_1976|Wandfuß Süd": [
+   -9.048367,
+   -77.656998,
+   5230
+  ],
+  "MM_NEU_HUANDOY_SUR_DESMAISON_1976|Granitwand": [
+   -9.044018,
+   -77.657022,
+   5700
+  ],
+  "MM_NEU_HUANDOY_SUR_DESMAISON_1976|Gemischte Gipfelwand": [
+   -9.04275,
+   -77.65695,
+   5960
+  ],
+  "MM_NEU_HUANDOY_SUR_DESMAISON_1976|Huandoy Sur": [
+   -9.04164,
+   -77.65674,
+   6160
+  ],
+  "MM_NEU_HUANDOY_SUR_CRISIS_2002|Llanganuco": [
+   -9.07,
+   -77.655,
+   4613
+  ],
+  "MM_NEU_HUANDOY_SUR_CRISIS_2002|Lager 1 unter der Südwand": [
+   -9.055053,
+   -77.656706,
+   4980
+  ],
+  "MM_NEU_HUANDOY_SUR_CRISIS_2002|Wandfuß Süd": [
+   -9.055111,
+   -77.662017,
+   5230
+  ],
+  "MM_NEU_HUANDOY_SUR_CRISIS_2002|Überhängende Granitwand": [
+   -9.044979,
+   -77.659452,
+   5700
+  ],
+  "MM_NEU_HUANDOY_SUR_CRISIS_2002|Mixedgelände der Route von 1976": [
+   -9.042849,
+   -77.658496,
+   5960
+  ],
+  "MM_NEU_HUANDOY_SUR_CRISIS_2002|Huandoy Sur": [
+   -9.04164,
+   -77.65674,
+   6160
+  ],
+  "MM_NEU_HUANDOY_SUR_TURNER_2006|Llanganuco": [
+   -9.07,
+   -77.655,
+   4613
+  ],
+  "MM_NEU_HUANDOY_SUR_TURNER_2006|Basislager Südost": [
+   -9.053362,
+   -77.653148,
+   4900
+  ],
+  "MM_NEU_HUANDOY_SUR_TURNER_2006|Fuß des Südostsporns": [
+   -9.048654,
+   -77.654477,
+   5150
+  ],
+  "MM_NEU_HUANDOY_SUR_TURNER_2006|Südwestlicher Gipfelgrat": [
+   -9.042494,
+   -77.656704,
+   6060
+  ],
+  "MM_NEU_HUANDOY_SUR_NORDOST_1978|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_HUANDOY_SUR_NORDOST_1978|Moräne unter der Nordostwand": [
+   -9.034697,
+   -77.64783,
+   5050
+  ],
+  "MM_NEU_HUANDOY_SUR_NORDOST_1978|Wandfuß Nordost Mitte": [
+   -9.037907,
+   -77.65046,
+   5350
+  ],
+  "MM_NEU_HUANDOY_SUR_NORDOST_1978|Wandmitte Nordost": [
+   -9.04006,
+   -77.653828,
+   5800
+  ],
+  "MM_NEU_HUANDOY_SUR_NORDOST_1978|Huandoy Sur": [
+   -9.04164,
+   -77.65674,
+   6160
+  ],
+  "MM_NEU_HUANDOY_SUR_NO_FIESTA_2001|Campo Morrena": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_HUANDOY_SUR_NO_FIESTA_2001|Moräne unter der Nordostwand": [
+   -9.034697,
+   -77.64783,
+   5050
+  ],
+  "MM_NEU_HUANDOY_SUR_NO_FIESTA_2001|Wandfuß rechts": [
+   -9.036805,
+   -77.650913,
+   5300
+  ],
+  "MM_NEU_HUANDOY_SUR_NO_FIESTA_2001|Fels und Eis": [
+   -9.039356,
+   -77.65441,
+   5750
+  ],
+  "MM_NEU_HUANDOY_SUR_NO_FIESTA_2001|Huandoy Sur": [
+   -9.04164,
+   -77.65674,
+   6160
+  ],
+  "MM_NEU_HUANDOY_SUR_SUEDWESTGRAT_1989|Llanganuco": [
+   -9.07,
+   -77.655,
+   4613
+  ],
+  "MM_NEU_HUANDOY_SUR_SUEDWESTGRAT_1989|Lager Südwest": [
+   -9.054,
+   -77.668,
+   4900
+  ],
+  "MM_NEU_HUANDOY_SUR_SUEDWESTGRAT_1989|Fuß des Südwestgrats": [
+   -9.047511,
+   -77.663768,
+   5300
+  ],
+  "MM_NEU_HUANDOY_SUR_SUEDWESTGRAT_1989|Mitte des Südwestgrats": [
+   -9.044344,
+   -77.659975,
+   5750
+  ],
+  "MM_NEU_HUANDOY_SUR_SUEDWESTGRAT_1989|Huandoy Sur": [
+   -9.04164,
+   -77.65674,
+   6160
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA|Musho": [
+   -9.16973,
+   -77.67253,
+   3024
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA|Basislager Musho-Seite": [
+   -9.13393,
+   -77.64676,
+   4200
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA|Refugio Huascarán": [
+   -9.13877,
+   -77.63538,
+   4620
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA|Moränenlager": [
+   -9.13912,
+   -77.63122,
+   4750
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA|Lager 1": [
+   -9.128135,
+   -77.621877,
+   5320
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA|Lager 2 unter der Garganta": [
+   -9.11733,
+   -77.61756,
+   5850
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA|Garganta": [
+   -9.11456,
+   -77.61402,
+   6010
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA|Nordwestflanke": [
+   -9.11584,
+   -77.61024,
+   6347
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA|Gipfel Huascarán Sur": [
+   -9.12071,
+   -77.60505,
+   6768
+  ],
+  "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG|Musho": [
+   -9.16973,
+   -77.67253,
+   3024
+  ],
+  "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG|Basislager Musho-Seite": [
+   -9.13393,
+   -77.64676,
+   4200
+  ],
+  "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG|Refugio Huascarán": [
+   -9.13877,
+   -77.63538,
+   4620
+  ],
+  "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG|Moränenlager": [
+   -9.13912,
+   -77.63122,
+   4750
+  ],
+  "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG|Lager 1": [
+   -9.128135,
+   -77.621877,
+   5320
+  ],
+  "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG|Lager 2 unter der Garganta": [
+   -9.11733,
+   -77.61756,
+   5850
+  ],
+  "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG|Garganta": [
+   -9.11456,
+   -77.61402,
+   6010
+  ],
+  "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG|Nordwestflanke": [
+   -9.11584,
+   -77.61024,
+   6347
+  ],
+  "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG|Gipfel Huascarán Sur": [
+   -9.12071,
+   -77.60505,
+   6768
+  ],
+  "MM_NEU_HUASCARAN_SUR_ABSTIEG|Musho": [
+   -9.16973,
+   -77.67253,
+   3024
+  ],
+  "MM_NEU_HUASCARAN_SUR_ABSTIEG|Basislager Musho-Seite": [
+   -9.13393,
+   -77.64676,
+   4200
+  ],
+  "MM_NEU_HUASCARAN_SUR_ABSTIEG|Refugio Huascarán": [
+   -9.13877,
+   -77.63538,
+   4620
+  ],
+  "MM_NEU_HUASCARAN_SUR_ABSTIEG|Moränenlager": [
+   -9.13912,
+   -77.63122,
+   4750
+  ],
+  "MM_NEU_HUASCARAN_SUR_ABSTIEG|Lager 1": [
+   -9.128135,
+   -77.621877,
+   5320
+  ],
+  "MM_NEU_HUASCARAN_SUR_ABSTIEG|Lager 2 unter der Garganta": [
+   -9.11733,
+   -77.61756,
+   5850
+  ],
+  "MM_NEU_HUASCARAN_SUR_ABSTIEG|Garganta": [
+   -9.11456,
+   -77.61402,
+   6010
+  ],
+  "MM_NEU_HUASCARAN_SUR_ABSTIEG|Nordwestflanke": [
+   -9.11584,
+   -77.61024,
+   6347
+  ],
+  "MM_NEU_HUASCARAN_SUR_ABSTIEG|Gipfel Huascarán Sur": [
+   -9.12071,
+   -77.60505,
+   6768
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTHEAST_SPANISH_RIDGE|Basislager zwischen Huascarán und Chopicalqui": [
+   -9.0991,
+   -77.58884,
+   5427
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTHEAST_SPANISH_RIDGE|Sattel zum Chopicalqui": [
+   -9.102052,
+   -77.59223,
+   5600
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTHEAST_SPANISH_RIDGE|Nordostgrat unten": [
+   -9.10368,
+   -77.59712,
+   6065
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTHEAST_SPANISH_RIDGE|Nordostgrat": [
+   -9.107771,
+   -77.601272,
+   6175
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTHEAST_SPANISH_RIDGE|Gratschulter": [
+   -9.110679,
+   -77.602901,
+   6517
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTHEAST_SPANISH_RIDGE|Oberer Nordostgrat": [
+   -9.117782,
+   -77.604483,
+   6594
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTHEAST_SPANISH_RIDGE|Gipfel Huascarán Sur": [
+   -9.12071,
+   -77.60505,
+   6768
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_SHIELD_ROUTE|Musho": [
+   -9.16973,
+   -77.67253,
+   3024
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_SHIELD_ROUTE|Basislager Musho-Seite": [
+   -9.13393,
+   -77.64676,
+   4200
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_SHIELD_ROUTE|Refugio Huascarán": [
+   -9.13877,
+   -77.63538,
+   4620
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_SHIELD_ROUTE|Lager 1": [
+   -9.128135,
+   -77.621877,
+   5320
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_SHIELD_ROUTE|Lager in der Canaleta": [
+   -9.124,
+   -77.6184,
+   5650
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_SHIELD_ROUTE|Fuß der Schildkante": [
+   -9.11739,
+   -77.61827,
+   5800
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_SHIELD_ROUTE|Schildkante": [
+   -9.117732,
+   -77.615446,
+   6000
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_SHIELD_ROUTE|Oberes Ende des Schilds": [
+   -9.118511,
+   -77.612597,
+   6250
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_SHIELD_ROUTE|Schulter über dem Schild": [
+   -9.119281,
+   -77.609792,
+   6485
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_SHIELD_ROUTE|Gipfel Huascarán Sur": [
+   -9.12071,
+   -77.60505,
+   6768
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_DIRECT_LOMO_FINO|Musho": [
+   -9.16973,
+   -77.67253,
+   3024
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_DIRECT_LOMO_FINO|Basislager Musho-Seite": [
+   -9.13393,
+   -77.64676,
+   4200
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_DIRECT_LOMO_FINO|Refugio Huascarán": [
+   -9.13877,
+   -77.63538,
+   4620
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_DIRECT_LOMO_FINO|Lager 1": [
+   -9.128135,
+   -77.621877,
+   5320
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_DIRECT_LOMO_FINO|Lager in der Canaleta": [
+   -9.124,
+   -77.6184,
+   5650
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_DIRECT_LOMO_FINO|Fuß rechts am Schild": [
+   -9.12396,
+   -77.61634,
+   5800
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_DIRECT_LOMO_FINO|Mitte der Wand": [
+   -9.122661,
+   -77.614346,
+   6077
+  ],
+  "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_DIRECT_LOMO_FINO|Ausstieg rechts der Schildspitze": [
+   -9.121843,
+   -77.611265,
+   6400
+  ],
+  "MM_NEU_HUASCARAN_SUR_OSTWAND_DIREKT_1972|Basislager Ulta": [
+   -9.122754,
+   -77.552737,
+   4300
+  ],
+  "MM_NEU_HUASCARAN_SUR_OSTWAND_DIREKT_1972|Lager 1 an der Moräne": [
+   -9.11826,
+   -77.58569,
+   5100
+  ],
+  "MM_NEU_HUASCARAN_SUR_OSTWAND_DIREKT_1972|Lager 2 in der Spalte (Eispalast)": [
+   -9.119387,
+   -77.59827,
+   5700
+  ],
+  "MM_NEU_HUASCARAN_SUR_OSTWAND_DIREKT_1972|Ende der Eiswand": [
+   -9.119754,
+   -77.601308,
+   6300
+  ],
+  "MM_NEU_HUASCARAN_SUR_OSTWAND_DIREKT_1972|Ausstieg aufs Gipfelplateau": [
+   -9.120042,
+   -77.603916,
+   6650
+  ],
+  "MM_NEU_HUASCARAN_SUR_OSTWAND_DIREKT_1972|Gipfel Huascarán Sur": [
+   -9.12071,
+   -77.60505,
+   6768
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_ANZUS_ROUTE|Basislager Ulta Süd": [
+   -9.1444,
+   -77.5642,
+   4400
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_ANZUS_ROUTE|Gletscher unter der Südostseite": [
+   -9.1374,
+   -77.57354,
+   5000
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_ANZUS_ROUTE|Fuß des linken Wandteils": [
+   -9.12739,
+   -77.5926,
+   5600
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_ANZUS_ROUTE|Wandmitte": [
+   -9.126054,
+   -77.595141,
+   5900
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_ANZUS_ROUTE|Oberer Wandteil": [
+   -9.123962,
+   -77.599025,
+   6270
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_ANZUS_ROUTE|Ausstieg zum Gipfelplateau": [
+   -9.121696,
+   -77.603261,
+   6650
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_ANZUS_ROUTE|Gipfel Huascarán Sur": [
+   -9.12071,
+   -77.60505,
+   6768
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_CAMINO_DEL_ENFERMO|Basislager Ulta": [
+   -9.122754,
+   -77.552737,
+   4300
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_CAMINO_DEL_ENFERMO|Lager 1 an der Moräne": [
+   -9.11826,
+   -77.58569,
+   5100
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_CAMINO_DEL_ENFERMO|Fuß des rechten Wandteils": [
+   -9.11546,
+   -77.594834,
+   5500
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_CAMINO_DEL_ENFERMO|Rechter Wandteil": [
+   -9.117801,
+   -77.600127,
+   5943
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_CAMINO_DEL_ENFERMO|Ausstieg rechts oben": [
+   -9.118941,
+   -77.602807,
+   6470
+  ],
+  "ROUTE_HUASCAR_N_SUR_EAST_FACE_CAMINO_DEL_ENFERMO|Gipfel Huascarán Sur": [
+   -9.12071,
+   -77.60505,
+   6768
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTH_NORTHEAST_FACE_TURBERA|Lager 1": [
+   -9.128135,
+   -77.621877,
+   5320
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTH_NORTHEAST_FACE_TURBERA|Wandfuß unter der Nordnordostwand": [
+   -9.10256,
+   -77.60653,
+   5500
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTH_NORTHEAST_FACE_TURBERA|Große Schneefelder": [
+   -9.105476,
+   -77.606347,
+   5867
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTH_NORTHEAST_FACE_TURBERA|Felsstufen neben dem Hängegletscher": [
+   -9.110633,
+   -77.606394,
+   6284
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTH_NORTHEAST_FACE_TURBERA|Nahe dem Nordostgrat": [
+   -9.116417,
+   -77.605935,
+   6591
+  ],
+  "ROUTE_HUASCAR_N_SUR_NORTH_NORTHEAST_FACE_TURBERA|Gipfel Huascarán Sur": [
+   -9.12071,
+   -77.60505,
+   6768
+  ],
+  "MM_NEU_HUASCARAN_SUR_SUEDOSTGRAT_1971|Basislager Matara-Seite": [
+   -9.1444,
+   -77.5642,
+   4400
+  ],
+  "MM_NEU_HUASCARAN_SUR_SUEDOSTGRAT_1971|Biwak unter dem Südostgrat": [
+   -9.136,
+   -77.579,
+   5200
+  ],
+  "MM_NEU_HUASCARAN_SUR_SUEDOSTGRAT_1971|Lager am Grat": [
+   -9.136,
+   -77.5834,
+   5600
+  ],
+  "MM_NEU_HUASCARAN_SUR_SUEDOSTGRAT_1971|Südostgrat": [
+   -9.132583,
+   -77.593814,
+   6340
+  ],
+  "MM_NEU_HUASCARAN_SUR_SUEDOSTGRAT_1971|Oberer Südostgrat": [
+   -9.126505,
+   -77.59918,
+   6500
+  ],
+  "MM_NEU_HUASCARAN_SUR_SUEDOSTGRAT_1971|Grat unter dem höchsten Punkt": [
+   -9.123023,
+   -77.603716,
+   6677
+  ],
+  "MM_NEU_HUASCARAN_SUR_SUEDOSTGRAT_1971|Gipfel Huascarán Sur": [
+   -9.12071,
+   -77.60505,
+   6768
+  ],
+  "MM_NEU_HUASCARAN_SUR_SUEDWESTGRAT_VERSUCH|Basislager über Carhuaz": [
+   -9.15024,
+   -77.63459,
+   4300
+  ],
+  "MM_NEU_HUASCARAN_SUR_SUEDWESTGRAT_VERSUCH|Lager 1 am Grat": [
+   -9.13543,
+   -77.61958,
+   5200
+  ],
+  "MM_NEU_HUASCARAN_SUR_SUEDWESTGRAT_VERSUCH|Lager 2 über dem Steilstück": [
+   -9.127754,
+   -77.613164,
+   5850
+  ],
+  "MM_NEU_HUASCARAN_SUR_SUEDWESTGRAT_VERSUCH|Kopf des Südpfeilers": [
+   -9.123813,
+   -77.609129,
+   6300
+  ],
+  "ROUTE_PISCO_STANDARD_GLACIER_NORMAL_ROUTE|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "ROUTE_PISCO_STANDARD_GLACIER_NORMAL_ROUTE|Moränenlager": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "ROUTE_PISCO_STANDARD_GLACIER_NORMAL_ROUTE|Sattel Pisco Huandoy Este": [
+   -9.0143,
+   -77.646,
+   5324
+  ],
+  "ROUTE_PISCO_STANDARD_GLACIER_NORMAL_ROUTE|Unterer Südwestrücken": [
+   -9.013546,
+   -77.640207,
+   5380
+  ],
+  "ROUTE_PISCO_STANDARD_GLACIER_NORMAL_ROUTE|Spaltenzone am Rücken": [
+   -9.012958,
+   -77.637808,
+   5520
+  ],
+  "ROUTE_PISCO_STANDARD_GLACIER_NORMAL_ROUTE|Eiswand unter dem Gipfelkamm": [
+   -9.011321,
+   -77.634928,
+   5680
+  ],
+  "ROUTE_PISCO_STANDARD_GLACIER_NORMAL_ROUTE|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_LEICHTESTER_WEG|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_LEICHTESTER_WEG|Moränenlager": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_PISCO_LEICHTESTER_WEG|Sattel Pisco Huandoy Este": [
+   -9.0143,
+   -77.646,
+   5324
+  ],
+  "MM_NEU_PISCO_LEICHTESTER_WEG|Unterer Südwestrücken": [
+   -9.013546,
+   -77.640207,
+   5380
+  ],
+  "MM_NEU_PISCO_LEICHTESTER_WEG|Spaltenzone am Rücken": [
+   -9.012958,
+   -77.637808,
+   5520
+  ],
+  "MM_NEU_PISCO_LEICHTESTER_WEG|Eiswand unter dem Gipfelkamm": [
+   -9.011321,
+   -77.634928,
+   5680
+  ],
+  "MM_NEU_PISCO_LEICHTESTER_WEG|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_ABSTIEG|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_ABSTIEG|Moränenlager": [
+   -9.02319,
+   -77.64179,
+   4935
+  ],
+  "MM_NEU_PISCO_ABSTIEG|Sattel Pisco Huandoy Este": [
+   -9.0143,
+   -77.646,
+   5324
+  ],
+  "MM_NEU_PISCO_ABSTIEG|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_1976|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_1976|Gletscher unter der Südostseite": [
+   -9.01734,
+   -77.631403,
+   5060
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_1976|Fuß des Südostpfeilers": [
+   -9.013738,
+   -77.631714,
+   5250
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_1976|Mitte des Südostpfeilers": [
+   -9.012257,
+   -77.632835,
+   5450
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_1976|Ausstieg auf den Südostgrat": [
+   -9.011577,
+   -77.6333,
+   5620
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_1976|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_VARIANTE_1981|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_VARIANTE_1981|Gletscher rechts unter dem Pfeiler": [
+   -9.017417,
+   -77.632026,
+   5070
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_VARIANTE_1981|Einstieg der Variante": [
+   -9.013448,
+   -77.632486,
+   5300
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_VARIANTE_1981|Rinne neben dem Pfeiler": [
+   -9.012238,
+   -77.633197,
+   5500
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_VARIANTE_1981|Grat oberhalb der Variante": [
+   -9.011612,
+   -77.63348,
+   5640
+  ],
+  "MM_NEU_PISCO_SUEDOSTPFEILER_VARIANTE_1981|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_SUEDWAND_BARRAND_SOLO_1977|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_SUEDWAND_BARRAND_SOLO_1977|Gletscher unter der Südwand": [
+   -9.017813,
+   -77.634102,
+   5080
+  ],
+  "MM_NEU_PISCO_SUEDWAND_BARRAND_SOLO_1977|Wandfuß Südwand Mitte": [
+   -9.013106,
+   -77.634265,
+   5380
+  ],
+  "MM_NEU_PISCO_SUEDWAND_BARRAND_SOLO_1977|Mitte der Südwand": [
+   -9.012328,
+   -77.634305,
+   5540
+  ],
+  "MM_NEU_PISCO_SUEDWAND_BARRAND_SOLO_1977|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_SUEDWAND_400_1977|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_SUEDWAND_400_1977|Gletscher unter dem linken Wandteil": [
+   -9.017753,
+   -77.635923,
+   5070
+  ],
+  "MM_NEU_PISCO_SUEDWAND_400_1977|Wandfuß Südwand links": [
+   -9.013436,
+   -77.63576,
+   5350
+  ],
+  "MM_NEU_PISCO_SUEDWAND_400_1977|Südwand links Mitte": [
+   -9.012365,
+   -77.635315,
+   5530
+  ],
+  "MM_NEU_PISCO_SUEDWAND_400_1977|Ausstieg links": [
+   -9.011498,
+   -77.634854,
+   5680
+  ],
+  "MM_NEU_PISCO_SUEDWAND_400_1977|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_FRANZOSEN_1978|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_FRANZOSEN_1978|Gletscher mit Spalten im Süden": [
+   -9.017578,
+   -77.637103,
+   5080
+  ],
+  "MM_NEU_PISCO_FRANZOSEN_1978|Seraczone unter der Wand": [
+   -9.014027,
+   -77.636789,
+   5300
+  ],
+  "MM_NEU_PISCO_FRANZOSEN_1978|Untere Felswand links": [
+   -9.012971,
+   -77.636695,
+   5480
+  ],
+  "MM_NEU_PISCO_FRANZOSEN_1978|Obere Wand links": [
+   -9.011542,
+   -77.635324,
+   5640
+  ],
+  "MM_NEU_PISCO_FRANZOSEN_1978|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_PISCO_SOUR_2024|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_PISCO_SOUR_2024|Spaltengletscher im Süden": [
+   -9.017747,
+   -77.635035,
+   5080
+  ],
+  "MM_NEU_PISCO_PISCO_SOUR_2024|Labyrinth der Eistürme": [
+   -9.013634,
+   -77.635286,
+   5320
+  ],
+  "MM_NEU_PISCO_PISCO_SOUR_2024|Felswand mit losem Schnee": [
+   -9.01247,
+   -77.635034,
+   5500
+  ],
+  "MM_NEU_PISCO_PISCO_SOUR_2024|Letzte Seillänge": [
+   -9.01162,
+   -77.634567,
+   5680
+  ],
+  "MM_NEU_PISCO_PISCO_SOUR_2024|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_CAMINO_SECRETO|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_CAMINO_SECRETO|Gletscher unter dem rechten Wandteil": [
+   -9.017586,
+   -77.63295,
+   5080
+  ],
+  "MM_NEU_PISCO_CAMINO_SECRETO|Wandfuß Südwand rechts": [
+   -9.013294,
+   -77.633231,
+   5350
+  ],
+  "MM_NEU_PISCO_CAMINO_SECRETO|Südwand rechts Mitte": [
+   -9.012303,
+   -77.633546,
+   5530
+  ],
+  "MM_NEU_PISCO_CAMINO_SECRETO|Ausstieg rechts": [
+   -9.011511,
+   -77.633753,
+   5680
+  ],
+  "MM_NEU_PISCO_CAMINO_SECRETO|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_VIA_TRAVERSIADE|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_VIA_TRAVERSIADE|Gletscher vor der Südwand": [
+   -9.017196,
+   -77.633454,
+   5100
+  ],
+  "MM_NEU_PISCO_VIA_TRAVERSIADE|Randkluft der Südwand": [
+   -9.012956,
+   -77.633759,
+   5400
+  ],
+  "MM_NEU_PISCO_VIA_TRAVERSIADE|Steile Mitte": [
+   -9.012246,
+   -77.633905,
+   5560
+  ],
+  "MM_NEU_PISCO_VIA_TRAVERSIADE|Obere Eisrinnen": [
+   -9.011753,
+   -77.634172,
+   5670
+  ],
+  "MM_NEU_PISCO_VIA_TRAVERSIADE|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_OSTWAND_1977|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_OSTWAND_1977|Gletscher im Südosten": [
+   -9.017582,
+   -77.625436,
+   5050
+  ],
+  "MM_NEU_PISCO_OSTWAND_1977|Becken unter der Ostwand": [
+   -9.012262,
+   -77.628018,
+   5220
+  ],
+  "MM_NEU_PISCO_OSTWAND_1977|Fuß der Ostwand": [
+   -9.010949,
+   -77.629846,
+   5320
+  ],
+  "MM_NEU_PISCO_OSTWAND_1977|Mitte der Ostwand": [
+   -9.010812,
+   -77.632343,
+   5530
+  ],
+  "MM_NEU_PISCO_OSTWAND_1977|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_OSTWAND_CANADIAN_NON_DIRECT_1998|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_OSTWAND_CANADIAN_NON_DIRECT_1998|Gletscher im Südosten": [
+   -9.017582,
+   -77.625436,
+   5050
+  ],
+  "MM_NEU_PISCO_OSTWAND_CANADIAN_NON_DIRECT_1998|Aufstieg ins Ostbecken": [
+   -9.012021,
+   -77.627733,
+   5200
+  ],
+  "MM_NEU_PISCO_OSTWAND_CANADIAN_NON_DIRECT_1998|Randkluft der Ostwand": [
+   -9.009997,
+   -77.630155,
+   5340
+  ],
+  "MM_NEU_PISCO_OSTWAND_CANADIAN_NON_DIRECT_1998|Steilzone der Ostwand": [
+   -9.009832,
+   -77.631872,
+   5500
+  ],
+  "MM_NEU_PISCO_OSTWAND_CANADIAN_NON_DIRECT_1998|Ausstieg über der Ostwand": [
+   -9.010144,
+   -77.632988,
+   5650
+  ],
+  "MM_NEU_PISCO_OSTWAND_CANADIAN_NON_DIRECT_1998|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_NORDOSTGRAT_1983|Refugio Perú": [
+   -9.02959,
+   -77.62945,
+   4660
+  ],
+  "MM_NEU_PISCO_NORDOSTGRAT_1983|Gletscher im Südosten": [
+   -9.017582,
+   -77.625436,
+   5050
+  ],
+  "MM_NEU_PISCO_NORDOSTGRAT_1983|Becken im Osten": [
+   -9.010766,
+   -77.628935,
+   5220
+  ],
+  "MM_NEU_PISCO_NORDOSTGRAT_1983|Fuß des Nordostgrats": [
+   -9.000259,
+   -77.623669,
+   5320
+  ],
+  "MM_NEU_PISCO_NORDOSTGRAT_1983|Mitte des Nordostgrats": [
+   -9.008984,
+   -77.632375,
+   5500
+  ],
+  "MM_NEU_PISCO_NORDOSTGRAT_1983|Gipfel Pisco": [
+   -9.01081,
+   -77.63407,
+   5752
+  ],
+  "MM_NEU_PISCO_MISS_YOU_BABY_2012|Lager im Paróntal": [
+   -8.99342,
+   -77.645439,
+   4600
+  ],
+  "MM_NEU_PISCO_MISS_YOU_BABY_2012|Fuß des Felssporns": [
+   -8.998163,
+   -77.641115,
+   5000
+  ],
+  "MM_NEU_PISCO_MISS_YOU_BABY_2012|Ende des Felssporns": [
+   -9.00575,
+   -77.636885,
+   5250
+  ],
+  "ROUTE_QUITARAJU_WEST_NORTHWEST_RIDGE_NORMAL_ROUTE|Basislager Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4320
+  ],
+  "ROUTE_QUITARAJU_WEST_NORTHWEST_RIDGE_NORMAL_ROUTE|Moränenlager Alpamayo": [
+   -8.889157,
+   -77.643869,
+   4800
+  ],
+  "ROUTE_QUITARAJU_WEST_NORTHWEST_RIDGE_NORMAL_ROUTE|Hochlager am Sattel": [
+   -8.885189,
+   -77.655561,
+   5400
+  ],
+  "ROUTE_QUITARAJU_WEST_NORTHWEST_RIDGE_NORMAL_ROUTE|Unteres Gletscherplateau": [
+   -8.884678,
+   -77.667026,
+   5400
+  ],
+  "ROUTE_QUITARAJU_WEST_NORTHWEST_RIDGE_NORMAL_ROUTE|Sattel Quitaraju Abasraju": [
+   -8.894132,
+   -77.673513,
+   5500
+  ],
+  "ROUTE_QUITARAJU_WEST_NORTHWEST_RIDGE_NORMAL_ROUTE|Fünfzig Grad Wand": [
+   -8.894758,
+   -77.670803,
+   5700
+  ],
+  "ROUTE_QUITARAJU_WEST_NORTHWEST_RIDGE_NORMAL_ROUTE|Westgrat": [
+   -8.894689,
+   -77.668987,
+   5830
+  ],
+  "ROUTE_QUITARAJU_WEST_NORTHWEST_RIDGE_NORMAL_ROUTE|Vorgipfel West": [
+   -8.894633,
+   -77.666579,
+   5980
+  ],
+  "ROUTE_QUITARAJU_WEST_NORTHWEST_RIDGE_NORMAL_ROUTE|Gipfel Quitaraju": [
+   -8.89465,
+   -77.66558,
+   6036
+  ],
+  "ROUTE_QUITARAJU_NORTH_FACE|Basislager Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4320
+  ],
+  "ROUTE_QUITARAJU_NORTH_FACE|Moränenlager Alpamayo": [
+   -8.889157,
+   -77.643869,
+   4800
+  ],
+  "ROUTE_QUITARAJU_NORTH_FACE|Hochlager am Sattel": [
+   -8.885189,
+   -77.655561,
+   5400
+  ],
+  "ROUTE_QUITARAJU_NORTH_FACE|Oberer Gletscher unter der Nordwand": [
+   -8.88877,
+   -77.662574,
+   5450
+  ],
+  "ROUTE_QUITARAJU_NORTH_FACE|Randkluft der Nordwand": [
+   -8.892583,
+   -77.664922,
+   5730
+  ],
+  "ROUTE_QUITARAJU_NORTH_FACE|Rippe in der Nordwand": [
+   -8.893579,
+   -77.665221,
+   5900
+  ],
+  "ROUTE_QUITARAJU_NORTH_FACE|Ausstieg auf den Westgrat": [
+   -8.89418,
+   -77.666247,
+   5990
+  ],
+  "ROUTE_QUITARAJU_NORTH_FACE|Gipfel Quitaraju": [
+   -8.89465,
+   -77.66558,
+   6036
+  ],
+  "MM_NEU_QUITARAJU_LEICHTESTER_WEG|Basislager Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4320
+  ],
+  "MM_NEU_QUITARAJU_LEICHTESTER_WEG|Moränenlager Alpamayo": [
+   -8.889157,
+   -77.643869,
+   4800
+  ],
+  "MM_NEU_QUITARAJU_LEICHTESTER_WEG|Hochlager am Sattel": [
+   -8.885189,
+   -77.655561,
+   5400
+  ],
+  "MM_NEU_QUITARAJU_LEICHTESTER_WEG|Oberer Gletscher unter der Nordwand": [
+   -8.88877,
+   -77.662574,
+   5450
+  ],
+  "MM_NEU_QUITARAJU_LEICHTESTER_WEG|Randkluft der Nordwand": [
+   -8.892583,
+   -77.664922,
+   5730
+  ],
+  "MM_NEU_QUITARAJU_LEICHTESTER_WEG|Rippe in der Nordwand": [
+   -8.893579,
+   -77.665221,
+   5900
+  ],
+  "MM_NEU_QUITARAJU_LEICHTESTER_WEG|Ausstieg auf den Westgrat": [
+   -8.89418,
+   -77.666247,
+   5990
+  ],
+  "MM_NEU_QUITARAJU_LEICHTESTER_WEG|Gipfel Quitaraju": [
+   -8.89465,
+   -77.66558,
+   6036
+  ],
+  "MM_NEU_QUITARAJU_ABSTIEG|Basislager Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4320
+  ],
+  "MM_NEU_QUITARAJU_ABSTIEG|Moränenlager Alpamayo": [
+   -8.889157,
+   -77.643869,
+   4800
+  ],
+  "MM_NEU_QUITARAJU_ABSTIEG|Hochlager am Sattel": [
+   -8.885189,
+   -77.655561,
+   5400
+  ],
+  "MM_NEU_QUITARAJU_ABSTIEG|Gipfel Quitaraju": [
+   -8.89465,
+   -77.66558,
+   6036
+  ],
+  "MM_NEU_QUITARAJU_NORDWAND_DIREKT_1972|Basislager Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4320
+  ],
+  "MM_NEU_QUITARAJU_NORDWAND_DIREKT_1972|Moränenlager Alpamayo": [
+   -8.889157,
+   -77.643869,
+   4800
+  ],
+  "MM_NEU_QUITARAJU_NORDWAND_DIREKT_1972|Hochlager am Sattel": [
+   -8.885189,
+   -77.655561,
+   5400
+  ],
+  "MM_NEU_QUITARAJU_NORDWAND_DIREKT_1972|Wandfuß Nordwand Mitte": [
+   -8.888939,
+   -77.666139,
+   5500
+  ],
+  "MM_NEU_QUITARAJU_NORDWAND_DIREKT_1972|Mitte der direkten Linie": [
+   -8.892627,
+   -77.665787,
+   5750
+  ],
+  "MM_NEU_QUITARAJU_NORDWAND_DIREKT_1972|Gratausstieg direkt": [
+   -8.894028,
+   -77.665951,
+   5990
+  ],
+  "MM_NEU_QUITARAJU_NORDWAND_DIREKT_1972|Gipfel Quitaraju": [
+   -8.89465,
+   -77.66558,
+   6036
+  ],
+  "MM_NEU_QUITARAJU_NORDOSTWAND|Basislager Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4320
+  ],
+  "MM_NEU_QUITARAJU_NORDOSTWAND|Moränenlager Alpamayo": [
+   -8.889157,
+   -77.643869,
+   4800
+  ],
+  "MM_NEU_QUITARAJU_NORDOSTWAND|Hochlager am Sattel": [
+   -8.885189,
+   -77.655561,
+   5400
+  ],
+  "MM_NEU_QUITARAJU_NORDOSTWAND|Fuß der Nordostrippe": [
+   -8.890846,
+   -77.663485,
+   5550
+  ],
+  "MM_NEU_QUITARAJU_NORDOSTWAND|Nordostrippe Mitte": [
+   -8.893143,
+   -77.664662,
+   5800
+  ],
+  "MM_NEU_QUITARAJU_NORDOSTWAND|Oberer Kamm Nordost": [
+   -8.894131,
+   -77.665216,
+   6000
+  ],
+  "MM_NEU_QUITARAJU_NORDOSTWAND|Gipfel Quitaraju": [
+   -8.89465,
+   -77.66558,
+   6036
+  ],
+  "ROUTE_QUITARAJU_SOUTHEAST_FACE_AND_RIDGE|Basislager Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4320
+  ],
+  "ROUTE_QUITARAJU_SOUTHEAST_FACE_AND_RIDGE|Moräne Ost": [
+   -8.895,
+   -77.645,
+   4850
+  ],
+  "ROUTE_QUITARAJU_SOUTHEAST_FACE_AND_RIDGE|Ostfuß": [
+   -8.895575,
+   -77.655264,
+   5300
+  ],
+  "ROUTE_QUITARAJU_SOUTHEAST_FACE_AND_RIDGE|Ostwand Mitte": [
+   -8.896275,
+   -77.658777,
+   5500
+  ],
+  "ROUTE_QUITARAJU_SOUTHEAST_FACE_AND_RIDGE|Südostgrat": [
+   -8.896091,
+   -77.6636,
+   5750
+  ],
+  "ROUTE_QUITARAJU_SOUTHEAST_FACE_AND_RIDGE|Oberer Südostgrat": [
+   -8.895434,
+   -77.66464,
+   5900
+  ],
+  "ROUTE_QUITARAJU_SOUTHEAST_FACE_AND_RIDGE|Gipfel Quitaraju": [
+   -8.89465,
+   -77.66558,
+   6036
+  ],
+  "MM_NEU_QUITARAJU_SUEDWAND_SLOWENEN_1986|Basislager Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4320
+  ],
+  "MM_NEU_QUITARAJU_SUEDWAND_SLOWENEN_1986|Lager unter der Südwand": [
+   -8.907897,
+   -77.664266,
+   4750
+  ],
+  "MM_NEU_QUITARAJU_SUEDWAND_SLOWENEN_1986|Wandfuß links": [
+   -8.900993,
+   -77.668225,
+   5100
+  ],
+  "MM_NEU_QUITARAJU_SUEDWAND_SLOWENEN_1986|Südwand links Mitte": [
+   -8.89746,
+   -77.667719,
+   5450
+  ],
+  "MM_NEU_QUITARAJU_SUEDWAND_SLOWENEN_1986|Obere Südwand links": [
+   -8.89583,
+   -77.666956,
+   5750
+  ],
+  "MM_NEU_QUITARAJU_SUEDWAND_SLOWENEN_1986|Gipfel Quitaraju": [
+   -8.89465,
+   -77.66558,
+   6036
+  ],
+  "MM_NEU_QUITARAJU_ZENTRALPFEILER_2001|Basislager Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4320
+  ],
+  "MM_NEU_QUITARAJU_ZENTRALPFEILER_2001|Lager unter der Südwand": [
+   -8.907897,
+   -77.664266,
+   4750
+  ],
+  "MM_NEU_QUITARAJU_ZENTRALPFEILER_2001|Fuß des Zentralpfeilers": [
+   -8.900604,
+   -77.665915,
+   5100
+  ],
+  "MM_NEU_QUITARAJU_ZENTRALPFEILER_2001|Mitte des Zentralpfeilers": [
+   -8.897174,
+   -77.665756,
+   5450
+  ],
+  "MM_NEU_QUITARAJU_ZENTRALPFEILER_2001|Große Bucht oben": [
+   -8.895857,
+   -77.665755,
+   5750
+  ],
+  "MM_NEU_QUITARAJU_ZENTRALPFEILER_2001|Gipfel Quitaraju": [
+   -8.89465,
+   -77.66558,
+   6036
+  ],
+  "MM_NEU_QUITARAJU_DREAM_HOUSE_2024|Basislager Arhuaycocha": [
+   -8.89288,
+   -77.63464,
+   4320
+  ],
+  "MM_NEU_QUITARAJU_DREAM_HOUSE_2024|Lager unter der Südwand": [
+   -8.907897,
+   -77.664266,
+   4750
+  ],
+  "MM_NEU_QUITARAJU_DREAM_HOUSE_2024|Couloir rechts am Südsporn": [
+   -8.90079,
+   -77.663558,
+   5100
+  ],
+  "MM_NEU_QUITARAJU_DREAM_HOUSE_2024|Schneepilze am Südsporn": [
+   -8.897012,
+   -77.664243,
+   5500
+  ],
+  "MM_NEU_QUITARAJU_DREAM_HOUSE_2024|Anschluss an den Südostgrat": [
+   -8.895942,
+   -77.664375,
+   5750
+  ],
+  "MM_NEU_QUITARAJU_DREAM_HOUSE_2024|Grat der Biwaks": [
+   -8.895364,
+   -77.664952,
+   5920
+  ],
+  "MM_NEU_QUITARAJU_DREAM_HOUSE_2024|Gipfel Quitaraju": [
+   -8.89465,
+   -77.66558,
+   6036
+  ],
+  "ROUTE_SANTA_CRUZ_HISTORIC_NORMAL_RIDGE_GLACIER_ROUTE|Basislager Alpamayo Nord": [
+   -8.86347,
+   -77.67998,
+   4511
+  ],
+  "ROUTE_SANTA_CRUZ_HISTORIC_NORMAL_RIDGE_GLACIER_ROUTE|Gletscherlager Nordost": [
+   -8.879825,
+   -77.697861,
+   5000
+  ],
+  "ROUTE_SANTA_CRUZ_HISTORIC_NORMAL_RIDGE_GLACIER_ROUTE|Fuß der Nordostwand": [
+   -8.887678,
+   -77.703088,
+   5300
+  ],
+  "ROUTE_SANTA_CRUZ_HISTORIC_NORMAL_RIDGE_GLACIER_ROUTE|Ausstieg auf den Nordgrat": [
+   -8.8903,
+   -77.708024,
+   5700
+  ],
+  "ROUTE_SANTA_CRUZ_HISTORIC_NORMAL_RIDGE_GLACIER_ROUTE|Oberer Nordgrat": [
+   -8.891619,
+   -77.70887,
+   5950
+  ],
+  "ROUTE_SANTA_CRUZ_HISTORIC_NORMAL_RIDGE_GLACIER_ROUTE|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "MM_NEU_SANTA_CRUZ_LEICHTESTER_WEG|Basislager Alpamayo Nord": [
+   -8.86347,
+   -77.67998,
+   4511
+  ],
+  "MM_NEU_SANTA_CRUZ_LEICHTESTER_WEG|Gletscherlager Nordost": [
+   -8.879825,
+   -77.697861,
+   5000
+  ],
+  "MM_NEU_SANTA_CRUZ_LEICHTESTER_WEG|Fuß der Nordostwand": [
+   -8.887678,
+   -77.703088,
+   5300
+  ],
+  "MM_NEU_SANTA_CRUZ_LEICHTESTER_WEG|Ausstieg auf den Nordgrat": [
+   -8.8903,
+   -77.708024,
+   5700
+  ],
+  "MM_NEU_SANTA_CRUZ_LEICHTESTER_WEG|Oberer Nordgrat": [
+   -8.891619,
+   -77.70887,
+   5950
+  ],
+  "MM_NEU_SANTA_CRUZ_LEICHTESTER_WEG|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "MM_NEU_SANTA_CRUZ_ABSTIEG|Basislager Alpamayo Nord": [
+   -8.86347,
+   -77.67998,
+   4511
+  ],
+  "MM_NEU_SANTA_CRUZ_ABSTIEG|Gletscherlager Nordost": [
+   -8.879825,
+   -77.697861,
+   5000
+  ],
+  "MM_NEU_SANTA_CRUZ_ABSTIEG|Fuß der Nordostwand": [
+   -8.887678,
+   -77.703088,
+   5300
+  ],
+  "MM_NEU_SANTA_CRUZ_ABSTIEG|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "MM_NEU_SANTA_CRUZ_NORDSPORN_1977|Basislager Alpamayo Nord": [
+   -8.86347,
+   -77.67998,
+   4511
+  ],
+  "MM_NEU_SANTA_CRUZ_NORDSPORN_1977|Gletscherlager Nordost": [
+   -8.879825,
+   -77.697861,
+   5000
+  ],
+  "MM_NEU_SANTA_CRUZ_NORDSPORN_1977|Fuß des Nordsporns": [
+   -8.875908,
+   -77.70794,
+   5400
+  ],
+  "MM_NEU_SANTA_CRUZ_NORDSPORN_1977|Steilstufe im Nordsporn": [
+   -8.890175,
+   -77.709281,
+   5750
+  ],
+  "MM_NEU_SANTA_CRUZ_NORDSPORN_1977|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "MM_NEU_SANTA_CRUZ_NORDOSTWAND_1977|Basislager Alpamayo Nord": [
+   -8.86347,
+   -77.67998,
+   4511
+  ],
+  "MM_NEU_SANTA_CRUZ_NORDOSTWAND_1977|Gletscherlager Nordost": [
+   -8.879825,
+   -77.697861,
+   5000
+  ],
+  "MM_NEU_SANTA_CRUZ_NORDOSTWAND_1977|Wandfuß Nordost direkt": [
+   -8.89006,
+   -77.703171,
+   5450
+  ],
+  "MM_NEU_SANTA_CRUZ_NORDOSTWAND_1977|Mitte der Nordostwand": [
+   -8.8917,
+   -77.706134,
+   5750
+  ],
+  "MM_NEU_SANTA_CRUZ_NORDOSTWAND_1977|Oberer Wandteil": [
+   -8.893185,
+   -77.707906,
+   6050
+  ],
+  "MM_NEU_SANTA_CRUZ_NORDOSTWAND_1977|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "ROUTE_SANTA_CRUZ_TECHNICAL_FACE_ROUTE|Basislager Paccharuri Tal": [
+   -8.92,
+   -77.712,
+   4500
+  ],
+  "ROUTE_SANTA_CRUZ_TECHNICAL_FACE_ROUTE|Moränenbiwak Süd": [
+   -8.909469,
+   -77.709254,
+   4850
+  ],
+  "ROUTE_SANTA_CRUZ_TECHNICAL_FACE_ROUTE|Wandfuß Süd Mitte": [
+   -8.902634,
+   -77.708987,
+   5200
+  ],
+  "ROUTE_SANTA_CRUZ_TECHNICAL_FACE_ROUTE|Südwand Mitte": [
+   -8.898827,
+   -77.708939,
+   5500
+  ],
+  "ROUTE_SANTA_CRUZ_TECHNICAL_FACE_ROUTE|Obere Südwand": [
+   -8.897331,
+   -77.708973,
+   5750
+  ],
+  "ROUTE_SANTA_CRUZ_TECHNICAL_FACE_ROUTE|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWAND_JAEGER_1978|Basislager Paccharuri Tal": [
+   -8.92,
+   -77.712,
+   4500
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWAND_JAEGER_1978|Moränenbiwak Süd": [
+   -8.909469,
+   -77.709254,
+   4850
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWAND_JAEGER_1978|Wandfuß Süd rechts": [
+   -8.901877,
+   -77.70794,
+   5200
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWAND_JAEGER_1978|Variante rechts der Wandmitte": [
+   -8.898169,
+   -77.707891,
+   5520
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWAND_JAEGER_1978|Anschluss an die deutsche Route": [
+   -8.89728,
+   -77.708509,
+   5720
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWAND_JAEGER_1978|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "MM_NEU_SANTA_CRUZ_ECUADOR_ROUTE_1984|Basislager Paccharuri Tal": [
+   -8.92,
+   -77.712,
+   4500
+  ],
+  "MM_NEU_SANTA_CRUZ_ECUADOR_ROUTE_1984|Moränenbiwak Süd": [
+   -8.909469,
+   -77.709254,
+   4850
+  ],
+  "MM_NEU_SANTA_CRUZ_ECUADOR_ROUTE_1984|Wandfuß Süd links": [
+   -8.904475,
+   -77.712516,
+   5200
+  ],
+  "MM_NEU_SANTA_CRUZ_ECUADOR_ROUTE_1984|Linke Wandseite": [
+   -8.899467,
+   -77.71259,
+   5600
+  ],
+  "MM_NEU_SANTA_CRUZ_ECUADOR_ROUTE_1984|Südwestgrat bei 6000 m": [
+   -8.895982,
+   -77.710852,
+   6000
+  ],
+  "MM_NEU_SANTA_CRUZ_ECUADOR_ROUTE_1984|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "MM_NEU_SANTA_CRUZ_ILLEGAL_2025|Basislager Paccharuri Tal": [
+   -8.92,
+   -77.712,
+   4500
+  ],
+  "MM_NEU_SANTA_CRUZ_ILLEGAL_2025|Moränenbiwak Süd": [
+   -8.909469,
+   -77.709254,
+   4850
+  ],
+  "MM_NEU_SANTA_CRUZ_ILLEGAL_2025|Einstieg Illegal": [
+   -8.903076,
+   -77.710761,
+   5250
+  ],
+  "MM_NEU_SANTA_CRUZ_ILLEGAL_2025|Ende der gemischten Längen": [
+   -8.901446,
+   -77.710645,
+   5330
+  ],
+  "MM_NEU_SANTA_CRUZ_ILLEGAL_2025|Schneewand oben": [
+   -8.899458,
+   -77.710457,
+   5550
+  ],
+  "MM_NEU_SANTA_CRUZ_ILLEGAL_2025|Letzte Rinne": [
+   -8.897288,
+   -77.710358,
+   5850
+  ],
+  "MM_NEU_SANTA_CRUZ_ILLEGAL_2025|Grat mit Vorgipfeln": [
+   -8.895439,
+   -77.71023,
+   6100
+  ],
+  "MM_NEU_SANTA_CRUZ_ILLEGAL_2025|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTGRAT_1980|Basislager Paccharuri Tal": [
+   -8.92,
+   -77.712,
+   4500
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTGRAT_1980|Moränenbiwak Süd": [
+   -8.909469,
+   -77.709254,
+   4850
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTGRAT_1980|Fuß des Südwestgrats": [
+   -8.904788,
+   -77.719305,
+   5200
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTGRAT_1980|Unterer Südwestgrat": [
+   -8.901828,
+   -77.716136,
+   5320
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTGRAT_1980|Gratschulter Südwest": [
+   -8.898576,
+   -77.712903,
+   5650
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTGRAT_1980|Südwestgrat bei 6000 m": [
+   -8.895982,
+   -77.710852,
+   6000
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTGRAT_1980|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTWAND_SOMBARDIER|Basislager West": [
+   -8.902717,
+   -77.730647,
+   4700
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTWAND_SOMBARDIER|Wandfuß Südwest": [
+   -8.899575,
+   -77.716203,
+   5300
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTWAND_SOMBARDIER|Südwestwand Mitte": [
+   -8.897939,
+   -77.713678,
+   5600
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTWAND_SOMBARDIER|Ausstieg Südwest": [
+   -8.895991,
+   -77.712023,
+   5950
+  ],
+  "MM_NEU_SANTA_CRUZ_SUEDWESTWAND_SOMBARDIER|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "ROUTE_SANTA_CRUZ_WEST_FACE_TO_WEST_RIDGE|Basislager West": [
+   -8.902717,
+   -77.730647,
+   4700
+  ],
+  "ROUTE_SANTA_CRUZ_WEST_FACE_TO_WEST_RIDGE|Wandfuß West": [
+   -8.894376,
+   -77.720136,
+   5200
+  ],
+  "ROUTE_SANTA_CRUZ_WEST_FACE_TO_WEST_RIDGE|Westwand Mitte": [
+   -8.894113,
+   -77.714953,
+   5500
+  ],
+  "ROUTE_SANTA_CRUZ_WEST_FACE_TO_WEST_RIDGE|Querung zum Westgrat": [
+   -8.892643,
+   -77.712167,
+   5750
+  ],
+  "ROUTE_SANTA_CRUZ_WEST_FACE_TO_WEST_RIDGE|Oberer Westgrat": [
+   -8.893034,
+   -77.710886,
+   6000
+  ],
+  "ROUTE_SANTA_CRUZ_WEST_FACE_TO_WEST_RIDGE|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "MM_NEU_SANTA_CRUZ_WESTWAND_1988|Basislager West": [
+   -8.902717,
+   -77.730647,
+   4700
+  ],
+  "MM_NEU_SANTA_CRUZ_WESTWAND_1988|Wandfuß West": [
+   -8.894376,
+   -77.720136,
+   5200
+  ],
+  "MM_NEU_SANTA_CRUZ_WESTWAND_1988|Untere Westwand": [
+   -8.895004,
+   -77.715237,
+   5480
+  ],
+  "MM_NEU_SANTA_CRUZ_WESTWAND_1988|Westliche Gipfelflanke": [
+   -8.894783,
+   -77.712563,
+   5850
+  ],
+  "MM_NEU_SANTA_CRUZ_WESTWAND_1988|Gipfel Nevado Santa Cruz": [
+   -8.89433,
+   -77.70937,
+   6259
+  ],
+  "ROUTE_SANTA_CRUZ_EAST_RIDGE|Basislager Alpamayo Nord": [
+   -8.86347,
+   -77.67998,
+   4511
+  ],
+  "ROUTE_SANTA_CRUZ_EAST_RIDGE|Gletscherlager Nordost": [
+   -8.879825,
+   -77.697861,
+   5000
+  ],
+  "ROUTE_SANTA_CRUZ_EAST_RIDGE|Felsdreieck am Gratfuß": [
+   -8.889313,
+   -77.697644,
+   5350
+  ],
+  "ROUTE_SANTA_CRUZ_EAST_RIDGE|Großer Gendarm": [
+   -8.892363,
+   -77.705382,
+   5800
+  ],
+  "ROUTE_TAULLIRAJU_GMHM_FRENCH_GUIDES_ROUTE_SOUTH_SOUTHEAST_RIDGE_ACCESS|Lager Taullipampa": [
+   -8.9182,
+   -77.60482,
+   4163
+  ],
+  "ROUTE_TAULLIRAJU_GMHM_FRENCH_GUIDES_ROUTE_SOUTH_SOUTHEAST_RIDGE_ACCESS|Moräne unter der Südseite": [
+   -8.903227,
+   -77.583362,
+   4700
+  ],
+  "ROUTE_TAULLIRAJU_GMHM_FRENCH_GUIDES_ROUTE_SOUTH_SOUTHEAST_RIDGE_ACCESS|Südgletscher": [
+   -8.898882,
+   -77.580637,
+   5000
+  ],
+  "ROUTE_TAULLIRAJU_GMHM_FRENCH_GUIDES_ROUTE_SOUTH_SOUTHEAST_RIDGE_ACCESS|Wandfuß Südseite": [
+   -8.898634,
+   -77.579087,
+   5100
+  ],
+  "ROUTE_TAULLIRAJU_GMHM_FRENCH_GUIDES_ROUTE_SOUTH_SOUTHEAST_RIDGE_ACCESS|Sattel im Südsüdostgrat": [
+   -8.898978,
+   -77.576098,
+   5300
+  ],
+  "ROUTE_TAULLIRAJU_GMHM_FRENCH_GUIDES_ROUTE_SOUTH_SOUTHEAST_RIDGE_ACCESS|Schulter am Grat": [
+   -8.896627,
+   -77.576916,
+   5500
+  ],
+  "ROUTE_TAULLIRAJU_GMHM_FRENCH_GUIDES_ROUTE_SOUTH_SOUTHEAST_RIDGE_ACCESS|Oberer Südsüdostgrat": [
+   -8.894344,
+   -77.577904,
+   5750
+  ],
+  "ROUTE_TAULLIRAJU_GMHM_FRENCH_GUIDES_ROUTE_SOUTH_SOUTHEAST_RIDGE_ACCESS|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "MM_NEU_TAULLIRAJU_LEICHTESTER_WEG|Lager Taullipampa": [
+   -8.9182,
+   -77.60482,
+   4163
+  ],
+  "MM_NEU_TAULLIRAJU_LEICHTESTER_WEG|Moräne unter der Südseite": [
+   -8.903227,
+   -77.583362,
+   4700
+  ],
+  "MM_NEU_TAULLIRAJU_LEICHTESTER_WEG|Südgletscher": [
+   -8.898882,
+   -77.580637,
+   5000
+  ],
+  "MM_NEU_TAULLIRAJU_LEICHTESTER_WEG|Wandfuß Südseite": [
+   -8.898634,
+   -77.579087,
+   5100
+  ],
+  "MM_NEU_TAULLIRAJU_LEICHTESTER_WEG|Sattel im Südsüdostgrat": [
+   -8.898978,
+   -77.576098,
+   5300
+  ],
+  "MM_NEU_TAULLIRAJU_LEICHTESTER_WEG|Schulter am Grat": [
+   -8.896627,
+   -77.576916,
+   5500
+  ],
+  "MM_NEU_TAULLIRAJU_LEICHTESTER_WEG|Oberer Südsüdostgrat": [
+   -8.894344,
+   -77.577904,
+   5750
+  ],
+  "MM_NEU_TAULLIRAJU_LEICHTESTER_WEG|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "MM_NEU_TAULLIRAJU_ABSTIEG|Lager Taullipampa": [
+   -8.9182,
+   -77.60482,
+   4163
+  ],
+  "MM_NEU_TAULLIRAJU_ABSTIEG|Moräne unter der Südseite": [
+   -8.903227,
+   -77.583362,
+   4700
+  ],
+  "MM_NEU_TAULLIRAJU_ABSTIEG|Südgletscher": [
+   -8.898882,
+   -77.580637,
+   5000
+  ],
+  "MM_NEU_TAULLIRAJU_ABSTIEG|Wandfuß Südseite": [
+   -8.898634,
+   -77.579087,
+   5100
+  ],
+  "MM_NEU_TAULLIRAJU_ABSTIEG|Schulter am Grat": [
+   -8.896627,
+   -77.576916,
+   5500
+  ],
+  "MM_NEU_TAULLIRAJU_ABSTIEG|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "ROUTE_TAULLIRAJU_NORTH_RIDGE_FIRST_ASCENT_ROUTE|Basislager Nordseite": [
+   -8.873054,
+   -77.569067,
+   4700
+  ],
+  "ROUTE_TAULLIRAJU_NORTH_RIDGE_FIRST_ASCENT_ROUTE|Nordgletscher": [
+   -8.881238,
+   -77.573896,
+   5000
+  ],
+  "ROUTE_TAULLIRAJU_NORTH_RIDGE_FIRST_ASCENT_ROUTE|Lager unter der Nordwand": [
+   -8.886369,
+   -77.576088,
+   5150
+  ],
+  "ROUTE_TAULLIRAJU_NORTH_RIDGE_FIRST_ASCENT_ROUTE|Wandfuß links": [
+   -8.887143,
+   -77.576045,
+   5200
+  ],
+  "ROUTE_TAULLIRAJU_NORTH_RIDGE_FIRST_ASCENT_ROUTE|Nordostgrat": [
+   -8.889694,
+   -77.575275,
+   5400
+  ],
+  "ROUTE_TAULLIRAJU_NORTH_RIDGE_FIRST_ASCENT_ROUTE|Steilstufe am Grat": [
+   -8.890963,
+   -77.576083,
+   5600
+  ],
+  "ROUTE_TAULLIRAJU_NORTH_RIDGE_FIRST_ASCENT_ROUTE|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "ROUTE_TAULLIRAJU_BAJANBUSCH_NORTH_FACE_DIRECT|Basislager Nordseite": [
+   -8.873054,
+   -77.569067,
+   4700
+  ],
+  "ROUTE_TAULLIRAJU_BAJANBUSCH_NORTH_FACE_DIRECT|Nordgletscher": [
+   -8.881238,
+   -77.573896,
+   5000
+  ],
+  "ROUTE_TAULLIRAJU_BAJANBUSCH_NORTH_FACE_DIRECT|Lager unter der Nordwand": [
+   -8.886369,
+   -77.576088,
+   5150
+  ],
+  "ROUTE_TAULLIRAJU_BAJANBUSCH_NORTH_FACE_DIRECT|Einstieg wie Terray": [
+   -8.887028,
+   -77.576253,
+   5200
+  ],
+  "ROUTE_TAULLIRAJU_BAJANBUSCH_NORTH_FACE_DIRECT|Zentrale Rippe": [
+   -8.889799,
+   -77.577433,
+   5450
+  ],
+  "ROUTE_TAULLIRAJU_BAJANBUSCH_NORTH_FACE_DIRECT|Granit unter dem Gipfel": [
+   -8.891545,
+   -77.577919,
+   5700
+  ],
+  "ROUTE_TAULLIRAJU_BAJANBUSCH_NORTH_FACE_DIRECT|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "MM_NEU_TAULLIRAJU_NORDWAND_RECHTS_2007|Basislager Nordseite": [
+   -8.873054,
+   -77.569067,
+   4700
+  ],
+  "MM_NEU_TAULLIRAJU_NORDWAND_RECHTS_2007|Nordgletscher": [
+   -8.881238,
+   -77.573896,
+   5000
+  ],
+  "MM_NEU_TAULLIRAJU_NORDWAND_RECHTS_2007|Lager unter der Nordwand": [
+   -8.886369,
+   -77.576088,
+   5150
+  ],
+  "MM_NEU_TAULLIRAJU_NORDWAND_RECHTS_2007|Wandfuß rechts": [
+   -8.887211,
+   -77.580644,
+   5200
+  ],
+  "MM_NEU_TAULLIRAJU_NORDWAND_RECHTS_2007|Unteres Ende der Rinne": [
+   -8.888342,
+   -77.580427,
+   5300
+  ],
+  "MM_NEU_TAULLIRAJU_NORDWAND_RECHTS_2007|Oberes Ende der Rinne": [
+   -8.891993,
+   -77.579232,
+   5700
+  ],
+  "MM_NEU_TAULLIRAJU_NORDWAND_RECHTS_2007|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "ROUTE_TAULLIRAJU_FOWLERWATTS_EAST_BUTTRESS_OF_SOUTHWEST_FACE|Lager Taullipampa": [
+   -8.9182,
+   -77.60482,
+   4163
+  ],
+  "ROUTE_TAULLIRAJU_FOWLERWATTS_EAST_BUTTRESS_OF_SOUTHWEST_FACE|Moräne unter der Südseite": [
+   -8.903227,
+   -77.583362,
+   4700
+  ],
+  "ROUTE_TAULLIRAJU_FOWLERWATTS_EAST_BUTTRESS_OF_SOUTHWEST_FACE|Südgletscher": [
+   -8.898882,
+   -77.580637,
+   5000
+  ],
+  "ROUTE_TAULLIRAJU_FOWLERWATTS_EAST_BUTTRESS_OF_SOUTHWEST_FACE|Einstieg wie Jaeger": [
+   -8.897566,
+   -77.580816,
+   5100
+  ],
+  "ROUTE_TAULLIRAJU_FOWLERWATTS_EAST_BUTTRESS_OF_SOUTHWEST_FACE|Schneekante des Pfeilers": [
+   -8.896,
+   -77.579906,
+   5350
+  ],
+  "ROUTE_TAULLIRAJU_FOWLERWATTS_EAST_BUTTRESS_OF_SOUTHWEST_FACE|Granitwand im Pfeiler": [
+   -8.895187,
+   -77.579492,
+   5550
+  ],
+  "ROUTE_TAULLIRAJU_FOWLERWATTS_EAST_BUTTRESS_OF_SOUTHWEST_FACE|Oberes Schneeband": [
+   -8.894503,
+   -77.579047,
+   5700
+  ],
+  "ROUTE_TAULLIRAJU_FOWLERWATTS_EAST_BUTTRESS_OF_SOUTHWEST_FACE|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "MM_NEU_TAULLIRAJU_SYKES_CLAY_1989|Lager Taullipampa": [
+   -8.9182,
+   -77.60482,
+   4163
+  ],
+  "MM_NEU_TAULLIRAJU_SYKES_CLAY_1989|Moräne unter der Südseite": [
+   -8.903227,
+   -77.583362,
+   4700
+  ],
+  "MM_NEU_TAULLIRAJU_SYKES_CLAY_1989|Südgletscher": [
+   -8.898882,
+   -77.580637,
+   5000
+  ],
+  "MM_NEU_TAULLIRAJU_SYKES_CLAY_1989|Einstieg Pfeiler": [
+   -8.897758,
+   -77.580574,
+   5100
+  ],
+  "MM_NEU_TAULLIRAJU_SYKES_CLAY_1989|Variante im Pfeiler": [
+   -8.8957,
+   -77.579102,
+   5500
+  ],
+  "MM_NEU_TAULLIRAJU_SYKES_CLAY_1989|Oberes Schneeband": [
+   -8.89466,
+   -77.578779,
+   5700
+  ],
+  "MM_NEU_TAULLIRAJU_SYKES_CLAY_1989|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "MM_NEU_TAULLIRAJU_ANZAC_VARIANTE_2016|Lager Taullipampa": [
+   -8.9182,
+   -77.60482,
+   4163
+  ],
+  "MM_NEU_TAULLIRAJU_ANZAC_VARIANTE_2016|Moräne unter der Südseite": [
+   -8.903227,
+   -77.583362,
+   4700
+  ],
+  "MM_NEU_TAULLIRAJU_ANZAC_VARIANTE_2016|Südgletscher": [
+   -8.898882,
+   -77.580637,
+   5000
+  ],
+  "MM_NEU_TAULLIRAJU_ANZAC_VARIANTE_2016|Fuß des dritten Pfeilers": [
+   -8.898559,
+   -77.579251,
+   5100
+  ],
+  "MM_NEU_TAULLIRAJU_ANZAC_VARIANTE_2016|Kante des Pfeilers": [
+   -8.896749,
+   -77.578503,
+   5350
+  ],
+  "MM_NEU_TAULLIRAJU_ANZAC_VARIANTE_2016|Anschluss an den Weg der Führer": [
+   -8.895183,
+   -77.577877,
+   5650
+  ],
+  "MM_NEU_TAULLIRAJU_ANZAC_VARIANTE_2016|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "MM_NEU_TAULLIRAJU_GMHM_1987|Lager Taullipampa": [
+   -8.9182,
+   -77.60482,
+   4163
+  ],
+  "MM_NEU_TAULLIRAJU_GMHM_1987|Moräne unter der Südseite": [
+   -8.903227,
+   -77.583362,
+   4700
+  ],
+  "MM_NEU_TAULLIRAJU_GMHM_1987|Südgletscher": [
+   -8.898882,
+   -77.580637,
+   5000
+  ],
+  "MM_NEU_TAULLIRAJU_GMHM_1987|Einstieg GMHM": [
+   -8.899189,
+   -77.577929,
+   5100
+  ],
+  "MM_NEU_TAULLIRAJU_GMHM_1987|Mitte des Pfeilers": [
+   -8.898391,
+   -77.577108,
+   5300
+  ],
+  "MM_NEU_TAULLIRAJU_GMHM_1987|Kopf des Pfeilers": [
+   -8.896627,
+   -77.576916,
+   5500
+  ],
+  "MM_NEU_TAULLIRAJU_GMHM_1987|Oberer Südsüdostgrat": [
+   -8.894344,
+   -77.577904,
+   5750
+  ],
+  "MM_NEU_TAULLIRAJU_GMHM_1987|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "ROUTE_TAULLIRAJU_EL_CENTELLEO_EAST_FACE|Lager Taullipampa": [
+   -8.9182,
+   -77.60482,
+   4163
+  ],
+  "ROUTE_TAULLIRAJU_EL_CENTELLEO_EAST_FACE|Moräne unter der Südseite": [
+   -8.903227,
+   -77.583362,
+   4700
+  ],
+  "ROUTE_TAULLIRAJU_EL_CENTELLEO_EAST_FACE|Südgletscher": [
+   -8.898882,
+   -77.580637,
+   5000
+  ],
+  "ROUTE_TAULLIRAJU_EL_CENTELLEO_EAST_FACE|Sattel im Südsüdostgrat": [
+   -8.898978,
+   -77.576098,
+   5300
+  ],
+  "ROUTE_TAULLIRAJU_EL_CENTELLEO_EAST_FACE|Fuß der Ostwand": [
+   -8.896532,
+   -77.572899,
+   5250
+  ],
+  "ROUTE_TAULLIRAJU_EL_CENTELLEO_EAST_FACE|Mitte der Ostwand": [
+   -8.894585,
+   -77.575036,
+   5550
+  ],
+  "ROUTE_TAULLIRAJU_EL_CENTELLEO_EAST_FACE|Oberer Teil der Ostwand": [
+   -8.893851,
+   -77.576993,
+   5720
+  ],
+  "ROUTE_TAULLIRAJU_EL_CENTELLEO_EAST_FACE|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "MM_NEU_TAULLIRAJU_MONASTERIO_RICHEY_2002|Lager Taullipampa": [
+   -8.9182,
+   -77.60482,
+   4163
+  ],
+  "MM_NEU_TAULLIRAJU_MONASTERIO_RICHEY_2002|Moräne unter der Südseite": [
+   -8.903227,
+   -77.583362,
+   4700
+  ],
+  "MM_NEU_TAULLIRAJU_MONASTERIO_RICHEY_2002|Südgletscher": [
+   -8.898882,
+   -77.580637,
+   5000
+  ],
+  "MM_NEU_TAULLIRAJU_MONASTERIO_RICHEY_2002|Sattel im Südsüdostgrat": [
+   -8.898978,
+   -77.576098,
+   5300
+  ],
+  "MM_NEU_TAULLIRAJU_MONASTERIO_RICHEY_2002|Fuß der Ostwand": [
+   -8.896532,
+   -77.572899,
+   5250
+  ],
+  "MM_NEU_TAULLIRAJU_MONASTERIO_RICHEY_2002|Linke Ostwand": [
+   -8.894832,
+   -77.575587,
+   5550
+  ],
+  "MM_NEU_TAULLIRAJU_MONASTERIO_RICHEY_2002|Höchster Punkt des Versuchs": [
+   -8.893996,
+   -77.577463,
+   5750
+  ],
+  "ROUTE_TAULLIRAJU_EAST_RIB|Lager Taullipampa": [
+   -8.9182,
+   -77.60482,
+   4163
+  ],
+  "ROUTE_TAULLIRAJU_EAST_RIB|Moräne unter der Südseite": [
+   -8.903227,
+   -77.583362,
+   4700
+  ],
+  "ROUTE_TAULLIRAJU_EAST_RIB|Südgletscher": [
+   -8.898882,
+   -77.580637,
+   5000
+  ],
+  "ROUTE_TAULLIRAJU_EAST_RIB|Sattel im Südsüdostgrat": [
+   -8.898978,
+   -77.576098,
+   5300
+  ],
+  "ROUTE_TAULLIRAJU_EAST_RIB|Ostgletscher unter der Rippe": [
+   -8.891927,
+   -77.569988,
+   5250
+  ],
+  "ROUTE_TAULLIRAJU_EAST_RIB|Bug des Pfeilers": [
+   -8.891467,
+   -77.571594,
+   5400
+  ],
+  "ROUTE_TAULLIRAJU_EAST_RIB|Biwak am Nordostgrat": [
+   -8.892082,
+   -77.577074,
+   5740
+  ],
+  "ROUTE_TAULLIRAJU_EAST_RIB|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ],
+  "ROUTE_TAULLIRAJU_WEST_RIDGE|Lager Taullipampa": [
+   -8.9182,
+   -77.60482,
+   4163
+  ],
+  "ROUTE_TAULLIRAJU_WEST_RIDGE|Gletscher unter dem Westgrat": [
+   -8.897665,
+   -77.590502,
+   4800
+  ],
+  "ROUTE_TAULLIRAJU_WEST_RIDGE|Sattel am Westgrat": [
+   -8.892966,
+   -77.586048,
+   5080
+  ],
+  "ROUTE_TAULLIRAJU_WEST_RIDGE|Große Felsstufe": [
+   -8.893159,
+   -77.583147,
+   5350
+  ],
+  "ROUTE_TAULLIRAJU_WEST_RIDGE|Oberer Westgrat": [
+   -8.893341,
+   -77.581155,
+   5600
+  ],
+  "ROUTE_TAULLIRAJU_WEST_RIDGE|Gipfel Taulliraju": [
+   -8.893232,
+   -77.578204,
+   5830
+  ]
+ },
+ "wegpunkte_grund": "Lagen an den wirklichen Gipfel und das Gelände angepasst, Richtung nach Recherche, Routenname, Landkarte und Bild",
+ "wegpunkte_neu": {
+  "ROUTE_HUASCAR_N_SUR_NORTH_NORTHEAST_FACE_TURBERA": {
+   "punkte": [
+    [
+     "Lager 1",
+     -9.128135,
+     -77.621877,
+     5313
+    ],
+    [
+     "Lager 2 unter der Garganta",
+     -9.11733,
+     -77.61756,
+     5837
+    ],
+    [
+     "Garganta",
+     -9.11456,
+     -77.61402,
+     6004
+    ],
+    [
+     "Wandfuß unter der Nordnordostwand",
+     -9.10256,
+     -77.60653,
+     5492
+    ],
+    [
+     "Große Schneefelder",
+     -9.105476,
+     -77.606347,
+     5873
+    ],
+    [
+     "Felsstufen neben dem Hängegletscher",
+     -9.110633,
+     -77.606394,
+     6284
+    ],
+    [
+     "Nahe dem Nordostgrat",
+     -9.116417,
+     -77.605935,
+     6590
+    ],
+    [
+     "Gipfel Huascarán Sur",
+     -9.12071,
+     -77.60505,
+     6761
+    ]
+   ],
+   "enden": [
+    5492,
+    5873,
+    6284,
+    6590
+   ]
+  }
+ },
+ "grenze_dazu": [
+  [
+   -8.855,
+   -77.596
+  ]
+ ],
+ "grenze_aussen": [
+  [
+   -8.81118,
+   -77.58056
+  ]
+ ],
+ "leichteste_frei_grund": {
+  "Huandoy, Nordwestwand": "Die Route „Nordwestwand, nordamerikanische Route 1954“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a007": 4
+ }
+}
