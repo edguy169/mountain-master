@@ -118,3 +118,5 @@ S3a und S3b sind geprüft und angenommen, 190 Prüfungen und alle 13 Proben in O
 Für beide Nachträge gelten die Regeln von oben: eigene Prüfungen, feste Lagen, Tempo, Bericht ergänzen, hochladen, dann warten.
 
 S3.8 ist am 24.12.2026 geprüft und angenommen (195 Prüfungen, alle Proben in Ordnung). Frage 9 (Trocknen ohne Sonne wie im Zelt) gilt wie vorgeschlagen.
+
+S3.7 ist am 24.12.2026 geprüft und angenommen (204 Prüfungen, alle Proben in Ordnung). Frage 9, Haken bleiben auch beim Sichern stecken, ja, baut S4a ein. Frage 10, The Nose 1975 so lassen, starke Teams brauchten schon 1963 nur dreieinhalb Tage. Frage 11, der eigene Vorsteiger zählt nicht.

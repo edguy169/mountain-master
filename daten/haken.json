@@ -10,7 +10,7 @@
  "_verlust": "Wie viele Haken je 100 m stecken bleiben, steht bei der Felssicherung in ausruestung.json (5, 3 und 2)",
  "alter": {"gut_bis": 28, "angeschlagen_bis": 56, "angeschlagen_haelt_mal": 0.6},
  "seilschaften": {
-  "_": "ANNAHME: Alle Zahlen hier sind geschätzt und an der Eiger-Nordwand (16 Begehungen bis Ende 1959, 51 bis Ende 1964) und an The Nose (2 bis Ende 1960) verglichen. Seilschaften im Jahr = je_gruppe mal Hobbygruppen der Region 1963 mal Bekanntheit mal Schwere mal Jahr",
+  "_": "ANNAHME: Alle Zahlen hier sind geschätzt und an der Eiger-Nordwand (16 Begehungen bis Ende 1959, 51 bis Ende 1964) und an The Nose (2 bis Ende 1962, 3 bis Ende 1963) verglichen. Seilschaften im Jahr = je_gruppe mal Hobbygruppen der Region 1963 mal Bekanntheit mal Schwere mal Jahr",
   "koennen": 6,
   "_koennen": "ANNAHME: Eine übliche Seilschaft klettert mit Haken, wo es mit diesem Können frei nur zu 50 % oder seltener klappt (P126), also ab Fels 7",
   "je_gruppe": 0.5,
@@ -24,7 +24,7 @@
   "belegt": {
    "_": "Echte Zahlen, sie gehen vor der Schätzung. Jahr und wie viele Begehungen es bis Ende dieses Jahres waren",
    "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE": {"quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand und https://summitpost.org/eiger-north-face-successful-firsts/172514", "bis": [[1938, 1], [1947, 3], [1950, 5], [1952, 11], [1953, 13], [1957, 14], [1958, 15], [1959, 16], [1960, 17], [1964, 51]]},
-   "ROUTE_EL_CAPITAN_THE_NOSE": {"quelle": "https://en.wikipedia.org/wiki/El_Capitan", "bis": [[1958, 1], [1960, 2]]}
+   "ROUTE_EL_CAPITAN_THE_NOSE": {"quelle": "https://en.wikipedia.org/wiki/The_Nose_(El_Capitan) und https://climbing-history.org/climb/990/the-nose (dritte Begehung Juni 1963)", "bis": [[1958, 1], [1960, 2], [1962, 2], [1963, 3]]}
   }
  },
  "regionen": [
