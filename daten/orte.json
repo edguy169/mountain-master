@@ -5525,6 +5525,556 @@
     -73.0484
    ],
    "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_OCEANIA__AUSTRALIAN_ALPS__VICTORIAN_ALPS",
+   "name": "Victorian Alps",
+   "massiv": 115,
+   "ort": "Melbourne",
+   "lage": [
+    -36.8942,
+    147.1381
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_OCEANIA__AUSTRALIAN_ALPS__SNOWY_MOUNTAINS",
+   "name": "Snowy Mountains",
+   "massiv": 93,
+   "ort": "Canberra",
+   "lage": [
+    -36.4558,
+    148.2634
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_OCEANIA__BLUE_MOUNTAINS__MOUNT_PIDDINGTON",
+   "name": "Mount Piddington",
+   "massiv": 136,
+   "ort": "Lithgow",
+   "lage": [
+    -33.5998,
+    150.2577
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_OCEANIA__TASMANIAN_SEA_CLIFFS__TASMAN_PENINSULA",
+   "name": "Tasman Peninsula",
+   "massiv": 129,
+   "ort": "Hobart",
+   "lage": [
+    -43.1394,
+    148.0058
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_OCEANIA__WARRUMBUNGLE_RANGE__WARRUMBUNGLES",
+   "name": "Warrumbungles",
+   "massiv": 122,
+   "ort": "Dubbo",
+   "lage": [
+    -31.3342,
+    148.9977
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_OCEANIA__EASTERN_ARTHUR_RANGE__EASTERN_ARTHUR_RANGE",
+   "name": "Eastern Arthur Range",
+   "massiv": 123,
+   "ort": "Hobart",
+   "lage": [
+    -43.2736,
+    146.4764
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_OCEANIA__LORD_HOWE_ISLAND_GROUP__LORD_HOWE_ISLAND",
+   "name": "Lord Howe Island",
+   "massiv": 177,
+   "ort": "Sydney",
+   "lage": [
+    -31.7542,
+    159.2517
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__BERCHTESGADEN_ALPS",
+   "name": "Berchtesgaden Alps",
+   "massiv": 19,
+   "ort": "Salzburg",
+   "lage": [
+    47.5148,
+    12.9502
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__HOHE_TAUERN",
+   "name": "Hohe Tauern",
+   "massiv": 23,
+   "ort": "Lienz",
+   "lage": [
+    47.0892,
+    12.7795
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__KAISER_MOUNTAINS",
+   "name": "Kaiser Mountains",
+   "massiv": 18,
+   "ort": "Kufstein",
+   "lage": [
+    47.5677,
+    12.3151
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__DACHSTEIN_MOUNTAINS",
+   "name": "Dachstein Mountains",
+   "massiv": 25,
+   "ort": "Schladming",
+   "lage": [
+    47.5096,
+    13.5149
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__TOTES_GEBIRGE",
+   "name": "Totes Gebirge",
+   "massiv": 45,
+   "ort": "Bad Ischl",
+   "lage": [
+    47.7161,
+    14.0493
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__WETTERSTEIN_MOUNTAINS",
+   "name": "Wetterstein Mountains",
+   "massiv": 16,
+   "ort": "Garmisch-Partenkirchen",
+   "lage": [
+    47.4093,
+    11.0626
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__OETZTAL_ALPS",
+   "name": "Ötztal Alps",
+   "massiv": 43,
+   "ort": "Imst",
+   "lage": [
+    46.7978,
+    10.8672
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__ENNSTAL_ALPS",
+   "name": "Ennstal Alps",
+   "massiv": 26,
+   "ort": "Liezen",
+   "lage": [
+    47.611,
+    15.0265
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__ZILLERTAL_ALPS",
+   "name": "Zillertal Alps",
+   "massiv": 22,
+   "ort": "Innsbruck",
+   "lage": [
+    47.0059,
+    11.7217
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__LECHTAL_ALPS",
+   "name": "Lechtal Alps",
+   "massiv": 42,
+   "ort": "Landeck",
+   "lage": [
+    47.1743,
+    10.4782
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__STUBAI_ALPS",
+   "name": "Stubai Alps",
+   "massiv": 21,
+   "ort": "Innsbruck",
+   "lage": [
+    47.0165,
+    11.2389
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__GLOCKNER_GROUP",
+   "name": "Glockner Group",
+   "massiv": 24,
+   "ort": "Zell am See",
+   "lage": [
+    47.0739,
+    12.6961
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__SILVRETTA",
+   "name": "Silvretta",
+   "massiv": 41,
+   "ort": "Bludenz",
+   "lage": [
+    46.8441,
+    10.1189
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ALPS__RIESERFERNER_GROUP",
+   "name": "Rieserferner Group",
+   "massiv": 44,
+   "ort": "Bruneck",
+   "lage": [
+    46.9125,
+    12.1417
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_REAL",
+   "name": "Cordillera Real",
+   "massiv": 97,
+   "ort": "La Paz",
+   "lage": [
+    -16.65533,
+    -67.78349
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_SOUTH_AMERICA__ANDES__CORDILLERA_OCCIDENTAL",
+   "name": "Cordillera Occidental",
+   "massiv": 198,
+   "ort": "Oruro",
+   "lage": [
+    -18.1338,
+    -69.0513
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__GRAMPIAN_MOUNTAINS__LOCHABER_BEN_NEVIS",
+   "name": "Lochaber / Ben Nevis",
+   "massiv": 60,
+   "ort": "Fort William",
+   "lage": [
+    56.7969,
+    -5.0037
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ERYRI_SNOWDONIA__GLYDERAU",
+   "name": "Glyderau",
+   "massiv": 67,
+   "ort": "Bangor",
+   "lage": [
+    53.1149,
+    -3.9975
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__LAKE_DISTRICT__SCAFELL_MASSIF",
+   "name": "Scafell Massif",
+   "massiv": 64,
+   "ort": "Whitehaven",
+   "lage": [
+    54.4478,
+    -3.2247
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__ERYRI_SNOWDONIA__SNOWDON_MASSIF",
+   "name": "Snowdon Massif",
+   "massiv": 66,
+   "ort": "Bangor",
+   "lage": [
+    53.0685,
+    -4.0763
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__GRAMPIAN_MOUNTAINS__GLENCOE_ETIVE",
+   "name": "Glencoe / Etive",
+   "massiv": 61,
+   "ort": "Fort William",
+   "lage": [
+    56.6462,
+    -4.9003
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__CAIRNGORMS__CENTRAL_CAIRNGORMS",
+   "name": "Central Cairngorms",
+   "massiv": 62,
+   "ort": "Aviemore",
+   "lage": [
+    57.0935,
+    -3.6568
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__LAKE_DISTRICT__PILLAR_ENNERDALE",
+   "name": "Pillar / Ennerdale",
+   "massiv": 65,
+   "ort": "Whitehaven",
+   "lage": [
+    54.4996,
+    -3.2808
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__CUILLIN__BLACK_CUILLIN",
+   "name": "Black Cuillin",
+   "massiv": 63,
+   "ort": "Portree",
+   "lage": [
+    57.2227,
+    -6.2172
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_EUROPE__SCOTTISH_ISLANDS_SEA_CLIFFS__ORKNEY",
+   "name": "Orkney",
+   "massiv": 133,
+   "ort": "Kirkwall",
+   "lage": [
+    58.8967,
+    -3.4232
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__CANADIAN_ROCKIES",
+   "name": "Canadian Rockies",
+   "massiv": 78,
+   "ort": "Calgary",
+   "lage": [
+    53.11056,
+    -119.15667
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__COLUMBIA_MOUNTAINS__SELKIRK_MOUNTAINS",
+   "name": "Selkirk Mountains",
+   "massiv": 175,
+   "ort": "Revelstoke",
+   "lage": [
+    51.2633,
+    -117.4313
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__COLUMBIA_MOUNTAINS__BUGABOOS",
+   "name": "Bugaboos",
+   "massiv": 164,
+   "ort": "Golden",
+   "lage": [
+    50.7372,
+    -116.795
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__COAST_MOUNTAINS__WADDINGTON_RANGE",
+   "name": "Waddington Range",
+   "massiv": 183,
+   "ort": "Campbell River",
+   "lage": [
+    51.3906,
+    -125.235
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__ARCTIC_CORDILLERA__BAFFIN_ISLAND",
+   "name": "Baffin Island",
+   "massiv": 194,
+   "ort": "Iqaluit",
+   "lage": [
+    66.54639,
+    -65.43
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__ARCTIC_CORDILLERA__BAFFIN_ISLAND_AUYUITTUQ",
+   "name": "Baffin Island / Auyuittuq",
+   "massiv": 170,
+   "ort": "Iqaluit",
+   "lage": [
+    66.6722,
+    -65.2744
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__MACKENZIE_MOUNTAINS__MACKENZIE_MOUNTAINS",
+   "name": "Mackenzie Mountains",
+   "massiv": 178,
+   "ort": "Fort Simpson",
+   "lage": [
+    62.1143,
+    -127.697
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__ARCTIC_CORDILLERA__ELLESMERE_ISLAND",
+   "name": "Ellesmere Island",
+   "massiv": 219,
+   "ort": "Iqaluit",
+   "lage": [
+    82.1581,
+    -75.884
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_SOUTH_AMERICA__PATAGONIAN_ANDES__TORRES_DEL_PAINE",
+   "name": "Torres del Paine",
+   "massiv": 15,
+   "ort": "Puerto Natales",
+   "lage": [
+    -50.9731,
+    -72.9628
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_SOUTH_AMERICA__PATAGONIAN_ANDES__CORDILLERA_DARWIN",
+   "name": "Cordillera Darwin",
+   "massiv": 172,
+   "ort": "Punta Arenas",
+   "lage": [
+    -54.44983,
+    -70.83132
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_ASIA__HENGDUAN_MOUNTAINS__DAXUE_MOUNTAINS",
+   "name": "Daxue Mountains",
+   "massiv": 105,
+   "ort": "Kangding",
+   "lage": [
+    29.729,
+    101.8906
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_ASIA__HENGDUAN_MOUNTAINS__MEILI_SNOW_MOUNTAINS",
+   "name": "Meili Snow Mountains",
+   "massiv": 211,
+   "ort": "Deqin",
+   "lage": [
+    28.4286,
+    98.6798
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_ASIA__HENGDUAN_MOUNTAINS__QIONGLAI_MOUNTAINS",
+   "name": "Qionglai Mountains",
+   "massiv": 106,
+   "ort": "Chengdu",
+   "lage": [
+    31.1083,
+    102.8944
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_ASIA__HENGDUAN_MOUNTAINS__YULONG_SNOW_MOUNTAINS",
+   "name": "Yulong Snow Mountains",
+   "massiv": 242,
+   "ort": "Lijiang",
+   "lage": [
+    27.0986,
+    100.1761
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_ASIA__HUANGSHAN__HUANGSHAN_MASSIF",
+   "name": "Huangshan Massif",
+   "massiv": 232,
+   "ort": "Huangshan (Tunxi)",
+   "lage": [
+    30.1271,
+    118.1655
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_ASIA__ALTAI_MOUNTAINS__ALTAI",
+   "name": "Altai",
+   "massiv": 203,
+   "ort": "Bijsk",
+   "lage": [
+    49.4786,
+    87.2079
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_ASIA__TIEN_SHAN__CENTRAL_TIEN_SHAN",
+   "name": "Central Tien Shan",
+   "massiv": 99,
+   "ort": "Karakol",
+   "lage": [
+    42.1608,
+    80.1741
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_ASIA__PAMIR__KONGUR_SHAN",
+   "name": "Kongur Shan",
+   "massiv": 201,
+   "ort": "Kaschgar",
+   "lage": [
+    38.4954,
+    75.2084
+   ],
+   "herkunft": "abgeleitet"
   }
  ]
 }
