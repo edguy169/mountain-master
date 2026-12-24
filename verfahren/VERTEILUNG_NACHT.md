@@ -357,7 +357,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [x] 242.1 Bhutan Himalaya, Gangkhar Puensum, 390 km²
 - [x] 243.1 Bhutan Himalaya, Jomolhari, 188 km²
 - [x] 292.1 Namcha Barwa Himal, 113 km²
-- [ ] 272.1 Gangdise / Kailash Range, 113 km²
+- [x] 272.1 Gangdise / Kailash Range, 113 km²
 - [ ] 135.1 Daxue Mountains, 723 km²
 - [x] 136.1 Qionglai Mountains, 352 km²
 - [ ] 263.1 Meili Snow Mountains, 263 km², Gipfel weit weg: Cogar Lakpa 17,7 km

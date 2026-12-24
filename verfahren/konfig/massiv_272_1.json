@@ -17,27 +17,23 @@
  ],
  "rgi": 15,
  "halbkugel": "N",
- "baumgrenze": 3700,
- "schneegrenze": 5150,
+ "baumgrenze": 3500,
+ "schneegrenze": 5900,
  "hauptwind_grad": 268,
- "grenze_ring": {
-  "kern_m": 1500,
-  "schliessen_m": 3000,
-  "weit_m": 3000
- },
  "gestein": {
-  "standard": "Gneis",
-  "fest": 1,
+  "standard": "Konglomerat",
+  "fest": 2,
   "flaechen": []
  },
  "gipfel": [
   {
    "name": "Mount Kailash",
-   "lat": 31.06694,
-   "lon": 81.31278,
+   "lat": 31.066965,
+   "lon": 81.31106,
    "z": 6638,
    "id": "OBJ_HIMALAYA_TIBET_HIMALAYA_MOUNT_KAILASH",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 160 m neben der Kartenliste"
   }
  ],
  "waende": [],
@@ -46,13 +42,120 @@
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
- ],
  "hma_kacheln": [
   540
  ],
- "luecke_glatt": []
+ "luecke_glatt": [],
+ "gras_bis": 5000,
+ "offen_punkte": [
+  "Grenze von Hand rund um den Pilgerweg (Kora) gelegt, 700 m außerhalb des Wegs der Landkarte, damit er von Darchen über Dirapuk, den Drolma La und Zutulpuk ganz in der Karte liegt. Die gerechnete Grenze hatte nur 77 km² und schnitt den Weg ab.",
+  "Der Kailash ist heilig und unbestiegen, alle Linien am Berg sind Erkundungen von 1926 und vom Programm gelegt, geschätzt.",
+  "Kein Gletscher im Archiv (Gegend 15 und 13), Eis am Berg stammt nur aus dem Bild. Kein Wald, Gras bis 5.000 m, Schnee ab 5.900 m geschätzt. Gestein Konglomerat auf Granit, brüchig."
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Rand um den Pilgerweg 1",
+   "lat": 30.955,
+   "lon": 81.29,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 2",
+   "lat": 30.962,
+   "lon": 81.25,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 3",
+   "lat": 31.0,
+   "lon": 81.25,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 4",
+   "lat": 31.035,
+   "lon": 81.257,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 5",
+   "lat": 31.07,
+   "lon": 81.258,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 6",
+   "lat": 31.1,
+   "lon": 81.27,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 7",
+   "lat": 31.112,
+   "lon": 81.3,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 8",
+   "lat": 31.112,
+   "lon": 81.335,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 9",
+   "lat": 31.108,
+   "lon": 81.365,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 10",
+   "lat": 31.105,
+   "lon": 81.392,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 11",
+   "lat": 31.075,
+   "lon": 81.396,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 12",
+   "lat": 31.045,
+   "lon": 81.39,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 13",
+   "lat": 31.02,
+   "lon": 81.385,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 14",
+   "lat": 30.995,
+   "lon": 81.372,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 15",
+   "lat": 30.973,
+   "lon": 81.35,
+   "art": "tal"
+  },
+  {
+   "name": "Rand um den Pilgerweg 16",
+   "lat": 30.965,
+   "lon": 81.32,
+   "art": "tal"
+  }
+ ],
+ "grob_rand": [
+  0.1,
+  0.1,
+  0.06,
+  0.09
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
 }

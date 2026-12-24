@@ -390,7 +390,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 263.1 Meili Snow Mountains | 3 | 263 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 266.1 Trans-Alay Range | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 268.1 Yazgulem Range | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 272.1 Gangdise / Kailash Range | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 272.1 Gangdise / Kailash Range | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 288.1 Labuche / Lapche Kang Group | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 291.1 Nalakankar Himal | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 292.1 Namcha Barwa Himal | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
