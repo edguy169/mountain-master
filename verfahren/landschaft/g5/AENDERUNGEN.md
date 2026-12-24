@@ -20,3 +20,7 @@ Ausgangspunkt ist die Kopie von Patagonien (24.12.2026, 14:03 Uhr), weil dort vi
 | `dolomit.py` (aus Dolomiten), `bau.py` | Waagerechte Bankung für Griffe und Kamine, nur in Gesteinsgebieten mit `bankung` | Brenta und Ortler sind Kalk und Dolomit | ja |
 | `bau.py`, `gelaende` | Heller Granit in der Sonne gilt nicht mehr als Firn (Schnee ist weiß oder bläulich) | Der Gipfel des Badile lag unter Firn | ja |
 | `bau.py`, `routen_felder` | Ein Eisabschnitt macht aus Wanderweg oder flachem Geröll im Zustieg kein Kletterfeld | sonst schmale Kletterfelder ohne Form auf der Moräne | ja |
+| `lagepruefung.py` (neu) | Himmelsrichtung im Namen gegen die Seite der Linie, Hütten gegen die Landkarte, Lage der Recherche und Lage jetzt nebeneinander | Nachtrag vom 24.12.2026, Punkt 1 | ja |
+| `wegpunkte.py` | Einstieg einer Wandroute bleibt auf der Bergseite der Recherche. Wahre Lagen von Hütten und Scharten stehen in der Konfig (`wegpunkte_korrektur`) | Die Westwandrouten am Crozzon liefen durch die Nordostwand, Hütten lagen bis 1,9 km daneben | ja |
+| `bau.py` | Steinschlag aus der Recherche nur bei brüchigem Fels, in Rinnen oder wo der Abschnitt ihn nennt | Nachtrag vom 24.12.2026, Punkt 2 | ja |
+| `bau.py` | Keine Wanderwege auf Gletschern | Nachtrag vom 24.12.2026, Punkt 3 | ja |

@@ -1,7 +1,7 @@
 """Baut ein Massiv: python3 verfahren/bau.py NN   (Schritte 2 bis 5 aus BAUPLAN.md, Schritt 1 ist laden.py)
 Gelaende von oben als ein Netz, steile Waende zusaetzlich als Wandnetz von vorn (Saeule entlang des Wandfusses mal Hoehe).
 Jeder Punkt des Gelaendes und jeder Punkt jedes Wandnetzes hat genau ein Feld."""
-import math,sys,os,json,gzip,struct,ctypes,glob,numpy as np,cv2
+import re,math,sys,os,json,gzip,struct,ctypes,glob,numpy as np,cv2
 from scipy import ndimage as ndi
 from scipy.spatial import cKDTree
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
@@ -94,7 +94,7 @@ class Massiv:
                 if f.get('art') in('river',):cv2.polylines(w,[pl(f['linie'])],False,1,3)
             wm=(w>0)&(s.steil<20);lw,_=ndi.label(wm,np.ones((3,3)));wm&=np.bincount(lw.ravel())[lw]*res*res>=400;bo[wm]=7;s.hat_wasser=True;w[:]=0      # Wasserflecken unter rund 400 m2 gehoeren zum Feld drumherum
             for f in o.get('wege',[]):cv2.polylines(w,[pl(f['linie'])],False,1,2)
-            bo[(w>0)&(bo!=7)&(s.steil<50)]=8;s.orte_osm=o.get('punkte',[])
+            bo[(w>0)&(bo!=7)&(s.steil<50)&~s.eis]=8;s.orte_osm=o.get('punkte',[])
         s.boden=bo
         c=ndi.gaussian_filter(z,8/res)-ndi.gaussian_filter(z,32/res);g=(c>4.5)&(c>=.75*ndi.maximum_filter(c,5))&(bo<7)&(s.steil<50)      # ein Grat faellt nach beiden Seiten ab und man geht oben entlang. Eine steile Pfeilerkante ist kein Grat
         lab,n=ndi.label(g,np.ones((3,3)));cnt=np.bincount(lab.ravel());g&=cnt[lab]>=25;s.grat=ndi.binary_dilation(g,ndi.generate_binary_structure(2,1))&(bo<7)&(s.steil<58)   # rund 12 m breit und zusammenhaengend
@@ -686,7 +686,8 @@ class Massiv:
                     lv=3 if a.get('markant') else 2
                     for q in range(1 if lv==3 else 2,5):F['law_%d'%q][f]=max(int(F['law_%d'%q][f]),1)
                     if F['gefahr_law'][f]<lv:F['gefahr_law'][f]=lv
-                if a.get('gefahr')=='stein':      # markante Stelle mit Steinschlag (REGELN Abschnitt 4)
+                if a.get('gefahr')=='stein' and (a.get('fest') in ('brüchig','sehr brüchig') or a.get('baustein')=='Rinne' or re.search(r'steinschl|bergsturz|felssturz|lose|brüchig|geröll.*fall',str(a.get('name')).lower())):      # Nachtrag vom 24.12.2026: hoch aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo die Gefahr eigens beschrieben ist, sonst zählt die Rechnung aus dem Gelände
+                         # markante Stelle mit Steinschlag (REGELN Abschnitt 4)
                     lv=3 if a.get('markant') else 2
                     if F['gefahr_stein'][f]<lv:F['gefahr_stein'][f]=lv;F['stein'][f]=max(float(F['stein'][f]),STEIN[lv-1]*1.05)
                 if we>0 and wf==0:      # reines Eis

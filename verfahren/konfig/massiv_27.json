@@ -407,5 +407,217 @@
  "gipfel_hinweis": "Lage der Gipfel nach OpenStreetMap, in der Liste lagen Cevedale, Crozzon, Zebrù und Thurwieserspitze 60 bis 600 m daneben",
  "wegpunkte_genau": [
   "OBJ_ALPS_BRENTA_DOLOMITES_CAMPANILE_BASSO"
+ ],
+ "wegpunkte_korrektur": [
+  {
+   "name": "Payerhütte",
+   "lat": 46.52774,
+   "lon": 10.54339,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Hintergrathütte",
+   "lat": 46.50158,
+   "lon": 10.58335,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Berglhütte",
+   "lat": 46.52685,
+   "lon": 10.51397,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Berglhütte (Rifugio Borletti)",
+   "lat": 46.52685,
+   "lon": 10.51397,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Tabarettahütte",
+   "lat": 46.53011,
+   "lon": 10.55076,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Lombardi-Biwak",
+   "lat": 46.51848,
+   "lon": 10.5412,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Lombardi-Biwak am Tschierfeck",
+   "lat": 46.51848,
+   "lon": 10.5412,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Hochjochbiwak",
+   "lat": 46.49601,
+   "lon": 10.54812,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Hochjochbiwak (Bivacco Città di Cantù)",
+   "lat": 46.49601,
+   "lon": 10.54812,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Hochjoch",
+   "lat": 46.49671,
+   "lon": 10.54736,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Suldenjoch",
+   "lat": 46.48457,
+   "lon": 10.5579,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Suldenjoch (Passo di Solda)",
+   "lat": 46.48457,
+   "lon": 10.5579,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Königsjoch",
+   "lat": 46.47347,
+   "lon": 10.57727,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Thurwieserjoch",
+   "lat": 46.49718,
+   "lon": 10.52654,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Pleißhorn",
+   "lat": 46.51429,
+   "lon": 10.52352,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Pleißhorn mit Marmortafel",
+   "lat": 46.51429,
+   "lon": 10.52352,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Signalkopf",
+   "lat": 46.50822,
+   "lon": 10.54995,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Biwak Pelliccioli",
+   "lat": 46.50249,
+   "lon": 10.51983,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Heilige Drei Brunnen",
+   "lat": 46.53091,
+   "lon": 10.50579,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Casati",
+   "lat": 46.46317,
+   "lon": 10.60251,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Pizzini",
+   "lat": 46.45282,
+   "lon": 10.5786,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Schaubachhütte",
+   "lat": 46.49052,
+   "lon": 10.59733,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Quinto Alpini",
+   "lat": 46.48168,
+   "lon": 10.53825,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Denza",
+   "lat": 46.24342,
+   "lon": 10.65524,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Segantini",
+   "lat": 46.20924,
+   "lon": 10.7108,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Sella Freshfield",
+   "lat": 46.21927,
+   "lon": 10.65201,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Passo Cercen",
+   "lat": 46.22003,
+   "lon": 10.63894,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Bocchetta di Monte Nero",
+   "lat": 46.21243,
+   "lon": 10.67805,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Bivacco Orobica",
+   "lat": 46.21704,
+   "lon": 10.66726,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Brentei",
+   "lat": 46.17525,
+   "lon": 10.87603,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Tosa e Pedrotti",
+   "lat": 46.15417,
+   "lon": 10.89874,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Tosa e Tommaso Pedrotti",
+   "lat": 46.15417,
+   "lon": 10.89874,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Malga Brenta Alta",
+   "lat": 46.18227,
+   "lon": 10.85756,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Bivacco Ettore Castiglioni",
+   "lat": 46.16123,
+   "lon": 10.86964,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Crozzon di Brenta, Nordgipfel mit Biwakschachtel",
+   "lat": 46.16162,
+   "lon": 10.86986,
+   "grund": "Lage nach OpenStreetMap"
+  }
  ]
 }

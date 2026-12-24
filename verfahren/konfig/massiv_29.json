@@ -276,32 +276,201 @@
    "grund": "Lage der Recherche liegt am Gipfel des Cengalo, der Grat steht 400 m weiter südlich. Hier auf der Gratschneide bei dieser Höhe"
   },
   {
+   "name": "Rifugio Marco e Rosa",
+   "lat": 46.37366,
+   "lon": 9.91038,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
    "name": "Rifugio Marco e Rosa, Ende der Überschreitung",
-   "z": 3609,
-   "lat": 46.374694,
-   "lon": 9.913106,
-   "grund": "Lage der Hütte nach OpenStreetMap"
+   "lat": 46.37366,
+   "lon": 9.91038,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Chamanna da Tschierva",
+   "lat": 46.40385,
+   "lon": 9.88013,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Chamanna da Boval",
+   "lat": 46.41521,
+   "lon": 9.92508,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Marinelli",
+   "lat": 46.34455,
+   "lon": 9.90512,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Ponti",
+   "lat": 46.25126,
+   "lon": 9.72278,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Bivacco Oggioni",
+   "lat": 46.27803,
+   "lon": 9.75739,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Gianetti",
+   "lat": 46.28058,
+   "lon": 9.58419,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Luigi Gianetti",
+   "lat": 46.28058,
+   "lon": 9.58419,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Capanna Sasc Furä",
+   "lat": 46.31533,
+   "lon": 9.5824,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Rifugio Sasc Fura",
+   "lat": 46.31533,
+   "lon": 9.5824,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Bivacco Alfredo Redaelli",
+   "lat": 46.29469,
+   "lon": 9.58795,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Capanna Sciora",
+   "lat": 46.31249,
+   "lon": 9.61111,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Fuorcla da l'Argient",
+   "lat": 46.37144,
+   "lon": 9.92049,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Fuorcla Crast'Agüzza",
+   "lat": 46.37354,
+   "lon": 9.91492,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Porta da Roseg",
+   "lat": 46.37489,
+   "lon": 9.89122,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Scharte zwischen Scerscen und Bernina",
+   "lat": 46.38015,
+   "lon": 9.90495,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Fuorcla Prievlusa",
+   "lat": 46.39397,
+   "lon": 9.90682,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Fuorcla da Boval",
+   "lat": 46.41177,
+   "lon": 9.90197,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Colle del Cengalo",
+   "lat": 46.29394,
+   "lon": 9.59413,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Colle del Cengalo von Norden",
+   "lat": 46.29394,
+   "lon": 9.59413,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Sella di Pioda",
+   "lat": 46.27174,
+   "lon": 9.74228,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Fuß der Ostwand",
+   "z": 2910,
+   "lat": 46.29186,
+   "lon": 9.6056,
+   "grund": "Die Ostwand lag in der Recherche auf der Südseite"
+  },
+  {
+   "name": "Oberer Ostpfeiler",
+   "z": 3150,
+   "lat": 46.29372,
+   "lon": 9.60487,
+   "grund": "Die Ostwand lag in der Recherche auf der Südseite"
+  },
+  {
+   "name": "Fuß der Comino Wand",
+   "z": 3200,
+   "lat": 46.38418,
+   "lon": 9.95482,
+   "grund": "Die Nordostwand liegt östlich des Westpfeilers, in der Recherche lag sie westlich davon"
+  },
+  {
+   "name": "Steilstück",
+   "z": 3550,
+   "lat": 46.38076,
+   "lon": 9.95515,
+   "grund": "Die Nordostwand liegt östlich des Westpfeilers, in der Recherche lag sie westlich davon"
+  },
+  {
+   "name": "Mittlerer Ostgrat",
+   "z": 3800,
+   "lat": 46.38222,
+   "lon": 9.91221,
+   "grund": "Auf der Schneide des Ostgrats bei dieser Höhe"
   }
  ],
  "leichteste_frei": {
+  "Piz Roseg, Südwand": 3,
   "Piz Bernina, Westwand": 3,
   "e01a033": 3,
   "e01a044": 5,
+  "Monte Disgrazia, Nordwand": 3,
   "e06a064": 2,
-  "e15a035": 4
+  "e15a035": 4,
+  "e15a244": 3
  },
  "leichteste_frei_grund": {
+  "Piz Roseg, Südwand": "Die Route „Marinelli Couloir (Südwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "Piz Bernina, Westwand": "Die Route „Westwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "e01a033": "Die Routen „Südsüdostgrat“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
   "e01a044": "Die Route „Mittleres Nordcouloir“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Monte Disgrazia, Nordwand": "Die Route „Nordwand, Via Schenatti“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "e06a064": "Die Routen „Nordwand, Via degli Inglesi“, „Südwestseite, Canalone Schenatti“, „Südwand, Diretta“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 2. (aus den echten Routen, stueck.py wandwerte)",
-  "e15a035": "Die Route „Südostwand (Molteni)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+  "e15a035": "Die Route „Südostwand (Molteni)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e15a244": "Die Route „Nordwandpfeiler (Via Attilio Piacco)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "leichteste_frei_netz": {
+  "e01a004": 3,
   "e01a025": 3,
   "e01a033": 3,
   "e01a044": 5,
+  "e06a024": 3,
   "e06a064": 2,
-  "e15a035": 4
+  "e15a035": 4,
+  "e15a244": 3
  }
 }
