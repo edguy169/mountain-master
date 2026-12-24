@@ -22,13 +22,13 @@
  ],
  "bild_res": 8,
  "halbkugel": "N",
- "hauptwind_grad": 255,
+ "hauptwind_grad": 286,
  "schneegrenze": 9999,
  "kachel_km": 10,
  "kachel_rand_km": 2.0,
  "gestein": {
   "standard": "Granit",
-  "fest": 0,
+  "fest": 1,
   "flaechen": []
  },
  "baumgrenze": 3400,
@@ -69,5 +69,29 @@
   "kasten": true,
   "vorland_z": 2300,
   "glatt_m": 450
- }
+ },
+ "einheit_km2": 80,
+ "einheit_prom": 100,
+ "leichteste_frei": {
+  "e01a234": 3,
+  "e01a285": 3
+ },
+ "leichteste_frei_grund": {
+  "e01a234": "Die Route „Northeast Couloir“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a285": "Die Routen „U-Notch Couloir“, „Polemonium–North Palisade Traverse“, „Thunderbolt–Sill Traverse“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a234": 3,
+  "e01a285": 3
+ },
+ "offen_gefahren": [
+  "- **Spalten** sind überall geschätzt. Die Fließmessung der NASA reicht nicht bis in die Sierra Nevada, für die kleinen Gletscher gilt die Schätzung nach der Form.",
+  "- **Wechten** gibt es nach der Rechnung so gut wie keine, weil ohne ganzjährige Schneegrenze nur Gletscher als Schnee zählen (wie im Yosemite-Tal)."
+ ],
+ "offen_punkte": [
+  "- **Grenze.** Die Sierra ist ein langer Kamm. Die Grenze läuft durch die Täler, über Scharten im Hauptkamm und im Osten am Bergfuß entlang. Dadurch ist das Stück größer als in der Kartenliste geschätzt.",
+  "- **Festigkeit.** Granit mit normaler Festigkeit, weil die Quellen am Temple Crag und an der Westseite des Thunderbolt Peak losen Fels zwischen den Graten nennen. Der feste Mount Sill wird dadurch etwas zu streng gerechnet.",
+  "- **Thunderbolt Peak.** Alle Routen enden auf dem Gipfelblock (5.9), deshalb haben auch leichte Rinnen den Wert 7 im Fels.",
+  "- **Abseilen auf der Thunderbolt-Sill Traverse.** Abgeseilt wird nur über das steile Stück des Abschnitts, der Rest wird gegangen oder abgeklettert."
+ ]
 }

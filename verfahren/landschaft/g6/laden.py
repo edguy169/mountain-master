@@ -34,6 +34,36 @@ def laden(nr,neu=False):
             o=d.osm_alles(*B);json.dump(o,open(A+'osm.json','w'),default=str);print('OSM',{k:len(v) for k,v in o.items()} if isinstance(o,dict) else type(o),flush=True)
         except Exception as e:print('OSM geht nicht',repr(e)[:200],flush=True)
 
+def nachbarrechteck(nr):
+    """Zeilen und Spalten der fertigen Nachbarkarte (ein Rechteck auf demselben Gitter) im eigenen Raster, None ohne Nachbarkarte (G6)"""
+    K=konfig(nr);n=K.get('grenze',{}).get('nachbarkarte')
+    if not n:return None
+    kn=json.load(open(os.path.join(H,'..','..','..','massive',n,'massiv.json')));G=json.load(open(arbeit(nr)+'gitter.json'));r=K['res'];assert kn['raster']['res']==r
+    j=(kn['ursprung'][0]-(G['ziel'][2]+r/2))/r;i=((G['ziel'][5]-r/2)-kn['ursprung'][1])/r;assert abs(i-round(i))<1e-6 and abs(j-round(j))<1e-6,'die Gitter liegen nicht genau aufeinander'
+    return int(round(i)),int(round(i))+kn['raster']['ny'],int(round(j)),int(round(j))+kn['raster']['nx']
+def an_nachbarkarte(nr,dom,alt=None):
+    """Die Grenze zur fertigen Nachbarkarte liegt genau auf deren Rand: kein Punkt doppelt, keine Lücke. alt: Stand davor (Punkte des eigenen Stücks am Rand bleiben es)"""
+    R=nachbarrechteck(nr)
+    if R is None:return dom
+    i0,i1,j0,j1=R;k=15;h,w=dom.shape;a,b,c,d_=max(i0-k,0),min(i1+k,h),max(j0-k,0),min(j1+k,w)
+    dom[max(i0,0):i1,max(j0,0):j1][dom[max(i0,0):i1,max(j0,0):j1]==1]=2
+    if alt is None:      # am Anfang: ein Streifen von 60 m um das Rechteck gehoert zum eigenen Stueck, wo dieses auf 100 m herankommt
+        import cv2
+        q=(dom[a:b,c:d_]==1).astype('u1');nah=cv2.dilate(q,np.ones((31,31),'u1'))>0;inn=np.zeros(nah.shape,bool);inn[i0-a:i1-a,j0-c:j1-c]=True;t=dom[a:b,c:d_];t[nah&~inn]=1
+    return dom
+def bild_teile(d,K,xa,yb,rb,fb,info,zeilen=900):
+    """Satellitenbild in Streifen, damit der Speicher reicht (G6). Ein großes Stück liegt in mehreren Aufnahmen, jede stünde sonst in voller Größe im Speicher"""
+    from rasterio.transform import from_origin
+    from pyproj import Transformer
+    if fb[0]*fb[1]<16e6:
+        zb=from_origin(xa,yb,rb,rb);return d.bild(*ecken(K,xa,yb-fb[0]*rb,xa+fb[1]*rb,yb),K['epsg'],zb,fb,monate=K.get('bild_monate'),info=info)
+    out=np.zeros(fb+(3,),'f4');info['aufnahmen']=[]
+    for r in range(0,fb[0],zeilen):
+        n=min(zeilen,fb[0]-r);y=yb-r*rb;i_={};out[r:r+n]=d.bild(*ecken(K,xa,y-n*rb,xa+fb[1]*rb,y),K['epsg'],from_origin(xa,y,rb,rb),(n,fb[1]),monate=K.get('bild_monate'),info=i_,anzahl=5);info['aufnahmen']+=[a for a in i_['aufnahmen'] if a not in info['aufnahmen']]
+    return out
+def ecken(K,xa,ya,xb,yb):
+    from pyproj import Transformer
+    Ti=Transformer.from_crs(K['epsg'],4326,always_xy=True);E=[Ti.transform(x,y) for x in (xa,xb) for y in (ya,yb)];return min(e[1] for e in E),min(e[0] for e in E),max(e[1] for e in E),max(e[0] for e in E)
 def laden_stueck(nr,was=('z','eis','bild','osm')):
     """Ein Stück aus daten/karten.json (P312): Grenze im Tal aus groben Höhen, dazu 2 km Streifen der Nachbarn. Alles als Raster in ~/mm_arbeit/NN/.
     dom.npy: 1 eigenes Stück, 2 Streifen der Nachbarn (wird mitgerechnet, aber nicht gespeichert), 0 außerhalb."""
@@ -44,7 +74,7 @@ def laden_stueck(nr,was=('z','eis','bild','osm')):
     from pyproj import Transformer
     K=konfig(nr);A=arbeit(nr);KA=json.load(open(os.path.join(H,'..','..','..','daten','karten.json')));st=next(s for g in KA['gebiete'] for s in g['stuecke'] if s['nr']==K['stueck']);b=st['grenzen']
     if not os.path.exists(A+'grob.npy'):
-        B0=(b[0]-.05,b[1]-.1,b[2]+.06,b[3]+.09);z,zl,_=d.dem(*B0,K['epsg'],30,hma=False);np.save(A+'grob.npy',z);json.dump(dict(ziel=list(zl)[:6],form=list(z.shape),B=B0),open(A+'grob.json','w'))
+        rg_=K.get('grenze',{}).get('rand_grad',[.05,.1,.06,.09]);B0=(b[0]-rg_[0],b[1]-rg_[1],b[2]+rg_[2],b[3]+rg_[3]);z,zl,_=d.dem(*B0,K['epsg'],30,hma=False);np.save(A+'grob.npy',z);json.dump(dict(ziel=list(zl)[:6],form=list(z.shape),B=B0),open(A+'grob.json','w'))
     if not os.path.exists(A+'grenze.json'):grenze.stueck(nr)
     G=json.load(open(A+'grob.json'));stg=np.load(A+'stueck.npy');x0,y1,rg=G['ziel'][2],G['ziel'][5],G['ziel'][0];fern=ndi.distance_transform_edt(~stg)*rg<=2000;rr,cc=np.nonzero(fern)
     Ti=Transformer.from_crs(K['epsg'],4326,always_xy=True);T=Transformer.from_crs(4326,K['epsg'],always_xy=True)
@@ -57,7 +87,7 @@ def laden_stueck(nr,was=('z','eis','bild','osm')):
     json.dump(dict(ziel=list(ziel)[:6],form=list(form),B=B),open(A+'gitter.json','w'));print('Gitter',form,'Kasten',[round(v,4) for v in B],flush=True)
     if not os.path.exists(A+'dom.npy'):
         L=json.load(open(A+'grenze.json'))['linie'];xy=[T.transform(lo,la) for la,lo,_ in L];dom=rasterize([dict(type='Polygon',coordinates=[xy+[xy[0]]])],out_shape=form,transform=ziel,dtype='uint8')
-        k=6;kl=dom[::k,::k]>0;str_=(ndi.distance_transform_edt(~kl)*res*k<=2000)&~kl;dom[np.kron(str_,np.ones((k,k),bool))[:h,:w]&(dom==0)]=2;np.save(A+'dom.npy',dom);print('Stück km²',round(float((dom==1).sum())*res*res/1e6,1),'mit Streifen',round(float((dom>0).sum())*res*res/1e6,1),flush=True)
+        k=6;kl=dom[::k,::k]>0;str_=(ndi.distance_transform_edt(~kl)*res*k<=2000)&~kl;dom[np.kron(str_,np.ones((k,k),bool))[:h,:w]&(dom==0)]=2;dom=an_nachbarkarte(nr,dom);np.save(A+'dom.npy',dom);print('Stück km²',round(float((dom==1).sum())*res*res/1e6,1),'mit Streifen',round(float((dom>0).sum())*res*res/1e6,1),flush=True)
     if 'z' in was and not os.path.exists(A+'z.npy'):
         z=getattr(laender,K['hoehen'])(B,K['epsg'],ziel,form,res);print('Höhen fehlen',int(np.isnan(z).sum()),flush=True)
         if np.isnan(z).any():      # Rand außerhalb der Schweiz oder fehlende Kachel: aus den groben Höhen
@@ -67,10 +97,19 @@ def laden_stueck(nr,was=('z','eis','bild','osm')):
         e=d.gletscher(*B,K['epsg'],ziel,form,K['rgi']);np.save(A+'eis.npy',e);print('Gletscher km²',round(float(e.sum())*res*res/1e6,1),flush=True)
     if 'bild' in was and not os.path.exists(A+'bild.npy'):
         try:
-            rb=K.get('bild_res',res);zb=from_origin(xa,yb,rb,rb);fb=(int(h*res//rb),int(w*res//rb));info={};bi=d.bild(*B,K['epsg'],zb,fb,monate=K.get('bild_monate'),info=info);np.save(A+'bild.npy',bi);json.dump(info,open(A+'bild.json','w'),default=str);print('Bild',getattr(bi,'shape',None),getattr(bi,'dtype',None),flush=True)
+            rb=K.get('bild_res',res);zb=from_origin(xa,yb,rb,rb);fb=(int(h*res//rb),int(w*res//rb));info={};bi=bild_teile(d,K,xa,yb,rb,fb,info);np.save(A+'bild.npy',bi);json.dump(info,open(A+'bild.json','w'),default=str);print('Bild',getattr(bi,'shape',None),getattr(bi,'dtype',None),flush=True)
         except Exception as e_:print('Bild geht nicht',repr(e_)[:300],flush=True)
     if 'osm' in was and not os.path.exists(A+'osm.json'):
         try:
+            alt_get=d.requests.get
+            def geduldig(u,**k_):      # G6: bei zu vielen Anfragen (429, 509) warten und noch einmal, sonst fehlt die Kachel in der Karte
+                import time
+                for i_ in range(12):
+                    r_=alt_get(u,**k_)
+                    if r_.status_code not in (429,509):return r_
+                    w_=min(600,int(r_.headers.get('Retry-After') or 60*(i_+1)));print('OSM bittet um Pause',w_,'s',flush=True);time.sleep(w_+2)
+                raise RuntimeError('OSM lehnt ab, Karte wäre unvollständig')
+            d.requests.get=geduldig
             o=d.osm_alles(*B,name='osm_%s.json'%nr);json.dump(o,open(A+'osm.json','w'),default=str);print('OSM',{k_:len(v) for k_,v in o.items()},flush=True)
         except Exception as e_:print('OSM geht nicht',repr(e_)[:300],flush=True)
 if __name__=='__main__':

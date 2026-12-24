@@ -44,6 +44,19 @@ def nachschub(z,s,eis,smin,ab):
         if S[i]>=smin:inn[i]=acc[i];continue
         if D_[i]:acc[i+D_[i]]+=acc[i]+(1 if Zr[i]>ab else 0)
     return inn.reshape(z.shape)
+def streifen(f,form,namen,leer={},zeilen=1200,rand=150):
+    """G6: rechnet ein großes Raster in Streifen mit Rand, damit der Speicher reicht. Kleine Raster in einem Stück. f(i0,i1) gibt dict oder None (nichts zu tun)"""
+    if form[0]*form[1]<3e7:
+        r=f(0,form[0]);return r if r is not None else {k:np.full(form,leer.get(k,0),'f4') for k in namen}
+    out={}
+    for a in range(0,form[0],zeilen):
+        i0,i1=max(0,a-rand),min(form[0],a+zeilen+rand);r=f(i0,i1);b=min(a+zeilen,form[0])
+        if r is None:continue
+        for k in namen:
+            if k not in out:out[k]=np.full(form,leer.get(k,0),r[k].dtype)
+            out[k][a:b]=r[k][a-i0:b-i0]
+        del r
+    return out if out else {k:np.full(form,leer.get(k,0),'f4') for k in namen}
 def rechnen(nr):
     import daten as d,spalten as sp,wind
     from rasterio.transform import from_origin
@@ -77,12 +90,13 @@ def rechnen(nr):
             print('Keine Fließmessung für diese Gegend, Spalten geschätzt',flush=True);n_=np.full((h*k//int(120/Z10)//k+8,w*k//int(120/Z10)//k+8),np.nan,'f4');return n_,n_.copy(),'EPSG:%d'%K['epsg'],fo(x0-240,y1+240,120.,120.)
         sp.tempo=tempo
         try:
-            r=sp.spalten(z10,e10,z10l,K['epsg'],K['rgi'],B,res=Z10);O.update(spalten=r['stufe'],spalten_richtung=np.where(r['stufe']>0,np.round((90-r['winkel'])%180),255).astype('u1'),randkluft=r['kluft'].astype('u1'),spalten_quelle=r['quelle'])
+            r=streifen(lambda i0,i1:sp.spalten(z10[i0:i1],e10[i0:i1],from_origin(x0,y1-i0*Z10,Z10,Z10),K['epsg'],K['rgi'],B,res=Z10) if e10[i0:i1].any() else None,z10.shape,('stufe','winkel','kluft','quelle'));O.update(spalten=r['stufe'],spalten_richtung=np.where(r['stufe']>0,np.round((90-r['winkel'])%180),255).astype('u1'),randkluft=r['kluft'].astype('u1'),spalten_quelle=r['quelle'])
             print('Spalten km² je Stufe',[round(float((r['stufe']==i).sum())*Z10*Z10/1e6,1) for i in (1,2,3)],'Randkluft km',round(float(r['kluft'].sum())*Z10/1e3),'gemessen',round(float((r['quelle']==1).sum())/max(1,int(e10.sum()))*100),'%',flush=True);del r
         except Exception as e:print('Spalten gehen nicht',repr(e)[:300],flush=True)
     gy,gx=np.gradient(z10,Z10);s10=np.degrees(np.arctan(np.hypot(gx,gy)));sch=e10|((z10>K.get('schneegrenze',2900))&(s10<55));la,lo=(B[0]+B[2])/2,(B[1]+B[3])/2
     try:
-        r=wind.wechten(z10,sch,Z10,la,lo,hoehe=float(np.percentile(z10[z10>K.get('schneegrenze',2900)],50)) if (z10>K.get('schneegrenze',2900)).any() else None)
+        hw=float(np.percentile(z10[z10>K.get('schneegrenze',2900)],50)) if (z10>K.get('schneegrenze',2900)).any() else float(np.percentile(z10[::3,::3],95))
+        r=streifen(lambda i0,i1:wind.wechten(z10[i0:i1],sch[i0:i1],Z10,la,lo,hoehe=hw) if sch[i0:i1].any() else None,z10.shape,('stufe','nach'),dict(nach=510.));r['woher'],r['staerke'],r['bestaendig']=wind.hauptwind(la,lo,hw)
         O.update(wechte=r['stufe'],wechte_richtung=np.where(r['stufe']>0,np.round(r['nach']%360/2)%180,255).astype('u1'));O['wind']=np.array([r['woher'],r['staerke'],r['bestaendig']],'f4');print('Wechten km Grat je Stufe',[round(float((r['stufe']==i).sum())*Z10*Z10/60/1e4,1) for i in (1,2,3)],'Hauptwind aus',round(float(r['woher'])),'Grad',flush=True)
         # was unter mittleren und großen Wechten liegt: Abbruch fällt auf die Seite, zu der sie überhängt
         for st,name in ((2,'wechte_mittel'),(3,'wechte_gross')):

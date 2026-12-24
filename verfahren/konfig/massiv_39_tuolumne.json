@@ -23,13 +23,44 @@
  ],
  "bild_res": 8,
  "halbkugel": "N",
- "hauptwind_grad": 255,
+ "hauptwind_grad": 286,
  "schneegrenze": 9999,
  "kachel_km": 10,
  "kachel_rand_km": 2.0,
  "gestein": {
-  "standard": "Granit",
-  "fest": 0,
+  "standard": "Umgewandeltes Vulkangestein",
+  "fest": 2,
+  "linie": {
+   "text": "Nördlich dieser Linie Granit (fest), südlich davon die Ritter Range aus dunklem, umgewandeltem Vulkangestein (brüchig, belegt am Mount Ritter). Lage der Linie geschätzt.",
+   "nord": "Granit",
+   "nord_fest": 0,
+   "punkte": [
+    [
+     37.55,
+     -119.62
+    ],
+    [
+     37.63,
+     -119.32
+    ],
+    [
+     37.7,
+     -119.262
+    ],
+    [
+     37.755,
+     -119.225
+    ],
+    [
+     37.8,
+     -119.15
+    ],
+    [
+     37.81,
+     -119.04
+    ]
+   ]
+  },
   "flaechen": []
  },
  "baumgrenze": 3150,
@@ -73,7 +104,7 @@
  "waende": [],
  "markant": [],
  "grenze": {
-  "prom": 150,
+  "prom": 120,
   "vorland_z": 2300,
   "glatt_m": 450,
   "nachbarkarte": "massiv_09_yosemite",
@@ -140,6 +171,14 @@
     38.1,
     -119.47
    ]
+  ],
+  "rand_grad": [
+   0.16,
+   0.0,
+   0.06,
+   0.09
   ]
- }
+ },
+ "einheit_km2": 70,
+ "einheit_prom": 120
 }

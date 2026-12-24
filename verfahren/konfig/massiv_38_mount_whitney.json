@@ -22,7 +22,7 @@
  ],
  "bild_res": 8,
  "halbkugel": "N",
- "hauptwind_grad": 255,
+ "hauptwind_grad": 286,
  "schneegrenze": 9999,
  "kachel_km": 10,
  "kachel_rand_km": 2.0,
@@ -61,5 +61,17 @@
   "prom": 150,
   "kasten": true,
   "vorland_z": 2300
- }
+ },
+ "leichteste_frei": {},
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_gefahren": [
+  "- **Spalten** sind überall geschätzt. Die Fließmessung der NASA reicht nicht bis in die Sierra Nevada, für die kleinen Gletscher gilt die Schätzung nach der Form.",
+  "- **Wechten** gibt es nach der Rechnung so gut wie keine, weil ohne ganzjährige Schneegrenze nur Gletscher als Schnee zählen (wie im Yosemite-Tal)."
+ ],
+ "offen_punkte": [
+  "- **Grenze.** Die Sierra ist ein langer Kamm. Die Grenze läuft durch die Täler, über Scharten im Hauptkamm und im Osten am Bergfuß entlang. Dadurch ist das Stück größer als in der Kartenliste geschätzt.",
+  "- **Gipfelfeld am Mount Whitney.** Der Gipfelhang trägt den Wert 1 im Eis aus der Mountaineer’s Route (Schnee in der Rinne). Die Felsrouten der Ostseite enden auf demselben Feld und zeigen deshalb Eis 1, mit Vermerk in der Route.",
+  "- **Festigkeit.** Überall fester Granit wie am Whitney und am Russell. Der Mount Williamson hat mehr Schutt und Blöcke, dort zeigen nur die beschriebenen Stellen den Steinschlag."
+ ]
 }
