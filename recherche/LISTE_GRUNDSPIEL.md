@@ -54,7 +54,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 - [x] Birkkarspitze (2749 m), 0, `recherche/massiv_17/NEU_Karwendel_Birkkarspitze.json`
 - [x] Grubenkarspitze (2663 m), 0, `recherche/massiv_17/NEU_Karwendel_Grubenkarspitze.json`
-- [ ] Lamsenspitze (2508 m), 0, `recherche/massiv_17/NEU_Karwendel_Lamsenspitze.json`
+- [x] Lamsenspitze (2508 m), 0, `recherche/massiv_17/NEU_Karwendel_Lamsenspitze.json`
 - [ ] Schüsselkarspitze (2553 m), 15, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_SCHUSSELKARSPITZE.json`
 - [ ] Laliderer Spitze (2588 m), 8, `recherche/massiv_17/OBJ_ALPS_KARWENDEL_LALIDERER_SPITZE.json`
 - [ ] Zugspitze (2962 m), 6, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_ZUGSPITZE.json`
