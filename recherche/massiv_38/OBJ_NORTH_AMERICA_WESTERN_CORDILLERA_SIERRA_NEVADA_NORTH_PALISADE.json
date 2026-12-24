@@ -144,7 +144,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Südwestrinne mit Klemmblöcken",
+     "name": "Südwestrinne mit Klemmblöcken (bis sie überhängend eng wird)",
      "von_z": 4060,
      "bis_z": 4180,
      "baustein": "Rinne",
@@ -160,7 +160,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Schmales Band nach links",
+     "name": "Schmales Band nach links (Catwalk, leicht abwärts um die Ecke)",
      "von_z": 4180,
      "bis_z": 4220,
      "baustein": "Quergang",
@@ -176,7 +176,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Zweite und dritte Rinne",
+     "name": "Zweite und dritte Rinne (Bänder 3. und 4. Klasse, zweite Rinne mit kurzen Spreizstellen)",
      "von_z": 4220,
      "bis_z": 4300,
      "baustein": "Rinne",
@@ -192,7 +192,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Grat zum höchsten Punkt",
+     "name": "Grat zum höchsten Punkt (aus dem Kessel rechts hinauf über Blöcke)",
      "von_z": 4300,
      "bis_z": 4343,
      "baustein": "Felsgrat",
@@ -212,13 +212,14 @@
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
     "https://en.wikipedia.org/wiki/North_Palisade",
-    "https://www.summitpost.org/north-palisade/150406"
+    "https://www.summitpost.org/north-palisade/150406",
+    "https://summitpost.org/west-chute-u-notch-southwest-side/157706"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Die Vorgabe nennt die Route auch Northeast Face. Der Weg der Erstbesteiger von 1903 läuft laut Führer von der Südwestseite, so ist er eingetragen. Die Nordseite steht als eigene Route dabei.",
    "gesucht": [
-    "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent",
-    "North Palisade big wall route southwest face buttress V first ascent granite pitches Starlight buttress",
-    "Polemonium Peak first ascent traverse to North Palisade U-Notch route history"
+    "North Palisade LeConte route description chute catwalk pitch by pitch",
+    "North Palisade Southwest Chute LeConte Catwalk trip report second chute bowl summit block class 4",
+    "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -286,7 +287,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Randkluft und Couloir, Firn oder Eis",
+     "name": "Randkluft und Couloir, Firn oder Eis (rund 300 m, etwa 40 Grad)",
      "von_z": 3961,
      "bis_z": 4240,
      "baustein": "Rinne",
@@ -302,7 +303,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Kamin an der Westwand der Scharte",
+     "name": "Kamin an der Westwand der Scharte (2 Seillängen zu rund 30 m, Klasse 4 bis 5.6, oben rechts heraus)",
      "von_z": 4240,
      "bis_z": 4295,
      "baustein": "Kamin",
@@ -318,7 +319,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Leichter Grat zum höchsten Punkt",
+     "name": "Leichter Grat zum höchsten Punkt (Südseite unter dem Kamm, Kessel, Blöcke, Klasse 3 bis 4)",
      "von_z": 4295,
      "bis_z": 4343,
      "baustein": "Felsgrat",
@@ -338,13 +339,16 @@
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
     "https://www.summitpost.org/north-palisade/150406",
-    "https://www.summitpost.org/north-palisade/climbers-log/150406"
+    "https://www.summitpost.org/north-palisade/climbers-log/150406",
+    "https://summitpost.org/u-notch-chimney-variation/155564",
+    "https://www.mountainproject.com/v/112508114",
+    "https://climber.org/reports/2000/646.html"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Erstbegehung der Rinne vom Gletscher im Juni 1928 durch Norman Clyde. Der Kamin ab der Scharte wurde schon 1921 von Hermann Ulrichs geklettert.",
    "gesucht": [
-    "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent",
-    "North Palisade big wall route southwest face buttress V first ascent granite pitches Starlight buttress",
-    "Polemonium Peak first ascent traverse to North Palisade U-Notch route history"
+    "North Palisade U-Notch couloir route description pitches chimney 5.7 summit trip report",
+    "North Palisade U-Notch bergschrund couloir 1000 feet two pitches chimney trip report AI2",
+    "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -508,7 +512,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Grat zum Starlight Peak",
+     "name": "Grat zum Starlight Peak (Klasse 4)",
      "von_z": 4162,
      "bis_z": 4313,
      "baustein": "Felsgrat",
@@ -524,7 +528,7 @@
      "quelle": "https://www.summitpost.org/palisade-traverse-thunderbolt-to-sill-iv-5-9-a0/1096088"
     },
     {
-     "name": "Kurzes Stück in die Scharte und Handriss",
+     "name": "Kurzes Stück in die Scharte und Handriss (Scharte mit überhängendem Block, meist abgeseilt)",
      "von_z": 4313,
      "bis_z": 4320,
      "baustein": "Riss",
@@ -560,13 +564,14 @@
    "quellen": [
     "https://www.summitpost.org/palisade-traverse-thunderbolt-to-sill-iv-5-9-a0/1096088",
     "https://www.summitpost.org/thunderbolt-to-sill-traverse/378567",
-    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
+    "https://summitpost.org/thunderbolt-to-sill-traverse/378567"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Der Grat geht nach Starlight Peak kurz runter in die Scharte. Als erste Begehung dieses Stücks zählt laut SummitPost Juni 1934 (Clyde, Brower, Voge), damals von der Scharte bei Thunderbolt über den Nordwestgrat.",
    "gesucht": [
-    "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent",
-    "North Palisade big wall route southwest face buttress V first ascent granite pitches Starlight buttress",
-    "Polemonium Peak first ascent traverse to North Palisade U-Notch route history"
+    "Thunderbolt to Sill traverse North Palisade segment Starlight pitch description rappels",
+    "Palisade Traverse Starlight to North Palisade notch rappel downclimb trip report beta",
+    "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1130,7 +1135,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Südwestrinne mit Klemmblöcken",
+     "name": "Südwestrinne mit Klemmblöcken (bis sie überhängend eng wird)",
      "von_z": 4060,
      "bis_z": 4180,
      "baustein": "Rinne",
@@ -1146,7 +1151,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Schmales Band nach links",
+     "name": "Schmales Band nach links (Catwalk, leicht abwärts um die Ecke)",
      "von_z": 4180,
      "bis_z": 4220,
      "baustein": "Quergang",
@@ -1162,7 +1167,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Zweite und dritte Rinne",
+     "name": "Zweite und dritte Rinne (Bänder 3. und 4. Klasse, zweite Rinne mit kurzen Spreizstellen)",
      "von_z": 4220,
      "bis_z": 4300,
      "baustein": "Rinne",
@@ -1178,7 +1183,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Grat zum höchsten Punkt",
+     "name": "Grat zum höchsten Punkt (aus dem Kessel rechts hinauf über Blöcke)",
      "von_z": 4300,
      "bis_z": 4343,
      "baustein": "Felsgrat",
@@ -1197,14 +1202,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
+    "https://en.wikipedia.org/wiki/North_Palisade",
     "https://www.summitpost.org/north-palisade/150406",
-    "https://en.wikipedia.org/wiki/North_Palisade"
+    "https://summitpost.org/west-chute-u-notch-southwest-side/157706"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Gleiche Linie wie die LeConte Route.",
    "gesucht": [
-    "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent",
-    "North Palisade big wall route southwest face buttress V first ascent granite pitches Starlight buttress",
-    "Polemonium Peak first ascent traverse to North Palisade U-Notch route history"
+    "North Palisade LeConte route description chute catwalk pitch by pitch",
+    "North Palisade Southwest Chute LeConte Catwalk trip report second chute bowl summit block class 4",
+    "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent"
    ],
    "vor_1963": null,
    "gleich_wie": "ROUTE_NORTH_PALISADE_LECONTE_ROUTE_NORTHEAST_FACE"
@@ -1286,7 +1292,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Südwestrinne mit Klemmblöcken",
+     "name": "Südwestrinne mit Klemmblöcken (bis sie überhängend eng wird)",
      "von_z": 4060,
      "bis_z": 4180,
      "baustein": "Rinne",
@@ -1302,7 +1308,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Schmales Band nach links",
+     "name": "Schmales Band nach links (Catwalk, leicht abwärts um die Ecke)",
      "von_z": 4180,
      "bis_z": 4220,
      "baustein": "Quergang",
@@ -1318,7 +1324,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Zweite und dritte Rinne",
+     "name": "Zweite und dritte Rinne (Bänder 3. und 4. Klasse, zweite Rinne mit kurzen Spreizstellen)",
      "von_z": 4220,
      "bis_z": 4300,
      "baustein": "Rinne",
@@ -1334,7 +1340,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Grat zum höchsten Punkt",
+     "name": "Grat zum höchsten Punkt (aus dem Kessel rechts hinauf über Blöcke)",
      "von_z": 4300,
      "bis_z": 4343,
      "baustein": "Felsgrat",
@@ -1353,13 +1359,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
-    "https://www.summitpost.org/palisade-traverse-thunderbolt-to-sill-iv-5-9-a0/1096088"
+    "https://en.wikipedia.org/wiki/North_Palisade",
+    "https://www.summitpost.org/north-palisade/150406",
+    "https://summitpost.org/west-chute-u-notch-southwest-side/157706"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Rückweg in das Palisade Becken, an den Stufen wird abgeseilt. Wegpunkte stehen in Aufstiegsrichtung.",
    "gesucht": [
-    "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent",
-    "North Palisade big wall route southwest face buttress V first ascent granite pitches Starlight buttress",
-    "Polemonium Peak first ascent traverse to North Palisade U-Notch route history"
+    "North Palisade LeConte route description chute catwalk pitch by pitch",
+    "North Palisade Southwest Chute LeConte Catwalk trip report second chute bowl summit block class 4",
+    "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent"
    ],
    "vor_1963": null,
    "verlauf": "gelaende",
