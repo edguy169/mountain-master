@@ -668,7 +668,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 81.1 Banff und Bow Valley (3 Ziele, 9 Einträge)
 
-- [ ] Yamnuska (2240 m), 0, `recherche/massiv_79/NEU_Bow Valley_Yamnuska.json`
+- [x] Yamnuska (2240 m), 0, `recherche/massiv_79/NEU_Bow Valley_Yamnuska.json`
 - [ ] Mount Louis (2682 m), 6, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_LOUIS.json`
 - [ ] Mount Rundle (2949 m), 3, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_RUNDLE.json`
 
