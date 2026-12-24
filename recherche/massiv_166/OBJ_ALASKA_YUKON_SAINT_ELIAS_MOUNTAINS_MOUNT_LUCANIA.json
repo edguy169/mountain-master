@@ -1,0 +1,1409 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_LUCANIA",
+ "name": "Mount Lucania",
+ "hoehe": 5226,
+ "lat": 61.0225,
+ "lon": -140.466,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Steele und Lucania",
+   "lat": 61.068,
+   "lon": -140.398,
+   "z": 4231,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_LUCANIA_NORTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Weg der Erstbesteiger über Walsh-Gletscher und Steele-Sattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Bradford Washburn, Robert Bates",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Lager II auf dem Walsh-Gletscher (9.000 Fuß)",
+     "lat": 61.0,
+     "lon": -140.33,
+     "z": 2693,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V am Kopf des Walsh-Gletschers unter der großen Wand",
+     "lat": 61.05,
+     "lon": -140.355,
+     "z": 3126,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager VI auf dem Strebepfeiler (12.500 Fuß)",
+     "lat": 61.064,
+     "lon": -140.387,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager VII über dem Eisturmriegel (13.800 Fuß)",
+     "lat": 61.067,
+     "lon": -140.395,
+     "z": 4206,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Steele und Lucania",
+     "lat": 61.068,
+     "lon": -140.398,
+     "z": 4231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bank unter der Nordwand (letztes Lager)",
+     "lat": 61.047,
+     "lon": -140.455,
+     "z": 4035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lucania",
+     "lat": 61.0225,
+     "lon": -140.466,
+     "z": 5226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer spaltiger Gletscher bis zum Talschluss",
+     "von_z": 2693,
+     "bis_z": 3126,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    },
+    {
+     "name": "Schmaler Strebepfeiler in der großen Wand, knietiefer Schnee",
+     "von_z": 3126,
+     "bis_z": 3810,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    },
+    {
+     "name": "Umgehung eines Riegels aus Eistürmen",
+     "von_z": 3810,
+     "bis_z": 4206,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    },
+    {
+     "name": "Hang zum Sattel",
+     "von_z": 4206,
+     "bis_z": 4231,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    },
+    {
+     "name": "Abstieg auf der Nordseite und Querung zum Fuß des Gipfelaufbaus",
+     "von_z": 4231,
+     "bis_z": 4035,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    },
+    {
+     "name": "Obere Nordwand, für Schneeschuhe zu steil",
+     "von_z": 4035,
+     "bis_z": 5226,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12193811900",
+    "https://en.wikipedia.org/wiki/Mount_Lucania",
+    "https://www.climbing.com/culture-climbing/into-the-void/?scope=anon"
+   ],
+   "gesucht": [
+    "Mount Lucania Yukon routes first ascent 1937 Washburn Bates southeast ridge, later new routes American Alpine Journal",
+    "Mount Lucania new route north ridge OR south face OR west ridge first ascent Aurora ridge 1990s Yukon",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193811900 (Weg der Erstbesteiger)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Lucania (Weg der Erstbesteiger)",
+    "Seite geöffnet https://www.climbing.com/culture-climbing/into-the-void/?scope=anon (Weg der Erstbesteiger)"
+   ],
+   "offen": "Die Spielliste nennt diesen Weg \"North Ridge\"; 1937 ging man aber nicht über den Nordgrat, sondern vom Walsh-Gletscher über den Steele-Sattel. Lager, Höhen und Daten (Gipfel 8./9. Juli, Quellen verschieden) sind belegt, Schwierigkeit nicht und geschätzt. Die Lage der Lager auf der Karte ist geschätzt. Zwischen Sattel und letztem Lager geht es ein Stück runter."
+  },
+  {
+   "id": "MM_NEU_MOUNT_LUCANIA_NORDGRAT",
+   "name": "Nordgrat vom Chitina-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Gerry Roach, Mike Humphreys, Gary Lukis, Jerry Halpern",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am oberen Chitina-Gletscher unter dem Nordgrat",
+     "lat": 61.097,
+     "lon": -140.456,
+     "z": 2648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Toe Camp auf Felsen am Nordgrat",
+     "lat": 61.093,
+     "lon": -140.444,
+     "z": 3227,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Nordgrats auf das Hochplateau",
+     "lat": 61.084,
+     "lon": -140.42,
+     "z": 4049,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bank unter der Nordwand (letztes Lager)",
+     "lat": 61.047,
+     "lon": -140.455,
+     "z": 4035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lucania",
+     "lat": 61.0225,
+     "lon": -140.466,
+     "z": 5226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat bis zu den Felsen",
+     "von_z": 2648,
+     "bis_z": 3227,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815801"
+    },
+    {
+     "name": "Felsen und Wechten der \"Lippe\", steiler Schnee und loser Fels",
+     "von_z": 3227,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815801"
+    },
+    {
+     "name": "Eis bis zum Sattelplateau",
+     "von_z": 3900,
+     "bis_z": 4049,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815801"
+    },
+    {
+     "name": "Weites Hochplateau zur Bank unter dem Ostgipfel",
+     "von_z": 4049,
+     "bis_z": 4035,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815801"
+    },
+    {
+     "name": "Obere Nordwand vom Westende der Bank",
+     "von_z": 4035,
+     "bis_z": 5226,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815801"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196815801",
+    "https://en.wikipedia.org/wiki/Mount_Lucania"
+   ],
+   "gesucht": [
+    "Mount Lucania Yukon routes first ascent 1937 Washburn Bates southeast ridge, later new routes American Alpine Journal",
+    "\"Lucania\" \"north ridge\" first ascent 1968 Yukon American Alpine Journal",
+    "Mount Lucania new route north ridge OR south face OR west ridge first ascent Aurora ridge 1990s Yukon",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196815801 (Nordgrat)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Lucania (Nordgrat)"
+   ],
+   "offen": "Verlauf (Grat von 8.500 auf 13.500 Fuß, Lager, Gipfel am 8. Juli) aus dem Bericht; Grad und Steilheit geschätzt. Lage der Punkte auf der Karte geschätzt. Auf dem Hochplateau geht es kurz runter."
+  },
+  {
+   "id": "ROUTE_MOUNT_LUCANIA_EAST_RIDGE",
+   "name": "Ostgrat vom Steele-Sattel über die Vorgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Robert Biersted, Robbie Babb, Bob Kyrlach",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am oberen Chitina-Gletscher unter dem Nordgrat",
+     "lat": 61.097,
+     "lon": -140.456,
+     "z": 2648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Steele und Lucania",
+     "lat": 61.068,
+     "lon": -140.398,
+     "z": 4231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlicher Vorgipfel der Lucania",
+     "lat": 61.0462,
+     "lon": -140.4095,
+     "z": 4937,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Vorgipfel der Lucania",
+     "lat": 61.0345,
+     "lon": -140.4408,
+     "z": 4953,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lucania",
+     "lat": 61.0225,
+     "lon": -140.466,
+     "z": 5226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rippe zum Sattel auf den Spuren der Vorgänger",
+     "von_z": 2648,
+     "bis_z": 4231,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    },
+    {
+     "name": "Grat zum östlichen Vorgipfel",
+     "von_z": 4231,
+     "bis_z": 4937,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    },
+    {
+     "name": "Grat zum mittleren Vorgipfel",
+     "von_z": 4937,
+     "bis_z": 4953,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    },
+    {
+     "name": "Grat und Rampe zum Gipfelplateau",
+     "von_z": 4953,
+     "bis_z": 5226,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196815802",
+    "https://www.climbing.com/culture-climbing/into-the-void/?scope=anon",
+    "https://www.summitpost.org/mount-lucania/152534"
+   ],
+   "gesucht": [
+    "Mount Lucania Yukon routes first ascent 1937 Washburn Bates southeast ridge, later new routes American Alpine Journal",
+    "Mount Lucania east summit 1967 Kyrlach Biersted Babb ridge traverse central summit",
+    "Mount Lucania new route north ridge OR south face OR west ridge first ascent Aurora ridge 1990s Yukon",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196815802 (Ostgrat)",
+    "Seite geöffnet https://www.summitpost.org/mount-lucania/152534 (Ostgrat)",
+    "Seite geöffnet https://www.climbing.com/culture-climbing/into-the-void/?scope=anon (Ostgrat)"
+   ],
+   "offen": "Belegt: erster Aufstieg auf den Ostgipfel und am 17. Juli 1967 Weg über den mittleren zum Hauptgipfel. Wie genau die Gruppe zum Sattel und über den Grat ging, ist geschätzt. SummitPost nennt einen Nordostgrat als mäßige Schnee- und Gletschertour; hier als derselbe Grat verstanden."
+  },
+  {
+   "id": "MM_NEU_MOUNT_LUCANIA_HARMONY_GRAT",
+   "name": "Harmony-Grat (Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Steven Gaskill, Craig Gaskill",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis 70 Grad, Wulst 85 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Echo Flats auf dem oberen Dennis-Gletscher",
+     "lat": 60.995,
+     "lon": -140.4,
+     "z": 2631,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Symphony Hall am Fuß des Südostgrats",
+     "lat": 60.999,
+     "lon": -140.4298,
+     "z": 2863,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Harmonica Hollow (12.200 Fuß)",
+     "lat": 61.0085,
+     "lon": -140.449,
+     "z": 3719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Felsriegels am Harmony-Grat",
+     "lat": 61.012,
+     "lon": -140.456,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Windy Knoll, letztes Lager am Harmony-Grat",
+     "lat": 61.018,
+     "lon": -140.4675,
+     "z": 4930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lucania",
+     "lat": 61.0225,
+     "lon": -140.466,
+     "z": 5226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch mit Stufen und hängenden Eistürmen",
+     "von_z": 2631,
+     "bis_z": 2863,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/harmony-ridge-lucanias-southeast-ridge/"
+    },
+    {
+     "name": "Unterer Grat, im Mittel über 45 Grad",
+     "von_z": 2863,
+     "bis_z": 3719,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/harmony-ridge-lucanias-southeast-ridge/"
+    },
+    {
+     "name": "Felsband \"Menuetto\", etwa fünfzehn Seillängen Fels, Schnee und Eis",
+     "von_z": 3719,
+     "bis_z": 4060,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/harmony-ridge-lucanias-southeast-ridge/"
+    },
+    {
+     "name": "\"Diminuendo\", vier Seillängen 70 Grad Eis mit Wulst von 85 Grad",
+     "von_z": 4060,
+     "bis_z": 4250,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/harmony-ridge-lucanias-southeast-ridge/"
+    },
+    {
+     "name": "Messerschneide \"Misty Arête\" mit kleinem Felsturm",
+     "von_z": 4250,
+     "bis_z": 4930,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/harmony-ridge-lucanias-southeast-ridge/"
+    },
+    {
+     "name": "Bereifte Felsen und Schneefeld zum Gipfel",
+     "von_z": 4930,
+     "bis_z": 5226,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/harmony-ridge-lucanias-southeast-ridge/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/harmony-ridge-lucanias-southeast-ridge/",
+    "https://en.wikipedia.org/wiki/Mount_Lucania"
+   ],
+   "gesucht": [
+    "Mount Lucania Yukon routes first ascent 1937 Washburn Bates southeast ridge, later new routes American Alpine Journal",
+    "Mount Lucania new route north ridge OR south face OR west ridge first ascent Aurora ridge 1990s Yukon",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/harmony-ridge-lucanias-southeast-ridge/ (Harmony-Grat)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Lucania (Harmony-Grat)",
+    "Mount Lucania east summit 1967 Kyrlach Biersted Babb ridge traverse central summit"
+   ],
+   "offen": "Gipfel am 5. Mai 1977, Phil Raevsky und Mike Ruckhaus am 7. Mai. Verlauf und Schwierigkeit belegt, Lage der Lager auf der Karte geschätzt. Lager IV lag direkt über dem Eiswulst."
+  },
+  {
+   "id": "MM_NEU_MOUNT_LUCANIA_AURORA_GRAT",
+   "name": "Aurora-Grat (Südostgrat über den Vorgipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1985,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Greg White, Chip Brejc, Pat Patersen, Jeff Patheal, Jay Pistono, Steve Young",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee 50 Grad, Eis 60 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Aurora-Grats am Dennis-Gletscher",
+     "lat": 61.012,
+     "lon": -140.322,
+     "z": 2828,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I am Aurora-Grat (10.500 Fuß)",
+     "lat": 61.0075,
+     "lon": -140.3345,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fenster des Lichts (12.500 Fuß)",
+     "lat": 61.024,
+     "lon": -140.3565,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Aurora-Grat (14.500 Fuß)",
+     "lat": 61.041,
+     "lon": -140.389,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlicher Vorgipfel der Lucania",
+     "lat": 61.0462,
+     "lon": -140.4095,
+     "z": 4937,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lucania",
+     "lat": 61.0225,
+     "lon": -140.466,
+     "z": 5226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch und 500 Fuß hohe Rinne",
+     "von_z": 2828,
+     "bis_z": 3200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-lucania-southeast-ridge/"
+    },
+    {
+     "name": "\"Wishbone\", 50 Grad Schnee mit kurzen Stücken 60 Grad Eis",
+     "von_z": 3200,
+     "bis_z": 3810,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-lucania-southeast-ridge/"
+    },
+    {
+     "name": "Ausgesetzter Grat mit tiefem losem Schnee",
+     "von_z": 3810,
+     "bis_z": 4420,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-lucania-southeast-ridge/"
+    },
+    {
+     "name": "Steiler Aufschwung zum Vorgipfel",
+     "von_z": 4420,
+     "bis_z": 4937,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-lucania-southeast-ridge/"
+    },
+    {
+     "name": "Dreieinhalb Meilen Grat zum Hauptgipfel",
+     "von_z": 4937,
+     "bis_z": 5226,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-lucania-southeast-ridge/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-lucania-southeast-ridge/",
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1986.pdf"
+   ],
+   "gesucht": [
+    "Mount Lucania Yukon routes first ascent 1937 Washburn Bates southeast ridge, later new routes American Alpine Journal",
+    "Mount Lucania new route north ridge OR south face OR west ridge first ascent Aurora ridge 1990s Yukon",
+    "Aurora Ridge Mount Lucania 1985 first ascent Steven Young Colorado Mountain School",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-lucania-southeast-ridge/ (Aurora-Grat)",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1986.pdf (Aurora-Grat)",
+    "Seite geöffnet https://www.summitpost.org/mount-lucania/152534 (Aurora-Grat)"
+   ],
+   "offen": "Jahr 1985 (1. bis 23. Mai) aus dem Canadian Alpine Journal, Gipfel nach 16 Tagen. Lage der Lager auf der Karte geschätzt; das Fenster des Lichts ist ein Tunnel durch eine abgebrochene Wechte. Die Flanke, auf der der Grat ansetzt, ist aus der Beschreibung geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_LUCANIA_WESTGRAT",
+   "name": "Westgrat vom Chitina-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Japanische Expedition der Tohoku-Universität (u. a. Ikuo Abe, Ryoichi Mitsuhashi)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee und Eis bis 50 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Chitina-Gletscher unter dem Westgrat",
+     "lat": 61.015,
+     "lon": -140.59,
+     "z": 2246,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Westgrat (10.000 Fuß)",
+     "lat": 61.0255,
+     "lon": -140.57,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Westgrat (12.600 Fuß)",
+     "lat": 61.036,
+     "lon": -140.54,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau am Westgrat (14.300 Fuß)",
+     "lat": 61.0305,
+     "lon": -140.522,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lucania",
+     "lat": 61.0225,
+     "lon": -140.466,
+     "z": 5226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbrüche, Umgehung über eine Felsrippe mit Fixseilen",
+     "von_z": 2246,
+     "bis_z": 3048,
+     "baustein": "Gletscherbruch",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1971.pdf"
+    },
+    {
+     "name": "Messerscharfer Schneegrat, etwa 40 Grad",
+     "von_z": 3048,
+     "bis_z": 3840,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1971.pdf"
+    },
+    {
+     "name": "Langer Schneehang von 30 bis 50 Grad, nachts begangen",
+     "von_z": 3840,
+     "bis_z": 4360,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1971.pdf"
+    },
+    {
+     "name": "Letzte Eiswand über dem Plateau und Gipfelfeld",
+     "von_z": 4360,
+     "bis_z": 5226,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1971.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1971.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20206-209%20North%20America.pdf"
+   ],
+   "gesucht": [
+    "\"Lucania\" \"west ridge\" Japanese expedition 1969 OR 1970 Ikuo Abe first ascent traverse to Steele AAJ",
+    "Mount Lucania new route north ridge OR south face OR west ridge first ascent Aurora ridge 1990s Yukon",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1971.pdf (Westgrat)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20206-209%20North%20America.pdf (Westgrat)",
+    "Mount Lucania Yukon routes first ascent 1937 Washburn Bates southeast ridge, later new routes American Alpine Journal"
+   ],
+   "offen": "Erstbegehung am 17. Juli 1969; welche der neun Teilnehmer am ersten Gipfeltag oben standen, nennen die Quellen nicht einheitlich. Verlauf und Steilheit belegt, Lage der Lager auf der Karte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_LUCANIA_LUCANIASTEELE_TRAVERSE_LINE",
+   "name": "Übergang vom Steele: Südostgrat, Südflanke, Sattel, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Jürg Hofer, Taina Dutescu, Liz Witherill, El Gemmil, Joseph LaBelle",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis 60 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Oberer Donjek-Gletscher am Fuß des Südostgrats des Steele",
+     "lat": 61.05,
+     "lon": -140.26,
+     "z": 3014,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südostgrat des Steele",
+     "lat": 61.068,
+     "lon": -140.24,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Querung der Steele-Südflanke (15.000 Fuß)",
+     "lat": 61.089,
+     "lon": -140.301,
+     "z": 4572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat des Steele (16.000 Fuß)",
+     "lat": 61.092,
+     "lon": -140.335,
+     "z": 4783,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Steele und Lucania",
+     "lat": 61.068,
+     "lon": -140.398,
+     "z": 4231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bank unter der Nordwand (letztes Lager)",
+     "lat": 61.047,
+     "lon": -140.455,
+     "z": 4035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lucania",
+     "lat": 61.0225,
+     "lon": -140.466,
+     "z": 5226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gletscher auf den Südostgrat",
+     "von_z": 3014,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1972/PDF/AAJ_1972_18_1_138a.pdf"
+    },
+    {
+     "name": "Langer Südostgrat",
+     "von_z": 3950,
+     "bis_z": 4572,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1972/PDF/AAJ_1972_18_1_138a.pdf"
+    },
+    {
+     "name": "Ansteigende Querung der Südflanke, Schnee und 60 Grad Eis",
+     "von_z": 4572,
+     "bis_z": 4783,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1972/PDF/AAJ_1972_18_1_138a.pdf"
+    },
+    {
+     "name": "Abstieg über den Südwestgrat in den Sattel",
+     "von_z": 4783,
+     "bis_z": 4231,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1972/PDF/AAJ_1972_18_1_138a.pdf"
+    },
+    {
+     "name": "Querung auf die Nordseite",
+     "von_z": 4231,
+     "bis_z": 4035,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1972/PDF/AAJ_1972_18_1_138a.pdf"
+    },
+    {
+     "name": "Nordwand, 4.000 Fuß am Gipfeltag",
+     "von_z": 4035,
+     "bis_z": 5226,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1972/PDF/AAJ_1972_18_1_138a.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1972/PDF/AAJ_1972_18_1_138a.pdf",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 250-251 Connor N America.pdf"
+   ],
+   "gesucht": [
+    "LaBelle Hofer Dutescu Witherill Lucania Steele 1971 expedition",
+    "\"Lucania and Steele\" LaBelle American Alpine Journal 1972 climb year 1971 southwest ridge",
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/documents/aaj/1972/PDF/AAJ_1972_18_1_138a.pdf (Übergang vom Steele)",
+    "Mount Lucania new route north ridge OR south face OR west ridge first ascent Aurora ridge 1990s Yukon",
+    "Mount Lucania Yukon routes first ascent 1937 Washburn Bates southeast ridge, later new routes American Alpine Journal"
+   ],
+   "offen": "August 1971 (Alpine Journal), 15 Tage. Ob die Überschreitungslinie der Spielliste genau diesen Weg meint, ist offen; die erste Überschreitung beider Berge war 1937 in umgekehrter Richtung. 2021 nutzten Pascale Marceau und Eva Capozzola eine ähnliche Linie vom Donjek-Gletscher. Lage der Punkte geschätzt. Vom Südwestgrat geht es runter in den Sattel."
+  },
+  {
+   "id": "MM_NEU_MOUNT_LUCANIA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Robert Biersted, Robbie Babb, Bob Kyrlach",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am oberen Chitina-Gletscher unter dem Nordgrat",
+     "lat": 61.097,
+     "lon": -140.456,
+     "z": 2648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Steele und Lucania",
+     "lat": 61.068,
+     "lon": -140.398,
+     "z": 4231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlicher Vorgipfel der Lucania",
+     "lat": 61.0462,
+     "lon": -140.4095,
+     "z": 4937,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Vorgipfel der Lucania",
+     "lat": 61.0345,
+     "lon": -140.4408,
+     "z": 4953,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lucania",
+     "lat": 61.0225,
+     "lon": -140.466,
+     "z": 5226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rippe zum Sattel auf den Spuren der Vorgänger",
+     "von_z": 2648,
+     "bis_z": 4231,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    },
+    {
+     "name": "Grat zum östlichen Vorgipfel",
+     "von_z": 4231,
+     "bis_z": 4937,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    },
+    {
+     "name": "Grat zum mittleren Vorgipfel",
+     "von_z": 4937,
+     "bis_z": 4953,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    },
+    {
+     "name": "Grat und Rampe zum Gipfelplateau",
+     "von_z": 4953,
+     "bis_z": 5226,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196815802",
+    "https://www.climbing.com/culture-climbing/into-the-void/?scope=anon",
+    "https://www.summitpost.org/mount-lucania/152534"
+   ],
+   "gesucht": [
+    "Mount Lucania Yukon routes first ascent 1937 Washburn Bates southeast ridge, later new routes American Alpine Journal",
+    "Mount Lucania east summit 1967 Kyrlach Biersted Babb ridge traverse central summit",
+    "Mount Lucania new route north ridge OR south face OR west ridge first ascent Aurora ridge 1990s Yukon",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196815802 (Ostgrat)",
+    "Seite geöffnet https://www.summitpost.org/mount-lucania/152534 (Ostgrat)",
+    "Seite geöffnet https://www.climbing.com/culture-climbing/into-the-void/?scope=anon (Ostgrat)"
+   ],
+   "offen": "Gilt als mäßige Schnee- und Gletschertour (SummitPost, \"Nordostgrat\"). Dass er der leichteste ist, ist geschätzt.",
+   "gleich_wie": "ROUTE_MOUNT_LUCANIA_EAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_LUCANIA_ABSTIEG",
+   "name": "Abstieg über den Ostgrat zum Sattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Robert Biersted, Robbie Babb, Bob Kyrlach",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am oberen Chitina-Gletscher unter dem Nordgrat",
+     "lat": 61.097,
+     "lon": -140.456,
+     "z": 2648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Steele und Lucania",
+     "lat": 61.068,
+     "lon": -140.398,
+     "z": 4231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlicher Vorgipfel der Lucania",
+     "lat": 61.0462,
+     "lon": -140.4095,
+     "z": 4937,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Vorgipfel der Lucania",
+     "lat": 61.0345,
+     "lon": -140.4408,
+     "z": 4953,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lucania",
+     "lat": 61.0225,
+     "lon": -140.466,
+     "z": 5226,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rippe zum Sattel auf den Spuren der Vorgänger",
+     "von_z": 2648,
+     "bis_z": 4231,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    },
+    {
+     "name": "Grat zum östlichen Vorgipfel",
+     "von_z": 4231,
+     "bis_z": 4937,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    },
+    {
+     "name": "Grat zum mittleren Vorgipfel",
+     "von_z": 4937,
+     "bis_z": 4953,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    },
+    {
+     "name": "Grat und Rampe zum Gipfelplateau",
+     "von_z": 4953,
+     "bis_z": 5226,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815802"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196815802",
+    "https://www.climbing.com/culture-climbing/into-the-void/?scope=anon",
+    "https://www.summitpost.org/mount-lucania/152534"
+   ],
+   "gesucht": [
+    "Mount Lucania Yukon routes first ascent 1937 Washburn Bates southeast ridge, later new routes American Alpine Journal",
+    "Mount Lucania east summit 1967 Kyrlach Biersted Babb ridge traverse central summit",
+    "Mount Lucania new route north ridge OR south face OR west ridge first ascent Aurora ridge 1990s Yukon",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196815802 (Ostgrat)",
+    "Seite geöffnet https://www.summitpost.org/mount-lucania/152534 (Ostgrat)",
+    "Seite geöffnet https://www.climbing.com/culture-climbing/into-the-void/?scope=anon (Ostgrat)"
+   ],
+   "offen": "Üblicher Abstieg ist nicht belegt; angenommen wird der Weg zurück über den Ostgrat.",
+   "gleich_wie": "ROUTE_MOUNT_LUCANIA_EAST_RIDGE"
+  }
+ ]
+}

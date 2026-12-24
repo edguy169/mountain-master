@@ -1276,7 +1276,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 205.1 Saint Elias Mountains, Mount Lucania (3 Ziele, 8 Einträge)
 
-- [ ] Mount Lucania (5226 m), 3, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_LUCANIA.json`
+- [x] Mount Lucania (5226 m), 3, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_LUCANIA.json`
 - [ ] Mount Steele (5073 m), 3, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_STEELE.json`
 - [ ] Mount Wood (4842 m), 2, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_WOOD.json`
 
