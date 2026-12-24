@@ -99,7 +99,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 20.1 Dachstein (4 Ziele, 14 Einträge)
 
-- [ ] Hoher Dachstein (2995 m), 7, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_HOHER_DACHSTEIN.json`
+- [x] Hoher Dachstein (2995 m), 7, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_HOHER_DACHSTEIN.json`
 - [ ] Großer Donnerkogel (2054 m), 3, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_GROSSER_DONNERKOGEL.json`
 - [ ] Strichkogel (2034 m), 2, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_STRICHKOGEL.json`
 - [ ] Gosauer Mandl (2011 m), 2, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_GOSAUER_MANDL.json`

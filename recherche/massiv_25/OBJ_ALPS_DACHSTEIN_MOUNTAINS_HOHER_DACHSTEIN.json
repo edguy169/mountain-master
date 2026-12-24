@@ -1,0 +1,1478 @@
+{
+ "ziel": "OBJ_ALPS_DACHSTEIN_MOUNTAINS_HOHER_DACHSTEIN",
+ "name": "Hoher Dachstein",
+ "hoehe": 2995,
+ "lat": 47.4753,
+ "lon": 13.6058,
+ "gestein": [
+  {
+   "was": "Ganzer Berg",
+   "gestein": "Dachsteinkalk",
+   "fest": "normal",
+   "quelle": "https://de.wikipedia.org/wiki/Dachstein_(Berg)"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hoher Dachstein",
+   "lat": 47.4754,
+   "lon": 13.606,
+   "z": 2995,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Dachstein_(Berg)"
+  },
+  {
+   "art": "huette",
+   "name": "Seethalerhütte",
+   "lat": 47.4755,
+   "lon": 13.6105,
+   "z": 2740,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/ks/15114"
+  },
+  {
+   "art": "huette",
+   "name": "Adamekhütte",
+   "lat": 47.4945,
+   "lon": 13.5813,
+   "z": 2196,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/klettersteig/dachstein-westgrat/"
+  },
+  {
+   "art": "huette",
+   "name": "Südwandhütte",
+   "lat": 47.46,
+   "lon": 13.606,
+   "z": 1871,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Dachstein_(Berg)"
+  },
+  {
+   "art": "scharte",
+   "name": "Obere Windlucke",
+   "lat": 47.4745,
+   "lon": 13.5965,
+   "z": 2745,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/klettersteig/dachstein-westgrat/"
+  }
+ ],
+ "bemerkung_orte": "Zwischenpunkte geschätzt. Die Südwand ist im Höhenmodell nicht aufgelöst.",
+ "bemerkung_fehlend": "Viele neuere Südwandrouten fehlen.",
+ "routen": [
+  {
+   "id": "ROUTE_HOHER_DACHSTEIN_RANDKLUFT_NORTHEAST_FLANK",
+   "name": "Randkluftanstieg (Nordostflanke)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1843,
+   "erstbegeher": "Friedrich Simony (erste Leitern und Sicherungen)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "B, I bis II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Seethalerhütte",
+     "lat": 47.4755,
+     "lon": 13.6105,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostsporns",
+     "lat": 47.4757,
+     "lon": 13.609,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": 47.4762,
+     "lon": 13.6078,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Dachstein",
+     "lat": 47.4754,
+     "lon": 13.606,
+     "z": 2995,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherweg zum Sporn",
+     "von_z": 2740,
+     "bis_z": 2760,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Dachstein_(Berg)"
+    },
+    {
+     "name": "Gletscher zur Randkluft",
+     "von_z": 2760,
+     "bis_z": 2880,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Dachstein_(Berg)"
+    },
+    {
+     "name": "Versicherter Gipfelaufbau",
+     "von_z": 2880,
+     "bis_z": 2995,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Dachstein_(Berg)"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Dachstein_(Berg)",
+    "https://www.hallstatt.net/ueber-hallstatt/geschichte/detailliert/der-dachstein-ihre-majestaet-laesst-bitten/"
+   ],
+   "offen": "1843 ist das Jahr der ersten Sicherungen. Punkte geschätzt",
+   "gesucht": [
+    "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
+    "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit",
+    "Hoher Dachstein Erstbesteigung Gappmayr 1832 Simony 1847 Winterbesteigung Schulter Randkluft Normalweg Seethalerhütte Koordinaten",
+    "Hoher Dachstein Westgrat Klettersteig Erstbegehung Obere Windlucke Adamekhütte Südwandhütte Höhe",
+    "Dachstein Südwand \"Ramsauer\" Anstieg 1968 Erstbegehung Schrempf Walcher Südwandroute"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_DACHSTEIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über den Randkluftsteig",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1843,
+   "erstbegeher": "Friedrich Simony (Sicherungen)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "B, I bis II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Seethalerhütte",
+     "lat": 47.4755,
+     "lon": 13.6105,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostsporns",
+     "lat": 47.4757,
+     "lon": 13.609,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": 47.4762,
+     "lon": 13.6078,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Dachstein",
+     "lat": 47.4754,
+     "lon": 13.606,
+     "z": 2995,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherweg zum Sporn",
+     "von_z": 2740,
+     "bis_z": 2760,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Dachstein_(Berg)"
+    },
+    {
+     "name": "Gletscher zur Randkluft",
+     "von_z": 2760,
+     "bis_z": 2880,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Dachstein_(Berg)"
+    },
+    {
+     "name": "Versicherter Gipfelaufbau",
+     "von_z": 2880,
+     "bis_z": 2995,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Dachstein_(Berg)"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Dachstein_(Berg)",
+    "https://www.bergwelten.com/t/ks/15114"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
+   "gesucht": [
+    "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
+    "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit",
+    "Hoher Dachstein Erstbesteigung Gappmayr 1832 Simony 1847 Winterbesteigung Schulter Randkluft Normalweg Seethalerhütte Koordinaten",
+    "Hoher Dachstein Westgrat Klettersteig Erstbegehung Obere Windlucke Adamekhütte Südwandhütte Höhe",
+    "Dachstein Südwand \"Ramsauer\" Anstieg 1968 Erstbegehung Schrempf Walcher Südwandroute"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_DACHSTEIN_ABSTIEG",
+   "name": "Üblicher Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "B, I bis II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Seethalerhütte",
+     "lat": 47.4755,
+     "lon": 13.6105,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostsporns",
+     "lat": 47.4757,
+     "lon": 13.609,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": 47.4762,
+     "lon": 13.6078,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Dachstein",
+     "lat": 47.4754,
+     "lon": 13.606,
+     "z": 2995,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherweg zum Sporn",
+     "von_z": 2740,
+     "bis_z": 2760,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/ks/15114"
+    },
+    {
+     "name": "Gletscher zur Randkluft",
+     "von_z": 2760,
+     "bis_z": 2880,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/ks/15114"
+    },
+    {
+     "name": "Versicherter Gipfelaufbau",
+     "von_z": 2880,
+     "bis_z": 2995,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/ks/15114"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergwelten.com/t/ks/15114",
+    "https://www.hallstatt.net/ueber-hallstatt/geschichte/detailliert/der-dachstein-ihre-majestaet-laesst-bitten/"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
+   "gesucht": [
+    "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
+    "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit",
+    "Hoher Dachstein Erstbesteigung Gappmayr 1832 Simony 1847 Winterbesteigung Schulter Randkluft Normalweg Seethalerhütte Koordinaten",
+    "Hoher Dachstein Westgrat Klettersteig Erstbegehung Obere Windlucke Adamekhütte Südwandhütte Höhe",
+    "Dachstein Südwand \"Ramsauer\" Anstieg 1968 Erstbegehung Schrempf Walcher Südwandroute"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_DACHSTEIN_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_HOHER_DACHSTEIN_SHOULDER_ROUTE",
+   "name": "Schulteranstieg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1878,
+   "erstbegeher": "Erbauer des Felsanstiegs nicht genannt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "B/C, II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Seethalerhütte",
+     "lat": 47.4755,
+     "lon": 13.6105,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostsporns",
+     "lat": 47.4757,
+     "lon": 13.609,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter",
+     "lat": 47.4754,
+     "lon": 13.6078,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Dachstein",
+     "lat": 47.4754,
+     "lon": 13.606,
+     "z": 2995,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherweg zum Sporn",
+     "von_z": 2740,
+     "bis_z": 2760,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/geschichte/detailliert/der-dachstein-ihre-majestaet-laesst-bitten/"
+    },
+    {
+     "name": "Versicherter Sporn",
+     "von_z": 2760,
+     "bis_z": 2880,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/geschichte/detailliert/der-dachstein-ihre-majestaet-laesst-bitten/"
+    },
+    {
+     "name": "Grat und Gipfelschlucht",
+     "von_z": 2880,
+     "bis_z": 2995,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/geschichte/detailliert/der-dachstein-ihre-majestaet-laesst-bitten/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hallstatt.net/ueber-hallstatt/geschichte/detailliert/der-dachstein-ihre-majestaet-laesst-bitten/",
+    "https://www.bergwelten.com/t/ks/15114"
+   ],
+   "offen": "1878 wurde der Weg mit Eisenstiften und Seilen gebaut. Punkte geschätzt",
+   "gesucht": [
+    "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
+    "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit",
+    "Hoher Dachstein Erstbesteigung Gappmayr 1832 Simony 1847 Winterbesteigung Schulter Randkluft Normalweg Seethalerhütte Koordinaten",
+    "Hoher Dachstein Westgrat Klettersteig Erstbegehung Obere Windlucke Adamekhütte Südwandhütte Höhe",
+    "Dachstein Südwand \"Ramsauer\" Anstieg 1968 Erstbegehung Schrempf Walcher Südwandroute"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HOHER_DACHSTEIN_WEST_RIDGE",
+   "name": "Westgrat von der Oberen Windlucke",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "B, I bis II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Adamekhütte",
+     "lat": 47.4945,
+     "lon": 13.5813,
+     "z": 2196,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Gosaugletscher",
+     "lat": 47.483,
+     "lon": 13.592,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Windlucke",
+     "lat": 47.4745,
+     "lon": 13.5965,
+     "z": 2745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat oben",
+     "lat": 47.4749,
+     "lon": 13.602,
+     "z": 2890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Dachstein",
+     "lat": 47.4754,
+     "lon": 13.606,
+     "z": 2995,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Gletscher",
+     "von_z": 2196,
+     "bis_z": 2550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/dachstein-westgrat/"
+    },
+    {
+     "name": "Gletscher zur Lucke",
+     "von_z": 2550,
+     "bis_z": 2745,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/dachstein-westgrat/"
+    },
+    {
+     "name": "Versicherter Aufschwung",
+     "von_z": 2745,
+     "bis_z": 2890,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/dachstein-westgrat/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2890,
+     "bis_z": 2995,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/dachstein-westgrat/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettersteig/dachstein-westgrat/",
+    "https://www.bergwelten.com/t/ks/15114"
+   ],
+   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "gesucht": [
+    "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
+    "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit",
+    "Hoher Dachstein Erstbesteigung Gappmayr 1832 Simony 1847 Winterbesteigung Schulter Randkluft Normalweg Seethalerhütte Koordinaten",
+    "Hoher Dachstein Westgrat Klettersteig Erstbegehung Obere Windlucke Adamekhütte Südwandhütte Höhe",
+    "Dachstein Südwand \"Ramsauer\" Anstieg 1968 Erstbegehung Schrempf Walcher Südwandroute"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_HOHER_DACHSTEIN_SOUTH_FACE_STEINERWEG",
+   "name": "Südwand (Steinerweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1909,
+   "erstbegeher": "Georg und Franz Steiner (22. September 1909)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "V+",
+   "grad_uiaa": "V+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Südwandhütte",
+     "lat": 47.46,
+     "lon": 13.606,
+     "z": 1871,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Steinerweg",
+     "lat": 47.4708,
+     "lon": 13.605,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steinerband",
+     "lat": 47.473,
+     "lon": 13.6045,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Salzburger Band",
+     "lat": 47.4738,
+     "lon": 13.604,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat oben",
+     "lat": 47.4749,
+     "lon": 13.602,
+     "z": 2890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Dachstein",
+     "lat": 47.4754,
+     "lon": 13.606,
+     "z": 2995,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1871,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/dachstein-suedwand-steinerweg/"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2150,
+     "bis_z": 2500,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/dachstein-suedwand-steinerweg/"
+    },
+    {
+     "name": "Querung in Wandmitte",
+     "von_z": 2500,
+     "bis_z": 2650,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/dachstein-suedwand-steinerweg/"
+    },
+    {
+     "name": "Rissverschneidung und Schlucht",
+     "von_z": 2650,
+     "bis_z": 2890,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/dachstein-suedwand-steinerweg/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 2890,
+     "bis_z": 2995,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/dachstein-suedwand-steinerweg/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/dachstein-suedwand-steinerweg/",
+    "https://de.wikipedia.org/wiki/Dachstein_(Berg)"
+   ],
+   "offen": "Punkte geschätzt. Höhen der Bänder geschätzt",
+   "gesucht": [
+    "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
+    "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit",
+    "Hoher Dachstein Erstbesteigung Gappmayr 1832 Simony 1847 Winterbesteigung Schulter Randkluft Normalweg Seethalerhütte Koordinaten",
+    "Hoher Dachstein Westgrat Klettersteig Erstbegehung Obere Windlucke Adamekhütte Südwandhütte Höhe",
+    "Dachstein Südwand \"Ramsauer\" Anstieg 1968 Erstbegehung Schrempf Walcher Südwandroute"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HOHER_DACHSTEIN_SOUTH_FACE_PICHLWEG",
+   "name": "Südwand (Pichlweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1901,
+   "erstbegeher": "Eduard Pichl, F. Gams und F. Zimmer (27. Juli 1901)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Südwandhütte",
+     "lat": 47.46,
+     "lon": 13.606,
+     "z": 1871,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Pichlweg",
+     "lat": 47.4705,
+     "lon": 13.6085,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schluchtsystem",
+     "lat": 47.4728,
+     "lon": 13.608,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsbänder",
+     "lat": 47.4745,
+     "lon": 13.608,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat",
+     "lat": 47.4751,
+     "lon": 13.6074,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Dachstein",
+     "lat": 47.4754,
+     "lon": 13.606,
+     "z": 2995,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1871,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/pichlweg-dachstein/"
+    },
+    {
+     "name": "Unterer Teil",
+     "von_z": 2200,
+     "bis_z": 2500,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/pichlweg-dachstein/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/pichlweg-dachstein/"
+    },
+    {
+     "name": "Bänder",
+     "von_z": 2800,
+     "bis_z": 2900,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/pichlweg-dachstein/"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 2900,
+     "bis_z": 2995,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/pichlweg-dachstein/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/pichlweg-dachstein/",
+    "https://www.schladming-dachstein.at/en/summer/climbing/alpine-climbing"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
+    "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit",
+    "Hoher Dachstein Erstbesteigung Gappmayr 1832 Simony 1847 Winterbesteigung Schulter Randkluft Normalweg Seethalerhütte Koordinaten",
+    "Hoher Dachstein Westgrat Klettersteig Erstbegehung Obere Windlucke Adamekhütte Südwandhütte Höhe",
+    "Dachstein Südwand \"Ramsauer\" Anstieg 1968 Erstbegehung Schrempf Walcher Südwandroute"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HOHER_DACHSTEIN_SOUTH_FACE_DIRETTISSIMA_1967",
+   "name": "Südwand-Direttissima",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "erstbegeher": "Leo Schlömmer und Peter Perner (26. bis 28. September 1967)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+, A3",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Südwandhütte",
+     "lat": 47.46,
+     "lon": 13.606,
+     "z": 1871,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Steinerweg",
+     "lat": 47.4708,
+     "lon": 13.605,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlucht unter dem großen Dach",
+     "lat": 47.4732,
+     "lon": 13.6055,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem großen Dach",
+     "lat": 47.474,
+     "lon": 13.6055,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Dachstein",
+     "lat": 47.4754,
+     "lon": 13.606,
+     "z": 2995,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1871,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southface-direttissima/156316"
+    },
+    {
+     "name": "Unterer Teil wie Steinerweg",
+     "von_z": 2150,
+     "bis_z": 2600,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southface-direttissima/156316"
+    },
+    {
+     "name": "Großes gelbes Dach",
+     "von_z": 2600,
+     "bis_z": 2750,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southface-direttissima/156316"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2750,
+     "bis_z": 2995,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southface-direttissima/156316"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/southface-direttissima/156316",
+    "https://www.schladming-dachstein.at/en/summer/climbing/alpine-climbing"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
+    "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit",
+    "Hoher Dachstein Erstbesteigung Gappmayr 1832 Simony 1847 Winterbesteigung Schulter Randkluft Normalweg Seethalerhütte Koordinaten",
+    "Hoher Dachstein Westgrat Klettersteig Erstbegehung Obere Windlucke Adamekhütte Südwandhütte Höhe",
+    "Dachstein Südwand \"Ramsauer\" Anstieg 1968 Erstbegehung Schrempf Walcher Südwandroute"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HOHER_DACHSTEIN_SOUTH_FACE_RAMSAUER_ANSTIEG_1968",
+   "name": "Südwand (Ramsauer Anstieg)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1968,
+   "erstbegeher": "Peter Perner und Gefährten (11. Dezember 1968)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "V+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Südwandhütte",
+     "lat": 47.46,
+     "lon": 13.606,
+     "z": 1871,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Ramsauer Anstieg",
+     "lat": 47.4706,
+     "lon": 13.607,
+     "z": 2170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 47.4727,
+     "lon": 13.6068,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 47.4742,
+     "lon": 13.6068,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Dachstein",
+     "lat": 47.4754,
+     "lon": 13.606,
+     "z": 2995,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1871,
+     "bis_z": 2170,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=38096"
+    },
+    {
+     "name": "Unterer Teil",
+     "von_z": 2170,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=38096"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2500,
+     "bis_z": 2780,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=38096"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2780,
+     "bis_z": 2995,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=38096"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=38096"
+   ],
+   "offen": "Grad und Verlauf geschätzt, nur eine Quelle. Partner nicht gefunden",
+   "gesucht": [
+    "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
+    "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit",
+    "Hoher Dachstein Erstbesteigung Gappmayr 1832 Simony 1847 Winterbesteigung Schulter Randkluft Normalweg Seethalerhütte Koordinaten",
+    "Hoher Dachstein Westgrat Klettersteig Erstbegehung Obere Windlucke Adamekhütte Südwandhütte Höhe",
+    "Dachstein Südwand \"Ramsauer\" Anstieg 1968 Erstbegehung Schrempf Walcher Südwandroute"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DACHSTEIN_JOHANN_KLETTERSTEIG",
+   "name": "Johann-Klettersteig durch die Südwandflanke",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1999,
+   "erstbegeher": "Ramsauer Bergführer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D/E",
+   "grad_uiaa": "V+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Südwandhütte",
+     "lat": 47.46,
+     "lon": 13.606,
+     "z": 1871,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Johann-Klettersteig",
+     "lat": 47.4712,
+     "lon": 13.611,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dirndlseite",
+     "lat": 47.474,
+     "lon": 13.611,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Dachstein",
+     "lat": 47.4754,
+     "lon": 13.606,
+     "z": 2995,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1871,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.at/graz_wAssets/docs/downloads/Nachrichtenblaetter/AV_Nachrichtenblatt_2012_01.pdf"
+    },
+    {
+     "name": "Drahtseil durch die Wand",
+     "von_z": 2200,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.at/graz_wAssets/docs/downloads/Nachrichtenblaetter/AV_Nachrichtenblatt_2012_01.pdf"
+    },
+    {
+     "name": "Ausstieg und Ostgrat",
+     "von_z": 2600,
+     "bis_z": 2995,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.at/graz_wAssets/docs/downloads/Nachrichtenblaetter/AV_Nachrichtenblatt_2012_01.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpenverein.at/graz_wAssets/docs/downloads/Nachrichtenblaetter/AV_Nachrichtenblatt_2012_01.pdf",
+    "https://www.thecrag.com/de/klettern/austria/dachstein/area/293607942"
+   ],
+   "offen": "Klettersteig. Verlauf geschätzt",
+   "gesucht": [
+    "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
+    "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit",
+    "Hoher Dachstein Erstbesteigung Gappmayr 1832 Simony 1847 Winterbesteigung Schulter Randkluft Normalweg Seethalerhütte Koordinaten",
+    "Hoher Dachstein Westgrat Klettersteig Erstbegehung Obere Windlucke Adamekhütte Südwandhütte Höhe",
+    "Dachstein Südwand \"Ramsauer\" Anstieg 1968 Erstbegehung Schrempf Walcher Südwandroute"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DACHSTEIN_BUECHSENSCHUSS",
+   "name": "Büchsenschuss",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "Klaus Hoi und Gerald Stelzig",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII+",
+   "grad_uiaa": "VII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Südwandhütte",
+     "lat": 47.46,
+     "lon": 13.606,
+     "z": 1871,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Büchsenschuss",
+     "lat": 47.4706,
+     "lon": 13.604,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Büchsenschuss",
+     "lat": 47.4728,
+     "lon": 13.6035,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Büchsenschuss",
+     "lat": 47.4744,
+     "lon": 13.603,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Dachstein",
+     "lat": 47.4754,
+     "lon": 13.606,
+     "z": 2995,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1871,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/dachstein/area/293607942"
+    },
+    {
+     "name": "Platten",
+     "von_z": 2180,
+     "bis_z": 2500,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/dachstein/area/293607942"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2500,
+     "bis_z": 2860,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/dachstein/area/293607942"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2860,
+     "bis_z": 2995,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/dachstein/area/293607942"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/dachstein/area/293607942"
+   ],
+   "offen": "Verlauf geschätzt, nur eine Quelle",
+   "gesucht": [
+    "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
+    "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit",
+    "Hoher Dachstein Erstbesteigung Gappmayr 1832 Simony 1847 Winterbesteigung Schulter Randkluft Normalweg Seethalerhütte Koordinaten",
+    "Hoher Dachstein Westgrat Klettersteig Erstbegehung Obere Windlucke Adamekhütte Südwandhütte Höhe",
+    "Dachstein Südwand \"Ramsauer\" Anstieg 1968 Erstbegehung Schrempf Walcher Südwandroute"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
