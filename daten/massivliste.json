@@ -52235,6 +52235,51 @@
 "lon": 138.7275,
 "koord": "gut",
 "neu": false
+},
+{
+"id": "NEBEN_44_1_HAKUSANDAKE_PEAK_3755",
+"name": "Hakusandake Peak",
+"hoehe": 3755.0,
+"wichtig": "C",
+"routen": 0,
+"lat": 35.366666,
+"lon": 138.729543,
+"koord": "gut",
+"neu": true,
+"nebengipfel_von": "OBJ_EAST_ASIA_OCEANIA_JAPAN_MOUNT_FUJI",
+"schartenhoehe": 41,
+"benannt": true,
+"stueck": "44.1"
+},
+{
+"id": "NEBEN_44_1_IZUGATAKE_PEAK_3747",
+"name": "Izugatake Peak",
+"hoehe": 3747.0,
+"wichtig": "C",
+"routen": 0,
+"lat": 35.362787,
+"lon": 138.734163,
+"koord": "gut",
+"neu": true,
+"nebengipfel_von": "OBJ_EAST_ASIA_OCEANIA_JAPAN_MOUNT_FUJI",
+"schartenhoehe": 39,
+"benannt": true,
+"stueck": "44.1"
+},
+{
+"id": "NEBEN_44_1_MOUNT_MARUYAMA_1727",
+"name": "Mount Maruyama",
+"hoehe": 1727.0,
+"wichtig": "C",
+"routen": 0,
+"lat": 35.409824,
+"lon": 138.728387,
+"koord": "gut",
+"neu": true,
+"nebengipfel_von": "OBJ_EAST_ASIA_OCEANIA_JAPAN_MOUNT_FUJI",
+"schartenhoehe": 33,
+"benannt": true,
+"stueck": "44.1"
 }
 ]
 },

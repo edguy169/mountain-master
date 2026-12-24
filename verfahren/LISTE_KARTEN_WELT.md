@@ -77,7 +77,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 260.1 California Cascades | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 54.1 Vulkane der Nordinsel, Ruapehu | 1 | 113 | LINZ Neuseeland 1 m, wo vorhanden |
 | [ ] | 55.1 Vulkane der Nordinsel, Taranaki | 1 | 113 | LINZ Neuseeland 1 m, wo vorhanden |
-| [ ] | 44.1 Fuji | 1 | 113 | Copernicus 30 m |
+| [x] | 44.1 Fuji | 1 | 113 | Copernicus 30 m |
 | [ ] | 45.1 Übrige Berge in Japan, Daisen | 1 | 113 | Copernicus 30 m |
 | [ ] | 46.1 Übrige Berge in Japan, Rishiri | 1 | 113 | Copernicus 30 m |
 | [ ] | 210.1 Kilimanjaro | 2 | 226 | Copernicus 30 m |

@@ -9,6 +9,7 @@ Chat Südpol und Abenteuerkarten. Alle Karten nur mit `verfahren/programm/` geba
 | 143.1 Mount Jefferson | 25.712 | 3, dazu 2 Verweise | 9,8 | ja, ja | Südgrat lag auf dem falschen Rücken, berichtigt. Stufe in den Höhen am Whitewater Glacier, siehe Funde |
 | 260.1 Mount Shasta | 56.074 | 15, dazu 2 Verweise | 14,4 | ja, ja | Alle Linien vom Programm gelegt. Green Butte Ridge läuft über den Sargents Ridge nebenan, West Face Gully liegt oben zu dicht am Casaval Ridge |
 | 76.1 Mount Baker, Shuksan, Slesse | 286.874 | 23, dazu 5 Verweise | 73,4 | ja, ja | Gipfel des Slesse lag 470 m daneben, Parkplätze am Baker mitten auf dem Weg, berichtigt. Lagen in der Ostwand des Slesse geschätzt. 735 km² |
+| 44.1 Fuji | 31.396 | 4, dazu 2 Verweise | 9,8 | ja, ja | Alle Linien vom Programm gelegt. 8 von 9 Hütten stehen nicht unter gleichem Namen in der Landkarte |
 <!-- neue Zeile hier -->
 
 ## Hängt

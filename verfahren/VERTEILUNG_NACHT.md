@@ -90,7 +90,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 260.1 California Cascades, 113 km²
 - [ ] 54.1 Vulkane der Nordinsel, Ruapehu, 113 km²
 - [ ] 55.1 Vulkane der Nordinsel, Taranaki, 113 km²
-- [ ] 44.1 Fuji, 113 km²
+- [x] 44.1 Fuji, 113 km²
 - [ ] 45.1 Übrige Berge in Japan, Daisen, 113 km²
 - [ ] 46.1 Übrige Berge in Japan, Rishiri, 113 km²
 - [ ] 210.1 Kilimanjaro, 226 km²
