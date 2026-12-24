@@ -17,7 +17,7 @@ Nach dem Gesamtlauf habe ich den neuesten Stand geholt und nur diese beiden noch
 
 ## Nachtrag S4.4b, Ereignisse am Berg (24.12.2026)
 
-Alle sechs Punkte aus dem Nachtrag in `spiel/AUFTRAG_S4_2.md` sind bearbeitet. Der eine Gesamtlauf am Ende war ganz grün, alle 481 Prüfungen in Ordnung (knapp 10 Minuten, unter Linux). Unter Windows ist nichts gelaufen.
+Alle sechs Punkte aus dem Nachtrag in `spiel/AUFTRAG_S4_2.md` sind bearbeitet. Der eine Gesamtlauf am Ende war ganz grün, alle 481 Prüfungen in Ordnung (knapp 10 Minuten, unter Linux). Unter Windows ist nichts gelaufen. Danach kam S6.4 dazu. Mit dem neuesten Stand habe ich nur die betroffenen Prüfungen wiederholt, dabei ist eine rot, die zu S6 gehört: `In_der_Oberflaeche_steht_kein_Text` hält „berglinie offen“ in `seiten_tour.js` für einen Text.
 
 | Nr. | Punkt | Stand |
 |---|---|---|
