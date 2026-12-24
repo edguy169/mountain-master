@@ -1198,7 +1198,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 288.1 Labuche / Lapche Kang Group (1 Ziele, 2 Einträge)
 
-- [ ] Lapche Kang I (7367 m), 2, `recherche/massiv_234/OBJ_HIMALAYA_TIBET_HIMALAYA_LAPCHE_KANG_I.json`
+- [x] Lapche Kang I (7367 m), 2, `recherche/massiv_234/OBJ_HIMALAYA_TIBET_HIMALAYA_LAPCHE_KANG_I.json`
 
 ### Stück 238.1 Ganesh und Sringi (6 Ziele, 12 Einträge)
 

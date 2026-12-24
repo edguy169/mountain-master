@@ -1,0 +1,641 @@
+{
+ "ziel": "OBJ_HIMALAYA_TIBET_HIMALAYA_LAPCHE_KANG_I",
+ "name": "Lapche Kang I",
+ "hoehe": 7367,
+ "lat": 28.30333,
+ "lon": 86.34861,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "ort",
+   "name": "Langgoloz, Basislager 1987 (4500 m)",
+   "lat": 28.42054,
+   "lon": 86.1594,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/45/22/expeditions-and-notes-45/"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Basislager 1987",
+   "lat": 28.29108,
+   "lon": 86.30105,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 1987",
+   "lat": 28.304,
+   "lon": 86.34,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/45/22/expeditions-and-notes-45/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Süd 2010",
+   "lat": 28.26973,
+   "lon": 86.32356,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://thebmc.co.uk/noted-american-killed-in-tibet"
+  },
+  {
+   "art": "gipfel",
+   "name": "Lapche Kang I",
+   "lat": 28.30333,
+   "lon": 86.34861,
+   "z": 7367,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/Labuche_Kang"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LAPCHE_KANG_I_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwestflanke und Westgrat (Erstbesteigung 1987)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "H. Furukawa, K. Sudo, O. Tanabe, A. Deguchi, Wanjia, Diaqiog, Gyala, Lhaji (japanisch-chinesische Expedition), 26. Oktober",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee und Gletscher, kein Grad veröffentlicht",
+   "grad_uiaa": "Eis WI2",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager am Moränensee (5300 m)",
+     "lat": 28.29083,
+     "lon": 86.30111,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Gletscherplateau (5600 m)",
+     "lat": 28.30194,
+     "lon": 86.30694,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Hängegletscher der Nordwestwand (6150 m)",
+     "lat": 28.31889,
+     "lon": 86.32639,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat erreicht",
+     "lat": 28.30333,
+     "lon": 86.33917,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6900 m)",
+     "lat": 28.3025,
+     "lon": 86.3425,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lapche Kang I",
+     "lat": 28.30333,
+     "lon": 86.34861,
+     "z": 7367,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/22/expeditions-and-notes-45/"
+    },
+    {
+     "name": "Aufstieg zum Hängegletscher",
+     "von_z": 5600,
+     "bis_z": 6150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/22/expeditions-and-notes-45/"
+    },
+    {
+     "name": "Firnwand auf den Westgrat, 20 Seillängen fixiert",
+     "von_z": 6150,
+     "bis_z": 6700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6700,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/"
+    },
+    {
+     "name": "Oberer Westgrat, 14 Seillängen fixiert",
+     "von_z": 6900,
+     "bis_z": 7367,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/",
+    "https://www.himalayanclub.org/hj/45/22/expeditions-and-notes-45/",
+    "https://explorersweb.com/highest-unclimbed-mountains-lapche-kang/",
+    "https://en.wikipedia.com/wiki/Labuche_Kang"
+   ],
+   "offen": "Basislager 4500 m beim Dorf Langgoloz. Lage der Lager am Höhenraster geschätzt. Am 27. Oktober folgte eine zweite Gruppe.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/ (Erstbesteigung 1987)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/45/22/expeditions-and-notes-45/ (Yamamori)",
+    "Seite geöffnet https://explorersweb.com/highest-unclimbed-mountains-lapche-kang/ (Westgrat)",
+    "Lapche Kang I 7367 m first ascent 1987 Sino-Japanese west ridge camps"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LAPCHE_KANG_I_SOUTH_FACE",
+   "name": "Südseite (Versuch Puryear und Gottlieb 2010)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "Joe Puryear, David Gottlieb",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "Eis WI3 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Süden (5300 m)",
+     "lat": 28.27,
+     "lon": 86.32333,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager (5500 m)",
+     "lat": 28.28056,
+     "lon": 86.33528,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat tief unten",
+     "lat": 28.2925,
+     "lon": 86.34111,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter",
+     "lat": 28.29722,
+     "lon": 86.34611,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lapche Kang I",
+     "lat": 28.30333,
+     "lon": 86.34861,
+     "z": 7367,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher im Süden",
+     "von_z": 5300,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/noted-american-killed-in-tibet"
+    },
+    {
+     "name": "Flanke auf den Grat (geschätzt)",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/noted-american-killed-in-tibet"
+    },
+    {
+     "name": "Verwächteter Grat, Unfallstelle irgendwo hier unten",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/noted-american-killed-in-tibet"
+    },
+    {
+     "name": "Gipfelaufbau (nie begangen, geschätzt)",
+     "von_z": 6800,
+     "bis_z": 7367,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/noted-american-killed-in-tibet"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/noted-american-killed-in-tibet",
+    "https://publications.americanalpineclub.org/articles/12201138000"
+   ],
+   "offen": "Belegt sind nur das Basislager auf der Südseite, das vorgeschobene Lager und der Sturz durch eine Wechte am 27. Oktober 2010 tief an einem Grat. Die Linie ist geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/noted-american-killed-in-tibet (Südseite 2010)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12201138000 (Nachruf Puryear)",
+    "Gottlieb Puryear Labuche Kang 2010 south ridge OR south face base camp attempt route description Alpinist Gottlieb account",
+    "Lapche Kang I south face second ascent 2010 Puryear Gottlieb OR attempt Lapche Kang"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LAPCHE_KANG_I_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat (Route von 1987)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Siehe Route von 1987",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": "Eis WI2",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager am Moränensee (5300 m)",
+     "lat": 28.29083,
+     "lon": 86.30111,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Gletscherplateau (5600 m)",
+     "lat": 28.30194,
+     "lon": 86.30694,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Hängegletscher der Nordwestwand (6150 m)",
+     "lat": 28.31889,
+     "lon": 86.32639,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat erreicht",
+     "lat": 28.30333,
+     "lon": 86.33917,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6900 m)",
+     "lat": 28.3025,
+     "lon": 86.3425,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lapche Kang I",
+     "lat": 28.30333,
+     "lon": 86.34861,
+     "z": 7367,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/22/expeditions-and-notes-45/"
+    },
+    {
+     "name": "Aufstieg zum Hängegletscher",
+     "von_z": 5600,
+     "bis_z": 6150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/22/expeditions-and-notes-45/"
+    },
+    {
+     "name": "Firnwand auf den Westgrat, 20 Seillängen fixiert",
+     "von_z": 6150,
+     "bis_z": 6700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6700,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/"
+    },
+    {
+     "name": "Oberer Westgrat, 14 Seillängen fixiert",
+     "von_z": 6900,
+     "bis_z": 7367,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Labuche_Kang",
+    "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/"
+   ],
+   "offen": "Die einzige bis zum Gipfel begangene Route.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.com/wiki/Labuche_Kang (leichteste Route)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_LAPCHE_KANG_I_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LAPCHE_KANG_I_ABSTIEG",
+   "name": "Abstieg über den Westgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Siehe Aufstieg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager",
+     "lat": 28.29083,
+     "lon": 86.30111,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": 28.30194,
+     "lon": 86.30694,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 28.31889,
+     "lon": 86.32639,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 28.3025,
+     "lon": 86.3425,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lapche Kang I",
+     "lat": 28.30333,
+     "lon": 86.34861,
+     "z": 7367,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher hinaus",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/22/expeditions-and-notes-45/"
+    },
+    {
+     "name": "Hang zum Plateau",
+     "von_z": 5600,
+     "bis_z": 6150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/22/expeditions-and-notes-45/"
+    },
+    {
+     "name": "Abseilen an Fixseilen über die Firnwand",
+     "von_z": 6150,
+     "bis_z": 6900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/",
+     "abseilen": true,
+     "hoehe_m": 500
+    },
+    {
+     "name": "Westgrat zurück",
+     "von_z": 6900,
+     "bis_z": 7367,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/"
+   ],
+   "offen": "Abstieg auf dem Aufstiegsweg, Lagen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/ (Fixseile)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
