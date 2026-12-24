@@ -62,7 +62,7 @@
    ]
   },
   {
-   "art": "gipfel",
+   "art": "markant",
    "name": "East Dome",
    "lat": 29.57778,
    "lon": 35.40278,
@@ -730,7 +730,7 @@
      "genau": "geschätzt",
      "lat": 29.574543,
      "lon": 35.410237,
-     "z": 1326
+     "z": 1323
     },
     {
      "name": "Zwischenpunkt",
@@ -807,7 +807,7 @@
     {
      "name": "1. Seillänge, leichte Rampe zum Stand mit drei Bohrhaken",
      "von_z": 1102,
-     "bis_z": 1149,
+     "bis_z": 1126,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -822,8 +822,8 @@
     },
     {
      "name": "2. Länge, leicht zum Haken am Fuß des Pfeilers",
-     "von_z": 1149,
-     "bis_z": 1196,
+     "von_z": 1126,
+     "bis_z": 1150,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -838,8 +838,8 @@
     },
     {
      "name": "Abgegriffener Riss zum Überhang mit großem Block, 5.9",
-     "von_z": 1196,
-     "bis_z": 1280,
+     "von_z": 1150,
+     "bis_z": 1305,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
@@ -854,8 +854,8 @@
     },
     {
      "name": "Um die Ecke und über Patina Griffe zum Standband",
-     "von_z": 1280,
-     "bis_z": 1327,
+     "von_z": 1305,
+     "bis_z": 1326,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
@@ -870,7 +870,7 @@
     },
     {
      "name": "Grat zum Eingang des Großen Siq",
-     "von_z": 1327,
+     "von_z": 1326,
      "bis_z": 1431,
      "baustein": "Felsgrat",
      "fels": 2,
@@ -1605,7 +1605,7 @@
     {
      "name": "1. Seillänge, 45 m Riss mit zwei Haken, Querung auf den Grat",
      "von_z": 1113,
-     "bis_z": 1202,
+     "bis_z": 1300,
      "baustein": "Riss",
      "fels": 5,
      "eis": 0,
@@ -1620,7 +1620,7 @@
     },
     {
      "name": "150 m Grat nach Westen, enger Kamin hinab in den Siq",
-     "von_z": 1202,
+     "von_z": 1300,
      "bis_z": 1312,
      "baustein": "Felsgrat",
      "fels": 3,
@@ -7594,24 +7594,38 @@
    "wegpunkte": [
     {
      "name": "Einstieg über Wadi Shellali",
-     "lat": 29.573175,
-     "lon": 35.41103,
-     "z": 1102,
+     "lat": 29.5729,
+     "lon": 35.4108,
+     "z": 1088,
      "genau": "geschätzt"
     },
     {
      "name": "Zwischenpunkt",
      "genau": "geschätzt",
-     "lat": 29.574543,
-     "lon": 35.410237,
-     "z": 1326
+     "lat": 29.5733,
+     "lon": 35.4104,
+     "z": 1132
     },
     {
      "name": "Zwischenpunkt",
      "genau": "geschätzt",
-     "lat": 29.575736,
-     "lon": 35.40913,
-     "z": 1338
+     "lat": 29.574,
+     "lon": 35.4096,
+     "z": 1294
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.5747,
+     "lon": 35.4088,
+     "z": 1394
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.5752,
+     "lon": 35.4083,
+     "z": 1423
     },
     {
      "name": "Grat zum Großen Siq",
@@ -7680,8 +7694,231 @@
    "abschnitte": [
     {
      "name": "Letzte Geröllrinne ins Dorf",
-     "von_z": 1102,
-     "bis_z": 1130,
+     "von_z": 1088,
+     "bis_z": 1088,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41361"
+    },
+    {
+     "name": "Abseilstellen 7 und 6, 15 und 50 m",
+     "von_z": 1088,
+     "bis_z": 1118,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41361",
+     "abseilen": true,
+     "hoehe_m": 65
+    },
+    {
+     "name": "Sporn mit großem quadratischem Block",
+     "von_z": 1118,
+     "bis_z": 1363,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41361"
+    },
+    {
+     "name": "Schmaler Siq mit drei Wasserbecken",
+     "von_z": 1363,
+     "bis_z": 1391,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41361"
+    },
+    {
+     "name": "Aus dem Großen Siq, in echt drei kurze Abseilstellen (45, 20 und 10 m)",
+     "von_z": 1391,
+     "bis_z": 1579,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41361",
+     "abseilen": false,
+     "hoehe_m": 45
+    },
+    {
+     "name": "Kuppen, Sandflächen und Rampen",
+     "von_z": 1579,
+     "bis_z": 1636,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41361"
+    },
+    {
+     "name": "Nordwärts durch die Kuppen, in echt eine Abseilstelle mit 10 m",
+     "von_z": 1636,
+     "bis_z": 1692,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41361",
+     "abseilen": false,
+     "hoehe_m": 10
+    },
+    {
+     "name": "Vom Gipfel nach Norden, in echt eine Abseilstelle mit 5 m",
+     "von_z": 1692,
+     "bis_z": 1733,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41361",
+     "abseilen": false,
+     "hoehe_m": 5
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/hammad-route/475462",
+    "https://www.wadirumtrail.org/jebel-rum",
+    "https://www.mountainproject.com/route/200364088/hammads-route",
+    "https://climbing7.com/?p=41361"
+   ],
+   "offen": "In Aufstiegsrichtung notiert. Sieben Abseilstellen mit 5 bis 50 m laut climbing7. Höhenlage der Stellen geschätzt. SummitPost nennt vier Stellen bis rund 35 m. Lage und Höhen am 24.12.2026 auf das gebaute Gelände gesetzt. Die oberen fünf Abseilstellen (5 bis 45 m) sind für die Höhendaten zu klein. Im Modell geht man dort über Platten.",
+   "gesucht": [
+    "Hammad's Route Jebel Rum abseil siq traverse bolts chimney climbed descent report",
+    "Jebel Rum Hammad Abstieg Großer Siq Traverse Bohrhaken Beduinenweg Tourenbericht",
+    "Wadi Rum Bedouin routes Jebel Rum hunters ibex generations Hammad's route grandfather before 1950 Tony Howard history"
+   ],
+   "vor_1963": null,
+   "wegpunkte_recherche": [
+    {
+     "name": "Einstieg über Wadi Shellali",
+     "lat": 29.5732,
+     "lon": 35.411,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Großen Siq",
+     "lat": 29.5752,
+     "lon": 35.404,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Siq",
+     "lat": 29.5778,
+     "lon": 35.3992,
+     "z": 1572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandfeld mit Büschen",
+     "lat": 29.5765,
+     "lon": 35.397,
+     "z": 1630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jebel Rum",
+     "lat": 29.57506,
+     "lon": 35.39551,
+     "z": 1754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte_z_recherche": [
+    [
+     1088,
+     1117
+    ],
+    [
+     1117,
+     1181
+    ],
+    [
+     1181,
+     1431
+    ],
+    [
+     1431,
+     1459
+    ],
+    [
+     1459,
+     1585
+    ],
+    [
+     1585,
+     1638
+    ],
+    [
+     1638,
+     1705
+    ],
+    [
+     1705,
+     1733
+    ]
+   ],
+   "abschnitte_recherche": [
+    {
+     "name": "Letzte Geröllrinne ins Dorf",
+     "von_z": 1088,
+     "bis_z": 1117,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -7696,8 +7933,8 @@
     },
     {
      "name": "Abseilstelle 7, 15 m, schräg",
-     "von_z": 1130,
-     "bis_z": 1144,
+     "von_z": 1117,
+     "bis_z": 1132,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -7714,8 +7951,8 @@
     },
     {
      "name": "Abseilstelle 6, 50 m",
-     "von_z": 1144,
-     "bis_z": 1191,
+     "von_z": 1132,
+     "bis_z": 1181,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -7732,7 +7969,7 @@
     },
     {
      "name": "Sporn mit großem quadratischem Block",
-     "von_z": 1191,
+     "von_z": 1181,
      "bis_z": 1431,
      "baustein": "Felsgrat",
      "fels": 2,
@@ -7882,107 +8119,6 @@
      "alle_tage": null,
      "quelle": "https://climbing7.com/?p=41361"
     }
-   ],
-   "stufe": "B",
-   "quellen": [
-    "https://www.summitpost.org/hammad-route/475462",
-    "https://www.wadirumtrail.org/jebel-rum",
-    "https://www.mountainproject.com/route/200364088/hammads-route",
-    "https://climbing7.com/?p=41361"
-   ],
-   "offen": "In Aufstiegsrichtung notiert. Sieben Abseilstellen mit 5 bis 50 m laut climbing7. Höhenlage der Stellen geschätzt. SummitPost nennt vier Stellen bis rund 35 m. Lage und Höhen am 24.12.2026 auf das gebaute Gelände gesetzt.",
-   "gesucht": [
-    "Hammad's Route Jebel Rum abseil siq traverse bolts chimney climbed descent report",
-    "Jebel Rum Hammad Abstieg Großer Siq Traverse Bohrhaken Beduinenweg Tourenbericht",
-    "Wadi Rum Bedouin routes Jebel Rum hunters ibex generations Hammad's route grandfather before 1950 Tony Howard history"
-   ],
-   "vor_1963": null,
-   "wegpunkte_recherche": [
-    {
-     "name": "Einstieg über Wadi Shellali",
-     "lat": 29.5732,
-     "lon": 35.411,
-     "z": 1150,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Grat zum Großen Siq",
-     "lat": 29.5752,
-     "lon": 35.404,
-     "z": 1500,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Großer Siq",
-     "lat": 29.5778,
-     "lon": 35.3992,
-     "z": 1572,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Sandfeld mit Büschen",
-     "lat": 29.5765,
-     "lon": 35.397,
-     "z": 1630,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Gipfel Jebel Rum",
-     "lat": 29.57506,
-     "lon": 35.39551,
-     "z": 1754,
-     "genau": "geschätzt"
-    }
-   ],
-   "abschnitte_z_recherche": [
-    [
-     1150,
-     1180
-    ],
-    [
-     1180,
-     1195
-    ],
-    [
-     1195,
-     1245
-    ],
-    [
-     1245,
-     1500
-    ],
-    [
-     1500,
-     1515
-    ],
-    [
-     1515,
-     1560
-    ],
-    [
-     1560,
-     1590
-    ],
-    [
-     1590,
-     1640
-    ],
-    [
-     1640,
-     1650
-    ],
-    [
-     1650,
-     1720
-    ],
-    [
-     1720,
-     1725
-    ],
-    [
-     1725,
-     1754
-    ]
    ]
   }
  ]

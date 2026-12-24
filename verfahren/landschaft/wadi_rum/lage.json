@@ -196,24 +196,48 @@
      29.575081,
      35.395492
     ]
+   ],
+   "hoehen": [
+    [
+     1250,
+     1150
+    ],
+    [
+     1340,
+     1305
+    ],
+    [
+     1390,
+     1326
+    ]
    ]
   },
   "MM_NEU_JEBEL_RUM_ABSTIEG": {
    "punkte": [
     [
      0,
-     29.573175,
-     35.41103
+     29.5729,
+     35.4108
     ],
     [
      null,
-     29.574543,
-     35.410237
+     29.5733,
+     35.4104
     ],
     [
      null,
-     29.575736,
-     35.40913
+     29.574,
+     35.4096
+    ],
+    [
+     null,
+     29.5747,
+     35.4088
+    ],
+    [
+     null,
+     29.5752,
+     35.4083
     ],
     [
      1,
@@ -260,7 +284,74 @@
      29.575081,
      35.395492
     ]
-   ]
+   ],
+   "abschnitte": [
+    [
+     0,
+     0,
+     {}
+    ],
+    [
+     1,
+     2,
+     {
+      "name": "Abseilstellen 7 und 6, 15 und 50 m",
+      "hoehe_m": 65
+     }
+    ],
+    [
+     3,
+     3,
+     {}
+    ],
+    [
+     4,
+     4,
+     {}
+    ],
+    [
+     5,
+     6,
+     {
+      "abseilen": false,
+      "steil_grad": 35,
+      "baustein": "Platte",
+      "fels": 2,
+      "griffe": 4,
+      "name": "Aus dem Großen Siq, in echt drei kurze Abseilstellen (45, 20 und 10 m)"
+     }
+    ],
+    [
+     7,
+     7,
+     {}
+    ],
+    [
+     8,
+     9,
+     {
+      "abseilen": false,
+      "steil_grad": 35,
+      "baustein": "Platte",
+      "fels": 2,
+      "griffe": 4,
+      "name": "Nordwärts durch die Kuppen, in echt eine Abseilstelle mit 10 m"
+     }
+    ],
+    [
+     10,
+     11,
+     {
+      "abseilen": false,
+      "steil_grad": 35,
+      "baustein": "Platte",
+      "fels": 2,
+      "griffe": 4,
+      "name": "Vom Gipfel nach Norden, in echt eine Abseilstelle mit 5 m"
+     }
+    ]
+   ],
+   "offen": "Die oberen fünf Abseilstellen (5 bis 45 m) sind für die Höhendaten zu klein. Im Modell geht man dort über Platten."
   },
   "MM_NEU_JEBEL_RUM_LEICHTESTER_WEG": {
    "punkte": [
@@ -491,6 +582,12 @@
      29.57778,
      35.40278
     ]
+   ],
+   "hoehen": [
+    [
+     1225,
+     1300
+    ]
    ]
   },
   "ROUTE_JEBEL_RUM_PILLAR_OF_WISDOM": {
@@ -655,5 +752,8 @@
    29.57506,
    35.39551
   ]
+ },
+ "orte_art": {
+  "East Dome": "markant"
  }
 }

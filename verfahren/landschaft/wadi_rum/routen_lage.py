@@ -20,7 +20,11 @@ f=os.path.join(H,'..','..','..','recherche','massiv_%02d'%nr,K['recherche_datei'
 for r in D['routen']:
     e=L['routen'].get(r['id'])
     if e is None:print('ohne Eintrag',r['id']);continue
-    alt=r.setdefault('wegpunkte_recherche',copy.deepcopy(r['wegpunkte']));zalt=r.setdefault('abschnitte_z_recherche',[[a['von_z'],a['bis_z']] for a in r['abschnitte']])
+    alt=r.setdefault('wegpunkte_recherche',copy.deepcopy(r['wegpunkte']))
+    if 'abschnitte' in e:      # Abschnitte, die das Gelände so nicht zeigt (Abseilstellen von 5 bis 20 m), zusammengefasst: [von, bis, Änderungen]
+        ab=r.setdefault('abschnitte_recherche',copy.deepcopy(r['abschnitte']));r['abschnitte']=[dict(ab[v],**dict(dict(bis_z=ab[b]['bis_z']),**c)) for v,b,c in e['abschnitte']];r['abschnitte_z_recherche']=[[a['von_z'],a['bis_z']] for a in r['abschnitte']]
+        if e.get('offen') and e['offen'] not in r['offen']:r['offen']+=' '+e['offen']
+    zalt=r.setdefault('abschnitte_z_recherche',[[a['von_z'],a['bis_z']] for a in r['abschnitte']])
     neu=[];mitz=[]
     if 'breite' in e:      # Route in einer Wand: gerade nach oben, jeder Wegpunkt im Verhältnis seiner alten Höhe
         q=e.get('von_bis',[35.4135,35.4085]);u,o=e['z']
@@ -31,7 +35,7 @@ for r in D['routen']:
         for w in e['punkte']:      # [Nummer des alten Wegpunkts oder null, Breite, Länge]
             p=dict(alt[w[0]]) if w[0] is not None else dict(name='Zwischenpunkt',genau='geschätzt');h=hoehe(w[1],w[2]);p.update(lat=round(w[1],6),lon=round(w[2],6),z=round(h));neu.append(p)
             if w[0] is not None:mitz.append((alt[w[0]]['z'],h))
-    r['wegpunkte']=neu;a_=np.array(mitz);a_[:,1]=np.maximum.accumulate(a_[:,1]);zs=lambda v:int(round(float(np.interp(v,a_[:,0],a_[:,1]))))
+    r['wegpunkte']=neu;mitz=sorted(mitz+[tuple(x) for x in e.get('hoehen',[])]);a_=np.array(mitz);a_[:,1]=np.maximum.accumulate(a_[:,1]);zs=lambda v:int(round(float(np.interp(v,a_[:,0],a_[:,1]))))
     for a,(v,b) in zip(r['abschnitte'],zalt):a['von_z'],a['bis_z']=zs(v),zs(b)
     r['abschnitte'][-1]['bis_z']=max(r['abschnitte'][-1]['bis_z'],neu[-1]['z']);t=' Lage und Höhen am 24.12.2026 auf das gebaute Gelände gesetzt.'
     if t not in r['offen']:r['offen']+=t
@@ -40,5 +44,6 @@ for o in D['orte']:
     if o['name'] in L.get('orte',{}):
         o.setdefault('lage_recherche',[o['lat'],o['lon'],o['z']]);o['lat'],o['lon']=L['orte'][o['name']]
         if o['art']!='gipfel' or o['name']!='Gipfel Jebel Rum':o['z']=round(hoehe(o['lat'],o['lon']))
+    if o['name'] in L.get('orte_art',{}):o['art']=L['orte_art'][o['name']]
     print(o['name'],o['z'],round(hoehe(o['lat'],o['lon'])))
 json.dump(D,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1)
