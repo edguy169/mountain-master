@@ -1,5 +1,5 @@
 """Prüfung für Abenteuerkarten (FORMAT.md, Abschnitt Abenteuer). Die beiden Bergprüfungen passen hier nicht.
-   python3 pruefen_karte.py KURZ [--ordner PFAD]     prüft abenteuer/KURZ und schreibt pruefung.txt
+   python3 pruefen_karte.py KURZ [--ordner PFAD]     prüft den Ordner abenteuer_KURZ im Kartenprojekt und schreibt pruefung.txt
    python3 pruefen_karte.py KURZ --selbst            baut Fehler ein und sieht nach, ob jeder gefunden wird
 Am Ende steht FERTIG: ja oder FERTIG: nein mit der Liste der Fehler."""
 import sys,os,json,copy,numpy as np
@@ -12,7 +12,7 @@ def lade(ordner):
 def pruefe(D):
     F_=[];Z=[];k,r,g,q=D['k'],D['r'],D['g'],D['q'];res=k['raster']['res'];V=k['verzeichnis'];f=lambda ok,t:None if ok else F_.append(t)
     # 1 Kopf und Liste
-    f(k['format']==1 and k['art']=='Abenteuer','Kopf: Format oder Art falsch');e=[x for x in D['i'] if x['kurz']==k['kurz']];f(len(e)==1 and e[0]['laenge_km']==k['laenge_km'] and e[0]['ziel']==k['ziel'],'Liste abenteuer/index.json passt nicht zur Karte');f(k['ziel']==q['ziel']==r['ziel'],'Ziel passt nicht zur Recherche');f(bool(k['quellen']),'keine Quellen der Daten');f(D['mb']<=50,'Karte zu groß')
+    f(k['format']==1 and k['art']=='Abenteuer','Kopf: Format oder Art falsch');e=[x for x in D['i'] if x['ordner']==k['ordner'] or x['nr']==k['nr']];f(len(e)==1 and e[0]['laenge_km']==k['laenge_km'] and e[0]['ordner']==k['ordner'] and e[0]['art']=='Abenteuer','Liste index.json passt nicht zur Karte');f(k['ziel']==q['ziel']==r['ziel'],'Ziel passt nicht zur Recherche');f(bool(k['quellen']),'keine Quellen der Daten');f(D['mb']<=50,'Karte zu groß')
     # 2 Gelände
     K=g.k['kachel'];Q=g.ix;f(len(Q)==k['gelaende']['kacheln'],'Zahl der Kacheln stimmt nicht');naht=0;steil=0;lo,hi=1e9,-1e9;eis=0;sp=np.zeros(4,int);n=0
     for (c,rr),(z,b,s,h) in g.m.items():
@@ -65,7 +65,9 @@ def pruefe(D):
     for o in r['orte']:
         try:g.punkt(o['x'],o['y'],res)
         except KeyError:f(False,o['name']+': liegt nicht auf der Karte')
-    f(bool(r['rekorde']) and all(1800<x['jahr']<2027 and x['quelle'] for x in r['rekorde']),'Rekorde ohne Jahr oder Quelle');f(bool(r['erste'] and r['erste'].get('jahr')),'Erste Begehung fehlt');f(all(r.get(x) for x in('jahreszeit','stand_1963','anreise','quellen')),'Jahreszeit, Stand 1963, Anreise oder Quellen fehlen')
+    f(bool(r['rekorde']) and all(x['jahr'] is None or 1800<x['jahr']<2100 for x in r['rekorde']) and all(x['quelle'] for x in r['rekorde']),'Rekorde mit falschem Jahr oder ohne Quelle');f(bool(r['erste'] and r['erste'].get('jahr')),'Erste Begehung fehlt');f(all(r.get(x) for x in('jahreszeit','stand_1963','anreise','quellen')),'Jahreszeit, Stand 1963, Anreise oder Quellen fehlen')
+    o=sum(x['jahr'] is None for x in r['rekorde'])
+    if o:Z.append(f'HINWEIS {o} Rekorde ohne bekanntes Jahr')
     w=[x['abstand_km'] for x in k['bau']['spur']['punkte']]
     if w:f(max(w)<=15,f'Linie {max(w):.0f} km neben einer echten Tour');Z.append(f'Vergleich mit einer echten Tour: {len(w)} Lagerplätze, im Mittel {np.mean(w):.1f} km und höchstens {max(w):.1f} km neben der Linie')
     Z.append(f'Stationen {len(r["stationen"])}, Orte {len(r["orte"])}, Rekorde {len(r["rekorde"])}, {D["mb"]:.2f} MB');return F_,Z
@@ -89,6 +91,6 @@ def selbst(D):
         ok=bool(neu) and not any('bricht ab' in x for x in neu);gut+=ok;print(('gefunden   ' if ok else 'ÜBERSEHEN  ')+n+': '+(sorted(neu)[0] if neu else ''))
     print(f'SELBSTPRÜFUNG: {gut} von {len(T)} gefunden');return gut==len(T)
 if __name__=='__main__':
-    kurz=sys.argv[1];o=sys.argv[sys.argv.index('--ordner')+1] if '--ordner' in sys.argv else W+'/abenteuer';D=lade(o+'/'+kurz)
+    kurz=sys.argv[1];o=sys.argv[sys.argv.index('--ordner')+1] if '--ordner' in sys.argv else F.karten();D=lade(o+'/abenteuer_'+kurz)
     if '--selbst' in sys.argv:sys.exit(0 if selbst(D) else 1)
-    f,z=pruefe(D);t='\n'.join([f'Prüfung Abenteuer {kurz}, Version {D["k"]["version"]}']+z+['FEHLER '+x for x in f]+['FERTIG: '+('ja' if not f else f'nein, {len(f)} Fehler')])+'\n';print(t,end='');open(o+'/'+kurz+'/pruefung.txt','w',encoding='utf8').write(t);sys.exit(1 if f else 0)
+    f,z=pruefe(D);t='\n'.join([f'Prüfung Abenteuer {kurz}, Version {D["k"]["version"]}']+z+['FEHLER '+x for x in f]+['FERTIG: '+('ja' if not f else f'nein, {len(f)} Fehler')])+'\n';print(t,end='');open(o+'/abenteuer_'+kurz+'/pruefung.txt','w',encoding='utf8').write(t);sys.exit(1 if f else 0)

@@ -1,7 +1,7 @@
 {
  "boden":["Schnee","Blankeis","Fels","Geröll","Sand","Wald","Gebüsch","Wiese","Acker","Siedlung","Sumpf","Wasser","Schelfeis","Packeis"],
  "gefahren":{
-  "spalten":{"name":"Spalten","worte":["spalten","schneebrücke"]},
+  "spalten":{"name":"Spalten","worte":["spalte","schneebrücke"]},
   "eisbruch":{"name":"Eisbruch und Eisschlag","worte":["eisbruch","eisschlag","kalbende"]},
   "offenes_wasser":{"name":"Offenes Wasser und dünnes Eis","worte":["offene rinnen","dünnes eis","einbrechen","treibeis"]},
   "drift":{"name":"Eisdrift","worte":["drift"]},

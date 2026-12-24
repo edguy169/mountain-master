@@ -12,7 +12,7 @@ kurz=sys.argv[1];K=json.load(open(f'{H}/konfig/{kurz}.json',encoding='utf8'));R=
 O=os.path.expanduser(f'~/mm_arbeit/abenteuer_{kurz}/');os.makedirs(O,exist_ok=True);RES=float(K.get('res',500));KA=F.KACHEL
 os.environ.update(GDAL_HTTP_MAX_RETRY='4',GDAL_HTTP_RETRY_DELAY='2',GDAL_DISABLE_READDIR_ON_OPEN='EMPTY_DIR',CPL_VSIL_CURL_ALLOWED_EXTENSIONS='.tif')
 import rasterio,requests
-S=requests.Session();ZIEL=os.environ.get('MM_ABENTEUER_ZIEL',W+'/abenteuer')
+S=requests.Session();ZIEL=F.karten()
 
 # ---------- Netz ----------
 def netz():

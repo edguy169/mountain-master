@@ -197,3 +197,34 @@ Packen und Entpacken stehen an drei Stellen, die gleich rechnen: `verfahren/pack
 - **Routen über mehrere Einheiten (24.12.2026).** Eine Route, die an einer Hütte in einer anderen Einheit beginnt als ihr Berg, steht ganz in der Karte. Jede Einheit baut ihr Stück, `stueck.py` verbindet sie.
 - **`folgt` in `routen.json` (P336).** Leichtester Weg und üblicher Abstieg, die einer Route folgen, sind keine eigenen Routen. Ihr Eintrag nennt unter `folgt` die Kennung dieser Route, `felder`, `linie`, `linie_wand`, `wegpunkte` und `abschnitte` sind leer. Spiel und Ansicht nehmen beides von der Route. `gleich_wie` und `ohne_linie` schreibt das Verfahren nicht mehr. Zwei Routen am selben Berg haben nie genau dieselben Felder, `widerspruch.py` meldet das als Fehler.
 - **`leichteste_frei_netz` in der Konfig** schreibt `stueck.py NN wandwerte` selbst (Wert einer echten Route durch eine Wand, je Einheit und Netz). Derselbe Wert steht mit Grund unter `leichteste_frei`.
+
+## Abenteuer (24.12.2026, P331, Vorschlag aus dem Bau der Südpolkarte)
+
+Für die 21 langen Durchquerungen ohne Klettern. Keine Felder, keine Wände, nur grobes Gelände, eine Linie und was an ihr liegt. An den Bergkarten ändert sich nichts. Gebaut mit `verfahren/landschaft/suedpol/abenteuer.py`, geprüft mit `pruefen_karte.py` im selben Ordner (nicht mit `pruefen.py` und `widerspruch.py`).
+
+```
+abenteuer_KURZ/karte.json      Kopf
+abenteuer_KURZ/route.json      Linie, Abschnitte, Gefahren, Stationen, Rekorde
+abenteuer_KURZ/gelaende.mma    Höhe, Untergrund und Spalten
+abenteuer_KURZ/offen.md        Was geschätzt ist
+abenteuer_KURZ/pruefung.txt    Ergebnis der Prüfung
+```
+
+Der Ordner liegt neben den Massiven. In `index.json` steht `"art":"Abenteuer"`, `felder` ist 0, dazu `laenge_km`. Wer nur Berge lesen kann, überspringt diese Einträge.
+
+**karte.json.** `nr` (aus `daten/massivliste.json`), `kurz`, `ziel`, `name`, `version`, `netz.proj4` (Kartennetz, Norden oben, über 75 Grad Breite vom Pol aus, sonst flächentreu um die Mitte der Route), `ursprung` (Ecke links oben), `raster` (`res`, `nx`, `ny`), `streifen_m` (so weit reicht die Karte links und rechts der Route), `zmin`, `zmax`, `gelaende`, `verzeichnis` (`boden`, `gefahren` als Kürzel und Name, `spalten`, `spalten_quelle`), `quellen`, `bau`. Lokale Koordinaten wie bei den Massiven, x nach Osten, y nach Süden ab der Ecke links oben, in Metern. In langen Karten sind Strecken bis zu wenigen Prozent verzerrt, deshalb gelten für Wege immer die Kilometer der Linie.
+
+**gelaende.mma.** `MMA2`, u4 Länge des Kopfs, Kopf als JSON (`kachel` 64, `z0`, `zschritt`, `kacheln` als Liste aus Spalte, Zeile, Anfang und Länge in Byte hinter dem Kopf), dann je Kachel ein eigener gzip-Block. So lädt das Spiel nur, was um die eigene Position liegt. Eine Kachel hat 65 mal 65 Punkte, die letzte Zeile und Spalte gehört auch der Nachbarkachel. Kacheln gibt es nur im Streifen um die Route und um die Stationen. Inhalt je Kachel
+
+- Höhen als u2, z = z0 + wert mal zschritt, als Differenz zum linken Nachbarn (erster Wert der Zeile zur Zeile darüber, der allererste unverändert), modulo 65536, in Byteebenen
+- Untergrund als u1, Nummer in `verzeichnis.boden`
+- Spalten als u1, unten die Stufe 0 bis 3, darüber (mal 16) die Herkunft 0 kein Eis, 1 gemessen, 2 nach der Steilheit geschätzt, 3 nach der Recherche gesetzt
+
+**route.json**
+
+- `punkte`, spaltenweise, höchstens ein Rasterschritt Abstand: `x`, `y`, `z`, `km`, `lat`, `lon`, `spalten`, `spalten_quelle`. `km` sind die Kilometer aus der Recherche, also mit allen kleinen Umwegen. Die eigene Position und das Tagesziel findet das Spiel damit über die Kilometer.
+- `wegpunkte` mit `art` (`start`, `punkt`, `depot`, `ziel`), `km`, `punkt` (Platz in der Linie), `ab_jahr` bei Depots, `berichtigt` mit Grund, wenn die Recherche nicht zum Gelände passte.
+- `abschnitte` ohne Lücke, `punkt_von` bis `punkt_bis` (der Endpunkt ist der Anfang des nächsten), `boden` (Wortlaut der Recherche, danach geht das Tempo), Höhen, `aufstieg_m`, `abstieg_m`, `spalten_anteil`, `gefahren` als `art` (Kürzel), `stufe` 1 leicht bis 3 schwer und `text`.
+- `stellen`, einzelne belegte Stellen mit eigener Gefahr innerhalb der Abschnitte, mit Quelle.
+- `stationen` mit `baujahr`, `abriss` (wie bei Hütten), `km` und `abstand_m` zur Linie, `an_der_route`. `orte` sind Namen für die Karte (`berg`, `gebirge`, `bucht`, `eis`, `landschaft`).
+- `erste` (wer diese Route zuerst ging), `rekorde`, `jahreszeit`, `stand_1963`, `anreise`, `varianten`, `quellen` aus der Recherche.

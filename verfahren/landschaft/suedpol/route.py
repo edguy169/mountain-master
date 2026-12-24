@@ -92,7 +92,7 @@ def orte(M):
     else:L=[dict(o) for o in M.K.get('landmarken',[])]
     return L
 def ausgabe(M):
-    G,R,K,O=M.G,M.R,M.K,M.O;z,b,sp,qu=[np.load(O+n+'.npy') for n in('z','boden','spalten_fertig','quelle_fertig')];D=json.load(open(O+'route.json'));X=np.array(D['X']);x=X[:,0]-G['x0'];y=G['y1']-X[:,1];km=np.array(D['km']);A=np.array(D['ab']);m=M.maske();Zi=M.ZIEL+'/'+M.kurz;os.makedirs(Zi,exist_ok=True)
+    G,R,K,O=M.G,M.R,M.K,M.O;z,b,sp,qu=[np.load(O+n+'.npy') for n in('z','boden','spalten_fertig','quelle_fertig')];D=json.load(open(O+'route.json'));X=np.array(D['X']);x=X[:,0]-G['x0'];y=G['y1']-X[:,1];km=np.array(D['km']);A=np.array(D['ab']);m=M.maske();ORD='abenteuer_'+M.kurz;Zi=M.ZIEL+'/'+ORD;os.makedirs(Zi,exist_ok=True)
     z0=math.floor(float(z[m].min())/10)*10.;schritt=.1 if z[m].max()-z0<6500 else .2;open(Zi+'/gelaende.mma','wb').write(M.F.packen(z,b,sp,qu,G['kacheln'],z0,schritt));g=M.F.Gelaende(Zi+'/gelaende.mma');P=[g.punkt(a,e,M.RES) for a,e in zip(x,y)];hz=np.array([p[0] for p in P]);lo,la=M.ZUR.transform(X[:,0],X[:,1]);runden=lambda a,n:[round(float(v),n) for v in a]
     from scipy.ndimage import gaussian_filter1d
     def auf_ab(h):
@@ -123,15 +123,17 @@ def ausgabe(M):
       punkte=dict(n=len(x),x=runden(x,1),y=runden(y,1),z=runden(hz,1),km=runden(km,3),lat=runden(la,5),lon=runden(lo,5),spalten=[p[2] for p in P],spalten_quelle=[p[3] for p in P]),
       wegpunkte=wp,abschnitte=ab,stellen=st,stationen=sta,orte=ort,rekorde=R['rekorde'],jahreszeit=R['jahreszeit'],stand_1963=R['stand_1963'],anreise=R['anreise'],varianten=R.get('varianten',''),quellen=list(dict.fromkeys(R['quellen']+[s['quelle'] for s in st]+([K['spur']['quelle']] if 'spur' in K else []))))
     json.dump(rt,open(Zi+'/route.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+    open(Zi+'/offen.md','w',encoding='utf8').write('# Offen und geschätzt, '+K['name']+'\n\n'+''.join('- '+t+'\n' for t in K.get('offen',['Nichts eingetragen.'])))
     la_=json.load(open(O+'laden.json'));q=[dict(was='Höhen',name='Copernicus GLO-90 (ESA, DLR, Airbus)',genau='90 m, gemittelt auf %d m, Höhe über dem Meer'%M.RES)]
     if K.get('boden_quelle')=='antarktis':q+=[dict(was='Fels, Moränen und Schelfeis',name='SCAR Antarctic Digital Database, British Antarctic Survey (CC BY 4.0)'),dict(was='Namen',name='SCAR Composite Gazetteer of Antarctica')]
     else:q+=[dict(was='Untergrund',name='ESA WorldCover 2021 (CC BY 4.0)')]
     if os.path.exists(O+'spalten.json'):q+=[dict(was='Spalten',name='NASA MEaSUREs ITS_LIVE v2.1, 120 m',anteil=round(json.load(open(O+'spalten.json'))['gemessen'],3))]
     Ze=json.load(open(O+'zeiten.json')) if os.path.exists(O+'zeiten.json') else {}
-    k=dict(format=1,kurz=M.kurz,ziel=K['ziel'],name=K['name'],art='Abenteuer',version=K.get('version',1),netz=dict(proj4=M.PROJ,norden='oben',beschreibung='polar' if 'stere' in M.PROJ else 'flächentreu um die Mitte der Route'),ursprung=[G['x0'],G['y1']],raster=dict(res=M.RES,nx=G['nx'],ny=G['ny']),groesse=[(G['nx']-1)*M.RES,(G['ny']-1)*M.RES],streifen_m=G['breite'],
+    k=dict(format=1,nr=K['nr'],ordner=ORD,kurz=M.kurz,ziel=K['ziel'],name=K['name'],art='Abenteuer',version=K.get('version',1),netz=dict(proj4=M.PROJ,norden='oben',beschreibung='polar' if 'stere' in M.PROJ else 'flächentreu um die Mitte der Route'),ursprung=[G['x0'],G['y1']],raster=dict(res=M.RES,nx=G['nx'],ny=G['ny']),groesse=[(G['nx']-1)*M.RES,(G['ny']-1)*M.RES],streifen_m=G['breite'],
       zmin=round(float(z[m].min()),1),zmax=round(float(z[m].max()),1),gelaende=dict(datei='gelaende.mma',kachel=M.KA,kacheln=len(G['kacheln'])),route='route.json',laenge_km=R['laenge_km'],punkte=int(m.sum()),
       verzeichnis=dict(boden=M.A['boden'],gefahren={a:v['name'] for a,v in M.A['gefahren'].items()},spalten=['keine','wenige','viele','sehr viele'],spalten_quelle=['kein Eis','gemessen','nach der Steilheit geschätzt','nach der Recherche gesetzt']),
       quellen=q,bau=dict(sekunden=round(sum(v[0] for v in Ze.values()),1),speicher_mb=max([v[1] for v in Ze.values()],default=0),hoehenkacheln=la_['hoehenkacheln'],teile=D['teile'],spalten=D['spalten'],spur=dict(was=K.get('spur',{}).get('was'),punkte=spu)))
     json.dump(k,open(Zi+'/karte.json','w',encoding='utf8'),ensure_ascii=False,indent=1);mb=sum(os.path.getsize(Zi+'/'+f) for f in('karte.json','route.json','gelaende.mma'))/1e6
-    f=M.ZIEL+'/index.json';I=json.load(open(f,encoding='utf8')) if os.path.exists(f) else [];I=[e for e in I if e['kurz']!=M.kurz]+[dict(kurz=M.kurz,ordner=M.kurz,ziel=K['ziel'],name=K['name'],art='Abenteuer',laenge_km=R['laenge_km'],res=M.RES,mb=round(mb,2),version=k['version'])];json.dump(sorted(I,key=lambda e:e['kurz']),open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1)
+    f=M.ZIEL+'/index.json';I=json.load(open(f,encoding='utf8')) if os.path.exists(f) else [];e=dict(nr=K['nr'],ordner=ORD,name=K['name'],art='Abenteuer',welle=K['welle'],felder=0,routen=1,mb=round(mb,2),version=k['version'],laenge_km=R['laenge_km'])
+    i=next((i for i,x in enumerate(I) if x['nr']==K['nr']),len(I));I[i:i+1]=[e];open(f,'w',encoding='utf8').write(json.dumps(I,ensure_ascii=False,indent=1))
     print('  %.2f MB, %d Punkte im Gelände, %d an der Linie, Aufstieg %d m, Abstieg %d m'%(mb,m.sum(),len(x),u,d));[print('  Spur Tag',s['tag'],s['abstand_km'],'km neben der Linie',s['in_linie']) for s in spu]

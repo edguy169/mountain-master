@@ -1,7 +1,10 @@
 """Gelände eines Abenteuers packen und lesen (gelaende.mma, siehe FORMAT.md, Abschnitt Abenteuer).
 Hängt nur an numpy, damit Prüfung, Ansicht und Spiel dieselbe Stelle benutzen."""
-import gzip,json,struct,numpy as np
+import gzip,json,os,struct,numpy as np
 KACHEL=64
+def karten():
+    """Ordner mit allen fertigen Karten: MM_KARTEN, sonst das Kartenprojekt neben diesem hier, sonst massive/"""
+    w=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','..'));n=os.path.join(os.path.dirname(w),'mountain-master-maps');return os.environ.get('MM_KARTEN') or (n if os.path.isdir(n) else os.path.join(w,'massive'))
 def _ebenen(a):
     a=np.ascontiguousarray(a);return a.view('u1').reshape(-1,a.dtype.itemsize).T.tobytes()
 def packen(z,boden,spalten,quelle,kacheln,z0,schritt):
