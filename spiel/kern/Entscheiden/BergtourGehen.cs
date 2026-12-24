@@ -194,7 +194,7 @@ public sealed partial class Bergtour
     /// <summary>Sie bleiben, wo sie sind. In der Nacht wird geschlafen, höchstens acht Stunden, davor und am Tag gerastet.</summary>
     private void Ruhe(Berggruppe g, double stunden, bool lager)
     {
-        bool imWinter = false; var gewaermt = new HashSet<int>();
+        bool imWinter = false; var gewaermt = new HashSet<int>(); if (lager && g.Medizin > 0) Hoehenmedizin(g);
         while (stunden > .01)
         {
             var leute = g.Lebende.ToList(); if (leute.Count == 0) return; int feld = g.Feld;

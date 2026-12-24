@@ -8,7 +8,7 @@ namespace MountainMaster.Kern.Entscheiden;
 // Was unterwegs auffällt und gemeldet wird, und ein paar Regeln, die bisher niemand auslöste (S4.4b): das Seil abschneiden, das Atemgerät, Füße wärmen, die Schneehöhle und der Weg zurück zum Ausgangspunkt.
 public sealed partial class Bergtour
 {
-    /// <summary>So schwer hat sich der Spieler jede Stelle hinauf vorgestellt: 16 mal der kleinste plus der größte Wert seiner Spanne, 0 wo er nichts wusste (P110). Gefragt wird einmal beim Losgehen.</summary>
+    /// <summary>So schwer hat sich der Spieler jede Stelle hinauf vorgestellt, die Mitte seiner Schätzung mal zehn, 0 wo er nichts wusste (P110). Gefragt wird einmal beim Losgehen.</summary>
     public Func<Berggruppe, int[]?>? Gedacht { get; set; }
     /// <summary>Andere Wege hinunter, die sie vom Ziel aus kennen (P5, P170).</summary>
     public Func<Berggruppe, IReadOnlyList<Weg>>? AndereWegeHinunter { get; set; }
@@ -18,11 +18,11 @@ public sealed partial class Bergtour
 
     // ---- Vor einer Stelle --------------------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>Vor Ort zeigt sich, ob die Stelle so schwer ist, wie er dachte. Es zählt die Spanne, die seine Karte beim Losgehen anzeigte.</summary>
+    /// <summary>Vor Ort zeigt sich, ob die Stelle so schwer ist, wie er dachte. ANNAHME: Auffällig ist es ab einem ganzen Punkt neben seiner Schätzung beim Losgehen.</summary>
     private void VergleicheMitGedacht(Berggruppe g)
     {
-        if (g.Gedacht is not { } d || g.Abwaerts || g.GedachtAn >= g.Stelle || g.Stelle >= d.Length || !g.Naechste.Klettern) return; g.GedachtAn = g.Stelle; int von = d[g.Stelle] / 16, bis = d[g.Stelle] % 16; if (bis == 0) return;
-        if (g.Naechste.Wert > bis) Melde(g, "berg.stelle_schwerer_als_gedacht"); else if (g.Naechste.Wert < von) Melde(g, "berg.stelle_leichter_als_gedacht");
+        if (g.Gedacht is not { } d || g.Abwaerts || g.GedachtAn >= g.Stelle || g.Stelle >= d.Length || !g.Naechste.Klettern) return; g.GedachtAn = g.Stelle; double dachte = d[g.Stelle] / 10.0; if (dachte <= 0) return;
+        if (g.Naechste.Wert >= dachte + 1) Melde(g, "berg.stelle_schwerer_als_gedacht"); else if (g.Naechste.Wert <= dachte - 1) Melde(g, "berg.stelle_leichter_als_gedacht");
     }
 
     /// <summary>Hier geht es für niemanden mehr weiter hinauf, weder frei noch mit Haken.</summary>
@@ -108,6 +108,17 @@ public sealed partial class Bergtour
     }
 
     // ---- In der Nacht --------------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Wer mit einem Ödem übernachten muss, bekommt Medizin, solange welche da ist, wie im Lager (P326). Zwei Einheiten halten es einen Tag lang auf.</summary>
+    private void Hoehenmedizin(Berggruppe g)
+    {
+        foreach (var l in g.Lebende)
+        {
+            if (!Koerperregeln.HatOedem(l.Koerper) || g.Lebende.FirstOrDefault(x => x.Koerper.EntscheidetMit) is not { } wer) continue; bool gab = false;
+            while (l.Koerper.OedemAufgehalten < 24 && _k.Versorge(Behandlung.Hoehenmedizin, wer.Koerper, l.Koerper, g.Jetzt.Year, g.Medizin) is { Geht: true } v) { g.Medizin -= v.Medizin; gab = true; }
+            if (gab) Melde(g, "berg.medizin", new[] { l.Nummer });
+        }
+    }
 
     /// <summary>Im Biwak wärmt einer dem anderen die tauben Füße am Bauch (P63). ANNAHME: Jeder kann einem helfen, und es macht, wer Überleben am besten kann und selbst nichts Taubes hat.</summary>
     private void WaermenFuesse(Berggruppe g, List<Mitglied> leute, double stunden, HashSet<int> gemeldet)

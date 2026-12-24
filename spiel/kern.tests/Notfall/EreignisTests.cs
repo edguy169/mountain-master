@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Text.Json.Nodes;
 using MountainMaster.Kern;
 using MountainMaster.Kern.Bewegung;
 using MountainMaster.Kern.Entscheiden;
@@ -54,7 +55,7 @@ public static class EreignisTests
     {
         var kern = KletterHilfe.Kern; Kletterer P(string? zug) { var k = new Kletterer { Nummer = 1, Geburtstag = new DateOnly(1940, 1, 1), Koennen = Enumerable.Repeat((byte)5, 10).ToArray() }; if (zug is not null) k.Eigenschaften.Add(kern.Eigenschaften.Finde(zug)!.Nr); return k; }
         double W(string? zug) { var k = P(zug); return new Koerper(k, kern.Koerperregeln).WachtRechtzeitigAuf; }
-        Bewegung.BewegungHilfe.Nahe(.5, W(null), 1e-9, "normal"); Bewegung.BewegungHilfe.Nahe(.6, W("light_sleeper"), 1e-9, "leicht"); Bewegung.BewegungHilfe.Nahe(.39, W("heavy_sleeper"), 1e-9, "tief");
+        Bewegung.BewegungHilfe.Nahe(.5, W(null), 1e-9, "normal"); Bewegung.BewegungHilfe.Nahe(.6, W("LIGHT_SLEEPER"), 1e-9, "leicht"); Bewegung.BewegungHilfe.Nahe(.39, W("HEAVY_SLEEPER"), 1e-9, "tief");
         var welt = Bewegung.BewegungHilfe.Welt(Ort.Eiger, 1966, 3); var u = Unterwegs.Baue(JahrTests.Daten, welt); var g = welt.Gelaende; int feld = Enumerable.Range(0, g.N).First(f => g.Lawinen[3][f] > 0 && g.LawinenWand[f] == 0); var tag = new DateOnly(1966, 1, 20); var t = u.Gefahren; double Tot(double wach)
         {
             int tot = 0, n = 6000; var w = new Zufall("schlaf"); for (int i = 0; i < n; i++) { var l = new[] { new Geher(P(null), new Koerper(P(null), kern.Koerperregeln)), new Geher(P(null), new Koerper(P(null), kern.Koerperregeln)) }; var e = u.VonLawineErfasst(l, feld, tag, 2, w, wach >= 1 ? null : _ => wach); foreach (var s in e.Stuecke) foreach (var x in s.Unfaelle) { if (x.Folge == Unfallfolge.Tot) tot++; Ist.Wahr(x.Lage is not null, "wie er liegt, steht dabei"); } } return tot / (2.0 * n);
@@ -70,5 +71,68 @@ public static class EreignisTests
         var welt = Bewegung.BewegungHilfe.Welt(Ort.Eiger, 1966, 3); var u = Unterwegs.Baue(JahrTests.Daten, welt); var l = new[] { Bewegung.BewegungHilfe.Mensch(6, welt.Jahr), Bewegung.BewegungHilfe.Mensch(6, welt.Jahr) }; var st = Weg.Auf(welt.Gelaende, welt.Gelaende.Route(NotfalltourTests.Nordwand)!, u.Regeln).Stellen.First(s => s.Klettern && s.LaengeM > 60); var tag = new DateOnly(1966, 7, 20);
         var ganz = u.FrageAbseilen(l, st, tag, 10); foreach (var x in l) x.Ausstattung[Teil.Seil]!.Halb = true; var halb = u.FrageAbseilen(l, st, tag, 10); Bewegung.BewegungHilfe.Nahe(ganz.Stunden * 2, halb.Stunden, 1e-9, "mit dem halben Seil dauert Abseilen doppelt so lang"); Ist.Wahr(halb.Fehler[0] > ganz.Fehler[0], "und ist gefährlicher");
         var seil = l[0].Ausstattung[Teil.Seil]!; double Riss(double haelt, int teile, Unfallfolge f = Unfallfolge.Heil) => u.Sicherung.WarHakenGerissen(new Zwischensicherung(teile, haelt, .9, 0), seil, 5, f); Ist.Gleich(0.0, Riss(1, 6), "was immer hält, reißt nicht"); Ist.Wahr(Riss(.45, 6) > Riss(.9, 6) && Riss(.9, 6) > 0, "schlechte Haken reißen öfter"); Ist.Wahr(Riss(.7, 6, Unfallfolge.Schwer) > Riss(.7, 6), "wer sich verletzt, dem riss eher einer aus");
+    }
+
+    /// <summary>Nach Wochen kommt einer doch noch herunter (P192): Die anderen sind noch da, oder das Lager ist leer.</summary>
+    [Pruefung("test")]
+    public static void Aufgegeben_und_wieder_am_Ausgangspunkt()
+    {
+        foreach (var (tage, da) in new[] { (2, true), (9, false) })
+        {
+            // Zwei sind oben, zwei andere derselben Tour sind längst wieder unten. Dass man die oben aufgegeben hat, steht im Spielstand
+            using var a = NotfalltourTests.Eiger(3, 2, 1966, stelle: .4); var weg = Weg.Ueber(a.G, a.Gruppe.Auf.Stellen[0].Glieder.Select(x => x.Feld).Concat(a.Gruppe.Auf.Stellen[1].Glieder.Select(x => x.Feld)).ToArray(), a.Kern.Unterwegs.Regeln); var zweite = new Berggruppe { Auf = weg, Ab = weg.Zurueck(), Beginn = a.Gruppe.Beginn };
+            foreach (int _ in new[] { 0, 1 }) { var p = a.Kern.NeuerKletterer(new Vorlage(Schwerpunkt.EisMixed, (Vorlagenstufe)7), 1966).Fertig(a.Kern.Kartei, a.Kern.Wuerfel); zweite.Leute.Add(a.Kern.Mitglied(p.Nummer, Ausstattung.Neueste(a.Kern.Welt!.Jahr, Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Helm), 5)); } a.Tour.Beginne(zweite); while (zweite.Stand == Gruppenstand.Unterwegs && a.Tour.Schritt()) { } Ist.Gleich(Gruppenstand.Unten, zweite.Stand, "die anderen sind unten");
+            var o = JsonNode.Parse(JsonSerializer.Serialize(a.Kern.Speicherstand()))!; var gruppe = Finde(o, "gruppen")!.AsArray()[0]!.AsObject(); var jetzt = a.Gruppe.Jetzt; gruppe["suche"] = new JsonObject { ["seit"] = jetzt.AddDays(-tage - 3), ["naechste"] = jetzt, ["runden"] = 4, ["gefunden"] = false, ["aus"] = jetzt.AddDays(-tage) }; string text = o.ToJsonString();
+            var k = KletterHilfe.Neu(1); Ist.Wahr(k.Betrete(Ort.Eiger).Ok, "Gegend"); k.Uebernehme(JsonSerializer.Deserialize<Spielstand>(text)!); string zwei = JsonSerializer.Serialize(k.Speicherstand()); using (var c = KletterHilfe.Neu(1)) { Ist.Wahr(c.Betrete(Ort.Eiger).Ok, "Gegend"); c.Uebernehme(JsonSerializer.Deserialize<Spielstand>(zwei)!); Ist.Gleich(zwei, JsonSerializer.Serialize(c.Speicherstand()), "geladen und gespeichert ist dasselbe"); } using var l = new NotfalltourTests.Lage(k, k.Bergtour!, k.Bergtour!.Gruppen[0]); int warten = zweite.Leute[0].Nummer; 
+            NotfalltourTests.Laufe(l); Ist.Wahr(l.Gruppe.Lebende.Count() == 2 && l.Gruppe.Stand == Gruppenstand.Unten, "sie kommen herunter: " + NotfalltourTests.Kurz(l)); Ist.Gleich(da ? 2 : 0, l.Hat("berg.noch_jemand_da"), "noch da"); Ist.Gleich(da ? 0 : 2, l.Hat("berg.leeres_lager"), "fort");
+            foreach (var e in l.Tour.Ereignisse.Where(e => e.Kennung == "berg.todgeglaubter_zurueck")) Ist.Wahr(da && e.Bemerkt!.Contains(warten) && !e.Bemerkt!.Contains(e.Beteiligte[0]), "das sehen die, die gewartet haben");
+        }
+    }
+
+    private static JsonNode? Finde(JsonNode? n, string name)
+    {
+        if (n is JsonObject o) { if (o[name] is { } da) return da; foreach (var (_, x) in o) if (Finde(x, name) is { } y) return y; } else if (n is JsonArray a) foreach (var x in a) if (Finde(x, name) is { } y) return y; return null;
+    }
+
+    /// <summary>Jede Suchrunde beginnt mit dem Fernglas (P178, P303): Wen man vom Ausgangspunkt aus sieht, den findet man in der ersten Runde bei gutem Wetter.</summary>
+    [Pruefung("test")]
+    public static void Mit_dem_Fernglas_gefunden()
+    {
+        int sicht = 0, ersteRunde = 0, sonst = 0, sonstErste = 0; for (int s = 0; s < 24; s++)
+        {
+            using var l = NotfalltourTests.Eiger(400 + s, 1, 1966, stelle: .1 + .035 * s, zelt: true); NotfalltourTests.Bricht(l, 0, Stufe.SehrSchwer); l.Gruppe.Leute[0].Rationen = 20; int n = 0; while (l.Tour.Schritt() && l.Gruppe.Suche is not { Laeuft: false } && ++n < 3000) { } if (l.Gruppe.Suche is not { } su) continue;
+            var welt = l.Kern.Welt!; double weit = welt.Sicht.Entfernung(welt.Sicht.AugenAuf(l.Tour.Verlauf.Ausgangspunkt), l.Gruppe.Feld); bool frei = weit >= 0 && weit <= welt.Regeln.SichtHoechstensM; if (frei) { sicht++; if (su is { Gefunden: true, Runden: 1 }) ersteRunde++; } else { sonst++; if (su is { Gefunden: true, Runden: 1 }) sonstErste++; }
+        }
+        Console.WriteLine($"       in Sicht {sicht}, davon in der ersten Runde gefunden {ersteRunde}; hinter einem Grat {sonst}, davon {sonstErste}"); Ist.Wahr(sicht >= 8 && ersteRunde * 10 >= sicht * 8, "wer zu sehen ist, wird gleich gefunden, außer bei Nebel oder Schnee");
+    }
+
+    /// <summary>Seltenes, das man herbeiführen muss: Höhenmedizin, Hubschrauber bei Nacht, keine Hilfe, ein Toter von früher, eine Höhle im Schnee, das Atemgerät.</summary>
+    [Pruefung("test")]
+    public static void Seltenes_wird_gemeldet()
+    {
+        using (var l = NotfalltourTests.Eiger(11, 3, 1995, stelle: .6)) { l.Gruppe.Medizin = 5; var alt = l.Gruppe.Leute[1]; l.Gruppe.Leute[1] = new Mitglied(new Geher(alt.Wer, Koerper.Laden(new JsonObject { ["oedem_m"] = (double)l.G.Z[l.Gruppe.Feld], ["angepasst"] = 3000.0, ["leiden"] = new JsonArray((JsonNode)new JsonArray("Hirnoedem", 3, 1.0, 90.0, 0.0, 0, 0.0, 0)) }, alt.Wer, l.Kern.Koerperregeln), alt.Geher.Ausstattung), Wesen.Keines) { Karte = alt.Karte, Blick = alt.Blick, Rationen = 4, Steht = _ => Naehe.Team }; NotfalltourTests.Bricht(l, 1, Stufe.SehrSchwer); NotfalltourTests.Laufe(l); Ist.Wahr(l.Hat("berg.medizin") >= 1 && l.Gruppe.Medizin < 5, "Medizin gegen das Ödem: " + string.Join(" ", l.Tour.Ereignisse.Select(e => e.Kennung[5..]).Distinct())); }
+        using (var l = NotfalltourTests.Eiger(12, 2, 1966, stelle: .5)) { l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst("Tibet", 1966)); l.Tour.Rettung.Andere.Add(new Niemand()); l.Gruppe.Funk = true; NotfalltourTests.Bricht(l, 1, Stufe.SehrSchwer); NotfalltourTests.Laufe(l); Ist.Gleich(1, l.Hat("berg.keine_hilfe"), "von außen kommt keiner"); }
+        int wartet = 0, da = 0, hielt = 0; for (int s = 0; s < 6; s++) { using var l = NotfalltourTests.Eiger(60 + s, 2, 1995, stelle: .5, funk: true, schoen: s % 2 == 0); l.Tour.Rettung!.Andere.Add(new Niemand()); NotfalltourTests.Bricht(l, 1, Stufe.SehrSchwer); NotfalltourTests.Laufe(l); wartet += l.Hat("berg.hubschrauber_wartet"); da += l.Hat("berg.hubschrauber_da"); hielt += l.Hat("berg.haelt_durch"); Ist.Wahr(l.Hat("berg.hubschrauber_wartet") <= 1, "nur einmal gesagt"); }
+        Ist.Wahr(da >= 3, $"der Hubschrauber kommt {da}, wartet {wartet}, hält durch {hielt}");
+        // Ein Toter von vor drei Jahren liegt auf dem Weg
+        using (var l = NotfalltourTests.Eiger(13, 2, 1985, stelle: .2)) { int feld = l.Gruppe.Auf.Stellen[l.Gruppe.Stelle + 6].FeldBis; bool einmal = false; ToterAmBerg T(int jahre) => new() { Nummer = 999, Gegend = Ort.Eiger, Feld = feld, Tag = DateOnly.FromDateTime(l.Gruppe.Jetzt).AddYears(-jahre), Ursache = Todesursache.Sturz, ZuletztFeld = feld, ZuletztTag = DateOnly.FromDateTime(l.Gruppe.Jetzt).AddYears(-jahre), HoechsterGesehenM = 3000, HoechsterWirklichM = 3000 }; foreach (int jahre in new[] { 3, 0 }) { einmal = false; l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst("Alpen", 1985)) { Vorbei = (_, f) => { if (einmal) return Array.Empty<ToterAmBerg>(); einmal = true; return new[] { T(jahre) }; } }; for (int i = 0; i < 40 && !einmal; i++) l.Tour.Schritt(); } Ist.Wahr(l.Hat("berg.toter_gefunden") == 1 && l.Hat("berg.gefunden_tot") == 1, "wer schon lange dort liegt, den kennt keiner mehr"); }
+    }
+    private sealed class Niemand : INotfallhelfer { public bool HatFunk => true; public IEnumerable<Nothelfer> Helfer(Bergtour tour, Berggruppe ausserDieser, DateTime jetzt) => Array.Empty<Nothelfer>(); public Mitglied? Finde(int nummer) => null; }
+
+    /// <summary>Neue Linien: Vom Tal aus sah manches leichter oder schwerer aus, und wo gar nichts hält, geht es nicht weiter (P110, P136).</summary>
+    [Pruefung("test")]
+    public static void Neue_Linien_sind_anders_als_gedacht()
+    {
+        var zahl = new SortedDictionary<string, int>(StringComparer.Ordinal); int touren = 0; foreach (var (gegend, jahr) in new[] { (Ort.Eiger, 1966), (Ort.Yosemite, 1966) })
+        {
+            using var k = KletterHilfe.Neu(9); Ist.Wahr(k.Betrete(gegend).Ok, "Gegend"); k.BaueWelt(jahr, 9); var g = k.Gelaende!; var unbekannt = g.Routen.Where(r => r.Felder.Length > 15 && k.Welt!.Jahr.Routen[r.Nr] == Routenstand.NochNicht && Math.Max(r.WertFels, r.WertEis) >= 4).OrderBy(r => r.Nr).Take(14).ToArray();
+            foreach (var r in unbekannt)
+            {
+                var tag = new DateTime(jahr, 7, 10); var auf = Weg.Ueber(g, r.Felder, k.Unterwegs.Regeln, k.Welt!.Jahr.Steht, "linie|" + r.Nr); var gr = new Berggruppe { Auf = auf, Ab = auf.Zurueck(), Beginn = tag.AddHours(5), Neuland = true }; int koennen = Math.Clamp(Math.Max(r.WertFels, r.WertEis) + 1, 4, 8);
+                for (int j = 0; j < 2; j++) { var p = k.NeuerKletterer(new Vorlage(gegend == Ort.Eiger ? Schwerpunkt.EisMixed : Schwerpunkt.FelsBigWall, (Vorlagenstufe)koennen), jahr).Fertig(k.Kartei, k.Wuerfel); var m = k.Mitglied(p.Nummer, Ausstattung.Neueste(k.Welt.Jahr, Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Trittleitern, "biwaksack", "schlafsack"), 7.5); k.Welt.Lernen.Bild(m.Karte!, m.Blick, r.Felder, "wand"); gr.Leute.Add(new Mitglied(m.Geher, m.Wesen) { Karte = m.Karte, Blick = m.Blick, Ziel = Zielgewicht.Traum, Rationen = 5, Spieler = j == 0 }); }
+                var t = k.NeueTour(new Tourverlauf { Gegend = gegend, Beginn = DateOnly.FromDateTime(tag), BeginnUhr = 5, Ausgangspunkt = auf.Stellen[0].FeldVon }); t.Spielweise = Spielweise.Ueberspringen; t.Beginne(gr); int n = 0; while (t.Schritt()) Ist.Wahr(++n < 20000, "hört auf"); touren++; foreach (var e in t.Ereignisse.Select(e => e.Kennung).Distinct()) zahl[e] = zahl.GetValueOrDefault(e) + 1; k.BeendeTour();
+            }
+        }
+        int Z(string s) => zahl.GetValueOrDefault("berg." + s); Console.WriteLine($"       {touren} neue Linien: schwerer als gedacht {Z("stelle_schwerer_als_gedacht")}, leichter {Z("stelle_leichter_als_gedacht")}, Sackgasse {Z("sackgasse")}, Bohrhaken {Z("bohrhaken")}, gezogen {Z("ziehen")}, Umweg {Z("umweg")}, kein Zurück {Z("kein_zurueck")}"); Ist.Wahr(Z("stelle_schwerer_als_gedacht") > 0 && Z("stelle_leichter_als_gedacht") > 0, "beides kommt vor");
     }
 }
