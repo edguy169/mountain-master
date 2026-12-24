@@ -1,0 +1,590 @@
+{
+ "ziel": "OBJ_ALPS_BERNINA_RANGE_PIZ_MORTERATSCH",
+ "name": "Piz Morteratsch",
+ "hoehe": 3751,
+ "lat": 46.40278,
+ "lon": 9.90194,
+ "gestein": [
+  {
+   "was": "Leichter Gletscherberg mit zwei Felsgraten auf der Ostseite",
+   "gestein": "Gneis",
+   "fest": "normal",
+   "quelle": "https://alpineaction.ch/piz-morteratsch-spraunzagrat/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Chamanna da Boval",
+   "lat": 46.4083,
+   "lon": 9.922,
+   "z": 2495,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpineaction.ch/piz-morteratsch-spraunzagrat/"
+  },
+  {
+   "art": "huette",
+   "name": "Chamanna da Tschierva",
+   "lat": 46.3958,
+   "lon": 9.8815,
+   "z": 2583,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Morteratsch"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PIZ_MORTERATSCH_NORMAL_ROUTE_FROM_CHAMANNA_BOVAL",
+   "name": "Von der Bovalhütte über die Fuorcla da Boval",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1858,
+   "jahr_genau": "belegt",
+   "erstbegeher": "C. Brügger und P. Gensler mit Karl Emmermann und Angelo Klaingutti",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD, II, 40°",
+   "grad_uiaa": 2,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Boval",
+     "lat": 46.4083,
+     "lon": 9.922,
+     "z": 2495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuorcla da Boval",
+     "lat": 46.4095,
+     "lon": 9.9065,
+     "z": 3347,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrücken",
+     "lat": 46.4065,
+     "lon": 9.902,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Morteratsch",
+     "lat": 46.40278,
+     "lon": 9.90194,
+     "z": 3751,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Hänge zur Fuorcla",
+     "von_z": 2495,
+     "bis_z": 3347,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/hochtour/ueberschreitung-piz-morteratsch-3751-m-/19734405/"
+    },
+    {
+     "name": "Vergletscherte Nordwestflanke",
+     "von_z": 3347,
+     "bis_z": 3550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/hochtour/ueberschreitung-piz-morteratsch-3751-m-/19734405/"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 3550,
+     "bis_z": 3751,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/hochtour/ueberschreitung-piz-morteratsch-3751-m-/19734405/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.outdooractive.com/de/route/hochtour/ueberschreitung-piz-morteratsch-3751-m-/19734405/",
+    "https://www.hikr.org/tour/post157632.html"
+   ],
+   "gesucht": [
+    "Piz Morteratsch Ostgrat Boval Normalweg Nordgrat Erstbegehung 1858 La Spraunza Nordostwand",
+    "Piz Morteratsch parete nord-est via; Nordwand Erstbegehung; Tschierva Westflanke Normalweg Schwierigkeit WS",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+   ],
+   "offen": "11. September 1858. Bei Ausaperung droht Steinschlag, dann über den Nordgrat ab der Fuorcla (III, seit 2022 mit Stangen gesichert)."
+  },
+  {
+   "id": "MM_NEU_PIZ_MORTERATSCH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (von der Tschiervahütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1858,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "WS",
+   "grad_uiaa": 2,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vadrettin da Tschierva",
+     "lat": 46.402,
+     "lon": 9.895,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Nordrücken",
+     "lat": 46.4055,
+     "lon": 9.9005,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Morteratsch",
+     "lat": 46.40278,
+     "lon": 9.90194,
+     "z": 3751,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenhänge und untere Gletscherstufe",
+     "von_z": 2583,
+     "bis_z": 3150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Morteratsch"
+    },
+    {
+     "name": "Vadrettin da Tschierva",
+     "von_z": 3150,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Morteratsch"
+    },
+    {
+     "name": "Nordrücken zum Gipfel",
+     "von_z": 3500,
+     "bis_z": 3751,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Morteratsch"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Morteratsch",
+    "https://www.outdooractive.com/en/route/alpine-route/crossing-piz-morteratsch-3751-m-/19734405/"
+   ],
+   "gesucht": [
+    "Piz Morteratsch Ostgrat Boval Normalweg Nordgrat Erstbegehung 1858 La Spraunza Nordostwand",
+    "Piz Morteratsch parete nord-est via; Nordwand Erstbegehung; Tschierva Westflanke Normalweg Schwierigkeit WS",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+   ],
+   "offen": "Laut Wikipedia der einfachste Anstieg. Jahr der Linie nicht belegt."
+  },
+  {
+   "id": "MM_NEU_PIZ_MORTERATSCH_ABSTIEG",
+   "name": "Abstieg zur Tschiervahütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1858,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "WS",
+   "grad_uiaa": 2,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vadrettin da Tschierva",
+     "lat": 46.402,
+     "lon": 9.895,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Nordrücken",
+     "lat": 46.4055,
+     "lon": 9.9005,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Morteratsch",
+     "lat": 46.40278,
+     "lon": 9.90194,
+     "z": 3751,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenhänge und untere Gletscherstufe",
+     "von_z": 2583,
+     "bis_z": 3150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Morteratsch"
+    },
+    {
+     "name": "Vadrettin da Tschierva",
+     "von_z": 3150,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Morteratsch"
+    },
+    {
+     "name": "Nordrücken zum Gipfel",
+     "von_z": 3500,
+     "bis_z": 3751,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Morteratsch"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Morteratsch",
+    "https://www.outdooractive.com/en/route/alpine-route/crossing-piz-morteratsch-3751-m-/19734405/"
+   ],
+   "gesucht": [
+    "Piz Morteratsch Ostgrat Boval Normalweg Nordgrat Erstbegehung 1858 La Spraunza Nordostwand",
+    "Piz Morteratsch parete nord-est via; Nordwand Erstbegehung; Tschierva Westflanke Normalweg Schwierigkeit WS",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert. Jahr der Linie nicht belegt."
+  },
+  {
+   "id": "ROUTE_PIZ_MORTERATSCH_EAST_RIDGE",
+   "name": "Spraunzagrat (Ostnordostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD, IV",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Boval",
+     "lat": 46.4083,
+     "lon": 9.922,
+     "z": 2495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstiegsrinne",
+     "lat": 46.4055,
+     "lon": 9.916,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Crasta da la Spraunza",
+     "lat": 46.4045,
+     "lon": 9.911,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Felsgrats",
+     "lat": 46.4033,
+     "lon": 9.905,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Morteratsch",
+     "lat": 46.40278,
+     "lon": 9.90194,
+     "z": 3751,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gianda Boval, Gras und Geröll",
+     "von_z": 2495,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpineaction.ch/piz-morteratsch-spraunzagrat/"
+    },
+    {
+     "name": "Steile Rinne zum Grat",
+     "von_z": 2900,
+     "bis_z": 3250,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpineaction.ch/piz-morteratsch-spraunzagrat/"
+    },
+    {
+     "name": "Felsgrat der Spraunza",
+     "von_z": 3250,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post157632.html"
+    },
+    {
+     "name": "Gipfeleis",
+     "von_z": 3600,
+     "bis_z": 3751,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpineaction.ch/piz-morteratsch-spraunzagrat/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.hikr.org/tour/post157632.html",
+    "https://alpineaction.ch/piz-morteratsch-spraunzagrat/"
+   ],
+   "gesucht": [
+    "Piz Morteratsch Ostgrat Boval Normalweg Nordgrat Erstbegehung 1858 La Spraunza Nordostwand",
+    "Piz Morteratsch parete nord-est via; Nordwand Erstbegehung; Tschierva Westflanke Normalweg Schwierigkeit WS",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+   ],
+   "offen": "Jahr 1930 aus der Liste, nicht bestätigt. Höhen der Zwischenpunkte teils geschätzt."
+  },
+  {
+   "id": "MM_NEU_PIZ_MORTERATSCH_SUEDWESTGRAT",
+   "name": "Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "WS+",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuorcla Prievlusa",
+     "lat": 46.3925,
+     "lon": 9.904,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Morteratsch",
+     "lat": 46.40278,
+     "lon": 9.90194,
+     "z": 3751,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Fuorcla Prievlusa",
+     "von_z": 2583,
+     "bis_z": 3430,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/route/alpine-route/crossing-piz-morteratsch-3751-m-/19734405/"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 3430,
+     "bis_z": 3751,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/route/alpine-route/crossing-piz-morteratsch-3751-m-/19734405/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.outdooractive.com/en/route/alpine-route/crossing-piz-morteratsch-3751-m-/19734405/",
+    "https://de.wikipedia.org/wiki/Piz_Morteratsch"
+   ],
+   "gesucht": [
+    "Piz Morteratsch Ostgrat Boval Normalweg Nordgrat Erstbegehung 1858 La Spraunza Nordostwand",
+    "Piz Morteratsch parete nord-est via; Nordwand Erstbegehung; Tschierva Westflanke Normalweg Schwierigkeit WS",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana",
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung"
+   ],
+   "offen": "Nur Name und Grad belegt. Jahr unbekannt. Ausgangsscharte angenommen."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Keine eigene Wandroute beschrieben gefunden."
+}
