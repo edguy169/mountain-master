@@ -80,4 +80,6 @@ S3a und S3b sind geprüft und angenommen, 190 Prüfungen und alle 13 Proben in O
 | S3b 1 | Das Glück der Tour ändert auch, wie schnell man sich anpasst. Den Rest beim Eichen | Steht im Konzept (P64) |
 | S3b 2, 4, 5, 6 | Wie vorgeschlagen | Kleine Lücken |
 | S3b 3 | Angst, Trauer und Schreck (P54, P129) kommen zu S4.1 | Gehört zu den Entscheidungen am Berg |
-| S3a 4, 8 und S3b 7, 8 | Offen, liegen beim Auftraggeber | |
+| S3a 8 | Wer über einem klettert, tritt Steine los. In brüchigem Fels doppelt so viel Steinschlag, solange jemand darüber ist | Auftraggeber, 24.12.2026 |
+| S3b 7 | Schneehöhle klappt mit Überleben 2 zu 60 %, mit 5 zu 85 %, ab 8 immer | Auftraggeber, 24.12.2026 |
+| S3a 4 und S3b 8 | Steckende Haken werden ausgerechnet, nicht von Hand eingetragen. Die genaue Rechnung und wie schnell man trocknet, sind noch offen | Vorschlag liegt beim Auftraggeber |
