@@ -16,6 +16,8 @@ python3 lagen.py 125.1 rechnen                                   # Routen auf Gr
 python3 lagen.py 125.1 karte "Mount Rainier"                     # Bild ansehen, falsche Punkte mit "setzen DATEI" berichtigen
 python3 karte.py 125.1                                           # alles bauen und prüfen
 python3 lagen.py 125.1 karte "Mount Rainier" fertig              # gebaute Linien ansehen
+python3 bilder.py 125.1 uebersicht /tmp/u.jpg                   # Übersicht und Hauptwand ansehen, beides vor dem Hochladen Pflicht
+python3 bilder.py 125.1 wand /tmp/w.jpg "Mount Rainier" 0        # 0 ist die Himmelsrichtung, in die die Wand schaut
 python3 fertig.py 125.1                                          # offen.md schreiben, ins Kartenprojekt legen (nur bei zweimal ja)
 ```
 
@@ -66,12 +68,12 @@ Was in der Konfig steht, geht vor. Zwei zugleich: `"landschaft": ["grob","vulkan
 | Höhen putzen | `ausreisser_m`, `ausreisser_klein_m`, `luecke_glatt`, `ersatz` (ASTER, Schlüssel nötig), `loecher`, `usgs_vorrang` |
 | Höhen nachformen | `wandform` (senkrechte Wände aus 30 m, mit `nur`: `"routen"` oder Liste [Breite, Länge, m], `schonen`), `tuerme` und `turm_muster` (Nadeln mit `profil`), `grat_nachformen` (mit `rau`), `gipfel_heben`, `gipfel_dazu`, `gipfel_anheben`, `spitzen_kappe`, `formen` (Krater, Vulkanwände) |
 | Grenze | ohne Angabe selbst gerechnet. `grenze_prom`, `selbstaendig_ab`, `selbstaendig_aussen`, `ziel_nah_m`, `hulle_spiel_m`, `rest_km2`, `grob_rand`, `kasten_rand_m`, `grenze_dazu`, `grenze_aussen` (Punkte), `grenze_linien` (Schnitte), `grenze_linie` (rundherum), `grenze_punkte`, `grenze_ring`, `grenze` (`umriss`, `kasten`, `prom`, `dazu`, `weg`, `vorland_z`, `glatt_m`), `grenzen` ohne `kachel_km` = genau dieser Kasten |
-| Einheiten | `einheit_prom`, `einheit_klein_km2`, `einheit_gross_km2`, `einheiten_gruppen` (Berge nach Namen), `einheit_gruppe_km`, `einheit_nah_km`, `einheit_haupt`, `kachel_km`, `kachel_rand_km` |
+| Einheiten | `einheit_prom`, `einheit_klein_km2`, `einheit_gross_km2`, `einheiten_gruppen` (Berge nach Namen), `einheit_gruppe_km`, `einheit_nah_km`, `einheit_haupt`, `einheit_teilen_km2` (größere werden geteilt), `kachel_km`, `kachel_rand_km` |
 | Bild | `bild_monate`, `bild_tage`, `bild_aufnahmen`, `bild_res`, `bild_teile`, `bild_anzahl`, `bild_hell`, `fels_im_bild`, `felsfarbe`, `osm_teile` |
 | Boden | `baumgrenze`, `gras_bis` (sonst 400 m darüber), `schneegrenze`, `wueste` (true oder `fels_ab_m`, `fels_ab_grad`), `sand` (`rot`, `schutt_ab`, `steil_bis`), `vulkan` (`asche_bis`, `lava_ab`, `lava_hoch`, `gras_bis`, `eis_heute`), `wege_bis_z` (darüber keine Wanderwege), `schattenseite` |
 | Gestein | `gestein`: `standard`, `fest` 0 bis 3, `linie`, `flaechen`, `gebiete` (mit `z`: von, bis), `karte` (geologische Karte), `hand`. `dolomit`, `zonen` |
 | Gefahren | `rgi` (Gletschergegend), `schnee_ab`, `lawine_faktor`, `eisbruch_ab_grad`, `eisbruch_wert`, `serac_kante`, `spalten_geschaetzt`, `spalten_bild`, `spalten_flach`, `spalten_glatt`, `stein_regel`, `stein_nur_beschrieben`, `gefahr_streifen` |
-| Wände | `waende_auto` (`steil`, `hoch`, `stueck` oder false), `waende` (von Hand), `wandnamen`, `leichteste_frei` (schreibt das Programm), `grat_steil`, `feldgroesse_m`, `markant` |
+| Wände | `waende_auto` (`steil`, `hoch`, `stueck` oder false), `waende` (von Hand), `waende_weglassen`, `wandnamen`, `leichteste_frei` (schreibt das Programm), `grat_steil`, `feldgroesse_m`, `markant` |
 | Lagen | `wegpunkte_berichtigt` („Name“, „Berg\|Name“ oder „Kennung\|Name“), `wegpunkte_neu`, `wegpunkte_korrektur`, `wegpunkte_route`, `wegpunkte_richtung`, `wegpunkte_einfuegen`, `wegpunkte_genau`, `wegpunkte_strahl`, `zwischenpunkte`, `berichtigt`, `orte_korrektur`, `orte_zusatz`, `orte_dazu`, `gelaendelinie`, `wege_suchen` |
 | Routen | `abschnitt_korrektur`, `routen_korrektur`, `route_wert`, `folgt_auch`, `folgt_route` (dieselbe Route zweimal), `lager_wert`, `lager_ohne_wert` |
 | Namen | `namen`, `namen_dazu`, `namen_umschrift`, `namen_umkreis_m` |

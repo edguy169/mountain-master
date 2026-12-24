@@ -2,19 +2,36 @@
 Jeder schwere Schritt läuft als eigenes Programm. Vorher trägt er in ein gemeinsames Buch (/tmp/mm_platz.json) ein, wie viel Speicher er braucht. Er beginnt erst, wenn ein Kern frei ist und der Speicher
 für alle reicht, die gerade laufen. Ein Wächter schaut jede Sekunde nach: Wird es trotzdem eng, hält er den jüngsten schweren Schritt an, und der läuft später allein noch einmal.
 Beendet das System selbst einen Schritt wegen Speicher, wird er genauso wiederholt, mit mehr Platz. Nach drei Fehlschlägen gilt er als gescheitert.
-Einstellen: MM_KERNE (sonst Zahl der Kerne), MM_SPEICHER (MB, sonst 88 Prozent des Rechners)."""
+Einstellen: MM_KERNE (sonst Zahl der Kerne), MM_SPEICHER (MB, sonst 90 Prozent dessen, was die Shell haben darf)."""
 import os,sys,json,time,fcntl,signal,subprocess
 BUCH='/tmp/mm_platz.json'
 def meminfo():return {l.split(':')[0]:int(l.split()[1])//1024 for l in open('/proc/meminfo')}
+def gruppen():
+    """Ordner der eigenen Speichergruppe und aller darüber. In einem Chat ist die Shell oft enger begrenzt als der Rechner (hier 6 von 8 GB), das steht nur dort"""
+    o=[]
+    for z in open('/proc/self/cgroup'):
+        n,art,p=z.strip().split(':',2);w='/sys/fs/cgroup/memory' if 'memory' in art.split(',') else '/sys/fs/cgroup' if not art else None
+        while w:
+            o.append(w+p.rstrip('/'))
+            if p in ('/',''):break
+            p=os.path.dirname(p)
+    return o
+def zahl_aus(p):
+    try:v=open(p).read().strip();return int(v) if v.isdigit() else None
+    except OSError:return None
 def cgroup():
-    """Grenze des Behälters, falls kleiner als der Rechner"""
-    for p in ('/sys/fs/cgroup/memory.max','/sys/fs/cgroup/memory/memory.limit_in_bytes'):
-        try:
-            v=open(p).read().strip()
-            if v.isdigit() and int(v)<1<<45:return int(v)>>20
-        except OSError:pass
-    return 1<<30
-GANZ=min(meminfo()['MemTotal'],cgroup());SPEICHER=int(os.environ.get('MM_SPEICHER',GANZ*.88));KERNE=int(os.environ.get('MM_KERNE',os.cpu_count() or 1))
+    """engste Grenze in MB"""
+    L=[zahl_aus(g+'/'+n) for g in gruppen() for n in ('memory.max','memory.limit_in_bytes')];return min([v>>20 for v in L if v and v<1<<45]+[1<<30])
+def frei():
+    """MB, die noch vergeben werden können: im Rechner und in jeder Speichergruppe (was nur Zwischenspeicher von Dateien ist, zählt als frei)"""
+    m=[meminfo()['MemAvailable']]
+    for g in gruppen():
+        v=next((q for q in (zahl_aus(g+'/memory.max'),zahl_aus(g+'/memory.limit_in_bytes')) if q),None)
+        if not v or v>1<<45:continue
+        try:s=dict(l.split() for l in open(g+'/memory.stat'));m.append((v-int(s.get('total_rss') or s.get('anon') or 0))>>20)
+        except (OSError,ValueError):pass
+    return min(m)
+GANZ=min(meminfo()['MemTotal'],cgroup());SPEICHER=int(os.environ.get('MM_SPEICHER',GANZ*.9));KERNE=int(os.environ.get('MM_KERNE',os.cpu_count() or 1))
 def lebt(p,start):
     """läuft das Programm noch, das sich eingetragen hat (Nummern werden wieder vergeben, deshalb zählt auch der Beginn)"""
     try:return open('/proc/%d/stat'%p).read().rsplit(')',1)[1].split()[19]==start
@@ -45,7 +62,7 @@ def frei_fuer(L,mb,allein,kern=1.):
     L=[e for e in L if not e.get('wartet')]
     if not L:return True
     if allein or any(e.get('allein') for e in L) or sum(e.get('kern',1.) for e in L)+kern>KERNE+.35:return False
-    return sum(max(e['mb'],0) for e in L)+mb<=SPEICHER and meminfo()['MemAvailable']-sum(max(e['mb']-baum(e['pid']),0) for e in L)>=mb*.9
+    return sum(max(e['mb'],0) for e in L)+mb<=SPEICHER and frei()-sum(max(e['mb']-baum(e['pid']),0) for e in L)>=mb*.9
 def viele(auftraege,log=print):
     """auftraege: Liste aus dict(name, befehl, mb, log). Läuft so viele zugleich wie möglich, große zuerst. Rückgabe: Liste der gescheiterten Namen"""
     offen=sorted([dict(a,lauf=0,allein=False) for a in auftraege],key=lambda a:-a['mb']);da={};schlecht=[];melde=0
@@ -73,7 +90,7 @@ def viele(auftraege,log=print):
             speicher=a['gekillt'] or r in (-9,137) or 'MemoryError' in ende or 'Unable to allocate' in ende or 'Cannot allocate memory' in ende;a['lauf']+=1
             if speicher and a['lauf']<4:a['mb']=min(int(max(a['mb'],a['spitze'])*1.3),SPEICHER);a['allein']=a['lauf']>=2;a['nicht_vor']=time.time()+15;offen.insert(0,a);log('  %s: Speicher war zu knapp (%d MB), läuft gleich noch einmal'%(a['name'],a['spitze']),flush=True)
             else:schlecht.append(a['name']);log('  %s FEHLER %d, siehe %s\n%s'%(a['name'],r,a['log'],'\n'.join(ende.strip().split('\n')[-6:])),flush=True)
-        if da and meminfo()['MemAvailable']<GANZ*.05:      # eng: der jüngste Schritt im ganzen Rechner hört auf, jeder kümmert sich nur um seine eigenen
+        if da and frei()<GANZ*.07:      # eng: der jüngste Schritt im ganzen Rechner hört auf, jeder kümmert sich nur um seine eigenen
             with buch() as L:L_=[e for e in L if not e.get('wartet')];j=max(L_,key=lambda e:e['zeit']) if len(L_)>1 else None
             if j and j['pid'] in da and not da[j['pid']][1]['gekillt']:da[j['pid']][1]['gekillt']=True;os.killpg(j['pid'],signal.SIGKILL)
     return schlecht

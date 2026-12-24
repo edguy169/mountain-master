@@ -286,6 +286,8 @@ class Massiv:
             print('Wände selbst gefunden, Durchgang',durchgang+1,'Stücke',len(stk),'Netze',neu,flush=True)
             if not neu:break
     def wandstueck(s,pi,pj,wi,bel,gp,zahl):
+        fe_=getattr(s,'fen',None) or (0,0,0,0)
+        if any(math.hypot((pj.mean()+fe_[2])*s.res-q[0],(pi.mean()+fe_[0])*s.res-q[1])<60 for q in s.K.get('waende_weglassen',[])):return None      # kleine Wand, deren Netz kein Feld in Form ergibt: sie bleibt Gelände (Konfig, Meter im Gitter)
         res=s.res;ds=dh=4.;d=-np.array([s.gnx[pi,pj].mean(),s.gny[pi,pj].mean()]);d/=np.hypot(*d)+1e-9;e=np.array([-d[1],d[0]]);x=pj*res;y=pi*res      # d zeigt in den Berg, e laengs der Wand
         a=x*e[0]+y*e[1];b=x*d[0]+y*d[1];a0=np.floor(a.min()/ds)*ds-ds;nu=int((a.max()-a0)/ds)+3;ui=np.round((a-a0)/ds).astype(int);bmin=np.full(nu,1e9);bmax=np.full(nu,-1e9);np.minimum.at(bmin,ui,b);np.maximum.at(bmax,ui,b)
         bmin=np.minimum(bmin,np.minimum(np.r_[bmin[1:],1e9],np.r_[1e9,bmin[:-1]]));bmax=np.maximum(bmax,np.maximum(np.r_[bmax[1:],-1e9],np.r_[-1e9,bmax[:-1]]));da=bmax>=bmin

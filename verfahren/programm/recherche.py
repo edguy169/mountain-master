@@ -214,7 +214,8 @@ def recherche(K,roh=False):
     for D in R:
         for r in D['routen']:      # beginnt die Beschreibung erst am Wandfuß, die Linie aber an der Hütte: eigener Abschnitt für den Zustieg, sonst gilt dort der Grad der Wand
             a,w=r['abschnitte'],r['wegpunkte']
-            if a and w and a[0]['von_z']-w[0]['z']>60 and max(a[0].get('fels') or 0,a[0].get('eis') or 0)>=3 and not a[0].get('abseilen'):a.insert(0,dict(a[0],name='Zustieg zum Wandfuß',von_z=w[0]['z'],bis_z=a[0]['von_z'],baustein='Weg und Geröll',fels=0,eis=0,haken=0,griffe=0,markant=False,gefahr=None,abseilen=False,fest=None))
+            if a and w and a[0]['von_z']-w[0]['z']>30 and max(a[0].get('fels') or 0,a[0].get('eis') or 0)>=3 and not a[0].get('abseilen'):
+                a.insert(0,dict(a[0],name='Zustieg zum Wandfuß',von_z=w[0]['z'],bis_z=a[0]['von_z'],baustein='Weg und Geröll',fels=0,eis=0,haken=0,griffe=0,markant=False,gefahr=None,abseilen=False,fest=None));b_=a[1]['von_z'];n_=next((i for i,p in enumerate(w) if i and not p.get('zwischen') and abs(p['z']-b_)<=30),0);w[1:n_]=[p for p in w[1:n_] if not p.get('zwischen')]      # ohne dichte Punkte sucht sich der Zustieg selbst den leichtesten Weg
         D['orte']=D.get('orte',[])+[dict(o) for o in K.get('orte_zusatz',[]) if o.get('ziel',D['ziel'])==D['ziel']]
         for o in D['orte']:
             if o.get('lager') is None and o['name'] in lw:o['lager']=lw[o['name']]      # wie gut man dort liegt (0 bis 3)

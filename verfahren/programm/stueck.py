@@ -93,7 +93,7 @@ def einheiten(nr):
             if ziel is None:continue
             W[W==i]=ziel;erste=ziel if erste==i else erste;fertig=False;break
         if fertig:break
-    zuviel=float(K.get('einheit_teilen_km2') or 8.5*float(K['res'])**2);aus_=set()      # rund 8,5 Millionen Punkte passen mit zwei Bauten zugleich in 8 GB
+    zuviel=float(K.get('einheit_teilen_km2') or 6*float(K['res'])**2);aus_=set()      # mehr als rund 6 Millionen Punkte je Einheit brauchen allein über 3 GB
     for _ in range(20):      # ein einzelner großer Berg (Vulkan) mit weitem Vorland: die Mitte bleibt ganz, das Vorland wird in Sektoren geteilt, die Grenzen laufen in den Rinnen zwischen den Rücken
         F=fl();i=next((int(i) for i in np.argsort(-F) if i>0 and F[i]>zuviel and i not in aus_),None)
         if i is None:break
