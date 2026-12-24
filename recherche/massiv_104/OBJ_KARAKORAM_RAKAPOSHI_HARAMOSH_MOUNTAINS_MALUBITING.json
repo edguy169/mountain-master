@@ -157,7 +157,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher mit Moränen und Spalten",
+     "name": "Zwölf Kilometer Gletscherweg durch Spalten zum Wandfuß",
      "von_z": 4200,
      "bis_z": 4900,
      "baustein": "Flacher Gletscher",
@@ -170,26 +170,26 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     },
     {
-     "name": "Eishang zum Polan La",
+     "name": "Eiswand zum Sattel Polan La (5840 m), Lager 2 am Eisgrat",
      "von_z": 4900,
      "bis_z": 5850,
-     "baustein": "Firnhang",
+     "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 55,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://karakoramventure.com/malubiting-7458m-rakaposhi-haramosh-expedition-guide-2026/"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     },
     {
-     "name": "Grat mit 200 m Felsaufschwung",
+     "name": "Sehr steiler Felsgrat, rund 200 m, ganz mit Fixseil, dann Felsband und Schneegrat zum Lager 3 (6200 m)",
      "von_z": 5850,
      "bis_z": 6200,
      "baustein": "Felsgrat",
@@ -198,48 +198,32 @@
      "steil_grad": 55,
      "griffe": 3,
      "haken": 1,
-     "fest": "normal",
+     "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     },
     {
-     "name": "Grat auf den Nordgipfel",
+     "name": "Steiler Schneehang und Grat mit senkrechter Eisstufe zum Nordgipfel",
      "von_z": 6200,
      "bis_z": 6840,
      "baustein": "Firngrat",
      "fels": 2,
-     "eis": 3,
-     "steil_grad": 45,
+     "eis": 4,
+     "steil_grad": 50,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     },
     {
-     "name": "Abstieg auf das obere Plateau",
+     "name": "Hinunter auf die erste Terrasse des großen Plateaus",
      "von_z": 6840,
      "bis_z": 6550,
-     "baustein": "Quergang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://karakoramventure.com/malubiting-7458m-rakaposhi-haramosh-expedition-guide-2026/"
-    },
-    {
-     "name": "Weites Plateau mit Spalten und Seracs",
-     "von_z": 6550,
-     "bis_z": 7150,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
@@ -248,38 +232,55 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     },
     {
-     "name": "Schlussanstieg über den Sattel",
-     "von_z": 7150,
-     "bis_z": 7458,
-     "baustein": "Firngrat",
-     "fels": 1,
+     "name": "Plateau mit Seracstufe (über zwei Stunden), Spalten und Eistürmen",
+     "von_z": 6550,
+     "bis_z": 7150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
      "eis": 3,
-     "steil_grad": 45,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
+    },
+    {
+     "name": "Depot kurz unter dem Sattel (7150 m), letzte 300 m mit Eispickel",
+     "von_z": 7150,
+     "bis_z": 7458,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf",
     "https://karakoramventure.com/malubiting-7458m-rakaposhi-haramosh-expedition-guide-2026/",
-    "https://en.wikipedia.org/wiki/Malubiting"
+    "https://en.wikipedia.org/wiki/Malubiting",
+    "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
    ],
-   "offen": "Erstbesteigung. Hinter dem Nordgipfel geht es rund 300 m runter auf das Plateau. Bis 7100 m wurden Ski benutzt.",
+   "offen": "Nach Schindlbacher im Himalayan Journal und Alpine Journal. Vom Nordgipfel geht es runter auf das Plateau. Die Quelle nennt 7549 oder 7459 m für den Gipfel.",
    "gesucht": [
+    "Malubiting 1971 Schindlbacher first ascent northeast ridge Polan La north peak camps account",
     "Malubiting 7458 first ascent 1971 Austrian Pillewizer northeast ridge routes history; Polish 1969 attempt Malubiting; north peak",
-    "Malubiting new route southwest face OR west ridge OR Phuparash side expedition ascent 1997 2000s",
-    "American Alpine Journal Malubiting attempt Polan La Chogo Lungma camps Polish Szafirski 1969 Malubiting North East"
+    "Malubiting new route southwest face OR west ridge OR Phuparash side expedition ascent 1997 2000s"
    ]
   },
   {
@@ -294,7 +295,7 @@
    "frei_bis_1962": null,
    "grad_original": "kein Grad genannt",
    "grad_uiaa": "geschätzt Fels III, Eis 50 Grad",
-   "wert_fels": 4,
+   "wert_fels": 3,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "grat",
@@ -337,7 +338,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Chogo-Lungma-Gletscher zum Wandfuß",
+     "name": "Chogo-Lungma-Gletscher über zwei Lager zum Wandfuß",
      "von_z": 4200,
      "bis_z": 4900,
      "baustein": "Flacher Gletscher",
@@ -350,69 +351,69 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+     "quelle": "https://himalayanclub.org/hj/29/22/autumn-under-malubiting/"
     },
     {
-     "name": "Hang auf den Pass",
+     "name": "Hang zum Polnischen Pass (5840 m), Lager 3 kurz darunter",
      "von_z": 4900,
      "bis_z": 5850,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 55,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+     "quelle": "https://himalayanclub.org/hj/29/22/autumn-under-malubiting/"
     },
     {
-     "name": "Felsiger Grat",
+     "name": "Grat über dem Pass, rund 300 m im II. bis III. Grad mit Fixseil, Lager 4 (6200 m)",
      "von_z": 5850,
      "bis_z": 6200,
      "baustein": "Felsgrat",
-     "fels": 4,
+     "fels": 3,
      "eis": 3,
-     "steil_grad": 55,
+     "steil_grad": 45,
      "griffe": 3,
      "haken": 1,
-     "fest": "normal",
+     "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+     "quelle": "https://himalayanclub.org/hj/29/22/autumn-under-malubiting/"
     },
     {
-     "name": "Grat auf den Nordgipfel",
+     "name": "Rund 350 m hohe Schnee- und Eiswand mit Fixseil und großer Spalte zum Nordgipfel",
      "von_z": 6200,
      "bis_z": 6840,
-     "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 45,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+     "quelle": "https://himalayanclub.org/hj/29/22/autumn-under-malubiting/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://himalayanclub.org/hj/29/22/autumn-under-malubiting/",
     "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/",
     "https://karakoramventure.com/malubiting-7458m-rakaposhi-haramosh-expedition-guide-2026/",
     "https://de.wikipedia.org/wiki/Malubiting"
    ],
-   "offen": "Versuch am Hauptgipfel. Erreicht wurde der Nordgipfel (6843 m) am 8.10.1969. Die Gruppe fand die Linie, die 1971 zum Erfolg führte.",
+   "offen": "Nach Kus im Himalayan Journal. Die Linie endet am Nordgipfel (6843 m).",
    "gesucht": [
+    "Malubiting 1969 wyprawa polska Szafirski Polan La wierzchołek północny obozy",
     "Malubiting 7458 first ascent 1971 Austrian Pillewizer northeast ridge routes history; Polish 1969 attempt Malubiting; north peak",
-    "Malubiting new route southwest face OR west ridge OR Phuparash side expedition ascent 1997 2000s",
-    "American Alpine Journal Malubiting attempt Polan La Chogo Lungma camps Polish Szafirski 1969 Malubiting North East"
+    "Malubiting new route southwest face OR west ridge OR Phuparash side expedition ascent 1997 2000s"
    ]
   },
   {
@@ -491,7 +492,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher mit Moränen und Spalten",
+     "name": "Zwölf Kilometer Gletscherweg durch Spalten zum Wandfuß",
      "von_z": 4200,
      "bis_z": 4900,
      "baustein": "Flacher Gletscher",
@@ -504,26 +505,26 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     },
     {
-     "name": "Eishang zum Polan La",
+     "name": "Eiswand zum Sattel Polan La (5840 m), Lager 2 am Eisgrat",
      "von_z": 4900,
      "bis_z": 5850,
-     "baustein": "Firnhang",
+     "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 55,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://karakoramventure.com/malubiting-7458m-rakaposhi-haramosh-expedition-guide-2026/"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     },
     {
-     "name": "Grat mit 200 m Felsaufschwung",
+     "name": "Sehr steiler Felsgrat, rund 200 m, ganz mit Fixseil, dann Felsband und Schneegrat zum Lager 3 (6200 m)",
      "von_z": 5850,
      "bis_z": 6200,
      "baustein": "Felsgrat",
@@ -532,48 +533,32 @@
      "steil_grad": 55,
      "griffe": 3,
      "haken": 1,
-     "fest": "normal",
+     "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     },
     {
-     "name": "Grat auf den Nordgipfel",
+     "name": "Steiler Schneehang und Grat mit senkrechter Eisstufe zum Nordgipfel",
      "von_z": 6200,
      "bis_z": 6840,
      "baustein": "Firngrat",
      "fels": 2,
-     "eis": 3,
-     "steil_grad": 45,
+     "eis": 4,
+     "steil_grad": 50,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     },
     {
-     "name": "Abstieg auf das obere Plateau",
+     "name": "Hinunter auf die erste Terrasse des großen Plateaus",
      "von_z": 6840,
      "bis_z": 6550,
-     "baustein": "Quergang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://karakoramventure.com/malubiting-7458m-rakaposhi-haramosh-expedition-guide-2026/"
-    },
-    {
-     "name": "Weites Plateau mit Spalten und Seracs",
-     "von_z": 6550,
-     "bis_z": 7150,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
@@ -582,38 +567,55 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     },
     {
-     "name": "Schlussanstieg über den Sattel",
-     "von_z": 7150,
-     "bis_z": 7458,
-     "baustein": "Firngrat",
-     "fels": 1,
+     "name": "Plateau mit Seracstufe (über zwei Stunden), Spalten und Eistürmen",
+     "von_z": 6550,
+     "bis_z": 7150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
      "eis": 3,
-     "steil_grad": 45,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf"
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
+    },
+    {
+     "name": "Depot kurz unter dem Sattel (7150 m), letzte 300 m mit Eispickel",
+     "von_z": 7150,
+     "bis_z": 7458,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%2053-56%20Schindlbacher%20Malubiting.pdf",
     "https://karakoramventure.com/malubiting-7458m-rakaposhi-haramosh-expedition-guide-2026/",
-    "https://en.wikipedia.org/wiki/Malubiting"
+    "https://en.wikipedia.org/wiki/Malubiting",
+    "https://himalayanclub.org/hj/32/13/the-first-ascent-of-malubiting-1971/"
    ],
    "offen": "Einzige Route mit belegten Begehungen. Hinter dem Nordgipfel geht es runter auf das Plateau.",
    "gesucht": [
+    "Malubiting 1971 Schindlbacher first ascent northeast ridge Polan La north peak camps account",
     "Malubiting 7458 first ascent 1971 Austrian Pillewizer northeast ridge routes history; Polish 1969 attempt Malubiting; north peak",
-    "Malubiting new route southwest face OR west ridge OR Phuparash side expedition ascent 1997 2000s",
-    "American Alpine Journal Malubiting attempt Polan La Chogo Lungma camps Polish Szafirski 1969 Malubiting North East"
+    "Malubiting new route southwest face OR west ridge OR Phuparash side expedition ascent 1997 2000s"
    ],
    "gleich_wie": "ROUTE_MALUBITING_NORTHEAST_RIDGE_VIA_NORTH_PEAK"
   },
@@ -814,9 +816,9 @@
    ],
    "offen": "Im Abstieg muss vom Plateau wieder auf den Nordgipfel gestiegen werden, in Aufstiegsrichtung also runter.",
    "gesucht": [
+    "Malubiting 1971 Schindlbacher first ascent northeast ridge Polan La north peak camps account",
     "Malubiting 7458 first ascent 1971 Austrian Pillewizer northeast ridge routes history; Polish 1969 attempt Malubiting; north peak",
-    "Malubiting new route southwest face OR west ridge OR Phuparash side expedition ascent 1997 2000s",
-    "American Alpine Journal Malubiting attempt Polan La Chogo Lungma camps Polish Szafirski 1969 Malubiting North East"
+    "Malubiting new route southwest face OR west ridge OR Phuparash side expedition ascent 1997 2000s"
    ]
   }
  ]
