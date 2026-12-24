@@ -1,0 +1,1149 @@
+{
+ "ziel": "NEU|Pfälzer Felsenland|Asselstein",
+ "name": "Asselstein",
+ "hoehe": 450,
+ "lat": 49.18777,
+ "lon": 7.95962,
+ "bemerkung": "Turm bis 58 m hoch. Alle Höhen geschätzt. Oft vom 1. Januar bis 1. August gesperrt (Wanderfalke).",
+ "gestein": [
+  {
+   "was": "Asselstein",
+   "gestein": "Buntsandstein (Trifels-Schichten)",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Asselstein"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Asselstein Gipfel",
+   "lat": 49.18777,
+   "lon": 7.95962,
+   "z": 450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/asselstein/251131"
+  },
+  {
+   "art": "huette",
+   "name": "Klettererhütte am Asselstein",
+   "lat": 49.18801,
+   "lon": 7.96275,
+   "z": 385,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+  },
+  {
+   "art": "markant",
+   "name": "Wandfuß Ostseite",
+   "lat": 49.18765,
+   "lon": 7.96008,
+   "z": 400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/asselstein/251131"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_ASSELSTEIN_FRITZ_MANN_KAMIN",
+   "name": "Fritz-Mann-Kamin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Fritz Mann",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fritz-Mann-Kamin Einstieg",
+     "lat": 49.1878,
+     "lon": 7.95932,
+     "z": 396,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fritz-Mann-Kamin Stand 1",
+     "lat": 49.18779,
+     "lon": 7.95947,
+     "z": 413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fritz-Mann-Kamin Ausstieg",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 430,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin, unterer Teil",
+     "von_z": 396,
+     "bis_z": 413,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    },
+    {
+     "name": "Kamin, oberer Teil",
+     "von_z": 413,
+     "bis_z": 430,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/asselstein",
+    "https://summitpost.org/asselstein/251131"
+   ],
+   "offen": "Belegt: Grad 5+, Fritz Mann 1912. Höhen, Lage, Verlauf und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Asselstein \"Fritz-Mann-Kamin\" Westwand Mann 1912 Klettern"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_ASSELSTEIN_WESTWAND",
+   "name": "Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Fritz Mann",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 6- / 5 A0",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Westwand Einstieg",
+     "lat": 49.18771,
+     "lon": 7.95929,
+     "z": 394,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand Stand 1",
+     "lat": 49.18773,
+     "lon": 7.9594,
+     "z": 413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand Stand 2",
+     "lat": 49.18775,
+     "lon": 7.95951,
+     "z": 431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand Ausstieg",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 394,
+     "bis_z": 413,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    },
+    {
+     "name": "Riss in der Wand",
+     "von_z": 413,
+     "bis_z": 431,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 431,
+     "bis_z": 450,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/asselstein",
+    "https://en.wikipedia.org/wiki/Asselstein"
+   ],
+   "offen": "Belegt: 6- (oder 5 und A0), Fritz Mann 1913, Wikipedia nennt V-. Die Sage von zwei bis drei Seillängen und dem brüchigeren Unterteil stammt aus theCrag. Höhen, Lage, Verlauf und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Asselstein \"Westwand\" Fritz Mann 1913 Kletterroute A0 Seillängen"
+   ],
+   "endet_unter_gipfel": false,
+   "seillaengen": 3
+  },
+  {
+   "id": "MM_NEU_ASSELSTEIN_PFUNDSTEIN_SCHMIDT_RISS",
+   "name": "Pfundstein-Schmidt-Riss",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1923,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Philipp Pfundstein, Karl Schmidt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "UIAA 6+ (A1), damals 6/A0",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Pfundstein-Schmidt-Riss Einstieg",
+     "lat": 49.18791,
+     "lon": 7.95952,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfundstein-Schmidt-Riss Stand 1",
+     "lat": 49.18784,
+     "lon": 7.95957,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfundstein-Schmidt-Riss Ausstieg",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 441,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss, unterer Teil",
+     "von_z": 400,
+     "bis_z": 420,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdoor-magazin.com/klettern/die-top-10-der-pfalz/"
+    },
+    {
+     "name": "Breiter Riss, oberer Teil",
+     "von_z": 420,
+     "bis_z": 441,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdoor-magazin.com/klettern/die-top-10-der-pfalz/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.outdoor-magazin.com/klettern/die-top-10-der-pfalz/",
+    "https://www.thecrag.com/de/klettern/germany/asselstein"
+   ],
+   "offen": "Belegt: ein Riss, 40 m, Grad 6+ (A1), Erstbegeher Philipp Pfundstein und Karl Schmidt 1923, damals 6/A0 mit 3 Ringen. Höhen, Lage, Verlauf und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Asselstein \"Pfundstein-Schmidt-Riss\" 1923 Klettern Riss Verlauf"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 40
+  },
+  {
+   "id": "MM_NEU_ASSELSTEIN_NORDVERSCHNEIDUNG",
+   "name": "Nordverschneidung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "UIAA 6- / 5+ A0",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Nordverschneidung Einstieg",
+     "lat": 49.18797,
+     "lon": 7.95972,
+     "z": 402,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordverschneidung Stand 1",
+     "lat": 49.18787,
+     "lon": 7.95967,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordverschneidung Ausstieg",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 438,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung, unten",
+     "von_z": 402,
+     "bis_z": 420,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    },
+    {
+     "name": "Verschneidung, oben",
+     "von_z": 420,
+     "bis_z": 438,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/asselstein",
+    "https://summitpost.org/asselstein/251131"
+   ],
+   "offen": "Belegt: 6- (oder 5+ und A0), 1954. Erstbegeher nicht genannt. Höhen, Lage, Verlauf und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Asselstein \"Nordverschneidung\" 1954 Klettern"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_ASSELSTEIN_ROLFKAMIN",
+   "name": "Rolfkamin",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI- (auch 6+)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rolfkamin Einstieg",
+     "lat": 49.18765,
+     "lon": 7.95974,
+     "z": 398,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rolfkamin Stand 1",
+     "lat": 49.18771,
+     "lon": 7.95968,
+     "z": 417,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rolfkamin Ausstieg",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 436,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin, unten",
+     "von_z": 398,
+     "bis_z": 417,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Asselstein"
+    },
+    {
+     "name": "Kamin, oben",
+     "von_z": 417,
+     "bis_z": 436,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Asselstein"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Asselstein",
+    "https://www.outdoor-magazin.com/klettern/die-top-10-der-pfalz/"
+   ],
+   "offen": "Belegt ist nur der Name mit Grad: Wikipedia VI-, das Klettermagazin 6+. Jahr und Erstbegeher unbekannt. Höhen, Lage, Verlauf und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Asselstein Klettern \"Rolfkamin\" \"Ostwand\" Route Abseilen Gipfel"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_ASSELSTEIN_OSTWAND",
+   "name": "Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ostwand Einstieg",
+     "lat": 49.18777,
+     "lon": 7.95995,
+     "z": 395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand Stand 1",
+     "lat": 49.18777,
+     "lon": 7.95984,
+     "z": 413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand Stand 2",
+     "lat": 49.18777,
+     "lon": 7.95973,
+     "z": 432,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand Ausstieg",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 395,
+     "bis_z": 413,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Asselstein"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 413,
+     "bis_z": 432,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Asselstein"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 432,
+     "bis_z": 450,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Asselstein"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Asselstein",
+    "https://summitpost.org/asselstein/251131"
+   ],
+   "offen": "Belegt ist nur der Name mit Grad V (Wikipedia). Jahr und Erstbegeher unbekannt. Höhen, Lage, Verlauf und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Asselstein \"Ostwand\" V Klettern Buntsandstein Route Annweiler"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_ASSELSTEIN_SUEDOSTKANTE",
+   "name": "Südostkante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Südostkante Einstieg",
+     "lat": 49.18759,
+     "lon": 7.95982,
+     "z": 412,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostkante Stand 1",
+     "lat": 49.18768,
+     "lon": 7.95972,
+     "z": 429,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostkante Ausstieg",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kante, unten",
+     "von_z": 412,
+     "bis_z": 429,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    },
+    {
+     "name": "Kante, oben",
+     "von_z": 429,
+     "bis_z": 446,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/asselstein",
+    "https://summitpost.org/asselstein/251131"
+   ],
+   "offen": "Belegt: Grad 7, 30 m. Höhen, Lage, Verlauf und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Asselstein \"Südostkante\" \"Schiffkante\" Klettern Route"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 30
+  },
+  {
+   "id": "MM_NEU_ASSELSTEIN_SCHIFFKANTE",
+   "name": "Schiffkante",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7-",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Schiffkante Einstieg",
+     "lat": 49.18761,
+     "lon": 7.9595,
+     "z": 418,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schiffkante Stand 1",
+     "lat": 49.18769,
+     "lon": 7.95956,
+     "z": 429,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schiffkante Ausstieg",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kante, unterer Teil",
+     "von_z": 418,
+     "bis_z": 429,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    },
+    {
+     "name": "Kante, oberer Teil",
+     "von_z": 429,
+     "bis_z": 440,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/asselstein",
+    "https://summitpost.org/asselstein/251131"
+   ],
+   "offen": "Belegt: Grad 7-, 20 m. Höhen, Lage, Verlauf und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Asselstein \"Schiffkante\" 7- Kante Verlauf"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 20
+  },
+  {
+   "id": "MM_NEU_ASSELSTEIN_UTOPIA",
+   "name": "Utopia",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 8",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Utopia Einstieg",
+     "lat": 49.18794,
+     "lon": 7.95944,
+     "z": 404,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Utopia Stand 1",
+     "lat": 49.18785,
+     "lon": 7.95953,
+     "z": 422,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Utopia Ausstieg",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 404,
+     "bis_z": 422,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    },
+    {
+     "name": "Schlüsselteil zum Ring",
+     "von_z": 422,
+     "bis_z": 440,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/asselstein",
+    "https://summitpost.org/asselstein/251131"
+   ],
+   "offen": "Belegt: Grad 8, 35 m, mit einem Ring. Höhen, Lage, Verlauf und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Asselstein Klettern Route Utopia \"Gegen jede Vernunft\" Pfalz"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 35
+  },
+  {
+   "id": "MM_NEU_ASSELSTEIN_GEGEN_JEDE_VERNUNFT",
+   "name": "Gegen jede Vernunft",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 9-",
+   "grad_uiaa": "IX-",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gegen jede Vernunft Einstieg",
+     "lat": 49.18789,
+     "lon": 7.9594,
+     "z": 405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gegen jede Vernunft Stand 1",
+     "lat": 49.18783,
+     "lon": 7.95951,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gegen jede Vernunft Ausstieg",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 436,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 405,
+     "bis_z": 420,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    },
+    {
+     "name": "Schlüsselteil",
+     "von_z": 420,
+     "bis_z": 436,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/asselstein"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/asselstein",
+    "https://summitpost.org/asselstein/251131"
+   ],
+   "offen": "Belegt: Grad 9-, 30 m, Umlenkketten oben. Höhen, Lage, Verlauf und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "\"Gegen jede Vernunft\" Asselstein 9- Route Umlenker"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 30
+  },
+  {
+   "id": "MM_NEU_ASSELSTEIN_LEICHTESTER_WEG",
+   "name": "Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1909,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Emil Ney, Ernst Schlemmer, Rudolf Schonger",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA IV-",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Normalweg Einstieg am Sockel",
+     "lat": 49.18762,
+     "lon": 7.96012,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalweg erste Stufe",
+     "lat": 49.18768,
+     "lon": 7.95995,
+     "z": 418,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normalweg zweite Stufe",
+     "lat": 49.18773,
+     "lon": 7.95978,
+     "z": 436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Asselstein Gipfel",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "1. Seillänge auf die erste Stufe",
+     "von_z": 400,
+     "bis_z": 418,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/asselstein/251131"
+    },
+    {
+     "name": "2. Seillänge über die Stufen",
+     "von_z": 418,
+     "bis_z": 436,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/asselstein/251131"
+    },
+    {
+     "name": "3. Seillänge zum höchsten Turm",
+     "von_z": 436,
+     "bis_z": 450,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Asselstein"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Asselstein",
+    "https://summitpost.org/asselstein/251131",
+    "https://www.thecrag.com/de/klettern/germany/asselstein"
+   ],
+   "offen": "Belegt: Grad IV-, Stufe für Stufe über die Absätze, Griffe nachträglich geschlagen. Erste Besteigung Juni 1860 mit Leitern, 1909 erste Begehung ohne große Hilfsmittel (Ney, Schlemmer, Schonger) nach dem Anbringen eines Fixseils. Lage, Höhen und Seillängen geschätzt.",
+   "gesucht": [
+    "Asselstein \"Normalweg\" Klettern Grad Erstbegehung 1909 Ney Schlemmer Schonger"
+   ],
+   "seillaengen": 3
+  },
+  {
+   "id": "MM_NEU_ASSELSTEIN_ABSTIEG",
+   "name": "Abseilen vom Gipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ost",
+     "lat": 49.18765,
+     "lon": 7.96008,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstufe",
+     "lat": 49.1877,
+     "lon": 7.9598,
+     "z": 425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Asselstein Gipfel Abseilstelle",
+     "lat": 49.18777,
+     "lon": 7.95962,
+     "z": 450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen zum Wandfuß",
+     "von_z": 400,
+     "bis_z": 425,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/asselstein/251131",
+     "abseilen": true,
+     "hoehe_m": 25
+    },
+    {
+     "name": "Abseilen vom Gipfel auf die Stufe",
+     "von_z": 425,
+     "bis_z": 450,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/asselstein/251131",
+     "abseilen": true,
+     "hoehe_m": 25
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/asselstein/251131"
+   ],
+   "offen": "Ein Abseilabstieg ist an diesem freistehenden Turm üblich, Stelle und Länge sind nicht belegt und geschätzt.",
+   "gesucht": []
+  }
+ ]
+}
