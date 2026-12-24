@@ -117,7 +117,7 @@ def rechnen(nr):
         c=gesetzt.get((p['name'],p['z']))
         if c is None or (p['name'],p['z']) in fest:return c
         i,j=G.ij(p['lat'],p['lon']);return c if math.hypot(i-c[0],j-c[1])*G.r<=450 else None
-    ordn=sorted([(({'A':0,'B':1,'C':2}[r['stufe']],0 if r.get('linie_art')=='grat' else 1),D,r) for D in RE for r in D['routen']],key=lambda q:q[0])
+    ordn=sorted([(({'A':0,'B':1,'C':2}[r['stufe']],0 if r.get('linie_art')=='grat' else 1),D,r) for D in RE for r in D['routen'] if r['wegpunkte']],key=lambda q:q[0])
     for _,D,r in ordn:
         if D['ziel'] in G.K.get('wegpunkte_genau',[]):continue      # Recherche liegt schon auf wenige Meter genau auf dem Gelände (Campanile Basso)
         wp=r['wegpunkte'];zs=[p['z'] for p in wp];n=len(wp);cells=[seite.get((r['id'],p['name'],p['z'])) or holen(p) for p in wp]
