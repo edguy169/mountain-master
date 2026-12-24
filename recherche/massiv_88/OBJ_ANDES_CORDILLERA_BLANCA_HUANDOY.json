@@ -1,0 +1,4449 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_HUANDOY",
+ "name": "Huandoy",
+ "hoehe": 6395,
+ "lat": -9.02707,
+ "lon": -77.66309,
+ "gestein": [
+  {
+   "was": "Südwand des Südgipfels",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Refugio Perú",
+   "lat": -9.02959,
+   "lon": -77.62945,
+   "z": 4660,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Demanda",
+   "lat": -9.03097,
+   "lon": -77.63075,
+   "z": 4634,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Campo Morrena",
+   "lat": -9.02319,
+   "lon": -77.64179,
+   "z": 4935,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "ort",
+   "name": "Laguna Parón",
+   "lat": -8.99928,
+   "lon": -77.68479,
+   "z": 4341,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel Pisco Huandoy Este",
+   "lat": -9.0143,
+   "lon": -77.646,
+   "z": 5324,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel Nord Süd",
+   "lat": -9.035,
+   "lon": -77.6598,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Huandoy Norte",
+   "lat": -9.02707,
+   "lon": -77.66309,
+   "z": 6395,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Huandoy Oeste",
+   "lat": -9.035,
+   "lon": -77.66997,
+   "z": 6356,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Huandoy Sur",
+   "lat": -9.04175,
+   "lon": -77.65758,
+   "z": 6160,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Huandoy Este",
+   "lat": -9.01918,
+   "lon": -77.65587,
+   "z": 6070,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel, Hütte und Lager nach OpenStreetMap, der Rest geschätzt. Das Höhenraster zeigt die Gipfel deutlich zu niedrig.",
+ "bemerkung_fehlend": "Vier Gipfel in einem Ziel. Nicht aufgenommen: nur gerüchteweise gemeldete Linien, Skiabfahrten und Überschreitungen ohne eigene Linie. Routen an der Esfinge gehören nicht hierher.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_HUANDOY_HUANDOY_NORTE_SOUTH_SLOPES_PLATEAU_ROUTE",
+   "name": "Nordgipfel über Garganta und Südhänge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": [
+    "Erwin Hein",
+    "Erwin Schneider"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Östliche Rinne",
+     "lat": -9.031,
+     "lon": -77.649,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken",
+     "lat": -9.03,
+     "lon": -77.657,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhänge des Nordgipfels",
+     "lat": -9.0302,
+     "lon": -77.6622,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rinne",
+     "von_z": 4935,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Garganta Rinne",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Südhänge",
+     "von_z": 5500,
+     "bis_z": 5950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 5950,
+     "bis_z": 6395,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca",
+    "https://publications.americanalpineclub.org/articles/12197648303/South-America-Peru-Cordillera-Blanca-Huandoy",
+    "https://explorersweb.com/?p=106303"
+   ],
+   "offen": "12. September 1932. Verlauf durch die östliche Rinne nach Berichten von 1975. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/?p=106303 south side 1932",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Huandoy first ascent easiest route",
+    "Huandoy Norte normal route Refugio Peru first ascent 1932 routes north face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUANDOY_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf den Nordgipfel (Südhänge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": [
+    "Erwin Hein",
+    "Erwin Schneider"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Östliche Rinne",
+     "lat": -9.031,
+     "lon": -77.649,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken",
+     "lat": -9.03,
+     "lon": -77.657,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhänge des Nordgipfels",
+     "lat": -9.0302,
+     "lon": -77.6622,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rinne",
+     "von_z": 4935,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648303/South-America-Peru-Cordillera-Blanca-Huandoy"
+    },
+    {
+     "name": "Garganta Rinne",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648303/South-America-Peru-Cordillera-Blanca-Huandoy"
+    },
+    {
+     "name": "Südhänge",
+     "von_z": 5500,
+     "bis_z": 5950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648303/South-America-Peru-Cordillera-Blanca-Huandoy"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 5950,
+     "bis_z": 6395,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648303/South-America-Peru-Cordillera-Blanca-Huandoy"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197648303/South-America-Peru-Cordillera-Blanca-Huandoy",
+    "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+   ],
+   "offen": "Gleich wie der Weg von 1932. Wikipedia nennt abweichend die Südwestwand als leichtesten Weg.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Huandoy easiest route",
+    "Huandoy Norte north face route 1971 Ortenburger OR northeast face 1987 OR Cook glacier Garganta route"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_HUANDOY_HUANDOY_NORTE_SOUTH_SLOPES_PLATEAU_ROUTE"
+  },
+  {
+   "id": "MM_NEU_HUANDOY_ABSTIEG",
+   "name": "Abstieg vom Nordgipfel durch die Garganta",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "mit Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Östliche Rinne",
+     "lat": -9.031,
+     "lon": -77.649,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken",
+     "lat": -9.03,
+     "lon": -77.657,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück zum Lager",
+     "von_z": 4935,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648303/South-America-Peru-Cordillera-Blanca-Huandoy"
+    },
+    {
+     "name": "Abseilen durch die Rinne",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648303/South-America-Peru-Cordillera-Blanca-Huandoy",
+     "abseilen": true,
+     "hoehe_m": 500
+    },
+    {
+     "name": "Südhänge hinab",
+     "von_z": 5500,
+     "bis_z": 6395,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197648303/South-America-Peru-Cordillera-Blanca-Huandoy"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197648303/South-America-Peru-Cordillera-Blanca-Huandoy"
+   ],
+   "offen": "Ablauf geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/?p=106303 descent"
+   ]
+  },
+  {
+   "id": "MM_NEU_HUANDOY_NORDWEST_1954",
+   "name": "Nordwestwand, nordamerikanische Route 1954",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1954,
+   "erstbegeher": [],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Parón",
+     "lat": -8.99928,
+     "lon": -77.68479,
+     "z": 4341,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Nordwestwand",
+     "lat": -9.012,
+     "lon": -77.673,
+     "z": 4662,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordwest",
+     "lat": -9.0215,
+     "lon": -77.6725,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Rippe",
+     "lat": -9.024,
+     "lon": -77.669,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zur Moräne",
+     "von_z": 4341,
+     "bis_z": 4662,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4662,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 5700,
+     "bis_z": 6395,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+   ],
+   "offen": "Nur aus einer Bildunterschrift bekannt. Namen und Verlauf nicht gelesen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/ 1954 route",
+    "Huandoy Norte north face route 1971 Ortenburger OR northeast face 1987 OR Cook glacier Garganta route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SCHWEIZER_1959",
+   "name": "Westnordwestwand, Schweizer Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1959,
+   "erstbegeher": [],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Parón",
+     "lat": -8.99928,
+     "lon": -77.68479,
+     "z": 4341,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Nordwestwand",
+     "lat": -9.012,
+     "lon": -77.673,
+     "z": 4662,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordwest",
+     "lat": -9.0215,
+     "lon": -77.6725,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Wandteil",
+     "lat": -9.0268,
+     "lon": -77.6682,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zur Moräne",
+     "von_z": 4341,
+     "bis_z": 4662,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4662,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    },
+    {
+     "name": "Schnee und Eis",
+     "von_z": 5200,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    },
+    {
+     "name": "Ausstieg zum Plateau",
+     "von_z": 5800,
+     "bis_z": 6395,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+   ],
+   "offen": "Verlauf nur ungefähr bekannt. Namen nicht gelesen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/ 1959 Swiss",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf Swiss 1959"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUANDOY_MEXIKANER_1985",
+   "name": "Westnordwestwand, mexikanische Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Parón",
+     "lat": -8.99928,
+     "lon": -77.68479,
+     "z": 4341,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Nordwestwand",
+     "lat": -9.012,
+     "lon": -77.673,
+     "z": 4662,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordwest",
+     "lat": -9.0215,
+     "lon": -77.6725,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -9.0258,
+     "lon": -77.6684,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zur Moräne",
+     "von_z": 4341,
+     "bis_z": 4662,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4662,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    },
+    {
+     "name": "Steile Wandmitte",
+     "von_z": 5200,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    },
+    {
+     "name": "Plateaurand",
+     "von_z": 5750,
+     "bis_z": 6395,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+   ],
+   "offen": "Namen nicht genannt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/ 1985 Mexican",
+    "Huandoy Norte normal route Refugio Peru first ascent 1932 routes north face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUANDOY_AMERIKANER_BRITEN_1985",
+   "name": "Nordwestwand, amerikanisch britische Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Parón",
+     "lat": -8.99928,
+     "lon": -77.68479,
+     "z": 4341,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Nordwestwand",
+     "lat": -9.012,
+     "lon": -77.673,
+     "z": 4662,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordwest",
+     "lat": -9.0215,
+     "lon": -77.6725,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Wandteil",
+     "lat": -9.0252,
+     "lon": -77.6692,
+     "z": 5780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zur Moräne",
+     "von_z": 4341,
+     "bis_z": 4662,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4662,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    },
+    {
+     "name": "Unterer Eishang",
+     "von_z": 5200,
+     "bis_z": 5780,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    },
+    {
+     "name": "Oberer Eishang",
+     "von_z": 5780,
+     "bis_z": 6395,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+   ],
+   "offen": "Nur aus einer Bildunterschrift bekannt. Namen und Verlauf nicht gelesen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf 1985 North American British",
+    "Huandoy Norte normal route Refugio Peru first ascent 1932 routes north face",
+    "Huandoy Norte north face route 1971 Ortenburger OR northeast face 1987 OR Cook glacier Garganta route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUANDOY_HEALD_2017",
+   "name": "Westnordwestwand, direkte Variante (Heald)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": [
+    "Nathan Heald"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 1200 m, 60 bis 70 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Parón",
+     "lat": -8.99928,
+     "lon": -77.68479,
+     "z": 4341,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Nordwestwand",
+     "lat": -9.012,
+     "lon": -77.673,
+     "z": 4662,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordwest",
+     "lat": -9.0215,
+     "lon": -77.6725,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durchschlupf durch die Seracs",
+     "lat": -9.025,
+     "lon": -77.668,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zur Moräne",
+     "von_z": 4341,
+     "bis_z": 4662,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4662,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    },
+    {
+     "name": "Eishang",
+     "von_z": 5200,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    },
+    {
+     "name": "Plateau und Gipfel",
+     "von_z": 5850,
+     "bis_z": 6395,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+   ],
+   "offen": "18. und 19. Oktober 2017, allein, auch im Abstieg. Etwa ein Drittel neu. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/huandoy-norte-northwest-face-solo-variation/ Heald variation",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf Heald line"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUANDOY_NORDAMERIKANER_1971",
+   "name": "Nordwand, nordamerikanische Route 1971",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": [
+    "Leigh Ortenburger"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Parón",
+     "lat": -8.99928,
+     "lon": -77.68479,
+     "z": 4341,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Nordwestwand",
+     "lat": -9.012,
+     "lon": -77.673,
+     "z": 4662,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nord",
+     "lat": -9.018,
+     "lon": -77.6645,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nord",
+     "lat": -9.0225,
+     "lon": -77.6635,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zur Moräne",
+     "von_z": 4341,
+     "bis_z": 4662,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    },
+    {
+     "name": "Zerrissener Gletscher",
+     "von_z": 4662,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    },
+    {
+     "name": "Untere Nordwand",
+     "von_z": 5200,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 5750,
+     "bis_z": 6395,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf",
+    "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ 1974 228-236 Echevarria Andes.pdf"
+   ],
+   "offen": "Leiter der Gruppe genannt, wer oben war nicht. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf 1971 route",
+    "Huandoy Norte north face route 1971 Ortenburger OR northeast face 1987 OR Cook glacier Garganta route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SLOWENEN_1987",
+   "name": "Nordwand, große Verschneidung (Slowenen)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": [
+    "Marjan Frešer",
+    "Milan Romih",
+    "Danilo Tič"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1445 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Parón",
+     "lat": -8.99928,
+     "lon": -77.68479,
+     "z": 4341,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Nordwestwand",
+     "lat": -9.012,
+     "lon": -77.673,
+     "z": 4662,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nord",
+     "lat": -9.018,
+     "lon": -77.6645,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Verschneidung",
+     "lat": -9.023,
+     "lon": -77.6655,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Verschneidung",
+     "lat": -9.0255,
+     "lon": -77.6645,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zur Moräne",
+     "von_z": 4341,
+     "bis_z": 4662,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198815602/South-America-PeruCordillera-Blanca-Climbs-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4662,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198815602/South-America-PeruCordillera-Blanca-Climbs-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Verschneidung links der Felswand",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198815602/South-America-PeruCordillera-Blanca-Climbs-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198815602/South-America-PeruCordillera-Blanca-Climbs-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Gipfeleis",
+     "von_z": 6100,
+     "bis_z": 6395,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198815602/South-America-PeruCordillera-Blanca-Climbs-in-the-Cordillera-Blanca"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198815602/South-America-PeruCordillera-Blanca-Climbs-in-the-Cordillera-Blanca",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf"
+   ],
+   "offen": "Jahr 1987 laut Bildunterschrift. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2018_files/AJ%202018%20Vol%20122%20286-306%20Peru%20Area%20Notes.pdf Slovenian 1987",
+    "Huandoy Norte north face route 1971 Ortenburger OR northeast face 1987 OR Cook glacier Garganta route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUANDOY_ROURKE_VARIANTE",
+   "name": "Nordwestwand am Rand der Nordwand (Solo)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Sean"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Parón",
+     "lat": -8.99928,
+     "lon": -77.68479,
+     "z": 4341,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Nordwestwand",
+     "lat": -9.012,
+     "lon": -77.673,
+     "z": 4662,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordwest",
+     "lat": -9.0215,
+     "lon": -77.6725,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstrebe",
+     "lat": -9.0232,
+     "lon": -77.6668,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zur Moräne",
+     "von_z": 4341,
+     "bis_z": 4662,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200127401/South-America-Peru-Cordillera-Blanca-Huandoy-Norte-North-Face-Attempt-and-Northwest-Face-Solo-Ascent"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4662,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200127401/South-America-Peru-Cordillera-Blanca-Huandoy-Norte-North-Face-Attempt-and-Northwest-Face-Solo-Ascent"
+    },
+    {
+     "name": "Rand der Nordwand",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200127401/South-America-Peru-Cordillera-Blanca-Huandoy-Norte-North-Face-Attempt-and-Northwest-Face-Solo-Ascent"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 5700,
+     "bis_z": 6395,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200127401/South-America-Peru-Cordillera-Blanca-Huandoy-Norte-North-Face-Attempt-and-Northwest-Face-Solo-Ascent"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200127401/South-America-Peru-Cordillera-Blanca-Huandoy-Norte-North-Face-Attempt-and-Northwest-Face-Solo-Ascent"
+   ],
+   "offen": "Nur Vorname gelesen, Jahr um 2000 nicht belegt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200127401/South-America-Peru-Cordillera-Blanca-Huandoy-Norte-North-Face-Attempt-and-Northwest-Face-Solo-Ascent Northwest Face solo"
+   ]
+  },
+  {
+   "id": "MM_NEU_HUANDOY_POLEN_1976",
+   "name": "Ostwand, polnische Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": [
+    "Stanislav Zierholler"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "900 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Östliche Rinne",
+     "lat": -9.031,
+     "lon": -77.649,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Ost",
+     "lat": -9.029,
+     "lon": -77.6585,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand",
+     "lat": -9.028,
+     "lon": -77.6608,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rinne",
+     "von_z": 4935,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    },
+    {
+     "name": "Rinne ins Becken",
+     "von_z": 5000,
+     "bis_z": 5550,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    },
+    {
+     "name": "Untere Ostwand",
+     "von_z": 5550,
+     "bis_z": 5950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    },
+    {
+     "name": "Obere Ostwand",
+     "von_z": 5950,
+     "bis_z": 6395,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+   ],
+   "offen": "August 1976, drei Bergsteiger am Gipfel, Namen nicht genannt. Genannt ist der Leiter, Schreibweise wie im gelesenen Text. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf Huandoy Norte East",
+    "Huandoy Sur 1987 Spanish route Volveras a mi OR Italo-Slovenian route OR 1976 Casarotto Da Polenza"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUANDOY_HOLECEK_GROH_2019",
+   "name": "Ostwand Mitte (Holeček und Groh)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "erstbegeher": [
+    "Marek Holeček",
+    "Radoslav Groh"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1200 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Östliche Rinne",
+     "lat": -9.031,
+     "lon": -77.649,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Ostwand Mitte",
+     "lat": -9.0265,
+     "lon": -77.6575,
+     "z": 5520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Ostwand",
+     "lat": -9.0266,
+     "lon": -77.66,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Aufschwung",
+     "lat": -9.0269,
+     "lon": -77.6618,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rinne",
+     "von_z": 4935,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/peru/huaraz/routes"
+    },
+    {
+     "name": "Rinne ins Becken",
+     "von_z": 5000,
+     "bis_z": 5520,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/peru/huaraz/routes"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5520,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/peru/huaraz/routes"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 5900,
+     "bis_z": 6200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/peru/huaraz/routes"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 6200,
+     "bis_z": 6395,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/peru/huaraz/routes"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/peru/huaraz/routes"
+   ],
+   "offen": "September 2019. Nur aus einer Routenliste, Grad nicht gelesen. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.thecrag.com/es/escalar/peru/huaraz/routes eastern face 2019",
+    "Huandoy Sur Cruz del Sur Bole Karo 2000 OR Bohorquez southeast face 1988 OR south buttress 1964"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUANDOY_NORDOSTWAND_ORTAS",
+   "name": "Nordostwand (Ortas und Murciano)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Ortas",
+    "Murciano"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rinne zum Nordsattel",
+     "lat": -9.0225,
+     "lon": -77.653,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Nord Ost",
+     "lat": -9.0232,
+     "lon": -77.6598,
+     "z": 5765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Gipfel",
+     "lat": -9.0255,
+     "lon": -77.662,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huandoy Norte",
+     "lat": -9.02707,
+     "lon": -77.66309,
+     "z": 6395,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Sattelcouloir",
+     "von_z": 4935,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Couloir zum Sattel",
+     "von_z": 5400,
+     "bis_z": 5765,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Nordostwand",
+     "von_z": 5765,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Letzte 100 Höhenmeter",
+     "von_z": 6300,
+     "bis_z": 6395,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+   ],
+   "offen": "30. Juli, Bericht 1987. Bis 100 m unter den Gipfel am ersten Tag beschrieben. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca Norte northeast face"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_HUANDOY_HUANDOY_ESTE_NORTHEAST_FACE_SIRI_STECK",
+   "name": "Huandoy Este, Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Wandfuß Nordost",
+     "lat": -9.0212,
+     "lon": -77.65,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordostwand",
+     "lat": -9.0203,
+     "lon": -77.653,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Este",
+     "lat": -9.01918,
+     "lon": -77.65587,
+     "z": 6070,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 4935,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Untere Nordostwand",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Obere Nordostwand",
+     "von_z": 5750,
+     "bis_z": 6070,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca",
+    "https://publications.americanalpineclub.org/articles/12198121400/South-America-PeruCordillera-Blanca-Huandoy-Traverse",
+    "https://explorersweb.com/?p=106303"
+   ],
+   "offen": "Die alte Liste nennt 1952 und die Namen Siri und Steck, in den gelesenen Texten nicht belegt. Wiederholungen der Wand sind mehrfach berichtet. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca Este northeast face",
+    "Seite geöffnet https://explorersweb.com/?p=106303 northeast face",
+    "Huandoy Oeste first ascent 1954 northeast ridge Huandoy Este 1952 first ascent Hoessly Siri Steck",
+    "Huandoy East 1952 first ascent north ridge Hoessly Hoyt Siri Steck expedition",
+    "Nevado Huandoy Este arista norte cara noreste primera ascensión 1952 OR 1953 ruta"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_HUANDOY_HUANDOY_ESTE_NORTH_RIDGE_HOESSLY_HOYT",
+   "name": "Huandoy Este, Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA IV bis V, dann Firn",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel Pisco Huandoy Este",
+     "lat": -9.0143,
+     "lon": -77.646,
+     "z": 5324,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brüchige Felsen am Nordgrat",
+     "lat": -9.016,
+     "lon": -77.652,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharfer Schneegrat",
+     "lat": -9.0175,
+     "lon": -77.6545,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Este",
+     "lat": -9.01918,
+     "lon": -77.65587,
+     "z": 6070,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Sattel",
+     "von_z": 4935,
+     "bis_z": 5324,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198121400/South-America-PeruCordillera-Blanca-Huandoy-Traverse"
+    },
+    {
+     "name": "Brüchiger Fels",
+     "von_z": 5324,
+     "bis_z": 5650,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198121400/South-America-PeruCordillera-Blanca-Huandoy-Traverse"
+    },
+    {
+     "name": "Schneegrat",
+     "von_z": 5650,
+     "bis_z": 5850,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198121400/South-America-PeruCordillera-Blanca-Huandoy-Traverse"
+    },
+    {
+     "name": "Schwieriges Eis",
+     "von_z": 5850,
+     "bis_z": 6070,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198121400/South-America-PeruCordillera-Blanca-Huandoy-Traverse"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198121400/South-America-PeruCordillera-Blanca-Huandoy-Traverse",
+    "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+   ],
+   "offen": "Verlauf nach einem Bericht von 1979. Die alte Liste nennt 1952 Hoessly und Hoyt, nicht belegt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198121400/South-America-PeruCordillera-Blanca-Huandoy-Traverse north ridge",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca Este north ridge",
+    "Huandoy Oeste first ascent 1954 northeast ridge Huandoy Este 1952 first ascent Hoessly Siri Steck",
+    "Huandoy East 1952 first ascent north ridge Hoessly Hoyt Siri Steck expedition",
+    "Nevado Huandoy Este arista norte cara noreste primera ascensión 1952 OR 1953 ruta"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_ESTE_NORDOSTGRAT_1975",
+   "name": "Huandoy Este, Nordostgrat vom Pisco Sattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": [
+    "Piana",
+    "Martini",
+    "Casarotto"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel Pisco Huandoy Este",
+     "lat": -9.0143,
+     "lon": -77.646,
+     "z": 5324,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordostgrat",
+     "lat": -9.0158,
+     "lon": -77.6505,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordostgrat",
+     "lat": -9.018,
+     "lon": -77.6537,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Este",
+     "lat": -9.01918,
+     "lon": -77.65587,
+     "z": 6070,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Sattel",
+     "von_z": 4935,
+     "bis_z": 5324,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5324,
+     "bis_z": 5600,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/"
+    },
+    {
+     "name": "Mittlerer Grat",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5900,
+     "bis_z": 6070,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/"
+   ],
+   "offen": "4. August, Bericht im Jahrbuch 1976. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/ northeast ridge Este"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_ESTE_OSTGRAT_1975",
+   "name": "Huandoy Este, Ostgrat (Italiener)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": [
+    "Piana",
+    "Martini",
+    "Casarotto"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": -9.0215,
+     "lon": -77.647,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Ostgrat",
+     "lat": -9.02,
+     "lon": -77.6528,
+     "z": 5870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Este",
+     "lat": -9.01918,
+     "lon": -77.65587,
+     "z": 6070,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Grat",
+     "von_z": 4935,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 5300,
+     "bis_z": 5870,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/"
+    },
+    {
+     "name": "Letzte 200 m",
+     "von_z": 5870,
+     "bis_z": 6070,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/"
+   ],
+   "offen": "6. und 7. August, Bericht im Jahrbuch 1976. Abstieg über den Sattel zum Nordgipfel nach Parón. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huandoy-group/ east ridge"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_ESTE_NORDWAND_1985",
+   "name": "Huandoy Este, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": [
+    "Butkovic",
+    "Ognancevic",
+    "Puzak"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5500 bis 6050 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel Pisco Huandoy Este",
+     "lat": -9.0143,
+     "lon": -77.646,
+     "z": 5324,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordwand",
+     "lat": -9.0145,
+     "lon": -77.655,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwand",
+     "lat": -9.0167,
+     "lon": -77.6557,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Este",
+     "lat": -9.01918,
+     "lon": -77.65587,
+     "z": 6070,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Sattel",
+     "von_z": 4935,
+     "bis_z": 5324,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198618903/South-America-Peru-Cordillera-Blanca-Huandoy-Este-North-Face"
+    },
+    {
+     "name": "Querung zum Wandfuß",
+     "von_z": 5324,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198618903/South-America-Peru-Cordillera-Blanca-Huandoy-Este-North-Face"
+    },
+    {
+     "name": "Untere Nordwand",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198618903/South-America-Peru-Cordillera-Blanca-Huandoy-Este-North-Face"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 5800,
+     "bis_z": 6070,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198618903/South-America-Peru-Cordillera-Blanca-Huandoy-Este-North-Face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198618903/South-America-Peru-Cordillera-Blanca-Huandoy-Este-North-Face"
+   ],
+   "offen": "Ab 12. Juni, teilweise neu, Bericht im Jahrbuch 1986. Vornamen nicht genannt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198618903/South-America-Peru-Cordillera-Blanca-Huandoy-Este-North-Face north face"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_ESTE_SUDOR_PERUANO",
+   "name": "Huandoy Este, Sudor Peruano",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Diomedes Mojica",
+    "Wilder Alva Chinchay"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD+, 75 bis 90 Grad, M5, UIAA 5+, 480 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg Sudor Peruano",
+     "lat": -9.0198,
+     "lon": -77.651,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemischte Schlüsselstelle",
+     "lat": -9.0196,
+     "lon": -77.6537,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Este",
+     "lat": -9.01918,
+     "lon": -77.65587,
+     "z": 6070,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Einstieg",
+     "von_z": 4935,
+     "bis_z": 5590,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=106303"
+    },
+    {
+     "name": "Steileis",
+     "von_z": 5590,
+     "bis_z": 5850,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=106303"
+    },
+    {
+     "name": "Gemischte Ausstiege",
+     "von_z": 5850,
+     "bis_z": 6070,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=106303"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/?p=106303"
+   ],
+   "offen": "15. Juni, elf Stunden hinauf. Jahr auf der Seite nicht genannt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/?p=106303 Sudor Peruano"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_HUANDOY_HUANDOY_OESTE_NORTHEAST_RIDGE",
+   "name": "Huandoy Oeste, Erstbesteigung von Osten",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": [
+    "Leigh Ortenburger",
+    "Dick Irvin",
+    "Graham Matthews"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Östliche Rinne",
+     "lat": -9.031,
+     "lon": -77.649,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeplattform",
+     "lat": -9.0318,
+     "lon": -77.6572,
+     "z": 5517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaulager",
+     "lat": -9.033,
+     "lon": -77.663,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter dem Westgipfel",
+     "lat": -9.0342,
+     "lon": -77.6672,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Oeste",
+     "lat": -9.035,
+     "lon": -77.66997,
+     "z": 6356,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzunge",
+     "von_z": 4935,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://gibell.net/trip_reports/1954Peru/IClimbedAgain.html"
+    },
+    {
+     "name": "Lawinenbahn durch den Eisbruch",
+     "von_z": 5000,
+     "bis_z": 5517,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://gibell.net/trip_reports/1954Peru/IClimbedAgain.html"
+    },
+    {
+     "name": "Eis und Fels zum Plateau",
+     "von_z": 5517,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gibell.net/trip_reports/1954Peru/IClimbedAgain.html"
+    },
+    {
+     "name": "Plateau",
+     "von_z": 5850,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://gibell.net/trip_reports/1954Peru/IClimbedAgain.html"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6100,
+     "bis_z": 6356,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://gibell.net/trip_reports/1954Peru/IClimbedAgain.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://gibell.net/trip_reports/1954Peru/IClimbedAgain.html",
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca/"
+   ],
+   "offen": "Ende Juli 1954, die drei stiegen an verschiedenen Tagen einzeln hinauf. Die alte Liste nennt den Nordostgrat. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://gibell.net/trip_reports/1954Peru/IClimbedAgain.html West peak 1954",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca/ West Peak",
+    "Huandoy Oeste first ascent 1954 northeast ridge Huandoy Este 1952 first ascent Hoessly Siri Steck"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_HUANDOY_HUANDOY_SUR_NORTHWEST_FACE",
+   "name": "Huandoy Sur, Erstbesteigung vom Nordsattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": [
+    "Helmut Schmidt",
+    "Alfred Koch"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Östliche Rinne",
+     "lat": -9.031,
+     "lon": -77.649,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken",
+     "lat": -9.03,
+     "lon": -77.657,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Nord Süd",
+     "lat": -9.035,
+     "lon": -77.6598,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestflanke",
+     "lat": -9.0385,
+     "lon": -77.6592,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Sur",
+     "lat": -9.04175,
+     "lon": -77.65758,
+     "z": 6160,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rinne",
+     "von_z": 4935,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca/"
+    },
+    {
+     "name": "Garganta Rinne",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca/"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca/"
+    },
+    {
+     "name": "Untere Flanke",
+     "von_z": 5800,
+     "bis_z": 5950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca/"
+    },
+    {
+     "name": "Obere Flanke",
+     "von_z": 5950,
+     "bis_z": 6160,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca/",
+    "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+   ],
+   "offen": "15. Juli 1955, vom Biwak im Sattel. Verlauf oberhalb des Sattels nicht beschrieben, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca/ South Peak first ascent",
+    "Huandoy Sur south face routes Japanese 1976 Desmaison 1976 Italian Nembrini Spanish 1979 1982 Slovenian",
+    "Huandoy Sur Cruz del Sur Bole Karo 2000 OR Bohorquez southeast face 1988 OR south buttress 1964"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SUR_WEST_1964",
+   "name": "Huandoy Sur, neue Route von Westen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": [
+    "L. Ortenburger",
+    "I. Ortenburger",
+    "Abrons",
+    "J. Kendall",
+    "H. Kendall",
+    "Frost"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager westlich",
+     "lat": -9.05,
+     "lon": -77.675,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Hängegletscher",
+     "lat": -9.0465,
+     "lon": -77.668,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter",
+     "lat": -9.043,
+     "lon": -77.6625,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Sur",
+     "lat": -9.04175,
+     "lon": -77.65758,
+     "z": 6160,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Rinne",
+     "von_z": 4900,
+     "bis_z": 5300,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196526700"
+    },
+    {
+     "name": "Hängegletscher",
+     "von_z": 5300,
+     "bis_z": 5750,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196526700"
+    },
+    {
+     "name": "Westschulter zum Gipfel",
+     "von_z": 5750,
+     "bis_z": 6160,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196526700"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196526700"
+   ],
+   "offen": "Juli 1964. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196526700 route from the west",
+    "Huandoy Sur Cruz del Sur Bole Karo 2000 OR Bohorquez southeast face 1988 OR south buttress 1964"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SUR_SUED_1972",
+   "name": "Südwand Ostende und Ostgrat (Italiener, Franzosen, Belgier)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": [
+    "P. Jongan",
+    "M. Massenat",
+    "G. Theilou",
+    "G. Sterna"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Llanganuco",
+     "lat": -9.07,
+     "lon": -77.655,
+     "z": 4613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter der Südwand",
+     "lat": -9.055,
+     "lon": -77.657,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd",
+     "lat": -9.0488,
+     "lon": -77.654,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stufe im Ostgrat",
+     "lat": -9.044,
+     "lon": -77.6535,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Sur",
+     "lat": -9.04175,
+     "lon": -77.65758,
+     "z": 6160,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg aus Llanganuco",
+     "von_z": 4613,
+     "bis_z": 4980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197345401/South-America-Peru-Cordillera-Blanca-Huandoy-Sur-South-Face-and-East-Ridge"
+    },
+    {
+     "name": "Gletscher unter der Wand",
+     "von_z": 4980,
+     "bis_z": 5230,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197345401/South-America-Peru-Cordillera-Blanca-Huandoy-Sur-South-Face-and-East-Ridge"
+    },
+    {
+     "name": "Fels am Ostende",
+     "von_z": 5230,
+     "bis_z": 5750,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197345401/South-America-Peru-Cordillera-Blanca-Huandoy-Sur-South-Face-and-East-Ridge"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 5750,
+     "bis_z": 6160,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197345401/South-America-Peru-Cordillera-Blanca-Huandoy-Sur-South-Face-and-East-Ridge"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197345401/South-America-Peru-Cordillera-Blanca-Huandoy-Sur-South-Face-and-East-Ridge"
+   ],
+   "offen": "14. bis 17. August, nach elf Tagen Fixseile, Bericht 1973. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197345401/South-America-Peru-Cordillera-Blanca-Huandoy-Sur-South-Face-and-East-Ridge South Face East Ridge",
+    "Huandoy Sur south face routes Japanese 1976 Desmaison 1976 Italian Nembrini Spanish 1979 1982 Slovenian",
+    "Huandoy south face route Desmaison 1976 OR Japanese direct first ascent"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SUR_JAPANER_1976",
+   "name": "Südwand, japanische Route (Kakimoto)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": [
+    "Kakimoto"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Llanganuco",
+     "lat": -9.07,
+     "lon": -77.655,
+     "z": 4613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter der Südwand",
+     "lat": -9.055,
+     "lon": -77.657,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd",
+     "lat": -9.0488,
+     "lon": -77.6565,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Felswand",
+     "lat": -9.0455,
+     "lon": -77.6566,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gemischtgelände",
+     "lat": -9.0435,
+     "lon": -77.657,
+     "z": 5960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Sur",
+     "lat": -9.04175,
+     "lon": -77.65758,
+     "z": 6160,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg aus Llanganuco",
+     "von_z": 4613,
+     "bis_z": 4980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    },
+    {
+     "name": "Gletscher unter der Wand",
+     "von_z": 4980,
+     "bis_z": 5230,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    },
+    {
+     "name": "Felswand mit künstlicher Kletterei",
+     "von_z": 5230,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    },
+    {
+     "name": "Gemischtes Gelände",
+     "von_z": 5700,
+     "bis_z": 5960,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    },
+    {
+     "name": "Gipfeleis",
+     "von_z": 5960,
+     "bis_z": 6160,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+   ],
+   "offen": "27. Juni 1976, erste Begehung der Südwand, drei Bergsteiger. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf Japanese first success",
+    "Huandoy south face route Desmaison 1976 OR Japanese direct first ascent"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SUR_CASAROTTO_1976",
+   "name": "Südwand, Route Casarotto und Da Polenza",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": [
+    "Casarotto",
+    "Da Polenza"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Llanganuco",
+     "lat": -9.07,
+     "lon": -77.655,
+     "z": 4613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter der Südwand",
+     "lat": -9.055,
+     "lon": -77.657,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd",
+     "lat": -9.0488,
+     "lon": -77.6592,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandpfeiler links",
+     "lat": -9.0455,
+     "lon": -77.6598,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an den Südwestgrat",
+     "lat": -9.0435,
+     "lon": -77.66,
+     "z": 5960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Sur",
+     "lat": -9.04175,
+     "lon": -77.65758,
+     "z": 6160,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg aus Llanganuco",
+     "von_z": 4613,
+     "bis_z": 4980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    },
+    {
+     "name": "Gletscher unter der Wand",
+     "von_z": 4980,
+     "bis_z": 5230,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    },
+    {
+     "name": "Pfeilerwand",
+     "von_z": 5230,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    },
+    {
+     "name": "Gemischtes Gelände",
+     "von_z": 5700,
+     "bis_z": 5960,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 5960,
+     "bis_z": 6160,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+   ],
+   "offen": "6. Juli 1976, italienische Expedition unter Franco Nembrini. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf Casarotto Da Polenza",
+    "Huandoy Sur 1987 Spanish route Volveras a mi OR Italo-Slovenian route OR 1976 Casarotto Da Polenza"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SUR_DESMAISON_1976",
+   "name": "Südwand, Route Desmaison",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": [
+    "René Desmaison"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Llanganuco",
+     "lat": -9.07,
+     "lon": -77.655,
+     "z": 4613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter der Südwand",
+     "lat": -9.055,
+     "lon": -77.657,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd",
+     "lat": -9.0488,
+     "lon": -77.6578,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Granitwand",
+     "lat": -9.0455,
+     "lon": -77.658,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemischte Gipfelwand",
+     "lat": -9.0435,
+     "lon": -77.6579,
+     "z": 5960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Sur",
+     "lat": -9.04175,
+     "lon": -77.65758,
+     "z": 6160,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg aus Llanganuco",
+     "von_z": 4613,
+     "bis_z": 4980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    },
+    {
+     "name": "Gletscher unter der Wand",
+     "von_z": 4980,
+     "bis_z": 5230,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    },
+    {
+     "name": "Granitwand",
+     "von_z": 5230,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    },
+    {
+     "name": "Gemischte Wand",
+     "von_z": 5700,
+     "bis_z": 5960,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5960,
+     "bis_z": 6160,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20243-246%20Connor%20S%20America.pdf",
+    "https://publications.americanalpineclub.org/articles/12199919704/South-America-Peru-Cordillera-Blanca-Huandoy-Sur-Desmaison-Route-Second-Ascent"
+   ],
+   "offen": "22. Juli 1976. Ein Text nennt die Route von 1972, offen. Zweite Begehung 1997. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf Desmaison Route",
+    "Huandoy south face route Desmaison 1976 OR Japanese direct first ascent",
+    "Huandoy Sur south face routes Japanese 1976 Desmaison 1976 Italian Nembrini Spanish 1979 1982 Slovenian"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SUR_CRISIS_2002",
+   "name": "Südwand, französische Route 2002",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2002,
+   "erstbegeher": [
+    "Yann Bonneville",
+    "Benoît Chanal",
+    "Françoise Dupety",
+    "Keller"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, VI, A4, 6a, M5, 1000 m",
+   "grad_uiaa": "",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Llanganuco",
+     "lat": -9.07,
+     "lon": -77.655,
+     "z": 4613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter der Südwand",
+     "lat": -9.055,
+     "lon": -77.657,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd",
+     "lat": -9.0488,
+     "lon": -77.6603,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängende Granitwand",
+     "lat": -9.0455,
+     "lon": -77.6606,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mixedgelände der Route von 1976",
+     "lat": -9.0435,
+     "lon": -77.6601,
+     "z": 5960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Sur",
+     "lat": -9.04175,
+     "lon": -77.65758,
+     "z": 6160,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg aus Llanganuco",
+     "von_z": 4613,
+     "bis_z": 4980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    },
+    {
+     "name": "Gletscher unter der Wand",
+     "von_z": 4980,
+     "bis_z": 5230,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    },
+    {
+     "name": "Überhängende Granitwand",
+     "von_z": 5230,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    },
+    {
+     "name": "Gemischtes Gelände",
+     "von_z": 5700,
+     "bis_z": 5960,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    },
+    {
+     "name": "Südwestgrat zum Gipfel",
+     "von_z": 5960,
+     "bis_z": 6160,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+   ],
+   "offen": "31. Juli bis 21. August 2002, 600 m Fixseil, oben in Wolken. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf South Face 2002"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SUR_TURNER_2006",
+   "name": "Südostsporn (Turner)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2006,
+   "erstbegeher": [
+    "Dave Turner"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Llanganuco",
+     "lat": -9.07,
+     "lon": -77.655,
+     "z": 4613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager Südost",
+     "lat": -9.056,
+     "lon": -77.65,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostsporns",
+     "lat": -9.049,
+     "lon": -77.6525,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestlicher Gipfelgrat",
+     "lat": -9.0428,
+     "lon": -77.6565,
+     "z": 6060,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4613,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4900,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf"
+    },
+    {
+     "name": "Sporn",
+     "von_z": 5150,
+     "bis_z": 6060,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf"
+   ],
+   "offen": "Im Sturm etwa 100 m unter dem Gipfel umgekehrt. Ob eigene Linie, ist offen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf SE spur"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SUR_NORDOST_1978",
+   "name": "Nordostwand, französische Route 1978",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": [
+    "F. Tomas"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Nordostwand",
+     "lat": -9.033,
+     "lon": -77.647,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordost Mitte",
+     "lat": -9.039,
+     "lon": -77.653,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordost",
+     "lat": -9.0405,
+     "lon": -77.6553,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Sur",
+     "lat": -9.04175,
+     "lon": -77.65758,
+     "z": 6160,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Moräne",
+     "von_z": 4935,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5050,
+     "bis_z": 5350,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5350,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 5800,
+     "bis_z": 6160,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf"
+   ],
+   "offen": "Früher Kanadiern 1979 zugeschrieben, später berichtigt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ 2008 329-340 Blanca Huayhuash.pdf NE face correction"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SUR_NO_FIESTA_2001",
+   "name": "Nordostwand rechts, No Fiesta Hoy Dia",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": [
+    "Pavle Kozjek"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, 900 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campo Morrena",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Nordostwand",
+     "lat": -9.033,
+     "lon": -77.647,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts",
+     "lat": -9.0375,
+     "lon": -77.6525,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels und Eis",
+     "lat": -9.0393,
+     "lon": -77.6551,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Sur",
+     "lat": -9.04175,
+     "lon": -77.65758,
+     "z": 6160,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Moräne",
+     "von_z": 4935,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5050,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    },
+    {
+     "name": "Felsiger Beginn",
+     "von_z": 5300,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    },
+    {
+     "name": "Schnee und Eis oben",
+     "von_z": 5750,
+     "bis_z": 6160,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf"
+   ],
+   "offen": "4. Juli 2001, allein bis zum Gipfel, Urban Golob nur die ersten 200 m. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%20287-289%20Cordillera%20Blanca.pdf No fiesta hoy",
+    "Huandoy Sur 1987 Spanish route Volveras a mi OR Italo-Slovenian route OR 1976 Casarotto Da Polenza"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUANDOY_SUR_SUEDWESTGRAT_1989",
+   "name": "Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Bianchi",
+    "Beguin",
+    "Philippe-Floras",
+    "Brochot"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Llanganuco",
+     "lat": -9.07,
+     "lon": -77.655,
+     "z": 4613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager Südwest",
+     "lat": -9.054,
+     "lon": -77.668,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestgrats",
+     "lat": -9.048,
+     "lon": -77.665,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Südwestgrats",
+     "lat": -9.0448,
+     "lon": -77.6612,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huandoy Sur",
+     "lat": -9.04175,
+     "lon": -77.65758,
+     "z": 6160,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4613,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4900,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5300,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 5750,
+     "bis_z": 6160,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199018701"
+   ],
+   "offen": "Ende Juli, Bericht über 1989. Am Folgetag weiter zum Nordgipfel. Ob Erstbegehung, ist offen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199018701 southwest ridge"
+   ],
+   "endet_unter_gipfel": true
+  }
+ ]
+}
