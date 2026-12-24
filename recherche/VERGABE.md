@@ -13,7 +13,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M6 Asien 3 | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026 mit Nacharbeit Verlauf, 13 Ziele mit 96 Einträgen, 48 neu gefundene Routen (dazu je Ziel leichtester Weg und Abstieg) |
 | M7 Europa 1 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 18 Ziele, 187 Einträge, 11 neu gefundene Routen (dazu je Ziel leichtester Weg und Abstieg), 19 ohne genauen Verlauf, alle Kartenlinien geschätzt |
 | M8 Europa 2 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 23 Ziele, 145 Routen, 64 neu |
-| M9 Europa 3 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026 |
+| M9 Europa 3 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 18 Ziele, 79 Routen, 36 neu |
 | M10 Japan | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 18 Ziele, 146 Routen, 124 neu, Namen in lateinischer Schrift |
 | M11 Kaukasus | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 11 Ziele, 134 Routen, 84 neu |
 | M12 Klettergärten weltweit 1 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 16 Ziele, 157 Routen, 149 neu. Geprüft, nur die Stichprobe im Netz fehlt noch |
@@ -22,13 +22,13 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M15 Nordamerika und Arktis 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 18 Ziele, 242 Einträge, 138 neue Routen, 197 ohne genauen Verlauf |
 | M16 Ozeanien | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026, Nacharbeit Neuseeland: 30 von 34 Routen mit beschriebenem Verlauf, 4 Stufe C |
 | M17 Südamerika 1 | `recherche/LISTE_WELT.md` | ohne 110.1 Cotopaxi, ist fertig | fertig und geprüft 24.12.2026: 30 Ziele, 277 Routen, 186 neu. Kolumbien dünn, dort gibt es wenig Quellen |
-| M18 Südamerika 2 | `recherche/LISTE_WELT.md` |  | frei |
-| M19 Afrika und Nahost | `recherche/LISTE_WELT.md` |  | frei |
-| M20 Antarktis | `recherche/LISTE_WELT.md` |  | frei |
-| M21 Asien 1 | `recherche/LISTE_WELT.md` |  | frei |
-| M22 Asien 2 | `recherche/LISTE_WELT.md` |  | frei |
-| M23 Asien 3 | `recherche/LISTE_WELT.md` |  | frei |
-| M24 Asien 4 und Europa | `recherche/LISTE_WELT.md` |  | frei |
-| M25 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | frei |
-| M26 Nordamerika und Arktis 2 und Ozeanien | `recherche/LISTE_WELT.md` |  | frei |
-| M27 Südamerika | `recherche/LISTE_WELT.md` |  | frei |
+| M18 Südamerika 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M19 Afrika und Nahost | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M20 Antarktis | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M21 Asien 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M22 Asien 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M23 Asien 3 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M24 Asien 4 und Europa | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M25 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M26 Nordamerika und Arktis 2 und Ozeanien | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M27 Südamerika | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
