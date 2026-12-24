@@ -50,3 +50,13 @@ Ordner `spiel/kern/Karriere/Fern/`, Prüfungen `spiel/kern.tests/Karriere/Fern/`
 ## Abnahme WM-G (24.12.2026)
 
 Das Gerüst ist angenommen. Die sechs Fragen gelten wie vorgeschlagen. Getrennte Spielstände für Karriere und einzelne Touren baut Thema 8. Die acht Themen starten nach den Korrekturen aus RED 2.
+
+## Berichtigung zu WM-G, getrennte Spielstände (24.12.2026, vom Auftraggeber)
+
+Frage 6 im Bericht ist anders entschieden als vorgeschlagen. **Einzelne Touren (Expeditionsmodus) und Karriere haben nichts miteinander zu tun.** Jeder Spielstand ist entweder eine Tour oder eine Karriere, nie beides. Das gilt sofort und wird nicht auf Thema 8 verschoben.
+
+- Eine neue Tour im Menü legt einen eigenen Spielstand an und berührt keine Karriere. Umgekehrt genauso. Beides darf beliebig oft nebeneinander liegen.
+- Der Spielstand nennt seine Art. Laden öffnet den passenden Modus, die Liste zeigt die Art an. Speichern von selbst, Sicherung und Kopien laufen je Spielstand.
+- Im Speicher ist immer nur einer geladen. Die Karriere läuft nicht im Hintergrund mit, wenn man eine Tour spielt. Wechselt man, wird der andere vorher gespeichert.
+- Eine Tour innerhalb der Karriere läuft über denselben Kern am Berg, gehört aber zur Karriere und zu ihrem Spielstand.
+- Alte Spielstände des Prototyps gelten als Tour und laden weiter.
