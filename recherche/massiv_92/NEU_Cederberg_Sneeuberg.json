@@ -1,0 +1,423 @@
+{
+ "ziel": "NEU|Cederberg|Sneeuberg",
+ "name": "Sneeuberg",
+ "hoehe": 2027,
+ "lat": -32.50722,
+ "lon": 19.15278,
+ "gestein": [
+  {
+   "was": "Gipfelkamm",
+   "gestein": "Sandstein (Tafelberg-Gruppe)",
+   "fest": "fest",
+   "quelle": "https://climbing.co.za/wiki/Tafelberg"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Sneeuberg",
+   "lat": -32.50722,
+   "lon": 19.15278,
+   "z": 2027,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/sneeuberg/788694"
+  },
+  {
+   "art": "ort",
+   "name": "Eikeboom",
+   "lat": -32.45467,
+   "lon": 19.17006,
+   "z": 916,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alltrails.com/trail/south-africa/western-cape/eikeboom-to-sneeuberg-hut"
+  },
+  {
+   "art": "huette",
+   "name": "Sneeuberg-Hütte",
+   "lat": -32.48676,
+   "lon": 19.15253,
+   "z": 1316,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.trailforks.com/trails/sneeuberg/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel unter dem Gipfel",
+   "lat": -32.51056,
+   "lon": 19.15583,
+   "z": 1845,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_SNEEUBERG_LEICHTESTER_WEG",
+   "name": "Normalweg von Eikeboom über Hütte, Sattel und Kamine",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kletterstellen, Kamine und Kriechgänge, unschwierig bis mittel",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Eikeboom",
+     "lat": -32.45467,
+     "lon": 19.17006,
+     "z": 916,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sneeuberg-Hütte",
+     "lat": -32.48676,
+     "lon": 19.15253,
+     "z": 1316,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestfuß des Gipfelkamms",
+     "lat": -32.49444,
+     "lon": 19.14167,
+     "z": 1554,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Gipfel",
+     "lat": -32.51056,
+     "lon": 19.15583,
+     "z": 1845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band am Fuß der Kamine",
+     "lat": -32.50861,
+     "lon": 19.15556,
+     "z": 1909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsblock unter dem höchsten Punkt",
+     "lat": -32.5076,
+     "lon": 19.1533,
+     "z": 1973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sneeuberg",
+     "lat": -32.50722,
+     "lon": 19.15278,
+     "z": 2027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Forstweg durch die Sederhoutkloof zur Hütte",
+     "von_z": 916,
+     "bis_z": 1316,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    },
+    {
+     "name": "Aufstieg zum Fuß des Gipfelkamms",
+     "von_z": 1316,
+     "bis_z": 1554,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    },
+    {
+     "name": "Steiler Pfad und Rinne zum Sattel",
+     "von_z": 1554,
+     "bis_z": 1845,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    },
+    {
+     "name": "Ausgesetztes breites Band",
+     "von_z": 1845,
+     "bis_z": 1909,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    },
+    {
+     "name": "Erster Kamin mit Kriechtunnel nach rechts",
+     "von_z": 1909,
+     "bis_z": 1973,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    },
+    {
+     "name": "Schmales Band und zwei kurze Kamine zum Gipfel",
+     "von_z": 1973,
+     "bis_z": 2027,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/",
+    "https://www.mcsacapetown.co.za/2022/02/sneeuberg-and-the-hunt-for-snow-proteas/",
+    "https://www.summitpost.org/sneeuberg/788694",
+    "https://jonathantheghaznavid.com/2021/10/06/cape-trip-day-3-sneeuberg-cederber/"
+   ],
+   "offen": "Erstbesteiger und Jahr nicht gefunden. Wegpunkte zwischen Hütte und Gipfel am Höhenraster geschätzt, die Lage des Sattels ist nur beschrieben. Das Raster zeigt am Gipfel nur 1984 m statt 2027 m.",
+   "gesucht": [
+    "Cederberg Sneeuberg 2027 m normal route summit block climb first ascent MCSA",
+    "Sneeuberg Cederberg route from Eikeboom to hut, neck, chimney, ledge to summit description greathikes",
+    "Sneeuberg hut Cederberg coordinates -32.4 19.1 Eikeboom Sederhoutkloof map"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_SNEEUBERG_ABSTIEG",
+   "name": "Abstieg auf dem Normalweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kletterstellen, Kamine und Kriechgänge, unschwierig bis mittel",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Eikeboom",
+     "lat": -32.45467,
+     "lon": 19.17006,
+     "z": 916,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sneeuberg-Hütte",
+     "lat": -32.48676,
+     "lon": 19.15253,
+     "z": 1316,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestfuß des Gipfelkamms",
+     "lat": -32.49444,
+     "lon": 19.14167,
+     "z": 1554,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Gipfel",
+     "lat": -32.51056,
+     "lon": 19.15583,
+     "z": 1845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band am Fuß der Kamine",
+     "lat": -32.50861,
+     "lon": 19.15556,
+     "z": 1909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsblock unter dem höchsten Punkt",
+     "lat": -32.5076,
+     "lon": 19.1533,
+     "z": 1973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sneeuberg",
+     "lat": -32.50722,
+     "lon": 19.15278,
+     "z": 2027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Forstweg durch die Sederhoutkloof zur Hütte",
+     "von_z": 916,
+     "bis_z": 1316,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    },
+    {
+     "name": "Aufstieg zum Fuß des Gipfelkamms",
+     "von_z": 1316,
+     "bis_z": 1554,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    },
+    {
+     "name": "Steiler Pfad und Rinne zum Sattel",
+     "von_z": 1554,
+     "bis_z": 1845,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    },
+    {
+     "name": "Ausgesetztes breites Band",
+     "von_z": 1845,
+     "bis_z": 1909,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    },
+    {
+     "name": "Erster Kamin mit Kriechtunnel nach rechts",
+     "von_z": 1909,
+     "bis_z": 1973,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    },
+    {
+     "name": "Schmales Band und zwei kurze Kamine zum Gipfel",
+     "von_z": 1973,
+     "bis_z": 2027,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://hot.mcsa.org.za/2019/04/03/sneeuberg-highest-summit-in-the-cederberg-range-2027m/",
+    "https://www.mcsacapetown.co.za/2022/02/sneeuberg-and-the-hunt-for-snow-proteas/",
+    "https://www.summitpost.org/sneeuberg/788694",
+    "https://jonathantheghaznavid.com/2021/10/06/cape-trip-day-3-sneeuberg-cederber/"
+   ],
+   "offen": "Üblicher Rückweg. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Cederberg Sneeuberg 2027 m normal route summit block climb first ascent MCSA",
+    "Sneeuberg Cederberg route from Eikeboom to hut, neck, chimney, ledge to summit description greathikes",
+    "Sneeuberg hut Cederberg coordinates -32.4 19.1 Eikeboom Sederhoutkloof map"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_SNEEUBERG_LEICHTESTER_WEG"
+  }
+ ],
+ "bemerkung_fehlend": "Die Lage in daten/massivliste.json (-31.75, 24.6) ist falsch, das sind die Sneeuberge im Ostkap. Hier steht die richtige Lage im Cederberg. Benannte Kletterrouten mit Jahr sind nicht gefunden."
+}

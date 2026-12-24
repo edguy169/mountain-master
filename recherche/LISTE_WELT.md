@@ -127,7 +127,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 102.1 Cederberg, Sneeuberg (1 Ziele, 0 Einträge)
 
-- [ ] Sneeuberg (2027 m), 0, `recherche/massiv_92/NEU_Cederberg_Sneeuberg.json`
+- [x] Sneeuberg (2027 m), 0, `recherche/massiv_92/NEU_Cederberg_Sneeuberg.json`
 
 ### Stück 99.1 Drakensberg, Giant's Castle (2 Ziele, 3 Einträge)
 
