@@ -1,0 +1,842 @@
+{
+ "ziel": "OBJ_ANDES_COLOMBIAN_ANDES_RITACUBA_BLANCO",
+ "name": "Ritacuba Blanco",
+ "hoehe": 5380,
+ "lat": 6.49456,
+ "lon": -72.29645,
+ "gestein": [
+  {
+   "was": "Gletscherumgebung und Ostwand",
+   "gestein": "nicht gelesen",
+   "fest": "normal",
+   "quelle": "https://www.planetmountain.com/en/news/alpinism/tierra-de-condores-the-route-up-ritacuba-blanco-in-columbia.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Ritacuba Blanco",
+   "lat": 6.49456,
+   "lon": -72.29645,
+   "z": 5380,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Ritacuba Negro",
+   "lat": 6.50361,
+   "lon": -72.30042,
+   "z": 5340,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Cueva Larga",
+   "lat": 6.48882,
+   "lon": -72.28382,
+   "z": 4290,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Aus der Karte.",
+ "bemerkung_fehlend": "Die Höhenangaben schwanken zwischen 5330 und 5410 m.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_RITACUBA_BLANCO_WEST_NORMAL_GLACIER_ROUTE",
+   "name": "Normalweg über den Gletscher von Westen",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Playitas",
+     "lat": 6.48788,
+     "lon": -72.32343,
+     "z": 4591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Gletscher",
+     "lat": 6.491,
+     "lon": -72.312,
+     "z": 4996,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 6.4925,
+     "lon": -72.306,
+     "z": 5035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher West",
+     "lat": 6.4935,
+     "lon": -72.3015,
+     "z": 5144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ritacuba Blanco",
+     "lat": 6.49456,
+     "lon": -72.29645,
+     "z": 5380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4591,
+     "bis_z": 4996,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ritacuba_Blanco"
+    },
+    {
+     "name": "Platten zum Eis",
+     "von_z": 4996,
+     "bis_z": 5035,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ritacuba_Blanco"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5035,
+     "bis_z": 5144,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ritacuba_Blanco"
+    },
+    {
+     "name": "Schlussgrat",
+     "von_z": 5144,
+     "bis_z": 5380,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ritacuba_Blanco"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ritacuba_Blanco",
+    "https://alpinist.com/?p=53159",
+    "https://summitpost.org/glacier-route/160954",
+    "https://www.ii.uib.no/~petter/mountains/5000mtn/ritacuba.html"
+   ],
+   "offen": "Erstbegeher nicht gelesen. Gipfelverbot im Nationalpark laut Zeitungsbericht. Linie geschätzt.",
+   "gesucht": [
+    "Ritacuba Blanco ruta normal cara oeste ascenso cumbre Cocuy",
+    "Ritacuba Blanco escalada pared este arista norte vía nueva primera ascensión 1946",
+    "Ritacuba Blanco north ridge new route east face Cocuy American Alpine Journal"
+   ]
+  },
+  {
+   "id": "MM_NEU_RITACUBA_BLANCO_TIERRA_DE_CONDORES",
+   "name": "Tierra de Condores (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": [
+    "Helmut Gargitter",
+    "Simon Kehrer",
+    "Fernando Gonzalez Rubio",
+    "Ivan Calderon"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a+, 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ost",
+     "lat": 6.4945,
+     "lon": -72.2915,
+     "z": 4539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand unten",
+     "lat": 6.4945,
+     "lon": -72.2933,
+     "z": 4661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand Mitte",
+     "lat": 6.4945,
+     "lon": -72.2944,
+     "z": 4848,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand oben",
+     "lat": 6.4945,
+     "lon": -72.2953,
+     "z": 5029,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ritacuba Blanco",
+     "lat": 6.49456,
+     "lon": -72.29645,
+     "z": 5380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 4539,
+     "bis_z": 4661,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/tierra-de-condores-the-route-up-ritacuba-blanco-in-columbia.html"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 4661,
+     "bis_z": 4848,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/tierra-de-condores-the-route-up-ritacuba-blanco-in-columbia.html"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 4848,
+     "bis_z": 5029,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/tierra-de-condores-the-route-up-ritacuba-blanco-in-columbia.html"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5029,
+     "bis_z": 5380,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/tierra-de-condores-the-route-up-ritacuba-blanco-in-columbia.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/tierra-de-condores-the-route-up-ritacuba-blanco-in-columbia.html",
+    "https://publications.americanalpineclub.org/articles/12201016500"
+   ],
+   "offen": "Februar 2010, eine zweite Quelle nennt als Kletterjahr 2009. Linie geschätzt.",
+   "gesucht": [
+    "Ritacuba Blanco north ridge new route east face Cocuy American Alpine Journal",
+    "Ritacuba Blanco escalada pared este arista norte vía nueva primera ascensión 1946",
+    "Ritacuba Blanco ruta normal cara oeste ascenso cumbre Cocuy"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RITACUBA_BLANCO_OCHO_AMANECERES",
+   "name": "Ocho Amaneceres (zentrale Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2013,
+   "erstbegeher": [
+    "Edu Marin",
+    "Marco Jubes",
+    "Dani Moreno"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ost",
+     "lat": 6.4945,
+     "lon": -72.2915,
+     "z": 4539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemeinsamer Einstieg",
+     "lat": 6.4945,
+     "lon": -72.2933,
+     "z": 4661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang links",
+     "lat": 6.4932,
+     "lon": -72.2942,
+     "z": 4791,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Wand oben",
+     "lat": 6.4935,
+     "lon": -72.2953,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ritacuba Blanco",
+     "lat": 6.49456,
+     "lon": -72.29645,
+     "z": 5380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg wie Tierra de Condores",
+     "von_z": 4539,
+     "bis_z": 4661,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212220"
+    },
+    {
+     "name": "Quergang etwa 150 m nach links",
+     "von_z": 4661,
+     "bis_z": 4791,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212220"
+    },
+    {
+     "name": "Zentrale Wand",
+     "von_z": 4791,
+     "bis_z": 5050,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212220"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5050,
+     "bis_z": 5380,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212220"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212220"
+   ],
+   "offen": "Januar 2013. Teilt die ersten 100 m mit Tierra de Condores. Linie geschätzt.",
+   "gesucht": [
+    "Ritacuba Blanco north ridge new route east face Cocuy American Alpine Journal",
+    "Ritacuba Blanco escalada pared este arista norte vía nueva primera ascensión 1946"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RITACUBA_BLANCO_VIVIENDO_ENTRE_TINIEBLAS",
+   "name": "Viviendo entre tinieblas",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7 A2+",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/ritacuba-blanco/680550"
+   ],
+   "ohne_linie": true,
+   "offen": "Wand und Verlauf nicht gelesen.",
+   "gesucht": [
+    "Ritacuba Blanco north ridge new route east face Cocuy American Alpine Journal",
+    "Ritacuba Blanco escalada pared este arista norte vía nueva primera ascensión 1946",
+    "Ritacuba Blanco ruta normal cara oeste ascenso cumbre Cocuy"
+   ]
+  },
+  {
+   "id": "MM_NEU_RITACUBA_BLANCO_PARED_NORORIENTAL",
+   "name": "Pared Nororiental (etwa 600 m)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "erstbegeher": [
+    "Juan Pablo Ruiz",
+    "Marcelo Arbeláez"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.9 A1",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/pared-nororiental/160732"
+   ],
+   "ohne_linie": true,
+   "offen": "Nicht sicher, ob die Wand zum Ritacuba Blanco oder zu einem Nachbargipfel gehört.",
+   "gesucht": [
+    "Ritacuba Blanco escalada pared este arista norte vía nueva primera ascensión 1946",
+    "Ritacuba Blanco north ridge new route east face Cocuy American Alpine Journal"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RITACUBA_BLANCO_UEBERSCHREITUNG_NORTE_NEGRO_BLANCO",
+   "name": "Überschreitung Ritacuba Norte, Negro, Blanco (Grat über 4 km)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201213670"
+   ],
+   "ohne_linie": true,
+   "offen": "30. Dezember bis 3. Januar in der Saison 2015 auf 2016. Namen nicht gelesen.",
+   "gesucht": [
+    "Ritacuba Blanco north ridge new route east face Cocuy American Alpine Journal"
+   ]
+  },
+  {
+   "id": "ROUTE_RITACUBA_BLANCO_NORTH_RIDGE",
+   "name": "Nordgrat (alte Liste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ritacuba_Blanco",
+    "https://www.ii.uib.no/~petter/mountains/5000mtn/ritacuba.html"
+   ],
+   "ohne_linie": true,
+   "offen": "Keine Beschreibung eines Nordgrats gefunden. Jahr aus der alten Liste nicht belegt.",
+   "gesucht": [
+    "Ritacuba Blanco north ridge new route east face Cocuy American Alpine Journal",
+    "Ritacuba Blanco escalada pared este arista norte vía nueva primera ascensión 1946",
+    "Ritacuba Blanco ruta normal cara oeste ascenso cumbre Cocuy"
+   ]
+  },
+  {
+   "id": "MM_NEU_RITACUBA_BLANCO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Gletscher von Westen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Playitas",
+     "lat": 6.48788,
+     "lon": -72.32343,
+     "z": 4591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Gletscher",
+     "lat": 6.491,
+     "lon": -72.312,
+     "z": 4996,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 6.4925,
+     "lon": -72.306,
+     "z": 5035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher West",
+     "lat": 6.4935,
+     "lon": -72.3015,
+     "z": 5144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ritacuba Blanco",
+     "lat": 6.49456,
+     "lon": -72.29645,
+     "z": 5380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4591,
+     "bis_z": 4996,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ritacuba_Blanco"
+    },
+    {
+     "name": "Platten zum Eis",
+     "von_z": 4996,
+     "bis_z": 5035,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ritacuba_Blanco"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5035,
+     "bis_z": 5144,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ritacuba_Blanco"
+    },
+    {
+     "name": "Schlussgrat",
+     "von_z": 5144,
+     "bis_z": 5380,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ritacuba_Blanco"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ritacuba_Blanco",
+    "https://summitpost.org/glacier-route/160954"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "Ritacuba Blanco ruta normal cara oeste ascenso cumbre Cocuy"
+   ],
+   "gleich_wie": "ROUTE_RITACUBA_BLANCO_WEST_NORMAL_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_RITACUBA_BLANCO_ABSTIEG",
+   "name": "Abstieg nach Westen",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Playitas",
+     "lat": 6.48788,
+     "lon": -72.32343,
+     "z": 4591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Gletscher",
+     "lat": 6.491,
+     "lon": -72.312,
+     "z": 4996,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 6.4925,
+     "lon": -72.306,
+     "z": 5035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher West",
+     "lat": 6.4935,
+     "lon": -72.3015,
+     "z": 5144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ritacuba Blanco",
+     "lat": 6.49456,
+     "lon": -72.29645,
+     "z": 5380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück nach Playitas",
+     "von_z": 4591,
+     "bis_z": 4996,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53159"
+    },
+    {
+     "name": "Platten hinab",
+     "von_z": 4996,
+     "bis_z": 5035,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53159"
+    },
+    {
+     "name": "Gletscher hinab",
+     "von_z": 5035,
+     "bis_z": 5144,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53159"
+    },
+    {
+     "name": "Schlussgrat zurück",
+     "von_z": 5144,
+     "bis_z": 5380,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53159"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=53159",
+    "https://summitpost.org/glacier-route/160954"
+   ],
+   "offen": "Früh absteigen. Linie geschätzt.",
+   "gesucht": [
+    "Ritacuba Blanco ruta normal cara oeste ascenso cumbre Cocuy",
+    "Ritacuba Blanco escalada pared este arista norte vía nueva primera ascensión 1946",
+    "Ritacuba Blanco north ridge new route east face Cocuy American Alpine Journal"
+   ]
+  }
+ ]
+}

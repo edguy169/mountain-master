@@ -847,18 +847,18 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 128.1 Colombian Andes, Nevado del Huila (1 Ziele, 3 Einträge)
 
-- [ ] Nevado del Huila (5364 m), 3, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_HUILA.json`
+- [x] Nevado del Huila (5364 m), 3, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_HUILA.json`
 
 ### Stück 129.1 Colombian Andes, Nevado del Ruiz (2 Ziele, 4 Einträge)
 
-- [ ] Nevado del Ruiz (5321 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_RUIZ.json`
-- [ ] Nevado del Tolima (5215 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_TOLIMA.json`
+- [x] Nevado del Ruiz (5321 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_RUIZ.json`
+- [x] Nevado del Tolima (5215 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_TOLIMA.json`
 
 ### Stück 130.1 Colombian Andes, Ritacuba Blanco (3 Ziele, 6 Einträge)
 
-- [ ] Ritacuba Blanco (5380 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_RITACUBA_BLANCO.json`
-- [ ] Pan de Azúcar (5100 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_PAN_DE_AZUCAR.json`
-- [ ] Cóncavo (5200 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_CONCAVO.json`
+- [x] Ritacuba Blanco (5380 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_RITACUBA_BLANCO.json`
+- [x] Pan de Azúcar (5100 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_PAN_DE_AZUCAR.json`
+- [x] Cóncavo (5200 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_CONCAVO.json`
 
 ## Block M18 Südamerika 2 (Phase 2: 12 Stücke, 22 Ziele, 45 Einträge)
 

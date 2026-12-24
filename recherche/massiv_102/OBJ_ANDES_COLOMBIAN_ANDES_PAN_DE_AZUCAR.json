@@ -1,0 +1,782 @@
+{
+ "ziel": "OBJ_ANDES_COLOMBIAN_ANDES_PAN_DE_AZUCAR",
+ "name": "Pan de Azúcar",
+ "hoehe": 5100,
+ "lat": 6.36933,
+ "lon": -72.29535,
+ "gestein": [
+  {
+   "was": "Gletscherumgebung",
+   "gestein": "nicht gelesen",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/pan-de-az-car/152636"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pan de Azúcar",
+   "lat": 6.36933,
+   "lon": -72.29535,
+   "z": 5130,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Hotelito",
+   "lat": 6.36701,
+   "lon": -72.31796,
+   "z": 4284,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "scharte",
+   "name": "Paso de Bellavista",
+   "lat": 6.37691,
+   "lon": -72.29157,
+   "z": 4780,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Aus der Karte. Die Koordinate der Massivliste (6.41306) liegt beim Concavito, hier steht der Gipfel aus der Karte.",
+ "bemerkung_fehlend": "Die Höhenangaben schwanken zwischen 5100 und 5250 m.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_PAN_DE_AZCAR_NORMAL_GLACIER_ROUTE",
+   "name": "Normalweg von Westen über den Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": [
+    "Anton Lanpel"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hotelito",
+     "lat": 6.36701,
+     "lon": -72.31796,
+     "z": 4284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Campamento Lagunillas",
+     "lat": 6.37,
+     "lon": -72.309,
+     "z": 4762,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 6.3735,
+     "lon": -72.304,
+     "z": 4852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Spalte",
+     "lat": 6.3715,
+     "lon": -72.299,
+     "z": 5059,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pan de Azúcar",
+     "lat": 6.36933,
+     "lon": -72.29535,
+     "z": 5130,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Lager",
+     "von_z": 4284,
+     "bis_z": 4762,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    },
+    {
+     "name": "Platten und Geröll zum Eis",
+     "von_z": 4762,
+     "bis_z": 4852,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4852,
+     "bis_z": 5059,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    },
+    {
+     "name": "Schlussgrat, rechts halten",
+     "von_z": 5059,
+     "bis_z": 5130,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/pan-de-az-car/152636",
+    "https://climbingcolombia.blogspot.com/2012/04/pan-de-azucar-normal-route-to-get-to.html"
+   ],
+   "offen": "Jahr gilt für die erste Besteigung. Der Name des zweiten Bergsteigers war nicht zu lesen. Linie geschätzt.",
+   "gesucht": [
+    "Pan de Azúcar Cocuy ruta ascenso cumbre glaciar Púlpito del Diablo",
+    "Pan de Azúcar El Cocuy ruta normal Hotelito glaciar cumbre pared este vía",
+    "Pan de Azucar Sierra Nevada del Cocuy first ascent east face route climbing"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PAN_DE_AZUCAR_NORD_BELLAVISTA",
+   "name": "Von Norden über den Paso de Bellavista",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Grande de la Sierra",
+     "lat": 6.399,
+     "lon": -72.3025,
+     "z": 4503,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne",
+     "lat": 6.388,
+     "lon": -72.296,
+     "z": 4523,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paso de Bellavista",
+     "lat": 6.37691,
+     "lon": -72.29157,
+     "z": 4754,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": 6.3725,
+     "lon": -72.294,
+     "z": 5023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pan de Azúcar",
+     "lat": 6.36933,
+     "lon": -72.29535,
+     "z": 5130,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne",
+     "von_z": 4503,
+     "bis_z": 4523,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    },
+    {
+     "name": "Aufstieg zum Pass",
+     "von_z": 4523,
+     "bis_z": 4754,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    },
+    {
+     "name": "Gletscher mit großen Spalten",
+     "von_z": 4754,
+     "bis_z": 5023,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    },
+    {
+     "name": "Nordseite zum Gipfel",
+     "von_z": 5023,
+     "bis_z": 5130,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/pan-de-az-car/152636",
+    "https://www.summitpost.org/pulpito-del-diablo-normal/176270"
+   ],
+   "offen": "Linie geschätzt.",
+   "gesucht": [
+    "Pan de Azúcar Cocuy ruta ascenso cumbre glaciar Púlpito del Diablo",
+    "Pan de Azucar Sierra Nevada del Cocuy first ascent east face route climbing",
+    "Pan de Azúcar El Cocuy ruta normal Hotelito glaciar cumbre pared este vía"
+   ]
+  },
+  {
+   "id": "MM_NEU_PAN_DE_AZUCAR_PARA_QUE_TE_ENAMORES",
+   "name": "Para Que Te Enamores (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "erstbegeher": [
+    "Felipe Guarderas",
+    "Nicolas Navarrete",
+    "Roberto Morales"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ost",
+     "lat": 6.3695,
+     "lon": -72.2925,
+     "z": 4841,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand unten",
+     "lat": 6.3695,
+     "lon": -72.2933,
+     "z": 5013,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand oben",
+     "lat": 6.3694,
+     "lon": -72.2942,
+     "z": 5106,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pan de Azúcar",
+     "lat": 6.36933,
+     "lon": -72.29535,
+     "z": 5130,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand unten",
+     "von_z": 4841,
+     "bis_z": 5013,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212729"
+    },
+    {
+     "name": "Wand Mitte",
+     "von_z": 5013,
+     "bis_z": 5106,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212729"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5106,
+     "bis_z": 5130,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212729"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212729"
+   ],
+   "offen": "Januar 2014. Schwierigkeit nicht sicher gelesen. Linie geschätzt.",
+   "gesucht": [
+    "Pan de Azucar Sierra Nevada del Cocuy first ascent east face route climbing",
+    "Pan de Azúcar El Cocuy ruta normal Hotelito glaciar cumbre pared este vía"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PAN_DE_AZUCAR_POLNISCHE_ROUTE",
+   "name": "Polnische Route (etwa 500 m)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA IV bis V",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198120603"
+   ],
+   "ohne_linie": true,
+   "offen": "Der Bericht von 1981 nennt sie, der Verlauf war abgeschnitten.",
+   "gesucht": [
+    "Pan de Azucar Sierra Nevada del Cocuy first ascent east face route climbing",
+    "Pan de Azúcar El Cocuy ruta normal Hotelito glaciar cumbre pared este vía"
+   ]
+  },
+  {
+   "id": "ROUTE_PAN_DE_AZCAR_EAST_FACE_RIDGE_ROUTE",
+   "name": "Ostwand und Grat (alte Liste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/pan-de-az-car/152636",
+    "https://publications.americanalpineclub.org/articles/13201212729"
+   ],
+   "ohne_linie": true,
+   "offen": "Keine eigene Beschreibung gefunden. Jahr aus der alten Liste nicht belegt.",
+   "gesucht": [
+    "Pan de Azucar Sierra Nevada del Cocuy first ascent east face route climbing",
+    "Pan de Azúcar El Cocuy ruta normal Hotelito glaciar cumbre pared este vía",
+    "Pan de Azúcar Cocuy ruta ascenso cumbre glaciar Púlpito del Diablo"
+   ]
+  },
+  {
+   "id": "MM_NEU_PAN_DE_AZUCAR_OSTSEITE_GLETSCHER",
+   "name": "Gipfelanstieg über die Ostseite des Gletschers",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/pan-de-az-car/climbers-log/152636"
+   ],
+   "ohne_linie": true,
+   "offen": "In Tourenberichten erwähnt, Verlauf nicht beschrieben.",
+   "gesucht": [
+    "Pan de Azúcar El Cocuy ruta normal Hotelito glaciar cumbre pared este vía"
+   ]
+  },
+  {
+   "id": "MM_NEU_PAN_DE_AZUCAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (von Westen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": [
+    "Anton Lanpel"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hotelito",
+     "lat": 6.36701,
+     "lon": -72.31796,
+     "z": 4284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Campamento Lagunillas",
+     "lat": 6.37,
+     "lon": -72.309,
+     "z": 4762,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 6.3735,
+     "lon": -72.304,
+     "z": 4852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Spalte",
+     "lat": 6.3715,
+     "lon": -72.299,
+     "z": 5059,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pan de Azúcar",
+     "lat": 6.36933,
+     "lon": -72.29535,
+     "z": 5130,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Lager",
+     "von_z": 4284,
+     "bis_z": 4762,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    },
+    {
+     "name": "Platten und Geröll zum Eis",
+     "von_z": 4762,
+     "bis_z": 4852,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4852,
+     "bis_z": 5059,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    },
+    {
+     "name": "Schlussgrat, rechts halten",
+     "von_z": 5059,
+     "bis_z": 5130,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pan-de-az-car/152636"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/pan-de-az-car/152636",
+    "https://climbingcolombia.blogspot.com/2012/04/pan-de-azucar-normal-route-to-get-to.html"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "Pan de Azúcar El Cocuy ruta normal Hotelito glaciar cumbre pared este vía"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_PAN_DE_AZCAR_NORMAL_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_PAN_DE_AZUCAR_ABSTIEG",
+   "name": "Abstieg nach Westen",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hotelito",
+     "lat": 6.36701,
+     "lon": -72.31796,
+     "z": 4284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Campamento Lagunillas",
+     "lat": 6.37,
+     "lon": -72.309,
+     "z": 4762,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 6.3735,
+     "lon": -72.304,
+     "z": 4852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Spalte",
+     "lat": 6.3715,
+     "lon": -72.299,
+     "z": 5059,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pan de Azúcar",
+     "lat": 6.36933,
+     "lon": -72.29535,
+     "z": 5130,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zurück",
+     "von_z": 4284,
+     "bis_z": 4762,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climbingcolombia.blogspot.com/2012/04/pan-de-azucar-normal-route-to-get-to.html"
+    },
+    {
+     "name": "Geröll hinab",
+     "von_z": 4762,
+     "bis_z": 4852,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climbingcolombia.blogspot.com/2012/04/pan-de-azucar-normal-route-to-get-to.html"
+    },
+    {
+     "name": "Gletscher hinab",
+     "von_z": 4852,
+     "bis_z": 5059,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbingcolombia.blogspot.com/2012/04/pan-de-azucar-normal-route-to-get-to.html"
+    },
+    {
+     "name": "Grat zurück",
+     "von_z": 5059,
+     "bis_z": 5130,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://climbingcolombia.blogspot.com/2012/04/pan-de-azucar-normal-route-to-get-to.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbingcolombia.blogspot.com/2012/04/pan-de-azucar-normal-route-to-get-to.html"
+   ],
+   "offen": "Bei Wolken schwer zu finden. Linie geschätzt.",
+   "gesucht": [
+    "Pan de Azúcar El Cocuy ruta normal Hotelito glaciar cumbre pared este vía",
+    "Pan de Azúcar Cocuy ruta ascenso cumbre glaciar Púlpito del Diablo",
+    "Pan de Azucar Sierra Nevada del Cocuy first ascent east face route climbing"
+   ]
+  }
+ ]
+}

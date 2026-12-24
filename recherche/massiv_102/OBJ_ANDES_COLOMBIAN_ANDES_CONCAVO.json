@@ -1,0 +1,715 @@
+{
+ "ziel": "OBJ_ANDES_COLOMBIAN_ANDES_CONCAVO",
+ "name": "Cóncavo",
+ "hoehe": 5200,
+ "lat": 6.40971,
+ "lon": -72.28148,
+ "gestein": [
+  {
+   "was": "Gletscherumgebung",
+   "gestein": "nicht gelesen",
+   "fest": "normal",
+   "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Cóncavo",
+   "lat": 6.40971,
+   "lon": -72.28148,
+   "z": 5200,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "see",
+   "name": "Laguna Grande de la Sierra",
+   "lat": 6.401,
+   "lon": -72.3,
+   "z": 4533,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+  }
+ ],
+ "bemerkung_orte": "Gipfel aus der Karte. Die Koordinate der Massivliste (6.44111) liegt beim San Pablín, hier steht der Gipfel aus der Karte.",
+ "bemerkung_fehlend": "Die Höhenangaben schwanken zwischen 5165 und 5260 m.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_CONCAVO_HISTORIC_NORMAL_RIDGE",
+   "name": "Normalweg von der Laguna Grande über den Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Grande de la Sierra",
+     "lat": 6.401,
+     "lon": -72.3,
+     "z": 4533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 6.405,
+     "lon": -72.291,
+     "z": 4658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher Mitte",
+     "lat": 6.407,
+     "lon": -72.287,
+     "z": 4915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Hang",
+     "lat": 6.4085,
+     "lon": -72.2835,
+     "z": 4975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cóncavo",
+     "lat": 6.40971,
+     "lon": -72.28148,
+     "z": 5200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen",
+     "von_z": 4533,
+     "bis_z": 4658,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4658,
+     "bis_z": 4915,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "von_z": 4915,
+     "bis_z": 4975,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4975,
+     "bis_z": 5200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html",
+    "https://summitpost.org/el-c-ncavo-cerro-c-ncavo/152554"
+   ],
+   "offen": "Jahr aus der alten Liste nicht belegt. Linie geschätzt.",
+   "gesucht": [
+    "Cóncavo Cocuy nevado ruta ascenso cumbre escalada",
+    "El Cóncavo summitpost glacier direct normal route north face Laguna Grande de la Sierra",
+    "Concavo peak Sierra Nevada del Cocuy first ascent new route face American Alpine Journal"
+   ]
+  },
+  {
+   "id": "MM_NEU_CONCAVO_NORDWAND_POLEN",
+   "name": "Rechter Teil der Nordwand (polnische Route)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Naszynski",
+    "Nowacki"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA III bis IV, etwa 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 6.4165,
+     "lon": -72.2825,
+     "z": 4660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Wandteil unten",
+     "lat": 6.4135,
+     "lon": -72.283,
+     "z": 4840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Wandteil oben",
+     "lat": 6.4115,
+     "lon": -72.2822,
+     "z": 5034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cóncavo",
+     "lat": 6.40971,
+     "lon": -72.28148,
+     "z": 5200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand unten",
+     "von_z": 4660,
+     "bis_z": 4840,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120603"
+    },
+    {
+     "name": "Wand Mitte",
+     "von_z": 4840,
+     "bis_z": 5034,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120603"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5034,
+     "bis_z": 5200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120603"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198120603"
+   ],
+   "offen": "16. Februar, Jahr nicht gelesen, Bericht in der Ausgabe 1981. Linie geschätzt.",
+   "gesucht": [
+    "Concavo peak Sierra Nevada del Cocuy first ascent new route face American Alpine Journal",
+    "El Cóncavo summitpost glacier direct normal route north face Laguna Grande de la Sierra",
+    "Cóncavo Cocuy nevado ruta ascenso cumbre escalada"
+   ]
+  },
+  {
+   "id": "MM_NEU_CONCAVO_GLETSCHER_DIREKT",
+   "name": "Direkt über den Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Grande de la Sierra",
+     "lat": 6.401,
+     "lon": -72.3,
+     "z": 4533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 6.405,
+     "lon": -72.291,
+     "z": 4658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direkter Gletscher",
+     "lat": 6.4085,
+     "lon": -72.2865,
+     "z": 4921,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cóncavo",
+     "lat": 6.40971,
+     "lon": -72.28148,
+     "z": 5200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen",
+     "von_z": 4533,
+     "bis_z": 4658,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/el-c-ncavo/climbers-log/152554"
+    },
+    {
+     "name": "Spaltenzone",
+     "von_z": 4658,
+     "bis_z": 4921,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/el-c-ncavo/climbers-log/152554"
+    },
+    {
+     "name": "Steiler Schlusshang",
+     "von_z": 4921,
+     "bis_z": 5200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/el-c-ncavo/climbers-log/152554"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/el-c-ncavo/climbers-log/152554"
+   ],
+   "offen": "In einem Tourenbericht vom Februar 2006 als direktere Linie beschrieben. Linie geschätzt.",
+   "gesucht": [
+    "El Cóncavo summitpost glacier direct normal route north face Laguna Grande de la Sierra",
+    "Cóncavo Cocuy nevado ruta ascenso cumbre escalada"
+   ]
+  },
+  {
+   "id": "MM_NEU_CONCAVO_CONSPIRACION_ECUATORIANA",
+   "name": "Conspiración Ecuatoriana",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "erstbegeher": [
+    "Felipe Guarderas",
+    "Nicolas Navarrete",
+    "Roberto Morales"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212729"
+   ],
+   "ohne_linie": true,
+   "offen": "Jahr 2014. Wand und Verlauf nicht sicher gelesen.",
+   "gesucht": [
+    "Concavo peak Sierra Nevada del Cocuy first ascent new route face American Alpine Journal"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CONCAVO_TECHNICAL_FACE_ROUTE",
+   "name": "Technische Wandroute (alte Liste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/el-c-ncavo-cerro-c-ncavo/152554",
+    "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+   ],
+   "ohne_linie": true,
+   "offen": "Keine Route dieser Art zugeordnet. Jahr aus der alten Liste nicht belegt.",
+   "gesucht": [
+    "Concavo peak Sierra Nevada del Cocuy first ascent new route face American Alpine Journal",
+    "El Cóncavo summitpost glacier direct normal route north face Laguna Grande de la Sierra",
+    "Cóncavo Cocuy nevado ruta ascenso cumbre escalada"
+   ]
+  },
+  {
+   "id": "MM_NEU_CONCAVO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Grande de la Sierra",
+     "lat": 6.401,
+     "lon": -72.3,
+     "z": 4533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 6.405,
+     "lon": -72.291,
+     "z": 4658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher Mitte",
+     "lat": 6.407,
+     "lon": -72.287,
+     "z": 4915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Hang",
+     "lat": 6.4085,
+     "lon": -72.2835,
+     "z": 4975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cóncavo",
+     "lat": 6.40971,
+     "lon": -72.28148,
+     "z": 5200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen",
+     "von_z": 4533,
+     "bis_z": 4658,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4658,
+     "bis_z": 4915,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "von_z": 4915,
+     "bis_z": 4975,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4975,
+     "bis_z": 5200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html",
+    "https://summitpost.org/el-c-ncavo-cerro-c-ncavo/152554"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "El Cóncavo summitpost glacier direct normal route north face Laguna Grande de la Sierra"
+   ],
+   "gleich_wie": "ROUTE_CONCAVO_HISTORIC_NORMAL_RIDGE"
+  },
+  {
+   "id": "MM_NEU_CONCAVO_ABSTIEG",
+   "name": "Abstieg zur Laguna Grande",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Grande de la Sierra",
+     "lat": 6.401,
+     "lon": -72.3,
+     "z": 4533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand",
+     "lat": 6.405,
+     "lon": -72.291,
+     "z": 4658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher Mitte",
+     "lat": 6.407,
+     "lon": -72.287,
+     "z": 4915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Hang",
+     "lat": 6.4085,
+     "lon": -72.2835,
+     "z": 4975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cóncavo",
+     "lat": 6.40971,
+     "lon": -72.28148,
+     "z": 5200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen hinab",
+     "von_z": 4533,
+     "bis_z": 4658,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    },
+    {
+     "name": "Unterer Gletscher hinab",
+     "von_z": 4658,
+     "bis_z": 4915,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    },
+    {
+     "name": "Oberer Gletscher hinab",
+     "von_z": 4915,
+     "bis_z": 4975,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    },
+    {
+     "name": "Vom Gipfel",
+     "von_z": 4975,
+     "bis_z": 5200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/5000mtn/concavo.html"
+   ],
+   "offen": "Früh absteigen. Linie geschätzt.",
+   "gesucht": [
+    "El Cóncavo summitpost glacier direct normal route north face Laguna Grande de la Sierra",
+    "Cóncavo Cocuy nevado ruta ascenso cumbre escalada",
+    "Concavo peak Sierra Nevada del Cocuy first ascent new route face American Alpine Journal"
+   ]
+  }
+ ]
+}

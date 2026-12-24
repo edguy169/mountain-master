@@ -1,0 +1,517 @@
+{
+ "ziel": "OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_RUIZ",
+ "name": "Nevado del Ruiz",
+ "hoehe": 5321,
+ "lat": 4.8926,
+ "lon": -75.3238,
+ "gestein": [
+  {
+   "was": "Berg allgemein",
+   "gestein": "Vulkangestein",
+   "fest": "brüchig",
+   "quelle": "https://wikiwand.com/en/Nevado_del_Ruiz"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Nevado del Ruiz",
+   "lat": 4.8926,
+   "lon": -75.3238,
+   "z": 5321,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "El Refugio",
+   "lat": 4.89804,
+   "lon": -75.33935,
+   "z": 4797,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Arenales",
+   "lat": 4.9193,
+   "lon": -75.3548,
+   "z": 4264,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Aus der Karte.",
+ "bemerkung_fehlend": "Aktiver Vulkan.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_NEVADO_DEL_RUIZ_LAS_BRISAS_NORMAL_ROUTE",
+   "name": "Normalweg über die Westhänge (Zugang Las Brisas)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": [
+    "W. Cunet",
+    "Augusto Gansser"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "El Refugio",
+     "lat": 4.89804,
+     "lon": -75.33935,
+     "z": 4797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang unten",
+     "lat": 4.896,
+     "lon": -75.334,
+     "z": 4896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang oben",
+     "lat": 4.8942,
+     "lon": -75.3285,
+     "z": 5187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado del Ruiz",
+     "lat": 4.8926,
+     "lon": -75.3238,
+     "z": 5321,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandhang",
+     "von_z": 4797,
+     "bis_z": 4896,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-slopes/161296"
+    },
+    {
+     "name": "Schneehang",
+     "von_z": 4896,
+     "bis_z": 5187,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-slopes/161296"
+    },
+    {
+     "name": "Zum Kraterrand",
+     "von_z": 5187,
+     "bis_z": 5321,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-slopes/161296"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/west-slopes/161296",
+    "https://www.summitpost.org/nevado-del-ruiz/150388",
+    "https://wikiwand.com/en/Nevado_del_Ruiz"
+   ],
+   "offen": "Jahr gilt für die Erstbesteigung, damals teils mit Ski. Gipfel wegen Vulkantätigkeit meist gesperrt. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Ruiz escalada ruta Las Brisas cumbre Arenas primera ascensión 1936",
+    "Nevado del Ruiz climbing route west slopes Arenales Brisas glacier summit description",
+    "Nevado del Ruiz glaciar Arenales ruta ascenso cumbre andinismo"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NEVADO_DEL_RUIZ_ARENALES_GLACIER_ROUTE",
+   "name": "Gletscherroute von Norden ab Arenales",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Arenales",
+     "lat": 4.9193,
+     "lon": -75.3548,
+     "z": 4264,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Valle de las Tumbas",
+     "lat": 4.912,
+     "lon": -75.342,
+     "z": 4604,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordhang unten",
+     "lat": 4.904,
+     "lon": -75.333,
+     "z": 4786,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordhang oben",
+     "lat": 4.897,
+     "lon": -75.327,
+     "z": 5205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado del Ruiz",
+     "lat": 4.8926,
+     "lon": -75.3238,
+     "z": 5321,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrweg und Geröll",
+     "von_z": 4264,
+     "bis_z": 4604,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nevado-del-ruiz/150388"
+    },
+    {
+     "name": "Geröll zum Eis",
+     "von_z": 4604,
+     "bis_z": 4786,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nevado-del-ruiz/150388"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4786,
+     "bis_z": 5205,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nevado-del-ruiz/150388"
+    },
+    {
+     "name": "Zum Kraterrand",
+     "von_z": 5205,
+     "bis_z": 5321,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nevado-del-ruiz/150388"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/nevado-del-ruiz/150388",
+    "https://www.elespectador.com/turismo/como-subir-al-nevado-del-ruiz-en-carro-claves-ruta-y-que-comer-desde-murillo/"
+   ],
+   "offen": "Eine Quelle nennt nur, dass auch die Nordseite leicht geht. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Ruiz glaciar Arenales ruta ascenso cumbre andinismo",
+    "Nevado del Ruiz climbing route west slopes Arenales Brisas glacier summit description",
+    "Nevado del Ruiz escalada ruta Las Brisas cumbre Arenas primera ascensión 1936"
+   ]
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_RUIZ_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westhänge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": [
+    "W. Cunet",
+    "Augusto Gansser"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "El Refugio",
+     "lat": 4.89804,
+     "lon": -75.33935,
+     "z": 4797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang unten",
+     "lat": 4.896,
+     "lon": -75.334,
+     "z": 4896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang oben",
+     "lat": 4.8942,
+     "lon": -75.3285,
+     "z": 5187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado del Ruiz",
+     "lat": 4.8926,
+     "lon": -75.3238,
+     "z": 5321,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandhang",
+     "von_z": 4797,
+     "bis_z": 4896,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-slopes/161296"
+    },
+    {
+     "name": "Schneehang",
+     "von_z": 4896,
+     "bis_z": 5187,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-slopes/161296"
+    },
+    {
+     "name": "Zum Kraterrand",
+     "von_z": 5187,
+     "bis_z": 5321,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-slopes/161296"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/west-slopes/161296",
+    "https://www.summitpost.org/nevado-del-ruiz/150388"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "Nevado del Ruiz climbing route west slopes Arenales Brisas glacier summit description"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NEVADO_DEL_RUIZ_LAS_BRISAS_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_RUIZ_ABSTIEG",
+   "name": "Abstieg über die Westhänge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "El Refugio",
+     "lat": 4.89804,
+     "lon": -75.33935,
+     "z": 4797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang unten",
+     "lat": 4.896,
+     "lon": -75.334,
+     "z": 4896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang oben",
+     "lat": 4.8942,
+     "lon": -75.3285,
+     "z": 5187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado del Ruiz",
+     "lat": 4.8926,
+     "lon": -75.3238,
+     "z": 5321,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandhang hinab",
+     "von_z": 4797,
+     "bis_z": 4896,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-slopes/161296"
+    },
+    {
+     "name": "Schneehang hinab",
+     "von_z": 4896,
+     "bis_z": 5187,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-slopes/161296"
+    },
+    {
+     "name": "Vom Kraterrand",
+     "von_z": 5187,
+     "bis_z": 5321,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-slopes/161296"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/west-slopes/161296"
+   ],
+   "offen": "Früh absteigen. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Ruiz climbing route west slopes Arenales Brisas glacier summit description",
+    "Nevado del Ruiz escalada ruta Las Brisas cumbre Arenas primera ascensión 1936",
+    "Nevado del Ruiz glaciar Arenales ruta ascenso cumbre andinismo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1094 @@
+{
+ "ziel": "OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_HUILA",
+ "name": "Nevado del Huila",
+ "hoehe": 5364,
+ "lat": 2.92314,
+ "lon": -76.0278,
+ "gestein": [
+  {
+   "was": "Berg allgemein",
+   "gestein": "Vulkangestein",
+   "fest": "brüchig",
+   "quelle": "https://www2.sgc.gov.co/sgc/volcanes/VolcanNevadoHuila/Paginas/generalidades.aspx"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Pico Central",
+   "lat": 2.92314,
+   "lon": -76.0278,
+   "z": 5364,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pico Norte",
+   "lat": 2.94116,
+   "lon": -76.02912,
+   "z": 5354,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pico Sur",
+   "lat": 2.90838,
+   "lon": -76.0286,
+   "z": 5085,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Marte",
+   "lat": 2.89587,
+   "lon": -76.03471,
+   "z": 4560,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Lager aus der Karte.",
+ "bemerkung_fehlend": "Der Vulkan ist seit 2007 stark verändert.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_NEVADO_DEL_HUILA_CENTRAL_SUMMIT_ROUTE",
+   "name": "Alter Normalweg über die Westhänge zum Pico Central",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1944,
+   "erstbegeher": [
+    "Erwin Krauss"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Westseite",
+     "lat": 2.9225,
+     "lon": -76.046,
+     "z": 4526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand West",
+     "lat": 2.9225,
+     "lon": -76.0395,
+     "z": 4715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang",
+     "lat": 2.923,
+     "lon": -76.034,
+     "z": 5052,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Hang",
+     "lat": 2.9231,
+     "lon": -76.0305,
+     "z": 5263,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pico Central",
+     "lat": 2.92314,
+     "lon": -76.0278,
+     "z": 5364,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscher",
+     "von_z": 4526,
+     "bis_z": 4715,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Unterer Westhang",
+     "von_z": 4715,
+     "bis_z": 5052,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Oberer Westhang",
+     "von_z": 5052,
+     "bis_z": 5263,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 5263,
+     "bis_z": 5364,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp",
+    "https://peakbook.org/peakbook-element/73192/Nevado+del+Huila.html"
+   ],
+   "offen": "Jahr und Name gelten für die erste Besteigung des Berges. Die Ausbrüche 2007 und 2008 haben diesen Weg zerstört. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Huila pico central cumbre sur primera ascensión ruta",
+    "Colombia Nevado del Huila first ascent climbing route glacier American Alpine Journal",
+    "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NEVADO_DEL_HUILA_NORTH_SUMMIT_NORMAL_ROUTE",
+   "name": "Normalweg zum Pico Norte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Nordwest",
+     "lat": 2.94172,
+     "lon": -76.04636,
+     "z": 4449,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand Nord",
+     "lat": 2.9415,
+     "lon": -76.0385,
+     "z": 4692,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwesthang",
+     "lat": 2.9413,
+     "lon": -76.034,
+     "z": 4942,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Nordgipfel",
+     "lat": 2.9412,
+     "lon": -76.031,
+     "z": 5134,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pico Norte",
+     "lat": 2.94116,
+     "lon": -76.02912,
+     "z": 5354,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4449,
+     "bis_z": 4692,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4692,
+     "bis_z": 4942,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Firnhang",
+     "von_z": 4942,
+     "bis_z": 5134,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5134,
+     "bis_z": 5354,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp",
+    "https://www.wikiloc.com/trails/mountaineering/colombia"
+   ],
+   "offen": "Erstbegeher nicht gelesen. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Huila ascenso cumbre norte ruta normal escalada",
+    "Colombia Nevado del Huila first ascent climbing route glacier American Alpine Journal",
+    "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
+   ]
+  },
+  {
+   "id": "ROUTE_NEVADO_DEL_HUILA_SOUTH_SUMMIT_ROUTE",
+   "name": "Route zum Pico Sur",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campamento Marte",
+     "lat": 2.89587,
+     "lon": -76.03471,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand Süd",
+     "lat": 2.901,
+     "lon": -76.0325,
+     "z": 4691,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke",
+     "lat": 2.9055,
+     "lon": -76.03,
+     "z": 4973,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pico Sur",
+     "lat": 2.90838,
+     "lon": -76.0286,
+     "z": 5085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4560,
+     "bis_z": 4691,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197647802"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4691,
+     "bis_z": 4973,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197647802"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4973,
+     "bis_z": 5085,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197647802"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197647802",
+    "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+   ],
+   "offen": "Erste Besteigung Ende Dezember 1975 durch die polnische Expedition Andes-75, Namen der Gipfelmannschaft nicht genannt. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Huila pico central cumbre sur primera ascensión ruta",
+    "Colombia Nevado del Huila first ascent climbing route glacier American Alpine Journal",
+    "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_HUILA_WESTWAND_NORDGIPFEL",
+   "name": "Westwand des Pico Norte (polnische Route)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Nowacki",
+    "Olszewski"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA III, etwa 1000 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß West unter dem Nordgipfel",
+     "lat": 2.9412,
+     "lon": -76.0385,
+     "z": 4694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand unten",
+     "lat": 2.9413,
+     "lon": -76.0345,
+     "z": 4907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand oben",
+     "lat": 2.9412,
+     "lon": -76.0315,
+     "z": 5113,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pico Norte",
+     "lat": 2.94116,
+     "lon": -76.02912,
+     "z": 5354,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand unten",
+     "von_z": 4694,
+     "bis_z": 4907,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120603"
+    },
+    {
+     "name": "Wand Mitte",
+     "von_z": 4907,
+     "bis_z": 5113,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120603"
+    },
+    {
+     "name": "Wand oben",
+     "von_z": 5113,
+     "bis_z": 5354,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198120603"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198120603"
+   ],
+   "offen": "24. März, Jahr nicht gelesen, Bericht in der Ausgabe 1981. Linie geschätzt.",
+   "gesucht": [
+    "Colombia Nevado del Huila first ascent climbing route glacier American Alpine Journal",
+    "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
+   ]
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_HUILA_ACHICUE",
+   "name": "Achicué (Südostseite zum Pico Sur)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Alejandro Sánchez",
+    "Carlos Higuera",
+    "David Martínez",
+    "José Cano"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, 60 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Zustieg Südost",
+     "lat": 2.9,
+     "lon": -76.018,
+     "z": 4393,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsbänder",
+     "lat": 2.9045,
+     "lon": -76.0225,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher Südost",
+     "lat": 2.907,
+     "lon": -76.0255,
+     "z": 4851,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pico Sur",
+     "lat": 2.90838,
+     "lon": -76.0286,
+     "z": 5085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsbänder",
+     "von_z": 4393,
+     "bis_z": 4650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213151.pdf"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4650,
+     "bis_z": 4851,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213151.pdf"
+    },
+    {
+     "name": "Gipfel",
+     "von_z": 4851,
+     "bis_z": 5085,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213151.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201213151.pdf"
+   ],
+   "offen": "Jahr nicht sicher gelesen. Ein weiterer Name steht abgeschnitten davor. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Huila pico central cumbre sur primera ascensión ruta",
+    "Colombia Nevado del Huila first ascent climbing route glacier American Alpine Journal",
+    "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_HUILA_LA_CRESTA",
+   "name": "La Cresta, erste Besteigung",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": [
+    "Sergio Gaviria"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198217301"
+   ],
+   "ohne_linie": true,
+   "offen": "Nebengipfel, mit zwei Spaniern. Weg nicht beschrieben.",
+   "gesucht": [
+    "Colombia Nevado del Huila first ascent climbing route glacier American Alpine Journal",
+    "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_HUILA_ALLE_GIPFEL",
+   "name": "Überschreitung aller vier Gipfel von Nord nach Süd",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Alex Torres",
+    "Luis Silva",
+    "Thomas Palmer",
+    "Timothée Callec"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Start Nordgipfel Flanke",
+     "lat": 2.9412,
+     "lon": -76.033,
+     "z": 5009,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico Norte",
+     "lat": 2.94116,
+     "lon": -76.02912,
+     "z": 5354,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "La Cresta",
+     "lat": 2.93508,
+     "lon": -76.02739,
+     "z": 5284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico Central",
+     "lat": 2.92314,
+     "lon": -76.0278,
+     "z": 5364,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pico Sur",
+     "lat": 2.90838,
+     "lon": -76.0286,
+     "z": 5085,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Nordgipfel",
+     "von_z": 5009,
+     "bis_z": 5354,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.redbull.com/gb-en/worlds-first-ascent-of-colombias-volcano-huila-thomas-palmer"
+    },
+    {
+     "name": "Grat zur Cresta",
+     "von_z": 5354,
+     "bis_z": 5284,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.redbull.com/gb-en/worlds-first-ascent-of-colombias-volcano-huila-thomas-palmer"
+    },
+    {
+     "name": "Grat zum Zentralgipfel",
+     "von_z": 5284,
+     "bis_z": 5364,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.redbull.com/gb-en/worlds-first-ascent-of-colombias-volcano-huila-thomas-palmer"
+    },
+    {
+     "name": "Grat hinab zum Südgipfel",
+     "von_z": 5364,
+     "bis_z": 5085,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.redbull.com/gb-en/worlds-first-ascent-of-colombias-volcano-huila-thomas-palmer"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.redbull.com/gb-en/worlds-first-ascent-of-colombias-volcano-huila-thomas-palmer",
+    "https://www.las2orillas.co/?p=545056"
+   ],
+   "offen": "13. und 14. Februar in 39 Stunden, Jahr nicht gelesen. Am Ende geht es runter zum niedrigeren Südgipfel. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Huila rutas pico norte pico central pico sur ascenso normal",
+    "Nevado del Huila pico central cumbre sur primera ascensión ruta",
+    "Colombia Nevado del Huila first ascent climbing route glacier American Alpine Journal"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_HUILA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (alter Westweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1944,
+   "erstbegeher": [
+    "Erwin Krauss"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Westseite",
+     "lat": 2.9225,
+     "lon": -76.046,
+     "z": 4526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand West",
+     "lat": 2.9225,
+     "lon": -76.0395,
+     "z": 4715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang",
+     "lat": 2.923,
+     "lon": -76.034,
+     "z": 5052,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Hang",
+     "lat": 2.9231,
+     "lon": -76.0305,
+     "z": 5263,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pico Central",
+     "lat": 2.92314,
+     "lon": -76.0278,
+     "z": 5364,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscher",
+     "von_z": 4526,
+     "bis_z": 4715,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Unterer Westhang",
+     "von_z": 4715,
+     "bis_z": 5052,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Oberer Westhang",
+     "von_z": 5052,
+     "bis_z": 5263,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 5263,
+     "bis_z": 5364,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+   ],
+   "offen": "Gleich wie der alte Weg. Seit den Ausbrüchen wahrscheinlich nicht begangen.",
+   "gesucht": [
+    "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NEVADO_DEL_HUILA_CENTRAL_SUMMIT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_HUILA_ABSTIEG",
+   "name": "Abstieg über die Westhänge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Westseite",
+     "lat": 2.9225,
+     "lon": -76.046,
+     "z": 4526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand West",
+     "lat": 2.9225,
+     "lon": -76.0395,
+     "z": 4715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang",
+     "lat": 2.923,
+     "lon": -76.034,
+     "z": 5052,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Hang",
+     "lat": 2.9231,
+     "lon": -76.0305,
+     "z": 5263,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pico Central",
+     "lat": 2.92314,
+     "lon": -76.0278,
+     "z": 5364,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück zum Lager",
+     "von_z": 4526,
+     "bis_z": 4715,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Unterer Hang hinab",
+     "von_z": 4715,
+     "bis_z": 5052,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Oberer Hang hinab",
+     "von_z": 5052,
+     "bis_z": 5263,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    },
+    {
+     "name": "Vom Gipfel",
+     "von_z": 5263,
+     "bis_z": 5364,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://andes.org.uk/peak-info-5000/huila-colombia-info.asp",
+    "https://peakbook.org/peakbook-element/73192/Nevado+del+Huila.html"
+   ],
+   "offen": "Früh absteigen. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Huila ascenso cumbre norte ruta normal escalada",
+    "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
+   ]
+  }
+ ]
+}

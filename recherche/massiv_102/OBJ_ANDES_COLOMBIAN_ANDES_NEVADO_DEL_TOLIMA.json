@@ -1,0 +1,862 @@
+{
+ "ziel": "OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_TOLIMA",
+ "name": "Nevado del Tolima",
+ "hoehe": 5215,
+ "lat": 4.65881,
+ "lon": -75.32963,
+ "gestein": [
+  {
+   "was": "Berg allgemein",
+   "gestein": "Vulkangestein",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/nevado-del-tolima/151156"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Nevado del Tolima",
+   "lat": 4.65881,
+   "lon": -75.32963,
+   "z": 5215,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Las Latas",
+   "lat": 4.64774,
+   "lon": -75.32665,
+   "z": 4586,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Arenales",
+   "lat": 4.66745,
+   "lon": -75.34425,
+   "z": 4461,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "La Cueva",
+   "lat": 4.63116,
+   "lon": -75.32564,
+   "z": 3795,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Aus der Karte.",
+ "bemerkung_fehlend": "Erste Besteigung nicht gelesen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_NEVADO_DEL_TOLIMA_SOUTH_CAN_DEL_COMBEIMA_ROUTE",
+   "name": "Normalweg von Süden über Las Latas und die Canaleta",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "La Cueva",
+     "lat": 4.63116,
+     "lon": -75.32564,
+     "z": 3795,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Las Latas",
+     "lat": 4.64774,
+     "lon": -75.32665,
+     "z": 4586,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Canaleta",
+     "lat": 4.6515,
+     "lon": -75.3275,
+     "z": 4794,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerampe oben",
+     "lat": 4.6555,
+     "lon": -75.3285,
+     "z": 5088,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado del Tolima",
+     "lat": 4.65881,
+     "lon": -75.32963,
+     "z": 5215,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg nach Las Latas",
+     "von_z": 3795,
+     "bis_z": 4586,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nevado-del-tolima/151156"
+    },
+    {
+     "name": "Geröll zur Rinne",
+     "von_z": 4586,
+     "bis_z": 4794,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nevado-del-tolima/151156"
+    },
+    {
+     "name": "Canaleta",
+     "von_z": 4794,
+     "bis_z": 5088,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nevado-del-tolima/151156"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 5088,
+     "bis_z": 5215,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nevado-del-tolima/151156"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/nevado-del-tolima/151156",
+    "https://summitpost.org/normal-via-latas/156852"
+   ],
+   "offen": "Die Rinne gilt seit dem Gletscherrückgang als sehr gefährlich. Zustieg durch das Combeima-Tal ab El Silencio (2580 m). Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Tolima ruta sur Cañón del Combeima ascenso cumbre primera ascensión",
+    "Nevado del Tolima Colombia climbing routes first ascent south face new route",
+    "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943"
+   ]
+  },
+  {
+   "id": "ROUTE_NEVADO_DEL_TOLIMA_NORTH_EL_SILENCIO_ROUTE",
+   "name": "Route von Norden über Arenales und den Schimmer-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Termales del Cañón",
+     "lat": 4.68316,
+     "lon": -75.31063,
+     "z": 3964,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Campamento Arenales",
+     "lat": 4.66745,
+     "lon": -75.34425,
+     "z": 4461,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand Schimmer",
+     "lat": 4.6635,
+     "lon": -75.3385,
+     "z": 4667,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado del Tolima",
+     "lat": 4.65881,
+     "lon": -75.32963,
+     "z": 5215,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg nach Arenales",
+     "von_z": 3964,
+     "bis_z": 4461,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explore-share.com/trip/nevado-de-tolima-6-day-expedition-summit-via-the-totare-glacier-challenging-route"
+    },
+    {
+     "name": "Zum Gletscher",
+     "von_z": 4461,
+     "bis_z": 4667,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explore-share.com/trip/nevado-de-tolima-6-day-expedition-summit-via-the-totare-glacier-challenging-route"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4667,
+     "bis_z": 5215,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explore-share.com/trip/nevado-de-tolima-6-day-expedition-summit-via-the-totare-glacier-challenging-route"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explore-share.com/trip/nevado-de-tolima-6-day-expedition-summit-via-the-totare-glacier-challenging-route",
+    "https://www.summitpost.org/nevado-del-tolima/151156"
+   ],
+   "offen": "Der Name in der alten Liste nennt El Silencio, das liegt aber auf der Südseite. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Tolima ruta norte El Silencio ascenso cumbre glaciar",
+    "Nevado del Tolima Colombia climbing routes first ascent south face new route",
+    "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943"
+   ]
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_TOLIMA_LAS_LATAS_SICHERE_VARIANTE",
+   "name": "Las Latas, sichere Variante ohne Canaleta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 40 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "La Cueva",
+     "lat": 4.63116,
+     "lon": -75.32564,
+     "z": 3795,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Las Latas",
+     "lat": 4.64774,
+     "lon": -75.32665,
+     "z": 4586,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrenze in der Rinne",
+     "lat": 4.6535,
+     "lon": -75.331,
+     "z": 4947,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand",
+     "lat": 4.6578,
+     "lon": -75.3303,
+     "z": 5190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado del Tolima",
+     "lat": 4.65881,
+     "lon": -75.32963,
+     "z": 5215,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg nach Las Latas",
+     "von_z": 3795,
+     "bis_z": 4586,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    },
+    {
+     "name": "Rinne zur Schneegrenze",
+     "von_z": 4586,
+     "bis_z": 4947,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    },
+    {
+     "name": "Gletscher zum Kraterrand",
+     "von_z": 4947,
+     "bis_z": 5190,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 5190,
+     "bis_z": 5215,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/las-latas-safer-variation/164282"
+   ],
+   "offen": "Umgeht die Canaleta und die Spaltenzonen. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943",
+    "Nevado del Tolima ruta norte El Silencio ascenso cumbre glaciar",
+    "Nevado del Tolima ruta sur Cañón del Combeima ascenso cumbre primera ascensión"
+   ]
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_TOLIMA_OSTFELSEN_VARIANTE",
+   "name": "Felsvariante des Normalwegs auf der Ostseite",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/normal-via-latas/156852"
+   ],
+   "ohne_linie": true,
+   "offen": "Im Routenbild als Variante eingezeichnet, Verlauf nicht beschrieben.",
+   "gesucht": [
+    "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943"
+   ]
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_TOLIMA_LABERINTOS",
+   "name": "Laberintos (Nordostseite, Pijao-Gletscher)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2015,
+   "erstbegeher": [
+    "Sebastián Lopez",
+    "Eduardo Lascano"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, 65 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Campamento Laberintos",
+     "lat": 4.66682,
+     "lon": -75.33463,
+     "z": 4722,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch unten",
+     "lat": 4.6645,
+     "lon": -75.3325,
+     "z": 4823,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch oben",
+     "lat": 4.662,
+     "lon": -75.331,
+     "z": 4976,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado del Tolima",
+     "lat": 4.65881,
+     "lon": -75.32963,
+     "z": 5215,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Eisbruch",
+     "von_z": 4722,
+     "bis_z": 4823,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213151.pdf"
+    },
+    {
+     "name": "Eisbruch",
+     "von_z": 4823,
+     "bis_z": 4976,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213151.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 4976,
+     "bis_z": 5215,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213151.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201213151.pdf"
+   ],
+   "offen": "Januar 2015. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Tolima Colombia climbing routes first ascent south face new route",
+    "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_TOLIMA_TOTARE_GLETSCHER",
+   "name": "Route über den Totare-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://explore-share.com/trip/nevado-de-tolima-6-day-expedition-summit-via-the-totare-glacier-challenging-route"
+   ],
+   "ohne_linie": true,
+   "offen": "Als anspruchsvolle Route angeboten, Verlauf nicht beschrieben.",
+   "gesucht": [
+    "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943"
+   ]
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_TOLIMA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (sichere Latas-Variante)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 40 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "La Cueva",
+     "lat": 4.63116,
+     "lon": -75.32564,
+     "z": 3795,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Las Latas",
+     "lat": 4.64774,
+     "lon": -75.32665,
+     "z": 4586,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrenze in der Rinne",
+     "lat": 4.6535,
+     "lon": -75.331,
+     "z": 4947,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand",
+     "lat": 4.6578,
+     "lon": -75.3303,
+     "z": 5190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado del Tolima",
+     "lat": 4.65881,
+     "lon": -75.32963,
+     "z": 5215,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg nach Las Latas",
+     "von_z": 3795,
+     "bis_z": 4586,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    },
+    {
+     "name": "Rinne zur Schneegrenze",
+     "von_z": 4586,
+     "bis_z": 4947,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    },
+    {
+     "name": "Gletscher zum Kraterrand",
+     "von_z": 4947,
+     "bis_z": 5190,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 5190,
+     "bis_z": 5215,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/las-latas-safer-variation/164282",
+    "https://www.summitpost.org/nevado-del-tolima/151156"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943"
+   ],
+   "gleich_wie": "MM_NEU_NEVADO_DEL_TOLIMA_LAS_LATAS_SICHERE_VARIANTE"
+  },
+  {
+   "id": "MM_NEU_NEVADO_DEL_TOLIMA_ABSTIEG",
+   "name": "Abstieg nach Süden über Las Latas",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "La Cueva",
+     "lat": 4.63116,
+     "lon": -75.32564,
+     "z": 3795,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Las Latas",
+     "lat": 4.64774,
+     "lon": -75.32665,
+     "z": 4586,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrenze in der Rinne",
+     "lat": 4.6535,
+     "lon": -75.331,
+     "z": 4947,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand",
+     "lat": 4.6578,
+     "lon": -75.3303,
+     "z": 5190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado del Tolima",
+     "lat": 4.65881,
+     "lon": -75.32963,
+     "z": 5215,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück zum Lager La Cueva",
+     "von_z": 3795,
+     "bis_z": 4586,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    },
+    {
+     "name": "Rinne hinab",
+     "von_z": 4586,
+     "bis_z": 4947,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    },
+    {
+     "name": "Gletscher hinab",
+     "von_z": 4947,
+     "bis_z": 5190,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    },
+    {
+     "name": "Vom Gipfel",
+     "von_z": 5190,
+     "bis_z": 5215,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/las-latas-safer-variation/164282"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/las-latas-safer-variation/164282"
+   ],
+   "offen": "Früh absteigen. Linie geschätzt.",
+   "gesucht": [
+    "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943",
+    "Nevado del Tolima ruta sur Cañón del Combeima ascenso cumbre primera ascensión",
+    "Nevado del Tolima Colombia climbing routes first ascent south face new route",
+    "Nevado del Tolima ruta norte El Silencio ascenso cumbre glaciar"
+   ]
+  }
+ ]
+}
