@@ -1,0 +1,815 @@
+{
+ "ziel": "OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_EL_MUERTO",
+ "name": "Cerro El Muerto",
+ "hoehe": 6488,
+ "lat": -27.05757,
+ "lon": -68.48431,
+ "gestein": [
+  {
+   "was": "Gipfelgrat",
+   "gestein": "schwarzes vulkanisches Gestein",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/south-face-glaciers/177628"
+  },
+  {
+   "was": "Westhang",
+   "gestein": "loser Bims",
+   "fest": "sehr brüchig",
+   "quelle": "https://summitpost.org/northwest-slope/1073531"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Windschutzlager unter dem Westgrat",
+   "lat": -27.0578,
+   "lon": -68.5085,
+   "z": 5275,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/northwest-slope/1073531"
+  },
+  {
+   "art": "scharte",
+   "name": "Portezuelo Negro",
+   "lat": -27.1,
+   "lon": -68.49,
+   "z": 5550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/south-face-glaciers/177628"
+  },
+  {
+   "art": "markant",
+   "name": "Gipfelblock",
+   "lat": -27.058,
+   "lon": -68.4858,
+   "z": 6440,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/northwest-slope/1073531"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CERRO_EL_MUERTO_STANDARD_HIGH_ANDES_NORMAL_ROUTE",
+   "name": "Nordwestflanke (Normalweg von Chile)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": "Luis Alvarado, Jorge Balastino, Carlos Álvarez, Oscar Álvarez",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "geringe technische Schwierigkeit, II bis III am Gipfel",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Windschutzlager unter dem Westgrat",
+     "lat": -27.0578,
+     "lon": -68.5085,
+     "z": 5275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröllrippe über dem Lager",
+     "lat": -27.057,
+     "lon": -68.5,
+     "z": 5722,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abflachung im Westhang",
+     "lat": -27.0572,
+     "lon": -68.4935,
+     "z": 6070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung nach Süden",
+     "lat": -27.059,
+     "lon": -68.4885,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelblocks",
+     "lat": -27.058,
+     "lon": -68.4858,
+     "z": 6440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro El Muerto",
+     "lat": -27.05757,
+     "lon": -68.48431,
+     "z": 6488,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad am dunklen Felsrücken",
+     "von_z": 5275,
+     "bis_z": 5722,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Loser Bimshang",
+     "von_z": 5722,
+     "bis_z": 6070,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Oberer Hang",
+     "von_z": 6070,
+     "bis_z": 6250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Gerade hoch zum Block",
+     "von_z": 6250,
+     "bis_z": 6440,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Kurze Kletterstelle II bis III",
+     "von_z": 6440,
+     "bis_z": 6488,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/northwest-slope/1073531 Nordwestflanke",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/ojos-del-salado/ Erstbesteigung 1950",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/177350/el-muerto.html Nordwestflanke",
+    "Cerro El Muerto primera ascensión 1950 Alvarado Balastino"
+   ],
+   "quellen": [
+    "https://summitpost.org/northwest-slope/1073531",
+    "https://en.wikipedia.org/wiki/Cerro_El_Muerto",
+    "https://americanalpineclub.org/publications/aaj/ojos-del-salado/"
+   ],
+   "offen": "23. Februar 1950 Erstbesteigung durch die Chilenen (Lager nördlich bei Barrancas Blancas). Ihr Weg ist nicht genau belegt, hier steht der heutige Normalweg. Koordinaten der Punkte geschätzt, Höhen aus der Beschreibung."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_EL_MUERTO_SUEDGLETSCHER",
+   "name": "Südgletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Janne Corax, Nadine Saulnier",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 45 Grad, rock class 4",
+   "grad_uiaa": 2,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Portezuelo Negro",
+     "lat": -27.1,
+     "lon": -68.49,
+     "z": 5501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der großen Südgletscher",
+     "lat": -27.09,
+     "lon": -68.49,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südgletscher",
+     "lat": -27.075,
+     "lon": -68.4875,
+     "z": 5948,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgletscher",
+     "lat": -27.065,
+     "lon": -68.485,
+     "z": 6253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarzer Felsgrat",
+     "lat": -27.0592,
+     "lon": -68.4846,
+     "z": 6462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro El Muerto",
+     "lat": -27.05757,
+     "lon": -68.48431,
+     "z": 6488,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg vom Pass zum Gletscherfuß",
+     "von_z": 5501,
+     "bis_z": 5400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-glaciers/177628"
+    },
+    {
+     "name": "Blöcke und Büßerschnee",
+     "von_z": 5400,
+     "bis_z": 5948,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-glaciers/177628"
+    },
+    {
+     "name": "Gletscherhänge",
+     "von_z": 5948,
+     "bis_z": 6253,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-glaciers/177628"
+    },
+    {
+     "name": "Steilstes Stück bis 45 Grad",
+     "von_z": 6253,
+     "bis_z": 6462,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-glaciers/177628"
+    },
+    {
+     "name": "Brüchiger Gipfelgrat",
+     "von_z": 6462,
+     "bis_z": 6488,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-glaciers/177628"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/south-face-glaciers/177628 Südgletscher",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/ Südgletscher",
+    "Seite geöffnet https://summitpost.org/lots-of-snow/182317 Südgletscher",
+    "El Muerto south glacier first ascent 2005 Corax Saulnier"
+   ],
+   "quellen": [
+    "https://summitpost.org/south-face-glaciers/177628",
+    "https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/",
+    "https://summitpost.org/lots-of-snow/182317"
+   ],
+   "offen": "Laut AAJ vielleicht erstmals 2005. 2012 von Txikon und Ibarra und 2018 erneut begangen. Schnee und Eis bis etwa 45 Grad, am Ende Fels Class 4. Vom Pass zuerst kurz runter zum Gletscherfuß. Punkte geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_CERRO_EL_MUERTO_HIGH_RIDGE_SUMMIT_TRAVERSE",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 2,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Fuß des Nordwestgrats",
+     "lat": -27.048,
+     "lon": -68.502,
+     "z": 5578,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unten",
+     "lat": -27.052,
+     "lon": -68.494,
+     "z": 5981,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat Mitte",
+     "lat": -27.0545,
+     "lon": -68.49,
+     "z": 6253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat oben",
+     "lat": -27.0562,
+     "lon": -68.4868,
+     "z": 6358,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro El Muerto",
+     "lat": -27.05757,
+     "lon": -68.48431,
+     "z": 6488,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 5578,
+     "bis_z": 5981,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-2022-a-month-alone/1071349"
+    },
+    {
+     "name": "Mittlerer Grat",
+     "von_z": 5981,
+     "bis_z": 6253,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-2022-a-month-alone/1071349"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 6253,
+     "bis_z": 6358,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-2022-a-month-alone/1071349"
+    },
+    {
+     "name": "Gipfelblock",
+     "von_z": 6358,
+     "bis_z": 6488,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-2022-a-month-alone/1071349"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/chile-2022-a-month-alone/1071349 Nordwestgrat",
+    "El Muerto northwest ridge first ascent",
+    "El Muerto Grat Überschreitung 6488 ridge traverse",
+    "Cerro El Muerto arista noroeste",
+    "El Muerto Ojos del Salado ridge traverse summit"
+   ],
+   "quellen": [
+    "https://summitpost.org/chile-2022-a-month-alone/1071349"
+   ],
+   "offen": "Nur belegt, dass ein Alleingänger 2022 den Berg über den Nordwestgrat bestieg. Erstbegehung und Verlauf unbekannt. Der alte Name (Gratüberschreitung) wurde diesem Grat zugeordnet."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_EL_MUERTO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordwestflanke)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "II bis III am Gipfel",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Windschutzlager unter dem Westgrat",
+     "lat": -27.0578,
+     "lon": -68.5085,
+     "z": 5275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröllrippe über dem Lager",
+     "lat": -27.057,
+     "lon": -68.5,
+     "z": 5722,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abflachung im Westhang",
+     "lat": -27.0572,
+     "lon": -68.4935,
+     "z": 6070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung nach Süden",
+     "lat": -27.059,
+     "lon": -68.4885,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelblocks",
+     "lat": -27.058,
+     "lon": -68.4858,
+     "z": 6440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro El Muerto",
+     "lat": -27.05757,
+     "lon": -68.48431,
+     "z": 6488,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad am dunklen Felsrücken",
+     "von_z": 5275,
+     "bis_z": 5722,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Loser Bimshang",
+     "von_z": 5722,
+     "bis_z": 6070,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Oberer Hang",
+     "von_z": 6070,
+     "bis_z": 6250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Gerade hoch zum Block",
+     "von_z": 6250,
+     "bis_z": 6440,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Kurze Kletterstelle II bis III",
+     "von_z": 6440,
+     "bis_z": 6488,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "El Muerto easiest route northwest slope",
+    "Seite geöffnet https://summitpost.org/northwest-slope/1073531 leichtester Weg",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/177350/el-muerto.html leichtester Weg",
+    "Cerro El Muerto ruta normal desde Chile"
+   ],
+   "quellen": [
+    "https://summitpost.org/northwest-slope/1073531",
+    "https://www.summitpost.org/mountain/rock/177350/el-muerto.html"
+   ],
+   "offen": "Gleiche Linie wie die Nordwestflanke.",
+   "gleich_wie": "ROUTE_CERRO_EL_MUERTO_STANDARD_HIGH_ANDES_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_EL_MUERTO_ABSTIEG",
+   "name": "Abstieg über die Nordwestflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "II bis III am Gipfel",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Windschutzlager unter dem Westgrat",
+     "lat": -27.0578,
+     "lon": -68.5085,
+     "z": 5275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröllrippe über dem Lager",
+     "lat": -27.057,
+     "lon": -68.5,
+     "z": 5722,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abflachung im Westhang",
+     "lat": -27.0572,
+     "lon": -68.4935,
+     "z": 6070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung nach Süden",
+     "lat": -27.059,
+     "lon": -68.4885,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelblocks",
+     "lat": -27.058,
+     "lon": -68.4858,
+     "z": 6440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro El Muerto",
+     "lat": -27.05757,
+     "lon": -68.48431,
+     "z": 6488,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad am dunklen Felsrücken",
+     "von_z": 5275,
+     "bis_z": 5722,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Loser Bimshang",
+     "von_z": 5722,
+     "bis_z": 6070,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Oberer Hang",
+     "von_z": 6070,
+     "bis_z": 6250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Gerade hoch zum Block",
+     "von_z": 6250,
+     "bis_z": 6440,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    },
+    {
+     "name": "Kurze Kletterstelle II bis III",
+     "von_z": 6440,
+     "bis_z": 6488,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-slope/1073531"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "El Muerto descent pumice slope",
+    "Seite geöffnet https://summitpost.org/northwest-slope/1073531 Abstieg",
+    "Seite geöffnet https://summitpost.org/south-face-glaciers/177628 Abstieg",
+    "Cerro El Muerto descenso"
+   ],
+   "quellen": [
+    "https://summitpost.org/northwest-slope/1073531",
+    "https://www.summitpost.org/mountain/rock/177350/el-muerto.html"
+   ],
+   "offen": "Gleiche Linie wie die Nordwestflanke.",
+   "gleich_wie": "ROUTE_CERRO_EL_MUERTO_STANDARD_HIGH_ANDES_NORMAL_ROUTE"
+  }
+ ]
+}
