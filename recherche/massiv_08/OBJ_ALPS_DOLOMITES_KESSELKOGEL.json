@@ -106,10 +106,10 @@
    "name": "Westanstieg, Klettersteig ab dem Grasleitenpass",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": "Nicht belegt, der Erbauer der Sicherungen und die erste Begehung der Westflanke sind in keiner gelesenen Quelle genannt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1878,
+   "erstbegeher": "Johann Santner allein am 16. Oktober 1878 (erste Begehung der Westflanke ohne Sicherungen)",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
    "grad_original": "Klettersteig B (suedtirolerland.it, hoehenrausch, tourentipp), bergsteigen.com B mit 1-, 350 Höhenmeter Kletterlänge, rund 1,5 Stunden von der Hütte (hoehenrausch, planetmountain), 400 m Klettersteig (planetmountain)",
    "grad_uiaa": "Fels 3 (B)",
    "wert_fels": 3,
@@ -295,9 +295,11 @@
     "https://www.tourentipp.com/portal/touren/1971/pdf/get",
     "https://www.suedtirolerland.it/en/leisure-activities/climbing-and-mountaineering/via-ferratas/mt-catinaccio-d-antermoia-route/",
     "https://summitpost.org/catinaccio-d-antermoia-kesselkogel-crossing/156926",
-    "https://summitpost.org/mountain/151194"
+    "https://summitpost.org/mountain/151194",
+    "https://de.wikipedia.org/wiki/Catinaccio_d%E2%80%99Antermoia",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=753"
    ],
-   "offen": "Belegt sind der Verlauf der Westflanke mit seinen Schlüsselstellen, der Einstieg bei rund 2630 m (bergsteigen.com), Grad B und die Zeit. Die Höhen zwischen Einstieg und Gipfel sind verteilt (die Kletterlänge von 350 m passt zu 2630 bis rund 2980 m), die Lage der Punkte ist geschätzt, die Quellen geben nur den Einstieg an (ferrataguide nennt 46,4744 Nord und 11,6398 Ost, nur als Suchtreffer gelesen). Das Jahr der ersten Sicherungen und der Erbauer sind unbekannt, kein gelesener Text nennt sie, auch nicht nach vier Suchen. Der Eintrag der Liste nennt 1910 und einen Namen, der aus keiner Quelle stammt, beides ist nicht übernommen. Es bleibt deshalb ohne Jahr und ohne Angabe, ob die Route vor 1963 bestand. Der Fels ist gebrochen und splittrig (suedtirolerland.it), Steinschlag droht besonders auf den Querungen (summitpost)",
+   "offen": "Belegt sind der Verlauf der Westflanke mit seinen Schlüsselstellen, der Einstieg bei rund 2630 m (bergsteigen.com), Grad B und die Zeit. Die Höhen zwischen Einstieg und Gipfel sind verteilt (die Kletterlänge von 350 m passt zu 2630 bis rund 2980 m), die Lage der Punkte ist geschätzt, die Quellen geben nur den Einstieg an (ferrataguide nennt 46,4744 Nord und 11,6398 Ost, nur als Suchtreffer gelesen). Das Jahr der ersten Sicherungen und der Erbauer sind unbekannt, kein gelesener Text nennt sie, auch nicht nach vier Suchen. Der Eintrag der Liste nennt 1910 und einen Namen, der aus keiner Quelle stammt, beides ist nicht übernommen. Der Fels ist gebrochen und splittrig (suedtirolerland.it), Steinschlag droht besonders auf den Querungen (summitpost) Nachtrag 1963. Die Westroute durch die Flanke wurde am 16. Oktober 1878 von Johann Santner erstmals begangen (de.wikipedia), alpinwiki führt es als Alleinbegehung. Eine Seite in alpinwiki nennt im Lebenslauf abweichend den 1. Oktober 1876. Wann die Drahtseile kamen, bleibt unbekannt.",
    "gesucht": [
     "Kesselkogel Rosengarten Klettersteig Passo Principe Westseite Santnerpass Antermoiajoch Ostseite Überschreitung Erstbesteigung 1873 Schwierigkeit",
     "Catinaccio d'Antermoia parete via di salita Kesselkogel Kletterroute Wand Erstbegeher Seillängen Grad Antermoia Südwand Nordwand",
@@ -315,9 +317,13 @@
     "Treffer https://www.planetmountain.com/it/itinerari/via-ferrata-ovest-ed-est-catinaccio-d-antermoia.html",
     "Treffer https://ferrataguide.com/ferrata/Kesselkogel_crossing",
     "Treffer https://UKClimbing.com/logbook/crags/kesselkogel_-_catinaccio_dantermoia-21060",
-    "Treffer https://www.thecrag.com/it/arrampicata/italy/alto-adige/area/1207314192/routes"
+    "Treffer https://www.thecrag.com/it/arrampicata/italy/alto-adige/area/1207314192/routes",
+    "\"Santner\" 1878 Kesselkogel Westwand erstmals durchstiegen Catinaccio d'Antermoia parete ovest 1878",
+    "Johann Santner 1878 Kesselkogel Westflanke Erstbegehung Grasleitenpass",
+    "Catinaccio d'Antermoia via ferrata parete ovest attrezzata anni '30 SAT storia Passo Principe"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_KESSELKOGEL_EAST_FACE_VIA_FERRATA_ANTERMOIA_PASS",
@@ -522,8 +528,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": "Nicht belegt, die erste Überschreitung ist in keiner gelesenen Quelle genannt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "Zwei Klettersteige, West B, Ost A bis A/B (suedtirolerland.it), Überschreitung B (hoehenrausch, ferrataguide), 2,5 Stunden für beide Klettersteige (via-ferrata.de), 1:30 Stunden vom Grasleitenpass zum Gipfel und 1:30 Stunden zum Antermoiapass (hoehenrausch)",
    "grad_uiaa": "Fels 3 (B)",
    "wert_fels": 3,
@@ -815,9 +821,10 @@
     "https://www.tourentipp.com/portal/touren/1971/pdf/get",
     "https://www.suedtirolerland.it/en/leisure-activities/climbing-and-mountaineering/via-ferratas/mt-catinaccio-d-antermoia-route/",
     "https://summitpost.org/catinaccio-d-antermoia-kesselkogel-crossing/156926",
-    "https://summitpost.org/mountain/151194"
+    "https://summitpost.org/mountain/151194",
+    "https://de.wikipedia.org/wiki/Catinaccio_d%E2%80%99Antermoia"
    ],
-   "offen": "Die Überschreitung ist die Verbindung der beiden Klettersteige, hoehenrausch und bergsteigen.com beschreiben sie von Westen nach Osten. Die Wegpunkte geben den Weg in Gehrichtung an, ab dem Gipfel geht es runter über den Südgrat und den Ostabstieg in den Antermoiakar auf rund 2700 m und danach wieder rauf zum Antermoiapass auf 2770 m. Die Route endet am Pass, nicht am Gipfel. Zurück zum Grasleitenpass führt ein markierter Weg über den Pass (tourentipp, hoehenrausch), er ist nicht Teil der Route. Alle Höhen und Orte zwischen Gipfel und Pass sind verteilt und die Lage ist geschätzt. Das Jahr der ersten Überschreitung ist unbekannt, auch nach vier Suchen. Der Eintrag der Liste nennt 1910 und einen Namen, der aus keiner Quelle stammt, beides ist nicht übernommen. Es bleibt deshalb ohne Jahr und ohne Angabe, ob die Route vor 1963 bestand. Die Überschreitung ist laut via-ferrata.de eine der beliebtesten Touren der Dolomiten",
+   "offen": "Die Überschreitung ist die Verbindung der beiden Klettersteige, hoehenrausch und bergsteigen.com beschreiben sie von Westen nach Osten. Die Wegpunkte geben den Weg in Gehrichtung an, ab dem Gipfel geht es runter über den Südgrat und den Ostabstieg in den Antermoiakar auf rund 2700 m und danach wieder rauf zum Antermoiapass auf 2770 m. Die Route endet am Pass, nicht am Gipfel. Zurück zum Grasleitenpass führt ein markierter Weg über den Pass (tourentipp, hoehenrausch), er ist nicht Teil der Route. Alle Höhen und Orte zwischen Gipfel und Pass sind verteilt und die Lage ist geschätzt. Das Jahr der ersten Überschreitung ist unbekannt, auch nach vier Suchen. Der Eintrag der Liste nennt 1910 und einen Namen, der aus keiner Quelle stammt, beides ist nicht übernommen. Die Überschreitung ist laut via-ferrata.de eine der beliebtesten Touren der Dolomiten Nachtrag 1963. Beide Seiten waren lange vor 1963 begangen, der Osten 1873 (Erstbesteigung) und der Westen am 16. Oktober 1878 durch Johann Santner (de.wikipedia, https://de.wikipedia.org/wiki/Catinaccio_d%E2%80%99Antermoia). Die Überschreitung gab es damit vor 1963, ein Jahr der ersten Überschreitung ist nicht belegt, Stil und freie Begehung sind aus der leichten Schwierigkeit geschätzt.",
    "gesucht": [
     "Kesselkogel Rosengarten Klettersteig Passo Principe Westseite Santnerpass Antermoiajoch Ostseite Überschreitung Erstbesteigung 1873 Schwierigkeit",
     "Kesselkogel Klettersteig Geschichte Baujahr Westanstieg Ostanstieg gesichert Steig angelegt Rosengarten",
@@ -828,9 +835,12 @@
     "Abruf https://www.tourentipp.com/portal/touren/1971/pdf/get",
     "Abruf https://summitpost.org/catinaccio-d-antermoia-kesselkogel-crossing/156926",
     "Treffer https://www.suedtirolerland.it/en/leisure-activities/climbing-and-mountaineering/via-ferratas/mt-catinaccio-d-antermoia-route/",
-    "Treffer https://ferrataguide.com/ferrata/Kesselkogel_crossing"
+    "Treffer https://ferrataguide.com/ferrata/Kesselkogel_crossing",
+    "Kesselkogel Westwand Erstbegehung 1900 1910 Weg vom Grasleitenpass Führer Purtscheller Hochtourist",
+    "Kesselkogel Wikipedia Rosengarten Erstbesteigung Westseite Grasleitenpass Anstieg Klettersteig seit",
+    "\"Santner\" 1878 Kesselkogel Westwand erstmals durchstiegen Catinaccio d'Antermoia parete ovest 1878"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "endet_unter_gipfel": true
   },
   {

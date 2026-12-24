@@ -4,7 +4,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 
 ## C (4 Routen)
 
-- [ ] Kesselkogel, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_KESSELKOGEL.json`
+- [x] Kesselkogel, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_KESSELKOGEL.json`
   - Westanstieg, Klettersteig ab dem Grasleitenpass (`ROUTE_KESSELKOGEL_WEST_FACE_VIA_FERRATA_FROM_PASSO_PRINCIPE`)
   - Überschreitung West nach Ost über beide Klettersteige (`ROUTE_KESSELKOGEL_WESTEAST_KESSELKOGEL_TRAVERSE`)
 - [ ] Cima della Vezzana, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_CIMA_DELLA_VEZZANA.json`
