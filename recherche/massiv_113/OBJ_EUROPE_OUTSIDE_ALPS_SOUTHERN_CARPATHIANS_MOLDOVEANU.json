@@ -1,0 +1,833 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SOUTHERN_CARPATHIANS_MOLDOVEANU",
+ "name": "Moldoveanu",
+ "hoehe": 2544,
+ "lat": 45.59944,
+ "lon": 24.73621,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau und Kämme",
+   "gestein": "Kristallines Gestein, vor allem Gneis und Schiefer",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/area/range/154116/fagaras.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Moldoveanu",
+   "lat": 45.59944,
+   "lon": 24.73621,
+   "z": 2544,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/150442"
+  },
+  {
+   "art": "gipfel",
+   "name": "Viștea Mare",
+   "lat": 45.60278,
+   "lon": 24.73611,
+   "z": 2527,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Vi%C8%99tea_Mare"
+  },
+  {
+   "art": "scharte",
+   "name": "Portița Viștei",
+   "lat": 45.6052,
+   "lon": 24.7442,
+   "z": 2310,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/150442"
+  },
+  {
+   "art": "huette",
+   "name": "Refugiu Portița Viștei",
+   "lat": 45.6053,
+   "lon": 24.7446,
+   "z": 2310,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://muntii-nostri.ro/trails/download-atlas/nucsoara-raul-doamnei-portita-vistei/"
+  },
+  {
+   "art": "huette",
+   "name": "Cabana Podragu",
+   "lat": 45.6086,
+   "lon": 24.6872,
+   "z": 2136,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/150442"
+  },
+  {
+   "art": "ort",
+   "name": "Stâna lui Burnei",
+   "lat": 45.5892,
+   "lon": 24.7652,
+   "z": 1460,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.traseepemunte.ro/trasee-montane/muntii-fagaras/traseu-spre-varful-moldoveanu-prin-caldarea-galbena-de-la-stana-din-valea-rea-muntii-fagaras/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOLDOVEANU_VALEA_REA_VISTEA_MARE_ROUTE",
+   "name": "Valea Rea und Viștea Mare",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergweg mit ausgesetztem Schlussgrat",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Schäferei Stâna lui Burnei",
+     "lat": 45.5892,
+     "lon": 24.7652,
+     "z": 1460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "See Iezerul Triunghiular",
+     "lat": 45.603,
+     "lon": 24.7448,
+     "z": 2159,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte Portița Viștei",
+     "lat": 45.6052,
+     "lon": 24.7442,
+     "z": 2310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Viștea Mare",
+     "lat": 45.60278,
+     "lon": 24.73611,
+     "z": 2527,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Moldoveanu",
+     "lat": 45.59944,
+     "lon": 24.73621,
+     "z": 2544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Pfad in den Talkessel des Valea Rea",
+     "von_z": 1460,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://muntii-nostri.ro/trails/download-atlas/nucsoara-raul-doamnei-portita-vistei/"
+    },
+    {
+     "name": "Kessel und Tümpel zum See",
+     "von_z": 2000,
+     "bis_z": 2159,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://muntii-nostri.ro/trails/download-atlas/nucsoara-raul-doamnei-portita-vistei/"
+    },
+    {
+     "name": "Letzte Stufe zur Scharte im Hauptkamm",
+     "von_z": 2159,
+     "bis_z": 2310,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://muntii-nostri.ro/trails/download-atlas/nucsoara-raul-doamnei-portita-vistei/"
+    },
+    {
+     "name": "Hauptkamm auf die Viștea Mare",
+     "von_z": 2310,
+     "bis_z": 2527,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/150442"
+    },
+    {
+     "name": "Schmaler ausgesetzter Grat zum Moldoveanu",
+     "von_z": 2527,
+     "bis_z": 2544,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/150442"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://muntii-nostri.ro/trails/download-atlas/nucsoara-raul-doamnei-portita-vistei/",
+    "https://www.romania-insider.com/routes-moldoveanu-peak-travel",
+    "https://www.summitpost.org/mountain/150442"
+   ],
+   "offen": "Gilt als kürzester Weg. Jahr und Erstbegeher nicht gefunden. Die Jahre in routen.json sind nur Arbeitsannahmen. Zwischen Viștea Mare und Moldoveanu geht es kurz runter. Lage der Punkte geschätzt.",
+   "gesucht": [
+    "Valea Rea Portița Viștei Vârful Moldoveanu traseu Stâna Burnei Valea Rea durata bandă",
+    "Valea Rea Moldoveanu cel mai scurt traseu istorie prima dată urcat ciobani geografi Viștea Mare an",
+    "Moldoveanu prima ascensiune 1877 Vârful Moldoveanu 2544 istorie prima urcare cunoscută"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MOLDOVEANU_FAGARAS_MAIN_RIDGE_VIA_VISTEA_MARE",
+   "name": "Hauptkamm der Făgăraș über die Viștea Mare",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergweg mit ausgesetztem Schlussgrat",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cabana Podragu",
+     "lat": 45.6086,
+     "lon": 24.6872,
+     "z": 2136,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Șaua Podragului",
+     "lat": 45.605,
+     "lon": 24.692,
+     "z": 2307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke im Kamm",
+     "lat": 45.6035,
+     "lon": 24.705,
+     "z": 2195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm vor der Viștea Mare",
+     "lat": 45.605,
+     "lon": 24.733,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Viștea Mare",
+     "lat": 45.60278,
+     "lon": 24.73611,
+     "z": 2527,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Moldoveanu",
+     "lat": 45.59944,
+     "lon": 24.73621,
+     "z": 2544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg von der Hütte zum Kamm",
+     "von_z": 2136,
+     "bis_z": 2307,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/150442"
+    },
+    {
+     "name": "Kammweg mit Auf und Ab",
+     "von_z": 2307,
+     "bis_z": 2330,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/area/range/154116/fagaras.html"
+    },
+    {
+     "name": "Anstieg auf die Viștea Mare",
+     "von_z": 2330,
+     "bis_z": 2527,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/150442"
+    },
+    {
+     "name": "Grat zum Moldoveanu",
+     "von_z": 2527,
+     "bis_z": 2544,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/150442"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountain/150442",
+    "https://www.summitpost.org/area/range/154116/fagaras.html",
+    "https://muntii-nostri.ro/trails/download-atlas/valea-oltului-vf-serbota-saua-podragului-fereastra/"
+   ],
+   "offen": "Hier der Zugang von Westen ab der Cabana Podragu (rund 4 Stunden). Von Osten führt der Kamm ebenso über Fereastra Mare a Sâmbetei hin. Jahr und Erstbegeher nicht gefunden. Die Jahre in routen.json sind nur Arbeitsannahmen. Unterwegs geht es runter. Linie geschätzt.",
+   "gesucht": [
+    "creasta Făgărașului Fereastra Mare Portița Viștei Viștea Mare Moldoveanu marcaj bandă roșie traseu creastă descriere",
+    "prima traversare integrală creasta Făgărașului istorie an turiști SKV Moldoveanu Viștea Mare",
+    "Moldoveanu prima ascensiune 1877 Vârful Moldoveanu 2544 istorie prima urcare cunoscută"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MOLDOVEANU_GALBENA_RIDGE_VALEA_REA_CIRCUIT",
+   "name": "Galbena-Kamm aus dem Valea Rea",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergweg, teils unmarkiert",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schäferei Stâna lui Burnei",
+     "lat": 45.5892,
+     "lon": 24.7652,
+     "z": 1460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Curmătura Pojarnei",
+     "lat": 45.5905,
+     "lon": 24.752,
+     "z": 2045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "See Lacul Galbena Mare",
+     "lat": 45.591,
+     "lon": 24.7465,
+     "z": 2195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kammhöhe Culmea Galbena",
+     "lat": 45.5885,
+     "lon": 24.743,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vârful Galbena",
+     "lat": 45.594,
+     "lon": 24.742,
+     "z": 2419,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte Curmătura Moldoveanului",
+     "lat": 45.5965,
+     "lon": 24.7385,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vârful Roșu",
+     "lat": 45.5975,
+     "lon": 24.7373,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Moldoveanu",
+     "lat": 45.59944,
+     "lon": 24.73621,
+     "z": 2544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg mit blauem Kreuz aus dem Tal",
+     "von_z": 1460,
+     "bis_z": 2045,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.traseepemunte.ro/trasee-montane/muntii-fagaras/traseu-spre-varful-moldoveanu-prin-caldarea-galbena-de-la-stana-din-valea-rea-muntii-fagaras/"
+    },
+    {
+     "name": "Unmarkiert durch den Galbena-Kessel",
+     "von_z": 2045,
+     "bis_z": 2195,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.traseepemunte.ro/trasee-montane/muntii-fagaras/traseu-spre-varful-moldoveanu-prin-caldarea-galbena-de-la-stana-din-valea-rea-muntii-fagaras/"
+    },
+    {
+     "name": "Steiler Aufstieg auf den Kamm",
+     "von_z": 2195,
+     "bis_z": 2380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muntii-nostri.ro/trails/download-atlas/valea-rea-lacul-galbena-sub-vf-galbena/"
+    },
+    {
+     "name": "Kamm über den Vârful Galbena",
+     "von_z": 2380,
+     "bis_z": 2419,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.traseepemunte.ro/trasee-montane/muntii-fagaras/traseu-spre-varful-moldoveanu-prin-caldarea-galbena-de-la-stana-din-valea-rea-muntii-fagaras/"
+    },
+    {
+     "name": "Über Scharte und Vârful Roșu zum Gipfel",
+     "von_z": 2419,
+     "bis_z": 2544,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.traseepemunte.ro/trasee-montane/muntii-fagaras/traseu-spre-varful-moldoveanu-prin-caldarea-galbena-de-la-stana-din-valea-rea-muntii-fagaras/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.traseepemunte.ro/trasee-montane/muntii-fagaras/traseu-spre-varful-moldoveanu-prin-caldarea-galbena-de-la-stana-din-valea-rea-muntii-fagaras/",
+    "https://www.muntii-nostri.ro/trails/download-atlas/valea-rea-lacul-galbena-sub-vf-galbena/"
+   ],
+   "offen": "Aufstiegsseite der Runde, meist in zwei Tagen beschrieben. Jahr und Erstbegeher nicht gefunden. Die Jahre in routen.json sind nur Arbeitsannahmen. Zwischen den Gipfeln geht es runter. Lage der Punkte geschätzt.",
+   "gesucht": [
+    "Muchia Galbenă Gălbenele Valea Rea circuit Moldoveanu Scărișoara traseu creastă descriere",
+    "Caldarea Galbena Stâna lui Burnei Vârful Galbena Moldoveanu traseu Izvorul Roșu istorie marcaj",
+    "Moldoveanu prima ascensiune 1877 Vârful Moldoveanu 2544 istorie prima urcare cunoscută"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MOLDOVEANU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg durch das Valea Rea",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergweg mit ausgesetztem Schlussgrat",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Schäferei Stâna lui Burnei",
+     "lat": 45.5892,
+     "lon": 24.7652,
+     "z": 1460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "See Iezerul Triunghiular",
+     "lat": 45.603,
+     "lon": 24.7448,
+     "z": 2159,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte Portița Viștei",
+     "lat": 45.6052,
+     "lon": 24.7442,
+     "z": 2310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Viștea Mare",
+     "lat": 45.60278,
+     "lon": 24.73611,
+     "z": 2527,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Moldoveanu",
+     "lat": 45.59944,
+     "lon": 24.73621,
+     "z": 2544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Pfad in den Talkessel des Valea Rea",
+     "von_z": 1460,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.romania-insider.com/routes-moldoveanu-peak-travel"
+    },
+    {
+     "name": "Kessel und Tümpel zum See",
+     "von_z": 2000,
+     "bis_z": 2159,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.romania-insider.com/routes-moldoveanu-peak-travel"
+    },
+    {
+     "name": "Letzte Stufe zur Scharte im Hauptkamm",
+     "von_z": 2159,
+     "bis_z": 2310,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.romania-insider.com/routes-moldoveanu-peak-travel"
+    },
+    {
+     "name": "Hauptkamm auf die Viștea Mare",
+     "von_z": 2310,
+     "bis_z": 2527,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/150442"
+    },
+    {
+     "name": "Schmaler ausgesetzter Grat zum Moldoveanu",
+     "von_z": 2527,
+     "bis_z": 2544,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/150442"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.romania-insider.com/routes-moldoveanu-peak-travel",
+    "https://muntii-nostri.ro/trails/download-atlas/nucsoara-raul-doamnei-portita-vistei/"
+   ],
+   "offen": "Gleiche Linie wie die Route Valea Rea und Viștea Mare. Zwischen den Gipfeln geht es runter.",
+   "gesucht": [
+    "Valea Rea Moldoveanu cel mai scurt traseu istorie prima dată urcat ciobani geografi Viștea Mare an"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_MOLDOVEANU_VALEA_REA_VISTEA_MARE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOLDOVEANU_ABSTIEG",
+   "name": "Abstieg durch das Valea Rea",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergweg mit ausgesetztem Schlussgrat",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Schäferei Stâna lui Burnei",
+     "lat": 45.5892,
+     "lon": 24.7652,
+     "z": 1460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "See Iezerul Triunghiular",
+     "lat": 45.603,
+     "lon": 24.7448,
+     "z": 2159,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte Portița Viștei",
+     "lat": 45.6052,
+     "lon": 24.7442,
+     "z": 2310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Viștea Mare",
+     "lat": 45.60278,
+     "lon": 24.73611,
+     "z": 2527,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Moldoveanu",
+     "lat": 45.59944,
+     "lon": 24.73621,
+     "z": 2544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Pfad in den Talkessel des Valea Rea",
+     "von_z": 1460,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://muntii-nostri.ro/trails/download-atlas/nucsoara-raul-doamnei-portita-vistei/"
+    },
+    {
+     "name": "Kessel und Tümpel zum See",
+     "von_z": 2000,
+     "bis_z": 2159,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://muntii-nostri.ro/trails/download-atlas/nucsoara-raul-doamnei-portita-vistei/"
+    },
+    {
+     "name": "Letzte Stufe zur Scharte im Hauptkamm",
+     "von_z": 2159,
+     "bis_z": 2310,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://muntii-nostri.ro/trails/download-atlas/nucsoara-raul-doamnei-portita-vistei/"
+    },
+    {
+     "name": "Hauptkamm auf die Viștea Mare",
+     "von_z": 2310,
+     "bis_z": 2527,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/150442"
+    },
+    {
+     "name": "Schmaler ausgesetzter Grat zum Moldoveanu",
+     "von_z": 2527,
+     "bis_z": 2544,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/150442"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://muntii-nostri.ro/trails/download-atlas/nucsoara-raul-doamnei-portita-vistei/",
+    "https://www.traseepemunte.ro/trasee-montane/muntii-fagaras/traseu-spre-varful-moldoveanu-prin-caldarea-galbena-de-la-stana-din-valea-rea-muntii-fagaras/"
+   ],
+   "offen": "Üblicher Rückweg. Im Aufstiegssinn eingetragen. Zwischen den Gipfeln geht es runter.",
+   "gesucht": [
+    "Valea Rea Portița Viștei Vârful Moldoveanu traseu Stâna Burnei Valea Rea durata bandă"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_MOLDOVEANU_VALEA_REA_VISTEA_MARE_ROUTE"
+  }
+ ],
+ "bemerkung_fehlend": "Die weiteren langen Zustiege (Valea Viștei von Victoria, Sâmbăta, Muntele Scărișoara, Picuiata) sind Wanderwege und nicht einzeln eingetragen."
+}

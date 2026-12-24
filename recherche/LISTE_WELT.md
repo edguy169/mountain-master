@@ -413,7 +413,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 147.1 Southern Carpathians, Moldoveanu (1 Ziele, 3 Einträge)
 
-- [ ] Moldoveanu (2544 m), 3, `recherche/massiv_113/OBJ_EUROPE_OUTSIDE_ALPS_SOUTHERN_CARPATHIANS_MOLDOVEANU.json`
+- [x] Moldoveanu (2544 m), 3, `recherche/massiv_113/OBJ_EUROPE_OUTSIDE_ALPS_SOUTHERN_CARPATHIANS_MOLDOVEANU.json`
 
 ### Stück 157.1 Chibinen (1 Ziele, 0 Einträge)
 
