@@ -244,7 +244,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 22.1 Hochschwab, 113 km²
 - [x] 37.1 Totes Gebirge, 138 km²
 - [ ] 62.1 Julische Alpen, 299 km²
-- [ ] 63.1 Steiner Alpen, 183 km²
+- [x] 63.1 Steiner Alpen, 183 km²
 - [ ] 19.1 Hohe Tauern, Hochalmspitze, 113 km²
 - [ ] 35.1 Rätikon, 145 km²
 - [ ] 36.1 Silvretta, 113 km²
