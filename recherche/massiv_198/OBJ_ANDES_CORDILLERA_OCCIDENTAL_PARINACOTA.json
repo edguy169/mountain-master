@@ -1,0 +1,958 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_OCCIDENTAL_PARINACOTA",
+ "name": "Parinacota",
+ "hoehe": 6348,
+ "lat": -18.16559,
+ "lon": -69.14134,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Andesit bis Rhyolith, viel Asche",
+   "fest": "sehr brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Parinacota_(volcano)"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Hochlager mit Hütte am Sattel",
+   "lat": -18.147,
+   "lon": -69.128,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Westfuß",
+   "lat": -18.175,
+   "lon": -69.17,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/parinacota/150957"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PARINACOTA_WEST_SOUTHWEST_NORMAL_ROUTE",
+   "name": "Normalweg von Chile",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Bión González, Oscar González, Claudio Lucero",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F/PD, bis 45 Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ausgangspunkt Chile",
+     "lat": -18.18,
+     "lon": -69.185,
+     "z": 4653,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Westfuß",
+     "lat": -18.175,
+     "lon": -69.17,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestflanke",
+     "lat": -18.169,
+     "lon": -69.156,
+     "z": 5524,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Absatz unter dem Krater",
+     "lat": -18.166,
+     "lon": -69.148,
+     "z": 6138,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand",
+     "lat": -18.1645,
+     "lon": -69.143,
+     "z": 6190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parinacota",
+     "lat": -18.16559,
+     "lon": -69.14134,
+     "z": 6348,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Asche zum Lager",
+     "von_z": 4653,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Aschehänge",
+     "von_z": 5100,
+     "bis_z": 5524,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Firn der Nordwestflanke",
+     "von_z": 5524,
+     "bis_z": 6138,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Flacheres Eis",
+     "von_z": 6138,
+     "bis_z": 6190,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Kraterrand nach rechts",
+     "von_z": 6190,
+     "bis_z": 6348,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/ruta-normal-chile/167626 Normalweg Chile",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-chile-payachatas-northern-chile/ Normalweg Chile",
+    "Parinacota normal route from Chile",
+    "Parinacota 1964 González Lucero Club Andino de Chile",
+    "Parinacota ruta normal Chile Chungará"
+   ],
+   "quellen": [
+    "https://summitpost.org/ruta-normal-chile/167626",
+    "https://americanalpineclub.org/publications/aaj/south-america-chile-payachatas-northern-chile/"
+   ],
+   "offen": "Die Chilenen standen am 11. Oktober 1964 oben, ihre Linie ist nicht beschrieben. Erste Besteigung des Berges war 1928.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_PARINACOTA_SATTEL_1928",
+   "name": "Erstbesteigung vom Sattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1928,
+   "erstbegeher": "Joseph Prem, Carlos Terán",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "bis etwa 40 Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bolivien",
+     "lat": -18.135,
+     "lon": -69.095,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Sattel",
+     "lat": -18.147,
+     "lon": -69.128,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordhang über dem Sattel",
+     "lat": -18.154,
+     "lon": -69.133,
+     "z": 5728,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordhang",
+     "lat": -18.16,
+     "lon": -69.138,
+     "z": 6114,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parinacota",
+     "lat": -18.16559,
+     "lon": -69.14134,
+     "z": 6348,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrweg zum Hochlager",
+     "von_z": 4980,
+     "bis_z": 5300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/"
+    },
+    {
+     "name": "Schutt über dem Sattel",
+     "von_z": 5300,
+     "bis_z": 5728,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/"
+    },
+    {
+     "name": "Firnhang Nord",
+     "von_z": 5728,
+     "bis_z": 6114,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/"
+    },
+    {
+     "name": "Ausstieg zum Krater",
+     "von_z": 6114,
+     "bis_z": 6348,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/en/montanismo/cerro/15/Parinacota Erstbesteigung 1928",
+    "Seite geöffnet https://www.summitpost.org/parinacota/150957 Erstbesteigung 1928",
+    "Parinacota first ascent 1928 Prem Terán col Pomerata",
+    "Parinacota primera ascensión 1928 ruta"
+   ],
+   "quellen": [
+    "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/",
+    "https://www.andeshandbook.org/en/montanismo/cerro/15/Parinacota",
+    "https://www.summitpost.org/parinacota/150957"
+   ],
+   "offen": "12. Dezember 1928 vom Sattel zwischen Parinacota und Pomerape. Genaue Linie vom Sattel aus geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_PARINACOTA_NORDOSTRIPPE",
+   "name": "Nordostrippe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichte Kraxelei",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bolivien",
+     "lat": -18.135,
+     "lon": -69.095,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Sattel",
+     "lat": -18.147,
+     "lon": -69.128,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostrippe",
+     "lat": -18.155,
+     "lon": -69.131,
+     "z": 5605,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostrippe oben",
+     "lat": -18.161,
+     "lon": -69.137,
+     "z": 6064,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parinacota",
+     "lat": -18.16559,
+     "lon": -69.14134,
+     "z": 6348,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrweg zum Hochlager",
+     "von_z": 4980,
+     "bis_z": 5300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/"
+    },
+    {
+     "name": "Schutt zur Rippe",
+     "von_z": 5300,
+     "bis_z": 5605,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/"
+    },
+    {
+     "name": "Nordostrippe",
+     "von_z": 5605,
+     "bis_z": 6064,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/"
+    },
+    {
+     "name": "Firn zum Krater",
+     "von_z": 6064,
+     "bis_z": 6348,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/parinacota/150957 Nordostrippe",
+    "Parinacota northeast rib gully route",
+    "Parinacota Bolivia routes NE rib",
+    "Parinacota rib Sajama side first ascent",
+    "Parinacota arista noreste"
+   ],
+   "quellen": [
+    "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/",
+    "https://www.summitpost.org/parinacota/150957"
+   ],
+   "offen": "Rippe mit etwas Kraxelei, ohne Jahr und Erstbegeher. Punkte geschätzt."
+  },
+  {
+   "id": "ROUTE_PARINACOTA_PARINACOTAPOMERAPE_TRAVERSE",
+   "name": "Überschreitung Parinacota und Pomerape",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Westfuß",
+     "lat": -18.175,
+     "lon": -69.17,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestflanke",
+     "lat": -18.169,
+     "lon": -69.156,
+     "z": 5524,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Parinacota",
+     "lat": -18.16559,
+     "lon": -69.14134,
+     "z": 6348,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg zum Sattel",
+     "lat": -18.155,
+     "lon": -69.133,
+     "z": 5798,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Sattel",
+     "lat": -18.147,
+     "lon": -69.128,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhang Pomerape",
+     "lat": -18.136,
+     "lon": -69.128,
+     "z": 5782,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Pomerape",
+     "lat": -18.12753,
+     "lon": -69.12939,
+     "z": 6282,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aschehänge",
+     "von_z": 5100,
+     "bis_z": 5524,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/parinacota/150957"
+    },
+    {
+     "name": "Firn zum Parinacota",
+     "von_z": 5524,
+     "bis_z": 6348,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/parinacota/150957"
+    },
+    {
+     "name": "Abstieg nach Norden runter",
+     "von_z": 6348,
+     "bis_z": 5798,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/parinacota/150957"
+    },
+    {
+     "name": "Schutt hinunter zum Sattel",
+     "von_z": 5798,
+     "bis_z": 5300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/parinacota/150957"
+    },
+    {
+     "name": "Schutt zum Pomerape",
+     "von_z": 5300,
+     "bis_z": 5782,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/parinacota/150957"
+    },
+    {
+     "name": "Südseite Pomerape",
+     "von_z": 5782,
+     "bis_z": 6282,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/parinacota/150957"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Parinacota Pomerape traverse first enchainment",
+    "Seite geöffnet https://www.summitpost.org/parinacota/150957 Überschreitung",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Pomerape Überschreitung",
+    "Payachatas traverse both summits",
+    "travesía Parinacota Pomerape"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/parinacota/150957",
+    "https://en.wikipedia.org/wiki/Pomerape"
+   ],
+   "offen": "Keine Quelle zu einer Erstbegehung. Linie über den Sattel geschätzt, sie geht erst runter und dann wieder hinauf.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_PARINACOTA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Chile)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F/PD",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ausgangspunkt Chile",
+     "lat": -18.18,
+     "lon": -69.185,
+     "z": 4653,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Westfuß",
+     "lat": -18.175,
+     "lon": -69.17,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestflanke",
+     "lat": -18.169,
+     "lon": -69.156,
+     "z": 5524,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Absatz unter dem Krater",
+     "lat": -18.166,
+     "lon": -69.148,
+     "z": 6138,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand",
+     "lat": -18.1645,
+     "lon": -69.143,
+     "z": 6190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parinacota",
+     "lat": -18.16559,
+     "lon": -69.14134,
+     "z": 6348,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Asche zum Lager",
+     "von_z": 4653,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Aschehänge",
+     "von_z": 5100,
+     "bis_z": 5524,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Firn der Nordwestflanke",
+     "von_z": 5524,
+     "bis_z": 6138,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Flacheres Eis",
+     "von_z": 6138,
+     "bis_z": 6190,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Kraterrand nach rechts",
+     "von_z": 6190,
+     "bis_z": 6348,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Parinacota easiest route",
+    "Seite geöffnet https://summitpost.org/ruta-normal-chile/167626 leichtester Weg",
+    "Seite geöffnet https://www.summitpost.org/parinacota/150957 leichtester Weg",
+    "Parinacota ruta mas facil"
+   ],
+   "quellen": [
+    "https://summitpost.org/ruta-normal-chile/167626",
+    "https://www.summitpost.org/parinacota/150957"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg von Chile.",
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_PARINACOTA_WEST_SOUTHWEST_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_PARINACOTA_ABSTIEG",
+   "name": "Abstieg nach Chile",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F/PD",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ausgangspunkt Chile",
+     "lat": -18.18,
+     "lon": -69.185,
+     "z": 4653,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Westfuß",
+     "lat": -18.175,
+     "lon": -69.17,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestflanke",
+     "lat": -18.169,
+     "lon": -69.156,
+     "z": 5524,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Absatz unter dem Krater",
+     "lat": -18.166,
+     "lon": -69.148,
+     "z": 6138,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand",
+     "lat": -18.1645,
+     "lon": -69.143,
+     "z": 6190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parinacota",
+     "lat": -18.16559,
+     "lon": -69.14134,
+     "z": 6348,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Asche zum Lager",
+     "von_z": 4653,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Aschehänge",
+     "von_z": 5100,
+     "bis_z": 5524,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Firn der Nordwestflanke",
+     "von_z": 5524,
+     "bis_z": 6138,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Flacheres Eis",
+     "von_z": 6138,
+     "bis_z": 6190,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    },
+    {
+     "name": "Kraterrand nach rechts",
+     "von_z": 6190,
+     "bis_z": 6348,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-chile/167626"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Parinacota descent route",
+    "Seite geöffnet https://summitpost.org/ruta-normal-chile/167626 Abstieg",
+    "Seite geöffnet https://www.summitpost.org/parinacota/150957 Abstieg",
+    "Parinacota descenso ruta normal"
+   ],
+   "quellen": [
+    "https://summitpost.org/ruta-normal-chile/167626",
+    "https://www.summitpost.org/parinacota/150957"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg von Chile.",
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_PARINACOTA_WEST_SOUTHWEST_NORMAL_ROUTE"
+  }
+ ]
+}
