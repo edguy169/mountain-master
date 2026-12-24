@@ -1140,7 +1140,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Koh-i-Warg (6500 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_WARG.json`
 - [x] Koh-i-Spurditsch (6300 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_SPURDITSCH.json`
 - [x] Langar Zom (7140 m), 3, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_LANGAR_ZOM.json`
-- [ ] Udren Zom (7108 m), 2, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_UDREN_ZOM.json`
+- [x] Udren Zom (7108 m), 2, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_UDREN_ZOM.json`
 - [ ] Shakawr (7084 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_SHAKAWR.json`
 - [ ] Urgent (7038 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_URGENT.json`
 - [ ] Akher Chioh (7020 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_AKHER_CHIOH.json`
