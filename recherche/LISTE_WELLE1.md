@@ -300,7 +300,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 12.1 Alaska Range, Mount Russell (1 Ziele, 3 Einträge)
 
-- [ ] Mount Russell (3557 m), 3, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_RUSSELL.json`
+- [x] Mount Russell (3557 m), 3, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_RUSSELL.json`
 
 ## Stück 13.1 Torres del Paine (7 Ziele, 25 Einträge)
 

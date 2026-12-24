@@ -1,0 +1,1204 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_RUSSELL",
+ "name": "Mount Russell",
+ "hoehe": 3557,
+ "lat": 62.79889,
+ "lon": -151.88194,
+ "gestein": [
+  {
+   "was": "Südwand und Südgrat",
+   "gestein": "golden gefärbter Granit, Granitgendarmen (AAJ 2018, NPS 2019)",
+   "fest": "fest",
+   "quelle": "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm"
+  },
+  {
+   "was": "übriger Berg, Ostwand",
+   "gestein": "loser brüchiger schwarzer Schiefer (NPS 2019)",
+   "fest": "brüchig",
+   "quelle": "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Russell",
+   "lat": 62.79889,
+   "lon": -151.88194,
+   "z": 3557,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Russell_(Alaska)"
+  },
+  {
+   "art": "lager",
+   "name": "Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß, Lage aus dem Gitter)",
+   "lat": 62.8325,
+   "lon": -151.79,
+   "z": 2500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm"
+  },
+  {
+   "art": "lager",
+   "name": "Lager I auf 7.000 Fuß an der Nordwestseite (Lage aus dem Gitter)",
+   "lat": 62.828,
+   "lon": -151.956,
+   "z": 2134,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196339000"
+  },
+  {
+   "art": "scharte",
+   "name": "Bavarian Col, Lager II der Erstbesteigung (Höhe aus dem Gitter)",
+   "lat": 62.793,
+   "lon": -151.907,
+   "z": 2727,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196339000"
+  },
+  {
+   "art": "markant",
+   "name": "Flache Stelle auf 9.600 Fuß am Fuß des oberen Südgrats (Lage aus dem Gitter)",
+   "lat": 62.789,
+   "lon": -151.8905,
+   "z": 2926,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel nach Wikipedia (62 47 56 N, 151 52 55 W), Höhe 3.557 m (11.670 Fuß), das Höhengitter zeigt 3.520 m. Der Bavarian Col ist nur nach dem Gitter bestimmt, die Quelle nennt keine Höhe. Zwischenpunkte sind aus dem Höhengitter berechnet, deshalb geschätzt.",
+ "bemerkung_fehlend": "Die Liste führt drei Routen. Der Nordgrat (1972) ist belegt, aber nur durch Beschreibungen, kein Begehungsbericht wurde gelesen. Die Südwand (2017) ist gut belegt. Der Westgrat ist in keiner Quelle eine Route, er ist auf die Westwand der Erstbesteigung 1962 gelegt (Annahme), die Liste nennt die Erstbesteigung fälschlich unter dem Nordgrat. Neu gefunden sind die Ostwand 1989 und die Ostwand mit oberem Südgrat 2024. Nicht eingetragen sind der Versuch am Nordostgrat 1967 (AAJ 1967, nur Treffer), die Versuche von Westman 1997 und 2019, der Versuch von Hennessey 2022 und die Westwand-Pläne der Briten 2000 (MEF, nur Treffer). Nicht lesbar oder nicht gefunden waren der AAJ-Bericht über die zweite Besteigung 1972 (AAJ 1973), der NPS-Bericht zum Versuch am Südgrat (Teil zwei, nur Treffer) und genaue Höhen der Lager der Erstbesteigung.",
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_RUSSELL_NORTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordgrat, Nordnordostgrat vom Yentna-Gletscher (1972)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Thomas Kensler, Peter Brown, John Hauck, Dick Jablonowski und Daniel Osborne (Juli 1972, zweite Besteigung des Berges)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 2+, später stark zerrissen",
+   "grad_uiaa": "Eis 5",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß, Lage aus dem Gitter)",
+     "lat": 62.8325,
+     "lon": -151.79,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratfuß über dem Gletscherbecken (Lage aus dem Gitter)",
+     "lat": 62.8325,
+     "lon": -151.829,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche des Nordgrats (Lage aus dem Gitter)",
+     "lat": 62.818,
+     "lon": -151.863,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat unter der Pyramide (Lage aus dem Gitter)",
+     "lat": 62.802,
+     "lon": -151.884,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Russell",
+     "lat": 62.79889,
+     "lon": -151.88194,
+     "z": 3557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher im oberen Yentna-Becken zum Gratfuß",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    },
+    {
+     "name": "Unterer Grat, große Spalten und überhängende Eiswände",
+     "von_z": 2700,
+     "bis_z": 3000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    },
+    {
+     "name": "Überwechtete Hochfläche des Grats",
+     "von_z": 3000,
+     "bis_z": 3300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    },
+    {
+     "name": "Gipfelpyramide mit Rimeformationen",
+     "von_z": 3300,
+     "bis_z": 3557,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "https://mountainfieldguide.com/mount-russell/",
+    "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/",
+    "https://publications.americanalpineclub.org/articles/13201214678",
+    "https://en.wikipedia.org/wiki/Mount_Russell_(Alaska)",
+    "https://publications.americanalpineclub.org/articles/13201215286"
+   ],
+   "offen": "Die Liste nennt den Nordgrat als Weg der Erstbesteigung, das stimmt nicht. Die Erstbesteigung 1962 lief über die Westwand zum Südgrat (eigener Eintrag unter Westgrat). Der Nordgrat ist die zweite Besteigung 1972 und galt lange als Normalweg (Wikipedia, Alaska Grade 2+ nach dem Führer von Wood und Coombs). Belegt sind Landung auf 8.200 Fuß auf dem Yentna-Gletscher (NPS), Gletscher, Spalten, steiler Schnee und Eis, überwechtete Grate und Rime (Mountain Field Guide), die Verschlechterung des Grats (große Spalten, überhängende Eis und Rimewände, NPS 2019, Wilkinson 2018). Im AAJ 2020 steht das Basislager von 7.700 Fuß auf dem Gletscher nordöstlich des Gipfels. Kein Bericht der Begehung von 1972 wurde gelesen (AAJ 1973 nicht gefunden), Verlauf und Abschnitte sind aus dem Gitter und den Beschreibungen geschätzt. Ein Versuch am Nordostgrat 1967 (Bates und andere) führte zu nichts (AAJ 1967, nur Treffer). Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.520 m gegen 3.557 m, das Gitter liest an scharfen Gipfeln zu niedrig) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Russell Alaska Range first ascent route Denali National Park",
+    "Mount Russell Alaska south ridge north ridge west ridge climb Dall Glacier American Alpine Journal",
+    "Mount Russell northeast ridge 1972 Kensler Brown Hauck Jablonowski Osborne Alaska Range second ascent",
+    "Abruf https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "Abruf https://mountainfieldguide.com/mount-russell/",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201214678",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Russell_(Alaska)",
+    "Treffer https://publications.americanalpineclub.org/articles/13201215286",
+    "Treffer https://publications.americanalpineclub.org/articles/12196734400"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "ROUTE_MOUNT_RUSSELL_SOUTH_FACE",
+   "name": "Südwand und Südgrat vom Dall-Gletscher (2017)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "erstbegeher": "Dana Drummond und Freddie Wilkinson (7. bis 10. April 2017)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 4, 5.000 Fuß",
+   "grad_uiaa": "Fels 4, Eis 5",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand über dem Ostarm des Dall-Gletschers (5.000 Fuß unter dem Gipfel, Lage aus dem Gitter)",
+     "lat": 62.76,
+     "lon": -151.88,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Sporn der Südwand (Höhe geschätzt)",
+     "lat": 62.783,
+     "lon": -151.883,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhle unter dem Scheitel der Südwand (Höhe geschätzt)",
+     "lat": 62.79,
+     "lon": -151.89,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf rund 3.100 m (Lage aus dem Gitter)",
+     "lat": 62.7935,
+     "lon": -151.89,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat unter den Rimeformationen (Lage aus dem Gitter)",
+     "lat": 62.7975,
+     "lon": -151.887,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Russell",
+     "lat": 62.79889,
+     "lon": -151.88194,
+     "z": 3557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Schneefelder zum linken Sporn der Südwand",
+     "von_z": 2030,
+     "bis_z": 2500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214678"
+    },
+    {
+     "name": "Granitgendarmen und Gratgelände am linken Sporn, leichte Mixedstellen mit 60 Grad Eis",
+     "von_z": 2500,
+     "bis_z": 2950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214678"
+    },
+    {
+     "name": "Gemäßigter Grat zu einer kurzen überwechteten Traverse",
+     "von_z": 2950,
+     "bis_z": 3100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214678"
+    },
+    {
+     "name": "Südgrat mit überwechteter Traverse und Schlusshängen",
+     "von_z": 3100,
+     "bis_z": 3400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214678"
+    },
+    {
+     "name": "Rimeformationen Russell's Cheeks nahe dem Gipfel, technisch leicht",
+     "von_z": 3400,
+     "bis_z": 3557,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214678"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214678",
+    "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/",
+    "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "https://mountainfieldguide.com/mount-russell/",
+    "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-two.htm"
+   ],
+   "offen": "Belegt durch Wilkinson im AAJ 2018 (Landung am Ostarm des Dall-Gletschers, Basislager auf 4.900 Fuß, Aufbruch am 7. April zu einer dreieckigen Südwand zwischen zwei Spornen, Schneefelder zum linken Sporn, Granitgendarmen, nach zehn Stunden Schneehöhle unter dem Scheitel der Wand, 36 Stunden dort, Gipfeltag mit leichtem Grat, kurzer überwechteter Traverse und Rimeformationen, Rückweg zum Basislager auf demselben Weg) und durch den NPS und den AAJ 2025. Das Gestein ist golden gefärbter Granit an der Südwand (NPS), der Rest des Berges ist brüchiger schwarzer Schiefer. Die Höhen der Wandabschnitte und der Schneehöhle sind geschätzt, ein genauer Grad wird nur als Alaska Grade 4 und 60 Grad Eis angegeben. Im AAJ 2025 heißt es, die Gruppe 1962 habe den Südgrat auf rund 1.500 Fuß unter dem Gipfel erreicht, der obere Teil ist also gemeinsam. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.520 m gegen 3.557 m, das Gitter liest an scharfen Gipfeln zu niedrig) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Russell Alaska south ridge north ridge west ridge climb Dall Glacier American Alpine Journal",
+    "Mount Russell Alaska Range first ascent route Denali National Park",
+    "Mount Russell Alaska Range 11,670 climb Peters Glacier",
+    "Abruf https://publications.americanalpineclub.org/articles/13201214678",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/",
+    "Abruf https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "Abruf https://mountainfieldguide.com/mount-russell/",
+    "Treffer https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-two.htm"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "ROUTE_MOUNT_RUSSELL_WEST_RIDGE",
+   "name": "Westwand und Westsporn zum Südgrat, Erstbesteigung 1962",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Klaus Ekkerlein, Robert Goodwin und Peter Hennig (28. Mai 1962, Leiter Hellmut Raithel, Toni Reiter und Raithel blieben am Bavarian Col)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "keine Wertung, Blankeis von 75 Grad, Eisfeld von 60 Grad",
+   "grad_uiaa": "Eis 5",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager I auf 7.000 Fuß an der Nordwestseite (Lage aus dem Gitter)",
+     "lat": 62.828,
+     "lon": -151.956,
+     "z": 2134,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bavarian Col, Lager II, Höhe nach dem Gitter (Lage aus dem Gitter)",
+     "lat": 62.793,
+     "lon": -151.907,
+     "z": 2727,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zum Südgrat (Lage aus dem Gitter)",
+     "lat": 62.7935,
+     "lon": -151.896,
+     "z": 2910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Plateau, Biwak auf fast 11.000 Fuß (Lage aus dem Gitter)",
+     "lat": 62.797,
+     "lon": -151.888,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand 300 Fuß unter dem Gipfel (Lage aus dem Gitter)",
+     "lat": 62.7985,
+     "lon": -151.886,
+     "z": 3466,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Russell",
+     "lat": 62.79889,
+     "lon": -151.88194,
+     "z": 3557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westlicher Sporn von Lager I zum Bavarian Col",
+     "von_z": 2134,
+     "bis_z": 2727,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196339000"
+    },
+    {
+     "name": "Steile Eisrampe von rund 600 Fuß an der Westwand zum Südgrat",
+     "von_z": 2727,
+     "bis_z": 2880,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196339000"
+    },
+    {
+     "name": "Bergschrund unter dem Grat",
+     "von_z": 2880,
+     "bis_z": 2910,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196339000"
+    },
+    {
+     "name": "Grat mit Eispilzen, stufenförmigen Schneeschneiden und überwechteten Terrassen, eine Eisstufe von rund 15 Fuß",
+     "von_z": 2910,
+     "bis_z": 3350,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196339000"
+    },
+    {
+     "name": "Eine volle Seillänge Blankeis von 75 Grad über dem Biwak",
+     "von_z": 3350,
+     "bis_z": 3420,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196339000"
+    },
+    {
+     "name": "Breiter Gletscher",
+     "von_z": 3420,
+     "bis_z": 3466,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196339000"
+    },
+    {
+     "name": "Eiswand 300 Fuß unter dem Gipfel, Traverse nach links ins Eisfeld von 60 Grad über der 6.000 Fuß Nordwestwand, drei Seillängen",
+     "von_z": 3466,
+     "bis_z": 3557,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196339000"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196339000",
+    "https://publications.americanalpineclub.org/articles/13201214678",
+    "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "https://mountainfieldguide.com/mount-russell/",
+    "https://en.wikipedia.org/wiki/Mount_Russell_(Alaska)",
+    "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+   ],
+   "offen": "Zuordnung ist eine Annahme. Die Liste nennt einen Westgrat. In keiner gelesenen Quelle gibt es einen Westgrat als Route, die Erstbesteigung führte über einen westlichen Sporn zum Bavarian Col und von dort über die Westwand zum Südgrat (Raithel im AAJ 1963, bei Wilkinson 2018 besser als Westwand beschrieben). Deshalb steht die Erstbesteigung hier. Belegt durch Raithel (Landung durch Don Sheldon im Gletscherbecken außerhalb des Parks, Basislager 4.600 Fuß, Lager I rund 7.000 Fuß an der Nordwestseite, Lager II auf dem Bavarian Col, Eisrampe, Bergschrund, Grat mit Eispilzen, Biwak auf einem Plateau auf fast 11.000 Fuß, Blankeis von 75 Grad, 58 Stunden von Lager II aus, Gipfel am 28. Mai um 12 Uhr nach der Zusammenfassung, der Tagebuchtext nennt den 27. Mai). Die Höhe des Bavarian Col ist nicht genannt, sie ist aus dem Gitter genommen (rund 2.730 m). Der Südgrat wird nach Wilkinson auf rund 1.500 Fuß unter dem Gipfel erreicht, nach dem Gitter liegt der Fuß der Rampe tiefer. Das Gletscherbecken ist wegen des Gletscherrückgangs nicht mehr anfliegbar (NPS, AAJ 2025). Es gab keine Fixseile, deshalb Rang 3. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.520 m gegen 3.557 m, das Gitter liest an scharfen Gipfeln zu niedrig) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Russell Alaska Range first ascent route Denali National Park",
+    "Mount Russell Alaska south ridge north ridge west ridge climb Dall Glacier American Alpine Journal",
+    "Mount Russell Alaska Range 11,670 climb Peters Glacier",
+    "Abruf https://publications.americanalpineclub.org/articles/12196339000",
+    "Abruf https://publications.americanalpineclub.org/articles/13201214678",
+    "Abruf https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "Abruf https://mountainfieldguide.com/mount-russell/",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Russell_(Alaska)",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_MOUNT_RUSSELL_EAST_FACE",
+   "name": "Ostwand, direkte Linie zum Gipfel (1989)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "Charles Townsend und Dave Auble (Gipfel 11. Mai 1989, nach Versuchen 1987 und 1988)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung, rund 5.000 Fuß, laut AAJ 2025 die technisch schwerste Route des Berges",
+   "grad_uiaa": "Fels 4, Eis 6",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand beim Douglas Boulder (Lage aus dem Gitter, 5.000 Fuß unter dem Gipfel)",
+     "lat": 62.797,
+     "lon": -151.8,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I auf 8.000 Fuß (Lage aus dem Gitter)",
+     "lat": 62.8025,
+     "lon": -151.814,
+     "z": 2438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in der Scharte auf 10.500 Fuß (Lage aus dem Gitter)",
+     "lat": 62.8025,
+     "lon": -151.881,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak rund 500 Fuß unter dem Gipfel (Lage aus dem Gitter)",
+     "lat": 62.8,
+     "lon": -151.883,
+     "z": 3405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Russell",
+     "lat": 62.79889,
+     "lon": -151.88194,
+     "z": 3557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hänge vom Douglas Boulder zum Lager I auf 8.000 Fuß",
+     "von_z": 2030,
+     "bis_z": 2438,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199002100"
+    },
+    {
+     "name": "Rimegelände, loser schwarzer Schiefer, zweites Lager in geschützter Stelle",
+     "von_z": 2438,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199002100"
+    },
+    {
+     "name": "Gemischtes Gelände über Wassereisrinnen und Rime, ausgesetzte Seillängen, Turm aus Schutt und der Grat The Tightrope",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199002100"
+    },
+    {
+     "name": "Enge Schlucht, Rimegargoyles mit überhängender Gürteltraverse",
+     "von_z": 3200,
+     "bis_z": 3405,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199002100"
+    },
+    {
+     "name": "Grüne Eisrinne zu einer Scharte",
+     "von_z": 3405,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199002100"
+    },
+    {
+     "name": "Gespreizter Spalt und Schneebrücke über den letzten Turm",
+     "von_z": 3500,
+     "bis_z": 3557,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199002100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199002100",
+    "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "https://mountainfieldguide.com/mount-russell/",
+    "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch Townsends Bericht im AAJ 1990 (rund 5.000 Fuß Neuland, Lager I auf 8.000 Fuß nach dem Douglas Boulder, drittes Biwak in einer Scharte auf rund 10.500 Fuß, Rimegargoyles, Biwak rund 500 Fuß unter dem Gipfel, Gipfel gegen die Wolken, Abstieg zu Fuß bis rund 10.000 Fuß, Fünf-Tage-Sturm am Gipfelgrat, dann zum Gleitschirmstart) und den NPS, der den schwarzen losen Schiefer nennt. Der Bericht nennt weder Grad noch Winkel, Winkel und Seillängen sind geschätzt. Der AAJ 2025 bezeichnet die Linie als weiter rechts als die Linie von 2024 und als technisch schwierigste Route. Der Abstieg erfolgte mit Gleitschirmen von rund 10.000 Fuß (zehn Tage am Berg, acht Minuten in der Luft). Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.520 m gegen 3.557 m, das Gitter liest an scharfen Gipfeln zu niedrig) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Russell Alaska south ridge north ridge west ridge climb Dall Glacier American Alpine Journal",
+    "Mount Russell Alaska Range first ascent route Denali National Park",
+    "Mount Russell Alaska Range 11,670 climb Peters Glacier",
+    "Abruf https://publications.americanalpineclub.org/articles/12199002100",
+    "Abruf https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "Abruf https://mountainfieldguide.com/mount-russell/",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_MOUNT_RUSSELL_EAST_FACE_SOUTH_RIDGE",
+   "name": "Ostwand links und oberer Südgrat (2024, erste Eintagesbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2024,
+   "erstbegeher": "Sam Hennessey und Mark Westman (27. April 2024, an einem Tag)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V, 5.700 Fuß, 50 Grad Eis, Rime über 80 Grad",
+   "grad_uiaa": "Eis 6",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz auf dem oberen Dall-Gletscher unter der Ostwand (Lage aus dem Gitter, 5.700 Fuß unter dem Gipfel)",
+     "lat": 62.8,
+     "lon": -151.8,
+     "z": 1820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand auf rund 2.300 m (Lage aus dem Gitter)",
+     "lat": 62.7965,
+     "lon": -151.815,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Stelle auf 9.600 Fuß am Fuß des oberen Südgrats (Lage aus dem Gitter)",
+     "lat": 62.789,
+     "lon": -151.8905,
+     "z": 2926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf rund 3.300 m (Lage aus dem Gitter)",
+     "lat": 62.796,
+     "lon": -151.887,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Russell",
+     "lat": 62.79889,
+     "lon": -151.88194,
+     "z": 3557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostwand links, Schnee und Eis unter Felssporn, harmlos wirkende Seracs",
+     "von_z": 1820,
+     "bis_z": 2300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    },
+    {
+     "name": "Ostwand ab der Mitte steiler, hartes Firneis, ohne Seil",
+     "von_z": 2300,
+     "bis_z": 2926,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    },
+    {
+     "name": "Oberer Südgrat mit Traversen über 50 Grad Eis und Messerschneiden",
+     "von_z": 2926,
+     "bis_z": 3300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    },
+    {
+     "name": "Mäßiger Schlussgrat, Spalten umgangen",
+     "von_z": 3300,
+     "bis_z": 3480,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    },
+    {
+     "name": "Senkrechte Rimewand mit Gargoyles unter dem Gipfel, eine kurze Seillänge am Seil",
+     "von_z": 3480,
+     "bis_z": 3557,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/",
+    "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "https://mountainfieldguide.com/mount-russell/"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch Westman im AAJ 2025 (Landung 9.45 Uhr auf dem oberen Dall-Gletscher unter der Ostwand, linke Seite der Ostwand, Wand rund 6.000 Fuß, 3.600 Fuß Schnee und Eis bis zum Südgrat, 50 Grad in der Mitte, ohne Seil bis zur flachen Stelle auf 9.600 Fuß, dann oberer Südgrat, Rimewand unter dem Gipfel, Gipfel nach rund sieben Stunden, Rückweg in vier Stunden, 11 Stunden Rundtour). Die Linie folgt der von Hennessey, Kitchen und Van Sciver 2022 (Skiabfahrt der Ostwand vom Südgrat, Umkehr wegen Eis am Südgrat). Die Zeit am Berg war so kurz, dass kein Biwak nötig war. Die Höhen sind aus den Angaben des Berichts (9.600 Fuß, 3.600 Fuß Wand) und dem Gitter abgeleitet. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.520 m gegen 3.557 m, das Gitter liest an scharfen Gipfeln zu niedrig) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Russell Alaska south ridge north ridge west ridge climb Dall Glacier American Alpine Journal",
+    "Mount Russell Alaska Range first ascent route Denali National Park",
+    "Mount Russell Alaska Range 11,670 climb Peters Glacier",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/",
+    "Abruf https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "Abruf https://mountainfieldguide.com/mount-russell/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_MOUNT_RUSSELL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Nordgrat vom Yentna-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 2+, später stark zerrissen",
+   "grad_uiaa": "Eis 5",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß, Lage aus dem Gitter)",
+     "lat": 62.8325,
+     "lon": -151.79,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratfuß über dem Gletscherbecken (Lage aus dem Gitter)",
+     "lat": 62.8325,
+     "lon": -151.829,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche des Nordgrats (Lage aus dem Gitter)",
+     "lat": 62.818,
+     "lon": -151.863,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat unter der Pyramide (Lage aus dem Gitter)",
+     "lat": 62.802,
+     "lon": -151.884,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Russell",
+     "lat": 62.79889,
+     "lon": -151.88194,
+     "z": 3557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher im oberen Yentna-Becken zum Gratfuß",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    },
+    {
+     "name": "Unterer Grat, große Spalten und überhängende Eiswände",
+     "von_z": 2700,
+     "bis_z": 3000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    },
+    {
+     "name": "Überwechtete Hochfläche des Grats",
+     "von_z": 3000,
+     "bis_z": 3300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    },
+    {
+     "name": "Gipfelpyramide mit Rimeformationen",
+     "von_z": 3300,
+     "bis_z": 3557,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "https://mountainfieldguide.com/mount-russell/",
+    "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/",
+    "https://publications.americanalpineclub.org/articles/13201214678",
+    "https://en.wikipedia.org/wiki/Mount_Russell_(Alaska)",
+    "https://publications.americanalpineclub.org/articles/13201215286"
+   ],
+   "offen": "Als leichtester Weg gilt der Nordgrat (Wikipedia, Alaska Grade 2+). Er ist laut NPS 2019 und Wilkinson 2018 zerrissen und von Spalten gesperrt, die Südwand von 2017 gilt als der neue Normalweg. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.520 m gegen 3.557 m, das Gitter liest an scharfen Gipfeln zu niedrig) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Russell Alaska Range first ascent route Denali National Park",
+    "Mount Russell northeast ridge 1972 Kensler Brown Hauck Jablonowski Osborne Alaska Range second ascent",
+    "Abruf https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "Abruf https://mountainfieldguide.com/mount-russell/",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Russell_(Alaska)"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_RUSSELL_NORTH_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_RUSSELL_ABSTIEG",
+   "name": "Üblicher Abstieg, Südwand und Südgrat in Gegenrichtung",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 4, 5.000 Fuß",
+   "grad_uiaa": "Fels 4, Eis 5",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand über dem Ostarm des Dall-Gletschers (5.000 Fuß unter dem Gipfel, Lage aus dem Gitter)",
+     "lat": 62.76,
+     "lon": -151.88,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Sporn der Südwand (Höhe geschätzt)",
+     "lat": 62.783,
+     "lon": -151.883,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhle unter dem Scheitel der Südwand (Höhe geschätzt)",
+     "lat": 62.79,
+     "lon": -151.89,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf rund 3.100 m (Lage aus dem Gitter)",
+     "lat": 62.7935,
+     "lon": -151.89,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat unter den Rimeformationen (Lage aus dem Gitter)",
+     "lat": 62.7975,
+     "lon": -151.887,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Russell",
+     "lat": 62.79889,
+     "lon": -151.88194,
+     "z": 3557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Schneefelder zum linken Sporn der Südwand",
+     "von_z": 2030,
+     "bis_z": 2500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214678"
+    },
+    {
+     "name": "Granitgendarmen und Gratgelände am linken Sporn, leichte Mixedstellen mit 60 Grad Eis",
+     "von_z": 2500,
+     "bis_z": 2950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214678"
+    },
+    {
+     "name": "Gemäßigter Grat zu einer kurzen überwechteten Traverse",
+     "von_z": 2950,
+     "bis_z": 3100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214678"
+    },
+    {
+     "name": "Südgrat mit überwechteter Traverse und Schlusshängen",
+     "von_z": 3100,
+     "bis_z": 3400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214678"
+    },
+    {
+     "name": "Rimeformationen Russell's Cheeks nahe dem Gipfel, technisch leicht",
+     "von_z": 3400,
+     "bis_z": 3557,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214678"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214678",
+    "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/",
+    "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+    "https://mountainfieldguide.com/mount-russell/",
+    "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-two.htm"
+   ],
+   "offen": "Die Gruppen von 2017 und 2024 stiegen auf dem Weg des Aufstiegs ab (Wilkinson 2018 gemächlich zum Basislager, Westman 2025 in vier Stunden zum Landeplatz). Wegpunkte in Aufstiegsrichtung. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.520 m gegen 3.557 m, das Gitter liest an scharfen Gipfeln zu niedrig) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Russell Alaska south ridge north ridge west ridge climb Dall Glacier American Alpine Journal",
+    "Mount Russell Alaska Range first ascent route Denali National Park",
+    "Abruf https://publications.americanalpineclub.org/articles/13201214678",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_RUSSELL_SOUTH_FACE"
+  }
+ ]
+}
