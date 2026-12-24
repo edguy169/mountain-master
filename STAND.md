@@ -27,7 +27,11 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | S2 | Programmieren, Kletterer: Fähigkeiten, neuer Kletterer, Vorlagen, Aussehen. Auftrag `spiel/AUFTRAG_S2.md` | Alles geprüft und abgenommen (24.12.2026) |
 | S3a | Programmieren, Bewegen und Gefahren: S3.1, S3.2, S3.5, Nachtrag S3.7. Auftrag `spiel/AUFTRAG_S3.md` | Fertig, geprüft und angenommen samt Nachträgen (24.12.2026). Entscheidungen in `spiel/AUFTRAG_S3.md` |
 | S3b | Programmieren, Körper und Lager: S3.3, S3.4, S3.6 und Nachtrag S3.8. Auftrag `spiel/AUFTRAG_S3.md` | Fertig, geprüft und angenommen samt Nachträgen (24.12.2026). Entscheidungen in `spiel/AUFTRAG_S3.md` |
-| S4a | Programmieren, Entscheiden und Leiten: S4.1, S4.2. Auftrag `spiel/AUFTRAG_S4.md` | Fertig (24.12.2026), wartet auf Abnahme. Dazu die zwei Reste aus S3 und die gewürfelten Teams (L5). Bericht mit vier Fragen in `spiel/BERICHT_S4a.md`, auffällige Zahlen als T1 bis T4 in `spiel/EICHEN.md`. Große Expeditionen sind nur an einem Ersatzberg geprüft, die Karte vom Everest fehlt noch |
+| S4a | Programmieren, Entscheiden und Leiten: S4.1, S4.2. Auftrag `spiel/AUFTRAG_S4.md` | Fertig, geprüft und angenommen (24.12.2026). Zwei Fragen beim Auftraggeber |
+| S4c | Notfall (S4.4). Auftrag `spiel/AUFTRAG_S4_2.md` | Freigegeben am 24.12.2026 |
+| S4d | Andere Teams (S4.6). Auftrag `spiel/AUFTRAG_S4_2.md` | Freigegeben am 24.12.2026 |
+| S4e | Expedition, Anmarsch, Basislager, Hochträger, Modi, Abnutzung (S4.7, S4.8). Auftrag `spiel/AUFTRAG_S4_2.md` | Freigegeben am 24.12.2026 |
+| S5a | Szenen (S5.1). Auftrag `spiel/AUFTRAG_S4_2.md` | Freigegeben am 24.12.2026 |
 | S4b | Programmieren, Linien und Wert der Tour: S4.3, S4.5. Auftrag `spiel/AUFTRAG_S4.md` | Fertig, geprüft und angenommen (24.12.2026). Fragen siehe Abnahme in `spiel/AUFTRAG_S4.md` |
 | S5T | Programmieren, Texte am Berg: S5.2. Auftrag `spiel/AUFTRAG_S4.md` | Fertig, geprüft und angenommen (24.12.2026). 319 Ereignisse, 2.243 englische Sätze. Beide Fragen im Bericht gelten wie vorgeschlagen |
 | RED-C | Prüfung, Fehler im Code von S0 bis S3 und S6. Auftrag `spiel/AUFTRAG_RED.md` | Fertig (24.12.2026), alle neun Punkte. 4 schwere Funde, 12 Regeln, die fehlen oder anders rechnen, und 12 Kleinigkeiten. Von 60 verdrehten Stellen blieben 27 unbemerkt. Bericht in `spiel/BERICHT_RED_C.md`, die Funde A1 bis C12 sind mit FIX-1 bis FIX-3 behoben, die 27 unbemerkten Stellen macht FIX-4 |
