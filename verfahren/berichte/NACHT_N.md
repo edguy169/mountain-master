@@ -28,6 +28,7 @@ Alle 54 Ziele an den Höhen und an der Landkarte nachgemessen. Berichtigt in `da
 | Bhagirathi III | 105.1 | lag genau auf Bhagirathi II, richtig ist 1,2 bis 1,4 km weiter südlich |
 | Nilkantha, Shivling, Bhagirathi II | 105.1 | 1,3 km, 0,4 km und 0,2 km gerückt |
 | Siguniang San Feng, Er Feng | 136.1 | beide saßen einen Gipfel zu weit nördlich (1,4 km), Höhen und Landkarte passen jetzt. Die Routen der Recherche dort vermutlich ebenso verschoben |
+| Seerdengpu | 136.1 | Kartenliste und Recherche lagen 9,5 km zu weit östlich auf dem Yangmantai (5.666 m). Richtig ist 31.2097, 102.7953 (Landkarte „野人峰“ mit 5.592 m, SummitPost an derselben Stelle, Shuangqiao-Tal im Westen wie in den Berichten). Die Routen der Recherche werden mit verschoben |
 | Cogar Lakpa | 263.1 | „Gipfel weit weg“: die Recherche stimmt (Landkarte 39 m daneben), die Kartenliste lag 17,7 km falsch. Kasten in `daten/karten.json` nach Norden und Westen erweitert |
 | Jitchu Drake | 243.1 | auf den höchsten der drei Gipfel gerückt (0,7 km), er passt am besten zur Höhe 6.662 m |
 | Jomolhari | 243.1 | 0,5 km gerückt |
