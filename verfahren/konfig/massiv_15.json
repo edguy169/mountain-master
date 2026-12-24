@@ -3762,9 +3762,15 @@
    "z": 2167
   }
  ],
- "leichteste_frei": {},
- "leichteste_frei_grund": {},
- "leichteste_frei_netz": {},
+ "leichteste_frei": {
+  "e03a013": 4
+ },
+ "leichteste_frei_grund": {
+  "e03a013": "Die Route „Normalroute (Nordostgrat zum Ostgipfel)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e03a013": 4
+ },
  "grenze_punkte": [
   {
    "lat": -50.999,
@@ -3957,13 +3963,13 @@
    "route": "MM_NEU_TORRE_NORTE_DEL_PAINE_MAURY_THE_JEWISH_TAPEWORM",
    "punkte": [
     [
-     -50.945157,
-     -72.986321,
+     -50.945557,
+     -72.986311,
      1960
     ],
     [
-     -50.945116,
-     -72.985928,
+     -50.945358,
+     -72.985836,
      2110
     ],
     [
@@ -3978,9 +3984,9 @@
    "route": "MM_NEU_TORRE_NORTE_DEL_PAINE_WESTWAND_ITALIENER_1992",
    "punkte": [
     [
-     -50.944502,
-     -72.988463,
-     1760
+     -50.944585,
+     -72.987909,
+     1790
     ],
     [
      -50.944836,
@@ -3999,9 +4005,9 @@
    "route": "MM_NEU_TORRE_NORTE_DEL_PAINE_WESTWAND_BRITISCH_SUEDAFRIKANISCH_1992",
    "punkte": [
     [
-     -50.945005,
-     -72.988218,
-     1760
+     -50.945007,
+     -72.987705,
+     1790
     ],
     [
      -50.945014,
@@ -4020,9 +4026,9 @@
    "route": "MM_NEU_TORRE_NORTE_DEL_PAINE_WESTWAND_BUTLER_HELMUTH",
    "punkte": [
     [
-     -50.945534,
-     -72.988406,
-     1760
+     -50.945366,
+     -72.987299,
+     1790
     ],
     [
      -50.945189,
@@ -4559,8 +4565,8 @@
    "route": "ROUTE_CERRO_FORTALEZA_WEST_FACE_FIRST_ASCENT_ROUTE",
    "punkte": [
     [
-     -51.0325,
-     -73.0265,
+     -51.0308,
+     -73.0275,
      62
     ],
     [
@@ -4642,8 +4648,8 @@
    "route": "MM_NEU_CERRO_FORTALEZA_LEICHTESTER_WEG",
    "punkte": [
     [
-     -51.0325,
-     -73.0265,
+     -51.0308,
+     -73.0275,
      62
     ],
     [
@@ -4683,8 +4689,8 @@
    "route": "MM_NEU_CERRO_FORTALEZA_ABSTIEG",
    "punkte": [
     [
-     -51.0325,
-     -73.0265,
+     -51.0308,
+     -73.0275,
      62
     ],
     [
@@ -5548,8 +5554,8 @@
   {
    "name": "Ufer des Lago Nordenskjöld (Bootslandung)",
    "z": 60,
-   "lat": -51.0325,
-   "lon": -73.0265,
+   "lat": -51.0308,
+   "lon": -73.0275,
    "z_neu": 62,
    "grund": "Lage geschätzt, jetzt auf dem passenden Gelände"
   },
@@ -5752,6 +5758,249 @@
    "lon": -72.999493,
    "z_neu": 1649,
    "grund": "Lage geschätzt, jetzt auf dem passenden Gelände"
+  }
+ ],
+ "folgt_route": {
+  "MM_NEU_CERRO_FORTALEZA_ABSTIEG": "ROUTE_CERRO_FORTALEZA_WEST_FACE_FIRST_ASCENT_ROUTE"
+ },
+ "namen_dazu": [
+  {
+   "name": "Paine Grande, Cumbre Norte",
+   "lat": -50.99649,
+   "lon": -73.10017,
+   "z": 2770
+  }
+ ],
+ "lager_wert": {
+  "Camp Torres": 3,
+  "Ufer des Lago Nordenskjöld (Bootslandung)": 3,
+  "Schneehöhle am oberen Ende der Rinne": 2,
+  "Lager am Rand des Waldes über dem Lago Grey": 3,
+  "Lager auf 1500 m (Winterbesteigung 2011)": 2,
+  "Rand des Hochplateaus (Lager auf 2300 m)": 2
+ },
+ "orte_dazu": [
+  {
+   "art": "ort",
+   "name": "Hotel Las Torres",
+   "lat": -50.97316,
+   "lon": -72.87498,
+   "z": 127,
+   "genau": "belegt",
+   "baujahr": 1992,
+   "dienst": "unterkunft",
+   "lager": 3,
+   "quelle": "https://blog.lastorres.com/32-years-of-hotel-las-torres-a-look-back-at-the-milestones-that-marked-this-year"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Grey",
+   "lat": -51.00783,
+   "lon": -73.17676,
+   "z": 80,
+   "genau": "belegt",
+   "dienst": "zeltplatz",
+   "lager": 3,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Paso",
+   "lat": -50.95808,
+   "lon": -73.2003,
+   "z": 463,
+   "genau": "belegt",
+   "dienst": "zeltplatz",
+   "lager": 3,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Los Perros",
+   "lat": -50.9323,
+   "lon": -73.1343,
+   "z": 562,
+   "genau": "belegt",
+   "dienst": "zeltplatz",
+   "lager": 3,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Italiano",
+   "lat": -51.02692,
+   "lon": -73.04043,
+   "z": 157,
+   "genau": "belegt",
+   "dienst": "zeltplatz",
+   "lager": 3,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Francés",
+   "lat": -51.02606,
+   "lon": -73.02727,
+   "z": 165,
+   "genau": "belegt",
+   "dienst": "zeltplatz",
+   "lager": 3,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Los Cuernos",
+   "lat": -51.02406,
+   "lon": -72.98631,
+   "z": 76,
+   "genau": "belegt",
+   "dienst": "zeltplatz",
+   "lager": 3,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Japonés",
+   "lat": -50.92516,
+   "lon": -72.97642,
+   "z": 898,
+   "genau": "belegt",
+   "dienst": "zeltplatz",
+   "lager": 3,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Chileno",
+   "lat": -50.95712,
+   "lon": -72.91079,
+   "z": 425,
+   "genau": "belegt",
+   "dienst": "zeltplatz",
+   "lager": 3,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "lager",
+   "name": "Camping Las Torres",
+   "lat": -50.96973,
+   "lon": -72.86854,
+   "z": 126,
+   "genau": "belegt",
+   "dienst": "zeltplatz",
+   "lager": 3,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "scharte",
+   "name": "Paso John Garner",
+   "lat": -50.94111,
+   "lon": -73.18416,
+   "z": 1180,
+   "genau": "belegt",
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "scharte",
+   "name": "Collado De Agostini",
+   "lat": -50.95811,
+   "lon": -73.01411,
+   "z": 1740,
+   "genau": "belegt",
+   "quelle": "OpenStreetMap"
+  }
+ ],
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_CERRO_FORTALEZA_WEST_FACE_FIRST_ASCENT_ROUTE",
+   "abschnitt": "Geröll und Platten vom Seeufer",
+   "setze": {
+    "fels": 2
+   },
+   "grund": "Vom Ufer geht es auf dem Weg am See ins Valle del Francés, über flaches Gelände"
+  }
+ ],
+ "route_wert": [
+  {
+   "route": "MM_NEU_TORRE_SUR_DEL_PAINE_ATTEMPT_1985_EAST_FACE_MALA_PATA",
+   "fels": 8,
+   "setze": {
+    "steil_grad": 80,
+    "baustein": "Steile Wand"
+   },
+   "grund": "Der Grad des Versuchs ist nicht überliefert, die Recherche setzt überall 3 an. In dieser senkrechten Wand wäre das ein viel zu leichter Weg, deshalb gilt der Wert der leichtesten echten Route daneben"
+  },
+  {
+   "route": "ROUTE_TORRES_DEL_PAINE_SOUTH_TOWER_SOUTH_FACE_BRITISH_ROUTE",
+   "fels": 7,
+   "setze": {
+    "steil_grad": 75,
+    "baustein": "Steile Wand"
+   },
+   "grund": "Der Grad des Versuchs ist nicht überliefert, die Recherche setzt überall 3 an. In dieser senkrechten Wand wäre das ein viel zu leichter Weg, deshalb gilt der Wert der leichtesten echten Route daneben"
+  },
+  {
+   "route": "MM_NEU_TORRE_NORTE_DEL_PAINE_ATTEMPT_HASTA_CHONCHI",
+   "fels": 8,
+   "setze": {
+    "steil_grad": 80,
+    "baustein": "Steile Wand"
+   },
+   "grund": "Der Grad des Versuchs ist nicht überliefert, die Recherche setzt überall 3 an. In dieser senkrechten Wand wäre das ein viel zu leichter Weg, deshalb gilt der Wert der leichtesten echten Route daneben"
+  },
+  {
+   "route": "ROUTE_TORRES_DEL_PAINE_NORTH_TOWER_SOUTH_FACE_RIDGE_LINES",
+   "fels": 7,
+   "setze": {
+    "steil_grad": 72,
+    "baustein": "Steile Wand"
+   },
+   "grund": "Der Grad des Versuchs ist nicht überliefert, die Recherche setzt überall 3 an. In dieser senkrechten Wand wäre das ein viel zu leichter Weg, deshalb gilt der Wert der leichtesten echten Route daneben"
+  },
+  {
+   "route": "ROUTE_TORRE_NORTE_DEL_PAINE_SOUTH_FACE",
+   "fels": 7,
+   "setze": {
+    "steil_grad": 72,
+    "baustein": "Steile Wand"
+   },
+   "grund": "Der Grad des Versuchs ist nicht überliefert, die Recherche setzt überall 3 an. In dieser senkrechten Wand wäre das ein viel zu leichter Weg, deshalb gilt der Wert der leichtesten echten Route daneben"
+  },
+  {
+   "route": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_ATTEMPT_1940_RUDOLF_WERNER",
+   "fels": 7,
+   "setze": {
+    "steil_grad": 72,
+    "baustein": "Steile Wand"
+   },
+   "grund": "Der Grad des Versuchs ist nicht überliefert, die Recherche setzt überall 3 an. In dieser senkrechten Wand wäre das ein viel zu leichter Weg, deshalb gilt der Wert der leichtesten echten Route daneben"
+  },
+  {
+   "route": "ROUTE_CERRO_FORTALEZA_NORTH_FACE",
+   "fels": 6,
+   "setze": {
+    "steil_grad": 60,
+    "baustein": "Steile Wand"
+   },
+   "grund": "Der Grad des Versuchs ist nicht überliefert, die Recherche setzt überall 3 an. In dieser senkrechten Wand wäre das ein viel zu leichter Weg, deshalb gilt der Wert der leichtesten echten Route daneben"
+  },
+  {
+   "route": "ROUTE_CUERNO_PRINCIPAL_NORTH_RIDGE",
+   "fels": 5,
+   "setze": {
+    "steil_grad": 60,
+    "baustein": "Steile Wand"
+   },
+   "grund": "Der Grad des Versuchs ist nicht überliefert, die Recherche setzt überall 3 an. In dieser senkrechten Wand wäre das ein viel zu leichter Weg, deshalb gilt der Wert der leichtesten echten Route daneben"
+  },
+  {
+   "route": "MM_NEU_CUERNO_PRINCIPAL_ATTEMPT_1962_OSTWAND",
+   "fels": 4,
+   "setze": {
+    "steil_grad": 60,
+    "baustein": "Steile Wand"
+   },
+   "grund": "Der Grad des Versuchs ist nicht überliefert, die Recherche setzt überall 3 an. In dieser senkrechten Wand wäre das ein viel zu leichter Weg, deshalb gilt der Wert der leichtesten echten Route daneben"
   }
  ]
 }

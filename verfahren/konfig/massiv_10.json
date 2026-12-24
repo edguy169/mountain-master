@@ -164,9 +164,7 @@
   "e01a046": 3,
   "e01a054": 4,
   "e01a063": 4,
-  "Aguja Standhardt, Ostwand": 4,
-  "Aguja Standhardt, Südostwand": 5,
-  "Cerro Torre, Südostwand 2": 4
+  "Aguja Standhardt, Südostwand": 5
  },
  "leichteste_frei_grund": {
   "Fitz Roy, Nordostwand": "Die Routen „Casarotto (Goretta-Pfeiler)“, „Polaca (Nordseite, Verschneidung rechts vom Goretta-Pfeiler)“, „Al Abordaje! (Nordwestwand des Goretta-Pfeilers)“, „Francesa Cara Norte (Nordwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
@@ -181,9 +179,7 @@
   "e01a046": "Die Routen „Argentina (Nordwestwand und Nordgrat)“, „Cosas Patagónicas (Nordwestwand)“, „Hypermermoz (Nordwestwand)“, „Barriga Patagónica (Westwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
   "e01a054": "Die Routen „Piola-Anker (Nordgrat)“, „De Klerk-Brugger (Variante der Piola-Anker)“, „Bonapace-Hevia (Variante der Piola-Anker)“, „Los Sanjuaniños (Nordwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
   "e01a063": "Die Routen „Puerta Blanca (Ostseite)“, „Nordpfeiler (alter Eintrag, wahrscheinlich Puerta Blanca)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
-  "Aguja Standhardt, Ostwand": "Die Route „Torre Traverse, Stück an der Aguja Standhardt (Aufstieg über die Exocet)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "Aguja Standhardt, Südostwand": "Die Routen „Exocet (Ostwand)“, „Scud / Desarmada (Ostwand)“, „Chimenea Este (Versuch 1974)“, „Tomahawk (Ostwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
-  "Cerro Torre, Südostwand 2": "Die Route „Badlands (Südwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+  "Aguja Standhardt, Südostwand": "Die Routen „Exocet (Ostwand)“, „Scud / Desarmada (Ostwand)“, „Chimenea Este (Versuch 1974)“, „Tomahawk (Ostwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)"
  },
  "grenze_punkte": [
   {
@@ -415,9 +411,7 @@
   "e01a046": 3,
   "e01a054": 4,
   "e01a063": 4,
-  "e03a005": 4,
-  "e03a013": 5,
-  "e03a066": 4
+  "e03a013": 5
  },
  "abschnitt_korrektur": [
   {
@@ -7218,5 +7212,6 @@
    "lon": -73.1038,
    "z": 2507
   }
- ]
+ ],
+ "version": 2
 }

@@ -1,11 +1,11 @@
 # Bericht Musterkarte Patagonien (Fitz Roy und Cerro Torre)
 
-Stand 24.12.2026. Fertig, beide Prüfungen sagen ja. Die Karte liegt in `edguy169/mountain-master-maps`, Ordner `massiv_10_fitz_roy_cerro_torre`.
+Stand 24.12.2026, Version 2. Fertig, beide Prüfungen sagen ja. Die Karte liegt in `edguy169/mountain-master-maps`, Ordner `massiv_10_fitz_roy_cerro_torre`.
 
 | | |
 |---|---|
 | Fläche | 425 km² (geschätzt waren 295) |
-| Felder | 114.735, davon 17.489 in Wänden |
+| Felder | 114.579, davon 17.214 in Wänden |
 | Routen | alle 343 Einträge der Recherche, 310 mit eigener Linie und 33 Verweise. Keine fiel weg |
 | Gipfel | 17 Ziele und 38 Nebengipfel, 33 davon mit Namen |
 | Größe | 28,5 MB |
@@ -26,12 +26,11 @@ Stand 24.12.2026. Fertig, beide Prüfungen sagen ja. Die Karte liegt in `edguy16
 
 ## Annahmen
 - Form der Türme zwischen den bekannten Höhen und fast alle Routenlinien sind geschätzt.
-- Leichter als in echt bleiben Aguja Mermoz (5 statt 7), Cerro Piergiorgio (6 statt 7) und Aguja Guillaumet (4 statt 5).
-- An Scharten und am Fuß der Türme stehen glatte, waagrechte Absätze. Das sieht in der Ansicht stellenweise künstlich aus.
+- Leichter als in echt bleiben Aguja Mermoz (5 statt 7) und Cerro Piergiorgio (6 statt 7). Die Guillaumet hat jetzt wie in echt 5.
 
-## Fragen mit Vorschlag
-1. **Höhe des Torre Egger.** Unsere Liste sagt 2.685 m, OpenStreetMap 2.850 m. Mit 2.685 m ist er niedriger als sein Nachbar Punta Herron (2.750 m). Vorschlag: auf 2.850 m ändern, wenn die Recherche es mit einer zweiten Quelle bestätigt. Gebaut ist die Höhe der Liste.
-2. **Bessere Höhendaten.** Es gibt freie Höhen alle 2 m, aber nur für nicht kommerzielle Nutzung. Vorschlag: nicht benutzen, weil das Spiel vielleicht verkauft wird. So gebaut.
-3. **Größe des Stücks.** 425 statt 295 km², weil Zustiege, El Chaltén und das Inlandeis dazugehören. Vorschlag: so lassen.
-4. **Mermoz, Piergiorgio und Guillaumet zu leicht.** Vorschlag: so lassen, bis das gemeinsame Bauprogramm kommt, sonst müssten echte Routen schwerer werden.
-5. **Waagrechte Absätze an den Türmen.** Vorschlag: im gemeinsamen Bauprogramm schräger und unregelmäßiger machen, zusammen mit den anderen Nadelgebieten.
+## Entschieden am 24.12.2026
+1. Torre Egger bleibt bei 2.685 m, bis eine zweite Quelle etwas anderes sagt.
+2. Die Höhen mit 2 m werden nicht benutzt.
+3. Die Größe des Stücks bleibt.
+4. Mermoz, Piergiorgio und Guillaumet bleiben wie gebaut.
+5. Die waagrechten Absätze sind berichtigt (Version 2, siehe `verfahren/berichte/g7.md`).

@@ -28,6 +28,16 @@ Ausgangspunkt ist `verfahren/` vom 24.12.2026 (Stand nach Schritt 4c). „Allgem
 | `bau.py`, `recherche_alle` | `lager_wert` und `orte_dazu` aus der Konfig | Die Recherche gibt den Lagern keinen Wert, und Dorf und Zeltplätze gehören zu keinem Berg | ja |
 | `bau.py`, `setze` | Nennt die Recherche Eisschlag oder Spalten, bekommen die Felder mindestens Stufe 2, markant 3 (Spalten 1 und 2) | Bisher nur für Lawinen und Steinschlag | ja |
 | `bau.py`, `wegpunkte_route` | Punkte einer einzelnen Route aus der Konfig, mit Grund | Zwei Routen lagen ganz auf anderen | ja |
-| `bau.py`, `gipfel_sperren` | Lässt sich ein Gipfel nicht sperren, ohne echte Routen zu ändern, wird der nächstkleinere Wert versucht | Mermoz (5 statt 7), Piergiorgio (6 statt 7), Guillaumet (4 statt 5) | ja |
+| `bau.py`, `gipfel_sperren` | Lässt sich ein Gipfel nicht sperren, ohne echte Routen zu ändern, wird der nächstkleinere Wert versucht | Mermoz (5 statt 7), Piergiorgio (6 statt 7) | ja |
 | `bau.py`, Werte auf der Route | Steile Felder in einem leichten Abschnitt bekommen einen Mindestwert | Sonst stand auf 76 Grad eine 2 | ja |
 | `bau.py`, Schleifen | Wird ein Umweg aus einer Route genommen, macht auch die gezeichnete Linie ihn nicht mehr | An drei Routen lief die Linie bis 800 m neben den Feldern | ja, wichtig |
+| `tuerme.py`, `turm` | Absätze und Schultern laufen schräg aus, je Himmelsrichtung verschieden stark und verschieden hoch, dazu Neigung und Buckel in der Fläche. Steile Wände behalten ihre Kanten | Vom Auftraggeber beanstandet, am Fuß und an den Scharten standen waagrechte Bretter | ja, wichtig |
+| `tuerme.py`, `formen` | Der Auslauf am Fuß ist mal kurz, mal lang (50 bis 140 m). Der Rand vereister Seiten ist unregelmäßig | wie oben | ja |
+| `tuerme.py`, `eis_setzen` | Schnee am Turm nur, wo er liegen bleibt, in Mulden bis rund 45 Grad, auf Rücken bis rund 30 Grad. Kleine Flecken fallen weg | Schnee lag auf jeder flachen Stelle mit gezacktem Rand | ja |
+| Konfig 6.1 | Vier flache Stufen unter Cerro Torre, Egger und Standhardt sind steiler | Sie waren in der Vorlage 100 bis 200 m weit fast eben | nein |
+| `laden.py`, `loch` | Lücken in den Copernicus-Höhen (`loecher`) werden mit ALOS gefüllt, am Rand ohne Stufe | Am Paine Grande fehlte ein ganzer Berghang | ja |
+| `grenze.py`, `laden.py` | Text der Grenzregel aus der Konfig, Punkte im Tal werden beim Laden von selbst benutzt | zweite Karte mit demselben Programm | ja |
+| `bau.py`, `wegpunkte_route` | Die Abschnitte wandern mit, wenn ein Punkt eine neue Höhe bekommt | Sonst passten Abschnitt und Punkt nicht zusammen | ja |
+| `bau.py`, `route_wert`, `folgt_route` | Wert eines Versuchs ohne überlieferten Grad und Abstieg über eine Aufstiegsroute aus der Konfig, mit Grund | Torres del Paine | ja |
+| `bau.py`, `gipfel_sperren` | Das flache Gipfelfeld ist nie schwerer als die leichteste Route | Der Torre Norte hatte oben eine 8, sein leichtester Weg ist eine 7 | ja |
+| `stueck.py`, `nachtrag.py` | `namen_dazu` für Gipfel, deren Name auf der Karte woanders steht, `version` aus der Konfig | Nordgipfel des Paine Grande | ja |

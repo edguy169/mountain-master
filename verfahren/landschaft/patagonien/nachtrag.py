@@ -23,7 +23,7 @@ def nachtrag(nr):
         z0=np.load(A+'z.npy')
         if z0.shape==Z.shape:Z=z0.astype('f4')
     # Nebengipfel: nicht naeher als 300 m am Rand des gebauten Gelaendes, dort ist die Scharte nicht zu sehen
-    osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),p['name'],p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and p.get('name')]
+    osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),p['name'],p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and p.get('name')]+[(*lok(q['lat'],q['lon']),q['name'],q.get('z')) for q in KF.get('namen_dazu',[])]
     alt=[o for o in D.orte if not o.get('nebengipfel_von')];hp=[(float(o['x']),float(o['y']),o['name'],o['name']) for o in alt if o['art']=='gipfel'];zid={g['name']:g.get('id') for g in KF.get('gipfel',[])}
     ML=json.load(open(os.path.join(H,'..','..','..','daten','massivliste.json'),encoding='utf8'));zid.update({z['name']:z['id'] for z in next(x for x in ML if x['nr']==nr)['ziele'] if not z.get('nebengipfel_von')})
     rd=int(300/res);geb=np.zeros((ny,nx),bool);geb[rd:-rd,rd:-rd]=True;geb&=Fd<D.n;R=NG.finden(Z,res,geb,nam,hp);orte=list(alt);aus=[]

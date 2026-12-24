@@ -881,7 +881,9 @@ class Massiv:
             if gp is None:continue
             L_=[r for r in D['routen'] if r.get('art')!='ATTEMPT' and not str(r['name']).startswith('Üblicher Abstieg') and not r.get('endet_unter_gipfel') and abs(float(r['wegpunkte'][-1]['z'])-D['hoehe'])<=15 and (r.get('wert_fels') or r.get('wert_eis'))]
             if not L_:continue
-            L_+=[r for r in D['routen'] if str(r['name']).startswith(('Leichtester Weg','Leichteste Route'))];soll=min(max(int(r.get('wert_fels') or 0),int(r.get('wert_eis') or 0)) for r in L_) if soll_ is None else soll_;zi=int(gp['feld']);w=W();nah=np.hypot(F['x']-gp['x'],F['y']-gp['y'])<1500;frei=(w<soll)&nah;frei[zi]=True;gx,gy=gp['x'],gp['y']
+            L_+=[r for r in D['routen'] if str(r['name']).startswith(('Leichtester Weg','Leichteste Route'))];soll=min(max(int(r.get('wert_fels') or 0),int(r.get('wert_eis') or 0)) for r in L_) if soll_ is None else soll_;zi=int(gp['feld'])
+            if soll_ is None and F['steil'][zi]<45 and F['fels'][zi]>soll>0 and F['fels'][zi]>=F['eis'][zi]:F['fels'][zi]=soll      # das flache Gipfelfeld ist nicht schwerer als die leichteste Route hinauf
+            w=W();nah=np.hypot(F['x']-gp['x'],F['y']-gp['y'])<1500;frei=(w<soll)&nah;frei[zi]=True;gx,gy=gp['x'],gp['y']
             st=F['steil'].astype(int);eis_=F['fels']==0;c=np.full(n,INF)
             k_=~route&(F['art']==2)&(st>=70);c[k_]=np.where(eis_[k_],25,10)      # abseits der Routen: glatter Fels ab 70 Grad
             g5=np.array([int(wert_fels(np.array([float(v)]),np.array([5]))[0]) for v in range(91)])[np.clip(st,0,90)];k_=~route&(F['art']==2)&(st<70)&(st>=50)&(g5>=soll);c[k_]=np.where(eis_[k_],30,12)
@@ -1396,6 +1398,15 @@ class Massiv:
                     for a_ in r['abschnitte']:
                         for k_ in ('von_z','bis_z'):
                             if k_+'_neu' in a_:a_[k_]=a_.pop(k_+'_neu')
+            for q in s.K.get('route_wert',[]):      # Versuche ohne überlieferten Grad stehen in der Recherche überall mit 3. In einer senkrechten Wand gilt der Wert der leichtesten echten Route daneben (Konfig, mit Grund)
+                for D in s._rech:
+                    for r in D['routen']:
+                        if r['id']==q['route']:
+                            r['wert_fels']=q['fels']
+                            for a in r['abschnitte']:a['fels']=q['fels'];a.update(q.get('setze',{}))
+            for D in s._rech:      # Abstieg, der laut Recherche der Aufstiegsroute folgt, ohne sie beim Namen zu nennen (Konfig)
+                for r in D['routen']:
+                    if r['id'] in s.K.get('folgt_route',{}):r['folgt']=s.K['folgt_route'][r['id']]
             for q in s.K.get('abschnitt_korrektur',[]):      # Abschnitte, die nicht zum Gelände passen (Konfig, mit Grund)
                 for D in s._rech:
                     for r in D['routen']:
