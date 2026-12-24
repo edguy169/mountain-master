@@ -54,30 +54,37 @@
    "frei_bis_1962": true,
    "grad_original": "Leichte Hochtour F",
    "grad_uiaa": "I",
-   "wert_fels": 1,
-   "wert_eis": 2,
+   "wert_fels": 0,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "gletscher",
    "wegpunkte": [
     {
      "name": "Similaunhütte",
-     "lat": 46.7762,
-     "lon": 10.8672,
+     "lat": 46.7585,
+     "lon": 10.8655,
      "z": 3019,
      "genau": "geschätzt"
     },
     {
-     "name": "Niederjochferner",
-     "lat": 46.77,
-     "lon": 10.872,
-     "z": 3150,
+     "name": "Felsaufschwung im Gletscher",
+     "lat": 46.7612,
+     "lon": 10.8695,
+     "z": 3200,
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des Westgrats",
-     "lat": 46.7648,
-     "lon": 10.8735,
-     "z": 3380,
+     "name": "Nordseite des Kleinen Similaun",
+     "lat": 46.7628,
+     "lon": 10.8725,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm des Westgrats",
+     "lat": 46.7636,
+     "lon": 10.877,
+     "z": 3480,
      "genau": "geschätzt"
     },
     {
@@ -85,69 +92,85 @@
      "lat": 46.7636,
      "lon": 10.88086,
      "z": 3606,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Flacher Gletscher",
+     "name": "Flacher Rücken und Gletscher nach Osten",
      "von_z": 3019,
-     "bis_z": 3150,
+     "bis_z": 3200,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
+    },
+    {
+     "name": "Östlich am Felsen vorbei",
+     "von_z": 3200,
+     "bis_z": 3330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
      "steil_grad": 20,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Similaun"
+     "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
     },
     {
-     "name": "Ansteigender Gletscher",
-     "von_z": 3150,
-     "bis_z": 3380,
+     "name": "Unter dem Kleinen Similaun nach Südosten",
+     "von_z": 3330,
+     "bis_z": 3480,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Similaun"
+     "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
     },
     {
-     "name": "Westgrat",
-     "von_z": 3380,
+     "name": "Knapp nördlich des Westgrats, am Ende ausgesetzt",
+     "von_z": 3480,
      "bis_z": 3606,
      "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 2,
+     "fels": 0,
+     "eis": 1,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Similaun"
+     "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Similaun",
-    "https://summitpost.org/similaun-west-ridge-normal-route/155988"
+    "https://summitpost.org/similaun-west-ridge-normal-route/155988",
+    "https://de.wikipedia.org/wiki/Similaun"
    ],
-   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Höhen der Zwischenpunkte teils geschätzt",
    "gesucht": [
-    "Similaun Nordwand Erstbegehung Marzellkamm Niederjoch Erstbesteigung 1834 Anstiege",
-    "Similaun Nordwand Erstdurchsteigung Eiswand Erstbegeher Jahr Marzellgrat Martin-Busch-Hütte",
-    "Similaun Normalweg Niederjochferner Westgrat Similaunhütte Gehzeit Schwierigkeit Marzellkamm Route"
+    "Similaun Normalweg Similaunhütte Niederjochferner Westgrat Höhen Beschreibung",
+    "Similaun west ridge normal route from Similaunhütte glacier description",
+    "Similaun via normale dal Rifugio Similaun ghiacciaio cresta ovest"
    ],
    "vor_1963": true
   },
@@ -162,30 +185,37 @@
    "frei_bis_1962": true,
    "grad_original": "Leichte Hochtour F",
    "grad_uiaa": "I",
-   "wert_fels": 1,
-   "wert_eis": 2,
+   "wert_fels": 0,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "gletscher",
    "wegpunkte": [
     {
      "name": "Similaunhütte",
-     "lat": 46.7762,
-     "lon": 10.8672,
+     "lat": 46.7585,
+     "lon": 10.8655,
      "z": 3019,
      "genau": "geschätzt"
     },
     {
-     "name": "Niederjochferner",
-     "lat": 46.77,
-     "lon": 10.872,
-     "z": 3150,
+     "name": "Felsaufschwung im Gletscher",
+     "lat": 46.7612,
+     "lon": 10.8695,
+     "z": 3200,
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des Westgrats",
-     "lat": 46.7648,
-     "lon": 10.8735,
-     "z": 3380,
+     "name": "Nordseite des Kleinen Similaun",
+     "lat": 46.7628,
+     "lon": 10.8725,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm des Westgrats",
+     "lat": 46.7636,
+     "lon": 10.877,
+     "z": 3480,
      "genau": "geschätzt"
     },
     {
@@ -193,57 +223,73 @@
      "lat": 46.7636,
      "lon": 10.88086,
      "z": 3606,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Flacher Gletscher",
+     "name": "Flacher Rücken und Gletscher nach Osten",
      "von_z": 3019,
-     "bis_z": 3150,
+     "bis_z": 3200,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
+    },
+    {
+     "name": "Östlich am Felsen vorbei",
+     "von_z": 3200,
+     "bis_z": 3330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
      "steil_grad": 20,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Similaun"
+     "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
     },
     {
-     "name": "Ansteigender Gletscher",
-     "von_z": 3150,
-     "bis_z": 3380,
+     "name": "Unter dem Kleinen Similaun nach Südosten",
+     "von_z": 3330,
+     "bis_z": 3480,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Similaun"
+     "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
     },
     {
-     "name": "Westgrat",
-     "von_z": 3380,
+     "name": "Knapp nördlich des Westgrats, am Ende ausgesetzt",
+     "von_z": 3480,
      "bis_z": 3606,
      "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 2,
+     "fels": 0,
+     "eis": 1,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Similaun"
+     "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
     }
    ],
    "stufe": "A",
@@ -253,11 +299,12 @@
    ],
    "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
    "gesucht": [
-    "Similaun Nordwand Erstbegehung Marzellkamm Niederjoch Erstbesteigung 1834 Anstiege",
-    "Similaun Nordwand Erstdurchsteigung Eiswand Erstbegeher Jahr Marzellgrat Martin-Busch-Hütte",
-    "Similaun Normalweg Niederjochferner Westgrat Similaunhütte Gehzeit Schwierigkeit Marzellkamm Route"
+    "Similaun Normalweg Similaunhütte Niederjochferner Westgrat Höhen Beschreibung",
+    "Similaun west ridge normal route from Similaunhütte glacier description",
+    "Similaun via normale dal Rifugio Similaun ghiacciaio cresta ovest"
    ],
-   "vor_1963": true
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_SIMILAUN_NORMAL_ROUTE_VIA_NIEDERJOCH"
   },
   {
    "id": "MM_NEU_SIMILAUN_ABSTIEG",
@@ -270,30 +317,37 @@
    "frei_bis_1962": null,
    "grad_original": "Leichte Hochtour F",
    "grad_uiaa": "I",
-   "wert_fels": 1,
-   "wert_eis": 2,
+   "wert_fels": 0,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "gletscher",
    "wegpunkte": [
     {
      "name": "Similaunhütte",
-     "lat": 46.7762,
-     "lon": 10.8672,
+     "lat": 46.7585,
+     "lon": 10.8655,
      "z": 3019,
      "genau": "geschätzt"
     },
     {
-     "name": "Niederjochferner",
-     "lat": 46.77,
-     "lon": 10.872,
-     "z": 3150,
+     "name": "Felsaufschwung im Gletscher",
+     "lat": 46.7612,
+     "lon": 10.8695,
+     "z": 3200,
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des Westgrats",
-     "lat": 46.7648,
-     "lon": 10.8735,
-     "z": 3380,
+     "name": "Nordseite des Kleinen Similaun",
+     "lat": 46.7628,
+     "lon": 10.8725,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm des Westgrats",
+     "lat": 46.7636,
+     "lon": 10.877,
+     "z": 3480,
      "genau": "geschätzt"
     },
     {
@@ -301,54 +355,70 @@
      "lat": 46.7636,
      "lon": 10.88086,
      "z": 3606,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Flacher Gletscher",
+     "name": "Flacher Rücken und Gletscher nach Osten",
      "von_z": 3019,
-     "bis_z": 3150,
+     "bis_z": 3200,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
+    },
+    {
+     "name": "Östlich am Felsen vorbei",
+     "von_z": 3200,
+     "bis_z": 3330,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
      "steil_grad": 20,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
     },
     {
-     "name": "Ansteigender Gletscher",
-     "von_z": 3150,
-     "bis_z": 3380,
+     "name": "Unter dem Kleinen Similaun nach Südosten",
+     "von_z": 3330,
+     "bis_z": 3480,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
     },
     {
-     "name": "Westgrat",
-     "von_z": 3380,
+     "name": "Knapp nördlich des Westgrats, am Ende ausgesetzt",
+     "von_z": 3480,
      "bis_z": 3606,
      "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 2,
+     "fels": 0,
+     "eis": 1,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
      "quelle": "https://summitpost.org/similaun-west-ridge-normal-route/155988"
@@ -357,13 +427,14 @@
    "stufe": "A",
    "quellen": [
     "https://summitpost.org/similaun-west-ridge-normal-route/155988",
-    "https://www.bergsteigen.com/touren/hochtour/similaun-von-vent/"
+    "https://www.bergsteigen.com/touren/hochtour/similaun-von-vent/",
+    "https://de.wikipedia.org/wiki/Similaun"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Similaun Nordwand Erstbegehung Marzellkamm Niederjoch Erstbesteigung 1834 Anstiege",
-    "Similaun Nordwand Erstdurchsteigung Eiswand Erstbegeher Jahr Marzellgrat Martin-Busch-Hütte",
-    "Similaun Normalweg Niederjochferner Westgrat Similaunhütte Gehzeit Schwierigkeit Marzellkamm Route"
+    "Similaun Normalweg Similaunhütte Niederjochferner Westgrat Höhen Beschreibung",
+    "Similaun west ridge normal route from Similaunhütte glacier description",
+    "Similaun via normale dal Rifugio Similaun ghiacciaio cresta ovest"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_SIMILAUN_LEICHTESTER_WEG"
@@ -380,7 +451,7 @@
    "grad_original": "Leichte Hochtour, Stellen I",
    "grad_uiaa": "I",
    "wert_fels": 1,
-   "wert_eis": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -389,10 +460,17 @@
      "lat": 46.7995,
      "lon": 10.8863,
      "z": 2501,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn des Marzellkamms",
+     "lat": 46.7925,
+     "lon": 10.8875,
+     "z": 2800,
      "genau": "geschätzt"
     },
     {
-     "name": "Marzellkammspitze",
+     "name": "Höchster Punkt des Marzellkamms",
      "lat": 46.782,
      "lon": 10.885,
      "z": 3149,
@@ -402,14 +480,14 @@
      "name": "Sattel zum Niederjochferner",
      "lat": 46.774,
      "lon": 10.882,
-     "z": 3110,
+     "z": 3120,
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des Westgrats",
-     "lat": 46.7648,
-     "lon": 10.8735,
-     "z": 3380,
+     "name": "Depot unter dem Gipfelaufbau",
+     "lat": 46.766,
+     "lon": 10.8785,
+     "z": 3440,
      "genau": "geschätzt"
     },
     {
@@ -417,35 +495,51 @@
      "lat": 46.7636,
      "lon": 10.88086,
      "z": 3606,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Markierter Kamm",
+     "name": "Neuer Steig in Kehren auf den Kamm",
      "von_z": 2501,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.almenrausch.at/touren/detail/tag-2-martin-busch-huette-marzellkamm-similaun-similaunhuette/"
+    },
+    {
+     "name": "Kammweg mit Umgehung in Schutt",
+     "von_z": 2800,
      "bis_z": 3149,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.almenrausch.at/touren/detail/tag-2-martin-busch-huette-marzellkamm-similaun-similaunhuette/"
     },
     {
-     "name": "Leicht abwärts in den Sattel",
+     "name": "Leicht hinab in den breiten Sattel",
      "von_z": 3149,
-     "bis_z": 3110,
-     "baustein": "Leichter Fels",
+     "bis_z": 3120,
+     "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 25,
-     "griffe": 1,
+     "steil_grad": 15,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -454,33 +548,33 @@
      "quelle": "https://www.almenrausch.at/touren/detail/tag-2-martin-busch-huette-marzellkamm-similaun-similaunhuette/"
     },
     {
-     "name": "Gletscher",
-     "von_z": 3110,
-     "bis_z": 3380,
+     "name": "Niederjochferner nach Süden",
+     "von_z": 3120,
+     "bis_z": 3440,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.almenrausch.at/touren/detail/tag-2-martin-busch-huette-marzellkamm-similaun-similaunhuette/"
     },
     {
-     "name": "Westgrat",
-     "von_z": 3380,
+     "name": "Steiler Westgrat zum Gipfelkreuz",
+     "von_z": 3440,
      "bis_z": 3606,
      "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 2,
+     "fels": 0,
+     "eis": 1,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
      "quelle": "https://www.almenrausch.at/touren/detail/tag-2-martin-busch-huette-marzellkamm-similaun-similaunhuette/"
@@ -492,11 +586,11 @@
     "https://www.bergsteigen.com/touren/hochtour/similaun-von-vent/",
     "https://de.wikipedia.org/wiki/Similaun"
    ],
-   "offen": "Vom Kamm geht es kurz runter. Punkte geschätzt",
+   "offen": "Die Quelle nennt für den Gletscherbeginn 3170 m, das liegt über dem Kamm, daher 3120 m geschätzt. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Similaun Nordwand Erstbegehung Marzellkamm Niederjoch Erstbesteigung 1834 Anstiege",
-    "Similaun Nordwand Erstdurchsteigung Eiswand Erstbegeher Jahr Marzellgrat Martin-Busch-Hütte",
-    "Similaun Normalweg Niederjochferner Westgrat Similaunhütte Gehzeit Schwierigkeit Marzellkamm Route"
+    "Similaun Marzellkamm Martin-Busch-Hütte Überschreitung Aufstieg Höhen",
+    "Marzellkamm Similaun Tourenbericht Marzellspitzen Grat Gletscher Westgrat",
+    "Similaun Marzell ridge route from Vent ascent"
    ],
    "vor_1963": true
   },
@@ -618,10 +712,10 @@
    "erstbegeher": "K. Jager und H. Mayr",
    "rang_bis_1962": 3,
    "frei_bis_1962": true,
-   "grad_original": "Eiswand, rund 400 m, heute meist zu trocken",
+   "grad_original": "45 bis 55 Grad, rund 350 m",
    "grad_uiaa": "III",
-   "wert_fels": 3,
-   "wert_eis": 3,
+   "wert_fels": 2,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -630,12 +724,12 @@
      "lat": 46.7995,
      "lon": 10.8863,
      "z": 2501,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Marzellferner",
-     "lat": 46.772,
-     "lon": 10.89,
+     "lat": 46.778,
+     "lon": 10.892,
      "z": 3050,
      "genau": "geschätzt"
     },
@@ -643,14 +737,21 @@
      "name": "Einstieg der Nordwand",
      "lat": 46.7668,
      "lon": 10.882,
-     "z": 3200,
+     "z": 3250,
      "genau": "geschätzt"
     },
     {
-     "name": "Blockgelände in der Wand",
-     "lat": 46.7652,
+     "name": "Felsblöcke in der Wand",
+     "lat": 46.7655,
      "lon": 10.8815,
      "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Querung",
+     "lat": 46.765,
+     "lon": 10.8812,
+     "z": 3450,
      "genau": "geschätzt"
     },
     {
@@ -658,12 +759,12 @@
      "lat": 46.7636,
      "lon": 10.88086,
      "z": 3606,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Zustieg über Moränen",
      "von_z": 2501,
      "bis_z": 3050,
      "baustein": "Weg und Geröll",
@@ -679,16 +780,16 @@
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/similaun-nordwand/"
     },
     {
-     "name": "Gletscher",
+     "name": "Marzellferner rechts vom großen Bruch",
      "von_z": 3050,
-     "bis_z": 3200,
+     "bis_z": 3250,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
@@ -696,47 +797,62 @@
     },
     {
      "name": "Einstiegsfirnfeld",
-     "von_z": 3200,
+     "von_z": 3250,
      "bis_z": 3400,
      "baustein": "Eiswand",
-     "fels": 2,
-     "eis": 3,
+     "fels": 0,
+     "eis": 2,
      "steil_grad": 50,
-     "griffe": 2,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/similaun-nordwand/"
     },
     {
-     "name": "Querung und Ausstiegsrinne",
+     "name": "Leichte Querung über Blockgelände mit dünnem Schnee",
      "von_z": 3400,
-     "bis_z": 3606,
+     "bis_z": 3450,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 3,
+     "fels": 2,
+     "eis": 2,
      "steil_grad": 55,
      "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
+     "haken": 0,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/eisklettern/similaun-nordwand/"
+     "quelle": "https://summitpost.org/similaun-north-face/155982"
+    },
+    {
+     "name": "Rinne und steiles Ende zum höchsten Punkt",
+     "von_z": 3450,
+     "bis_z": 3606,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/similaun-north-face/155982"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.bergsteigen.com/touren/eisklettern/similaun-nordwand/",
+    "https://summitpost.org/similaun-north-face/155982",
     "https://de.m.wikivoyage.org/wiki/%C3%96tztaler_Alpen"
    ],
-   "offen": "Grad geschätzt. Punkte geschätzt",
+   "offen": "Die Wand ist heute oft ausgeapert. Lage der Punkte geschätzt",
    "gesucht": [
-    "Similaun Nordwand Erstbegehung Marzellkamm Niederjoch Erstbesteigung 1834 Anstiege",
-    "Similaun Nordwand Erstdurchsteigung Eiswand Erstbegeher Jahr Marzellgrat Martin-Busch-Hütte",
-    "Similaun Normalweg Niederjochferner Westgrat Similaunhütte Gehzeit Schwierigkeit Marzellkamm Route"
+    "Similaun Nordwand Einstieg Marzellferner Eiswand Ausstieg Beschreibung 1935"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
