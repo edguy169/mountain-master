@@ -1,0 +1,77 @@
+{
+ "nr": 185,
+ "name": "Central Mexican Volcanoes, Nevado de Toluca",
+ "ordner": "massiv_185_central_mexican_volcanoes_nevado_de_toluca",
+ "stueck": "230.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  185
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32614,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "N",
+ "bild_monate": [
+  12,
+  1,
+  2
+ ],
+ "baumgrenze": 4000,
+ "schneegrenze": 5350,
+ "hauptwind_grad": 251,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Nevado de Toluca",
+   "lat": 19.10194,
+   "lon": -99.7675,
+   "z": 4680,
+   "id": "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_NEVADO_DE_TOLUCA",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [
+  "gestein",
+  "baumgrenze",
+  "schneegrenze"
+ ],
+ "bild_klar": 40,
+ "gras_bis": 4400,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
