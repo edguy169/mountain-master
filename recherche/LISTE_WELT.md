@@ -483,7 +483,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Tetnuldi (4858 m), 8, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_TETNULDI.json`
 - [x] Shkhara (5193 m), 5, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_SHKHARA.json`
 - [x] Dykh-Tau (5205 m), 4, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_DYKH_TAU.json`
-- [ ] Koshtan-Tau (5152 m), 4, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_KOSHTAN_TAU.json`
+- [x] Koshtan-Tau (5152 m), 4, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_KOSHTAN_TAU.json`
 - [ ] Janga (5051 m), 5, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_JANGA.json`
 - [ ] Laila (4008 m), 2, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_LAILA.json`
 

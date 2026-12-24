@@ -1,0 +1,3163 @@
+{
+ "ziel": "OBJ_CAUCASUS_GREATER_CAUCASUS_KOSHTAN_TAU",
+ "name": "Koschtan-Tau",
+ "hoehe": 5152,
+ "lat": 43.05002,
+ "lon": 43.2133,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Koschtan-Tau",
+   "lat": 43.05002,
+   "lon": 43.2133,
+   "z": 5152,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64751945"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Tichonow",
+   "lat": 43.04167,
+   "lon": 43.1875,
+   "z": 4679,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/media/1/0SFDaqnVXqm60JVhBRM9DAAWCpmqOeww/2.5.183%20%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20-%20%D0%9A%D0%BE%D1%88%D1%82%D0%B0%D0%BD.pdf"
+  },
+  {
+   "art": "ort",
+   "name": "Biwak am Utjug",
+   "lat": 43.0665,
+   "lon": 43.2,
+   "z": 3900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64751891"
+  },
+  {
+   "art": "ort",
+   "name": "Biwak unter der Nordwand",
+   "lat": 43.059,
+   "lon": 43.2075,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64751969"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KOSHTAN_TAU_SOUTH_RIDGE_NORMAL_ROUTE",
+   "name": "Südgrat und Ostgrat (Woolley)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1889,
+   "erstbegeher": "Hermann Woolley, Christian Jossi",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Biwak in den Felsen am Tjutjun-Gletscher",
+     "lat": 43.035,
+     "lon": 43.245,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Tjutjun-Gletschers",
+     "lat": 43.04,
+     "lon": 43.227,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt am Südgrat",
+     "lat": 43.044,
+     "lon": 43.219,
+     "z": 4570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsturm, wo Süd- und Ostgrat zusammenlaufen",
+     "lat": 43.0485,
+     "lon": 43.218,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Scharte vor dem Gipfel",
+     "lat": 43.0495,
+     "lon": 43.216,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tjutjun-Gletscher",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf"
+    },
+    {
+     "name": "Schneehang in den Winkel, Felsrippe und Eishang",
+     "von_z": 4000,
+     "bis_z": 4570,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf"
+    },
+    {
+     "name": "Südgrat bis zum Felsturm",
+     "von_z": 4570,
+     "bis_z": 4750,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf"
+    },
+    {
+     "name": "Um den Fuß des Turms zur schmalen Scharte",
+     "von_z": 4750,
+     "bis_z": 4900,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf"
+    },
+    {
+     "name": "Gipfelaufbau mit Schneegrat",
+     "von_z": 4900,
+     "bis_z": 5152,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf",
+    "https://summitx.info/en/articles/64751945"
+   ],
+   "offen": "Erste Besteigung des Berges am 9. August 1889. Kaufmann blieb bei etwa 4570 m zurück. Die Klassifikation bei alp.org.ua schreibt 1889 dem Nordgrat zu, der Bericht im Alpine Journal beschreibt aber den Weg über Süd- und Ostgrat. Grad nicht genannt. Werte und Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20436-454%20Freshfield%20Woolley%20Caucasus.pdf 1889 Tutuin glacier southern arête",
+    "Seite geöffnet https://summitx.info/en/articles/64751945 Woolley 1889 from the Totjun glacier",
+    "Woolley 1889 first ascent Koshtan-Tau Jossi route from Tiutiun glacier north ridge Alpine Journal"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_KOSHTAN_TAU_NORTH_RIDGE",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Biwak am Utjug",
+     "lat": 43.0665,
+     "lon": 43.2,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Ptiza und der „Kuppel“",
+     "lat": 43.063,
+     "lon": 43.2185,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm „Kuppel“",
+     "lat": 43.0605,
+     "lon": 43.2188,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Gendarm am Nordgrat",
+     "lat": 43.056,
+     "lon": 43.2182,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat unter dem Gipfel",
+     "lat": 43.0522,
+     "lon": 43.2158,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch, Platten, Band und Eisrinne zum Sattel",
+     "von_z": 3900,
+     "bis_z": 4300,
+     "baustein": "Gletscherbruch",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Auf den Gendarmen „Kuppel“",
+     "von_z": 4300,
+     "bis_z": 4430,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Drei Gendarmen am Grat, mit Umgehung rechts und Rinne",
+     "von_z": 4430,
+     "bis_z": 4700,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Schneegrat zum Gipfelaufbau",
+     "von_z": 4700,
+     "bis_z": 4950,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Verschneiter Gipfelgrat",
+     "von_z": 4950,
+     "bis_z": 5152,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2004/koshtan"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751891",
+    "https://mountain.ru/eng/climb/2004/koshtan",
+    "https://alp.org.ua/archives/73308",
+    "https://summitx.info/en/articles/64751945"
+   ],
+   "offen": "4B (russisch), ein anderer Bericht nennt den Abstieg 4A. Wer den Grat zuerst ging, ist nicht sicher. Die Klassifikation nennt Woolley 1889, dessen eigener Bericht beschreibt jedoch einen anderen Weg. Die erste sowjetische Besteigung am 25. August 1933 durch A. Maleinow und W. Solowey lief über den leichtesten Nordostgrat, vermutlich denselben Weg. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751891 North Ridge 4B Koshtan",
+    "Seite geöffnet https://mountain.ru/eng/climb/2004/koshtan three gendarmes summit ridge",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.72 С гребню 4Б",
+    "Seite geöffnet https://summitx.info/en/articles/64751945 first Soviet ascent northeastern ridge 1933"
+   ]
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Biwak am Utjug",
+     "lat": 43.0665,
+     "lon": 43.2,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Ptiza und der „Kuppel“",
+     "lat": 43.063,
+     "lon": 43.2185,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm „Kuppel“",
+     "lat": 43.0605,
+     "lon": 43.2188,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Gendarm am Nordgrat",
+     "lat": 43.056,
+     "lon": 43.2182,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat unter dem Gipfel",
+     "lat": 43.0522,
+     "lon": 43.2158,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch, Platten, Band und Eisrinne zum Sattel",
+     "von_z": 3900,
+     "bis_z": 4300,
+     "baustein": "Gletscherbruch",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Auf den Gendarmen „Kuppel“",
+     "von_z": 4300,
+     "bis_z": 4430,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Drei Gendarmen am Grat, mit Umgehung rechts und Rinne",
+     "von_z": 4430,
+     "bis_z": 4700,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Schneegrat zum Gipfelaufbau",
+     "von_z": 4700,
+     "bis_z": 4950,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Verschneiter Gipfelgrat",
+     "von_z": 4950,
+     "bis_z": 5152,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2004/koshtan"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751891",
+    "https://mountain.ru/eng/climb/2004/koshtan",
+    "https://alp.org.ua/archives/73308",
+    "https://summitx.info/en/articles/64751945"
+   ],
+   "offen": "4B (russisch), ein anderer Bericht nennt den Abstieg 4A. Wer den Grat zuerst ging, ist nicht sicher. Die Klassifikation nennt Woolley 1889, dessen eigener Bericht beschreibt jedoch einen anderen Weg. Die erste sowjetische Besteigung am 25. August 1933 durch A. Maleinow und W. Solowey lief über den leichtesten Nordostgrat, vermutlich denselben Weg. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751891 North Ridge 4B Koshtan",
+    "Seite geöffnet https://mountain.ru/eng/climb/2004/koshtan three gendarmes summit ridge",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.72 С гребню 4Б",
+    "Seite geöffnet https://summitx.info/en/articles/64751945 first Soviet ascent northeastern ridge 1933"
+   ],
+   "gleich_wie": "ROUTE_KOSHTAN_TAU_NORTH_RIDGE"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_ABSTIEG",
+   "name": "Abstieg über den Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Biwak am Utjug",
+     "lat": 43.0665,
+     "lon": 43.2,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Ptiza und der „Kuppel“",
+     "lat": 43.063,
+     "lon": 43.2185,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm „Kuppel“",
+     "lat": 43.0605,
+     "lon": 43.2188,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Gendarm am Nordgrat",
+     "lat": 43.056,
+     "lon": 43.2182,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat unter dem Gipfel",
+     "lat": 43.0522,
+     "lon": 43.2158,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch, Platten, Band und Eisrinne zum Sattel",
+     "von_z": 3900,
+     "bis_z": 4300,
+     "baustein": "Gletscherbruch",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Auf den Gendarmen „Kuppel“",
+     "von_z": 4300,
+     "bis_z": 4430,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Drei Gendarmen am Grat, mit Umgehung rechts und Rinne",
+     "von_z": 4430,
+     "bis_z": 4700,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Schneegrat zum Gipfelaufbau",
+     "von_z": 4700,
+     "bis_z": 4950,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751891"
+    },
+    {
+     "name": "Verschneiter Gipfelgrat",
+     "von_z": 4950,
+     "bis_z": 5152,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2004/koshtan"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751891",
+    "https://mountain.ru/eng/climb/2004/koshtan",
+    "https://alp.org.ua/archives/73308",
+    "https://summitx.info/en/articles/64751945"
+   ],
+   "offen": "4B (russisch), ein anderer Bericht nennt den Abstieg 4A. Wer den Grat zuerst ging, ist nicht sicher. Die Klassifikation nennt Woolley 1889, dessen eigener Bericht beschreibt jedoch einen anderen Weg. Die erste sowjetische Besteigung am 25. August 1933 durch A. Maleinow und W. Solowey lief über den leichtesten Nordostgrat, vermutlich denselben Weg. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751891 North Ridge 4B Koshtan",
+    "Seite geöffnet https://mountain.ru/eng/climb/2004/koshtan three gendarmes summit ridge",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.72 С гребню 4Б",
+    "Seite geöffnet https://summitx.info/en/articles/64751945 first Soviet ascent northeastern ridge 1933"
+   ],
+   "gleich_wie": "ROUTE_KOSHTAN_TAU_NORTH_RIDGE"
+  },
+  {
+   "id": "ROUTE_KOSHTAN_TAU_LEFT_RIB_OF_THE_NORTHWEST_FACE",
+   "name": "Linke Rippe der Nordwestflanke zum Nordgrat (Michalski)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Jerzy Michalski, Jerzy Warteresiewicz, Tadeusz Łaukajtys, Eugeniusz Chrobak",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Biwak am Utjug",
+     "lat": 43.0665,
+     "lon": 43.2,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierte Stufe des Eisbruchs",
+     "lat": 43.061,
+     "lon": 43.206,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbe Felsen",
+     "lat": 43.059,
+     "lon": 43.2115,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Nordpfeiler",
+     "lat": 43.057,
+     "lon": 43.2145,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordgrat",
+     "lat": 43.054,
+     "lon": 43.2176,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat unter dem Gipfel",
+     "lat": 43.0522,
+     "lon": 43.2158,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg vom Biwak und Eisbruch bis zur vierten Stufe",
+     "von_z": 3900,
+     "bis_z": 4100,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751897"
+    },
+    {
+     "name": "Hang, Randkluft und Anstieg zu den gelben Felsen",
+     "von_z": 4100,
+     "bis_z": 4400,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751897"
+    },
+    {
+     "name": "Kamin, Schulter, Querung der Rinne und Rinne zum Pfeiler",
+     "von_z": 4400,
+     "bis_z": 4550,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751897"
+    },
+    {
+     "name": "400 m Pfeiler mit Kaminen und Felsgürtel",
+     "von_z": 4550,
+     "bis_z": 4800,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751897"
+    },
+    {
+     "name": "Eishang zum Nordgrat",
+     "von_z": 4800,
+     "bis_z": 4950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751897"
+    },
+    {
+     "name": "Breiter Gipfelgrat mit Wechten",
+     "von_z": 4950,
+     "bis_z": 5152,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751897"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751897",
+    "https://wspinanie.pl/2009/07/historia-polskiego-wspinania-kaukaz/",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "19. bis 20. Juli 1964. Die polnische Quelle nennt die linke Rippe der Nordwestflanke, der russische Bericht Nordpfeiler zum Nordgrat mit denselben Namen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751897 North counterfort 4B Mikhalsky",
+    "Seite geöffnet https://wspinanie.pl/2009/07/historia-polskiego-wspinania-kaukaz/ Kosztan-tau 1964 left rib",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.73 СЗ ребру С гребня",
+    "Seite geöffnet https://summitx.info/en/routes/58811272/materials СЗ ребру С гребня"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_KOSHTAN_TAU_WEST_FACE_RIDGE",
+   "name": "Südwestrippe (Galustow)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "I. Galustow, A. Kortschagin, K. Sisow, I. Smirnow, N. Schalajew, W. Jakuschkin",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberes Schneeplateau am Krumkol-Gletscher",
+     "lat": 43.0405,
+     "lon": 43.204,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Kante der Rippe",
+     "lat": 43.0425,
+     "lon": 43.2065,
+     "z": 4080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsinsel über den Platten",
+     "lat": 43.0445,
+     "lon": 43.2085,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in der Scharte der Rippe",
+     "lat": 43.0465,
+     "lon": 43.2095,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestplateau unter dem Gipfel",
+     "lat": 43.0492,
+     "lon": 43.2118,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur rechten Kante der Rippe",
+     "von_z": 4000,
+     "bis_z": 4080,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751939"
+    },
+    {
+     "name": "300 m glatte Felsen und Rinne zur Felsinsel",
+     "von_z": 4080,
+     "bis_z": 4450,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751939"
+    },
+    {
+     "name": "Felsgürtel und Rinne zur Scharte",
+     "von_z": 4450,
+     "bis_z": 4700,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751939"
+    },
+    {
+     "name": "Wandstufe, Rostwand rechts umgangen, zum Südwestplateau",
+     "von_z": 4700,
+     "bis_z": 5040,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751939"
+    },
+    {
+     "name": "Schneehang zum Gipfel",
+     "von_z": 5040,
+     "bis_z": 5152,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751939"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751939",
+    "https://summitx.info/en/articles/64751945",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "27. Juli 1955. Die alte Liste nennt die Route Westwand oder Westgrat. Zugeordnet wurde die Südwestrippe von 1955, das ist eine Zuordnung nach dem Jahr. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751939 Southwest Ridge Galustov 1955",
+    "Seite geöffnet https://summitx.info/en/articles/64751945 southwest rib 1955 Galustov",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.78 ЮЗ ребру 5Б"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_EAST_RIDGE",
+   "name": "Ostgrat (Garf)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": "B. Garf, G. Wedennikow, G. Karawajew, W. Kisel",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Biwak „Trud“ in der Dumala-Schlucht",
+     "lat": 43.068,
+     "lon": 43.262,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ullu-Aus-Pass",
+     "lat": 43.054,
+     "lon": 43.25,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Gendarm am Ostgrat",
+     "lat": 43.0475,
+     "lon": 43.2375,
+     "z": 4440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor dem sechsten Gendarm",
+     "lat": 43.0473,
+     "lon": 43.227,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die breite Eisrinne",
+     "lat": 43.048,
+     "lon": 43.222,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostplateau unter dem Gipfel",
+     "lat": 43.049,
+     "lon": 43.215,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Schneehänge zum Ullu-Aus-Pass",
+     "von_z": 3200,
+     "bis_z": 3900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751942"
+    },
+    {
+     "name": "Scharfer Grat mit Gendarmen, 70-m-Wand und Abseilstelle",
+     "von_z": 3900,
+     "bis_z": 4440,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751942"
+    },
+    {
+     "name": "Weitere Gendarmen und Querungen zum Sattel",
+     "von_z": 4440,
+     "bis_z": 4350,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751942"
+    },
+    {
+     "name": "Sattel zum Einstieg der Rinne",
+     "von_z": 4350,
+     "bis_z": 4500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751942"
+    },
+    {
+     "name": "Rinne zum Südostplateau",
+     "von_z": 4500,
+     "bis_z": 5040,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751942"
+    },
+    {
+     "name": "100 m Eishang zum Gipfel",
+     "von_z": 5040,
+     "bis_z": 5152,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751942"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751942",
+    "https://summitx.info/en/articles/64751945",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "22. August 1948. Abstieg über den Nordostgrat. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751942 East ridge Garf 1948",
+    "Seite geöffnet https://summitx.info/en/articles/64751945 eastern ridge from the Dumala gorge",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.79 В гребню 5Б"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_SOUTHWEST_SLOPE",
+   "name": "Südwestflanke (Krobat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1935,
+   "erstbegeher": "Krobat, Spanraft",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Krumkol-Gletscher unter der Südwestflanke",
+     "lat": 43.039,
+     "lon": 43.2075,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberhalb der zweiten Eisstufe",
+     "lat": 43.042,
+     "lon": 43.2088,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwestrinne",
+     "lat": 43.0448,
+     "lon": 43.21,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem letzten Turm",
+     "lat": 43.047,
+     "lon": 43.2112,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestplateau unter dem Gipfel",
+     "lat": 43.0492,
+     "lon": 43.2118,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei Eisstufen",
+     "von_z": 3750,
+     "bis_z": 4200,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64751899"
+    },
+    {
+     "name": "Gletscherhang mit Randkluft",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64751899"
+    },
+    {
+     "name": "Obere Südwestrinne",
+     "von_z": 4600,
+     "bis_z": 4850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64751899"
+    },
+    {
+     "name": "60-m-Rinne auf das Schneeplateau",
+     "von_z": 4850,
+     "bis_z": 5040,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64751899"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 5040,
+     "bis_z": 5152,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64751899"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitx.info/en/articles/64751899",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "1. September 1935 nach Naumow. Nächste Begehung erst 2003. Schreibweise der Namen aus dem Russischen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitx.info/en/articles/64751899 SW slope Krobat 1935",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.74 ЮЗ склону 4Б"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_SOUTHEAST_RIB",
+   "name": "Südostrippe (Naumow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "A. Naumow und Mannschaft „Trud“",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südostrippe",
+     "lat": 43.033,
+     "lon": 43.2165,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des ersten Aufschwungs der Südostrippe",
+     "lat": 43.036,
+     "lon": 43.2168,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der steilen Wand der Südostrippe",
+     "lat": 43.0405,
+     "lon": 43.217,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der steilen Wand der Südostrippe",
+     "lat": 43.044,
+     "lon": 43.2172,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostplateau unter dem Gipfel",
+     "lat": 43.049,
+     "lon": 43.215,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erster Aufschwung",
+     "von_z": 3850,
+     "bis_z": 3950,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751927"
+    },
+    {
+     "name": "450 m Rippe",
+     "von_z": 3950,
+     "bis_z": 4350,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751927"
+    },
+    {
+     "name": "Steile Wand von über 300 m",
+     "von_z": 4350,
+     "bis_z": 4700,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751927"
+    },
+    {
+     "name": "Rippe mit 350 m bei 45 bis 50 Grad",
+     "von_z": 4700,
+     "bis_z": 5040,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751927"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 5040,
+     "bis_z": 5152,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751927"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751927",
+    "https://summitx.info/en/articles/64751945",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Jahr 1962 nach Klassifikation und Gipfelchronik, der Bericht selbst enthält auch eine andere Jahresangabe. Gipfel am 15. August. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751927 Southeast Ridge Naumov",
+    "Seite geöffnet https://summitx.info/en/articles/64751945 1962 Naumov SE rib",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.77 ЮВ ребру 5Б"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_NORTH_WALL_SIMONIK",
+   "name": "Nordwand, linker Teil des Mittelpfeilers (Simonik)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "A. Simonik und Gefährten",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Biwak unter der Nordwand",
+     "lat": 43.059,
+     "lon": 43.2075,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft unter der Nordwand",
+     "lat": 43.0562,
+     "lon": 43.2105,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnen in der Wandmitte (Simonik)",
+     "lat": 43.0538,
+     "lon": 43.2132,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Firngrat (Simonik)",
+     "lat": 43.0515,
+     "lon": 43.2135,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Randkluft",
+     "von_z": 4000,
+     "bis_z": 4200,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751998"
+    },
+    {
+     "name": "60-Grad-Eis und gemischte Rinnen bis fast senkrecht",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751998"
+    },
+    {
+     "name": "Weitere steile Rinnen zum Ausstieg",
+     "von_z": 4600,
+     "bis_z": 4950,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751998"
+    },
+    {
+     "name": "Firngrat zum Gipfel",
+     "von_z": 4950,
+     "bis_z": 5152,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751998"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751998",
+    "https://wspinanie.pl/2009/07/historia-polskiego-wspinania-kaukaz/",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Die Polen kletterten den Weg 1975 nach. Der Bericht beschreibt eine spätere Wiederholung mit 1540 m Länge. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751998 Simonik route 1540 m",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.84 левой части центрального контрфорса С стены 6А",
+    "Seite geöffnet https://wspinanie.pl/2009/07/historia-polskiego-wspinania-kaukaz/ Simonik route 1975"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_NORTH_WALL_VASILIEV",
+   "name": "Nordwand, rechter Teil des Mittelpfeilers (Wassiljew)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": "W. P. Wassiljew, N. P. Romanenko, Solonnikow, Schitenew, Bergilessow, Mjasnikow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Biwak unter der Nordwand",
+     "lat": 43.059,
+     "lon": 43.2075,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des rechten Gegenpfeilers",
+     "lat": 43.056,
+     "lon": 43.209,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang am Pfeiler (Wassiljew)",
+     "lat": 43.054,
+     "lon": 43.2103,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des steilen Teils (Wassiljew)",
+     "lat": 43.0522,
+     "lon": 43.2115,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Pfeilerfuß",
+     "von_z": 4000,
+     "bis_z": 4250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751956"
+    },
+    {
+     "name": "Blankeis und vereiste Felsen",
+     "von_z": 4250,
+     "bis_z": 4550,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751956"
+    },
+    {
+     "name": "Überhang mit Leitern und steile Seillängen",
+     "von_z": 4550,
+     "bis_z": 4950,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751956"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 4950,
+     "bis_z": 5152,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751956"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751956",
+    "https://summitx.info/en/articles/64751971",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "6. bis 11. August 1966, Gipfel am 10. August. Über 800 m steiler als 60 Grad. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751956 right counterfort Vasiliev 1966",
+    "Seite geöffnet https://summitx.info/en/articles/64751971 2.5.75 via right edge of N wall",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.81 right part of central buttress"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_NORTH_WALL_NOSOV",
+   "name": "Nordwand, linker Teil (Nossow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "erstbegeher": "A. P. Nossow, W. D. Dreizer, W. P. Schymelis, L. I. Kossobokow, I. F. Kurizyn",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Biwak unter der Nordwand",
+     "lat": 43.059,
+     "lon": 43.2075,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft unter der Nordwand",
+     "lat": 43.0562,
+     "lon": 43.2105,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Rinne zum Eisgrat (Nossow)",
+     "lat": 43.054,
+     "lon": 43.2155,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbarriere (Nossow)",
+     "lat": 43.0522,
+     "lon": 43.2158,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat unter dem Gipfel",
+     "lat": 43.0522,
+     "lon": 43.2158,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "200 m lawinengefährlicher Schneehang",
+     "von_z": 4000,
+     "bis_z": 4200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751961"
+    },
+    {
+     "name": "300 m Blankeis, vereiste Bänder und brüchige Wände",
+     "von_z": 4200,
+     "bis_z": 4650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751961"
+    },
+    {
+     "name": "Vereiste Wand und Hang unter der Eisbarriere",
+     "von_z": 4650,
+     "bis_z": 4780,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751961"
+    },
+    {
+     "name": "Barriere rechts umgehen und Hang zum Grat",
+     "von_z": 4780,
+     "bis_z": 4950,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751961"
+    },
+    {
+     "name": "Schmaler Gipfelgrat",
+     "von_z": 4950,
+     "bis_z": 5152,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751961"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751961",
+    "https://summitx.info/en/articles/64751971",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "11. bis 16. Juli 1969 über den Mittelpfeiler, Gipfel am 16. Juli. Der Bericht meldet Erstbegehung trotz einer tschechoslowakischen Begehung 1964. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751961 Nosov 1969 central counterfort",
+    "Seite geöffnet https://summitx.info/en/articles/64751971 2.5.76 via left edge of N wall",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.82 left part N wall"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_NORTH_WALL_KOLCHIN",
+   "name": "Nordwand, rechter Pfeiler (Koltschin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "A. Koltschin, W. Makarow, Ju. Korsunow, A. Rastorgujew",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Biwak unter der Nordwand",
+     "lat": 43.059,
+     "lon": 43.2075,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft unter dem rechten Pfeiler",
+     "lat": 43.056,
+     "lon": 43.2075,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat der Bastion (Koltschin)",
+     "lat": 43.0538,
+     "lon": 43.2085,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Wand (Koltschin)",
+     "lat": 43.052,
+     "lon": 43.2095,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat am oberen Westgrat",
+     "lat": 43.0495,
+     "lon": 43.2075,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Randkluft",
+     "von_z": 4000,
+     "bis_z": 4200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751969"
+    },
+    {
+     "name": "Eishang, vereiste Felsen und 75-Grad-Stufe",
+     "von_z": 4200,
+     "bis_z": 4500,
+     "baustein": "Eiswand",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751971"
+    },
+    {
+     "name": "Grat der Bastion und 65-Grad-Stufe",
+     "von_z": 4500,
+     "bis_z": 4800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751971"
+    },
+    {
+     "name": "250 m Eisgrat",
+     "von_z": 4800,
+     "bis_z": 4850,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751971"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel",
+     "von_z": 4850,
+     "bis_z": 5152,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751969"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751969",
+    "https://summitx.info/en/articles/64751971",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "28. bis 30. Juli 1989, Gipfel am 29. Juli, 1050 m Höhenunterschied. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751969 right spur of the North wall Kolchin",
+    "Seite geöffnet https://summitx.info/en/articles/64751971 N wall 1989 sections R0 to R9",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.83 right buttress N wall"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_NORTHWEST_RIB_WEST_RIDGE",
+   "name": "Nordwestrippe zum Westgrat (Kalischewski)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1957,
+   "erstbegeher": "L. Kalischewski und Gruppe",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Biwak unter der Nordwand",
+     "lat": 43.059,
+     "lon": 43.2075,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestrippe",
+     "lat": 43.0565,
+     "lon": 43.2048,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwestrippe",
+     "lat": 43.0535,
+     "lon": 43.2062,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat am oberen Westgrat",
+     "lat": 43.0495,
+     "lon": 43.2075,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rippe",
+     "von_z": 4000,
+     "bis_z": 4150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/archives/73308"
+    },
+    {
+     "name": "Unterer Teil der Rippe",
+     "von_z": 4150,
+     "bis_z": 4500,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/archives/73308"
+    },
+    {
+     "name": "Oberer Teil der Rippe zum Westgrat",
+     "von_z": 4500,
+     "bis_z": 4850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/archives/73308"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 4850,
+     "bis_z": 5152,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/archives/73308"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alp.org.ua/archives/73308",
+    "https://wspinanie.pl/2009/07/historia-polskiego-wspinania-kaukaz/",
+    "https://summitx.info/en/articles/64751971"
+   ],
+   "offen": "Nur Wandseite, Grad, Jahr und Anführer sind belegt, keine Wegbeschreibung gefunden. Linie und Werte vollständig geschätzt.",
+   "gesucht": [
+    "Коштантау по северо-западному ребру Западного гребня 5Б Калишевский 1957 маршрут",
+    "Seite geöffnet https://wspinanie.pl/2009/07/historia-polskiego-wspinania-kaukaz/ Kaliszewski northwest rib 2006",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.76 СЗ ребру З гребня"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_NORTHEAST_WALL_OVCHAROV",
+   "name": "Nordostwand zum Nordgrat (Owtscharow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1958,
+   "erstbegeher": "W. Owtscharow, W. Monogarow, B. Subartowitsch, Ja. Fomenko, M. Aleksjuk, W. Kononenko, I. Kaschin, W. Rapoport",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Biwak am Utjug",
+     "lat": 43.0665,
+     "lon": 43.2,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 43.0585,
+     "lon": 43.2225,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Rand des Felsdreiecks",
+     "lat": 43.056,
+     "lon": 43.2205,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Gendarm am Nordgrat",
+     "lat": 43.056,
+     "lon": 43.2182,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat unter dem Gipfel",
+     "lat": 43.0522,
+     "lon": 43.2158,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 3900,
+     "bis_z": 4100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751913"
+    },
+    {
+     "name": "Rechter Rand des Felsdreiecks mit Haken",
+     "von_z": 4100,
+     "bis_z": 4450,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751913"
+    },
+    {
+     "name": "Oberer Wandteil zum Nordgrat",
+     "von_z": 4450,
+     "bis_z": 4700,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751913"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 4700,
+     "bis_z": 4950,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751913"
+    },
+    {
+     "name": "Gipfelgrat der Wandroute",
+     "von_z": 4950,
+     "bis_z": 5152,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751913"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751913",
+    "https://alp.org.ua/archives/73308",
+    "https://summitx.info/en/articles/64751945"
+   ],
+   "offen": "Fünf Tage, 42 Abschnitte, Gipfel am 9. August. Der Bericht nennt kein Jahr, 1958 folgt aus Klassifikation und Jubiläum im Titel. Die Gipfelchronik nennt 1958 für die Ostwand einen A. Naumow. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751913 Ovcharov north wall right edge of rock triangle",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.75 СВ стене 5А",
+    "Seite geöffnet https://summitx.info/en/routes/58811298/materials Ovcharov 5А СВ стене",
+    "Коштантау по Северо-Восточной стене 5А 1958 Овчаров маршрут описание"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_SOUTHWEST_RIB_WALL",
+   "name": "Wand der Südwestrippe (Botschkow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Benkin, W. Botschkow, Stazki, Jastrebow, Gawrilytschik",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Wand der Südwestrippe",
+     "lat": 43.0345,
+     "lon": 43.202,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des unteren Aufschwungs (Botschkow)",
+     "lat": 43.0375,
+     "lon": 43.204,
+     "z": 4055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Wand (Botschkow)",
+     "lat": 43.044,
+     "lon": 43.208,
+     "z": 4625,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über der Wand (Botschkow)",
+     "lat": 43.0465,
+     "lon": 43.2098,
+     "z": 4925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestplateau unter dem Gipfel",
+     "lat": 43.0492,
+     "lon": 43.2118,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, etwa 600 m",
+     "von_z": 3400,
+     "bis_z": 4055,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751945"
+    },
+    {
+     "name": "Mittlerer Teil der Rippe",
+     "von_z": 4055,
+     "bis_z": 4625,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751945"
+    },
+    {
+     "name": "Oberer Felsteil",
+     "von_z": 4625,
+     "bis_z": 4925,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751945"
+    },
+    {
+     "name": "240 m Eis bei 45 Grad",
+     "von_z": 4925,
+     "bis_z": 5040,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751945"
+    },
+    {
+     "name": "Letzter Hang zum Gipfel",
+     "von_z": 5040,
+     "bis_z": 5152,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751945"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751945",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Gipfel am 25. Juli 1971, etwa 60 Kletterstunden, Abstieg über den Nordostgrat. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751945 1971 Southwest Ridge wall Kuibyshev",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.80 стене ЮЗ ребра"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_TRAVERSE_FROM_DYKH_TAU",
+   "name": "Überschreitung Dych-Tau bis Koschtan-Tau (Abalakow)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Jewgeni Abalakow und Gefährten",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Südcouloir",
+     "lat": 43.042,
+     "lon": 43.1385,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pik Puschkin",
+     "lat": 43.04868,
+     "lon": 43.13969,
+     "z": 5047,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pik Borowikow",
+     "lat": 43.04545,
+     "lon": 43.14803,
+     "z": 4909,
+     "genau": "belegt"
+    },
+    {
+     "name": "Westliche Mischirgi",
+     "lat": 43.04492,
+     "lon": 43.15029,
+     "z": 5047,
+     "genau": "belegt"
+    },
+    {
+     "name": "Östliche Mischirgi",
+     "lat": 43.0445,
+     "lon": 43.15419,
+     "z": 4992,
+     "genau": "belegt"
+    },
+    {
+     "name": "Krumkol",
+     "lat": 43.04123,
+     "lon": 43.18745,
+     "z": 4689,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel östlich des Pik Tichonow",
+     "lat": 43.0447,
+     "lon": 43.1943,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "600 m Eisrinne von Süden und Felsen zum Dych-Tau",
+     "von_z": 4000,
+     "bis_z": 5205,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Grat zum Pik Puschkin",
+     "von_z": 5205,
+     "bis_z": 5047,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Grat zum Pik Borowikow",
+     "von_z": 5047,
+     "bis_z": 4909,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Zur westlichen Mischirgi",
+     "von_z": 4909,
+     "bis_z": 5047,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Zur östlichen Mischirgi",
+     "von_z": 5047,
+     "bis_z": 4992,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Langer Grat über den Krumkol",
+     "von_z": 4992,
+     "bis_z": 4689,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Zum Sattel östlich des Pik Tichonow",
+     "von_z": 4689,
+     "bis_z": 4360,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Westgrat mit Stufen von 70 bis 150 m zum Gipfel",
+     "von_z": 4360,
+     "bis_z": 5152,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "2. bis 5. September, Jahr 1938 nach Klassifikation. Etwa 12 km Grat. Linie zwischen den Gipfeln geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf траверс Дыхтау Коштантау",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.60 Дыхтау Коштан 6А"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_TRAVERSE_FROM_PIK_TIKHONOV",
+   "name": "Überschreitung Pik Tichonow bis Koschtan-Tau (Abalakow)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Jewgeni Abalakow, W. Miklaschewski",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordpfeilers am Pik Tichonow",
+     "lat": 43.055,
+     "lon": 43.1885,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordpfeiler des Pik Tichonow",
+     "lat": 43.048,
+     "lon": 43.1878,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Tichonow",
+     "lat": 43.04167,
+     "lon": 43.1875,
+     "z": 4679,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel östlich des Pik Tichonow",
+     "lat": 43.0447,
+     "lon": 43.1943,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierter Gendarm am Westgrat",
+     "lat": 43.0478,
+     "lon": 43.2,
+     "z": 4570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat am oberen Westgrat",
+     "lat": 43.0495,
+     "lon": 43.2075,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestplateau unter dem Gipfel",
+     "lat": 43.0492,
+     "lon": 43.2118,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Nordpfeiler",
+     "von_z": 3600,
+     "bis_z": 4200,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/0SFDaqnVXqm60JVhBRM9DAAWCpmqOeww/2.5.183%20%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20-%20%D0%9A%D0%BE%D1%88%D1%82%D0%B0%D0%BD.pdf"
+    },
+    {
+     "name": "Oberer Nordpfeiler zum Pik Tichonow",
+     "von_z": 4200,
+     "bis_z": 4679,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/0SFDaqnVXqm60JVhBRM9DAAWCpmqOeww/2.5.183%20%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20-%20%D0%9A%D0%BE%D1%88%D1%82%D0%B0%D0%BD.pdf"
+    },
+    {
+     "name": "Brüchige Felsen und Schnee in den Sattel",
+     "von_z": 4679,
+     "bis_z": 4360,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/0SFDaqnVXqm60JVhBRM9DAAWCpmqOeww/2.5.183%20%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20-%20%D0%9A%D0%BE%D1%88%D1%82%D0%B0%D0%BD.pdf"
+    },
+    {
+     "name": "Gendarmen eins bis vier",
+     "von_z": 4360,
+     "bis_z": 4570,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/0SFDaqnVXqm60JVhBRM9DAAWCpmqOeww/2.5.183%20%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20-%20%D0%9A%D0%BE%D1%88%D1%82%D0%B0%D0%BD.pdf"
+    },
+    {
+     "name": "Weitere Gendarmen und Schneegrat",
+     "von_z": 4570,
+     "bis_z": 4850,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/0SFDaqnVXqm60JVhBRM9DAAWCpmqOeww/2.5.183%20%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20-%20%D0%9A%D0%BE%D1%88%D1%82%D0%B0%D0%BD.pdf"
+    },
+    {
+     "name": "Hang zum Südwestplateau",
+     "von_z": 4850,
+     "bis_z": 5040,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/0SFDaqnVXqm60JVhBRM9DAAWCpmqOeww/2.5.183%20%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20-%20%D0%9A%D0%BE%D1%88%D1%82%D0%B0%D0%BD.pdf"
+    },
+    {
+     "name": "Vorgipfelgrat",
+     "von_z": 5040,
+     "bis_z": 5152,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/0SFDaqnVXqm60JVhBRM9DAAWCpmqOeww/2.5.183%20%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20-%20%D0%9A%D0%BE%D1%88%D1%82%D0%B0%D0%BD.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/media/1/0SFDaqnVXqm60JVhBRM9DAAWCpmqOeww/2.5.183%20%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20-%20%D0%9A%D0%BE%D1%88%D1%82%D0%B0%D0%BD.pdf",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "25. bis 29. August 1938. Abstieg über den Nordostgrat. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/media/1/0SFDaqnVXqm60JVhBRM9DAAWCpmqOeww/2.5.183%20%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%20-%20%D0%9A%D0%BE%D1%88%D1%82%D0%B0%D0%BD.pdf траверс Тихонова Коштантау 5А",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.161 Тихонова Коштан 5А"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_TRAVERSE_PIK_TIKHONOV_SOUTH_FACE",
+   "name": "Über die Südwand des Pik Tichonow zum Koschtan-Tau (Krainow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "I. P. Krainow, A. Alparow, I. Kurbatow, Je. Sdobnikow, A. Janzewitsch",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand am Pik Tichonow",
+     "lat": 43.0345,
+     "lon": 43.1872,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel mit Sitzbiwak in der Südwand",
+     "lat": 43.0375,
+     "lon": 43.1873,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Tichonow",
+     "lat": 43.04167,
+     "lon": 43.1875,
+     "z": 4679,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel östlich des Pik Tichonow",
+     "lat": 43.0447,
+     "lon": 43.1943,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierter Gendarm am Westgrat",
+     "lat": 43.0478,
+     "lon": 43.2,
+     "z": 4570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestplateau unter dem Gipfel",
+     "lat": 43.0492,
+     "lon": 43.2118,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneehang, Eisrinne und Verschneidungen",
+     "von_z": 3600,
+     "bis_z": 4100,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64752749"
+    },
+    {
+     "name": "Platten, Überhang und Verschneidungen zum Südgipfel",
+     "von_z": 4100,
+     "bis_z": 4679,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64752749"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 4679,
+     "bis_z": 4360,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64752749"
+    },
+    {
+     "name": "Westgrat mit Gendarmen",
+     "von_z": 4360,
+     "bis_z": 4570,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64752749"
+    },
+    {
+     "name": "Langer oberer Westgrat",
+     "von_z": 4570,
+     "bis_z": 5040,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64752749"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 5040,
+     "bis_z": 5152,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64752749"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64752749",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "25. bis 28. Juli 1985. Der Grat ab dem Pik Tichonow ist der alte Weg der Stufe 5A. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64752749 Krainov 1985 south face traverse",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.162 Тихонова Коштан 5Б",
+    "Seite geöffnet https://www.summitx.info/en/objects/peaks/12760501/materials Tikhonov peak routes"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOSHTAN_TAU_TRAVERSE_KANKASHEVA",
+   "name": "Überschreitung Kankoschewa bis Koschtan",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1961,
+   "erstbegeher": "A. Naumow und Gruppe",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Nur Name und Grad stehen in der Klassifikation. Es ist unklar, ob der Gipfel Koschtan-Tau oder der Grat Koschtan-Krest gemeint ist, deshalb keine Linie.",
+   "gesucht": [
+    "траверс пик Панкратьева Коштантау Канкошева 5Б Наумов 1961 описание маршрута",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.66 Канкошева Коштан"
+   ],
+   "ohne_linie": true,
+   "jahr_genau": "wahrscheinlich"
+  }
+ ],
+ "bemerkung_fehlend": "Nicht eigens eingetragen sind eine Nordostrippe (Monogarow 1961) aus der Gipfelchronik und eine Nordostwand (Fomenko 1968) von einer Übersichtsseite, weil unklar ist, ob es eigene Linien sind. Spätere Neutouren außerhalb der Klassifikation wurden nicht gesammelt."
+}
