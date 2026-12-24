@@ -392,7 +392,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 152.1 Nordland Mountains (1 Ziele, 4 Einträge)
 
-- [ ] Stetind (1391 m), 4, `recherche/massiv_118/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_STETIND.json`
+- [x] Stetind (1391 m), 4, `recherche/massiv_118/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_STETIND.json`
 
 ### Stück 141.1 Lofoten (2 Ziele, 7 Einträge)
 

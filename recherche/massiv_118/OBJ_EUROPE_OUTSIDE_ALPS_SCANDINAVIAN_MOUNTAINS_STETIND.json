@@ -1,0 +1,1671 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_STETIND",
+ "name": "Stetind",
+ "hoehe": 1391,
+ "lat": 68.16512,
+ "lon": 16.59261,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau und Wände",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://visitlofoten.com/?p=3888"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Stetind",
+   "lat": 68.1652,
+   "lon": 16.5928,
+   "z": 1391,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Stetinden_(Narvik)"
+  },
+  {
+   "art": "markant",
+   "name": "Halls Fortopp",
+   "lat": 68.1612,
+   "lon": 16.603,
+   "z": 1310,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://fastestknowntime.com/route/stetind-norway"
+  },
+  {
+   "art": "ort",
+   "name": "Parkplatz an der Straße",
+   "lat": 68.1767,
+   "lon": 16.5494,
+   "z": 10,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/152870/stetind.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_STETIND_NORMALVEIEN_SOUTH_RIDGE",
+   "name": "Normalveien über den Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1910,
+   "erstbegeher": "Ferdinand Schjelderup, Carl Wilhelm Rubenson, Alf Bonnevie Bryn",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4+ norwegisch (ukclimbing.com), 5.6 (summitpost.org)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Straße",
+     "lat": 68.1767,
+     "lon": 16.5494,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne über dem See",
+     "lat": 68.17,
+     "lon": 16.57,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockfeld unter der Rinne",
+     "lat": 68.164,
+     "lon": 16.585,
+     "z": 810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröll unter Halls Fortopp",
+     "lat": 68.16,
+     "lon": 16.595,
+     "z": 960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halls Fortopp",
+     "lat": 68.1612,
+     "lon": 16.603,
+     "z": 1310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Platte am Grat",
+     "lat": 68.1618,
+     "lon": 16.6012,
+     "z": 1290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mysosten",
+     "lat": 68.1634,
+     "lon": 16.5975,
+     "z": 1335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stetind",
+     "lat": 68.1652,
+     "lon": 16.5928,
+     "z": 1391,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch Birkenwald zur Moräne",
+     "von_z": 10,
+     "bis_z": 520,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    },
+    {
+     "name": "Blöcke, Rinne und Pfad auf Halls Fortopp",
+     "von_z": 520,
+     "bis_z": 1310,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    },
+    {
+     "name": "Ausgesetzte Platte hinab zum Grat",
+     "von_z": 1310,
+     "bis_z": 1290,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=97985"
+    },
+    {
+     "name": "Schmaler Grat bis unter den Mysosten",
+     "von_z": 1290,
+     "bis_z": 1335,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    },
+    {
+     "name": "Die zehn Fingergriffe unter dem Mysosten",
+     "von_z": 1335,
+     "bis_z": 1345,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://fastestknowntime.com/route/stetind-norway"
+    },
+    {
+     "name": "Grat zum Gipfelplateau",
+     "von_z": 1345,
+     "bis_z": 1391,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Stetinden_(Narvik)",
+    "https://summitpost.org/original-route/161712",
+    "https://www.ukclimbing.com/logbook/c.php?i=97985",
+    "https://fastestknowntime.com/route/stetind-norway"
+   ],
+   "offen": "30. Juli 1910. Vom Fortopp geht es erst runter auf den Grat. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Stetind normalveien sørryggen førstebestigning 1910 Rubenson Schjelderup Bryn Mysosten ruta beskrivelse Halls fortopp",
+    "Stetind \"de ti forbitrede fingertak\" Mysosten normalveien klyving rappell",
+    "Stetind normal route Halls fortopp ridge traverse description UIAA grade first ascent line"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_STETIND_SYDPILLAREN_SOUTH_PILLAR",
+   "name": "Sydpillaren (Südpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1936,
+   "erstbegeher": "Arne Næss, Else Hertzberg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "N6- (ukclimbing.com Rockfax), VI+ UIAA (mountainproject.com)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Straße",
+     "lat": 68.1767,
+     "lon": 16.5494,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne über dem See",
+     "lat": 68.17,
+     "lon": 16.57,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Kongelosjen",
+     "lat": 68.1628,
+     "lon": 16.5891,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes großes Band",
+     "lat": 68.164,
+     "lon": 16.5905,
+     "z": 1230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des 40-m-Pfeilers",
+     "lat": 68.1643,
+     "lon": 16.591,
+     "z": 1270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus den großen Dächern",
+     "lat": 68.1647,
+     "lon": 16.5918,
+     "z": 1340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stetind",
+     "lat": 68.1652,
+     "lon": 16.5928,
+     "z": 1391,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Bänder zum Kongelosjen",
+     "von_z": 10,
+     "bis_z": 900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/109296873/sydpillaren-south-pillar"
+    },
+    {
+     "name": "Platten, Rillen und Risse bis zur kleinen Kanzel",
+     "von_z": 900,
+     "bis_z": 1080,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=71221"
+    },
+    {
+     "name": "Wulst, lange Rille, Kamin und Fingerrisse",
+     "von_z": 1080,
+     "bis_z": 1230,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=71221"
+    },
+    {
+     "name": "Verschneidung, Doppelriss und Rille an den Dächern",
+     "von_z": 1230,
+     "bis_z": 1340,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=71221"
+    },
+    {
+     "name": "Leichte Rinne und Rampe zum Plateau",
+     "von_z": 1340,
+     "bis_z": 1391,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=71221"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=71221",
+    "https://mountainproject.com/route/109296873/sydpillaren-south-pillar",
+    "https://www.explore-share.com/trip/climbing-stetind-by-the-south-pillar/"
+   ],
+   "offen": "13 Seillängen, rund 600 m Kletterlänge. Frei erst 1972 (Bjerneld, Johansson). Höhen geschätzt.",
+   "gesucht": [
+    "Stetind Sydpillaren 1936 Arne Næss førstebestigning rute grad taulengder",
+    "Stetind South Pillar Kongelosjen approach start of route gully description",
+    "Stetind sydpillaren historie Næss Hertzberg 1936 Kongelosjen andrebestigning friklatret 1972"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_STETIND_WEST_WALL_VESTVEGGEN",
+   "name": "Vestveggen (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "erstbegeher": "J. Bruskeland, N. Faarlund, Arne Næss, K. Støren",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "N6+ (ukclimbing.com Rockfax), 6b (thecrag.com)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Straße",
+     "lat": 68.1767,
+     "lon": 16.5494,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne über dem See",
+     "lat": 68.17,
+     "lon": 16.57,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasrampe am Fuß der Westwand",
+     "lat": 68.1655,
+     "lon": 16.5848,
+     "z": 880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Westwand",
+     "lat": 68.1653,
+     "lon": 16.5876,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": 68.1652,
+     "lon": 16.5895,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stetind",
+     "lat": 68.1652,
+     "lon": 16.5928,
+     "z": 1391,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Grasrampe",
+     "von_z": 10,
+     "bis_z": 880,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=201487"
+    },
+    {
+     "name": "Verschneidungen, Parallelrisse und Überhang",
+     "von_z": 880,
+     "bis_z": 1000,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=201487"
+    },
+    {
+     "name": "Teufelstanzboden und Riss",
+     "von_z": 1000,
+     "bis_z": 1060,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=201487"
+    },
+    {
+     "name": "Leichteres Gelände zum linken Ausstieg",
+     "von_z": 1060,
+     "bis_z": 1150,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=201487"
+    },
+    {
+     "name": "Gehgelände zum Westgrat",
+     "von_z": 1150,
+     "bis_z": 1220,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=201495"
+    },
+    {
+     "name": "Westgrat (Vesteggen) mit breitem Riss",
+     "von_z": 1220,
+     "bis_z": 1391,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=201495"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=201487",
+    "https://www.ukclimbing.com/logbook/c.php?i=201495",
+    "https://en.wikipedia.org/wiki/Stetinden_(Narvik)"
+   ],
+   "offen": "Erste Begehung mit technischen Hilfen, frei 1980 (Lundahl, Selin). Oben weiter über den Westgrat (erstmals 1937, Næss und Walther). Höhen geschätzt.",
+   "gesucht": [
+    "Stetind Vestveggen 1966 førstebestigning rute grad Næss Heen Ramsfjell",
+    "Stetind West Face first ascent 1966 Næss Faarlund big wall aid Yosemite style description",
+    "Stetind vestveggen klatring djevelens dansegulv førstebestigning 1966 Bruskeland Støren taulengder"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_STETIND_E_DU_NORD",
+   "name": "E du Nord (Are You North)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "erstbegeher": "Mats Peder Mosti, Steinar Grynning, Jo Arve Rep",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "N8 (ukclimbing.com Rockfax)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Straße",
+     "lat": 68.1767,
+     "lon": 16.5494,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Fuß der Nordwand",
+     "lat": 68.1695,
+     "lon": 16.5925,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band Buddha Hylla",
+     "lat": 68.1678,
+     "lon": 16.5925,
+     "z": 750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelwand",
+     "lat": 68.1664,
+     "lon": 16.5935,
+     "z": 1120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Gipfelwand",
+     "lat": 68.1656,
+     "lon": 16.5933,
+     "z": 1340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stetind",
+     "lat": 68.1652,
+     "lon": 16.5928,
+     "z": 1391,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Wandfuß",
+     "von_z": 10,
+     "bis_z": 420,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lightfromthenorth.blogspot.com/2013/09/rock-climbing-in-arctic-norway-narvik.html"
+    },
+    {
+     "name": "Unterer Wandteil wie Nordveggen",
+     "von_z": 420,
+     "bis_z": 750,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lightfromthenorth.blogspot.com/2013/09/rock-climbing-in-arctic-norway-narvik.html"
+    },
+    {
+     "name": "Ungesicherte 55-m-Platte links aus dem Band",
+     "von_z": 750,
+     "bis_z": 820,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/stetind-4024/e_du_nord-724432"
+    },
+    {
+     "name": "Verbindung zur Gipfelwand",
+     "von_z": 820,
+     "bis_z": 1120,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/stetind-4024/e_du_nord-724432"
+    },
+    {
+     "name": "Fünf anhaltende Längen durch die Gipfelwand",
+     "von_z": 1120,
+     "bis_z": 1340,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/stetind-4024/e_du_nord-724432"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1340,
+     "bis_z": 1391,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/stetind-4024/e_du_nord-724432"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/stetind-4024/e_du_nord-724432",
+    "https://lightfromthenorth.blogspot.com/2013/09/rock-climbing-in-arctic-norway-narvik.html"
+   ],
+   "offen": "15. Juli und 31. August 2014, rund 20 Seillängen. Oberer Teil vorher von oben geputzt. Höhen geschätzt.",
+   "gesucht": [
+    "\"E du Nord\" Stetind nordveggen 2014 ny rute isklatring Nesheim M grade taulengder",
+    "Stetind E du Nord Are You North first ascent Sjur Nesheim Nordveggen Budda Hylla 2014",
+    "Stetind north wall headwall new route Mosti Grynning Repp 2014"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STETIND_NORDOSTPILAREN",
+   "name": "Nordostpilaren",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": "Tommy Nilsson, Gudmund Söderin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "n6+ (ukclimbing.com)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Straße",
+     "lat": 68.1767,
+     "lon": 16.5494,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostpfeilers",
+     "lat": 68.1703,
+     "lon": 16.598,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Pfeiler",
+     "lat": 68.168,
+     "lon": 16.5962,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 68.1664,
+     "lon": 16.5942,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stetind",
+     "lat": 68.1652,
+     "lon": 16.5928,
+     "z": 1391,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Pfeilerfuß",
+     "von_z": 10,
+     "bis_z": 500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=234978"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 500,
+     "bis_z": 850,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=234978"
+    },
+    {
+     "name": "Mittlerer Pfeiler",
+     "von_z": 850,
+     "bis_z": 1150,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=234978"
+    },
+    {
+     "name": "Oberer Pfeiler zum Gipfel",
+     "von_z": 1150,
+     "bis_z": 1391,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=234978"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=234978"
+   ],
+   "offen": "Nur Name, Jahr, Erstbegeher und Grad belegt. Linie, Höhen und Einteilung geschätzt.",
+   "gesucht": [
+    "Stetind Nordostpilaren 1980 Tommy Nilsson Gudmund Söderin beskrivning taulengder"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STETIND_NORDVEGGEN",
+   "name": "Nordveggen (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "erstbegeher": "Øyvind Valda, Jonas Holmen, Brent Pedersen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7+ norwegisch (thecrag.com)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Straße",
+     "lat": 68.1767,
+     "lon": 16.5494,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Fuß der Nordwand",
+     "lat": 68.1695,
+     "lon": 16.5925,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band Buddha Hylla",
+     "lat": 68.1678,
+     "lon": 16.5925,
+     "z": 750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band am zweiten Amphitheater",
+     "lat": 68.1665,
+     "lon": 16.592,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der linken Gipfelwand",
+     "lat": 68.1657,
+     "lon": 16.592,
+     "z": 1340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stetind",
+     "lat": 68.1652,
+     "lon": 16.5928,
+     "z": 1391,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Nordwand",
+     "von_z": 10,
+     "bis_z": 420,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lightfromthenorth.blogspot.com/2013/09/rock-climbing-in-arctic-norway-narvik.html"
+    },
+    {
+     "name": "Platten im unteren Wandteil",
+     "von_z": 420,
+     "bis_z": 750,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://lightfromthenorth.blogspot.com/2013/09/rock-climbing-in-arctic-norway-narvik.html"
+    },
+    {
+     "name": "Rinnen und Platten zum zweiten Amphitheater",
+     "von_z": 750,
+     "bis_z": 1100,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lightfromthenorth.blogspot.com/2013/09/rock-climbing-in-arctic-norway-narvik.html"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 1100,
+     "bis_z": 1340,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/norway/northern-norway/area/4043604042/routes"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1340,
+     "bis_z": 1391,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lightfromthenorth.blogspot.com/2013/09/rock-climbing-in-arctic-norway-narvik.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/norway/northern-norway/area/4043604042/routes",
+    "https://lightfromthenorth.blogspot.com/2013/09/rock-climbing-in-arctic-norway-narvik.html",
+    "https://www.ukclimbing.com/logbook/crags/stetind-4024/e_du_nord-724432"
+   ],
+   "offen": "Lang und ernst. Vom großen Band kann man zum Normalweg ausweichen. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Stetind Nordveggen 1985 Valda Holmen Pedersen nordveggen rute beskrivelse"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STETIND_SOUTHWEST_FACE",
+   "name": "South West Face (Südwestwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2023,
+   "erstbegeher": "Joda Dolmans, Andreas Widlund",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "N7/A0 (planetmountain.com), 5.11 A0 (gripped.com)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Straße",
+     "lat": 68.1767,
+     "lon": 16.5494,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne über dem See",
+     "lat": 68.17,
+     "lon": 16.57,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südwestwand",
+     "lat": 68.1636,
+     "lon": 16.5842,
+     "z": 650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwestwand",
+     "lat": 68.1644,
+     "lon": 16.5878,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am höchsten Wandteil",
+     "lat": 68.1649,
+     "lon": 16.5915,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stetind",
+     "lat": 68.1652,
+     "lon": 16.5928,
+     "z": 1391,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Südwestwand",
+     "von_z": 10,
+     "bis_z": 650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216839"
+    },
+    {
+     "name": "Verschneidung und glatte Platten",
+     "von_z": 650,
+     "bis_z": 1050,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216839"
+    },
+    {
+     "name": "Risse und Ecken im höchsten Wandteil",
+     "von_z": 1050,
+     "bis_z": 1360,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/stetind-south-west-face-first-ascent-norway-joda-dolmans-andreas-widlund.html"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 1360,
+     "bis_z": 1391,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/stetind-south-west-face-first-ascent-norway-joda-dolmans-andreas-widlund.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/stetind-south-west-face-first-ascent-norway-joda-dolmans-andreas-widlund.html",
+    "https://gripped.com/news/new-790-metre-5-11-on-norway-big-wall/",
+    "https://publications.americanalpineclub.org/articles/13201216839"
+   ],
+   "offen": "30. Juni und 1. Juli 2023, 790 m, eine Stelle mit Zughilfe (hier nicht einzeln eingetragen). Höhen geschätzt.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STETIND_LINE_DANCING",
+   "name": "Line Dancing",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2024,
+   "erstbegeher": "Dave MacLeod, Calum Muskett",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E5 6b (planetmountain.com)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Straße",
+     "lat": 68.1767,
+     "lon": 16.5494,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne über dem See",
+     "lat": 68.17,
+     "lon": 16.57,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Fuß des Westgrats",
+     "lat": 68.165,
+     "lon": 16.5838,
+     "z": 760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptwand links der South West Face",
+     "lat": 68.1649,
+     "lon": 16.5872,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ausstieg der Wand",
+     "lat": 68.1651,
+     "lon": 16.5907,
+     "z": 1310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stetind",
+     "lat": 68.1652,
+     "lon": 16.5928,
+     "z": 1391,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Westgrat",
+     "von_z": 10,
+     "bis_z": 760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-stetind-climb-norway-dave-macleod-calum-muskett.html"
+    },
+    {
+     "name": "Erste Länge gemeinsam mit dem Westgrat",
+     "von_z": 760,
+     "bis_z": 830,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-stetind-climb-norway-dave-macleod-calum-muskett.html"
+    },
+    {
+     "name": "Hauptwand",
+     "von_z": 830,
+     "bis_z": 1310,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-stetind-climb-norway-dave-macleod-calum-muskett.html"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 1310,
+     "bis_z": 1391,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-stetind-climb-norway-dave-macleod-calum-muskett.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/new-stetind-climb-norway-dave-macleod-calum-muskett.html",
+    "https://davemacleod.com/blog/tag/Norway"
+   ],
+   "offen": "2. September 2024, 800 m an der Südwestwand. Höhen und Lage geschätzt.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STETIND_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalveien)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4+ norwegisch (ukclimbing.com)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Straße",
+     "lat": 68.1767,
+     "lon": 16.5494,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne über dem See",
+     "lat": 68.17,
+     "lon": 16.57,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockfeld unter der Rinne",
+     "lat": 68.164,
+     "lon": 16.585,
+     "z": 810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröll unter Halls Fortopp",
+     "lat": 68.16,
+     "lon": 16.595,
+     "z": 960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halls Fortopp",
+     "lat": 68.1612,
+     "lon": 16.603,
+     "z": 1310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Platte am Grat",
+     "lat": 68.1618,
+     "lon": 16.6012,
+     "z": 1290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mysosten",
+     "lat": 68.1634,
+     "lon": 16.5975,
+     "z": 1335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stetind",
+     "lat": 68.1652,
+     "lon": 16.5928,
+     "z": 1391,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch Birkenwald zur Moräne",
+     "von_z": 10,
+     "bis_z": 520,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    },
+    {
+     "name": "Blöcke, Rinne und Pfad auf Halls Fortopp",
+     "von_z": 520,
+     "bis_z": 1310,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    },
+    {
+     "name": "Ausgesetzte Platte hinab zum Grat",
+     "von_z": 1310,
+     "bis_z": 1290,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=97985"
+    },
+    {
+     "name": "Schmaler Grat bis unter den Mysosten",
+     "von_z": 1290,
+     "bis_z": 1335,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    },
+    {
+     "name": "Die zehn Fingergriffe unter dem Mysosten",
+     "von_z": 1335,
+     "bis_z": 1345,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://fastestknowntime.com/route/stetind-norway"
+    },
+    {
+     "name": "Grat zum Gipfelplateau",
+     "von_z": 1345,
+     "bis_z": 1391,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=97985",
+    "https://summitpost.org/original-route/161712"
+   ],
+   "offen": "Die englische Wikipedia nennt die Ostwand als leichtesten Weg, Kletterseiten den Südostgrat. Vom Fortopp geht es erst runter auf den Grat. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Stetind normal route Halls fortopp ridge traverse description UIAA grade first ascent line"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_STETIND_NORMALVEIEN_SOUTH_RIDGE",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_STETIND_ABSTIEG",
+   "name": "Abstieg über den Normalveien",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Straße",
+     "lat": 68.1767,
+     "lon": 16.5494,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne über dem See",
+     "lat": 68.17,
+     "lon": 16.57,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockfeld unter der Rinne",
+     "lat": 68.164,
+     "lon": 16.585,
+     "z": 810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröll unter Halls Fortopp",
+     "lat": 68.16,
+     "lon": 16.595,
+     "z": 960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halls Fortopp",
+     "lat": 68.1612,
+     "lon": 16.603,
+     "z": 1310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Platte am Grat",
+     "lat": 68.1618,
+     "lon": 16.6012,
+     "z": 1290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mysosten",
+     "lat": 68.1634,
+     "lon": 16.5975,
+     "z": 1335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stetind",
+     "lat": 68.1652,
+     "lon": 16.5928,
+     "z": 1391,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch Birkenwald zur Moräne",
+     "von_z": 10,
+     "bis_z": 520,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    },
+    {
+     "name": "Blöcke, Rinne und Pfad auf Halls Fortopp",
+     "von_z": 520,
+     "bis_z": 1310,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    },
+    {
+     "name": "Ausgesetzte Platte hinab zum Grat",
+     "von_z": 1310,
+     "bis_z": 1290,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=97985"
+    },
+    {
+     "name": "Schmaler Grat bis unter den Mysosten",
+     "von_z": 1290,
+     "bis_z": 1335,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    },
+    {
+     "name": "Abseilen vom Mysosten",
+     "von_z": 1335,
+     "bis_z": 1345,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712",
+     "abseilen": true,
+     "hoehe_m": 20
+    },
+    {
+     "name": "Grat zum Gipfelplateau",
+     "von_z": 1345,
+     "bis_z": 1391,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/original-route/161712"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/original-route/161712",
+    "https://fastestknowntime.com/route/stetind-norway"
+   ],
+   "offen": "Vom Mysosten wird abgeseilt (15 bis 25 m je nach Quelle). Im Aufstiegssinn geht es vom Fortopp runter auf den Grat, beim Abstieg also wieder hinauf.",
+   "gesucht": [
+    "Stetind \"de ti forbitrede fingertak\" Mysosten normalveien klyving rappell"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_STETIND_NORMALVEIEN_SOUTH_RIDGE",
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_fehlend": "Nicht aufgenommen: Guldfisken (Nilsson, Lindberg, 1980 oder 1981), Nordvestkammen (53 Längen, kein Jahr), Stádda (kein Jahr), Nordgalleriet (1936, Verlauf unbekannt), Kongelosjen direkte und weitere neuere Wege."
+}
