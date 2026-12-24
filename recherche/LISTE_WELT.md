@@ -917,7 +917,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 119.1 Cordillera Real, Illampu (2 Ziele, 5 Einträge)
 
-- [ ] Illampu (6368 m), 3, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_ILLAMPU.json`
+- [x] Illampu (6368 m), 3, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_ILLAMPU.json`
 - [ ] Ancohuma (6427 m), 2, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_ANCOHUMA.json`
 
 ## Block M19 Afrika und Nahost (Phase 3: 14 Stücke, 22 Ziele, 59 Einträge)
