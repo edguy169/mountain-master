@@ -61,6 +61,8 @@ def anlegen(st,land=None,zu={}):
         if a=='gestein' and isinstance(v,str):K['gestein']['standard']=v
         elif a=='fest':K['gestein']['fest']=v
         else:K[a]=v
+    rb_=K.get('bild_res',L.get('bild_res'));rs_=K.get('res',L.get('res'))
+    if rb_ and rs_ and abs(rb_/rs_-round(rb_/rs_))>.01:K['bild_res']=2*rs_;print('Bildraster auf %s m gesetzt, es muss ein ganzes Vielfaches von %s m sein'%(2*rs_,rs_))      # sonst liegt der Boden verschoben auf dem Berg
     f=os.path.join(laden.V,'konfig','massiv_%s.json'%key);json.dump(K,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1);n=sum(len(D['routen']) for D in __import__('recherche').recherche(laden.konfig(key),True))
     print('Angelegt',os.path.relpath(f),'| Landschaft',land,'| Höhen',hoehen,'| Netz',K['epsg'],'| Ziele',len(K['gipfel']),'ohne Eintrag',fehlt,'| Routen in der Recherche',n,'| bitte prüfen:',', '.join(K['zu_pruefen']));return key
 if __name__=='__main__':
