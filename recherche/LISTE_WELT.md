@@ -907,7 +907,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 117.1 Cordillera Real, Illimani (1 Ziele, 9 Einträge)
 
-- [ ] Illimani (6438 m), 9, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_ILLIMANI.json`
+- [x] Illimani (6438 m), 9, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_ILLIMANI.json`
 
 ### Stück 118.1 Cordillera Real, Huayna Potosí (3 Ziele, 7 Einträge)
 
