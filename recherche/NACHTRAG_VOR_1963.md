@@ -139,7 +139,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [x] Mount Hayes, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HAYES.json`
   - Westgrat (Begehung in den 1970ern vom Turkey-Gletscher) (`ROUTE_MOUNT_HAYES_WEST_RIDGE`)
   - Südpfeiler vom Susitna-Gletscher zum Südgipfel und über den Verbindungsgrat (`ROUTE_MOUNT_HAYES_SOUTH_FACE`)
-- [ ] Mount Moffit, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_MOFFIT.json`
+- [x] Mount Moffit, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_MOFFIT.json`
   - Westgrat (Südwestgrat, keine Begehung belegt) (`ROUTE_MOUNT_MOFFIT_WEST_RIDGE`)
   - Südseite (keine Begehung belegt) (`ROUTE_MOUNT_MOFFIT_SOUTH_FACE`)
 
