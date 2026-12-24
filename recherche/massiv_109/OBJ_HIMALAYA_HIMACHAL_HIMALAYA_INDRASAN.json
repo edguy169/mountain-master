@@ -1,0 +1,1078 @@
+{
+ "ziel": "OBJ_HIMALAYA_HIMACHAL_HIMALAYA_INDRASAN",
+ "name": "Indrasan",
+ "hoehe": 6221,
+ "lat": 32.21301,
+ "lon": 77.39608,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Indrasan",
+   "lat": 32.21301,
+   "lon": 77.39608,
+   "z": 6221,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Indrasan"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Malana-Gletscher",
+   "lat": 32.17,
+   "lon": 77.43,
+   "z": 3800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Basislager",
+   "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Deo Tibba und Indrasan",
+   "lat": 32.20406,
+   "lon": 77.39005,
+   "z": 5580,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196227503"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_INDRASAN_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südwand des Gipfelbaus (Japaner 1962)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Kojiro Tomita, Yasumasa Miyaki, 13. Oktober 1962",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "kein Grad; steiles Eis, Felsstufen mit Überhang, 200 m Fixseil",
+   "grad_uiaa": "Fels VI, Eis 65 Grad (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Malana-Gletscher",
+     "lat": 32.17,
+     "lon": 77.43,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter dem Eisbruch",
+     "lat": 32.183,
+     "lon": 77.415,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Eisbruch",
+     "lat": 32.18628,
+     "lon": 77.40755,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf dem oberen Firnbecken",
+     "lat": 32.20212,
+     "lon": 77.397,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Fixseile",
+     "lat": 32.21101,
+     "lon": 77.397,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter der Eiskappe",
+     "lat": 32.2126,
+     "lon": 77.3958,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Indrasan",
+     "lat": 32.21301,
+     "lon": 77.39608,
+     "z": 6221,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscherbruch",
+     "von_z": 3800,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Großer Eisbruch",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Oberes Firnbecken",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Erste Eiswand und Überhang",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Felsstufen, Terrasse und enge Eisrinne",
+     "von_z": 5800,
+     "bis_z": 6150,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Gipfeleiskappe",
+     "von_z": 6150,
+     "bis_z": 6221,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf",
+    "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "offen": "Im alten Stand Südostgrat 1963. Belegt ist die Süd- oder Südwestwand 1962. Lage der unteren Lager geschätzt.",
+   "gesucht": [
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Indrasan west ridge OR west face ascent 1970s 1980s American Alpine Journal Kulu new route",
+    "Abruf https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_INDRASAN_WEST_RIDGE_WEST_FACE",
+   "name": "Westgrat (Briten 1971)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Roger Brook, A. Johnson, Pooley, Brazinton, Juni 1971",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA V+ am Grat, ein Kamin Grad VI",
+   "grad_uiaa": "Fels VI, Eis 50 Grad",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager West",
+     "lat": 32.20989,
+     "lon": 77.35255,
+     "z": 4175,
+     "genau": "ca"
+    },
+    {
+     "name": "Lager 1 am Duhangan-Pass",
+     "lat": 32.19489,
+     "lon": 77.37005,
+     "z": 5030,
+     "genau": "ca"
+    },
+    {
+     "name": "Lager 2 auf dem Plateau",
+     "lat": 32.19962,
+     "lon": 77.38061,
+     "z": 5480,
+     "genau": "ca"
+    },
+    {
+     "name": "Westgrat unterer Teil",
+     "lat": 32.20989,
+     "lon": 77.38894,
+     "z": 5720,
+     "genau": "ca"
+    },
+    {
+     "name": "Großer Felsturm",
+     "lat": 32.21295,
+     "lon": 77.39478,
+     "z": 5990,
+     "genau": "ca"
+    },
+    {
+     "name": "Gipfel Indrasan",
+     "lat": 32.21301,
+     "lon": 77.39608,
+     "z": 6221,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Tal",
+     "von_z": 4175,
+     "bis_z": 5030,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf"
+    },
+    {
+     "name": "Rinne zum Plateau",
+     "von_z": 5030,
+     "bis_z": 5480,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/32/15/indrasan-west-ridge-expedition-1971/"
+    },
+    {
+     "name": "Plateau und Gratbeginn",
+     "von_z": 5480,
+     "bis_z": 5720,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf"
+    },
+    {
+     "name": "Grat mit Zacken",
+     "von_z": 5720,
+     "bis_z": 5990,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf"
+    },
+    {
+     "name": "Kamin und Schneide zum Gipfel",
+     "von_z": 5990,
+     "bis_z": 6221,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/32/15/indrasan-west-ridge-expedition-1971/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf",
+    "https://www.himalayanclub.org/hj/32/15/indrasan-west-ridge-expedition-1971/",
+    "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "offen": "Belagert. Als Gipfeltag nennen die Berichte den 8. oder 9. Juni. Im alten Stand 1982.",
+   "gesucht": [
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Indrasan west ridge OR west face ascent 1970s 1980s American Alpine Journal Kulu new route",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf",
+    "Abruf https://www.himalayanclub.org/hj/32/15/indrasan-west-ridge-expedition-1971/",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_INDRASAN_MALANA_GLACIER_SUMMIT_CONE_PETTIGREW_PROJECT_195861",
+   "name": "Grat vom Sattel (Versuch Pettigrew 1961)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1961,
+   "erstbegeher": "Derrick Burgess und Dennis Gray, 1961, abgebrochen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; überhängender Kamin mit künstlicher Hilfe",
+   "grad_uiaa": "Fels A1 (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Malana-Gletscher",
+     "lat": 32.17,
+     "lon": 77.43,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Gletscherstufe",
+     "lat": 32.185,
+     "lon": 77.405,
+     "z": 4875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Deo Tibba und Indrasan",
+     "lat": 32.20406,
+     "lon": 77.39005,
+     "z": 5580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Zackengrat",
+     "lat": 32.2075,
+     "lon": 77.392,
+     "z": 5650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Malana-Gletscher",
+     "von_z": 3800,
+     "bis_z": 4875,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196227503"
+    },
+    {
+     "name": "Große Rinne und Plateau",
+     "von_z": 4875,
+     "bis_z": 5580,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196227503"
+    },
+    {
+     "name": "Überhängender Kamin am Grat",
+     "von_z": 5580,
+     "bis_z": 5650,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196227503"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196227503",
+    "https://www.himalayanclub.org/hj/23/12/the-derbyshire-himalayan-expedition-1961/"
+   ],
+   "offen": "Endete nach rund 60 m Kletterei am Gratbeginn. Ein früherer Versuch 1958 kam nicht an den Gipfelaufbau.",
+   "gesucht": [
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Indrasan west ridge OR west face ascent 1970s 1980s American Alpine Journal Kulu new route",
+    "Abruf https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDRASAN_OSTGRAT_NORDFLANKE",
+   "name": "Ostgrat und Nordflanke (Armee 1973)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "Gerry Owens, Andy Anderson, Simon Eskell, Juni 1973",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "bis Very Severe im Fels, Alpin TD",
+   "grad_uiaa": "Fels V, Eis 60 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Malana-Gletscher",
+     "lat": 32.17,
+     "lon": 77.43,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oben in der De-Graaff-Rinne",
+     "lat": 32.202,
+     "lon": 77.393,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Sattel im Ostgrat",
+     "lat": 32.21239,
+     "lon": 77.40089,
+     "z": 5670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf dem Gratkamm",
+     "lat": 32.21323,
+     "lon": 77.39894,
+     "z": 5870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Indrasan",
+     "lat": 32.21301,
+     "lon": 77.39608,
+     "z": 6221,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Malana-Tal und Rinne",
+     "von_z": 3800,
+     "bis_z": 5480,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/33/23/the-a-m-a-route-on-indrasan-1973/"
+    },
+    {
+     "name": "Zum Ostgrat",
+     "von_z": 5480,
+     "bis_z": 5670,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/33/23/the-a-m-a-route-on-indrasan-1973/"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 5670,
+     "bis_z": 5870,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/33/23/the-a-m-a-route-on-indrasan-1973/"
+    },
+    {
+     "name": "Nordflanke mit Rinne und Firnwand",
+     "von_z": 5870,
+     "bis_z": 6221,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/33/23/the-a-m-a-route-on-indrasan-1973/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/33/23/the-a-m-a-route-on-indrasan-1973/",
+    "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "offen": "Mit Fixseilen. Lage der Stellen geschätzt.",
+   "gesucht": [
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Indrasan west ridge OR west face ascent 1970s 1980s American Alpine Journal Kulu new route",
+    "Abruf https://himalayanclub.org/hj/33/23/the-a-m-a-route-on-indrasan-1973/",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDRASAN_NORDOSTGRAT",
+   "name": "Nordostgrat (Franzosen 1989)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "Französische Armee-Gruppe unter E. Esteve mit zwei indischen Bergsteigern, 1989",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Fels V, Eis 55 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager unter dem Nordostgrat",
+     "lat": 32.221,
+     "lon": 77.405,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat Mitte",
+     "lat": 32.217,
+     "lon": 77.401,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Indrasan",
+     "lat": 32.21301,
+     "lon": 77.39608,
+     "z": 6221,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 5200,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel",
+     "von_z": 5750,
+     "bis_z": 6221,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "offen": "Belegt sind nur Jahr, Grat und Mannschaft. Inder wiederholten den Weg 2004. Alles Weitere geschätzt.",
+   "gesucht": [
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Indrasan west ridge OR west face ascent 1970s 1980s American Alpine Journal Kulu new route",
+    "Deo Tibba first ascent 1952 routes Duhangan col Watershed ridge",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/",
+    "Abruf https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDRASAN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Route der Japaner",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Kojiro Tomita, Yasumasa Miyaki, 13. Oktober 1962",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "kein Grad; steiles Eis, Felsstufen mit Überhang, 200 m Fixseil",
+   "grad_uiaa": "Fels VI, Eis 65 Grad (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Malana-Gletscher",
+     "lat": 32.17,
+     "lon": 77.43,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter dem Eisbruch",
+     "lat": 32.183,
+     "lon": 77.415,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Eisbruch",
+     "lat": 32.18628,
+     "lon": 77.40755,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf dem oberen Firnbecken",
+     "lat": 32.20212,
+     "lon": 77.397,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Fixseile",
+     "lat": 32.21101,
+     "lon": 77.397,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter der Eiskappe",
+     "lat": 32.2126,
+     "lon": 77.3958,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Indrasan",
+     "lat": 32.21301,
+     "lon": 77.39608,
+     "z": 6221,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscherbruch",
+     "von_z": 3800,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Großer Eisbruch",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Oberes Firnbecken",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Erste Eiswand und Überhang",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Felsstufen, Terrasse und enge Eisrinne",
+     "von_z": 5800,
+     "bis_z": 6150,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Gipfeleiskappe",
+     "von_z": 6150,
+     "bis_z": 6221,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf",
+    "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "offen": "Alle bekannten Wege sind schwer. Eingetragen ist der Weg der Erstbesteigung.",
+   "gesucht": [
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Indrasan west ridge OR west face ascent 1970s 1980s American Alpine Journal Kulu new route",
+    "Abruf https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_INDRASAN_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_INDRASAN_ABSTIEG",
+   "name": "Üblicher Abstieg: Route der Japaner",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Kojiro Tomita, Yasumasa Miyaki, 13. Oktober 1962",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "kein Grad; steiles Eis, Felsstufen mit Überhang, 200 m Fixseil",
+   "grad_uiaa": "Fels VI, Eis 65 Grad (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Malana-Gletscher",
+     "lat": 32.17,
+     "lon": 77.43,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter dem Eisbruch",
+     "lat": 32.183,
+     "lon": 77.415,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Eisbruch",
+     "lat": 32.18628,
+     "lon": 77.40755,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf dem oberen Firnbecken",
+     "lat": 32.20212,
+     "lon": 77.397,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Fixseile",
+     "lat": 32.21101,
+     "lon": 77.397,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter der Eiskappe",
+     "lat": 32.2126,
+     "lon": 77.3958,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Indrasan",
+     "lat": 32.21301,
+     "lon": 77.39608,
+     "z": 6221,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscherbruch",
+     "von_z": 3800,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Großer Eisbruch",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Oberes Firnbecken",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Erste Eiswand und Überhang",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Felsstufen, Terrasse und enge Eisrinne",
+     "von_z": 5800,
+     "bis_z": 6150,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    },
+    {
+     "name": "Gipfeleiskappe",
+     "von_z": 6150,
+     "bis_z": 6221,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf",
+    "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "offen": "Biwak und viermal Abseilen. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Indrasan west ridge OR west face ascent 1970s 1980s American Alpine Journal Kulu new route",
+    "Abruf https://www.himalayanclub.org/hj/24/13/the-ascents-of-indrasan-and-deo-tibba/",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_INDRASAN_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}

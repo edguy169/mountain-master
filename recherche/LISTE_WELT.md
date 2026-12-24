@@ -187,7 +187,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 139.1 Himachal Himalaya, Indrasan (2 Ziele, 5 Einträge)
 
-- [ ] Indrasan (6221 m), 3, `recherche/massiv_109/OBJ_HIMALAYA_HIMACHAL_HIMALAYA_INDRASAN.json`
+- [x] Indrasan (6221 m), 3, `recherche/massiv_109/OBJ_HIMALAYA_HIMACHAL_HIMALAYA_INDRASAN.json`
 - [ ] Deo Tibba (6001 m), 2, `recherche/massiv_109/OBJ_HIMALAYA_HIMACHAL_HIMALAYA_DEO_TIBBA.json`
 
 ### Stück 140.1 Himachal Himalaya, Hanuman Tibba (1 Ziele, 2 Einträge)
