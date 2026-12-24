@@ -55,7 +55,7 @@ def schreiben(M):
     json.dump(dict(n=int(M.nf),datei='felder.mmf',spalten=sp,verzeichnis=dict(art=bau.ART,baustein=bau.BAUSTEIN,boden=bau.BODEN,gestein=gest,fest=bau.FEST,herkunft=bau.HERK),huetten={}),open(O+'felder.json','w'),ensure_ascii=False)
     o=np.lexsort((M.P[:,1],M.P[:,0]));rec=np.zeros(len(o),dtype=[('a','<u4'),('b','<u4'),('l','<u2'),('dz','<i2')]);rec['a']=M.P[o,0];rec['b']=M.P[o,1];rec['l']=M.Pl[o];rec['dz']=M.Pdz[o]
     d=PK.nachbarn_packen(rec);open(O+'nachbarn.mmn','wb').write(d);json.dump(dict(n=len(o),satz=12,datei='nachbarn.mmn'),open(O+'nachbarn.json','w'));mb+=len(d)
-    json.dump(M.routen_out,open(O+'routen.json','w'),ensure_ascii=False);json.dump(M.orte,open(O+'orte.json','w'),ensure_ascii=False,indent=0)
+    json.dump(M.routen_out,open(O+'routen.json','w'),ensure_ascii=False);import routen_nachtragen;routen_nachtragen.festhalten(M.nr if hasattr(M,'nr') else M.K['nr'],O,M.routen_out);json.dump(M.orte,open(O+'orte.json','w'),ensure_ascii=False,indent=0)
     lat0,lon0=M.welt(0,0);a=M.aff;bi=json.load(open(M.A+'bild.json')) if os.path.exists(M.A+'bild.json') else {}
     kopf=dict(format=1,nr=K['nr'],name=K['name'],ordner=K['ordner'],art=K.get('art','Massiv'),version=1,epsg=K['epsg'],ursprung=[a[2]+.5*a[0],a[5]+.5*a[4]],groesse=[(nx-1)*res,(ny-1)*res],zmin=float(z.min()),zmax=float(z.max()),
         halbkugel=K.get('halbkugel','N'),hauptwind_grad=K.get('hauptwind_grad'),baumgrenze=K.get('baumgrenze'),schneegrenze=K.get('schneegrenze'),raster=dict(res=res,nx=nx,ny=ny),

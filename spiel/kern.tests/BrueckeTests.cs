@@ -45,7 +45,7 @@ public static class BrueckeTests
         var d = antw.Single(a => a["art"]!.GetValue<string>() == "werte")["daten"]!;
         Ist.Wahr(d["daten_ok"]!.GetValue<bool>(), "Daten in Ordnung: " + kern.Bericht);
         Ist.Gleich(Datenbestand.Pflicht().Count, kern.Daten!.Anzahl, "Dateien aus daten");
-        Ist.Gleich(70569, kern.Massiv!.N, "Felder von Yosemite");
+        Ist.Gleich(70619, kern.Massiv!.N, "Felder von Yosemite");
         Ist.Gleich(0, d["meldungen"]!.AsArray().Count, "keine Meldungen");
     }
 

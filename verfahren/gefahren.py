@@ -44,6 +44,23 @@ def nachschub(z,s,eis,smin,ab):
         if S[i]>=smin:inn[i]=acc[i];continue
         if D_[i]:acc[i+D_[i]]+=acc[i]+(1 if Zr[i]>ab else 0)
     return inn.reshape(z.shape)
+def wechten(z10,e10,K,B):
+    """wo Wechten hängen, wie groß und wohin, auf 10 m"""
+    import wind
+    gy,gx=np.gradient(z10,10.);s10=np.degrees(np.arctan(np.hypot(gx,gy)));sch=e10|((z10>K.get('schneegrenze',2900))&(s10<55));la,lo=(B[0]+B[2])/2,(B[1]+B[3])/2
+    return wind.wechten(z10,sch,10,la,lo,hoehe=float(np.percentile(z10[z10>K.get('schneegrenze',2900)],50)) if (z10>K.get('schneegrenze',2900)).any() else None)
+def wechtenfall(L,z,C,stufe,nach,falsch=False):
+    """Was unter mittleren und großen Wechten liegt: der Abbruch fällt auf die Seite, zu der sie überhängt. stufe und nach auf 10 m, z auf C Meter.
+    falsch rechnet wie vor dem 24.12.2026 mit vertauschtem Nord und Süd, nur für die Gegenprobe in wechten_nachtragen.py"""
+    h,w=z.shape;O={}
+    for st,name in ((2,'wechte_mittel'),(3,'wechte_gross')):
+        cnt=np.zeros((1,h,w),np.uint16);i10,j10=np.nonzero(stufe==st)
+        if len(i10):
+            na=np.radians(nach[i10,j10]);i25=np.clip(((i10*10+5+30*(-np.cos(na))*(-1 if falsch else 1))/C).astype(int),0,h-1);j25=np.clip(((j10*10+5+30*np.sin(na))/C).astype(int),0,w-1)      # 30 m zur Leeseite: Norden ist Zeile 0, also -cos nach oben
+            gi,gj=(i10*10/100).astype(np.int64),(j10*10/100).astype(np.int64);key=np.full(z.size,-1,np.int64);key[i25*w+j25]=gi*100000+gj;zs4,zc4,_=zonen(key.reshape(h,w),1)      # je rund 100 m Grat eine Quelle
+            L.faelle(h,w,zeiger(z),C,len(zs4)-1,zeiger(zs4),zeiger(zc4),40,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),zeiger(cnt),None,None,None,None,None,None,0,13+st,None,1)
+        O[name]=np.minimum(cnt[0],255).astype('u1')
+    return O
 def rechnen(nr):
     import daten as d,spalten as sp,wind
     from rasterio.transform import from_origin
@@ -74,18 +91,10 @@ def rechnen(nr):
             r=sp.spalten(z10,e10,z10l,K['epsg'],K['rgi'],B,res=10);O.update(spalten=r['stufe'],spalten_richtung=np.where(r['stufe']>0,np.round((90-r['winkel'])%180),255).astype('u1'),randkluft=r['kluft'].astype('u1'),spalten_quelle=r['quelle'])
             print('Spalten km² je Stufe',[round(float((r['stufe']==i).sum())/1e4,1) for i in (1,2,3)],'Randkluft km',round(float(r['kluft'].sum())*10/1e3),'gemessen',round(float((r['quelle']==1).sum())/max(1,int(e10.sum()))*100),'%',flush=True);del r
         except Exception as e:print('Spalten gehen nicht',repr(e)[:300],flush=True)
-    gy,gx=np.gradient(z10,10.);s10=np.degrees(np.arctan(np.hypot(gx,gy)));sch=e10|((z10>K.get('schneegrenze',2900))&(s10<55));la,lo=(B[0]+B[2])/2,(B[1]+B[3])/2
     try:
-        r=wind.wechten(z10,sch,10,la,lo,hoehe=float(np.percentile(z10[z10>K.get('schneegrenze',2900)],50)) if (z10>K.get('schneegrenze',2900)).any() else None)
+        r=wechten(z10,e10,K,B)
         O.update(wechte=r['stufe'],wechte_richtung=np.where(r['stufe']>0,np.round(r['nach']%360/2)%180,255).astype('u1'));O['wind']=np.array([r['woher'],r['staerke'],r['bestaendig']],'f4');print('Wechten km Grat je Stufe',[round(float((r['stufe']==i).sum())*10/60/1e3,1) for i in (1,2,3)],'Hauptwind aus',round(float(r['woher'])),'Grad',flush=True)
-        # was unter mittleren und großen Wechten liegt: Abbruch fällt auf die Seite, zu der sie überhängt
-        for st,name in ((2,'wechte_mittel'),(3,'wechte_gross')):
-            cnt=np.zeros((1,h,w),np.uint16);i10,j10=np.nonzero(r['stufe']==st)
-            if len(i10):
-                na=np.radians(r['nach'][i10,j10]);i25=np.clip(((i10*10+5+30*(-np.cos(na)))/C).astype(int),0,h-1);j25=np.clip(((j10*10+5+30*np.sin(na))/C).astype(int),0,w-1)      # 30 m zur Leeseite: Norden ist Zeile 0, also -cos nach oben
-                gi,gj=(i10*10/100).astype(np.int64),(j10*10/100).astype(np.int64);key=np.full(z.size,-1,np.int64);key[i25*w+j25]=gi*100000+gj;zs4,zc4,_=zonen(key.reshape(h,w),1)      # je rund 100 m Grat eine Quelle
-                L.faelle(h,w,zeiger(z),C,len(zs4)-1,zeiger(zs4),zeiger(zc4),40,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),zeiger(cnt),None,None,None,None,None,None,0,13+st,None,1)
-            O[name]=np.minimum(cnt[0],255).astype('u1')
+        O.update(wechtenfall(L,z,C,r['stufe'],r['nach']))
         del r
     except Exception as e:print('Wechten gehen nicht',repr(e)[:300],flush=True)
     np.savez_compressed(A+'gefahr.npz',**O);print('gespeichert',sorted(O),flush=True)

@@ -46,6 +46,9 @@ def folgt(D,r):
         if not n:break
         z=n
     return z
+def festhalten(nr,ordner,routen):
+    """nach einem Bau: diese Recherche ist eingebaut (ausgabe.py und stueck.py rufen das auf)"""
+    drin={r['id'] for r in routen};s={r['id']:kennzahlen(r) for D in recherche(nr) for r in D['routen'] if r['id'] in drin};json.dump(s,open(ordner+'recherche_stand.json','w'),ensure_ascii=False,indent=0,sort_keys=True)
 class Karte:
     def __init__(s,nr):
         s.nr=nr;s.D=Daten(nr);D=s.D;s.O=D.O;s.K=D.kopf;s.kfg=konfig(nr);s.n=s.n_alt=D.n;s.F={k:np.array(v) for k,v in D.F.items()};s.routen=D.routen;s.orte=D.orte;s.res=s.K['raster']['res']
