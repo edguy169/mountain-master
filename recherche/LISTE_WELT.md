@@ -976,7 +976,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 257.1 Ndoto Mountains (1 Ziele, 5 Einträge)
 
-- [ ] Mount Poi (2000 m), 5, `recherche/massiv_205/OBJ_EAST_AFRICA_NDOTO_MOUNTAINS_MOUNT_POI.json`
+- [x] Mount Poi (2000 m), 5, `recherche/massiv_205/OBJ_EAST_AFRICA_NDOTO_MOUNTAINS_MOUNT_POI.json`
 
 ### Stück 281.1 Ethiopian Highlands, Abuna Yosef (1 Ziele, 1 Einträge)
 

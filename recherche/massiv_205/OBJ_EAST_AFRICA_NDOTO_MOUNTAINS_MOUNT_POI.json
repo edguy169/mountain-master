@@ -1,0 +1,1434 @@
+{
+ "ziel": "OBJ_EAST_AFRICA_NDOTO_MOUNTAINS_MOUNT_POI",
+ "name": "Mount Poi",
+ "hoehe": 2000,
+ "lat": 1.79992,
+ "lon": 37.25701,
+ "gestein": [
+  {
+   "was": "Ostwand",
+   "gestein": "Gneis mit Schuppen und großen Löchern",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/12200029800/Africa-Kenya-Ndoto-Mountains-Poi-East-Face-True-At-First-Light"
+  },
+  {
+   "was": "unterer Quergang der Ostwand",
+   "gestein": "schlechter Glimmerschiefer",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/12200029800/Africa-Kenya-Ndoto-Mountains-Poi-East-Face-True-At-First-Light"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mount Poi",
+   "lat": 1.79992,
+   "lon": 37.25701,
+   "z": 2000,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpinist.com/?p=57959"
+  },
+  {
+   "art": "ort",
+   "name": "Ngurunit (Dorf am Fuß)",
+   "lat": 1.74143,
+   "lon": 37.31294,
+   "z": 750,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/kenya/area/2229869169"
+  },
+  {
+   "art": "markant",
+   "name": "Arboretum Ledge",
+   "lat": 1.8012,
+   "lon": 37.2655,
+   "z": 1620,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/fr/grimper/kenya/route/2322432807"
+  },
+  {
+   "art": "lager",
+   "name": "Biwakplatz unter der Südwand",
+   "lat": 1.7962,
+   "lon": 37.2572,
+   "z": 1640,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_POI_ORIGINAL_ROUTE",
+   "name": "Original Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Andrew Wielochowski",
+    "Ron Corkhill"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E2/3, A1 an den unteren Überhängen (MCK UIAA VI+)",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts in der Ostwand",
+     "lat": 1.802,
+     "lon": 37.27,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Überhanggürtel",
+     "lat": 1.8017,
+     "lon": 37.2675,
+     "z": 1470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arboretum Ledge",
+     "lat": 1.8012,
+     "lon": 37.2655,
+     "z": 1620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberhalb der großen hohlen Wand",
+     "lat": 1.8008,
+     "lon": 37.262,
+     "z": 1820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Poi",
+     "lat": 1.79992,
+     "lon": 37.25701,
+     "z": 2000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste gut gesicherte Seillängen",
+     "von_z": 1350,
+     "bis_z": 1430,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/kenya/route/2322432807"
+    },
+    {
+     "name": "Überhängende Rinne mit sechs bis sieben Haken",
+     "von_z": 1430,
+     "bis_z": 1500,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    },
+    {
+     "name": "Wandklettern zum Band mit den Bäumen",
+     "von_z": 1500,
+     "bis_z": 1620,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    },
+    {
+     "name": "Schuppen weit über der Sicherung",
+     "von_z": 1620,
+     "bis_z": 1820,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    },
+    {
+     "name": "Zerlegte Stufen zum höchsten Punkt",
+     "von_z": 1820,
+     "bis_z": 2000,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/kenya/route/2322432807"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/",
+    "https://www.thecrag.com/fr/grimper/kenya/route/2322432807",
+    "https://www.thecrag.com/en/climbing/kenya/area/2229869169"
+   ],
+   "gesucht": [
+    "Wielochowski Poi east face original route 1983 Corkhill overhanging groove aid description",
+    "Mount Poi Ndoto Mountains Kenya climbing routes history first ascent north face Original Route Dark Safari",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/ (route)",
+    "Seite geöffnet https://www.thecrag.com/fr/grimper/kenya/route/2322432807 (nur kurze Angaben)"
+   ],
+   "offen": "Belegt: rechte Seite der Ostwand, etwa 650 m und 18 Seillängen, dreieinhalb Tage, ein kurzes Hakenstück, weite Abstände, Rückzug ab dem Arboretum Ledge schwierig. Höhen der Stellen und die oberste Strecke sind geschätzt. 1992 gelang Pat Littlejohn die freie Begehung. Eine Quelle schreibt nur frühe 1980er.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_MOUNT_POI_DARK_SAFARI",
+   "name": "Dark Safari",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "John Barry",
+    "Pat Littlejohn",
+    "Jan Rowe",
+    "Steve Sustad"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E6 6b",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter der großen Bogenverschneidung",
+     "lat": 1.8055,
+     "lon": 37.26,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt von 1999 nach der achten Seillänge",
+     "lat": 1.804,
+     "lon": 37.2596,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlingenstelle",
+     "lat": 1.8028,
+     "lon": 37.259,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängende schräge Ausstiegszone",
+     "lat": 1.8015,
+     "lon": 37.2582,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Poi",
+     "lat": 1.79992,
+     "lon": 37.25701,
+     "z": 2000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Bogenverschneidung",
+     "von_z": 1350,
+     "bis_z": 1650,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    },
+    {
+     "name": "Fortsetzung der Verschneidung",
+     "von_z": 1650,
+     "bis_z": 1760,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    },
+    {
+     "name": "Seilwurfstelle",
+     "von_z": 1760,
+     "bis_z": 1790,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    },
+    {
+     "name": "Schräg überhängender oberer Teil der Verschneidung",
+     "von_z": 1790,
+     "bis_z": 1900,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    },
+    {
+     "name": "Ausklettern zum höchsten Punkt",
+     "von_z": 1900,
+     "bis_z": 2000,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/",
+    "https://www.mef.org.uk/expeditions/poi-north-face",
+    "https://www.thecrag.com/en/climbing/kenya/area/2229869169"
+   ],
+   "gesucht": [
+    "Dark Safari Poi north face curving corner Littlejohn pitches description",
+    "Mount Poi Ndoto Mountains Kenya climbing routes history first ascent north face Original Route Dark Safari",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/ (route)",
+    "Seite geöffnet https://www.mef.org.uk/expeditions/poi-north-face (nennt die Route)"
+   ],
+   "offen": "Belegt: Nordwand, etwa 610 m und 17 Seillängen, große gebogene Verschneidung zur linken Seite hin, vier Tage mit zwei Nächten in Hängematten. Erster Versuch 1999, Erfolg im Februar 2000. Höhen und die Reihenfolge der Stellen sind geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_MOUNT_POI_TRUE_AT_FIRST_LIGHT",
+   "name": "True At First Light",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Todd Skinner",
+    "Paul Piana",
+    "Steve Bechtel",
+    "Scott Milton"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.13b",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Mitte der Ostwand",
+     "lat": 1.8,
+     "lon": 37.2698,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang im schlechten Glimmerschiefer",
+     "lat": 1.7998,
+     "lon": 37.2682,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sechste Seillänge",
+     "lat": 1.8003,
+     "lon": 37.2668,
+     "z": 1530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte mit den großen Löchern",
+     "lat": 1.8001,
+     "lon": 37.264,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwanzigste Seillänge",
+     "lat": 1.8,
+     "lon": 37.26,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Poi",
+     "lat": 1.79992,
+     "lon": 37.25701,
+     "z": 2000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 1350,
+     "bis_z": 1430,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200029800/Africa-Kenya-Ndoto-Mountains-Poi-East-Face-True-At-First-Light"
+    },
+    {
+     "name": "Langer Quergang",
+     "von_z": 1430,
+     "bis_z": 1470,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200029800/Africa-Kenya-Ndoto-Mountains-Poi-East-Face-True-At-First-Light"
+    },
+    {
+     "name": "Erste Schlüsselstelle",
+     "von_z": 1470,
+     "bis_z": 1560,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200029800/Africa-Kenya-Ndoto-Mountains-Poi-East-Face-True-At-First-Light"
+    },
+    {
+     "name": "Wandklettern an Schuppen und Löchern",
+     "von_z": 1560,
+     "bis_z": 1900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200029800/Africa-Kenya-Ndoto-Mountains-Poi-East-Face-True-At-First-Light"
+    },
+    {
+     "name": "Zweite Schlüsselstelle",
+     "von_z": 1900,
+     "bis_z": 1960,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200029800/Africa-Kenya-Ndoto-Mountains-Poi-East-Face-True-At-First-Light"
+    },
+    {
+     "name": "Letzte Seillänge",
+     "von_z": 1960,
+     "bis_z": 2000,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200029800/Africa-Kenya-Ndoto-Mountains-Poi-East-Face-True-At-First-Light"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200029800/Africa-Kenya-Ndoto-Mountains-Poi-East-Face-True-At-First-Light",
+    "https://americanalpineclub.org/publications/aaj/mt-poi-fast-free-ascents-ololokwe-cat-and-mouse-new-routes/",
+    "https://alpinist.com/?p=57959"
+   ],
+   "gesucht": [
+    "Mount Poi \"True At First Light\" line central east face traverse pitches topo Honnold one day",
+    "Mount Poi Ndoto Mountains Kenya climbing routes history first ascent north face Original Route Dark Safari",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200029800/Africa-Kenya-Ndoto-Mountains-Poi-East-Face-True-At-First-Light (route)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-poi-fast-free-ascents-ololokwe-cat-and-mouse-new-routes/ (route)",
+    "Seite geöffnet https://alpinist.com/?p=57959 (route)"
+   ],
+   "offen": "Belegt: gerade Linie in der Mitte der zentralen Ostwand, 21 Seillängen, unten ein langer Quergang, schwerste Stellen in der 6. und 20. Seillänge, eingebohrt von oben. Höhen sind geschätzt. Begangen im Dezember 1999.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_MOUNT_POI_A_STORY_ABOUT_DANCING_DOGS",
+   "name": "A Story About Dancing Dogs",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Luka Fonda",
+    "Rok Sisernik",
+    "Stanko Gruden",
+    "Matjaž Jeran",
+    "Goran Koren",
+    "Daniela Blettler"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 7c+ (5.13a)",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der slowenischen Route",
+     "lat": 1.8008,
+     "lon": 37.2699,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel der slowenischen Route",
+     "lat": 1.8007,
+     "lon": 37.2668,
+     "z": 1540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakzone der Portaledges",
+     "lat": 1.8005,
+     "lon": 37.2642,
+     "z": 1710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel der slowenischen Route",
+     "lat": 1.8003,
+     "lon": 37.2612,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Poi",
+     "lat": 1.79992,
+     "lon": 37.25701,
+     "z": 2000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegslängen (6a bis 7b)",
+     "von_z": 1350,
+     "bis_z": 1540,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/21-pitch-7c-on-mount-poi-kenya-by-slovenians.html"
+    },
+    {
+     "name": "Schwere Längen bis 7c+",
+     "von_z": 1540,
+     "bis_z": 1710,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/21-pitch-7c-on-mount-poi-kenya-by-slovenians.html"
+    },
+    {
+     "name": "Mittlere Längen bis 7b+",
+     "von_z": 1710,
+     "bis_z": 1880,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/21-pitch-7c-on-mount-poi-kenya-by-slovenians.html"
+    },
+    {
+     "name": "Ausstieg mit der letzten Schlüsselstelle",
+     "von_z": 1880,
+     "bis_z": 2000,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/21-pitch-7c-on-mount-poi-kenya-by-slovenians.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://planetmountain.com/en/news/alpinism/21-pitch-7c-on-mount-poi-kenya-by-slovenians.html",
+    "https://alpinist.com/?p=57959",
+    "https://americanalpineclub.org/publications/aaj/mt-poi-fast-free-ascents-ololokwe-cat-and-mouse-new-routes/"
+   ],
+   "gesucht": [
+    "Poi \"Story about dancing dogs\" 21 pitches Slovenian east face line",
+    "Mount Poi Ndoto Mountains Kenya climbing routes history first ascent north face Original Route Dark Safari",
+    "Seite geöffnet https://planetmountain.com/en/news/alpinism/21-pitch-7c-on-mount-poi-kenya-by-slovenians.html (Schwierigkeit je Seillänge)",
+    "Seite geöffnet https://alpinist.com/?p=57959 (route)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-poi-fast-free-ascents-ololokwe-cat-and-mouse-new-routes/ (route)"
+   ],
+   "offen": "Belegt: 21 Seillängen, etwa 600 m, von oben eingebohrt, teils geschlagene Griffe, fünf Nächte in der Wand. In welchem Teil der Wand sie liegt, steht nirgends, Linie und Höhen sind geschätzt. Durchstieg Anfang Januar 2003.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_MOUNT_POI_DOING_A_DIRTY_EASTERN_GROOVE",
+   "name": "Doing A Dirty Eastern Groove",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Felix Berg",
+    "Marnix Buonajuti",
+    "Peter Horsey",
+    "James Nutter"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c A1 (E4 6a)",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstiegsrampe im Südteil der Ostwand",
+     "lat": 1.7985,
+     "lon": 37.2695,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der langen Rinne",
+     "lat": 1.7986,
+     "lon": 37.267,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängebiwak in der Rinne",
+     "lat": 1.7989,
+     "lon": 37.264,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinne",
+     "lat": 1.7993,
+     "lon": 37.261,
+     "z": 1870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Poi",
+     "lat": 1.79992,
+     "lon": 37.25701,
+     "z": 2000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flache Rampe mit alten Haken",
+     "von_z": 1360,
+     "bis_z": 1480,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.imperial.ac.uk/be-inspired/exploration-board/previous-expeditions/2000s/2003-mount-poi-kenya-climbing/"
+    },
+    {
+     "name": "Untere Verschneidungsrinne",
+     "von_z": 1480,
+     "bis_z": 1700,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.imperial.ac.uk/be-inspired/exploration-board/previous-expeditions/2000s/2003-mount-poi-kenya-climbing/"
+    },
+    {
+     "name": "Schwerste Stelle in der Rinne",
+     "von_z": 1700,
+     "bis_z": 1760,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/kenya/area/2229869169"
+    },
+    {
+     "name": "Obere Rinne mit freien Abständen",
+     "von_z": 1760,
+     "bis_z": 1870,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/kenya/area/2229869169"
+    },
+    {
+     "name": "Ausstieg aus der Rinne",
+     "von_z": 1870,
+     "bis_z": 2000,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/kenya/area/2229869169"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.imperial.ac.uk/be-inspired/exploration-board/previous-expeditions/2000s/2003-mount-poi-kenya-climbing/",
+    "https://www.thecrag.com/en/climbing/kenya/area/2229869169",
+    "https://americanalpineclub.org/publications/aaj/the-ndoto-mountains/"
+   ],
+   "gesucht": [
+    "Mount Poi \"Doing a Dirty Eastern Groove\" route",
+    "Mount Poi Ndoto Mountains Kenya climbing routes history first ascent north face Original Route Dark Safari",
+    "Seite geöffnet https://www.imperial.ac.uk/be-inspired/exploration-board/previous-expeditions/2000s/2003-mount-poi-kenya-climbing/ (route)",
+    "Seite geöffnet https://www.thecrag.com/en/climbing/kenya/area/2229869169 (route)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-ndoto-mountains/ (nennt die Route)"
+   ],
+   "offen": "Belegt: lange Rinne im Südteil der Ostwand, 608 m, 17 Seillängen, von unten, Bohrhaken an Ständen und in schlechtem Fels, Juli 2003. Höhen sind geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_MOUNT_POI_POLE_POLE",
+   "name": "Pole Pole (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2026,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Paweł Bańczyk",
+    "Krzysztof Pałka",
+    "Łukasz Muller"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a (7b+ A0)",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Biwakplatz unter der Südwand",
+     "lat": 1.7962,
+     "lon": 37.2572,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Schlüsselquergangs",
+     "lat": 1.7967,
+     "lon": 37.2574,
+     "z": 1715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem waagrechten Dach",
+     "lat": 1.7972,
+     "lon": 37.2573,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem Pfeiler",
+     "lat": 1.7978,
+     "lon": 37.2572,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Busch unter dem Ausstieg",
+     "lat": 1.799,
+     "lon": 37.2571,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Poi",
+     "lat": 1.79992,
+     "lon": 37.25701,
+     "z": 2000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung zum Selbstsichern",
+     "von_z": 1640,
+     "bis_z": 1685,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    },
+    {
+     "name": "Schlüsselquergang",
+     "von_z": 1685,
+     "bis_z": 1715,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    },
+    {
+     "name": "Wabenfels und brüchige Länge",
+     "von_z": 1715,
+     "bis_z": 1750,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    },
+    {
+     "name": "Waagrechtes Dach",
+     "von_z": 1750,
+     "bis_z": 1765,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    },
+    {
+     "name": "Pfeiler",
+     "von_z": 1765,
+     "bis_z": 1800,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    },
+    {
+     "name": "Längen 7 bis 9 an Platten",
+     "von_z": 1800,
+     "bis_z": 1930,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    },
+    {
+     "name": "Zwei Ausstiegslängen",
+     "von_z": 1930,
+     "bis_z": 2000,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/",
+    "https://www.thecrag.com/en/climbing/kenya/area/2229869169"
+   ],
+   "gesucht": [
+    "Pole Pole 8a 350m south face of Mount Poi topo sakwa",
+    "Seite geöffnet https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/ (route)",
+    "Seite geöffnet https://www.thecrag.com/en/climbing/kenya/area/2229869169 (nennt die Route)"
+   ],
+   "offen": "Elf Seillängen, etwa 350 m, erste freie Begehung am 27. August 2026. Höhen sind nach den Seillängen geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_MOUNT_POI_SUEDWAND_VERSUCH",
+   "name": "Versuch Wielochowski an der Südwand",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Andrew Wielochowski"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand östlich der Mitte",
+     "lat": 1.7963,
+     "lon": 37.259,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil des Versuchs",
+     "lat": 1.7967,
+     "lon": 37.2589,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halbe Wandhöhe beim Versuch",
+     "lat": 1.7974,
+     "lon": 37.2587,
+     "z": 1800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Seillängen des Versuchs",
+     "von_z": 1600,
+     "bis_z": 1700,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    },
+    {
+     "name": "Bis zur Umkehr",
+     "von_z": 1700,
+     "bis_z": 1800,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+   ],
+   "gesucht": [
+    "Wielochowski Poi east face original route 1983 Corkhill overhanging groove aid description",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/ (nur erwähnt)"
+   ],
+   "offen": "Belegt sind nur zwei Versuche an der Südwand, die bis etwa zur halben Höhe kamen. Jahr und Linie sind unbekannt, die Schwierigkeit ist geschätzt.",
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_POI_OSTWAND_LINKS_VERSUCH",
+   "name": "Versuch Wielochowski links in der Ostwand",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Andrew Wielochowski"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der linken Ostwand",
+     "lat": 1.7976,
+     "lon": 37.269,
+     "z": 1370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Aufschwung links",
+     "lat": 1.7977,
+     "lon": 37.268,
+     "z": 1440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr nach Steinschlag",
+     "lat": 1.7978,
+     "lon": 37.2672,
+     "z": 1520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwere erste Meter",
+     "von_z": 1370,
+     "bis_z": 1440,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    },
+    {
+     "name": "Schwere Wand bis zum Rückzug",
+     "von_z": 1440,
+     "bis_z": 1520,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/"
+   ],
+   "gesucht": [
+    "Wielochowski Poi east face original route 1983 Corkhill overhanging groove aid description",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/africa-kenya-ndoto-mountains-poi-north-face-dark-safari/ (nur erwähnt)"
+   ],
+   "offen": "Belegt sind etwa 150 m schwere Kletterei bis zum Rückzug, nachdem ein Stein den Seilpartner traf. Jahr und Linie sind unbekannt.",
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_POI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Fußpfad von Westen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fußweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Wegbeginn westlich unter dem Berg",
+     "lat": 1.798,
+     "lon": 37.245,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke des Poi",
+     "lat": 1.7988,
+     "lon": 37.25,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Westrücken",
+     "lat": 1.7996,
+     "lon": 37.254,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Poi",
+     "lat": 1.79992,
+     "lon": 37.25701,
+     "z": 2000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg durch Buschland",
+     "von_z": 1500,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    },
+    {
+     "name": "Pfad über die Westflanke",
+     "von_z": 1700,
+     "bis_z": 1880,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    },
+    {
+     "name": "Flacher Rücken zum höchsten Punkt",
+     "von_z": 1880,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+   ],
+   "gesucht": [
+    "Pole Pole 8a 350m south face of Mount Poi topo sakwa",
+    "Mount Poi Ngurunit coordinates peak 2050 m Kenya latitude longitude",
+    "Seite geöffnet https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/ (nennt den Abstieg nach Westen)"
+   ],
+   "offen": "Belegt ist nur, dass vom Gipfel ein normaler Weg nach Westen hinunterführt. Linie und Höhen sind geschätzt. Jahr und erste Begeher unbekannt.",
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MOUNT_POI_ABSTIEG",
+   "name": "Üblicher Abstieg (Fußpfad nach Westen)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fußweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Wegbeginn westlich unter dem Berg",
+     "lat": 1.798,
+     "lon": 37.245,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke des Poi",
+     "lat": 1.7988,
+     "lon": 37.25,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Westrücken",
+     "lat": 1.7996,
+     "lon": 37.254,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Poi",
+     "lat": 1.79992,
+     "lon": 37.25701,
+     "z": 2000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg durch Buschland",
+     "von_z": 1500,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    },
+    {
+     "name": "Pfad über die Westflanke",
+     "von_z": 1700,
+     "bis_z": 1880,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    },
+    {
+     "name": "Flacher Rücken zum höchsten Punkt",
+     "von_z": 1880,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/"
+   ],
+   "gesucht": [
+    "Pole Pole 8a 350m south face of Mount Poi topo sakwa",
+    "Mount Poi Ngurunit coordinates peak 2050 m Kenya latitude longitude",
+    "Seite geöffnet https://sakwa.org.pl/blog/pole-pole-8a-350m-south-face-of-mount-poi/ (nennt den Abstieg nach Westen)"
+   ],
+   "offen": "Gleiche Linie, abwärts.",
+   "vor_1963": null,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_MOUNT_POI_LEICHTESTER_WEG"
+  }
+ ]
+}
