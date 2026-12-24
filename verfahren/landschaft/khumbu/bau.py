@@ -302,8 +302,15 @@ class Massiv:
     # ---------- alles zusammen ----------
     def bauen(s):
         s.bauen_form();s.bauen_routen()
+    def eisbruch(s):
+        """Ein Eisbruch ist nirgends Gehgelände, auch wo er im Mittel flach ist: Gletscher mit sehr vielen Spalten ab eisbruch_ab_grad (Konfig) bekommt überall den Wert eisbruch_wert, nicht nur auf der Route.
+        Sonst liefe man neben der Route einfach hindurch. Orte der Recherche bleiben Plätze"""
+        F=s.F;ab=s.K.get('eisbruch_ab_grad')
+        if not ab:return
+        m=(F['gletscher']>0)&(F['spalten']==3)&(F['steil']>=ab)&(F['art']==1);m[[int(o['feld']) for o in s.orte if o['art']!='gipfel']]=False
+        F['art'][m]=2;F['eis'][m]=np.maximum(F['eis'][m],int(s.K.get('eisbruch_wert',3)));F['fels'][m]=0;F['griffe'][m]=0;F['haken'][m]=0;F['anteil_eis'][m]=100;F['baustein'][m]=2;F['h_eis'][m]=3;print('Eisbruch: Felder zum Klettern gemacht',int(m.sum()),flush=True)
     def bauen_routen(s):
-        s.routen_felder();s.waende_sperren()
+        s.eisbruch();s.routen_felder();s.waende_sperren()
     def bauen_form(s):
         K=s.K;res=s.res;s.gelaende();s.W=[w for w in (s.wand(W,i) for i,W in enumerate(K.get('waende',[]))) if w]
         # Wandmaske auf dem Gelaendegitter: was ein Wandnetz abdeckt, gehoert dessen Feldern
