@@ -1,9 +1,9 @@
 {
  "ziel": "NEU|Eldorado Canyon und Flatirons|The Bastille",
  "name": "The Bastille",
- "hoehe": 1877,
- "lat": 39.93045,
- "lon": -105.2828,
+ "hoehe": 1886,
+ "lat": 39.93032,
+ "lon": -105.28273,
  "gestein": [
   {
    "was": "Fels",
@@ -16,14 +16,14 @@
   {
    "art": "gipfel",
    "name": "Kopf der Bastille",
-   "lat": 39.93045,
-   "lon": -105.2828,
-   "z": 1877,
+   "lat": 39.93032,
+   "lon": -105.28273,
+   "z": 1886,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
    "quelle": "https://www.mountainproject.com/route/105748490/the-bastille-crack",
-   "bemerkung": "Höhe aus dem Höhenraster, geschätzt."
+   "bemerkung": "Höhe aus dem Höhenraster, an die Wandhöhe der Quelle (350 Fuß) angepasst, geschätzt."
   }
  ],
  "routen": [
@@ -38,40 +38,61 @@
    "frei_bis_1962": false,
    "grad_original": "YDS 5.7",
    "grad_uiaa": "V+",
-   "wert_fels": 5,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Straße unter der Nordwand",
+     "name": "Wandfuß an der Straße",
      "lat": 39.931,
-     "lon": -105.2834,
-     "z": 1800,
-     "genau": "belegt"
+     "lon": -105.28338,
+     "z": 1790,
+     "genau": false
     },
     {
-     "name": "Ende des Rissystems",
-     "lat": 39.93075,
-     "lon": -105.2832,
-     "z": 1840,
-     "genau": "belegt"
+     "name": "Stand mit zwei Haken",
+     "lat": 39.93088,
+     "lon": -105.28325,
+     "z": 1808,
+     "genau": false
+    },
+    {
+     "name": "Schräges Band",
+     "lat": 39.93072,
+     "lon": -105.2831,
+     "z": 1835,
+     "genau": false
+    },
+    {
+     "name": "Zweites schräges Band",
+     "lat": 39.93062,
+     "lon": -105.283,
+     "z": 1850,
+     "genau": false
+    },
+    {
+     "name": "Stand am Kamin",
+     "lat": 39.93046,
+     "lon": -105.28288,
+     "z": 1871,
+     "genau": false
     },
     {
      "name": "Kopf der Bastille",
-     "lat": 39.93045,
-     "lon": -105.2828,
-     "z": 1877,
-     "genau": "belegt"
+     "lat": 39.93032,
+     "lon": -105.28273,
+     "z": 1886,
+     "genau": false
     }
    ],
    "abschnitte": [
     {
-     "name": "Langer Riss",
-     "von_z": 1800,
-     "bis_z": 1840,
+     "name": "Handriss an einer Schuppe vorbei, glattpolierte Schlüsselstelle (rund 60 Fuß, 5.7)",
+     "von_z": 1790,
+     "bis_z": 1808,
      "baustein": "Riss",
-     "fels": 5,
+     "fels": 6,
      "eis": 0,
      "steil_grad": 82,
      "griffe": 4,
@@ -83,15 +104,63 @@
      "quelle": "https://www.mountainproject.com/route/105748490/the-bastille-crack"
     },
     {
-     "name": "Schlussrisse",
-     "von_z": 1840,
-     "bis_z": 1877,
-     "baustein": "Verschneidung",
+     "name": "Kamin und Wand, unter einem kleinen Dach nach rechts, steile Risse (rund 90 Fuß, 5.6)",
+     "von_z": 1808,
+     "bis_z": 1835,
+     "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
      "steil_grad": 75,
      "griffe": 4,
      "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105748490/the-bastille-crack"
+    },
+    {
+     "name": "Durch eine Höhlung und über ein kleines Dach, dann Risse (rund 50 Fuß, 5.7)",
+     "von_z": 1835,
+     "bis_z": 1850,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105748490/the-bastille-crack"
+    },
+    {
+     "name": "Quergang links an alten Haken, Handriss und leichte Rampen (rund 100 Fuß, 5.6)",
+     "von_z": 1850,
+     "bis_z": 1871,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105748490/the-bastille-crack"
+    },
+    {
+     "name": "Leichter Ausstieg durch den Kamin (rund 60 Fuß, 5.4)",
+     "von_z": 1871,
+     "bis_z": 1886,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
@@ -104,20 +173,9 @@
     "https://www.mountainproject.com/route/105748490/the-bastille-crack",
     "https://www.mountainproject.com/area/105744246/eldorado-canyon-state-park"
    ],
-   "offen": "Erste belegte Begehung in der Schlucht durch zwei Soldaten der US Armee, Namen unbekannt. 1957 von Stan Shepard und Allen Bergen frei. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Fünf Seillängen, 350 Fuß. Zwei schwerere Ausstiege (5.7 und 5.8) zur Wahl. Erste belegte Begehung in der Schlucht durch zwei Soldaten der US Armee, Namen unbekannt. 1957 von Stan Shepard und Allen Bergen frei.",
    "gesucht": [
-    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
-    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
-    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
-    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
-    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
-    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
-    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
-    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
-    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
-    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
-    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
-    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+    "Bastille Crack pitch by pitch description 350 feet Eldorado descent gully"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -156,10 +214,10 @@
     },
     {
      "name": "Kopf der Bastille",
-     "lat": 39.93045,
-     "lon": -105.2828,
-     "z": 1877,
-     "genau": "belegt"
+     "lat": 39.93032,
+     "lon": -105.28273,
+     "z": 1886,
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -182,7 +240,7 @@
     {
      "name": "Pfeiler",
      "von_z": 1835,
-     "bis_z": 1877,
+     "bis_z": 1886,
      "baustein": "Felsgrat",
      "fels": 6,
      "eis": 0,
@@ -254,10 +312,10 @@
     },
     {
      "name": "Kopf der Bastille",
-     "lat": 39.93045,
-     "lon": -105.2828,
-     "z": 1877,
-     "genau": "belegt"
+     "lat": 39.93032,
+     "lon": -105.28273,
+     "z": 1886,
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -280,7 +338,7 @@
     {
      "name": "Obere Kante",
      "von_z": 1838,
-     "bis_z": 1877,
+     "bis_z": 1886,
      "baustein": "Felsgrat",
      "fels": 6,
      "eis": 0,
@@ -328,40 +386,61 @@
    "frei_bis_1962": null,
    "grad_original": "YDS 5.7",
    "grad_uiaa": "V+",
-   "wert_fels": 5,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Straße unter der Nordwand",
+     "name": "Wandfuß an der Straße",
      "lat": 39.931,
-     "lon": -105.2834,
-     "z": 1800,
-     "genau": "belegt"
+     "lon": -105.28338,
+     "z": 1790,
+     "genau": false
     },
     {
-     "name": "Ende des Rissystems",
-     "lat": 39.93075,
-     "lon": -105.2832,
-     "z": 1840,
-     "genau": "belegt"
+     "name": "Stand mit zwei Haken",
+     "lat": 39.93088,
+     "lon": -105.28325,
+     "z": 1808,
+     "genau": false
+    },
+    {
+     "name": "Schräges Band",
+     "lat": 39.93072,
+     "lon": -105.2831,
+     "z": 1835,
+     "genau": false
+    },
+    {
+     "name": "Zweites schräges Band",
+     "lat": 39.93062,
+     "lon": -105.283,
+     "z": 1850,
+     "genau": false
+    },
+    {
+     "name": "Stand am Kamin",
+     "lat": 39.93046,
+     "lon": -105.28288,
+     "z": 1871,
+     "genau": false
     },
     {
      "name": "Kopf der Bastille",
-     "lat": 39.93045,
-     "lon": -105.2828,
-     "z": 1877,
-     "genau": "belegt"
+     "lat": 39.93032,
+     "lon": -105.28273,
+     "z": 1886,
+     "genau": false
     }
    ],
    "abschnitte": [
     {
-     "name": "Langer Riss",
-     "von_z": 1800,
-     "bis_z": 1840,
+     "name": "Handriss an einer Schuppe vorbei, glattpolierte Schlüsselstelle (rund 60 Fuß, 5.7)",
+     "von_z": 1790,
+     "bis_z": 1808,
      "baustein": "Riss",
-     "fels": 5,
+     "fels": 6,
      "eis": 0,
      "steil_grad": 82,
      "griffe": 4,
@@ -373,15 +452,63 @@
      "quelle": "https://www.mountainproject.com/route/105748490/the-bastille-crack"
     },
     {
-     "name": "Schlussrisse",
-     "von_z": 1840,
-     "bis_z": 1877,
-     "baustein": "Verschneidung",
+     "name": "Kamin und Wand, unter einem kleinen Dach nach rechts, steile Risse (rund 90 Fuß, 5.6)",
+     "von_z": 1808,
+     "bis_z": 1835,
+     "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
      "steil_grad": 75,
      "griffe": 4,
      "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105748490/the-bastille-crack"
+    },
+    {
+     "name": "Durch eine Höhlung und über ein kleines Dach, dann Risse (rund 50 Fuß, 5.7)",
+     "von_z": 1835,
+     "bis_z": 1850,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105748490/the-bastille-crack"
+    },
+    {
+     "name": "Quergang links an alten Haken, Handriss und leichte Rampen (rund 100 Fuß, 5.6)",
+     "von_z": 1850,
+     "bis_z": 1871,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105748490/the-bastille-crack"
+    },
+    {
+     "name": "Leichter Ausstieg durch den Kamin (rund 60 Fuß, 5.4)",
+     "von_z": 1871,
+     "bis_z": 1886,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
@@ -396,18 +523,7 @@
    ],
    "offen": "Gleiche Linie wie The Bastille Crack. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
    "gesucht": [
-    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
-    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
-    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
-    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
-    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
-    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
-    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
-    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
-    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
-    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
-    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
-    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+    "Bastille Crack pitch by pitch description 350 feet Eldorado descent gully"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_BASTILLE_BASTILLE_CRACK"
@@ -433,28 +549,35 @@
      "lat": 39.9304,
      "lon": -105.282,
      "z": 1800,
-     "genau": "belegt"
+     "genau": false
+    },
+    {
+     "name": "Erdpfad oben",
+     "lat": 39.93018,
+     "lon": -105.2822,
+     "z": 1846,
+     "genau": false
     },
     {
      "name": "Tiefe Rillen",
-     "lat": 39.93025,
-     "lon": -105.2824,
-     "z": 1850,
-     "genau": "belegt"
+     "lat": 39.93022,
+     "lon": -105.2825,
+     "z": 1868,
+     "genau": false
     },
     {
      "name": "Kopf der Bastille",
-     "lat": 39.93045,
-     "lon": -105.2828,
-     "z": 1877,
-     "genau": "belegt"
+     "lat": 39.93032,
+     "lon": -105.28273,
+     "z": 1886,
+     "genau": false
     }
    ],
    "abschnitte": [
     {
-     "name": "Steiler Pfad",
+     "name": "Markierter Abstiegspfad hinauf zum Band",
      "von_z": 1800,
-     "bis_z": 1850,
+     "bis_z": 1846,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -468,9 +591,25 @@
      "quelle": "https://www.mountainproject.com/route/105748490/the-bastille-crack"
     },
     {
-     "name": "Rillen und Stufen",
-     "von_z": 1850,
-     "bis_z": 1877,
+     "name": "Kurz nach Westen zum Ende der Rillen",
+     "von_z": 1846,
+     "bis_z": 1868,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105748490/the-bastille-crack"
+    },
+    {
+     "name": "Tiefe Rillen im Fels",
+     "von_z": 1868,
+     "bis_z": 1886,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -488,20 +627,9 @@
    "quellen": [
     "https://www.mountainproject.com/route/105748490/the-bastille-crack"
    ],
-   "offen": "Üblicher Rückweg. Wegpunkte stehen in Aufstiegsrichtung. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Üblicher Rückweg. Wegpunkte stehen in Aufstiegsrichtung.",
    "gesucht": [
-    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
-    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
-    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
-    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
-    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
-    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
-    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
-    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
-    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
-    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
-    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
-    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+    "Bastille Crack pitch by pitch description 350 feet Eldorado descent gully"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
