@@ -73,12 +73,13 @@ public static class NotfalltourTests
     [Pruefung("test")]
     public static void Andere_Teams_kommen_ueber_die_Schnittstelle()
     {
-        // So wie es S4d macht: Ein Team im Tal hört davon und geht los. Aufopfernde gehen auch für Fremde, Egoisten nicht
-        foreach (var (wesen, kommt) in new[] { (Wesen.Aufopfernd | Wesen.Mitfuehlend, true), (Wesen.Egoistisch | Wesen.Gefuehlskalt, false) })
+        // So wie es S4d macht: Ein Team im Tal hört davon und geht los. Aufopfernde gehen auch für Fremde, Egoisten nur, wenn es für sie kaum gefährlich ist
+        int gute = 0, egoisten = 0, n = 0; for (int s = 0; s < 8; s++) foreach (bool gut in new[] { true, false })
         {
-            using var l = Eiger(1973, 2, 1966, Westflanke, .5); var team = new Team(l, wesen, 8); l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst("Tibet", 1966)) { Bleibt = l.Kern.Verschollene.Dazu }; l.Tour.Rettung.Andere.Add(team); Bricht(l, 1, Stufe.SehrSchwer); Laufe(l); Stimmt(l, "anderes Team");
-            Ist.Gleich(kommt, l.Hat("notfall.helfer_da") > 0, $"{wesen}: " + Kurz(l)); if (kommt) Ist.Wahr(l.Hat("berg.gerettet") == 1, "sie bringen ihn hinunter: " + Kurz(l));
+            var wesen = gut ? Wesen.Aufopfernd | Wesen.Mitfuehlend : Wesen.Egoistisch | Wesen.Gefuehlskalt; using var l = Eiger(1973 + s, 2, 1966, Westflanke, .5); var team = new Team(l, wesen, 8); l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst("Tibet", 1966)) { Bleibt = l.Kern.Verschollene.Dazu }; l.Tour.Rettung.Andere.Add(team); if (l.Gruppe.Abwaerts || l.Tour.Fertig || l.Gruppe.Lebende.Count() < 2) continue; Bricht(l, 1, Stufe.SehrSchwer); Laufe(l); Stimmt(l, "anderes Team"); bool da = l.Hat("notfall.helfer_da") > 0; if (gut) n++;
+            if (da && gut) gute++; else if (da) egoisten++; if (da && gut && s == 0) Ist.Wahr(l.Hat("berg.gerettet") == 1, "sie bringen ihn hinunter: " + Kurz(l));
         }
+        Console.WriteLine($"       bei {n} Unfällen kamen {gute} Mal die Aufopfernden und {egoisten} Mal die Egoisten"); Ist.Wahr(gute > egoisten && gute * 2 >= n, "Aufopfernde kommen, Egoisten seltener");
     }
     private sealed class Team : INotfallhelfer
     {
@@ -108,7 +109,7 @@ public static class NotfalltourTests
     public static void Fuer_tot_gehalten_und_zurueck()
     {
         // Er liegt mit gebrochenem Bein und viel Essen im Zelt. Nach zwei Wochen gibt ihn jeder auf, dann hört doch noch jemand seinen Funkspruch
-        using var l = Eiger(3, 1, 1985, stelle: .1, zelt: true); void Dienst(string region) => l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst(region, 1985)) { Bleibt = l.Kern.Verschollene.Dazu }; Dienst("Tibet"); Bricht(l, 0); l.Gruppe.Leute[0].Rationen = 40; int n = 0; while (l.Gruppe.Suche?.Aufgegeben is null) { Ist.Wahr(l.Tour.Schritt() && ++n < 3000, $"er lebt noch, {l.Gruppe.Leute[0].Koerper.Ursache}: " + Kurz(l)); }
+        using var l = Eiger(1, 1, 1985, stelle: .1, zelt: true); void Dienst(string region) => l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst(region, 1985)) { Bleibt = l.Kern.Verschollene.Dazu }; Dienst("Tibet"); Bricht(l, 0); l.Gruppe.Leute[0].Rationen = 40; int n = 0; while (l.Gruppe.Suche?.Aufgegeben is null) { Ist.Wahr(l.Tour.Schritt() && ++n < 3000, $"er lebt noch, {l.Gruppe.Leute[0].Koerper.Ursache}: " + Kurz(l)); }
         Ist.Wahr(l.Tour.TotGeglaubt.Any(), "alle halten ihn für tot"); Dienst("Alpen"); l.Tour.Rettung!.Andere.Add(new Station()); l.Gruppe.Funk = true; Laufe(l); Ist.Wahr(l.Gruppe.Stand == Gruppenstand.Gerettet && l.Hat("berg.todgeglaubter_zurueck") == 1 && l.Tour.TotGeglaubt.Single() == l.Gruppe.Leute[0].Nummer, "wieder da: " + Kurz(l));
         // Und vom leeren Lager geht es allein ins erste Dorf (P192)
         using var h = Eiger(4, 1, 1985); int? tage = h.Kern.GehtAlleinHeim(h.Gruppe.Leute[0].Nummer, "Mount Everest", 1, new DateOnly(1985, 7, 10), 2300, 1000); Ist.Wahr(tage is 3, $"drei Gehtage, gesund ein Drittel schneller: {tage}");

@@ -49,7 +49,10 @@ public sealed partial class Bergtour
         if (vorherOhneSeil && !b.Abseilen && b.Wie.Seil != Seilart.OhneSeil && !b.Wie.AmFixseil) { int w = 0; for (int i = 1; i < l.Length; i++) if ((b.Summe[i] ?? 9) < (b.Summe[w] ?? 9)) w = i; Melde(g, "berg.will_seil", new[] { l[w].Nummer }); }
         if (e.Vorn is not { } vorn) return;
         if (seil.Vorn is { } alt && alt != vorn && l.Any(x => x.Nummer == alt)) Melde(g, "berg.andere_steigt_vor", new[] { vorn }); seil.Vorn = vorn;
-        if (b.Wie.Ziehen && e.Ausgang == Ausgang.Geschafft) Melde(g, "berg.ziehen", new[] { vorn, l.First(x => x.Nummer != vorn).Nummer });
+        if (b.Wie.Ziehen && e.Ausgang == Ausgang.Geschafft) {
+            // Ziehen zählt wie geholfen (P130). ANNAHME: einmal je Paar und Tour, sonst wären zwei nach einer langen Wand enge Freunde
+            var zweiter = l.First(x => x.Nummer != vorn); Melde(g, "berg.ziehen", new[] { vorn, zweiter.Nummer }); var zieht = l.First(x => x.Nummer == vorn); if (zieht.Lebt && zweiter.Lebt && zieht.Zog.Add(zweiter.Nummer)) HatGeholfen?.Invoke(zieht, zweiter);
+        }
     }
 
     /// <summary>

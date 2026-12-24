@@ -79,8 +79,7 @@ public sealed partial class Bergtour
         var bester = suchen.MaxBy(x => 4.5 * x.Orientierung + 2.5 * x.Ueberleben); int wen = g.Leute[0].Nummer; if (s.Runden++ == 0) { if (bester.Nummer > 0) MeldeDraussen(g, "berg.suche", new[] { bester.Nummer, wen }); else Sage("notfall.rettung_sucht", g, wen); }
         // Jede Runde beginnt mit dem Fernglas (P178): Steht kein Grat im Weg, sieht man sie vom Ausgangspunkt aus bis 5 km weit (P303)
         bool gesehen = !unauffindbar && !lage.SchlechteSicht && _welt.Sicht.Entfernung(_welt.Sicht.AugenAuf(Verlauf.Ausgangspunkt), g.Feld) is >= 0 and var weit && weit <= _welt.Regeln.SichtHoechstensM;
-        // Bekannt ist der Plan, also alle Felder auf dem Weg hinauf und hinunter
-        double felder = g.Auf.Stellen.Sum(x => x.Glieder.Length) + (ReferenceEquals(g.Ab, g.Auf) ? 0 : g.Ab.Stellen.Sum(x => x.Glieder.Length)), chance = unauffindbar ? 0 : r.Regeln.Findet(_welt.Regeln, bester.Orientierung, bester.Ueberleben, _welt.Regeln.VermisstOrt("plan_bekannt"), lang, wetter, felder);
+        var (bekannt, felder) = WoSuchen(g, wann); double chance = unauffindbar ? 0 : r.Regeln.Findet(_welt.Regeln, bester.Orientierung, bester.Ueberleben, _welt.Regeln.VermisstOrt(bekannt), lang, wetter, felder);
         if (gesehen || _w.Random() < chance)
         {
             s.Gefunden = true; bool lebt = g.Lebende.Any(); int wer = (g.Lebende.FirstOrDefault() ?? g.Leute[0]).Nummer; if (bester.Nummer > 0) MeldeDraussen(g, lebt ? "berg.gefunden_lebend" : "berg.gefunden_tot", new[] { bester.Nummer, wer }); else Sage(lebt ? "notfall.rettung_findet_lebend" : "notfall.rettung_findet_tot", g, wer);
@@ -97,6 +96,20 @@ public sealed partial class Bergtour
             foreach (var x in Gruppen) if (!ReferenceEquals(x, g)) foreach (var l in x.Lebende) foreach (var t in g.Leute) Gemuet.Erlebt(l.Koerper, l.Gemuet, l.Wesen, Erlebnis.TodGehoert, wann, _w, naehe: l.Naehe(t.Nummer), sicher: true);
             if (r.Dienst.Stufe != Rettungsstufe.Niemand && s.Runden > 0) r.Bezahlt?.Invoke(new(tag, r.Dienst.Region, r.Dienst.Stufe, 0, r.Dienst.Kosten(0), g.Leute.Select(l => l.Nummer).ToArray(), false, 0));
         }
+    }
+
+    /// <summary>
+    /// Was man über die Vermissten weiß und auf wie vielen Feldern sie dann sein können (P179), wie in <see cref="Wegsuche.WoSuchen"/>. Hat sie jemand heute noch gesehen, sucht man genau dort. Sonst kennt man ihren Plan und die letzte Meldung.
+    /// Sind sie vom angesagten Weg abgewichen oder haben sie sich verirrt, bleibt nur die Richtung, und mit jedem Tag wird der Umkreis größer. ANNAHME: Ein kleiner Umweg zählt nicht, solange man sie vom angesagten Weg aus rufen hört. Heute heißt in den letzten 24 Stunden. Gar nichts weiß man nie, denn im Spiel geht niemand los, ohne zu sagen, wohin.
+    /// </summary>
+    private (string Bekannt, double Felder) WoSuchen(Berggruppe g, DateTime wann)
+    {
+        if (g.GesehenFeld >= 0 && (wann - g.GesehenUm).TotalHours <= 24) return ("gesehen_heute", 1);
+        var linie = (g.Angesagt ?? g.Linie).ToList(); if (!g.Verirrt && (g.Angesagt is null || linie.Any(f => Meter(f, g.Feld) <= Rettung!.Regeln.RufweiteM)))
+        {
+            return ("plan_bekannt", linie.Count - Math.Max(0, linie.IndexOf(g.GesehenFeld)));
+        }
+        int von = g.GesehenFeld >= 0 ? g.GesehenFeld : Verlauf.Ausgangspunkt, n = 0; double r = _welt.Regeln.SucheUmkreisMJeTag * Math.Max(1, wann.Date.Subtract(g.GesehenUm.Date).TotalDays); for (int f = 0; f < _g.N; f++) if (Meter(von, f) <= r) n++; return ("nur_richtung", n);
     }
 
     // ---- Tote -------------------------------------------------------------------------------------------------------------------------------------------------

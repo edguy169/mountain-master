@@ -18,11 +18,17 @@ public sealed partial class Bergtour
     /// <summary>Wechselt das Gelände, wird neu gemischt (P309): im Fels zu zweit oder zu dritt, sonst gehen alle zusammen, über den Gletscher an Seilen zu drei bis sechs.</summary>
     private List<List<Mitglied>> Teile(Berggruppe g, List<Mitglied> leute, Stelle? klettern)
     {
-        if (klettern is null) { bool eis = _g.Gletscher[g.Feld] != 0; if (leute.Count <= 6 || !eis) return new() { leute.ToList() }; return _u.Seilschaften.Einteilen(leute, Seilgelaende.Gletscher, l => l.Koerper.Koennen(Faehigkeit.Risiko), Naehe, -99)!; }
+        if (klettern is null) { int hoechstens = AmSeil(g, out var wo); if (leute.Count <= hoechstens) return new() { leute.ToList() }; return _u.Seilschaften.Einteilen(leute, wo, l => l.Koerper.Koennen(Faehigkeit.Risiko), Naehe, -99)!; }
         if (leute.Count <= 3) return new() { leute.ToList() };
         var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); double S(Mitglied l) => _u.Rechnung.Summe(l.Geher, klettern, tag, uhr, g.Abwaerts).Summe;
         return _u.Seilschaften.Einteilen(leute, Seilgelaende.Fels, S, Naehe) ?? _u.Seilschaften.Einteilen(leute, Seilgelaende.Fels, S, Naehe, -99)!;
         static double Naehe(Mitglied a, Mitglied b) => a.Mag?.Invoke(b.Nummer) ?? 50;
+    }
+
+    /// <summary>So viele dürfen hier höchstens an ein Seil, solange nicht geklettert wird: auf dem Gletscher sechs, auf Grat und Firn vier (P170, P309). Auf einem Weg gehen alle zusammen.</summary>
+    private int AmSeil(Berggruppe g, out Seilgelaende wo)
+    {
+        int f = g.Feld; var r = _u.Rechnung; wo = _g.Gletscher[f] != 0 ? Seilgelaende.Gletscher : Seilgelaende.Firn; if (wo == Seilgelaende.Gletscher) return _u.Regeln.SeilGletscher.Bis; return r.Felsgrat(f) || r.Firngrat(f) || r.IstFirn(f) || r.IstEis(f) ? _u.Regeln.SeilFirn.Bis : int.MaxValue;
     }
 
     /// <summary>Alle Seile versuchen die nächste Stelle. Sie klettern nebeneinander, es dauert so lange wie das langsamste.</summary>
@@ -30,7 +36,7 @@ public sealed partial class Bergtour
     {
         if (MussWarten(g)) return;
         var st = g.Weg.Stellen[g.Stelle]; bool vorherKlettern = g.Seile.Count > 0 && g.Kletterten;
-        if (g.Seile.Count == 0 || vorherKlettern != st.Klettern || g.Seile.Sum(s => s.Leute.Count(l => l.Lebt)) != leute.Count)
+        if (g.Seile.Count == 0 || vorherKlettern != st.Klettern || g.Seile.Sum(s => s.Leute.Count(l => l.Lebt)) != leute.Count || !st.Klettern && g.Seile.Any(s => !s.Drueber && s.Leute.Count(l => l.Lebt) > AmSeil(g, out _)))
         {
             var alt = g.Seile.ToArray(); g.Seile.Clear(); foreach (var t in Teile(g, leute, NaechsteKletterei(g))) { var s = new Seilschaft(); s.Leute.AddRange(t); foreach (var a in alt) if (a.Leute.Contains(t[0]) && vorherKlettern == st.Klettern) { s.Vorn = a.Vorn; s.Lauf = a.Lauf; s.Drueber = a.Drueber && t.All(a.Leute.Contains); s.Fehlversuche = a.Fehlversuche; } g.Seile.Add(s); }
             if (vorherKlettern != st.Klettern) Melde(g, st.Klettern ? "berg.wird_steiler" : "berg.wird_leichter");
@@ -153,7 +159,7 @@ public sealed partial class Bergtour
         {
             Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, (Vorfallart)(jetzt - 1), g.Feld, tag, uhr)); g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; var art = m.Koerper.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art)).MaxBy(l => l.Stufe)!.Art;
             Melde(g, jetzt == 1 ? "berg.verletzt_leicht" : "berg.verletzt_schwer", new[] { m.Nummer }, new object[] { art });
-            Dann(() => { if (m.Lebt) Erlebe(g, m, Erlebnis.SelbstVerletzt, jetzt); if (jetzt >= 3) foreach (var l in g.Lebende.ToArray()) if (!ReferenceEquals(l, m)) Erlebe(g, l, Erlebnis.AndererSchwerVerletzt, 0, m); if (jetzt >= 3) SchwererTag?.Invoke(g, Tourlage.VerletztOderTot); });
+            Dann(() => { if (m.Lebt) Erlebe(g, m, Erlebnis.SelbstVerletzt, jetzt); var was = jetzt >= 4 && !m.FastTot ? Erlebnis.FastGestorben : Erlebnis.AndererSchwerVerletzt; if (jetzt >= 4) m.FastTot = true; if (jetzt >= 3) foreach (var l in g.Lebende.ToArray()) if (!ReferenceEquals(l, m)) Erlebe(g, l, was, 0, m); if (jetzt >= 3) SchwererTag?.Invoke(g, Tourlage.VerletztOderTot); });
         }
     }
 
@@ -161,7 +167,7 @@ public sealed partial class Bergtour
     {
         if (!m.Lebt) return;
         double fuehrung = 0; if (g.Fuehrer is { Lebt: true } f && !ReferenceEquals(f, m)) fuehrung = f.Koerper.Koennen(Faehigkeit.Fuehrung);
-        var w = Gemuet.Erlebt(m.Koerper, m.Gemuet, m.Wesen, was, g.Jetzt, _w, stufe, wer is null ? Entscheiden.Naehe.Fremder : m.Naehe(wer.Nummer), fuehrung);
+        var w = Gemuet.Erlebt(m.Koerper, m.Gemuet, m.Wesen, was, g.Jetzt, _w, stufe, wer is null ? Entscheiden.Naehe.Fremder : m.Naehe(wer.Nummer), fuehrung, wer is not null && Seilpartner?.Invoke(m.Nummer, wer.Nummer) == true);
         if (w.Reaktion != Reaktion.Nichts) Melde(g, w.Reaktion == Reaktion.Schock ? "berg.schock" : "berg.schreck", new[] { m.Nummer });
         if (w.Panik == Stufe.Keine) return;
         Melde(g, w.Panik >= Stufe.Schwer ? "berg.panik_rennt" : "berg.panik", new[] { m.Nummer }); g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper;

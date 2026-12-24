@@ -112,7 +112,7 @@ class Lagen:
     def setzen(s,datei):
         """DATEI, alles wahlfrei, je Eintrag kann hinten eine Höhe oder "grat" stehen:
         {"grund":"...",
-         "punkte":{"Name":[Breite,Länge], "KENNUNG|Name":[Breite,Länge,Höhe]},          ein Wegpunkt oder Ort für alle Routen oder für eine
+         "punkte":{"Name":[Breite,Länge], "Berg|Name":[...], "KENNUNG|Name":[Breite,Länge,Höhe]},     ein Wegpunkt oder Ort für alle Routen, für einen Berg oder für eine Route
          "orte":{"Name der Hütte":[Breite,Länge]},                                     nur der Ort, nicht der Wegpunkt gleichen Namens
          "routen":{"KENNUNG":{"punkte":[["Name",Breite,Länge],...],"enden":[Nummer des Punkts, an dem Abschnitt 1, 2 ... endet]}},   ganze Linie neu
          "richtung":{"KENNUNG":[Himmelsrichtung in Grad je Wegpunkt oder null]}}        vom Gipfel aus hinunter bis zur Höhe des Wegpunkts
@@ -124,15 +124,25 @@ class Lagen:
             if not c and any(i.endswith(k) for i in alle):raise SystemExit('Kennung %s ist nur ein Verweis auf eine andere Route (folgt), sie braucht keine Punkte. Zeile löschen, oder mit folgt_route {"KENNUNG": null} in der Konfig den Verweis aufheben'%k)
             if len(c)!=1:raise SystemExit('Kennung %s passt auf %s'%(k,c or 'keine Route'))
             return c[0]
+        wo={}      # Name: {Berg: (Breite, Länge, Höhe)}
+        for D in R:
+            for p in (D.get('orte') or [])+[p for r in D['routen'] for p in r['wegpunkte']]:wo.setdefault(p['name'],{}).setdefault(D['name'],(p['lat'],p['lon'],p['z']))
+        def bergweise(n,q):
+            """Schlüssel und Höhe für einen Namen ohne Kennung. „Lager 1“ gibt es oft an mehreren Bergen: liegen sie in der Recherche über 5 km auseinander, gilt die Lage nur für den Berg, der am nächsten liegt"""
+            if '|' in n:b,m=n.split('|',1);return [(n,wo[m][b][2])] if b in wo.get(m,{}) else []
+            W=wo.get(n,{});e={b:float(np.hypot((v[0]-q[0])*111320,(v[1]-q[1])*111320*np.cos(np.radians(q[0])))) for b,v in W.items()}
+            if len(W)<2 or max(np.hypot((v[0]-u[0])*111320,(v[1]-u[1])*111320*np.cos(np.radians(u[0]))) for v in W.values() for u in W.values())<=5000:return [(n,soll[n])] if n in soll else []
+            k=min(e.values());L=[b for b in W if e[b]<=k+2000];print('   ',n[:60],'gibt es an',len(W),'Bergen, gesetzt nur für',', '.join(L),'(sonst „Berg|Name“ schreiben)');return [(b+'|'+n,W[b][2]) for b in L]
         B={};O={};N={}
         for n,q in J.get('punkte',{}).items():
-            if '|' in n:k,m=n.split('|',1);k=id_(k);z=next((p['z'] for p in alle[k][1]['wegpunkte'] if p['name']==m),None);n=k+'|'+m
-            else:z=soll.get(n)
-            if z is None:raise SystemExit('Diesen Wegpunkt gibt es nicht: '+n)
-            x=s.stelle(q,z);B[n]=[x[0],x[1],z if abs(x[2]-z)<=20 else x[2]];print('  ',n[:70],'Soll',z,'gesetzt',x)
+            if '|' in n and n.split('|',1)[0] not in wo.get(n.split('|',1)[1],{}):k,m=n.split('|',1);k=id_(k);z=next((p['z'] for p in alle[k][1]['wegpunkte'] if p['name']==m),None);S=[(k+'|'+m,z)] if z is not None else []
+            else:S=bergweise(n,q)
+            if not S:raise SystemExit('Diesen Wegpunkt gibt es nicht: '+n)
+            for n,z in S:x=s.stelle(q,z);B[n]=[x[0],x[1],z if abs(x[2]-z)<=20 else x[2]];print('  ',n[:70],'Soll',z,'gesetzt',x)
         for n,q in J.get('orte',{}).items():
-            if n not in soll:raise SystemExit('Diesen Ort gibt es nicht: '+n)
-            x=s.stelle(q,None);O[n]=dict(lat=x[0],lon=x[1],z=x[2]);print('  Ort',n[:60],'Soll',soll[n],'gesetzt',x)
+            S=bergweise(n,q)
+            if not S:raise SystemExit('Diesen Ort gibt es nicht: '+n)
+            for n,z in S:x=s.stelle(q,None);O[n]=dict(lat=x[0],lon=x[1],z=x[2]);print('  Ort',n[:60],'Soll',z,'gesetzt',x)
         for k,G in J.get('richtung',{}).items():
             k=id_(k);D,r=alle[k];g=next((g for g in s.K['gipfel'] if g.get('id')==D['ziel']),D);t=[]
             for p,w in zip(r['wegpunkte'],G):

@@ -46,6 +46,17 @@ public sealed partial class Bergtour
     /// <summary>Ein Rivale ist am selben Berg, oder jemand schaut zu (P170).</summary>
     public bool Rivale { get; set; }
     public bool Zuschauer { get; set; }
+    /// <summary>Bringt die Tour einen Rekord? Dann nehmen Wetteifernde mehr in Kauf (P170). Steht beim Losgehen fest.</summary>
+    public bool BringtRekord { get; set; }
+    /// <summary>Fragt die anderen am Berg: Ist gerade ein Rivale da, und sieht oder hört jemand von außerhalb dieser Gruppe zu?</summary>
+    public Func<Bergtour, Berggruppe, bool>? RivaleAmBerg { get; set; }
+    public Func<Bergtour, Berggruppe, bool>? SchautZu { get; set; }
+    public Func<Bergtour, Berggruppe, bool>? Rekord { get; set; }
+    /// <summary>Sind die beiden feste Seilpartner (P130)?</summary>
+    public Func<int, int, bool>? Seilpartner { get; set; }
+    /// <summary>Alle sind unten, einmal am Ende der Tour.</summary>
+    public Action<Bergtour>? ZuEnde { get; set; }
+    private bool RivaleDa(Berggruppe g) => Rivale || RivaleAmBerg?.Invoke(this, g) == true;
     /// <summary>Länger dauert keine Tour. Danach stimmt etwas nicht, und sie gilt als festgesetzt.</summary>
     public const int HoechstensTage = 60;
 
@@ -67,7 +78,9 @@ public sealed partial class Bergtour
             Verlauf.Ziellinie ??= g.Auf.Route?.Id ?? (Eintragen is null ? g.Auf.Stellen[0].Linie : Eintragen(g.Auf));
             if (InDerWand?.Invoke(g.Auf.Stellen[^1].FeldBis) == true) g.Ab = g.Auf.Abgeseilt();
         }
-        g.Nr = Gruppen.Count; g.Weg = g.Auf; g.GesehenUm = g.Beginn; g.Jetzt = g.Beginn; if (g.NurHinunter) { g.Weg = g.Ab; g.Abwaerts = true; } g.TagFertig = DateOnly.FromDateTime(g.Beginn).AddDays(g.Beginn.Hour < 6 ? -2 : -1); Gruppen.Add(g);
+        g.Nr = Gruppen.Count; g.Weg = g.Auf; g.GesehenUm = g.Beginn; g.Jetzt = g.Beginn; if (g.NurHinunter) { g.Weg = g.Ab; g.Abwaerts = true; } g.TagFertig = DateOnly.FromDateTime(g.Beginn).AddDays(-1); Gruppen.Add(g);          // der Tag vor der Tour zählt nicht, auch wenn sie nachts losgehen
+        // Auf einer Expedition kommt die Medizin aus dem Lager, sonst hat jeder eine Einheit dabei
+        if (!Verlauf.Expedition && g.Medizin == 0) g.Medizin = g.Leute.Count; if (!BringtRekord && Rekord is not null && g.Leute.Any(l => l.Wesen.Hat(Wesen.Wetteifernd))) BringtRekord = Rekord(this, g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
         var gut = V.GuteZeit(g.Beginn, hoch); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : Tourrolle.Teilnehmer));
@@ -78,11 +91,12 @@ public sealed partial class Bergtour
 
     private void Plane(Berggruppe g, DateTime gut)
     {
-        bool haken = !g.Frei && Ausstattung.Beste(g.Leute.Select(l => l.Geher).ToArray(), Teil.Trittleitern) is not null;
-        var leute = g.Leute.Count <= 3 ? g.Leute : g.Leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).ToList();
-        g.PlanAuf ??= Zusammen(leute, w => V.Strecke(w, g.Auf, gut, false, haken, g.Nachziehen, g.Neuland)); g.PlanAb ??= Zusammen(leute, w => V.Strecke(w, g.Ab, gut, true, false)); g.PlanZurueck ??= Zusammen(leute, w => V.Strecke(w, g.Auf.Zurueck(), gut, true, false));
+        g.PlanAuf ??= PlanHinauf(g, g.Auf, gut); g.PlanAb ??= PlanHinunter(g, g.Ab, gut); g.PlanZurueck ??= PlanHinunter(g, g.Auf.Zurueck(), gut);
         g.Gut = gut;
     }
+    private static IReadOnlyList<Mitglied> Reihe(Berggruppe g) => g.Leute.Count <= 3 ? g.Leute : g.Leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).ToList();
+    private Streckenplan PlanHinauf(Berggruppe g, Weg weg, DateTime gut) { bool haken = !g.Frei && Ausstattung.Beste(g.Leute.Select(l => l.Geher).ToArray(), Teil.Trittleitern) is not null; return Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, false, haken, g.Nachziehen, g.Neuland)); }
+    private Streckenplan PlanHinunter(Berggruppe g, Weg weg, DateTime gut) => Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, true, false));
 
     /// <summary>In großen Gruppen klettern mehrere Seile nebeneinander. Geplant wird mit Seilen zu zweit, und es zählt das langsamste.</summary>
     private static Streckenplan Zusammen(IReadOnlyList<Mitglied> leute, Func<IReadOnlyList<Mitglied>, Streckenplan> plan)
@@ -108,16 +122,21 @@ public sealed partial class Bergtour
         if (g is null) return false;
         var tag = g.Jetzt.Date; Mach(g);
         if (Fertig) GibtLastZurueck(Gruppen.SelectMany(x => x.Leute).ToArray(), true); if (Fertig && Rettung is not null) KlaereTote();
-        if (Fertig && Verlauf.Ende is null) { var t = Gruppen.Max(x => x.Jetzt); Verlauf.Ende = (DateOnly.FromDateTime(t), t.TimeOfDay.TotalHours); }
+        if (Fertig && Verlauf.Ende is null) { var t = Gruppen.Max(x => x.Jetzt); Verlauf.Ende = (DateOnly.FromDateTime(t), t.TimeOfDay.TotalHours); MerkeAusgang(); ZuEnde?.Invoke(this); }
         if (Speichert is not null && Frage is null && Notfrage is null && (Fertig || g.Jetzt.Date > tag && Gruppen.All(x => x.Stand != Gruppenstand.Unterwegs || x.Jetzt.Date > tag))) Speichert();
         return Frage is null && Notfrage is null && !Fertig;
     }
+
+    /// <summary>Wer nicht oben war, kommt von einer gescheiterten Tour (P297). Eine Erkundung ist keine, und bei einer Expedition zählt nicht die einzelne Etappe.</summary>
+    private void MerkeAusgang() { if (Verlauf.Expedition) return; foreach (var g in Gruppen) if (!g.SchautOben && !g.NurHin && !g.NurHinunter) foreach (var l in g.Lebende) l.Koerper.NachScheitern = !g.WarOben; }
 
     private void Mach(Berggruppe g)
     {
         var leute = g.Lebende.ToList();
         if (leute.Count == 0) { g.Stand = Gruppenstand.AlleTot; return; }
         if ((g.Jetzt - g.Beginn).TotalDays > HoechstensTage) { g.Stand = Gruppenstand.SitztFest; return; }
+        // Einer ist kaum noch ansprechbar: Er wäre fast gestorben, und das trifft die anderen (P54)
+        foreach (var l in leute) if (!l.FastTot && l.Koerper.KaumAnsprechbar) { l.FastTot = true; foreach (var o in leute) if (!ReferenceEquals(o, l)) Erlebe(g, o, Erlebnis.FastGestorben, 0, l); }
         if (Rettung is not null && NotfallSchritt(g, leute)) return;
         if (g.Stelle >= g.Weg.Stellen.Count) { Angekommen(g, leute); return; }
         VergleicheMitGedacht(g); foreach (var l in leute) Gemuet.Wirkt(l.Koerper, l.Gemuet, g.Jetzt);
@@ -127,6 +146,8 @@ public sealed partial class Bergtour
         if (leute.All(l => l.Koerper.Gehen.Kann != Kann.Selbst)) { Hilfe(g, leute[0]); return; }
         // Schreck und Schock: Erst sammeln, dann geht es weiter
         if (leute.Any(l => l.Gemuet.MussStehen(g.Jetzt))) { Ruhe(g, Math.Clamp((leute.Max(l => l.Gemuet.SteigtNichtBis ?? g.Jetzt) - g.Jetzt).TotalHours, .1, 2), false); return; }
+        // In Panik kommt niemand allein weiter, auch nicht hinunter (P129). Führt ihn keiner, der ruhig ist, hält er sich fest, bis sie vorbei ist
+        if (leute.Any(l => l.Gemuet.InPanik(g.Jetzt) != Stufe.Keine) && leute.All(l => l.Gemuet.InPanik(g.Jetzt) != Stufe.Keine || !l.Koerper.EntscheidetMit)) { Ruhe(g, Math.Clamp((leute.Max(l => l.Gemuet.PanikBis ?? g.Jetzt) - g.Jetzt).TotalHours, .1, 3), false); g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; return; }
         Kleinigkeiten(g, leute);
         bool neu = false; foreach (var l in leute) neu |= V.SiehtSichUm(l, g.Weg, g.Stelle, g.Stelle + 12, g.Jetzt);
         if (neu || g.KartenNeu) { if (Fern is { } fern) fern.NeuesWissen(g.Haken); else V.Vergiss(); g.KartenNeu = false; }
@@ -227,7 +248,7 @@ public sealed partial class Bergtour
 
     private void MeldeWetter(Berggruppe g, Bergwetter w)
     {
-        var l = V.Lage(g.Feld, g.Jetzt);
-        Melde(g, w switch { Bergwetter.Gewitter => "berg.gewitter", Bergwetter.Sturm => "berg.sturm", Bergwetter.Schnee or Bergwetter.WindSchnee => l.Grad > 1 ? "berg.regen" : "berg.schneefall", Bergwetter.Nebel => "berg.nebel", Bergwetter.Wind => g.LetztesWetter == Bergwetter.Gut ? "berg.wind" : "berg.wetter_besser", _ => "berg.wetter_besser" });
+        var l = V.Lage(g.Feld, g.Jetzt); if (w is Bergwetter.Nebel or Bergwetter.WindNebel && g.LetztesWetter is Bergwetter.Nebel or Bergwetter.WindNebel) return;          // nur der Wind ist anders, der Nebel bleibt
+        Melde(g, w switch { Bergwetter.Gewitter => "berg.gewitter", Bergwetter.Sturm => "berg.sturm", Bergwetter.Schnee or Bergwetter.WindSchnee => l.Grad > 1 ? "berg.regen" : "berg.schneefall", Bergwetter.Nebel or Bergwetter.WindNebel => "berg.nebel", Bergwetter.Wind => g.LetztesWetter == Bergwetter.Gut ? "berg.wind" : "berg.wetter_besser", _ => "berg.wetter_besser" });
     }
 }

@@ -92,6 +92,7 @@ public sealed class Gemuetsregeln
 
     // ---- Wie viel es kostet ---------------------------------------------------------------------------------------------------------------------
 
+    private double Zuege(int art, Wesen w) { double s = 0; foreach (var (e, x) in _charakter[art].Zuege) if (w.Hat(e)) s += x; return s; }
     private double Charakter(int art, Wesen w, bool eng = false, bool festerPartner = false)
     {
         var (zuege, kleinster) = _charakter[art]; double s = 1;
@@ -114,7 +115,7 @@ public sealed class Gemuetsregeln
             case Erlebnis.SicherZurueck: return -_sicher;
             case Erlebnis.Gerettet: return -_gerettet;
             case Erlebnis.RuhetagBasislager: return -_ruhetag;
-            case Erlebnis.VollesLager: return -_voll * Charakter(6, w);
+            case Erlebnis.VollesLager: return -(_voll + Zuege(6, w));          // hier zählt der Charakter in Punkten: gesellig 1 mehr am Tag, verschlossen und unabhängig je 1 weniger
         }
         bool andere = was is Erlebnis.TodDaneben or Erlebnis.TodGehoert or Erlebnis.RettungGescheitert or Erlebnis.Zurueckgelassen or Erlebnis.FastGestorben or Erlebnis.AndererSchwerVerletzt;
         double grund = was switch { Erlebnis.SelbstVerletzt => stufe <= 0 ? 0 : _selbst[Math.Min(stufe, 4) - 1], Erlebnis.ZielNichtGeschafft => _zielWeg[stufe], _ => _verlust[(int)was] };

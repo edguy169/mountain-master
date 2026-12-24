@@ -14,7 +14,7 @@ public sealed partial class Bergtour
     /// <summary>Über den Spieler bestimmt sein Charakter nur, wenn er die Tour überspringt.</summary>
     private bool EntscheidetSelbst(Mitglied l) => !l.Spieler || Spielweise == Spielweise.Ueberspringen;
 
-    private void Kleinigkeiten(Berggruppe g, List<Mitglied> leute) { GibtLastZurueck(leute, false); NehmenTabletten(g, leute); NimmtLastAb(g, leute); }
+    private void Kleinigkeiten(Berggruppe g, List<Mitglied> leute) { GibtLastZurueck(leute, false); NehmenTabletten(g, leute); NimmtLastAb(g, leute); if (_g.Z[g.Feld] > 5000) TeilenLuft(g, leute); }
 
     // ---- Tabletten (P121) ----------------------------------------------------------------------------------------------------------------------------------
 

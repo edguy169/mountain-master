@@ -110,7 +110,7 @@ public sealed partial class Spielkern
     {
         var tag = DateOnly.FromDateTime(g.Beginn); var gipfel = Gelaende!.OrteAmFeld(g.Auf.Stellen[^1].FeldBis).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
         var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = g.Auf.Stellen[0].FeldVon, FreiGeplant = g.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r?.Id }, Wuerfel) { InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Teamdienst(), SteinVon = SteinVon, SchautErst = art == Teamart.Eigen ? SchautErst : null };
-        t.Beginne(g); t.Ereignisse.Clear(); return new Team { Nr = x.NaechsteNr, Art = art, Tour = t, Ziel = ziel, Route = t.Verlauf.Ziellinie ?? "", Will = will, TageUebrig = tage };
+        MitUmstaenden(t).Beginne(g); t.Ereignisse.Clear(); return new Team { Nr = x.NaechsteNr, Art = art, Tour = t, Ziel = ziel, Route = t.Verlauf.Ziellinie ?? "", Will = will, TageUebrig = tage };
     }
 
     /// <summary>Jemand, den es bis eben nicht gab: ein Kunde wie ein Hobbykletterer, ein Führer mit Können 7 wie ein guter Bergführer (ANNAHME).</summary>
@@ -200,6 +200,6 @@ public sealed partial class Spielkern
         }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
-        Bergtour Mit(Bergtour t) { (t.InDerWand, t.Eintragen, t.Nutzt, t.NutztNachts, t.Rettung, t.SteinVon) = (InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, Teamdienst(), SteinVon); return t; }
+        Bergtour Mit(Bergtour t) { (t.InDerWand, t.Eintragen, t.Nutzt, t.NutztNachts, t.Rettung, t.SteinVon) = (InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, Teamdienst(), SteinVon); return MitUmstaenden(t); }
     }
 }

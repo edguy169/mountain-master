@@ -58,8 +58,8 @@ public sealed class Vorausschau
     public Wetterlage Lage(int feld, DateTime t) { var (d, h) = Zeit(t); return U.Rechnung.V.Um(feld, d, h); }
 
     /// <summary>Das Wetter, so grob wie es beim Entscheiden zählt. Regen zählt wie Schneefall (Annahme).</summary>
-    public static Bergwetter Grob(Wetterlage w) => w.Gewitter ? Bergwetter.Gewitter : w.Sturm ? Bergwetter.Sturm : w.Niederschlag ? w.Wind >= Windstufe.Kraeftig ? Bergwetter.WindSchnee : Bergwetter.Schnee : w.Nebel ? Bergwetter.Nebel : w.Wind >= Windstufe.Kraeftig ? Bergwetter.Wind : Bergwetter.Gut;
-    private static readonly int[] Schlimmer = { 0, 1, 3, 4, 5, 2, 6 };
+    public static Bergwetter Grob(Wetterlage w) => w.Gewitter ? Bergwetter.Gewitter : w.Sturm ? Bergwetter.Sturm : w.Niederschlag ? w.Wind >= Windstufe.Kraeftig ? Bergwetter.WindSchnee : Bergwetter.Schnee : w.Nebel ? w.Wind >= Windstufe.Kraeftig ? Bergwetter.WindNebel : Bergwetter.Nebel : w.Wind >= Windstufe.Kraeftig ? Bergwetter.Wind : Bergwetter.Gut;
+    private static readonly int[] Schlimmer = { 0, 1, 3, 4, 5, 2, 6, 4 };
     private static Bergwetter Schlimmeres(Bergwetter a, Bergwetter b) => Schlimmer[(int)a] >= Schlimmer[(int)b] ? a : b;
 
     /// <summary>Wann es an diesem Tag hell und wieder dunkel wird.</summary>

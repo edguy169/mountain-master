@@ -135,7 +135,7 @@ public sealed class Notfallregeln
 
     // ---- Suchen (P170, P179) -------------------------------------------------------------------------------------------------------------------------
 
-    private static string Sicht(Bergwetter w) => w switch { Bergwetter.Wind => "wind", Bergwetter.WindSchnee => "wind_schnee", Bergwetter.Schnee => "schnee", Bergwetter.Nebel => "nebel", Bergwetter.Sturm or Bergwetter.Gewitter => "sturm", _ => "gut" };
+    private static string Sicht(Bergwetter w) => w switch { Bergwetter.Wind => "wind", Bergwetter.WindSchnee => "wind_schnee", Bergwetter.Schnee => "schnee", Bergwetter.Nebel or Bergwetter.WindNebel => "nebel", Bergwetter.Sturm or Bergwetter.Gewitter => "sturm", _ => "gut" };
     /// <summary>Chance, jemanden in so vielen Stunden zu finden.</summary>
     /// <param name="ort">1 heute gesehen, 0,7 Plan bekannt, 0,3 nur die Richtung, 0 gar nichts.</param>
     /// <param name="felder">Auf so vielen Feldern kann er sein. Sind es mehr, als sie schaffen, gilt nur der Anteil.</param>

@@ -34,15 +34,27 @@ public sealed partial class Bergtour
     }
 
     /// <summary>Was es ihn noch kostet, bis er sich von dieser Stelle aus wieder erholen kann: am nächsten Schlafplatz oder, wenn keiner kommt, über das Ziel und zurück bis zum ersten sicheren Platz.</summary>
-    private double BisSicher(Berggruppe g, IReadOnlyList<Mitglied> leute, Mitglied m, Weg weg, int ab)
+    /// <param name="anders">Der Plan für einen Weg, den sie erst überlegen, etwa einen Umweg.</param>
+    private double BisSicher(Berggruppe g, IReadOnlyList<Mitglied> leute, Mitglied m, Weg weg, int ab, Streckenplan? anders = null)
     {
-        bool hinauf = ReferenceEquals(weg, g.Auf); var plan = hinauf ? g.PlanAuf! : ReferenceEquals(weg, g.Ab) ? g.PlanAb! : g.PlanZurueck!;
+        bool hinauf = anders is null ? ReferenceEquals(weg, g.Auf) : !g.Abwaerts; var plan = anders ?? (hinauf ? g.PlanAuf! : ReferenceEquals(weg, g.Ab) ? g.PlanAb! : g.PlanZurueck!);
         int s = Schlafplatz(g, leute, weg, ab, out bool da); double e = plan.Energie(m.Nummer, ab, s); if (da || !hinauf) return e;
         int t = Schlafplatz(g, leute, g.Ab, 0, out _); double ab2 = g.PlanAb!.Energie(m.Nummer, 0, t);
         // Kennt er den Rückweg nicht, nimmt er das 1,6-fache der Zeit bis zum Ziel
-        if (m.Karte is { } k) { int grau = 0, n = 0; foreach (var x in g.Ab.Stellen) foreach (var y in x.Glieder) { n++; if (k.Grau(y.Feld)) grau++; } if (grau * 2 > n) ab2 = E.R.RueckwegUnbekanntMal * g.PlanAuf!.Energie(m.Nummer, 0, g.Auf.Stellen.Count); }
+        if (RueckwegUnbekannt(g, m)) ab2 = E.R.RueckwegUnbekanntMal * g.PlanAuf!.Energie(m.Nummer, 0, g.Auf.Stellen.Count);
         return e + ab2;
     }
+    private static bool RueckwegUnbekannt(Berggruppe g, Mitglied m) { if (m.Karte is not { } k) return false; int grau = 0, n = 0; foreach (var x in g.Ab.Stellen) foreach (var y in x.Glieder) { n++; if (k.Grau(y.Feld)) grau++; } return grau * 2 > n; }
+
+    /// <summary>So viele Stunden muss die Flasche von dieser Stelle an noch reichen: hinauf bis zum Ziel und zurück zum nächsten sicheren Platz, hinunter bis zum nächsten sicheren Platz (P170). Anders als die Kraft füllt sie sich im Schlaf nicht wieder auf.</summary>
+    private double LuftStunden(Berggruppe g, IReadOnlyList<Mitglied> leute, Mitglied m, Weg weg, int ab, Streckenplan plan, bool hinauf)
+    {
+        if (!hinauf) return plan.StundenAb[ab] - plan.StundenAb[Schlafplatz(g, leute, weg, ab, out _)]; double h = plan.StundenAb[ab]; if (g.NurHin) return h;
+        return h + (RueckwegUnbekannt(g, m) ? E.R.RueckwegUnbekanntMal * g.PlanAuf!.Stunden : g.PlanAb!.StundenAb[0] - g.PlanAb.StundenAb[Schlafplatz(g, leute, g.Ab, 0, out _)]);
+    }
+    /// <summary>Wievielmal seine Flasche dafür reicht, 9 wenn er keine nimmt.</summary>
+    /// <param name="rastet">So lange bleiben sie vorher noch, dabei atmet er weniger.</param>
+    private static double LuftReicht(Mitglied l, double stunden, double rastet = 0) => l.Koerper.Flasche ? Math.Max(0, l.Koerper.Sauerstoff.Summe - rastet * Sauerstoff.JeStundeSchlaf) / Sauerstoff.JeStundeGehen / Math.Max(.01, stunden) : 9;
 
     /// <summary>Stunden für die Nächte, die er bis zum Ziel noch braucht, weil die Kraft nicht reicht. So sieht er, dass Klettern bei Nacht keine Zeit spart, wenn er danach doch schlafen muss.</summary>
     private double Naechte(Berggruppe g, IReadOnlyList<Mitglied> leute, double[] energie, double[] braucht)
@@ -82,38 +94,41 @@ public sealed partial class Bergtour
             G = g, Leute = leute, Lage = lage, Personen = leute.Select(l => l.Jetzt(jetzt)).ToArray(),
             Grenzen = new double[n],
         };
-        for (int i = 0; i < n; i++) b.Grenzen[i] = E.Grenze(b.Personen[i], new Zielumstand(leute[i].Ziel, g.Neuland, g.Geschafft > .5 && !g.Abwaerts, Rivale, Zuschauer, leute[i].Familie, leute[i].NachScheitern));
+        bool rivale = RivaleDa(g), zuschauer = Zuschauer || SchautZu is not null && leute.Any(l => l.Wesen.Hat(Wesen.Stolz | Wesen.Bescheiden)) && SchautZu(this, g);
+        for (int i = 0; i < n; i++) b.Grenzen[i] = E.Grenze(b.Personen[i], new Zielumstand(leute[i].Ziel, g.Neuland, g.Geschafft > .5 && !g.Abwaerts, BringtRekord || rivale, zuschauer, leute[i].Familie, leute[i].NachScheitern));
         b.Seile.AddRange(g.Seile.Count > 0 && g.Seile.Any(s => s.Leute.Any(l => l.Lebt)) ? g.Seile.Select(s => s.Leute.Where(l => l.Lebt).ToArray()).Where(s => s.Length > 0) : Teile(g, leute, NaechsteKletterei(g)).Select(s => s.ToArray()));
         var weg = g.Weg; var plan = g.Plan; int ab = g.Stelle; var energie = leute.Select(l => l.Koerper.Energie).ToArray();
         var (_, dunkel) = V.Hell(jetzt); bool nacht = V.Lage(g.Feld, jetzt).Dunkel; int fehl = 0; foreach (var s in g.Seile) fehl = Math.Max(fehl, s.Fehlversuche);
 
-        void Dazu(Wahl w, Func<int, Moeglichkeit> je) { b.Wahlen.Add(w); b.Je.Add(Enumerable.Range(0, n).Select(je).ToArray()); }
+        void Dazu(Wahl w, Func<int, Moeglichkeit> je, int? feld = null) { bool keine = KeineRettung(feld ?? g.Feld); b.Wahlen.Add(w); b.Je.Add(Enumerable.Range(0, n).Select(i => je(i) with { KeineRettung = keine }).ToArray()); }
         (int Seil, int Platz) Wo(int i) { for (int s = 0; s < b.Seile.Count; s++) { int p = Array.IndexOf(b.Seile[s], leute[i]); if (p >= 0) return (s, p); } return (0, 0); }
         double Tage(double stunden) => stunden / 10;               // ANNAHME: zehn Stunden unterwegs sind ein Tag
 
         // Ein Stück weiter auf diesem Weg, so wie es nach einer Pause aussieht
-        void Weiter(Was was, Technik t, Stueckblick[] x, Wahl wahl, double vorher = 0, double[]? kraft = null, double[]? warten = null, Bergwetter? wetter = null, bool? dunkel2 = null, bool stilbruch = false)
+        // Ein Umweg wird genauso gerechnet, nur auf seiner eigenen Linie
+        void Weiter(Was was, Technik t, Stueckblick[] x, Wahl wahl, double vorher = 0, double[]? kraft = null, double[]? warten = null, Bergwetter? wetter = null, bool? dunkel2 = null, bool stilbruch = false, Streckenplan? anders = null)
         {
+            var weg = wahl.Neu?.Weg ?? g.Weg; int ab = wahl.Neu?.Stelle ?? g.Stelle; var plan = anders ?? g.Plan;
             var en = kraft ?? energie; int bis = x[0].Bis; foreach (var s in x) bis = Math.Min(bis, s.Bis); double stunden = x.Max(s => s.Stunden), rest = plan.StundenAb[bis];
             var braucht = new double[n]; for (int i = 0; i < n; i++) { var (s, p) = Wo(i); braucht[i] = x[s].Energie[p] + plan.Energie(leute[i].Nummer, bis, weg.Stellen.Count); }
             b.Braucht ??= braucht; double ziel = vorher + stunden + rest + Naechte(g, leute, en, braucht); var weit = bis >= weg.Stellen.Count;
             Dazu(wahl, i =>
             {
-                var (s, p) = Wo(i); var l = leute[i]; double kosten = x[s].Energie[p] + (weit && g.Abwaerts ? 0 : weit ? BisSicherOben(g, leute, l) : BisSicher(g, leute, l, weg, bis));
+                var (s, p) = Wo(i); var l = leute[i]; double kosten = x[s].Energie[p] + (weit && g.Abwaerts ? 0 : weit ? BisSicherOben(g, leute, l) : BisSicher(g, leute, l, weg, bis, anders));
                 // Können sie schon vorher irgendwo schlafen, muss es nur bis dorthin reichen (ANNAHME für Touren über mehrere Tage)
                 int nachher = Schlafplatz(g, leute, weg, ab + 1, out bool da); if (da && nachher < bis) kosten = Math.Min(kosten, plan.Energie(l.Nummer, ab, nachher) * x[s].Energie[p] / Math.Max(.01, plan.Energie(l.Nummer, ab, bis)));
                 double r = en[i] / Math.Max(.01, kosten);
                 // Mit Haken können sie jederzeit im Seil oder in der Hängematte bleiben und am nächsten Tag weitermachen
                 if (x[s].HaengtSofort && en[i] > 10 && (g.Schlafplatz.TryGetValue((weg, ab), out bool hier) ? hier : Schlafplatz(g, leute, weg, ab, out _) == ab)) r = Math.Max(r, 2);
-                if (l.Koerper.Flasche) r = Math.Min(r, l.Koerper.Sauerstoff.Reicht(false) / Math.Max(.01, stunden));
+                r = Math.Min(r, LuftReicht(l, stunden + LuftStunden(g, leute, l, weg, bis, plan, !g.Abwaerts), vorher));
                 double c = x[s].Schlimm[p]; if (warten is not null) c = 1 - (1 - c) * (1 - warten[i]);
                 bool knapp = l.Rationen - vorher / 24 < 1;
                 return new Moeglichkeit(was)
                 {
-                    Stunden = ziel, Chance = c, Summe = x[s].Summe[p], Fehlversuche = vorher < 1 && t == g.Technik ? fehl : 0, Wetter = wetter ?? x[s].Wetter, Rueckweg = Math.Min(9, r), Nacht = dunkel2 ?? x[s].ImDunkeln,
+                    Stunden = ziel, Chance = c, Summe = x[s].Summe[p], Fehlversuche = vorher < 1 && t == g.Technik && anders is null ? fehl : 0, Wetter = wetter ?? x[s].Wetter, Rueckweg = Math.Min(9, r), Nacht = dunkel2 ?? x[s].ImDunkeln,
                     VorratKnapp = knapp, WegWeit = knapp && Tage(ziel + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) > 1, Stilbruch = stilbruch,
                 };
-            });
+            }, weg.Stellen[bis - 1].FeldBis);
         }
 
         // 1 weiter, so wie sie es sonst machen, schneller, mit Haken
@@ -161,12 +176,12 @@ public sealed partial class Bergtour
         Sackgasse(b, ueblich is not null || haken is not null);
         // 4 außen herum und Sauerstoff, beides erst, wenn sich jemand sonst mit nichts wohlfühlt
         if (!g.Abwaerts && !sucht && Umweg is not null && Enumerable.Range(0, n).Any(i => Enumerable.Range(0, b.Wahlen.Count).All(w => !b.Je[w][i].ZumZiel || E.Gefahr(b.Personen[i], b.Je[w][i], b.Personen) > b.Grenzen[i] - E.Abstand(b.Personen[i]))) && Umweg(g) is { } um && Blick(b, Technik.Ueblich, jetzt, um.Weg, um.Stelle, false) is { } ux)
-            Dazu(new Wahl(Was.Umweg, Technik.Ueblich, 0, um), i => { var (s, p) = Wo(i); return new Moeglichkeit(Was.Umweg) { Stunden = ux.Max(x => x.Stunden) + um.Weg.Stellen.Skip(ux[0].Bis).Sum(x => x.Minuten) / 60, Chance = ux[s].Schlimm[p], Summe = ux[s].Summe[p], Wetter = ux[s].Wetter, Rueckweg = Math.Min(9, energie[i] / Math.Max(.01, ux[s].Energie[p])), Nacht = ux[s].ImDunkeln }; });
+            Weiter(Was.Umweg, Technik.Ueblich, ux, new Wahl(Was.Umweg, Technik.Ueblich, 0, um), anders: PlanHinauf(g, um.Weg, g.Gut));
         // Oben genauso: Kennen sie einen leichteren Weg hinunter als den geplanten, können sie den nehmen (P170, Abstieg)
         if (g.Abwaerts && g.Stelle == 0 && !g.Umgekehrt && !g.NurHinunter && AndereWegeHinunter is not null && Enumerable.Range(0, n).Any(i => Enumerable.Range(0, b.Wahlen.Count).All(w => E.Gefahr(b.Personen[i], b.Je[w][i], b.Personen) > b.Grenzen[i] - E.Abstand(b.Personen[i]))))
         {
             Stueckblick[]? beste = null; Weg? hinunter = null; foreach (var w in AndereWegeHinunter(g)) if (Blick(b, Technik.Ueblich, jetzt, w, 0, true) is { } x && (beste is null || x.Max(s => s.Schlimm.Max()) < beste.Max(s => s.Schlimm.Max()))) (beste, hinunter) = (x, w);
-            if (beste is not null && (ueblich is null || beste.Max(s => s.Schlimm.Max()) < ueblich.Max(s => s.Schlimm.Max()))) Dazu(new Wahl(Was.Umweg, Technik.Ueblich, 0, (hinunter!, 0)), i => { var (s, p) = Wo(i); return new Moeglichkeit(Was.Umweg) { Stunden = beste.Max(x => x.Stunden) + hinunter!.Stellen.Skip(beste[0].Bis).Sum(x => x.Minuten) / 60, Chance = beste[s].Schlimm[p], Summe = beste[s].Summe[p], Wetter = beste[s].Wetter, Rueckweg = Math.Min(9, energie[i] / Math.Max(.01, beste[s].Energie[p])), Nacht = beste[s].ImDunkeln }; });
+            if (beste is not null && (ueblich is null || beste.Max(s => s.Schlimm.Max()) < ueblich.Max(s => s.Schlimm.Max()))) Weiter(Was.Umweg, Technik.Ueblich, beste, new Wahl(Was.Umweg, Technik.Ueblich, 0, (hinunter!, 0)), anders: PlanHinunter(g, hinunter!, g.Gut));
         }
         var ohne = leute.Where(l => l.HatLuft && !l.Koerper.Flasche).ToArray();
         if (ohne.Length > 0 && !sucht && ueblich is not null)
@@ -183,14 +198,33 @@ public sealed partial class Bergtour
             var z = g.Auf.Zurueck(); int an = z.Stellen.Count - ab;
             if (an >= z.Stellen.Count) Dazu(new Wahl(Was.Umkehren), _ => new Moeglichkeit(Was.Umkehren) { ZumZiel = false });
             else if (Blick(b, Technik.Ueblich, jetzt, z, an, true) is { } x)
-                Dazu(new Wahl(Was.Umkehren), i => { var (s, p) = Wo(i); return new Moeglichkeit(Was.Umkehren) { ZumZiel = false, Stunden = g.PlanZurueck!.StundenAb[an], Chance = x[s].Schlimm[p], Summe = x[s].Summe[p], Wetter = x[s].Wetter, Nacht = x[s].ImDunkeln, Rueckweg = Math.Min(9, energie[i] / Math.Max(.01, x[s].Energie[p] + BisSicher(g, leute, leute[i], z, x[s].Bis))), VorratKnapp = leute[i].Rationen < 1, WegWeit = leute[i].Rationen < 1 && Tage(g.PlanZurueck!.StundenAb[an]) > 1 }; });
+                Dazu(new Wahl(Was.Umkehren), i => { var (s, p) = Wo(i); return new Moeglichkeit(Was.Umkehren) { ZumZiel = false, Stunden = g.PlanZurueck!.StundenAb[an], Chance = x[s].Schlimm[p], Summe = x[s].Summe[p], Wetter = x[s].Wetter, Nacht = x[s].ImDunkeln, Rueckweg = Math.Min(Math.Min(9, energie[i] / Math.Max(.01, x[s].Energie[p] + BisSicher(g, leute, leute[i], z, x[s].Bis))), LuftReicht(leute[i], x[s].Stunden + LuftStunden(g, leute, leute[i], z, x[s].Bis, g.PlanZurueck!, false))), VorratKnapp = leute[i].Rationen < 1, WegWeit = leute[i].Rationen < 1 && Tage(g.PlanZurueck!.StundenAb[an]) > 1 }; }, z.Stellen[x[0].Bis - 1].FeldBis);
         }
         if (!g.Abwaerts) KeinZurueck(b, b.Wahlen.FindIndex(w => w.Was == Was.Umkehren) is >= 0 and var um2 ? b.Je[um2] : null);
         // Auf diesem Weg geht es nicht weiter, weil einer weder klettern noch abseilen kann
         if (!abseilbar && haken is null && b.Wahlen.All(w => w.Was is Was.Biwak or Was.Warten or Was.Pause)) b.Haengt = leute.FirstOrDefault(l => l.Koerper.Klettern.Kann != Kann.Selbst && !l.Koerper.KannAbseilen) ?? leute.FirstOrDefault(l => l.Koerper.Gehen.Kann != Kann.Selbst);
         if (b.Wahlen.Count == 0 || !abseilbar && b.Wahlen.All(w => w.Was is Was.Umkehren)) { double h = Math.Max(1, (hell - jetzt).TotalHours); Dazu(new Wahl(Was.Biwak, Technik.Ueblich, h), _ => new Moeglichkeit(Was.Biwak) { Stunden = h, Rueckweg = 1 }); }
+        // Am Gipfel darf der Spieler noch eine Weile bleiben, kurz oder bis zu einer Stunde. Die anderen gingen gleich hinunter, denn Bleiben kostet nur Zeit (P170)
+        if (lage == Lagenart.Gipfel && g.Abwaerts && g.Stelle == 0 && g.ObenUm is { } oben && FragtSpieler(leute) && b.Wahlen.FindIndex(w => w.Was == Was.Abstieg) is >= 0 and var gleich)
+        {
+            double rest = GipfelStunden - (jetzt - oben).TotalHours; foreach (double h in new[] { KurzStunden, rest }) if (h > .05 && h <= rest + .01 && b.Wahlen.All(w => w.Was != Was.Bleiben || Math.Abs(w.Stunden - h) > .05)) { var nachher = b.Je[gleich].Select(m => m with { Art = Was.Bleiben, Stunden = m.Stunden + h }).ToArray(); b.Wahlen.Add(new Wahl(Was.Bleiben, Technik.Ueblich, h)); b.Je.Add(nachher); }
+        }
+        // Ist der eigene Kletterer in Panik, gibt es kein Weiter nach oben, nur festhalten oder absteigen (P129)
+        if (!g.Abwaerts && leute.FirstOrDefault(l => l.Spieler) is { } ich && FragtSpieler(leute) && ich.Gemuet.InPanik(jetzt) != Stufe.Keine)
+        {
+            for (int i = b.Wahlen.Count - 1; i >= 0; i--) if (b.Wahlen[i].Was is not (Was.Warten or Was.Biwak or Was.Pause or Was.Umkehren)) { b.Wahlen.RemoveAt(i); b.Je.RemoveAt(i); }
+            if (b.Wahlen.All(w => w.Was == Was.Umkehren)) { double h = Math.Max(.25, (ich.Gemuet.PanikBis!.Value - jetzt).TotalHours); var warten = V.Bleiben(leute, g.Feld, jetzt, h); Dazu(new Wahl(Was.Pause, Technik.Ueblich, h), i => new Moeglichkeit(Was.Pause) { Stunden = h + plan.StundenAb[ab], Chance = warten[i], Wetter = schlimm, VorratKnapp = leute[i].Rationen < 1 }); }
+        }
         return b;
     }
+
+    /// <summary>ANNAHME: Kurz am Gipfel bleiben ist eine Viertelstunde, länger als eine Stunde bleibt niemand.</summary>
+    private const double KurzStunden = .25, GipfelStunden = 1;
+    private bool FragtSpieler(IReadOnlyList<Mitglied> leute) => Spielweise != Spielweise.Ueberspringen && leute.Any(l => l.Spieler);
+    /// <summary>
+    /// Kann hierher keine Rettung kommen (P151)? Kommt sie nur zu Fuß bis zum Fuß der Route oder gar nicht, dann nirgends am Berg. Mit dem Hubschrauber hängt es an Höhe, Gelände und Jahr. Eine Bergrettung steigt überall hinauf.
+    /// </summary>
+    private bool KeineRettung(int feld) => Rettung is { } r && !r.Dienst.SteigtHoch && !KannHolen(feld);
 
     private double BisSicherOben(Berggruppe g, IReadOnlyList<Mitglied> leute, Mitglied m) { int t = Schlafplatz(g, leute, g.Ab, 0, out _); return g.PlanAb!.Energie(m.Nummer, 0, t); }
 
@@ -234,7 +268,7 @@ public sealed partial class Bergtour
         for (int i = 0; i < b.Leute.Count; i++)
         {
             var l = b.Leute[i]; if (l.Spieler && Spielweise != Spielweise.Ueberspringen || g.Fuehrer is { Lebt: true } f && !ReferenceEquals(f, l)) continue;
-            if (Leiten.HaeltAbsprache(b.Personen[i], g.Leiter, l.Ziel, bis, Rivale, g.Leiter is { } le && b.Personen[i].Sympathie(le) >= 58)) b.Vorab[i] = um;
+            if (Leiten.HaeltAbsprache(b.Personen[i], g.Leiter, l.Ziel, bis, RivaleDa(g), g.Leiter is { } le && b.Personen[i].Sympathie(le) >= 58)) b.Vorab[i] = um;
             else Melde(g, "berg.umkehrzeit_gebrochen", new[] { l.Nummer }, new[] { Uhr(g) });
         }
     }
@@ -252,7 +286,7 @@ public sealed partial class Bergtour
         Beschluss Einige() => E.Einigen(ps, ms, gr, b.Lage, fuehrer, g.Art, passt, wissen, g.Auftrag, eis, g.Abwaerts, sp, vorab: vorab);
         var e = Einige();
         // Will einer weiter, während die anderen umkehren, schaut er sich an, wie es allein aussähe
-        if (n > 1 && !g.Abwaerts && !ms[0][e.Plan].ZumZiel && Enumerable.Range(0, mit.Length).Any(k => ms[k][e.Wuensche[k].Nr].ZumZiel && !ps[k].Wesen.Hat(Wesen.Teamspieler | Wesen.Treu | Wesen.NieAllein)))
+        if (n > 1 && !g.Abwaerts && !ms[0][e.Plan].ZumZiel && Enumerable.Range(0, mit.Length).Any(k => ms[k][e.Wuensche[k].Nr].ZumZiel && !ps[k].Panik && !ps[k].Wesen.Hat(Wesen.Teamspieler | Wesen.Treu | Wesen.NieAllein)))
         {
             for (int k = 0; k < mit.Length; k++) ms[k] = ms[k].Append(Allein(g, b.Leute[mit[k]])).ToArray();
             e = Einige();
@@ -324,20 +358,21 @@ public sealed partial class Bergtour
     private Moeglichkeit Allein(Berggruppe g, Mitglied l)
     {
         var x = V.Stueck(new[] { l }, g.Weg, g.Stelle, Technik.Ueblich, g.Jetzt, g.Abwaerts, g.Zelt); if (x is null) return new Moeglichkeit(Was.Allein) { Allein = true, Chance = 1, Summe = -9 };
-        return new Moeglichkeit(Was.Allein) { Allein = true, Stunden = x.Stunden + g.Plan.StundenAb[x.Bis], Chance = x.Schlimm[0], Summe = x.Summe[0], Wetter = x.Wetter, Nacht = x.ImDunkeln, Rueckweg = Math.Min(9, l.Koerper.Energie / Math.Max(.01, x.Energie[0] + (g.Abwaerts && x.Bis >= g.Weg.Stellen.Count ? 0 : x.Bis >= g.Weg.Stellen.Count ? BisSicherOben(g, new[] { l }, l) : BisSicher(g, new[] { l }, l, g.Weg, x.Bis)))) };
+        return new Moeglichkeit(Was.Allein) { Allein = true, Stunden = x.Stunden + g.Plan.StundenAb[x.Bis], Chance = x.Schlimm[0], Summe = x.Summe[0], Wetter = x.Wetter, Nacht = x.ImDunkeln, KeineRettung = KeineRettung(g.Weg.Stellen[x.Bis - 1].FeldBis), Rueckweg = Math.Min(LuftReicht(l, x.Stunden + LuftStunden(g, new[] { l }, l, g.Weg, x.Bis, g.Plan, !g.Abwaerts)), Math.Min(9, l.Koerper.Energie / Math.Max(.01, x.Energie[0] + (g.Abwaerts && x.Bis >= g.Weg.Stellen.Count ? 0 : x.Bis >= g.Weg.Stellen.Count ? BisSicherOben(g, new[] { l }, l) : BisSicher(g, new[] { l }, l, g.Weg, x.Bis))))) };
     }
     private Moeglichkeit? AlleinZurueck(Berggruppe g, Mitglied l)
     {
         var z = g.Abwaerts ? g.Weg : g.Auf.Zurueck(); int an = g.Abwaerts ? g.Stelle : z.Stellen.Count - g.Stelle; if (an >= z.Stellen.Count) return new Moeglichkeit(Was.Umkehren) { ZumZiel = false };
-        return V.Stueck(new[] { l }, z, an, Technik.Ueblich, g.Jetzt, true, g.Zelt) is { } x ? new Moeglichkeit(Was.Umkehren) { ZumZiel = false, Chance = x.Schlimm[0], Summe = x.Summe[0], Wetter = x.Wetter, Nacht = x.ImDunkeln, Rueckweg = Math.Min(9, l.Koerper.Energie / Math.Max(.01, x.Energie[0])) } : null;
+        return V.Stueck(new[] { l }, z, an, Technik.Ueblich, g.Jetzt, true, g.Zelt) is { } x ? new Moeglichkeit(Was.Umkehren) { ZumZiel = false, Chance = x.Schlimm[0], Summe = x.Summe[0], Wetter = x.Wetter, Nacht = x.ImDunkeln, KeineRettung = KeineRettung(z.Stellen[x.Bis - 1].FeldBis), Rueckweg = Math.Min(LuftReicht(l, x.Stunden + LuftStunden(g, new[] { l }, l, z, x.Bis, g.Abwaerts ? g.Plan : g.PlanZurueck!, false)), Math.Min(9, l.Koerper.Energie / Math.Max(.01, x.Energie[0]))) } : null;
     }
 
     /// <summary>Diese Leute gehen ab jetzt für sich.</summary>
     private Berggruppe Spalte(Berggruppe g, IReadOnlyList<Mitglied> leute)
     {
         var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, Funk = false, Zelt = g.Zelt && leute.Count >= g.Lebende.Count() / 2.0, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen };
+        if (g.Medizin > 0) { n.Medizin = (int)Math.Round(g.Medizin * (double)leute.Count / Math.Max(1, g.Leute.Count), MidpointRounding.AwayFromZero); g.Medizin -= n.Medizin; }          // jeder behält, was er im Rucksack hat
         n.Nr = Gruppen.Count; n.Leute.AddRange(leute); foreach (var l in leute) g.Leute.Remove(l); g.Seile.Clear(); if (g.Fuehrer is { } f && leute.Contains(f)) { n.Fuehrer = f; g.Fuehrer = null; }
-        n.Weg = g.Weg; n.Stelle = g.Stelle; n.Abwaerts = g.Abwaerts; n.Umgekehrt = g.Umgekehrt; n.ObenUm = g.ObenUm; n.Jetzt = g.Jetzt; n.TagFertig = g.TagFertig; n.LetztesWetter = g.LetztesWetter; n.PlanAuf = g.PlanAuf; n.PlanAb = g.PlanAb; n.PlanZurueck = g.PlanZurueck; n.Gut = g.Gut; n.Verirrt = g.Verirrt; n.VerirrtGemerkt = g.VerirrtGemerkt;
+        n.Weg = g.Weg; n.Stelle = g.Stelle; n.Abwaerts = g.Abwaerts; n.Umgekehrt = g.Umgekehrt; n.ObenUm = g.ObenUm; n.Jetzt = g.Jetzt; n.TagFertig = g.TagFertig; n.LetztesWetter = g.LetztesWetter; n.PlanAuf = g.PlanAuf; n.PlanAb = g.PlanAb; n.PlanZurueck = g.PlanZurueck; n.Gut = g.Gut; n.Verirrt = g.Verirrt; n.VerirrtGemerkt = g.VerirrtGemerkt; g.Angesagt = null;          // wer sich trennt, sagt einander, wohin er geht
         (n.GesehenFeld, n.GesehenUm, g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt, g.Feld, g.Jetzt); n.LetzterKoerper = Koerperstand(n); g.LetzterKoerper = Koerperstand(g); Gruppen.Add(n); return n;
     }
 
@@ -356,19 +391,21 @@ public sealed partial class Bergtour
         {
             case Was.Umkehren: KehreUm(g); break;
             case Was.Umweg when g.Abwaerts:
-                g.Ab = g.Weg = w.Neu!.Value.Weg; g.Stelle = 0; g.PlanAb = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = 0; Melde(g, "berg.anderer_abstieg"); break;
+                g.Angesagt ??= g.Linie.ToArray(); g.Ab = g.Weg = w.Neu!.Value.Weg; g.Stelle = 0; g.PlanAb = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = 0; Melde(g, "berg.anderer_abstieg"); break;
             case Was.Umweg:
-                Melde(g, "berg.umweg", new[] { leute[0].Nummer }); bool seilt = g.SeiltAb; (g.Auf, g.Stelle) = w.Neu!.Value; g.Weg = g.Auf; if (seilt) { g.Ab = g.Auf.Abgeseilt(); g.PlanAb = null; } g.PlanAuf = g.PlanZurueck = null; g.Gedacht = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = g.Stelle; break;
+                Melde(g, "berg.umweg", new[] { leute[0].Nummer }); g.Angesagt ??= g.Linie.ToArray(); bool seilt = g.SeiltAb; (g.Auf, g.Stelle) = w.Neu!.Value; g.Weg = g.Auf; if (seilt) { g.Ab = g.Auf.Abgeseilt(); g.PlanAb = null; } g.PlanAuf = g.PlanZurueck = null; g.Gedacht = null; Plane(g, g.Gut); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = g.Stelle; break;
             case Was.Suchen:
                 foreach (var l in leute) _k.Arbeite(l.Koerper, 1, Um(g.Feld, g.Jetzt), _w, Meldungen);
                 var wetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); bool nachts = V.Lage(g.Feld, g.Jetzt).Dunkel; double findet = leute.Max(l => E.R.FindetWeg(l.Koerper.Koennen(Faehigkeit.Orientierung), 8 * Wissen(g, l), 1, wetter, nachts)); Vor(g, 1);
                 if (_w.Random() < findet) { g.Verirrt = g.VerirrtGemerkt = false; Melde(g, "berg.weg_gefunden", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer }); } else { g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; } break;
             case Was.Flasche: foreach (var l in leute) if (!l.Koerper.Flasche && l.HatLuft) Flasche(g, l); g.Technik = Technik.Ueblich; Gehe(g, leute); break;
+            case Was.Bleiben:
+                Ruhe(g, w.Stunden, false); g.NeuEntscheiden = true; g.Anlass = g.ObenUm is { } da && (g.Jetzt - da).TotalHours < GipfelStunden - .05 ? Lagenart.Gipfel : Lagenart.Abstieg; g.GefragtAn = -1; break;
             case Was.Warten or Was.Biwak or Was.Pause:
                 g.Technik = Technik.Ueblich; if (w.Was == Was.Biwak) Melde(g, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? "berg.biwak_im_seil" : "berg.biwak", null, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? null : new object[] { OrtAn(g.Feld) });
                 Ruhe(g, w.Stunden, w.Was != Was.Pause); g.NeuEntscheiden = true; g.Anlass = g.WeissVerirrt ? Lagenart.Verirrt : g.Abwaerts ? Lagenart.Abstieg : w.Was == Was.Pause ? Lagenart.Koerper : Lagenart.Wetter; if (w.Was != Was.Pause) SetzeUmkehrzeit(g); break;
             default:
-                if (w.Was == Was.Haken && g.Frei) Melde(g, "berg.umgestellt_auf_haken", new[] { leute[0].Nummer });
+                if (w.Was == Was.Haken && g.Frei) { Melde(g, "berg.umgestellt_auf_haken", new[] { leute[0].Nummer }); g.Hochgezogen = true; g.PlanAuf = null; Plane(g, g.Gut); }          // ab jetzt planen sie mit Haken
                 g.Technik = w.Technik; Gehe(g, leute); break;
         }
     }

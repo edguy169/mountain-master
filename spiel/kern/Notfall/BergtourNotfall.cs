@@ -119,8 +119,23 @@ public sealed partial class Bergtour
     {
         var wer = g.Lebende.Where(l => l.Koerper.EntscheidetMit).OrderByDescending(l => l.Koerper.Koennen(Faehigkeit.Ueberleben)).ThenBy(l => l == opfer).FirstOrDefault(); double h = 0; if (wer is null) return false; int jahr = g.Jetzt.Year;
         foreach (var was in new[] { Behandlung.Hoehenmedizin, Behandlung.Verbinden, Behandlung.Schienen }) for (int i = 0; i < 4; i++) { var v = _k.Versorge(was, wer.Koerper, opfer.Koerper, jahr, g.Medizin); if (!v.Geht) break; g.Medizin -= v.Medizin; h += v.Stunden; if (was == Behandlung.Hoehenmedizin) { Melde(g, "berg.medizin", new[] { opfer.Nummer }); break; } }
-        if (!opfer.Koerper.Flasche && opfer.HatLuft && (_g.Z[g.Feld] > 7000 || Koerperregeln.HatOedem(opfer.Koerper))) Flasche(g, opfer);
+        if (TeiltLuft(g, opfer) || !opfer.Koerper.Flasche && opfer.HatLuft && (_g.Z[g.Feld] > 7000 || Koerperregeln.HatOedem(opfer.Koerper))) Flasche(g, opfer);
         if (h <= 0) return false; if (wer != opfer) Melde(g, "berg.versorgt", new[] { wer.Nummer, opfer.Nummer }); Ruhe(g, h, false); return true;
+    }
+
+    /// <summary>
+    /// Kranke und Verletzte bekommen die Flaschen zuerst (P176, P170): Hat er keinen Sauerstoff mehr und braucht ihn, gibt ihm der mit dem größten Vorrat eine Flasche ab. Das zählt wie geholfen (P130).
+    /// </summary>
+    private bool TeiltLuft(Berggruppe g, Mitglied opfer)
+    {
+        if (opfer.HatLuft || opfer.GeraetKaputt || !opfer.Lebt || _g.Z[g.Feld] <= 7000 && !Koerperregeln.HatOedem(opfer.Koerper)) return false; Mitglied? gibt = null;
+        foreach (var l in g.Leute) if (l != opfer && l.Lebt && l.Koerper.EntscheidetMit && l.Koerper.Sauerstoff.Summe > 0 && EntscheidetSelbst(l) && (gibt is null || l.Koerper.Sauerstoff.Summe > gibt.Koerper.Sauerstoff.Summe)) gibt = l; if (gibt is null) return false;
+        var s = gibt.Koerper.Sauerstoff; int voll = 0; for (int i = 1; i < s.Teile.Count; i++) if (s.Teile[i] > s.Teile[voll]) voll = i; opfer.Koerper.Sauerstoff.Lade(s.Ablegen(voll)); if (s.Summe <= 1e-9) gibt.Koerper.Flasche = false; HatGeholfen?.Invoke(gibt, opfer); return true;
+    }
+    /// <summary>Dasselbe für einen, der schwer krank oder verletzt ist und noch selbst geht.</summary>
+    private void TeilenLuft(Berggruppe g, List<Mitglied> leute)
+    {
+        foreach (var l in leute) if (Koerperregeln.Schlimmste(l.Koerper) >= Stufe.Schwer || l.Koerper.Wie(Zustandsart.Hoehenkrankheit) >= Stufe.Schwer || Koerperregeln.HatOedem(l.Koerper)) if (TeiltLuft(g, l) && !l.Koerper.Flasche) Flasche(g, l);
     }
 
     private bool ZiehenIhnHeraus(Berggruppe g, Notlage n, Mitglied opfer)
