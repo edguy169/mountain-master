@@ -1,0 +1,2042 @@
+{
+ "ziel": "OBJ_TIEN_SHAN_WESTERN_KOKSHAAL_TOO_KYZYL_ASKER",
+ "name": "Kyzyl Asker",
+ "hoehe": 5842,
+ "lat": 41.02806,
+ "lon": 77.33528,
+ "gestein": [
+  {
+   "was": "Südost- und Ostwand",
+   "gestein": "Kompakter Granit, ohne lose Steine",
+   "fest": "fest",
+   "quelle": "https://americanalpineclub.org/publications/aaj/kizil-asker-southeast-face-new-route/"
+  },
+  {
+   "was": "Rechter Pfeiler",
+   "gestein": "Guter Granit mit Risssystemen",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201212977"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager nahe der Zunge des Kyzyl-Asker-Gletschers (1985)",
+   "lat": 41.056,
+   "lon": 77.306,
+   "z": 4050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64779465"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 2018 am Fuß des östlichen Kyzyl-Asker-Gletschers",
+   "lat": 41.066,
+   "lon": 77.352,
+   "z": 3850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64779531"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zum Pik Panfilowskoi Diwisii",
+   "lat": 41.0332,
+   "lon": 77.3448,
+   "z": 5230,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mef.org.uk/uploads/uploads/mef-04-15.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Nordgipfel (Sculptura Chokursu)",
+   "lat": 41.0382,
+   "lon": 77.341,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kokshaal-too-peak-4863m-north-ridge-unnamed-trezubet-summit-north-ridge-pik-5046m-south-ridge-pik-ca-4800m-sarahs-daddy-kyzyl-asker-north-summit-ca/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Kyzyl Asker",
+   "lat": 41.02806,
+   "lon": 77.33528,
+   "z": 5842,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/objects/peaks/12753938/materials"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_KYZYL_ASKER_SOVIET_FIRST_ASCENT_ROUTE_VIA_ROCK_HORSE_RAVEN",
+   "name": "Nordwestwand, kasachische Erstbesteigung 1985",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Kasbek Walijew (Leiter), Grigori Lunjakow, Juri Moissejew, Sergei Samoilow, Wadim Smirnow, Wladimir Suwiga, Waleri Schapowalow, Sinnur Chalitow; Gipfel August 1985",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 6B (in manchen Quellen 6A), viel technisch",
+   "grad_uiaa": "VI+, A2 (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": "M5 (geschätzt)",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager nahe der Zunge des Kyzyl-Asker-Gletschers",
+     "lat": 41.06222,
+     "lon": 77.31444,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Nordwestwand",
+     "lat": 41.035,
+     "lon": 77.32778,
+     "z": 4660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der steilsten Zone",
+     "lat": 41.03083,
+     "lon": 77.32972,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der steilsten Zone",
+     "lat": 41.02944,
+     "lon": 77.33222,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Wandteils",
+     "lat": 41.02889,
+     "lon": 77.33333,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kyzyl Asker",
+     "lat": 41.02806,
+     "lon": 77.33528,
+     "z": 5842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Wandfuß (etwa 5 Stunden)",
+     "von_z": 4050,
+     "bis_z": 4660,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779465"
+    },
+    {
+     "name": "Wandteil 69 bis 71 Grad",
+     "von_z": 4660,
+     "bis_z": 4800,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779465"
+    },
+    {
+     "name": "Steilste Zone um 82 Grad mit Schlüsselstellen und Trittleitern",
+     "von_z": 4800,
+     "bis_z": 5400,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779465"
+    },
+    {
+     "name": "Wandteil 73 bis 76 Grad, Eisrinne mit Ausstieg durch Fels",
+     "von_z": 5400,
+     "bis_z": 5550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779465"
+    },
+    {
+     "name": "Eis und Firn 45 bis 50 Grad zum Gipfel",
+     "von_z": 5550,
+     "bis_z": 5842,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779465"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64779465",
+    "https://summitx.info/en/articles/64779553",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ 2003 43-48 Robertson Kyzyl Asker.pdf"
+   ],
+   "offen": "Höhenbereiche und Neigungen aus dem Bericht; die Tabelle dort ist fehlerhaft (ein Tagesplan trägt 1969). Freie Grade geschätzt. Koordinaten am Höhenraster geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64779465 (Nordwestwand 1985, Verlauf)",
+    "Кызыл-Аскер 5842 маршруты стена первовосхождение категория 6Б отчет",
+    "Kyzyl Asker southeast face routes history first ascent couloir wall AAJ list of routes"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_KYZYL_ASKER_2004_ROUTE",
+   "name": "Ostsattel und Nordflanke, zweite Besteigung 2004",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Pete Benson, Matt Halls, 14. September 2004",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1200 m, eine Seillänge schottisch VI",
+   "grad_uiaa": "V, Eis WI4",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": "M5",
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Becken südlich unter der Rinne",
+     "lat": 41.02611,
+     "lon": 77.35333,
+     "z": 4640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Sattel",
+     "lat": 41.03194,
+     "lon": 77.35194,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Pik Panfilowskoi Diwisii",
+     "lat": 41.03306,
+     "lon": 77.34278,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung in die Nordflanke über den Seracs",
+     "lat": 41.03139,
+     "lon": 77.34028,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordflanke",
+     "lat": 41.02917,
+     "lon": 77.33639,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kyzyl Asker",
+     "lat": 41.02806,
+     "lon": 77.33528,
+     "z": 5842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und untere Rinne von Süden",
+     "von_z": 4640,
+     "bis_z": 4920,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/mef-04-15.pdf"
+    },
+    {
+     "name": "Rinne zum Sattel, eine Seillänge schottisch VI",
+     "von_z": 4920,
+     "bis_z": 5230,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/west-kokshaal-tau/"
+    },
+    {
+     "name": "Querung oberhalb der Seracs in die Nordflanke",
+     "von_z": 5230,
+     "bis_z": 5380,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/west-kokshaal-tau/"
+    },
+    {
+     "name": "Nordflanke, leichteres Gelände (im Abstieg großteils mit Ski)",
+     "von_z": 5380,
+     "bis_z": 5650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/west-kokshaal-tau/"
+    },
+    {
+     "name": "Gipfelaufbau mit steilem Eis und Fels",
+     "von_z": 5650,
+     "bis_z": 5842,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/mef-04-15.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/mef-04-15.pdf",
+    "https://alpinist.com/climbing-notes/west-kokshaal-tau/",
+    "https://publications.americanalpineclub.org/articles/12200533500"
+   ],
+   "offen": "Die Berichte sprechen vom Ostsattel und von einer Rinne auf der Südseite zum Sattel mit dem Pik Panfilowskoi Diwisii. Lage des Sattels und alle Höhen dazwischen geschätzt. Der Bericht an den Geldgeber ist schlecht lesbar.",
+   "gesucht": [
+    "Kyzyl Asker second ascent 2004 Pete Benson Matt Halls route north face East col grade description",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/mef-04-15.pdf (Route 2004)",
+    "Seite geöffnet https://alpinist.com/climbing-notes/west-kokshaal-tau/ (Route 2004)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_KYZYL_ASKER_WAR_AND_PEACE",
+   "name": "War and Peace, Ostsüdostwand (2014)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "Sergei Nilow, Dmitri Grigorjew, Dmitri Golowtschenko (Moskau), Gipfel 11. August 2014",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 6B (ED), 6b A2 M6, 1350 m, 28 Seillängen",
+   "grad_uiaa": "VII-, A2, Mixed M6",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager unter der Südostwand",
+     "lat": 41.02333,
+     "lon": 77.34639,
+     "z": 4580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts der großen Wand",
+     "lat": 41.02528,
+     "lon": 77.34389,
+     "z": 4690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": 41.02694,
+     "lon": 77.34111,
+     "z": 4970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 41.0275,
+     "lon": 77.33917,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der technischen Seillängen",
+     "lat": 41.02806,
+     "lon": 77.33889,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Gipfelgrats",
+     "lat": 41.02778,
+     "lon": 77.33639,
+     "z": 5705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kyzyl Asker",
+     "lat": 41.02806,
+     "lon": 77.33528,
+     "z": 5842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4580,
+     "bis_z": 4690,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779478"
+    },
+    {
+     "name": "R1 bis R7, Wandklettern V und VI, 50 bis 85 Grad",
+     "von_z": 4690,
+     "bis_z": 4970,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779478"
+    },
+    {
+     "name": "R8 bis R19, die Technoseillängen VI A1 und A2 bis 95 Grad (R17)",
+     "von_z": 4970,
+     "bis_z": 5450,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779478"
+    },
+    {
+     "name": "R20 bis R26, V und VI, 50 bis 75 Grad",
+     "von_z": 5450,
+     "bis_z": 5705,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779478"
+    },
+    {
+     "name": "R27, 250 m Gipfelgrat III bei 30 Grad",
+     "von_z": 5705,
+     "bis_z": 5829,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779478"
+    },
+    {
+     "name": "R28, 15 m V zum Gipfel",
+     "von_z": 5829,
+     "bis_z": 5842,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779478"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64779478",
+    "https://publications.americanalpineclub.org/articles/13201212976",
+    "https://alpinist.com/?p=49889"
+   ],
+   "offen": "Seillängen aus dem Bericht; Höhenmarken daraus gerechnet (Summe 1152 m, angegeben 1153 m). Lage in der Wand geschätzt: rund 1150 m rechts der Route von 2007. Die Route liegt auf der chinesischen Seite.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64779478 (War and Peace, alle Seillängen)",
+    "Seite geöffnet https://alpinist.com/?p=49889 (War and Peace)",
+    "Odintsov Ruchkin Mikhailov 2007 Kizil Asker southeast face route description 6B pitches Window Col"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KYZYL_ASKER_SUEDOSTPFEILER_2007",
+   "name": "Südostpfeiler der St. Petersburger (2007)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2007,
+   "erstbegeher": "Alexander Odinzow, Michail Michailow, Alexander Rutschkin (Team mit Michail Bakin und Maxim Ignatenko), 5. bis 14. September 2007",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 6B, 1500 m, 30 Seillängen, frei mit Techno an Überhängen",
+   "grad_uiaa": "VIII, A2 (geschätzt)",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Südostwand",
+     "lat": 41.02167,
+     "lon": 77.34389,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerampe zum Pfeiler",
+     "lat": 41.02306,
+     "lon": 77.33972,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des ersten Bollwerks",
+     "lat": 41.02333,
+     "lon": 77.33833,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eismesser zwischen zweitem und drittem Bollwerk",
+     "lat": 41.02583,
+     "lon": 77.33611,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der senkrechten Wand",
+     "lat": 41.02778,
+     "lon": 77.33528,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kyzyl Asker",
+     "lat": 41.02806,
+     "lon": 77.33528,
+     "z": 5842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneerampe zum Wandfuß",
+     "von_z": 4600,
+     "bis_z": 4750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kizil-asker-southeast-face-new-route/"
+    },
+    {
+     "name": "Erstes Bollwerk mit Eisrinne, etwa russisch 5A/5B",
+     "von_z": 4750,
+     "bis_z": 5050,
+     "baustein": "Rinne",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kizil-asker-southeast-face-new-route/"
+    },
+    {
+     "name": "Zweites Bollwerk, überhängend, im Mittel etwa 93 Grad, technisch",
+     "von_z": 5050,
+     "bis_z": 5450,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kizil-asker-southeast-face-new-route/"
+    },
+    {
+     "name": "Drittes Bollwerk, senkrechter geschlossener Granit mit Umgehungen",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kizil-asker-southeast-face-new-route/"
+    },
+    {
+     "name": "Ausstieg und Gipfelgrat",
+     "von_z": 5750,
+     "bis_z": 5842,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kizil-asker-southeast-face-new-route/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/kizil-asker-southeast-face-new-route/",
+    "https://alpinist.com/?p=49889",
+    "https://alpinist.com/newswire/russians-bag-coveted-tien-shan-wall/"
+   ],
+   "offen": "Drei Bollwerke und Neigungen belegt, ihre Höhen und die Lage geschätzt. Das Jahr 2007 steht bei Alpinist, der Bericht selbst nennt nur die Tage.",
+   "gesucht": [
+    "Odintsov Ruchkin Mikhailov 2007 Kizil Asker southeast face route description 6B pitches Window Col",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/kizil-asker-southeast-face-new-route/ (Route 2007)",
+    "Seite geöffnet https://alpinist.com/?p=49889 (Route 2007)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KYZYL_ASKER_SUEDPFEILER_FRANKOBELGIER_2013",
+   "name": "Südostpfeiler mit neuem Einstieg, frei (China Jam, 2013)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Nicolas Favresse, Sean Villanueva, Stéphane Hanssens, Evrard Wendenbaum, Gipfel 22. September 2013",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1400 m, 7b+ M6/7, ganz frei",
+   "grad_uiaa": "VIII+ bis IX-, Mixed M7",
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": "M7",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Sturmlager auf dem Gletscher",
+     "lat": 41.02139,
+     "lon": 77.34444,
+     "z": 4623,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des unteren Pfeilers",
+     "lat": 41.02194,
+     "lon": 77.34306,
+     "z": 4646,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des unteren Pfeilers",
+     "lat": 41.02333,
+     "lon": 77.33917,
+     "z": 4905,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 41.02472,
+     "lon": 77.33861,
+     "z": 5103,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 an der Route von 2007",
+     "lat": 41.02583,
+     "lon": 77.33833,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der steilen Seillängen",
+     "lat": 41.02667,
+     "lon": 77.33667,
+     "z": 5533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kyzyl Asker",
+     "lat": 41.02806,
+     "lon": 77.33528,
+     "z": 5842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pfeilerfuß",
+     "von_z": 4623,
+     "bis_z": 4450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779531"
+    },
+    {
+     "name": "R1 bis R9, unterer Pfeiler II bis VI, A0 und A1",
+     "von_z": 4450,
+     "bis_z": 4801,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779531"
+    },
+    {
+     "name": "R10 bis R15, gestuftes Gelände und kurze Aufschwünge",
+     "von_z": 4801,
+     "bis_z": 4905,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779531"
+    },
+    {
+     "name": "R16 bis R19, steilste Zone bis 90 Grad",
+     "von_z": 4905,
+     "bis_z": 5103,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779531"
+    },
+    {
+     "name": "R20 bis R29, lange Folge senkrechter Seillängen",
+     "von_z": 5103,
+     "bis_z": 5533,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779531"
+    },
+    {
+     "name": "R30 bis R38, Mixed bis M7 und M8 im oberen Teil",
+     "von_z": 5533,
+     "bis_z": 5821,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779531"
+    },
+    {
+     "name": "Gipfel",
+     "von_z": 5821,
+     "bis_z": 5842,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779531"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64779531",
+    "https://publications.americanalpineclub.org/articles/13201212897",
+    "https://www.planetmountain.com/en/news/alpinism/kyzyl-asker-south-pillar-climbed-by-nicolas-favresse-sean-villaneuva-stephane-hanssens-and-evrard-wendenbaum.html"
+   ],
+   "offen": "Die Seillängen stammen vom Bericht der zweiten Begehung 2018 (Nagajew, Matinjan, Trikosow, dort mit A0 bis A2 geklettert). Höhen daraus gerechnet. Die Franzosen und Belgier nennen die Linie Südpfeiler.",
+   "gesucht": [
+    "Kyzyl Asker southeast pillar free ascent 2013 Favresse Villanueva camps pitches 5.12 M7 description",
+    "Seite geöffnet https://summitx.info/en/articles/64779531 (Pfeiler, alle Seillängen)",
+    "Seite geöffnet https://alpinist.com/?p=49889 (freie Route 2013)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KYZYL_ASKER_SPEAR_2016",
+   "name": "The Spear (Kopje), Mitte der Ostsüdostwand (2016)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2016,
+   "erstbegeher": "Oleg Chwostenko, Wassili Terechin, Alexander Parfjonow (Krasnojarsk), 19. bis 24. Juli 2016",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 6B, VI A3 M8, etwa 1300 m",
+   "grad_uiaa": "VIII, A3, Mixed M8",
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": "M8",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Gletscher unter der Wand",
+     "lat": 41.02167,
+     "lon": 77.34528,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg",
+     "lat": 41.02333,
+     "lon": 77.34278,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 bei R3",
+     "lat": 41.02472,
+     "lon": 77.34,
+     "z": 4921,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zacken Maschinka",
+     "lat": 41.02583,
+     "lon": 77.33833,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 bei R8",
+     "lat": 41.02639,
+     "lon": 77.33722,
+     "z": 5470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat",
+     "lat": 41.02778,
+     "lon": 77.33556,
+     "z": 5756,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Südostpfeilers",
+     "lat": 41.02778,
+     "lon": 77.33556,
+     "z": 5806,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4600,
+     "bis_z": 4680,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779503"
+    },
+    {
+     "name": "R0 bis R2, Schneehang 50 Grad und Verschneidungen mit Mixed",
+     "von_z": 4680,
+     "bis_z": 4763,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779503"
+    },
+    {
+     "name": "R2 bis R4, Risse, vereiste Verschneidungen und Dächer 80 Grad",
+     "von_z": 4763,
+     "bis_z": 5118,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779503"
+    },
+    {
+     "name": "R4 bis R6, großer Eiswinkel und Kamin, Bänder, Risse",
+     "von_z": 5118,
+     "bis_z": 5302,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779503"
+    },
+    {
+     "name": "R6 bis R8, linke Umgehung der Maschinka und großes Dach (A3)",
+     "von_z": 5302,
+     "bis_z": 5469,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779503"
+    },
+    {
+     "name": "R8 bis R10, Verschneidung rechts des Dachs, unsicheres Eis",
+     "von_z": 5469,
+     "bis_z": 5617,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 68,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779503"
+    },
+    {
+     "name": "R10 bis R11, Schnee-Eis-Rinnen zum Grat",
+     "von_z": 5617,
+     "bis_z": 5756,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779503"
+    },
+    {
+     "name": "R11 bis R12, Firngrat mit 5-m-Wand",
+     "von_z": 5756,
+     "bis_z": 5806,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779503"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64779503",
+    "https://alpinist.com/?p=49889",
+    "https://publications.americanalpineclub.org/articles/13201214099"
+   ],
+   "offen": "Endet laut American Alpine Journal auf dem Kopf des Südostpfeilers, der Hauptgipfel liegt rund 200 m weiter westlich. Wandhöhe laut Bericht 1058 m, gesamt 1162 m. Höhen aus den Seillängen gerechnet.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64779503 (Spear, Seillängen)",
+    "Seite geöffnet https://alpinist.com/?p=49889 (Spear)",
+    "Кызыл-Аскер 5842 маршруты стена первовосхождение категория 6Б отчет"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KYZYL_ASKER_LOST_IN_CHINA_2016",
+   "name": "Lost in China, Südosteisrinne (2016)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": "Luka Lindič, Ines Papert, 30. September und 1. Oktober 2016",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1200 m, ED, WI5+, M6",
+   "grad_uiaa": "Eis WI5+, Mixed M6",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": "M6",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Eisrinne",
+     "lat": 41.01861,
+     "lon": 77.33667,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südosteisrinne",
+     "lat": 41.02028,
+     "lon": 77.33361,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rinne",
+     "lat": 41.02389,
+     "lon": 77.33306,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak zwei Seillängen unter dem Grat",
+     "lat": 41.02694,
+     "lon": 77.33528,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem höchsten Punkt",
+     "lat": 41.02778,
+     "lon": 77.33528,
+     "z": 5780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kyzyl Asker",
+     "lat": 41.02806,
+     "lon": 77.33528,
+     "z": 5842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4600,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/lindic-and-papert-climb-one-of-the-most-coveted-lines-in-the-tien-shan"
+    },
+    {
+     "name": "Untere Rinne, durchgehendes Wassereis",
+     "von_z": 4700,
+     "bis_z": 5150,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/lindic-and-papert-climb-one-of-the-most-coveted-lines-in-the-tien-shan"
+    },
+    {
+     "name": "Steile Säulen und Mixed bis WI5+ M6",
+     "von_z": 5150,
+     "bis_z": 5650,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/lindic-and-papert-climb-one-of-the-most-coveted-lines-in-the-tien-shan"
+    },
+    {
+     "name": "Zwei Seillängen zum Gipfelgrat",
+     "von_z": 5650,
+     "bis_z": 5780,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/lindic-and-papert-climb-one-of-the-most-coveted-lines-in-the-tien-shan"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5780,
+     "bis_z": 5842,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/lindic-and-papert-climb-one-of-the-most-coveted-lines-in-the-tien-shan"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://services.thebmc.co.uk/lindic-and-papert-climb-one-of-the-most-coveted-lines-in-the-tien-shan",
+    "https://gripped.com/routes/luka-lindic-ines-papert-climb-often-tried/"
+   ],
+   "offen": "Lage und Höhen geschätzt. Versuche an derselben Rinne: 2002 Guy Robertson und Es Tresidder, 2004 dieselben (schlechte Verhältnisse), 2010 Ines Papert bis 300 m unter den Gipfel, 2011 erneut.",
+   "gesucht": [
+    "Seite geöffnet https://services.thebmc.co.uk/lindic-and-papert-climb-one-of-the-most-coveted-lines-in-the-tien-shan (Lost in China und Versuche)",
+    "Kyzyl Asker southeast face routes history first ascent couloir wall AAJ list of routes",
+    "Odintsov Ruchkin Mikhailov 2007 Kizil Asker southeast face route description 6B pitches Window Col"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KYZYL_ASKER_SUEDGRAT_2018",
+   "name": "Südgrat beziehungsweise Südpfeiler der St. Petersburger (2018)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Jewgeni Murin, Ilja Penjajew, 24. bis 30. Juli 2018",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 6B (ED2), 7a+ A2 M5, 1170 m, 31 Seillängen",
+   "grad_uiaa": "VIII, A2, Mixed M5",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": "M5",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher südlich",
+     "lat": 41.01778,
+     "lon": 77.33111,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg",
+     "lat": 41.01917,
+     "lon": 77.33083,
+     "z": 4670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak bei R8",
+     "lat": 41.0225,
+     "lon": 77.33028,
+     "z": 4952,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak bei R16",
+     "lat": 41.025,
+     "lon": 77.33222,
+     "z": 5187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak über R25",
+     "lat": 41.02667,
+     "lon": 77.33333,
+     "z": 5588,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kyzyl Asker",
+     "lat": 41.02806,
+     "lon": 77.33528,
+     "z": 5842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4600,
+     "bis_z": 4670,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779553"
+    },
+    {
+     "name": "R0 bis R3, Einstiegsstufen bis V",
+     "von_z": 4670,
+     "bis_z": 4747,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779553"
+    },
+    {
+     "name": "R3 bis R8, senkrechte Seillängen 6 mit A2",
+     "von_z": 4747,
+     "bis_z": 4952,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779553"
+    },
+    {
+     "name": "R8 bis R10, leichtere Stufe",
+     "von_z": 4952,
+     "bis_z": 5002,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779553"
+    },
+    {
+     "name": "R10 bis R15, steil, 6 mit A1",
+     "von_z": 5002,
+     "bis_z": 5187,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 77,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779553"
+    },
+    {
+     "name": "R15 bis R18, 5er Gelände mit Eis",
+     "von_z": 5187,
+     "bis_z": 5325,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779553"
+    },
+    {
+     "name": "R18 bis R25, 6 mit A1",
+     "von_z": 5325,
+     "bis_z": 5588,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779553"
+    },
+    {
+     "name": "R25 bis Gipfel, V und VI, möglicherweise auf der Linie von Lost in China",
+     "von_z": 5588,
+     "bis_z": 5842,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 66,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779553"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64779553",
+    "https://publications.americanalpineclub.org/articles/13201215263"
+   ],
+   "offen": "Die Tabelle im Bericht ist verrutscht; die gerechneten Höhen wurden auf 1170 m gestreckt. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64779553 (Südgrat, Seillängen)",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12753938/materials (Südgrat)",
+    "Kyzyl Asker southeast face routes history first ascent couloir wall AAJ list of routes"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KYZYL_ASKER_SAL_CON_CEBOLLA_2014",
+   "name": "Sal con Cebolla, Pfeiler rechts der Ostsüdostwand (2014)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "Esteban Mena, Rafael Cáceres, Nicolás Navarrete, Carla Pérez, August 2014",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1100 m, 5.12a C1 WI5+ AI2 M6+",
+   "grad_uiaa": "VIII, A1, Eis WI5+, Mixed M6+",
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": "M6+",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher",
+     "lat": 41.025,
+     "lon": 77.34944,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des rechten Pfeilers",
+     "lat": 41.02861,
+     "lon": 77.34722,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Fixseile nach 11 Seillängen",
+     "lat": 41.03083,
+     "lon": 77.34361,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des oberen Verschneidungssystems",
+     "lat": 41.03111,
+     "lon": 77.34056,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": 41.02861,
+     "lon": 77.33722,
+     "z": 5690,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pfeiler",
+     "von_z": 4550,
+     "bis_z": 4650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212977"
+    },
+    {
+     "name": "Seillängen 1 bis 11, Risse in gutem Fels, 9 und 10 überhängend 5.12a",
+     "von_z": 4650,
+     "bis_z": 5100,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212977"
+    },
+    {
+     "name": "Vier Seillängen über Camp 1",
+     "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212977"
+    },
+    {
+     "name": "Verschneidungssystem mit Eis und Mixed bis WI5+ M6+",
+     "von_z": 5450,
+     "bis_z": 5700,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212977"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212977",
+    "https://alpinist.com/?p=51835",
+    "https://alpinist.com/?p=49889"
+   ],
+   "offen": "Endet auf dem Nordostgrat bei etwa 5700 m, nicht am Hauptgipfel. Lage und Zwischenhöhen geschätzt.",
+   "gesucht": [
+    "\"Sal con Cebolla\" Kyzyl Asker 2014 Ecuadorian route 1100m description",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201212977 (Sal con Cebolla)",
+    "Seite geöffnet https://alpinist.com/?p=49889 (Sal con Cebolla)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KYZYL_ASKER_NORDGRAT_GLADWIN_STEWART",
+   "name": "Nordgrat zum Nordgipfel (Gladwin und Stewart)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": "Dave Gladwin, Tom Stewart, 24. bis 26. August",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED2/3, UIAA VI, WI3/4, M6+/7, 2000 m Kletterlänge, 1400 Höhenmeter",
+   "grad_uiaa": "VI, Eis WI4, Mixed M7",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": "M7",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscherlager unter dem Nordgrat",
+     "lat": 41.06944,
+     "lon": 77.34139,
+     "z": 4120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung zu den offenen Rinnen",
+     "lat": 41.05417,
+     "lon": 77.34111,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Grat",
+     "lat": 41.04944,
+     "lon": 77.34111,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Granitaufschwung mit dünnem Riss",
+     "lat": 41.04278,
+     "lon": 77.34083,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel (Sculptura Chokursu)",
+     "lat": 41.03389,
+     "lon": 77.33694,
+     "z": 5500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Etwa 350 m Schnee und Eis 50 Grad",
+     "von_z": 4120,
+     "bis_z": 4280,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kokshaal-too-peak-4863m-north-ridge-unnamed-trezubet-summit-north-ridge-pik-5046m-south-ridge-pik-ca-4800m-sarahs-daddy-kyzyl-asker-north-summit-ca/"
+    },
+    {
+     "name": "Querung nach rechts zu offenen Rinnen (350 m)",
+     "von_z": 4280,
+     "bis_z": 4500,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kokshaal-too-peak-4863m-north-ridge-unnamed-trezubet-summit-north-ridge-pik-5046m-south-ridge-pik-ca-4800m-sarahs-daddy-kyzyl-asker-north-summit-ca/"
+    },
+    {
+     "name": "Rinnen 150 m bei 55 Grad zur Scharte",
+     "von_z": 4500,
+     "bis_z": 4650,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kokshaal-too-peak-4863m-north-ridge-unnamed-trezubet-summit-north-ridge-pik-5046m-south-ridge-pik-ca-4800m-sarahs-daddy-kyzyl-asker-north-summit-ca/"
+    },
+    {
+     "name": "Mindestens 20 Seillängen am Grat, UIAA VI, WI3/4, M6+/7, Schlüssel ein 10 m hoher dünner Riss",
+     "von_z": 4650,
+     "bis_z": 5500,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kokshaal-too-peak-4863m-north-ridge-unnamed-trezubet-summit-north-ridge-pik-5046m-south-ridge-pik-ca-4800m-sarahs-daddy-kyzyl-asker-north-summit-ca/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kokshaal-too-peak-4863m-north-ridge-unnamed-trezubet-summit-north-ridge-pik-5046m-south-ridge-pik-ca-4800m-sarahs-daddy-kyzyl-asker-north-summit-ca/",
+    "https://publications.americanalpineclub.org/articles/12201024000"
+   ],
+   "offen": "Endet am Nordgipfel (etwa 5500 m). Der Bericht im American Alpine Journal 2010 nennt kein Jahr; 2009 ist aus dem Erscheinungsjahr geschlossen. Abstieg der Erstbegeher: etwa 25 Abalakov-Abseiler über die Westwand.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kokshaal-too-peak-4863m-north-ridge-unnamed-trezubet-summit-north-ridge-pik-5046m-south-ridge-pik-ca-4800m-sarahs-daddy-kyzyl-asker-north-summit-ca/ (Gladwin-Stewart-Grat)",
+    "Kyzyl Asker second ascent 2004 Pete Benson Matt Halls route north face East col grade description",
+    "Odintsov Ruchkin Mikhailov 2007 Kizil Asker southeast face route description 6B pitches Window Col"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KYZYL_ASKER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Sattel und Nordflanke",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "wie 2004",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "eine Seillänge schottisch VI",
+   "grad_uiaa": "V, Eis WI4",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Becken südlich unter der Rinne",
+     "lat": 41.02611,
+     "lon": 77.35333,
+     "z": 4640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Sattel",
+     "lat": 41.03194,
+     "lon": 77.35194,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Pik Panfilowskoi Diwisii",
+     "lat": 41.03306,
+     "lon": 77.34278,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung in die Nordflanke über den Seracs",
+     "lat": 41.03139,
+     "lon": 77.34028,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordflanke",
+     "lat": 41.02917,
+     "lon": 77.33639,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kyzyl Asker",
+     "lat": 41.02806,
+     "lon": 77.33528,
+     "z": 5842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und untere Rinne von Süden",
+     "von_z": 4640,
+     "bis_z": 4920,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/mef-04-15.pdf"
+    },
+    {
+     "name": "Rinne zum Sattel, eine Seillänge schottisch VI",
+     "von_z": 4920,
+     "bis_z": 5230,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/west-kokshaal-tau/"
+    },
+    {
+     "name": "Querung oberhalb der Seracs in die Nordflanke",
+     "von_z": 5230,
+     "bis_z": 5380,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/west-kokshaal-tau/"
+    },
+    {
+     "name": "Nordflanke, leichteres Gelände (im Abstieg großteils mit Ski)",
+     "von_z": 5380,
+     "bis_z": 5650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/west-kokshaal-tau/"
+    },
+    {
+     "name": "Gipfelaufbau mit steilem Eis und Fels",
+     "von_z": 5650,
+     "bis_z": 5842,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/mef-04-15.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/mef-04-15.pdf",
+    "https://alpinist.com/climbing-notes/west-kokshaal-tau/"
+   ],
+   "offen": "Leichteste bekannte Linie, gleich wie 2004.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/climbing-notes/west-kokshaal-tau/ (leichtester Weg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KYZYL_ASKER_2004_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KYZYL_ASKER_ABSTIEG",
+   "name": "Abstieg von 1985 über die Nordseite",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "erstbegeher": "Mannschaft Walijew",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Laut Bericht ohne technische Schwierigkeiten",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem nördlichen Eisabbruch",
+     "lat": 41.04556,
+     "lon": 77.3275,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Eisabsatz",
+     "lat": 41.04083,
+     "lon": 77.33306,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der nördlichen Schulter",
+     "lat": 41.035,
+     "lon": 77.33583,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf dem Nordhang",
+     "lat": 41.02972,
+     "lon": 77.33528,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kyzyl Asker",
+     "lat": 41.02806,
+     "lon": 77.33528,
+     "z": 5842,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneefeld auf den Gletscher",
+     "von_z": 4500,
+     "bis_z": 4900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779465"
+    },
+    {
+     "name": "Eishang etwa anderthalb Seillängen und Eisabsatz",
+     "von_z": 4900,
+     "bis_z": 5250,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779465"
+    },
+    {
+     "name": "Entlang des Eisbruchs unter der Nordschulter",
+     "von_z": 5250,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779465"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 5600,
+     "bis_z": 5842,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779465"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64779465"
+   ],
+   "offen": "Beschreibung des Abstiegs aus dem Bericht, Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64779465 (Abstieg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
