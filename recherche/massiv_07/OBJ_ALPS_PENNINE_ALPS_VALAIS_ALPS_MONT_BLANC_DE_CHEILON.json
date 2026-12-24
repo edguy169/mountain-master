@@ -211,10 +211,10 @@
    "name": "Ostgrat (Überschreitung vom Col de la Serpentine)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1887,
+   "erstbegeher": "Arthur Macnamara, Jean Maître und Harold Ward Topham am 7. September 1887",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ZS, III (SummitPost)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -329,26 +329,29 @@
     "https://summitpost.org/mountain/150218",
     "https://www.summitpost.org/show/mountain_link.pl/mountain_id/34",
     "https://summitpost.org/mont-blanc-de-cheilon/climbers-log/150218",
-    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/feedback/route-description/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/feedback/route-description/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803",
+    "https://whympr.com/fr/summit/18811-mont-blanc-de-cheilon-valais-w-alpes-pennines-w-suisse"
    ],
-   "offen": "Ostgrat als Überschreitung vom Col de la Serpentine (SummitPost: ZS, UIAA III, 330 Höhenmeter, 4 bis 4,5 h von der Dixhütte; SAC listet den Anstieg auch von der Cabane des Vignettes und von der Cabane de Chanrion; Logbuch 2018: der Schneerücken des Ostgrats schwindet, ein Felsband im unteren Teil muss heute überklettert werden). Wer den Ostgrat zuerst begangen hat, steht in keiner gelesenen Quelle, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1895 mit anderem Namen). Die Höhe des Col de la Serpentine ist als 3870 m minus der 330 Höhenmeter des Grats mit 3540 m abgeleitet, nicht belegt. Lage von Col und Gletscher geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Ostgrat als Überschreitung vom Col de la Serpentine (SummitPost: ZS, UIAA III, 330 Höhenmeter, 4 bis 4,5 h von der Dixhütte; SAC listet den Anstieg auch von der Cabane des Vignettes und von der Cabane de Chanrion; Logbuch 2018: der Schneerücken des Ostgrats schwindet, ein Felsband im unteren Teil muss heute überklettert werden). Die Höhe des Col de la Serpentine ist als 3870 m minus der 330 Höhenmeter des Grats mit 3540 m abgeleitet, nicht belegt. Lage von Col und Gletscher geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Erste Besteigung über den Ostgrat am 7. September 1887.",
    "gesucht": [
     "Mont Blanc de Cheilon 3870 voie normale arête ouest Dix cabane première ascension 1865 face nord arête est",
     "refuges.info Cabane des Dix 2928 coordonnées Lon Lat",
     "Abruf https://summitpost.org/mountain/150218",
-    "Abruf https://summitpost.org/mont-blanc-de-cheilon/climbers-log/150218"
+    "Abruf https://summitpost.org/mont-blanc-de-cheilon/climbers-log/150218",
+    "Mont Blanc de Cheilon face nord première ascension année arête est col de la Serpentine historique"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_MONT_BLANC_DE_CHEILON_NORTH_FACE",
    "name": "Nordwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1938,
+   "erstbegeher": "zwei deutsche Bergsteiger (Namen nicht gelesen), September 1938",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "SS, V, Eis bis 57 Grad (SummitPost)",
    "grad_uiaa": "V",
    "wert_fels": 5,
@@ -438,16 +441,19 @@
    "stufe": "C",
    "quellen": [
     "https://summitpost.org/mountain/150218",
-    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/34"
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/34",
+    "https://www.sac-cas.ch/de/die-alpen/la-paroi-nord-du-mont-blanc-de-cheilon-6936/"
    ],
-   "offen": "Nordwand (SummitPost: SS, UIAA V, Eis und Schnee bis 57 Grad, Wand 670 m, 942 m gesamt, 6 bis 8 h; in den letzten 30 Jahren habe sie sich durch Wärme und Trockenheit stark verändert, der obere Teil sei bei wenig Schnee wegen losen Felsens schwierig, viele neuere Routen verlassen die Wand auf den Graten). Begeher und Jahr der Erstbegehung stehen in keiner gelesenen Quelle, deshalb leer (die Platzhalterliste nennt 1915 mit anderem Namen). Der Wandfuß (3200 m) ist aus der Wandhöhe von 670 m unter dem Gipfel abgeleitet, Wandmitte und Lage sind geschätzt, die Linie ist nur eine Skizze der Wand. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Nordwand (SummitPost: SS, UIAA V, Eis und Schnee bis 57 Grad, Wand 670 m, 942 m gesamt, 6 bis 8 h; in den letzten 30 Jahren habe sie sich durch Wärme und Trockenheit stark verändert, der obere Teil sei bei wenig Schnee wegen losen Felsens schwierig, viele neuere Routen verlassen die Wand auf den Graten). Der Wandfuß (3200 m) ist aus der Wandhöhe von 670 m unter dem Gipfel abgeleitet, Wandmitte und Lage sind geschätzt, die Linie ist nur eine Skizze der Wand. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Ein Aufsatz in Die Alpen von 1955 nennt die erste Durchsteigung der Nordwand im September 1938 durch zwei deutsche Bergsteiger.",
    "gesucht": [
     "Mont Blanc de Cheilon 3870 voie normale arête ouest Dix cabane première ascension 1865 face nord arête est",
     "refuges.info Cabane des Dix 2928 coordonnées Lon Lat",
     "Abruf https://summitpost.org/mountain/150218",
-    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/34"
+    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/34",
+    "Mont Blanc de Cheilon face nord première ascension année arête est col de la Serpentine historique"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MONT_BLANC_DE_CHEILON_ARETE_GALLET",

@@ -91,7 +91,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [x] Grand Cornier, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_CORNIER.json`
   - Nordwestgrat (Normalweg) von der Cabane de Moiry (`ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE`)
   - Südwestgrat vom Biwak am Col de la Dent Blanche (`ROUTE_GRAND_CORNIER_SOUTHWEST_RIDGE`)
-- [ ] Mont Blanc de Cheilon, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_BLANC_DE_CHEILON.json`
+- [x] Mont Blanc de Cheilon, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_BLANC_DE_CHEILON.json`
   - Ostgrat (Überschreitung vom Col de la Serpentine) (`ROUTE_MONT_BLANC_DE_CHEILON_EAST_RIDGE`)
   - Nordwand (`ROUTE_MONT_BLANC_DE_CHEILON_NORTH_FACE`)
 - [ ] Rimpfischhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_RIMPFISCHHORN.json`
