@@ -1438,7 +1438,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 234.1 Southern Patagonian Icefield, Cerro Mayo (1 Ziele, 2 Einträge)
 
-- [ ] Cerro Mayo (2380 m), 2, `recherche/massiv_187/OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MAYO.json`
+- [x] Cerro Mayo (2380 m), 2, `recherche/massiv_187/OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MAYO.json`
 
 ### Stück 232.1 Southern Patagonian Icefield, Cerro Murallón (3 Ziele, 8 Einträge)
 
