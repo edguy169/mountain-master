@@ -22,7 +22,7 @@
  "baumgrenze": 1100,
  "schneegrenze": 1900,
  "kachel_km": 10,
- "kachel_rand_km": 2,
+ "kachel_rand_km": 1.5,
  "gestein": {
   "standard": "Granit",
   "fest": 0,
@@ -6780,5 +6780,7 @@
    },
    "grund": "Die Eisflanke ist rund 45 Grad steil und keine senkrechte Abseilstelle. Sie zählt als Firnhang zum Absteigen"
   }
- ]
+ ],
+ "einheit_gruppe_km": 2.6,
+ "einheit_nah_km": 0.9
 }

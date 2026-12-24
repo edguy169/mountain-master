@@ -17,14 +17,34 @@ def einheiten(nr,prom=250,klein=30.,gross=110.):
         if st[R,C]:n+=1;M[R,C]=n
     W=watershed(-zs,M,mask=st);fl=lambda:np.bincount(W.ravel(),minlength=n+1)*rg*rg/1e6
     # Einheit mit den recherchierten Bergen: alles, wo ein Wegpunkt oder Ort der Recherche liegt, ist eine Einheit
-    T=Transformer.from_crs(4326,K['epsg'],always_xy=True);pk=[]
+    T=Transformer.from_crs(4326,K['epsg'],always_xy=True);pk=[];pk_alt=[]
     for f in sorted(glob.glob(os.path.join(H,'..','..','..','recherche','massiv_%02d'%int(nr),'*.json'))):
         D=json.load(open(f,encoding='utf8'));pk+=[(o['lat'],o['lon']) for o in D.get('orte',[])]+[(p['lat'],p['lon']) for r in D.get('routen',[]) for p in r.get('wegpunkte',[])]
+        nah=K.get('einheit_nah_km')      # nur was so nah am Gipfel liegt, muss in dieselbe Einheit. Sonst wird sie mit allen Zustiegen zu groß für den Speicher, Routen über zwei Einheiten verbindet zusammen()
+        if nah:pk=[q for q in pk if q[0]!=None and ((q[0]-D['lat'])**2+((q[1]-D['lon'])*math.cos(math.radians(D['lat'])))**2)**.5*111.2<=nah or q in pk_alt];pk_alt=list(pk)
     fest=set()
     for la,lo in pk:
         x,y=T.transform(lo,la);r,c=int((y1-y)/rg),int((x-x0)/rg)
         if 0<=r<z.shape[0] and 0<=c<z.shape[1] and W[r,c]>0:fest.add(int(W[r,c]))
     if fest:
+        if K.get('einheit_gruppe_km'):      # weit auseinander liegende Berge bekommen eigene Einheiten: Gipfel bis zu diesem Abstand gehören zusammen
+            gi=[(la,lo) for la,lo in ((g_['lat'],g_['lon']) for g_ in K['gipfel'])];gr=list(range(len(gi)));ab=lambda a,b:((a[0]-b[0])**2+((a[1]-b[1])*math.cos(math.radians(a[0])))**2)**.5*111.2
+            for i_ in range(len(gi)):
+                for j_ in range(i_):
+                    if ab(gi[i_],gi[j_])<=K['einheit_gruppe_km']:a_,b_=gr[i_],gr[j_];gr=[b_ if g_==a_ else g_ for g_ in gr]
+            zu={}
+            for la,lo in pk:
+                x,y=T.transform(lo,la);r,c=int((y1-y)/rg),int((x-x0)/rg)
+                if 0<=r<z.shape[0] and 0<=c<z.shape[1] and W[r,c]>0:q=gr[min(range(len(gi)),key=lambda n_:ab(gi[n_],(la,lo)))];zu.setdefault(q,{}).setdefault(int(W[r,c]),0);zu[q][int(W[r,c])]+=1
+            wem={}
+            for q,d_ in zu.items():
+                for w_,n_ in d_.items():
+                    if n_>wem.get(w_,(0,0))[0]:wem[w_]=(n_,q)
+            groesste=max(zu,key=lambda q:sum(zu[q].values()));print('Gruppen von Bergen',len(set(gr)),{q:len(d_) for q,d_ in zu.items()},flush=True)
+            for q in set(v[1] for v in wem.values()):
+                m_=[w_ for w_,v in wem.items() if v[1]==q]
+                for w_ in m_:W[W==w_]=min(m_)
+            fest={min(w_ for w_,v in wem.items() if v[1]==groesste)}
         e=min(fest)
         for q in fest:W[W==q]=e
     def grenzen():
