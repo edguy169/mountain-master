@@ -15,6 +15,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 229.1 Pico de Orizaba | 113 km² | 17.086 | 7, 2 | 5,9 | ja, ja | keine Route falsch, beide Hütten 0,7 bis 0,8 km daneben |
 | 129.1 Nevado del Ruiz | 440 km² | 64.601 | 6, 4 | 21,1 | ja, ja | Valle de las Tumbas 1,6 km, Gletscherrand am Tolima 300 Höhenmeter, Tolima in der Kartenliste 1 km daneben |
 | 230.1 Nevado de Toluca | 124 km² | 14.953 | 7, 2 | 5,6 | ja, ja | Gipfel in der Kartenliste 1,5 km daneben (stand im Krater), berichtigt |
+| 231.1 La Malinche | 230 km² | 25.287 | 5, 2 | 7,4 | ja, ja | keine |
 
 ## Annahmen je Karte
 
@@ -29,6 +30,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 - **229.1 Pico de Orizaba.** Gletscher 0,8 km². Linien vom Programm gelegt. Baumgrenze 4.000 m und Schneegrenze 5.000 m geschätzt.
 - **129.1 Nevado del Ruiz.** Das Eis am Ruiz liegt unter Asche und ist im Satellitenbild nicht zu erkennen, deshalb ist dort das Eis aus dem Archiv über 5.040 m eingetragen (rund 7,6 km²). Auf diesem Eis rechnet das Programm keine Spalten.
 - **230.1 Nevado de Toluca.** Baumgrenze 4.000 m und Wiese bis 4.400 m geschätzt. Beide Kraterseen sind drin, kein Gletscher.
+- **231.1 La Malinche.** Baumgrenze 4.000 m und Wiese bis 4.300 m geschätzt. Größer als in der Liste, weil die fünf Wege in Dörfern rund um den Berg beginnen.
 
 ## Hängt
 
