@@ -55,7 +55,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [x] Wildhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WILDHORN.json`
   - Normalweg von Süden ab Cabane des Audannes (Col des Eaux Froides und Glacier de Téné) (`ROUTE_WILDHORN_NORMAL_ROUTE_FROM_CABANE_DES_AUDANNES`)
   - Von der Geltenhütte über den Col du Brochet und den Südgrat (`MM_NEU_WILDHORN_GELTENHUETTE_COL_DU_BROCHET`)
-- [ ] Wildstrubel, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WILDSTRUBEL.json`
+- [x] Wildstrubel, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WILDSTRUBEL.json`
   - Von der Lämmerenhütte über den Wildstrubelgletscher zum Westgipfel (`ROUTE_WILDSTRUBEL_NORMAL_ROUTE_FROM_L_MMERENH_TTE`)
   - Überschreitung von der Engstligenalp über den Strubelgletscher und das Strubeljoch zum Westgipfel (Abstieg nach Lenk) (`ROUTE_WILDSTRUBEL_WILDSTRUBEL_TRAVERSE_FROM_ENGSTLIGENALP_TO_LENK`)
   - Von der Wildstrubelhütte über den Gletscher der Plaine Morte und den Südwestgrat (`MM_NEU_WILDSTRUBEL_PLAINE_MORTE_SUEDWESTGRAT`)

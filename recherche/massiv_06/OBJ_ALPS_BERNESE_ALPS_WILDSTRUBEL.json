@@ -101,8 +101,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "leichte Gletschertour, Felsstellen UIAA II (SummitPost), Mittelgipfel in etwa 2,5 Stunden (Bergwelten, Skitour)",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -219,17 +219,20 @@
     "https://en.wikipedia.org/wiki/Wildstrubel",
     "https://www.valais.ch/en/activities/natural-sites/glaciers/wildstrubel-glacier",
     "https://www.refuges.info/point/3168/gite-d-etape/lammerenhtte/en/geo:46.4001,7.57447",
-    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000145"
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2147000145",
+    "https://de.wikipedia.org/wiki/Wildstrubel",
+    "https://de.wikipedia.org/wiki/L%C3%A4mmerenh%C3%BCtte"
    ],
-   "offen": "Jahr und Erstbegeher dieser Linie fanden mehrere Suchen nicht. Wikipedia nennt als Erstbesteigung wahrscheinlich den Sommer 1855 durch Jakob Tritten und Dr. M. Schmid (Lenkerstrubel), 1856 Edmund von Fellenberg und Jakob Tritten, 1857 Thomas W. Hinchcliff, Bradshaw Smith und Zacharie Cachat (Gipfel nicht genannt). Die Besteigung von 1855 begann vermutlich in Lenk (Hinchcliff schreibt über den Gasthof in Lenk), eine Hütte am Wildstrubelgletscher gab es damals nicht, daher steht kein Jahr in dieser Route. Der Weg stammt aus der Überschreitungsbeschreibung bei SummitPost (Gletschereinstieg bei 2600 m, Mittelmoräne, Fuß des Pfeilers unter Punkt 3172, weite Hänge östlich des Grats, einige Spalten) und dem Skiweg bei Bergwelten (flach nach Westen, Kar zwischen Punkt 2707 und Lämmerenhorn 2806 m, nach Nordwesten in den Kessel des Gletschers). Höhen des Pfeilerfußes (2950 m) und der Hänge (3150 m) sowie alle Lagen und Neigungen sind aus dem Höhengitter geschätzt, das Gletscherende liegt bei 2550 m (Wallis Tourismus). Der Grad ist nirgends genannt, II steht für die Felsstellen. Wikipedia nennt den Gletscher deutlich stärker zerklüftet als den der Plaine Morte. Hüttenhöhe 2507 m (SAC, SummitPost), 2502 m (Bergwelten, refuges.info). Abstieg über die Aufstiegslinie oder über die Nordseite (Bergwelten). vor_1963 ist offen.",
+   "offen": "Jahr und Erstbegeher dieser Linie fanden mehrere Suchen nicht. Wikipedia nennt als Erstbesteigung wahrscheinlich den Sommer 1855 durch Jakob Tritten und Dr. M. Schmid (Lenkerstrubel), 1856 Edmund von Fellenberg und Jakob Tritten, 1857 Thomas W. Hinchcliff, Bradshaw Smith und Zacharie Cachat (Gipfel nicht genannt). Die Besteigung von 1855 begann vermutlich in Lenk (Hinchcliff schreibt über den Gasthof in Lenk), eine Hütte am Wildstrubelgletscher gab es damals nicht, daher steht kein Jahr in dieser Route. Der Weg stammt aus der Überschreitungsbeschreibung bei SummitPost (Gletschereinstieg bei 2600 m, Mittelmoräne, Fuß des Pfeilers unter Punkt 3172, weite Hänge östlich des Grats, einige Spalten) und dem Skiweg bei Bergwelten (flach nach Westen, Kar zwischen Punkt 2707 und Lämmerenhorn 2806 m, nach Nordwesten in den Kessel des Gletschers). Höhen des Pfeilerfußes (2950 m) und der Hänge (3150 m) sowie alle Lagen und Neigungen sind aus dem Höhengitter geschätzt, das Gletscherende liegt bei 2550 m (Wallis Tourismus). Der Grad ist nirgends genannt, II steht für die Felsstellen. Wikipedia nennt den Gletscher deutlich stärker zerklüftet als den der Plaine Morte. Hüttenhöhe 2507 m (SAC, SummitPost), 2502 m (Bergwelten, refuges.info). Abstieg über die Aufstiegslinie oder über die Nordseite (Bergwelten). Nachtrag 1963. vor_1963 true, weil dies laut deutscher Wikipedia der Normalweg ist (Gemmi, Lämmeren, Wildstrubelgletscher) und die Lämmerenhütte seit 1950 offen ist. Jahr und Begeher bleiben offen.",
    "gesucht": [
     "Wildstrubel Normalroute Lämmerenhütte Wildstrubelgletscher Erstbesteigung SAC Routenportal",
     "Wildstrubel Mittelgipfel von der Lämmerenhütte Wildstrubelgletscher Normalroute Erstbesteigung 1855 SAC Alpinismus",
     "SAC Routenportal Wildstrubel Lenkerstrubel 3244 m Hochtour Lämmerenhütte Wildstrubelgletscher Normalroute PD",
     "Abruf https://www.summitpost.org/traverse-from-l-mmerenhut/156660",
-    "Abruf https://en.wikipedia.org/wiki/Wildstrubel"
+    "Abruf https://en.wikipedia.org/wiki/Wildstrubel",
+    "Lämmerenhütte SAC Geschichte erbaut 1929 Wildstrubel Normalroute über den Wildstrubelgletscher seit"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "ROUTE_WILDSTRUBEL_WILDSTRUBEL_TRAVERSE_FROM_ENGSTLIGENALP_TO_LENK",
@@ -238,8 +241,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "leichte Gletschertour, Felsstellen UIAA II (SummitPost), 5 bis 8 Stunden von Hütte zu Hütte, Nord nach Süd anstrengender",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -372,17 +375,19 @@
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildstrubel-lenkerstrubel-2218/alpinism/from-west-over-the-glacier-de-la-plaine-morte-45",
     "https://en.wikipedia.org/wiki/Wildstrubel",
     "https://data.geo.admin.ch/ch.bafu.bundesinventare-auen/objectsheets/2017revision/nr1352.pdf",
-    "https://www.bergwelten.com/h/fluhseehuette"
+    "https://www.bergwelten.com/h/fluhseehuette",
+    "https://www.sac-wildstrubel.ch/cmsfiles/50_jahre_sektion_wildstrubel.pdf"
    ],
-   "offen": "Jahr und Erstbegeher der Überschreitung fanden mehrere Suchen nicht, die Angabe der alten Liste war gewürfelt. Beschrieben ist bei SummitPost die Richtung Lämmerenhütte nach Engstligenalp (Westgipfel, Mittelgipfel, Strubeljoch 3092 m, Frühstücksplatz 2860 m, Strubelgletscher, Moräne, Engstligenalp), Süd nach Nord. Hier ist der Weg in umgekehrter Richtung bis zum Westgipfel gelegt, die SummitPost-Seite nennt Nord nach Süd anstrengender. Punkt 2150 am Gletscherrand stammt aus einer Skitourbeschreibung (Lenk-Simmental), Engstligenalp 1954 m (SummitPost) und die Koordinate aus dem Auenblatt des Bundes. Die Lagen von Frühstücksplatz und Strubeljoch sind aus dem Höhengitter geschätzt. Der Abschnitt zwischen Mittelgipfel und Westgipfel enthält einen kurzen, in der Höhe unbekannten Abstieg zum Sattel (runter, nicht eigens gerechnet). Der Weg nach Lenk ist nicht beschrieben: Der SAC nennt am Westgipfel einen deutlich sichtbaren Weg von Lenk, der bei etwa 3000 m anschließt, und empfiehlt einen Abstieg nach Nordwesten nach Lenk, Wikipedia nennt die Lenker Seite die einzige gletscherfreie Route. Die Fluhseehütte-Seite bei Bergwelten nennt eine Überschreitung Engstligenalp bis Lenk mit 3,5 Stunden, ohne Beschreibung und vermutlich ohne den Gipfel, sie ist hier nicht verwendet. Dieser Teil ist nicht in der Route. vor_1963 ist offen.",
+   "offen": "Jahr und Erstbegeher der Überschreitung fanden mehrere Suchen nicht, die Angabe der alten Liste war gewürfelt. Beschrieben ist bei SummitPost die Richtung Lämmerenhütte nach Engstligenalp (Westgipfel, Mittelgipfel, Strubeljoch 3092 m, Frühstücksplatz 2860 m, Strubelgletscher, Moräne, Engstligenalp), Süd nach Nord. Hier ist der Weg in umgekehrter Richtung bis zum Westgipfel gelegt, die SummitPost-Seite nennt Nord nach Süd anstrengender. Punkt 2150 am Gletscherrand stammt aus einer Skitourbeschreibung (Lenk-Simmental), Engstligenalp 1954 m (SummitPost) und die Koordinate aus dem Auenblatt des Bundes. Die Lagen von Frühstücksplatz und Strubeljoch sind aus dem Höhengitter geschätzt. Der Abschnitt zwischen Mittelgipfel und Westgipfel enthält einen kurzen, in der Höhe unbekannten Abstieg zum Sattel (runter, nicht eigens gerechnet). Der Weg nach Lenk ist nicht beschrieben: Der SAC nennt am Westgipfel einen deutlich sichtbaren Weg von Lenk, der bei etwa 3000 m anschließt, und empfiehlt einen Abstieg nach Nordwesten nach Lenk, Wikipedia nennt die Lenker Seite die einzige gletscherfreie Route. Die Fluhseehütte-Seite bei Bergwelten nennt eine Überschreitung Engstligenalp bis Lenk mit 3,5 Stunden, ohne Beschreibung und vermutlich ohne den Gipfel, sie ist hier nicht verwendet. Dieser Teil ist nicht in der Route. Nachtrag 1963. vor_1963 true, weil die Festschrift der SAC Sektion Wildstrubel schreibt, die Gipfel und Grate rund um das Engstligtal seien meist lange vor 1919 begangen worden, und der übliche Aufstieg von dort seit 1884 bekannt ist. Das ist ein Schluss für diese Linie, Jahr und Begeher bleiben offen.",
    "gesucht": [
     "Wildstrubel Überschreitung Engstligenalp Lenk Strubeljoch Wildstrubelhütte Rohrbachhaus Westgipfel Route",
     "SAC Routenportal Wildstrubel Lenkerstrubel 3244 m Hochtour Lämmerenhütte Wildstrubelgletscher Normalroute PD",
     "Abruf https://www.summitpost.org/traverse-from-l-mmerenhut/156660",
     "Abruf https://en.wikipedia.org/wiki/Wildstrubel",
-    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildstrubel-lenkerstrubel-2218/alpinism/from-west-over-the-glacier-de-la-plaine-morte-45"
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildstrubel-lenkerstrubel-2218/alpinism/from-west-over-the-glacier-de-la-plaine-morte-45",
+    "Wildstrubel Erstbesteigung Lenkerstrubel 1855 Grossstrubel 1858 Lämmerenhütte Route erstmals Geschichte Wildstrubel Traversierung erste"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_WILDSTRUBEL_LEICHTESTER_WEG",
@@ -707,8 +712,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "F (SAC), 2,5 bis 3 Stunden, 630 m Aufstieg",
    "grad_uiaa": "I bis II",
    "wert_fels": 2,
@@ -846,16 +851,19 @@
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildstrubel-lenkerstrubel-2218/alpinism/from-west-over-the-glacier-de-la-plaine-morte-45",
     "https://en.wikipedia.org/wiki/Wildstrubel",
     "https://www.bergwelten.com/t/s/35231",
-    "https://www.refuges.info/point/2980/refuge-garde/wildstrubelhtte/en/geo:46.38302,7.46767"
+    "https://www.refuges.info/point/2980/refuge-garde/wildstrubelhtte/en/geo:46.38302,7.46767",
+    "https://www.sac-cas.ch/de/die-alpen/die-wildstrubelhuetten-11235/",
+    "https://de.wikipedia.org/wiki/Wildstrubelh%C3%BCtte"
    ],
-   "offen": "Jahr und Erstbegeher nennt die SAC-Seite nicht (Erstbesteigung dort nicht angegeben), Rang und frei bleiben leer. Der SAC nennt die Route eine leichte, kurze Wanderung über einen leichten Gletscher von der Wildstrubelhütte oder der Seilbahnstation Crans-Montana aus (2 bis 2,5 Stunden), Hütte 2791 m (Text) und 2788 m (Ausgangspunkt), Wisshorelücke 2851 m, Einstieg in den Südwestgrat etwa 2760 m, Punkt 2909, bei etwa 3000 m Anschluss an den Weg von Lenk. Wikipedia nennt als Kletterei etwa 500 m und Fels II. Hier gehört die Hütte der Spielliste (CAMP_1C_WILDSTRUBEL, 2793 m). Von der Hütte geht es über die Lücke erst runter zum Gletscherrand (etwa 90 m). Die Gletscherhöhe 2775 m am Fuß des Grats ist geschätzt, der SAC nennt den Gletscher praktisch flach. Lagen und Neigungen sind aus dem Höhengitter geschätzt. Abstieg über die Aufstiegslinie, der SAC empfiehlt außerdem den Abstieg nach Lenk (Nordwestseite). vor_1963 ist offen.",
+   "offen": "Jahr und Erstbegeher nennt die SAC-Seite nicht (Erstbesteigung dort nicht angegeben), Der SAC nennt die Route eine leichte, kurze Wanderung über einen leichten Gletscher von der Wildstrubelhütte oder der Seilbahnstation Crans-Montana aus (2 bis 2,5 Stunden), Hütte 2791 m (Text) und 2788 m (Ausgangspunkt), Wisshorelücke 2851 m, Einstieg in den Südwestgrat etwa 2760 m, Punkt 2909, bei etwa 3000 m Anschluss an den Weg von Lenk. Wikipedia nennt als Kletterei etwa 500 m und Fels II. Hier gehört die Hütte der Spielliste (CAMP_1C_WILDSTRUBEL, 2793 m). Von der Hütte geht es über die Lücke erst runter zum Gletscherrand (etwa 90 m). Die Gletscherhöhe 2775 m am Fuß des Grats ist geschätzt, der SAC nennt den Gletscher praktisch flach. Lagen und Neigungen sind aus dem Höhengitter geschätzt. Abstieg über die Aufstiegslinie, der SAC empfiehlt außerdem den Abstieg nach Lenk (Nordwestseite). Nachtrag 1963. vor_1963 true, weil seit 1902 und 1927 Hütten an diesem Weg stehen und er als leichter Anstieg über die Plaine Morte gilt (Die Alpen 1971). Jahr und Begeher bleiben offen.",
    "gesucht": [
     "SAC Routenportal Wildstrubel Lenkerstrubel 3244 m Hochtour Lämmerenhütte Wildstrubelgletscher Normalroute PD",
     "Wildstrubel Überschreitung Engstligenalp Lenk Strubeljoch Wildstrubelhütte Rohrbachhaus Westgipfel Route",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildstrubel-lenkerstrubel-2218/alpinism/from-west-over-the-glacier-de-la-plaine-morte-45",
-    "Abruf https://en.wikipedia.org/wiki/Wildstrubel"
+    "Abruf https://en.wikipedia.org/wiki/Wildstrubel",
+    "Wildstrubel Erstbesteigung Lenkerstrubel 1855 Grossstrubel 1858 Lämmerenhütte Route erstmals Geschichte Wildstrubel Traversierung erste"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_WILDSTRUBEL_NORDCOULOIR_FLUHSEE",
@@ -996,11 +1004,14 @@
     "https://www.mountain-forecast.com/huts-and-lodges/Fluhseehutte",
     "https://www.bergwelten.com/h/fluhseehuette"
    ],
-   "offen": "Jahr und Erstbegeher nennt die Bergwelten-Seite (Topoführer Berner Alpen von Silbernagel und Wullschleger) nicht, mehrere Suchen fanden sie nicht. Die Seite nennt den Gipfel je nach Stelle 3240, 3243 oder 3244 m, keine Länge und keine mittlere Neigung des Couloirs, nichts zum Gipfelgrat. Fluhseehütte 2045 m (refuges.info, Bergwelten) mit der Koordinate von refuges.info, Baujahr 1990 (mountain-forecast). Die Höhe des Couloirfußes (2650 m), der Mitte (3000 m) und der Beginn des Gipfelhangs (3150 m) sind aus dem Höhengitter geschätzt. Abstieg nach Osten über den Wildstrubelgletscher (Felsinsel nördlich umgehen, Seitenmoräne, Wegspuren um das Lämmerenhorn) zur Lämmerenhütte in 3 Stunden, Spaltengefahr (Bergwelten). vor_1963 ist offen.",
+   "offen": "Jahr und Erstbegeher nennt die Bergwelten-Seite (Topoführer Berner Alpen von Silbernagel und Wullschleger) nicht, mehrere Suchen fanden sie nicht. Die Seite nennt den Gipfel je nach Stelle 3240, 3243 oder 3244 m, keine Länge und keine mittlere Neigung des Couloirs, nichts zum Gipfelgrat. Fluhseehütte 2045 m (refuges.info, Bergwelten) mit der Koordinate von refuges.info, Baujahr 1990 (mountain-forecast). Die Höhe des Couloirfußes (2650 m), der Mitte (3000 m) und der Beginn des Gipfelhangs (3150 m) sind aus dem Höhengitter geschätzt. Abstieg nach Osten über den Wildstrubelgletscher (Felsinsel nördlich umgehen, Seitenmoräne, Wegspuren um das Lämmerenhorn) zur Lämmerenhütte in 3 Stunden, Spaltengefahr (Bergwelten). vor_1963 ist offen. Nachtrag 1963. vor_1963 bleibt offen. Keine gelesene Quelle sagt, wann das Nordcouloir zuerst begangen wurde. Die 1911 erstmals durchstiegene Strubel Nordwand wird nicht sicher als dieselbe Linie genannt.",
    "gesucht": [
     "SAC Routenportal Wildstrubel Lenkerstrubel 3244 m Hochtour Lämmerenhütte Wildstrubelgletscher Normalroute PD",
     "Fluhseehütte Lenk 2045 m refuges.info Koordinaten Flueseeli",
-    "Abruf https://www.bergwelten.com/t/b/35352"
+    "Abruf https://www.bergwelten.com/t/b/35352",
+    "Wildstrubel Nordwand Couloir Fluhseehütte Erstbegehung Jahr Wildstrubel von der Lenk Fluhsee Besteigung Geschichte Fellenberg 1856 Route",
+    "Fellenberg Tritten 1856 Wildstrubel Aufstieg von der Lenk Flueseeli Couloir Nordflanke Route der Erstbesteiger Nordcouloir erstmals",
+    "Wildstrubel Nordcouloir Erstbegehung Erstbefahrung Flueseehütte Couloir Westgipfel erstmals durchstiegen"
    ],
    "vor_1963": null
   }
