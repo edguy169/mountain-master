@@ -1193,10 +1193,17 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Passo del Fò",
+     "lat": 45.853,
+     "lon": 9.455,
+     "z": 1284,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Fuss der Val Negra",
-     "lat": 45.86,
-     "lon": 9.458,
-     "z": 1400,
+     "lat": 45.856,
+     "lon": 9.461,
+     "z": 1500,
      "genau": "geschätzt"
     },
     {
@@ -1216,26 +1223,42 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg Val Negra",
+     "name": "Weg zum Passo del Fò",
      "von_z": 1329,
-     "bis_z": 1400,
+     "bis_z": 1284,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 10,
      "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=649630"
+    },
+    {
+     "name": "Leichter Pfad im Graben zum Fuss der Schuttrinne",
+     "von_z": 1284,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://f.hikr.org/files/521096.pdf"
+     "quelle": "https://mono.gulliver.it/?p=649630"
     },
     {
-     "name": "Val Negra Rinne",
-     "von_z": 1400,
-     "bis_z": 1860,
-     "baustein": "Leichter Fels",
+     "name": "Nach und nach rechts in die Val Negra",
+     "von_z": 1500,
+     "bis_z": 1780,
+     "baustein": "Rinne",
      "fels": 1,
      "eis": 0,
      "steil_grad": 35,
@@ -1245,36 +1268,52 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://f.hikr.org/files/521096.pdf"
+     "quelle": "https://mono.gulliver.it/?p=437517"
     },
     {
-     "name": "Gipfelstück",
-     "von_z": 1860,
-     "bis_z": 1875,
-     "baustein": "Weg und Geröll",
+     "name": "Steiler Schlussteil zum Rifugio Azzoni",
+     "von_z": 1780,
+     "bis_z": 1860,
+     "baustein": "Rinne",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://f.hikr.org/files/521096.pdf"
+     "quelle": "https://mono.gulliver.it/?p=437517"
+    },
+    {
+     "name": "Gestufter Weg zum Gipfel",
+     "von_z": 1860,
+     "bis_z": 1875,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=437517"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://mono.gulliver.it/?p=437517",
+    "https://mono.gulliver.it/?p=649630",
     "https://f.hikr.org/files/521096.pdf",
     "https://www.mountlive.com/signori-il-resegone/"
    ],
    "gesucht": [
-    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
-    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
-    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+    "Canale di Val Negra Resegone salita Passo del Fò rifugio Azzoni"
    ],
-   "offen": "Leichte Rinne mit kurzer versicherter Stelle."
+   "offen": "Zuerst leicht runter zum Passo del Fò. Rinne zwischen Pizzo Daina und Torre di Valnegra. Höhen in der Rinne geschätzt."
   }
  ],
  "bemerkung_orte": "Lage geschätzt.",
