@@ -1,0 +1,1615 @@
+{
+ "ziel": "OBJ_ALPS_TOTES_GEBIRGE_GROSSER_PRIEL",
+ "name": "Großer Priel",
+ "hoehe": 2515,
+ "lat": 47.71694,
+ "lon": 14.06333,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel"
+  },
+  {
+   "was": "Unterbau",
+   "gestein": "Dolomit",
+   "fest": "brüchig",
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Großer Priel",
+   "lat": 47.71694,
+   "lon": 14.06333,
+   "z": 2515,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel"
+  },
+  {
+   "art": "huette",
+   "name": "Prielschutzhaus",
+   "lat": 47.7095,
+   "lon": 14.0878,
+   "z": 1420,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/klettern/grosser-priel-suedgrat/"
+  },
+  {
+   "art": "huette",
+   "name": "Welser Hütte",
+   "lat": 47.7205,
+   "lon": 14.047,
+   "z": 1726,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=344293"
+  },
+  {
+   "art": "huette",
+   "name": "Almtaler Haus",
+   "lat": 47.753,
+   "lon": 14.0226,
+   "z": 714,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=344293"
+  },
+  {
+   "art": "wandfuss",
+   "name": "Nordwand",
+   "lat": 47.7215,
+   "lon": 14.06,
+   "z": 2130,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/skitour/grosser-priel-nordwand/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_GROSSER_PRIEL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Brotfallscharte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1817,
+   "erstbegeher": "Sigmund Graf mit den Jägern Hans, Anton, Engelbert und Ferdinand Riedler",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "T3, Stellen mit Drahtseil (A/B)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Prielschutzhaus",
+     "lat": 47.7095,
+     "lon": 14.0878,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kühkar",
+     "lat": 47.713,
+     "lon": 14.0665,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brotfallscharte",
+     "lat": 47.7187,
+     "lon": 14.0655,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg ins Kühkar",
+     "von_z": 1420,
+     "bis_z": 2070,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/grosser-priel-from-hinterstoder/344299"
+    },
+    {
+     "name": "Versicherte Bänder zur Brotfallscharte",
+     "von_z": 2070,
+     "bis_z": 2300,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/grosser-priel-from-hinterstoder/344299"
+    },
+    {
+     "name": "Vorgipfel und schmaler Grat",
+     "von_z": 2300,
+     "bis_z": 2515,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/grosser-priel-from-hinterstoder/344299"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/grosser-priel-from-hinterstoder/344299",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel",
+    "https://www.summitpost.org/view_object.php?object_id=344293"
+   ],
+   "offen": "Gleich dem Normalweg.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau",
+   "gleich_wie": "ROUTE_GROER_PRIEL_BROTFALLSCHARTE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_GROER_PRIEL_BROTFALLSCHARTE_NORMAL_ROUTE",
+   "name": "Normalweg über die Brotfallscharte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1817,
+   "erstbegeher": "Sigmund Graf mit den Jägern Hans, Anton, Engelbert und Ferdinand Riedler",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "T3, Stellen mit Drahtseil (A/B)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Prielschutzhaus",
+     "lat": 47.7095,
+     "lon": 14.0878,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kühkar",
+     "lat": 47.713,
+     "lon": 14.0665,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brotfallscharte",
+     "lat": 47.7187,
+     "lon": 14.0655,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg ins Kühkar",
+     "von_z": 1420,
+     "bis_z": 2070,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/grosser-priel-from-hinterstoder/344299"
+    },
+    {
+     "name": "Versicherte Bänder zur Brotfallscharte",
+     "von_z": 2070,
+     "bis_z": 2300,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/grosser-priel-from-hinterstoder/344299"
+    },
+    {
+     "name": "Vorgipfel und schmaler Grat",
+     "von_z": 2300,
+     "bis_z": 2515,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/grosser-priel-from-hinterstoder/344299"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/grosser-priel-from-hinterstoder/344299",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel",
+    "https://www.summitpost.org/view_object.php?object_id=344293"
+   ],
+   "offen": "29. August 1817, erste belegte Besteigung. Dass sie genau diesem Weg folgte, ist nicht belegt. Punkte geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_GROSSER_PRIEL_ABSTIEG",
+   "name": "Abstieg über die Brotfallscharte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1817,
+   "erstbegeher": "Sigmund Graf mit den Jägern Hans, Anton, Engelbert und Ferdinand Riedler",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "T3, Stellen mit Drahtseil (A/B)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Prielschutzhaus",
+     "lat": 47.7095,
+     "lon": 14.0878,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kühkar",
+     "lat": 47.713,
+     "lon": 14.0665,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brotfallscharte",
+     "lat": 47.7187,
+     "lon": 14.0655,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg ins Kühkar",
+     "von_z": 1420,
+     "bis_z": 2070,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/grosser-priel-from-hinterstoder/344299"
+    },
+    {
+     "name": "Versicherte Bänder zur Brotfallscharte",
+     "von_z": 2070,
+     "bis_z": 2300,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/grosser-priel-from-hinterstoder/344299"
+    },
+    {
+     "name": "Vorgipfel und schmaler Grat",
+     "von_z": 2300,
+     "bis_z": 2515,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/grosser-priel-from-hinterstoder/344299"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/grosser-priel-from-hinterstoder/344299",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel",
+    "https://www.summitpost.org/view_object.php?object_id=344293"
+   ],
+   "offen": "Gleich dem Normalweg.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau",
+   "gleich_wie": "ROUTE_GROER_PRIEL_BROTFALLSCHARTE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_GROER_PRIEL_FLEISCHBANKSATTEL_ROUTE_FROM_WELSER_HUTTE",
+   "name": "Normalweg von der Welser Hütte über den Fleischbanksattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "markierter Steig",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Welser Hütte",
+     "lat": 47.7205,
+     "lon": 14.047,
+     "z": 1726,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fleischbanksattel",
+     "lat": 47.713,
+     "lon": 14.0478,
+     "z": 2123,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig zum Fleischbanksattel",
+     "von_z": 1726,
+     "bis_z": 2123,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel"
+    },
+    {
+     "name": "Westgrat und Gipfelhang",
+     "von_z": 2123,
+     "bis_z": 2515,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel",
+    "https://www.summitpost.org/view_object.php?object_id=344293"
+   ],
+   "offen": "Erstbegeher und Jahr nicht genannt. Verlauf geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_GROER_PRIEL_NORTHWEST_RIDGE",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1920,
+   "erstbegeher": "S. Huber, L. Aufreiter",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "3+",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Welser Hütte",
+     "lat": 47.7205,
+     "lon": 14.047,
+     "z": 1726,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratfuß",
+     "lat": 47.7208,
+     "lon": 14.051,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasband über den Türmen",
+     "lat": 47.7195,
+     "lon": 14.0535,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Richtung Fleischbanksattel",
+     "von_z": 1726,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosser-priel-nordwestgrat/"
+    },
+    {
+     "name": "Grat über drei Türme und Platte",
+     "von_z": 1800,
+     "bis_z": 2000,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosser-priel-nordwestgrat/"
+    },
+    {
+     "name": "Schrofen zum Gipfel",
+     "von_z": 2000,
+     "bis_z": 2515,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosser-priel-nordwestgrat/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/grosser-priel-nordwestgrat/",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel"
+   ],
+   "offen": "205 m Kletterei, steiler Riss links umgehbar. Punkte geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "ROUTE_GROER_PRIEL_SOUTH_RIDGE",
+   "name": "Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1898,
+   "erstbegeher": "V. Wessely, R. Damberger",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV+, A0 (frei 5-)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Prielschutzhaus",
+     "lat": 47.7095,
+     "lon": 14.0878,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südgrat",
+     "lat": 47.7148,
+     "lon": 14.0638,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Am Steilaufschwung",
+     "lat": 47.7158,
+     "lon": 14.062,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durchs Kühkar",
+     "von_z": 1420,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosser-priel-suedgrat/"
+    },
+    {
+     "name": "Rampe und Türme",
+     "von_z": 2250,
+     "bis_z": 2370,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosser-priel-suedgrat/"
+    },
+    {
+     "name": "Steilaufschwung, Grat und enger Kamin",
+     "von_z": 2370,
+     "bis_z": 2515,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosser-priel-suedgrat/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/grosser-priel-suedgrat/",
+    "https://www.summitpost.org/view_object.php?object_id=344293"
+   ],
+   "offen": "3. Juli 1898, 650 m Kletterlänge. Punkte geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "ROUTE_GROER_PRIEL_PRIEL_TRAVERSE_VIA_KLEINER_PRIEL_AND_NORTH_RIDGE",
+   "name": "Prielüberschreitung über Kleinen Priel und Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1904,
+   "erstbegeher": "O. Gruber, H. Schmid",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "II, kurz III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "ueberschreitung",
+   "wegpunkte": [
+    {
+     "name": "Hinterstoder",
+     "lat": 47.697,
+     "lon": 14.148,
+     "z": 596,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Priel",
+     "lat": 47.7311,
+     "lon": 14.0803,
+     "z": 2136,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arzlochscharte",
+     "lat": 47.727,
+     "lon": 14.066,
+     "z": 1985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg auf den Kleinen Priel",
+     "von_z": 596,
+     "bis_z": 2136,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/priel-ueberschreitung-kleiner-bis-grosser-priel/"
+    },
+    {
+     "name": "Grat über Schwarzkogel und Teufelsmauer, Abseilstellen",
+     "von_z": 2136,
+     "bis_z": 1985,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/priel-ueberschreitung-kleiner-bis-grosser-priel/"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 1985,
+     "bis_z": 2515,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/priel-ueberschreitung-kleiner-bis-grosser-priel/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/priel-ueberschreitung-kleiner-bis-grosser-priel/",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel"
+   ],
+   "offen": "Unterwegs geht es mehrmals rauf und runter, gezeichnet sind nur die Eckpunkte. Meist mit Biwak. Punkte geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "ROUTE_GROER_PRIEL_BERT_RINESCH_STEIG",
+   "name": "Bert-Rinesch-Klettersteig",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "erstbegeher": "Bert Rinesch und weitere (angelegt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klettersteig C/D",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Prielschutzhaus",
+     "lat": 47.7095,
+     "lon": 14.0878,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Südostsporn",
+     "lat": 47.7125,
+     "lon": 14.0725,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": 47.716,
+     "lon": 14.0655,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuß",
+     "von_z": 1420,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/klettersteige/topo/bert-rinesch-klettersteig"
+    },
+    {
+     "name": "Versicherte Wände, Leitern, Querungen",
+     "von_z": 1800,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/klettersteige/topo/bert-rinesch-klettersteig"
+    },
+    {
+     "name": "Langer Gipfelgrat mit Seil",
+     "von_z": 2350,
+     "bis_z": 2515,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/klettersteige/topo/bert-rinesch-klettersteig"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.via-ferrata.de/klettersteige/topo/bert-rinesch-klettersteig",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel"
+   ],
+   "offen": "1994 errichtet, seit 2019 im neuen Priel-Klettersteig aufgegangen. Punkte geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_GROSSER_PRIEL_KLETTERSTEIG",
+   "name": "Priel-Klettersteig",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2019,
+   "erstbegeher": "neu angelegt, Bergführer Helmut Steinmassl beteiligt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klettersteig C/D",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Prielschutzhaus",
+     "lat": 47.7095,
+     "lon": 14.0878,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südostsporn",
+     "lat": 47.7093,
+     "lon": 14.0725,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": 47.716,
+     "lon": 14.0655,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuß",
+     "von_z": 1420,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oberoesterreich.at/oesterreich-tour/detail/430008261/priel-klettersteig-auf-den-grossen-priel-c-d.html?type=2026"
+    },
+    {
+     "name": "Versicherter Sporn und Wände",
+     "von_z": 1700,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.oberoesterreich.at/oesterreich-tour/detail/430008261/priel-klettersteig-auf-den-grossen-priel-c-d.html?type=2026"
+    },
+    {
+     "name": "Gipfelgrat mit Seil",
+     "von_z": 2350,
+     "bis_z": 2515,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oberoesterreich.at/oesterreich-tour/detail/430008261/priel-klettersteig-auf-den-grossen-priel-c-d.html?type=2026"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oberoesterreich.at/oesterreich-tour/detail/430008261/priel-klettersteig-auf-den-grossen-priel-c-d.html?type=2026",
+    "https://www.via-ferrata.de/?p=15904"
+   ],
+   "offen": "Eröffnet am 20. Juni 2019, 2130 m Steiglänge, 900 Höhenmeter. Punkte geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_GROSSER_PRIEL_NORDGRAT",
+   "name": "Nordgrat von der Arzlochscharte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "3-",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Almtaler Haus",
+     "lat": 47.753,
+     "lon": 14.0226,
+     "z": 714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Welser Hütte",
+     "lat": 47.7205,
+     "lon": 14.047,
+     "z": 1726,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arzlochscharte",
+     "lat": 47.727,
+     "lon": 14.066,
+     "z": 1985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere grüne Schulter",
+     "lat": 47.7209,
+     "lon": 14.0645,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Welser Hütte",
+     "von_z": 714,
+     "bis_z": 1726,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosser-priel-nordgrat/"
+    },
+    {
+     "name": "Ins Kar zur Arzlochscharte",
+     "von_z": 1726,
+     "bis_z": 1985,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosser-priel-nordgrat/"
+    },
+    {
+     "name": "Rinne und rote Rampe",
+     "von_z": 1985,
+     "bis_z": 2150,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosser-priel-nordgrat/"
+    },
+    {
+     "name": "Grat mit Türmen zum Gipfel",
+     "von_z": 2150,
+     "bis_z": 2515,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/grosser-priel-nordgrat/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/grosser-priel-nordgrat/",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel"
+   ],
+   "offen": "745 m Kletterlänge. Die Einstiegsrinne ist laut Quelle abgebrochen. Jahr nicht genannt. Punkte geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_GROSSER_PRIEL_NORDWAND",
+   "name": "Nordwand (Firnanstieg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "steiler Schnee",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Welser Hütte",
+     "lat": 47.7205,
+     "lon": 14.047,
+     "z": 1726,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstiegstrichter",
+     "lat": 47.7206,
+     "lon": 14.06,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 47.719,
+     "lon": 14.061,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Einstieg",
+     "von_z": 1726,
+     "bis_z": 2130,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/skitour/grosser-priel-nordwand/"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2130,
+     "bis_z": 2320,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/skitour/grosser-priel-nordwand/"
+    },
+    {
+     "name": "Ausstieg westlich des Gipfels",
+     "von_z": 2320,
+     "bis_z": 2515,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/skitour/grosser-priel-nordwand/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/skitour/grosser-priel-nordwand/",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel"
+   ],
+   "offen": "Frühjahrsanstieg und Skiabfahrt. Erstbegeher und Jahr nicht gefunden. Neigung und Punkte geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_GROSSER_PRIEL_WESTWAND",
+   "name": "Westwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Welser Hütte",
+     "lat": 47.7205,
+     "lon": 14.047,
+     "z": 1726,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fleischbanksattel",
+     "lat": 47.713,
+     "lon": 14.0478,
+     "z": 2123,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Westwand",
+     "lat": 47.7172,
+     "lon": 14.059,
+     "z": 2315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Fleischbanksattel",
+     "von_z": 1726,
+     "bis_z": 2123,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=344293"
+    },
+    {
+     "name": "Schrofen zum Wandfuß",
+     "von_z": 2123,
+     "bis_z": 2315,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=344293"
+    },
+    {
+     "name": "Westwand",
+     "von_z": 2315,
+     "bis_z": 2515,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=344293"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=344293",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Priel"
+   ],
+   "offen": "200 m. Erstbegeher und Jahr nicht genannt. Ob vor 1963, ist nicht belegt. Punkte geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "unbekannt"
+  },
+  {
+   "id": "MM_NEU_GROSSER_PRIEL_STELLA",
+   "name": "Stella (Einstieg zum Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "erstbegeher": "H. Sudra, D. Herzog",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5-",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Prielschutzhaus",
+     "lat": 47.7095,
+     "lon": 14.0878,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Stella",
+     "lat": 47.7142,
+     "lon": 14.064,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südgrat",
+     "lat": 47.7158,
+     "lon": 14.062,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Priel",
+     "lat": 47.71694,
+     "lon": 14.06333,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durchs Kühkar",
+     "von_z": 1420,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/stella-grosser-priel-suedgrat/"
+    },
+    {
+     "name": "Wasserrillenplatten und Verschneidung",
+     "von_z": 2180,
+     "bis_z": 2370,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/stella-grosser-priel-suedgrat/"
+    },
+    {
+     "name": "Südgrat zum Gipfel",
+     "von_z": 2370,
+     "bis_z": 2515,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/stella-grosser-priel-suedgrat/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/stella-grosser-priel-suedgrat/",
+    "https://www.bergsteigen.com/touren/klettern/plattenspieler-grosser-priel/"
+   ],
+   "offen": "1994, gut mit Bohrhaken gesichert. Punkte geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_GROSSER_PRIEL_PLATTENSPIELER",
+   "name": "Plattenspieler",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Antensteiner, Rinesch",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Prielschutzhaus",
+     "lat": 47.7095,
+     "lon": 14.0878,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg auf der Südgratrampe",
+     "lat": 47.7148,
+     "lon": 14.0638,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 47.7155,
+     "lon": 14.0625,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durchs Kühkar",
+     "von_z": 1420,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/plattenspieler-grosser-priel/"
+    },
+    {
+     "name": "Wasserrillen und Platten",
+     "von_z": 2250,
+     "bis_z": 2350,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/plattenspieler-grosser-priel/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/plattenspieler-grosser-priel/",
+    "https://www.bergsteigen.com/touren/klettern/grosser-priel-suedgrat/"
+   ],
+   "offen": "150 m, Abstieg durch Abseilen über die Route. Jahr nicht genannt, neuere Bohrhakenroute. Punkte geschätzt.",
+   "gesucht": [
+    "Großer Priel Südwand Westwand Nordwestgrat Südgrat Kletterrouten Erstbegehung Jahr Stodertal",
+    "Großer Priel Südwandweg Brotfall Südostgrat Südgrat Höll Einstieg Erstbegeher",
+    "Großer Priel Südwandweg Nordwand Westwand Erstbegehung Prielschutzhaus",
+    "Großer Priel Nordwand Erstbegehung Welser Hütte Kletterroute Geschichte",
+    "Priel Südwandweg Antensteiner Rinesch Plattenspieler Jahr neue Route"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_orte": "Baujahre der Hütten nicht gelesen.",
+ "bemerkung_fehlend": "Südwandweg (Grad 4, 250 m) ist nur als Name gefunden und nicht eingetragen. Routen am Nebengipfel Brotfall gehören nicht zum Großen Priel."
+}

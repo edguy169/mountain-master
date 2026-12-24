@@ -96,7 +96,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 37.1 Totes Gebirge (2 Ziele, 9 Einträge)
 
 - [x] Schermberg (2396 m), 3, `recherche/massiv_45/OBJ_ALPS_TOTES_GEBIRGE_SCHERMBERG.json`
-- [ ] Großer Priel (2515 m), 6, `recherche/massiv_45/OBJ_ALPS_TOTES_GEBIRGE_GROSSER_PRIEL.json`
+- [x] Großer Priel (2515 m), 6, `recherche/massiv_45/OBJ_ALPS_TOTES_GEBIRGE_GROSSER_PRIEL.json`
 
 ## Block M2 Klettergärten weltweit (Phase 1: 1 Stücke, 8 Ziele, 18 Einträge)
 
