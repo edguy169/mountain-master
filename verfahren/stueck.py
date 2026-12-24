@@ -121,11 +121,83 @@ def klippen(nr,E,steil=60.,rand_m=30.,band_m=45.):
     neu=np.where(E>0,1,np.where(dom>0,2,0)).astype('u1');print('Rand des Stücks dabei verlegt um',int((neu!=dom).sum()),'Punkte',flush=True)
     if (neu!=dom).any():np.save(A+'dom_neu.npy',neu);os.replace(A+'dom_neu.npy',A+'dom.npy')
     return E
-def bau_einheit(nr,e):
-    """baut eine Einheit und legt das Ergebnis in ~/mm_arbeit/NN/einheit_EE.pkl ab"""
+AUTO=' (aus den echten Routen, stueck.py wandwerte)'
+def wandwerte(nr):
+    """Seit Schritt 4c beginnen viele Routen an der Hütte, dann liegt weniger als die Hälfte ihrer Felder in der Wand, und die Prüfung zählt sie dort nicht als Route. Führt eine echte Route
+    von unten bis oben durch eine Wand und ist leichter als der nach der Steilheit geschätzte Vergleichswert, ist sie nach REGELN Abschnitt 8 Punkt 10 der Vergleichswert.
+    Er kommt mit Grund in die Konfig (leichteste_frei, dafür ist sie da). Rückgabe: Einheiten, deren Sperren danach neu gerechnet werden müssen"""
+    import re
+    A=arbeit(nr);kf=os.path.join(H,'konfig','massiv_%02d.json'%int(nr));K=json.load(open(kf,encoding='utf8'));fr=K.setdefault('leichteste_frei',{});gr=K.setdefault('leichteste_frei_grund',{});netz=K.get('leichteste_frei_netz',{});alt=json.dumps(netz,sort_keys=True)
+    neu={};namen={};offen=[]
+    for e in range(1,len(json.load(open(A+'einheiten.json')))+1):
+        E=pickle.load(open(A+'einheit_%02d.pkl'%e,'rb'));F=E['F'];Wg=np.maximum(F['fels'],F['eis']);namen_e={}
+        def neuname(n):      # zaehlt wie zusammen()
+            if n in namen_e:return namen_e[n]
+            b=re.sub(r' \d+$','',n);namen[b]=namen.get(b,0)+1;namen_e[n]=b if namen[b]==1 else '%s %d'%(b,namen[b]);return namen_e[n]
+        off={o[0]:(o[3] if len(o)>3 else None) for o in (E.get('gesperrt') or {}).get('offen',[])}
+        for wi,w in enumerate(E['W']):
+            neuname(w['name']);gl=[neuname(a['name']) for a in w.get('liste',[])];gl=gl[0] if gl else 'e%02d%s'%(e,w['kurz']);k_='e%02d%s'%(e,w['kurz'])
+            if w['name'] not in off and w['kurz'] not in off and not (w.get('liste') and w['liste'][0]['name'] in off) and k_ not in netz:continue
+            m=np.arange(w['off'],w['off']+w['n']);z0,z1=float(F['zmin'][m].min()),float(F['zmax'][m].max());h=z1-z0;best=None
+            for r in E['routen']:
+                k=np.array(r['felder'],int)
+                if not len(k) or r.get('art')=='ATTEMPT':continue
+                q=k[F['wand'][k]==wi+1]
+                if len(q) and F['zmin'][q].min()<z0+.15*h and F['zmax'][q].max()>z1-.12*h:
+                    v=int(Wg[q].max())
+                    if best is None or v<best[0]:best=(v,r['name'],r['ziel'])
+            fuehrt=off.get(w['name'],off.get(w['kurz'],off.get(w['liste'][0]['name'] if w.get('liste') else None)));rest=[r['name'] for r in E['routen'] if r['felder'] and (F['wand'][np.array(r['felder'],int)]==wi+1).any()]
+            if fuehrt is None and k_ in netz and (best is None or netz[k_]<best[0]):fuehrt=netz[k_]      # beim letzten Mal so gesetzt, bleibt
+            if fuehrt is not None and rest and (best is None or fuehrt<best[0]):neu[k_]=(gl,fuehrt,'Die Routen „%s“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist %d.'%('“, „'.join(rest[:4]),fuehrt)+AUTO)
+            elif best:neu[k_]=(gl,best[0],'Die Route „%s“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist %d. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand.'%(best[1],best[0])+AUTO)
+            else:offen.append((k_,gl,round(h)))
+    for n in [n for n,g in gr.items() if g.endswith(AUTO)]:fr.pop(n,None);gr.pop(n)
+    for k_,(gl,v,g) in neu.items():fr[gl]=v;gr[gl]=g
+    K['leichteste_frei_netz']={k_:v for k_,(gl,v,g) in neu.items()};json.dump(K,open(kf,'w',encoding='utf8'),ensure_ascii=False,indent=1)
+    d={k_ for k_ in set(netz)|set(K['leichteste_frei_netz']) if netz.get(k_)!=K['leichteste_frei_netz'].get(k_)};print('Wände mit dem Wert einer echten Route',len(neu),{gl:v for gl,v,g in neu.values()},'ohne durchgehende Route',offen,flush=True)
+    return sorted({int(k_[1:3]) for k_ in d})
+def grenzreste(nr):
+    """Ein duenner Zipfel, mit dem eine Einheit in die naechste ragt, ist fuer ein Feld manchmal zu schmal, und in der eigenen Einheit gibt es dafuer keine Loesung (form.retten).
+    Er kommt zur Einheit, die ihn am laengsten beruehrt. Beide Einheiten werden danach neu gebaut (Schritt 4c). Rueckgabe: ob etwas neu zu bauen ist"""
+    A=arbeit(nr);E0=np.load(A+'einheit.npy');E=E0.copy();ny,nx=E.shape;inf=json.load(open(A+'einheiten.json'));res=float(konfig(nr)['res']);zahl=0
+    for q in inf:
+        e=q['nr'];P=pickle.load(open(A+'einheit_%02d.pkl'%e,'rb')).get('grenzreste',[])
+        for i,j in P:
+            h={}
+            for di,dj in ((1,0),(-1,0),(0,1),(0,-1)):
+                a=np.clip(i+di,0,ny-1);b=np.clip(j+dj,0,nx-1)
+                for x in E0[a,b].tolist():
+                    if x!=e:h[x]=h.get(x,0)+1
+            if h:E[i,j]=max((x for x in h if x>0),key=h.get,default=0);zahl+=1
+    if not zahl:return False
+    E=inseln(E);d=E!=E0
+    if not d.any():return False
+    neu=sorted((set(np.unique(E0[d]).tolist())|set(np.unique(E[d]).tolist()))-{0});dom=np.load(A+'dom.npy');dn=np.where(E>0,1,np.where(dom>0,2,0)).astype('u1')
+    if (dn!=dom).any():np.save(A+'dom_neu.npy',dn);os.replace(A+'dom_neu.npy',A+'dom.npy')
+    np.save(A+'einheit_neu.npy',E);os.replace(A+'einheit_neu.npy',A+'einheit.npy')
+    for q in inf:
+        ii,jj=np.nonzero(E==q['nr']);q['zeilen']=[int(ii.min()),int(ii.max())+1];q['spalten']=[int(jj.min()),int(jj.max())+1];q['km2']=round(len(ii)*res*res/1e6,1)
+    json.dump(inf,open(A+'einheiten.json','w'))
+    for e in neu:os.remove(A+'einheit_%02d.pkl'%e)
+    print('Zipfel an Grenzen zur Einheit daneben gelegt:',zahl,'mit',int(d.sum()),'Punkten, neu zu bauen:',neu,flush=True);return True
+def felsfarbe(M):
+    """Grundfarbe fuer steilen Fels wie in ausgabe.py"""
+    import cv2
+    if M.bild is None or not (M.maske&~M.aus).any():return None
+    mk=(M.maske&~M.aus).astype('u1');um=(cv2.dilate(mk,np.ones((75,75),'u1'))>0)&~(cv2.dilate(mk,np.ones((9,9),'u1'))>0)&(M.boden==0)&(M.steil>15)&(M.steil<45)&~M.aus
+    if um.sum()<=500:return None
+    c=np.clip(M.bild[um],0,1);hl=c.mean(1);c=c[hl>=np.percentile(hl,50)];return c.mean(0).tolist(),int(um.sum())
+def bau_einheit(nr,e,nur_routen=False):
+    """baut eine Einheit und legt das Ergebnis in ~/mm_arbeit/NN/einheit_EE.pkl ab. nur_routen: Felder und Netze bleiben, wie sie sind (roh_EE.pkl vom letzten Bau), nur Routen und Sperren neu"""
     import bau as B,time,resource
     from scipy.spatial import cKDTree
-    t0=time.time();M=B.Massiv(nr,einheit=e);M.bauen();res=M.res;i0,i1,j0,j1=M.fen;dx,dy=j0*res,i0*res
+    t0=time.time();roh=arbeit(nr)+'roh_%02d.pkl'%e
+    if nur_routen:M,vorher=pickle.load(open(roh,'rb'));t0-=vorher;M.K=konfig(nr)
+    else:
+        M=B.Massiv(nr,einheit=e);M.bauen_form();M.felsfarbe=felsfarbe(M);M.felsfarbe_da=True
+        for k in ('bild','n','zlo','zhi','eis','gf','weitab','richt','grat','boden','_rech'):M.__dict__.pop(k,None)      # nur fuer die Form gebraucht
+        pickle.dump((M,time.time()-t0),open(roh,'wb'),protocol=4)
+    M.bauen_routen();res=M.res;i0,i1,j0,j1=M.fen;dx,dy=j0*res,i0*res
     ids=np.where(M.maske,M.masken_feld,M.lab).astype(np.int32);ids[M.aus]=-1;W=[]
     if M.W:
         alle=np.concatenate([np.stack([w['X'][w['g']],w['Y'][w['g']],w['Z'][w['g']]],1) for w in M.W]);aid=np.concatenate([(w['lab'][w['g']]+w['off']) for w in M.W]).astype(np.uint32);ast=np.concatenate([np.clip(w['steil'][w['g']],0,90) for w in M.W]).astype('u1');baum=cKDTree(alle)
@@ -136,19 +208,79 @@ def bau_einheit(nr,e):
             m=g&(w['sm']>=a['s'][0])&(w['sm']<=a['s'][1])
             if m.any():q['liste'].append(dict(name=a['name'],wand=w['kurz'],mitte=[round(float(w['X'][m].mean())+dx,1),round(float(w['Y'][m].mean())+dy,1),round(float(w['Z'][m].mean()),1)],blick_grad=a['blick_grad'],breite=round(float(a['s'][1]-a['s'][0]) if abs(a['s'][0])<1e8 else w['nu']*w['ds']),hoehe=round(float(w['Z'][m].max()-w['Z'][m].min())),s=a['s']))
         q['bild']=M.ansicht_bild(w,baum,aid,ast,ids.astype(np.uint32)) if (q['selbst'] and q['liste']) else None;W.append(q)
-    ff=None
-    if M.bild is not None and (M.maske&~M.aus).any():      # Grundfarbe fuer steilen Fels wie in ausgabe.py
-        import cv2
-        mk=(M.maske&~M.aus).astype('u1');um=(cv2.dilate(mk,np.ones((75,75),'u1'))>0)&~(cv2.dilate(mk,np.ones((9,9),'u1'))>0)&(M.boden==0)&(M.steil>15)&(M.steil<45)&~M.aus
-        if um.sum()>500:
-            c=np.clip(M.bild[um],0,1);hl=c.mean(1);c=c[hl>=np.percentile(hl,50)];ff=(c.mean(0).tolist(),int(um.sum()))
-    E=dict(einheit=e,fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,W=W,routen=M.routen_out,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),
-        sekunden=round(time.time()-t0),speicher_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024),warn=getattr(M,'routen_warn',[]),verdeckt=getattr(M,'verdeckt',[]),geraten=getattr(M,'geraten',[]),gesperrt=getattr(M,'sperr_zahlen',None))
+    ff=M.felsfarbe
+    E=dict(einheit=e,fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
+        sekunden=round(time.time()-t0),speicher_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024),warn=getattr(M,'routen_warn',[]),verdeckt=getattr(M,'verdeckt',[]),geraten=getattr(M,'geraten',[]),gesperrt=getattr(M,'sperren',None))
     pickle.dump(E,open(arbeit(nr)+'einheit_%02d.pkl'%e,'wb'),protocol=4);print('Einheit',e,'fertig: Felder',E['nf'],'davon Gelände',E['n0'],'Wandnetze',len(W),'Routen',len(E['routen']),'Sekunden',E['sekunden'],'Speicher MB',E['speicher_mb'],flush=True)
+def routen_verbinden(routen,P,F,raus,verschoben):
+    """Eine Route, die durch mehrere Einheiten laeuft, kommt je Einheit als Stueck an (Schritt 4c). Hier werden die Stuecke in ihrer Reihenfolge verbunden, die Luecke an der Grenze
+    schliesst der kuerzeste Weg ueber Nachbarfelder. Danach gilt P336: keine zwei Routen am selben Berg mit genau denselben Feldern (sonst Fehler in widerspruch.py)"""
+    import heapq
+    ord_=np.argsort(np.r_[P[:,0],P[:,1]],kind='stable');a=np.r_[P[:,0],P[:,1]][ord_];b=np.r_[P[:,1],P[:,0]][ord_];st=np.searchsorted(a,np.arange(len(F['z'])+1))
+    xyz=np.stack([F['x'],F['y'],F['z']],1).astype('f8')
+    def weg(fa,fb):
+        if fa==fb:return [fa]
+        dist={fa:0.};vor={};q=[(0.,fa)];z_=xyz[fb]
+        while q:
+            d,f=heapq.heappop(q)
+            if f==fb:break
+            if d>dist[f]+float(np.linalg.norm(xyz[f]-z_))+1e-6:continue
+            for g in b[st[f]:st[f+1]].tolist():
+                k=1+(float(F['steil'][g])/40.)**4+(30. if F['wand'][g]>0 else 0.)+(50. if F['art'][g]==3 else 0.);e=dist[f]+k*float(np.linalg.norm(xyz[g]-xyz[f]))
+                if e<dist.get(g,1e18):dist[g]=e;vor[g]=f;heapq.heappush(q,(e+float(np.linalg.norm(xyz[g]-z_)),g))
+        if fb not in vor:return None
+        w=[fb]
+        while w[-1]!=fa:w.append(vor[w[-1]])
+        return w[::-1]
+    gruppe={};folge=[];weg_id={q[0] for q in raus}
+    for r in routen:
+        if r['id'] in weg_id and not r.get('folgt'):continue
+        if r['id'] not in gruppe:folge.append(r['id']);gruppe[r['id']]=[]
+        gruppe[r['id']].append(r)
+    out=[];zahl=0;luecken=[]
+    for i in folge:
+        T=gruppe[i]
+        if len(T)==1:out.append(T[0]);continue
+        T.sort(key=lambda r:r['_t'][0]);zahl+=1;h=max(T,key=lambda r:max(r.get('wert_fels') or 0,r.get('wert_eis') or 0)*1000+len(r['felder']));e=dict(h);k=[];ab=[];li=[];wp=[];ok=True
+        for r in T:
+            f=list(r['felder']);off=len(k)
+            if k:
+                w=weg(k[-1],f[0])
+                if w is None:ok=False;break
+                z_=w[1:-1] if k[-1]!=f[0] else [];luecken.append(len(z_))
+                if k[-1]==f[0]:off-=1;k.pop()
+                if z_:      # die Felder dazwischen gehoeren zum leichteren der beiden Abschnitte an der Grenze
+                    for q_ in z_:li.append([round(float(v),1) for v in xyz[q_]])
+                    F['routen'][z_]+=1;k+=z_
+                    if ab:ab[-1]['felder_bis']+=len(z_)
+                off=len(k)
+            k+=f;li+=r['linie'];wp+=r['wegpunkte'];mit=[dict(a,_j=j) for a,j in zip(r['abschnitte'],r['_j']) if a['felder_bis']>=a['felder_von']];mit.sort(key=lambda a:a['felder_von'])
+            for a in mit:
+                a['felder_von']+=off;a['felder_bis']+=off
+                if ab and ab[-1]['_j']==a['_j'] and a['felder_von']<=ab[-1]['felder_bis']+1 and not a.get('abseilen') and not ab[-1].get('abseilen'):ab[-1]['felder_bis']=a['felder_bis']
+                else:ab.append(a)
+        if not ok:out+=T[:1] if len(T)==1 else [h];luecken.append(-1);continue
+        wo={};k2=[]      # keine Schleifen
+        da={a['_j'] for a in ab};ab+=[dict(a,_j=j,felder_von=0,felder_bis=-1) for a,j in zip(h['abschnitte'],h['_j']) if j not in da and a['felder_bis']<a['felder_von']];ab.sort(key=lambda a:(a['felder_von'] if a['felder_bis']>=0 else 10**9,a['_j']))
+        for a in ab:a.pop('_j')
+        if li[-1]!=T[-1]['linie'][-1]:li.append(T[-1]['linie'][-1])
+        abseil=set()
+        for a in ab:
+            if a.get('abseilen'):abseil|=set(range(a['felder_von'],a['felder_bis']+1))
+        zk=np.array([f for n_,f in enumerate(k) if n_ not in abseil]);e.update(felder=k,abschnitte=ab,linie=li,wegpunkte=wp,laenge_m=int(sum(math.dist(p,q) for p,q in zip(li,li[1:]))),hoehenmeter=int(li[-1][2]-li[0][2]),wert_fels=int(F['fels'][zk].max()),wert_eis=int(F['eis'][zk].max()));out.append(e)
+    for r in out:
+        for k_ in ('_t','_j','_e'):r.pop(k_,None)
+    print('Routen aus mehreren Einheiten verbunden',zahl,'Felder in den Luecken',luecken,flush=True)
+    da={r['id'] for r in out};fehl=[r for r in out if r.get('folgt') and r['folgt'] not in da]
+    for r in fehl:print('   Verweis ohne Ziel',r['name'],r['folgt'],flush=True)
+    seh={}
+    for r in out:
+        if r['felder']:seh.setdefault((r['ziel'],frozenset(r['felder'])),[]).append(r['name'])
+    print('Gleiche Routen am selben Berg',[v for v in seh.values() if len(v)>1],flush=True);return out,sorted(set(raus)),sorted(set(verschoben))
 def zusammen(nr,nur=None):
     """setzt die Einheiten zum Stück zusammen und schreibt es nach FORMAT.md: Geländefelder aller Einheiten zuerst, dann die Wandfelder;
     Nachbarn über die Grenzen der Einheiten; Nebengipfel (P215); Randlinie und Randfelder (P312); Kacheln nur dort, wo das Stück oder sein Streifen liegt."""
-    import ausgabe as AU,bau as B,nebengipfel as NG,cv2,gzip,struct,shutil,re,time
+    import ausgabe as AU,bau as B,nebengipfel as NG,packung as PK,cv2,gzip,struct,shutil,re,time
     from pyproj import Transformer
     t0=time.time();K=konfig(nr);A=arbeit(nr);res=float(K['res']);gi=json.load(open(A+'gitter.json'));aff=gi['ziel'];O=os.path.join(H,'..','massive',K['ordner'])+'/'
     dom=np.load(A+'dom.npy');EI=np.load(A+'einheit.npy');inf=json.load(open(A+'einheiten.json'));ny,nx=dom.shape;NE=[e for e in range(1,len(inf)+1) if (nur is None or e in nur)]
@@ -163,7 +295,7 @@ def zusammen(nr,nur=None):
         if not os.path.exists(zj) or os.path.getmtime(zj)<os.path.getmtime(A+'einheit_%02d.pkl'%e):
             E=pickle.load(open(A+'einheit_%02d.pkl'%e,'rb'));json.dump(dict(n0=E['n0'],nf=E['nf'],nw=len(E['W']),sekunden=E['sekunden'],speicher_mb=E['speicher_mb']),open(zj,'w'));del E
         zahl[e]=json.load(open(zj))
-    N0=sum(z['n0'] for z in zahl.values());NF=sum(z['nf'] for z in zahl.values());G=np.full((ny,nx),-1,np.int32);MB=np.zeros((ny,nx),'u1');F=None;PP=[];PL=[];PZ=[];routen=[];orte=[];wk_alle=[];wl=[];ak_alle=[];dateien=[];adateien=[];avon=[];bilder=[];to=0;wo=N0;wz=0;mb=0;ff=[];namen={};warn=[];sek=0;spmax=0
+    N0=sum(z['n0'] for z in zahl.values());NF=sum(z['nf'] for z in zahl.values());G=np.full((ny,nx),-1,np.int32);MB=np.zeros((ny,nx),'u1');raus=[];verschoben=[];F=None;PP=[];PL=[];PZ=[];routen=[];orte=[];wk_alle=[];wl=[];ak_alle=[];dateien=[];adateien=[];avon=[];bilder=[];to=0;wo=N0;wz=0;mb=0;ff=[];namen={};warn=[];sek=0;spmax=0
     def neuname(n):      # Namen von Waenden sind im ganzen Stueck eindeutig
         if n in namen_e:return namen_e[n]
         b=re.sub(r' \d+$','',n);namen[b]=namen.get(b,0)+1;namen_e[n]=b if namen[b]==1 else '%s %d'%(b,namen[b]);return namen_e[n]
@@ -180,17 +312,18 @@ def zusammen(nr,nur=None):
         wk=[];wb=[];wv=0;ak=[];ab=[];av=0;di=len(dateien);kz=lambda k:'e%02d%s'%(e,k)
         for w in E['W']:
             g=w['g'];off=wo+(w['off']-n0);wk.append(dict(name=neuname(w['name']),kurz=kz(w['kurz']),nu=w['nu'],nv=w['nv'],ds=w['ds'],dh=w['dh'],h0=w['h0'],s0=w['s0'],felder_von=int(off),felder=int(w['n']),von=wv,selbst=w['selbst'],datei=di,einheit=e,ort=w['mitte']))
-            fe=np.where(g,w['lab'].astype(np.int64)+off,0xFFFFFFFF);b=w['X'].astype('<f4').tobytes()+w['Y'].astype('<f4').tobytes()+g.astype('u1').tobytes()+fe.astype('<u4').tobytes()+w['steil'].astype('u1').tobytes();wb.append(b);wv+=len(b)
+            fe=np.where(g,w['lab'].astype(np.int64)+off,0xFFFFFFFF);wb.append((w['X'].astype('<f4'),w['Y'].astype('<f4'),g.astype('u1'),fe.astype('<u4'),w['steil'].astype('u1')));wv+=14*g.size
             for a in w.get('liste',[]):
                 a=dict(a);a['name']=neuname(a['name']);a['wand']=kz(w['kurz']);wl.append(a)
                 if w['bild'] is not None:
                     Bd=w['bild'];fb=Bd['feld'].astype(np.int64);ok=fb<nf;fb[ok]=m[fb[ok]];fb[~ok]=0xFFFFFFFF;a['bild']=len(ak_alle)+len(ak);of=Bd.get('offen')
                     ak.append(dict(name=a['name'],wand=a['wand'],nu=Bd['nu'],nv=Bd['nv'],ds=Bd['ds'],dh=Bd['dh'],h0=Bd['h0'],s0=Bd['s0'],von=av,datei=len(adateien)));ab.append([fb,Bd['steil'],None if of is None else (of[0],of[1],of[2]+i0,of[3]+j0)]);av+=5*fb.size
         if wk:
-            kj=json.dumps(wk,ensure_ascii=False).encode();d=gzip.compress(b'MMW2'+struct.pack('<I',len(kj))+kj+b''.join(wb),6);fn='waende/netze_%02d.mmw'%e;open(O+fn,'wb').write(d);mb+=len(d);dateien.append(fn);wk_alle+=wk
+            d=PK.mmw_packen(wk,wb);fn='waende/netze_%02d.mmw'%e;open(O+fn,'wb').write(d);mb+=len(d);dateien.append(fn);wk_alle+=wk      # MMW3, gepackt (Schritt 4c)
         if ak:bilder.append((e,ak,ab));adateien.append('waende/ansichten_%02d.mmw'%e);avon.append(len(ak_alle));ak_alle+=ak
+        raus+=[tuple(q) for q in E.get('raus',[])];verschoben+=[tuple(q) for q in E.get('verschoben',[])]
         for r in E['routen']:
-            r=dict(r);r['felder']=[int(m[f]) for f in r['felder']];r['wegpunkte']=[dict(p,x=round(p['x']+dx,1),y=round(p['y']+dy,1)) for p in r['wegpunkte']];r['linie']=[[round(p[0]+dx,1),round(p[1]+dy,1),p[2]] for p in r['linie']]
+            r=dict(r);r['_e']=e;r['felder']=[int(m[f]) for f in r['felder']];r['wegpunkte']=[dict(p,x=round(p['x']+dx,1),y=round(p['y']+dy,1)) for p in r['wegpunkte']];r['linie']=[[round(p[0]+dx,1),round(p[1]+dy,1),p[2]] for p in r['linie']]
             if r.get('wand'):r['wand']=kz(r['wand'])
             routen.append(r)
         for o in E['orte']:
@@ -215,6 +348,7 @@ def zusammen(nr,nur=None):
         luecke=np.maximum(F['zmin'][Q[:,0]],F['zmin'][Q[:,1]])-np.minimum(F['zmax'][Q[:,0]],F['zmax'][Q[:,1]]);print('Paare ueber Grenzen der Einheiten mit Luecke ueber 15 m, weggelassen',int((luecke>15).sum()),flush=True);Q=Q[luecke<=15]
     dq=[F[k][Q[:,1]].astype('f8')-F[k][Q[:,0]] for k in 'xyz']
     P=np.concatenate(PP+[Q]);Pl=np.concatenate(PL+[np.clip(np.sqrt(dq[0]**2+dq[1]**2+dq[2]**2),1,65535).astype('u2')]);Pdz=np.concatenate(PZ+[np.clip(np.round(dq[2]),-32768,32767).astype('i2')]);print('Paare ueber Grenzen der Einheiten',len(Q),flush=True)
+    routen,raus,verschoben=routen_verbinden(routen,P,F,raus,verschoben);json.dump(dict(raus=raus,verschoben=verschoben),open(A+'routen_bericht.json','w'),ensure_ascii=False,indent=1)
     # 3. Rand des Stuecks (P312): Felder an der Grenze, das Nachbarstueck und (sobald es gebaut ist) das Nachbarfeld
     st=str(K['stueck']);KA=json.load(open(os.path.join(H,'..','daten','karten.json')));SK={s['nr']:s for g_ in KA['gebiete'] for s in g_['stuecke']};nb=[n_['stueck'] for n_ in SK[st].get('nachbarn',[])]
     rf=[];drin=dom==1
@@ -236,41 +370,33 @@ def zusammen(nr,nur=None):
         ng_out.append(dict(name=r['name'],hoehe=round(r['z']),lat=round(float(la_),6),lon=round(float(lo_),6),nebengipfel_von=r['von'],schartenhoehe=r['schartenhoehe'],benannt=r['benannt'],feld=f))
     json.dump(ng_out,open(A+'nebengipfel.json','w'),ensure_ascii=False);print('Nebengipfel',len(NGL),'davon mit Namen',sum(r['benannt'] for r in NGL),flush=True)
     # 5. Gelaende: Kacheln nur dort, wo das Stueck oder sein Streifen liegt
-    KA_=AU.KACHEL;ids=G.astype(np.int64);ids[G<0]=0xFFFFFFFF;ids=ids.astype(np.uint32);del G;z0=float(math.floor(z.min()/10)*10-10);zs=.1;f0=1
-    while math.ceil((nx-1)/f0/KA_)>2 or math.ceil((ny-1)/f0/KA_)>2:f0*=2
-    nst=int(math.log2(f0))+1;stufen=[];vorh={};bis=max(nst-2,0);img=None;kb=int(K.get('bild_res',res)/res)
+    KA_=AU.KACHEL;ids=G.astype(np.int64);ids[G<0]=0xFFFFFFFF;ids=ids.astype(np.uint32);del G;nst=PK.stufen_zahl(nx,ny);bis=max(nst-2,0);img=None;kb=int(K.get('bild_res',res)/res)
     if os.path.exists(A+'bild.npy'):
         b=np.load(A+'bild.npy').astype('f4');zb=z[::kb,::kb][:b.shape[0],:b.shape[1]];gy,gx=np.gradient(zb,res*kb);nz=1/np.sqrt(1+gx*gx+gy*gy);sch=np.clip(-gx*nz*.25-gy*nz*.45+nz*.86,0,1);b/=(.45+.55*ndi.gaussian_filter(sch,2/kb))[...,None];p995=float(np.percentile(b[::7,::7],99.5))
         b=b/p995*.97;np.clip(b,0,1,out=b);img=(b**.8*255).astype('u1')[...,::-1];del b,gx,gy,nz,sch
     felsfarbe=None
     if ff:
         c=np.average(np.array([f[0] for f in ff]),axis=0,weights=[f[1] for f in ff]);felsfarbe=[round(float(v),3) for v in np.clip(np.clip(c,0,1)**.92*1.08,0,1)]
-    for s_ in range(nst):
-        f=2**(nst-1-s_);zf=ndi.uniform_filter(z,f) if f>1 else z;hz=zf[::f,::f];idf=ids[::f,::f];df=dom[::f,::f];n_y,n_x=hz.shape;stufen.append(dict(stufe=s_,res=res*f,nx=n_x,ny=n_y));vorh[str(s_)]=[]
-        im=None
-        if img is not None and s_<=bis:
-            im=cv2.resize(img,(math.ceil(nx/f),math.ceil(ny/f)),interpolation=cv2.INTER_AREA if f>kb else cv2.INTER_LINEAR)
-        for Y in range(math.ceil((n_y-1)/KA_)):
-            for X in range(math.ceil((n_x-1)/KA_)):
-                if not df[Y*KA_:Y*KA_+KA_+1,X*KA_:X*KA_+KA_+1].any():continue
-                d=AU.mmk(AU.kacheln(hz,X,Y),AU.kacheln(idf,X,Y),z0,zs);open(O+'gelaende/%d_%d_%d.mmk'%(s_,X,Y),'wb').write(d);mb+=len(d);vorh[str(s_)].append([X,Y])
-                if im is not None:
-                    cv2.imwrite(O+'gelaende/%d_%d_%d.jpg'%(s_,X,Y),AU.kacheln(im,X,Y)[:KA_,:KA_],[cv2.IMWRITE_JPEG_QUALITY,84]);mb+=os.path.getsize(O+'gelaende/%d_%d_%d.jpg'%(s_,X,Y))
-        del zf;print('Stufe',s_,'Kacheln',len(vorh[str(s_)]),flush=True)
+    # Gelaende in Stufen (Schritt 4c): fein an Routen, Wegen, Orten, Waenden und im Steilen, sonst grober, Feldnummern je Punkt wie bisher. Kacheln nur ueber dem Stueck und seinem Streifen
+    linien=[r['linie'] for r in routen if r.get('linie')];punkte=[(o['x'],o['y']) for o in orte if o.get('art') in ('huette','lager','gipfel','scharte','markant','ort')]
+    stufen,vorh,z0,zs,mb_,stz,anteil=PK.gelaende(O,z,ids,res,F=F,maske=MB,dom=dom,punkte=punkte,linien=linien,da=dom>0,bild=img,bild_bis=bis,bild_kb=kb);mb+=mb_;hat_bild=img is not None;del img
     cv2.imwrite(O+'gelaende/maske.png',MB);cv2.imwrite(O+'gelaende/maske_ansicht.png',MB[:ny//2*2,:nx//2*2].reshape(ny//2,2,nx//2,2).max((1,3)));cv2.imwrite(O+'gelaende/gebiet.png',(drin*255).astype('u1'));zmin,zmax=float(z[dom>0].min()),float(z[dom>0].max());del z,ids
     # 6. Felder, Nachbarn, Routen, Orte, Kopf
     sp=[];von=0
-    with open(O+'felder.bin','wb') as fh:
-        for k,a in F.items():
-            ty={'float32':'f4','uint8':'u1','uint16':'u2','uint32':'u4','int16':'i2'}[str(a.dtype)];sp.append(dict(name=k,typ=ty,von=von));b=a.astype('<'+ty).tobytes();fh.write(b);von+=len(b)
-    mb+=von;gest=[K['gestein']['standard']]+([K['gestein']['linie']['nord']] if K['gestein'].get('linie') else [])+[f['gestein'] for f in K['gestein'].get('flaechen',[])]
-    json.dump(dict(n=int(NF),spalten=sp,verzeichnis=dict(art=B.ART,baustein=B.BAUSTEIN,boden=B.BODEN,gestein=gest,fest=B.FEST,herkunft=B.HERK),huetten={}),open(O+'felder.json','w'),ensure_ascii=False)
+    for f_ in ('felder.bin','nachbarn.bin','felder.mmf','nachbarn.mmn'):
+        if os.path.exists(O+f_):os.remove(O+f_)
+    bl=[]
+    for k,a in F.items():
+        ty={'float32':'f4','uint8':'u1','uint16':'u2','uint32':'u4','int16':'i2'}[str(a.dtype)];sp.append(dict(name=k,typ=ty,von=von));b=a.astype('<'+ty).tobytes();bl.append(b);von+=len(b)
+    d=PK.felder_packen(b''.join(bl),sp,int(NF));del bl;open(O+'felder.mmf','wb').write(d);mb+=len(d)      # gepackt (Schritt 4c), entpackt genau wie das alte felder.bin
+    gest=[K['gestein']['standard']]+([K['gestein']['linie']['nord']] if K['gestein'].get('linie') else [])+[f['gestein'] for f in K['gestein'].get('flaechen',[])]
+    json.dump(dict(n=int(NF),datei='felder.mmf',spalten=sp,verzeichnis=dict(art=B.ART,baustein=B.BAUSTEIN,boden=B.BODEN,gestein=gest,fest=B.FEST,herkunft=B.HERK),huetten={}),open(O+'felder.json','w'),ensure_ascii=False)
     P=np.stack([P.min(1),P.max(1)],1);P,ix=np.unique(P,axis=0,return_index=True);rec=np.zeros(len(P),dtype=[('a','<u4'),('b','<u4'),('l','<u2'),('dz','<i2')]);rec['a']=P[:,0];rec['b']=P[:,1];rec['l']=Pl[ix];dz_=F['z'][P[:,1]].astype('f8')-F['z'][P[:,0]];rec['dz']=np.clip(np.round(dz_),-32768,32767)
-    open(O+'nachbarn.bin','wb').write(rec.tobytes());json.dump(dict(n=len(P),satz=12),open(O+'nachbarn.json','w'));mb+=rec.nbytes
+    d=PK.nachbarn_packen(rec);open(O+'nachbarn.mmn','wb').write(d);json.dump(dict(n=len(P),satz=12,datei='nachbarn.mmn'),open(O+'nachbarn.json','w'));mb+=len(d)
     json.dump(routen,open(O+'routen.json','w'),ensure_ascii=False);json.dump(orte,open(O+'orte.json','w'),ensure_ascii=False,indent=0);bi=json.load(open(A+'bild.json')) if os.path.exists(A+'bild.json') else {}
     kopf=dict(format=1,nr=K['nr'],name=K['name'],ordner=K['ordner'],art=K.get('art','Massiv'),version=1,epsg=K['epsg'],ursprung=[aff[2]+.5*aff[0],aff[5]+.5*aff[4]],groesse=[(nx-1)*res,(ny-1)*res],zmin=zmin,zmax=zmax,
         halbkugel=K.get('halbkugel','N'),hauptwind_grad=K.get('hauptwind_grad'),baumgrenze=K.get('baumgrenze'),schneegrenze=K.get('schneegrenze'),raster=dict(res=res,nx=nx,ny=ny),
-        pyramide=dict(kachel=KA_,z0=z0,zschritt=zs,stufen=stufen,vorhanden=vorh),bild=dict(res=float(K.get('bild_res',10)),bis_stufe=bis,quelle='Sentinel-2 L2A',datum=str(bi.get('datum',bi.get('zeit','')))[:80]) if img is not None else None,
+        pyramide=dict(kachel=KA_,format='MMK2',z0=z0,zschritt=zs,stufen=stufen,vorhanden=vorh,gelaende_stufen=dict(anteil=anteil,je_stufe=stz)),bild=dict(res=float(K.get('bild_res',10)),bis_stufe=bis,quelle='Sentinel-2 L2A',datum=str(bi.get('datum',bi.get('zeit','')))[:80]) if hat_bild else None,
         maske='gelaende/maske.png',maske_ansicht='gelaende/maske_ansicht.png',felsfarbe=felsfarbe,stueck=dict(nr=st,gebiet='gelaende/gebiet.png',rand='rand.json',rand_felder='rand.bin',flaeche_km2=round(float(drin.sum())*res*res/1e6,1),einheiten=len(NE),nebengipfel=len(NGL)),
         wandnetze=[w['kurz'] for w in wk_alle],wandnetze_dateien=dateien,ansichten_dateien=adateien,ansichten_von=avon,wandnetze_liste=[dict(kurz=w['kurz'],datei=w['datei'],ort=w['ort'],felder_von=w['felder_von'],felder=w['felder']) for w in wk_alle],waende=wl,felder=int(NF),felder_gelaende=int(N0),routen=len(routen),
         bau=dict(sekunden=int(sek+time.time()-t0),speicher_mb=int(spmax),einheiten=[dict(nr=e,**zahl[e]) for e in NE]),
@@ -294,9 +420,29 @@ if __name__=='__main__':
             ii,jj=np.nonzero(E==q['nr']);q['zeilen']=[int(ii.min()),int(ii.max())+1];q['spalten']=[int(jj.min()),int(jj.max())+1];q['km2']=round(len(ii)*res*res/1e6,1)
         json.dump(inf,open(A+'einheiten.json','w'));print('neu zu bauen:',neu)
     if was=='bau':bau_einheit(nr,int(sys.argv[3]))
+    if was=='routen':      # nur Routen und Sperren neu, Felder bleiben: eine Einheit oder alle
+        import subprocess
+        if len(sys.argv)>3:bau_einheit(nr,int(sys.argv[3]),True)
+        else:
+            for e in range(1,len(json.load(open(arbeit(nr)+'einheiten.json')))+1):
+                q=subprocess.run([sys.executable,os.path.abspath(__file__),str(nr),'routen',str(e)],stdout=open(arbeit(nr)+'routen_%02d.log'%e,'w'),stderr=subprocess.STDOUT);print('Einheit',e,'Routen' if q.returncode==0 else 'FEHLER',flush=True)
+    if was=='wandwerte':print('neu zu rechnen (routen):',wandwerte(nr))
+    if was=='steine':      # nur der Steinschlag neu (Felder und Netze bleiben), danach 'routen' laufen lassen
+        import bau as B
+        for e in range(1,len(json.load(open(arbeit(nr)+'einheiten.json')))+1):
+            rf=arbeit(nr)+'roh_%02d.pkl'%e;M,sek_=pickle.load(open(rf,'rb'));N=B.Massiv(nr,einheit=e);N.gelaende();N.W=M.W;N.steinlast();M.R=N.R;M.stein_felder();M.R=None;pickle.dump((M,sek_),open(rf,'wb'),protocol=4);print('Einheit',e,'Steinschlag neu, Anteil Stufe 0 bis 3',np.round(np.bincount(M.F['gefahr_stein'],minlength=4)/M.nf,3).tolist(),flush=True);del M,N
     if was=='zusammen':zusammen(nr,[int(x) for x in sys.argv[3].split(',')] if len(sys.argv)>3 else None)
     if was=='alle':      # jede Einheit in einem eigenen Lauf, damit der Speicher reicht; fertige werden uebersprungen (ausser mit 'neu')
         import subprocess
-        for e in range(1,len(json.load(open(arbeit(nr)+'einheiten.json')))+1):
-            if os.path.exists(arbeit(nr)+'einheit_%02d.pkl'%e) and 'neu' not in sys.argv:continue
-            subprocess.run([sys.executable,os.path.abspath(__file__),str(nr),'bau',str(e)],stdout=open(arbeit(nr)+'bau_%02d.log'%e,'w'),stderr=subprocess.STDOUT)
+        neu='neu' in sys.argv
+        for runde in range(6):      # Zipfel an den Grenzen wechseln die Einheit, dann werden nur die betroffenen noch einmal gebaut
+            for e in range(1,len(json.load(open(arbeit(nr)+'einheiten.json')))+1):
+                if os.path.exists(arbeit(nr)+'einheit_%02d.pkl'%e) and not neu:continue
+                r=subprocess.run([sys.executable,os.path.abspath(__file__),str(nr),'bau',str(e)],stdout=open(arbeit(nr)+'bau_%02d.log'%e,'w'),stderr=subprocess.STDOUT);print('Einheit',e,'gebaut' if r.returncode==0 else 'FEHLER %d'%r.returncode,flush=True)
+                if r.returncode:sys.exit(1)
+            neu=False
+            if not grenzreste(nr):break
+        for runde in range(4):      # Wände, durch die eine echte Route führt, richten sich nach ihr
+            ne=wandwerte(nr)
+            if not ne:break
+            for e in ne:subprocess.run([sys.executable,os.path.abspath(__file__),str(nr),'routen',str(e)],stdout=open(arbeit(nr)+'routen_%02d.log'%e,'w'),stderr=subprocess.STDOUT,check=True)

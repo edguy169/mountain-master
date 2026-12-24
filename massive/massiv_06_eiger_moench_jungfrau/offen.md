@@ -1,46 +1,86 @@
 # Offen und geschätzt: Stück 3.2, Eiger, Mönch und Jungfrau (Massiv 6)
 
-Stand 21.12.2026. `pruefen.py 6` meldet `FERTIG: ja`, `widerspruch.py 6` meldet `WIDERSPRUCHSFREI: ja` (37 Regeln, Selbsttest 35 von 35).
+Stand 24.12.2026, neu gebaut in Schritt 4c mit allen Routen. `pruefen.py 6` meldet `FERTIG: ja`, `widerspruch.py 6` meldet `WIDERSPRUCHSFREI: ja` (37 Regeln und die neue Prüfung auf gleiche Routen, Selbsttest 37 von 37).
 
 ## Zahlen
 
 | Was | Wert |
 |---|---|
 | Fläche des Stücks | 1.481 km² (Kartenliste 1.193 km²), mit 2 km Streifen rund 1.900 km² |
-| Felder | 748.514, davon 614.992 im Gelände und 133.522 in 5.835 Wandnetzen |
-| Nachbarpaare | 2.163.608 |
-| Bauzeit | 50 Minuten für die 18 Einheiten, dazu 5 Minuten Zusammensetzen. Größter Speicherbedarf 5,7 GB |
-| Datenmenge | 318 MB in 660 Dateien, größte Datei `felder.bin` mit 65 MB |
-| Prüfzeit | `pruefen.py` 10 Minuten, `widerspruch.py` 4 Sekunden |
-| Gletscher | 383 km², 92.091 Felder |
+| Felder | 753.494, davon 619.786 im Gelände und 133.708 in 5.838 Wandnetzen |
+| Nachbarpaare | 2.178.567 |
+| Routen | 166 echte Routen an 23 Bergen, dazu 46 Verweise (leichtester Weg und Abstieg), keine ohne Felder |
+| Datenmenge | 187,4 MB statt 318,0 MB, 0,127 MB je km² |
+| Gelände in Stufen | 79,5 % fein (5 m), 18,6 % mittel (10 m), 1,9 % grob (20 m) |
+| Bauzeit | rund 78 Minuten in 19 Einheiten, dazu gut 1 Minute Zusammensetzen. Größter Speicherbedarf 5,7 GB |
+| Laden im Spiel | 0,6 bis 2,2 Sekunden |
 | Nebengipfel | 246, davon 235 mit Namen |
-| Randfelder | 4.208 (zu Stück 3.3 1.132, zu 3.5 243, zu 3.6 724, ohne Nachbarstück 2.109) |
-| Routen | 67 Einträge, 50 mit eigener Linie, 4 teilen die Linie des Normalwegs, 13 ohne Felder |
+| Randfelder | 3.896 |
+
+## Routen je Berg
+
+| Berg | Routen |
+|---|---|
+| Eiger | 41 |
+| Jungfrau | 10 |
+| Mönch | 10 |
+| Bietschhorn | 10 |
+| Aletschhorn | 9 |
+| Wetterhorn | 9 |
+| Finsteraarhorn | 9 |
+| Grünhorn | 8 |
+| Schreckhorn | 8 |
+| Nesthorn | 7 |
+| Lauteraarhorn | 5 |
+| Trugberg | 4 |
+| Mittelhorn | 4 |
+| Rosenhorn | 4 |
+| Oberaarhorn | 4 |
+| Gspaltenhorn | 4 |
+| Äbeni Flue / Ebnefluh | 3 |
+| Gletscherhorn | 3 |
+| Gross Fiescherhorn | 3 |
+| Lauterbrunner Breithorn | 3 |
+| Agassizhorn | 3 |
+| Gross Wannenhorn | 3 |
+| Hinteres Fiescherhorn | 2 |
+| zusammen | 166, dazu 46 Verweise (leichtester Weg und Abstieg) |
+
+Die Recherche in `recherche/massiv_06/` hat 250 Einträge. 38 davon gehören zu sieben Bergen außerhalb der Grenze (Blüemlisalphorn, Doldenhorn, Balmhorn, Altels, Rinderhorn, Wildhorn, Wildstrubel). Die liegen im Stück 3.3 und kommen dort hinein.
+
+Keine Route fiel aus der Karte. Sieben bekamen in ihren schweren Abschnitten eine eigene Linie daneben, weil ihr Verlauf nur geschätzt ist (P336).
+
+| Berg | Verschobene Route | Warum |
+|---|---|---|
+| Eiger | Deep Blue Sea | war gleich mit Spit Verdonesque Édenté |
+| Eiger | Le Chant du Cygne | war gleich mit Eigersanction |
+| Jungfrau | Nordwand, Lauper-Schumacher (1926) | war gleich mit der Nordwestrippe (Fischer-Rippe) |
+| Jungfrau | Rotbrätt Westwand, Silberrücken | lag zu 86 % auf Fätze und Bitze, die schwerste Stelle hatte keinen Platz |
+| Nesthorn | Nordnordwestgrat (Kirkpatrick und Hope) | war gleich mit Kuckucksnest |
+| Bietschhorn | Südgrat | war gleich mit dem Südostgrat |
+| Finsteraarhorn | Südliches Couloir in der Südostwand | war gleich mit dem Couloir von Colonna und Gabarrou |
+
+## Lawinen und Steinschlag (Schritt 4c)
+
+| Anteil der Felder | Stufe 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| Lawinen vorher | 26,7 % | | | 64,7 % |
+| Lawinen nachher | 81,0 % | 15,1 % | 3,2 % | 0,6 % |
+| Steinschlag vorher | 67,6 % | 20,6 % | 8,1 % | 3,7 % |
+| Steinschlag nachher | 73,4 % | 16,4 % | 6,6 % | 3,5 % |
+
+- Auf Almen mit Wiese haben noch 31 % der Felder eine Lawinenstufe, 1,4 % die höchste. Das sind Almen unter großen Hängen. Im Wald sind es 9,6 und 0,3 %. Auf den Normalwegen haben 69 % keine Stufe und 2,6 % die höchste.
+- Der Winkel, bei dem eine Lawine liegen bleibt, die Mindestzahl der Bahnen und die drei Grenzen der Anzeige sind meine Eichung, siehe `verfahren/BAUPLAN.md`.
+- Steinschlag im Mittel 0,022 statt 0,037 % je Stunde. Auf der Heckmair-Route 0,19 statt 0,22 %, auf der Westflanke 0,021 statt 0,025 %. Die Gesteinsgrenze (Kalk im Norden, Gneis im Süden) ist weiter geschätzt.
+
+## Westflanke am Eiger
+
+Oben standen 15 Felder hintereinander mit III auf 60 bis 80 Grad steilem Gelände. Die deutsche Wikipedia nennt normal bis II bei 40 bis 45 Grad und III nur je nach Schnee und Vereisung, SummitPost nennt einzelne Felsstufen vor dem Grat bei 3.668 m. Die Linie folgt jetzt dem flachsten Gelände. Ab Wert 3 sind es 5 statt 18 Felder auf der ganzen Route.
 
 ## Zu entscheiden
 
-1. **Größe des Stücks.** Die Grenze liegt streng im Tal (Rhonetal, Haslital bis Grimsel, Grindelwald über die Grosse Scheidegg, Kiental). Dadurch gehören die Schilthorn-Kette bis zum Thunersee und der Männlichen dazu, das Stück hat 1.481 statt 1.193 km². Vorschlag: so lassen, die Regel ist einfach und die Grenzen der Nachbarn passen dann von selbst.
-2. **Lawinen.** 65 % aller Felder haben die höchste Stufe der Anzeige, auch Talböden. Die Ausläufe aus `gefahren.py` (Werte aus `referenz/rechnung/lawine.py`) reichen schon bei Stufe 1 über drei Viertel der Fläche. Das ist zu viel und muss geeicht werden, bevor die Zahlen im Spiel gelten. Vorschlag: beim Everest mit eichen, weil dort Unfallzahlen vorliegen.
-3. **Drei Routen mit Wegpunkten, die nicht zum Gelände passen.** Lauper-Route am Eiger (Nordostwand), Nollen und Lauper-Route am Mönch. Die Linie zwischen den Wegpunkten führt im Modell zwischendurch rund 500 m bergab. Sie stehen ohne Felder im Datensatz. Vorschlag: die Recherche bessert die Wegpunkte nach (Einstieg auf der richtigen Seite, Höhen passend zum Ort), dann die Einheit 1 neu bauen (8 Minuten).
-4. **Reine Felsrouten über Eis.** 13 Routen der Eiger-Nordwand nennen keinen Wert für Eis, ihre Linie führt im Modell aber über Firn oder Eis (bis Eis 5). Sie haben den Wert des Modells bekommen, mit Vermerk in `offen` der Route. Vorschlag: so lassen, bis genauere Linien vorliegen.
-
-## Routen ohne Felder (13)
-
-| Berg | Route | Grund |
-|---|---|---|
-| Eiger | Toni-Hiebeler-Gedächtnisroute | nur der Name ist belegt |
-| Eiger | Russische Direttissima (Krasnojarsk) | nur der Name ist belegt |
-| Eiger | Rotstock-Klettersteig | nur der Name ist belegt |
-| Eiger | Nordostwand, Lauper-Route | Wegpunkte passen nicht zum Gelände (499 m bergab) |
-| Jungfrau | Guggi-Route | nur der Name ist belegt |
-| Jungfrau | Ostwand, Route Rubi | nur der Name ist belegt |
-| Jungfrau | Nordwestrippe (Fischer-Rippe) | nur der Name ist belegt |
-| Mönch | Nordwand, Siegrist-Steck (Mönchexpress) | nur der Name ist belegt |
-| Mönch | Nordwand, Renshaw-Wilkinson (Winter) | nur der Name ist belegt |
-| Mönch | Nordwestwand, Hutton-Inäbnit-Rubi (1934) | nur der Name ist belegt |
-| Mönch | Nordwestbollwerk (Nollen) | Wegpunkte passen nicht zum Gelände (546 m bergab) |
-| Mönch | Nordwand, Lauper-Route (Nordwandrippe) | Wegpunkte passen nicht zum Gelände (469 m bergab) |
-| Mönch | Nordostarm des Ostgrates | im Modell nicht vom Normalweg zu trennen, die schwerste Stelle hat dort keinen Platz |
+1. **Reine Felsrouten über Eis.** 13 Routen der Eiger-Nordwand nennen keinen Wert für Eis, ihre Linie führt im Modell aber über Firn oder Eis. Sie haben den Wert des Modells, mit Vermerk in `offen` der Route. Bleibt vorerst so.
+2. **Wandwerte aus echten Routen.** An 16 Wänden führt eine echte Route durch, die leichter ist als der Schätzwert nach der Steilheit. Dort gilt der Wert der Route, eingetragen mit Grund in `verfahren/konfig/massiv_06.json`. An zwei davon führen nur Stücke von Routen durch die Wand.
 
 ## Geschätzt oder vereinfacht
 
@@ -57,4 +97,4 @@ Stand 21.12.2026. `pruefen.py 6` meldet `FERTIG: ja`, `widerspruch.py 6` meldet 
 
 ## Blindprobe
 
-An den 20 Bergen ohne Recherche stehen nur Gipfel, Gelände und geschätzte Werte. Sie sind ein vorläufiger Stand, bis die echten Routen eingebaut sind (P136).
+Die 151 Linien der Suche sind mit den 105 echten Routen der 20 Berge verglichen. Nach der strengen Regel (unter 30 % andere Felder) ist keine wiedergefunden. Zählt eine Linie bis 60 m daneben noch als dieselbe, sind es 14, darunter der Normalweg an 3 von 20 Bergen (Gross Fiescherhorn, Grünhorn, Gross Wannenhorn). Die Suche geht also meist andere Wege als die echten Routen. Je Berg in `recherche/massiv_06/blindprobe_vergleich.json`.

@@ -27,6 +27,7 @@
  },
  "pyramide": {
   "kachel": 512,
+  "format": "MMK2",
   "z0": 1160.0,
   "zschritt": 0.1,
   "stufen": [
@@ -336,6 +337,35 @@
      4
     ]
    ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.499,
+    "mittel": 0.281,
+    "grob": 0.221
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 2,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 6,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 15,
+     "ohne_eigene_hoehe": 0.223
+    },
+    {
+     "stufe": 3,
+     "kacheln": 45,
+     "ohne_eigene_hoehe": 0.54
+    }
+   ]
   }
  },
  "bild": {
@@ -346,9 +376,9 @@
  },
  "maske": "gelaende/maske.png",
  "felsfarbe": [
-  0.718,
-  0.678,
-  0.622
+  0.735,
+  0.693,
+  0.635
  ],
  "wandnetze": [
   "elcap",
@@ -810,7 +840,57 @@
   "a456",
   "a457",
   "a458",
-  "a459"
+  "a459",
+  "a460",
+  "a461",
+  "a462",
+  "a463",
+  "a464",
+  "a465",
+  "a466",
+  "a467",
+  "a468",
+  "a469",
+  "a470",
+  "a471",
+  "a472",
+  "a473",
+  "a474",
+  "a475",
+  "a476",
+  "a477",
+  "a478",
+  "a479",
+  "a480",
+  "a481",
+  "a482",
+  "a483",
+  "a484",
+  "a485",
+  "a486",
+  "a487",
+  "a488",
+  "a489",
+  "a490",
+  "a491",
+  "a492",
+  "a493",
+  "a494",
+  "a495",
+  "a496",
+  "a497",
+  "a498",
+  "a499",
+  "a500",
+  "a501",
+  "a502",
+  "a503",
+  "a504",
+  "a505",
+  "a506",
+  "a507",
+  "a508",
+  "a509"
  ],
  "wandnetze_datei": "waende/netze.mmw",
  "ansichten_datei": "waende/ansichten.mmw",
@@ -1599,12 +1679,12 @@
    "name": "El Capitan, Südwand 2",
    "wand": "a046",
    "mitte": [
-    2251.4,
-    4980.8,
-    1939.2
+    2255.0,
+    4980.7,
+    1944.3
    ],
    "blick_grad": 0,
-   "breite": 180,
+   "breite": 212,
    "hoehe": 520,
    "s": [
     -1000000000.0,
@@ -2331,8 +2411,8 @@
    "wand": "a131",
    "mitte": [
     2171.6,
-    5079.8,
-    1819.6
+    5080.0,
+    1819.8
    ],
    "blick_grad": 0,
    "breite": 168,
@@ -2379,7 +2459,7 @@
   },
   {
    "name": "Leaning Tower, Westwand",
-   "wand": "a166",
+   "wand": "a167",
    "mitte": [
     739.2,
     8115.7,
@@ -2396,7 +2476,7 @@
   },
   {
    "name": "Leaning Tower, Westwand 2",
-   "wand": "a167",
+   "wand": "a168",
    "mitte": [
     2226.1,
     7665.1,
@@ -2413,15 +2493,15 @@
   },
   {
    "name": "El Capitan, Westwand 2",
-   "wand": "a294",
+   "wand": "a324",
    "mitte": [
-    2961.4,
-    5062.7,
-    2043.9
+    2946.0,
+    5085.0,
+    2024.5
    ],
    "blick_grad": 0,
-   "breite": 156,
-   "hoehe": 444,
+   "breite": 324,
+   "hoehe": 516,
    "s": [
     -1000000000.0,
     1000000000.0
@@ -2429,8 +2509,25 @@
    "bild": 92
   },
   {
-   "name": "El Capitan, Südostwand 9",
-   "wand": "a296",
+   "name": "Middle Cathedral Rock, Ostwand 6",
+   "wand": "a325",
+   "mitte": [
+    3425.6,
+    7189.9,
+    1597.9
+   ],
+   "blick_grad": 0,
+   "breite": 392,
+   "hoehe": 444,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 93
+  },
+  {
+   "name": "El Capitan, Südostwand 11",
+   "wand": "a326",
    "mitte": [
     4422.4,
     5268.0,
@@ -2443,11 +2540,11 @@
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 93
+   "bild": 94
   },
   {
    "name": "Nordostwand 2",
-   "wand": "a297",
+   "wand": "a327",
    "mitte": [
     9835.5,
     6614.1,
@@ -2460,11 +2557,11 @@
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 94
+   "bild": 95
   },
   {
-   "name": "El Capitan, Südostwand 10",
-   "wand": "a298",
+   "name": "El Capitan, Südostwand 12",
+   "wand": "a328",
    "mitte": [
     4475.3,
     4821.4,
@@ -2477,11 +2574,11 @@
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 95
+   "bild": 96
   },
   {
-   "name": "Lost Arrow Spire, Südwand 9",
-   "wand": "a299",
+   "name": "Lost Arrow Spire, Südwand 11",
+   "wand": "a329",
    "mitte": [
     5979.6,
     3820.1,
@@ -2494,11 +2591,11 @@
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 96
+   "bild": 97
   },
   {
-   "name": "Lost Arrow Spire, Südwand 10",
-   "wand": "a300",
+   "name": "Lost Arrow Spire, Südwand 12",
+   "wand": "a330",
    "mitte": [
     7468.5,
     3152.7,
@@ -2511,11 +2608,11 @@
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 97
+   "bild": 98
   },
   {
    "name": "Washington Column, Nordwestwand 3",
-   "wand": "a301",
+   "wand": "a331",
    "mitte": [
     10653.1,
     4850.3,
@@ -2528,28 +2625,28 @@
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 98
+   "bild": 99
   },
   {
    "name": "El Capitan, Südwand 12",
-   "wand": "a302",
+   "wand": "a332",
    "mitte": [
-    1846.5,
-    5073.3,
-    2095.9
+    1834.3,
+    5065.4,
+    2105.2
    ],
    "blick_grad": 0,
-   "breite": 344,
-   "hoehe": 300,
+   "breite": 356,
+   "hoehe": 308,
    "s": [
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 99
+   "bild": 100
   },
   {
    "name": "Middle Cathedral Rock, Nordwand 17",
-   "wand": "a332",
+   "wand": "a362",
    "mitte": [
     3272.9,
     7342.8,
@@ -2562,11 +2659,11 @@
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 100
+   "bild": 101
   },
   {
-   "name": "Half Dome, Nordwestwand 15",
-   "wand": "a364",
+   "name": "Half Dome, Nordwestwand 16",
+   "wand": "a399",
    "mitte": [
     12013.2,
     4418.2,
@@ -2579,28 +2676,11 @@
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 101
-  },
-  {
-   "name": "El Capitan, Westwand 4",
-   "wand": "a438",
-   "mitte": [
-    2899.2,
-    5173.0,
-    1960.8
-   ],
-   "blick_grad": 0,
-   "breite": 112,
-   "hoehe": 452,
-   "s": [
-    -1000000000.0,
-    1000000000.0
-   ],
    "bild": 102
   }
  ],
- "felder": 69056,
- "felder_gelaende": 47387,
+ "felder": 70569,
+ "felder_gelaende": 48449,
  "routen": 71,
  "quellen": [
   {
@@ -2629,6 +2709,6 @@
   "flaeche_km2": 161.2,
   "flaeche_im_gebauten_km2": 161.2,
   "einheiten": 1,
-  "nebengipfel": 15
+  "nebengipfel": 17
  }
 }

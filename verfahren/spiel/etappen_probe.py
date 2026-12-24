@@ -1,4 +1,5 @@
 # Probe 3.1: aus Feldern werden Stellen (rund 100 m Weg), aus Stellen Etappen. Aufruf: python3 etappen_probe.py [Teil des Namens]
+import sys as _s,os as _o;_s.path.insert(0,_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'..'));import packung as PK      # gepackte Kartendateien (Schritt 4c)
 import json,math,sys,os
 import numpy as np
 H=os.path.dirname(os.path.abspath(__file__)); M=os.path.join(H,'../../massive/massiv_09_yosemite')
@@ -50,7 +51,7 @@ def zeige(name,e):
     print('\n%s: %d Etappen, %.1f Stunden'%(name,len(e),sum(x['min'] for x in e)/60))
     for x in e: print('   %5d m Weg %5d Hm  Wert %d  Gefahr %d  %4.1f h  %2d Stellen  %-9s %s'%(x['l'],x['hm'],x['w'],x['g'],x['min']/60,x['n'],x['grund'],x['p']))
 def yosemite():
-    d=json.load(open(M+'/felder.json'));b=open(M+'/felder.bin','rb').read();n=d['n'];C={}
+    d=json.load(open(M+'/felder.json'));b=PK.felder_roh(M+'/');n=d['n'];C={}
     for s in d['spalten']: C[s['name']]=np.frombuffer(b,dtype='<'+s['typ'],count=n,offset=s['von'])
     R=json.load(open(M+'/routen.json'));R=R if isinstance(R,list) else R['routen']
     O=json.load(open(M+'/orte.json'));O=O if isinstance(O,list) else O['orte']

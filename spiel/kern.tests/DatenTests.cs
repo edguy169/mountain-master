@@ -14,11 +14,24 @@ public static class DatenTests
             Ist.Wahr(bericht.Ok, "Laden meldet Fehler: " + bericht);
             Ist.Gleich(Datenbestand.Pflicht().Count, daten.Anzahl, "Zahl der Dateien in daten");
             Ist.Wahr(massiv is not null, "Massiv geladen");
-            Ist.Gleich(69056, massiv!.N, "Felder");
+            Ist.Gleich(70569, massiv!.N, "Felder");                     // Neubau in Schritt 4c (21.12.2026)
             Ist.Gleich(71, massiv.Routenzahl, "Routen");
-            Ist.Gleich(78, massiv.Ortezahl, "Orte");
-            Ist.Gleich(200992, massiv.Nachbarn.Length, "Nachbarpaare");
+            Ist.Gleich(80, massiv.Ortezahl, "Orte");
+            Ist.Gleich(205509, massiv.Nachbarn.Length, "Nachbarpaare");
             Ist.Wahr(massiv.Name.Contains("Yosemite"), "Name");
+            Ist.Wahr(bericht.Sekunden <= Grenzen.GegendSekunden, $"Laden dauerte {bericht.Sekunden:0.00} s");
+        }
+    }
+
+    [Pruefung("gegend")]
+    public static void Eiger_laedt_in_hoechstens_fuenf_Sekunden()      // das größte Stück bisher, gepackt seit Schritt 4c
+    {
+        if (!Directory.Exists(Path.Combine(Ort.Wurzel(), "massive", "massiv_06_eiger_moench_jungfrau"))) return;
+        var (daten, massiv, bericht) = DatenLader.LadeGegend(Ort.Wurzel(), "massiv_06_eiger_moench_jungfrau");
+        using (daten) using (massiv)
+        {
+            Ist.Wahr(bericht.Ok, "Laden meldet Fehler: " + bericht);
+            Ist.Wahr(massiv is not null && massiv.N > 500000, "Eiger geladen");
             Ist.Wahr(bericht.Sekunden <= Grenzen.GegendSekunden, $"Laden dauerte {bericht.Sekunden:0.00} s");
         }
     }
@@ -151,6 +164,7 @@ public static class DatenTests
         try
         {
             string m = Path.Combine(t, "massive", "massiv_09_yosemite");
+            Ungepackt(m);                                                                                  // die Prüfung gilt dem ungepackten Weg
             byte[] fb = File.ReadAllBytes(Path.Combine(m, "felder.bin"));
             File.WriteAllBytes(Path.Combine(m, "felder.bin"), fb[..(fb.Length / 3)]);                     // zu kurz
             byte[] nb = File.ReadAllBytes(Path.Combine(m, "nachbarn.bin"));
@@ -161,6 +175,57 @@ public static class DatenTests
             Ist.Wahr(b.Meldungen.Any(x => x.Datei == "massive/massiv_09_yosemite/felder.bin" && x.Schluessel == "massiv.bin_zu_kurz"), "felder.bin zu kurz: " + b);
             Ist.Wahr(b.Meldungen.Any(x => x.Datei == "massive/massiv_09_yosemite/nachbarn.bin" && x.Schluessel == "massiv.nachbarn_laenge"), "nachbarn.bin falsche Länge: " + b);
             Ist.Wahr(b.Meldungen.Any(x => x.Datei == "massive/massiv_09_yosemite/routen.json" && x.Schluessel == "massiv.routenzahl" && x.Text.Werte["hat"] == "71"), "Routenzahl passt nicht: " + b);
+        }
+        finally { Ort.Aufraeumen(t); }
+    }
+
+    /// <summary>Macht aus felder.mmf und nachbarn.mmn wieder felder.bin und nachbarn.bin, wie vor Schritt 4c.</summary>
+    private static void Ungepackt(string m)
+    {
+        string fj = Path.Combine(m, "felder.json"), nj = Path.Combine(m, "nachbarn.json");
+        if (File.Exists(Path.Combine(m, "felder.mmf")))
+        {
+            using var k = System.Text.Json.JsonDocument.Parse(File.ReadAllText(fj));
+            File.WriteAllBytes(Path.Combine(m, "felder.bin"), Packung.FelderAus(File.ReadAllBytes(Path.Combine(m, "felder.mmf")), k.RootElement)!);
+            File.WriteAllText(fj, File.ReadAllText(fj).Replace("\"datei\": \"felder.mmf\", ", ""));
+        }
+        if (File.Exists(Path.Combine(m, "nachbarn.mmn")))
+        {
+            File.WriteAllBytes(Path.Combine(m, "nachbarn.bin"), Packung.NachbarnAus(File.ReadAllBytes(Path.Combine(m, "nachbarn.mmn")))!);
+            File.WriteAllText(nj, File.ReadAllText(nj).Replace(", \"datei\": \"nachbarn.mmn\"", ""));
+        }
+    }
+
+    [Pruefung]
+    public static void Gepackte_Datei_kaputt_wird_gemeldet()
+    {
+        string t = Ort.Kopie(Ort.Wurzel());
+        try
+        {
+            string m = Path.Combine(t, "massive", "massiv_09_yosemite");
+            byte[] fb = File.ReadAllBytes(Path.Combine(m, "felder.mmf"));
+            File.WriteAllBytes(Path.Combine(m, "felder.mmf"), fb[..(fb.Length / 3)]);                     // abgeschnitten, gzip geht nicht mehr auf
+            var b = Laden(t);
+            Ist.Wahr(b.Meldungen.Any(x => x.Datei == "massive/massiv_09_yosemite/felder.mmf" && x.Schluessel == "laden.gepackt_kaputt"), "felder.mmf kaputt: " + b);
+        }
+        finally { Ort.Aufraeumen(t); }
+    }
+
+    [Pruefung]
+    public static void Gepackt_und_ungepackt_gleich()
+    {
+        string t = Ort.Kopie(Ort.Wurzel());
+        try
+        {
+            string m = Path.Combine(t, "massive", "massiv_09_yosemite");
+            var b1 = new LadeBericht();
+            using var m1 = Massiv.Lade(m, b1);
+            Ungepackt(m);
+            File.Delete(Path.Combine(m, "felder.mmf")); File.Delete(Path.Combine(m, "nachbarn.mmn"));
+            var b2 = new LadeBericht();
+            using var m2 = Massiv.Lade(m, b2);
+            Ist.Wahr(m1 is not null && m2 is not null && m1.N == m2.N && m1.Nachbarn.Length == m2.Nachbarn.Length, "beide geladen");
+            for (int i = 0; i < m1!.Nachbarn.Length; i++) Ist.Wahr(m1.Nachbarn[i].Equals(m2!.Nachbarn[i]), "Paar " + i);
         }
         finally { Ort.Aufraeumen(t); }
     }

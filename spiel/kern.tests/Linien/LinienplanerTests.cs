@@ -147,7 +147,8 @@ public static class LinienplanerTests
         double Anders(Linie a, Linie b) => Neuheit.Neu(a.Felder.ToHashSet(), b.Felder.ToHashSet());
         var nur = new EigeneKarte(l.G.Berg, "wissen", l.Welt.Szene); var normal = new Plankopf(new Blick(6, 6));
         var bekannt = l.Plan.Vorschlaege(nur, normal, new[] { l.Start }, new[] { l.Gipfel });
-        Ist.Wahr(bekannt.Take(2).All(v => !v.Neu && v.Route is not null), "wer nur weiß, was alle wissen, schlägt bekannte Routen vor");
+        // seit Schritt 4c stehen mehr Routen in der Karte: der zweite Vorschlag darf auch Felder mehrerer bekannter Routen verbinden, neu ist er nicht
+        Ist.Wahr(bekannt[0].Route is not null && bekannt.Take(2).All(v => !v.Neu), "wer nur weiß, was alle wissen, schlägt bekannte Routen vor");
         var geschaut = Geschaut(l, "wissen", normal);
         Ist.Wahr(l.Plan.Vorschlaege(geschaut, normal, new[] { l.Start }, new[] { l.Gipfel }).Any(v => v.Neu), "wer hinschaut, findet auch neue");
         double a = Anders(Erste(new Plankopf(new Blick(3, 3, 5, 5, Zug.Vorsichtig)), geschaut), Erste(new Plankopf(new Blick(9, 9, 5, 5, Zug.Waghalsig)), geschaut));

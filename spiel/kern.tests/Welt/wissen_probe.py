@@ -4,6 +4,8 @@ import sys, os, json, time, hashlib
 import numpy as np
 WURZEL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..')
 sys.path.insert(0, os.path.join(WURZEL, 'verfahren', 'spiel'))
+sys.path.insert(0, os.path.join(WURZEL, 'verfahren'))
+import packung                                          # gepackte Karten seit Schritt 4c
 import wissen_lernen as WL
 from zufall import Zufall
 W = WL.W
@@ -34,7 +36,7 @@ def lauf():
         R['gefahr'][str(ri)] = [z(a), z(np.mean(G)), z(np.mean(S))]
     R['regeln'] = dict(spanne=[z(WL.spanne(1, x)) for x in range(1, 11)], haeufigkeit=[[z(WL.spanne_gefahr(s, x)) for x in range(1, 11)] for s in (1, 2, 3)], zuschauen=[WL.zuschauen(x) for x in (0, 1, 2, 13, 14, 30)],
                        erkennt=[z(WL.zwischen(W['risikoeinschaetzung'], x)) for x in range(1, 11)])
-    F = json.load(open(O + '/felder.json', encoding='utf8')); roh = open(O + '/felder.bin', 'rb').read(); c = {x['name']: np.frombuffer(roh, '<' + x['typ'], F['n'], x['von']) for x in F['spalten']}; fo = F['verzeichnis']['baustein']
+    F = json.load(open(O + '/felder.json', encoding='utf8')); roh = packung.felder_roh(O); c = {x['name']: np.frombuffer(roh, '<' + x['typ'], F['n'], x['von']) for x in F['spalten']}; fo = F['verzeichnis']['baustein']
     R['griffe'] = {}
     for wo in ('bild', 'fernglas', 'daneben'):           # Griffe und Risse an allen Kletterfeldern
         k = np.flatnonzero(c['art'] == 2); s = [WL.schaetzt_schwere(int(c['fels'][i]), float(c['steil'][i]), fo[c['baustein'][i]], int(c['haken'][i]), wo) for i in k]

@@ -103,6 +103,17 @@ def abseilstellen(D,f):
             w=float(np.hypot(o[0]-u[0],o[1]-u[1]));h=float(o[2]-u[2])
             if h<=0 or w>max(20.,h):T.append('Route %s, %s von %s bis %s m: Anfang und Ende liegen nicht übereinander (%d m hoch, %d m auseinander)'%(r['name'],a['name'],a.get('von'),a.get('bis'),h,w))
     return T
+def gleiche_routen(D):
+    """P336: Zwei Routen am selben Berg duerfen nie genau dieselben Felder haben. Leichtester Weg und ueblicher Abstieg, die einer Route folgen, haben keine eigenen Felder, nur den Verweis folgt."""
+    seh={};T=[]
+    for r in D.routen:
+        if len(r['felder']):seh.setdefault((r['ziel'],frozenset(int(x) for x in r['felder'])),[]).append(r['name'])
+    for (z,_),n in seh.items():
+        if len(n)>1:T.append('%s: %s'%(z,' und '.join(n)))
+    da={r['id'] for r in D.routen if len(r['felder'])}
+    for r in D.routen:
+        if r.get('folgt') and (len(r['felder']) or r['folgt'] not in da):T.append('%s: %s verweist auf %s, die Route gibt es nicht oder der Verweis hat eigene Felder'%(r['ziel'],r['name'],r['folgt']))
+    return T
 def wandname(D,k):      # wand im Feld zaehlt die Wandnetze, nicht die Ansichten (El Capitan hat ein Netz und zwei Ansichten)
     if not hasattr(D,'_wn'):D._wn={}
     kurz=D.kopf['wandnetze'][k]
@@ -159,6 +170,8 @@ def pruefen(nr,aus=True):
     if zu:T.append('FEHLER %6d  Wand, durch die frei ein leichterer Weg führt als die leichteste echte Route'%len(zu));T+=['             %s, %d m hoch, leichtester Weg %d statt mindestens %d (%s), Felder %s'%(x['name'],x['hoehe'],x['ist'],x['soll'],x['woher'],' '.join(map(str,x['weg'][:12]))+(' ...' if len(x['weg'])>12 else '')) for x in sorted(zu,key=lambda x:(x['ist']-x['soll'],-x['hoehe']))]
     ab=abseilstellen(D,f);fe+=len(ab)
     if ab:T.append('FEHLER %6d  Abseilstelle ohne steiles Feld oder Anfang und Ende nicht übereinander'%len(ab));T+=['             '+x for x in ab]
+    gl=gleiche_routen(D);fe+=len(gl)
+    if gl:T.append('FEHLER %6d  Routen am selben Berg mit genau denselben Feldern (P336)'%len(gl));T+=['             '+x for x in gl]
     # Routen
     for r in D.routen:
         k=np.array(r['felder'],dtype=np.int64);z=f.z[k];ab=float(np.max(np.maximum.accumulate(z)-z)) if len(k) else 0
@@ -193,6 +206,12 @@ def selbsttest(nr):
         F={k_:np.array(v) for k_,v in D.F.items()};F['steil'][kand[0]]=30;n+=1
         if len(abseilstellen(D,Z(F,D.n)))>len(abseilstellen(D,Z(D.F,D.n))):ok+=1
         else:sch.append('Abseilstelle ohne steiles Feld')
+    mit=[x for x in D.routen if len(x['felder'])]
+    if mit:      # eine Route doppelt eintragen
+        alt=D.routen;vor=len(gleiche_routen(D));D.routen=alt+[dict(mit[0],name='Kopie',id='KOPIE')];n+=1
+        if len(gleiche_routen(D))>vor:ok+=1
+        else:sch.append('Zwei gleiche Routen')
+        D.routen=alt
     print('Selbsttest: %d von %d eingebauten Fehlern gefunden'%(ok,n));[print('  NICHT GEFUNDEN',s) for s in sch];return not sch
 def stichprobe(nr):
     D=Daten(nr);f=Z(D.F,D.n);r=np.random.default_rng(D.n);sel=np.zeros(D.n,bool)

@@ -19,6 +19,9 @@ def nachtrag(nr):
     D=Daten(nr);K=D.kopf;KF=konfig(nr);A=arbeit(nr);res=K['raster']['res'];fein=K['pyramide']['stufen'][-1]['stufe'];st=grenze.KARTE[nr];KA=json.load(open(os.path.join(H,'..','daten','karten.json')));SK={s['nr']:s for g in KA['gebiete'] for s in g['stuecke']}
     T=Transformer.from_crs(4326,K['epsg'],always_xy=True);TI=Transformer.from_crs(K['epsg'],4326,always_xy=True);u=K['ursprung'];lok=lambda la,lo:(lambda X,Y:(X-u[0],u[1]-Y))(*T.transform(lo,la));welt=lambda x,y:TI.transform(u[0]+x,u[1]-y)[::-1]
     Z,Fd,_,_=D.fenster(fein,0,0,K['groesse'][0],K['groesse'][1]);ny,nx=Z.shape
+    if os.path.exists(A+'z.npy'):      # die echten Hoehen, nicht die der Ansicht (die ist seit Schritt 4c im flachen Land groeber)
+        z0=np.load(A+'z.npy')
+        if z0.shape==Z.shape:Z=z0.astype('f4')
     # Nebengipfel: nicht naeher als 300 m am Rand des gebauten Gelaendes, dort ist die Scharte nicht zu sehen
     osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),p['name'],p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and p.get('name')]
     alt=[o for o in D.orte if not o.get('nebengipfel_von')];hp=[(float(o['x']),float(o['y']),o['name'],o['name']) for o in alt if o['art']=='gipfel'];zid={g['name']:g.get('id') for g in KF.get('gipfel',[])}

@@ -106,6 +106,73 @@ def formen(lab,X,Y,Z,area,steil,freipix,rv=None,punkte=(),runden=44,teilen=True,
                 r_=rv[g];r_[los]=0;rv[g]=r_
         lab[g]=ziel[l].astype(np.int32)
     return cc(lab)
+def retten(lab,X,Y,Z,zlo,zhi,area,n,frei,freih):
+    """Loest einzelne Felder, die nach dem Mass der Pruefung noch gegen die Form verstossen: das Feld kommt mit einem oder zwei Nachbarn zusammen, das Ganze wird in 1 bis 7 Stuecke
+    geteilt (laengs, quer oder nach der Hoehe). Angenommen wird nur, was nachgemessen in jedem Stueck passt und zusammenhaengt. lab wird geaendert. Rueckgabe Zahl der geloesten Felder und die Punkte der offenen"""
+    def mess(p):
+        i,j=p;S,_,_=summen(np.zeros(len(i),np.int64),X[i,j],Y[i,j],Z[i,j],area[i,j],1);return masse(S,np.array([float(zlo[i,j].min())]),np.array([float(zhi[i,j].max())]))
+    def gut(p):
+        if len(p[0])<2:return False
+        M=mess(p);return M['W'][0]>=BREIT+.1 and M['L'][0]/M['W'][0]<=LANG-.05 and M['H'][0]<=HOCH-.3
+    def ganz(p):
+        i,j=p;b=np.zeros((int(np.ptp(i))+1,int(np.ptp(j))+1),bool);b[i-i.min(),j-j.min()]=True;return ndi.label(b)[1]==1
+    def teilungen(p):
+        if len(p[0])<4:return      # zu klein zum Teilen
+        i,j=p;M=mess(p);Q=np.stack([X[i,j]-M['m'][0,0],Y[i,j]-M['m'][0,1],Z[i,j]-M['m'][0,2]],1);_,v=np.linalg.eigh(np.cov(Q.T)+1e-9*np.eye(3));A=[Q@v[:,2],Q@v[:,1],Q[:,2],Q[:,0],Q[:,1]]
+        for k in range(2,8):
+            for t in A:
+                for art in (0,1):
+                    if art==0:b=np.minimum((k*(t-t.min())/max(float(np.ptp(t)),1e-6)).astype(int),k-1)
+                    else:b=np.empty(len(t),int);b[np.argsort(t,kind='stable')]=np.arange(len(t))*k//len(t)
+                    yield [(i[b==q],j[b==q]) for q in range(k)]
+        z_=np.random.default_rng(1)      # gerade Schnitte passen nicht: nach Naehe um k Mittelpunkte teilen, fester Startwert, damit jeder Bau dasselbe ergibt
+        for k in range(2,min(8,len(i)//2)):
+            for _ in range(12):
+                c=Q[z_.choice(len(Q),k,replace=False)]
+                for _ in range(12):
+                    b=((Q[:,None]-c[None])**2).sum(2).argmin(1);c=np.stack([Q[b==q].mean(0) if (b==q).any() else c[q] for q in range(k)])
+                yield [(i[b==q],j[b==q]) for q in range(k)]
+    g=lab>=0;l=lab[g];S,_,_=summen(l,X[g],Y[g],Z[g],area[g],n);lo,hi=spanne(l,zlo[g],zhi[g],n);eng,hoch=verstoss(masse(S,lo,hi),frei,freih);off=[];geloest=0;neu=n;kaesten=ndi.find_objects(lab+1,max_label=n) if (eng|hoch).any() else []
+    kasten={}
+    def punkte(f):
+        o=kasten.get(f) or (kaesten[f] if f<n else None)
+        i,j=np.nonzero(lab[o]==f);return i+o[0].start,j+o[1].start
+    def setz(p,f):lab[p]=f;kasten[f]=(slice(int(p[0].min()),int(p[0].max())+1),slice(int(p[1].min()),int(p[1].max())+1))
+    def nachbarn(p,ohne):
+        i,j=p;c={}
+        for di,dj in ((1,0),(-1,0),(0,1),(0,-1)):
+            a,b=i+di,j+dj;ok=(a>=0)&(b>=0)&(a<lab.shape[0])&(b<lab.shape[1])
+            for q,cq in zip(*np.unique(lab[a[ok],b[ok]],return_counts=True)):
+                if q>=0 and q not in ohne and not (q<n and (frei[q] or freih[q])):c[int(q)]=c.get(int(q),0)+int(cq)
+        return sorted(c,key=c.get,reverse=True)
+    for f in np.flatnonzero(eng|hoch).tolist():
+        p=punkte(f)
+        if not len(p[0]) or gut(p):continue      # inzwischen schon in einem anderen aufgegangen
+        fertig=None
+        def versuch(u):
+            if gut(u) and ganz(u):return [u]
+            for t in teilungen(u):
+                if all(len(q[0]) and gut(q) for q in t) and all(ganz(q) for q in t):return t
+        fertig=versuch(p);weg=[]
+        if not fertig:
+            n1=nachbarn(p,{f})[:6]
+            for q in n1:
+                u=tuple(np.concatenate(x) for x in zip(p,punkte(q)));fertig=versuch(u)
+                if fertig:weg=[q];break
+            if not fertig:
+                for q in n1[:4]:
+                    u=tuple(np.concatenate(x) for x in zip(p,punkte(q)))
+                    for q2 in nachbarn(u,{f,q})[:14]:
+                        u2=tuple(np.concatenate(x) for x in zip(u,punkte(q2)));fertig=versuch(u2)
+                        if fertig:weg=[q,q2];break
+                    if fertig:break
+        if not fertig:off.append(p);continue
+        nr=[f]+weg
+        for k,t in enumerate(fertig):
+            if k<len(nr):setz(t,nr[k])
+            else:setz(t,neu);neu+=1
+        geloest+=1
+    return geloest,off
 def umschlossen(P,n,rand,frei):
     """Felder und Gruppen, die ganz in einem einzigen Feld stecken. Liefert je Feld das Feld drumherum oder -1."""
     grad=np.bincount(np.r_[P[:,0],P[:,1]],minlength=n);start=np.r_[0,np.cumsum(grad)];nb=np.zeros(start[-1],np.int64);pos=start[:-1].copy()

@@ -100,7 +100,10 @@ public static class BewegungTests
     public static void Wetter_Licht_Last_und_Ausruestung_aendern_die_Summe()
     {
         var u = Unterwegs(Ort.Eiger, 1966); var s = u.Rechnung; var g = s.G; var v = s.V;
-        int fels = Feld(g, i => g.Fels[i] == 5 && g.Eis[i] == 0 && g.Fest[i] == 0 && g.Z[i] > 2500), eis = Feld(g, i => g.Eis[i] >= 5 && g.Fels[i] == 0 && g.Z[i] > 3000 || g.Eis[i] == 5 && g.Z[i] > 3000), firn = Feld(g, i => s.IstFirn(i) && g.Eis[i] == 3 && g.Steil[i] >= 40 && g.Fels[i] == 0);
+        // fester Fels, an dem im Halbjahr jedes gesuchte Wetter vorkommt (welches Feld das ist, hängt von der Karte ab)
+        bool Kommt(int f, Func<Wetterlage, bool> so) { try { Zeit(v, f, so, 1966, 6, 12); return true; } catch (PruefungFehlt) { return false; } }
+        int fels = Feld(g, i => g.Fels[i] == 5 && g.Eis[i] == 0 && g.Fest[i] == 0 && g.Z[i] > 2000 && Kommt(i, w => w is { Schlimm: false, Dunkel: false, Nass: 1, Vereist: false, Grad: > -20 })
+            && Kommt(i, w => w is { Schlimm: false, Dunkel: false, Vereist: true, Grad: > -20 }) && Kommt(i, w => w is { Sturm: true, Dunkel: false, Nass: 0, Vereist: false, Grad: > -20 })), eis = Feld(g, i => g.Eis[i] >= 5 && g.Fels[i] == 0 && g.Z[i] > 3000 || g.Eis[i] == 5 && g.Z[i] > 3000), firn = Feld(g, i => s.IstFirn(i) && g.Eis[i] == 3 && g.Steil[i] >= 40 && g.Fels[i] == 0);
         var wer = Mensch(6, u.Welt.Jahr);
         double S(int f, Func<Wetterlage, bool> so, Geher? w = null, double last = 0, double[]? uhren = null) { var (t, h) = Zeit(v, f, so, 1966, 6, 12, uhren); return s.Summe(w ?? wer, f, t, h, lastAnteil: last).Summe; }
         double n = S(fels, Neutral);

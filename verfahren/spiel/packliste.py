@@ -1,6 +1,7 @@
 """Packliste: welche Teile braucht ein Team fuer eine Linie, einen Stil und ein Jahr (Konzept P140).
 Eingabe sind nur Feldwerte (steil, fels, eis, haken, lager, spalten, stein, law), Koennen und Stil.
 Aufruf: python3 verfahren/spiel/packliste.py  (Selbsttest an echten Routen im Yosemite und drei Musterbergen)"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'..'));import packung as PK      # gepackte Kartendateien (Schritt 4c)
 import json,os,math
 W=os.path.dirname(os.path.abspath(__file__))+'/../..'
 MARKT=json.load(open(W+'/daten/ausruestung.json',encoding='utf8'))['teile']
@@ -64,7 +65,7 @@ def packliste(auf,ab,koennen,jahr,frei=False,art='Alpinstil',haken_stecken=False
     return dict(stunden=round(h),naechte=naechte,teile=L,preis=sum(x['preis'] for x in L.values()),kg=round(sum(x['kg'] for x in L.values()),1))
 def lade():
     import numpy as np
-    M=W+'/massive/massiv_09_yosemite/';J=json.load(open(M+'felder.json'));b=open(M+'felder.bin','rb').read();T=dict(u1='u1',u2='<u2',u4='<u4',i2='<i2',f4='<f4')
+    M=W+'/massive/massiv_09_yosemite/';J=json.load(open(M+'felder.json'));b=PK.felder_roh(M);T=dict(u1='u1',u2='<u2',u4='<u4',i2='<i2',f4='<f4')
     S={s['name']:np.frombuffer(b,T[s['typ']],J['n'],s['von']) for s in J['spalten'] if s['name'] in('steil','fels','eis','haken','lager','spalten','stein','law_2','zmin','zmax','z','art')}
     def f(i,vor):
         return dict(steil=int(S['steil'][i]),fels=int(S['fels'][i]),eis=int(S['eis'][i]),haken=int(S['haken'][i]),lager=int(S['lager'][i]),spalten=int(S['spalten'][i]),stein=float(S['stein'][i]),law=0,schnee=0,hoehe=max(8,float(S['z'][i])-vor))

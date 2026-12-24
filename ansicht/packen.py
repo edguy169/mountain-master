@@ -1,5 +1,5 @@
 """Packt die Ansicht mit allen Massiven fuer das Artifact nach .artifact/ im Projekt (wird nicht hochgeladen).
-Das Artifact liefert nur Seiten, Skripte, JSON und Bilder aus. Binaerdateien (.bin, .mmk, .mmw) werden deshalb verlustfrei
+Das Artifact liefert nur Seiten, Skripte, JSON und Bilder aus. Binaerdateien (.bin, .mmk, .mmw, .mmf, .mmn) werden deshalb verlustfrei
 als PNG verpackt (3 Byte je Bildpunkt, die ersten 4 Byte sind die Laenge) und heissen dann zusaetzlich .png. Die Ansicht liest beides."""
 import os,sys,gzip,shutil,json,struct,numpy as np,cv2
 H=os.path.dirname(os.path.abspath(__file__));Z=os.path.join(H,'..','.artifact')+'/';shutil.rmtree(Z,ignore_errors=True);L=[]
@@ -12,7 +12,7 @@ def als_png(b,name):
     for i in range(n):ein_png(b[i*TEIL:(i+1)*TEIL],Z+'%s.%d.png'%(name,i));L.append({'as':'%s.%d.png'%(name,i),'path':Z+'%s.%d.png'%(name,i)})
 def rein(quelle,name):
     os.makedirs(os.path.dirname(Z+name),exist_ok=True)
-    if name.endswith(('.mmk','.mmw')):als_png(gzip.decompress(open(quelle,'rb').read()),name)
+    if name.endswith(('.mmk','.mmw','.mmf','.mmn')):als_png(gzip.decompress(open(quelle,'rb').read()),name)      # .mmf und .mmn seit Schritt 4c
     elif name.endswith('.bin'):als_png(open(quelle,'rb').read(),name)
     else:shutil.copy(quelle,Z+name);L.append({'as':name,'path':Z+name})
 for f in ('index.html','app.js','texte.js'):rein(os.path.join(H,f),f)

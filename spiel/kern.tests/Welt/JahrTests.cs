@@ -75,8 +75,10 @@ public static class JahrTests
         int watkins = y.Route("MM_NEU_MOUNT_WATKINS_NORDRUECKEN")!.Nr;
         Ist.Wahr(w.Routen[watkins] == Routenstand.NochNicht && Jahr(Ort.Yosemite, 1965).Kennt(watkins), "der Mount Watkins ist nach unseren Daten erst 1964 bestiegen");
         Ist.Wahr(!e.Route("ROUTE_MOENCH_EAST_RIDGE_NORTHEAST_ARM")!.LeichtesterWeg && !y.Route("ROUTE_EL_CAPITAN_THE_NOSE")!.LeichtesterWeg, "andere Routen zählen nicht dazu");
-        Ist.Folge(new[] { "ROUTE_JUNGFRAU_EAST_FACE_RUBI_ROUTE", "ROUTE_JUNGFRAU_NORTHWEST_FISCHER_RIB", "ROUTE_JUNGFRAU_NORTHWEST_ROTBRAETTGRAT", "ROUTE_MOENCH_EAST_RIDGE_NORTHEAST_ARM", "ROUTE_MOENCH_MOENCHEXPRESS", "ROUTE_MOENCH_NORTHEAST_RIDGE" },
+        // seit Schritt 4c stehen alle Routen der 23 Berge in der Karte, deshalb aus den Daten abgeleitet statt als Liste
+        Ist.Folge(e.Routen.Where(r => r.Jahr is null && r.Vor1963 is not true && !r.LeichtesterWeg).Select(r => r.Id).Order(StringComparer.Ordinal).ToArray(),
             Jahr(Ort.Eiger, 2020).UngeklaerteRouten.Select(i => e.Routen[i].Id).Order(StringComparer.Ordinal).ToArray(), "die übrigen ohne Jahr bleiben unbekannt");
+        Ist.Wahr(Jahr(Ort.Eiger, 2020).UngeklaerteRouten.Any(i => e.Routen[i].Id == "ROUTE_JUNGFRAU_EAST_FACE_RUBI_ROUTE"), "die Rubi-Route bleibt unbekannt");
         Ist.Gleich(0, w.UngeklaerteRouten.Count(), "in Yosemite bleibt keine offen");
     }
 

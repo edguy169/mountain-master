@@ -1,6 +1,6 @@
 # Yosemite-Tal (Nr. 9), was geschätzt ist und was fehlt
 
-Stand 17.12.2026 nach allen Nacharbeiten. Die Prüfungen stehen in `pruefung.txt` und `widerspruch.txt`. 82.421 Felder, davon rund 21.669 in 460 Wandnetzen, 25 echte Routen am El Capitan.
+Stand 24.12.2026, neu gebaut in Schritt 4c (siehe unten). Davor Stand 17.12.2026 nach allen Nacharbeiten. Die Prüfungen stehen in `pruefung.txt` und `widerspruch.txt`. 82.421 Felder, davon rund 21.669 in 460 Wandnetzen, 25 echte Routen am El Capitan.
 
 ## Stand der Prüfungen
 - `pruefen.py 9` meldet `FERTIG: ja`, `widerspruch.py 9` meldet `WIDERSPRUCHSFREI: ja` (37 Regeln, dazu die Prüfung der Wände und der Abseilstellen, Selbsttest 35 von 35).
@@ -23,7 +23,7 @@ Stand 17.12.2026 nach allen Nacharbeiten. Die Prüfungen stehen in `pruefung.txt
 - Ein Dach aus der Recherche steht mit 95 Grad im Feld, ein belegtes Band mit höchstens 35 Grad. Das Höhenmodell zeigt beides nicht.
 - Untergrund (Fels, Geröll, Wiese, Wald) aus der Farbe des Satellitenbilds und der Steilheit (geschätzt).
 - Lagerplätze abseits der belegten Bänder aus Steilheit und Fläche (berechnet).
-- Steinschlag nach der Formel aus der Probe. Die Grenzen der drei Stufen sind noch nicht an Unfallzahlen geeicht.
+- Steinschlag nach P103 in vier Stufen der Festigkeit. Die Grenzen der drei Stufen der Anzeige sind gesetzt, nicht an Unfallzahlen geeicht.
 - Gipfel, deren Koordinaten in der Liste ungenau waren, sind auf den passenden Hochpunkt in der Nähe gesetzt (in `orte.json` als geschätzt markiert).
 - Wanderwege sind wie Gratfelder von Breite und Länge ausgenommen, weil ein Weg von Natur aus schmal ist.
 
@@ -57,3 +57,14 @@ Geändert sind nur `orte.json` (15 neue Gipfel), `massiv.json` (Eintrag `stueck`
 - **Routen an Nebengipfeln.** Keine. Sie kommen mit der Recherche oder aus der Liniensuche (P136).
 - **Randlinie (P312).** Das Tal wurde vor der Regel für Stücke als Rechteck gebaut (161 km²). Die Randlinie ist der Rand dieses Rechtecks, 267 Punkte mit Höhe. Die Regel „Grenze im Tal“ passt hier nicht, weil das Tal selbst das Ziel ist: nach ihr gerechnet bliebe nur das Gelände um den Half Dome (20 km²). In der Kartenliste ist das Stück auf 87 km² geschätzt. **Zu entscheiden:** ob das Rechteck so bleibt oder das Stück 5.1 beim Bau von 5.2 neu geschnitten wird.
 - **Randfelder.** 621 Felder am Rand des Rechtecks, alle mit Nachbarstück 5.2 (noch nicht gebaut, deshalb ohne Nachbarfeld).
+
+## Neubau in Schritt 4c (24.12.2026)
+
+- **Neu gebaut mit dem heutigen Verfahren.** 70.569 Felder statt 69.056, 205.509 Nachbarpaare, 71 Routen, 80 Orte. Die Zahl der Felder kommt vom Verfahren aus Schritt 4 (Stück 3.2), nicht vom Packen: derselbe Bau mit dem Stand vor 4c ergibt Feld für Feld dieselben Felder, Nachbarn, Routen und Orte, nur die Lawinenwerte sind anders.
+- **Drei Fehler des Verfahrens aus Schritt 4 behoben, die erst beim Neubau des Yosemite-Tals auffielen.** Erstens fiel die Route auf die Spitze des Lost Arrow Spire ganz weg, weil sie auf einem einzigen Feld liegt. Zweitens galten drei Wanderwege (Grad I, im Modell durchgehend Gehgelände) als „nicht zu trennen“ und blieben ohne Felder, sie haben jetzt den Wert des Geländes (0). Drittens querten Southwest Face, Blond Ike und Autobahn am Half Dome in ihrem schweren Abschnitt einen Wanderweg, der dadurch zu einem schmalen Kletterfeld ohne Form wurde. Die Kette geht dort jetzt über die Felder daneben um den Weg herum (3 Umwege). Liegt ein Wanderweg am Rand eines schweren Abschnitts, gehört er zum leichten Abschnitt daneben.
+- **Nebengipfel** kommen jetzt aus den echten Höhen statt aus den Kacheln der Ansicht. Es sind 17 statt 15, zwei davon haben jetzt ihren Namen aus OpenStreetMap (Liberty Cap, Mount Broderick statt Punkt 2.157 und Punkt 2.049), neu sind Basket Dome und Grizzly Peak. `bau.sh` trägt Nebengipfel und Randlinie nach jedem Neubau nach.
+- **Lawinen** werden jetzt auch hier gerechnet (vorher gar nicht). 55 Hänge über 2.600 m, 99,2 % der Felder ohne Stufe, 0,7 % Stufe 1, 0,1 % Stufe 2, keins Stufe 3.
+- **Steinschlag** nach der Festigkeit des Felses (P103). Der Granit im Tal ist fest, im Mittel sind es 0,0018 statt 0,035 % je Stunde, an der Nose 0,0012 statt 0,024 %. 97,1 % der Felder haben keine Stufe (vorher 63,3 %), 2,4 % Stufe 1, 0,4 % Stufe 2, fast keins Stufe 3. Mehr fällt nur unter dem brüchigen Diorit der North America Wall. Alle anderen Werte sind Feld für Feld gleich geblieben.
+- **Gleiche Routen (P336).** Im Tal gab es keine zwei mit denselben Feldern.
+- **El Capitan.** Gebaut mit dem Recherchestand vor der Nachrecherche der großen Routen, damit der blinde Test aus Schritt 4b blind bleibt. Wer das Tal vor diesem Test neu baut, muss das wieder so machen.
+- **Speicher.** 21,5 MB statt 36,8 MB. Gelände in Stufen: 50 % der Fläche fein (4 m), 28 % mittel (8 m), 22 % grob (16 m). Im Tal bleibt viel fein, weil Straßen und Wege dicht liegen.

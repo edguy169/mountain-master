@@ -31,6 +31,8 @@ public sealed class Route
     public required string? GleichWie { get; init; }
     /// <summary>Bekanntheit A bis C.</summary>
     public string Wichtig { get; init; } = "C";
+    /// <summary>Leichtester Weg oder üblicher Abstieg, der einer Route folgt: deren Kennung. Er ist keine eigene Route und bringt keine eigenen Rekorde (P336).</summary>
+    public required string? Folgt { get; init; }
     public required int? RangBis1962 { get; init; }
     public required bool? FreiBis1962 { get; init; }
     /// <summary>Die Kette der Felder vom Einstieg bis zum Ende.</summary>
@@ -38,6 +40,14 @@ public sealed class Route
     public required Abschnitt[] Abschnitte { get; init; }
     /// <summary>Der genaue Weg, je Punkt x, y, z in Metern.</summary>
     public required (double X, double Y, double Z)[] Linie { get; init; }
+
+    /// <summary>Derselbe Eintrag mit Feldern, Linie und Werten der Route, der er folgt.</summary>
+    internal Route WieRoute(Route q) => new()
+    {
+        Nr = Nr, Id = Id, Ziel = Ziel, Name = Name, Jahr = Jahr, Vor1963 = Vor1963, Erstbegeher = Erstbegeher, Versuch = Versuch, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe,
+        GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
+        WertFels = q.WertFels, WertEis = q.WertEis, Wand = q.Wand, LaengeM = q.LaengeM, Hoehenmeter = q.Hoehenmeter, OhneLinie = q.OhneLinie, Felder = q.Felder, Abschnitte = q.Abschnitte, Linie = q.Linie,
+    };
 
     /// <summary>
     /// Woran man den leichtesten Weg und den üblichen Abstieg erkennt (P335): am Namen, oder, wo er einen eigenen Namen hat ("East Ledges"), an dem Satz,

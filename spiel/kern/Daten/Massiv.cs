@@ -135,9 +135,25 @@ public sealed class Massiv : IDisposable
     {
         using var fkDoc = LeseJson(ordner, kurz, "felder.json", b);
         using var nachbarnKopf = LeseJson(ordner, kurz, "nachbarn.json", b);
-        byte[]? felderBin = LeseBytes(ordner, kurz, "felder.bin", b);
-        byte[]? nachbarnBin = LeseBytes(ordner, kurz, "nachbarn.bin", b);
+        // seit Schritt 4c gepackt: felder.json und nachbarn.json nennen unter "datei" die gepackte Datei (FORMAT.md am Ende)
+        string felderDatei = (fkDoc is null ? null : Text(fkDoc.RootElement, "datei")) ?? "felder.bin";
+        string nachbarnDatei = (nachbarnKopf is null ? null : Text(nachbarnKopf.RootElement, "datei")) ?? "nachbarn.bin";
+        byte[]? felderBin = LeseBytes(ordner, kurz, felderDatei, b);
+        byte[]? nachbarnBin = LeseBytes(ordner, kurz, nachbarnDatei, b);
         if (fkDoc is null || nachbarnKopf is null || felderBin is null || nachbarnBin is null) return false;
+        byte[]? Aus(string datei, Func<byte[]?> tun)
+        {
+            byte[]? roh = null;
+            try { roh = tun(); }
+            catch (Exception e) when (e is InvalidDataException or IOException or KeyNotFoundException or InvalidOperationException or ArgumentException) { }
+            if (roh is null) b.Fehler(kurz + "/" + datei, "laden.gepackt_kaputt");
+            return roh;
+        }
+        byte[] fGepackt = felderBin, nGepackt = nachbarnBin;
+        var kopfFelder = fkDoc.RootElement;
+        if (felderDatei != "felder.bin") felderBin = Aus(felderDatei, () => Packung.FelderAus(fGepackt, kopfFelder));
+        if (nachbarnDatei != "nachbarn.bin") nachbarnBin = Aus(nachbarnDatei, () => Packung.NachbarnAus(nGepackt));
+        if (felderBin is null || nachbarnBin is null) return false;
         var fk = fkDoc.RootElement;
         int n = Zahl(fk, "n") ?? -1;
         if (n <= 0) { b.Fehler(kurz + "/felder.json", "massiv.n_fehlt"); return false; }
@@ -212,6 +228,15 @@ public sealed class Massiv : IDisposable
                 if (felder is null) { b.Fehler(kurz + "/routen.json", "massiv.route_ohne_felder", ("id", id)); felder = Array.Empty<int>(); }
                 liste.Add(LiesRoute(e, liste.Count, id, felder));
             }
+            // Leichtester Weg und üblicher Abstieg, die einer Route folgen, stehen nur als Verweis in der Karte (folgt, P336). Hier bekommen sie deren Felder, Linie und Werte.
+            var nachId = new Dictionary<string, Route>(StringComparer.Ordinal);
+            foreach (var x in liste) if (x.Folgt is null) nachId.TryAdd(x.Id, x);
+            for (int i = 0; i < liste.Count; i++)
+                if (liste[i].Folgt is string ziel)
+                {
+                    if (nachId.TryGetValue(ziel, out var q)) liste[i] = liste[i].WieRoute(q);
+                    else b.Fehler(kurz + "/routen.json", "massiv.route_folgt", ("id", liste[i].Id), ("folgt", ziel));
+                }
             Routen = liste.ToArray();
         }
         var o = orte.RootElement;
@@ -233,7 +258,7 @@ public sealed class Massiv : IDisposable
         Jahr = Zahl(e, "jahr"), Vor1963 = JaNein(e, "vor_1963"), Erstbegeher = Text(e, "erstbegeher"), Versuch = Text(e, "art") == "ATTEMPT",
         LeichtesterWeg = Route.IstLeichtesterWeg(Text(e, "art"), Text(e, "name"), Text(e, "offen")),
         Grad = Text(e, "grad_uiaa"), WertFels = Zahl(e, "wert_fels") ?? 0, WertEis = Zahl(e, "wert_eis") ?? 0, Stufe = Text(e, "stufe") ?? "C", Wand = Text(e, "wand"),
-        LaengeM = Komma(e, "laenge_m") ?? 0, Hoehenmeter = Komma(e, "hoehenmeter") ?? 0, OhneLinie = JaNein(e, "ohne_linie") ?? felder.Length == 0, GleichWie = Text(e, "gleich_wie"),
+        LaengeM = Komma(e, "laenge_m") ?? 0, Hoehenmeter = Komma(e, "hoehenmeter") ?? 0, OhneLinie = JaNein(e, "ohne_linie") ?? felder.Length == 0, GleichWie = Text(e, "gleich_wie") ?? Text(e, "folgt"), Folgt = Text(e, "folgt"),
         Wichtig = Text(e, "wichtig") ?? "C", RangBis1962 = Zahl(e, "rang_bis_1962"), FreiBis1962 = JaNein(e, "frei_bis_1962"),
         Abschnitte = Liste(e, "abschnitte").Select(a => new Abschnitt(Text(a, "name") ?? "", Komma(a, "von") ?? 0, Komma(a, "bis") ?? 0, Text(a, "baustein") ?? "",
             Zahl(a, "fels") ?? 0, Zahl(a, "eis") ?? 0, Zahl(a, "haken") ?? 0, JaNein(a, "markant") ?? false, Zahl(a, "felder_von") ?? 0, Zahl(a, "felder_bis") ?? -1,
@@ -286,10 +311,12 @@ public sealed class Massiv : IDisposable
         using var strom = new GZipStream(new MemoryStream(gepackt, false), CompressionMode.Decompress);
         var anfang = new byte[8];
         strom.ReadExactly(anfang);
-        if (!anfang.AsSpan(0, 4).SequenceEqual("MMW2"u8)) throw new InvalidDataException("MMW2");
+        bool stufig = anfang.AsSpan(0, 4).SequenceEqual("MMW3"u8);
+        if (!stufig && !anfang.AsSpan(0, 4).SequenceEqual("MMW2"u8)) throw new InvalidDataException("MMW2");
         var kopfRoh = new byte[checked((int)BitConverter.ToUInt32(anfang, 4))];
         strom.ReadExactly(kopfRoh);
         using var doc = JsonDocument.Parse(kopfRoh);
+        if (stufig) { LiesNetze3(strom, doc.RootElement, ziel); return; }
         long stelle = 0;
         var puffer = Array.Empty<byte>();
         foreach (var e in doc.RootElement.EnumerateArray().OrderBy(e => e.GetProperty("von").GetInt64()))
@@ -306,12 +333,44 @@ public sealed class Massiv : IDisposable
             var felder = MemoryMarshal.Cast<byte, uint>(puffer.AsSpan(p * 9, p * 4));
             var f = new int[p];
             for (int i = 0; i < p; i++) f[i] = da[i] != 0 && felder[i] <= int.MaxValue ? (int)felder[i] : -1;
-            ziel.Add(new Wandnetz
+            ziel.Add(Netz(e, nu, nv, f));
+        }
+    }
+
+    private static Wandnetz Netz(JsonElement e, int nu, int nv, int[] f) => new()
+    {
+        Nr = -1, Kurz = Text(e, "kurz") ?? "", Name = Text(e, "name") ?? "", Saeulen = nu, Zeilen = nv, SchrittS = e.GetProperty("ds").GetDouble(), SchrittH = e.GetProperty("dh").GetDouble(),
+        H0 = e.GetProperty("h0").GetDouble(), S0 = e.GetProperty("s0").GetDouble(), FelderVon = e.GetProperty("felder_von").GetInt32(), Felder = e.GetProperty("felder").GetInt32(),
+        Selbst = JaNein(e, "selbst") ?? false, FeldJePunkt = f,
+    };
+
+    /// <summary>MMW3 (Schritt 4c): alle Netze hintereinander, erst X, dann Y (je 4 Byteebenen), vorhanden (u1), Feldnummer (4 Byteebenen, Abstand zum linken Nachbarn), Steilheit.</summary>
+    private static void LiesNetze3(Stream strom, JsonElement kopf, List<Wandnetz> ziel)
+    {
+        int n = 0;
+        foreach (var e in kopf.EnumerateArray()) n = checked(n + e.GetProperty("nu").GetInt32() * e.GetProperty("nv").GetInt32());
+        var weg = new byte[65536];
+        for (long rest = 8L * n; rest > 0;) { int k = (int)Math.Min(rest, weg.Length); strom.ReadExactly(weg, 0, k); rest -= k; }     // Lage braucht nur die Ansicht
+        var da = new byte[n];
+        strom.ReadExactly(da);
+        var fe = new byte[checked(4 * n)];
+        strom.ReadExactly(fe);
+        int p = 0;
+        foreach (var e in kopf.EnumerateArray())
+        {
+            int nu = e.GetProperty("nu").GetInt32(), nv = e.GetProperty("nv").GetInt32();
+            var f = new int[nu * nv];
+            for (int j = 0; j < nv; j++)
             {
-                Nr = -1, Kurz = Text(e, "kurz") ?? "", Name = Text(e, "name") ?? "", Saeulen = nu, Zeilen = nv, SchrittS = e.GetProperty("ds").GetDouble(), SchrittH = e.GetProperty("dh").GetDouble(),
-                H0 = e.GetProperty("h0").GetDouble(), S0 = e.GetProperty("s0").GetDouble(), FelderVon = e.GetProperty("felder_von").GetInt32(), Felder = e.GetProperty("felder").GetInt32(),
-                Selbst = JaNein(e, "selbst") ?? false, FeldJePunkt = f,
-            });
+                uint wert = 0;
+                for (int i = 0; i < nu; i++, p++)
+                {
+                    uint u = Packung.Ebene32(fe, 0, n, p);
+                    wert = unchecked(wert + ((u >> 1) ^ (uint)-(int)(u & 1)));
+                    f[j * nu + i] = da[p] != 0 && wert <= int.MaxValue ? (int)wert : -1;
+                }
+            }
+            ziel.Add(Netz(e, nu, nv, f));
         }
     }
 
@@ -331,43 +390,37 @@ public sealed class Massiv : IDisposable
         if (kacheln.Count == 0) return;
         int nx = kacheln.Max(k => k.X + 1) * kachel + 1, ny = kacheln.Max(k => k.Y + 1) * kachel + 1;
         var z = new float[checked(nx * ny)];
-        var berichte = kacheln.Select(_ => new LadeBericht()).ToArray();
-        Parallel.For(0, kacheln.Count, i =>
+        // Seit Schritt 4c (MMK2) steht in einer Kachel nur, was zur Kachel der Stufe darüber dazukommt. Deshalb Stufe für Stufe von oben.
+        var fertig = new Dictionary<(int X, int Y), int[]>();
+        for (int st = 0; st <= stufe; st++)
         {
-            byte[]? gepackt = LeseBytes(ordner, kurz, kacheln[i].Datei, berichte[i]);
-            if (gepackt is null) return;
-            try { LiesKachel(gepackt, z, nx, kacheln[i].X * kachel, kacheln[i].Y * kachel, kachel + 1); }
-            catch (Exception e) when (e is InvalidDataException or EndOfStreamException) { berichte[i].Fehler(kurz + "/" + kacheln[i].Datei, "welt.hoehen_kaputt", ("grund", e.Message)); }
-        });
-        foreach (var x in berichte) b.Uebernimm(x);
-        Hoehen = new Hoehengitter(res, nx, ny, z);
-    }
-
-    /// <summary>MMK1: nur die Höhen am Anfang der Kachel, die Feldkarte dahinter wird nicht ausgepackt.</summary>
-    private static void LiesKachel(byte[] gepackt, float[] z, int nx, int x0, int y0, int soll)
-    {
-        using var strom = new GZipStream(new MemoryStream(gepackt, false), CompressionMode.Decompress);
-        var kopf = new byte[16];
-        strom.ReadExactly(kopf);
-        int n = BitConverter.ToUInt16(kopf, 4);
-        if (!kopf.AsSpan(0, 4).SequenceEqual("MMK1"u8) || n != soll) throw new InvalidDataException("MMK1");
-        double grund = BitConverter.ToSingle(kopf, 8), schritt = BitConverter.ToSingle(kopf, 12);
-        var roh = new byte[n * n * 2];
-        strom.ReadExactly(roh);
-        var d = MemoryMarshal.Cast<byte, ushort>(roh);
-        ushort spalte = 0;
-        for (int j = 0; j < n; j++)
-        {
-            spalte = unchecked((ushort)(spalte + d[j * n]));     // erste Säule läuft von oben nach unten auf
-            ushort w = spalte;
-            int ziel = (y0 + j) * nx + x0;
-            z[ziel] = (float)(grund + w * schritt);
-            for (int i = 1; i < n; i++)
+            var hier = new List<(string Datei, int X, int Y)>();
+            if (st == stufe) hier = kacheln;
+            else if (py.TryGetProperty("vorhanden", out var vh) && vh.TryGetProperty(st.ToString(CultureInfo.InvariantCulture), out var l2) && Text(py, "format") == "MMK2")
+                foreach (var k in l2.EnumerateArray()) hier.Add(($"gelaende/{st.ToString(CultureInfo.InvariantCulture)}_{k[0].GetInt32()}_{k[1].GetInt32()}.mmk", k[0].GetInt32(), k[1].GetInt32()));
+            var berichte = hier.Select(_ => new LadeBericht()).ToArray();
+            var q = new int[hier.Count][];
+            var eltern = fertig;
+            int stJetzt = st;
+            Parallel.For(0, hier.Count, i =>
             {
-                w = unchecked((ushort)(w + d[j * n + i]));
-                z[ziel + i] = (float)(grund + w * schritt);
-            }
+                byte[]? gepackt = LeseBytes(ordner, kurz, hier[i].Datei, berichte[i]);
+                if (gepackt is null) return;
+                try
+                {
+                    var (hoehen, grund, schritt) = Packung.KachelHoehen(gepackt, kachel + 1, eltern.GetValueOrDefault((hier[i].X / 2, hier[i].Y / 2)), hier[i].X, hier[i].Y);
+                    q[i] = hoehen;
+                    if (stJetzt < stufe) return;
+                    for (int j = 0; j <= kachel; j++)
+                        for (int k = 0, von = (hier[i].Y * kachel + j) * nx + hier[i].X * kachel; k <= kachel; k++) z[von + k] = (float)(grund + hoehen[j * (kachel + 1) + k] * schritt);
+                }
+                catch (Exception e) when (e is InvalidDataException or EndOfStreamException) { berichte[i].Fehler(kurz + "/" + hier[i].Datei, "welt.hoehen_kaputt", ("grund", e.Message)); }
+            });
+            foreach (var x in berichte) b.Uebernimm(x);
+            fertig = new Dictionary<(int X, int Y), int[]>();
+            for (int i = 0; i < hier.Count; i++) if (q[i] is not null) fertig[(hier[i].X, hier[i].Y)] = q[i];
         }
+        Hoehen = new Hoehengitter(res, nx, ny, z);
     }
 
     /// <summary>Hat eine Angabe eine ganz andere Form als in FORMAT.md, wird das gemeldet und das Spiel bricht nicht ab.</summary>

@@ -336,10 +336,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westgrat",
+     "name": "Flache Rinne unter dem Westgrat",
      "lat": 46.57752,
      "lon": 7.99888,
      "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der steilen Felsstufen",
+     "lat": 46.577511,
+     "lon": 7.999348,
+     "z": 3597,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat auf 3668 m, kurzes flaches Stück",
+     "lat": 46.577475,
+     "lon": 8.000393,
+     "z": 3668,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte",
+     "lat": 46.577667,
+     "lon": 8.001695,
+     "z": 3739,
      "genau": "geschätzt"
     },
     {
@@ -407,13 +428,13 @@
      "quelle": "https://www.summitpost.org/eiger/150228"
     },
     {
-     "name": "Westgrat mit Eisenstiften in den schwierigeren Stellen",
+     "name": "Flache Rinne zum Westgrat mit einzementierten Haken",
      "von_z": 3550,
-     "bis_z": 3900,
-     "baustein": "Felsgrat",
-     "fels": 3,
+     "bis_z": 3597,
+     "baustein": "Leichter Fels",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 43,
      "griffe": 2,
      "haken": 0,
      "fest": "brüchig",
@@ -421,6 +442,38 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://summitpost.org/eiger-west-flank/743270"
+    },
+    {
+     "name": "Steile Felsstufen auf den Grat",
+     "von_z": 3597,
+     "bis_z": 3668,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eiger-west-flank/743270"
+    },
+    {
+     "name": "Westgrat, meist II",
+     "von_z": 3668,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger"
     },
     {
      "name": "Gipfelfirn",
@@ -447,7 +500,7 @@
     "https://en.wikipedia.org/wiki/Eiger",
     "https://summitpost.org/eiger-west-flank/743270"
    ],
-   "offen": "Jahr und Erstbegeher stimmen in vier Quellen überein (de und en Wikipedia, SummitPost, Alpinist). Grad AD in allen. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Höhe der Station Eigergletscher 2320 m nach SummitPost (Seite Lauper-Route Mönch) und dem Höhengitter (2317 m). Aufstiegszeit 6 Stunden (SummitPost) oder 6 bis 8 Stunden (SAC), Höhenunterschied 1650 m (SummitPost) oder 1660 m (SAC). Der Verlauf in der Mitte der Flanke ist nur grob beschrieben, die Zwischenhöhen der Abschnitte sind gleichmäßig verteilt. Der Eintrag ist auch der leichteste Weg und der übliche Abstieg, siehe die beiden eigenen Einträge.",
+   "offen": "Jahr und Erstbegeher stimmen in vier Quellen überein (de und en Wikipedia, SummitPost, Alpinist). Grad AD in allen. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Höhe der Station Eigergletscher 2320 m nach SummitPost (Seite Lauper-Route Mönch) und dem Höhengitter (2317 m). Aufstiegszeit 6 Stunden (SummitPost) oder 6 bis 8 Stunden (SAC), Höhenunterschied 1650 m (SummitPost) oder 1660 m (SAC). Der Verlauf in der Mitte der Flanke ist nur grob beschrieben, die Zwischenhöhen der Abschnitte sind gleichmäßig verteilt. Der Eintrag ist auch der leichteste Weg und der übliche Abstieg, siehe die beiden eigenen Einträge. Nachtrag 24.12.2026: Der obere Teil war durchgehend mit III eingetragen. Die deutsche Wikipedia nennt normal bis II bei 40 bis 45 Grad und III nur je nach Schnee und Vereisung, SummitPost nennt auf dem Weg zum Grat bei 3668 m sehr steiles Gekraxel mit einzelnen Felsstufen. III steht deshalb nur noch an diesen Stufen. Die Wegpunkte dort liegen auf der flachsten Linie im Höhengitter.",
    "vor_1963": true
   },
   {
@@ -4811,10 +4864,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westgrat",
+     "name": "Flache Rinne unter dem Westgrat",
      "lat": 46.57752,
      "lon": 7.99888,
      "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der steilen Felsstufen",
+     "lat": 46.577511,
+     "lon": 7.999348,
+     "z": 3597,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat auf 3668 m, kurzes flaches Stück",
+     "lat": 46.577475,
+     "lon": 8.000393,
+     "z": 3668,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte",
+     "lat": 46.577667,
+     "lon": 8.001695,
+     "z": 3739,
      "genau": "geschätzt"
     },
     {
@@ -4882,13 +4956,13 @@
      "quelle": "https://www.summitpost.org/eiger/150228"
     },
     {
-     "name": "Westgrat mit Eisenstiften in den schwierigeren Stellen",
+     "name": "Flache Rinne zum Westgrat mit einzementierten Haken",
      "von_z": 3550,
-     "bis_z": 3900,
-     "baustein": "Felsgrat",
-     "fels": 3,
+     "bis_z": 3597,
+     "baustein": "Leichter Fels",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 43,
      "griffe": 2,
      "haken": 0,
      "fest": "brüchig",
@@ -4896,6 +4970,38 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://summitpost.org/eiger-west-flank/743270"
+    },
+    {
+     "name": "Steile Felsstufen auf den Grat",
+     "von_z": 3597,
+     "bis_z": 3668,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eiger-west-flank/743270"
+    },
+    {
+     "name": "Westgrat, meist II",
+     "von_z": 3668,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger"
     },
     {
      "name": "Gipfelfirn",
@@ -4922,7 +5028,7 @@
     "https://en.wikipedia.org/wiki/Eiger",
     "https://summitpost.org/eiger-west-flank/743270"
    ],
-   "offen": "Der leichteste Weg ist die Westflanke: SAC nennt sie die leichteste Route (Text) und Normalroute (Tabelle), AD, 6 bis 8 Stunden, 1660 m. Er ist dieselbe Linie wie ROUTE_EIGER_WEST_FLANK. SummitPost nennt zusätzlich, dass die Spursuche im unteren Teil besonders im Abstieg schwierig ist. Die Quelle, die ich für die Linie habe, ist grob, deshalb sind die Abschnitte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "offen": "Der leichteste Weg ist die Westflanke: SAC nennt sie die leichteste Route (Text) und Normalroute (Tabelle), AD, 6 bis 8 Stunden, 1660 m. Er ist dieselbe Linie wie ROUTE_EIGER_WEST_FLANK. SummitPost nennt zusätzlich, dass die Spursuche im unteren Teil besonders im Abstieg schwierig ist. Die Quelle, die ich für die Linie habe, ist grob, deshalb sind die Abschnitte geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Nachtrag 24.12.2026: Der obere Teil war durchgehend mit III eingetragen. Die deutsche Wikipedia nennt normal bis II bei 40 bis 45 Grad und III nur je nach Schnee und Vereisung, SummitPost nennt auf dem Weg zum Grat bei 3668 m sehr steiles Gekraxel mit einzelnen Felsstufen. III steht deshalb nur noch an diesen Stufen. Die Wegpunkte dort liegen auf der flachsten Linie im Höhengitter.",
    "verlauf": "gelaende",
    "vor_1963": true
   },
@@ -4964,10 +5070,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westgrat",
+     "name": "Flache Rinne unter dem Westgrat",
      "lat": 46.57752,
      "lon": 7.99888,
      "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der steilen Felsstufen",
+     "lat": 46.577511,
+     "lon": 7.999348,
+     "z": 3597,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat auf 3668 m, kurzes flaches Stück",
+     "lat": 46.577475,
+     "lon": 8.000393,
+     "z": 3668,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, Mitte",
+     "lat": 46.577667,
+     "lon": 8.001695,
+     "z": 3739,
      "genau": "geschätzt"
     },
     {
@@ -5035,13 +5162,13 @@
      "quelle": "https://www.summitpost.org/eiger/150228"
     },
     {
-     "name": "Westgrat mit Eisenstiften in den schwierigeren Stellen",
+     "name": "Flache Rinne zum Westgrat mit einzementierten Haken",
      "von_z": 3550,
-     "bis_z": 3900,
-     "baustein": "Felsgrat",
-     "fels": 3,
+     "bis_z": 3597,
+     "baustein": "Leichter Fels",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 43,
      "griffe": 2,
      "haken": 0,
      "fest": "brüchig",
@@ -5049,6 +5176,38 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://summitpost.org/eiger-west-flank/743270"
+    },
+    {
+     "name": "Steile Felsstufen auf den Grat",
+     "von_z": 3597,
+     "bis_z": 3668,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eiger-west-flank/743270"
+    },
+    {
+     "name": "Westgrat, meist II",
+     "von_z": 3668,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Eiger"
     },
     {
      "name": "Gipfelfirn",
@@ -5075,7 +5234,7 @@
     "https://en.wikipedia.org/wiki/Eiger",
     "https://summitpost.org/eiger-west-flank/743270"
    ],
-   "offen": "Die Westflanke ist nach SummitPost und en.wikipedia der übliche Abstieg der meisten Seilschaften, SAC nennt 4 bis 5 Stunden und 1650 m. Nach SummitPost steigen heute viele geführte Gruppen nach dem Mittellegigrat über den Südgrat ab und nur wenige durch die Westflanke (SummitPost West Flank). Die Gipfelhöhe und Höhen sind wie im Aufstieg angegeben, die Wegpunkte laufen wie bei den anderen Einträgen von unten nach oben. Abseilstellen nennt keine geöffnete Quelle, deshalb gibt es keinen Abseilabschnitt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "offen": "Die Westflanke ist nach SummitPost und en.wikipedia der übliche Abstieg der meisten Seilschaften, SAC nennt 4 bis 5 Stunden und 1650 m. Nach SummitPost steigen heute viele geführte Gruppen nach dem Mittellegigrat über den Südgrat ab und nur wenige durch die Westflanke (SummitPost West Flank). Die Gipfelhöhe und Höhen sind wie im Aufstieg angegeben, die Wegpunkte laufen wie bei den anderen Einträgen von unten nach oben. Abseilstellen nennt keine geöffnete Quelle, deshalb gibt es keinen Abseilabschnitt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Nachtrag 24.12.2026: Der obere Teil war durchgehend mit III eingetragen. Die deutsche Wikipedia nennt normal bis II bei 40 bis 45 Grad und III nur je nach Schnee und Vereisung, SummitPost nennt auf dem Weg zum Grat bei 3668 m sehr steiles Gekraxel mit einzelnen Felsstufen. III steht deshalb nur noch an diesen Stufen. Die Wegpunkte dort liegen auf der flachsten Linie im Höhengitter.",
    "verlauf": "gelaende",
    "vor_1963": true
   },

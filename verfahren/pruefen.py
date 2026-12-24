@@ -1,20 +1,21 @@
 """Schritt 6: liest ein Massiv nur ueber das gespeicherte Format und prueft es nach Abschnitt 8 der Regeln. python3 verfahren/pruefen.py NN"""
 import sys,os,json,gzip,struct,glob,numpy as np
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
+import packung as PK
 class Daten:
     def __init__(s,nr):
         I=json.load(open(os.path.join(H,'..','massive','index.json')));e=[x for x in I if x['nr']==nr][0];s.O=os.path.join(H,'..','massive',e['ordner'])+'/'
-        s.kopf=json.load(open(s.O+'massiv.json'));fj=json.load(open(s.O+'felder.json'));s.n=fj['n'];s.fj=fj;b=open(s.O+'felder.bin','rb').read();s.F={c['name']:np.frombuffer(b,'<'+c['typ'],s.n,c['von']) for c in fj['spalten']}
-        nj=json.load(open(s.O+'nachbarn.json'));s.N=np.frombuffer(open(s.O+'nachbarn.bin','rb').read(),[('a','<u4'),('b','<u4'),('l','<u2'),('dz','<i2')],nj['n'])
+        s.kopf=json.load(open(s.O+'massiv.json'));fj=json.load(open(s.O+'felder.json'));s.n=fj['n'];s.fj=fj;b=PK.felder_roh(s.O);s.F={c['name']:np.frombuffer(b,'<'+c['typ'],s.n,c['von']) for c in fj['spalten']}
+        nj=json.load(open(s.O+'nachbarn.json'));s.N=PK.nachbarn(s.O)[:nj['n']]
         s.routen=json.load(open(s.O+'routen.json'));s.orte=json.load(open(s.O+'orte.json'));s.mb=sum(os.path.getsize(f) for f in glob.glob(s.O+'**',recursive=True) if os.path.isfile(f))/1e6
-    def kachel(s,st,X,Y):
-        d=gzip.decompress(open(s.O+'gelaende/%d_%d_%d.mmk'%(st,X,Y),'rb').read());assert d[:4]==b'MMK1';n,_,z0,zs=struct.unpack('<HHff',d[4:16]);q=np.frombuffer(d,'<u2',n*n,16).reshape(n,n).astype(np.int64)
-        q[:,0]=np.cumsum(q[:,0])%65536;q=np.cumsum(q,1)%65536;return z0+q*zs,np.frombuffer(d,'<u4',n*n,16+2*n*n).reshape(n,n)
+    def kachel(s,st,X,Y):      # MMK1 oder MMK2 (Stufen, braucht die Elternkacheln, packung.Kacheln merkt sie sich)
+        if not hasattr(s,'_kl'):s._kl=PK.Kacheln(s.O,s.kopf)
+        return s._kl(st,X,Y)
     def wand(s,kurz):
         if not hasattr(s,'_wk'):      # alle Wandnetze stehen in einer Datei (MMW2), bei einem grossen Stueck in einer je Einheit
             s._wk={};s._wdat=[]
             for fn in (s.kopf.get('wandnetze_dateien') or [s.kopf.get('wandnetze_datei','waende/netze.mmw')]):
-                d=gzip.decompress(open(s.O+fn,'rb').read());assert d[:4]==b'MMW2';l=struct.unpack('<I',d[4:8])[0]
+                d=PK.mmw_roh(open(s.O+fn,'rb').read());assert d[:4]==b'MMW2';l=struct.unpack('<I',d[4:8])[0]
                 for k in json.loads(d[8:8+l]):k['_d']=len(s._wdat);k['_o']=8+l;s._wk[k['kurz']]=k
                 s._wdat.append(d)
         k=dict(s._wk[kurz]);d=s._wdat[k['_d']];n=k['nu']*k['nv'];o=k['_o']+k['von'];sh=(k['nv'],k['nu'])
@@ -76,6 +77,10 @@ def pruefen(nr):
     if not g_ok:Mliste.append('Gipfelhöhen')
     nb=set(zip(a.tolist(),b.tolist()));bad=0;st={'A':0,'B':0,'C':0}
     for r in D.routen:
+        if r.get('folgt'):      # leichtester Weg oder Abstieg, der einer Route folgt (P336): nur ein Verweis
+            st['folgt']=st.get('folgt',0)+1
+            if r['felder'] or not any(q['id']==r['folgt'] and q['felder'] for q in D.routen):bad+=1;print('   Route %s: der Verweis auf %s passt nicht'%(r['name'],r['folgt']))
+            continue
         if r.get('ohne_linie'):      # nur der Name ist belegt oder die Linie ist geraten: im Datensatz, aber ohne Felder und ohne Werte in den Feldern
             st['ohne']=st.get('ohne',0)+1
             if r['felder'] or r.get('linie'):bad+=1;print('   Route %s: ohne belegte Linie, hat aber Felder'%r['name'])
@@ -83,7 +88,7 @@ def pruefen(nr):
         k=r['felder'];br=sum(1 for x,y in zip(k,k[1:]) if (min(x,y),max(x,y)) not in nb);ohne=np.ones(len(k),bool);[ohne.__setitem__(slice(a_['felder_von'],a_['felder_bis']+1),False) for a_ in r['abschnitte'] if a_.get('abseilen') and a_.get('felder_bis',-1)>=a_.get('felder_von',0)];mx=int(D.F['fels'][np.array(k)[ohne]].max()) if ohne.any() else 0;st[r.get('stufe','C')]=st.get(r.get('stufe','C'),0)+1
         me=int(D.F['eis'][np.array(k)[ohne]].max()) if ohne.any() else 0
         if br or mx!=r['wert_fels'] or me!=(r.get('wert_eis') or 0):bad+=1;print('   Route %s: Lücken in der Kette %d, schwerstes Feld %d, Grad %s, im Eis %d, Grad %s'%(r['name'],br,mx,r['wert_fels'],me,r.get('wert_eis') or 0))
-    print('3. Routen %d (belegt %d, teilweise %d, geschätzt %d, davon ohne belegte Linie und deshalb ohne Felder %d), davon fehlerhaft %d'%(len(D.routen),st['A'],st['B'],st['C'],st.get('ohne',0),bad))
+    print('3. Routen %d (belegt %d, teilweise %d, geschätzt %d, davon ohne belegte Linie und deshalb ohne Felder %d), dazu Verweise auf eine Route (leichtester Weg, Abstieg) %d, davon fehlerhaft %d'%(len(D.routen)-st.get('folgt',0),st['A'],st['B'],st['C'],st.get('ohne',0),st.get('folgt',0),bad))
     if bad:Mliste.append('Routen')
     lg=[o for o in D.orte if isinstance(o.get('lager'),(int,float)) and o['lager']>=2];lb=[o['name'] for o in lg if D.F['lager'][o['feld']]<2];print('4. Bekannte Lagerplätze %d, davon im Feld zu klein eingetragen %d %s'%(len(lg),len(lb),lb[:5]))
     if lb:Mliste.append('Lagerplätze')

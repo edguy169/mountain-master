@@ -4,6 +4,7 @@ import json,os,zlib
 import numpy as np
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import dijkstra
+import sys as _s,os as _o;_s.path.insert(0,_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'..'));import packung as PK      # gepackte Kartendateien (Schritt 4c)
 import krise as KR, entscheiden as E
 from zufall import Zufall
 W=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../daten/wissen_und_wege.json'),encoding='utf8'))
@@ -16,9 +17,9 @@ class Berg:
 
 def berg_aus_massiv(ordner):
     """Liest ein fertiges Massiv (FORMAT.md). Gefahr 0 bis 8 ist hier nur grob aus den drei Anzeigestufen, im Spiel rechnen P102 bis P104."""
-    F=json.load(open(os.path.join(ordner,'felder.json'),encoding='utf8'));roh=open(os.path.join(ordner,'felder.bin'),'rb').read();n=F['n']
+    F=json.load(open(os.path.join(ordner,'felder.json'),encoding='utf8'));roh=PK.felder_roh(ordner);n=F['n']
     sp={c['name']:np.frombuffer(roh,'<'+c['typ'],n,c['von']) for c in F['spalten']}
-    N=np.fromfile(os.path.join(ordner,'nachbarn.bin'),np.dtype([('a','<u4'),('b','<u4'),('l','<u2'),('dz','<i2')]))
+    N=PK.nachbarn(ordner)
     von=np.r_[N['a'],N['b']].astype(int);nach=np.r_[N['b'],N['a']].astype(int);l=np.r_[N['l'],N['l']].astype(float);dz=np.r_[N['dz'],-N['dz']].astype(float)
     sch=np.maximum(1,np.maximum(sp['fels'],sp['eis']));sch=np.where(sp['art']==3,10,sch)
     gef=np.minimum(8,2.*sp['gefahr_law']+1.5*sp['gefahr_stein']+2.5*sp['gefahr_serac'])

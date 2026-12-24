@@ -34,8 +34,9 @@ const U={uFeld:{value:null},uZust:{value:null},uMaske:{value:null},uSchatten:{va
 const VS=`out vec2 vUv;out vec3 vWelt;out vec3 vN;uniform sampler2D uMaske,tNormal;uniform vec2 uMaskeGr;uniform float uRes,uHatMaske;
 void main(){vUv=uv;vec4 w=modelMatrix*vec4(position,1.);vWelt=w.xyz;vN=normal;
 #ifndef WAND
- // unter einem Wandnetz tritt das Gelaende ein Stueck in den Berg zurueck, so gibt es weder Loecher noch doppelte Flaechen
- if(uHatMaske>.5){float m=smoothstep(.75,1.,texture(uMaske,(w.xz/uRes+.5)/uMaskeGr).r);vec3 n=texture(tNormal,uv).xyz*2.-1.;w.xz-=normalize(n.xz+vec2(1e-4))*16.*m;w.y-=9.*m;}
+ // unter einem Wandnetz (Maske 255) tritt das Gelaende ganz in den Berg zurueck, so gibt es weder Loecher noch doppelte Flaechen. Die Maske wird je Zelle gelesen,
+ // nicht verwischt, sonst wich das Gelaende am Rand nur halb zurueck und schaute in Zacken hervor (Schritt 4c, Punkt 8). Am Rand liegt das Gelaende knapp hinter dem Netz (polygonOffset in mat)
+ if(uHatMaske>.5){vec2 tg=vec2(textureSize(uMaske,0));float m=step(.9,texelFetch(uMaske,ivec2(clamp(floor((w.xz/uRes+.5)/uMaskeGr*tg),vec2(0.),tg-1.)),0).r);vec3 n=texture(tNormal,uv).xyz*2.-1.;w.xz-=normalize(n.xz+vec2(1e-4))*16.*m;w.y-=9.*m;}
 #endif
  gl_Position=projectionMatrix*viewMatrix*w;}`;
 const FS=`precision highp float;precision highp sampler2D;
@@ -77,7 +78,10 @@ void main(){
  vec3 alb=texture(tBild,(vUv*513.-.5)/512.*uBildT.zw+uBildT.xy).rgb;alb=pow(alb,vec3(.92))*1.08;
  float nah=1.-smoothstep(300.,2500.,dist);alb*=1.+nah*(fbm(vWelt.xz*.22)-.5)*.35*(1.+step(n.y,.7));
  // steiles Gelaende und der Rand zu einem Wandnetz gehen ueber rund 25 m in die Felsstruktur ueber
- float fs=smoothstep(.74,.56,n.y);if(uHatMaske>.5)fs=max(fs,anWand(vWelt.xz));alb=mix(alb,fels(vWelt,dist),fs);
+ float fs=smoothstep(.74,.56,n.y);if(uHatMaske>.5)fs=max(fs,anWand(vWelt.xz));
+ // das Luftbild liegt von oben auf dem Gelaende und zieht sich an steilen Flaechen in die Laenge: entscheidend ist die Flaeche, die wirklich gezeichnet wird
+ // (in groben Kacheln ist die Steilheit aus den Hoehen glatter als die Flaeche). Ab rund 55 Grad Felsstruktur statt gestrecktem Bild
+ vec3 ng=normalize(cross(dFdx(vWelt),dFdy(vWelt)));fs=max(fs,smoothstep(.62,.48,abs(ng.y)));alb=mix(alb,fels(vWelt,dist),fs);
  alb=mix(alb,vec3(.95,.96,.99),uSchnee*smoothstep(.55,.8,n.y)*(.6+.4*fbm(vWelt.xz*.01)));
 #endif
  float sch=texture(uSchatten,vWelt.xz/uGr).r;float dif=max(dot(n,uSonne),0.);
@@ -109,18 +113,34 @@ void main(){
  if(gemalt>.5)col=mix(col,vec3(1.),rand*.7);
  float dunst=1.-exp(-dist*.000035);col=mix(col,vec3(.66,.75,.88),dunst);
  farbe=vec4(col,1.);}`;
-function mat(wand,un){return new THREE.ShaderMaterial({glslVersion:THREE.GLSL3,vertexShader:(wand?'#define WAND\n':'')+VS,fragmentShader:(wand?'#define WAND\n':'')+FS,uniforms:Object.assign({},U,un),side:THREE.DoubleSide})}
+function mat(wand,un){return new THREE.ShaderMaterial({glslVersion:THREE.GLSL3,vertexShader:(wand?'#define WAND\n':'')+VS,fragmentShader:(wand?'#define WAND\n':'')+FS,uniforms:Object.assign({},U,un),side:THREE.DoubleSide,polygonOffset:!wand,polygonOffsetFactor:wand?0:4,polygonOffsetUnits:wand?0:8})}      // Gelaende liegt beim Zeichnen knapp hinter den Wandnetzen
 // ---------- Himmel ----------
 const himmel=new THREE.Mesh(new THREE.SphereGeometry(150000,24,12),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,uniforms:{uSonne:U.uSonne},vertexShader:'varying vec3 r;void main(){r=position;gl_Position=projectionMatrix*viewMatrix*vec4(position+cameraPosition,1.);}',
  fragmentShader:'varying vec3 r;uniform vec3 uSonne;void main(){vec3 d=normalize(r);float h=clamp(d.y,0.,1.);vec3 c=mix(vec3(.72,.8,.9),vec3(.25,.45,.78),pow(h,.55));c+=vec3(1.,.85,.6)*pow(max(dot(d,uSonne),0.),180.)*.9+vec3(.3,.25,.15)*pow(max(dot(d,uSonne),0.),8.)*.35;gl_FragColor=vec4(c,1.);}'}));
 himmel.frustumCulled=false;szene.add(himmel);
 // ---------- Massiv laden ----------
 const welt=new THREE.Group();szene.add(welt);let kacheln=new Map(),wandnetze=[],linieRoute=null,liniePaint=null;
+// ---------- gepackte Dateien (Schritt 4c, FORMAT.md am Ende): Byteebenen, Differenzen, Gelaende in Stufen ----------
+function ausEbenen(b,o,n,k){const u=new Uint8Array(b,o,n*k),r=new Uint8Array(n*k);for(let e=0;e<k;e++){const q=e*n;for(let i=0;i<n;i++)r[i*k+e]=u[q+i]}return r}
+const uz=v=>((v>>>1)^-(v&1));
+function felderAus(b,fj){const n=new DataView(b).getUint32(4,true),T={f4:4,u1:1,u2:2,u4:4,i2:2};let o=8,tot=0;for(const c of fj.spalten)tot=Math.max(tot,c.von+n*T[c.typ]);const out=new Uint8Array(tot);for(const c of fj.spalten){const k=T[c.typ];out.set(ausEbenen(b,o,n,k),c.von);o+=n*k}return out.buffer}
+function nachbarnAus(b){const m=new DataView(b).getUint32(4,true),da=new Uint32Array(ausEbenen(b,8,m,4).buffer),db=new Uint32Array(ausEbenen(b,8+4*m,m,4).buffer),l=new Uint16Array(ausEbenen(b,8+8*m,m,2).buffer),dz=new Uint16Array(ausEbenen(b,8+10*m,m,2).buffer),out=new ArrayBuffer(12*m),ov=new DataView(out);let a=0;
+ for(let i=0;i<m;i++){a+=da[i];ov.setUint32(12*i,a,true);ov.setUint32(12*i+4,a+db[i],true);ov.setUint16(12*i+8,l[i],true);ov.setInt16(12*i+10,uz(dz[i]),true)}return out}
+function mmw2(b){const dv=new DataView(b);if(dv.getUint8(3)!==0x33)return b;const l=dv.getUint32(4,true),K=JSON.parse(new TextDecoder().decode(new Uint8Array(b,8,l)));let n=0;for(const k of K)n+=k.nu*k.nv;let o=8+l;
+ const X=new Uint32Array(ausEbenen(b,o,n,4).buffer);o+=4*n;const Y=new Uint32Array(ausEbenen(b,o,n,4).buffer);o+=4*n;const G=new Uint8Array(b,o,n);o+=n;const FE=new Uint32Array(ausEbenen(b,o,n,4).buffer);o+=4*n;const ST=new Uint8Array(b,o,n);
+ const out=new Uint8Array(8+l+14*n);out.set(new Uint8Array(b,0,8+l));out[3]=0x32;let p=0,q=8+l;
+ for(const k of K){const nu=k.nu,nv=k.nv,m=nu*nv,xa=new Uint32Array(m),ya=new Uint32Array(m),fe=new Uint32Array(m);
+  for(const [A,D] of [[xa,X],[ya,Y]]){let s=0;for(let u=0;u<nu;u++){s=(s+uz(D[p+u]))>>>0;A[u]=s}for(let i=nu;i<m;i++)A[i]=(A[i-nu]+uz(D[p+i]))>>>0}
+  for(let v=0;v<nv;v++){let s=0;for(let u=0;u<nu;u++){const i=v*nu+u;s=(s+uz(FE[p+i]))>>>0;fe[i]=s}}
+  out.set(new Uint8Array(xa.buffer),q);out.set(new Uint8Array(ya.buffer),q+4*m);out.set(G.subarray(p,p+m),q+8*m);out.set(new Uint8Array(fe.buffer),q+9*m);out.set(ST.subarray(p,p+m),q+13*m);q+=14*m;p+=m}
+ return out.buffer}
+function hoch(e,X,Y){const n=513,h0=(X&1)*256,v0=(Y&1)*256,U=new Int32Array(n*n);      // wie packung.hoch: ganzzahlig bilinear aus der Elternkachel
+ for(let i=0;i<n;i++){const a0=(v0+(i>>1))*n,a1=a0+n,oi=i&1;for(let j=0;j<n;j++){const c=h0+(j>>1),oj=j&1,a=e[a0+c];U[i*n+j]=!oi?(!oj?a:(a+e[a0+c+1]+1)>>1):(!oj?(a+e[a1+c]+1)>>1:(a+e[a0+c+1]+e[a1+c]+e[a1+c+1]+2)>>2)}}return U}
 function spalten(fj,buf){const F={},typ={f4:Float32Array,u1:Uint8Array,u2:Uint16Array,u4:Uint32Array,i2:Int16Array};for(const c of fj.spalten){const Ty=typ[c.typ];F[c.name]=new Ty(buf.slice(c.von,c.von+fj.n*Ty.BYTES_PER_ELEMENT))}return F}
 async function ladeMassiv(e){
- for(const k of kacheln.values())k.weg();kacheln=new Map();while(welt.children.length)welt.remove(welt.children[0]);wandnetze=[];S.paint=[];S.route=null;S.hover=-1;$('karte').style.display='none';
- const O=BASIS+e.ordner+'/';S.O=O;const K=S.K=await hol(O+'massiv.json','json');const [fj,fb,nb,ro,or]=await Promise.all([hol(O+'felder.json','json'),hol(O+'felder.bin'),hol(O+'nachbarn.bin'),hol(O+'routen.json','json'),hol(O+'orte.json','json')]);
- S.fj=fj;S.n=fj.n;S.F=spalten(fj,fb);S.routen=ro;S.orte=or;
+ for(const k of kacheln.values())k.weg();kacheln=new Map();kq.clear();while(welt.children.length)welt.remove(welt.children[0]);wandnetze=[];S.paint=[];S.route=null;S.hover=-1;$('karte').style.display='none';
+ const O=BASIS+e.ordner+'/';S.O=O;const K=S.K=await hol(O+'massiv.json','json');const [fj,fb,nb,ro,or]=await Promise.all([hol(O+'felder.json','json'),hol(O+'felder.json','json').then(fj=>fj.datei?hol(O+fj.datei,'gz').then(b=>felderAus(b,fj)):hol(O+'felder.bin')),hol(O+'nachbarn.json','json').then(nj=>nj.datei?hol(O+nj.datei,'gz').then(nachbarnAus):hol(O+'nachbarn.bin')),hol(O+'routen.json','json'),hol(O+'orte.json','json')]);
+ S.fj=fj;S.n=fj.n;S.F=spalten(fj,fb);S.routen=ro.map(r=>{if(!r.folgt)return r;const z=ro.find(q=>q.id===r.folgt);return z?{...z,id:r.id,name:r.name,offen:r.offen,quellen:r.quellen,folgt:r.folgt}:r}).filter(r=>r.felder.length||!r.folgt);S.orte=or;
  const dv=new DataView(nb),m=nb.byteLength/12,grad=new Uint32Array(S.n+1);for(let i=0;i<m;i++){grad[dv.getUint32(i*12,true)+1]++;grad[dv.getUint32(i*12+4,true)+1]++}
  for(let i=0;i<S.n;i++)grad[i+1]+=grad[i];const ziel=new Uint32Array(2*m),lang=new Uint16Array(2*m),dz=new Int16Array(2*m),pos=grad.slice(0,S.n);
  for(let i=0;i<m;i++){const a=dv.getUint32(i*12,true),b=dv.getUint32(i*12+4,true),l=dv.getUint16(i*12+8,true),z=dv.getInt16(i*12+10,true);ziel[pos[a]]=b;lang[pos[a]]=l;dz[pos[a]++]=z;ziel[pos[b]]=a;lang[pos[b]]=l;dz[pos[b]++]=-z}
@@ -151,9 +171,12 @@ function wandNah(){if(!S.wdat)return;const c=strg.target,ab=b=>Math.hypot(Math.m
  const da=S.wdat.map((e,i)=>[e,i]).filter(([e])=>e.z==='da').sort((a,b)=>a[0].zuletzt-b[0].zuletzt);for(const [e,i] of da.slice(0,Math.max(0,da.length-(mobil?3:6))))if(ab(e.box)>12000)wandWeg(i)}
 async function wandHol(kurz){let w=wandnetze.find(x=>x.kurz===kurz);if(w||!S.wdat)return w;const l=S.K.wandnetze_liste.find(x=>x.kurz===kurz);if(!l)return null;await wandDatei(l.datei);return wandnetze.find(x=>x.kurz===kurz)}
 async function ansichtHol(nr){if(!S.adat||S.ansichten[nr])return S.ansichten[nr];const v=S.K.ansichten_von;let f=0;while(f+1<v.length&&v[f+1]<=nr)f++;const l=await ladeAnsichten(S.O+S.adat[f].datei);l.forEach((k,q)=>{S.ansichten[v[f]+q]=k});return S.ansichten[nr]}
-async function holKachel(st,X,Y){const b=await hol(S.O+`gelaende/${st}_${X}_${Y}.mmk`,'gz');const dv=new DataView(b),n=dv.getUint16(4,true),z0=dv.getFloat32(8,true),zs=dv.getFloat32(12,true);
- const q=new Uint16Array(b.slice(16,16+2*n*n));for(let i=1;i<n;i++)q[i*n]=q[i*n]+q[(i-1)*n];for(let i=0;i<n;i++)for(let j=1;j<n;j++)q[i*n+j]=q[i*n+j]+q[i*n+j-1];
- const h=new Float32Array(n*n);for(let i=0;i<n*n;i++)h[i]=z0+q[i]*zs;return{h,id:new Uint32Array(b.slice(16+2*n*n,16+6*n*n)),n}}
+const kq=new Map();      // ganzzahlige Hoehen der Kacheln, die Eltern einer feineren sein koennen (MMK2)
+function holQ(st,X,Y){const key=st+'_'+X+'_'+Y;if(kq.has(key))return kq.get(key);const p=(async()=>{const b=await hol(S.O+`gelaende/${st}_${X}_${Y}.mmk`,'gz');const dv=new DataView(b),n=dv.getUint16(4,true),art=dv.getUint16(6,true),z0=dv.getFloat32(8,true),zs=dv.getFloat32(12,true),k2=dv.getUint8(3)===0x32;let q;
+ if(!k2||art===0){q=k2?new Uint16Array(ausEbenen(b,16,n*n,2).buffer):new Uint16Array(b.slice(16,16+2*n*n));for(let i=1;i<n;i++)q[i*n]=q[i*n]+q[(i-1)*n];for(let i=0;i<n;i++)for(let j=1;j<n;j++)q[i*n+j]=q[i*n+j]+q[i*n+j-1]}
+ else{const e=(await holQ(st-1,X>>1,Y>>1)).q,r=new Uint16Array(ausEbenen(b,16,n*n,2).buffer),u=hoch(e,X,Y);q=new Uint16Array(n*n);for(let i=0;i<n*n;i++)q[i]=u[i]+uz(r[i])}
+ return{q,z0,zs,id:new Uint32Array(b.slice(16+2*n*n,16+6*n*n)),n}})();if(st<S.K.pyramide.stufen.length-1)kq.set(key,p);return p}
+async function holKachel(st,X,Y){const k=await holQ(st,X,Y),n=k.n,h=new Float32Array(n*n);for(let i=0;i<n*n;i++)h[i]=k.z0+k.q[i]*k.zs;return{h,id:k.id,n}}
 function idTex(id,w,h){const d=new Uint8Array(w*h*4);for(let i=0;i<w*h;i++){const v=id[i];d[4*i]=v&255;d[4*i+1]=(v>>8)&255;d[4*i+2]=(v>>16)&255;d[4*i+3]=255}const t=new THREE.DataTexture(d,w,h,THREE.RGBAFormat);t.needsUpdate=true;return t}
 // ---------- Kacheln (Pyramide) ----------
 class Kachel{
@@ -198,7 +221,7 @@ function mitten(k){const {nu,nv}=k,cu=new Map();for(let v=0;v<nv;v++)for(let u2=
 async function ladeAnsichten(u){const b=await hol(u,'gz'),dv=new DataView(b),l=dv.getUint32(4,true),liste=JSON.parse(new TextDecoder().decode(new Uint8Array(b,8,l)));
  for(const k of liste){const n=k.nu*k.nv,o=8+l+k.von;k.kurz=k.wand;k.feld=new Uint32Array(b.slice(o,o+4*n));k.steil=new Uint8Array(b.slice(o+4*n,o+5*n));k.g=new Uint8Array(n);for(let i=0;i<n;i++)k.g[i]=k.feld[i]<S.n?1:0}return liste}
 // alle Wandnetze eines Massivs stehen in einer Datei (MMW2), es koennen Hunderte sein
-async function ladeWaende(u){const b=await hol(u,'gz'),dv=new DataView(b),l=dv.getUint32(4,true),liste=JSON.parse(new TextDecoder().decode(new Uint8Array(b,8,l))),aus=[];
+async function ladeWaende(u){const b=mmw2(await hol(u,'gz')),dv=new DataView(b),l=dv.getUint32(4,true),liste=JSON.parse(new TextDecoder().decode(new Uint8Array(b,8,l))),aus=[];
  for(const k of liste){const n=k.nu*k.nv,o=8+l+k.von;
  k.X=new Float32Array(b.slice(o,o+4*n));k.Y=new Float32Array(b.slice(o+4*n,o+8*n));k.g=new Uint8Array(b.slice(o+8*n,o+9*n));k.feld=new Uint32Array(b.slice(o+9*n,o+13*n));k.steil=new Uint8Array(b.slice(o+13*n,o+14*n));
  const {nu,nv}=k,pos=new Float32Array(n*3),uv=new Float32Array(n*2),ix=[];let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;

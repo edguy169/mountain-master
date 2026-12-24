@@ -5,13 +5,15 @@ import sys, os, json, time, itertools
 import numpy as np
 WURZEL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..')
 sys.path.insert(0, os.path.join(WURZEL, 'verfahren', 'spiel'))
+sys.path.insert(0, os.path.join(WURZEL, 'verfahren'))
+import packung                                          # gepackte Karten seit Schritt 4c
 import etappen_probe as E
 import nicht_allein as N
 def z(x): return '%.6f' % (x + 0.0)
 def kurz(e): return [[x['n'], z(x['l']), z(x['hm']), x['w'], x['g'], bool(x['p']), z(x['min'])] for x in e]
 
 def routen():
-    d = json.load(open(E.M + '/felder.json', encoding='utf8')); b = open(E.M + '/felder.bin', 'rb').read(); n = d['n']
+    d = json.load(open(E.M + '/felder.json', encoding='utf8')); b = packung.felder_roh(E.M); n = d['n']
     C = {s['name']: np.frombuffer(b, '<' + s['typ'], n, s['von']).astype('f8' if s['typ'] == 'f4' else 'i8').tolist() for s in d['spalten'] if s['name'] in ('x', 'y', 'z', 'fels', 'eis', 'gefahr_stein', 'gefahr_law', 'gefahr_serac')}
     platz = {o['feld'] for o in json.load(open(E.M + '/orte.json', encoding='utf8')) if o['art'] in ('lager', 'gipfel', 'huette')}
     aus = {}

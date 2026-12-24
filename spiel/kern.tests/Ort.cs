@@ -34,12 +34,16 @@ public static class Ort
         foreach (string f in Directory.GetFiles(Path.Combine(wurzel, "daten"), "*.json"))
             File.Copy(f, Path.Combine(ziel, "daten", Path.GetFileName(f)));
         Directory.CreateDirectory(Path.Combine(ziel, "massive"));
-        File.Copy(Path.Combine(wurzel, "massive", "index.json"), Path.Combine(ziel, "massive", "index.json"));
+        // nur Yosemite kommt mit, also steht auch nur Yosemite in der Liste (seit Schritt 4 steht der Eiger davor)
+        using (var ix = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(wurzel, "massive", "index.json"))))
+            File.WriteAllText(Path.Combine(ziel, "massive", "index.json"), "[" + string.Join(",", ix.RootElement.EnumerateArray().Where(e => e.GetProperty("ordner").GetString() == "massiv_09_yosemite").Select(e => e.GetRawText())) + "]");
         string quelle = Path.Combine(wurzel, "massive", "massiv_09_yosemite");
         string z2 = Path.Combine(ziel, "massive", "massiv_09_yosemite");
         Directory.CreateDirectory(z2);
-        foreach (string n in new[] { "massiv.json", "felder.json", "felder.bin", "nachbarn.json", "nachbarn.bin", "routen.json", "orte.json", "waende/netze.mmw" }
-                     .Concat(Directory.GetFiles(Path.Combine(quelle, "gelaende"), Massiv.HoehenStufe + "_*.mmk").Select(f => Path.Combine("gelaende", Path.GetFileName(f)))))
+        // seit Schritt 4c gepackt (.mmf, .mmn), die Höhen einer Stufe brauchen auch die Stufen darüber
+        foreach (string n in new[] { "massiv.json", "felder.json", "felder.bin", "felder.mmf", "nachbarn.json", "nachbarn.bin", "nachbarn.mmn", "routen.json", "orte.json", "waende/netze.mmw" }
+                     .Where(n => File.Exists(Path.Combine(quelle, n)))
+                     .Concat(Directory.GetFiles(Path.Combine(quelle, "gelaende"), "*.mmk").Where(f => Path.GetFileName(f)[0] - '0' <= Massiv.HoehenStufe).Select(f => Path.Combine("gelaende", Path.GetFileName(f)))))
         {
             Directory.CreateDirectory(Path.GetDirectoryName(Path.Combine(z2, n))!);
             File.Copy(Path.Combine(quelle, n), Path.Combine(z2, n));

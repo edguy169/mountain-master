@@ -119,15 +119,19 @@ void spanne(long n,const int*lab,const float*a,const float*b,double*lo,double*hi
    N    (nl mal h mal w, darf 0 sein) zaehlt je Stufe, wie viele verschiedene Zonen eine Zelle treffen
    RI   Bitmaske der Himmelsrichtungen der Zonen (zbit je Zone), darf 0 sein
    S    (darf 0 sein) Summe zgew je Zone mal Anteil der Teilchen, die durch die Zelle laufen (nur Stufe 0)
-   zwand je Zone 1, wenn ein Teilchen der Stufe wl ueber eine Zelle mit wand laeuft */
+   zwand je Zone 1, wenn ein Teilchen der Stufe wl ueber eine Zelle mit wand laeuft
+   TA   (darf 0 sein) je Stufe der Tangens des Paerchenwinkels (alpha, referenz/rechnung/gelaende.py ALPHA): faellt die Linie vom
+        Startpunkt des Teilchens zur jetzigen Zelle flacher als alpha, bleibt die Lawine dieser Stufe liegen (Schritt 4c, A18)
+   kmin eine Zone trifft eine Zelle erst, wenn mindestens kmin ihrer Teilchen dort durchlaufen (1 wie bisher); die aeussersten
+        Teilchen der Zufallswege zaehlen so nicht als Lawine (Schritt 4c, A18) */
 void faelle(int h,int w,const float*z,float C,int nz,const long*zs,const int*zc,int np_,int nl,const float*MU,const float*MD,
-            uint16_t*N,const uint8_t*zbit,uint8_t*RI,const float*zgew,float*S,const uint8_t*wand,uint8_t*zwand,int wl,uint32_t saat){
-  long n=(long)h*w; int32_t*st=N?(int32_t*)calloc((size_t)nl*n,sizeof(int32_t)):0;
+            uint16_t*N,const uint8_t*zbit,uint8_t*RI,const float*zgew,float*S,const uint8_t*wand,uint8_t*zwand,int wl,uint32_t saat,const float*TA,int kmin){
+  long n=(long)h*w; int32_t*st=N?(int32_t*)calloc((size_t)nl*n,sizeof(int32_t)):0; uint8_t*ct=(N&&kmin>1)?(uint8_t*)calloc((size_t)nl*n,1):0; if(kmin>255) kmin=255;
   const int di[8]={-1,-1,-1,0,0,1,1,1},dj[8]={-1,0,1,-1,1,-1,0,1}; const float ln[8]={1.414f,1,1.414f,1,1,1.414f,1,1.414f};
   uint32_t s=saat?saat:1; if(nl>4) nl=4;
   for(int zi=0;zi<nz;zi++){ long a=zs[zi],b=zs[zi+1]; if(b<=a) continue;
     if(N) for(long q=a;q<b;q++){ long c=zc[q]; for(int L=0;L<nl;L++) if(st[L*n+c]!=zi+1){ st[L*n+c]=zi+1; if(N[L*n+c]<65535) N[L*n+c]++; } if(RI&&zbit) RI[c]|=zbit[zi]; }
-    for(int p=0;p<np_;p++){ long cur=zc[a+zufall(&s)%(uint32_t)(b-a)]; float v2[4]={25,25,25,25}; int al[4]={1,1,1,1},prev=-1;
+    for(int p=0;p<np_;p++){ long cur=zc[a+zufall(&s)%(uint32_t)(b-a)]; float v2[4]={25,25,25,25}; int al[4]={1,1,1,1},prev=-1; const long c0=cur; const float z0_=z[c0];
       for(int it=0;it<500;it++){ int any=0; for(int L=0;L<nl;L++) any|=al[L]; if(!any) break;
         int i=cur/w,j=cur%w; if(i<2||j<2||i>h-3||j>w-3) break;
         float pr[8],sum=0; for(int d=0;d<8;d++){ long t=(long)(i+di[d])*w+(j+dj[d]); float g=(z[cur]-z[t])/(ln[d]*C);
@@ -135,13 +139,16 @@ void faelle(int h,int w,const float*z,float C,int nz,const long*zs,const int*zc,
         float u=(zufall(&s)>>8)*(1.f/16777216.f)*sum,acc=0; int d=0; for(;d<7;d++){acc+=pr[d]; if(acc>u) break;}
         long t=(long)(i+di[d])*w+(j+dj[d]); float l=ln[d]*C,dz=z[cur]-z[t];
         for(int L=0;L<nl;L++){ v2[L]=(v2[L]+2*9.81f*(dz-MU[L]*l))*expf(-2*l/MD[L]); if(!(v2[L]>4.f)) al[L]=0; }
+        if(TA){ float hd=C*hypotf((float)(t/w-c0/w),(float)(t%w-c0%w)); if(hd>2*C) for(int L=0;L<nl;L++) if(z0_-z[t]<TA[L]*hd) al[L]=0; }
         cur=t; prev=d;
-        for(int L=0;L<nl;L++) if(al[L]){ if(N&&st[L*n+cur]!=zi+1){ st[L*n+cur]=zi+1; if(N[L*n+cur]<65535) N[L*n+cur]++; } }
+        for(int L=0;L<nl;L++) if(al[L]&&N){ long o=L*n+cur;
+          if(!ct){ if(st[o]!=zi+1){ st[o]=zi+1; if(N[o]<65535) N[o]++; } }
+          else{ if(st[o]!=zi+1&&st[o]!=-(zi+1)){ st[o]=-(zi+1); ct[o]=0; } if(st[o]==-(zi+1)&&++ct[o]>=kmin){ st[o]=zi+1; if(N[o]<65535) N[o]++; } } }
         if(al[0]&&S&&zgew) S[cur]+=zgew[zi]/np_;
         if(RI&&zbit&&al[nl>2?2:nl-1]) RI[cur]|=zbit[zi];
         if(wand&&zwand&&al[wl<nl?wl:nl-1]&&wand[cur]) zwand[zi]=1; }
     } }
-  if(st) free(st);
+  if(st) free(st); if(ct) free(ct);
 }
 
 /* Schartenhoehe aller Gipfel eines Rasters (P215). o: Zellen von oben nach unten sortiert. prom: Hoehe ueber der Scharte zum

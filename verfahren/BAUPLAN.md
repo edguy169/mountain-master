@@ -55,6 +55,19 @@ Griffe liegen nicht zufällig. Sie entstehen aus einem festen Rauschmuster je Ma
 
 Formeln und Eichwerte aus `referenz/rechnung/` und dem Konzept (P101 bis P103, P111). Fallwege laufen im Kern einmal beim Bauen. `gefahr_law`, `gefahr_stein`, `gefahr_serac` sind die drei Stufen für die Muster, mit festen Grenzen, die in `kern.c` oben als Konstanten stehen und für alle Massive gleich sind.
 
+### Lawinen geeicht (Schritt 4c, A18)
+
+Gerechnet wird für jedes Massiv in `gefahren.py`, auch für eines ohne Stücke (`bau.sh` ruft es immer auf). Gehalten gegen die echten Routen am Eiger.
+
+1. **Hänge.** Wie bisher 30 bis 55 Grad, Schnee ab 300 m unter der Baumgrenze oder Gletscher, rund 280 mal 280 m mit gleicher Himmelsrichtung. Neu: Wald löst nicht aus (Wald aus dem Satellitenbild wie in `bau.py`, grün und dunkel).
+2. **Auslauf.** Wie bisher Schwung und Bremsen je Stufe (Reibung und Widerstand aus `referenz/rechnung/gelaende.py`). Neu: Eine Lawine bleibt liegen, wenn die Linie von ihrem Anfang flacher fällt als der Winkel ALPHA der Stufe (31, 29, 26 und 23 Grad, ebenfalls aus `referenz/rechnung/gelaende.py`). Eine Zelle zählt als getroffen erst, wenn mindestens 8 der 160 Teilchen eines Hangs durchlaufen. Die äußersten Zufallswege sind keine Lawine.
+3. **Stufe der Anzeige** (`bau.py`, `lawine_stufe`). Wie oft es ein Feld in einem Winter trifft: von selbst je Tag und Hang nach P101 mal der Zahl der Hänge je Stufe, dazu beim eigenen Hang das Auslösen beim Queren, beides mit dem Faktor der Steilheit aus P101 (unter 30 Grad 0, bis 35 ein Viertel, bis 40 einfach, bis 50 doppelt, darüber die Hälfte). Gewichtet mit dem Anteil der Stufen im Alpenwinter (43, 41, 13 und 3 Prozent aus `referenz/rechnung/lawine.py`), 150 Tage. Anzeige 1 ab einmal in rund 7 Wintern, 2 ab einmal in 2,5 Wintern, 3 ab einmal je Winter.
+4. **Bekannte Stellen.** Nennt ein Abschnitt einer echten Route `gefahr: lawine`, bekommen seine Felder mindestens einen Hang von oben, markant schon bei ruhiger Lage (Anzeige 3), sonst ab mäßiger Lage (Anzeige 2). Das gilt wie beim Steinschlag, weil das Höhenmodell solche Stellen oft zu steil zeigt (die Weiße Spinne liegt im Modell bei 62 bis 83 Grad).
+
+## Karten kleiner (Schritt 4c)
+
+Siehe `FORMAT.md` am Ende. Felder und Nachbarn werden gepackt gespeichert, Wandnetze verlustfrei dichter gepackt, und das Gelände der Ansicht steht in Stufen (`packung.py`, aufgerufen von `ausgabe.py` und `stueck.py zusammen`). Feldnummern je Punkt, Felder, Werte und Routen ändern sich dadurch nicht.
+
 ## Routen (Schritt 4)
 
 Die Recherche liefert je Ziel eine Datei `recherche/massiv_NN/ZIEL.json` nach `recherche/FORMAT_RECHERCHE.md`. Schritt 4
@@ -176,6 +189,8 @@ Ein Stück aus `daten/karten.json` ist kein Rechteck mehr. `sh verfahren/bau.sh 
 
 ## Routen seit Stück 3.2 (`bau.py`, `routen_felder`)
 
+- **Seit Schritt 4c.** Eine Route darf auf einem einzigen Feld liegen (Spitze des Lost Arrow Spire). Ein Weg, der im Modell durchgehend Gehgelände ist und in der Recherche I heißt, hat den Wert des Geländes (0) und gilt nicht als verdeckt. Quert ein schwerer Abschnitt (ab Fels 3) mitten drin einen Wanderweg, geht die Kette über die Felder daneben um den Weg herum (höchstens 12 Felder), sonst würde aus dem schmalen Weg ein Kletterfeld ohne Form. Liegt ein Wanderweg am Rand eines schweren Abschnitts, gehört er zum leichten Abschnitt daneben.
+
 - **Wegpunkte.** Liegt ein Wegpunkt mehr als 40 m neben seiner Höhe, gilt das Gelände: er rückt an die nächste Stelle mit dieser Höhe (bis 600 m weit). Gibt es die Höhe dort nicht, fällt er weg. Beides steht in `offen` der Route.
 - **Wege über das Gelände** (`verlauf: gelaende`) suchen sich von Wegpunkt zu Wegpunkt den leichtesten Weg über die Felder (steil ist teuer, Wandnetze und Wasser sehr). Eine gerade Linie liefe quer über jede Stufe.
 - **Welcher Abschnitt zählt.** Je Feld der leichteste Abschnitt aller Routen darüber. Auf Gletscher und Firn zählt zuerst ein Abschnitt, der Eis nennt.
@@ -192,6 +207,9 @@ Bleiben nach allen Runden einzelne Felder im Gelände zu schmal, zu lang oder zu
 - In den letzten Runden kommt ein Rest als Ganzes zu einem Nachbarn, wenn das neue Feld alle Regeln einhält, sonst gehen seine Punkte an das größte Feld daneben.
 - Hängt ein Rest nur an einem Wandnetz, gehört er dazu.
 
+- Seit Schritt 4c gibt es einen Schlussschritt der Form (`form_retten` in `bau.py`, `retten` in `form.py`). Er misst genau wie die Prüfung. Ein Feld, das dann noch zu schmal, zu lang oder zu hoch ist, kommt mit einem oder zwei Nachbarn zusammen, und das Ganze wird neu geteilt (längs, quer, nach der Höhe oder nach Nähe). Angenommen wird nur eine Teilung, in der jedes Stück nachgemessen die Regeln hält und zusammenhängt. Das gilt auch in selbst gefundenen Wandnetzen. Wasser, Wege, Grate und Orte bleiben, wie sie sind. Danach wird noch einmal auf umschlossene Felder geprüft.
+- Bei großen Stücken bleibt manchmal ein dünner Zipfel übrig, mit dem eine Einheit in die nächste ragt und für den es in der eigenen Einheit keine Lösung gibt. `stueck.py NN alle` legt ihn zur Einheit daneben und baut nur die betroffenen Einheiten noch einmal, höchstens fünfmal. Die Grenze des Stücks im Tal bleibt.
+
 Was so nicht unterkommt, bleibt stehen und fällt in der Prüfung auf.
 
 ## Wandnetze in Schluchten und kleine Stufen (`bau.py`, `wandstueck`)
@@ -206,3 +224,17 @@ Gerechnet auf 10 m (der höchste Punkt je Zelle). Für jeden Gipfel die Höhe ü
 ## Neue Linien (`linien_suchen.py`, P136)
 
 Sucht für einen Berg Linien aus den Feldern, je nach Können in Fels und Eis, Wissen und Charakter des Kletterers verschiedene. Die Beschreibung steht oben im Programm. Ergebnis der Probe in `recherche/massiv_NN/neue_linien.json`, der Blindprobe in `recherche/massiv_NN/blindprobe.json`.
+
+## Steinschlag nach der Festigkeit (Schritt 4c, P103)
+
+`steinlast` in `bau.py` lässt Steine aus Fels über 45 Grad bergab laufen (Formel aus `referenz/rechnung/stein.py`, dort am Goûter geeicht) und zählt, wie viel steiler Fels durch jede Stelle entwässert. Seit Schritt 4c zählt dabei, aus welchem Fels der Stein kommt. Getroffen je Stunde bei einem halben Hektar steilem Fels darüber: sehr brüchig 0,5 %, brüchig 0,12 %, normal 0,025 %, fest 0,005 %. Die Festigkeit kommt aus dem Gestein in der Konfig (`fest`, `nord_fest`, Flächen in Wandnetzen). Gerechnet wird für eine Bahn von 25 m Breite, so breit wie das Gitter der Eichung. `stein` steht in Prozent je Stunde. Anzeige Stufe 1 ab 0,01 %, 2 ab 0,04 %, 3 ab 0,12 % (so viel wie unter einem halben Hektar brüchigem Fels). Eine Stelle, die eine echte Route `gefahr: stein` nennt, hat mindestens Stufe 2, markant Stufe 3.
+
+Nur den Steinschlag neu rechnen: `python3 verfahren/stueck.py NN steine`, danach `routen` und `zusammen`. Die Felder bleiben.
+
+## Routen (Schritt 4c, Punkte 8 und 9)
+
+- **Über Einheiten hinweg.** Jede Einheit baut das Stück einer Route, das in ihr liegt, `stueck.py` verbindet die Stücke (`routen_verbinden`).
+- **Leichte Abschnitte** (höchstens 2 in Fels und Eis) suchen sich in großen Stücken den leichtesten Weg über die Felder, schwere folgen der Linie zwischen den Wegpunkten. Wo ein Abschnitt endet, sagt seine Höhe zusammen mit der Reihenfolge der Wegpunkte, weil viele Routen unterwegs auch bergab führen.
+- **Eigene Linie.** Hat eine Route genau dieselben Felder wie eine andere am selben Berg, oder findet ihre schwerste Stelle keinen Platz, bekommt die schlechter belegte in ihren schweren Abschnitten eine Linie daneben (höchstens 60, 120, dann 250 m, ähnliche Länge und Steilheit). Geht das nicht, fällt sie aus der Karte. Was verschoben oder entfernt wurde, steht in `routen_bericht.json` bei den Arbeitsdaten und in `offen.md` des Massivs.
+- **Wandwerte.** `stueck.py NN wandwerte` trägt für Wände, durch die eine echte Route führt, deren Wert mit Grund in die Konfig ein (`leichteste_frei`), wenn die Prüfung sie sonst nicht als Route in der Wand zählt.
+- **Nur Routen neu.** `python3 verfahren/stueck.py NN routen`, danach `alle` und `zusammen`. Die Felder bleiben, das dauert wenige Minuten.

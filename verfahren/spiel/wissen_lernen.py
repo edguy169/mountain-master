@@ -4,6 +4,7 @@ Aufruf: python3 wissen_lernen.py   vergleicht beides am fertigen Massiv Yosemite
 import json,gzip,struct,os,time
 import numpy as np
 from zufall import Zufall
+import sys as _s,os as _o;_s.path.insert(0,_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'..'));import packung as PK      # gepackte Kartendateien (Schritt 4c)
 HIER=os.path.dirname(os.path.abspath(__file__));W=json.load(open(os.path.join(HIER,'../../daten/wissen_lernen.json'),encoding='utf8'))
 def zwischen(tab,x):
     k=sorted((float(a),b) for a,b in tab.items() if a!='_');return float(np.interp(x,[a for a,_ in k],[b for _,b in k]))
@@ -12,12 +13,11 @@ class Sicht:
     """Einmal beim Bauen: was man von jeder Route aus sieht. Fünf Punkte je Route stehen für ihre Abschnitte."""
     PUNKTE=(0,.25,.5,.75,1)
     def __init__(s,ordner,stufe=2):
-        D=ordner+'/';M=json.load(open(D+'massiv.json'));st=M['pyramide']['stufen'][stufe];res=st['res'];H=np.zeros((st['ny']+600,st['nx']+600),'f4')
+        D=ordner+'/';M=json.load(open(D+'massiv.json'));KL=PK.Kacheln(D,M);st=M['pyramide']['stufen'][stufe];res=st['res'];H=np.zeros((st['ny']+600,st['nx']+600),'f4')
         for f in os.listdir(D+'gelaende'):
             if f.startswith('%d_'%stufe) and f.endswith('.mmk'):
-                X,Y=map(int,f[:-4].split('_')[1:]);b=gzip.open(D+'gelaende/'+f).read();n,_,z0,dz=struct.unpack('<HHff',b[4:16])
-                e=np.frombuffer(b,'<u2',n*n,16).reshape(n,n).astype('u4');e[:,0]=np.cumsum(e[:,0]);z=z0+np.cumsum(e,1)%65536*dz;H[Y*512:Y*512+n,X*512:X*512+n]=z[:H.shape[0]-Y*512,:H.shape[1]-X*512]
-        F=json.load(open(D+'felder.json'));roh=open(D+'felder.bin','rb').read();N=F['n'];sp={c['name']:np.frombuffer(roh,'<'+c['typ'],N,c['von']) for c in F['spalten']}
+                X,Y=map(int,f[:-4].split('_')[1:]);z,_=KL(stufe,X,Y);n=z.shape[0];H[Y*512:Y*512+n,X*512:X*512+n]=z[:H.shape[0]-Y*512,:H.shape[1]-X*512]
+        F=json.load(open(D+'felder.json'));roh=PK.felder_roh(D);N=F['n'];sp={c['name']:np.frombuffer(roh,'<'+c['typ'],N,c['von']) for c in F['spalten']}
         R=json.load(open(D+'routen.json'));ZF=s.felder=np.unique(np.concatenate([r['felder'] for r in R]));s.namen=[r['name'] for r in R]
         a=np.radians(sp['richtung'][ZF]*2.);fl=sp['richtung'][ZF]==255;b=np.radians(sp['steil'][ZF].astype(float))
         nor=np.c_[np.sin(a)*np.sin(b),-np.cos(a)*np.sin(b),np.cos(b)];nor[fl]=(0,0,1);T=np.c_[sp['x'],sp['y'],sp['z']][ZF].astype(float)+nor*8
@@ -30,7 +30,7 @@ class Sicht:
                 t=np.linspace(0,1,260)[None];x,y,z=(p[c]+d[i,c][:,None]*t for c in range(3));dd=e[i][:,None]*t
                 g=H[np.clip((y/res).round().astype(int),0,H.shape[0]-1),np.clip((x/res).round().astype(int),0,H.shape[1]-1)]
                 s.zahl[k,i[~((g>z+6)&(dd>50)&(dd<e[i][:,None]-50)).any(1)]]+=1
-        s.sieht=s.zahl>0;nb=np.fromfile(D+'nachbarn.bin',np.dtype([('a','<u4'),('b','<u4'),('l','<u2'),('dz','<i2')]));s.neben=np.zeros_like(s.sieht)
+        s.sieht=s.zahl>0;nb=PK.nachbarn(D);s.neben=np.zeros_like(s.sieht)
         for k,r in enumerate(R):                                   # auf der Route oder direkt daneben
             m=np.zeros(N,bool);m[r['felder']]=True;w=m.copy();w[nb['b'][m[nb['a']]]]=True;w[nb['a'][m[nb['b']]]]=True;s.neben[k]=w[ZF]
         pos=-np.ones(N,int);pos[ZF]=np.arange(len(ZF));s.linien=[np.unique(pos[r['felder']]) for r in R];s.stein=sp['gefahr_stein'][ZF]>=2
@@ -119,7 +119,7 @@ if __name__=='__main__':
     print('Eine Linie kostet %.1f Millionstel Sekunden'%((time.time()-t)/n*1e6));print('Spanne Foto bei Orientierung 1, 5, 10',[round(spanne(1,x),2) for x in(1,5,10)],'Zuschauen nach 0, 2, 14 Tagen',[zuschauen(x) for x in(0,2,14)])
     for x in(3,5,8,10):print('Bild bei Können',x,'Schwierigkeit bis zu %.1f daneben, %.0f %% der Gefahrenstellen, Häufigkeit bis zu %.1f Stufen daneben'%(vom_bild(x,x)[0],100*vom_bild(x,x)[1],vom_bild(x,x)[2]))
     # Griffe und Risse an den schweren Feldern der echten Routen
-    O=os.path.join(HIER,'../../massive/massiv_09_yosemite/');F=json.load(open(O+'felder.json'));roh=open(O+'felder.bin','rb').read();c={x['name']:np.frombuffer(roh,'<'+x['typ'],F['n'],x['von']) for x in F['spalten']};fo=F['verzeichnis']['baustein']
+    O=os.path.join(HIER,'../../massive/massiv_09_yosemite/');F=json.load(open(O+'felder.json'));roh=PK.felder_roh(O);c={x['name']:np.frombuffer(roh,'<'+x['typ'],F['n'],x['von']) for x in F['spalten']};fo=F['verzeichnis']['baustein']
     k=[i for i in si.felder if c['art'][i]==2 and c['fels'][i]>=6]
     for lo,hi in((6,7),(8,10)):
         q=[i for i in k if lo<=c['fels'][i]<=hi]

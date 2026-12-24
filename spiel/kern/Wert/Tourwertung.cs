@@ -89,6 +89,7 @@ public sealed class Tourwertung
         foreach (int f in felder.Where(f => _g.Wand[f] > 0).GroupBy(f => _g.Wand[f] - 1).OrderByDescending(x => x.Count()).Select(x => x.Key).Take(1))
         {
             if (!HoertAuf(f)) continue;
+            if (felder.Count(x => _g.Wand[x] == f + 1) <= felder.Count / 2) continue;     // wie bei RoutenDerWand: wer oben nur ein paar Felder der Wand streift (Westflanke am Eiger), hat sie nicht geklettert
             var oben = Linienplaner.Rand(_g, f, _l.WandAnteil).Oben.Where(felder.Contains).ToArray();
             if (oben.Length > 0) return An(oben.MaxBy(x => _g.Z[x]), RoutenDerWand(f).GroupBy(r => r.Ziel).OrderByDescending(x => x.Count()).First().Key);
         }

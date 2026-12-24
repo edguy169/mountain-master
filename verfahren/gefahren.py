@@ -8,11 +8,25 @@ H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);sys.path.inser
 from laden import konfig,arbeit
 C=25.;SEITE=280;NP=160
 MU=np.array([.42,.36,.31,.26],'f4');MD=np.array([250.,400,650,1000],'f4')      # Reibung und Widerstand je Lawinenstufe (referenz/rechnung/gelaende.py)
+# Eichung Schritt 4c (A18): eine Lawine bleibt liegen, wenn die Linie von ihrem Anfang flacher fällt als ALPHA (referenz/rechnung/gelaende.py),
+# eine Zelle zählt als getroffen erst ab KMIN der NP Teilchen eines Hangs (die äußersten Zufallswege sind keine Lawine), Wald löst nicht aus
+ALPHA=np.array([31,29,26,23],'f4');TA=np.tan(np.radians(ALPHA)).astype('f4');KMIN=8
+def wald(A,form5,k,form):
+    """Wald aus dem Satellitenbild wie in bau.py (grün und dunkel), Anteil je Lawinenzelle (k mal k Gitterpunkte) über die Hälfte"""
+    if not os.path.exists(A+'bild.npy'):return np.zeros(form,bool)
+    b=np.load(A+'bild.npy',mmap_mode='r');f=form5[0]/b.shape[0];o=np.zeros(form[0]*form[1]);c=np.zeros(form[0]*form[1])
+    t=np.asarray(b[::7,::7]).astype('f4');r,g,bl=t[...,0],t[...,1],t[...,2];hell=(r+g+bl)/3;veg=(2*g-r-bl)/(r+g+bl+1e-6)>.03;grenze=np.percentile(hell[veg],60) if veg.any() else 0
+    jj=(np.arange(b.shape[1])*f).astype(np.int64)//k;okj=jj<form[1]
+    for r0 in range(0,b.shape[0],1024):
+        t=np.asarray(b[r0:r0+1024]).astype('f4');r,g,bl=t[...,0],t[...,1],t[...,2];hell=(r+g+bl)/3;wd=((2*g-r-bl)/(r+g+bl+1e-6)>.03)&(hell<grenze)
+        ii=(np.arange(r0,r0+len(t))*f).astype(np.int64)//k;ok=(ii<form[0])[:,None]&okj[None];ix=(ii[:,None]*form[1]+jj[None])[ok]
+        o+=np.bincount(ix,wd[ok].astype('f8'),o.size);c+=np.bincount(ix,None,c.size)
+    return (o/np.maximum(c,1)>.5).reshape(form)
 SERAC_MIN=3.      # Hektar Gletscher, die über eine Kante ab 48 Grad schieben
 def serac_je_tag(ha):return (1/60.)*(np.maximum(ha,1e-6)/3.)**.873      # 3 ha alle 2 Monate, 10 ha alle 3 Wochen, 100 ha alle 2 Tage (P102)
 def kern():
     L=ctypes.CDLL(os.path.join(H,'kern.so'));P=ctypes.c_void_p
-    L.faelle.argtypes=[ctypes.c_int,ctypes.c_int,P,ctypes.c_float,ctypes.c_int,P,P,ctypes.c_int,ctypes.c_int,P,P,P,P,P,P,P,P,P,ctypes.c_int,ctypes.c_uint32];return L
+    L.faelle.argtypes=[ctypes.c_int,ctypes.c_int,P,ctypes.c_float,ctypes.c_int,P,P,ctypes.c_int,ctypes.c_int,P,P,P,P,P,P,P,P,P,ctypes.c_int,ctypes.c_uint32,P,ctypes.c_int];return L
 def zeiger(a):return a.ctypes.data_as(ctypes.c_void_p) if a is not None else None
 def zonen(schluessel,mind):
     """Zellen mit gleichem Schlüssel sind eine Zone, ab mind Zellen. Rückgabe Startstellen, Zellen, Schlüssel je Zone"""
@@ -37,24 +51,24 @@ def rechnen(nr):
     def grob(a,k,f=np.mean):
         h,w=a.shape[0]//k*k,a.shape[1]//k*k;return f(np.asarray(a[:h,:w]).reshape(h//k,k,w//k,k),axis=(1,3))
     # ---------- 25 m ----------
-    k=int(round(C/res));z=grob(z5,k).astype('f4');eis=(grob(e5,k)>.5) if e5 is not None else np.zeros(z.shape,bool);h,w=z.shape;gy,gx=np.gradient(z,C);s=np.degrees(np.arctan(np.hypot(gx,gy)));asp=np.degrees(np.arctan2(-gx,gy))%360
-    schnee=(z>K.get('baumgrenze',2000)-300)|eis;yy,xx=np.indices(z.shape);n=int(SEITE/C);m=(s>=30)&(s<=55)&schnee
+    k=int(round(25./res));C=float(k*res);z=grob(z5,k).astype('f4');eis=(grob(e5,k)>.5) if e5 is not None else np.zeros(z.shape,bool);h,w=z.shape;gy,gx=np.gradient(z,C);s=np.degrees(np.arctan(np.hypot(gx,gy)));asp=np.degrees(np.arctan2(-gx,gy))%360
+    schnee=(z>K.get('baumgrenze',2000)-300)|eis;yy,xx=np.indices(z.shape);n=int(SEITE/C);m=(s>=30)&(s<=55)&schnee&~wald(A,z5.shape,k,z.shape)
     zs,zc,ks=zonen(np.where(m,((yy//n)*100000+(xx//n))*10+((asp+45)//90%4).astype(np.int64),-1),24)      # ab 1,5 ha
     nz=len(zs)-1;zid=np.zeros(z.size,np.uint32);zid[zc]=np.repeat(np.arange(1,nz+1),np.diff(zs)).astype(np.uint32);zri=(ks%10).astype(int);zbit=(1<<(zri*2)).astype('u1')      # Nord, Ost, Süd, West als Bit 0, 2, 4, 6
     N=np.zeros((4,h,w),np.uint16);RI=np.zeros((h,w),'u1');wand=((s>=60)&~eis).astype('u1');zwand=np.zeros(nz,'u1')
-    L.faelle(h,w,zeiger(z),C,nz,zeiger(zs),zeiger(zc),NP,4,zeiger(MU),zeiger(MD),zeiger(N),zeiger(zbit),zeiger(RI),None,None,zeiger(wand),zeiger(zwand),2,7)
-    lw=np.zeros(z.size,'u1');lw[zc]=np.repeat(zwand,np.diff(zs));O.update(law_hang=zid.reshape(h,w),law=N,law_richtung=RI,law_wand=lw.reshape(h,w));print('Lawinenhänge',nz,'über eine Felswand',int(zwand.sum()),'getroffene km² bei Stufe 1 bis 4',[round(float((N[i]>0).sum())*C*C/1e6) for i in range(4)],flush=True)
+    L.faelle(h,w,zeiger(z),C,nz,zeiger(zs),zeiger(zc),NP,4,zeiger(MU),zeiger(MD),zeiger(N),zeiger(zbit),zeiger(RI),None,None,zeiger(wand),zeiger(zwand),2,7,zeiger(TA),KMIN)
+    lw=np.zeros(z.size,'u1');lw[zc]=np.repeat(zwand,np.diff(zs));O.update(k25=np.array(k),law_hang=zid.reshape(h,w),law=N,law_richtung=RI,law_wand=lw.reshape(h,w));print('Lawinenhänge',nz,'über eine Felswand',int(zwand.sum()),'getroffene km² bei Stufe 1 bis 4',[round(float((N[i]>0).sum())*C*C/1e6) for i in range(4)],flush=True)
     # Eisschlag
     S=np.zeros((h,w),'f4');ns=0
     if eis.any():
         inn=nachschub(z,s,eis,48,K.get('schneegrenze',2900)-200);m=(s>=48)&eis;zs2,zc2,_=zonen(np.where(m,(yy//8)*100000+xx//8,-1),1);fl=np.add.reduceat(inn.ravel()[zc2],zs2[:-1]) if len(zc2) else np.zeros(0);ha=fl*C*C/1e4;ok=ha>=SERAC_MIN
         if ok.any():
             teile=[zc2[a:b] for a,b,q in zip(zs2[:-1],zs2[1:],ok) if q];zs3=np.r_[0,np.cumsum([len(t) for t in teile])].astype(np.int64);zc3=np.concatenate(teile).astype(np.int32);gew=serac_je_tag(ha[ok]).astype('f4');ns=len(teile)
-            L.faelle(h,w,zeiger(z),C,ns,zeiger(zs3),zeiger(zc3),NP,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),None,None,None,zeiger(gew),zeiger(S),None,None,0,11)
+            L.faelle(h,w,zeiger(z),C,ns,zeiger(zs3),zeiger(zc3),NP,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),None,None,None,zeiger(gew),zeiger(S),None,None,0,11,None,1)
             kante=np.zeros(z.size,'f4');kante[zc3]=np.repeat(gew,np.diff(zs3));O['serac_kante']=kante.reshape(h,w);print('Seracs',ns,'größter Nachschub ha',round(float(ha.max())),'getroffen km²',round(float((S>0).sum())*C*C/1e6,1),flush=True)
     O['serac']=S
     # ---------- 10 m: Spalten und Wechten ----------
-    k=int(round(10/res));z10=grob(z5,k).astype('f4');e10=(grob(e5,k)>.5) if e5 is not None else np.zeros(z10.shape,bool);x0,y1=G['ziel'][2],G['ziel'][5];z10l=from_origin(x0,y1,10,10);B=G['B']
+    k=int(round(10/res));z10=grob(z5,k).astype('f4');e10=(grob(e5,k)>.5) if e5 is not None else np.zeros(z10.shape,bool);x0,y1=G['ziel'][2],G['ziel'][5];z10l=from_origin(x0,y1,10,10);B=G.get('B') or K['grenzen'];O['k10']=np.array(k)
     if e10.any():
         try:
             r=sp.spalten(z10,e10,z10l,K['epsg'],K['rgi'],B,res=10);O.update(spalten=r['stufe'],spalten_richtung=np.where(r['stufe']>0,np.round((90-r['winkel'])%180),255).astype('u1'),randkluft=r['kluft'].astype('u1'),spalten_quelle=r['quelle'])
@@ -70,7 +84,7 @@ def rechnen(nr):
             if len(i10):
                 na=np.radians(r['nach'][i10,j10]);i25=np.clip(((i10*10+5+30*(-np.cos(na))*-1)/C).astype(int),0,h-1);j25=np.clip(((j10*10+5+30*np.sin(na))/C).astype(int),0,w-1)      # 30 m zur Leeseite: Norden ist Zeile 0, also -cos nach oben
                 gi,gj=(i10*10/100).astype(np.int64),(j10*10/100).astype(np.int64);key=np.full(z.size,-1,np.int64);key[i25*w+j25]=gi*100000+gj;zs4,zc4,_=zonen(key.reshape(h,w),1)      # je rund 100 m Grat eine Quelle
-                L.faelle(h,w,zeiger(z),C,len(zs4)-1,zeiger(zs4),zeiger(zc4),40,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),zeiger(cnt),None,None,None,None,None,None,0,13+st)
+                L.faelle(h,w,zeiger(z),C,len(zs4)-1,zeiger(zs4),zeiger(zc4),40,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),zeiger(cnt),None,None,None,None,None,None,0,13+st,None,1)
             O[name]=np.minimum(cnt[0],255).astype('u1')
         del r
     except Exception as e:print('Wechten gehen nicht',repr(e)[:300],flush=True)
