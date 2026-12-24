@@ -1,0 +1,206 @@
+{
+ "nr": 119,
+ "name": "Sierra Nevada",
+ "ordner": "massiv_119_sierra_nevada",
+ "stueck": "153.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  119
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32630,
+ "hoehen": [
+  "spanien",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2200,
+ "schneegrenze": 3600,
+ "hauptwind_grad": 274,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Glimmerschiefer",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mulhacén",
+   "lat": 37.053318,
+   "lon": -3.311621,
+   "z": 3479,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SIERRA_NEVADA_MULHACEN",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 20 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "orte_korrektur": {
+  "Refugio de la Caldera (unbewirtschaftet)": {
+   "lat": 37.0537,
+   "lon": -3.3296,
+   "z": 3032
+  },
+  "Collado de Siete Lagunas": {
+   "lat": 37.0601,
+   "lon": -3.3066,
+   "z": 3191
+  },
+  "Laguna de la Mosca unter der Nordwand": {
+   "lat": 37.0594,
+   "lon": -3.3147,
+   "z": 2894
+  }
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SIERRA_NEVADA_MULHACEN_CANUTO_CENTRAL": {
+   "punkte": [
+    [
+     "Laguna de la Mosca",
+     37.0594,
+     -3.3147,
+     2894
+    ],
+    [
+     "Einstieg in den Canuto Central am großen Block",
+     37.057,
+     -3.3141,
+     2982
+    ],
+    [
+     "Erste Engstelle",
+     37.0565,
+     -3.3136,
+     3091
+    ],
+    [
+     "Aufweitung um den Felsvorsprung",
+     37.0555,
+     -3.31295,
+     3203
+    ],
+    [
+     "Zweite Engstelle (Schlüsselstelle)",
+     37.0544,
+     -3.3122,
+     3331
+    ],
+    [
+     "Ausstieg unter dem Westgrat",
+     37.05358,
+     -3.31185,
+     3430
+    ],
+    [
+     "Gipfel Mulhacén",
+     37.05332,
+     -3.31162,
+     3479
+    ]
+   ],
+   "enden": [
+    2982,
+    3091,
+    3203,
+    3331,
+    3430
+   ]
+  },
+  "ROUTE_MULHACEN_SIERRA_NEVADA_MAIN_RIDGE_TRAVERSE_VIA_MULHACEN": {
+   "punkte": [
+    [
+     "Siete Lagunas, Laguna Hondera",
+     37.048,
+     -3.2933,
+     2897
+    ],
+    [
+     "Punkt auf 2981 m",
+     37.0527,
+     -3.2994,
+     2981
+    ],
+    [
+     "Punkt auf 3022 m",
+     37.0546,
+     -3.3018,
+     3022
+    ],
+    [
+     "Punkt auf 3072 m",
+     37.0568,
+     -3.3044,
+     3072
+    ],
+    [
+     "Punkt auf 3084 m",
+     37.059,
+     -3.3052,
+     3084
+    ],
+    [
+     "Collado de Siete Lagunas",
+     37.0601,
+     -3.3066,
+     3191
+    ],
+    [
+     "Punkt auf 3249 m",
+     37.05842,
+     -3.30844,
+     3249
+    ],
+    [
+     "Nordostgrat",
+     37.05666,
+     -3.30989,
+     3285
+    ],
+    [
+     "Steiler Teil des Nordostgrats",
+     37.05485,
+     -3.31039,
+     3417
+    ],
+    [
+     "Gipfel Mulhacén",
+     37.05332,
+     -3.31162,
+     3479
+    ]
+   ],
+   "enden": [
+    3191,
+    3417
+   ]
+  }
+ },
+ "wegpunkte_grund": "Rinne und Grat nach dem Gelände (5-m-Höhen) und den Namen der Landkarte gelegt, geschätzt",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Die Nothütte an der Laguna de la Caldera steht in der Landkarte nicht als Punkt. Sie liegt jetzt geschätzt am Südufer des Sees statt 600 m weiter östlich am Collado del Ciervo wie in der Recherche. Später nachsehen.",
+  "Der Collado de Siete Lagunas liegt jetzt auf dem tiefsten Punkt des Kamms zwischen Puntal de las Siete Lagunas und Alcazaba (3191 m), rund 100 m neben der Lage der Recherche.",
+  "Der Canuto Central folgt der Rinne, die im Gelände genau unter dem Gipfel zur Laguna de la Mosca hinabzieht. Die Höhen der Engstellen passen auf wenige Meter, der genaue Verlauf ist trotzdem geschätzt.",
+  "Die Route von 1951 durch die Nordwestseite der Nordwand ist nur dem Jahr nach belegt, ihre Linie hat das Programm geschätzt.",
+  "Am Mulhacén gibt es keinen Gletscher. Schnee und Firn der Nordwandrouten gelten für den Winter und das Frühjahr, das Satellitenbild zeigt den Sommer.",
+  "Trevélez liegt im Gelände auf rund 1540 m, die Recherche nennt 1480 m für den unteren Ortsteil."
+ ]
+}

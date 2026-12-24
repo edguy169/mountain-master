@@ -265,7 +265,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 67.1 Katalonische Berge, Pedraforca, 113 km²
 - [x] 68.1 Katalonische Berge, Montserrat, 113 km²
 - [ ] 69.1 Picos de Europa, 147 km²
-- [ ] 153.1 Sierra Nevada, 113 km²
+- [x] 153.1 Sierra Nevada, 113 km²
 - [ ] 154.1 Korsika, 113 km²
 - [ ] 150.1 Apennin, 113 km²
 - [ ] 169.1 Verdon Gorge, 113 km², Gipfel weit weg: Escalès Wall 2,7 km
