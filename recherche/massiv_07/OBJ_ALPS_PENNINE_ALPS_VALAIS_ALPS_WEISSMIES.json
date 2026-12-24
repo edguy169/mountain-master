@@ -258,8 +258,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "WS+/2a (SAC 2009), PD (SummitPost)",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -424,18 +424,20 @@
     "https://www.bergwelten.com/a/bergportrait-weissmies-4-023-m",
     "https://en.wikipedia.org/wiki/Weissmies",
     "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/weissmies",
-    "https://www.refuges.info/point/1572/refuge-garde/almagellerhtte/en/geo:46.10762,8.00776"
+    "https://www.refuges.info/point/1572/refuge-garde/almagellerhtte/en/geo:46.10762,8.00776",
+    "https://www.alpenverein.de/artikel/klassiker-weissmies-ueberschreitung_d1ae0ff6-2be0-4802-8136-26fffe2919b7"
    ],
-   "offen": "Südsüdostgrat von der Almagellerhütte (Alpenverein: Hütte bis Zwischbergenpass 1 h, 350 Hm, T3, dann Pass bis Gipfel WS+, UIAA II, 3 h, 780 Hm, ein Schritt I im Firngrat, fester Fels; SummitPost: PD, 1123 m ab Hütte, etwa 3,5 h, nach dem Pass links auf den Grat, dreieckiger Schneehang ab etwa 3500 m, Schneegrat zum felsigen Vorgipfel, danach etwa 60 m Schneegrat zum Gipfel; SAC-Archiv: SSE-Grat WS+/2a (2009), PD+/2 (2017), PD- (1991)). Die Platzhalter-ID heißt 'South Ridge' mit dem Jahr 1884, diese Jahreszahl gehört laut SummitPost zum Nordgrat (Johan Peter Zurbriggen, 25. August 1884), nicht zum Südgrat, deshalb ist hier Jahr und Person leer. Bergwelten und SummitPost nennen den Südostgrat als Weg der Erstbesteigung von 1855 (Bergwelten: 1856), das SAC-Portal ordnet die Erstbesteigung der Nordwestflanke zu, das ist nicht aufgelöst. Der Zwischbergenpass hat 3260 m laut Wikipedia des Berges, der Alpenverein rechnet 2894 plus 350 Hm. Die Höhen 3500 (SummitPost), 3260, 4017 sind belegt, 3850, 3960, 4000 sind geschätzt, die Neigungen nennt SummitPost nur für den Abstieg (35 Grad).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Südsüdostgrat von der Almagellerhütte (Alpenverein: Hütte bis Zwischbergenpass 1 h, 350 Hm, T3, dann Pass bis Gipfel WS+, UIAA II, 3 h, 780 Hm, ein Schritt I im Firngrat, fester Fels; SummitPost: PD, 1123 m ab Hütte, etwa 3,5 h, nach dem Pass links auf den Grat, dreieckiger Schneehang ab etwa 3500 m, Schneegrat zum felsigen Vorgipfel, danach etwa 60 m Schneegrat zum Gipfel; SAC-Archiv: SSE-Grat WS+/2a (2009), PD+/2 (2017), PD- (1991)). Die Platzhalter-ID heißt 'South Ridge' mit dem Jahr 1884, diese Jahreszahl gehört laut SummitPost zum Nordgrat (Johan Peter Zurbriggen, 25. August 1884), nicht zum Südgrat, deshalb ist hier Jahr und Person leer. Bergwelten und SummitPost nennen den Südostgrat als Weg der Erstbesteigung von 1855 (Bergwelten: 1856), das SAC-Portal ordnet die Erstbesteigung der Nordwestflanke zu, das ist nicht aufgelöst. Der Zwischbergenpass hat 3260 m laut Wikipedia des Berges, der Alpenverein rechnet 2894 plus 350 Hm. Die Höhen 3500 (SummitPost), 3260, 4017 sind belegt, 3850, 3960, 4000 sind geschätzt, die Neigungen nennt SummitPost nur für den Abstieg (35 Grad).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil mehrere Quellen (Alpenverein, Gipfelbuch) diesen Grat als Weg der Erstbesteigung von 1855 nennen. Andere nennen die Nordwestflanke, deshalb kein Jahr.",
    "gesucht": [
     "Weissmies Normalweg Hohsaas Erstbesteigung 1855 Schwierigkeit Trifthorn Südgrat",
     "Weissmies Nordwestwand Vanis 1971 Haja Diagonale 1993",
     "refuges.info Weissmieshütte 2726 Saas Grund coordonnées Lon Lat",
     "Abruf https://www.alpenverein.de/244-3",
     "Abruf https://Summitpost.org/weissmies-traverse-from-nw-flank-to-sse-ridge/158690",
-    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive"
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive",
+    "Weissmies Südostgrat Zwischbergenpass Besteigung 19. Jahrhundert Zurbriggen Heusser 1855 Route Südgrat erstmals begangen"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_WEISSMIES_NORDGRAT_VOM_LAGGINJOCH",
