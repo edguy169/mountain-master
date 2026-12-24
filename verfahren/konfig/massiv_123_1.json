@@ -1,0 +1,74 @@
+{
+ "nr": 98,
+ "name": "Principal Cordillera, Cerro Juncal",
+ "ordner": "massiv_98_principal_cordillera_cerro_juncal",
+ "stueck": "123.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  98
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32719,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 2200,
+ "schneegrenze": 4500,
+ "hauptwind_grad": 283,
+ "res": 5,
+ "bild_res": 10,
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 3,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Cerro Juncal",
+   "lat": -33.04562,
+   "lon": -70.0862,
+   "z": 5953,
+   "id": "OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_JUNCAL",
+   "suche_m": 150
+  },
+  {
+   "name": "Cerro El Plomo",
+   "lat": -33.23684,
+   "lon": -70.21445,
+   "z": 5424,
+   "id": "OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_EL_PLOMO",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Gerechnet auf 5 m aus 30-m-Höhen, steile Wände sind im Modell runder als in Wirklichkeit.",
+  "Baumgrenze 2200 m und Schneegrenze 4500 m sind Vorgaben der Gegend. Das Gestein ist nach der Recherche brüchiges vulkanisches Gestein, eingetragen als Andesit fest 3, geschätzt.",
+  "Landschaft grob statt Vulkan, weil Juncal und El Plomo keine jungen Kegel sind.",
+  "Die Grenze ist ein Ring um beide Ziele, alle Routen und Lager, sonst liefe sie bis 1367 m ins Tiefland (802 statt 369 km²). Der Streifen mit den Olivares-Gletschern zwischen beiden Bergen gehört dazu.",
+  "Beide Gipfel stehen auf der Lage der Landkarte. Der Cerro El Plomo steht in der Kartenliste 497 m daneben.",
+  "Alle Linien hat das Programm selbst gelegt, ihre Lage ist geschätzt. An der Südwand des Juncal passt die Höhe der Cumbre Chilena nicht (5953 in der Recherche, 5900 im Gelände)."
+ ]
+}
