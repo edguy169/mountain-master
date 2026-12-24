@@ -1,0 +1,182 @@
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Bewegung;
+
+/// <summary>Ein Feld auf einem Weg: wie viele Meter und Höhenmeter (unter 0 bergab) man darin zurücklegt.</summary>
+public readonly record struct Glied(int Feld, double LaengeM, double Hoehenmeter);
+
+/// <summary>Was die Einteilung von einem Glied wissen muss. <paramref name="Ort"/> ist die Nummer eines Platzes (Lager, Hütte, Sattel, Gipfel) oder -1.</summary>
+public readonly record struct Rohglied(double LaengeM, double Hoehenmeter, int Wert, int Gefahr, int Ort, bool Abseilen = false);
+
+/// <summary>Ein Stück Weg von rund 100 m (P105). Gewürfelt wird einmal je Versuch, an der schwersten Stelle darin.</summary>
+public sealed class Stelle
+{
+    public required int Nr { get; init; }
+    public required Glied[] Glieder { get; init; }
+    public required double LaengeM { get; init; }
+    public required double Hoehenmeter { get; init; }
+    public required int Wert { get; init; }
+    /// <summary>Höchste Stufe der Anzeige (0 bis 3) aus Lawine, Steinschlag und Eisschlag.</summary>
+    public required int Gefahr { get; init; }
+    /// <summary>Der Platz, an dem sie endet, -1 wenn keiner.</summary>
+    public required int Ort { get; init; }
+    /// <summary>Hier wird im Abstieg üblicherweise abgeseilt.</summary>
+    public bool Abseilen { get; init; }
+    /// <summary>Minuten für einen Bergsteiger mit 5, gleich für alle. Danach werden nur Etappen eingeteilt.</summary>
+    public required double Minuten { get; init; }
+    public bool Klettern => Wert >= 3;
+    public int FeldVon => Glieder[0].Feld;
+    public int FeldBis => Glieder[^1].Feld;
+}
+
+/// <summary>Mehrere Stellen bis zum nächsten Einschnitt (P167). Gibt es nur im Hintergrund.</summary>
+public sealed record Etappe(int StelleVon, int Stellen, double LaengeM, double Hoehenmeter, int Wert, int Gefahr, int Ort, double Minuten);
+
+/// <summary>
+/// Ein Weg über die Felder, eine echte Route oder eine selbst gemalte Linie, eingeteilt in Stellen und Etappen (S3.1).
+/// Einmal gebaut, danach nur nachgeschlagen. Er gehört niemandem, jeder rechnet auf demselben Weg.
+/// </summary>
+public sealed class Weg
+{
+    public Gelaende Gelaende { get; }
+    public IReadOnlyList<Stelle> Stellen { get; }
+    public IReadOnlyList<Etappe> Etappen { get; }
+    /// <summary>Die Route, der er folgt, sonst null.</summary>
+    public Route? Route { get; private init; }
+    public double LaengeM { get; }
+    public double Aufstieg { get; }
+    public double Abstieg { get; }
+
+    private Weg(Gelaende g, IReadOnlyList<Glied> glieder, Etappenregeln r, Func<int, bool>? steht, IReadOnlyList<bool>? abseilen)
+    {
+        Gelaende = g;
+        var roh = new Rohglied[glieder.Count];
+        for (int i = 0; i < roh.Length; i++)
+        {
+            int f = glieder[i].Feld;
+            int gefahr = Math.Max(g.StufeLawine[f], Math.Max(g.StufeStein[f], g.StufeSerac[f]));
+            roh[i] = new Rohglied(glieder[i].LaengeM, glieder[i].Hoehenmeter, Math.Max(g.Fels[f], g.Eis[f]), gefahr, Platz(g, f, steht), abseilen?[i] ?? false);
+        }
+        var teile = InStellen(roh, r);
+        var stellen = new Stelle[teile.Count];
+        int ab = 0;
+        for (int i = 0; i < stellen.Length; i++)
+        {
+            var t = teile[i];
+            stellen[i] = new Stelle { Nr = i, Glieder = glieder.Skip(ab).Take(t.Glieder).ToArray(), LaengeM = t.LaengeM, Hoehenmeter = t.Hoehenmeter, Wert = t.Wert, Gefahr = t.Gefahr, Ort = t.Ort, Minuten = t.Minuten, Abseilen = roh[ab].Abseilen };
+            ab += t.Glieder;
+        }
+        Stellen = stellen;
+        Etappen = InEtappen(teile, r);
+        foreach (var x in glieder) { LaengeM += x.LaengeM; if (x.Hoehenmeter > 0) Aufstieg += x.Hoehenmeter; else Abstieg -= x.Hoehenmeter; }
+    }
+
+    /// <summary>Ein Weg über diese Felder, jedes muss Nachbar des vorigen sein.</summary>
+    /// <param name="steht">Gibt es diesen Ort in dem Jahr schon? Ohne Angabe zählen alle.</param>
+    public static Weg Ueber(Gelaende g, IReadOnlyList<int> felder, Bewegungsregeln regeln, Func<int, bool>? steht = null)
+    {
+        for (int i = 1; i < felder.Count; i++) if (!g.SindNachbarn(felder[i - 1], felder[i])) throw new ArgumentException($"Feld {felder[i]} liegt nicht neben Feld {felder[i - 1]}", nameof(felder));
+        return new Weg(g, Glieder(g, felder, 1), regeln.Etappen, steht, null);
+    }
+
+    /// <summary>Eine Route aus der Karte, hinauf oder hinunter.</summary>
+    public static Weg Auf(Gelaende g, Route route, Bewegungsregeln regeln, bool abwaerts = false, Func<int, bool>? steht = null)
+    {
+        if (route.Felder.Length < 2) throw new ArgumentException("Diese Route hat keinen Verlauf: " + route.Id, nameof(route));
+        var felder = (int[])route.Felder.Clone();
+        var abseilen = Enumerable.Range(0, felder.Length).Select(i => g.AbschnittAn(route.Nr, i)?.Abseilen ?? false).ToArray();
+        if (abwaerts) { Array.Reverse(felder); Array.Reverse(abseilen); }
+        double summe = 0;
+        for (int i = 1; i < felder.Length; i++) summe += Weit(g, felder[i - 1], felder[i]);
+        return new Weg(g, Glieder(g, felder, route.LaengeM > 0 ? route.LaengeM / Math.Max(1, summe) : 1), regeln.Etappen, steht, abseilen) { Route = route };
+    }
+
+    private static double Weit(Gelaende g, int a, int b)
+    {
+        double x = (double)g.X[a] - g.X[b], y = (double)g.Y[a] - g.Y[b], z = (double)g.Z[a] - g.Z[b];
+        return Math.Sqrt(x * x + y * y + z * z);
+    }
+
+    /// <summary>Je Feld den halben Weg vom vorigen und den halben zum nächsten.</summary>
+    public static Glied[] Glieder(Gelaende g, IReadOnlyList<int> felder, double laengeMal)
+    {
+        int n = felder.Count;
+        var r = new Glied[n];
+        for (int i = 0; i < n; i++)
+        {
+            double l = (i > 0 ? Weit(g, felder[i - 1], felder[i]) / 2 : 0) + (i < n - 1 ? Weit(g, felder[i], felder[i + 1]) / 2 : 0);
+            r[i] = new Glied(felder[i], l * laengeMal, ((double)g.Z[felder[Math.Min(i + 1, n - 1)]] - g.Z[felder[Math.Max(i - 1, 0)]]) / 2);
+        }
+        return r;
+    }
+
+    /// <summary>Lager, Hütte, Sattel oder Gipfel auf dem Feld, sonst -1. Biwakplätze stehen in der Karte als Lager.</summary>
+    private static int Platz(Gelaende g, int feld, Func<int, bool>? steht)
+    {
+        foreach (int o in g.OrteAmFeld(feld)) if (g.Orte[o].Art is "gipfel" or "huette" or "lager" or "scharte" && (steht is null || steht(o))) return o;
+        return -1;
+    }
+
+    // ---- Einteilen (Vorlage etappen_probe.py) --------------------------------------------------------------------------------------------
+
+    public readonly record struct Teil(int Glieder, double LaengeM, double Hoehenmeter, int Wert, int Gefahr, int Ort, double Minuten);
+
+    /// <summary>Neue Stelle nach rund 100 m, beim Wechsel zwischen Gehen und Klettern, hinter einem Platz und am Rand einer Abseilstrecke.</summary>
+    public static List<Teil> InStellen(IReadOnlyList<Rohglied> f, Etappenregeln r)
+    {
+        var aus = new List<Teil>();
+        int n = 0, w = 0, g = 0, ort = -1; double l = 0, hm = 0; bool ab = false;
+        void Fertig() { aus.Add(new Teil(n, l, hm, w, g, ort, Minuten(l, hm, w, r))); n = 0; l = 0; hm = 0; w = 0; g = 0; ort = -1; }
+        foreach (var x in f)
+        {
+            if (n > 0 && (l + x.LaengeM / 2 > r.StelleM || w >= 3 != x.Wert >= 3 || ort >= 0 || ab != x.Abseilen)) Fertig();
+            n++; l += x.LaengeM; hm += x.Hoehenmeter; w = Math.Max(w, x.Wert); g = Math.Max(g, x.Gefahr); if (x.Ort >= 0) ort = x.Ort; ab = x.Abseilen;
+        }
+        if (n > 0) Fertig();
+        return aus;
+    }
+
+    // Für die Einteilung gilt für alle dieselbe Zeit: gesichert, ein Punkt besser, heute
+    private static readonly double[] KletterMinuten = { 42, 55, 65, 80, 95, 180, 360, 360 };
+    private static double Minuten(double l, double hm, int w, Etappenregeln r)
+    {
+        if (w >= 3) return l / 100 * KletterMinuten[w - 3];
+        double a = Math.Abs(hm) / (hm > 0 ? r.BergaufM : r.BergabM) * 60, b = l / r.EbenM * 60;
+        return Math.Max(a, b) + Math.Min(a, b) / 2;
+    }
+
+    private sealed class Lauf { public double L, Hm, Min; public int W, G, Ort = -1, N, Letzt; }
+
+    public static List<Etappe> InEtappen(IReadOnlyList<Teil> st, Etappenregeln r)
+    {
+        var aus = new List<Lauf>(); Lauf? c = null;
+        foreach (var s in st)
+        {
+            bool neu = c is not null && (c.Ort >= 0 || c.W >= 3 != s.Wert >= 3 || (s.Wert >= 3 && s.Wert >= c.W + r.NeuAbPunkten) || (c.W >= 3 && s.Wert <= c.Letzt - r.NeuAbPunkten && s.Wert <= c.W - r.NeuAbPunkten)
+                || c.G >= r.GefahrAb != s.Gefahr >= r.GefahrAb || c.Min + s.Minuten > r.HoechstensMin);
+            if (neu) { aus.Add(c!); c = null; }
+            c ??= new Lauf();
+            c.L += s.LaengeM; c.Hm += s.Hoehenmeter; c.Min += s.Minuten; c.W = Math.Max(c.W, s.Wert); c.G = Math.Max(c.G, s.Gefahr); c.Ort = s.Ort; c.Letzt = s.Wert; c.N++;
+        }
+        if (c is not null) aus.Add(c);
+        // Zu kurze gehen im Nachbarn auf, außer sie sind schwerer oder gefährlicher als beide Nachbarn
+        for (int i = 0; aus.Count > 1 && i < aus.Count;)
+        {
+            var e = aus[i];
+            var nb = new List<Lauf>(); if (i > 0) nb.Add(aus[i - 1]); if (i + 1 < aus.Count) nb.Add(aus[i + 1]);
+            if (e.Min < r.ZuKurzMin && !(nb.All(n => e.W >= n.W + r.NeuAbPunkten) || nb.All(n => e.G >= r.GefahrAb && r.GefahrAb > n.G)))
+            {
+                int j = i > 0 && (i == aus.Count - 1 || aus[i - 1].Ort < 0) ? i - 1 : i + 1;
+                var (a, b) = j < i ? (aus[j], e) : (e, aus[j]);
+                var n = new Lauf { L = a.L + b.L, Hm = a.Hm + b.Hm, Min = a.Min + b.Min, W = Math.Max(a.W, b.W), G = Math.Max(a.G, b.G), Ort = b.Ort, N = a.N + b.N, Letzt = a.Letzt };
+                int v = Math.Min(i, j);
+                aus.RemoveRange(v, 2); aus.Insert(v, n);
+                i = 0;
+            }
+            else i++;
+        }
+        var erg = new List<Etappe>(aus.Count); int ab = 0;
+        foreach (var e in aus) { erg.Add(new Etappe(ab, e.N, e.L, e.Hm, e.W, e.G, e.Ort, e.Min)); ab += e.N; }
+        return erg;
+    }
+}

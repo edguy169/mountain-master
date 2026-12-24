@@ -1,0 +1,232 @@
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Bewegung;
+
+/// <summary>Wie jemand an einer Stelle steht: seine Summe (Können minus Schwere, mit allem, was dazukommt und abgeht) und das Feld, an dem es für ihn am schwersten ist.</summary>
+/// <param name="Fels">Summe nur für den Fels, NaN wenn keiner da ist.</param>
+/// <param name="Eis">Summe nur für das Eis, NaN wenn keines da ist.</param>
+public readonly record struct Punktstand(double Summe, int Feld, double Fels, double Eis)
+{
+    /// <summary>Dieselbe Stelle mit so vielen Punkten mehr oder weniger.</summary>
+    public Punktstand Plus(double punkte) => this with { Summe = Summe + punkte };
+}
+
+/// <summary>
+/// Summe, Chance und Zeit an einer Stelle (S3.1, P44, P58, P71, P96, P97). Hier wird nie gewürfelt und nichts verändert, deshalb kann jeder auch nur fragen.
+/// </summary>
+public sealed class Stellenrechnung
+{
+    public Bewegungsregeln R { get; }
+    public Verhaeltnisse V { get; }
+    public Gelaende G { get; }
+    public int Jahr { get; }
+    private readonly bool[] _kraftForm, _duennForm, _dach;
+    private readonly int[] _rissForm;
+    private readonly int _fels, _geroell, _firn, _eis, _moraene, _felsgrat, _firngrat, _platte, _quergang, _bruch;
+
+    public Stellenrechnung(Bewegungsregeln regeln, Verhaeltnisse v)
+    {
+        R = regeln; V = v; G = v.Welt.Gelaende; Jahr = v.Welt.Jahr.Jahr;
+        _kraftForm = G.Bausteine.Select(regeln.BrauchtKraft).ToArray(); _duennForm = G.Bausteine.Select(regeln.DuennesEis).ToArray(); _rissForm = G.Bausteine.Select(regeln.Sichern.RissOhneAngabe).ToArray(); _dach = G.Bausteine.Select(b => b == "Dach und Überhang").ToArray();
+        int B(string n) => Stelle(G.Boeden, n);
+        int S(string n) => Stelle(G.Bausteine, n);
+        _fels = B("Fels"); _geroell = B("Geröll"); _firn = B("Firn"); _eis = B("Eis"); _moraene = B("Moräne"); _felsgrat = S("Felsgrat"); _firngrat = S("Firngrat"); _platte = S("Platte"); _quergang = S("Quergang"); _bruch = S("Gletscherbruch");
+    }
+    private static int Stelle(IReadOnlyList<string> l, string n) { for (int i = 0; i < l.Count; i++) if (l[i] == n) return i; return -1; }
+
+    // ---- Was für ein Feld ist das ----------------------------------------------------------------------------------------------------------
+
+    public bool IstFirn(int f) => G.Boden[f] == _firn;
+    public bool IstEis(int f) => G.Boden[f] == _eis;
+    public bool Felsgrat(int f) => G.Baustein[f] == _felsgrat || (G.Grat[f] != 0 && G.Boden[f] == _fels);
+    public bool Firngrat(int f) => G.Baustein[f] == _firngrat || (G.Grat[f] != 0 && G.Boden[f] == _firn);
+    public bool Platte(int f) => G.Baustein[f] == _platte;
+    public bool Quergang(int f) => G.Baustein[f] == _quergang;
+    public bool Gletscherbruch(int f) => G.Baustein[f] == _bruch;
+    /// <summary>Wert im Fels, 0 wenn dort kein Fels ist. Ebenso im Eis.</summary>
+    public int Schwerster(int f) => Math.Max(G.Fels[f], G.Eis[f]);
+    /// <summary>Festigkeit 0 fest bis 3 sehr brüchig. Nach Frost und Tauen im Frühling eine Stufe schlechter.</summary>
+    public int Festigkeit(int f, DateOnly tag) => Math.Min(3, G.Fest[f] + (G.Fels[f] > 0 && V.Welt.Schnee.FelsBruechiger(f, tag) ? 1 : 0));
+    /// <summary>Risse im Fels: 1 gute, 2 dünne, 3 kaum, 4 nur Bohrhaken. Sagt die Karte nichts, entscheidet der Baustein (Annahme).</summary>
+    public int Risse(int f) => G.Haken[f] > 0 ? G.Haken[f] : _rissForm[G.Baustein[f]];
+
+    /// <summary>Geht man hier auf Firn, Eis oder Schnee?</summary>
+    public bool AufSchnee(int f, DateOnly tag, Schneestufe tief) => IstFirn(f) || IstEis(f) || G.Gletscher[f] != 0 || tief > Schneestufe.Keiner || V.FesterSchnee(f, tag);
+
+    public Untergrund Boden(int f, DateOnly tag) =>
+        V.FesterSchnee(f, tag) || IstFirn(f) ? Untergrund.Fest : IstEis(f) ? Untergrund.Blankeis : G.Boden[f] == _geroell || G.Boden[f] == _moraene ? Untergrund.Schutt : Untergrund.Fest;
+
+    // ---- Summe ------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Die Summe an einem Feld: Können minus Schwere und alles, was dazukommt oder abgeht. Nicht dabei sind das Seil von oben, das Ziehen und die Nerven ohne Seil.</summary>
+    public Punktstand Summe(Geher wer, int f, DateOnly tag, double uhr, bool abwaerts = false, bool spur = false, double lastAnteil = 0)
+    {
+        var w = V.Um(f, tag, uhr); var p = R.Punkte;
+        int fels = G.Fels[f], eis = G.Eis[f], wert = Math.Max(fels, eis);
+        bool vereist = w.Vereist && fels > 0;
+        if (vereist) eis = Math.Max(eis, fels);                       // Vereister Fels wird zu Fels mit Eis, das Eiskönnen zählt mit
+        double sf = double.NaN, se = double.NaN;
+        var a = wer.Ausstattung;
+        if (fels > 0)
+        {
+            var m = _kraftForm[G.Baustein[f]] ? R.KoennenFelsKraft : R.KoennenFels;
+            sf = m.Fels * wer.Koennen(Faehigkeit.Fels, fels) + m.Kraft * wer.Koennen(Faehigkeit.Kraft, fels) - R.Schwere(fels);
+            if (vereist) sf += a.Hat(Teil.Steigeisen) && (a.Hat(Teil.Pickel) || a.Hat(Teil.Eisgeraete)) ? p.Vereist : p.VereistOhneEisen;
+            else sf += p.Nass * w.Nass;
+            if (Festigkeit(f, tag) >= 2) sf += p.Bruechig;
+            if (w.Grad < p.GrosseKaelte) sf += p.KlammeFinger;
+        }
+        if (eis > 0)
+        {
+            se = R.KoennenEis.Eis * wer.Koennen(Faehigkeit.Eis, eis) + R.KoennenEis.Kraft * wer.Koennen(Faehigkeit.Kraft, eis) - R.Schwere(eis);
+            if (!vereist) se += ImEis(a, f, eis, w, tag, uhr, spur);
+        }
+        double s = double.IsNaN(sf) ? double.IsNaN(se) ? 10 : se : double.IsNaN(se) ? sf : R.SchwaechereSeite * Math.Min(sf, se) + (1 - R.SchwaechereSeite) * Math.Max(sf, se);
+        s -= wer.Koerper.Stellenabzug(G.Z[f]);
+        if (w.Schlimm) s += p.Sturm;
+        if (w.Dunkel) s += wer.KenntWeg || IstFirn(f) ? p.DunkelBekannt : p.Dunkel;
+        if (lastAnteil > R.LastSchwerAb) s += p.LastSchwer;
+        s += Math.Min(wer.Eingeuebt, wert <= 6 ? p.EinuebenBis6 : p.EinuebenMax);
+        if (abwaerts) s += R.AbkletternPunkte;
+        return new Punktstand(s, f, sf, se);
+    }
+
+    private double ImEis(Ausstattung a, int f, int eis, Wetterlage w, DateOnly tag, double uhr, bool spur)
+    {
+        var p = R.Punkte; double s = 0;
+        if (G.Steil[f] >= p.SteigeisenAb) s += a[Teil.Steigeisen] is { } st ? st.Angeschlagen ? p.Angeschlagen : 0 : p.OhneSteigeisen;
+        var geraete = eis >= R.EisgeraeteAb ? a[Teil.Eisgeraete] : null;
+        if (geraete is not null) s += geraete.Werte.EisAbzug(eis) + (geraete.Angeschlagen ? p.Angeschlagen : 0);
+        else if (eis >= R.EisgeraeteAb) s += Math.Max(-3, 4 - eis) + p.OhnePickel;                  // wie mit geraden Geräten und noch 2,25 Punkte weniger
+        else s += a[Teil.Pickel] is { } pi ? pi.Angeschlagen ? p.Angeschlagen : 0 : a.Hat(Teil.Eisgeraete) ? 0 : p.OhnePickel;
+        s += p.EisKalt(w.Grad);
+        if (_duennForm[G.Baustein[f]]) s += p.EisDuenn;
+        var schnee = V.Schnee(tag, uhr);
+        if (IstFirn(f)) { if (schnee.Weich(f)) s += p.SchneeWeich; }
+        else
+        {
+            if (w.Grad > 0) s += p.EisWeich;
+            if (!spur && schnee.Stufe(f) > Schneestufe.Keiner) s += p.NeuschneeAufEis;
+        }
+        return spur ? s + p.GuteStufen : s;
+    }
+
+    /// <summary>Die Summe an einer Stelle. Es zählt das Feld, an dem es für ihn am schwersten ist. In einer Stelle, in der geklettert wird, zählen nur die Kletterfelder.</summary>
+    public Punktstand Summe(Geher wer, Stelle st, DateOnly tag, double uhr, bool abwaerts = false, bool spur = false, double lastAnteil = 0)
+    {
+        var b = new Punktstand(double.PositiveInfinity, st.FeldVon, double.NaN, double.NaN);
+        foreach (var g in st.Glieder)
+            if (!st.Klettern || Schwerster(g.Feld) >= 3) { var x = Summe(wer, g.Feld, tag, uhr, abwaerts, spur, lastAnteil); if (x.Summe < b.Summe) b = x; }
+        return b;
+    }
+
+    /// <summary>Die Summe beim Klettern mit Haken: 55 % Fels, 30 % Risikoeinschätzung, 15 % Ausdauer gegen den Wert mit Haken.</summary>
+    /// <param name="stecken">Die Haken stecken schon.</param>
+    public Punktstand MitHaken(Geher wer, Stelle st, DateOnly tag, double uhr, bool stecken = false)
+    {
+        var h = R.Haken; var p = R.Punkte;
+        var b = new Punktstand(double.PositiveInfinity, st.FeldVon, double.NaN, double.NaN);
+        foreach (var g in st.Glieder)
+        {
+            int f = g.Feld, wert = h.Wert(stecken ? 0 : Risse(f));
+            if (G.Fels[f] < 3) continue;
+            var w = V.Um(f, tag, uhr);
+            double s = h.Fels * wer.Koennen(Faehigkeit.Fels, wert) + h.Risiko * wer.Koennen(Faehigkeit.Risiko, wert) + h.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer, wert) - wert - wer.Koerper.Stellenabzug(G.Z[f]);
+            if (Festigkeit(f, tag) >= 2) s += p.Bruechig;
+            if (w.Grad < p.GrosseKaelte) s += p.KlammeFinger;
+            if (w.Schlimm) s += p.Sturm;
+            if (w.Dunkel) s += wer.KenntWeg ? p.DunkelBekannt : p.Dunkel;
+            if (s < b.Summe) b = new Punktstand(s, f, s, double.NaN);
+        }
+        return b;
+    }
+
+    /// <summary>Darf und kann man hier mit Haken klettern? Fels ab Wert 3, Seil, Felssicherung und Trittleitern dabei. Ob man es tut, entscheidet S4.</summary>
+    public bool HakenMoeglich(IReadOnlyList<Geher> leute, Stelle st) =>
+        st.Glieder.Any(g => G.Fels[g.Feld] >= 3) && Ausstattung.Beste(leute, Teil.Seil) is not null && Ausstattung.Beste(leute, Teil.Felssicherung) is not null && Ausstattung.Beste(leute, Teil.Trittleitern) is not null;
+
+    /// <summary>Ohne den Schalter Frei greift jeder zu Haken, sobald es frei nur noch zu 50 % oder seltener klappt (P126).</summary>
+    public bool HakenErlaubt(Punktstand frei, Gangart g = Gangart.Normal) => R.Klappt(frei.Summe, g) <= R.Haken.ErlaubtBis;
+
+    // ---- Zeit -------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Last geteilt durch das, was er an dieser Stelle tragen kann. Es zählt das Gelände, in dem er am wenigsten trägt.</summary>
+    public double LastAnteil(Geher wer, Stelle st, DateOnly tag, double uhr)
+    {
+        if (wer.LastKg <= 0) return 0;
+        double kraft = wer.Koennen(Faehigkeit.Kraft), kann = double.PositiveInfinity;
+        var schnee = V.Schnee(tag, uhr);
+        foreach (var g in st.Glieder)
+        {
+            int f = g.Feld;
+            var wo = Schwerster(f) >= 3 ? G.Fels[f] >= 3 && G.Wand[f] > 0 && G.Steil[f] >= R.BigwallAb ? Bewegungsregeln.Lastgelaende.Bigwall : Bewegungsregeln.Lastgelaende.Steil
+                : AufSchnee(f, tag, schnee.Stufe(f)) ? Bewegungsregeln.Lastgelaende.Schnee : Bewegungsregeln.Lastgelaende.Weg;
+            kann = Math.Min(kann, R.KannTragen(kraft, G.Z[f], wo));
+        }
+        return kann <= 0 ? double.PositiveInfinity : wer.LastKg / kann;
+    }
+
+    /// <summary>Stunden zu Fuß für eine Stelle bis Wert 2, für einen allein. In der Gruppe zählt der Langsamste.</summary>
+    /// <param name="spur">Je Glied, ob er in einer fertigen Spur geht, ohne Angabe nirgends.</param>
+    public double GehStunden(Geher wer, Stelle st, DateOnly tag, double uhr, Gangart gang = Gangart.Normal, IReadOnlyList<Spurstand>? spur = null, double? last = null)
+    {
+        double t = 0, la = R.LastZeit(last ?? LastAnteil(wer, st, tag, uhr)); var schnee = V.Schnee(tag, uhr); bool flasche = wer.Koerper.Flasche;
+        double au = wer.Koennen(Faehigkeit.Ausdauer), ei = wer.Koennen(Faehigkeit.Eis), ori = wer.Koennen(Faehigkeit.Orientierung);
+        for (int i = 0; i < st.Glieder.Length; i++)
+        {
+            var g = st.Glieder[i]; int f = g.Feld;
+            var (tief, fertig) = Tiefe(schnee.Stufe(f), spur?[i] ?? Spurstand.Keine);
+            double m = R.GehMischung(au, ei, ori, AufSchnee(f, tag, tief));
+            t += R.GehStunden(m, g.LaengeM, g.Hoehenmeter) * R.BodenMal(Schwerster(f), Boden(f, tag), tief, fertig) * R.GangartZeit(gang, m) * R.HoeheMal(G.Z[f], flasche, g.Hoehenmeter < 0);
+        }
+        return t * la * wer.Koerper.Gehen.Zeit;
+    }
+
+    /// <summary>Wie tief man wirklich spurt. In einer Spur, die man nur noch ahnt, ist es knöcheltief.</summary>
+    public static (Schneestufe Tief, bool Fertig) Tiefe(Schneestufe schnee, Spurstand spur) =>
+        schnee == Schneestufe.Keiner ? (schnee, false) : spur switch { Spurstand.Gut => (schnee, true), Spurstand.ZuAhnen => (Schneestufe.Knoecheltief, false), _ => (schnee, false) };
+
+    /// <summary>
+    /// Stunden zum Klettern einer Stelle ab Wert 3, für einen Kletterer mit dieser Summe. Es zählt das schwerste Feld, die Zeit läuft nach Metern (P105). Bei Fels mit Eis zählt der Anteil (P97).
+    /// Nicht dabei sind drei am Seil, das Nachziehen, Sichern über das Übliche hinaus und Fehlversuche.
+    /// </summary>
+    public double KletterStunden(Geher wer, Stelle st, Punktstand s, Seilart art, DateOnly tag, double uhr, bool abwaerts = false, Gangart gang = Gangart.Normal, bool spur = false, double lastAnteil = 0)
+    {
+        int f = s.Feld, fels = G.Fels[f], eis = G.Eis[f]; double an = fels == 0 ? 1 : eis == 0 ? 0 : G.AnteilEis[f] / 100.0;
+        double min = 0;
+        if (an < 1) min += (1 - an) * R.KletterMinuten(art, fels) * R.JahrMal(Jahr) * R.GangartZeit(gang, R.MischFels.Fels * wer.Koennen(Faehigkeit.Fels) + R.MischFels.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer));
+        if (an > 0)
+        {
+            // Ab Eiswert 5 bestimmen die Eisgeräte die Zeit, nicht das Jahr
+            double geraet = eis >= R.EisgeraeteAb ? wer.Ausstattung[Teil.Eisgeraete]?.Werte.EisZeit ?? R.OhneEisgeraeteZeit : R.JahrMal(Jahr);
+            double m = R.KletterMinuten(art, eis) * geraet * R.GangartZeit(gang, R.MischEis.Eis * wer.Koennen(Faehigkeit.Eis) + R.MischEis.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer));
+            if (IstFirn(f) || IstEis(f)) m *= R.SchneeMal(V.Schnee(tag, uhr).Stufe(f), spur);
+            min += an * m;
+        }
+        return min / 60 * st.LaengeM / 100 * R.SummeZeit(s.Summe) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true) * R.LastZeit(lastAnteil) * (abwaerts ? R.AbkletternZeit : 1) * wer.Koerper.Klettern.Zeit;
+    }
+
+    /// <summary>Stunden mit Haken, gesichert, samt Setzen. Neues Material ist schneller (P139).</summary>
+    public double HakenStunden(Geher wer, Stelle st, Punktstand s, Geraet sicherung, Geraet leitern, bool stecken = false, bool neueLinie = false)
+    {
+        int f = s.Feld;
+        return R.Haken.Stunden(stecken ? 0 : Risse(f), sicherung.Werte.HakenDauer) * st.LaengeM / 100 * R.SummeZeit(s.Summe) * (leitern.Angeschlagen ? R.LeiternAltZeit : 1) * (neueLinie ? R.Haken.NeueLinie : 1) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true) * wer.Koerper.Klettern.Zeit;
+    }
+
+    /// <summary>
+    /// Stunden am Fixseil (P2). Hinauf zählt es bis 60 Grad wie Gehen bergauf mit Wert 2, steiler gilt die Zeit ohne Seil der Stelle. Hinunter geht es halb so lang.
+    /// Fürs Tempo zählen Ausdauer und Kraft.
+    /// </summary>
+    public double FixseilStunden(Geher wer, Stelle st, DateOnly tag, double uhr, bool abwaerts, double? last = null)
+    {
+        double m = R.SeilMischung(wer.Koennen(Faehigkeit.Ausdauer), wer.Koennen(Faehigkeit.Kraft)), t = 0;
+        foreach (var g in st.Glieder)
+        {
+            int f = g.Feld, w = Schwerster(f);
+            double x = G.Steil[f] <= R.Fixseil.SteilAb || w < 3 ? R.GehStunden(m, g.LaengeM, Math.Abs(g.Hoehenmeter)) * R.BodenMal(2, Untergrund.Fest, Schneestufe.Keiner, false) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, false)
+                : R.KletterMinuten(Seilart.OhneSeil, w) / 60 * g.LaengeM / 100 * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true);
+            t += x;
+        }
+        return t * (abwaerts ? R.Fixseil.HinunterMal : 1) * R.LastZeit(last ?? LastAnteil(wer, st, tag, uhr)) * wer.Koerper.Klettern.Zeit;
+    }
+}

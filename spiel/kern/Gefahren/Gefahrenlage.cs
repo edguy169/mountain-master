@@ -1,0 +1,153 @@
+using System.Numerics;
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Gefahren;
+
+/// <summary>Was von oben kommen oder einschlagen kann. Die Reihenfolge legt auch die festen Würfe fest.</summary>
+public enum Einschlag : byte { Lawine, Serac, Stein, WechteMittel, WechteGross, Blitz }
+
+/// <summary>Die Gefahren an einem Feld zu einer Stunde. Alles, was von selbst kommt, ist die Chance je Stunde, dass es einen dort trifft.</summary>
+/// <param name="LawineLoesen">Chance, selbst eine auszulösen, wenn man 100 m in diesem Hang geht.</param>
+/// <param name="Spalte">Chance je 100 m für den, der vorn geht, wenn er nichts erkennt.</param>
+/// <param name="Wechte">Chance je 100 m, dass die Wechte unter dem Vordersten bricht, wenn er sie nicht erkennt.</param>
+public readonly record struct Gefahrenwerte(double Lawine, double Serac, double Stein, double WechteMittel, double WechteGross, double Blitz, double LawineLoesen, double Spalte, double Wechte)
+{
+    /// <summary>Chance je Stunde, dass dort irgendetwas trifft.</summary>
+    public double JeStunde => Lawine + Serac + Stein + WechteMittel + WechteGross + Blitz;
+    public double Von(Einschlag e) => e switch { Einschlag.Lawine => Lawine, Einschlag.Serac => Serac, Einschlag.Stein => Stein, Einschlag.WechteMittel => WechteMittel, Einschlag.WechteGross => WechteGross, _ => Blitz };
+}
+
+/// <summary>
+/// Was wirklich an einem Feld los ist (P101 bis P104, P111 bis P114) und was jemand davon weiß. Wo etwas herunterkommt, steht in der Karte, wie oft, hängt an Schnee, Wetter und Uhrzeit.
+/// </summary>
+public sealed class Gefahrenlage
+{
+    public Gefahrenregeln R { get; }
+    public Wechten Wechten { get; }
+    private readonly Stellenrechnung _s;
+    private readonly Verhaeltnisse _v;
+    private readonly Gelaende _g;
+    private readonly WeltAmBerg _welt;
+    private readonly FesterWurf _wurf;
+    private readonly bool[] _gipfel;
+
+    public Gefahrenlage(Stellenrechnung s, Gefahrenregeln r)
+    {
+        _s = s; _v = s.V; _g = s.G; _welt = _v.Welt; R = r; Wechten = new Wechten(_v, r);
+        _wurf = new FesterWurf($"{_welt.Wetter.Saat}|gefahr");
+        _gipfel = new bool[_g.N];
+        foreach (int o in _g.Gipfel) if (_g.Orte[o].Feld >= 0) _gipfel[_g.Orte[o].Feld] = true;
+    }
+
+    // ---- Was wirklich da ist ---------------------------------------------------------------------------------------------------------------
+
+    public Gefahrenwerte Echt(int f, DateOnly tag, double uhr)
+    {
+        var w = _v.Um(f, tag, uhr); (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr);
+        var (mittel, gross) = _g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0 ? Wechten.BrichtJeTag(f, tag, uhr) : default;
+        int haengt = _g.Wechte[f] > 0 ? Wechten.Haengt(f, tag) : 0;
+        return new Gefahrenwerte(
+            LawinenJeTag(f, tag, uhr) / 24, _g.Serac[f] / 24, Stein(f, w, uhr), mittel * _g.WechteMittel[f] / 24, gross * _g.WechteGross[f] / 24,
+            w.Gewitter && (_g.Grat[f] != 0 || _gipfel[f]) ? _s.R.BlitzJeStunde : 0,
+            LoestAus(f, tag, uhr, 100, false), SpalteJe100(f, w, tag, uhr, 0, false), haengt == 0 ? 0 : R.Wechte(haengt, Wechten.Zustand(f, tag, uhr), false));
+    }
+
+    /// <summary>Liegt an dieser Stelle Schnee, der abgehen kann?</summary>
+    private bool Schnee(int f, double neuschnee, DateOnly tag) => neuschnee >= R.SchneeAb || _g.Z[f] >= _v.Schneegrenze(tag.Month);
+
+    /// <summary>
+    /// Wie viele Lawinen je Tag von selbst über dieses Feld gehen. Die Karte sagt je Stufe, wie viele Hänge es treffen, und aus welchen Richtungen sie kommen.
+    /// ANNAHME: Die Hänge verteilen sich gleich auf diese Richtungen und haben den Schnee der Höhenstufe des Felds.
+    /// </summary>
+    public double LawinenJeTag(int f, DateOnly tag, double uhr)
+    {
+        byte maske = _g.LawinenRichtung[f];
+        if (maske == 0) return 0;
+        var schnee = _v.Schnee(tag, uhr); int stufe = _welt.Schnee.Hoehenstufe(_g.Z[f]), n = BitOperations.PopCount(maske); double p = 0;
+        for (int d = 0; d < 8; d++)
+            if ((maske >> d & 1) != 0) { double neu = schnee.Neuschnee(stufe, d); if (Schnee(f, neu, tag)) { var l = _welt.Schnee.LawinenstufeBei(neu); p += (double)_g.Lawinen[(int)l][f] / n * R.VonSelbst(l); } }
+        return p;
+    }
+
+    /// <summary>Chance, dass man in diesem Feld selbst eine Lawine auslöst, für so viele Meter Weg.</summary>
+    public double LoestAus(int f, DateOnly tag, double uhr, double meter, bool schnell)
+    {
+        if (_g.LawinenHang[f] == 0) return 0;
+        var schnee = _v.Schnee(tag, uhr); double neu = schnee.Neuschnee(f);
+        return Schnee(f, neu, tag) ? R.LoestAus(_welt.Schnee.LawinenstufeBei(neu), _g.Steil[f], meter, schnell) : 0;
+    }
+
+    private double Stein(int f, Wetterlage w, double uhr) => Math.Min(1, _g.Stein[f] * R.SteinKarte * (w.Gefroren ? R.SteinGefroren : uhr >= R.NachmittagVon && uhr < R.NachmittagBis ? R.SteinNachmittag : 1));
+
+    /// <summary>Chance je 100 m, dass der Vorderste in eine Spalte fällt. Risikoeinschätzung 0 heißt ohne jedes Können.</summary>
+    public double SpalteJe100(int f, Wetterlage w, DateOnly tag, double uhr, double risiko, bool spur)
+    {
+        if (_g.Spalten[f] == 0) return 0;
+        double erkennt = risiko <= 0 ? 0 : _welt.Regeln.Erkennt(risiko) * (w.Dunkel || w.Nebel ? R.SchlechteSicht : 1);
+        return R.Spalte(_g.Spalten[f], erkennt) * (_v.Schnee(tag, uhr).Weich(f) ? R.SpalteWeich : w.Gefroren ? R.SpalteGefroren : 1) * (spur ? R.SpalteSpur : 1);
+    }
+
+    // ---- Feste Würfe -------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>
+    /// Was in dieser Zeit hier herunterkommt, der Reihe nach. Jedes Feld hat für jede Stunde seinen festen Wurf. Wer zur selben Zeit dort ist, erlebt also dasselbe, und Neuladen ändert nichts (P115).
+    /// Ein Stein trifft einen und nicht alle, deshalb hat dort jeder seinen eigenen Wurf, bei allem anderen steht -1 bei Wen.
+    /// </summary>
+    /// <param name="kletterer">Nummern aller, die dort sind.</param>
+    public void Einschlaege(int f, DateOnly tag, double uhr, double stunden, IReadOnlyList<int> kletterer, List<(double Nach, Einschlag Was, int Wen)> ziel)
+    {
+        double bis = uhr + stunden;
+        for (double von = uhr; von < bis - 1e-12;)
+        {
+            double voll = Math.Floor(von), ende = Math.Min(bis, voll + 1);
+            var e = Echt(f, tag, von);
+            if (e.JeStunde > 0)
+            {
+                var (d, h) = Verhaeltnisse.Zeit(tag, voll);
+                for (var was = Einschlag.Lawine; was <= Einschlag.Blitz; was++)
+                {
+                    double p = e.Von(was);
+                    if (p <= 0) continue;
+                    long stelle = (((long)f * 8 + (int)was) << 20) + Wetter.TagNr(d) * 24L + (int)h;
+                    if (was == Einschlag.Stein) foreach (int k in kletterer) Pruefe(new FesterWurfZu(_wurf, k)[stelle], k);
+                    else Pruefe(_wurf[stelle], -1);
+                    void Pruefe(double u, int wen) { if (u < p && voll + u / p is var t && t >= von && t < ende) ziel.Add((t - uhr, was, wen)); }
+                }
+            }
+            von = ende;
+        }
+        ziel.Sort((a, b) => a.Nach != b.Nach ? a.Nach.CompareTo(b.Nach) : a.Was.CompareTo(b.Was));
+    }
+
+    /// <summary>Ein zweiter Wurf für dieselbe Stelle, je Kletterer ein anderer.</summary>
+    private readonly struct FesterWurfZu(FesterWurf w, int wer)
+    {
+        public double this[long stelle] => w[unchecked(stelle ^ ((long)(uint)(wer + 1) * 0x5851F42D4C957F2D))];
+    }
+
+    // ---- Was jemand davon weiß ----------------------------------------------------------------------------------------------------------------
+
+    /// <summary>
+    /// Dieselben Zahlen, aber nur für das, was derjenige bemerkt hat (P104). Lawinenhänge, Steinrinnen und Seracs stehen auf seiner eigenen Karte. Spalten kennt er vom Hinschauen,
+    /// eine Wechte, wenn er sie heute gesehen hat. Eine nicht erkannte Gefahr zählt für ihn gar nicht.
+    /// </summary>
+    public Gefahrenwerte Gesehen(int f, DateOnly tag, double uhr, Geher wer, EigeneKarte karte)
+    {
+        var e = Echt(f, tag, uhr);
+        var u = karte.Gefahr(f) == Wissensstufe.Grau ? Gefahrenart.Alle : karte.Uebersehen(f);
+        var w = _v.Um(f, tag, uhr);
+        bool lawine = (u & Gefahrenart.Lawine) == 0, wechte = SiehtWechte(wer, f, tag, w.SchlechteSicht);
+        return e with
+        {
+            Lawine = lawine ? e.Lawine : 0, LawineLoesen = lawine ? e.LawineLoesen : 0, Stein = (u & Gefahrenart.Steinschlag) == 0 ? e.Stein : 0, Serac = (u & Gefahrenart.Serac) == 0 ? e.Serac : 0,
+            Spalte = karte.Gefahr(f) == Wissensstufe.Grau ? 0 : SpalteJe100(f, w, tag, uhr, wer.Koennen(Faehigkeit.Risiko), false), Wechte = wechte ? e.Wechte * R.WechteErkannt : 0,
+            WechteMittel = wechte ? e.WechteMittel : 0, WechteGross = wechte ? e.WechteGross : 0,
+        };
+    }
+
+    /// <summary>Hat er die Wechte heute an diesem Feld erkannt? Aus der Nähe zählt die Risikoeinschätzung, bei schlechter Sicht nur halb so oft. Einmal je Kletterer, Stelle und Tag.</summary>
+    public bool SiehtWechte(Geher wer, int feld, DateOnly tag, bool schlechteSicht) =>
+        new FesterWurf($"{_welt.Wetter.Saat}|wechte sehen|{wer.Wer.Nummer}|{Wetter.TagNr(tag)}")[feld] < SiehtChance(wer.Koennen(Faehigkeit.Risiko), schlechteSicht);
+    public double SiehtChance(double risiko, bool schlechteSicht) => _welt.Regeln.Erkennt(risiko) * (schlechteSicht ? R.SchlechteSicht : 1);
+}

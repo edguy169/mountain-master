@@ -1,0 +1,154 @@
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Bewegung;
+
+/// <summary>Wie ein Sturz ausgehen kann, alle Chancen zusammen sind 1.</summary>
+/// <param name="Heil">Gehalten, nichts passiert.</param>
+/// <param name="Tot">Gehalten und trotzdem tot.</param>
+/// <param name="Absturz">Nichts hält. Wer noch am selben Seil hängt, fällt mit.</param>
+public readonly record struct Sturzausgang(double Heil, double Leicht, double Schwer, double Tot, double Absturz)
+{
+    public double TotGesamt => Tot + Absturz;
+    /// <summary>Schwer verletzt oder tot, so zählt es bei der Gefahr (P170).</summary>
+    public double Schlimm => Schwer + Tot + Absturz;
+    public static readonly Sturzausgang Nichts = new(1, 0, 0, 0, 0), NurAbsturz = new(0, 0, 0, 0, 1);
+    public Sturzausgang Mal(double p) => new(Heil * p, Leicht * p, Schwer * p, Tot * p, Absturz * p);
+    public Sturzausgang Und(Sturzausgang o) => new(Heil + o.Heil, Leicht + o.Leicht, Schwer + o.Schwer, Tot + o.Tot, Absturz + o.Absturz);
+}
+
+/// <summary>Was in einer Seillänge zwischen Vorsteiger und Punktstand steckt.</summary>
+/// <param name="Teile">So viele Teile je Seillänge.</param>
+/// <param name="Haelt">Chance, dass eines einen Sturz hält.</param>
+/// <param name="StandHaelt">Hält der Punktstand, wenn alle ausreißen? Er hängt an zwei Teilen.</param>
+/// <param name="StundenDazu">So viel länger (oder unter 0 kürzer) als in der normalen Kletterzeit dauert das Sichern je Seillänge.</param>
+public readonly record struct Zwischensicherung(int Teile, double Haelt, double StandHaelt, double StundenDazu);
+
+/// <summary>Sichern, Stürze und was sie hält (S3.2, P37, P99, P124). Gerechnet werden Chancen, gewürfelt wird in <see cref="Unterwegs"/>.</summary>
+public sealed class Sicherung
+{
+    private readonly Stellenrechnung _s;
+    private readonly Bewegungsregeln _r;
+    private Sicherungsregeln S => _r.Sichern;
+    public Sicherung(Stellenrechnung s) { _s = s; _r = s.R; }
+
+    /// <summary>Geht Sichern hier überhaupt? Im Fels braucht es Seil und Felssicherung (oder steckende Haken), im Eis Seil und Eisgeräte.</summary>
+    public bool SichernMoeglich(IReadOnlyList<Geher> leute, Stelle st, int stecken = 0)
+    {
+        if (leute.Count < 2 || Ausstattung.Beste(leute, Teil.Seil) is null) return false;
+        foreach (var g in st.Glieder)
+        {
+            if (_s.Schwerster(g.Feld) < 3) continue;
+            bool fels = _s.G.Fels[g.Feld] > 0 && (stecken > 0 || Ausstattung.Beste(leute, Teil.Felssicherung) is not null), eis = _s.G.Eis[g.Feld] > 0 && (Ausstattung.Beste(leute, Teil.Eisgeraete) is not null || _s.IstFirn(g.Feld));
+            if (!fels && !eis) return false;
+        }
+        return true;
+    }
+
+    /// <summary>
+    /// Wie viele Teile der Vorsteiger in dieser Stelle je Seillänge legt und wie gut sie halten (P124). Der Spieler stellt das nie ein.
+    /// </summary>
+    /// <param name="gefuehlt">So kommt ihm die Stelle vor. Wer sich irrt, sichert zu wenig und weiß es nicht. Sonst die Summe der Stelle.</param>
+    /// <param name="stecken">Teile je Seillänge, die schon stecken. Sie einzuhängen dauert eine halbe Minute.</param>
+    public Zwischensicherung Legt(IReadOnlyList<Geher> leute, Geher vorn, Punktstand st, DateOnly tag, double uhr, Gangart gang, double? gefuehlt = null, int stecken = 0, bool mitHaken = false)
+    {
+        int f = st.Feld; double summe = gefuehlt ?? st.Summe;
+        double zeit = summe >= S.LeichtAb ? S.Leicht : summe > S.SchwerBis ? S.Normal : S.Schwer;
+        zeit /= vorn.Wagemut * (gang == Gangart.Schnell ? _r.Waghalsig : gang == Gangart.Vorsichtig ? _r.VorsichtigCharakter : 1);
+        var (haelt, minuten) = TeilHier(leute, f, tag);
+        if (stecken > 0) (haelt, minuten) = (Math.Max(haelt, HaeltFels(1, _s.Festigkeit(f, tag), leute)), S.StecktMinuten);
+        int n = minuten <= 0 ? 0 : (int)Math.Floor(zeit / minuten + 1e-9);
+        if (stecken > 0) n = Math.Min(n, stecken);
+        // Mit Haken steckt alle zwei Meter etwas, denn an jedem Teil zieht er sich hoch. Die Zeit dafür ist in der Zeit mit Haken schon drin
+        if (mitHaken) return new Zwischensicherung((int)(S.SeillaengeM / _r.Haken.MeterJeTeil), haelt, 1 - Math.Pow(1 - haelt, S.StandTeile), 0);
+        return new Zwischensicherung(n, haelt, minuten <= 0 ? _s.V.Schnee(tag, uhr).Weich(f) ? S.FaengtWeich : S.FaengtHart : 1 - Math.Pow(1 - haelt, S.StandTeile), (zeit - S.Normal) / 60);
+    }
+
+    /// <summary>Wie oft ein Teil hier hält und wie viele Minuten es dauert. Bei Fels mit Eis zählt der Anteil.</summary>
+    private (double Haelt, double Minuten) TeilHier(IReadOnlyList<Geher> leute, int f, DateOnly tag)
+    {
+        var g = _s.G; double an = g.Fels[f] == 0 ? 1 : g.Eis[f] == 0 ? 0 : g.AnteilEis[f] / 100.0;
+        double hf = 0, mf = 0, he = 0, me = 0;
+        if (an < 1)
+        {
+            int riss = _s.Risse(f);
+            if (riss == 4) (hf, mf) = (S.BohrhakenHaelt(_s.Jahr), S.BohrhakenMinuten);
+            else if (Ausstattung.Beste(leute, Teil.Felssicherung) is { } fs) (hf, mf) = (HaeltFels(riss, _s.Festigkeit(f, tag), leute), fs.Werte.Minuten * S.RissDauer(riss));
+        }
+        if (an > 0 && Ausstattung.Beste(leute, Teil.Eisgeraete) is { } eg) (he, me) = (eg.Werte.EisHaelt * (eg.Angeschlagen ? S.AngeschlagenMal : 1), S.EisMinuten(Math.Max(_s.Jahr, eg.Modell.KaufbarAb) is var j && eg.Modell.KaufbarAb < 1970 ? 1963 : j) * (_r.DuennesEis(g.Bausteine[g.Baustein[f]]) ? S.DuennesEis : 1));
+        // Hat jemand nur für eines von beiden Material, nimmt er das
+        if (mf <= 0) return (he, me);
+        if (me <= 0) return (hf, mf);
+        return (hf * (1 - an) + he * an, mf * (1 - an) + me * an);
+    }
+
+    private double HaeltFels(int riss, int fest, IReadOnlyList<Geher> leute)
+    {
+        if (riss == 4) return S.BohrhakenHaelt(_s.Jahr);
+        var fs = Ausstattung.Beste(leute, Teil.Felssicherung);
+        double h = fs?.Werte.Haelt[riss - 1] ?? 0;
+        return h * (fest >= 2 ? S.BruechigMal : 1) * (fs?.Angeschlagen == true ? S.AngeschlagenMal : 1);
+    }
+
+    /// <summary>
+    /// Wie ein Sturz ins Seil ausgeht (P124). Er stürzt irgendwo in der Seillänge, es zählt nur, was bis dahin unter ihm steckt. Reißt ein Teil aus, fällt er auf das nächste, und die Chance auf schwer oder tot
+    /// verdoppelt sich. Reißen alle, muss der Punktstand halten, und zuletzt kann ein starker Partner ihn noch halten.
+    /// </summary>
+    /// <param name="hinauf">Bei gleichzeitig am Seil steckt immer dieselbe Zahl von Teilen dazwischen, dann ist das falsch.</param>
+    public Sturzausgang Faellt(Zwischensicherung z, Geraet seil, double kraftPartner, bool hinauf = true)
+    {
+        var w = seil.Werte.Sturz; double leicht = 0, schwer = 0, tot = 0, ab = 0, heil = 0;
+        int von = hinauf ? 0 : z.Teile, zahl = z.Teile - von + 1;
+        double partner = Math.Clamp((kraftPartner - S.KraftAb) * S.KraftJePunkt, 0, 1), reisst = seil.Angeschlagen ? S.SeilReisst : 0;
+        for (int k = von; k <= z.Teile; k++)
+        {
+            double r = 1.0 / zahl;
+            for (int j = 0; j < k; j++) { Halt(r * z.Haelt, j); r *= 1 - z.Haelt; }
+            double haelt = z.StandHaelt + (1 - z.StandHaelt) * partner;
+            Halt(r * haelt, k); ab += r * (1 - haelt);
+        }
+        return new Sturzausgang(heil, leicht, schwer, tot, ab);
+
+        void Halt(double p, int gerissen)
+        {
+            if (p <= 0) return;
+            ab += p * reisst; p *= 1 - reisst;
+            double m = Math.Pow(S.JeAusgerissen, gerissen), t = Math.Min(1, w[3] * m), s = Math.Min(1 - t, w[2] * m), rest = 1 - t - s, l = rest * w[1] / (w[0] + w[1]);
+            tot += p * t; schwer += p * s; leicht += p * l; heil += p * (rest - l);
+        }
+    }
+
+    /// <summary>Fängt er sich im Firn selbst (P99)? Im weichen zur Hälfte, im harten kaum, in Fels und Eis nie.</summary>
+    public double FaengtSich(Geher wer, int feld, DateOnly tag, double uhr)
+    {
+        if (!_s.IstFirn(feld) || !wer.Ausstattung.Hat(Teil.Pickel) && !wer.Ausstattung.Hat(Teil.Eisgeraete)) return 0;
+        return Math.Clamp((_s.V.Schnee(tag, uhr).Weich(feld) ? S.FaengtWeich : S.FaengtHart) + Math.Max(0, wer.Koennen(Faehigkeit.Eis) - 5) * S.FaengtJePunkt, 0, 1);
+    }
+
+    /// <summary>Gleichzeitig am Seil: Wie oft bleibt das Seil irgendwo hängen, und wie geht es dann aus? <see cref="Sturzausgang.Absturz"/> reißt beide mit.</summary>
+    public Sturzausgang FaelltGleichzeitig(IReadOnlyList<Geher> leute, Geher faellt, Geher haelt, int f, DateOnly tag, double uhr)
+    {
+        var seil = Ausstattung.Beste(leute, Teil.Seil)!;
+        double selbst = FaengtSich(faellt, f, tag, uhr), p;
+        if (_s.Felsgrat(f)) p = S.Felsgrat;
+        else if (_s.Firngrat(f)) p = S.Firngrat;
+        else if (_s.IstFirn(f)) p = _s.V.Schnee(tag, uhr).Weich(f) ? Math.Clamp((S.FirnVon + S.FirnBis) / 2 + (haelt.Koennen(Faehigkeit.Eis) - 5) * S.FirnJePunkt, S.FirnVon, S.FirnBis) : S.Hart;
+        else
+        {
+            var (h, min) = TeilHier(leute, f, tag);
+            if (min <= 0 || _s.Risse(f) == 4) p = _s.IstEis(f) ? S.Hart : S.Glatt;
+            else return Faellt(new Zwischensicherung((int)(S.SeillaengeM / S.TeilJeM), h, S.Glatt, 0), seil, 0, false);
+        }
+        // Im Firn rutscht er, bis das Seil hält, am Fels ist es ein gehaltener Sturz
+        var gehalten = _s.IstFirn(f) || _s.Firngrat(f) ? Sturzausgang.Nichts : Faellt(new Zwischensicherung(0, 0, 1, 0), seil, 0);
+        return Sturzausgang.Nichts.Mal(selbst).Und(gehalten.Mal((1 - selbst) * p)).Und(Sturzausgang.NurAbsturz.Mal((1 - selbst) * (1 - p)));
+    }
+
+    /// <summary>Ohne Seil: Auf den ersten 5 Metern verletzt man sich bloß, bis 10 Meter schwer, darüber ist es tödlich. Im Firn kann man sich noch fangen.</summary>
+    /// <param name="ueberBoden">So viele Höhenmeter liegt der Anfang der Stelle über dem letzten Platz, an dem man stehen bleibt.</param>
+    public Sturzausgang FaelltOhneSeil(Geher wer, Stelle st, int feld, double ueberBoden, DateOnly tag, double uhr)
+    {
+        double selbst = FaengtSich(wer, feld, tag, uhr), h = Math.Max(1, Math.Abs(st.Hoehenmeter)), leicht = Anteil(_r.NurVerletztBis), schwer = Anteil(_r.SchwerBis) - leicht;
+        double Anteil(double bis) => Math.Clamp((bis - ueberBoden) / h, 0, 1);
+        return Sturzausgang.Nichts.Mal(selbst).Und(new Sturzausgang(0, leicht, schwer, 0, 1 - leicht - schwer).Mal(1 - selbst));
+    }
+}

@@ -1,0 +1,63 @@
+{
+ "_": "Zahlen für Lawine, Eisschlag, Steinschlag, Spalten, Wechten und Verschüttung (S3.5). Gelesen von spiel/kern/Gefahren. Wie oft an einem Feld etwas kommt, steht in der Karte und nie hier. Was mit ANNAHME beginnt, steht nicht im Konzept und ist im Bericht S3a als Frage aufgeführt.",
+ "lawine": {
+  "_": "P101, je Stufe ruhig, mäßig, groß, sehr groß",
+  "ausgeloest_je_querung": [0.00005, 0.0002, 0.001, 0.005],
+  "von_selbst_je_tag": [0.00001, 0.0001, 0.001, 0.01],
+  "hang_m": 280,
+  "steilheit_mal": [[0, 0], [30, 0.25], [35, 1], [40, 2], [50, 0.5]],
+  "schnell_mal": 1.35,
+  "ueber_wand_tot": 0.9,
+  "schnee_ab_cm": 1,
+  "_schnee_ab_cm": "ANNAHME: Ohne Schnee keine Lawine. Es zählt lockerer Schnee ab 1 cm oder Boden über der Schneegrenze des Monats",
+  "mitgerissen": {"leicht": 0.3, "schwer": 0.1, "tot": 0.05},
+  "verschuettet": {"_": "obenauf, teilweise, flach, tief (P72)", "anteile": [0.5, 0.27, 0.13, 0.1]},
+  "ueberleben_minuten": {"0": 1, "10": 0.91, "15": 0.7, "20": 0.5, "30": 0.31, "60": 0.2, "120": 0.07, "180": 0.06},
+  "graben_minuten": {
+   "_": "flach und tief, erst wenn zwei oder mehr graben, dann wenn einer gräbt",
+   "stangen": [[40, 120], [60, 180]],
+   "such_1980": [[15, 35], [20, 50]],
+   "such_2000": [[10, 20], [13, 30]]
+  },
+  "suchgeraet_angeschlagen_faellt_aus": 0.1,
+  "allein_heraus": [1, 1, 0.1, 0]
+ },
+ "serac": {"_": "P102", "voll": 0.55, "voll_tot": 0.98, "rand_tot": [[0, 0.2], [30, 0.5], [40, 0.85]]},
+ "stein": {"_": "P103. In der Karte stehen Treffer je Stunde in Prozent, Tagesmittel und ungefroren", "karte_mal": 0.01, "gefroren_mal": 0.2, "nachmittag_mal": 2, "nachmittag": [12, 18], "_nachmittag": "ANNAHME: von 12 bis 18 Uhr", "tot": 0.4, "ohne_seil_leicht_faellt": 0.5},
+ "ueberlebt_schwer": 0.3333333333333333,
+ "spalten": {
+  "_": "P112 und P113, je Stufe der Karte 1 wenige, 2 viele, 3 sehr viele",
+  "je_100_m": [0.0001, 0.0003333333333333333, 0.001],
+  "hoechstens_vermieden": [0.5, 0.6666666666666666, 0.85],
+  "gefroren_mal": 0.3333333333333333,
+  "weich_mal": 2,
+  "in_der_spur_mal": 0.5,
+  "schlechte_sicht_erkennt_mal": 0.5,
+  "seil_haelt": {"2": 0.7, "3": 0.9, "4": 0.98},
+  "seil_tiefe_m": 5,
+  "reisst_partner_mit": 0.5,
+  "tiefe": [[8, 0.5], [15, 0.35], [30, 0.15]],
+  "folge": {"_": "tot, schwer, leicht", "5": [0.01, 0.03, 0.18], "8": [0.02, 0.05, 0.3], "15": [0.06, 0.12, 0.42], "30": [0.25, 0.35, 0.32]},
+  "ziehen_zu_mehreren_stunden": 1,
+  "partner_zieht": {"wert": 5, "ueberleben": 0.6, "kraft": 0.4, "stunden": 3},
+  "selbst_am_seil": {"wert": 4, "ueberleben": 0.6, "kraft": 0.4, "stunden": 1},
+  "_selbst_am_seil": "ANNAHME: eine Stunde je Versuch, ebenso beim Ausgang suchen und Hinausklettern",
+  "ausgang": {"je_punkt_ueberleben": 0.05, "hoechstens": 0.45, "leicht_mal": 0.7, "schwer_mal": 0.1, "stunden": 1},
+  "klettern": {"eis": 0.6666666666666666, "kraft": 0.3333333333333333, "waende": [[4, 0.35], [6, 0.45], [8, 0.2]], "dunkel": [[0, 0], [15, -0.5], [30, -1]], "je_versuch": -0.5, "versuche": 4, "stunden": 1}
+ },
+ "wechten": {
+  "_": "P114, je Größe klein, mittel, groß. Zustand fest, frisch gewachsen, weich, durchgeweicht",
+  "je_100_m": [0.0002, 0.0006666666666666666, 0.002],
+  "erkannt_oder_spur_mal": 0.1,
+  "zustand_mal": [0.3333333333333333, 2, 2, 5],
+  "von_selbst_je_tag": [0.0001, 0.005, 0.01, 0.1],
+  "von_selbst_groesse_mal": [0, 0.3333333333333333, 1],
+  "warme_tage": 2,
+  "_warme_tage": "Mehrere warme Tage am Stück. ANNAHME: ab zwei",
+  "rueckblick_tage": 75,
+  "_rueckblick_tage": "ANNAHME: So weit wird nach dem letzten Sturm gesucht, der sie wieder aufgebaut hat, wie beim Schnee",
+  "partner_haelt": 0.6,
+  "gross_reisst_beide_mit": 0.3333333333333333,
+  "mittel_tot_mal": 0.5
+ }
+}

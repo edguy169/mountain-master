@@ -1,0 +1,107 @@
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Bewegung;
+
+/// <summary>Zustand eines Teils (P10).</summary>
+public enum Geraetezustand : byte { Gut, Angeschlagen, Kaputt }
+
+/// <summary>Ein Stück Ausrüstung am Berg: das Modell und wie gut es noch ist.</summary>
+public sealed class Geraet
+{
+    public Modell Modell { get; }
+    public Geraetezustand Zustand { get; set; }
+    /// <summary>Zahlen des Modells, einmal ausgelesen.</summary>
+    public Geraetewerte Werte { get; }
+    public Geraet(Modell modell, Geraetezustand zustand = Geraetezustand.Gut) { Modell = modell; Zustand = zustand; Werte = new Geraetewerte(modell); }
+    public bool Angeschlagen => Zustand == Geraetezustand.Angeschlagen;
+}
+
+/// <summary>Was die Modelle in daten/ausruestung.json an Zahlen mitbringen, so weit es das Klettern angeht. Was ein Modell nicht hat, bleibt leer.</summary>
+public sealed class Geraetewerte
+{
+    /// <summary>Gehaltener Sturz: nichts, leicht, schwer, tot.</summary>
+    public readonly double[] Sturz = Array.Empty<double>();
+    /// <summary>Wie oft ein Teil hält, in guten, dünnen und kaum Rissen.</summary>
+    public readonly double[] Haelt = Array.Empty<double>();
+    public readonly double Minuten, HakenDauer = 1, HakenVerlust, EisHaelt, EisZeit = 1, Ohne, Zeit = 1;
+    private readonly double[] _eisAbzug = { 0, 0, 0 };
+
+    public Geraetewerte(Modell m)
+    {
+        var w = m.Werte;
+        double Z(string n, double sonst) => w.TryGetProperty(n, out var v) && v.ValueKind == System.Text.Json.JsonValueKind.Number ? v.GetDouble() : sonst;
+        double[] L(string n) => w.TryGetProperty(n, out var v) && v.ValueKind == System.Text.Json.JsonValueKind.Array ? v.EnumerateArray().Select(x => x.GetDouble() / 100).ToArray() : Array.Empty<double>();
+        Sturz = L("sturz"); Haelt = L("haelt"); Minuten = Z("minuten", 0); HakenDauer = Z("haken_dauer", 1); HakenVerlust = Z("haken_verlust_je_100m", 0); EisHaelt = Z("eis_haelt", 0) / 100; Ohne = Z("ohne", 0);
+        if (w.TryGetProperty("abzug", out var a)) { _eisAbzug = new[] { a.GetProperty("5").GetDouble(), a.GetProperty("6").GetDouble(), a.GetProperty("7").GetDouble() }; EisZeit = Z("zeit", 1); }
+        else Zeit = Z("zeit", 1);
+    }
+    /// <summary>Punkte weniger mit diesen Eisgeräten, ab Eiswert 5.</summary>
+    public double EisAbzug(int wert) => wert < 5 ? 0 : _eisAbzug[Math.Min(wert, 7) - 5];
+}
+
+/// <summary>Kennungen der Teile aus <see cref="Welt.Ausruestung"/>, die beim Klettern zählen.</summary>
+public static class Teil
+{
+    public const string Seil = "seil", Steigeisen = "steigeisen", Pickel = "pickel", Eisgeraete = "eisgeraete", Helm = "helm", Felssicherung = "felssicherung", Steigklemmen = "steigklemmen", Nachzug = "nachzug", Trittleitern = "trittleitern", Suchgeraet = "suchgeraet";
+}
+
+/// <summary>Was jemand dabeihat, je Teil ein Stück.</summary>
+public sealed class Ausstattung
+{
+    private readonly Dictionary<string, Geraet> _teile = new(StringComparer.Ordinal);
+
+    /// <summary>Das Teil, wenn man es noch benutzen kann. Kaputtes zählt wie nicht dabei.</summary>
+    public Geraet? this[string teil]
+    {
+        get => _teile.TryGetValue(teil, out var g) && g.Zustand != Geraetezustand.Kaputt ? g : null;
+        set { if (value is null) _teile.Remove(teil); else _teile[teil] = value; }
+    }
+    public bool Hat(string teil) => this[teil] is not null;
+
+    /// <summary>Das neueste Modell dieses Jahres von jedem genannten Teil. Was es noch nicht gibt, fehlt.</summary>
+    public static Ausstattung Neueste(Weltjahr jahr, params string[] teile)
+    {
+        var a = new Ausstattung();
+        foreach (string t in teile) if (jahr.Neuestes(t) is { } m) a[t] = new Geraet(m);
+        return a;
+    }
+
+    /// <summary>Bei Seil, Felssicherung, Nachzugsystem und Trittleitern zählt das beste Modell, das jemand mitbringt (P139): das neueste, bei Gleichstand das weniger benutzte.</summary>
+    public static Geraet? Beste(IReadOnlyList<Geher> leute, string teil)
+    {
+        Geraet? b = null;
+        foreach (var l in leute) if (l.Ausstattung[teil] is { } g && (b is null || g.Modell.KaufbarAb > b.Modell.KaufbarAb || (g.Modell.KaufbarAb == b.Modell.KaufbarAb && g.Zustand < b.Zustand))) b = g;
+        return b;
+    }
+}
+
+/// <summary>Jemand, der am Berg unterwegs ist, mit allem, was fürs Gehen und Klettern zählt. Spieler und alle anderen sind gleich.</summary>
+public sealed class Geher
+{
+    public Kletterer Wer { get; }
+    public Koerper Koerper { get; }
+    public Ausstattung Ausstattung { get; }
+    /// <summary>Last im Rucksack in kg, ohne was am Körper ist.</summary>
+    public double LastKg { get; set; }
+    /// <summary>Wie gut er diese Route eingeübt hat, 0 bis 2,5 Punkte (P71).</summary>
+    public double Eingeuebt { get; set; }
+    /// <summary>Kennt er diesen Weg? Dann zählt die Dunkelheit nur halb.</summary>
+    public bool KenntWeg { get; set; }
+    /// <summary>
+    /// Wie viel Gefahr er gerade in Kauf nimmt, 1 ist normal, waghalsig 1,4 und vorsichtig 0,77 (P124). Dadurch wird die Zeit fürs Sichern geteilt.
+    /// Ehrgeizig, abenteuerlustig und stur gelten nicht immer, deshalb setzt sie das Entscheiden am Berg (S4.1).
+    /// </summary>
+    public double Wagemut { get; set; } = 1;
+
+    public Geher(Kletterer wer, Koerper koerper, Ausstattung? ausstattung = null) { Wer = wer; Koerper = koerper; Ausstattung = ausstattung ?? new Ausstattung(); }
+
+    /// <summary>Setzt den Wagemut nach dem Charakter, der immer gilt.</summary>
+    public Geher NachCharakter(Zug zuege, Bewegungsregeln r)
+    {
+        Wagemut = ((zuege & Zug.Waghalsig) != 0 ? r.Waghalsig : 1) * ((zuege & Zug.Vorsichtig) != 0 ? r.VorsichtigCharakter : 1);
+        return this;
+    }
+
+    public double Koennen(Faehigkeit f, double feldwert = 10) => Koerper.Koennen(f, feldwert);
+    public bool Tot => Koerper.Tot;
+}
