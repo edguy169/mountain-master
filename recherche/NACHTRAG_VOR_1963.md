@@ -181,7 +181,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Nordostwand vom Ewigschneefeld (von der Mönchsjochhütte) (`MM_NEU_TRUGBERG_NORTHEAST_FACE`)
 - [x] Gletscherhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GLETSCHERHORN.json`
   - Südostgrat (von der Konkordiahütte) (`ROUTE_GLETSCHERHORN_FROM_KONKORDIAH_TTE_NORTHEAST_SOUTHEAST_FLANKS`)
-- [ ] Hinteres Fiescherhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_HINTERES_FIESCHERHORN.json`
+- [x] Hinteres Fiescherhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_HINTERES_FIESCHERHORN.json`
   - Von Norden über den Nordgrat (von der Finsteraarhornhütte) (`ROUTE_HINTERES_FIESCHERHORN_NORTH_ROUTE_FROM_FINSTERAARHORNHUTTE`)
 - [ ] Rosenhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ROSENHORN.json`
   - Normalweg von Rosenlaui über die Dossenhütte (`ROUTE_ROSENHORN_NORMAL_ROUTE_FROM_ROSENLAUI_DOSSENH_TTE`)

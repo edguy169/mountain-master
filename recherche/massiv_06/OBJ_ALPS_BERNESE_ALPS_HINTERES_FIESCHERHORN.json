@@ -59,10 +59,10 @@
    "name": "Von Norden über den Nordgrat (von der Finsteraarhornhütte)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1885,
+   "erstbegeher": "Eugen Guido Lammer, August Lorria",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD+ (SAC Routenportal, „Von Norden“, Normalweg); WS (Jungfrau Region 2010); L (Berner Alpen 2013)",
    "grad_uiaa": "II",
    "wert_fels": 1,
@@ -258,9 +258,11 @@
     "https://summitpost.org/mountain/150694",
     "https://www.lehmanns.ch/media/87277041",
     "https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
-    "https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/"
+    "https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/",
+    "https://de.wikipedia.org/wiki/Hinteres_Fiescherhorn",
+    "http://www.misrad.org/vadim/books/Selected%20Climbs/88_89.HTM"
    ],
-   "offen": "Belegt sind Name und Grad. Das SAC-Routenportal führt als Hauptweg „Von Norden“ mit PD+, 4:30 bis 5:30 Stunden und 1060 m Aufstieg bei 90 m Abstieg, im Archiv „Von Norden“ mit WS (Jungfrau Region 2010) und L (Berner Alpen 2013); eine Hütte nennt die Seite nicht. SummitPost beschreibt von der Finsteraarhornhütte (3048 m) den Aufstieg über den Fieschergletscher, viele Spalten, am besten mit Ski, 5 Stunden, bis zum Gipfel; Ski könne man bis zum Gipfel mitnehmen oder am Fieschersattel (3923 m) lassen. Das Skiführer-Auszug von Daniel Anker (Rother) beschreibt zuletzt den Nordgrat auf das Hintere Fiescherhorn, die Ski bleiben am Fuß des Steilhangs zum Nordgrat; der Abstieg vom Gipfel sei nur bei besten Verhältnissen möglich, mit einer kurzen Stelle über 40 Grad. Das SAC-Skiportal beschreibt den Fieschersattel von der Finsteraarhornhütte her über die Spaltenzone zwischen etwa 3200 und 3500 m unter Séracs (Eisschlaggefahr). Die Höhendifferenz von der Hütte zum Gipfel (rund 980 m) passt zu den 1060 m des Portals; ob das Portal diese Hütte meint, ist nicht gesagt. Jahr und Begeher der ersten Besteigung stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json lautet „North Route from Finsteraarhornhütte“ mit Jahr 1885, „Dino Vitale“, „gewürfelt“ und Jahr „genau“; er ist nicht belegt. Die Linie ist nach dem Raster geschätzt (Walliser Fiescherfirn nach Nordwesten, dann Spaltenbruch, Plateau östlich des Sattels, Nordgrat), ob sie den Fieschersattel selbst berührt, ist offen; Neigungen, Fels- und Eisanteile und der Grad II sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfel etwa 40 m zu niedrig (Raster 3984 m gegen 4025 m). Die SAC-Seite nennt Namen und Grade, aber keine Linien; Jahr und Begeher der ersten Besteigung des Hinteren Fiescherhorns stehen in keiner gelesenen Quelle (die Seiten nennen nur die Erstbesteigung 1862 des Grossen Fiescherhorns).",
+   "offen": "Belegt sind Name und Grad. Das SAC-Routenportal führt als Hauptweg „Von Norden“ mit PD+, 4:30 bis 5:30 Stunden und 1060 m Aufstieg bei 90 m Abstieg, im Archiv „Von Norden“ mit WS (Jungfrau Region 2010) und L (Berner Alpen 2013); eine Hütte nennt die Seite nicht. SummitPost beschreibt von der Finsteraarhornhütte (3048 m) den Aufstieg über den Fieschergletscher, viele Spalten, am besten mit Ski, 5 Stunden, bis zum Gipfel; Ski könne man bis zum Gipfel mitnehmen oder am Fieschersattel (3923 m) lassen. Das Skiführer-Auszug von Daniel Anker (Rother) beschreibt zuletzt den Nordgrat auf das Hintere Fiescherhorn, die Ski bleiben am Fuß des Steilhangs zum Nordgrat; der Abstieg vom Gipfel sei nur bei besten Verhältnissen möglich, mit einer kurzen Stelle über 40 Grad. Das SAC-Skiportal beschreibt den Fieschersattel von der Finsteraarhornhütte her über die Spaltenzone zwischen etwa 3200 und 3500 m unter Séracs (Eisschlaggefahr). Die Höhendifferenz von der Hütte zum Gipfel (rund 980 m) passt zu den 1060 m des Portals; ob das Portal diese Hütte meint, ist nicht gesagt. Der Platzhalter in daten/routen.json lautet „North Route from Finsteraarhornhütte“ mit Jahr 1885, „Dino Vitale“, „gewürfelt“ und Jahr „genau“; er ist nicht belegt. Die Linie ist nach dem Raster geschätzt (Walliser Fiescherfirn nach Nordwesten, dann Spaltenbruch, Plateau östlich des Sattels, Nordgrat), ob sie den Fieschersattel selbst berührt, ist offen; Neigungen, Fels- und Eisanteile und der Grad II sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfel etwa 40 m zu niedrig (Raster 3984 m gegen 4025 m). Die SAC-Seite nennt Namen und Grade, aber keine Linien. Nachtrag 1963. Erstbesteigung des Gipfels im Juli 1885 ohne Führer. Der englische Führer Selected Climbs nennt beim Nordwestgrat die Erstbesteiger als erste Begeher.",
    "gesucht": [
     "Hinteres Fiescherhorn 4025 Erstbesteigung Normalweg Südwestflanke Fieschersattel Nordwand Route",
     "Hinteres Fiescherhorn Nordwand Erstbegehung Fiescherwand Nordostwand Route Schwierigkeit",
@@ -271,9 +273,12 @@
     "Abruf https://summitpost.org/mountain/150694",
     "Abruf https://www.lehmanns.ch/media/87277041",
     "Abruf https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
-    "Abruf https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/"
+    "Abruf https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/",
+    "Hinteres Fiescherhorn Erstbesteigung 1885 wer Route Nordgrat Fieschersattel",
+    "Lammer Lorria 1885 Hinter Fiescherhorn Aufstieg führerlos Route",
+    "Hinteres Fiescherhorn first ascent 1885 Lammer Lorria route north-west ridge"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {
