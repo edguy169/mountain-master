@@ -91,3 +91,27 @@ Dazu, schon früher entschieden:
 - **FIX-5c, Expedition erzählen:** Was der eigene Kletterer nicht erlebt, steht höchstens als Nachricht da, und nur, wenn sie ihn erreicht hat (Funk, Erzählung, Sicht), mit eigenem Satz in der dritten Person.
 
 Zu jedem Fund der Schwere A und B eine Prüfung, die ohne die Korrektur rot ist. Danach vergleichen: je 1.000 Touren Eiger, The Nose, Westflanke, 30 Expeditionen Everest. Der Agent für das Wetter (FIX-W) ändert gleichzeitig die Wetterwerte, deshalb vorher und nachher auf demselben Stand rechnen. Je Fund eine Zeile im Bericht: behoben, wo, womit geprüft. Bericht `spiel/BERICHT_FIX5a.md`, `5b`, `5c`.
+
+# FIX-6, Fehler im Code aus RED-C Runde 2 (S4c, freigegeben am 24.12.2026, 22:55 Uhr)
+
+RED-C läuft noch. Seine sicheren Funde stehen in `spiel/BERICHT_RED2_C.md` und werden laufend ergänzt. Er prüft den festen Stand `b38cdf39`, manches ist also inzwischen behoben. Der Betreuer hat die ersten fünf im neuesten Code nachgesehen.
+
+| Fund | Heute im Code | Zu tun |
+|---|---|---|
+| 1 Hilfe für ein anderes Team beendet die eigene Tour | Sieht behoben aus (S6.4, `Szenenfolge.Hilft`) | Mit einer Prüfung beweisen, auch mit Speichern mittendrin |
+| 2 Ausweg „Weniger Lager“, danach falscher Gipfel | **Offen.** `ExpeditionMorgen.cs`, `Entscheide`: Das Lager wird entfernt, die Strecke dazwischen aber nicht neu eingeteilt | Etappen neu einteilen. Gipfel zählt nur auf dem Gipfel |
+| 3 Spielstand lädt nach Hilfe nicht mehr | Sieht behoben aus (`BergtourNotfall.cs`, Führer wird gelöscht) | Mit einer Prüfung beweisen |
+| 4 Tod beim Bauen des Nachtlagers ohne Eintrag | **Offen.** `BergtourGehen.cs`, `Ruhe`: Nach dem Bauen wird nicht nachgesehen, ob noch alle leben | Tod melden und wie jeden anderen behandeln |
+| 5 Sauerstoff vermehrt sich | **Offen.** `ExpeditionTag.cs`, abgesagter Gipfelgang: Die Flaschen kommen ins Lager zurück und bleiben zugleich voll am Körper | Nur einmal zählen, angebrochene bleiben angebrochen |
+
+**Spuren aus seinen Läufen, noch nicht einzeln geklärt.** Nachstellen und beheben, wenn es am neuesten Stand noch vorkommt:
+
+- **Absturz in der Expedition** (leerer Verweis), 15 Mal in 45 Expeditionen mit zufälligen Teams und Entscheidungen.
+- **Absturz in den Szenen,** „Die Tour hat keine Frage mehr“ (`Szenenfolge.Waehle`), bei Szenen mit Speichern und Laden mittendrin, an der Westflanke zu zweit.
+- **Leute leben noch oben, aber die Expedition ist zu Ende,** oft beim Ende „Fertig“, „Zeit reicht nicht“ und „Zeit vorbei“, am Everest und am Guggi. Entweder kommen sie erst noch herunter oder sie gelten als vermisst, vergessen wird keiner.
+- **Der Leiter ist nicht mehr da,** obwohl er lebt und heimgegangen ist. Dann muss jemand anderes leiten.
+- **Mehrere Teams rechnen nach dem Laden minimal anders** (Eiger 2010, zwei Teams, Überspringen).
+
+**Dazu aus den Fragen von FIX-5a:** Sauerstoff abgeben als Möglichkeit im Notfall, neben der Last, mit deutschem und englischem Text. Ein fester Partner zum Start gilt sofort als fester Seilpartner.
+
+**Regeln.** Zu jedem Fund eine Prüfung, die ohne die Korrektur rot ist. Zum Suchen einen eigenen Lauf mit zufälligen Teams, Entscheidungen und Speicherpunkten schreiben, 200 Expeditionen und 200 Touren in Szenen ohne Absturz sind das Ziel. Ordner: `kern/Entscheiden`, `kern/Notfall`, `kern/Leiten`, `kern/Teams`. In `kern/Szenen` arbeiten S4d und S6, dort nur die einzelne Stelle ändern und vorher frisch holen. Nach jedem Fund hochladen und neu holen, dabei in `BERICHT_RED2_C.md` nachsehen, ob Neues dazugekommen ist, und es gleich mit beheben. Bericht `spiel/BERICHT_FIX6.md`, je Fund eine Zeile.
