@@ -1,0 +1,111 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_MIANZIMU",
+ "name": "Mianzimu",
+ "hoehe": 6054,
+ "lat": 28.33472,
+ "lon": 98.75,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mianzimu",
+   "lat": 28.33472,
+   "lon": 98.75,
+   "z": 6054,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://peakbook.org/peakbook-element/65668/Mianzimu.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_MIANZIMU_OPEN_UNCLIMBED_OBJECTIVE",
+   "name": "Unbestiegen, keine Route bekannt",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Niemand, unbestiegen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://peakbook.org/peakbook-element/65668/Mianzimu.html",
+    "https://en.wikipedia.org/wiki/Meili_Xue_Shan",
+    "https://wikwiand-revamp.pages.dev/en/Mianzimu"
+   ],
+   "offen": "Der Berg ist unbestiegen. Kein Versuch mit beschriebener Linie gefunden, auch keine Bergseite. Gilt als heilig.",
+   "gesucht": [
+    "Mianzimu Meili 6054 attempt unclimbed expedition",
+    "AAJ Miacimu attempt Clinch 1992 1993 Meili American expedition unclimbed peak Deqen",
+    "缅茨姆峰 6054 攀登 尝试 未登峰"
+   ],
+   "vor_1963": null,
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_MIANZIMU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg unbekannt (unbestiegen)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Niemand",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://peakbook.org/peakbook-element/65668/Mianzimu.html"
+   ],
+   "offen": "Unbestiegen, keine Linie bekannt.",
+   "gesucht": [
+    "Mianzimu Meili 6054 attempt unclimbed expedition"
+   ],
+   "vor_1963": null,
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_MIANZIMU_ABSTIEG",
+   "name": "Abstieg unbekannt (unbestiegen)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Niemand",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://peakbook.org/peakbook-element/65668/Mianzimu.html"
+   ],
+   "offen": "Unbestiegen, keine Linie bekannt.",
+   "gesucht": [
+    "Mianzimu Meili 6054 attempt unclimbed expedition"
+   ],
+   "vor_1963": null,
+   "ohne_linie": true
+  }
+ ]
+}
