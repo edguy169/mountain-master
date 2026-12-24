@@ -89,6 +89,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Plattform über dem Sattel",
+     "lat": 31.059,
+     "lon": 102.9064,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Oberer Grat am Da Feng",
      "lat": 31.0575,
      "lon": 102.9066,
@@ -105,55 +112,71 @@
    ],
    "abschnitte": [
     {
-     "name": "Wiesen und Schutt",
+     "name": "Vom Basislager durch das Tal, erst flach",
      "von_z": 4314,
      "bis_z": 4602,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 25,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://you.ctrip.com/travels/siguniangshan143878/4163558.html"
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
     },
     {
-     "name": "Hang 30 bis 40 Grad zum Sattel, im Winter Firn",
+     "name": "Steiler werdendes Geröll zum Sattel",
      "von_z": 4602,
      "bis_z": 4839,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
+    },
+    {
+     "name": "Vom Sattel schräg einen 45 Grad Hang zur Plattform, oft mit Schnee",
+     "von_z": 4839,
+     "bis_z": 4900,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "steil_grad": 45,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://you.ctrip.com/travels/siguniangshan143878/4163558.html"
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
     },
     {
-     "name": "Ausgesetzter Grat mit Eisenkette",
-     "von_z": 4839,
+     "name": "Steiles Geröll in Kehren zum Gipfelgrat",
+     "von_z": 4900,
      "bis_z": 4956,
-     "baustein": "Felsgrat",
-     "fels": 2,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
      "eis": 1,
      "steil_grad": 40,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://you.ctrip.com/travels/siguniangshan143878/4163558.html"
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
     },
     {
-     "name": "Gipfelfelsen",
+     "name": "Gipfelgrat mit Kette",
      "von_z": 4956,
      "bis_z": 5025,
      "baustein": "Leichter Fels",
@@ -162,11 +185,11 @@
      "steil_grad": 40,
      "griffe": 1,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://zhuanlan.zhihu.com/p/28973623"
+     "quelle": "https://www.sichuanmountainguide.com/mount-siguniang-range/da-feng.html"
     }
    ],
    "stufe": "B",
@@ -174,17 +197,17 @@
     "https://you.ctrip.com/travels/siguniangshan143878/4163558.html",
     "https://zhuanlan.zhihu.com/p/28973623",
     "https://www.youxiake.com/gonglue/view?id=5000",
-    "https://www.sichuanmountainguide.com/mount-siguniang-range/da-feng.html"
+    "https://www.sichuanmountainguide.com/mount-siguniang-range/da-feng.html",
+    "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102",
+    "https://www.a-site.cn/article/313527.html",
+    "https://m.sohu.com/a/1008520827_442223/"
    ],
    "gesucht": [
-    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
-    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
-    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
-    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
-    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
-    "Siguniang San Feng 5355 first ascent north face route AAJ"
+    "大姑娘山大峰 攀登路线 大本营海拔 垭口 C1 山脊 登顶 距离 用时 路线描述",
+    "四姑娘山大峰 攀登路线 大本营海拔 垭口 冲顶 坡度",
+    "大峰二峰连登 U型槽 垭口 横切 路线 绳索 从大峰到二峰 穿越攀登记录"
    ],
-   "offen": "Jahr der ersten Begehung nicht überliefert. Belegt: Basislager um 4300 m, Sattel 4800 m, Kette am Gipfelgrat. Lagen geschätzt"
+   "offen": "Belegt: Basislager um 4200 bis 4400 m, Sattel um 4850 m, 45 Grad Hang zur Plattform um 4900 m, steiles Geröll zum Gipfel, etwa 3 km und 3 bis 5 Stunden. Jahr der ersten Begehung nicht überliefert. Lagen der Punkte geschätzt"
   },
   {
    "id": "ROUTE_SIGUNIANG_SHAN_DA_FENG_PEAK_TRAVERSE_LINKING_RIDGE",
@@ -311,14 +334,11 @@
     "https://www.sohu.com/a/420858631_708523"
    ],
    "gesucht": [
-    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
-    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
-    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
-    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
-    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
-    "Siguniang San Feng 5355 first ascent north face route AAJ"
+    "大峰二峰连登 U型槽 垭口 横切 路线 绳索 从大峰到二峰 穿越攀登记录",
+    "二峰三峰连穿 三峰垭口 路线 下降 路绳 一日连登 大峰二峰三峰 李宗利 穿越",
+    "大姑娘山 翻越到二峰 大峰下到垭口 U型岩槽 爬升 难度 连登游记"
    ],
-   "offen": "Es geht nach dem Er Feng Sattel erst runter zur Scharte. Im Bericht liegt die Scharte bei 4600 m, im Höhengitter nicht tiefer als 4839 m. Grade geschätzt nach der Beschreibung als deutlich schwerer als der Normalweg"
+   "offen": "Es geht nach dem Er Feng Sattel erst runter zur Scharte. Im Bericht liegt die Scharte bei 4600 m, im Höhengitter nicht tiefer als 4839 m. Grade geschätzt nach der Beschreibung als deutlich schwerer als der Normalweg. Keine Quelle nennt den Verlauf in Seillängen"
   },
   {
    "id": "MM_NEU_SIGUNIANG_SHAN_DA_FENG_LEICHTESTER_WEG",
@@ -359,6 +379,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Plattform über dem Sattel",
+     "lat": 31.059,
+     "lon": 102.9064,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Oberer Grat am Da Feng",
      "lat": 31.0575,
      "lon": 102.9066,
@@ -375,55 +402,71 @@
    ],
    "abschnitte": [
     {
-     "name": "Wiesen und Schutt",
+     "name": "Vom Basislager durch das Tal, erst flach",
      "von_z": 4314,
      "bis_z": 4602,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 25,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://you.ctrip.com/travels/siguniangshan143878/4163558.html"
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
     },
     {
-     "name": "Hang 30 bis 40 Grad zum Sattel, im Winter Firn",
+     "name": "Steiler werdendes Geröll zum Sattel",
      "von_z": 4602,
      "bis_z": 4839,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
+    },
+    {
+     "name": "Vom Sattel schräg einen 45 Grad Hang zur Plattform, oft mit Schnee",
+     "von_z": 4839,
+     "bis_z": 4900,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "steil_grad": 45,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://you.ctrip.com/travels/siguniangshan143878/4163558.html"
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
     },
     {
-     "name": "Ausgesetzter Grat mit Eisenkette",
-     "von_z": 4839,
+     "name": "Steiles Geröll in Kehren zum Gipfelgrat",
+     "von_z": 4900,
      "bis_z": 4956,
-     "baustein": "Felsgrat",
-     "fels": 2,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
      "eis": 1,
      "steil_grad": 40,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://you.ctrip.com/travels/siguniangshan143878/4163558.html"
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
     },
     {
-     "name": "Gipfelfelsen",
+     "name": "Gipfelgrat mit Kette",
      "von_z": 4956,
      "bis_z": 5025,
      "baustein": "Leichter Fels",
@@ -432,25 +475,27 @@
      "steil_grad": 40,
      "griffe": 1,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://zhuanlan.zhihu.com/p/28973623"
+     "quelle": "https://www.sichuanmountainguide.com/mount-siguniang-range/da-feng.html"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://you.ctrip.com/travels/siguniangshan143878/4163558.html",
-    "https://zhuanlan.zhihu.com/p/28973623"
+    "https://zhuanlan.zhihu.com/p/28973623",
+    "https://www.youxiake.com/gonglue/view?id=5000",
+    "https://www.sichuanmountainguide.com/mount-siguniang-range/da-feng.html",
+    "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102",
+    "https://www.a-site.cn/article/313527.html",
+    "https://m.sohu.com/a/1008520827_442223/"
    ],
    "gesucht": [
-    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
-    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
-    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
-    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
-    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
-    "Siguniang San Feng 5355 first ascent north face route AAJ"
+    "大姑娘山大峰 攀登路线 大本营海拔 垭口 C1 山脊 登顶 距离 用时 路线描述",
+    "四姑娘山大峰 攀登路线 大本营海拔 垭口 冲顶 坡度",
+    "大峰二峰连登 U型槽 垭口 横切 路线 绳索 从大峰到二峰 穿越攀登记录"
    ],
    "offen": "Gleich dem Normalweg",
    "gleich_wie": "ROUTE_SIGUNIANG_SHAN_DA_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
@@ -495,6 +540,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Plattform über dem Sattel",
+     "lat": 31.059,
+     "lon": 102.9064,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Oberer Grat am Da Feng",
      "lat": 31.0575,
      "lon": 102.9066,
@@ -511,55 +563,71 @@
    ],
    "abschnitte": [
     {
-     "name": "Wiesen und Schutt",
+     "name": "Vom Basislager durch das Tal, erst flach",
      "von_z": 4314,
      "bis_z": 4602,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 25,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://you.ctrip.com/travels/siguniangshan143878/4163558.html"
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
     },
     {
-     "name": "Hang 30 bis 40 Grad zum Sattel, im Winter Firn",
+     "name": "Steiler werdendes Geröll zum Sattel",
      "von_z": 4602,
      "bis_z": 4839,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
+    },
+    {
+     "name": "Vom Sattel schräg einen 45 Grad Hang zur Plattform, oft mit Schnee",
+     "von_z": 4839,
+     "bis_z": 4900,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "steil_grad": 45,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://you.ctrip.com/travels/siguniangshan143878/4163558.html"
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
     },
     {
-     "name": "Ausgesetzter Grat mit Eisenkette",
-     "von_z": 4839,
+     "name": "Steiles Geröll in Kehren zum Gipfelgrat",
+     "von_z": 4900,
      "bis_z": 4956,
-     "baustein": "Felsgrat",
-     "fels": 2,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
      "eis": 1,
      "steil_grad": 40,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://you.ctrip.com/travels/siguniangshan143878/4163558.html"
+     "quelle": "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102"
     },
     {
-     "name": "Gipfelfelsen",
+     "name": "Gipfelgrat mit Kette",
      "von_z": 4956,
      "bis_z": 5025,
      "baustein": "Leichter Fels",
@@ -568,25 +636,27 @@
      "steil_grad": 40,
      "griffe": 1,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://zhuanlan.zhihu.com/p/28973623"
+     "quelle": "https://www.sichuanmountainguide.com/mount-siguniang-range/da-feng.html"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://you.ctrip.com/travels/siguniangshan143878/4163558.html",
-    "https://zhuanlan.zhihu.com/p/28973623"
+    "https://zhuanlan.zhihu.com/p/28973623",
+    "https://www.youxiake.com/gonglue/view?id=5000",
+    "https://www.sichuanmountainguide.com/mount-siguniang-range/da-feng.html",
+    "https://m.8264.com/thread-5295777-1.html?turn=21&hasfid=102",
+    "https://www.a-site.cn/article/313527.html",
+    "https://m.sohu.com/a/1008520827_442223/"
    ],
    "gesucht": [
-    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
-    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
-    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
-    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
-    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
-    "Siguniang San Feng 5355 first ascent north face route AAJ"
+    "大姑娘山大峰 攀登路线 大本营海拔 垭口 C1 山脊 登顶 距离 用时 路线描述",
+    "四姑娘山大峰 攀登路线 大本营海拔 垭口 冲顶 坡度",
+    "大峰二峰连登 U型槽 垭口 横切 路线 绳索 从大峰到二峰 穿越攀登记录"
    ],
    "offen": "Üblich ist der Abstieg auf dem Anstieg. Punkte und Abschnitte in Aufstiegsrichtung",
    "gleich_wie": "ROUTE_SIGUNIANG_SHAN_DA_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
