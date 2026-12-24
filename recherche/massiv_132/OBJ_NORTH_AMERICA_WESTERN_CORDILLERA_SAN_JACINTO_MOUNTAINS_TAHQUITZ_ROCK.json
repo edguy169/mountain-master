@@ -1,0 +1,2334 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SAN_JACINTO_MOUNTAINS_TAHQUITZ_ROCK",
+ "name": "Tahquitz Rock",
+ "hoehe": 2351,
+ "lat": 33.75982,
+ "lon": -116.68473,
+ "gestein": [
+  {
+   "was": "Fels",
+   "gestein": "Granit, fest",
+   "fest": "fest",
+   "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Tahquitz Rock",
+   "lat": 33.75982,
+   "lon": -116.68473,
+   "z": 2351,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
+   "bemerkung": "Höhe wie in der Liste. Das Raster steigt hinter dem Felsen weiter an."
+  },
+  {
+   "art": "markant",
+   "name": "Lunch Ledge",
+   "lat": 33.75972,
+   "lon": -116.68535,
+   "z": 2285,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105798877/fingertrip",
+   "bemerkung": "Großes Band in der Westwand. Lage und Höhe geschätzt."
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westwand",
+   "lat": 33.75975,
+   "lon": -116.6861,
+   "z": 2192,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/v/106814123",
+   "bemerkung": "Lage geschätzt."
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_TAHQUITZ_ROCK_THE_TROUGH",
+   "name": "The Trough",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": [
+    "Jim Smith",
+    "Bob Brinton",
+    "Zene Jasaitis"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.4",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand links",
+     "lat": 33.7602,
+     "lon": -116.6861,
+     "z": 2185,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kaminreihe",
+     "lat": 33.76005,
+     "lon": -116.6856,
+     "z": 2245,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Baum",
+     "lat": 33.7599,
+     "lon": -116.68515,
+     "z": 2305,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse",
+     "von_z": 2185,
+     "bis_z": 2245,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106814123"
+    },
+    {
+     "name": "Kamine",
+     "von_z": 2245,
+     "bis_z": 2305,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106814123"
+    },
+    {
+     "name": "Ausstieg über Stufen",
+     "von_z": 2305,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106814123"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/v/106814123",
+    "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Eine der ersten Routen am Felsen, im August 1936 wenige Tage nach dem Fingertip Traverse begangen.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TAHQUITZ_ROCK_FINGERTIP_TRAVERSE",
+   "name": "Fingertip Traverse",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": [
+    "Jim Smith",
+    "Bob Brinton",
+    "Arthur Johnson",
+    "William Rice"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.4",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand rechts",
+     "lat": 33.75965,
+     "lon": -116.68615,
+     "z": 2190,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stand vor dem Quergang",
+     "lat": 33.75965,
+     "lon": -116.6857,
+     "z": 2250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lunch Ledge",
+     "lat": 33.75972,
+     "lon": -116.68535,
+     "z": 2285,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung und Risse",
+     "von_z": 2190,
+     "bis_z": 2250,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1"
+    },
+    {
+     "name": "Quergang an den Fingerspitzen",
+     "von_z": 2250,
+     "bis_z": 2285,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1"
+    },
+    {
+     "name": "Platten zum Ausstieg",
+     "von_z": 2285,
+     "bis_z": 2351,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1",
+    "https://www.mountainproject.com/forum/message/120653829"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Als Datum der ersten Begehung steht einmal der 19. August, einmal der 19. September 1936.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TAHQUITZ_ROCK_FINGERTRIP",
+   "name": "Fingertrip",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": [
+    "Chuck Wilts",
+    "Don Gillespie",
+    "Jerry Rosenblatt"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rote Verschneidung hinter der Kiefer",
+     "lat": 33.75955,
+     "lon": -116.68612,
+     "z": 2192,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Bogen",
+     "lat": 33.75955,
+     "lon": -116.68572,
+     "z": 2245,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lunch Ledge",
+     "lat": 33.75972,
+     "lon": -116.68535,
+     "z": 2285,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rote Verschneidung",
+     "von_z": 2192,
+     "bis_z": 2245,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798877/fingertrip"
+    },
+    {
+     "name": "Bogen, Gegendruck und Klemmen",
+     "von_z": 2245,
+     "bis_z": 2285,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798877/fingertrip"
+    },
+    {
+     "name": "Kopfwand und Reibungsplatte",
+     "von_z": 2285,
+     "bis_z": 2351,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798877/fingertrip"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105798877/fingertrip",
+    "https://www.mountainproject.com/area/105788031"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Vier Seillängen.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TAHQUITZ_ROCK_FINGERGRIP",
+   "name": "Fingergrip",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand rechts",
+     "lat": 33.75965,
+     "lon": -116.68615,
+     "z": 2190,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lange Verschneidung",
+     "lat": 33.75975,
+     "lon": -116.68575,
+     "z": 2250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lunch Ledge",
+     "lat": 33.75972,
+     "lon": -116.68535,
+     "z": 2285,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidungen",
+     "von_z": 2190,
+     "bis_z": 2250,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing.com/routes/North_America/United_States/California/Riverside_County/Tahquitz_Rock/West_Face/Fingergrip_31309.html"
+    },
+    {
+     "name": "Schlüsselstelle",
+     "von_z": 2250,
+     "bis_z": 2285,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing.com/routes/North_America/United_States/California/Riverside_County/Tahquitz_Rock/West_Face/Fingergrip_31309.html"
+    },
+    {
+     "name": "Platten zum Ausstieg",
+     "von_z": 2285,
+     "bis_z": 2351,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing.com/routes/North_America/United_States/California/Riverside_County/Tahquitz_Rock/West_Face/Fingergrip_31309.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://rockclimbing.com/routes/North_America/United_States/California/Riverside_County/Tahquitz_Rock/West_Face/Fingergrip_31309.html",
+    "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Teilt den Anfang mit dem Fingertip Traverse. Jahr, Erstbegeher und Verlauf waren auf keiner gelesenen Seite zu finden, alles geschätzt.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TAHQUITZ_ROCK_OPEN_BOOK",
+   "name": "Open Book",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "erstbegeher": [
+    "John Mendenhall",
+    "Harry Sutherland"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der großen Verschneidung",
+     "lat": 33.75935,
+     "lon": -116.6854,
+     "z": 2250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Dach",
+     "lat": 33.75945,
+     "lon": -116.68515,
+     "z": 2295,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ende der Verschneidung",
+     "lat": 33.75962,
+     "lon": -116.68495,
+     "z": 2330,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung mit Klemmrissen",
+     "von_z": 2250,
+     "bis_z": 2295,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105794117/open-book"
+    },
+    {
+     "name": "Dach und breiter Riss",
+     "von_z": 2295,
+     "bis_z": 2330,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105794117/open-book"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2330,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105794117/open-book"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105794117/open-book",
+    "https://wikipedia.com/wiki/Open_Book_(Tahquitz)"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1947 mit Holzkeilen, 1952 frei von Royal Robbins und Don Wilson, damals eine der ersten Stellen im Grad 5.9.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TAHQUITZ_ROCK_THE_SWALLOW",
+   "name": "The Swallow",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "VII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 33.75985,
+     "lon": -116.68605,
+     "z": 2195,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter den Überhängen",
+     "lat": 33.75985,
+     "lon": -116.6856,
+     "z": 2255,
+     "genau": "belegt"
+    },
+    {
+     "name": "Über den Überhängen",
+     "lat": 33.75985,
+     "lon": -116.6853,
+     "z": 2295,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsrisse",
+     "von_z": 2195,
+     "bis_z": 2255,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105788031"
+    },
+    {
+     "name": "Überhangstelle",
+     "von_z": 2255,
+     "bis_z": 2295,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105788031"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2295,
+     "bis_z": 2351,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105788031"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/105788031"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Die Gebietsseite nennt die Route in ihrer Auswahl nicht. Jahr, Erstbegeher und Verlauf waren auf keiner gelesenen Seite zu finden, alles geschätzt.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TAHQUITZ_ROCK_THE_BLANK",
+   "name": "The Blank",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "VII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der glatten Wand",
+     "lat": 33.7592,
+     "lon": -116.68575,
+     "z": 2225,
+     "genau": "belegt"
+    },
+    {
+     "name": "Glatte Zone",
+     "lat": 33.75935,
+     "lon": -116.6854,
+     "z": 2265,
+     "genau": "belegt"
+    },
+    {
+     "name": "Obere Stufen",
+     "lat": 33.75955,
+     "lon": -116.6851,
+     "z": 2315,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 2225,
+     "bis_z": 2265,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105788031"
+    },
+    {
+     "name": "Glatte Zone",
+     "von_z": 2265,
+     "bis_z": 2315,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105788031"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2315,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105788031"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/105788031"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Die Gebietsseite nennt die Route in ihrer Auswahl nicht. Jahr, Erstbegeher und Verlauf waren auf keiner gelesenen Seite zu finden, alles geschätzt.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TAHQUITZ_ROCK_WHODUNIT",
+   "name": "Whodunit",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": [
+    "Royal Robbins",
+    "Joe Fitschen"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "YDS 5.9, früher 5.8 A1",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Northwest Recess",
+     "lat": 33.7607,
+     "lon": -116.6859,
+     "z": 2150,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lange Verschneidung",
+     "lat": 33.76035,
+     "lon": -116.6855,
+     "z": 2225,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamin",
+     "lat": 33.7601,
+     "lon": -116.6851,
+     "z": 2295,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dach der letzten Länge",
+     "lat": 33.75995,
+     "lon": -116.68485,
+     "z": 2335,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse in flacherem Gelände",
+     "von_z": 2150,
+     "bis_z": 2225,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
+    },
+    {
+     "name": "Handrisse",
+     "von_z": 2225,
+     "bis_z": 2295,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
+    },
+    {
+     "name": "Kaminausstieg",
+     "von_z": 2295,
+     "bis_z": 2335,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
+    },
+    {
+     "name": "Dach und Platten",
+     "von_z": 2335,
+     "bis_z": 2351,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105798191/whodunit",
+    "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1957 mit etwas Hilfsmitteln, 1966 frei.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TAHQUITZ_ROCK_CHINGADERA",
+   "name": "Chingadera",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.11",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand links",
+     "lat": 33.7591,
+     "lon": -116.6856,
+     "z": 2240,
+     "genau": "belegt"
+    },
+    {
+     "name": "Plattenzone",
+     "lat": 33.75935,
+     "lon": -116.6853,
+     "z": 2285,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 33.75955,
+     "lon": -116.68505,
+     "z": 2320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg",
+     "von_z": 2240,
+     "bis_z": 2285,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112807542/south-face?print=1"
+    },
+    {
+     "name": "Schlüsselstelle",
+     "von_z": 2285,
+     "bis_z": 2320,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112807542/south-face?print=1"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2320,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112807542/south-face?print=1"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/112807542/south-face?print=1",
+    "https://www.mountainproject.com/area/105788031"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Lage nach den Angaben von Nachbarrouten links an der Südwand bei den Ski Tracks. Jahr, Erstbegeher und Verlauf waren auf keiner gelesenen Seite zu finden, alles geschätzt.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_TAHQUITZ_ROCK_JONAH",
+   "name": "Jonah",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1964,
+   "erstbegeher": [
+    "Tom Higgins"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.10+",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand",
+     "lat": 33.75915,
+     "lon": -116.68545,
+     "z": 2245,
+     "genau": "belegt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 33.7594,
+     "lon": -116.6852,
+     "z": 2290,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Riss",
+     "lat": 33.75958,
+     "lon": -116.68495,
+     "z": 2325,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Risse",
+     "von_z": 2245,
+     "bis_z": 2290,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214749"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 2290,
+     "bis_z": 2325,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214749"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2325,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214749"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214749",
+    "https://www.mountainproject.com/area/105788031"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Route von Tom Higgins mit sechs Seillängen und weiten Abständen zwischen den Sicherungen. Spätestens 1964 begangen, genaues Jahr und Verlauf geschätzt.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_TAHQUITZ_MECHANICS_ROUTE",
+   "name": "Mechanic's Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": [
+    "Dick Jones",
+    "Glen Dawson"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 33.75975,
+     "lon": -116.6861,
+     "z": 2192,
+     "genau": "belegt"
+    },
+    {
+     "name": "Steile Risse",
+     "lat": 33.7598,
+     "lon": -116.68565,
+     "z": 2250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 33.75985,
+     "lon": -116.68525,
+     "z": 2300,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg",
+     "von_z": 2192,
+     "bis_z": 2250,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://angeles.sierraclub.org/node/1726"
+    },
+    {
+     "name": "Schlüsselseillänge",
+     "von_z": 2250,
+     "bis_z": 2300,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://angeles.sierraclub.org/node/1726"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2300,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://angeles.sierraclub.org/node/1726"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://angeles.sierraclub.org/node/1726",
+    "https://publications.americanalpineclub.org/articles/12198434800/John-Dale-Mendenhall-1911-1983"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1938 von John Mendenhall erstmals frei, damals eine der schwersten Klettereien im Land. Verlauf geschätzt.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAHQUITZ_PITON_POOPER",
+   "name": "Piton Pooper",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1936,
+   "erstbegeher": [
+    "Bob Brinton",
+    "Andy Johnson"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "YDS 5.7+",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 33.75995,
+     "lon": -116.68605,
+     "z": 2195,
+     "genau": "belegt"
+    },
+    {
+     "name": "Untere Verschneidung",
+     "lat": 33.7599,
+     "lon": -116.68565,
+     "z": 2248,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lunch Ledge",
+     "lat": 33.75972,
+     "lon": -116.68535,
+     "z": 2285,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung",
+     "von_z": 2195,
+     "bis_z": 2248,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/forum/message/120653829"
+    },
+    {
+     "name": "Haken Stelle",
+     "von_z": 2248,
+     "bis_z": 2285,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/forum/message/120653829"
+    },
+    {
+     "name": "Platten zum Ausstieg",
+     "von_z": 2285,
+     "bis_z": 2351,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/forum/message/120653829"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/forum/message/120653829",
+    "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Erste Begehung mit Hilfsmitteln, einen Tag nach dem Fingertip Traverse. Partner laut einer Seite Andy Johnson, vielleicht ist Art Johnson gemeint.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAHQUITZ_UPPER_ROYALS_ARCH",
+   "name": "Upper Royal's Arch",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1953,
+   "erstbegeher": [
+    "Royal Robbins",
+    "Jerry Gallwas",
+    "Chuck Wilts"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand links",
+     "lat": 33.7601,
+     "lon": -116.686,
+     "z": 2195,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Bogen",
+     "lat": 33.76,
+     "lon": -116.6855,
+     "z": 2260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ende des Bogens",
+     "lat": 33.75992,
+     "lon": -116.6851,
+     "z": 2310,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustiegsrisse",
+     "von_z": 2195,
+     "bis_z": 2260,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Bogen",
+     "von_z": 2260,
+     "bis_z": 2310,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2310,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
+    "https://www.mountainproject.com/area/105788031"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Verlauf geschätzt.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAHQUITZ_SUPER_POOPER",
+   "name": "Super Pooper",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1952,
+   "erstbegeher": [
+    "Chuck Wilts",
+    "Don Wilson",
+    "John Mendenhall",
+    "Ruth Mendenhall"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "YDS 5.10b",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 33.7599,
+     "lon": -116.68606,
+     "z": 2195,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter der Schlüsselverschneidung",
+     "lat": 33.75992,
+     "lon": -116.6857,
+     "z": 2245,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Ende der Verschneidungen",
+     "lat": 33.7599,
+     "lon": -116.68525,
+     "z": 2300,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg",
+     "von_z": 2195,
+     "bis_z": 2245,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Schlüsselverschneidung",
+     "von_z": 2245,
+     "bis_z": 2300,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2300,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
+    "https://www.mountainproject.com/area/105788031"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1967 von Bob Kamps und Mark Powell erstmals frei.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAHQUITZ_DAVES_DEVIATION",
+   "name": "Dave's Deviation",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1960,
+   "erstbegeher": [
+    "Tom Frost",
+    "Royal Robbins"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand links",
+     "lat": 33.76005,
+     "lon": -116.68603,
+     "z": 2195,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fingerriss",
+     "lat": 33.76,
+     "lon": -116.68565,
+     "z": 2250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Obere Verschneidung",
+     "lat": 33.75988,
+     "lon": -116.6852,
+     "z": 2300,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fingerriss",
+     "von_z": 2195,
+     "bis_z": 2250,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Risse und Ecke",
+     "von_z": 2250,
+     "bis_z": 2300,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2300,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
+    "https://www.mountainproject.com/area/105788031"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Drei bis vier Seillängen.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAHQUITZ_THE_VAMPIRE",
+   "name": "The Vampire",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": [
+    "Royal Robbins",
+    "Dave Rearick"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "YDS 5.11a, früher 5.9 A3",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des West Face Bulge",
+     "lat": 33.75945,
+     "lon": -116.686,
+     "z": 2200,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bat Crack",
+     "lat": 33.7595,
+     "lon": -116.68565,
+     "z": 2245,
+     "genau": "belegt"
+    },
+    {
+     "name": "Über der Schuppe",
+     "lat": 33.75955,
+     "lon": -116.6852,
+     "z": 2300,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bat Crack",
+     "von_z": 2200,
+     "bis_z": 2245,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Dünne Wandstelle und Schuppe",
+     "von_z": 2245,
+     "bis_z": 2300,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Obere Längen",
+     "von_z": 2300,
+     "bis_z": 2351,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
+    "https://www.mountainproject.com/area/105788031"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1959 technisch, 1973 frei.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAHQUITZ_WHITE_MAIDENS_WALKWAY",
+   "name": "White Maiden's Walkway",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.4",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Maiden Buttress",
+     "lat": 33.7609,
+     "lon": -116.6856,
+     "z": 2165,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pfeiler unter der Maiden",
+     "lat": 33.7605,
+     "lon": -116.68525,
+     "z": 2240,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schulter oben",
+     "lat": 33.76015,
+     "lon": -116.68495,
+     "z": 2315,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2165,
+     "bis_z": 2240,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/forum/message/120703116"
+    },
+    {
+     "name": "Risse an der Maiden",
+     "von_z": 2240,
+     "bis_z": 2315,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/forum/message/120703116"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2315,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/forum/message/120703116"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/forum/message/120703116",
+    "https://www.mountainproject.com/area/105788031"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Sechs Seillängen, beliebte lange leichte Route. Jahr und Erstbegeher nennt keine Seite.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_TAHQUITZ_ANGELS_FRIGHT",
+   "name": "Angel's Fright",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "erstbegeher": [
+    "Jim Smith",
+    "Bill Rice"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestseite",
+     "lat": 33.76045,
+     "lon": -116.68575,
+     "z": 2175,
+     "genau": "belegt"
+    },
+    {
+     "name": "Große Terrasse",
+     "lat": 33.7603,
+     "lon": -116.6853,
+     "z": 2245,
+     "genau": "belegt"
+    },
+    {
+     "name": "Obere Platten",
+     "lat": 33.76005,
+     "lon": -116.68495,
+     "z": 2320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2175,
+     "bis_z": 2245,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
+    },
+    {
+     "name": "Risse und Platten",
+     "von_z": 2245,
+     "bis_z": 2320,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2320,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1936 etwa einen Monat nach The Trough begangen. Verlauf geschätzt.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAHQUITZ_ROCK_LEICHTESTER_WEG",
+   "name": "The Trough",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.4",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand links",
+     "lat": 33.7602,
+     "lon": -116.6861,
+     "z": 2185,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kaminreihe",
+     "lat": 33.76005,
+     "lon": -116.6856,
+     "z": 2245,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Baum",
+     "lat": 33.7599,
+     "lon": -116.68515,
+     "z": 2305,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse",
+     "von_z": 2185,
+     "bis_z": 2245,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106814123"
+    },
+    {
+     "name": "Kamine",
+     "von_z": 2245,
+     "bis_z": 2305,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106814123"
+    },
+    {
+     "name": "Ausstieg über Stufen",
+     "von_z": 2305,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106814123"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/v/106814123",
+    "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Gleiche Linie wie The Trough.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_TAHQUITZ_ROCK_THE_TROUGH"
+  },
+  {
+   "id": "MM_NEU_TAHQUITZ_ROCK_ABSTIEG",
+   "name": "Abstieg über die Nordseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordseite",
+     "lat": 33.7618,
+     "lon": -116.6848,
+     "z": 2175,
+     "genau": "belegt"
+    },
+    {
+     "name": "Steile Schuttrinne",
+     "lat": 33.761,
+     "lon": -116.6841,
+     "z": 2254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2351,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordrinne",
+     "von_z": 2175,
+     "bis_z": 2254,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
+    },
+    {
+     "name": "Stufen zum höchsten Punkt",
+     "von_z": 2254,
+     "bis_z": 2351,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105798191/whodunit",
+    "https://www.mountainproject.com/forum/message/120703116"
+   ],
+   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg zu Fuß. Wegpunkte stehen in Aufstiegsrichtung.",
+   "gesucht": [
+    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
+    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
+    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
+    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
+    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
+    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_orte": "",
+ "bemerkung_fehlend": "Der Fels hat über 200 Routen. Eingetragen sind die vorgegebenen zehn und acht bekannte weitere."
+}
