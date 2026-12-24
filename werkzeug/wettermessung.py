@@ -106,7 +106,7 @@ MESS={'NORTH_POLE':(['04301099999'],0),'SOUTH_POLE':(['89009090001','89799099999
 for l,(s,h) in {'ALPS_WESTERN':(A1,3340),'ALPS_CENTRAL':(A1,3340),'ALPS_EASTERN':(A2,2970),'ALPS_SOUTH_CENTRAL':(A2,2970)}.items():
     for k in LAGEN[l]:MESS[k]=(s,h)
 # Boden: feste Stationen (von unten nach oben), sonst sucht es selbst. Zahl = freie Luft in dieser Hoehe
-BODEN={'NORTH_POLE':['POL'],'SOUTH_POLE':['89022099999','89314099999','89009090001'],'ANTARCTIC_INTERIOR_TRANSIT':['89022099999','89314099999','89009090001','89606099999'],'ELLSWORTH_MOUNTAINS':['89022099999','89324099999',3500],
+BODEN={'SAHARA_TRANSIT':['62271099999','60680599999'],'NORTH_POLE':['POL'],'SOUTH_POLE':['89022099999','89314099999','89009090001'],'ANTARCTIC_INTERIOR_TRANSIT':['89022099999','89314099999','89009090001','89606099999'],'ELLSWORTH_MOUNTAINS':['89022099999','89324099999',3500],
  'TRANSANTARCTIC_MOUNTAINS':['89866099999',2000,3500],'QUEEN_MAUD_LAND':['89512099999','89004099999',2500],'ANTARCTIC_PENINSULA':['89063099999',1500,2500],'SOUTH_GEORGIA_ANTARCTIC_TRANSIT':['88903099999',1500],
  'GREENLAND_ICE_SHEET':['04231099999','04464099999','04416099999'],'GREENLAND':['04390099999',1500,2500],'ELLESMERE_ISLAND':['71355099999',1500,2500],'EUROPEAN_GLACIERS':['01362099999'],
  'SCOTTISH_HIGHLANDS':['03044099999','03065099999'],'LAKE_DISTRICT':['03212099999','03227099999'],'SNOWDONIA':['03302099999','03305099999',1000]}
@@ -191,14 +191,21 @@ for k,z in NEU.items():
     z['boden']=dict(hoehen=H,grad=[[round(float(g[m]-aus[m]),1) for m in range(12)] for g in G],tag_nacht_mal=round(min(1,math.cos(math.radians(a))/.5,(np.mean(hub) if hub else 6)/6),2),quelle='; '.join(q))
 for k,z in NEU.items():V,Q,h,q=T[k];z['messung']=dict(hoehe=round(h),wind_kmh=[round(float(x)) for x in V],sturmtage=[round(float(x),2) for x in Q],quelle=q)
 
-# ---- Tabelle ----
+# ---- Tabelle: gemessen, vorher, jetzt ----
 def lauf(z,Z_,m,h):p,f=anteil(z,m,Z_);return spiel(p,f,grundwert(z['wind'][m],h))
-ZEILEN=[]
-for k in Z:
-    V,Q,h,q=T[k];a=[lauf(Z[k],Z,m,h) for m in range(12)];n=[lauf(NEU[k],NEU,m,h) for m in range(12)];ZEILEN.append(dict(zone=k,hoehe=round(h),wind=[np.mean([x[0] for x in a]),np.mean([x[0] for x in n]),V.mean()],sturm=[100*np.mean([x[2] for x in a]),100*np.mean([x[2] for x in n]),100*Q.mean()],grad=ABW[k],boden='boden' in NEU[k],quelle=q))
+def nass(z,Z_,m):p,f=anteil(z,m,Z_);q=min(1,.3+.5*z['niederschlag'][m]);return p*((1-f)*(1-(1-q)**3)+f*.992)
+def phasen_grad(z,Z_):return np.array([2-6*anteil(z,m,Z_)[0] for m in range(12)])
+def zeilen():
+    for k in Z:
+        V,Q,h,q=T[k];b=NEU[k].get('boden');hh=max(h,0);H=round(b['hoehen'][-1] if b and b['hoehen'][-1]<=hh else b['hoehen'][0]) if b else round(hh)
+        neu_=(np.array(b['grad'][b['hoehen'].index(H)]) if b else formel(Z[k]['breite'],H))+phasen_grad(NEU[k],NEU);alt=formel(Z[k]['breite'],H)+phasen_grad(Z[k],Z)
+        mess=neu_ if b else freie_luft(k,H);c,w=int(np.argmin(mess)),int(np.argmax(mess));a=[lauf(Z[k],Z,m,h) for m in range(12)];n=[lauf(NEU[k],NEU,m,h) for m in range(12)]
+        L=[i for d,i in NAH[k][:5] if d<120 and reihe(i,4) is not None and reihe(i,4).mean()>.02];L=sorted(L,key=lambda i:abs(STAT[i][3]-LAGE[k][2]))[:2]
+        yield dict(zone=k,H=H,h=round(h),kalt=(mess[c],alt[c],neu_[c]),warm=(mess[w],alt[w],neu_[w]),sturm=[100*x for x in(Q.mean(),np.mean([x[2] for x in a]),np.mean([x[2] for x in n]))],wind=[V.mean(),np.mean([x[0] for x in a]),np.mean([x[0] for x in n])],nass=[100*np.mean([reihe(i,4).mean() for i in L]) if L else None,100*np.mean([nass(Z[k],Z,m) for m in range(12)]),100*np.mean([nass(NEU[k],NEU,m) for m in range(12)])],boden=bool(b))
 if __name__=='__main__':
-    print('| Zone | Höhe | Sturmtage vorher | jetzt | gemessen | Wind vorher | jetzt | gemessen | Temperatur daneben |\n|---|---|---|---|---|---|---|---|---|')
-    for r in sorted(ZEILEN,key=lambda r:-abs(r['sturm'][0]-r['sturm'][2])):print(f"| {r['zone']} | {r['hoehe']} | "+' | '.join('%.0f %%'%x for x in r['sturm'])+' | '+' | '.join('%.0f'%x for x in r['wind'])+f" | {r['grad']:.0f}{', Boden' if r['boden'] else ''} |")
+    print('| Zone | Höhe Grad | kältester Monat | wärmster Monat | Höhe Sturm | Sturmtage % | Wind km/h | Niederschlagstage % |\n|---|---|---|---|---|---|---|---|')
+    f=lambda x:' / '.join('?' if v is None else '%.0f'%v for v in x)
+    for r in sorted(zeilen(),key=lambda r:-(2*max(abs(r['kalt'][0]-r['kalt'][1]),abs(r['warm'][0]-r['warm'][1]))+abs(r['sturm'][0]-r['sturm'][1]))):print(f"| {r['zone']}{' *' if r['boden'] else ''} | {r['H']} | {f(r['kalt'])} | {f(r['warm'])} | {r['h']} | {f(r['sturm'])} | {f(r['wind'])} | {f(r['nass'])} |")
     if '--schreiben' in sys.argv:
         W['zonen']=NEU;W['temperatur']['boden_uebergang_m']=1000
         W['quelle']='P302, Startwerte. Monatswerte aus Messdaten von NOAA: Niederschlag GPCP (werkzeug/wetterwerte.py), Sturm, Wind und Temperatur am Boden aus NCEP und Stationen (werkzeug/wettermessung.py), Quelle je Zone unter messung und boden. Rechnung in verfahren/spiel/wetter.py'
