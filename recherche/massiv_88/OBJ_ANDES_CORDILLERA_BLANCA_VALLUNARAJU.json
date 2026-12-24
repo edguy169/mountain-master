@@ -319,13 +319,14 @@
    "quellen": [
     "https://summitpost.org/north-ridge/650645",
     "https://Summitpost.org/south-west/702142",
-    "https://www.ukclimbing.com/logbook/crag.php?id=9942"
+    "https://www.ukclimbing.com/logbook/crag.php?id=9942",
+    "https://publications.americanalpineclub.org/articles/12197648702/South-America-Peru-Cordillera-Blanca-Jangyaraju-and-Vallunaraju-Group"
    ],
-   "offen": "Jahr und erste Begeher unbekannt, die alten Angaben ließen sich nicht belegen. Galt früher als üblicher Weg. Linie geschätzt.",
+   "offen": "Jahr und erste Begeher unbekannt, die alten Angaben ließen sich nicht belegen. Belegt ist eine Begehung an einem 2. August, wahrscheinlich 1975. Galt früher als üblicher Weg, eine Liste nennt AD-. Linie geschätzt.",
    "gesucht": [
     "Vallunaraju north ridge route AI3 first ascent",
-    "Vallunaraju normal route first ascent description andeshandbook",
-    "Nevado Vallunaraju primera ascensión 1949 Szepessy ruta normal cara sur cara oeste"
+    "Vallunaraju arista norte ruta rampa de hielo Quebrada Llaca",
+    "Vallunaraju north ridge climb ramp east side Llaca first ascent year"
    ]
   },
   {
@@ -1146,6 +1147,141 @@
    ],
    "gleich_wie": "ROUTE_VALLUNARAJU_STANDARD_GLACIER_NORMAL_ROUTE",
    "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_VALLUNARAJU_CANALETA_WESTWAND",
+   "name": "Westwand, Canaleta",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis rund 60 Grad, 4 Seillängen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refugio Llaca",
+     "lat": -9.43718,
+     "lon": -77.44791,
+     "z": 4466,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Vallunaraju",
+     "lat": -9.44001,
+     "lon": -77.45958,
+     "z": 4926,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher westlich",
+     "lat": -9.42358,
+     "lon": -77.46294,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne",
+     "lat": -9.4214,
+     "lon": -77.45825,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat rechts vom Gipfel",
+     "lat": -9.42133,
+     "lon": -77.45659,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vallunaraju Nord",
+     "lat": -9.42124,
+     "lon": -77.45643,
+     "z": 5686,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg über Platten und Blöcke zum Lager",
+     "von_z": 4466,
+     "bis_z": 4926,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/vallunaraju-west-face/545589"
+    },
+    {
+     "name": "Gletscher mit großer Spalte",
+     "von_z": 4926,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/vallunaraju-west-face/545589"
+    },
+    {
+     "name": "Rinne, 4 Seillängen",
+     "von_z": 5450,
+     "bis_z": 5640,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/vallunaraju-west-face/545589"
+    },
+    {
+     "name": "Grat mit Wechtenpilz",
+     "von_z": 5640,
+     "bis_z": 5686,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/vallunaraju-west-face/545589"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://Summitpost.org/vallunaraju-west-face/545589"
+   ],
+   "offen": "Die Führer nennen die Variante Canaleta. Belegt nur durch eine Begehung am 13. Juli 2009. Erste Begehung unbekannt, Linie geschätzt.",
+   "gesucht": [
+    "Nevado Vallunaraju primera ascensión 1949 Szepessy ruta normal cara sur cara oeste"
+   ]
   }
  ]
 }

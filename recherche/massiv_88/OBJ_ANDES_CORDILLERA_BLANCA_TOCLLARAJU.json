@@ -562,8 +562,8 @@
    "verlauf": "gelaende"
   },
   {
-   "id": "MM_NEU_TOCLLARAJU_NORDWAND_QUERUNG_1959",
-   "name": "Nordwestgrat mit Querung durch die Nordwand zum Ostgrat",
+   "id": "MM_NEU_TOCLLARAJU_NORDGRAT_1959",
+   "name": "Nordgrat",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 1959,
@@ -582,45 +582,38 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Lager am Nordgletscher",
-     "lat": -9.33424,
-     "lon": -77.39938,
-     "z": 5030,
+     "name": "Lager 1 unter der Scharte",
+     "lat": -9.33454,
+     "lon": -77.3982,
+     "z": 5090,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordgletscher",
-     "lat": -9.33804,
-     "lon": -77.40043,
+     "name": "Scharte nördlich vom Gipfel",
+     "lat": -9.33539,
+     "lon": -77.39709,
      "z": 5250,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordwestgrat von Norden",
-     "lat": -9.34362,
-     "lon": -77.40209,
-     "z": 5550,
+     "name": "Nordgrat",
+     "lat": -9.33899,
+     "lon": -77.39709,
+     "z": 5500,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordwestgrat oben",
-     "lat": -9.34616,
-     "lon": -77.39821,
-     "z": 5850,
+     "name": "Fuß des Nordpunkts",
+     "lat": -9.34258,
+     "lon": -77.39709,
+     "z": 5700,
      "genau": "geschätzt"
     },
     {
-     "name": "Querung in der Nordwand",
-     "lat": -9.34592,
-     "lon": -77.39699,
-     "z": 5880,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Ostgrat unter dem Gipfel",
-     "lat": -9.34705,
-     "lon": -77.39673,
-     "z": 5920,
+     "name": "Ostflanke des Nordpunkts",
+     "lat": -9.34395,
+     "lon": -77.39594,
+     "z": 5780,
      "genau": "geschätzt"
     },
     {
@@ -633,26 +626,10 @@
    ],
    "abschnitte": [
     {
-     "name": "Nordgletscher",
-     "von_z": 5030,
-     "bis_z": 5400,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 1,
-     "steil_grad": 30,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://andeshandbook.org/montanismo/cerro/48/Toqllaraju"
-    },
-    {
-     "name": "Aufschwung zum Nordwestgrat",
-     "von_z": 5400,
-     "bis_z": 5550,
-     "baustein": "Firnhang",
+     "name": "Aufstieg durch den Eisbruch zur Scharte",
+     "von_z": 5090,
+     "bis_z": 5250,
+     "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
      "steil_grad": 45,
@@ -662,12 +639,12 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://andeshandbook.org/montanismo/cerro/48/Toqllaraju"
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1960/PDF/AAJ_1960_12_1_025.pdf"
     },
     {
-     "name": "Nordwestgrat",
-     "von_z": 5550,
-     "bis_z": 5860,
+     "name": "Gratstufen und Spalten",
+     "von_z": 5250,
+     "bis_z": 5700,
      "baustein": "Firngrat",
      "fels": 0,
      "eis": 3,
@@ -676,14 +653,14 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://andeshandbook.org/montanismo/cerro/48/Toqllaraju"
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1960/PDF/AAJ_1960_12_1_025.pdf"
     },
     {
-     "name": "Querung der Nordwand",
-     "von_z": 5860,
-     "bis_z": 5920,
+     "name": "Quer durch die geriffelte Ostflanke",
+     "von_z": 5700,
+     "bis_z": 5850,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
@@ -694,11 +671,11 @@
      "markant": true,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://andeshandbook.org/montanismo/cerro/48/Toqllaraju"
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1960/PDF/AAJ_1960_12_1_025.pdf"
     },
     {
-     "name": "Ostgrat zum Gipfel",
-     "von_z": 5920,
+     "name": "Grat zum Gipfel",
+     "von_z": 5850,
      "bis_z": 6034,
      "baustein": "Firngrat",
      "fels": 0,
@@ -710,16 +687,17 @@
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://andeshandbook.org/montanismo/cerro/48/Toqllaraju"
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1960/PDF/AAJ_1960_12_1_025.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://andeshandbook.org/montanismo/cerro/48/Toqllaraju",
-    "https://www.summitpost.org/view_object.php?object_id=150281"
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1960/PDF/AAJ_1960_12_1_025.pdf",
+    "https://andeshandbook.org/montanismo/cerro/48/Toqllaraju"
    ],
-   "offen": "30. Juni 1959. Die Quelle nennt die Route an anderer Stelle Nordgrat. Werte, Höhen und Linie geschätzt.",
+   "offen": "30. Juni 1959, zweite Besteigung des Bergs. Linie nach dem eigenen Bericht von Ortenburger (Nordgrat). Eine spätere Quelle nennt Nordwestgrat und eine Querung durch die Nordwand zum Ostgrat. Grad D+ nach dieser Quelle. Werte, Höhen und Linie geschätzt.",
    "gesucht": [
+    "Tocllaraju 1959 Ortenburger Ross north ridge traverse north face east ridge",
     "Tocllaraju northwest ridge normal route first ascent 1939 description"
    ],
    "jahr_genau": "belegt"
