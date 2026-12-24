@@ -13,6 +13,13 @@ from skimage.segmentation import watershed
 from skimage import measure
 from laden import konfig,arbeit,ziele,stueck_daten,P as WURZEL
 PROM=600
+def talrand(z,P):
+    """Rand durch die Täler: zwischen den Punkten (grenze_linie in der Konfig, rundherum) der Weg, der am tiefsten im Gelände liegt. Grate werden nur an ihrer niedrigsten Stelle gekreuzt. Zwei Zellen als eine gerechnet"""
+    from skimage.graph import route_through_array
+    from skimage.draw import polygon
+    k=2;q=z[::k,::k];h=q-ndi.minimum_filter(q,31);c=1+(h/300)**1.5;R=[]
+    for (i,j),(m,n) in zip(P,P[1:]+P[:1]):w,_=route_through_array(c,(i//k,j//k),(m//k,n//k),fully_connected=True,geometric=True);R+=w[:-1]
+    R=np.array(R)*k;st=np.zeros(z.shape,bool);st[polygon(R[:,0],R[:,1],z.shape)]=True;st=ndi.binary_opening(st,iterations=3);return st
 def selbstaendig(z,prom):
     """Gipfel mit mindestens prom Metern Schartenhöhe, auf einem Raster. Zellen von oben nach unten vereinigen."""
     h,w=z.shape;n=h*w;zz=z.ravel();o=np.argsort(-zz,kind='stable');el=np.full(n,-1,np.int64);gip=np.full(n,-1,np.int64);out={}
@@ -104,8 +111,12 @@ def berge(s):
             if j in pos:setz(*s.rc(*pos[j]),3+i)
     if flachland:      # was deutlich außerhalb des Kastens der Liste liegt und ebener Sand ist, gehört nicht dazu, sonst liefe die Tallinie kilometerweit weiter. Ein Fels wird nie mitten durch geschnitten
         q=int(K.get('kasten_rand_m',800)/res);fern=np.ones(z.shape,bool);fern[max(ecke[0]-q,0):ecke[2]+q,max(ecke[1]-q,0):ecke[3]+q]=False;gz,gs=np.gradient(zs,res);M[fern&(M!=1)&(ndi.uniform_filter((np.hypot(gz,gs)<.12).astype('f4'),9)>.9)]=2
+    for L_ in K.get('grenze_linien',[]):      # Schnitt quer durch lange Ausläufer ohne Ziel (von Tal zu Tal): was dahinter liegt, gehört nicht mehr zum Stück
+        for p,q in zip(L_,L_[1:]):
+            (r0,c0),(r1,c1)=s.rc(*p),s.rc(*q);n_=2*max(abs(r1-r0),abs(c1-c0))+1;rr,cc=np.linspace(r0,r1,n_).round().astype(int),np.linspace(c0,c1,n_).round().astype(int);i_=(rr>=0)&(rr<z.shape[0]-1)&(cc>=0)&(cc<z.shape[1]);M[rr[i_],cc[i_]]=2;M[rr[i_]+1,cc[i_]]=2
     fest=s.nachbarn(M);W=watershed(-zs,M);st=W==1
     if fest.any():st=s.rest_dazu(W,st,fest)
+    if K.get('grenze_linie'):st=talrand(zs,[tuple(int(v) for v in s.rc(*p[:2])) for p in K['grenze_linie']])&~fest      # Grenze von Punkt zu Punkt (rundherum) durch die Täler, wo Kämme sonst ohne Ende auslaufen
     st=ndi.binary_fill_holes(st)&~fest
     if GK.get('vorland_z'):      # flaches Vorland gehört nicht dazu, die Grenze liegt am Bergfuß
         zg=ndi.gaussian_filter(z,300/res);gy,gx=np.gradient(zg,res);lb,_=ndi.label((np.hypot(gx,gy)<np.tan(np.radians(GK.get('vorland_grad',8))))&(z<GK['vorland_z']));r_=np.unique(np.r_[lb[0],lb[-1],lb[:,0],lb[:,-1]]);st&=~np.isin(lb,r_[r_>0]);st=(ndi.gaussian_filter(st.astype('f4'),4)>.5)&~fest

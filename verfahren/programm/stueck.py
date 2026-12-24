@@ -292,6 +292,9 @@ def bau_einheit(nr,e,nur_routen=False):
         for a in w['W'].get('ansichten',[{'name':w['name'],'blick_grad':0,'s':[-1e9,1e9]}]):      # Eintrag in der Liste der Waende wie in ausgabe.py, kleine Netze stehen nicht darin
             m=g&(w['sm']>=a['s'][0])&(w['sm']<=a['s'][1])
             if m.any():q['liste'].append(dict(name=a['name'],wand=w['kurz'],mitte=[round(float(w['X'][m].mean())+dx,1),round(float(w['Y'][m].mean())+dy,1),round(float(w['Z'][m].mean()),1)],blick_grad=a['blick_grad'],breite=round(float(a['s'][1]-a['s'][0]) if abs(a['s'][0])<1e8 else w['nu']*w['ds']),hoehe=round(float(w['Z'][m].max()-w['Z'][m].min())),s=a['s']))
+        if w.get('zu'):      # Netz rund um einen Turm: die erste Säule steht am Ende noch einmal, sonst bleibt an der Naht ein Spalt
+            q['nu']=w['nu']+1
+            for k in ('g','lab','X','Y','steil'):q[k]=np.concatenate([q[k],q[k][:,:1]],1)
         q['bild']=M.ansicht_bild(w,baum,aid,ast,ids.astype(np.uint32)) if (q['selbst'] and q['liste']) else None;W.append(q)
     ff=M.felsfarbe;K_=M.K
     E=dict(einheit=e,fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,z_neu=B.KG().unterbau(M) if K_.get('felsen') else None,W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
@@ -432,7 +435,9 @@ def zusammen(nr,nur=None):
     if os.path.exists(A+'bild.npy'):
         b=np.load(A+'bild.npy').astype('f4',copy=False);zb=np.array(np.load(A+'z.npy',mmap_mode='r')[::kb,::kb][:b.shape[0],:b.shape[1]]);gy,gx=np.gradient(zb,res*kb);del zb;nz=1/np.sqrt(1+gx*gx+gy*gy);sch=np.clip(-gx*nz*.25-gy*nz*.45+nz*.86,0,1);del gx,gy,nz;b/=(.45+.55*ndi.gaussian_filter(sch,2/kb))[...,None];del sch;p995=float(np.percentile(b[::7,::7],99.5))
         img=np.empty(b.shape,'u1')
-        for r0 in range(0,b.shape[0],1024):img[r0:r0+1024]=(np.clip(b[r0:r0+1024]/p995*.97,0,1)**.8*255).astype('u1')[...,::-1]
+        if K.get('felsen') and K.get('fels_im_bild'):      # flache Felsköpfe zeigen das Satellitenbild (10 m), dort bekommt es die Farbe des Felsens. Fels ist, was mehr als 4 m über seine Umgebung aufragt
+            zk=np.asarray(np.load(A+'z.npy',mmap_mode='r')[:b.shape[0]*kb,:b.shape[1]*kb]).reshape(b.shape[0],kb,b.shape[1],kb).max((1,3));ho=np.clip((zk-ndi.uniform_filter(ndi.minimum_filter(zk,7),5)-4)/4,0,1)[...,None]*float(K['fels_im_bild']);h_=float(K.get('bild_hell',.97));b=(b*h_/p995*(1-ho)+(np.array(K['felsfarbe'],'f4')*.8)**1.25*ho).astype('f4')*p995/h_
+        for r0 in range(0,b.shape[0],1024):img[r0:r0+1024]=(np.clip(b[r0:r0+1024]/p995*float(K.get('bild_hell',.97)),0,1)**.8*255).astype('u1')[...,::-1]
         del b
     # 1. Zahlen je Einheit
     zahl={}
@@ -535,7 +540,7 @@ def zusammen(nr,nur=None):
     np.save(A+'felder_raster.npy',G)      # für ein Nachbarstück, das später hier anschließt
     # 4. Nebengipfel (P215)
     z=np.load(A+'z.npy',mmap_mode='c' if K.get('felsen') else None);
-    if K.get('wueste'):sandboden(F,G,P,z,res,np.load(A+'bild.npy'),dict(dict(rot=2.45,schutt_ab=8.,steil_bis=32.),**(K.get('sand') or {})),B)
+    if K.get('wueste') is True or K.get('sand'):sandboden(F,G,P,z,res,np.load(A+'bild.npy'),dict(dict(rot=2.45,schutt_ab=8.,steil_bis=32.),**(K.get('sand') or {})),B)
     NG.NAME_M=float(K.get('namen_umkreis_m',NG.NAME_M));osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),lateinisch(p,K),p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and (p.get('name') or p.get('name:en')) and lateinisch(p,K)]+[(*lok(q['lat'],q['lon']),q['name'],q.get('z')) for q in K.get('namen_dazu',[])];hp=[(*lok(q['lat'],q['lon']),q.get('id',q['name']),q['name']) for q in K['gipfel']];hp=[q for q in hp if 0<=q[0]<nx*res and 0<=q[1]<ny*res]
     for o in orte:      # die Hauptgipfel auf den höchsten Punkt im Gelände (20 m um die wahre Stelle aus der Konfig)
         q=next((q for q in hp if q[3]==o['name']),None) if o['art']=='gipfel' else None
@@ -552,7 +557,7 @@ def zusammen(nr,nur=None):
         ng_out.append(dict(name=r['name'],hoehe=round(r['z']),lat=round(float(la_),6),lon=round(float(lo_),6),nebengipfel_von=r['von'],schartenhoehe=r['schartenhoehe'],benannt=r['benannt'],feld=f))
     json.dump(ng_out,open(A+'nebengipfel.json','w'),ensure_ascii=False);print('Nebengipfel',len(NGL),'davon mit Namen',sum(r['benannt'] for r in NGL),flush=True)
     # 5. Gelaende: Kacheln nur dort, wo das Stueck oder sein Streifen liegt
-    KA_=512;del G,EI,PP,PL,PZ,z;ids=np.load(A+'felder_raster.npy',mmap_mode='r').view(np.uint32);z=np.load(A+'z.npy',mmap_mode='r');nst=PK.stufen_zahl(nx,ny);kb=int(K.get('bild_res',res)/res);bis=max(nst-1-int(math.log2(kb)),0) if K.get('felsen') else max(nst-2,0)
+    KA_=512;del G,EI,PP,PL,PZ,z;ids=np.load(A+'felder_raster.npy',mmap_mode='r').view(np.uint32);z=np.load(A+'z.npy',mmap_mode='c');nst=PK.stufen_zahl(nx,ny);kb=int(K.get('bild_res',res)/res);bis=max(nst-1-int(math.log2(kb)),0) if K.get('felsen') else max(nst-2,0)
     felsfarbe=None
     if ff:
         c=np.average(np.array([f[0] for f in ff]),axis=0,weights=[f[1] for f in ff]);felsfarbe=[round(float(v),3) for v in np.clip(np.clip(c,0,1)**.92*1.08,0,1)]

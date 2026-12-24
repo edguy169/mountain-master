@@ -29,7 +29,7 @@ def fuellen(d,loch):
     p=((0,-ny%k),(0,-nx%k));m=lambda a:np.pad(a,p).reshape((ny+p[0][1])//k,k,(nx+p[1][1])//k,k).mean((1,3),dtype='f4');dk,gk=m(d),m(g);del g
     for s in (10,30,90):
         for q,z_ in ((dk,E),(gk,W)):z_+=cv2.resize(ndi.gaussian_filter(q,s/k)/s**2,(q.shape[1]*k,q.shape[0]*k),interpolation=cv2.INTER_LINEAR)[:ny,:nx]
-    E/=W;d[loch]=E[loch];return d
+    E/=W;E*=np.exp(-(ndi.distance_transform_edt(loch).astype('f4')/150)**2);d[loch]=E[loch];return d      # weit weg von jeder Messung (über 1,5 km) klingt die Angleichung aus, sonst bricht sie bei 3,6 km als gerade Stufe ab
 def glatt(K,A,G,z,loch):
     """Lücken, in denen auch Copernicus falsch liegt (luecke_glatt: Breite, Länge, Umkreis): die Fläche wird nur vom Rand her gespannt, so glatt wie möglich"""
     from pyproj import Transformer
@@ -42,16 +42,32 @@ def glatt(K,A,G,z,loch):
         for di,dj in ((1,0),(-1,0),(0,1),(0,-1)):
             k=nr_[ii+di,jj+dj];o=k>=0;R.append(np.flatnonzero(o));C.append(k[o]);V.append(np.full(int(o.sum()),-1.));b[~o]+=S[ii[~o]+di,jj[~o]+dj]
         S[m]=spsolve(coo_matrix((np.concatenate(V),(np.concatenate(R),np.concatenate(C))),shape=(n,n)).tocsr(),b);print('Lücke glatt gespannt',n,'Punkte',flush=True)
+def ersatz(K,A,G,c):
+    """ersatz in der Konfig (Breite, Länge, Umkreis in m, Glättung in m): Stellen, an denen Copernicus selbst nur eine Lücke überspannt (Seti-Schlucht). Dort gilt ASTER GDEM 3 (NASA), am Rand weich übergeblendet"""
+    if not K.get('ersatz'):return c
+    import daten as d,rasterio
+    if not os.path.exists(d.KEY):print('Ersatz durch ASTER braucht den Schlüssel der NASA, es bleibt Copernicus',flush=True);return c
+    from rasterio.merge import merge
+    from rasterio.transform import Affine
+    from rasterio.warp import Resampling
+    from pyproj import Transformer
+    B=G['B'];form=c.shape;b='https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-protected/ASTGTM.003/';fs=[]
+    for la in range(int(B[0]),int(B[2])+1):
+        for lo in range(int(B[1]),int(B[3])+1):n='ASTGTMV003_N%02dE%03d_dem.tif'%(la,lo);fs.append(rasterio.open(d.holen(b+n,n,['-H','@'+d.KEY,'-c',d.O+'/ck_b','-b',d.O+'/ck_b'])))
+    m,t=merge(fs,bounds=(B[1]-.02,B[0]-.02,B[3]+.02,B[2]+.02));s_=d.auf(m[0].astype('f4'),'EPSG:4326',t,Affine(*G['ziel']),K['epsg'],form,None,Resampling.cubic);T=Transformer.from_crs(4326,K['epsg'],always_xy=True);a=G['ziel'];res=K['res'];c=c.copy()
+    for la,lo,r,gl in K['ersatz']:
+        X,Y=T.transform(lo,la);i,j,q=int((a[5]-Y)/res),int((X-a[2])/res),int(r/res);sl=(slice(max(i-q,0),i+q+1),slice(max(j-q,0),j+q+1));ii,jj=np.mgrid[sl];w=np.clip((q-np.hypot(ii-i,jj-j))/max(q*.2,1),0,1).astype('f4');n=ndi.gaussian_filter(s_[sl],gl/res) if gl else s_[sl];c[sl]=c[sl]*(1-w)+n*w;print('Ersatz durch ASTER',la,lo,'Unterschied zu Copernicus höchstens %.0f m'%float(np.abs((n-np.load(A+'z_cop.npy',mmap_mode='r')[sl])*w).max()),flush=True)
+    return c
 def putzen_nasa(K,A,G,z):
     """Die NASA gilt überall, wo sie misst. Weg kommen nur Ausreißer, die nicht zu ihrer eigenen Umgebung passen. Lücken: Copernicus, angehoben um den Unterschied am Rand der Lücke"""
     import daten as d
     c=np.load(A+'z_cop.npy');form=tuple(G['form']);res=K['res'];ka=[k for k in K.get('hma_kacheln',[]) if os.path.exists(os.path.join(d.O,'HMA_DEM8m_MOS_20170716_tile-%d.tif'%k))]
     if not ka:print('Keine Kacheln der NASA da (hma_kacheln in der Konfig und Schlüssel), es bleibt Copernicus',flush=True);return z
-    h=nasa(A,G['B'],form,G['ziel'],K['epsg'],ka)
+    c=ersatz(K,A,G,c);h=nasa(A,G['B'],form,G['ziel'],K['epsg'],ka)
     ok=np.isfinite(h);t_=(slice(None,None,4),)*2;flach=ok[t_]&(np.hypot(*np.gradient(c[t_],res*4))<.36);v=float(np.median((c-h)[t_][flach]));h+=v;print('NASA angehoben um %.1f m (gemessen im flachen Gelände)'%v,'deckt %.1f %%'%(ok.mean()*100),flush=True)
     f=np.where(ok,h,c)
     grob=(np.abs(f-ndi.median_filter(f,9))>K.get('ausreisser_m',70))&ok      # einzelne falsche Stellen im Stereobild
-    grob=(ndi.binary_dilation(grob,iterations=2)|(np.abs(f-ndi.median_filter(f,5))>K.get('ausreisser_klein_m',30)))&ok;h[grob]=np.nan;loch=~np.isfinite(h);loch=cv2.morphologyEx(loch.astype('u1'),cv2.MORPH_CLOSE,np.ones((9,9),'u1'))>0;isl,_=ndi.label(~loch);loch|=(np.bincount(isl.ravel())<400)[isl];del isl;h[loch]=np.nan      # kleine Inseln zwischen Lücken sind nicht verlässlich
+    grob=(ndi.binary_dilation(grob,iterations=2)|(np.abs(f-ndi.median_filter(f,5))>K.get('ausreisser_klein_m',30)))&ok;h[grob]=np.nan;loch=~np.isfinite(h);loch=cv2.morphologyEx(loch.astype('u1'),cv2.MORPH_CLOSE,np.ones((9,9),'u1'))>0;loch|=cv2.morphologyEx((~loch).astype('u1'),cv2.MORPH_OPEN,np.ones((5,5),'u1'))==0;isl,_=ndi.label(~loch);loch|=(np.bincount(isl.ravel())<400)[isl];del isl;h[loch]=np.nan      # kleine Inseln zwischen Lücken sind nicht verlässlich
     dom=np.load(A+'dom.npy') if os.path.exists(A+'dom.npy') else np.ones(form,'u1')
     print('Ausreißer %d Punkte, Lücken im Stück %.2f %%'%(int((grob&(dom==1)).sum()),(loch&(dom==1)).sum()/(dom==1).sum()*100),flush=True)
     del f,grob;d=fuellen(h-c,loch);z=c+d;del c,d,h;glatt(K,A,G,z,loch);np.save(A+'loch.npy',loch);return z
@@ -79,8 +95,9 @@ def nachformen(K,G,z,heben=True):
         P=[(*rc(p[0],p[1]),p[2]) for p in g['punkte']];t=np.tan(np.radians(g.get('flanke',60)));r0=int(min(p[0] for p in P))-40;r1=int(max(p[0] for p in P))+41;c0=int(min(p[1] for p in P))-40;c1=int(max(p[1] for p in P))+41
         if r0<0 or c0<0 or r1>ny or c1>nx:continue      # außerhalb (Probe)
         ii,jj=np.mgrid[r0:r1,c0:c1].astype('f8');neu=np.full(ii.shape,-1e9)
+        ru=g.get('rau',0);n_=ndi.gaussian_filter(np.random.default_rng(int(P[0][2])).normal(size=ii.shape),(2.5,2.5))+2*ndi.gaussian_filter(np.random.default_rng(int(P[-1][2])).normal(size=ii.shape),(6,6));n_=1+ru*np.clip(n_/n_.std(),-2,2)      # rau: Rippen und Rinnen statt glatter Dachflächen, fester Startwert
         for (i0,j0,z0),(i1,j1,z1) in zip(P,P[1:]):
-            l=(i1-i0)**2+(j1-j0)**2+1e-9;u=np.clip(((ii-i0)*(i1-i0)+(jj-j0)*(j1-j0))/l,0,1);d=np.hypot(ii-i0-u*(i1-i0),jj-j0-u*(j1-j0))*res;neu=np.maximum(neu,z0+(z1-z0)*u-d*t-np.maximum(0,d-60)*1.2)      # ab 60 m neben dem Kamm gilt wieder das gemessene Gelände
+            l=(i1-i0)**2+(j1-j0)**2+1e-9;u=np.clip(((ii-i0)*(i1-i0)+(jj-j0)*(j1-j0))/l,0,1);d=np.hypot(ii-i0-u*(i1-i0),jj-j0-u*(j1-j0))*res;neu=np.maximum(neu,z0+(z1-z0)*u-(d*t+np.maximum(0,d-60)*1.2)*n_)      # ab 60 m neben dem Kamm gilt wieder das gemessene Gelände
         S=z[r0:r1,c0:c1];m=neu>S;print('Kamm',g['name'],'angehoben',int(m.sum()),'Punkte, höchstens %.0f m'%float((neu-S)[m].max() if m.any() else 0),flush=True);S[m]=neu[m]
     for g in [q for q in K.get('tuerme',[]) if 'profil' not in q]:      # freistehende Felstürme, die in groben Höhen fehlen: Name, Breite, Länge, Höhe, Neigung der Wände, Länge und Richtung des Gipfelgrats. Der Umriss ist geschätzt und leicht unregelmäßig (Pfeiler), Fuß und Umgebung bleiben gemessen
         i0,j0=rc(g['lat'],g['lon']);r=int(g.get('umkreis_m',450)/res);a0,b0=int(round(i0))-r,int(round(j0))-r

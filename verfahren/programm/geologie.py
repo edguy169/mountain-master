@@ -5,7 +5,7 @@ Ergebnis ~/mm_arbeit/NN/gestein.npz mit gestein (Nummer in der Liste) und fest, 
 import sys,os,json,time,numpy as np,requests
 from concurrent.futures import ThreadPoolExecutor
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
-from laden import konfig,arbeit
+from laden import konfig,arbeit,probe
 from pyproj import Transformer
 from scipy.spatial import cKDTree
 QUELLEN=(1056,49,147)
@@ -33,7 +33,7 @@ def rechnen(nr):
                 r=requests.get('https://macrostrat.org/api/geologic_units/map',params=dict(lat=round(la,5),lng=round(lo,5)),timeout=60).json()['success']['data'];D[k]=[[q.get('source_id'),(q.get('name') or '')[:80],(q.get('lith') or '')[:80]] for q in r if q.get('source_id') in QUELLEN];return
             except Exception:time.sleep(2*(v+1))
     with ThreadPoolExecutor(6) as p:list(p.map(hol,P))
-    alt_=os.path.exists(f) and len(json.load(open(f)))==len(D);None if alt_ else json.dump(D,open(f,'w'),ensure_ascii=False,indent=0);W=[];X=[]
+    alt_=os.path.exists(f) and len(json.load(open(f)))==len(D);z_=A+'geologie.json' if probe() else os.path.join(H,'..','konfig','geologie_%s.json'%K['_schluessel']);None if alt_ else json.dump(D,open(z_,'w'),ensure_ascii=False,indent=0);W=[];X=[]
     for p in P:
         d=D.get('%d_%d'%p)
         if not d:continue

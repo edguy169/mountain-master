@@ -1,6 +1,7 @@
 {
  "landschaften": {
-  "alpen": {"was": "Hochgebirge mit Gletschern und feinen Höhen der Länder", "res": 5, "bild_res": 10, "bild_monate": [7, 8, 9], "halbkugel": "N", "rgi": 11, "kachel_km": 10, "kachel_rand_km": 2.5, "markant": []},
+  "alpen": {"was": "Hochgebirge mit Gletschern und feinen Höhen der Länder", "res": 5, "bild_res": 10, "bild_monate": [7, 8, 9], "halbkugel": "N", "rgi": 11, "kachel_km": 10, "kachel_rand_km": 2.5, "eisbruch_ab_grad": 11, "eisbruch_wert": 3, "markant": []},
+  "grob": {"was": "Hochgebirge irgendwo auf der Welt, für das es nur 30-m-Höhen gibt. Für senkrechte Wände (Türme, Tafelberge) wandform mit nur dazusetzen", "hoehen": "copernicus", "res": 5, "bild_res": 10, "bild_monate": [7, 8, 9], "halbkugel": "N", "kachel_km": 10, "kachel_rand_km": 2.0, "eisbruch_ab_grad": 11, "eisbruch_wert": 3, "markant": []},
   "dolomit": {"was": "gebankte Kalk- und Dolomitwände mit gelben glatten Zonen", "dolomit": true, "hoehen": ["suedtirol_fels", "venetien", "trentino", "italien5"], "res": 5, "bild_res": 10, "bild_monate": [7, 8, 9], "halbkugel": "N", "rgi": 11, "kachel_km": 10, "kachel_rand_km": 2.5, "markant": [], "gestein": {"standard": "Dolomit", "fest": 1, "flaechen": [{"name": "Gelbe Wände", "gestein": "Dolomit, gelb und glatt", "fest": 2}]}},
   "vulkan": {"was": "junger Kegel aus Asche, Schlacke und Lava, in den Tropen ohne gemessene Gletscher", "hoehen": "copernicus", "res": 5, "bild_res": 10, "vulkan": {"asche_bis": 38, "lava_ab": 28, "lava_hoch": 3.0, "eis_heute": true}, "schattenseite": "keine", "spalten_geschaetzt": {"anteil": [0.2, 0.45, 0.27]}, "serac_kante": true, "markant": [], "gestein": {"standard": "Andesit", "fest": 2, "flaechen": [{"name": "Asche und Schutt", "gestein": "Vulkanasche und Schutt", "fest": 3, "boden": ["Geröll", "Moräne"]}]}},
   "wueste": {"was": "Sandsteintürme über Sand und Kies, kein Eis", "wueste": true, "hoehen": "copernicus", "wandform": {"weg_m": 75, "ab": 36, "voll": 46, "min_hoehe": 50, "glatt_m": 30, "pfeiler_m": 7, "pfeiler_breit": 38}, "sand": {"rot": 2.45, "schutt_ab": 8.0, "steil_bis": 32.0}, "res": 5, "bild_res": 10, "rgi": null, "baumgrenze": 9999, "schneegrenze": 9999, "selbstaendig_ab": 200, "selbstaendig_aussen": 50, "kachel_km": 10, "kachel_rand_km": 1.5, "markant": [], "gestein": {"standard": "Sandstein", "fest": 1, "flaechen": []}},
@@ -21,6 +22,7 @@
   "43": {"geologie": "landschaft/g4/geologie_43.json", "dazu": {"gelaendelinie": true}},
   "48": {"konfig": "landschaft/fraenkische/konfig/massiv_48.json", "wege": "landschaft/fraenkische/konfig/wege_48.json"},
   "148": {"konfig": "landschaft/g8/konfig/massiv_148.json", "wege": "landschaft/g8/konfig/wege_148.json"},
+  "152": {"konfig": "landschaft/g8/konfig/massiv_152.json", "wege": "landschaft/g8/konfig/wege_152.json"},
   "128": {"konfig": "landschaft/wadi_rum/konfig/massiv_128.json"}
  }
 }

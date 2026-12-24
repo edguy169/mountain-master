@@ -1,0 +1,47 @@
+"""Legt die Einstellungsdatei (Konfig) einer neuen Karte an, danach reicht karte.py: python3 neu.py STUECK [LANDSCHAFT] [schalter=wert ...]
+STUECK ist die Nummer aus daten/karten.json (zum Beispiel 48.1). Ohne LANDSCHAFT wählt das Programm nach Lage und Höhenquellen, ohne hoehen= die besten freien Höhen der Gegend.
+Was nur geschätzt ist (Baumgrenze, Schneegrenze, Gestein), steht in der Datei unter zu_pruefen und gehört vor dem Bau nachgeschlagen, zum Beispiel gestein=Granit fest=0 schneegrenze=3100.
+Schon fertige Nachbarstücke geben das Koordinatennetz und die Rasterweite vor, damit die Karten genau aneinander passen."""
+import sys,os,json,re,unicodedata,numpy as np
+import laden,quellen,nachbar
+RGI=[(1,(51,-180,71.5,-130)),(2,(35,-141,62,-100)),(6,(63,-25,67,-13)),(7,(76,9,81,36)),(5,(59,-75,84,-10)),(8,(59,4,71,30)),(12,(35,38,44.5,55)),(11,(41,-1,48.5,16)),(14,(34.6,68,39.6,77.6)),(14,(32,71,37.5,77)),(15,(26,77.6,32.5,97)),(13,(27,67,45.5,104)),(10,(45,60,75,180)),(16,(-24,-82,24,41)),(17,(-56,-76,-24,-66)),(18,(-47,166,-39,176)),(19,(-90,-180,-56,180))]
+def rgi(la,lo):return next((n for n,(s,w,o,e) in RGI if s<=la<=o and w<=lo<=e),None)
+def schaetze(la,T):return int(round(np.interp(abs(la),*zip(*T))/50)*50)
+def slug(t):return re.sub('[^a-z0-9]+','_',unicodedata.normalize('NFKD',t.lower().replace('ä','ae').replace('ö','oe').replace('ü','ue').replace('ß','ss')).encode('ascii','ignore').decode()).strip('_')
+def anlegen(st,land=None,zu={}):
+    s=laden.stueck_daten(st);key=str(st).replace('.','_')
+    for k,f in laden._dateien().items():
+        if str(json.load(open(f,encoding='utf8')).get('stueck'))==str(st):raise SystemExit('Das Stück %s hat schon eine Konfig: %s'%(st,f))
+    if s.get('art')=='Klettergarten':raise SystemExit('Klettergärten brauchen die Umrisse ihrer Felsen von Hand (felsen, wand, linien). Vorlage: landschaft/g8/konfig/massiv_148.json, Anleitung Abschnitt Klettergarten')
+    b=json.loads(s['grenzen']) if isinstance(s['grenzen'],str) else s['grenzen'];la,lo=(b[0]+b[2])/2,(b[1]+b[3])/2;zi=laden.ziele({'stueck':st});ML=json.load(open(os.path.join(laden.P,'daten','massivliste.json'),encoding='utf8'));Z={z['id']:z for m in ML for z in (json.loads(m['ziele']) if isinstance(m['ziele'],str) else m['ziele']) if 'id' in z}
+    nr=s['massivliste'];nr=json.loads(nr) if isinstance(nr,str) else nr;hoehen=zu.pop('hoehen',None) or quellen.vorschlag(*b);hoehen=[hoehen] if isinstance(hoehen,str) else hoehen;fein=hoehen[0]!='copernicus'
+    if not land:land='alaska' if hoehen[0]=='alaska' else 'sierra' if hoehen[0]=='usa' else 'alpen' if fein and hoehen[0]!='spanien' else 'grob'
+    L=laden.LS['landschaften'][land];k0=dict(nr=int(nr[0]),name=s['name'],ordner='massiv_%02d_%s'%(int(nr[0]),slug(s['name'])),stueck=str(st),art=s.get('art','Massiv'),welle=int(s.get('welle',1)),recherche=[int(n) for n in nr],landschaft=land,grenzen=None,epsg=(32600 if la>=0 else 32700)+int((lo+180)//6)+1)
+    K=dict(k0,hoehen=hoehen,rgi=rgi(la,lo) if land!='wueste' else None,halbkugel='N' if la>=0 else 'S')
+    if la<-20 or abs(la)<20:K['bild_monate']=[1,2,3] if la<-35 else [5,6,7,8] if la<=0 else [12,1,2]
+    if land in('alpen','sierra','grob','dolomit') and 20<=la:K['bild_monate']=[7,8,9]
+    for n in nachbar.nummern(dict(stueck=st)):      # Netz des fertigen Nachbarn
+        o=nachbar.ordner(n)
+        if o:K['epsg']=o[1]['epsg'];K['res']=o[1]['raster']['res'];break
+    if land!='wueste':K['baumgrenze']=schaetze(la,((0,3700),(15,3900),(30,3800),(38,3000),(46,2100),(60,900),(68,400),(75,0)));K['schneegrenze']=schaetze(la,((0,4900),(15,5400),(30,5300),(38,4000),(46,2900),(60,1600),(70,900),(80,300),(90,0)))
+    try:
+        import wind;K['hauptwind_grad']=int(round(wind.hauptwind(la,lo,float(np.median([Z[i]['hoehe'] for i in zi if i in Z] or [3000])))[0]))
+    except Exception as e:K['hauptwind_grad']=270;print('Wind nicht gefunden, 270 Grad angenommen:',str(e)[:90])
+    K['gestein']=dict(L.get('gestein') or dict(standard='Gneis',fest=1,flaechen=[]))
+    K['gipfel']=[dict(name=Z[i]['name'],lat=Z[i]['lat'],lon=Z[i]['lon'],z=int(round(float(Z[i]['hoehe']))),id=i,suche_m=150) for i in zi if i in Z];fehlt=[i for i in zi if i not in Z];K['waende']=[];K['leichteste_frei']={}
+    if any(q in('copernicus','nasa_hma') for q in hoehen):K['hinweise_hoehen']=['Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm']
+    K['zu_pruefen']=[q for q in ('gestein','baumgrenze','schneegrenze') if q in K and q not in zu]
+    for a,v in zu.items():
+        if a=='gestein' and isinstance(v,str):K['gestein']['standard']=v
+        elif a=='fest':K['gestein']['fest']=v
+        else:K[a]=v
+    f=os.path.join(laden.V,'konfig','massiv_%s.json'%key);json.dump(K,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1);n=sum(len(D['routen']) for D in __import__('recherche').recherche(laden.konfig(key),True))
+    print('Angelegt',os.path.relpath(f),'| Landschaft',land,'| Höhen',hoehen,'| Netz',K['epsg'],'| Ziele',len(K['gipfel']),'ohne Eintrag',fehlt,'| Routen in der Recherche',n,'| bitte prüfen:',', '.join(K['zu_pruefen']));return key
+if __name__=='__main__':
+    if len(sys.argv)<2:raise SystemExit(__doc__)
+    a=sys.argv[2:];land=a.pop(0) if a and '=' not in a[0] else None;zu={}
+    for q in a:
+        n,v=q.split('=',1)
+        try:zu[n]=json.loads(v)
+        except ValueError:zu[n]=v
+    anlegen(sys.argv[1],land,zu)

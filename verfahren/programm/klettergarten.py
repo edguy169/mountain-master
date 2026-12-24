@@ -44,6 +44,8 @@ def fein(x0,y0,x1,y1):
     elif not SCAN:
         for u in kon()['laserscan']:
             f=os.path.expanduser('~/mm_daten/usgs_1m/')+u.split('/')[-1]
+            if u.startswith('punktwolke:'):      # schmaler Fels, den das Höhenmodell des USGS als Gegenstand gelöscht hat (punktwolke.py)
+                import punktwolke;f=punktwolke.kachel(kon(),u[11:])
             if not os.path.exists(f):import requests;os.makedirs(os.path.dirname(f),exist_ok=True);q=requests.get(u,timeout=900);q.raise_for_status();open(f+'.teil','wb').write(q.content);os.replace(f+'.teil',f)
             SCAN[f]=rasterio.open(f)
     for d in SCAN.values():
@@ -192,11 +194,13 @@ def wand(s,W,wi):
     d=np.r_[0,np.cumsum(np.hypot(*np.diff(p,axis=0).T))];nu=int(d[-1]/DS)+(0 if zu else 1);ss=np.arange(nu)*DS*(d[-1]/DS/nu if zu else 1);md='wrap' if zu else 'nearest';B=np.stack([np.interp(ss,d,p[:,k]) for k in (0,1)],1);gl=W.get('glatt',2.)
     B=np.stack([ndi.gaussian_filter1d(B[:,k],gl/2/DS,mode=md) for k in (0,1)],1);t=np.roll(B,-1,0)-np.roll(B,1,0) if zu else np.gradient(B,axis=0);n=np.stack([-t[:,1],t[:,0]],1);n=np.stack([ndi.gaussian_filter1d(n[:,k]/np.linalg.norm(n,axis=1),gl/DS,mode=md) for k in (0,1)],1);n/=np.linalg.norm(n,axis=1)[:,None]      # n zeigt in den Fels (links)
     if W.get('oben'):      # zu jedem Punkt der Fußlinie ein Punkt an der Oberkante: so laufen die Säulen an runden Pfeilern nicht übereinander
-        o_=np.array(W['oben'],float)+np.array(W['nullpunkt'],float);O_=np.stack([np.interp(ss,d,o_[:,k]) for k in (0,1)],1);O_=np.stack([ndi.gaussian_filter1d(O_[:,k],4/DS,mode=md) for k in (0,1)],1);n=O_-B;n/=np.linalg.norm(n,axis=1)[:,None]
+        o_=np.array(W['oben'],float)+np.array(W['nullpunkt'],float);o_=np.concatenate([o_,o_[:1]]) if zu else o_;O_=np.stack([np.interp(ss,d,o_[:,k]) for k in (0,1)],1);O_=np.stack([ndi.gaussian_filter1d(O_[:,k],4/DS,mode=md) for k in (0,1)],1);n=O_-B;weit=np.linalg.norm(n,axis=1);n/=weit[:,None]
     r=max(45,float(W.get('tiefe',16))+10);x0,y0=np.floor(B.min(0))-r;x1,y1=np.ceil(B.max(0))+r;Z=fein(x0,y0,x1,y1);bei=lambda x,y:ndi.map_coordinates(Z,[y1-y-.5,x-x0-.5],order=1,mode='nearest')
     T=float(W.get('tiefe',16));tt=np.arange(-1.,T,.25);P=bei(B[:,0,None]+n[:,0,None]*tt,B[:,1,None]+n[:,1,None]*tt);k=4;gr=np.zeros_like(P);gr[:,k:-k]=(P[:,2*k:]-P[:,:-2*k])/(2*k*.25);u0=np.zeros(nu);u1=np.zeros(nu);ia=np.zeros(nu,int);ib=np.zeros(nu,int);steil=W.get('ab_steigung',1.25)
     for u in range(nu):      # steiler Teil der Säule: Stücke ab rund 50 Grad, Absätze bis 2 m dazwischen gehören dazu, das höchste zählt
-        m=gr[u]>steil;m=ndi.binary_closing(np.pad(m,nab+4),np.ones(nab+1))[nab+4:-nab-4];l,c=ndi.label(m)
+        m=gr[u]>steil;
+        if W.get('oben') and W.get('oben_plus') is not None:m=m&(tt<weit[u]+W['oben_plus'])      # die Säule endet kurz hinter ihrem Punkt an der Oberkante
+        m=ndi.binary_closing(np.pad(m,nab+4),np.ones(nab+1))[nab+4:-nab-4];l,c=ndi.label(m)
         if not c:ia[u]=ib[u]=len(tt)//2;continue
         o=[(q[0].start,q[0].stop-1) for q in ndi.find_objects(l)];a,b=max(o,key=lambda q:P[u,q[1]]-P[u,q[0]]);ia[u],ib[u]=max(a-1,0),min(b+1,len(tt)-1)
     fu=P[np.arange(nu),ia];ob=P[np.arange(nu),ib]
@@ -289,8 +293,9 @@ def unterbau(s):
         E=a[2]+(jj+.5)*a[0];N=a[5]+(ii+.5)*a[4];q=lambda A,o=1:ndi.map_coordinates(A,[zo-N-.5,E-ue-.5],order=o,mode='nearest');tief=q(mi);kl=q(ndi.minimum_filter(Z,3) if res>1 else Z)
         d,k=cKDTree(np.stack([fx,fy],1)).query(np.stack([px.ravel(),py.ravel()],1));d=d.reshape(px.shape);k=k.reshape(px.shape);v=(px-fx[k])*w['nor'][k,0]+(py-fy[k])*w['nor'][k,1]      # v: wie weit hinter der Fußlinie
         netz=np.zeros(s.z.shape,'u1');s.fuellen(netz,w);netz=netz[i0:i1,j0:j1]>0;rand=np.minimum(k,nu-1-k)*w['ds']<(1.6 if zu else 2.)
-        alt=z[i0:i1,j0:j1];neu=alt.copy();unter=(netz|((v>0)&(d<1.5*res)))&~rand;neu[unter]=np.minimum(alt,np.maximum(fz[k]-.4,tief-.2))[unter];vor=(~netz)&(v<=.3)&(d<2*res)&~(rand&(v>0));neu[vor]=np.minimum(alt,np.minimum(kl+.2,fz[k]+.3))[vor]
-        kb=w['kante_xy'];kx=((kb[:,0]-a[2])/a[0]-.5)*res;ky=((kb[:,1]-a[5])/a[4]-.5)*res;kq=cKDTree(np.stack([kx,ky],1)).query(np.stack([px.ravel(),py.ravel()],1))[1].reshape(px.shape);hint=unter&((px-kx[kq])*w['nor'][kq,0]+(py-ky[kq])*w['nor'][kq,1]>.1);neu[hint]=alt[hint]      # hinter der Oberkante bleibt der Fels stehen, sonst schaut man von hinten in eine hohle Schale
+        alt=z[i0:i1,j0:j1];neu=alt.copy();unter=(netz|((v>0)&(d<1.5*res)))&~rand;neu[unter]=np.minimum(alt,np.maximum(fz[k]-.4,tief-w['W'].get('_unterbau_m',.2)))[unter];vor=(~netz)&(v<=.3)&(d<2*res)&~(rand&(v>0));neu[vor]=np.minimum(alt,np.minimum(kl+.2,fz[k]+.3))[vor]
+        kb=w['kante_xy'];kx=((kb[:,0]-a[2])/a[0]-.5)*res;ky=((kb[:,1]-a[5])/a[4]-.5)*res;kq=cKDTree(np.stack([kx,ky],1)).query(np.stack([px.ravel(),py.ravel()],1))[1].reshape(px.shape);hd_=(px-kx[kq])*w['nor'][kq,0]+(py-ky[kq])*w['nor'][kq,1];hint=unter&(hd_>w['W'].get('_kante_m',.1));neu[hint]=alt[hint]      # hinter der Oberkante bleibt der Fels stehen, sonst schaut man von hinten in eine hohle Schale
+        if w['W'].get('_kante_m'):kz_=w['h0']+(g.shape[0]-1-np.argmax(g[::-1],0))*w['dh'];f_=np.where(alt>kz_[kq]-4,np.clip((w['W']['_kante_m']-hd_)/1.5,0,1),1.)[unter];neu[unter]=alt[unter]+(neu[unter]-alt[unter])*f_      # vor der Oberkante taucht das Gelände allmählich unter das Netz, sonst steht oben eine Reihe Zacken
         rd=g&~(np.pad(g,1)[2:,1:-1]&np.pad(g,1)[:-2,1:-1]&np.pad(g,1)[1:-1,2:]&np.pad(g,1)[1:-1,:-2]);v_,u_=np.nonzero(rd);h_=w['h0']+v_*w['dh'];yi,xi=(w['Y'][v_,u_]/res).astype(int)-i0,(w['X'][v_,u_]/res).astype(int)-j0;ok=(yi>=0)&(xi>=0)&(yi<neu.shape[0]-1)&(xi<neu.shape[1]-1)
         for y_,x_,q_ in zip(yi[ok],xi[ok],h_[ok]):      # am Rand des Netzes muss das Gelände bis zur Wand reichen
             t_=neu[y_:y_+2,x_:x_+2]
@@ -512,6 +517,7 @@ def routen(s):
         if b=='Leichter Fels' and (v>5 or ste>75):b='Steile Wand'
         if b=='Steile Wand' and ste<60:b='Platte'
         F['art'][f]=2;F['fels'][f]=v;F['h_fels'][f]=1;F['steil'][f]=ste;F['steil_leicht'][f]=min(ste,90)-min(5,ste);F['steil_schwer'][f]=max(ste,min(ste+8,135)) if F['wand'][f] else max(ste,F['steil_schwer'][f]);F['griffe'][f]=a.get('griffe') or 3;F['h_griffe'][f]=1;F['fest'][f]=BA.FEST.index(a['fest']);F['h_fest'][f]=1;F['baustein'][f]=BA.BAUSTEIN.index(b);F['haken'][f]=(a.get('haken') or 2) if v>=6 else 0;F['h_haken'][f]=1 if a.get('haken') else 3
+        if K.get('griffe_passend') and F['wand'][f]==0 and v<=2 and ste>45:F['griffe'][f]=2      # leichter Weg über steiles Blockwerk: das geht nur mit großen Griffen
         if b in('Riss','Verschneidung'):F['haken'][f]=min(F['haken'][f],2)
         F['lager'][f]=0;F['boden'][f]=0
     F['routen'][:]=0
@@ -580,9 +586,10 @@ def routen(s):
     for r in s.routen_out:      # die Linie liegt auf der gewölbten Wand
         if r.get('wand') and r['felder']:
             w=s.W[int(F['wand'][r['felder'][0]])-1]
-            for p,(q,h) in zip(r['linie'],r['linie_wand']):v=int(round((h-w['h0'])/w['dh']));u=int(np.argmin(np.abs(w['sm'][0]-q)));p[:2]=[round(float(w['X'][v,u]),1),round(float(w['Y'][v,u]),1)] if 0<=v<w['nv'] and w['g'][v,u] else p[:2]
+            for p,(q,h) in zip(r['linie'],r['linie_wand']):v=int(round((h-w['h0'])/w['dh']));u=int(np.argmin(np.abs(w['sm'][0]-q)));p[:2]=[round(float(w['X'][v,u]),1),round(float(w['Y'][v,u]),1)] if 0<=v<w['nv'] and w['g'][v,u] and math.hypot(w['X'][v,u]-p[0],w['Y'][v,u]-p[1])<4 else p[:2]
     for o in D['orte']:
         if o['art']=='gipfel':continue
+        o=dict(o,**K.get('orte_lage',{}).get(o['name'],{}))      # berichtigte Lage aus der Konfig, die Recherche bleibt
         x,y=s.lokal(o['lat'],o['lon']);f=int(s.feld_bei(int(round(y/s.res)),int(round(x/s.res))));s.orte.append(dict(art=o['art'],name=o['name'],x=round(float(x),1),y=round(float(y),1),z=o['z'],feld=f,hoehe_echt=o['z'],hoehe_modell=round(float(F['z'][f])),baujahr=None,lager=None,quelle=o.get('quelle'),herkunft='belegt' if o.get('genau')=='belegt' else 'geschätzt'))
 # ---------- Wege zwischen den Felsen ----------
 def wege(nr):

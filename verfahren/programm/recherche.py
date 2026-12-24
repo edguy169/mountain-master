@@ -147,8 +147,10 @@ def lagen(K,R):
                 if q:
                     if 'z_neu' in q:grenzen(r,{p['z']:q['z_neu']})
                     setze(p,q['lat'],q['lon'],q.get('z_neu'));n+=1
-                q=B.get(r['id']+'|'+p['name']) or B.get(p['name'])      # Name für alle Routen oder Kennung|Name für eine
-                if q:setze(p,*q[:3]);n+=1
+                q=B.get(r['id']+'|'+p['name']) or B.get(D['name']+'|'+p['name']) or B.get(p['name'])      # Name für alle Routen, Berg|Name oder Kennung|Name. Ein vierter Wert ist der richtige Name
+                if q:
+                    setze(p,*q[:3]);n+=1
+                    if len(q)>3:p['name']=q[3]
             if n:r['_berichtigt']=n
             for x in K.get('zwischenpunkte',[]):      # Punkte zwischen zwei Wegpunkten, wo die gerade Linie durch falsches Gelände liefe
                 na=[p['name'] for p in r['wegpunkte']];i=next((i for i in range(len(na)-1) if na[i]==x['von'] and na[i+1]==x['nach']),None)
@@ -167,8 +169,10 @@ def lagen(K,R):
         for o in D.get('orte',[]):
             q=kw.get((o['name'],o['z'])) or kw.get((o['name'],None))
             if q:setze(o,q['lat'],q['lon'],q.get('z_neu'))
-            q=B.get(o['name'])
-            if q:setze(o,*q[:3])
+            q=B.get(D['name']+'|'+o['name']) or B.get(o['name'])
+            if q:
+                setze(o,*q[:3])
+                if len(q)>3:o['name']=q[3]
             q=wg.get('orte',{}).get('%s|%s'%(o['name'],o['z']))
             if q:setze(o,*q[:3])
             if o['name'] in K.get('orte_korrektur',{}):o.update(K['orte_korrektur'][o['name']])
@@ -213,6 +217,10 @@ def recherche(K,roh=False):
             if o['art']=='lager' and K.get('lager_ohne_wert'):      # ein bekanntes Lager ohne Angabe ist ein enger Platz, ein Biwak oder eine Schneehöhle ein Notbiwak
                 if isinstance(o.get('lager'),str):o['_unterkunft']=o['lager']
                 if not isinstance(o.get('lager'),(int,float)):o['lager']=1 if any(q in o['name'] for q in ('Biwak','Schneehöhle','Eishöhle')) else K['lager_ohne_wert']
+    for D in R:
+        for r in D['routen']:
+            n=sum(1 for p in r['wegpunkte'] if p.get('_neu'))
+            if n:dazu(r,'%d Wegpunkte lagen in der Recherche neben ihrem Platz und sind am gemessenen Gelände neu gesetzt.'%n)
     einfuegen(K,R)
     if K.get('orte_dazu'):q=K['orte_dazu'];R.append(dict(ziel='ORTE',name='Orte im Tal',lat=q[0]['lat'],lon=q[0]['lon'],hoehe=0,routen=[],orte=[dict(o) for o in q]))      # Dorf, Zeltplätze und Pässe ohne Berg
     return R

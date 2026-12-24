@@ -102,9 +102,9 @@ class Massiv:
             kb=int(round(s.K.get('bild_res',res)/res));b=s.raster(np.load(s.A+'bild.npy',mmap_mode='r'),kb).astype('f4')
             if kb>1:b=cv2.blur(b,(kb+1,kb+1))
             r,g,bl=b[...,0],b[...,1],b[...,2];hell=(r+g+bl)/3;exg=(2*g-r-bl)/(r+g+bl+1e-6)
-            if K.get('wueste'):s.wuestenboden(bo,r,bl);hell=np.full(z.shape,hell.mean(),'f4')
-            veg=(exg>.03)&(z<K.get('baumgrenze',9999)+400)&(not K.get('wueste'));bo[veg&(hell<np.percentile(hell[veg],60) if veg.any() else False)]=3;bo[veg&(bo==0)]=2;bo[(~veg)&(s.steil>25)&(s.steil<38)&(hell<np.percentile(hell,50))&(not K.get('wueste'))]=1
-            bg_=K.get('baumgrenze',9999);bo[(bo==3)&(z>bg_+100)]=2;bo[(bo==2)&(z>bg_+500)]=0;bo[s.steil>45]=0;bo=cv2.medianBlur(bo,s.mb);s.bild=b
+            if K.get('wueste') is True:s.wuestenboden(bo,r,bl);hell=np.full(z.shape,hell.mean(),'f4')
+            bg_=K.get('baumgrenze',9999);gr_=K.get('gras_bis') or (K.get('vulkan') or {}).get('gras_bis') or bg_+400;veg=(exg>.03)&(z<gr_)&(not K.get('wueste'));bo[veg&(hell<np.percentile(hell[veg],60) if veg.any() else False)]=3;bo[veg&(bo==0)]=2;bo[(~veg)&(s.steil>25)&(s.steil<38)&(hell<np.percentile(hell,50))&(not K.get('wueste'))]=1
+            bo[(bo==3)&(z>bg_+100)]=2;bo[s.steil>45]=0;bo=cv2.medianBlur(bo,s.mb);s.bild=b
         else:s.bild=None;hell=np.zeros(z.shape,'f4')
         if os.path.exists(s.A+'boden.json'):      # Klettergarten: Wald und Wiese aus den Umrissen von OpenStreetMap, das Satellitenbild ist für 200 m zu grob
             bo[bo==2]=3;ug=np.full(z.shape,255,'u1')
@@ -113,6 +113,10 @@ class Massiv:
                     if q_['art']!=art_:continue
                     m_=np.zeros(z.shape,'u1');cv2.fillPoly(m_,[np.array([[x_/res,y_/res] for x_,y_ in (s.lokal(la,lo) for la,lo in l_)]).round().clip(-30000,30000).astype(np.int32).reshape(-1,1,2) for l_ in q_['linien'] if len(l_)>3],1);ug[m_>0]=nr_
             bo[ug<255]=ug[ug<255];bo[s.steil>45]=0;bo=cv2.medianBlur(bo,5)
+        if isinstance(K.get('wueste'),dict):      # Wüste mit Blöcken und Türmen (Joshua Tree): kein Wald und keine Wiese. Was über seine Umgebung aufragt, steil ist oder in OpenStreetMap als Fels steht, ist Fels, der Rest Grus und Schutt
+            k_=int(60/res)|1;hoch=ndi.gaussian_filter(z-ndi.uniform_filter(ndi.minimum_filter(z,k_),k_),1.);bo=np.where((hoch>K['wueste'].get('fels_ab_m',5))|(s.steil>K['wueste'].get('fels_ab_grad',34)),0,1).astype('u1')
+            if os.path.exists(s.A+'boden.json'):bo[(ug==0)&(s.steil>18)]=0
+            bo=cv2.medianBlur(bo,5)
         # Gletscher, Firn und Moraene (Gletscherumrisse aus dem Randolph Glacier Inventory, Firn ueber der Schneegrenze)
         s.eis=s.raster(np.load(s.A+'eis.npy',mmap_mode='r')).astype(bool) if os.path.exists(s.A+'eis.npy') else np.zeros(z.shape,bool);sg=K.get('schneegrenze',9999)
         t_=np.load(s.A+'turm.npz') if os.path.exists(s.A+'turm.npz') else None;s.turm_eis=s.raster(t_['eis']) if t_ is not None else np.zeros(z.shape,bool);s.pilz=s.raster(t_['pilz']) if t_ is not None else np.zeros(z.shape,bool);s.turm=s.raster(t_['fuss']) if t_ is not None else np.zeros(z.shape,bool)      # nachgeformte Türme (tuerme.py)
@@ -357,7 +361,7 @@ class Massiv:
         if m:print('Steile Stücke Wanderweg bleiben Weg',len(m),flush=True)
     def bauen_routen(s):
         if s.K.get('felsen'):KG().routen(s);return
-        s.steile_wege();s.eisbruch();s.routen_felder();s.waende_sperren();s.gipfel_sperren()
+        s.gipfel_orte();s.steile_wege();s.eisbruch();s.routen_felder();s.waende_sperren();s.gipfel_sperren()
     def bauen_form(s):
         K=s.K;res=s.res;s.gelaende();s.W=[w for w in (KG().wand(s,T_,i_) for i_,T_ in enumerate(K['felsen'][s.einheit-1].get('teile') or [K['felsen'][s.einheit-1]])) if w] if K.get('felsen') else [w for w in (s.wand(W,i) for i,W in enumerate(K.get('waende',[]))) if w]      # Klettergarten: ein Fels je Einheit, feines Netz aus dem Laserscan
         # Wandmaske auf dem Gelaendegitter: was ein Wandnetz abdeckt, gehoert dessen Feldern
@@ -1614,6 +1618,10 @@ class Massiv:
                 F['art'][i]=1;F['fels'][i]=0;F['baustein'][i]=0;F['griffe'][i]=0;F['haken'][i]=0;F['steil'][i]=min(F['steil'][i],35);F['steil_leicht'][i]=min(F['steil_leicht'][i],F['steil'][i])
         hk=(F['fels']>=6)&(F['art']==2)&(F['haken']==0);F['haken'][hk]=np.select([F['griffe'][hk]<=2,F['griffe'][hk]==3,F['griffe'][hk]==4],[1,2,3],4)
         F['fels'][(F['art']!=2)]=0;F['eis'][(F['art']!=2)]=0;s.F=F
+        s.gipfel_orte()
+    def gipfel_orte(s):
+        """Gipfel aus der Konfig als Orte. Auch beim Neurechnen der Routen allein, damit ein berichtigter Gipfelpunkt gilt"""
+        K=s.K;res=s.res;s.orte=[o for o in s.orte if o.get('quelle')!='Massivliste']
         for gp in s.K.get('gipfel',[]):
             x,y=s.lokal(gp['lat'],gp['lon']);i,j=int(round(y/res)),int(round(x/res));her='belegt'
             if not(0<=i<s.ny and 0<=j<s.nx) or s.aus[i,j]:continue      # liegt in einer anderen Einheit
