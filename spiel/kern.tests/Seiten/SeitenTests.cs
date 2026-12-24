@@ -33,7 +33,7 @@ public static class SeitenTests
     internal static string NeuerOrdner() => Path.Combine(Path.GetTempPath(), "mm_seiten_" + Guid.NewGuid().ToString("N")[..8]);
 
     /// <summary>Denkt sich für eine Angabe etwas aus, das eine Oberfläche schicken könnte, manchmal auch Unsinn.</summary>
-    private static JsonNode Wert(Angabe a, JsonObject werte, Random r) => a.Name switch
+    internal static JsonNode Wert(Angabe a, JsonObject werte, Random r) => a.Name switch
     {
         "richtung" => r.Next(2) == 0 ? -1 : 1,
         "zeile" => werte["zeilen"] is JsonArray z && z.Count > 0 && r.Next(20) > 0 ? z[r.Next(z.Count)]!["id"]!.GetValue<string>() : new[] { "berg", "route", "gibt_es_nicht" }[r.Next(3)],
@@ -71,7 +71,7 @@ public static class SeitenTests
         Ist.Gleich(gelesen, Dateizugriff.Gelesen, "gelesene Dateien während des Klickens");
         Ist.Gleich(geschrieben, Dateizugriff.Geschrieben, "geschriebene Dateien während des Klickens");
         Ist.Wahr(laengste < Grenzen.KlickSekunden, $"längster Klick {laengste:0.000} s ({laengsteWas}), Grenze {Grenzen.KlickSekunden} s");
-        var alle = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Select(x => x.Name).Where(n => !besucht.Contains(n)).ToList();
+        var alle = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Select(x => x.Name).Where(n => !besucht.Contains(n) && n != Seitennamen.Rueckfrage).ToList();       // die Rückfrage kommt nur mit Spielstand, siehe SpielstandSeitenTests
         Ist.Wahr(alle.Count == 0, "jede Seite ist durch Klicken erreichbar, nicht erreicht: " + string.Join(", ", alle));
         Ist.Wahr(s.Kern.Texte.Fehlende.Count == 0, "jeder Text ist da: " + string.Join(", ", s.Kern.Texte.Fehlende));
     }
@@ -88,6 +88,7 @@ public static class SeitenTests
                 using (var s = new Spieler(ordner, 7))
                 {
                     s.Sende("start", "neue_tour");
+                    s.Sende("ziel", "zeile_aendern", new JsonObject { ["zeile"] = "tod", ["richtung"] = 1 });       // sonst speichert das Spiel von selbst
                     for (int i = 0; i < gebiet; i++) s.Sende("ziel", "zeile_aendern", new JsonObject { ["zeile"] = "gebiet", ["richtung"] = 1 });
                     s.Sende("ziel", "weiter");
                     s.Sende("team", "weiter");

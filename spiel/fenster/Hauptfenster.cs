@@ -20,7 +20,7 @@ public sealed class Hauptfenster : Form
     private readonly string _datenOrdner;
     private readonly WebView2 _web = new() { Dock = DockStyle.Fill, DefaultBackgroundColor = Color.FromArgb(0x1D, 0x23, 0x27) };
     private readonly Stopwatch _seitenUhr = new();
-    private bool _geschlossen;
+    private bool _geschlossen, _anzeigeAusgefallen;
 
     public Hauptfenster(Spielkern kern, Protokoll log, string oberflaeche, string datenOrdner)
     {
@@ -34,6 +34,13 @@ public sealed class Hauptfenster : Form
         StartPosition = FormStartPosition.CenterScreen;
         Controls.Add(_web);
         Shown += async (_, _) => await StarteAsync();
+        FormClosing += (_, e) =>
+        {
+            // Beim Herunterfahren und wenn die Anzeige ausgefallen ist, kann niemand mehr eine Frage beantworten
+            bool sofort = _anzeigeAusgefallen || e.CloseReason is CloseReason.WindowsShutDown or CloseReason.TaskManagerClosing;
+            if (!_geschlossen && !_kern.FensterSchliesst(sofort)) { e.Cancel = true; return; }
+            _geschlossen = true;
+        };
         FormClosed += (_, _) => Beende();
         _kern.BeendenGewuenscht += () => { if (IsHandleCreated && !IsDisposed && !_geschlossen) BeginInvoke(Close); };
         _kern.AnzeigeGeaendert += StelleAnzeigeEin;
@@ -68,7 +75,11 @@ public sealed class Hauptfenster : Form
             await _web.EnsureCoreWebView2Async(env);
             var cw = _web.CoreWebView2;
             _log.Zeile($"WebView2 {cw.Environment.BrowserVersionString}");
-            cw.ProcessFailed += (_, e) => _log.Zeile($"ROT  Die Anzeige (WebView2) ist ausgefallen, {e.ProcessFailedKind}, {e.Reason}");
+            cw.ProcessFailed += (_, e) =>
+            {
+                _anzeigeAusgefallen = e.ProcessFailedKind is CoreWebView2ProcessFailedKind.BrowserProcessExited or CoreWebView2ProcessFailedKind.RenderProcessExited or CoreWebView2ProcessFailedKind.RenderProcessUnresponsive;
+                _log.Zeile($"ROT  Die Anzeige (WebView2) ist ausgefallen, {e.ProcessFailedKind}, {e.Reason}");
+            };
             cw.Settings.IsZoomControlEnabled = false;
             cw.Settings.IsStatusBarEnabled = false;
             cw.Settings.AreDefaultContextMenusEnabled = false;
@@ -135,8 +146,6 @@ public sealed class Hauptfenster : Form
 
     private void Beende()
     {
-        _geschlossen = true;
-        _kern.Beende();   // wurde das Fenster mit dem Kreuz geschlossen, speichert der Kern jetzt eine laufende Tour
         _log.Zeile($"Ende nach {_log.SekundenSeitStart:0.0} s, {_log.Nachrichten} Nachrichten von der Seite, die längste brauchte {_log.LangsterKlick * 1000:0.0} ms");
         _log.Zeile(_log.Rot == 0 ? "FENSTER ALLES IN ORDNUNG" : $"FENSTER ROT, {_log.Rot} Zeiten über der Grenze");
     }

@@ -245,17 +245,17 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Das Menü | `kann_speichern` (wahrheit, nein, wenn das Spiel nicht speichern kann), `kann_laden` (wahrheit, ja, wenn es einen Spielstand gibt), `gespeichert` (wahrheit, ja, direkt nach dem Speichern), `meldung` (text, fertiger Text, wenn Speichern oder Laden nicht ging, sonst leer) |
+| `werte` | Das Menü | `von_selbst` (wahrheit, ja, wenn das Spiel auf dieser Tour von selbst speichert, dann geht beides nicht von Hand (P22)), `kann_speichern` (wahrheit, nein, wenn das Spiel nicht speichern kann), `kann_laden` (wahrheit, ja, wenn es einen Spielstand gibt), `gespeichert` (wahrheit, ja, direkt nach dem Speichern), `meldung` (text, fertiger Text, wenn Speichern oder Laden nicht ging, sonst leer) |
 
 Die Seite schickt als Auswahl
 
 | Art | Was es ist | Angaben |
 |---|---|---|
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
-| `speichern` | Save (Antwort werte) | keine |
+| `speichern` | Save (Antwort werte, oder zeige mit einer Frage) | keine |
 | `laden` | Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung) | keine |
 | `einstellungen` | Settings (Antwort zeige) | keine |
-| `beenden` | Quit, gespeichert wird vorher (keine Antwort) | keine |
+| `beenden` | Quit (keine Antwort, oder zeige mit einer Frage) | keine |
 | `schliessen` | Das Kreuz (Antwort zeige mit der Seite darunter) | keine |
 
 ### Seite `morgen`
@@ -339,6 +339,24 @@ Die Seite schickt als Auswahl
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `aendern` | Edit, dieselben vier Schritte wie bei New climber (Antwort zeige) | keine |
 | `schliessen` | Das Kreuz (Antwort zeige mit der Seite darunter) | keine |
+
+### Seite `rueckfrage`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Das Spiel fragt selbst, beim Beenden, wenn das Speichern nicht geht oder wenn eine andere gespeicherte Tour verloren ginge | `titel` (text, die Frage), `text` (text, was man dazu wissen muss, sonst leer), `antworten` (liste, Texte der Antworten) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `antwort` | Eine Antwort (Antwort zeige, beim Beenden keine) | `nr` (zahl, Nummer der Antwort) |
+| `schliessen` | Das Kreuz, zählt wie Zurück (Antwort zeige) | keine |
 
 ### Seite `start`
 

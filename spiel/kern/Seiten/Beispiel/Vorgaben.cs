@@ -84,6 +84,14 @@ public sealed class Zustand
     public int Monat { get; set; }
     public int Route { get; set; }
     public int Stil { get; set; }
+    /// <summary>Nur wer allein geht, kann das Seil weglassen.</summary>
+    public bool OhneSeil { get; set; }
+    /// <summary>0 vorsichtig, 1 normal, 2 schnell (P71)</summary>
+    public int Tempo { get; set; } = 1;
+    /// <summary>Niemand zieht sich an einem Haken hoch (P126).</summary>
+    public bool Frei { get; set; }
+    /// <summary>Das Spiel speichert von selbst (P22). Ältere Spielstände kennen es nicht, dort bleibt es beim freien Speichern.</summary>
+    public bool EndgueltigerTod { get; set; }
     public List<TeamStand> Teams { get; set; } = new();
     public int GezeigtesTeam { get; set; }
     public int Vorlage { get; set; } = 2;

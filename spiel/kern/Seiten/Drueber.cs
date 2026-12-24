@@ -10,15 +10,21 @@ public sealed class MenueSeite : WerteSeite
     private bool _gespeichert;
 
     public MenueSeite(Spielkern kern) : base(kern, Seitennamen.Menue, "Das Menü",
+        new Angabe("von_selbst", Typ.Wahrheit, "ja, wenn das Spiel auf dieser Tour von selbst speichert, dann geht beides nicht von Hand (P22)"),
         new Angabe("kann_speichern", Typ.Wahrheit, "nein, wenn das Spiel nicht speichern kann"),
         new Angabe("kann_laden", Typ.Wahrheit, "ja, wenn es einen Spielstand gibt"),
         new Angabe("gespeichert", Typ.Wahrheit, "ja, direkt nach dem Speichern"),
         new Angabe("meldung", Typ.Text, "fertiger Text, wenn Speichern oder Laden nicht ging, sonst leer"))
     {
-        Auswahl("speichern", "Save (Antwort werte)", _ => { _gespeichert = kern.Speichere(); return null; });
+        Auswahl("speichern", "Save (Antwort werte, oder zeige mit einer Frage)", _ =>
+        {
+            string? frage = kern.SpeichereVonHand();
+            _gespeichert = frage is null && !kern.SpeichertVonSelbst && kern.SpielstandProblem is null && kern.KannSpeichern;
+            return frage;
+        });
         Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung)", _ => kern.Lade() ? kern.Ablauf.Seite : null);
         Auswahl("einstellungen", "Settings (Antwort zeige)", _ => Seitennamen.Einstellungen);
-        Auswahl("beenden", "Quit, gespeichert wird vorher (keine Antwort)", _ => { kern.Beende(); return Nichts; });
+        Auswahl("beenden", "Quit (keine Antwort, oder zeige mit einer Frage)", _ => kern.Beende() ? Nichts : Seitennamen.Rueckfrage);
         Auswahl("schliessen", "Das Kreuz (Antwort zeige mit der Seite darunter)", _ => kern.Ablauf.Seite);
     }
 
@@ -26,8 +32,9 @@ public sealed class MenueSeite : WerteSeite
     {
         var w = new JsonObject
         {
-            ["kann_speichern"] = Kern.KannSpeichern,
-            ["kann_laden"] = Kern.KannLaden,
+            ["von_selbst"] = Kern.SpeichertVonSelbst,
+            ["kann_speichern"] = Kern.KannSpeichern && !Kern.SpeichertVonSelbst,
+            ["kann_laden"] = Kern.KannLaden && !Kern.SpeichertVonSelbst,
             ["gespeichert"] = _gespeichert,
             ["meldung"] = Kern.SpielstandProblem is TextRef p ? Kern.Texte.Hole(p) : "",
         };
@@ -47,7 +54,12 @@ public sealed class ProfilSeite : WerteSeite
         new Angabe("gruppen", Typ.Liste, "Charakter und Körper, je name und eigenschaften (fertige Texte)"),
         new Angabe("kann_aendern", Typ.Wahrheit, "ja, solange die Tour nicht begonnen hat"))
     {
-        Auswahl("aendern", "Edit, dieselben vier Schritte wie bei New climber (Antwort zeige)", _ => { W.NeuBearbeiten(); return Seitennamen.Heimat; });
+        Auswahl("aendern", "Edit, dieselben vier Schritte wie bei New climber (Antwort zeige)", _ =>
+        {
+            if (W.TourLaeuft) return kern.Ablauf.Seite;     // auf Tour ändert man niemanden mehr, und von dort käme man nicht zurück
+            W.NeuBearbeiten();
+            return Seitennamen.Heimat;
+        });
         Auswahl("schliessen", "Das Kreuz (Antwort zeige mit der Seite darunter)", _ => kern.Ablauf.Seite);
     }
     protected override JsonObject Werte() => W.Profil();

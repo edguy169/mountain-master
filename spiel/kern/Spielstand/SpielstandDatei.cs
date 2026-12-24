@@ -51,7 +51,7 @@ public static class SpielstandDatei
         File.Move(tmp, pfad, overwrite: true);   // erst wenn alles geschrieben ist, ersetzt es den alten Stand
     }
 
-    public static LadeErgebnis Laden(string pfad, IReadOnlyDictionary<int, Func<JsonObject, JsonObject>>? schritte = null, int? aktuelleVersion = null)
+    public static LadeErgebnis Laden(string pfad, IReadOnlyDictionary<int, Func<JsonObject, JsonObject>>? schritte = null, int? aktuelleVersion = null, bool nurLesen = false)
     {
         var uhr = Stopwatch.StartNew();
         schritte ??= Schritte;
@@ -78,6 +78,7 @@ public static class SpielstandDatei
         var getan = new List<int>();
         if (version < ziel)
         {
+            if (nurLesen) throw new SpielstandException("spielstand.zu_neu", ("version", version), ("ziel", ziel));   // zum bloßen Nachsehen wird nichts umgebaut
             sicherung = SicherungAnlegen(pfad, version);
             for (int ab = version; ab < ziel; ab++)
             {

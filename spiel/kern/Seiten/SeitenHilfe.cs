@@ -7,9 +7,9 @@ public static class Seitennamen
 {
     public const string Start = "start", Ziel = "ziel", Team = "team", Heimat = "heimat", Aussehen = "aussehen", Talent = "talent",
         Charakter = "charakter", Packliste = "packliste", Einstellungen = "einstellungen", Menue = "menue", Profil = "profil", Gesicht = "gesicht",
-        Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt";
+        Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage";
 
-    public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil, Morgen, Frage, Blatt };
+    public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil, Morgen, Frage, Blatt, Rueckfrage };
     /// <summary>Seiten, die es nur gibt, solange eine Tour läuft.</summary>
     public static readonly IReadOnlySet<string> AufTour = new HashSet<string> { Expedition, Planung, AmBerg };
 }
@@ -78,6 +78,14 @@ public abstract class WerteSeite : Seite
         _tun[art] = tun;
     }
 
+    /// <summary>Eine Auswahl, mit der auf der Tour etwas entschieden ist oder Zeit vergeht. Danach speichert das Spiel, wenn der Tod endgültig ist (P325), und zwar erst, wenn die Antwort schon unterwegs ist.</summary>
+    protected void Entscheidung(string art, string text, Func<JsonObject, string?> tun, params Angabe[] angaben)
+    {
+        Auswahl(art, text, tun, angaben);
+        _entscheidungen.Add(art);
+    }
+    private readonly HashSet<string> _entscheidungen = new();
+
     /// <summary>Zeichen oben rechts, gibt es auf allen Seiten außer dem Start (P325).</summary>
     protected void MitMenue() => Auswahl("menue", "Das Zeichen oben rechts (Antwort zeige mit dem Menü)", _ => Seitennamen.Menue);
 
@@ -95,8 +103,16 @@ public abstract class WerteSeite : Seite
         }
         else if (weiter.Length > 0)
         {
-            Kern.Ablauf.Gezeigt(weiter);
-            bruecke.Senden(Name, "zeige", new JsonObject { ["seite"] = weiter, ["ueber"] = Seitennamen.Ueber.Contains(weiter) });
+            string? offen = art == "laden" ? Kern.Ablauf.Offen : null;       // eine Frage, die beim Speichern offen war
+            Zeige(weiter);
+            if (offen is not null) Zeige(offen);
+        }
+        if (_entscheidungen.Contains(art)) Kern.NachEntscheidung();
+
+        void Zeige(string seite)
+        {
+            Kern.Ablauf.Gezeigt(seite);
+            bruecke.Senden(Name, "zeige", new JsonObject { ["seite"] = seite, ["ueber"] = Seitennamen.Ueber.Contains(seite) });
         }
     }
 
@@ -116,6 +132,8 @@ public sealed class Ablauf
 
     public void Gezeigt(string seite)
     {
+        if (seite == Seitennamen.Rueckfrage) return;                         // danach geht es genau da weiter, wo man war
+        Offen = seite == Seitennamen.Frage ? seite : null;
         if (Seitennamen.Ueber.Contains(seite)) return;
         if (seite == Seitennamen.Einstellungen && Seite != Seitennamen.Einstellungen) VorDenEinstellungen = Seite;
         Seite = seite;
@@ -125,5 +143,12 @@ public sealed class Ablauf
     public string OhneEinstellungen => Seite == Seitennamen.Einstellungen ? VorDenEinstellungen : Seite;
 
     /// <summary>Ein Spielstand ist geladen, was vorher zu sehen war, gilt nicht mehr.</summary>
-    public void Geladen(string seite) => Seite = VorDenEinstellungen = seite;
+    public void Geladen(string seite, string? offen = null)
+    {
+        Seite = VorDenEinstellungen = seite;
+        Offen = offen;
+    }
+
+    /// <summary>Eine Frage, die auf eine Antwort wartet. Sie kommt mit in den Spielstand.</summary>
+    public string? Offen { get; private set; }
 }

@@ -9,14 +9,24 @@ namespace MountainMaster.Tests;
 public static class SpielstandSeitenTests
 {
     /// <summary>Durchklicken bis zum Losgehen. Gebiet 0 ist die Nose, 2 der Everest.</summary>
-    private static string GeheLos(Spieler s, int gebiet)
+    private static string GeheLos(Spieler s, int gebiet, bool endgueltig = false)
     {
         s.Sende("start", "neue_tour");
+        WaehleTod(s, endgueltig);
         for (int i = 0; i < gebiet; i++) s.Sende("ziel", "zeile_aendern", new JsonObject { ["zeile"] = "gebiet", ["richtung"] = 1 });
         s.Sende("ziel", "weiter");
         s.Sende("team", "weiter");
         return s.Sende("packliste", "los")["seite"]!.GetValue<string>();
     }
+
+    private static JsonObject Pfeil(string zeile, int richtung = 1) => new() { ["zeile"] = zeile, ["richtung"] = richtung };
+    private static string Zeile(Spieler s, string id) => s.Werte("ziel")["zeilen"]!.AsArray().Single(z => z!["id"]!.GetValue<string>() == id)!["wert"]!.GetValue<string>();
+    private static bool Endgueltig(Spieler s) => Zeile(s, "tod").StartsWith("Final", StringComparison.Ordinal);
+    private static void WaehleTod(Spieler s, bool endgueltig) { if (Endgueltig(s) != endgueltig) s.Sende("ziel", "zeile_aendern", Pfeil("tod")); }
+    /// <summary>Der Ordner lässt sich ab jetzt nicht mehr beschreiben, dort liegt eine Datei mit seinem Namen.</summary>
+    private static void Sperre(string ordner) { if (Directory.Exists(ordner)) Directory.Delete(ordner, true); File.WriteAllText(ordner, "x"); }
+    private static JsonObject Nr(int nr) => new() { ["nr"] = nr };
+    private static JsonNode Datei(string ordner) => JsonNode.Parse(File.ReadAllText(Path.Combine(ordner, "spielstand.json")))!;
 
     // ---- A2 -----------------------------------------------------------------------------------------------------------------
 
@@ -32,7 +42,7 @@ public static class SpielstandSeitenTests
                     string seite, vorher;
                     using (var s = new Spieler(ordner, 7))
                     {
-                        seite = GeheLos(s, gebiet);
+                        seite = GeheLos(s, gebiet, beenden);
                         vorher = s.Werte(seite).ToJsonString();
                         s.Sende(seite, "menue");
                         s.Sende("menue", "einstellungen");
@@ -75,6 +85,14 @@ public static class SpielstandSeitenTests
 
     /// <summary>Alles, was den Spielstand ausmacht, dazu die Dinge, die beim Laden ausgetauscht werden.</summary>
     private static string Bild(Spielkern k) => System.Text.Json.JsonSerializer.Serialize(k.Speicherstand());
+
+    /// <summary>Beide Bilder gleich? Sonst steht in der Meldung nur die Stelle, an der sie auseinandergehen.</summary>
+    private static void GleichesBild(string erwartet, string ist, string text)
+    {
+        int i = 0;
+        while (i < erwartet.Length && i < ist.Length && erwartet[i] == ist[i]) i++;
+        if (erwartet != ist) throw new PruefungFehlt($"{text}, ab Stelle {i} erwartet '{erwartet[Math.Max(0, i - 60)..Math.Min(erwartet.Length, i + 60)]}', gefunden '{ist[Math.Max(0, i - 60)..Math.Min(ist.Length, i + 60)]}'");
+    }
 
     [Pruefung]
     public static void Geht_das_Laden_nicht_laeuft_das_alte_Spiel_unveraendert_weiter()
@@ -125,7 +143,7 @@ public static class SpielstandSeitenTests
         }
         Ist.Wahr(k.Lagerbuch.Alle.Count == 1 && k.Gelaende!.Route("ROUTE_EL_CAPITAN_THE_NOSE") is not null, "und die alte Gegend lässt sich noch benutzen");
         k.Uebernehme(gut);
-        Ist.Gleich(Bild(andere.Kern), Bild(k), "ein heiler Stand lässt sich danach laden");
+        GleichesBild(Bild(andere.Kern), Bild(k), "ein heiler Stand lässt sich danach laden");
     }
 
     // ---- B4 -------------------------------------------------------------------------------------------------------------------
@@ -236,5 +254,353 @@ public static class SpielstandSeitenTests
             }
             finally { Ort.Aufraeumen(ordner); }
         }
+    }
+
+    // ---- K5, zwei Modi (P22, P325) ------------------------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Vor_der_Tour_waehlt_man_ob_der_Tod_endgueltig_ist()
+    {
+        using var s = new Spieler();
+        s.Sende("start", "neue_tour");
+        bool a = Endgueltig(s);
+        s.Sende("ziel", "zeile_aendern", Pfeil("tod"));
+        Ist.Wahr(Endgueltig(s) != a, "ein Klick wechselt");
+        s.Sende("ziel", "wuerfeln");
+        Ist.Wahr(Endgueltig(s) != a, "eine gewürfelte Tour ändert es nicht");
+        s.Sende("ziel", "zeile_aendern", Pfeil("tod", -1));
+        Ist.Gleich(a, Endgueltig(s), "und zurück");
+        WaehleTod(s, true);
+        Ist.Wahr(s.Kern.Werte.EndgueltigerTod, "der Kern weiß es auch");
+    }
+
+    [Pruefung]
+    public static void Mit_endgueltigem_Tod_speichert_das_Spiel_nach_jeder_Entscheidung_und_jedem_Tag_von_selbst()
+    {
+        string ordner = NeuerOrdner();
+        try
+        {
+            using var s = new Spieler(ordner, 7);
+            s.Sende("start", "neue_tour");
+            WaehleTod(s, true);
+            s.Sende("ziel", "zeile_aendern", Pfeil("gebiet")); s.Sende("ziel", "zeile_aendern", Pfeil("gebiet"));
+            s.Sende("ziel", "weiter");
+            s.Sende("team", "weiter");
+            Ist.Wahr(!File.Exists(s.Kern.SpielstandPfad!), "vor der Tour wird nichts von selbst gespeichert");
+            s.Sende("packliste", "los");
+            void Gespeichert(string was)
+            {
+                Ist.Wahr(File.Exists(s.Kern.SpielstandPfad!), was + " ist gespeichert");
+                GleichesBild(JsonNode.Parse(Bild(s.Kern))!.ToJsonString(), Datei(ordner).ToJsonString(), was + ", in der Datei steht genau dieser Stand, auch der Würfel");
+            }
+            Gespeichert("das Losgehen");
+            s.Sende("expedition", "jetzt", new JsonObject { ["nr"] = 1, ["knopf"] = 0 }); Gespeichert("eine Entscheidung unter Was jetzt");
+            s.Sende("expedition", "aendern", new JsonObject { ["gruppe"] = 1 });
+            s.Sende("morgen", "person", new JsonObject { ["id"] = "werner" });
+            s.Sende("morgen", "aufgabe", new JsonObject { ["id"] = "ruhen" });
+            s.Sende("morgen", "fertig"); Gespeichert("wer morgen was macht");
+            s.Sende("expedition", "vorspulen", new JsonObject { ["wie"] = "tag" }); Gespeichert("ein Tag");
+            s.Sende("expedition", "vorspulen", new JsonObject { ["wie"] = "ereignis" }); Gespeichert("bis etwas passiert");
+            s.Sende("frage", "antwort", Nr(1)); Gespeichert("eine Antwort");
+            s.Sende("expedition", "menue");
+            var m = s.Werte("menue");
+            Ist.Wahr(m["von_selbst"]!.GetValue<bool>() && !m["kann_laden"]!.GetValue<bool>() && !m["kann_speichern"]!.GetValue<bool>(), "im Menü kann man weder speichern noch laden, das Spiel macht es von selbst");
+            string vorher = Bild(s.Kern);
+            File.WriteAllText(s.Kern.SpielstandPfad!, vorher.Replace("\"Tage\":", "\"Tage\":9"));
+            s.Sende("menue", "laden");
+            Ist.Gleich(vorher, Bild(s.Kern), "auch eine Nachricht am Menü vorbei lädt nichts");
+            int zu = 0;
+            s.Kern.BeendenGewuenscht += () => zu++;
+            s.Sende("menue", "beenden");
+            Ist.Gleich(1, zu, "Beenden geht ohne Frage");
+            Gespeichert("das Ende");
+        }
+        finally { Ort.Aufraeumen(ordner); }
+    }
+
+    [Pruefung]
+    public static void Mit_endgueltigem_Tod_bleibt_auch_das_Ende_der_Tour_und_eine_offene_Frage_bestehen()
+    {
+        string ordner = NeuerOrdner();
+        try
+        {
+            using (var s = new Spieler(ordner, 7))
+            {
+                GeheLos(s, 2, true);
+                s.Sende("expedition", "vorspulen", new JsonObject { ["wie"] = "ereignis" });
+                s.Werte("frage");
+            }
+            using (var s = new Spieler(ordner, 8))
+            {
+                s.Sende("start", "laden");
+                Ist.Folge(new[] { "expedition nein", "frage ja" }, s.Antworten.Select(a => a["daten"]!["seite"]!.GetValue<string>() + (a["daten"]!["ueber"]!.GetValue<bool>() ? " ja" : " nein")).ToList(), "wer mitten in einer Frage aufhört, bekommt sie wieder gestellt");
+                s.Werte("expedition"); s.Werte("frage");
+                s.Sende("frage", "antwort", Nr(0));
+                s.Sende("expedition", "seite", new JsonObject { ["id"] = "planung" });
+                s.Sende("planung", "absagen");
+                Ist.Gleich("bericht", s.Sende("frage", "antwort", Nr(0))["seite"]!.GetValue<string>(), "Tour abgebrochen");
+            }
+            using var n = new Spieler(ordner, 9);
+            Ist.Gleich("bericht", n.Sende("start", "laden")["seite"]!.GetValue<string>(), "nach dem Ende gibt es kein Zurück in die Tour");
+            Ist.Gleich(1, n.Antworten.Count, "und keine Frage mehr");
+        }
+        finally { Ort.Aufraeumen(ordner); }
+    }
+
+    [Pruefung]
+    public static void Im_anderen_Modus_speichert_nur_der_Spieler_und_Beenden_fragt()
+    {
+        string ordner = NeuerOrdner();
+        try
+        {
+            using var s = new Spieler(ordner, 7);
+            int zu = 0;
+            s.Kern.BeendenGewuenscht += () => zu++;
+            GeheLos(s, 2);
+            s.Sende("expedition", "vorspulen", new JsonObject { ["wie"] = "tag" });
+            Ist.Wahr(!File.Exists(s.Kern.SpielstandPfad!), "nichts von selbst");
+            s.Sende("expedition", "menue");
+            var m = s.Werte("menue");
+            Ist.Wahr(!m["von_selbst"]!.GetValue<bool>() && m["kann_speichern"]!.GetValue<bool>(), "speichern geht jederzeit");
+            Ist.Gleich("rueckfrage", s.Sende("menue", "beenden")["seite"]!.GetValue<string>(), "Beenden fragt, ob gespeichert werden soll");
+            var f = s.Werte("rueckfrage");
+            Ist.Gleich(3, f["antworten"]!.AsArray().Count, "speichern, nicht speichern, zurück");
+            Ist.Wahr(zu == 0 && !File.Exists(s.Kern.SpielstandPfad!), "bis dahin passiert nichts");
+            Ist.Gleich("expedition", s.Sende("rueckfrage", "antwort", Nr(2))["seite"]!.GetValue<string>(), "Zurück führt in die Tour");
+            s.Sende("expedition", "menue"); s.Sende("menue", "speichern"); s.Sende("menue", "beenden");
+            Ist.Gleich(1, zu, "gerade gespeichert, dann fragt es nicht noch einmal");
+            string gespeichert = File.ReadAllText(s.Kern.SpielstandPfad!);
+
+            using var ohne = new Spieler(ordner, 8);
+            ohne.Kern.BeendenGewuenscht += () => zu++;
+            ohne.Sende("start", "laden");
+            ohne.Sende("expedition", "vorspulen", new JsonObject { ["wie"] = "tag" });
+            ohne.Sende("expedition", "menue"); ohne.Sende("menue", "beenden"); ohne.Sende("rueckfrage", "antwort", Nr(1));
+            Ist.Gleich(2, zu, "beendet ohne zu speichern");
+            Ist.Gleich(gespeichert, File.ReadAllText(s.Kern.SpielstandPfad!), "der alte Spielstand ist nicht überschrieben");
+
+            using var mit = new Spieler(ordner, 9);
+            mit.Kern.BeendenGewuenscht += () => zu++;
+            mit.Sende("start", "laden");
+            mit.Sende("expedition", "vorspulen", new JsonObject { ["wie"] = "tag" });
+            mit.Sende("expedition", "menue"); mit.Sende("menue", "beenden"); mit.Sende("rueckfrage", "antwort", Nr(0));
+            Ist.Gleich(3, zu, "gespeichert und beendet");
+            Ist.Wahr(gespeichert != File.ReadAllText(s.Kern.SpielstandPfad!), "jetzt steht der neue Stand da");
+        }
+        finally { Ort.Aufraeumen(ordner); }
+    }
+
+    [Pruefung]
+    public static void Eine_andere_gespeicherte_Tour_geht_nie_ohne_Frage_verloren()
+    {
+        string ordner = NeuerOrdner();
+        try
+        {
+            using (var s = new Spieler(ordner, 7)) GeheLos(s, 2, true);
+            string erste = Datei(ordner).ToJsonString();
+            using (var s = new Spieler(ordner, 8))
+            {
+                Ist.Gleich("rueckfrage", GeheLos(s, 0, true), "eine neue Tour mit endgültigem Tod würde die alte ersetzen, das Spiel fragt");
+                Ist.Gleich("packliste", s.Sende("rueckfrage", "antwort", Nr(1))["seite"]!.GetValue<string>(), "Zurück zur Packliste");
+                Ist.Gleich(erste, Datei(ordner).ToJsonString(), "die alte Tour ist noch da");
+                s.Sende("packliste", "menue");
+                Ist.Gleich("rueckfrage", s.Sende("menue", "speichern")["seite"]!.GetValue<string>(), "auch Speichern fragt");
+                s.Sende("rueckfrage", "schliessen");
+                Ist.Gleich(erste, Datei(ordner).ToJsonString(), "das Kreuz heißt nein");
+                s.Sende("packliste", "los");
+                Ist.Gleich("berg", s.Sende("rueckfrage", "antwort", Nr(0))["seite"]!.GetValue<string>(), "bestätigt, los geht es");
+                Ist.Wahr(erste != Datei(ordner).ToJsonString(), "und die neue Tour ist gleich gespeichert");
+                s.Sende("berg", "wahl", Nr(0));
+                Ist.Wahr(s.Antworten.All(a => a["daten"]!["seite"]!.GetValue<string>() != "rueckfrage"), "danach fragt es nicht mehr");
+            }
+            using var frei = new Spieler(ordner, 9);
+            Ist.Gleich("expedition", GeheLos(frei, 2), "im freien Modus speichert das Losgehen nichts, also auch keine Frage");
+        }
+        finally { Ort.Aufraeumen(ordner); }
+    }
+
+    /// <summary>Wild klicken mit Speichern, Laden, Beenden und Neustart. Mit endgültigem Tod steht nach jedem Klick, der etwas entscheidet, der neueste Stand in der Datei.</summary>
+    [Pruefung]
+    public static void Zufaellige_Klicks_mit_Spielstand_verlieren_nie_etwas()
+    {
+        string ordner = NeuerOrdner();
+        try
+        {
+            var r = new Random(11);
+            int neustarts = 0, geladen = 0, vonSelbst = 0, fragen = 0;
+            var s = new Spieler(ordner, 7);
+            bool zu = false;
+            void Hoere() { zu = false; s.Kern.BeendenGewuenscht += () => zu = true; }
+            Hoere();
+            string seite = "start"; var werte = s.Werte(seite);
+            double laengste = 0; string laengsteWas = "";
+            for (int i = 0; i < 6000; i++)
+            {
+                var arten = s.Kern.Bruecke.Seiten.Single(x => x.Name == seite).Auswahlen.ToList();
+                var art = arten[r.Next(arten.Count)];
+                if (art.Art is "team_dazu" or "aus_vorlage" or "gewuerfelt" or "zurueck" or "neu" && r.Next(6) > 0 || seite == "start" && art.Art is "beenden" && r.Next(10) > 0) continue;
+                if (seite == "ziel" && r.Next(3) == 0) WaehleTod(s, r.Next(2) == 0);
+                bool liefVorher = s.Kern.SpeichertVonSelbst;
+                string vorher = liefVorher ? Bild(s.Kern) : "", datei = liefVorher ? File.ReadAllText(s.Kern.SpielstandPfad!) : "";
+                var daten = new JsonObject();
+                foreach (var a in art.Angaben) daten[a.Name] = SeitenTests.Wert(a, werte, r);
+                var uhr = System.Diagnostics.Stopwatch.StartNew();
+                var antwort = s.Sende(seite, art.Art, daten);
+                if (uhr.Elapsed.TotalSeconds > laengste && i > 200) (laengste, laengsteWas) = (uhr.Elapsed.TotalSeconds, seite + "/" + art.Art);
+                if (liefVorher && art.Art == "laden") GleichesBild(vorher, Bild(s.Kern), "mit endgültigem Tod lädt nichts");
+                if (art.Art == "laden" && !liefVorher) geladen++;
+                if (s.Kern.SpeichertVonSelbst && art.Art is "wahl" or "vorspulen" or "fertig" or "los")
+                {
+                    vonSelbst++;
+                    GleichesBild(JsonNode.Parse(Bild(s.Kern))!.ToJsonString(), Datei(ordner).ToJsonString(), $"nach {seite}/{art.Art} steht der neueste Stand in der Datei");
+                }
+                if (zu)
+                {
+                    neustarts++;
+                    string ende = Bild(s.Kern); bool lief = s.Kern.SpeichertVonSelbst; string wo = s.Kern.Ablauf.OhneEinstellungen;
+                    s.Dispose(); s = new Spieler(ordner, i); Hoere();
+                    seite = "start"; werte = s.Werte(seite);
+                    if (!lief) continue;
+                    s.Sende("start", "laden");
+                    GleichesBild(ende, Bild(s.Kern), "nach dem Neustart geht es genau da weiter");
+                    seite = s.Antworten[^1]["daten"]!["seite"]!.GetValue<string>(); werte = s.Werte(seite);
+                    Ist.Wahr(seite == "frage" || seite == wo, $"auf derselben Seite, {seite} statt {wo}");
+                    continue;
+                }
+                if (s.Antworten.Count > 0 && s.Antworten[^1]["art"]!.GetValue<string>() == "zeige") { seite = antwort["seite"]!.GetValue<string>(); werte = s.Werte(seite); if (seite == "rueckfrage") fragen++; }
+                else if (antwort.Count > 0) werte = antwort;
+            }
+            Console.WriteLine($"       {neustarts} Neustarts, {geladen} mal geladen, {vonSelbst} mal von selbst gespeichert, {fragen} Fragen, längster Klick {laengste * 1000:0} ms ({laengsteWas})");
+            Ist.Wahr(neustarts > 5 && geladen > 5 && vonSelbst > 20 && fragen > 5, "alles kam wirklich vor");
+            Ist.Wahr(laengste < Grenzen.KlickSekunden, $"längster Klick {laengste:0.000} s ({laengsteWas})");
+            s.Dispose();
+        }
+        finally { Ort.Aufraeumen(ordner); }
+    }
+
+    [Pruefung]
+    public static void Das_Speichern_nach_einer_Entscheidung_haelt_niemanden_auf()
+    {
+        string ordner = NeuerOrdner();
+        try
+        {
+            using var s = new Spieler(ordner, 7);
+            var k = s.Kern;
+            k.Betrete(Ort.Eiger);
+            k.BaueWelt(1966, 5);
+            Teams.Mitkletterer(k.Anlage, k.Kartei, k.Wuerfel, 1000);
+            _ = k.Unterwegs;
+            foreach (int f in Enumerable.Range(0, k.Gelaende!.N).Where(f => k.Gelaende.Lager[f] >= 2).Take(50)) k.Lagerbuch.Baue(f, 1, new DateOnly(1966, 2, 1), 2);
+            GeheLos(s, 0, true);
+            long gelesen = Dateizugriff.Gelesen, geschrieben = Dateizugriff.Geschrieben;
+            var zeiten = new List<double>();
+            for (int i = 0; i < 20; i++)
+            {
+                var uhr = System.Diagnostics.Stopwatch.StartNew();
+                Ist.Wahr(k.NachEntscheidung(), "gespeichert");
+                zeiten.Add(uhr.Elapsed.TotalSeconds);
+            }
+            zeiten.Sort();
+            Console.WriteLine($"       1.000 Kletterer und 50 Lager, {new FileInfo(k.SpielstandPfad!).Length / 1024} KB, Mitte {zeiten[10] * 1000:0} ms, längste {zeiten[^1] * 1000:0} ms");
+            Ist.Wahr(zeiten[10] < Grenzen.KlickSekunden, "in der Mitte unter 0,2 s");
+            Ist.Gleich(gelesen, Dateizugriff.Gelesen, "nichts gelesen");
+            Ist.Gleich(geschrieben + 20, Dateizugriff.Geschrieben, "je Entscheidung genau eine Datei geschrieben");
+        }
+        finally { Ort.Aufraeumen(ordner); }
+    }
+
+    // ---- B5 ------------------------------------------------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Geht_das_Speichern_nicht_schliesst_das_Spiel_nicht_einfach()
+    {
+        string ordner = NeuerOrdner();
+        try
+        {
+            using var s = new Spieler(ordner, 7);
+            int zu = 0;
+            s.Kern.BeendenGewuenscht += () => zu++;
+            GeheLos(s, 0, true);
+            Sperre(ordner);
+            Ist.Gleich("rueckfrage", (s.Sende("berg", "wahl", Nr(1))["seite"] ?? "")!.GetValue<string>(), "nach einer Entscheidung sagt das Spiel, dass es nicht speichern konnte");
+            var f = s.Werte("rueckfrage");
+            Ist.Wahr(f["text"]!.GetValue<string>().StartsWith("The game could not be saved (", StringComparison.Ordinal) || f["titel"]!.GetValue<string>().StartsWith("The game could not be saved", StringComparison.Ordinal), "mit dem Grund: " + f.ToJsonString());
+            Ist.Gleich("berg", s.Sende("rueckfrage", "antwort", Nr(1))["seite"]!.GetValue<string>(), "weiterspielen geht");
+            s.Sende("berg", "wahl", Nr(3));
+            Ist.Wahr(s.Antworten.All(a => a["daten"]!["seite"]!.GetValue<string>() != "rueckfrage"), "und es fragt nicht nach jedem Klick wieder");
+            s.Sende("berg", "menue");
+            Ist.Gleich("rueckfrage", (s.Sende("menue", "beenden")["seite"] ?? "")!.GetValue<string>(), "Beenden sagt es und fragt");
+            Ist.Gleich(0, zu, "das Fenster bleibt offen");
+            Ist.Gleich("rueckfrage", s.Sende("rueckfrage", "antwort", Nr(0))["seite"]!.GetValue<string>(), "noch einmal versuchen geht wieder nicht");
+            File.Delete(ordner);
+            s.Sende("rueckfrage", "antwort", Nr(0));
+            Ist.Wahr(zu == 1 && File.Exists(s.Kern.SpielstandPfad!), "jetzt geht es, gespeichert und zu");
+
+            using var t = new Spieler(ordner, 8);
+            t.Kern.BeendenGewuenscht += () => zu++;
+            t.Sende("start", "laden");
+            Sperre(ordner);
+            t.Sende("berg", "menue"); t.Sende("menue", "beenden"); t.Sende("rueckfrage", "antwort", Nr(1));
+            Ist.Gleich(2, zu, "ohne Speichern beenden geht auch, aber nur wenn man es sagt");
+        }
+        finally { if (File.Exists(ordner)) File.Delete(ordner); Ort.Aufraeumen(ordner); }
+    }
+
+    [Pruefung]
+    public static void Das_Kreuz_am_Fenster_fragt_genauso_und_sperrt_nie_jemanden_ein()
+    {
+        string ordner = NeuerOrdner();
+        try
+        {
+            using var s = new Spieler(ordner, 7);
+            GeheLos(s, 2);
+            s.Antworten.Clear();
+            Ist.Wahr(!s.Kern.FensterSchliesst(), "das Fenster bleibt offen");
+            Ist.Gleich("rueckfrage", s.Antworten.Single()["daten"]!["seite"]!.GetValue<string>(), "und zeigt die Frage");
+            Ist.Wahr(s.Kern.FensterSchliesst(), "hat die Oberfläche die Frage nie gezeigt, ist sie wohl abgestürzt, dann geht es zu");
+            using var t = new Spieler(ordner, 7);
+            GeheLos(t, 2);
+            t.Kern.FensterSchliesst(); t.Werte("rueckfrage");
+            Ist.Wahr(!t.Kern.FensterSchliesst(), "ist die Frage zu sehen, muss man sie beantworten");
+            Ist.Wahr(t.Kern.FensterSchliesst(sofort: true), "wird Windows heruntergefahren, geht es ohne Frage zu");
+            Ist.Wahr(!File.Exists(t.Kern.SpielstandPfad!), "ohne den Spielstand zu überschreiben");
+            using var e = new Spieler(ordner, 7);
+            GeheLos(e, 2, true);
+            File.Delete(e.Kern.SpielstandPfad!);
+            Ist.Wahr(e.Kern.FensterSchliesst(sofort: true) && File.Exists(e.Kern.SpielstandPfad!), "mit endgültigem Tod wird auch dann gespeichert");
+        }
+        finally { Ort.Aufraeumen(ordner); }
+    }
+
+    // ---- K14, Seil, Tempo und Frei (P126) --------------------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Seil_Tempo_und_Frei_waehlt_man_vor_der_Tour()
+    {
+        using var s = new Spieler();
+        s.Sende("start", "neue_tour");
+        bool Klickbar(string id) => s.Werte("ziel")["zeilen"]!.AsArray().Single(z => z!["id"]!.GetValue<string>() == id)!["frei"]!.GetValue<bool>();
+        void Klick(string id) => s.Sende("ziel", "zeile_aendern", Pfeil(id));
+        Ist.Gleich("Normal No With a rope", $"{Zeile(s, "tempo")} {Zeile(s, "frei")} {Zeile(s, "seil")}", "am Anfang normales Tempo, mit Haken, mit Seil");
+        Klick("tempo"); Ist.Gleich("Fast", Zeile(s, "tempo"), "schnell");
+        Klick("tempo"); Ist.Gleich("Careful", Zeile(s, "tempo"), "vorsichtig");
+        Klick("frei"); Ist.Gleich("Yes", Zeile(s, "frei"), "frei geht in jedem Stil");
+        Klick("frei");
+        Ist.Wahr(!Klickbar("seil"), "mit Partnern gibt es kein Ohne Seil");
+        Klick("seil"); Ist.Gleich("With a rope", Zeile(s, "seil"), "auch nicht am Knopf vorbei");
+        while (Zeile(s, "stil") != "Alone") Klick("stil");
+        Ist.Wahr(Klickbar("seil"), "allein darf man wählen");
+        Klick("seil"); Ist.Gleich("Without a rope Yes", $"{Zeile(s, "seil")} {Zeile(s, "frei")}", "allein ohne Seil ist immer frei");
+        Klick("frei"); Ist.Gleich("With a rope No", $"{Zeile(s, "seil")} {Zeile(s, "frei")}", "nimmt man frei heraus, wird daraus normales Allein");
+        Klick("seil"); Klick("stil"); Ist.Gleich("With a rope", Zeile(s, "seil"), "mit einem anderen Stil ist das Seil wieder dabei");
+        for (int i = 0; i < 300; i++)
+        {
+            s.Sende("ziel", i % 3 == 0 ? "wuerfeln" : "zeile_aendern", i % 3 == 0 ? null : Pfeil(new[] { "seil", "stil", "gebiet", "frei" }[i % 4]));
+            Ist.Wahr(Zeile(s, "seil") == "With a rope" || Zeile(s, "stil") == "Alone" && Zeile(s, "frei") == "Yes", $"nach Schritt {i} passen Stil, Seil und Frei zusammen");
+        }
+        var stand = s.Werte("ziel").ToJsonString();
+        using var n = new Spieler();
+        n.Kern.Uebernehme(AusDatei(s.Kern));
+        Ist.Gleich(stand, n.Werte("ziel").ToJsonString(), "alles steht im Spielstand");
     }
 }

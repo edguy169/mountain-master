@@ -14,7 +14,7 @@ public sealed class StartSeite : WerteSeite
         Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { kern.Werte.NeueTour(); return Seitennamen.Ziel; });
         Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung)", _ => kern.Lade() ? kern.Ablauf.Seite : null);
         Auswahl("einstellungen", "Settings (Antwort zeige)", _ => Seitennamen.Einstellungen);
-        Auswahl("beenden", "Quit, das Fenster schließt sich (keine Antwort)", _ => { kern.Beende(); return Nichts; });
+        Auswahl("beenden", "Quit, das Fenster schließt sich (keine Antwort)", _ => kern.Beende() ? Nichts : Seitennamen.Rueckfrage);
     }
 
     protected override JsonObject Werte()
@@ -156,7 +156,7 @@ public sealed class PacklisteSeite : WerteSeite
             new Angabe("von", Typ.Zahl, "Nummer der Spalte"), new Angabe("teil", Typ.Zahl, "Nummer des Teils darin"), new Angabe("nach", Typ.Zahl, "Nummer der neuen Spalte"));
         Auswahl("neu_packen", "Pack again, die Figur packt noch einmal selbst (Antwort werte)", _ => { W.NeuPacken(); return null; });
         Auswahl("zurueck", "Back (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : Seitennamen.Team);
-        Auswahl("los", "Start climb (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : W.TourStarten());
+        Entscheidung("los", "Start climb (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : kern.GeheLos());
     }
     protected override JsonObject Werte() => W.Packliste();
 }

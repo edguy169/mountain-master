@@ -178,6 +178,8 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .kreuz { width: 44px; height: 44px; flex: none; border-radius: 4px; border: 1px solid var(--rand); background: none; display: grid; place-items: center; padding: 0; }
 .menue .gross { width: 100%; }
 .menue p { color: var(--rot); font-size: 15px; }
+.rueckfrage { width: 480px; }
+.rueckfrage p { color: var(--hell); font-size: 17px; line-height: 1.4; margin-bottom: 6px; }
 .profil { width: 1060px; background: #252C31; padding: 26px 28px; gap: 16px; }
 .profil h2 { font-size: 34px; font-weight: 700; line-height: 1.1; }
 .profil .inhalt { display: flex; gap: 28px; }

@@ -207,11 +207,21 @@
   B.seiten.menue = function (d) {
     return h('section', '.kasten.menue', { role: 'dialog' }, [
       h('div', '.oben', null, [h('h2', '', null, t('seite.menue_titel')), kreuz('menue')]),
+      d.von_selbst ? h('button', '.gross', { aus: true, merk: 'speichern' }, t('seite.menue_von_selbst')) : [
       h('button', '.gross.haupt', { bei: s('menue', 'speichern'), aus: !d.kann_speichern, merk: 'speichern' }, d.gespeichert ? [B.zeichen('ok', 22, 2.2), t('seite.menue_gespeichert')] : t('seite.menue_speichern')),
-      h('button', '.gross', { bei: s('menue', 'laden'), aus: !d.kann_laden }, d.kann_laden ? t('seite.menue_laden') : t('seite.menue_kein_spielstand')),
+      h('button', '.gross', { bei: s('menue', 'laden'), aus: !d.kann_laden }, d.kann_laden ? t('seite.menue_laden') : t('seite.menue_kein_spielstand'))],
       B.gross(t('seite.menue_einstellungen'), s('menue', 'einstellungen')),
       B.gross(t('seite.menue_beenden'), s('menue', 'beenden')),
       d.meldung ? h('p', '', null, d.meldung) : null
+    ]);
+  };
+
+  /** Das Spiel fragt selbst, zum Beispiel vor dem Beenden. */
+  B.seiten.rueckfrage = function (d) {
+    return h('section', '.kasten.menue.rueckfrage', { role: 'dialog' }, [
+      h('div', '.oben', null, [h('h2', '', null, d.titel), kreuz('rueckfrage')]),
+      d.text ? h('p', '', null, d.text) : null,
+      d.antworten.map(function (a, i) { return h('button', i ? '.gross' : '.gross.haupt', { bei: s('rueckfrage', 'antwort', { nr: i }), merk: 'antwort' + i }, a); })
     ]);
   };
 

@@ -19,6 +19,8 @@ public interface ISeitenwerte
     void NeueTour();
     /// <summary>Ja vom Losgehen bis zum Bericht. Dann speichert das Spiel beim Beenden.</summary>
     bool TourLaeuft { get; }
+    /// <summary>Vor der Tour gewählt (P22). Ja heißt, das Spiel speichert von selbst, und freies Laden gibt es nicht. Nein heißt, man speichert und lädt, wann man will.</summary>
+    bool EndgueltigerTod { get; }
 
     // Wo und wann
     JsonObject Ziel();

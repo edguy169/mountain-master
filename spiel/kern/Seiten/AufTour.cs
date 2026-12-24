@@ -33,8 +33,8 @@ public sealed class ExpeditionSeite : TourSeite
         new Angabe("vorraete", Typ.Liste, "je name, wert und art"),
         new Angabe("plan", Typ.Liste, "die nächsten Termine, je name und wert"))
     {
-        Auswahl("jetzt", "Ein Knopf unter Was jetzt (Antwort zeige)", d => W.JetztErledigen(Zahl(d, "nr"), Zahl(d, "knopf")), new Angabe("nr", Typ.Zahl, "nr des Dings"), new Angabe("knopf", Typ.Zahl, "Nummer des Knopfs"));
-        Auswahl("vorspulen", "Zeit vergehen lassen (Antwort zeige)", d => W.Vorspulen(Text(d, "wie")), new Angabe("wie", Typ.Text, "tag, woche oder ereignis"));
+        Entscheidung("jetzt", "Ein Knopf unter Was jetzt (Antwort zeige)", d => W.JetztErledigen(Zahl(d, "nr"), Zahl(d, "knopf")), new Angabe("nr", Typ.Zahl, "nr des Dings"), new Angabe("knopf", Typ.Zahl, "Nummer des Knopfs"));
+        Entscheidung("vorspulen", "Zeit vergehen lassen (Antwort zeige)", d => W.Vorspulen(Text(d, "wie")), new Angabe("wie", Typ.Text, "tag, woche oder ereignis"));
         Auswahl("aendern", "Change bei einer Seilschaft (Antwort zeige)", d => W.MorgenOeffnen(Zahl(d, "gruppe")) ? Seitennamen.Morgen : Seitennamen.Expedition, new Angabe("gruppe", Typ.Zahl, "nr der Seilschaft"));
         Auswahl("vorraete", "Alle Vorräte (Antwort zeige)", _ => { W.BlattWaehlen("vorraete"); return Seitennamen.Blatt; });
         Auswahl("plan", "Change beim Plan (Antwort zeige)", _ => Seitennamen.Planung);
@@ -55,7 +55,7 @@ public sealed class MorgenSeite : WerteSeite
         Auswahl("person", "Geht mit oder nicht (Antwort werte)", d => { W.MorgenPerson(Text(d, "id")); return null; }, id);
         Auswahl("aufgabe", "Eine Aufgabe (Antwort werte)", d => { W.MorgenAufgabe(Text(d, "id")); return null; }, id);
         Auswahl("ruhig", "Der Haken für alle ruhigen Tage (Antwort werte)", _ => { W.MorgenRuhig(); return null; });
-        Auswahl("fertig", "OK (Antwort zeige)", _ => { W.MorgenFertig(); return Seitennamen.Expedition; });
+        Entscheidung("fertig", "OK (Antwort zeige)", _ => { W.MorgenFertig(); return Seitennamen.Expedition; });
         Auswahl("schliessen", "Cancel (Antwort zeige)", _ => Seitennamen.Expedition);
     }
     protected override JsonObject Werte() => W.Morgen();
@@ -85,8 +85,8 @@ public sealed class FrageSeite : WerteSeite
         new Angabe("gedanke", Typ.Text, "was die eigene Figur dazu weiß, sonst leer"),
         new Angabe("antworten", Typ.Liste, "Texte der Antworten"))
     {
-        Auswahl("antwort", "Eine Antwort (Antwort zeige)", d => W.Antworte(Zahl(d, "nr")), new Angabe("nr", Typ.Zahl, "Nummer der Antwort"));
-        Auswahl("schliessen", "Nicht geantwortet, zählt wie nichts sagen (Antwort zeige)", _ => W.Antworte(-1));
+        Entscheidung("antwort", "Eine Antwort (Antwort zeige)", d => W.Antworte(Zahl(d, "nr")), new Angabe("nr", Typ.Zahl, "Nummer der Antwort"));
+        Entscheidung("schliessen", "Nicht geantwortet, zählt wie nichts sagen (Antwort zeige)", _ => W.Antworte(-1));
     }
     protected override JsonObject Werte() => W.Frage();
 }
@@ -111,8 +111,8 @@ public sealed class BergSeite : TourSeite
         new Angabe("heute", Typ.Liste, "die letzten drei Dinge, je uhr und text"))
     {
         var nr = new Angabe("nr", Typ.Zahl, "Nummer");
-        Auswahl("wahl", "Eine Möglichkeit (Antwort zeige)", d => W.Waehle(Zahl(d, "nr")), nr);
-        Auswahl("spielweise", "Play it all, Only danger oder Skip to the end (Antwort zeige)", d => W.SpielweiseWaehlen(Zahl(d, "nr")), nr);
+        Entscheidung("wahl", "Eine Möglichkeit (Antwort zeige)", d => W.Waehle(Zahl(d, "nr")), nr);
+        Entscheidung("spielweise", "Play it all, Only danger oder Skip to the end (Antwort zeige)", d => W.SpielweiseWaehlen(Zahl(d, "nr")), nr);
         Auswahl("rucksaecke", "Backpacks (Antwort zeige mit der Packliste)", _ => Seitennamen.Packliste);
         Auswahl("ganze_tour", "Whole trip (Antwort zeige)", _ => { W.BlattWaehlen("tagebuch"); return Seitennamen.Blatt; });
     }

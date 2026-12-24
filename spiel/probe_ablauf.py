@@ -50,7 +50,7 @@ async def durchklicken(neu,ok,ordner):
     for _ in range(12):await s.klick(merk='route1');r.add((await werte())[5])
     ok('The Nose' in r and 'Zodiac' not in r and 'North America Wall' not in r,f'1963 gibt es nur Routen bis 1963: {sorted(r)}')
     await s.klick(merk='jahr-1');ok((await werte())[3]=='2020','vor 1963 geht es bei 2020 weiter')
-    for z in('gebiet','berg','start','monat','stil'):
+    for z in('gebiet','berg','start','monat','stil','tempo','frei','tod'):
         a=await werte();await s.klick(merk=z+'1');ok(await werte()!=a,'Zeile '+z+' ändert sich')
     bilder=set();await s.pruefe('andere Gegend')
     for _ in range(3):
@@ -148,6 +148,38 @@ async def halten(neu,ok,ordner):
     ok(da and 'Ludwig' in await g.evaluate('document.body.innerText'),'langsamer Klick auf Weiter direkt nach dem Schreiben zählt')
     ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
 
+async def spielstand(neu,ok,ordner):
+    """Die zwei Modi (P22) und alle Fragen, die das Spiel selbst stellt, in beiden Sprachen und Größen."""
+    F='.fuss .haupt';datei=ordner+'/spielstand.json'
+    for deutsch in(False,True):
+        for w,h in((1920,1080),(1280,720)):
+            s=await neu(w,h);await sprache(s,deutsch);wie=f'{"de" if deutsch else "en"} {w}'
+            async def seite(n,wo='rueckfrage'):
+                await s.pruefe(f'{wie} {n}');await s.foto(f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
+            async def los(frei,nach):
+                await s.klick(css='.start .gross.haupt',nach='ziel')
+                if frei:await s.klick(merk='tod1')
+                await s.pruefe(f'{wie} ziel, {"frei speichern" if frei else "endgültig"}');await s.klick(css=F,nach='team');await s.klick(css=F,nach='packliste');await s.klick(css=F,nach=nach)
+            if os.path.exists(datei):os.remove(datei)
+            # Endgültiger Tod, das Spiel speichert von selbst
+            await los(False,'berg');await s.g.wait_for_timeout(300);ok(os.path.exists(datei),f'{wie}, nach dem Losgehen steht der Spielstand da');vorher=open(datei).read()
+            await s.klick(merk='menue',nach='menue');await seite('menue_von_selbst');ok(await s.g.locator('.menue .gross:not(:disabled)').count()==2,'nur Einstellungen und Beenden gehen');await s.klick(css='.kreuz',nach='berg')
+            # Der Ordner ist gesperrt, das Spiel sagt es
+            weg=ordner+'_weg';os.rename(ordner,weg);open(ordner,'w').write('x')
+            await s.klick(merk='wahl1',nach='rueckfrage');await seite('rueckfrage_nicht_gespeichert');os.remove(ordner);os.rename(weg,ordner);await s.klick(merk='antwort0',nach='berg');ok(open(datei).read()!=vorher,'noch einmal versuchen speichert')
+            # Neu geladene Oberfläche fängt am Start an, dort wartet noch die gespeicherte Tour
+            await s.klick(merk='wahl0',nach='bericht');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start')
+            open(datei,'w').write(vorher);await s.klick(css='.start button >> nth=1',nach='berg');ok(True,'laden')
+            # Freies Speichern, Beenden fragt
+            await s.klick(merk='wahl0',nach='berg');await s.klick(merk='wahl0',nach='bericht');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start')
+            await los(True,'berg');await s.klick(merk='menue',nach='menue');await s.klick(css='.menue .gross >> nth=3',nach='rueckfrage');await seite('rueckfrage_beenden')
+            await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.keyboard.press('Escape');await s.steht('berg');await s.klick(merk='menue',nach='menue');await s.klick(merk='speichern');await s.g.wait_for_timeout(300);await s.klick(css='.kreuz',nach='berg')
+            # Eine andere Tour ginge verloren
+            await s.klick(merk='wahl0',nach='berg');await s.klick(merk='wahl0',nach='bericht');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start')
+            await los(False,'rueckfrage');await seite('rueckfrage_andere_tour');await s.klick(merk='antwort1',nach='packliste');await s.klick(css=F,nach='rueckfrage');await s.klick(merk='antwort0',nach='berg')
+            ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]))
+            await s.klick(merk='wahl0',nach='berg');await s.klick(merk='wahl0',nach='bericht');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start');await s.g.close()
+
 async def tempo_tour(neu,ok,ordner):
     s=await neu(1600,900);F='.fuss .haupt';M=lambda m:f'[data-merk="{m}"]'
     for runde in range(3):
@@ -195,4 +227,4 @@ async def fotos_tour(neu,ok,ordner):
             await auf_tour(s,ok,wie,lambda n:f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
             ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]));await s.g.close()
 
-ABLAUF=[('durchklicken',durchklicken),('halten',halten),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour),('fotos_tour',fotos_tour)]
+ABLAUF=[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour),('fotos_tour',fotos_tour)]

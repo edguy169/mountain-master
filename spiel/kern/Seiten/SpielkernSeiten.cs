@@ -25,7 +25,20 @@ public sealed partial class Spielkern
         Werte.Bereite();
         Koepfe = Kopfspeicher.Lade(_einstellungenOrdner);
         KannLaden = SpielstandPfad is not null && File.Exists(SpielstandPfad);
+        _gespeicherteTour = KannLaden ? TourInDerDatei() : null;
     }
+
+    /// <summary>Welche laufende Tour in der Datei steht, einmal beim Start gelesen. Ist die Datei kaputt, gilt keine, das Laden meldet es dann.</summary>
+    private string? TourInDerDatei()
+    {
+        try
+        {
+            var stand = SpielstandDatei.Laden(SpielstandPfad!, nurLesen: true).Spielstand.Stand;
+            return stand["werte"]?["tour"]?["Laeuft"]?.GetValue<bool>() == true ? stand[TourImStand]?.GetValue<string>() ?? "alt" : null;
+        }
+        catch (Exception e) when (e is not OutOfMemoryException) { return null; }
+    }
+    private const string TourImStand = "tourkennung";
 
     // ---- Speichern, Laden, Beenden (Menü, P325) ---------------------------------------------------------------------------
 
@@ -36,7 +49,7 @@ public sealed partial class Spielkern
     /// <summary>Warum Speichern oder Laden zuletzt nicht ging, sonst nichts.</summary>
     public TextRef? SpielstandProblem { get; private set; }
 
-    /// <summary>Das Spiel soll sich schließen, gespeichert ist schon.</summary>
+    /// <summary>Das Spiel soll sich schließen, gespeichert ist schon oder der Spieler wollte es nicht.</summary>
     public event Action? BeendenGewuenscht;
     /// <summary>In den Einstellungen wurde zwischen Vollbild und Fenster gewechselt.</summary>
     public event Action? AnzeigeGeaendert;
@@ -45,6 +58,8 @@ public sealed partial class Spielkern
     private void SpeichereSeiten(JsonObject stand)
     {
         stand["seite"] = Ablauf.OhneEinstellungen;
+        if (Ablauf.Offen is not null) stand["ueber"] = Ablauf.Offen;
+        if (Werte.TourLaeuft) stand[TourImStand] = _tour;
         stand["werte"] = Werte.Stand();
     }
 
@@ -52,7 +67,9 @@ public sealed partial class Spielkern
     {
         if (stand["werte"] is JsonNode w) Werte.Uebernehme(w.AsObject());
         else Werte.NeueTour();      // ältere Spielstände haben noch keine, dann ist auch keine Tour begonnen
-        Ablauf.Geladen(SeiteNachDemLaden(stand["seite"]?.GetValue<string>() ?? ""));
+        _tour = Werte.TourLaeuft ? stand[TourImStand]?.GetValue<string>() ?? "alt" : "";
+        // Eine offene Frage steht nach dem Laden wieder da, sonst käme man um die Antwort herum
+        Ablauf.Geladen(SeiteNachDemLaden(stand["seite"]?.GetValue<string>() ?? ""), Werte.TourLaeuft && stand["ueber"]?.GetValue<string>() == Seitennamen.Frage ? Seitennamen.Frage : null);
     }
 
     /// <summary>Läuft eine Tour, geht es immer in der Tour weiter (P325). Ältere Spielstände nennen manchmal eine Seite, von der kein Weg dorthin führt.</summary>
@@ -63,7 +80,8 @@ public sealed partial class Spielkern
         return vorDerTour && gespeichert != Seitennamen.Einstellungen ? gespeichert : Seitennamen.Start;
     }
 
-    public bool Speichere()
+    /// <summary>Speichert den ganzen Stand. Köpfe kommen nur mit, wenn man selbst speichert oder aufhört, sie lassen sich immer neu zeichnen.</summary>
+    public bool Speichere(bool mitKoepfen = true)
     {
         SpielstandProblem = null;
         if (SpielstandPfad is null) return false;
@@ -73,26 +91,159 @@ public sealed partial class Spielkern
             SpielstandProblem = TextRef.Von("spielstand.nicht_geschrieben", ("grund", e.Message));
             return false;
         }
-        Koepfe.Speichere();
+        if (mitKoepfen) Koepfe.Speichere();
         KannLaden = true;
+        _gespeicherteTour = Werte.TourLaeuft ? _tour : null;
+        _ungespeichert = _gemeldet = false;
         return true;
     }
 
     public bool Lade()
     {
         SpielstandProblem = null;
-        if (SpielstandPfad is null) return false;
-        try { Uebernehme(SpielstandDatei.Laden(SpielstandPfad).Spielstand); return true; }
+        if (SpielstandPfad is null || SpeichertVonSelbst) return false;     // mit endgültigem Tod gibt es kein freies Laden (P22)
+        try { Uebernehme(SpielstandDatei.Laden(SpielstandPfad).Spielstand); }
         catch (SpielstandException e) { SpielstandProblem = e.Text; return false; }
+        _tourLief = Werte.TourLaeuft;
+        _ungespeichert = _gemeldet = false;
+        return true;
     }
 
-    /// <summary>Beenden aus dem Menü oder mit dem Kreuz am Fenster. Läuft eine Tour, wird vorher gespeichert (P325).</summary>
-    public void Beende()
+    // ---- Zwei Modi (P22, P325) -------------------------------------------------------------------------------------------------
+
+    /// <summary>Ja, solange eine Tour mit endgültigem Tod läuft. Dann speichert das Spiel selbst, und von Hand geht weder Speichern noch Laden.</summary>
+    public bool SpeichertVonSelbst => Werte.EndgueltigerTod && Werte.TourLaeuft;
+
+    private string _tour = "";                  // Kennung der laufenden Tour, damit man sie von einer anderen gespeicherten unterscheiden kann
+    private string? _gespeicherteTour;          // Kennung der Tour in der Datei, nichts, wenn dort keine läuft
+    private bool _tourLief, _ungespeichert, _gemeldet;
+
+    /// <summary>In der Datei steht eine andere Tour, die noch läuft. Sie darf nicht ohne Frage verloren gehen, denn es gibt nur einen Spielstand.</summary>
+    public bool AndereTourGespeichert => _gespeicherteTour is not null && !(Werte.TourLaeuft && _gespeicherteTour == _tour);
+
+    /// <summary>
+    /// Nach jeder Entscheidung und nach jedem Tag aufrufen, auch nach der, mit der die Tour endet. Mit endgültigem Tod wird dann gespeichert, sonst nur gemerkt,
+    /// dass es etwas zu speichern gibt. Die Seiten rufen das selbst auf (<see cref="WerteSeite.Entscheidung"/>). Was am Berg ohne Klick entschieden wird (S4a, S5.1), ruft es hier.
+    /// </summary>
+    /// <returns>Nein, wenn das Speichern nicht ging. Der Spieler hat dann schon eine Meldung bekommen, aber nur einmal, bis es wieder geht.</returns>
+    public bool NachEntscheidung()
     {
-        if (_beendet) return;
-        _beendet = true;
-        if (Werte.TourLaeuft) Speichere();
-        BeendenGewuenscht?.Invoke();
+        bool laeuft = Werte.TourLaeuft, geendet = _tourLief && !laeuft;
+        _tourLief = laeuft;
+        if (_beendet || !laeuft && !geendet) return true;
+        _ungespeichert = true;
+        if (!Werte.EndgueltigerTod || !KannSpeichern) return true;
+        if (Speichere(mitKoepfen: false)) return true;
+        if (!_gemeldet) ZeigeRueckfrage(new Rueckfrage(Rueckfragenart.NichtGespeichert));
+        _gemeldet = true;
+        return false;
+    }
+
+    /// <summary>Die Tour beginnt. Gibt die erste Seite, oder die Frage, ob die andere gespeicherte Tour weg darf.</summary>
+    internal string GeheLos(bool gefragt = false)
+    {
+        if (!gefragt && Werte.EndgueltigerTod && AndereTourGespeichert) return Frage(new Rueckfrage(Rueckfragenart.LosgehenErsetzt));
+        _tour = Guid.NewGuid().ToString("N");
+        _tourLief = true;
+        return Werte.TourStarten();
+    }
+
+    /// <summary>Speichern im Menü. Gibt die Frage, wenn dabei eine andere Tour verloren ginge, sonst nichts.</summary>
+    internal string? SpeichereVonHand(bool gefragt = false)
+    {
+        if (SpeichertVonSelbst) return null;
+        if (!gefragt && AndereTourGespeichert) return Frage(new Rueckfrage(Rueckfragenart.SpeichernErsetzt));
+        Speichere();
+        return null;
+    }
+
+    // ---- Beenden ---------------------------------------------------------------------------------------------------------------
+
+    /// <summary>
+    /// Beenden aus dem Menü. Mit endgültigem Tod wird vorher gespeichert, sonst fragt das Spiel, wenn es etwas Ungespeichertes gibt. Geht das Speichern nicht, sagt es das und fragt.
+    /// </summary>
+    /// <param name="sofort">Ohne Frage, wenn Windows herunterfährt. Dann wird nur mit endgültigem Tod gespeichert.</param>
+    /// <returns>Ja, wenn das Spiel jetzt zugeht. Bei nein steht die Frage in <see cref="Rueckfrage"/>.</returns>
+    public bool Beende(bool sofort = false)
+    {
+        if (_beendet) return true;
+        if (Werte.TourLaeuft && KannSpeichern && !sofort)
+        {
+            if (Werte.EndgueltigerTod && !Speichere()) { Frage(new Rueckfrage(Rueckfragenart.BeendenOhneSpeichern)); return false; }
+            if (!Werte.EndgueltigerTod && _ungespeichert) { Frage(new Rueckfrage(Rueckfragenart.Beenden)); return false; }
+        }
+        else if (SpeichertVonSelbst) Speichere();
+        Schliesse();
+        return true;
     }
     private bool _beendet;
+
+    private void Schliesse()
+    {
+        _beendet = true;
+        Koepfe.Speichere();
+        BeendenGewuenscht?.Invoke();
+    }
+
+    /// <summary>
+    /// Das Kreuz am Fenster. Bei nein bleibt es offen, und die Oberfläche zeigt eine Frage. Kommt das Kreuz noch einmal, ohne dass die Oberfläche die Frage gezeigt hat,
+    /// ist sie wohl abgestürzt, dann geht das Fenster zu.
+    /// </summary>
+    public bool FensterSchliesst(bool sofort = false)
+    {
+        bool niemandZeigtSie = Rueckfrage is { Gesehen: false };
+        if (Beende(sofort || niemandZeigtSie)) return true;
+        ZeigeRueckfrage(Rueckfrage!);
+        return false;
+    }
+
+    // ---- Fragen des Spiels selbst ------------------------------------------------------------------------------------------------
+
+    /// <summary>Die offene Frage, sonst nichts.</summary>
+    public Rueckfrage? Rueckfrage { get; private set; }
+
+    private string Frage(Rueckfrage f) { Rueckfrage = f; return Seitennamen.Rueckfrage; }
+
+    private void ZeigeRueckfrage(Rueckfrage f)
+    {
+        Frage(f);
+        Bruecke.Senden(Ablauf.Seite, "zeige", new JsonObject { ["seite"] = Seitennamen.Rueckfrage, ["ueber"] = true });
+    }
+
+    /// <summary>Nach der Antwort. Ist man damit losgegangen, war das eine Entscheidung wie jede andere.</summary>
+    internal void NachRueckfrage()
+    {
+        if (!_geradeLosgegangen) return;
+        _geradeLosgegangen = false;
+        NachEntscheidung();
+    }
+    private bool _geradeLosgegangen;
+
+    /// <summary>Antwort des Spielers. Gibt die Seite, die danach zu sehen ist, oder nichts, wenn sich das Spiel schließt.</summary>
+    internal string BeantworteRueckfrage(Rueckfragenantwort antwort)
+    {
+        var f = Rueckfrage;
+        Rueckfrage = null;
+        string zurueck = Ablauf.Offen ?? Ablauf.Seite;
+        if (f is null || !f.Antworten.Contains(antwort)) return zurueck;
+        switch (antwort)
+        {
+            case Rueckfragenantwort.SpeichernUndBeenden:
+                if (!Speichere()) return Frage(new Rueckfrage(Rueckfragenart.BeendenOhneSpeichern));
+                Schliesse();
+                return "";
+            case Rueckfragenantwort.OhneSpeichernBeenden:
+                Schliesse();
+                return "";
+            case Rueckfragenantwort.NochEinmal:
+                return Speichere() ? zurueck : Frage(new Rueckfrage(Rueckfragenart.NichtGespeichert));
+            case Rueckfragenantwort.Ersetzen when f.Art == Rueckfragenart.LosgehenErsetzt:
+                _geradeLosgegangen = true;
+                return GeheLos(gefragt: true);
+            case Rueckfragenantwort.Ersetzen:
+                SpeichereVonHand(gefragt: true);
+                return Seitennamen.Menue;
+            default: return zurueck;
+        }
+    }
 }

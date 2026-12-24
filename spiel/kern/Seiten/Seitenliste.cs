@@ -7,6 +7,6 @@ public static class Seitenliste
     {
         new StartSeite(k), new ZielSeite(k), new TeamSeite(k), new HeimatSeite(k), new AussehenSeite(k), new TalentSeite(k), new CharakterSeite(k),
         new PacklisteSeite(k), new MenueSeite(k), new ProfilSeite(k), new EinstellungenSeite(k), new GesichtSeite(k),
-        new ExpeditionSeite(k), new MorgenSeite(k), new PlanungSeite(k), new FrageSeite(k), new BergSeite(k), new BlattSeite(k), new BerichtSeite(k),
+        new ExpeditionSeite(k), new MorgenSeite(k), new PlanungSeite(k), new FrageSeite(k), new BergSeite(k), new BlattSeite(k), new BerichtSeite(k), new RueckfrageSeite(k),
     };
 }

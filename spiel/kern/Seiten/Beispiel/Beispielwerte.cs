@@ -77,10 +77,12 @@ public sealed partial class Beispielwerte : ISeitenwerte
         if (_t.Szene.Length > 0) AmBerg();
     }
 
+    public bool EndgueltigerTod => _z.EndgueltigerTod;
+
     public void NeueTour()
     {
         var s = _v.Start;
-        _z = new Zustand { Gebiet = s.Gebiet, Berg = s.Berg, Ausgangspunkt = s.Ausgangspunkt, Jahr = s.Jahr, Monat = s.Monat, Route = s.Route, Stil = s.Stil, Teams = { new TeamStand { Leute = Kopie(s.Team) } } };
+        _z = new Zustand { Gebiet = s.Gebiet, Berg = s.Berg, Ausgangspunkt = s.Ausgangspunkt, Jahr = s.Jahr, Monat = s.Monat, Route = s.Route, Stil = s.Stil, EndgueltigerTod = true, Teams = { new TeamStand { Leute = Kopie(s.Team) } } };
         _t = new Tourstand();
         NeuPacken();
     }
@@ -110,6 +112,10 @@ public sealed partial class Beispielwerte : ISeitenwerte
                 Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat)),
                 Zeile("route", "seite.ziel_route", N(r.Name), Routen(_z.Berg).Count),
                 Zeile("stil", "seite.ziel_stil", N(g.Stil[_z.Stil]), g.Stil.Count),
+                Zeile("seil", "seite.ziel_seil", T(_z.OhneSeil ? "seite.bsp_ohne_seil" : "seite.bsp_mit_seil"), Allein ? 2 : 1),
+                Zeile("tempo", "seite.ziel_tempo", T(Tempi[_z.Tempo]), Tempi.Length),
+                Zeile("frei", "seite.ziel_frei", T(_z.Frei ? "seite.bsp_ja" : "seite.bsp_nein")),
+                Zeile("tod", "seite.ziel_tod", T(_z.EndgueltigerTod ? "seite.bsp_tod_endgueltig" : "seite.bsp_tod_frei")),
             }),
             ["titel"] = T("seite.bsp_berg_route", ("berg", N(b.Name)), ("route", N(r.Name))),
             ["zeit"] = Fmt.MonatJahr(_z.Monat, _z.Jahr),
@@ -132,14 +138,29 @@ public sealed partial class Beispielwerte : ISeitenwerte
                 break;
             case "monat": _z.Monat = 1 + Kreis(_z.Monat - 1, richtung, 12); break;
             case "route": _z.Route = Kreis(_z.Route, richtung, Routen(_z.Berg).Count); break;
-            case "stil": _z.Stil = Kreis(_z.Stil, richtung, Gebiet.Stil.Count); break;
+            case "stil": _z.Stil = Kreis(_z.Stil, richtung, Gebiet.Stil.Count); PasseSeilAn(); break;
+            case "seil": if (Allein) { _z.OhneSeil = !_z.OhneSeil; PasseSeilAn(); } break;
+            case "tempo": _z.Tempo = Kreis(_z.Tempo, richtung, Tempi.Length); break;
+            case "frei": _z.Frei = !_z.Frei; if (!_z.Frei) _z.OhneSeil = false; break;      // ohne Seil heißt immer frei, nimmt man das heraus, wird normales Allein daraus (P126)
+            case "tod": _z.EndgueltigerTod = !_z.EndgueltigerTod; break;
         }
+    }
+
+    private static readonly string[] Tempi = { "seite.bsp_tempo_vorsichtig", "seite.bsp_tempo_normal", "seite.bsp_tempo_schnell" };
+    private bool Allein => Gebiet.Stil[_z.Stil] == "seite.bsp_stil_allein";
+
+    /// <summary>Nur allein geht man ohne Seil, und ohne Seil ist es immer frei (P126).</summary>
+    private void PasseSeilAn()
+    {
+        if (!Allein) _z.OhneSeil = false;
+        if (_z.OhneSeil) _z.Frei = true;
     }
 
     private void SetzeGebiet(int g)
     {
         _z.Gebiet = g;
         _z.Berg = _z.Ausgangspunkt = _z.Route = _z.Stil = 0;
+        PasseSeilAn();
         foreach (var t in _z.Teams) t.Berg = t.Route = 0;
     }
 
@@ -152,6 +173,7 @@ public sealed partial class Beispielwerte : ISeitenwerte
         _z.Route = Wurf(Routen(_z.Berg).Count);
         _z.Ausgangspunkt = Wurf(Gebiet.Start.Count);
         _z.Stil = Wurf(Gebiet.Stil.Count);
+        PasseSeilAn();
         PasseFrisurenAn();
     }
 
