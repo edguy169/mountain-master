@@ -489,10 +489,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Gipfel Piz Scerscen",
+     "name": "Piz Scerscen, höchster Punkt",
      "lat": 46.37825,
      "lon": 9.90058,
      "z": 3971,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Scerscen und Bernina",
+     "lat": 46.3798,
+     "lon": 9.9049,
+     "z": 3882,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spalla von Westen",
+     "lat": 46.3807,
+     "lon": 9.9083,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piz Bernina, Ende der Überschreitung",
+     "lat": 46.38239,
+     "lon": 9.90811,
+     "z": 4048,
      "genau": "geschätzt"
     }
    ],
@@ -560,22 +581,121 @@
      "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Sehr schmaler, gezackter Grat mit losem Gestein",
+     "von_z": 3971,
+     "bis_z": 3940,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1887_files/AJ 1887 Vol 13 301-309 Wainewright Scerscen.pdf"
+    },
+    {
+     "name": "Glatte, fast senkrechte Stufe mit einem Riss",
+     "von_z": 3940,
+     "bis_z": 3925,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1887_files/AJ 1887 Vol 13 301-309 Wainewright Scerscen.pdf"
+    },
+    {
+     "name": "Rund 10 m Eis mit Wechte, Spalt und hoher glatter Fels",
+     "von_z": 3925,
+     "bis_z": 3910,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1887_files/AJ 1887 Vol 13 301-309 Wainewright Scerscen.pdf"
+    },
+    {
+     "name": "Abbruch im Grat, Quergang auf der Scerscengletscherseite, sehr brüchig",
+     "von_z": 3910,
+     "bis_z": 3882,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1887_files/AJ 1887 Vol 13 301-309 Wainewright Scerscen.pdf"
+    },
+    {
+     "name": "Steiler Aufschwung vom Schneesattel zur Schulter",
+     "von_z": 3882,
+     "bis_z": 4020,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1887_files/AJ 1887 Vol 13 301-309 Wainewright Scerscen.pdf"
+    },
+    {
+     "name": "Schmaler, fast ebener Firngrat zum Gipfel",
+     "von_z": 4020,
+     "bis_z": 4048,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1887_files/AJ 1887 Vol 13 301-309 Wainewright Scerscen.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://summitpost.org/piz-scerscen/150739",
     "https://de.wikipedia.org/wiki/Piz_Scerscen",
-    "https://www.summitpost.org/piz-scerscen/150739"
+    "https://www.summitpost.org/piz-scerscen/150739",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1887_files/AJ 1887 Vol 13 301-309 Wainewright Scerscen.pdf",
+    "https://de.wikipedia.org/wiki/Piz_Bernina"
    ],
    "gesucht": [
     "Pizzo Scerscen cresta sud-ovest dalla Porta di Roseg relazione tiri III IV calotta",
     "Piz Scerscen Südwestgrat Porta da Roseg Klettern Bericht Schneehaube Gipfelgrat",
     "Piz Scerscen southwest ridge Porta da Roseg climbing report pitches",
-    "Überschreitung Piz Scerscen Piz Bernina Eisnase Grat Tourenbericht"
+    "Überschreitung Piz Scerscen Piz Bernina Eisnase Grat Tourenbericht",
+    "Seite geöffnet https://planetmountain.com/en/news/alpinism/scerscen-bernina-traverse.html Überschreitung Scerscen zum Bernina"
    ],
-   "offen": "22. September 1887. Gespeichert bis zum Scerscen, geht weiter über den Nordostgrat und die Scharte 3882 m zum Piz Bernina. Die Liste führt 1891.",
-   "gleich_wie": "ROUTE_PIZ_SCERSCEN_SOUTHWEST_RIDGE_NORMAL_ROUTE"
+   "offen": "22. September 1887. Ganze Überschreitung bis zum Piz Bernina, endet also nicht auf dem Scerscen. Vom Scerscen geht es erst runter in die Scharte auf rund 3882 m. Höhen und Koordinaten geschätzt, der Bericht von 1887 ging den oberen Teil in der Gegenrichtung. Die Liste führt 1891.",
+   "endet_unter_gipfel": true
   },
   {
    "id": "ROUTE_PIZ_SCERSCEN_VIA_NOPPA",
