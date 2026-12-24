@@ -1,0 +1,626 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_LADOVY_STIT",
+ "name": "Ľadový štít",
+ "hoehe": 2627,
+ "lat": 49.1989,
+ "lon": 20.1822,
+ "gestein": [
+  {
+   "was": "Gipfelmassiv",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://de.wikipedia.org/wiki/%C4%BDadov%C3%BD_%C5%A1t%C3%ADt"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Ľadový štít",
+   "lat": 49.1989,
+   "lon": 20.1822,
+   "z": 2627,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pl.wikipedia.org/wiki/Lodowy_Szczyt"
+  },
+  {
+   "art": "huette",
+   "name": "Téryho chata",
+   "lat": 49.1905,
+   "lon": 20.198,
+   "z": 2015,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://horskyvodca.sk/ladovy-stit"
+  },
+  {
+   "art": "scharte",
+   "name": "Ľadová priehyba",
+   "lat": 49.2001,
+   "lon": 20.1855,
+   "z": 2470,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/ladovy-stit-s-horskym-vodcom/"
+  },
+  {
+   "art": "scharte",
+   "name": "Ľadová štrbina",
+   "lat": 49.1981,
+   "lon": 20.1818,
+   "z": 2579,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://tatry.nfo.sk/stitdb.php?mobil=0479"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_LADOVY_STIT_FIRST_ASCENT_ROUTE",
+   "name": "Weg der Erstbesteigung durch das Suchý žľab",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1843,
+   "erstbegeher": "John Ball, Wilhelm Richter mit Jägern aus Jurgów",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Javorová dolina",
+     "lat": 49.2055,
+     "lon": 20.172,
+     "z": 1727,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Ende des Suchý žľab",
+     "lat": 49.2003,
+     "lon": 20.1755,
+     "z": 2105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Suchý žľab",
+     "lat": 49.199,
+     "lon": 20.1785,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ľadová štrbina",
+     "lat": 49.1981,
+     "lon": 20.1818,
+     "z": 2579,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ľadový štít",
+     "lat": 49.1989,
+     "lon": 20.1822,
+     "z": 2627,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Javorová dolina",
+     "von_z": 1727,
+     "bis_z": 2105,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://tatry.nfo.sk/stitdb.php?mobil=0479"
+    },
+    {
+     "name": "Untere Hälfte des Suchý žľab",
+     "von_z": 2105,
+     "bis_z": 2350,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.miropeto.sk/skialp-sprievodca/pdf/OstatneZjazdy_v7.2.pdf"
+    },
+    {
+     "name": "Obere Rinne mit Felsstufen zur Scharte",
+     "von_z": 2350,
+     "bis_z": 2579,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.miropeto.sk/skialp-sprievodca/pdf/OstatneZjazdy_v7.2.pdf"
+    },
+    {
+     "name": "Kurzes Gratstück über der Scharte",
+     "von_z": 2579,
+     "bis_z": 2627,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://tatry.nfo.sk/stitdb.php?mobil=0479"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://horolezectvo.vetroplachmagazin.sk/cesta-k-slnku-a-traverz-ladovych-stitov-617",
+    "https://wikiwand.com/sk/%C4%BDadov%C3%BD_%C5%A1t%C3%ADt",
+    "https://de.wikipedia.org/wiki/%C4%BDadov%C3%BD_%C5%A1t%C3%ADt",
+    "https://pl.wikipedia.org/wiki/Lodowy_Szczyt",
+    "http://tatry.nfo.sk/stitdb.php?mobil=0479",
+    "https://www.miropeto.sk/skialp-sprievodca/pdf/OstatneZjazdy_v7.2.pdf"
+   ],
+   "offen": "Erstbesteigung am 31. August 1843. Die meisten Quellen nennen das Suchý žľab und die Ľadová štrbina, eine polnische Seite nennt den Sobkov-Grat. Carl Ritter war dabei, erreichte den Gipfel nach einer Quelle nicht. Grad nicht gefunden, Feldwert 2 geschätzt. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Ľadový štít prvovýstup 1843 Ball Javorová dolina cesta prvých vystupujúcich história",
+    "Lodowy Szczyt pierwsze wejście 1843 John Ball którędy wszedł Dolina Jaworowa historia zdobycia",
+    "Eistaler Spitze 1843 John Ball Carl Ritter Jurgow Besteigung Route Dürres Kar Eistaler Scharte Gipfel",
+    "Suchý žľab Ľadová štrbina Sobkový žľab zostup z Ľadového štítu do Javorovej doliny popis"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LADOVY_STIT_DORAWSKI_NORDWESTWAND",
+   "name": "Dorawski-Weg durch die Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": "Jan Kazimierz Dorawski mit Gefährten (Namen nicht gefunden)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "III bis IV+ (taternik.info, WHP 2724)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dolina Suchá Javorová",
+     "lat": 49.203,
+     "lon": 20.176,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand",
+     "lat": 49.201,
+     "lon": 20.179,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Senke in der Wandmitte",
+     "lat": 49.2001,
+     "lon": 20.1803,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 49.1995,
+     "lon": 20.1813,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ľadový štít",
+     "lat": 49.1989,
+     "lon": 20.1822,
+     "z": 2627,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Suchá Javorová dolina",
+     "von_z": 2100,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://taternik.info/lodowy-szczyt"
+    },
+    {
+     "name": "Unterer Teil der rechten Senke",
+     "von_z": 2180,
+     "bis_z": 2350,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.portalgorski.pl/artykuly/na-szlaku/tatry/leksykon-szczytow-tatry/1722-lodowy-szczyt"
+    },
+    {
+     "name": "Steilster Teil der Senke",
+     "von_z": 2350,
+     "bis_z": 2500,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://taternik.info/lodowy-szczyt"
+    },
+    {
+     "name": "Oberer Wandteil zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2627,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.portalgorski.pl/artykuly/na-szlaku/tatry/leksykon-szczytow-tatry/1722-lodowy-szczyt"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://taternik.info/lodowy-szczyt",
+    "https://pl.wikipedia.org/wiki/Jan_Kazimierz_Dorawski",
+    "https://www.portalgorski.pl/artykuly/na-szlaku/tatry/leksykon-szczytow-tatry/1722-lodowy-szczyt"
+   ],
+   "offen": "Wand rund 450 m hoch, Weg durch die rechte Senke. Mehr zum Verlauf nicht gefunden, Wegpunkte, Abschnitte und Höhen geschätzt. Zuordnung des Jahres 1931 zu diesem Weg nach der Lebensbeschreibung Dorawskis.",
+   "gesucht": [
+    "Lodowy Szczyt północno-zachodnia ściana 450 m pierwsze przejście droga Dolina Sucha Jaworowa Stanisławski Orłowski",
+    "Droga Dorawskiego Lodowy Szczyt północno-zachodnia ściana prawa depresja pierwsze przejście 1930 Dorawski opis wyciągów",
+    "Dorawski 1931 pierwsze przejście północno-zachodniej ściany Lodowego Szczytu z kim, Dolina Sucha Jaworowa droga WHP 2724"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LADOVY_STIT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über den Ľadový kôň",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I bis II (horskyvodca.sk)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Téryho chata",
+     "lat": 49.1905,
+     "lon": 20.198,
+     "z": 2015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kessel der Spišské plesá",
+     "lat": 49.194,
+     "lon": 20.19,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ľadová priehyba",
+     "lat": 49.2001,
+     "lon": 20.1855,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ľadový kôň",
+     "lat": 49.1996,
+     "lon": 20.1842,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ľadový štít",
+     "lat": 49.1989,
+     "lon": 20.1822,
+     "z": 2627,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Pfad durch den Talschluss",
+     "von_z": 2015,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/ladovy-stit-s-horskym-vodcom/"
+    },
+    {
+     "name": "Schräge Rampe nach links zur Scharte",
+     "von_z": 2250,
+     "bis_z": 2470,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/ladovy-stit-s-horskym-vodcom/"
+    },
+    {
+     "name": "Grat zum Ľadový kôň",
+     "von_z": 2470,
+     "bis_z": 2540,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://nadpoziomemmorza.pl/en/ladovy-stit-2628-m-route-via-ladovy-kon-and-ladova-kopa/"
+    },
+    {
+     "name": "Schmaler Ľadový kôň, sehr ausgesetzt",
+     "von_z": 2540,
+     "bis_z": 2565,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://horskyvodca.sk/ladovy-stit"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2565,
+     "bis_z": 2627,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/ladovy-stit-s-horskym-vodcom/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.tatryportal.sk/tury-horsky-vodca/ladovy-stit-s-horskym-vodcom/",
+    "https://horskyvodca.sk/ladovy-stit",
+    "https://nadpoziomemmorza.pl/en/ladovy-stit-2628-m-route-via-ladovy-kon-and-ladova-kopa/"
+   ],
+   "offen": "Üblicher Führerweg von der Téryho chata. Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Ľadový štít normálka Téryho chata Ľadová priehyba Ľadový kôň vrchol popis trasy",
+    "Lodowy Szczyt najłatwiejsza droga przez Lodową Przełęcz koń Lodowy Zwornik Ramię Lodowego opis wejścia"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_LADOVY_STIT_ABSTIEG",
+   "name": "Abstieg über den Ľadový kôň",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Téryho chata",
+     "lat": 49.1905,
+     "lon": 20.198,
+     "z": 2015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kessel der Spišské plesá",
+     "lat": 49.194,
+     "lon": 20.19,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ľadová priehyba",
+     "lat": 49.2001,
+     "lon": 20.1855,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ľadový kôň",
+     "lat": 49.1996,
+     "lon": 20.1842,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ľadový štít",
+     "lat": 49.1989,
+     "lon": 20.1822,
+     "z": 2627,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Pfad durch den Talschluss",
+     "von_z": 2015,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/ladovy-stit-s-horskym-vodcom/"
+    },
+    {
+     "name": "Schräge Rampe nach links zur Scharte",
+     "von_z": 2250,
+     "bis_z": 2470,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/ladovy-stit-s-horskym-vodcom/"
+    },
+    {
+     "name": "Grat zum Ľadový kôň",
+     "von_z": 2470,
+     "bis_z": 2540,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://nadpoziomemmorza.pl/en/ladovy-stit-2628-m-route-via-ladovy-kon-and-ladova-kopa/"
+    },
+    {
+     "name": "Schmaler Ľadový kôň, sehr ausgesetzt",
+     "von_z": 2540,
+     "bis_z": 2565,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://horskyvodca.sk/ladovy-stit"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2565,
+     "bis_z": 2627,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/ladovy-stit-s-horskym-vodcom/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.tatryportal.sk/tury-horsky-vodca/ladovy-stit-s-horskym-vodcom/"
+   ],
+   "offen": "Üblicher Abstieg, gleiche Linie wie der leichteste Weg.",
+   "gesucht": [
+    "Ľadový štít normálka Téryho chata Ľadová priehyba Ľadový kôň vrchol popis trasy"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_LADOVY_STIT_LEICHTESTER_WEG"
+  }
+ ],
+ "bemerkung_fehlend": "Die Ostwand (rund 250 bis 300 m, unter anderem Brnčal-Pfeiler von 1946) und der Grat vom Malý Ľadový štít sind nicht eingetragen. Der rechte Pfeiler der Nordwestwand hat keine gefundene Verlaufsbeschreibung."
+}

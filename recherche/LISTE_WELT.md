@@ -381,7 +381,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Zamarła Turnia (2179 m), 2, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_ZAMARA_TURNIA.json`
 - [x] Mnich (2068 m), 2, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_MNICH.json`
 - [x] Lomnický štít (2634 m), 1, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_LOMNICKY_STIT.json`
-- [ ] Ľadový štít (2627 m), 1, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_LADOVY_STIT.json`
+- [x] Ľadový štít (2627 m), 1, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_LADOVY_STIT.json`
 - [ ] Vysoká (2547 m), 1, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_VYSOKA.json`
 - [ ] Jastrabia veža (2137 m), 1, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_JASTRABIA_VEZA.json`
 - [ ] Gerlachovský štít (2655 m), 4, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GERLACHOVSKY_STIT.json`
