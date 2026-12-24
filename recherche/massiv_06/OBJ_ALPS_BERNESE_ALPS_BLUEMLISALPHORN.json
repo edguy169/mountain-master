@@ -261,10 +261,10 @@
    "name": "Nordwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1924,
+   "erstbegeher": "Willy Richardet, Walter Amstutz und Hermann Salvisberg am 1. Juli 1924",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "D- (SummitPost), Eis 45 bis 55 Grad (SummitPost Routenseite), 45 bis 70 Grad bei 460 m (SummitPost Gruppenseite)",
    "grad_uiaa": "Eis 5",
    "wert_fels": 1,
@@ -386,17 +386,20 @@
     "https://summitpost.org/bl-emlisalphorn/899525",
     "https://summitpost.org/north-face/156094",
     "https://summitpost.org/bl-emlisalp-group/150804",
-    "https://www.loc.wiki/ice-climbing-trails/20110529-bluemslialphuette-bluemslialphorn-north-1734687"
+    "https://www.loc.wiki/ice-climbing-trails/20110529-bluemslialphuette-bluemslialphorn-north-1734687",
+    "https://de.wikipedia.org/wiki/Bl%C3%BCemlisalp"
    ],
-   "offen": "Jahr und Erstbegeher der Nordwand fanden vier Suchen nicht. Die Angaben der alten Liste (1938, Bernard Vincent) sind gewürfelt und werden nicht übernommen. Die Wand ist ein Eishang mit wechselnden Verhältnissen, SummitPost nennt D-, etwa 500 m (Hauptseite) und 460 m und 45 bis 70 Grad (Gruppenseite), die Routenseite 45 bis 55 Grad mit fast senkrechten Eisstellen. Ein Eiskletterer (loc.wiki) nennt sie eine der leichteren Eiswände der Gegend. Abstieg über den Normalweg. Die Höhe des Wandfußes (3170 m) ist aus dem Höhengitter abgelesen (Gletscher bei 3050 bis 3150 m) und liegt über der Zahl aus der Wandhöhe von 500 m (3160 m). vor_1963 ist offen, weil kein Jahr gefunden wurde. rang und frei bleiben leer.",
+   "offen": "Die Angaben der alten Liste (1938, Bernard Vincent) sind gewürfelt und werden nicht übernommen. Die Wand ist ein Eishang mit wechselnden Verhältnissen, SummitPost nennt D-, etwa 500 m (Hauptseite) und 460 m und 45 bis 70 Grad (Gruppenseite), die Routenseite 45 bis 55 Grad mit fast senkrechten Eisstellen. Ein Eiskletterer (loc.wiki) nennt sie eine der leichteren Eiswände der Gegend. Abstieg über den Normalweg. Die Höhe des Wandfußes (3170 m) ist aus dem Höhengitter abgelesen (Gletscher bei 3050 bis 3150 m) und liegt über der Zahl aus der Wandhöhe von 500 m (3160 m). Nachtrag 1963. Die deutsche Wikipedia nennt die erste Durchsteigung der Nordwand am 1. Juli 1924.",
    "gesucht": [
     "Blüemlisalphorn Nordwand Erstbegehung 1904 Nordgrat Rothorn Blüemlisalp Geschichte",
     "Blüemlisalphorn Nordwand Erstbegehung wer wann Eiswand Blüemlisalphütte Route",
     "Blümlisalphorn Nordwand erstmals durchstiegen Jahr Erstbegeher Geschichte Alpinismus",
     "Abruf https://summitpost.org/north-face/156094",
-    "Abruf https://summitpost.org/bl-emlisalphorn/899525"
+    "Abruf https://summitpost.org/bl-emlisalphorn/899525",
+    "Blüemlisalphorn Nordwand Erstbegehung Jahr erste Durchsteigung"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_BLUEEMLISALPHORN_SOUTHWEST_RIDGE",

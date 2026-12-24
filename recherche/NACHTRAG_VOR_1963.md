@@ -44,7 +44,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 
 ## E (48 Routen)
 
-- [ ] Blüemlisalphorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_BLUEMLISALPHORN.json`
+- [x] Blüemlisalphorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_BLUEMLISALPHORN.json`
   - Nordwand (`ROUTE_BLUEEMLISALPHORN_NORTH_FACE`)
 - [ ] Doldenhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_DOLDENHORN.json`
   - Ostgrat vom Fründenjoch (`ROUTE_DOLDENHORN_EAST_RIDGE`)
