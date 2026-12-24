@@ -1,0 +1,2043 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_SNOWPATCH_SPIRE",
+ "name": "Snowpatch Spire",
+ "hoehe": 3084,
+ "lat": 50.73605,
+ "lon": -116.78231,
+ "gestein": [
+  "Granit"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Snowpatch Spire",
+   "lat": 50.73605,
+   "lon": -116.78231,
+   "z": 3084,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Snowpatch_Spire"
+  },
+  {
+   "art": "huette",
+   "name": "Conrad Kain Hut",
+   "lat": 50.73768,
+   "lon": -116.76656,
+   "z": 2230,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SNOWPATCH_SPIRE_SNOWPATCH_ROUTE_SOUTHEAST_CORNER",
+   "name": "Snowpatch Route (Südostkante, Wiessner)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1940,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Raffi Bedayn",
+    "Jack Arnold"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.8",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter der Südostkante",
+     "lat": 50.7348,
+     "lon": -116.7805,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiessner-Überhang",
+     "lat": 50.7351,
+     "lon": -116.78105,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Rand des Schneeflecks",
+     "lat": 50.73555,
+     "lon": -116.7814,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Gipfelwand",
+     "lat": 50.7358,
+     "lon": -116.782,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ecke und Sporn zum Überhang",
+     "von_z": 2640,
+     "bis_z": 2760,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route"
+    },
+    {
+     "name": "Handquergang rechts und Platten am Schneefleck",
+     "von_z": 2760,
+     "bis_z": 2870,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route"
+    },
+    {
+     "name": "Lange leichte Längen",
+     "von_z": 2870,
+     "bis_z": 2990,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route"
+    },
+    {
+     "name": "Kamin, Quergang und die Ader",
+     "von_z": 2990,
+     "bis_z": 3084,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route",
+    "https://en.wikipedia.org/wiki/Snowpatch_Spire",
+    "https://www.thecrag.com/en/climbing/canada/bugaboos/area/11916001"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route (Snowpatch Route)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Snowpatch_Spire (Überblick)",
+    "Seite geöffnet https://www.mountainproject.com/area/105868064/snowpatch-spire (Routenliste)",
+    "Snowpatch Spire routes first ascent Snowpatch Route Kain Direct Beckey-Greenwood Sunshine Crack Parker-Robins",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct"
+   ],
+   "offen": "Belegt: erste Besteigung des Turms im August 1940, 17 Seillängen, 5.8; den unteren Teil hatte Wiessner 1938 erkundet. Zwischenpunkte und Höhen sind geschätzt. Spielliste nennt Raffi Bedian."
+  },
+  {
+   "id": "ROUTE_SNOWPATCH_SPIRE_SURF_S_UP",
+   "name": "Surf’s Up",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Brian Greenwood",
+    "George Homer"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.9",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts an der Westwand",
+     "lat": 50.7349,
+     "lon": -116.7838,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselquergang",
+     "lat": 50.73505,
+     "lon": -116.7835,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Surfs-Up-Band",
+     "lat": 50.735,
+     "lon": -116.7831,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südschulter",
+     "lat": 50.7354,
+     "lon": -116.7827,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung, Risse und Schuppen",
+     "von_z": 2850,
+     "bis_z": 2930,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/surfs-up-iv-5-9-9-pitches/549327"
+    },
+    {
+     "name": "Quergang um die Südwestkante zum Band",
+     "von_z": 2930,
+     "bis_z": 2980,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/surfs-up-iv-5-9-9-pitches/549327"
+    },
+    {
+     "name": "Handriss zur Schulter",
+     "von_z": 2980,
+     "bis_z": 3050,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/surfs-up-iv-5-9-9-pitches/549327"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3050,
+     "bis_z": 3084,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/surfs-up-iv-5-9-9-pitches/549327"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/surfs-up-iv-5-9-9-pitches/549327",
+    "https://www.mountainproject.com/route/106073035/surfs-up"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/surfs-up-iv-5-9-9-pitches/549327 (SummitPost)",
+    "Seite geöffnet https://www.mountainproject.com/route/106073035/surfs-up (Mountain Project)",
+    "Seite geöffnet https://www.mountainproject.com/area/105868064/snowpatch-spire (Routenliste)",
+    "Snowpatch Spire \"Surf's Up\" first ascent year; \"Sunshine Crack\" first free ascent; \"Flamingo Fling\" first ascent; \"Bugaboo Corner\" 1971 Davies Derouin Rowe",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct"
+   ],
+   "offen": "Belegt: 1971, 9 Seillängen, 5.9, rechts an der Westwand. Mountain Project führt die Erstbegeher als unbekannt. Zwischenpunkte und Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_SNOWPATCH_SPIRE_BECKEY_MATHER_ROUTE",
+   "name": "Beckey-Mather Route (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Fred Beckey",
+    "Hank Mather"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.12- frei, 1959 technisch",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand beim Elefantenrüssel",
+     "lat": 50.7353,
+     "lon": -116.7797,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarzer Überhang",
+     "lat": 50.73545,
+     "lon": -116.7803,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der steilen Unterwand",
+     "lat": 50.7356,
+     "lon": -116.7809,
+     "z": 2810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Platten oben",
+     "lat": 50.73585,
+     "lon": -116.7817,
+     "z": 2970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Technische Längen zum Überhang",
+     "von_z": 2560,
+     "bis_z": 2730,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bugaboo-adventures/"
+    },
+    {
+     "name": "Schwarzer Überhang",
+     "von_z": 2730,
+     "bis_z": 2810,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bugaboo-adventures/"
+    },
+    {
+     "name": "Risse über dem Überhang",
+     "von_z": 2810,
+     "bis_z": 2970,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bugaboo-adventures/"
+    },
+    {
+     "name": "Risse und schräge Platten",
+     "von_z": 2970,
+     "bis_z": 3084,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bugaboo-adventures/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/bugaboo-adventures/",
+    "https://publications.americanalpineclub.org/articles/13201214529"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/bugaboo-adventures/ (AAJ 1960)",
+    "Seite geöffnet https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route (Snowpatch Route)",
+    "Snowpatch Spire east face new route American Alpine Journal Sunshine Wall, Sendero Norte, Edwards-Jessup, Tom Egan, Sweet Sylvia, Labyrinth first ascent",
+    "Snowpatch \"Wildflowers\" west face first ascent; \"Sendero Norte\" Brazeau Walsh 2012 first ascent east face Snowpatch",
+    "Snowpatch Spire routes first ascent Snowpatch Route Kain Direct Beckey-Greenwood Sunshine Crack Parker-Robins"
+   ],
+   "offen": "Belegt: erste Durchsteigung der Ostwand, 5. bis 7. August 1959 nach Vorbereitung ab 26. Juli, etwa 160 Haken, 8 Bohrhaken, Holzkeile. Frei erst 2017 (Walsh, McGee), 5.12-. Zwischenpunkte und Höhen sind geschätzt. Spielliste nennt Frederick Beckett und Richard Matheson."
+  },
+  {
+   "id": "ROUTE_SNOWPATCH_SPIRE_BUCKINGHAM_ROUTE",
+   "name": "Buckingham Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "William Buckingham",
+    "Page",
+    "Whipple",
+    "Guess"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.10a",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Nordteil der Westwand",
+     "lat": 50.737,
+     "lon": -116.784,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Markierung am Nordturm",
+     "lat": 50.7369,
+     "lon": -116.7835,
+     "z": 2890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des unteren Teils",
+     "lat": 50.7366,
+     "lon": -116.783,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel des Turms",
+     "lat": 50.73645,
+     "lon": -116.78245,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse zum Nordturm",
+     "von_z": 2830,
+     "bis_z": 2890,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bugaboo-adventures/"
+    },
+    {
+     "name": "Schlüssellänge",
+     "von_z": 2890,
+     "bis_z": 3000,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bugaboo-adventures/"
+    },
+    {
+     "name": "Fortsetzung zum Nordgipfel",
+     "von_z": 3000,
+     "bis_z": 3060,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bugaboo-adventures/"
+    },
+    {
+     "name": "Grat zum höchsten Punkt",
+     "von_z": 3060,
+     "bis_z": 3084,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bugaboo-adventures/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/bugaboo-adventures/",
+    "https://summitpost.org/buckingham-iv-5-10/327050"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/bugaboo-adventures/ (AAJ 1960)",
+    "Seite geöffnet https://summitpost.org/buckingham-iv-5-10/327050 (Buckingham Route)",
+    "Seite geöffnet https://www.mountainproject.com/area/105868064/snowpatch-spire (Routenliste)",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct",
+    "Snowpatch Spire Mountain Project area routes west face south face east face"
+   ],
+   "offen": "Belegt: 1958, nördlichste Linie der Westwand, etwa 12 Seillängen, unten 5.8 bis 5.9, bis 5.10. Zwischenpunkte und Höhen sind geschätzt. Spielliste nennt William Buckner."
+  },
+  {
+   "id": "ROUTE_SNOWPATCH_SPIRE_BUGABOO_CORNER",
+   "name": "Bugaboo Corner",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Ted Davies",
+    "Pat Derouin",
+    "Ian Rowe"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.9 C1",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der großen Ecke",
+     "lat": 50.737,
+     "lon": -116.7805,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamine durch die Dächer",
+     "lat": 50.7369,
+     "lon": -116.7811,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordschulter über der Ecke",
+     "lat": 50.7366,
+     "lon": -116.7818,
+     "z": 2970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Große Verschneidung",
+     "von_z": 2620,
+     "bis_z": 2800,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106971164/bugaboo-corner"
+    },
+    {
+     "name": "Kamine durch die Dächer",
+     "von_z": 2800,
+     "bis_z": 2970,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106971164/bugaboo-corner"
+    },
+    {
+     "name": "Grat über den Nordgipfel",
+     "von_z": 2970,
+     "bis_z": 3084,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106971164/bugaboo-corner"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106971164/bugaboo-corner",
+    "https://gripped.com/?p=46616"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://gripped.com/?p=46616 (Felssturz)",
+    "Snowpatch Spire \"Surf's Up\" first ascent year; \"Sunshine Crack\" first free ascent; \"Flamingo Fling\" first ascent; \"Bugaboo Corner\" 1971 Davies Derouin Rowe",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct",
+    "Seite geöffnet https://www.mountainproject.com/area/105868064/snowpatch-spire (Routenliste)",
+    "Snowpatch Spire east face new route American Alpine Journal Sunshine Wall, Sendero Norte, Edwards-Jessup, Tom Egan, Sweet Sylvia, Labyrinth first ascent"
+   ],
+   "offen": "Belegt: Juli 1971, 17 Seillängen, 5.9 C1. Beim Felssturz im Dezember 2022 ging ein Teil verloren. Zwischenpunkte und Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_SNOWPATCH_SPIRE_FLAMINGO_FLING",
+   "name": "Flamingo Fling",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [
+    "R. Accomazzo",
+    "T. Sorenson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.10-",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Mitte der Westwand",
+     "lat": 50.7359,
+     "lon": -116.784,
+     "z": 2845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Risse",
+     "lat": 50.73595,
+     "lon": -116.7834,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moosige Risse, unten brüchiger",
+     "von_z": 2845,
+     "bis_z": 2950,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001251/flamingo-fling"
+    },
+    {
+     "name": "Breite Risse",
+     "von_z": 2950,
+     "bis_z": 3084,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001251/flamingo-fling"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/106001251/flamingo-fling",
+    "https://www.mountainproject.com/area/105868064/snowpatch-spire"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/area/105868064/snowpatch-spire (Routenliste)",
+    "Snowpatch Spire \"Surf's Up\" first ascent year; \"Sunshine Crack\" first free ascent; \"Flamingo Fling\" first ascent; \"Bugaboo Corner\" 1971 Davies Derouin Rowe",
+    "Sunshine Crack Snowpatch first ascent year Alex Lowe; Wildflowers Snowpatch first ascent; Flamingo Fling Accomazzo Sorenson year; Furry Pink Arete first ascent",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct",
+    "Snowpatch Spire Mountain Project area routes west face south face east face"
+   ],
+   "offen": "Belegt: Westwand, 9 Seillängen, 5.10-, breite Risse; Erstbegeher ohne Jahr. Die genaue Linie ist geschätzt."
+  },
+  {
+   "id": "ROUTE_SNOWPATCH_SPIRE_KRAUS_MCCARTHY",
+   "name": "Kraus-McCarthy (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Hans Kraus",
+    "Jim McCarthy",
+    "John Rupley"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.9",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 50.73625,
+     "lon": -116.7839,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dach über der Rampe",
+     "lat": 50.73615,
+     "lon": -116.7835,
+     "z": 2915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin zum Band",
+     "lat": 50.7361,
+     "lon": -116.7827,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe links zum Dach",
+     "von_z": 2850,
+     "bis_z": 2915,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106682554/west-face"
+    },
+    {
+     "name": "Risse der Wandmitte",
+     "von_z": 2915,
+     "bis_z": 3040,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106682554/west-face"
+    },
+    {
+     "name": "Kamin zum Gipfelband",
+     "von_z": 3040,
+     "bis_z": 3084,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106682554/west-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106682554/west-face",
+    "https://americanalpineclub.org/publications/aaj/bugaboo-adventures/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/bugaboo-adventures/ (AAJ 1960)",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct",
+    "Seite geöffnet https://www.mountainproject.com/area/105868064/snowpatch-spire (Routenliste)",
+    "Snowpatch Spire routes first ascent Snowpatch Route Kain Direct Beckey-Greenwood Sunshine Crack Parker-Robins",
+    "Seite geöffnet https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route (Snowpatch Route)"
+   ],
+   "offen": "Belegt: 1956, erste Route durch die Westwand, anfangs 5.8 bewertet, heute 5.9; zugleich der übliche Abseilweg. Zwischenpunkte und Höhen sind geschätzt. Spielliste nennt James McCallum und Larry Krauss."
+  },
+  {
+   "id": "ROUTE_SNOWPATCH_SPIRE_MINOTAUR_DIRECT",
+   "name": "Minotaur Direct",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Jon Walsh",
+    "Colin Moorhead"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.11+",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mulde am Fuß der Ostwand",
+     "lat": 50.7361,
+     "lon": -116.7795,
+     "z": 2555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band über der fünften Länge",
+     "lat": 50.73612,
+     "lon": -116.7804,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand",
+     "lat": 50.7361,
+     "lon": -116.7812,
+     "z": 2890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Gipfelgrat",
+     "lat": 50.7361,
+     "lon": -116.782,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Direkteinstieg durch eine Mulde",
+     "von_z": 2555,
+     "bis_z": 2740,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinestyle.ca/first_ascents"
+    },
+    {
+     "name": "Feine Risse in steiler Wand",
+     "von_z": 2740,
+     "bis_z": 2890,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinestyle.ca/first_ascents"
+    },
+    {
+     "name": "Obere Risse",
+     "von_z": 2890,
+     "bis_z": 3040,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinestyle.ca/first_ascents"
+    },
+    {
+     "name": "Grat",
+     "von_z": 3040,
+     "bis_z": 3084,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinestyle.ca/first_ascents"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinestyle.ca/first_ascents"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinestyle.ca/first_ascents (Erstbegehungen)",
+    "Seite geöffnet https://gripped.com/?p=18415 (Gripped)",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct",
+    "Snowpatch Spire east face new route American Alpine Journal Sunshine Wall, Sendero Norte, Edwards-Jessup, Tom Egan, Sweet Sylvia, Labyrinth first ascent",
+    "Snowpatch Spire Mountain Project area routes west face south face east face"
+   ],
+   "offen": "Belegt: Direkteinstieg ab 2014 (Walsh, Kadatz, Berg), vollendet im August 2016; 16 Seillängen, 5.11+. Zwischenpunkte und Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_SNOWPATCH_SPIRE_SUNSHINE_CRACK",
+   "name": "Sunshine Crack",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Alex Lowe",
+    "S. Scott"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.11-",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Sonnenrisses",
+     "lat": 50.7366,
+     "lon": -116.7806,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang im Riss",
+     "lat": 50.73645,
+     "lon": -116.7812,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacherer Fels oben",
+     "lat": 50.7363,
+     "lon": -116.7817,
+     "z": 2940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Durchgehender Riss, auch breit",
+     "von_z": 2630,
+     "bis_z": 2800,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105868170/sunshine-crack"
+    },
+    {
+     "name": "Überhang und feiner Riss",
+     "von_z": 2800,
+     "bis_z": 2940,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105868170/sunshine-crack"
+    },
+    {
+     "name": "Flacher zum Gipfel",
+     "von_z": 2940,
+     "bis_z": 3084,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105868170/sunshine-crack"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainproject.com/route/105868170/sunshine-crack",
+    "https://gripped.com/?p=46616"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://gripped.com/?p=46616 (Felssturz)",
+    "Sunshine Crack Snowpatch first ascent year Alex Lowe; Wildflowers Snowpatch first ascent; Flamingo Fling Accomazzo Sorenson year; Furry Pink Arete first ascent",
+    "Snowpatch Spire \"Surf's Up\" first ascent year; \"Sunshine Crack\" first free ascent; \"Flamingo Fling\" first ascent; \"Bugaboo Corner\" 1971 Davies Derouin Rowe",
+    "Seite geöffnet https://www.mountainproject.com/area/105868064/snowpatch-spire (Routenliste)",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct"
+   ],
+   "offen": "Belegt: Juli 1980, 11 Seillängen, 5.11-, ein durchgehendes Risssystem. Die untersten Längen brachen 2022 aus. Zwischenpunkte und Höhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_SNOWPATCH_SPIRE_WILDFLOWERS",
+   "name": "Wildflowers",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.9",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der linksgerichteten Ecke",
+     "lat": 50.7356,
+     "lon": -116.7839,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Ecke",
+     "lat": 50.73555,
+     "lon": -116.7832,
+     "z": 2970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Große linksgerichtete Verschneidung",
+     "von_z": 2850,
+     "bis_z": 2970,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105869608/wildflowers"
+    },
+    {
+     "name": "Risse zum Südgipfel",
+     "von_z": 2970,
+     "bis_z": 3084,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105869608/wildflowers"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105869608/wildflowers"
+   ],
+   "gesucht": [
+    "Snowpatch \"Wildflowers\" west face first ascent; \"Sendero Norte\" Brazeau Walsh 2012 first ascent east face Snowpatch",
+    "Sunshine Crack Snowpatch first ascent year Alex Lowe; Wildflowers Snowpatch first ascent; Flamingo Fling Accomazzo Sorenson year; Furry Pink Arete first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/105868064/snowpatch-spire (Routenliste)",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct",
+    "Snowpatch Spire Mountain Project area routes west face south face east face"
+   ],
+   "offen": "Belegt: Westwand, Einstieg unter dem Südgipfel an einer großen Ecke, 8 Seillängen, 5.9. Erstbegeher und Jahr stehen nirgends. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_SNOWPATCH_SPIRE_SOUTHWEST_RIDGE_DIRECT",
+   "name": "Southwest Ridge, Direct Finish",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Ted Davies",
+    "Pat Derouin"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.8+",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südende der Westwand",
+     "lat": 50.7347,
+     "lon": -116.7836,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Surfs-Up-Band",
+     "lat": 50.735,
+     "lon": -116.7831,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante über dem Band",
+     "lat": 50.73525,
+     "lon": -116.7829,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsam mit Surf’s Up",
+     "von_z": 2860,
+     "bis_z": 2980,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106680131/southwest-ridge-direct-finish"
+    },
+    {
+     "name": "Kante nach oben",
+     "von_z": 2980,
+     "bis_z": 3030,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106680131/southwest-ridge-direct-finish"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3030,
+     "bis_z": 3084,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106680131/southwest-ridge-direct-finish"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106680131/southwest-ridge-direct-finish"
+   ],
+   "gesucht": [
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct",
+    "Snowpatch Spire \"Surf's Up\" first ascent year; \"Sunshine Crack\" first free ascent; \"Flamingo Fling\" first ascent; \"Bugaboo Corner\" 1971 Davies Derouin Rowe",
+    "Seite geöffnet https://www.mountainproject.com/area/105868064/snowpatch-spire (Routenliste)",
+    "Snowpatch Spire Mountain Project area routes west face south face east face",
+    "Seite geöffnet https://www.mountainproject.com/route/106073035/surfs-up (Surf’s Up)"
+   ],
+   "offen": "Belegt: August 1971, 5 Seillängen, 5.8+, die ersten drei mit Surf’s Up gemeinsam. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_SNOWPATCH_SPIRE_WELCOME_TO_THE_MACHINE",
+   "name": "Welcome to the Machine",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2015,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Michelle Kadatz",
+    "Jon Walsh",
+    "Alik Berg"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.11+",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rampe unter der großen Felsnarbe",
+     "lat": 50.7364,
+     "lon": -116.7796,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absprung zum Band",
+     "lat": 50.7363,
+     "lon": -116.7805,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dachlänge",
+     "lat": 50.73625,
+     "lon": -116.7811,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sichelförmige Rampe und steile Risse",
+     "von_z": 2560,
+     "bis_z": 2750,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinestyle.ca/first_ascents"
+    },
+    {
+     "name": "Dachlänge",
+     "von_z": 2750,
+     "bis_z": 2860,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinestyle.ca/first_ascents"
+    },
+    {
+     "name": "Risse und Grat",
+     "von_z": 2860,
+     "bis_z": 3084,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinestyle.ca/first_ascents"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinestyle.ca/first_ascents",
+    "https://alpinestyle.ca/2015/08/05/the_east_face_of_snowpatch_the_gift_that_keeps_on_giving"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinestyle.ca/first_ascents (Erstbegehungen)",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct",
+    "Snowpatch Spire east face new route American Alpine Journal Sunshine Wall, Sendero Norte, Edwards-Jessup, Tom Egan, Sweet Sylvia, Labyrinth first ascent",
+    "Snowpatch \"Wildflowers\" west face first ascent; \"Sendero Norte\" Brazeau Walsh 2012 first ascent east face Snowpatch",
+    "Seite geöffnet https://gripped.com/?p=18415 (Gripped)"
+   ],
+   "offen": "Belegt: 2. August 2015, 13 Seillängen, 5.11+, Ostwand. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_SNOWPATCH_SPIRE_ATTACHMENT_THEORY",
+   "name": "Attachment Theory",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2024,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Jen Olson",
+    "Stephen Senecal"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.11+",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg links neben Beckey-Mather",
+     "lat": 50.73505,
+     "lon": -116.77975,
+     "z": 2565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bananenriss",
+     "lat": 50.73515,
+     "lon": -116.78045,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsseldächer",
+     "lat": 50.7352,
+     "lon": -116.7809,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Variante am Schneefleck",
+     "lat": 50.7355,
+     "lon": -116.7817,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen",
+     "von_z": 2565,
+     "bis_z": 2740,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201217119.pdf"
+    },
+    {
+     "name": "Dächer",
+     "von_z": 2740,
+     "bis_z": 2830,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201217119.pdf"
+    },
+    {
+     "name": "Linkshaltend zur Snowpatch Route",
+     "von_z": 2830,
+     "bis_z": 2950,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201217119.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2950,
+     "bis_z": 3084,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201217119.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201217119.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201217119.pdf (AAJ 2025)",
+    "Snowpatch Spire east face new route American Alpine Journal Sunshine Wall, Sendero Norte, Edwards-Jessup, Tom Egan, Sweet Sylvia, Labyrinth first ascent",
+    "Snowpatch Spire Mountain Project area routes west face south face east face",
+    "Snowpatch \"Wildflowers\" west face first ascent; \"Sendero Norte\" Brazeau Walsh 2012 first ascent east face Snowpatch",
+    "Seite geöffnet https://gripped.com/?p=18415 (Gripped)"
+   ],
+   "offen": "Belegt: Arbeit ab 2017, frei am 7. September 2024, 5.11+, ganz links in der Ostwand. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_SNOWPATCH_SPIRE_TOM_EGAN",
+   "name": "Tom Egan Memorial Route (2022 eingestürzt)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Daryl Hatten",
+    "John Simpson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A3, frei 5.14",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des rechten Wandteils",
+     "lat": 50.7368,
+     "lon": -116.7799,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelber Turm am Nordostgrat",
+     "lat": 50.73665,
+     "lon": -116.7817,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Technische Risse",
+     "von_z": 2600,
+     "bis_z": 2960,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=14547"
+    },
+    {
+     "name": "Grat ab dem Gelben Turm",
+     "von_z": 2960,
+     "bis_z": 3084,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=14547"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://gripped.com/?p=14547",
+    "https://gripped.com/?p=46616"
+   ],
+   "gesucht": [
+    "Snowpatch Spire east face new route American Alpine Journal Sunshine Wall, Sendero Norte, Edwards-Jessup, Tom Egan, Sweet Sylvia, Labyrinth first ascent",
+    "Seite geöffnet https://gripped.com/?p=46616 (Felssturz)",
+    "Snowpatch \"Wildflowers\" west face first ascent; \"Sendero Norte\" Brazeau Walsh 2012 first ascent east face Snowpatch",
+    "Seite geöffnet https://gripped.com/?p=18415 (Gripped)",
+    "Snowpatch Spire Mountain Project area routes west face south face east face"
+   ],
+   "offen": "Belegt: 1978 technisch (A3), später frei bis 5.14 durch Will Stanhope. Beim Felssturz im Dezember 2022 ist die Route eingestürzt, heute nicht mehr kletterbar. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_SNOWPATCH_SPIRE_SENDERO_NORTE",
+   "name": "Sendero Norte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [
+    "Jon Walsh",
+    "Chris Brazeau"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.12+",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mitte am Fuß der Ostwand",
+     "lat": 50.7358,
+     "lon": -116.77955,
+     "z": 2555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band der Rissfolge",
+     "lat": 50.7359,
+     "lon": -116.7808,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Risse",
+     "von_z": 2555,
+     "bis_z": 2830,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/114939842/sendero-norte"
+    },
+    {
+     "name": "Obere Wand und Grat",
+     "von_z": 2830,
+     "bis_z": 3084,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/114939842/sendero-norte"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/114939842/sendero-norte",
+    "https://www.thecrag.com/en/climbing/canada/bugaboos/area/11916001"
+   ],
+   "gesucht": [
+    "Snowpatch Spire east face new route American Alpine Journal Sunshine Wall, Sendero Norte, Edwards-Jessup, Tom Egan, Sweet Sylvia, Labyrinth first ascent",
+    "Snowpatch \"Wildflowers\" west face first ascent; \"Sendero Norte\" Brazeau Walsh 2012 first ascent east face Snowpatch",
+    "Seite geöffnet https://www.mountainproject.com/area/105868064/snowpatch-spire (Routenliste)",
+    "Seite geöffnet https://gripped.com/?p=18415 (Gripped)",
+    "Snowpatch Spire Mountain Project area routes west face south face east face"
+   ],
+   "offen": "Belegt: Mitte der Ostwand, 14 Seillängen, 5.12+; erstmals frei 2009 durch Stanhope und Kruk. Jahr der ersten Begehung unbekannt. Zwischenpunkte und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_SNOWPATCH_SPIRE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Snowpatch Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1940,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Raffi Bedayn",
+    "Jack Arnold"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.8",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter der Südostkante",
+     "lat": 50.7348,
+     "lon": -116.7805,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiessner-Überhang",
+     "lat": 50.7351,
+     "lon": -116.78105,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Rand des Schneeflecks",
+     "lat": 50.73555,
+     "lon": -116.7814,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Gipfelwand",
+     "lat": 50.7358,
+     "lon": -116.782,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ecke und Sporn zum Überhang",
+     "von_z": 2640,
+     "bis_z": 2760,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route"
+    },
+    {
+     "name": "Handquergang rechts und Platten am Schneefleck",
+     "von_z": 2760,
+     "bis_z": 2870,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route"
+    },
+    {
+     "name": "Lange leichte Längen",
+     "von_z": 2870,
+     "bis_z": 2990,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route"
+    },
+    {
+     "name": "Kamin, Quergang und die Ader",
+     "von_z": 2990,
+     "bis_z": 3084,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route",
+    "https://en.wikipedia.org/wiki/Snowpatch_Spire",
+    "https://www.thecrag.com/en/climbing/canada/bugaboos/area/11916001"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route (Snowpatch Route)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Snowpatch_Spire (Überblick)",
+    "Seite geöffnet https://www.mountainproject.com/area/105868064/snowpatch-spire (Routenliste)",
+    "Snowpatch Spire routes first ascent Snowpatch Route Kain Direct Beckey-Greenwood Sunshine Crack Parker-Robins",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct"
+   ],
+   "offen": "Belegt: kein Weg auf den Turm ist leichter als 5.8. Zwischenpunkte und Höhen sind geschätzt.",
+   "gleich_wie": "ROUTE_SNOWPATCH_SPIRE_SNOWPATCH_ROUTE_SOUTHEAST_CORNER"
+  },
+  {
+   "id": "MM_NEU_SNOWPATCH_SPIRE_ABSTIEG",
+   "name": "Üblicher Abstieg (Abseilen über Kraus-McCarthy)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bugaboo-Snowpatch Col",
+     "lat": 50.7401,
+     "lon": -116.7847,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Westwand",
+     "lat": 50.738,
+     "lon": -116.7843,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 50.73625,
+     "lon": -116.7839,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snowpatch Spire",
+     "lat": 50.73605,
+     "lon": -116.78231,
+     "z": 3084,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Eisrinne am Col",
+     "von_z": 2750,
+     "bis_z": 2800,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route"
+    },
+    {
+     "name": "Firn unter der Westwand",
+     "von_z": 2800,
+     "bis_z": 2850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route"
+    },
+    {
+     "name": "Abseilen an Bohrhaken",
+     "von_z": 2850,
+     "bis_z": 3084,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route",
+     "abseilen": true,
+     "hoehe_m": 240
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route",
+    "https://www.mountainproject.com/route/105869608/wildflowers"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/106001260/snowpatch-route-aka-se-cornerwiessners-route (Snowpatch Route)",
+    "Seite geöffnet https://www.mountainproject.com/route/106073035/surfs-up (Surf’s Up)",
+    "Snowpatch Spire first ascent history Buckingham Route 1958, Kraus-McCarthy 1956, Surf's Up first ascent, Sunshine Crack first ascent 1970s, Flamingo Fling, Minotaur Direct",
+    "Snowpatch Spire Mountain Project area routes west face south face east face",
+    "Snowpatch Spire \"Surf's Up\" first ascent year; \"Sunshine Crack\" first free ascent; \"Flamingo Fling\" first ascent; \"Bugaboo Corner\" 1971 Davies Derouin Rowe"
+   ],
+   "offen": "Belegt: über Kraus-McCarthy abseilen (Stände alle 30 m), dann zum Col und dort abklettern oder abseilen. Höhe der Abseilstrecke geschätzt."
+  }
+ ]
+}
