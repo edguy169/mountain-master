@@ -65,9 +65,9 @@ Als Erstes das Programm aus `verfahren/landschaft/khumbu/` nach `verfahren/lands
 
 24.12.2026. Mont Blanc, Écrins, Tuolumne und die berichtigte Fränkische Schweiz sind angesehen. Alle Fragen in den Berichten g1, G3 und g6 gelten wie vorgeschlagen.
 
-# Vorbereitet, noch nicht freigegeben (24.12.2026)
+# Bauprogramm freigegeben, Kalkalpen warten (24.12.2026, 18:55 Uhr)
 
-Die Reihenfolge bleibt: Dolomiten abgeben, dann das gemeinsame Bauprogramm (BP), dann die Kalkalpen (G10, G11). Wer das hier liest und den Auftrag schon bekommen hat, hält an und baut nichts.
+Die Dolomiten sind fertig. Jetzt entsteht das gemeinsame Bauprogramm (BP), es ist freigegeben. Die Kalkalpen (G10, G11) und der Rest der Welt beginnen erst, wenn es fertig und vom Betreuer geprüft ist.
 
 | Auftrag | Was | Chat |
 |---|---|---|
@@ -92,9 +92,11 @@ Die Reihenfolge bleibt: Dolomiten abgeben, dann das gemeinsame Bauprogramm (BP),
 - Ausgangspunkt ist das Programm von Eiger (`verfahren/`). Aus jeder Kopie kommt, was in ihrer `AENDERUNGEN.md` für alle taugt. Besonderheiten einer Landschaft (Dolomit, Vulkan, Wüstenturm, Klettergarten, Khumbu mit Eisbruch, Patagonien mit Raureif, Granit) werden Schalter in der Konfig, keine eigenen Dateien mit doppeltem Inhalt.
 - Reihenfolge: zuerst die fertigen (`khumbu`, `patagonien`, `g1`, `g3`, `g6`, `cotopaxi`, `wadi_rum`, `fraenkische`), danach die, an denen noch gearbeitet wird (`dolomiten`, `g2`, `g4`, `g5`, `g8`, `g9`), jeweils mit dem neuesten Stand. Was sich dort bis zum Schluss noch ändert, zuletzt nachziehen.
 - Die acht Punkte aus `verfahren/LISTE_KARTEN_WELT.md` sind Pflicht, dazu: Karten nach Ordner statt nach Nummer suchen, Wanderwege nicht auf Gletschern, Gesteinsgrenze auch nach Höhe, Steinschlag aus der Recherche nur bei brüchigem Fels, in Rinnen oder mit eigener Beschreibung.
+- Dazu die Korrektur aus `g9`: Routen über mehrere Bauteile hatten ihre Wegpunkte doppelt und durcheinander (Khumbu 9 Routen, Mont Blanc 4). Vorlagen für die Prüfung der Lagen gibt es in `dolomiten/seiten.py` und `g4/lagepruefung.py`.
 - **Neue Prüfregel.** Die Himmelsrichtung im Namen einer Route muss zur Seite passen, auf der sie liegt, und Hütten müssen an ihrem Platz auf der Landkarte stehen. Ohne Netz oder ohne Treffer nur ein Hinweis, kein Fehler. Danach alle fertigen Karten im Kartenprojekt damit prüfen, Liste der Funde in den Bericht. Berichtigen erst, wenn der Betreuer es freigibt.
 - **Werkzeug für Lagen.** Aus `g1`, `dolomiten` (`lage.py`, `wegsuche.py`, `wandblick.py`) und den anderen wird ein gemeinsames Werkzeug, mit dem ein Chat geschätzte Lagen auf das Gelände setzt.
 - **Höhenquellen** an einer Stelle: Schweiz, Frankreich, Aostatal, Südtirol, Venetien, Österreich, USA, weltweit. Neue Quellen lassen sich als eigene Datei ergänzen. Nur frei, ohne Anmeldung, mit Erlaubnis zum Verkauf. Die NASA-Quelle nur als Anschluss, ohne Schlüssel.
+- **Tauglich für viele Karten in einer Nacht.** Drei Karten zugleich auf einem Rechner mit zwei Kernen und 8 GB (Sperre für schwere Schritte eingebaut), Abbruch wegen Speicher wird erkannt und wiederholt, ein Befehl je Karte von Laden bis Prüfen.
 - **Probe.** Von jeder Landschaft ein kleiner Ausschnitt mit bekannter Wand, neu gebaut und mit der fertigen Karte verglichen: beide Prüfungen ja, Vergleichsrouten gleich schwer, Felder und Flächen ähnlich, Bild nebeneinander angesehen. Danach eine kleine ganze Karte. Fertige Karten werden nicht ersetzt.
 - Anleitung `verfahren/programm/ANLEITUNG.md`: so kurz, dass ein neuer Chat damit eine Karte bauen kann, mit allen Schaltern und einem Beispiel.
 - Bericht `verfahren/berichte/BP.md`, darin auch Bauzeit je 100 km².
@@ -109,3 +111,7 @@ Gilt für alle Karten, die noch fehlen, im Grundspiel und im Rest der Welt. Limi
 4. Leichte Arbeit läuft gleichzeitig: Daten laden, Lagen setzen, Bilder ansehen.
 5. Der Chat selbst sieht vor dem Hochladen jeder Karte Übersicht und Hauptwand an und achtet auf beide Prüfungen. `index.json` und `massivliste.json` immer erst frisch holen, dann den eigenen Eintrag ändern.
 6. Will eine Karte nach drei ernsthaften Versuchen nicht, kommt sie auf eine Liste im Bericht und die nächste ist dran.
+
+# Abnahme Dolomiten, G4, G9 (24.12.2026)
+
+Drei Zinnen, Großglockner und Zillertal, Wildspitze und Stubai, Denali, Deborah und Russell sind angesehen. Alle Fragen in den Berichten gelten wie vorgeschlagen.

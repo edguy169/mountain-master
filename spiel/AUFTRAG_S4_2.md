@@ -99,3 +99,17 @@ Andere Teams sind angenommen. Alle acht Fragen gelten wie vorgeschlagen, Nr. 7 u
 
 1. **Steine losgetreten.** Verantwortungslose und Stolze reden sich heraus, alle anderen geben es zu. Folgen für die Beziehung wie im Konzept, Ereignisse `steine_losgetreten` und `ausrede` auslösen.
 2. **Umwege schneller suchen.** `Linienplaner.Umwege` soll die Karte des Kletterers nicht für jede Stelle neu lesen, wenn `Markiere` sie eben gelesen hat. S4b ist fertig, die Stelle in `kern/Linien` darfst du ändern. Ergebnis muss gleich bleiben, geprüft an denselben Touren vorher und nachher. Ziel ist ein Tag mit 100 Leuten deutlich unter 3 Sekunden.
+
+## Abnahme der Nachträge S4c und S4e (24.12.2026)
+
+Beide sind angenommen, alle Fragen gelten wie vorgeschlagen.
+
+## Nachtrag S4.4c, letzte Kleinigkeiten vor RED (Chat von S4c)
+
+S4e ist fertig, `kern/Leiten` und `kern/Lager` darfst du dafür ändern.
+
+1. **Tabletten.** Schmerztabletten nimmt, wer ab mittel verletzt ist und noch selbst gehen muss, eine am Tag. Aufputschmittel nimmt nur ein Waghalsiger mit wenig Energie, wenn das Ziel nah ist. Der Spieler wählt beides selbst.
+2. **Schneebrille.** Reißt am Berg ein Teil ab (2 % nach einem Fehlversuch), kann es auf Schnee und Eis auch die Brille sein. Das Ereignis warnt davor.
+3. **Einer rennt davon** fällt weg, auch aus der Liste der Ereignisse.
+4. **Last abnehmen.** Wer erschöpft ist und die Gruppe aufhält, dem nimmt der Stärkste die halbe Last ab, wenn er ihn mag oder die Gruppe führt. Zählt wie geholfen, Ereignis `last_abgenommen`.
+5. **Zelt in der Nacht.** Gibt ein Zelt im Lager nach, gelten dieselben Aufwachwerte wie bei der Lawine (50, 60 und 39 %).
