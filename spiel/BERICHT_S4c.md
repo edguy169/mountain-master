@@ -17,7 +17,7 @@ Nach dem Gesamtlauf habe ich den neuesten Stand geholt und nur diese beiden noch
 
 ## Nachtrag S4.4c, letzte Kleinigkeiten vor RED (24.12.2026)
 
-Alle fünf Punkte aus dem Nachtrag in `spiel/AUFTRAG_S4_2.md` sind gebaut. Der eine Gesamtlauf am Ende hatte 485 Prüfungen in Ordnung und 2 rote (gut 10 Minuten, unter Linux, Windows ungeprüft). Beide roten gehören zu S6 und waren schon vorher da: `In_der_Oberflaeche_steht_kein_Text` hält „berglinie offen“ in `seiten_tour.js` für einen festen Text, und bei `Tausende_zufaellige_Klicks…` bricht „Edit“ im Profil ab. Das zweite habe ich auf dem Stand vor meiner Arbeit nachgeprüft, die Ursache habe ich nicht untersucht. 1.000 Touren je Route geben dieselben Zahlen wie in der Tabelle im Nachtrag S4.4b.
+Alle fünf Punkte aus dem Nachtrag in `spiel/AUFTRAG_S4_2.md` sind gebaut. Der eine Gesamtlauf am Ende hatte 485 Prüfungen in Ordnung und 2 rote (gut 10 Minuten, unter Linux, Windows ungeprüft). Beide roten gehörten zu S6 und sind mit dessen neuestem Stand behoben (`In_der_Oberflaeche_steht_kein_Text`, `Tausende_zufaellige_Klicks…`). Nach dem Zusammenführen damit habe ich die betroffenen Prüfungen und diese beiden wiederholt, alle grün. 1.000 Touren je Route geben dieselben Zahlen wie in der Tabelle im Nachtrag S4.4b.
 
 | Nr. | Punkt | So ist es jetzt |
 |---|---|---|
