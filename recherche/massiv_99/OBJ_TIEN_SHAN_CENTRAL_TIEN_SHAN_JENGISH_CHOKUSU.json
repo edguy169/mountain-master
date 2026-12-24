@@ -71,8 +71,8 @@
    "frei_bis_1962": true,
    "grad_original": "6A (russisch)",
    "grad_uiaa": "VI",
-   "wert_fels": 6,
-   "wert_eis": 4,
+   "wert_fels": 4,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -91,32 +91,39 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Abalakow-Rippe (5000 m)",
+     "name": "Sockel der Abalakow-Rippe (4950 m)",
      "lat": 42.06944,
      "lon": 80.12778,
-     "z": 5000,
-     "genau": "geschätzt"
+     "z": 4950,
+     "genau": false
     },
     {
-     "name": "Abalakow-Rippe auf 5600 m",
-     "lat": 42.05306,
-     "lon": 80.13,
-     "z": 5600,
-     "genau": "geschätzt"
+     "name": "Schneehöhle auf dem Plateau (5300 m)",
+     "lat": 42.06944,
+     "lon": 80.12778,
+     "z": 5300,
+     "genau": false
     },
     {
-     "name": "Abalakow-Rippe auf 6400 m",
+     "name": "Lager unter Felsen (6250 m)",
      "lat": 42.04444,
      "lon": 80.13111,
-     "z": 6400,
-     "genau": "geschätzt"
+     "z": 6250,
+     "genau": false
     },
     {
-     "name": "Abalakow-Rippe auf 7000 m",
+     "name": "Biwak unter Eistürmen (6650 m)",
+     "lat": 42.04444,
+     "lon": 80.13111,
+     "z": 6650,
+     "genau": false
+    },
+    {
+     "name": "Felsgrat (7000 m)",
      "lat": 42.03806,
      "lon": 80.13139,
      "z": 7000,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Gipfel Jengish Chokusu",
@@ -128,98 +135,115 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher unter die Wand",
+     "name": "Swjosdotschka-Gletscher zum Sockel (etwa 4950 m)",
      "von_z": 4000,
-     "bis_z": 5000,
-     "baustein": "Gletscherbruch",
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 35,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://pickapeak.com/ru/mountain/jengish-chokusu"
+     "quelle": "https://summitx.info/en/articles/64779765"
     },
     {
-     "name": "Untere Rippe",
-     "von_z": 5000,
-     "bis_z": 5600,
+     "name": "Untere Rippe mit tiefem Schnee, Höhle am Schneeplateau bei 5300 m",
+     "von_z": 4950,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779765"
+    },
+    {
+     "name": "Steilstufe bei 6150 m und Felsstufe bei 6300 m",
+     "von_z": 6100,
+     "bis_z": 6350,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
+     "fels": 4,
      "eis": 4,
      "steil_grad": 55,
      "griffe": 3,
-     "haken": 2,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://mountaineeringkg.com/pobeda_peak"
-    },
-    {
-     "name": "Mittlere Rippe",
-     "von_z": 5600,
-     "bis_z": 6400,
-     "baustein": "Firngrat",
-     "fels": 2,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://mountaineeringkg.com/pobeda_peak"
-    },
-    {
-     "name": "Zerbrochene Felsen",
-     "von_z": 6400,
-     "bis_z": 7000,
-     "baustein": "Felsgrat",
-     "fels": 6,
-     "eis": 4,
-     "steil_grad": 60,
-     "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://mountaineeringkg.com/pobeda_peak"
+     "quelle": "https://summitx.info/en/articles/64779765"
     },
     {
-     "name": "Wechte und Gipfelgrat",
-     "von_z": 7000,
+     "name": "Eiswand bei 6500 m und Hang unter Seracs",
+     "von_z": 6350,
+     "bis_z": 6700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779765"
+    },
+    {
+     "name": "Schnee und Fels, Querung am Felsgrat bei 7000 bis 7200 m links vorbei",
+     "von_z": 6700,
+     "bis_z": 7200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779765"
+    },
+    {
+     "name": "Spuren im Schnee zum Gipfelkamm mit Wechten",
+     "von_z": 7200,
      "bis_z": 7439,
      "baustein": "Firngrat",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://mountaineeringkg.com/pobeda_peak"
+     "quelle": "https://summitx.info/en/articles/64779765"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy",
     "https://mountaineeringkg.com/pobeda_peak",
-    "https://pickapeak.com/ru/mountain/jengish-chokusu"
+    "https://pickapeak.com/ru/mountain/jengish-chokusu",
+    "https://summitx.info/en/articles/64779765",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2074-77%20Polyakov%20Victory%20Peak.pdf"
    ],
-   "offen": "Der alte Bestand nennt 1962, die Verzeichnisse nennen 1956. Kürzer als die Klassik, aber lawinengefährdet. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Höhen nach einer Begehung von 2018 (6A, 6800 m Länge, 2989 Höhenmeter). 1956 lagen Höhlen bei 5300, 5800, 6200, 6500 und 7000 m. Grade der Stellen nennen die Berichte nicht.",
    "gesucht": [
+    "Пик Победы ребро Абалакова 1956 6А описание маршрута участки высоты крутизна пещеры",
     "пик Победы маршруты 5Б 6А 6Б классификатор: Абалакова через перевал Дикий, северное ребро Медзмариашвили, гребень, северная стена Смирнова",
-    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга",
-    "пик Победы 1961 Медзмариашвили первовосхождение пика Важа Пшавела траверс, китайская экспедиция 1977 южный гребень Томур",
-    "Jengish Chokusu north face direct attempt Urubko Dedeshko 2011 Durov \"stick to the dollar\" route AAJ Pobeda"
+    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга"
    ]
   },
   {
@@ -305,7 +329,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Swjosdotschka-Gletscher und Eisbruch zum Pass",
+     "name": "Swjosdotschka-Gletscher und Eisbruch zum Dikij-Pass, Schneehöhle bei 5200 m",
      "von_z": 4000,
      "bis_z": 5230,
      "baustein": "Gletscherbruch",
@@ -316,31 +340,63 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://pickapeak.com/ru/mountain/jengish-chokusu"
+     "quelle": "https://summitx.info/en/articles/64779963"
     },
     {
-     "name": "Breiter Schneerücken zur Höhle",
+     "name": "Breiter Rücken über dem Pass",
      "von_z": 5230,
-     "bis_z": 5700,
-     "baustein": "Firnhang",
-     "fels": 0,
+     "bis_z": 5800,
+     "baustein": "Firngrat",
+     "fels": 1,
      "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://pickapeak.com/ru/mountain/jengish-chokusu"
+     "quelle": "https://summitx.info/en/articles/64779963"
     },
     {
-     "name": "Nordrippe zum Westgipfel",
-     "von_z": 5700,
+     "name": "Erster Felsgürtel (5800 bis 6000 m)",
+     "von_z": 5800,
+     "bis_z": 6000,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779963"
+    },
+    {
+     "name": "Zweiter Felsgürtel (6100 bis 6400 m) mit Schneefeldern",
+     "von_z": 6000,
+     "bis_z": 6400,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779963"
+    },
+    {
+     "name": "Dritter Felsgürtel (6600 bis 6900 m) zur Westschulter",
+     "von_z": 6400,
      "bis_z": 6918,
-     "baustein": "Fels mit Schnee und Eis",
+     "baustein": "Felsgrat",
      "fels": 4,
      "eis": 4,
      "steil_grad": 50,
@@ -350,39 +406,39 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "http://static.turclubmai.ru/papers/540/"
+     "quelle": "https://summitx.info/en/articles/64779963"
     },
     {
-     "name": "Langer Westgrat",
+     "name": "Langer Westgrat, Höhle bei 6950 m",
      "von_z": 6918,
      "bis_z": 6880,
      "baustein": "Firngrat",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": "wetter",
      "alle_tage": null,
-     "quelle": "http://static.turclubmai.ru/papers/540/"
+     "quelle": "https://summitx.info/en/articles/64779963"
     },
     {
-     "name": "Aufschwung zum Vorgipfel",
+     "name": "Aufschwung zum Vorgipfel mit dem obersten Felsgürtel",
      "von_z": 6880,
      "bis_z": 7250,
-     "baustein": "Felsgrat",
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "http://static.turclubmai.ru/papers/540/"
+     "quelle": "https://summitx.info/en/articles/64779963"
     },
     {
      "name": "Gipfelgrat",
@@ -391,28 +447,29 @@
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "http://static.turclubmai.ru/papers/540/"
+     "quelle": "https://summitx.info/en/articles/64779963"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy",
     "https://pickapeak.com/ru/mountain/jengish-chokusu",
-    "http://static.turclubmai.ru/papers/540/"
+    "http://static.turclubmai.ru/papers/540/",
+    "https://summitx.info/en/articles/64779963",
+    "https://www.summitx.info/en/objects/peaks/12768559/materials"
    ],
-   "offen": "Rund 8650 m Weg. Russische Gesamtnote, UIAA geschätzt. Der Grat geht vom Westgipfel erst leicht runter.",
+   "offen": "Felsgürtel nach einem Bericht (5B, 3439 Höhenmeter, rund 20 km). Der Westgrat geht kurz runter.",
    "gesucht": [
+    "Пик Победы классический маршрут через перевал Дикий западный гребень 5Б описание лагеря высоты участки Важа Пшавела верблюд обелиск",
     "пик Победы маршруты 5Б 6А 6Б классификатор: Абалакова через перевал Дикий, северное ребро Медзмариашвили, гребень, северная стена Смирнова",
-    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга",
-    "пик Победы 1961 Медзмариашвили первовосхождение пика Важа Пшавела траверс, китайская экспедиция 1977 южный гребень Томур",
-    "Jengish Chokusu north face direct attempt Urubko Dedeshko 2011 Durov \"stick to the dollar\" route AAJ Pobeda"
+    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга"
    ]
   },
   {
@@ -567,12 +624,11 @@
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy",
     "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B"
    ],
-   "offen": "Aufstiegsteil der Überschreitung. Der alte Bestand führt 1984, belegt ist die Querung 1967. Geht vom Westgipfel erst leicht runter. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Keine gelesene Quelle beschreibt die Überschreitung von 1967. Bis zum Westgrat ist die Linie wie beim klassischen Weg angenommen. Am Westgrat geht es kurz runter.",
    "gesucht": [
+    "Пик Победы траверс с запада на восток Рябухин 1967 Рязанов описание маршрута участки",
     "пик Победы маршруты 5Б 6А 6Б классификатор: Абалакова через перевал Дикий, северное ребро Медзмариашвили, гребень, северная стена Смирнова",
-    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга",
-    "пик Победы 1961 Медзмариашвили первовосхождение пика Важа Пшавела траверс, китайская экспедиция 1977 южный гребень Томур",
-    "Jengish Chokusu north face direct attempt Urubko Dedeshko 2011 Durov \"stick to the dollar\" route AAJ Pobeda"
+    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга"
    ]
   },
   {
@@ -587,307 +643,6 @@
    "frei_bis_1962": null,
    "grad_original": "6B (russisch)",
    "grad_uiaa": "VI+ A2",
-   "wert_fels": 7,
-   "wert_eis": 5,
-   "mixed": null,
-   "linie_art": "wand",
-   "wegpunkte": [
-    {
-     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
-     "lat": 42.155,
-     "lon": 80.085,
-     "z": 4000,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Swjosdotschka-Gletscher (4300 m)",
-     "lat": 42.105,
-     "lon": 80.105,
-     "z": 4300,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Fuß der Nordwand (5000 m)",
-     "lat": 42.06361,
-     "lon": 80.11444,
-     "z": 5000,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Gerader Wandteil auf 6000 m",
-     "lat": 42.04889,
-     "lon": 80.12694,
-     "z": 6000,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Obere Wand auf 6900 m",
-     "lat": 42.03972,
-     "lon": 80.12806,
-     "z": 6900,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Gipfel Jengish Chokusu",
-     "lat": 42.03466,
-     "lon": 80.12871,
-     "z": 7439,
-     "genau": "belegt"
-    }
-   ],
-   "abschnitte": [
-    {
-     "name": "Gletscher unter die Wand",
-     "von_z": 4000,
-     "bis_z": 5000,
-     "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201223300"
-    },
-    {
-     "name": "Unterer Direktteil",
-     "von_z": 5000,
-     "bis_z": 6000,
-     "baustein": "Steiles und dünnes Eis",
-     "fels": 5,
-     "eis": 5,
-     "steil_grad": 70,
-     "griffe": 3,
-     "haken": 2,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201223300"
-    },
-    {
-     "name": "Steile Wandmitte",
-     "von_z": 6000,
-     "bis_z": 6900,
-     "baustein": "Steile Wand",
-     "fels": 7,
-     "eis": 5,
-     "steil_grad": 70,
-     "griffe": 2,
-     "haken": 3,
-     "fest": null,
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://alpinist.com/?p=53450"
-    },
-    {
-     "name": "Gipfelteil",
-     "von_z": 6900,
-     "bis_z": 7439,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 3,
-     "haken": 2,
-     "fest": null,
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://alpinist.com/?p=53450"
-    }
-   ],
-   "stufe": "B",
-   "quellen": [
-    "https://publications.americanalpineclub.org/articles/12201223300",
-    "https://alpinist.com/?p=53450"
-   ],
-   "offen": "Aus dem früheren Projekt wurde 2011 eine vollendete Route, rechts der Dollar-Route, im Alpinstil. Russische Gesamtnote, UIAA geschätzt.",
-   "gesucht": [
-    "пик Победы маршруты 5Б 6А 6Б классификатор: Абалакова через перевал Дикий, северное ребро Медзмариашвили, гребень, северная стена Смирнова",
-    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга",
-    "пик Победы 1961 Медзмариашвили первовосхождение пика Важа Пшавела траверс, китайская экспедиция 1977 южный гребень Томур",
-    "Jengish Chokusu north face direct attempt Urubko Dedeshko 2011 Durov \"stick to the dollar\" route AAJ Pobeda"
-   ]
-  },
-  {
-   "id": "MM_NEU_JENGISH_OSTGRAT_JEROCHIN",
-   "name": "Ostgrat vom Tschonteren-Pass",
-   "art": "ROUTE",
-   "wichtig": "A",
-   "jahr": 1958,
-   "erstbegeher": "Mannschaft Igor Jerochin, erste Überschreitung des Massivs (13 Gipfelgänger)",
-   "vor_1963": true,
-   "rang_bis_1962": 3,
-   "frei_bis_1962": true,
-   "grad_original": "6A (russisch)",
-   "grad_uiaa": "VI",
-   "wert_fels": 5,
-   "wert_eis": 4,
-   "mixed": null,
-   "linie_art": "grat",
-   "wegpunkte": [
-    {
-     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
-     "lat": 42.155,
-     "lon": 80.085,
-     "z": 4000,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Swjosdotschka-Gletscher (4300 m)",
-     "lat": 42.105,
-     "lon": 80.105,
-     "z": 4300,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Tschonteren-Pass",
-     "lat": 42.04528,
-     "lon": 80.21417,
-     "z": 5500,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Ostgrat auf 6600 m",
-     "lat": 42.03778,
-     "lon": 80.19,
-     "z": 6600,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Ostgipfel-Flanke (6500 m)",
-     "lat": 42.03694,
-     "lon": 80.17028,
-     "z": 6500,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Ostgrat auf 6800 m",
-     "lat": 42.035,
-     "lon": 80.14694,
-     "z": 6800,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Gipfel Jengish Chokusu",
-     "lat": 42.03466,
-     "lon": 80.12871,
-     "z": 7439,
-     "genau": "belegt"
-    }
-   ],
-   "abschnitte": [
-    {
-     "name": "Gletscher zum Tschonteren-Pass",
-     "von_z": 4000,
-     "bis_z": 5500,
-     "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy"
-    },
-    {
-     "name": "Aufschwung über dem Pass",
-     "von_z": 5500,
-     "bis_z": 6600,
-     "baustein": "Firngrat",
-     "fels": 2,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B"
-    },
-    {
-     "name": "Querung am Ostgipfel",
-     "von_z": 6600,
-     "bis_z": 6500,
-     "baustein": "Quergang",
-     "fels": 3,
-     "eis": 4,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B"
-    },
-    {
-     "name": "Felsiger Ostgrat",
-     "von_z": 6500,
-     "bis_z": 6800,
-     "baustein": "Felsgrat",
-     "fels": 5,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 3,
-     "haken": 2,
-     "fest": null,
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy"
-    },
-    {
-     "name": "Gipfelaufschwung",
-     "von_z": 6800,
-     "bis_z": 7439,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 3,
-     "haken": 2,
-     "fest": null,
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy"
-    }
-   ],
-   "stufe": "B",
-   "quellen": [
-    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy",
-    "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B"
-   ],
-   "offen": "Abstieg damals über die Nordrippe. Am Ostgipfel geht es etwas runter. Russische Gesamtnote, UIAA geschätzt.",
-   "gesucht": [
-    "пик Победы маршруты 5Б 6А 6Б классификатор: Абалакова через перевал Дикий, северное ребро Медзмариашвили, гребень, северная стена Смирнова",
-    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга",
-    "пик Победы 1961 Медзмариашвили первовосхождение пика Важа Пшавела траверс, китайская экспедиция 1977 южный гребень Томур",
-    "Jengish Chokusu north face direct attempt Urubko Dedeshko 2011 Durov \"stick to the dollar\" route AAJ Pobeda"
-   ]
-  },
-  {
-   "id": "MM_NEU_JENGISH_NORDWAND_SMIRNOW_DOLLAR",
-   "name": "Nordwand in Schleifen (Dollar)",
-   "art": "ROUTE",
-   "wichtig": "B",
-   "jahr": 1982,
-   "erstbegeher": "Wadim Smirnow, Juri Moissejew, Suwiga, Chalitow, Schkarban, 28.8.1982",
-   "vor_1963": false,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
-   "grad_original": "5B bis 6A (russisch)",
-   "grad_uiaa": "VI",
    "wert_fels": 6,
    "wert_eis": 5,
    "mixed": null,
@@ -915,18 +670,25 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Nordwand auf 5900 m",
-     "lat": 42.04944,
-     "lon": 80.11917,
-     "z": 5900,
-     "genau": "geschätzt"
+     "name": "Biwak in der Nordwand (5250 m)",
+     "lat": 42.04889,
+     "lon": 80.12694,
+     "z": 5250,
+     "genau": false
     },
     {
-     "name": "Nordwand auf 6800 m",
-     "lat": 42.04028,
-     "lon": 80.125,
-     "z": 6800,
-     "genau": "geschätzt"
+     "name": "Biwak in der Nordwand (5900 m)",
+     "lat": 42.04889,
+     "lon": 80.12694,
+     "z": 5900,
+     "genau": false
+    },
+    {
+     "name": "Biwak in der Nordwand (6700 m)",
+     "lat": 42.03972,
+     "lon": 80.12806,
+     "z": 6700,
+     "genau": false
     },
     {
      "name": "Gipfel Jengish Chokusu",
@@ -938,82 +700,418 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg über den Gletscher",
+     "name": "Gletscher zum Wandfuß",
      "von_z": 4000,
      "bis_z": 5000,
-     "baustein": "Gletscherbruch",
+     "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "http://ourrocks.kz/index.php?title=1981_-_1985"
+     "quelle": "https://publications.americanalpineclub.org/articles/12201223300"
     },
     {
-     "name": "Schräge Eisrampe",
+     "name": "Gefährlicher unterer Teil, Biwaks bei 5100 und 5250 m",
      "von_z": 5000,
-     "bis_z": 5900,
+     "bis_z": 5300,
      "baustein": "Eiswand",
-     "fels": 1,
-     "eis": 5,
-     "steil_grad": 65,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy"
-    },
-    {
-     "name": "Felsgürtel im Zickzack",
-     "von_z": 5900,
-     "bis_z": 6800,
-     "baustein": "Quergang",
-     "fels": 6,
+     "fels": 3,
      "eis": 5,
      "steil_grad": 60,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201223300"
+    },
+    {
+     "name": "Felsriegel mit M4 bis M5 und WI2, Biwak bei 5900 m",
+     "von_z": 5300,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B"
+     "quelle": "https://publications.americanalpineclub.org/articles/12201223300"
     },
     {
-     "name": "Ausstieg",
-     "von_z": 6800,
-     "bis_z": 7439,
+     "name": "Weitere Felsriegel, Biwak bei 6700 m",
+     "von_z": 6000,
+     "bis_z": 6900,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
+     "fels": 6,
      "eis": 4,
-     "steil_grad": 55,
-     "griffe": 3,
-     "haken": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy"
+     "quelle": "https://publications.americanalpineclub.org/articles/12201223300"
+    },
+    {
+     "name": "Oberer Teil kaum absicherbar zum Gipfel",
+     "von_z": 6900,
+     "bis_z": 7439,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201223300"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201223300",
+    "https://alpinist.com/?p=53450"
+   ],
+   "offen": "Nach Urubko im AAJ: neue Linie 2500 m, 6A M4 bis M5 WI2, drei Felsriegel, 10. bis 15.8.2011.",
+   "gesucht": [
+    "Urubko Durov 2011 Pobeda north face Dollar Rod days bivouacs heights description",
+    "пик Победы маршруты 5Б 6А 6Б классификатор: Абалакова через перевал Дикий, северное ребро Медзмариашвили, гребень, северная стена Смирнова",
+    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга"
+   ]
+  },
+  {
+   "id": "MM_NEU_JENGISH_OSTGRAT_JEROCHIN",
+   "name": "Ostgrat vom Tschonteren-Pass",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "erstbegeher": "Mannschaft Igor Jerochin, erste Überschreitung des Massivs (13 Gipfelgänger)",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Swjosdotschka-Gletscher (4300 m)",
+     "lat": 42.105,
+     "lon": 80.105,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschonteren-Pass",
+     "lat": 42.04528,
+     "lon": 80.21417,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhlen am Ostgrat (6200 m)",
+     "lat": 42.03778,
+     "lon": 80.19,
+     "z": 6200,
+     "genau": false
+    },
+    {
+     "name": "Ostgrat am Ostgipfel (6800 m)",
+     "lat": 42.035,
+     "lon": 80.14694,
+     "z": 6800,
+     "genau": false
+    },
+    {
+     "name": "Gipfel Jengish Chokusu",
+     "lat": 42.03466,
+     "lon": 80.12871,
+     "z": 7439,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Swjosdotschka-Gletscher zum Fuß des Tschonteren-Passes",
+     "von_z": 4000,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2074-77%20Polyakov%20Victory%20Peak.pdf"
+    },
+    {
+     "name": "Steiler Hang und Gratstücke über dem Pass, Höhlen um 6200 m",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.countryhighpoints.com/wp-content/uploads/2023/10/pobeda4.pdf"
+    },
+    {
+     "name": "Ostgrat zum Ostgipfel",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.countryhighpoints.com/wp-content/uploads/2023/10/pobeda4.pdf"
+    },
+    {
+     "name": "Langer Grat, rund 8 km, vom Ostgipfel zum Hauptgipfel",
+     "von_z": 6800,
+     "bis_z": 7439,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.countryhighpoints.com/wp-content/uploads/2023/10/pobeda4.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy",
     "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B",
-    "http://ourrocks.kz/index.php?title=1981_-_1985"
+    "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2074-77%20Polyakov%20Victory%20Peak.pdf",
+    "https://www.countryhighpoints.com/wp-content/uploads/2023/10/pobeda4.pdf"
    ],
-   "offen": "Die Linie läuft wie ein Dollarzeichen durch die Wand. Ein Verzeichnis nennt 1986, das ist falsch. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Buch über die Expedition 1958 und Polyakow im Alpine Journal (Überschreitung 5. bis 18.8.). Feste Abschnitte mit Graden nennt keine Quelle.",
    "gesucht": [
-    "пик Победы маршруты 5Б 6А 6Б классификатор: Абалакова через перевал Дикий, северное ребро Медзмариашвили, гребень, северная стена Смирнова",
-    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга",
-    "пик Победы 1961 Медзмариашвили первовосхождение пика Важа Пшавела траверс, китайская экспедиция 1977 южный гребень Томур",
-    "Jengish Chokusu north face direct attempt Urubko Dedeshko 2011 Durov \"stick to the dollar\" route AAJ Pobeda"
+    "Пик Победы восточный гребень с перевала Чонтерен Ерохин 1958 траверс описание участков высоты"
+   ]
+  },
+  {
+   "id": "MM_NEU_JENGISH_NORDWAND_SMIRNOW_DOLLAR",
+   "name": "Nordwand in Schleifen (Dollar)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Wadim Smirnow, Juri Moissejew, Suwiga, Chalitow, Schkarban, 28.8.1982",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B bis 6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Swjosdotschka-Gletscher (4300 m)",
+     "lat": 42.105,
+     "lon": 80.105,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand (4500 m)",
+     "lat": 42.06361,
+     "lon": 80.11444,
+     "z": 4500,
+     "genau": false
+    },
+    {
+     "name": "Nordwand auf 5200 m",
+     "lat": 42.04944,
+     "lon": 80.11917,
+     "z": 5200,
+     "genau": false
+    },
+    {
+     "name": "Nordwand auf 5900 m",
+     "lat": 42.04944,
+     "lon": 80.11917,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter einer Wechte (6650 m)",
+     "lat": 42.04028,
+     "lon": 80.125,
+     "z": 6650,
+     "genau": false
+    },
+    {
+     "name": "Grat unter der Felswand (7000 m)",
+     "lat": 42.04028,
+     "lon": 80.125,
+     "z": 7000,
+     "genau": false
+    },
+    {
+     "name": "Gipfel Jengish Chokusu",
+     "lat": 42.03466,
+     "lon": 80.12871,
+     "z": 7439,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß (4500 m)",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779826"
+    },
+    {
+     "name": "Eisiger Sockel, 45 Grad und eine Stufe um 60 Grad, Biwak unter einer Eiswand",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779826"
+    },
+    {
+     "name": "Felsdreieck um 70 Grad (5200 bis 5900 m), Biwaks auf gebauten Plattformen",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779826"
+    },
+    {
+     "name": "Wand mit 60 Grad, Biwak unter einer Wechte",
+     "von_z": 5900,
+     "bis_z": 6650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": "wenige",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779826"
+    },
+    {
+     "name": "Oberer Steilteil (6400 bis 6900 m, um 70 Grad)",
+     "von_z": 6650,
+     "bis_z": 7000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779826"
+    },
+    {
+     "name": "Ausstieg zum Gipfel, 45 bis 75 Grad",
+     "von_z": 7000,
+     "bis_z": 7439,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779826"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy",
+    "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B",
+    "http://ourrocks.kz/index.php?title=1981_-_1985",
+    "https://summitx.info/en/articles/64779826"
+   ],
+   "offen": "Nach dem Bericht von 1982: 2939 Höhenmeter, 3860 m Länge, vorgeschlagen 6B, 550 m davon 6B, 10 Tage.",
+   "gesucht": [
+    "Пик Победы северная стена по доллару Смирнов 1982 отчет участки R высоты крутизна"
    ]
   },
   {
@@ -1787,7 +1885,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Swjosdotschka-Gletscher und Eisbruch zum Pass",
+     "name": "Swjosdotschka-Gletscher und Eisbruch zum Dikij-Pass, Schneehöhle bei 5200 m",
      "von_z": 4000,
      "bis_z": 5230,
      "baustein": "Gletscherbruch",
@@ -1798,31 +1896,63 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://pickapeak.com/ru/mountain/jengish-chokusu"
+     "quelle": "https://summitx.info/en/articles/64779963"
     },
     {
-     "name": "Breiter Schneerücken zur Höhle",
+     "name": "Breiter Rücken über dem Pass",
      "von_z": 5230,
-     "bis_z": 5700,
-     "baustein": "Firnhang",
-     "fels": 0,
+     "bis_z": 5800,
+     "baustein": "Firngrat",
+     "fels": 1,
      "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://pickapeak.com/ru/mountain/jengish-chokusu"
+     "quelle": "https://summitx.info/en/articles/64779963"
     },
     {
-     "name": "Nordrippe zum Westgipfel",
-     "von_z": 5700,
+     "name": "Erster Felsgürtel (5800 bis 6000 m)",
+     "von_z": 5800,
+     "bis_z": 6000,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779963"
+    },
+    {
+     "name": "Zweiter Felsgürtel (6100 bis 6400 m) mit Schneefeldern",
+     "von_z": 6000,
+     "bis_z": 6400,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64779963"
+    },
+    {
+     "name": "Dritter Felsgürtel (6600 bis 6900 m) zur Westschulter",
+     "von_z": 6400,
      "bis_z": 6918,
-     "baustein": "Fels mit Schnee und Eis",
+     "baustein": "Felsgrat",
      "fels": 4,
      "eis": 4,
      "steil_grad": 50,
@@ -1832,39 +1962,39 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "http://static.turclubmai.ru/papers/540/"
+     "quelle": "https://summitx.info/en/articles/64779963"
     },
     {
-     "name": "Langer Westgrat",
+     "name": "Langer Westgrat, Höhle bei 6950 m",
      "von_z": 6918,
      "bis_z": 6880,
      "baustein": "Firngrat",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": "wetter",
      "alle_tage": null,
-     "quelle": "http://static.turclubmai.ru/papers/540/"
+     "quelle": "https://summitx.info/en/articles/64779963"
     },
     {
-     "name": "Aufschwung zum Vorgipfel",
+     "name": "Aufschwung zum Vorgipfel mit dem obersten Felsgürtel",
      "von_z": 6880,
      "bis_z": 7250,
-     "baustein": "Felsgrat",
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "http://static.turclubmai.ru/papers/540/"
+     "quelle": "https://summitx.info/en/articles/64779963"
     },
     {
      "name": "Gipfelgrat",
@@ -1873,28 +2003,29 @@
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "http://static.turclubmai.ru/papers/540/"
+     "quelle": "https://summitx.info/en/articles/64779963"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_pobiedy",
     "https://pickapeak.com/ru/mountain/jengish-chokusu",
-    "http://static.turclubmai.ru/papers/540/"
+    "http://static.turclubmai.ru/papers/540/",
+    "https://summitx.info/en/articles/64779963",
+    "https://www.summitx.info/en/objects/peaks/12768559/materials"
    ],
    "offen": "Die Klassik und heute übliche Linie, 5B. Russische Gesamtnote, UIAA geschätzt. Der Grat geht vom Westgipfel erst leicht runter.",
    "gesucht": [
+    "Пик Победы классический маршрут через перевал Дикий западный гребень 5Б описание лагеря высоты участки Важа Пшавела верблюд обелиск",
     "пик Победы маршруты 5Б 6А 6Б классификатор: Абалакова через перевал Дикий, северное ребро Медзмариашвили, гребень, северная стена Смирнова",
-    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга",
-    "пик Победы 1961 Медзмариашвили первовосхождение пика Важа Пшавела траверс, китайская экспедиция 1977 южный гребень Томур",
-    "Jengish Chokusu north face direct attempt Urubko Dedeshko 2011 Durov \"stick to the dollar\" route AAJ Pobeda"
+    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга"
    ],
    "gleich_wie": "ROUTE_JENGISH_CHOKUSU_SOUTH_INYLCHEK_WEST_RIDGE_ROUTE"
   },
@@ -2086,10 +2217,9 @@
    ],
    "offen": "Abseilhöhe geschätzt. Der Rückweg geht über die Westschulter wieder leicht runter und rauf.",
    "gesucht": [
+    "Пик Победы классический маршрут через перевал Дикий западный гребень 5Б описание лагеря высоты участки Важа Пшавела верблюд обелиск",
     "пик Победы маршруты 5Б 6А 6Б классификатор: Абалакова через перевал Дикий, северное ребро Медзмариашвили, гребень, северная стена Смирнова",
-    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга",
-    "пик Победы 1961 Медзмариашвили первовосхождение пика Важа Пшавела траверс, китайская экспедиция 1977 южный гребень Томур",
-    "Jengish Chokusu north face direct attempt Urubko Dedeshko 2011 Durov \"stick to the dollar\" route AAJ Pobeda"
+    "Восходители на пик Победы классификатор 7.5 Журавлев контрфорс С стены 6Б, Смирнов С стена 1982, Соколов 2003, Дюльфера гребень китайский маршрут с юга"
    ]
   }
  ]
