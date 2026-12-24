@@ -1,0 +1,1012 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "ROUTE_STAWAMUS_CHIEF_ANGELS_CREST": [
+   {
+    "name": "Zustieg Angel’s Crest",
+    "lat": 49.689448,
+    "lon": -123.136314,
+    "z": 150,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Einstieg am Grat",
+    "lat": 49.689017,
+    "lon": -123.136313,
+    "z": 185,
+    "genau": "belegt"
+   },
+   {
+    "name": "Angel’s Crack",
+    "lat": 49.688729,
+    "lon": -123.136423,
+    "z": 280,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Acrophobes",
+    "lat": 49.687792,
+    "lon": -123.137197,
+    "z": 420,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Scharte unter dem Oberteil",
+    "lat": 49.687288,
+    "lon": -123.137639,
+    "z": 470,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 49.686856,
+    "lon": -123.138081,
+    "z": 537,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Whaleback Arete",
+    "lat": 49.686641,
+    "lon": -123.137304,
+    "z": 560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 49.686713,
+    "lon": -123.136972,
+    "z": 621,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberkante am Nordgrat",
+    "lat": 49.68621,
+    "lon": -123.136638,
+    "z": 645,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 49.685779,
+    "lon": -123.135749,
+    "z": 681,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Dritter Gipfel",
+    "lat": 49.68578,
+    "lon": -123.134973,
+    "z": 702,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_STAWAMUS_CHIEF_ABSTIEG": [
+   {
+    "name": "Zeltplatz am Wandfuß",
+    "lat": 49.677202,
+    "lon": -123.14759,
+    "z": 291,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 49.677203,
+    "lon": -123.146814,
+    "z": 291,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.677996,
+    "lon": -123.145597,
+    "z": 310,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.678645,
+    "lon": -123.144379,
+    "z": 331,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.679294,
+    "lon": -123.143161,
+    "z": 339,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.680087,
+    "lon": -123.142054,
+    "z": 363,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abzweig zum Dritten Gipfel",
+    "lat": 49.681023,
+    "lon": -123.141724,
+    "z": 431,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 49.681743,
+    "lon": -123.141172,
+    "z": 455,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.682463,
+    "lon": -123.14073,
+    "z": 505,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Waldhang",
+    "lat": 49.683184,
+    "lon": -123.140178,
+    "z": 572,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 49.68376,
+    "lon": -123.139403,
+    "z": 572,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.684408,
+    "lon": -123.138961,
+    "z": 584,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.685129,
+    "lon": -123.138298,
+    "z": 603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sattel beim Zweiten Gipfel",
+    "lat": 49.685416,
+    "lon": -123.138299,
+    "z": 631,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 49.686137,
+    "lon": -123.137081,
+    "z": 642,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Grat zum Dritten Gipfel",
+    "lat": 49.686066,
+    "lon": -123.136415,
+    "z": 660,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 49.685779,
+    "lon": -123.135749,
+    "z": 681,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Dritter Gipfel",
+    "lat": 49.68578,
+    "lon": -123.134973,
+    "z": 702,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_STAWAMUS_CHIEF_GRAND_WALL": [
+   {
+    "name": "Einstieg Grand Wall",
+    "lat": 49.682383,
+    "lon": -123.147384,
+    "z": 264,
+    "genau": "belegt"
+   },
+   {
+    "name": "Flake Ledge",
+    "lat": 49.682311,
+    "lon": -123.147384,
+    "z": 300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß des Split Pillar",
+    "lat": 49.682311,
+    "lon": -123.147384,
+    "z": 358,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kopf des Split Pillar",
+    "lat": 49.682311,
+    "lon": -123.147273,
+    "z": 390,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ende des Sword",
+    "lat": 49.682312,
+    "lon": -123.147051,
+    "z": 430,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "The Flats",
+    "lat": 49.68224,
+    "lon": -123.14694,
+    "z": 480,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bellygood Ledge",
+    "lat": 49.682096,
+    "lon": -123.146718,
+    "z": 535,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ausstieg rechts vom Band",
+    "lat": 49.681737,
+    "lon": -123.146384,
+    "z": 545,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_STAWAMUS_CHIEF_UNIVERSITY_WALL": [
+   {
+    "name": "Buschrampe links der Grand Wall",
+    "lat": 49.683032,
+    "lon": -123.14661,
+    "z": 280,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Einstieg University Wall",
+    "lat": 49.683104,
+    "lon": -123.146166,
+    "z": 323,
+    "genau": "belegt"
+   },
+   {
+    "name": "Erste Verschneidungen",
+    "lat": 49.683104,
+    "lon": -123.146055,
+    "z": 365,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Baum als Stand",
+    "lat": 49.683104,
+    "lon": -123.145944,
+    "z": 400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dance Platform",
+    "lat": 49.683177,
+    "lon": -123.145723,
+    "z": 500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Roman Chimneys",
+    "lat": 49.683105,
+    "lon": -123.145612,
+    "z": 555,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ausstieg oben",
+    "lat": 49.683034,
+    "lon": -123.144835,
+    "z": 585,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_STAWAMUS_CHIEF_UNFINISHED_SYMPHONY": [
+   {
+    "name": "Fuß des Apron",
+    "lat": 49.686989,
+    "lon": -123.146954,
+    "z": 104,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Einstieg unter der Verschneidung",
+    "lat": 49.687422,
+    "lon": -123.145957,
+    "z": 105,
+    "genau": "belegt"
+   },
+   {
+    "name": "Dach in der Verschneidung",
+    "lat": 49.686846,
+    "lon": -123.146177,
+    "z": 150,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Steile Verschneidung",
+    "lat": 49.68627,
+    "lon": -123.146176,
+    "z": 210,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Plattenstand",
+    "lat": 49.686127,
+    "lon": -123.145954,
+    "z": 240,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Broadway Ledge",
+    "lat": 49.685911,
+    "lon": -123.14562,
+    "z": 270,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_STAWAMUS_CHIEF_FREEWAY": [
+   {
+    "name": "Einstieg unter den Dihedrals",
+    "lat": 49.680006,
+    "lon": -123.149595,
+    "z": 231,
+    "genau": "belegt"
+   },
+   {
+    "name": "Daylight Crack",
+    "lat": 49.680078,
+    "lon": -123.149373,
+    "z": 290,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Truck Stop unter dem großen Dach",
+    "lat": 49.680799,
+    "lon": -123.148155,
+    "z": 380,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Belay unter dem zweiten Dach",
+    "lat": 49.680943,
+    "lon": -123.147823,
+    "z": 450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Offwidth Verschneidung",
+    "lat": 49.68116,
+    "lon": -123.147269,
+    "z": 500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 49.681448,
+    "lon": -123.146827,
+    "z": 527,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kante am oberen Ende",
+    "lat": 49.681521,
+    "lon": -123.146383,
+    "z": 555,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_STAWAMUS_CHIEF_CENTRAL_WEST_BUTTRESS_FIRST_DIRECT_SUMMIT_ROUTE": [
+   {
+    "name": "Fuß des Apron",
+    "lat": 49.686989,
+    "lon": -123.146954,
+    "z": 104,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Mitte des Apron",
+    "lat": 49.68627,
+    "lon": -123.146398,
+    "z": 200,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 49.685695,
+    "lon": -123.14573,
+    "z": 258,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.68512,
+    "lon": -123.145063,
+    "z": 300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Baumterrassen über dem Apron",
+    "lat": 49.684617,
+    "lon": -123.14484,
+    "z": 330,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß des Squamish Buttress",
+    "lat": 49.684545,
+    "lon": -123.144618,
+    "z": 413,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Große Terrasse unter der Kopfwand",
+    "lat": 49.684402,
+    "lon": -123.144174,
+    "z": 480,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nordverschneidung der Kopfwand",
+    "lat": 49.683899,
+    "lon": -123.143174,
+    "z": 530,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ausstieg am Südrand",
+    "lat": 49.6839,
+    "lon": -123.143063,
+    "z": 590,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_STAWAMUS_CHIEF_NORTHWEST_PASSAGE": [
+   {
+    "name": "Wandfuß nördlich der Grand Wall",
+    "lat": 49.683176,
+    "lon": -123.146277,
+    "z": 300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unteres Risssystem",
+    "lat": 49.683321,
+    "lon": -123.145723,
+    "z": 360,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Überhängendes Band",
+    "lat": 49.683321,
+    "lon": -123.145612,
+    "z": 440,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kopfwand auf halber Höhe",
+    "lat": 49.683321,
+    "lon": -123.145502,
+    "z": 510,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Letzter Biwakabsatz",
+    "lat": 49.683321,
+    "lon": -123.145502,
+    "z": 545,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Rampe nach links unter dem Rand",
+    "lat": 49.683393,
+    "lon": -123.14528,
+    "z": 560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Platten am Wandrand",
+    "lat": 49.683394,
+    "lon": -123.144393,
+    "z": 590,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_STAWAMUS_CHIEF_TANTALUS_WALL": [
+   {
+    "name": "Einstieg Tantalus Wall",
+    "lat": 49.679357,
+    "lon": -123.150702,
+    "z": 201,
+    "genau": "belegt"
+   },
+   {
+    "name": "Yosemite Crack",
+    "lat": 49.679573,
+    "lon": -123.15037,
+    "z": 230,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ende der Offwidth Risse",
+    "lat": 49.679717,
+    "lon": -123.150148,
+    "z": 270,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Headwall",
+    "lat": 49.679934,
+    "lon": -123.149594,
+    "z": 320,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberes Ende der Headwall Risse",
+    "lat": 49.680006,
+    "lon": -123.149151,
+    "z": 365,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_STAWAMUS_CHIEF_ZODIAC_WALL": [
+   {
+    "name": "Wandfuß Zodiac Wall",
+    "lat": 49.687721,
+    "lon": -123.136642,
+    "z": 330,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Vierte Seillänge",
+    "lat": 49.687793,
+    "lon": -123.13642,
+    "z": 400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Astro Ledge",
+    "lat": 49.687721,
+    "lon": -123.13642,
+    "z": 480,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Große V Verschneidung",
+    "lat": 49.687577,
+    "lon": -123.13642,
+    "z": 560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Krone aus Überhängen",
+    "lat": 49.68729,
+    "lon": -123.136308,
+    "z": 620,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 49.686858,
+    "lon": -123.136196,
+    "z": 655,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberkante am Zodiac Wall",
+    "lat": 49.686427,
+    "lon": -123.135307,
+    "z": 660,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Dritter Gipfel",
+    "lat": 49.68578,
+    "lon": -123.134973,
+    "z": 702,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_STAWAMUS_CHIEF_BLACK_DYKE": [
+   {
+    "name": "Fuß der schwarzen Basaltader",
+    "lat": 49.681591,
+    "lon": -123.147936,
+    "z": 268,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dritte Seillänge",
+    "lat": 49.681519,
+    "lon": -123.147714,
+    "z": 340,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Hängematten Biwak",
+    "lat": 49.68188,
+    "lon": -123.147161,
+    "z": 465,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bellygood Ledge",
+    "lat": 49.682096,
+    "lon": -123.146718,
+    "z": 535,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Obere Platten an der Ader",
+    "lat": 49.682025,
+    "lon": -123.146163,
+    "z": 560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberkante über der schwarzen Ader",
+    "lat": 49.682026,
+    "lon": -123.145276,
+    "z": 590,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_STAWAMUS_CHIEF_SHERIFFS_BADGE": [
+   {
+    "name": "Steig zum Wandfuß",
+    "lat": 49.688727,
+    "lon": -123.137532,
+    "z": 180,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß des Sheriff’s Badge",
+    "lat": 49.688223,
+    "lon": -123.137863,
+    "z": 215,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Untere helle Wand",
+    "lat": 49.688151,
+    "lon": -123.137863,
+    "z": 300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unter dem großen Dach",
+    "lat": 49.688079,
+    "lon": -123.137863,
+    "z": 400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Über dem Dach",
+    "lat": 49.687863,
+    "lon": -123.137862,
+    "z": 460,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Sasquatch Ledge",
+    "lat": 49.686928,
+    "lon": -123.138081,
+    "z": 520,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_STAWAMUS_CHIEF_LEICHTESTER_WEG": [
+   {
+    "name": "Zeltplatz am Wandfuß",
+    "lat": 49.67722,
+    "lon": -123.147562,
+    "z": 291,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 49.677654,
+    "lon": -123.146067,
+    "z": 299,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.678771,
+    "lon": -123.144407,
+    "z": 331,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.679385,
+    "lon": -123.142912,
+    "z": 346,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.679889,
+    "lon": -123.142303,
+    "z": 361,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abzweig zum Dritten Gipfel",
+    "lat": 49.681041,
+    "lon": -123.141752,
+    "z": 431,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 49.6811092,
+    "lon": -123.1417228,
+    "z": 411,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6812052,
+    "lon": -123.1417203,
+    "z": 419,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6812801,
+    "lon": -123.1416772,
+    "z": 425,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6813161,
+    "lon": -123.1416177,
+    "z": 428,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6813939,
+    "lon": -123.1415087,
+    "z": 433,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6814645,
+    "lon": -123.1413556,
+    "z": 436,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6815814,
+    "lon": -123.1412834,
+    "z": 443,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6817543,
+    "lon": -123.141254,
+    "z": 456,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6818976,
+    "lon": -123.141114,
+    "z": 466,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6819649,
+    "lon": -123.141035,
+    "z": 471,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6820211,
+    "lon": -123.141007,
+    "z": 474,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6822091,
+    "lon": -123.140751,
+    "z": 489,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6823421,
+    "lon": -123.140626,
+    "z": 497,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6826002,
+    "lon": -123.140402,
+    "z": 517,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6828569,
+    "lon": -123.140345,
+    "z": 535,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": "Waldhang",
+    "lat": 49.6831624,
+    "lon": -123.1401837,
+    "z": 572,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 49.6834012,
+    "lon": -123.1398402,
+    "z": 557,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6837691,
+    "lon": -123.1396295,
+    "z": 572,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6841064,
+    "lon": -123.1392396,
+    "z": 578,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6844223,
+    "lon": -123.1390357,
+    "z": 584,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6847702,
+    "lon": -123.138773,
+    "z": 594,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.6850291,
+    "lon": -123.1382572,
+    "z": 603,
+    "genau": "belegt",
+    "zwischen": true
+   },
+   {
+    "name": "Sattel beim Zweiten Gipfel",
+    "lat": 49.685398,
+    "lon": -123.138271,
+    "z": 631,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 49.686155,
+    "lon": -123.137164,
+    "z": 643,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Grat zum Dritten Gipfel",
+    "lat": 49.686048,
+    "lon": -123.136443,
+    "z": 660,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 49.686049,
+    "lon": -123.136055,
+    "z": 648,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 49.685041,
+    "lon": -123.136329,
+    "z": 665,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Dritter Gipfel",
+    "lat": 49.685798,
+    "lon": -123.135001,
+    "z": 702,
+    "genau": "belegt"
+   }
+  ]
+ },
+ "orte": {
+  "Gipfel Dritter Gipfel|702": [
+   49.68578,
+   -123.134973
+  ],
+  "Erster Gipfel|610": [
+   49.682819,
+   -123.144169
+  ]
+ }
+}

@@ -137,7 +137,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 198.1 Bugaboos | 3 | 148 | Kanada HRDEM, wo vorhanden |
 | [x] | 215.1 Selkirk Mountains | 1 | 113 | Kanada HRDEM, wo vorhanden |
 | [ ] | 226.1 Waddington Range | 4 | 178 | Kanada HRDEM, wo vorhanden |
-| [ ] | 165.1 Squamish / Sea-to-Sky | 1 | 113 | Kanada HRDEM, wo vorhanden |
+| [x] | 165.1 Squamish / Sea-to-Sky | 1 | 113 | Kanada HRDEM, wo vorhanden |
 | [ ] | 218.1 Mackenzie Mountains | 1 | 113 | ArcticDEM 2 m |
 
 ## W6 Yukon, Baffin, Grönland, Ellesmere

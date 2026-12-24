@@ -197,7 +197,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 198.1 Bugaboos, 148 km²
 - [x] 215.1 Selkirk Mountains, 113 km²
 - [ ] 226.1 Waddington Range, 178 km²
-- [ ] 165.1 Squamish / Sea-to-Sky, 113 km²
+- [x] 165.1 Squamish / Sea-to-Sky, 113 km²
 - [ ] 218.1 Mackenzie Mountains, 113 km²
 - [ ] 75.1 North Cascades, Early Winters Spires, 509 km²
 - [ ] 132.1 Central Washington Cascades, Mount Stuart, 113 km²

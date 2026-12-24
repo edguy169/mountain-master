@@ -9,9 +9,10 @@ Begonnen 24.12.2026, 22:20 Uhr. Je Karte ein eigener Agent, gebaut mit `verfahre
 | 81.1 Banff und Bow Valley | 165.156 | 21, 6 | 39,3 | ja, ja |
 | 82.1 Mount Temple | 85.746 | 33, 10 | 20,1 | ja, ja |
 | 83.1 North Twin Peak und Columbia | 115.205 | 52, 12 | 29,4 | ja, ja |
-| 84.1 Mount Edith Cavell | 24.215 | 10, 2 | 7,2 | ja, ja |
-| 198.1 Bugaboos | 33.278 | 50, 5 | 10,6 | ja, ja |
-| 215.1 Selkirk, Mount Sir Donald | 35.876 | 14, 1 | 9,8 | ja, ja |
+| 84.1 Mount Edith Cavell | 24.215 | 10, 2 | 7,5 | ja, ja |
+| 198.1 Bugaboos | 33.278 | 50, 5 | 11,0 | ja, ja |
+| 215.1 Selkirk, Mount Sir Donald | 35.876 | 14, 1 | 10,0 | ja, ja |
+| 165.1 Squamish, Stawamus Chief | 8.893 | 12, 1 | 4,4 | ja, ja |
 
 ## Lagen, die falsch waren, und Annahmen
 
@@ -33,6 +34,8 @@ Ab hier sparsam gebaut: das Programm legt die Linien, von Hand nur Falsches.
 
 **215.1 Mount Sir Donald** (143 km²). Berg auf 30 m. Lage der Wheeler-Hütte geschätzt. Der Südrand schneidet gerade durch Gletscher und Tal, weit weg von allen Routen.
 
+**165.1 Squamish** (19 km², der Ring um den Chief reicht). Feine Höhen an allen Wänden. Gipfel 100 m auf den höchsten Punkt gerückt, Wanderweg nach der Landkarte. Eine Meldung bleibt: Squamish Buttress heißt auch South Arete, der Pfeiler schaut aber nach Nordwesten. Cobra Crack steht nicht in der Recherche und fehlt.
+
 ## Hängt
 
 Bisher keine.
@@ -45,3 +48,6 @@ Bisher keine.
 
 - `bau.py`: Linien der Landkarte, deren Name auf „Route“ endet (in Nordamerika Kletterlinien), zählen über der Baumgrenze nicht mehr als Wanderweg. Vorher wurde etwa der Nordgrat am Assiniboine dadurch zum Gehweg.
 - `daten.py`: Seen, deren Ufer in der Landkarte aus mehreren Stücken besteht, werden wieder zusammengesetzt. Vorher wurde ein Teil davon Wiese (Berg Lake, Kinney Lake).
+- `bilder.py`: Meer und Land auf Meereshöhe fehlten in der Übersicht, sie werden jetzt gezeichnet.
+- `wasser.py`: Schalter `meer_unter` für unruhiges Meer in Laserdaten (Squamish).
+- `lage.py`: bricht nicht mehr ab, wenn Zwischenpunkte keinen Namen haben.

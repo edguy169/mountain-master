@@ -1,0 +1,68 @@
+{
+ "nr": 131,
+ "meer_unter": 0,
+ "name": "Squamish / Sea-to-Sky",
+ "ordner": "massiv_131_squamish_sea_to_sky",
+ "stueck": "165.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  131
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32610,
+ "hoehen": [
+  "kanada",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1600,
+ "schneegrenze": 2200,
+ "hauptwind_grad": 186,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Stawamus Chief",
+   "lat": 49.685798,
+   "lon": -123.135001,
+   "z": 702,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_COAST_MOUNTAINS_STAWAMUS_CHIEF",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 100 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "offen_punkte": [
+  "Grenze: Tallinie in einem Ring um den Stawamus Chief. Im Süden und Osten steigen die hohen Berge um Mount Habrich ohne tiefes Tal an, dort liegt der Rand am Hang (höchstens 973 m), nicht auf einem Grat. Deshalb 19 km² statt der geschätzten 113 km² in der Liste, alle Routen und der Wanderweg liegen darin.",
+  "Höhen: Laserhöhen von Kanada auf 63 % der Fläche, darunter alle Wände des Chief. Der Rest im Hinterland aus 30 m groben Höhen.",
+  "Gipfel: Der Punkt der Liste lag rund 100 m neben dem Dritten Gipfel und ist auf den höchsten Punkt gerückt. Die Laserhöhen zeigen 696 m, die Karte nennt 702 m.",
+  "Gestein: Granit, fest, nach der Recherche. Der schwarze Basaltgang des Black Dyke ist nicht als eigenes Gestein getrennt.",
+  "Baumgrenze 1600 m und Schneegrenze 2200 m sind geschätzt.",
+  "Routen: Alle Linien hat das Programm in die Wände gelegt, ihre genaue Lage in der Wand ist geschätzt.",
+  "Squamish Buttress (South Arete): Die Lageprüfung meldet die falsche Seite, weil im Namen Süd steht. Der Pfeiler ist der bekannte Vorbau über dem Apron und schaut nach Nordwesten, so liegt er auch in der Recherche. Süd meint die Lage an der südlichen Kante des Zweiten Gipfels.",
+  "Wanderweg auf der Rückseite: Er folgt dem Weg der Landkarte, an einer steilen Stelle auf 500 bis 540 m um rund 15 m nach Osten gerückt. Zwei Felder dort haben den Wert 2 statt 0, weil das Gelände neben den Treppenstufen steil ist."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

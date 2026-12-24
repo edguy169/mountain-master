@@ -24,7 +24,7 @@ def farbe(D):
     return c
 def uebersicht(nr,aus,breite=1800):
     D=Daten(nr);R=D.kopf['raster'];res=R['res'];bw,bh=R['nx']*res,R['ny']*res;st=max(0,len(D.kopf['pyramide']['stufen'])-3);Z,Fd,r_,_=D.fenster(st,0,0,bw,bh);g=D.gebiet()
-    g=cv2.resize(g.astype('u1'),(Z.shape[1],Z.shape[0]),interpolation=cv2.INTER_NEAREST)>0 if g is not None else np.ones(Z.shape,bool);g&=np.isfinite(Z)&(Z>0)
+    g=cv2.resize(g.astype('u1'),(Z.shape[1],Z.shape[0]),interpolation=cv2.INTER_NEAREST)>0 if g is not None else np.ones(Z.shape,bool);g&=np.isfinite(Z)&(Z>D.kopf["pyramide"]["z0"]+1 if D.gebiet() is None else True)
     gy,gx=np.gradient(np.where(g,Z,0),r_);n=1/np.sqrt(1+gx*gx+gy*gy);s=np.clip((gx*.5+gy*.5+.75)*n,0,1.15);c=farbe(D);id_=np.where(Fd<D.n,Fd,D.n).astype(np.int64);a=c[id_]
     if (Fd>=D.n).any():a[(Fd>=D.n)]=BODEN[0]
     a=(a*(.35+.75*s[...,None])).clip(0,255);a[~g]=250;ii,jj=np.nonzero(g);i0,i1,j0,j1=max(0,ii.min()-15),ii.max()+15,max(0,jj.min()-15),jj.max()+15;f=breite/(j1-j0);a=a[i0:i1,j0:j1].astype('u1');a=cv2.resize(a,None,fx=f,fy=f,interpolation=cv2.INTER_AREA if f<1 else cv2.INTER_CUBIC)
