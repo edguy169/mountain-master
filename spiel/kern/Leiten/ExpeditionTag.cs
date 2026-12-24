@@ -95,7 +95,7 @@ public sealed partial class Expedition
             foreach (var x in oben.ToArray())
             {
                 if (luft) { x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; }
-                NutzeAb(x, b, oben, x.Heute == Tagwerk.WegVorbereiten); Geht(x, i, i + 1, h, uhr, last, b); if (luft) { x.M.Koerper.Flasche = false; x.M.Koerper.Sauerstoff.Ablegen(0); }
+                NutzeAb(x, b, oben, x.Heute == Tagwerk.WegVorbereiten); Geht(x, i, i + 1, h * Eigen(x, oben), uhr, last, b); if (luft) { x.M.Koerper.Flasche = false; x.M.Koerper.Sauerstoff.Ablegen(0); }
                 if (zurueck && x.M.Lebt) Geht(x, i + 1, i, b.StundenHinunter * Tempo(x) * teil, uhr + h, 0, b);
                 if (Trifft(x, b, uhr + h / 2, oben, teil)) { oben.Remove(x); if (x.M.Lebt) x.Wo = i; }
                 else if (x.M.Koerper.Energie <= 5) { oben.Remove(x); x.Wo = i; Melde("berg.erschoepft", uhr + h, i, new[] { x.Nummer }); }
@@ -111,6 +111,8 @@ public sealed partial class Expedition
     private bool MitLuft(int von, int bis, int leute) => Plan.Flaschen && HoeheVon(bis) > Basislager.FlascheAb && Lager[Math.Min(von, Letztes)].Flaschen >= 2 * leute;
     /// <summary>Wievielmal so lange er braucht wie ein gewöhnlicher Kletterer.</summary>
     private static double Tempo(Expeditionsteilnehmer x) { double v = x.M.Koerper.Koennen(Faehigkeit.Ausdauer); return 400 / (150 + 50 * Math.Max(1, v)) * Math.Min(3, x.M.Koerper.Gehen.Zeit); }
+    /// <summary>Da sind sie, wenn der Langsamste da ist. ANNAHME: Schnellere gehen ihr eigenes Tempo und warten zwischendurch, das Warten kostet keine Kraft.</summary>
+    private static double Eigen(Expeditionsteilnehmer x, IReadOnlyList<Expeditionsteilnehmer> t) => Math.Min(1, Tempo(x) / t.Where(o => o.M.Lebt).Select(Tempo).DefaultIfEmpty(1).Max());
     private void Geht(Expeditionsteilnehmer x, int von, int bis, double stunden, double uhr, double last, Etappenblick b)
     {
         double a = HoeheVon(von), z = HoeheVon(bis); var s = new Stueck { Kletterer = x.Nummer, Tag = Heute, Uhr = uhr % 24, Stunden = stunden, FeldVon = Lager[Math.Min(von, Letztes)].Feld, FeldBis = Lager[Math.Min(bis, Letztes)].Feld, HoeheVon = a, HoeheBis = z, Art = Stueckart.Gehen, Schnee = Schneestufe.Knoecheltief, FertigeSpur = true, LastAnteil = last };
@@ -138,7 +140,9 @@ public sealed partial class Expedition
         for (int i = von; i > bis; i--)
         {
             var b = Berg.Etappe(i - 1, Heute, false); double h = b.StundenHinunter * t.Where(x => x.M.Lebt).Select(Tempo).DefaultIfEmpty(1).Max() * langsam; if (uhr + h > 19 && i < von) break;      // weiter kommen sie heute nicht
-            foreach (var x in t.Where(x => x.M.Lebt).ToArray()) { NutzeAb(x, b, t, false); Geht(x, i, i - 1, h, uhr, .2, b); x.Wo = i - 1; Trifft(x, b, uhr + h / 2, t, .4); } uhr += h;
+            // Ein Lager weiter unten bleiben sie über Nacht, wenn einer sonst zusammenbräche. Nur ernst Kranke müssen weiter
+            if (i < von && Lager[i].Steht && Lager[i].Rationen >= t.Count && t.All(x => x.M.Koerper.Hoehenkrankheit < 72 && !Koerperregeln.HatOedem(x.M.Koerper)) && t.Any(x => x.M.Lebt && x.M.Koerper.Energie - Kraft(x, i, i - 1, h * Eigen(x, t), .2, b) < Basislager.BleibtUebrig / 2)) break;
+            foreach (var x in t.Where(x => x.M.Lebt).ToArray()) { NutzeAb(x, b, t, false); Geht(x, i, i - 1, h * Eigen(x, t), uhr, .2, b); x.Wo = i - 1; Trifft(x, b, uhr + h / 2, t, .4); } uhr += h;
         }
         NachRunde(t);
     }

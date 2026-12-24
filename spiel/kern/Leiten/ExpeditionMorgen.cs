@@ -111,8 +111,8 @@ public sealed partial class Expedition
     /// <summary>Kommt dem Leiter die nächste Etappe zu gefährlich vor, wartet er. Nach 14 Tagen wird es nicht mehr besser (P171).</summary>
     private void ZuGefaehrlich()
     {
-        int e = Math.Min(NaechstesLager, Lager.Count) - 1; if (Chef.M.Spieler || e >= Letztes || Berg.Wetter(Heute) != Phase.Gut) return; var chef = Jetzt(Chef); chef.Energie = 80;
-        if (E.Gefahr(chef, Sicht(Berg.Etappe(e, Heute, false), chef, 2)) <= E.Grenze(chef, new Zielumstand(Chef.M.Ziel))) { _ungefaehrlich = 0; return; } _pauseBis = Math.Max(_pauseBis, TagNr + 1); if (++_ungefaehrlich < 14) return; if (AndereRoute?.Invoke(this) is { } r && r.Gefahr <= E.Grenze(chef, new Zielumstand(Chef.M.Ziel)) && (r.Plan.Aufbau.Mitte + r.MehrTage) * (1 + L.Reserve(chef)) <= TageUebrig) Umstellen(r); else Schluss(Expeditionsstand.ZuGefaehrlich);
+        int e = Math.Min(NaechstesLager, Lager.Count) - 1; if (Chef.M.Spieler || e >= Letztes || Berg.Wetter(Heute) != Phase.Gut) return; var chef = Jetzt(Chef); chef.Energie = 80; var weg = Berg.Etappe(e, Heute, false); bool keiner = NaechstesLager <= Letztes && Da.All(t => t.M.Wer[weg.Eis ? Faehigkeit.Eis : Faehigkeit.Fels] < weg.Schwerste + 1);          // kann hier niemand Seile legen, hilft nur eine andere Route
+        if (!keiner && E.Gefahr(chef, Sicht(Berg.Etappe(e, Heute, false), chef, 2)) <= E.Grenze(chef, new Zielumstand(Chef.M.Ziel))) { _ungefaehrlich = 0; return; } _pauseBis = Math.Max(_pauseBis, TagNr + 1); if (++_ungefaehrlich < 14) return; if (AndereRoute?.Invoke(this) is { } r && r.Gefahr <= E.Grenze(chef, new Zielumstand(Chef.M.Ziel)) && (r.Plan.Aufbau.Mitte + r.MehrTage) * (1 + L.Reserve(chef)) <= TageUebrig) Umstellen(r); else Schluss(Expeditionsstand.ZuGefaehrlich);
     }
 
     // ---- Zum Gipfel (P177, P236, P237) -------------------------------------------------------------------------------------------------------------------------------
