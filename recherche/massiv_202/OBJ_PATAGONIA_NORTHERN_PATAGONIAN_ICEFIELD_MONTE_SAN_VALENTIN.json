@@ -1,0 +1,1376 @@
+{
+ "ziel": "OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_VALENTIN",
+ "name": "Monte San Valentín",
+ "hoehe": 4058,
+ "lat": -46.5957,
+ "lon": -73.34454,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "nicht belegt, Berichte nennen fast nur Eis und Firn",
+   "fest": "normal",
+   "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Monte San Valentín",
+   "lat": -46.5957,
+   "lon": -73.34454,
+   "z": 4058,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Nordgipfel",
+   "lat": -46.59188,
+   "lon": -73.33282,
+   "z": 3769,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5 (1952)",
+   "lat": -46.61274,
+   "lon": -73.36934,
+   "z": 2850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 5,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Collado del Mezzogiorno",
+   "lat": -46.555,
+   "lon": -73.388,
+   "z": 2171,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_SAN_VALENTN_EAST_NORMAL_ROUTE",
+   "name": "Normalweg der Erstbesteiger (San-Rafael-Gletscher)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "erstbegeher": "Dinko Bertoncelj, Gregorio Ezquerra, Emilio Hernández, Birger Lantschner, Otto Meiling, Juan Javier Neumeyer, Tonchek Pangerc, Carlos Sonntag",
+   "vor_1963": true,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Gletschertour, keine großen Schwierigkeiten",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Eisfeld südwestlich",
+     "lat": -46.63487,
+     "lon": -73.40155,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum Berg",
+     "lat": -46.62762,
+     "lon": -73.391,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 unter dem Hängegletscher",
+     "lat": -46.61274,
+     "lon": -73.36934,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke südlich des Gipfels",
+     "lat": -46.60587,
+     "lon": -73.35935,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südwestgrat",
+     "lat": -46.60397,
+     "lon": -73.35657,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südwestgrat",
+     "lat": -46.59964,
+     "lon": -73.35028,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waagrechte Querung zum Südostgrat",
+     "lat": -46.5985,
+     "lon": -73.34047,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Valentín",
+     "lat": -46.5957,
+     "lon": -73.34454,
+     "z": 4058,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Eisfeld mit Ski",
+     "von_z": 2000,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Hang zur Senke",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf"
+    },
+    {
+     "name": "Eishang zum Südwestgrat",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 3200,
+     "bis_z": 3600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Querung zum Südostgrat auf 3800 m",
+     "von_z": 3600,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3800,
+     "bis_z": 4058,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Monte San Valentín routes history west face south ridge first ascent 1952 Argentine expedition normal route Plateau Panizza",
+    "San Valentín primera ascensión 1952 Club Andino Bariloche ruta glaciar San Rafael cara oeste Otto Meiling",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf first ascent 1952",
+    "Seite geöffnet https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf ruta normal"
+   ],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf",
+    "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+   ],
+   "offen": "Belegt sind 18. Dezember 1952, Anmarsch von der Laguna San Rafael über den San-Rafael-Gletscher, fünf Lager und gewöhnliche Eisarbeit am Gipfeltag. Der Anmarsch beginnt viel tiefer und weiter westlich als der erste Wegpunkt. Lage der Wegpunkte am Gelände geschätzt. Die Liste nennt die Route Ost, die Erstbegehung kam aber von Westen."
+  },
+  {
+   "id": "ROUTE_MONTE_SAN_VALENTN_NORTH_RIDGE",
+   "name": "Nordsporn (Arista Norte)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2023,
+   "erstbegeher": "Oriol Baró, Martín Elías, Nicolás Tapia",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI5 M5 6a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": "M5",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Grosse-Gletscher",
+     "lat": -46.53,
+     "lon": -73.382,
+     "z": 812,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund",
+     "lat": -46.532,
+     "lon": -73.379,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado del Mezzogiorno",
+     "lat": -46.555,
+     "lon": -73.388,
+     "z": 2171,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Grat",
+     "lat": -46.565,
+     "lon": -73.379,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Sporn",
+     "lat": -46.58,
+     "lon": -73.369,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfall am Sporn",
+     "lat": -46.584,
+     "lon": -73.359,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf das Plateau",
+     "lat": -46.586,
+     "lon": -73.355,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": -46.59188,
+     "lon": -73.33282,
+     "z": 3769,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Valentín",
+     "lat": -46.5957,
+     "lon": -73.34454,
+     "z": 4058,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Bergschrund",
+     "von_z": 812,
+     "bis_z": 1050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+    },
+    {
+     "name": "Westwand des Sporns, Mixed bis M5 und 6a, dann bis 70°",
+     "von_z": 1050,
+     "bis_z": 2171,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+    },
+    {
+     "name": "Querung eines Hängegletschers",
+     "von_z": 2171,
+     "bis_z": 2500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+    },
+    {
+     "name": "Steilster Gratteil",
+     "von_z": 2500,
+     "bis_z": 2960,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+    },
+    {
+     "name": "Fünf Mixedlängen um M5",
+     "von_z": 2960,
+     "bis_z": 3300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+    },
+    {
+     "name": "50 m Eisfall WI5 und Goulotte",
+     "von_z": 3300,
+     "bis_z": 3560,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+    },
+    {
+     "name": "Zum Nordgipfel",
+     "von_z": 3560,
+     "bis_z": 3769,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+    },
+    {
+     "name": "Zwei Kilometer Plateau zum höchsten Punkt",
+     "von_z": 3769,
+     "bis_z": 4058,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Cerro San Valentin 1981 Chilean expedition Reichert glacier ridge west side disputed ascent north ridge",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216825.pdf Arista Norte",
+    "Monte San Valentín North Spur first ascent 2023 Baró Elías Tapia",
+    "explorersweb San Valentin Arista Norte WI5 M5"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216825.pdf",
+    "https://www.planetmountain.com/en/news/alpinism/winter-attempt-mount-san-valentin-patagonia.html",
+    "https://explorersweb.com/?p=90438"
+   ],
+   "offen": "Verlauf und Grad (WI5 M5, rund 3000 m Höhe, 4. bis 8. Dezember 2023) belegt. Höhen und Wegpunkte am Gelände geschätzt, Lage des Sporns nach der Karte gewählt. Abstieg auf derselben Linie."
+  },
+  {
+   "id": "ROUTE_MONTE_SAN_VALENTN_WEST_FACE",
+   "name": "Westwand (Ferrari)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1989,
+   "erstbegeher": "Casimiro Ferrari",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "steiles Eis",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Eisfeld westlich",
+     "lat": -46.5957,
+     "lon": -73.39506,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": -46.5957,
+     "lon": -73.35946,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Westwand",
+     "lat": -46.5957,
+     "lon": -73.35449,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -46.5957,
+     "lon": -73.35265,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Westwand",
+     "lat": -46.5957,
+     "lon": -73.34925,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Valentín",
+     "lat": -46.5957,
+     "lon": -73.34454,
+     "z": 4058,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg mit Ski",
+     "von_z": 2400,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2800,
+     "bis_z": 3400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 3400,
+     "bis_z": 3800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Letzte sehr schwere Eismeter",
+     "von_z": 3800,
+     "bis_z": 4058,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Casimiro Ferrari 1989 San Valentin parete ovest invernale Spreafico Maresi Buzzi",
+    "Monte San Valentín routes history west face south ridge first ascent 1952 Argentine expedition normal route Plateau Panizza",
+    "San Valentín primera ascensión 1952 Club Andino Bariloche ruta glaciar San Rafael cara oeste Otto Meiling",
+    "Seite geöffnet https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf cara oeste Ferrari 1989",
+    "Monte San Valentín west face route ice 1989 first winter ascent Ferrari"
+   ],
+   "quellen": [
+    "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+   ],
+   "offen": "Belegt sind 1989 (7. August, erste Winterbesteigung mit Ski von der Laguna San Rafael) und eine Linie mitten in der Westwand mit sehr schwerem Eis auf den letzten 300 m. Die Quelle lässt offen, ob Aufstieg auf Ski und Westwand dieselbe Tour sind. Höhen und Werte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_VALENTIN_SUEDSEITE_1969",
+   "name": "Südseite vom Eisfeld (Neuseeländer 1969)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "erstbegeher": "Gavin Vickers, Ross Vickers, Gresham, C. Lucero",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Eisfeld im Süden",
+     "lat": -46.6633,
+     "lon": -73.30873,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Gipfelaufbau",
+     "lat": -46.62106,
+     "lon": -73.34454,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke",
+     "lat": -46.60466,
+     "lon": -73.3398,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südflanke",
+     "lat": -46.60128,
+     "lon": -73.34159,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor der Nordschulter",
+     "lat": -46.596,
+     "lon": -73.3405,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Valentín",
+     "lat": -46.5957,
+     "lon": -73.34454,
+     "z": 4058,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Eisfeld",
+     "von_z": 2400,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-valentin-and-other-peaks-northern-patagonia-icecap/"
+    },
+    {
+     "name": "Aufstieg zur Südflanke",
+     "von_z": 2800,
+     "bis_z": 3200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-valentin-and-other-peaks-northern-patagonia-icecap/"
+    },
+    {
+     "name": "Südflanke",
+     "von_z": 3200,
+     "bis_z": 3850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-valentin-and-other-peaks-northern-patagonia-icecap/"
+    },
+    {
+     "name": "Vom Sattel zum Gipfel",
+     "von_z": 3850,
+     "bis_z": 4058,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-valentin-and-other-peaks-northern-patagonia-icecap/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-valentin-and-other-peaks-northern-patagonia-icecap/ New Zealand 1969 ascent from south",
+    "Seite geöffnet https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf expedición neozelandesa 1969",
+    "Monte San Valentín routes history west face south ridge first ascent 1952 Argentine expedition normal route Plateau Panizza",
+    "Cerro San Valentin 1981 Chilean expedition Reichert glacier ridge west side disputed ascent north ridge"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-valentin-and-other-peaks-northern-patagonia-icecap/",
+    "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+   ],
+   "offen": "Belegt sind 23. Dezember 1969 und der Zugang von Süden zu einem Sattel zwischen Nordschulter und Gipfel. Eine andere Quelle sagt, die Gruppe sei nur nahe an den Gipfel gekommen. Höhen und Werte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_VALENTIN_SUEDOSTGRAT",
+   "name": "Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "Edgar Kraumer, Matías Kurtscheidt, Tomás Núñez, Martín Schopflocher, Claudio Galvez",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Eisfeld im Süden",
+     "lat": -46.6633,
+     "lon": -73.30873,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "lat": -46.63042,
+     "lon": -73.29401,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Cuerno de Plata",
+     "lat": -46.61463,
+     "lon": -73.33451,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": -46.60231,
+     "lon": -73.33492,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": -46.60015,
+     "lon": -73.33806,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Valentín",
+     "lat": -46.5957,
+     "lon": -73.34454,
+     "z": 4058,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisfeld zum Gratfuß",
+     "von_z": 2400,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ 1993 264-267 SAmerica Antarctica.pdf"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ 1993 264-267 SAmerica Antarctica.pdf"
+    },
+    {
+     "name": "Vom Sattel aufwärts",
+     "von_z": 3000,
+     "bis_z": 3600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ 1993 264-267 SAmerica Antarctica.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3600,
+     "bis_z": 4058,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ 1993 264-267 SAmerica Antarctica.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ 1993 264-267 SAmerica Antarctica.pdf SE ridge 1992",
+    "Cerro San Valentin 1981 Chilean expedition Reichert glacier ridge west side disputed ascent north ridge",
+    "Monte San Valentín routes history west face south ridge first ascent 1952 Argentine expedition normal route Plateau Panizza",
+    "San Valentin southeast ridge 1992 Argentine Chilean party",
+    "San Valentín primera ascensión 1952 Club Andino Bariloche ruta glaciar San Rafael cara oeste Otto Meiling"
+   ],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ 1993 264-267 SAmerica Antarctica.pdf"
+   ],
+   "offen": "Belegt sind der Südostgrat und der 22. Januar 1992. Verlauf im Einzelnen, Höhen und Werte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_VALENTIN_REICHERT_1981",
+   "name": "Nordwestgrat und Westseite (Chilenen 1981, umstritten)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": "W. Millar, Sergio Saldivia, Juan Vargas, Daniel Vidal",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Langer Grat im Nordwesten",
+     "lat": -46.56887,
+     "lon": -73.38359,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": -46.58146,
+     "lon": -73.36527,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Reichert-Gletschers",
+     "lat": -46.5862,
+     "lon": -73.3598,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Westseite",
+     "lat": -46.59087,
+     "lon": -73.35157,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster berichteter Punkt",
+     "lat": -46.59277,
+     "lon": -73.3488,
+     "z": 3800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Grat",
+     "von_z": 2400,
+     "bis_z": 3000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+    },
+    {
+     "name": "Zum Gletscherkopf",
+     "von_z": 3000,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+    },
+    {
+     "name": "Steile Westseite",
+     "von_z": 3300,
+     "bis_z": 3800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216825.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cerro San Valentin 1981 Chilean expedition Reichert glacier ridge west side disputed ascent north ridge",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216825.pdf 1981 Chilean climb",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215031 1981 Exploradores attempt",
+    "San Valentin 1981 Coyhaique expedition Vidal Glaciar Circo"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216825.pdf",
+    "https://publications.americanalpineclub.org/articles/13201215031"
+   ],
+   "offen": "Eine Besteigung von 1981 wird berichtet, aber angezweifelt, ein Mann starb beim Abstieg. Deshalb als Versuch geführt. Lage des Grats geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_VALENTIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Route der Erstbesteiger)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "erstbegeher": "Dinko Bertoncelj, Gregorio Ezquerra, Emilio Hernández, Birger Lantschner, Otto Meiling, Juan Javier Neumeyer, Tonchek Pangerc, Carlos Sonntag",
+   "vor_1963": true,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Gletschertour",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Eisfeld südwestlich",
+     "lat": -46.63487,
+     "lon": -73.40155,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum Berg",
+     "lat": -46.62762,
+     "lon": -73.391,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 unter dem Hängegletscher",
+     "lat": -46.61274,
+     "lon": -73.36934,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke südlich des Gipfels",
+     "lat": -46.60587,
+     "lon": -73.35935,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südwestgrat",
+     "lat": -46.60397,
+     "lon": -73.35657,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südwestgrat",
+     "lat": -46.59964,
+     "lon": -73.35028,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waagrechte Querung zum Südostgrat",
+     "lat": -46.5985,
+     "lon": -73.34047,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Valentín",
+     "lat": -46.5957,
+     "lon": -73.34454,
+     "z": 4058,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Eisfeld mit Ski",
+     "von_z": 2000,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Hang zur Senke",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf"
+    },
+    {
+     "name": "Eishang zum Südwestgrat",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 3200,
+     "bis_z": 3600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Querung zum Südostgrat auf 3800 m",
+     "von_z": 3600,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3800,
+     "bis_z": 4058,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf itinerario simple 1952",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf five camps",
+    "Monte San Valentín routes history west face south ridge first ascent 1952 Argentine expedition normal route Plateau Panizza"
+   ],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf",
+    "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+   ],
+   "offen": "Belegt sind 18. Dezember 1952, Anmarsch von der Laguna San Rafael über den San-Rafael-Gletscher, fünf Lager und gewöhnliche Eisarbeit am Gipfeltag. Der Anmarsch beginnt viel tiefer und weiter westlich als der erste Wegpunkt. Lage der Wegpunkte am Gelände geschätzt. Die Liste nennt die Route Ost, die Erstbegehung kam aber von Westen.",
+   "gleich_wie": "ROUTE_MONTE_SAN_VALENTN_EAST_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_VALENTIN_ABSTIEG",
+   "name": "Abstieg über die Route der Erstbesteiger",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "erstbegeher": "Dinko Bertoncelj, Gregorio Ezquerra, Emilio Hernández, Birger Lantschner, Otto Meiling, Juan Javier Neumeyer, Tonchek Pangerc, Carlos Sonntag",
+   "vor_1963": true,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Gletschertour",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Eisfeld südwestlich",
+     "lat": -46.63487,
+     "lon": -73.40155,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum Berg",
+     "lat": -46.62762,
+     "lon": -73.391,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 unter dem Hängegletscher",
+     "lat": -46.61274,
+     "lon": -73.36934,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke südlich des Gipfels",
+     "lat": -46.60587,
+     "lon": -73.35935,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südwestgrat",
+     "lat": -46.60397,
+     "lon": -73.35657,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südwestgrat",
+     "lat": -46.59964,
+     "lon": -73.35028,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waagrechte Querung zum Südostgrat",
+     "lat": -46.5985,
+     "lon": -73.34047,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Valentín",
+     "lat": -46.5957,
+     "lon": -73.34454,
+     "z": 4058,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Eisfeld mit Ski",
+     "von_z": 2000,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Hang zur Senke",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf"
+    },
+    {
+     "name": "Eishang zum Südwestgrat",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 3200,
+     "bis_z": 3600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Querung zum Südostgrat auf 3800 m",
+     "von_z": 3600,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3800,
+     "bis_z": 4058,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf itinerario simple 1952",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf five camps",
+    "San Valentín primera ascensión 1952 Club Andino Bariloche ruta glaciar San Rafael cara oeste Otto Meiling"
+   ],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20432-435%20Melling%20San%20Valentin.pdf",
+    "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/San%20Valentin.pdf"
+   ],
+   "offen": "Belegt sind 18. Dezember 1952, Anmarsch von der Laguna San Rafael über den San-Rafael-Gletscher, fünf Lager und gewöhnliche Eisarbeit am Gipfeltag. Der Anmarsch beginnt viel tiefer und weiter westlich als der erste Wegpunkt. Lage der Wegpunkte am Gelände geschätzt. Die Liste nennt die Route Ost, die Erstbegehung kam aber von Westen.",
+   "gleich_wie": "ROUTE_MONTE_SAN_VALENTN_EAST_NORMAL_ROUTE"
+  }
+ ]
+}

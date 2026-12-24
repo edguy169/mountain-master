@@ -1456,7 +1456,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 253.1 Northern Patagonian Icefield, Monte San Valentín (1 Ziele, 3 Einträge)
 
-- [ ] Monte San Valentín (4058 m), 3, `recherche/massiv_202/OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_VALENTIN.json`
+- [x] Monte San Valentín (4058 m), 3, `recherche/massiv_202/OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_VALENTIN.json`
 
 ### Stück 197.1 Cordillera Huayhuash (3 Ziele, 25 Einträge)
 
