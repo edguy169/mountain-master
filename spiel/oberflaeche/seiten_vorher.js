@@ -1,0 +1,246 @@
+/* Die Seiten vor der Tour (S6.1): Start, Single climb, Team, New climber, Packliste, dazu Menü, Profil und Einstellungen.
+   Jede Funktion bekommt die fertigen Werte vom Kern und gibt Elemente zurück. Klicks gehen nur als Auswahl an den Kern. */
+(function () {
+  'use strict';
+
+  var B = window.Bau, h = B.h, t = B.t;
+
+  /** Schickt eine Auswahl der Seite, als Funktion für einen Knopf. */
+  function s(seite, art, daten) { return function () { Bruecke.senden(seite, art, daten); }; }
+  function zeilen(seite, liste) {
+    return liste.map(function (z) { return B.zeile(z, function (id, r) { Bruecke.senden(seite, 'zeile_aendern', { zeile: id, richtung: r }); }); });
+  }
+  function texte(schluessel) { return schluessel.map(function (k) { return t(k); }); }
+  function tourkopf(seite, nr) { return B.kopf(t('seite.alle_tour_titel'), texte(['seite.alle_tour_1', 'seite.alle_tour_2', 'seite.alle_tour_3']), nr, s(seite, 'menue')); }
+  function kreuz(seite) { return h('button', '.kreuz', { bei: s(seite, 'schliessen'), beschriftung: t('seite.alle_schliessen') }, B.zeichen('kreuz', 22)); }
+
+  B.seiten.start = function (d) {
+    return h('div', '.start', null, [
+      h('div', '.links', null, [
+        h('img', '.logo', { src: 'bild/logo.png', alt: t('allgemein.logo'), draggable: 'false' }),
+        B.gross(t('seite.start_tour'), s('start', 'neue_tour'), 'haupt'),
+        h('button', '.gross', { bei: s('start', 'laden'), aus: !d.kann_laden }, d.kann_laden ? t('seite.start_laden') : t('seite.start_kein_spielstand')),
+        B.gross(t('seite.start_einstellungen'), s('start', 'einstellungen')),
+        B.gross(t('seite.start_beenden'), s('start', 'beenden')),
+        d.meldungen.length ? h('div', '.meldungen', null, d.meldungen.map(function (m) { return h('p', '', null, m); })) : null,
+        h('div', '.leise', null, t('seite.start_prototyp'))
+      ]),
+      h('div', '.rechts', null, h('img', '', { src: 'bild/elcap_route.jpg', alt: '', draggable: 'false' }))
+    ]);
+  };
+
+  B.seiten.ziel = function (d) {
+    return [
+      tourkopf('ziel', 0),
+      h('main', '.haupt-links.ziel', null, [
+        B.papier('', [B.bergbild(d.bild, d.titel), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)])]),
+        h('section', '.rechts-spalte', null, [
+          h('div', '.kasten', null, zeilen('ziel', d.zeilen)),
+          B.fuss(B.gross(t('seite.ziel_wuerfeln'), s('ziel', 'wuerfeln'), '', 'wuerfel'),
+            [B.gross(t('allgemein.zurueck'), s('ziel', 'zurueck')), B.gross(t('seite.alle_weiter'), s('ziel', 'weiter'), 'haupt')])
+        ])
+      ])
+    ];
+  };
+
+  function paare(liste) {
+    return liste.map(function (w) { return h('div', '.paar', null, [h('span', '.name', null, w.name), h('span', '.zahl', null, w.wert)]); });
+  }
+
+  B.seiten.team = function (d) {
+    function mitglied(p) {
+      return h('section', p.ich ? '.kasten.mitglied.ich' : '.kasten.mitglied', null, [
+        h('div', '.oben', null, [B.gesicht(p.gesicht, '.rundbild.g72'), h('div', '', null, [h('h2', '', null, p.name), h('div', '.wer', null, p.wer)])]),
+        h('div', '.woher', null, p.woher),
+        paare(p.werte),
+        h('div', '.unten', null, [
+          B.klein(t('seite.team_profil'), s('team', 'profil', { nr: p.nr }), 'profil' + p.nr),
+          p.ich ? null : B.klein(t('seite.team_weg'), s('team', 'weg', { nr: p.nr }), 'weg' + p.nr)
+        ])
+      ]);
+    }
+    function vorlage(r) { Bruecke.senden('team', 'vorlage_aendern', { richtung: r }); }
+    var name = t('seite.team_vorlage');
+    var dazu = h('section', '.dazu', null, [
+      h('h2', '', null, t('seite.team_dazu')),
+      B.gross(t('seite.team_neu'), s('team', 'neu')),
+      B.gross(t('seite.team_gewuerfelt'), s('team', 'gewuerfelt'), '', 'wuerfel'),
+      h('div', '.reihe', null, [
+        B.pfeil(-1, name, vorlage, 'vorlage'),
+        h('button', '.gross', { bei: s('team', 'aus_vorlage'), merk: 'aus_vorlage' }, [B.zeichen('plus', 20, 2), d.vorlage]),
+        B.pfeil(1, name, vorlage, 'vorlage')
+      ])
+    ]);
+    return [
+      tourkopf('team', 1),
+      h('main', '.haupt-ganz', null, [
+        d.teams.length ? h('div', '.reiter', null, d.teams.map(function (n, i) { return h('button', '', { bei: s('team', 'team_zeigen', { team: i }), an: i === d.gezeigt, merk: 'team' + i }, n); })) : null,
+        h('div', '.spalten', { id: 'spalten' }, [
+          d.ziel.length ? h('section', '.kasten.wohin', null, [h('div', '.titelzeile', null, t('seite.team_wohin')), zeilen('team', d.ziel), h('div', '.luft'), h('div', '', null, B.klein(t('seite.team_anderes_weg'), s('team', 'team_weg')))]) : null,
+          d.leute.map(mitglied),
+          dazu
+        ]),
+        B.fuss([B.gross(t('seite.team_wuerfeln'), s('team', 'team_wuerfeln'), '', 'wuerfel'), B.gross(t('seite.team_anderes'), s('team', 'team_dazu'), '', 'plus')],
+          [d.grund ? h('span', '.grund', null, d.grund) : null, B.gross(t('allgemein.zurueck'), s('team', 'zurueck')), B.gross(t('seite.alle_weiter'), s('team', 'weiter'), d.kann_weiter ? 'haupt' : 'aus')])
+      ])
+    ];
+  };
+
+  // ---- New climber: links das Bild, rechts die Zeilen ----
+  function neu(seite, nr, d, zufall, inhalt) {
+    var geht = d.kann_weiter !== false;
+    return [
+      B.kopf(t('seite.alle_neu_titel'), texte(['seite.alle_neu_1', 'seite.alle_neu_2', 'seite.alle_neu_3', 'seite.alle_neu_4']), nr, s(seite, 'menue')),
+      h('main', '.haupt-links.neu', null, [
+        B.papier('', [B.gesicht(d.gesicht, '.portraet'), h('div', '.unterschrift', null, [h('h2', '', null, d.name), h('span', '', null, d.wer)])]),
+        h('section', '.rechts-spalte', null, [
+          inhalt,
+          h('div', '.luft'),
+          B.fuss(B.gross(t(zufall), s(seite, 'wuerfeln'), '', 'wuerfel'), [
+            d.grund ? h('span', '.grund', null, d.grund) : null,
+            B.gross(t('allgemein.zurueck'), s(seite, 'zurueck')),
+            B.gross(t(nr === 3 ? 'seite.alle_fertig' : 'seite.alle_weiter'), s(seite, 'weiter'), geht ? 'haupt' : 'aus')
+          ])
+        ])
+      ])
+    ];
+  }
+
+  B.seiten.heimat = function (d) { return neu('heimat', 0, d, 'seite.heimat_wuerfeln', h('div', '.kasten.zeilen-weit', null, zeilen('heimat', d.zeilen))); };
+
+  B.seiten.aussehen = function (d) {
+    function feld(schluessel, wert, merk) {
+      var e = h('input', '', { type: 'text', value: wert, maxlength: 24, spellcheck: 'false', 'aria-label': t(schluessel), merk: merk });
+      e.addEventListener('change', function () { Bruecke.senden('aussehen', 'name_schreiben', { vorname: vor.value, nachname: nach.value }); });
+      e.addEventListener('keydown', function (x) { if (x.key === 'Enter') e.blur(); });
+      return e;
+    }
+    var vor = feld('seite.aussehen_vorname', d.vorname, 'vorname'), nach = feld('seite.aussehen_nachname', d.nachname, 'nachname');
+    return neu('aussehen', 1, d, 'seite.aussehen_wuerfeln', [
+      h('div', '.namen', null, [
+        h('div', '.umschalter', { role: 'group' }, [
+          h('button', '', { bei: s('aussehen', 'geschlecht', { frau: false }), an: !d.frau, merk: 'mann' }, t('seite.aussehen_mann')),
+          h('button', '', { bei: s('aussehen', 'geschlecht', { frau: true }), an: d.frau, merk: 'frau' }, t('seite.aussehen_frau'))
+        ]),
+        vor, nach,
+        h('button', '.wuerfelknopf', { bei: s('aussehen', 'name_wuerfeln'), beschriftung: t('seite.alle_wuerfel'), merk: 'name' }, B.zeichen('wuerfel', 26))
+      ]),
+      h('div', '.kasten.zeilen-eng', null, zeilen('aussehen', d.zeilen))
+    ]);
+  };
+
+  B.seiten.talent = function (d) {
+    function knopf(f, r) {
+      var b = h('button', '.plus', { beschriftung: t(r > 0 ? 'seite.talent_mehr' : 'seite.talent_weniger', { name: f.name }), aus: r > 0 ? !f.mehr : !f.weniger, merk: f.id + r }, B.zeichen(r > 0 ? 'plus' : 'minus', 20, 2.4));
+      B.halten(b, function () { Bruecke.senden('talent', 'faehigkeit_aendern', { id: f.id, richtung: r }); });
+      return b;
+    }
+    return neu('talent', 2, d, 'seite.talent_wuerfeln', [
+      h('div', '.kasten.zeilen-mittel', null, zeilen('talent', d.zeilen)),
+      h('div', '.kasten.faehigkeiten', null, [
+        h('div', '.titelzeile', null, [h('span', '', null, t('seite.talent_faehigkeiten')), h('span', '', null, d.uebrig)]),
+        h('div', '.punkteraster', null, d.faehigkeiten.map(function (f) {
+          return h('div', '.punkt', null, [h('span', '.name', null, f.name), knopf(f, -1), h('span', '.zahl', null, f.wert), knopf(f, 1)]);
+        }))
+      ])
+    ]);
+  };
+
+  B.seiten.charakter = function (d) {
+    return neu('charakter', 3, d, 'seite.charakter_wuerfeln', h('div', '.kasten.eigenschaften', null, d.gruppen.map(function (g) {
+      return [
+        h('div', '.titelzeile', null, [h('span', '', null, g.name), h('span', '', null, g.stand)]),
+        h('div', '.wahl', null, g.eigenschaften.map(function (e) {
+          return h('button', '', { bei: s('charakter', 'eigenschaft', { id: e.id }), an: e.an, aus: !e.frei, merk: e.id }, e.name);
+        }))
+      ];
+    })));
+  };
+
+  // ---- Packliste: Teile ziehen, oder ein Teil anklicken und dann die Spalte ----
+  var genommen = null;
+  B.seiten.packliste = function (d) {
+    genommen = null;
+    function ablegen(nach) {
+      if (genommen && genommen.von !== nach) Bruecke.senden('packliste', 'verschieben', { von: genommen.von, teil: genommen.teil, nach: nach });
+      genommen = null;
+    }
+    function spalte(sp, i) {
+      var k = h('section', '.kasten.pack', null, [
+        h('div', '.oben', null, [
+          sp.gesicht ? B.gesicht(sp.gesicht, '.rundbild.g52') : null,
+          h('h2', '', null, sp.name),
+          sp.zu_viel ? h('span', '.warnung', null, [B.zeichen('warn', 18, 2), t('seite.packliste_schwer')]) : null,
+          h('span', sp.zu_viel ? '.gewicht.viel' : '.gewicht', null, sp.gewicht)
+        ]),
+        h('div', '.liste', { id: 'pack' + i }, sp.teile.map(function (teil, j) {
+          var e = h('div', '.teil', { draggable: 'true', tabindex: 0, role: 'button', merk: 'teil' + i + '_' + j }, [h('span', '', null, teil.name), h('span', '', null, teil.gewicht)]);
+          function nimm() {
+            document.querySelectorAll('.teil.genommen').forEach(function (x) { x.classList.remove('genommen'); });
+            genommen = { von: i, teil: j };
+            e.classList.add('genommen');
+          }
+          e.addEventListener('dragstart', function (x) { x.dataTransfer.setData('text/plain', teil.name); x.dataTransfer.effectAllowed = 'move'; nimm(); });
+          e.addEventListener('dragend', function () { genommen = null; e.classList.remove('genommen'); });
+          e.addEventListener('click', function (x) { if (!genommen || genommen.von === i) { x.stopPropagation(); nimm(); } });
+          e.addEventListener('keydown', function (x) { if (x.key === 'Enter') nimm(); });
+          return e;
+        }))
+      ]);
+      k.addEventListener('dragover', function (x) { x.preventDefault(); k.classList.add('hier'); });
+      k.addEventListener('dragleave', function (x) { if (!k.contains(x.relatedTarget)) k.classList.remove('hier'); });
+      k.addEventListener('drop', function (x) { x.preventDefault(); k.classList.remove('hier'); ablegen(i); });
+      k.addEventListener('click', function () { if (genommen) ablegen(i); });
+      return k;
+    }
+    return [
+      tourkopf('packliste', 2),
+      h('main', '.haupt-ganz.packen', null, [
+        h('div', '.spalten', { id: 'spalten' }, d.spalten.map(spalte)),
+        B.fuss(B.gross(t('seite.packliste_neu_packen'), s('packliste', 'neu_packen')),
+          [B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck')), B.gross(t('seite.packliste_los'), s('packliste', 'los'), 'haupt')])
+      ])
+    ];
+  };
+
+  // ---- Menü, Profil, Einstellungen ----
+  B.seiten.menue = function (d) {
+    return h('section', '.kasten.menue', { role: 'dialog' }, [
+      h('div', '.oben', null, [h('h2', '', null, t('seite.menue_titel')), kreuz('menue')]),
+      h('button', '.gross.haupt', { bei: s('menue', 'speichern'), aus: !d.kann_speichern, merk: 'speichern' }, d.gespeichert ? [B.zeichen('ok', 22, 2.2), t('seite.menue_gespeichert')] : t('seite.menue_speichern')),
+      h('button', '.gross', { bei: s('menue', 'laden'), aus: !d.kann_laden }, d.kann_laden ? t('seite.menue_laden') : t('seite.menue_kein_spielstand')),
+      B.gross(t('seite.menue_einstellungen'), s('menue', 'einstellungen')),
+      B.gross(t('seite.menue_beenden'), s('menue', 'beenden')),
+      d.meldung ? h('p', '', null, d.meldung) : null
+    ]);
+  };
+
+  B.seiten.profil = function (d) {
+    return h('section', '.kasten.profil', { role: 'dialog' }, [
+      h('div', '.oben', null, [h('div', '', null, [h('h2', '', null, d.name), h('div', '', null, d.wer)]), kreuz('profil')]),
+      h('div', '.inhalt', null, [
+        B.gesicht(d.gesicht, ''),
+        h('div', '.mitte', null, [
+          paare(d.angaben),
+          h('div', '.titelzeile', null, t('seite.profil_faehigkeiten')),
+          h('div', '.raster', null, paare(d.werte)),
+          d.gruppen.map(function (g) {
+            return g.eigenschaften.length ? [h('div', '.titelzeile', null, g.name), h('div', '.marken', null, g.eigenschaften.map(function (e) { return h('span', '', null, e); }))] : null;
+          })
+        ])
+      ]),
+      d.kann_aendern ? B.fuss(null, B.gross(t('seite.profil_aendern'), s('profil', 'aendern'))) : null
+    ]);
+  };
+
+  B.seiten.einstellungen = function (d) {
+    return [
+      B.kopf(t('einstellungen.titel'), null, 0, s('einstellungen', 'menue')),
+      h('main', '.haupt-ganz.einstellungen', null, [
+        h('div', '.kasten', null, zeilen('einstellungen', d.zeilen)),
+        h('div', '.luft'),
+        B.fuss(null, B.gross(t('allgemein.zurueck'), s('einstellungen', 'zurueck'), 'haupt'))
+      ])
+    ];
+  };
+})();

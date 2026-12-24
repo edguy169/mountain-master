@@ -5,15 +5,22 @@ namespace MountainMaster.Kern;
 
 /// <summary>
 /// Die Einstellungen des Spielers (P330), getrennt vom Spielstand, denn sie gelten für das Spiel und nicht für eine Tour.
-/// In S0 gibt es nur die Sprache. Einheiten und Anzeige kommen mit den Seiten, die sie brauchen.
+/// Drei gibt es: Sprache, Einheiten und Anzeige.
 /// </summary>
 public sealed class Einstellungen
 {
     public const string Dateiname = "einstellungen.json";
 
+    public const string EinheitenMeter = "meter", EinheitenFuss = "fuss", AnzeigeVollbild = "vollbild", AnzeigeFenster = "fenster";
+    public static readonly IReadOnlyList<string> AlleEinheiten = new[] { EinheitenMeter, EinheitenFuss };
+    public static readonly IReadOnlyList<string> AlleAnzeigen = new[] { AnzeigeVollbild, AnzeigeFenster };
+
     private readonly string? _pfad;
 
     public string Sprache { get; set; } = Texte.Grundsprache;
+    /// <summary>Meter und Celsius sind voreingestellt (P324).</summary>
+    public string Einheiten { get; set; } = EinheitenMeter;
+    public string Anzeige { get; set; } = AnzeigeVollbild;
 
     private Einstellungen(string? pfad) => _pfad = pfad;
 
@@ -27,7 +34,10 @@ public sealed class Einstellungen
         {
             var o = JsonNode.Parse(File.ReadAllBytes(e._pfad)) as JsonObject;
             if (o is null) { bericht.Hinweis("einstellungen.json", "laden.falsche_form_objekt"); return e; }
-            if (o["sprache"] is JsonValue v && v.TryGetValue<string>(out var s) && Texte.Sprachen.Contains(s)) e.Sprache = s;
+            string Wert(string name, IReadOnlyList<string> erlaubt, string sonst) => o[name] is JsonValue v && v.TryGetValue<string>(out var s) && erlaubt.Contains(s) ? s : sonst;
+            e.Sprache = Wert("sprache", Texte.Sprachen, e.Sprache);
+            e.Einheiten = Wert("einheiten", AlleEinheiten, e.Einheiten);
+            e.Anzeige = Wert("anzeige", AlleAnzeigen, e.Anzeige);
         }
         catch (JsonException j)
         {
@@ -49,7 +59,7 @@ public sealed class Einstellungen
         {
             Directory.CreateDirectory(Path.GetDirectoryName(_pfad)!);
             string tmp = _pfad + ".neu";
-            File.WriteAllText(tmp, new JsonObject { ["version"] = 1, ["sprache"] = Sprache }.ToJsonString());
+            File.WriteAllText(tmp, new JsonObject { ["version"] = 1, ["sprache"] = Sprache, ["einheiten"] = Einheiten, ["anzeige"] = Anzeige }.ToJsonString());
             File.Move(tmp, _pfad, overwrite: true);
             return true;
         }

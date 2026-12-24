@@ -1,0 +1,70 @@
+using System.Text.Json.Nodes;
+
+namespace MountainMaster.Kern.Seiten;
+
+/// <summary>
+/// Woher die Seiten ihre Werte haben. Die Seiten kennen nur diese Liste. In S6 stehen dahinter feste Beispielwerte
+/// (<see cref="Beispiel.Beispielwerte"/>), später kommen sie aus den Strängen S1 bis S5, ohne dass sich an den Seiten etwas ändert.
+/// Jede Funktion ohne Rückgabe ist eine Auswahl des Spielers.
+/// </summary>
+public interface ISeitenwerte
+{
+    /// <summary>Einmal beim Start, wenn die Daten gelesen sind. Danach wird nichts mehr nachgeladen.</summary>
+    void Bereite();
+
+    /// <summary>Alles, was im Spielstand stehen muss, und zurück.</summary>
+    JsonObject Stand();
+    void Uebernehme(JsonObject stand);
+    /// <summary>Eine neue Tour beginnt, die alte Auswahl ist weg.</summary>
+    void NeueTour();
+    /// <summary>Ja vom Losgehen bis zum Bericht. Dann speichert das Spiel beim Beenden.</summary>
+    bool TourLaeuft { get; }
+
+    // Wo und wann
+    JsonObject Ziel();
+    void ZielAendern(string zeile, int richtung);
+    void ZielWuerfeln();
+
+    // Team
+    JsonObject Team();
+    void TeamZeigen(int team);
+    void TeamDazu();
+    void TeamWeg();
+    void TeamWuerfeln();
+    void TeamZielAendern(string zeile, int richtung);
+    void VorlageAendern(int richtung);
+    void AusVorlage();
+    void GewuerfeltDazu();
+    void PersonWeg(int nr);
+
+    // Neuer Kletterer
+    void NeuBeginnen();
+    void NeuBearbeiten();
+    void NeuFertig();
+    JsonObject Heimat();
+    void HeimatAendern(string zeile, int richtung);
+    void HeimatWuerfeln();
+    JsonObject Aussehen();
+    void AussehenAendern(string zeile, int richtung);
+    void AussehenWuerfeln();
+    void GeschlechtWaehlen(bool frau);
+    void NameSchreiben(string vorname, string nachname);
+    void NameWuerfeln();
+    JsonObject Talent();
+    void TalentAendern(string zeile, int richtung);
+    void TalentWuerfeln();
+    void FaehigkeitAendern(string id, int richtung);
+    JsonObject Charakter();
+    void EigenschaftUmschalten(string id);
+    void CharakterWuerfeln();
+
+    // Packliste
+    JsonObject Packliste();
+    void Verschieben(int von, int teil, int nach);
+    void NeuPacken();
+
+    // Profil
+    JsonObject Profil();
+    /// <summary>Welche Person das Profil zeigt.</summary>
+    void ProfilWaehlen(int nr);
+}

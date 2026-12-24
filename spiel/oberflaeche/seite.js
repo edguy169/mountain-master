@@ -1,95 +1,80 @@
-/* Die Seiten leer und einstellungen. Alle Texte kommen als Schlüssel aus den Sprachdateien über die Brücke (P330). */
+/* Zeigt die Seite, die der Kern nennt, und baut sie aus seinen Werten neu, sobald welche ankommen. Hier steht kein Text und keine Regel (P325, P330). */
 (function () {
   'use strict';
 
-  var texte = {};
-  var bereit = null;      // letzte Meldung kern_bereit
-  var wurf = null;        // letzter Wurf
-  var einstellungen = null;
-  var aktuell = 'leer';
+  var B = window.Bau, unten = document.getElementById('seite'), oben = document.getElementById('ueber');
+  var gezeigt = null, darueber = null, werte = {};
 
-  function el(id) { return document.getElementById(id); }
-
-  /** Setzt die Werte in die Lücken eines Textes, aus {nr} wird d.nr. */
-  function fuelle(schluessel, werte) {
-    var t = texte[schluessel];
-    if (t === undefined) return '';
-    return t.replace(/\{([a-z_0-9]+)\}/g, function (all, name) {
-      return werte && werte[name] !== undefined ? String(werte[name]) : all;
-    });
-  }
-
-  function zeichneTexte() {
-    var i, n;
-    n = document.querySelectorAll('[data-t]');
-    for (i = 0; i < n.length; i++) n[i].textContent = fuelle(n[i].getAttribute('data-t'));
-    n = document.querySelectorAll('[data-t-alt]');
-    for (i = 0; i < n.length; i++) n[i].setAttribute('alt', fuelle(n[i].getAttribute('data-t-alt')));
-    n = document.querySelectorAll('[data-t-label]');
-    for (i = 0; i < n.length; i++) {
-      var t = fuelle(n[i].getAttribute('data-t-label'));
-      n[i].setAttribute('aria-label', t);
-      n[i].setAttribute('title', t);
-    }
-    document.documentElement.setAttribute('lang', Bruecke.sprache || 'en');
-    zeichneLeer();
-    zeichneEinstellungen();
-  }
-
-  function zeichneLeer() {
-    var zeile = el('bereit'), liste = el('meldungen'), i;
-    if (bereit) {
-      zeile.textContent = fuelle('leer.bereit', bereit) + ' ' + fuelle(bereit.daten_ok ? 'leer.daten_ok' : 'leer.daten_fehler');
-      liste.textContent = '';
-      for (i = 0; i < bereit.meldungen.length; i++) {
-        var li = document.createElement('li');
-        li.textContent = bereit.meldungen[i];
-        liste.appendChild(li);
+  /** Baut den Inhalt neu. Wo man war (Knopf, verschobene Spalten), bleibt erhalten. */
+  function baue(platz, seite) {
+    var war = platz.contains(document.activeElement) ? document.activeElement : null;
+    var aktiv = war ? war.getAttribute('data-merk') : null;
+    var rollen = {};
+    platz.querySelectorAll('[id]').forEach(function (e) { rollen[e.id] = [e.scrollLeft, e.scrollTop]; });
+    window.Koepfe.vergiss();
+    var inhalt = B.seiten[seite](werte[seite]);
+    platz.textContent = '';
+    (Array.isArray(inhalt) ? inhalt : [inhalt]).forEach(function (e) { platz.appendChild(e); });
+    platz.querySelectorAll('[id]').forEach(function (e) { if (rollen[e.id]) { e.scrollLeft = rollen[e.id][0]; e.scrollTop = rollen[e.id][1]; } });
+    if (aktiv) {
+      var e = Array.prototype.find.call(platz.querySelectorAll('[data-merk]'), function (x) { return x.getAttribute('data-merk') === aktiv; });
+      if (e) e.focus({ preventScroll: true });
+      if (e && e.tagName === 'INPUT' && war.value !== war.defaultValue) {      // gerade wird geschrieben, das geht nicht verloren
+        e.value = war.value;
+        e.setSelectionRange(war.selectionStart, war.selectionEnd);
       }
     }
-    el('wurf').textContent = wurf ? fuelle('leer.wurf', wurf) : '';
+    document.body.setAttribute('data-steht', seite);
   }
 
-  function zeichneEinstellungen() {
-    if (einstellungen) el('sprache-name').textContent = einstellungen.sprache_name;
+  // Ist die Maus gerade gedrückt, wartet das Neubauen bis nach dem Loslassen. Sonst verschwände der Knopf unter der Maus, und der Klick ginge verloren.
+  var gedrueckt = false, wartet = null;
+  window.addEventListener('pointerdown', function () { gedrueckt = true; }, true);
+  function los() {
+    gedrueckt = false;
+    if (wartet) setTimeout(function () { var w = wartet; wartet = null; if (w) w(); }, 0);
+  }
+  ['pointerup', 'pointercancel', 'blur', 'dragend'].forEach(function (n) { window.addEventListener(n, los, true); });
+  function angekommen(seite) {
+    if (seite === darueber) { oben.hidden = false; baue(oben, seite); }
+    else if (seite === gezeigt) baue(unten, seite);
   }
 
-  function zeige(seite) {
-    aktuell = seite;
-    var alle = document.querySelectorAll('.seite');
-    for (var i = 0; i < alle.length; i++) alle[i].hidden = alle[i].getAttribute('data-seite') !== seite;
+  function zeige(seite, ueber) {
+    if (ueber) darueber = seite;
+    else {
+      if (seite !== gezeigt) unten.textContent = '';
+      gezeigt = seite;
+      darueber = null;
+      oben.hidden = true;
+      oben.textContent = '';
+    }
+    B.vergissPortraet();
     Bruecke.senden(seite, 'start_fragen');
   }
 
-  function texteAngekommen(d) {
-    texte = d.texte || {};
-    Bruecke.sprache = d.sprache;
-    zeichneTexte();
-  }
+  Object.keys(B.seiten).forEach(function (seite) {
+    Bruecke.auf(seite, 'texte', function (d) {
+      B.setzeTexte(d.texte);
+      document.documentElement.setAttribute('lang', d.sprache);
+      document.querySelectorAll('[data-t]').forEach(function (e) { e.textContent = B.t(e.getAttribute('data-t')); });
+    });
+    Bruecke.auf(seite, 'zeige', function (d) { zeige(d.seite, d.ueber); });
+    Bruecke.auf(seite, 'werte', function (d) {
+      werte[seite] = d;
+      if (gedrueckt && !B.blaettert()) wartet = function () { angekommen(seite); };
+      else angekommen(seite);
+    });
+  });
+
+  // Mit Escape geht zu, was über der Seite liegt
+  window.addEventListener('keydown', function (e) { if (e.key === 'Escape' && darueber) Bruecke.senden(darueber, 'schliessen'); });
 
   function skaliere() {
     var s = Math.min(window.innerWidth / 1600, window.innerHeight / 900);
-    var b = el('buehne');
-    b.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
+    document.getElementById('buehne').style.transform = 'translate(-50%, -50%) scale(' + s + ')';
   }
-
-  // Der Kern schickt, die Seite zeigt.
-  ['leer', 'einstellungen'].forEach(function (seite) {
-    Bruecke.auf(seite, 'texte', texteAngekommen);
-    Bruecke.auf(seite, 'zeige', function (d) { zeige(d.seite); });
-  });
-  Bruecke.auf('leer', 'kern_bereit', function (d) { bereit = d; zeichneLeer(); });
-  Bruecke.auf('leer', 'wurf', function (d) { wurf = d; zeichneLeer(); });
-  Bruecke.auf('einstellungen', 'einstellungen', function (d) { einstellungen = d; zeichneEinstellungen(); });
-
-  // Klicks gehen nur als Auswahl an den Kern.
-  el('wuerfeln').addEventListener('click', function () { Bruecke.senden('leer', 'wuerfeln'); });
-  el('zeichen-leer').addEventListener('click', function () { Bruecke.senden('leer', 'einstellungen_oeffnen'); });
-  el('sprache-vorher').addEventListener('click', function () { Bruecke.senden('einstellungen', 'sprache_vorher'); });
-  el('sprache-naechste').addEventListener('click', function () { Bruecke.senden('einstellungen', 'sprache_naechste'); });
-  el('zurueck').addEventListener('click', function () { Bruecke.senden('einstellungen', 'zurueck'); });
-
   window.addEventListener('resize', skaliere);
   skaliere();
-  zeige('leer');
+  zeige('start', false);
 })();

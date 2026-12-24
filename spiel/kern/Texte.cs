@@ -21,6 +21,7 @@ public sealed class Texte
 {
     public const string Grundsprache = "en";
     public const string Allgemein = "allgemein";
+    private const string VonS6 = "seite.";
     public static readonly IReadOnlyList<string> Sprachen = new[] { "en", "de" };
 
     private static readonly Regex Luecke = new(@"\{([a-z_0-9]+)\}", RegexOptions.Compiled);
@@ -135,11 +136,19 @@ public sealed class Texte
 
     public string Hole(TextRef t) => Hole(t.Schluessel, t.Werte);
 
-    /// <summary>Alle Texte einer Seite (Schlüssel mit ihrem Namen vorn) und die allgemeinen, in der gewählten Sprache. Das schickt der Kern der Oberfläche.</summary>
+    /// <summary>
+    /// Gehört der Schlüssel zu dieser Seite? Das sind seite.name (Einstellungen), seite.NAME_text für die Seiten aus S6 (der Strang steht vorn),
+    /// seite.alle_text für alle diese Seiten und die allgemeinen.
+    /// </summary>
+    public static bool GehoertZu(string schluessel, string seite) =>
+        schluessel.StartsWith(seite + ".", StringComparison.Ordinal) || schluessel.StartsWith(VonS6 + seite + "_", StringComparison.Ordinal)
+        || schluessel.StartsWith(VonS6 + "alle_", StringComparison.Ordinal) || schluessel.StartsWith(Allgemein + ".", StringComparison.Ordinal);
+
+    /// <summary>Alle Texte einer Seite und die allgemeinen, in der gewählten Sprache. Das schickt der Kern der Oberfläche.</summary>
     public JsonObject FuerSeite(string seite)
     {
         var o = new JsonObject();
-        foreach (var k in _en.Keys.Where(k => k.StartsWith(seite + ".", StringComparison.Ordinal) || k.StartsWith(Allgemein + ".", StringComparison.Ordinal)).OrderBy(k => k, StringComparer.Ordinal))
+        foreach (var k in _en.Keys.Where(k => GehoertZu(k, seite)).OrderBy(k => k, StringComparer.Ordinal))
             o[k] = Hole(k, new Dictionary<string, string>());
         return o;
     }

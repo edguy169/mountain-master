@@ -9,6 +9,7 @@ public static class BrueckeTests
     private static (Spielkern Kern, List<JsonObject> Antworten) Neu(long start = 1)
     {
         var kern = new Spielkern(Ort.Wurzel(), start);
+        kern.Bruecke.Registriere(new WurfSeite(kern));
         var antworten = new List<JsonObject>();
         kern.Bruecke.AnOberflaeche += t => antworten.Add(JsonNode.Parse(t)!.AsObject());
         return (kern, antworten);
@@ -39,14 +40,12 @@ public static class BrueckeTests
     {
         var (kern, antw) = Neu();
         kern.Starte(Ort.Yosemite);
-        kern.Bruecke.VonOberflaeche(Auswahl("leer", "start_fragen"));
-        Ist.Folge(new[] { "texte", "kern_bereit" }, antw.Select(a => a["art"]!.GetValue<string>()).ToList(), "erst die Texte, dann die Meldung");
-        var d = antw.Single(a => a["art"]!.GetValue<string>() == "kern_bereit")["daten"]!;
+        kern.Bruecke.VonOberflaeche(Auswahl("start", "start_fragen"));
+        Ist.Folge(new[] { "texte", "werte" }, antw.Select(a => a["art"]!.GetValue<string>()).ToList(), "erst die Texte, dann die Werte");
+        var d = antw.Single(a => a["art"]!.GetValue<string>() == "werte")["daten"]!;
         Ist.Wahr(d["daten_ok"]!.GetValue<bool>(), "Daten in Ordnung: " + kern.Bericht);
-        Ist.Gleich(kern.Bericht.DateienGelesen, d["dateien"]!.GetValue<int>(), "Zahl der gelesenen Dateien");
         Ist.Gleich(Datenbestand.Pflicht().Count, kern.Daten!.Anzahl, "Dateien aus daten");
-        Ist.Gleich(69056, d["felder"]!.GetValue<int>(), "Felder von Yosemite");
-        Ist.Wahr(d["massiv"]!.GetValue<string>().Contains("Yosemite"), "Name des Massivs");
+        Ist.Gleich(69056, kern.Massiv!.N, "Felder von Yosemite");
         Ist.Gleich(0, d["meldungen"]!.AsArray().Count, "keine Meldungen");
     }
 
@@ -102,13 +101,13 @@ public static class BrueckeTests
     public static void Seiten_lassen_sich_nicht_doppelt_anmelden()
     {
         var (kern, _) = Neu();
-        Ist.Wirft<InvalidOperationException>(() => kern.Bruecke.Registriere(new MountainMaster.Kern.Seiten.LeereSeite(kern)), "doppelte Seite");
+        Ist.Wirft<InvalidOperationException>(() => kern.Bruecke.Registriere(new WurfSeite(kern)), "doppelte Seite");
     }
 
     [Pruefung]
     public static void BRUECKE_md_nennt_jede_Seite_und_jede_Nachricht_des_Kerns()
     {
-        var (kern, _) = Neu();
+        using var kern = new Spielkern(Ort.Wurzel(), 1);
         string md = File.ReadAllText(Path.Combine(Ort.Spiel(Ort.Wurzel()), "BRUECKE.md"));
         string soll = kern.Bruecke.Beschreibung().ReplaceLineEndings("\n").TrimEnd();
         Ist.Wahr(md.ReplaceLineEndings("\n").Contains(soll, StringComparison.Ordinal),

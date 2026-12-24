@@ -20,6 +20,7 @@ public sealed class Hauptfenster : Form
     private readonly string _datenOrdner;
     private readonly WebView2 _web = new() { Dock = DockStyle.Fill, DefaultBackgroundColor = Color.FromArgb(0x1D, 0x23, 0x27) };
     private readonly Stopwatch _seitenUhr = new();
+    private bool _geschlossen;
 
     public Hauptfenster(Spielkern kern, Protokoll log, string oberflaeche, string datenOrdner)
     {
@@ -34,6 +35,20 @@ public sealed class Hauptfenster : Form
         Controls.Add(_web);
         Shown += async (_, _) => await StarteAsync();
         FormClosed += (_, _) => Beende();
+        _kern.BeendenGewuenscht += () => { if (IsHandleCreated && !IsDisposed && !_geschlossen) BeginInvoke(Close); };
+        _kern.AnzeigeGeaendert += StelleAnzeigeEin;
+    }
+
+    /// <summary>Vollbild oder Fenster, wie in den Einstellungen gewählt (P325).</summary>
+    private void StelleAnzeigeEin()
+    {
+        bool voll = _kern.Einstellungen.Anzeige == Einstellungen.AnzeigeVollbild;
+        if (voll == (FormBorderStyle == FormBorderStyle.None)) return;
+        WindowState = FormWindowState.Normal;   // sonst bleibt unten die Leiste von Windows stehen
+        FormBorderStyle = voll ? FormBorderStyle.None : FormBorderStyle.Sizable;
+        if (voll) WindowState = FormWindowState.Maximized;
+        else { ClientSize = new Size(1280, 720); CenterToScreen(); }
+        _log.Zeile(voll ? "Anzeige Vollbild" : "Anzeige Fenster");
     }
 
     private async Task StarteAsync()
@@ -43,6 +58,7 @@ public sealed class Hauptfenster : Form
             var uhr = Stopwatch.StartNew();
             var bericht = await Task.Run(() => _kern.Starte());
             Text = _kern.Texte.Hole("allgemein.titel");
+            StelleAnzeigeEin();
             _log.Zeile($"Kern gestartet, {bericht}");
             _log.Zeit("Gegend laden", bericht.Sekunden, Grenzen.GegendSekunden);
             foreach (var m in bericht.Meldungen) _log.Zeile($"{(m.Schwere == Schwere.Fehler ? "FEHLER" : "Hinweis")} {m.Datei}, {_kern.Texte.Hole(m.Text)}");
@@ -91,9 +107,13 @@ public sealed class Hauptfenster : Form
         catch (Exception x) { _log.Zeile($"ROT  Der Kern hat bei einer Nachricht der Seite versagt ({x.Message})"); }
         uhr.Stop();
         _log.NachrichtVerarbeitet(uhr.Elapsed.TotalSeconds);
+        if (json.StartsWith("{\"seite\":\"gesicht\",\"art\":\"gezeichnet\"", StringComparison.Ordinal)) KopfGezeichnet(json);
         _log.Zeile($"Seite an Kern  {Kurz(json)}  {uhr.Elapsed.TotalMilliseconds:0.0} ms{(uhr.Elapsed.TotalSeconds > Grenzen.KlickSekunden ? "  ROT über 200 ms" : "")}");
         if (uhr.Elapsed.TotalSeconds > Grenzen.KlickSekunden) _log.Zeit("Klick", uhr.Elapsed.TotalSeconds, Grenzen.KlickSekunden);
     }
+
+    // Ein neuer Kopf darf 0,5 s brauchen (P324).
+    private void KopfGezeichnet(string json) => _log.Zeit("Kopf zeichnen", JsonNode.Parse(json)!["daten"]!["ms"]!.GetValue<double>() / 1000, Grenzen.KopfSekunden);
 
     // Kern an Seite.
     private void AnSeite(string json)
@@ -115,6 +135,8 @@ public sealed class Hauptfenster : Form
 
     private void Beende()
     {
+        _geschlossen = true;
+        _kern.Beende();   // wurde das Fenster mit dem Kreuz geschlossen, speichert der Kern jetzt eine laufende Tour
         _log.Zeile($"Ende nach {_log.SekundenSeitStart:0.0} s, {_log.Nachrichten} Nachrichten von der Seite, die längste brauchte {_log.LangsterKlick * 1000:0.0} ms");
         _log.Zeile(_log.Rot == 0 ? "FENSTER ALLES IN ORDNUNG" : $"FENSTER ROT, {_log.Rot} Zeiten über der Grenze");
     }

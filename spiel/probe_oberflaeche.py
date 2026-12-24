@@ -1,0 +1,102 @@
+"""Probe der Oberfläche mit dem echten Kern, ohne Windows: Chrome statt WebView2, der Kern läuft über stdin und stdout.
+Klickt jede Seite durch, prüft Überlauf, Überlappung und Fehler und macht die Bildschirmfotos in spiel/fotos/.
+Vorbereiten: dotnet build spiel/kern.tests -c Release, dazu pip install playwright und ein Chrome.
+Aufruf: python3 spiel/probe_oberflaeche.py [--nur TEIL,TEIL] [--fotos ORDNER]     (--nur filtert nach Namen der Abschnitte)"""
+import traceback,sys,os,json,asyncio,shutil,tempfile,time,http.server,threading,functools
+from playwright.async_api import async_playwright
+SPIEL=os.path.dirname(os.path.abspath(__file__));REPO=os.path.dirname(SPIEL)
+arg=lambda n,s=None:sys.argv[sys.argv.index(n)+1] if n in sys.argv else s
+NUR=arg('--nur');NUR=NUR.split(',') if NUR else None
+FOTOS=arg('--fotos',SPIEL+'/fotos');os.makedirs(FOTOS,exist_ok=True)
+CHROME=os.environ.get('CHROME','/usr/bin/google-chrome')
+rot=[];zeiten=[]
+def ok(b,text):
+    print(('ok   ' if b else 'ROT  ')+text,flush=True)
+    if not b:rot.append(text)
+
+class Kern:
+    """Der echte Kern in einem eigenen Prozess, jede Zeile ist eine Nachricht."""
+    async def start(s,ordner):
+        s.p=await asyncio.create_subprocess_exec('dotnet',SPIEL+'/kern.tests/bin/Release/net10.0/MountainMaster.Tests.dll','bruecke-stdio','--repo',REPO,'--einstellungen',ordner,stdin=asyncio.subprocess.PIPE,stdout=asyncio.subprocess.PIPE,limit=1<<24);s.seiten=[]
+        s.lauf=asyncio.create_task(s.lies())
+    async def lies(s):
+        while z:=await s.p.stdout.readline():
+            for g in s.seiten:
+                try:await g.evaluate('n=>window.__vomKern(n)',json.loads(z))
+                except Exception as e:
+                    if 'closed' not in str(e):print('!!',e)
+    def an(s,n):s.p.stdin.write((n+'\n').encode())
+    async def ende(s):s.p.stdin.close();await s.p.wait();s.lauf.cancel()
+
+PRUEF='''()=>{
+ const s=document.getElementById('buehne').getBoundingClientRect(),f=s.width/1600,aus=[],name=e=>(e.className&&e.className.baseVal===undefined?'.'+e.className:e.tagName)+' "'+(e.textContent||'').trim().slice(0,40)+'"';
+ const sicht=e=>{const r=e.getBoundingClientRect(),c=getComputedStyle(e);return r.width>0&&r.height>0&&c.visibility!=='hidden'};
+ const wurzel=document.getElementById('ueber').hidden?document.getElementById('seite'):document.getElementById('ueber');
+ // 1. Text, der breiter oder höher ist als sein Kasten, oder über die Seite hinausragt
+ const rollt=e=>{for(let p=e;p&&p!==wurzel;p=p.parentElement){const o=getComputedStyle(p);if(/auto|scroll/.test(o.overflowX+o.overflowY))return true}return false};
+ for(const e of wurzel.querySelectorAll('*')){if(!sicht(e)||e.closest('svg'))continue;const c=getComputedStyle(e),r=e.getBoundingClientRect(),rl=rollt(e);
+  if(!/auto|scroll/.test(c.overflowX+c.overflowY)&&c.display!=='inline'&&e.tagName!=='INPUT'&&(e.scrollWidth>e.clientWidth+1&&e.clientWidth>0||e.scrollHeight>e.clientHeight+2&&e.clientHeight>0)&&!e.hasAttribute('data-frei'))aus.push('läuft über '+name(e)+' '+[e.scrollWidth,e.clientWidth,e.scrollHeight,e.clientHeight]);
+  if(!rl&&(r.left<s.left-1||r.right>s.right+1||r.top<s.top-1||r.bottom>s.bottom+1)&&!e.closest('[data-frei]'))aus.push('ragt hinaus '+name(e))}
+ // 2. Texte und Knöpfe, die übereinander liegen
+ const T=[];const w=document.createTreeWalker(wurzel,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(!n.nodeValue.trim()||!sicht(n.parentElement)||n.parentElement.closest('[data-frei]'))continue;const q=document.createRange();q.selectNodeContents(n);for(const r of q.getClientRects())T.push([r,n.parentElement])}
+ for(let i=0;i<T.length;i++)for(let j=i+1;j<T.length;j++){const[a,x]=T[i],[b,y]=T[j];if(x===y)continue;const u=Math.min(a.right,b.right)-Math.max(a.left,b.left),v=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);if(u>2*f&&v>5*f)aus.push('übereinander '+name(x)+' und '+name(y))}
+ // 3. Leere Beschriftungen und Lücken, die niemand gefüllt hat
+ for(const e of wurzel.querySelectorAll('button,h1,h2')){if(sicht(e)&&!e.textContent.trim()&&!e.getAttribute('aria-label'))aus.push('ohne Text '+e.outerHTML.slice(0,80))}
+ if(/\\{[a-z_]+\\}|\\[[a-z]+\\.[a-z_]+\\]|undefined|NaN/.test(wurzel.innerText))aus.push('Lücke im Text '+wurzel.innerText.match(/.{0,20}(\\{[a-z_]+\\}|\\[[a-z]+\\.[a-z_]+\\]|undefined|NaN).{0,20}/)[0]);
+ for(const e of wurzel.querySelectorAll('*')){if(e.children.length||!e.textContent.trim()||!sicht(e))continue;const g=parseFloat(getComputedStyle(e).fontSize);if(g<14)aus.push('Schrift unter 14 '+name(e))}
+ return aus}'''
+
+class Seite:
+    """Ein Fenster in einer Größe. Alle Klicks gehen an den Kern."""
+    def __init__(s,g,kern):s.g=g;s.kern=kern
+    async def steht(s,name,wer='#buehne'):await s.g.wait_for_function('n=>document.body.getAttribute("data-steht")===n',arg=name,timeout=30000)
+    async def klick(s,text=None,nach=None,merk=None,css=None):
+        """Klickt auf einen Knopf (Text oder data-merk). nach ist die Seite, die danach stehen soll."""
+        e=s.g.locator(css) if css else s.g.locator(f'[data-merk="{merk}"]') if merk else s.g.locator('button',has_text=text)
+        e=e.last
+        if nach:await s.g.evaluate('document.body.removeAttribute("data-steht")')
+        await e.click(timeout=60000)
+        if nach:await s.steht(nach)
+        else:await s.g.wait_for_timeout(60)
+    async def miss(s,css,nach):
+        """Zeit vom Klick, bis die nächste Seite steht, in der Seite selbst gemessen (P324, 0,2 s)."""
+        ms=await s.g.evaluate("""([c,n])=>new Promise(f=>{const b=[...document.querySelectorAll(c)].pop(),a=performance.now();document.body.removeAttribute('data-steht');const o=new MutationObserver(()=>{if(document.body.getAttribute('data-steht')===n){o.disconnect();document.body.offsetHeight;f(performance.now()-a)}});o.observe(document.body,{attributes:true});b.click()})""",[css,nach])
+        zeiten.append((ms/1000,nach))
+    async def koepfe(s):await s.g.wait_for_function('[...document.querySelectorAll(".gesicht")].every(e=>e.querySelector("img"))',timeout=120000)
+    async def text(s,css):return (await s.g.locator(css).first.inner_text()).strip()
+    async def pruefe(s,was):
+        a=await s.g.evaluate(PRUEF);ok(not a,f'{was}, nichts abgeschnitten oder übereinander'+(''.join('\n       '+x for x in a[:12]) if a else ''))
+    async def foto(s,name):
+        await s.koepfe();await s.g.mouse.move(2,2);await s.g.evaluate('document.fonts.ready');await s.g.wait_for_timeout(80);await s.g.screenshot(path=f'{FOTOS}/{name}',type='jpeg',quality=88)
+
+from probe_ablauf import ABLAUF    # was geklickt wird, je Abschnitt eine Funktion
+
+async def main():
+    tmp=tempfile.mkdtemp();H=functools.partial(http.server.SimpleHTTPRequestHandler,directory=SPIEL+'/oberflaeche');H.log_message=None
+    class S(http.server.SimpleHTTPRequestHandler):
+        def __init__(s,*a,**k):super().__init__(*a,directory=SPIEL+'/oberflaeche',**k)
+        def log_message(s,*a):pass
+    sv=http.server.ThreadingHTTPServer(('127.0.0.1',0),S);threading.Thread(target=sv.serve_forever,daemon=True).start()
+    async with async_playwright() as p:
+        b=await p.chromium.launch(executable_path=CHROME,args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--enable-webgl'])
+        fremd=[]
+        async def neu(kern,w,h_):
+            g=await b.new_page(viewport=dict(width=w,height=h_));fehler=[]
+            g.on('pageerror',lambda e:fehler.append(str(e)));g.on('console',lambda m:fehler.append(m.text) if m.type=='error' else None)
+            g.on('request',lambda r:fremd.append(r.url) if not r.url.startswith(('http://127.0.0.1','data:','blob:')) else None)
+            await g.expose_function('__anKern',lambda n:kern.an(n))
+            await g.add_init_script('window.__h=[];window.__vomKern=n=>window.__h.forEach(f=>f({data:n}));window.chrome=window.chrome||{};window.chrome.webview={postMessage:n=>window.__anKern(JSON.stringify(n)),addEventListener:(t,f)=>window.__h.push(f)};')
+            kern.seiten=[g];await g.goto(f'http://127.0.0.1:{sv.server_port}/index.html');s=Seite(g,kern);s.fehler=fehler;await s.steht('start');return s
+        for name,f in ABLAUF:
+            if NUR and not any(n in name for n in NUR):continue
+            print('\n== '+name,flush=True);ordner=os.path.join(tmp,name);kern=Kern();await kern.start(ordner);a=time.time()
+            try:await f(functools.partial(neu,kern),ok,ordner)
+            except Exception as e:traceback.print_exc();ok(False,f"{name} bricht ab, {type(e).__name__}: {str(e)[:600]}")
+            await kern.ende();print(f'     {time.time()-a:.1f} s')
+            for g in list(b.contexts):await g.close()
+        ok(not fremd,'nichts kommt aus dem Internet '+' '.join(fremd[:3]));await b.close()
+    shutil.rmtree(tmp,ignore_errors=True)
+    if zeiten:
+        l=max(zeiten);ok(l[0]<.2,f'{len(zeiten)} Seitenwechsel gemessen, Mitte {sorted(zeiten)[len(zeiten)//2][0]*1000:.0f} ms, längster {l[0]*1000:.0f} ms ({l[1]}), Grenze 200 ms')
+    print(f'\n{"ALLES IN ORDNUNG" if not rot else str(len(rot))+" ROT"}');sys.exit(1 if rot else 0)
+if __name__=='__main__':asyncio.run(main())

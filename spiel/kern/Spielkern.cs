@@ -1,5 +1,4 @@
 using System.Security.Cryptography;
-using MountainMaster.Kern.Seiten;
 using MountainMaster.Kern.Welt;
 
 namespace MountainMaster.Kern;
@@ -22,14 +21,12 @@ public sealed partial class Spielkern : IDisposable
     /// <summary>Das Gelände der betretenen Gegend, null solange keine ausgewählt ist (S1.1).</summary>
     public Gelaende? Gelaende { get; private set; }
     public LadeBericht Bericht { get; private set; } = new();
-    public LeereSeite Leer { get; }
-    public EinstellungenSeite EinstellungenSeite { get; }
     public Texte Texte { get; private set; } = new();
     public Einstellungen Einstellungen { get; private set; } = Einstellungen.Lade(null, new LadeBericht());
 
     /// <param name="wurzel">Ordner mit daten/ und massive/ (das Repo, später der Ordner des Spiels).</param>
     /// <param name="texteOrdner">Ordner mit en.json und de.json, ohne Angabe spiel/texte unter der Wurzel.</param>
-    /// <param name="einstellungenOrdner">Ordner, in dem die Einstellungen des Spielers liegen, ohne Angabe werden sie nicht gespeichert.</param>
+    /// <param name="einstellungenOrdner">Ordner, in dem Einstellungen, Spielstand und gezeichnete Köpfe liegen, ohne Angabe wird nichts gespeichert.</param>
     /// <param name="startzahl">Startzahl des Würfels. Ohne Angabe wird sie ausgewürfelt (neues Spiel).</param>
     public Spielkern(string wurzel, long? startzahl = null, string? texteOrdner = null, string? einstellungenOrdner = null)
     {
@@ -37,10 +34,7 @@ public sealed partial class Spielkern : IDisposable
         _texteOrdner = texteOrdner ?? Path.Combine(wurzel, "spiel", "texte");
         _einstellungenOrdner = einstellungenOrdner;
         Wuerfel = new Zufall(startzahl ?? NeueStartzahl());
-        Leer = new LeereSeite(this);
-        Bruecke.Registriere(Leer);
-        EinstellungenSeite = new EinstellungenSeite(this);
-        Bruecke.Registriere(EinstellungenSeite);
+        BaueSeiten();
     }
 
     private readonly string _texteOrdner;
@@ -62,6 +56,7 @@ public sealed partial class Spielkern : IDisposable
         Texte = Texte.Lade(_texteOrdner, Bericht);
         Einstellungen = Einstellungen.Lade(_einstellungenOrdner, Bericht);
         Texte.WaehleSprache(Einstellungen.Sprache);
+        StarteSeiten();
         return Bericht;
     }
 
@@ -96,6 +91,7 @@ public sealed partial class Spielkern : IDisposable
         var stand = new System.Text.Json.Nodes.JsonObject();
         SpeichereKletterer(stand);
         SpeichereWelt(stand);
+        SpeichereSeiten(stand);
         return Spielstand.Von(Wuerfel, stand);
     }
 
@@ -104,6 +100,7 @@ public sealed partial class Spielkern : IDisposable
         var wuerfel = s.WuerfelWiederherstellen();
         LadeWelt(s.Stand);
         LadeKletterer(s.Stand);
+        LadeSeiten(s.Stand);
         Wuerfel = wuerfel;
     }
 

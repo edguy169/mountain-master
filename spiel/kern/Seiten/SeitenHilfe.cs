@@ -2,6 +2,15 @@ using System.Text.Json.Nodes;
 
 namespace MountainMaster.Kern.Seiten;
 
+/// <summary>Die Namen aller Seiten der Oberfläche. Die unter <see cref="Ueber"/> liegen über einer anderen Seite und verdecken sie nur halb.</summary>
+public static class Seitennamen
+{
+    public const string Start = "start", Ziel = "ziel", Team = "team", Heimat = "heimat", Aussehen = "aussehen", Talent = "talent",
+        Charakter = "charakter", Packliste = "packliste", Einstellungen = "einstellungen", Menue = "menue", Profil = "profil", Gesicht = "gesicht";
+
+    public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil };
+}
+
 /// <summary>Was jede Seite gleich macht: ihre Texte schicken und sagen, welche Seite die Oberfläche zeigt.</summary>
 internal static class SeitenHilfe
 {
@@ -12,7 +21,17 @@ internal static class SeitenHilfe
 
     public static NachrichtenArt ZeigeArt { get; } = new("zeige",
         "Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt)",
-        new Angabe("seite", Typ.Text, "Name der Seite"));
+        new Angabe("seite", Typ.Text, "Name der Seite"),
+        new Angabe("ueber", Typ.Wahrheit, "ja, wenn sie über der Seite darunter liegt, wie das Menü"));
+
+    /// <summary>Eine Zeile mit zwei Pfeilen. Gleich auf allen Seiten, auf denen man etwas durchklickt.</summary>
+    public const string ZeilenText = "Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)";
+
+    public static Angabe[] ZeileAendern { get; } =
+    {
+        new("zeile", Typ.Text, "id der Zeile"),
+        new("richtung", Typ.Zahl, "minus 1 für den Pfeil links, 1 für den Pfeil rechts"),
+    };
 
     public static void SendeTexte(Spielkern kern, Bruecke bruecke, string seite) =>
         bruecke.Senden(seite, "texte", new JsonObject
@@ -20,7 +39,82 @@ internal static class SeitenHilfe
             ["sprache"] = kern.Texte.Sprache,
             ["texte"] = kern.Texte.FuerSeite(seite),
         });
+}
 
-    public static void Zeige(Bruecke bruecke, string vonSeite, string seite) =>
-        bruecke.Senden(vonSeite, "zeige", new JsonObject { ["seite"] = seite });
+/// <summary>
+/// Eine Seite, die der Kern mit fertigen Werten füllt. Sie liefert texte, werte und zeige. Jede Auswahl ändert etwas im Kern,
+/// danach kommen die Werte neu oder die nächste Seite wird gezeigt.
+/// </summary>
+public abstract class WerteSeite : Seite
+{
+    private readonly Dictionary<string, Func<JsonObject, string?>> _tun = new();
+    private readonly List<NachrichtenArt> _auswahlen = new();
+
+    protected Spielkern Kern { get; }
+    protected ISeitenwerte W => Kern.Werte;
+
+    protected WerteSeite(Spielkern kern, string name, string text, params Angabe[] angaben)
+    {
+        Kern = kern;
+        Name = name;
+        Liefert = new[] { SeitenHilfe.TexteArt, SeitenHilfe.ZeigeArt, new NachrichtenArt("werte", text, angaben) };
+        Auswahl("start_fragen", "Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte)", _ => null);
+    }
+
+    public override string Name { get; }
+    public override IReadOnlyList<NachrichtenArt> Liefert { get; }
+    public override IReadOnlyList<NachrichtenArt> Auswahlen => _auswahlen;
+
+    /// <summary>Die fertigen Werte, genau mit den Angaben der Liste.</summary>
+    protected abstract JsonObject Werte();
+
+    /// <summary>Meldet eine Auswahl an. <paramref name="tun"/> gibt die Seite zurück, die danach gezeigt wird, oder nichts, dann kommen die Werte dieser Seite neu.</summary>
+    protected void Auswahl(string art, string text, Func<JsonObject, string?> tun, params Angabe[] angaben)
+    {
+        _auswahlen.Add(new NachrichtenArt(art, text, angaben));
+        _tun[art] = tun;
+    }
+
+    /// <summary>Zeichen oben rechts, gibt es auf allen Seiten außer dem Start (P325).</summary>
+    protected void MitMenue() => Auswahl("menue", "Das Zeichen oben rechts (Antwort zeige mit dem Menü)", _ => Seitennamen.Menue);
+
+    public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke)
+    {
+        string? weiter = _tun[art](daten);
+        if (weiter is null)
+        {
+            if (art == "start_fragen")
+            {
+                Kern.Ablauf.Gezeigt(Name);   // was zu sehen ist, sagt die Oberfläche, auch wenn sie neu geladen wurde
+                SeitenHilfe.SendeTexte(Kern, bruecke, Name);
+            }
+            bruecke.Senden(Name, "werte", Werte());
+        }
+        else if (weiter.Length > 0)
+        {
+            Kern.Ablauf.Gezeigt(weiter);
+            bruecke.Senden(Name, "zeige", new JsonObject { ["seite"] = weiter, ["ueber"] = Seitennamen.Ueber.Contains(weiter) });
+        }
+    }
+
+    /// <summary>Rückgabe für <see cref="Auswahl"/>: nichts schicken (zum Beispiel beim Beenden).</summary>
+    protected const string Nichts = "";
+
+    protected static string Text(JsonObject d, string name) => d[name]!.GetValue<string>();
+    protected static int Zahl(JsonObject d, string name) => (int)d[name]!.GetValue<double>();
+}
+
+/// <summary>Welche Seite gerade zu sehen ist. Eine Seite, die darüber liegt, ändert die Seite darunter nicht.</summary>
+public sealed class Ablauf
+{
+    public string Seite { get; private set; } = Seitennamen.Start;
+    /// <summary>Die Seite, zu der die Einstellungen zurückführen.</summary>
+    public string VorDenEinstellungen { get; private set; } = Seitennamen.Start;
+
+    public void Gezeigt(string seite)
+    {
+        if (Seitennamen.Ueber.Contains(seite)) return;
+        if (seite == Seitennamen.Einstellungen && Seite != Seitennamen.Einstellungen) VorDenEinstellungen = Seite;
+        Seite = seite;
+    }
 }

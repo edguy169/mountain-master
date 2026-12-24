@@ -22,8 +22,11 @@ public static class TexteTests
         return (kern, antworten);
     }
 
-    private static void Sende(Spielkern k, string seite, string art) =>
-        k.Bruecke.VonOberflaeche($"{{\"seite\":\"{seite}\",\"art\":\"{art}\",\"daten\":{{}}}}");
+    private static void Sende(Spielkern k, string seite, string art, string daten = "{}") =>
+        k.Bruecke.VonOberflaeche($"{{\"seite\":\"{seite}\",\"art\":\"{art}\",\"daten\":{daten}}}");
+    private static void Sprache(Spielkern k, int richtung) => Sende(k, "einstellungen", "zeile_aendern", $"{{\"zeile\":\"sprache\",\"richtung\":{richtung}}}");
+    private static string Wert(List<JsonObject> antw, string zeile) =>
+        Letzte(antw, "einstellungen", "werte")["zeilen"]!.AsArray().Single(z => z!["id"]!.GetValue<string>() == zeile)!["wert"]!.GetValue<string>();
 
     private static JsonObject Letzte(List<JsonObject> antw, string seite, string art) =>
         antw.Last(a => a["seite"]!.GetValue<string>() == seite && a["art"]!.GetValue<string>() == art)["daten"]!.AsObject();
@@ -72,7 +75,7 @@ public static class TexteTests
                 var (kern, _) = Neu(wurzel);
                 Ist.Wahr(kern.Bericht.Ok, $"kein Fehler, wenn Deutsch '{inhalt ?? "fehlt"}' ist: " + kern.Bericht);
                 kern.Texte.WaehleSprache("de");
-                Ist.Gleich("Roll the die", kern.Texte.Hole("leer.wuerfeln"), "dann gilt Englisch");
+                Ist.Gleich("Random climb", kern.Texte.Hole("seite.ziel_wuerfeln"), "dann gilt Englisch");
                 Ist.Wahr(kern.Texte.Fehlende.Count == 0, "nichts fehlt");
             }
         }
@@ -86,14 +89,14 @@ public static class TexteTests
         try
         {
             string de = Path.Combine(TexteOrdner(wurzel), "de.json");
-            File.WriteAllText(de, "{\"leer.wuerfeln\":\"Los\",\"leer.wurf\":\"Wurf {falsch}\",\"gibt.es.nicht\":\"x\",\"allgemein.zurueck\":5}");
+            File.WriteAllText(de, "{\"seite.ziel_wuerfeln\":\"Los\",\"seite.fmt_meter\":\"{falsch} m\",\"gibt.es.nicht\":\"x\",\"allgemein.zurueck\":5}");
             var (kern, _) = Neu(wurzel);
             Ist.Wahr(kern.Bericht.Ok, "nur Hinweise, das Spiel läuft: " + kern.Bericht);
             var schluessel = kern.Bericht.Meldungen.Where(m => m.Datei == "texte/de.json").Select(m => m.Schluessel).OrderBy(x => x).ToList();
             Ist.Folge(new[] { "texte.kein_text", "texte.luecken", "texte.unbekannter_schluessel" }, schluessel, "drei Hinweise");
             kern.Texte.WaehleSprache("de");
-            Ist.Gleich("Los", kern.Texte.Hole("leer.wuerfeln"), "der gute Text gilt");
-            Ist.Gleich("Roll {nr} gave {augen} (value {wert}).", kern.Texte.Hole("leer.wurf"), "andere Lücken: Englisch gilt");
+            Ist.Gleich("Los", kern.Texte.Hole("seite.ziel_wuerfeln"), "der gute Text gilt");
+            Ist.Gleich("{zahl} m", kern.Texte.Hole("seite.fmt_meter"), "andere Lücken: Englisch gilt");
             Ist.Gleich("Back", kern.Texte.Hole("allgemein.zurueck"), "kein Text: Englisch gilt");
 
             File.WriteAllText(de, "{kaputt");
@@ -120,32 +123,32 @@ public static class TexteTests
             Sende(kern, "einstellungen", "start_fragen");
             Ist.Gleich("en", Letzte(antw, "einstellungen", "texte")["sprache"]!.GetValue<string>(), "Start auf Englisch");
             Ist.Gleich("Settings", Letzte(antw, "einstellungen", "texte")["texte"]!["einstellungen.titel"]!.GetValue<string>(), "englischer Titel");
-            Ist.Gleich("English", Letzte(antw, "einstellungen", "einstellungen")["sprache_name"]!.GetValue<string>(), "Name der Sprache");
+            Ist.Gleich("English", Wert(antw, "sprache"), "Name der Sprache");
 
             antw.Clear();
-            Sende(kern, "einstellungen", "sprache_naechste");
-            Ist.Folge(new[] { "texte", "einstellungen" }, antw.Select(a => a["art"]!.GetValue<string>()).ToList(), "Texte und Einstellungen kommen neu");
+            Sprache(kern, 1);
+            Ist.Folge(new[] { "texte", "werte" }, antw.Select(a => a["art"]!.GetValue<string>()).ToList(), "Texte und Einstellungen kommen neu");
             var texte = Letzte(antw, "einstellungen", "texte");
             Ist.Gleich("de", texte["sprache"]!.GetValue<string>(), "jetzt Deutsch");
             Ist.Gleich("Einstellungen", texte["texte"]!["einstellungen.titel"]!.GetValue<string>(), "deutscher Titel");
             Ist.Gleich("Zurück", texte["texte"]!["allgemein.zurueck"]!.GetValue<string>(), "allgemeine Texte sind dabei");
-            Ist.Gleich("Deutsch", Letzte(antw, "einstellungen", "einstellungen")["sprache_name"]!.GetValue<string>(), "Name der Sprache");
+            Ist.Gleich("Deutsch", Wert(antw, "sprache"), "Name der Sprache");
             Ist.Wahr(File.Exists(Path.Combine(ordner, Einstellungen.Dateiname)), "die Wahl wird gespeichert");
 
-            // Zurück zur leeren Seite, dort gilt jetzt Deutsch
+            // Zurück zur Startseite, dort gilt jetzt Deutsch
             antw.Clear();
             Sende(kern, "einstellungen", "zurueck");
-            Ist.Gleich("leer", Letzte(antw, "einstellungen", "zeige")["seite"]!.GetValue<string>(), "Zurück zeigt die leere Seite");
-            Sende(kern, "leer", "start_fragen");
-            Ist.Gleich("Würfeln", Letzte(antw, "leer", "texte")["texte"]!["leer.wuerfeln"]!.GetValue<string>(), "Knopf auf Deutsch");
-            Ist.Wahr(Letzte(antw, "leer", "texte")["texte"]!.AsObject().All(p => !p.Key.StartsWith("einstellungen.")), "Texte anderer Seiten kommen nicht mit");
+            Ist.Gleich("start", Letzte(antw, "einstellungen", "zeige")["seite"]!.GetValue<string>(), "Zurück zeigt die Startseite");
+            Sende(kern, "start", "start_fragen");
+            Ist.Gleich("Beenden", Letzte(antw, "start", "texte")["texte"]!["seite.start_beenden"]!.GetValue<string>(), "Knopf auf Deutsch");
+            Ist.Wahr(Letzte(antw, "start", "texte")["texte"]!.AsObject().All(p => !p.Key.StartsWith("einstellungen.") && !p.Key.StartsWith("seite.team_")), "Texte anderer Seiten kommen nicht mit");
 
             // Neuer Start, die Wahl gilt noch
             var (neu, antw2) = Neu(wurzel, ordner);
             Ist.Gleich("de", neu.Texte.Sprache, "nach dem Neustart noch Deutsch");
-            Sende(neu, "einstellungen", "sprache_vorher");
+            Sprache(neu, -1);
             Ist.Gleich("en", Letzte(antw2, "einstellungen", "texte")["sprache"]!.GetValue<string>(), "Pfeil links geht zurück auf Englisch");
-            Sende(neu, "einstellungen", "sprache_vorher");
+            Sprache(neu, -1);
             Ist.Gleich("de", Letzte(antw2, "einstellungen", "texte")["sprache"]!.GetValue<string>(), "und im Kreis weiter");
         }
         finally { Ort.Aufraeumen(ordner); }
@@ -177,13 +180,13 @@ public static class TexteTests
         {
             File.Delete(Path.Combine(wurzel, "daten", "wetter.json"));
             var (kern, antw) = Neu(wurzel);
-            Sende(kern, "leer", "start_fragen");
-            var m = Letzte(antw, "leer", "kern_bereit")["meldungen"]!.AsArray().Select(x => x!.GetValue<string>()).ToList();
+            Sende(kern, "start", "start_fragen");
+            var m = Letzte(antw, "start", "werte")["meldungen"]!.AsArray().Select(x => x!.GetValue<string>()).ToList();
             Ist.Folge(new[] { "Error with daten/wetter.json. The file is missing." }, m, "englische Meldung");
             kern.Texte.WaehleSprache("de");
             antw.Clear();
-            Sende(kern, "leer", "start_fragen");
-            m = Letzte(antw, "leer", "kern_bereit")["meldungen"]!.AsArray().Select(x => x!.GetValue<string>()).ToList();
+            Sende(kern, "start", "start_fragen");
+            m = Letzte(antw, "start", "werte")["meldungen"]!.AsArray().Select(x => x!.GetValue<string>()).ToList();
             Ist.Folge(new[] { "Fehler bei daten/wetter.json. Die Datei fehlt." }, m, "deutsche Meldung");
         }
         finally { Ort.Aufraeumen(wurzel); }
@@ -193,11 +196,11 @@ public static class TexteTests
     public static void Jede_Seite_schickt_alle_ihre_Texte()
     {
         var (kern, _) = Neu(Ort.Wurzel());
-        foreach (var seite in kern.Bruecke.Seiten.Where(s => s.Name != Bruecke.FehlerSeite))
+        foreach (var seite in kern.Bruecke.Seiten.Where(s => s is Kern.Seiten.WerteSeite))
         {
             Ist.Wahr(seite.Liefert.Any(a => a.Art == "texte"), $"Seite {seite.Name} liefert texte");
             var texte = kern.Texte.FuerSeite(seite.Name);
-            var erwartet = kern.Texte.Schluessel.Where(k => k.StartsWith(seite.Name + ".") || k.StartsWith("allgemein.")).OrderBy(k => k).ToList();
+            var erwartet = kern.Texte.Schluessel.Where(k => k.StartsWith(seite.Name + ".") || k.StartsWith("seite." + seite.Name + "_") || k.StartsWith("seite." + "alle_") || k.StartsWith("allgemein.")).OrderBy(k => k).ToList();
             Ist.Wahr(erwartet.Count > 0, $"Seite {seite.Name} hat Texte");
             Ist.Folge(erwartet, texte.Select(p => p.Key).ToList(), $"Seite {seite.Name} bekommt ihre und die allgemeinen Texte");
         }
@@ -206,7 +209,7 @@ public static class TexteTests
     // ---- Kein Text im Code ----------------------------------------------------------------------------------------------
 
     private static readonly Regex Schluessel = new("\"([a-z][a-z_0-9]*\\.[a-z][a-z_0-9]*)\"", RegexOptions.Compiled);
-    private static readonly string[] Dateiendungen = { "json", "bin", "cs", "md", "txt", "neu", "html", "js", "css", "local" };
+    private static readonly string[] Dateiendungen = { "json", "bin", "cs", "md", "txt", "neu", "html", "js", "css", "local", "jpg", "png" };
     private static readonly Regex ZweiWorte = new(@"[A-Za-zÄÖÜäöüß]{2,}[ ]+[A-Za-zÄÖÜäöüß]{2,}", RegexOptions.Compiled);
 
     private static IEnumerable<string> SchluesselIn(string text, Regex muster) =>
@@ -215,12 +218,18 @@ public static class TexteTests
     private static string OhneKommentare(string text) =>
         Regex.Replace(Regex.Replace(text, @"/\*.*?\*/", "", RegexOptions.Singleline), @"(^|[^:""'])//[^\n]*", "$1");
 
+    /// <summary>Alle Skripte der Seiten. three.js (fremd) und der Zeichner der Köpfe (gesicht) gehören nicht dazu, sie zeigen keinen Text.</summary>
+    private static IEnumerable<string> EigeneSkripte() =>
+        Quellen(Path.Combine(Spiel, "oberflaeche"), ".js").Where(f => Path.GetFileName(Path.GetDirectoryName(f)) is not ("fremd" or "gesicht"));
+
     private static HashSet<string> Verwendete()
     {
         var s = new HashSet<string>();
         foreach (string f in Quellen(Path.Combine(Spiel, "kern"), ".cs").Concat(Quellen(Path.Combine(Spiel, "fenster"), ".cs")))
             foreach (string k in SchluesselIn(OhneKommentare(File.ReadAllText(f)), Schluessel)) s.Add(k);
-        foreach (string f in Quellen(Path.Combine(Spiel, "oberflaeche"), ".js"))
+        foreach (string f in Quellen(Path.Combine(Spiel, "kern"), ".json"))   // Beispielwerte nennen ihre Texte als Schlüssel
+            foreach (string k in SchluesselIn(File.ReadAllText(f), Schluessel)) s.Add(k);
+        foreach (string f in EigeneSkripte())
             foreach (string k in SchluesselIn(OhneKommentare(File.ReadAllText(f)), new Regex("'([a-z][a-z_0-9]*\\.[a-z][a-z_0-9]*)'")))
                 s.Add(k);
         foreach (string f in Quellen(Path.Combine(Spiel, "oberflaeche"), ".html"))
@@ -254,7 +263,7 @@ public static class TexteTests
             foreach (Match m in Regex.Matches(h, @"(?<![-\w])(alt|title|aria-label|placeholder)=""([^""]+)"""))
                 Ist.Wahr(false, $"{Path.GetFileName(f)}: Attribut {m.Groups[1].Value} hat Text '{m.Groups[2].Value}', dafür gibt es data-t-alt und data-t-label");
         }
-        foreach (string f in Quellen(ober, ".js"))
+        foreach (string f in EigeneSkripte())
         {
             string code = OhneKommentare(File.ReadAllText(f)).Replace("'use strict'", "");
             foreach (Match m in Regex.Matches(code, @"'([^'\n]*)'|""([^""\n]*)""|`([^`]*)`"))

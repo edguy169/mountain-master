@@ -1,0 +1,124 @@
+"""Was die Probe der Oberfläche klickt. Jeder Abschnitt bekommt neu(breite,hoehe) für ein Fenster, ok(ja,text) und den Ordner des Spielers."""
+import os,json
+VOR=[('start','prototype_start'),('ziel','prototype_climb'),('team','prototype_team'),('heimat','prototype_home'),('aussehen','prototype_look'),('talent','prototype_talent'),('charakter','prototype_character'),('packliste','prototype_packing'),('menue','prototype_menu'),('einstellungen','prototype_settings'),('profil',None)]
+
+async def sprache(s,deutsch):
+    await s.klick(merk=None,css='.start button >> nth=2',nach='einstellungen')
+    jetzt=await s.text('.zeile .wert')
+    if (jetzt=='Deutsch')!=deutsch:await s.klick(merk='sprache1');await s.g.wait_for_timeout(100)
+    await s.klick(css='.fuss button >> nth=0',nach='start')
+
+async def vor_der_tour(s,ok,wie,foto):
+    """Einmal von Start bis zur Packliste, jede Seite prüfen."""
+    async def seite(n):
+        await s.pruefe(f'{wie} {n}')
+        if foto:await s.foto(foto(n))
+    await seite('start')
+    await s.klick(css='.start .gross.haupt',nach='ziel');await seite('ziel')
+    await s.klick(merk='menue',nach='menue');await seite('menue')
+    await s.klick(css='.kreuz',nach='ziel')
+    await s.klick(css='.fuss .haupt',nach='team');await seite('team')
+    await s.klick(merk='profil0',nach='profil');await seite('profil')
+    await s.klick(css='.profil .fuss button',nach='heimat');await seite('heimat')
+    await s.klick(css='.fuss .haupt',nach='aussehen');await seite('aussehen')
+    await s.klick(css='.fuss .haupt',nach='talent');await seite('talent')
+    await s.klick(css='.fuss .haupt',nach='charakter');await seite('charakter')
+    await s.klick(css='.fuss .haupt',nach='team')
+    await s.klick(css='.fuss .haupt',nach='packliste');await seite('packliste')
+    await s.klick(merk='menue',nach='menue')
+    await s.klick(css='.menue .gross >> nth=2',nach='einstellungen');await seite('einstellungen')
+    await s.klick(css='.fuss button',nach='packliste')
+
+async def fotos_vorher(neu,ok,ordner):
+    for deutsch in(False,True):
+        for w,h in((1920,1080),(1280,720)):
+            s=await neu(w,h);await sprache(s,deutsch);wie=f'{"de" if deutsch else "en"} {w}'
+            await vor_der_tour(s,ok,wie,lambda n:f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
+            ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]));await s.g.close()
+
+async def durchklicken(neu,ok,ordner):
+    """Alles, was auf den Seiten vor der Tour einen Knopf hat, und ob es wirkt."""
+    s=await neu(1600,900);g=s.g;F='.fuss .haupt'
+    ok(await g.locator('.start button').nth(1).is_disabled() and await s.text('.start button >> nth=1')=='No saved game','ohne Spielstand ist Laden grau und sagt warum')
+    await s.klick(css='.start .gross.haupt',nach='ziel')
+    async def werte():return [x.strip() for x in await g.locator('.zeile .wert').all_inner_texts()]
+    await s.klick(merk='jahr-1');ok((await werte())[3]=='1974','Pfeil links am Jahr')
+    e=g.locator('[data-merk="jahr-1"]');await e.hover();await g.mouse.down();await g.wait_for_timeout(900);await g.mouse.up();await g.wait_for_timeout(150);j=int((await werte())[3]);ok(j<1970,f'gedrückt halten blättert weiter, jetzt {j}')
+    await g.wait_for_timeout(300);ok(int((await werte())[3])==j,'und hört beim Loslassen auf')
+    for _ in range(j-1963):await s.klick(merk='jahr-1')
+    r=set()
+    for _ in range(12):await s.klick(merk='route1');r.add((await werte())[5])
+    ok('The Nose' in r and 'Zodiac' not in r and 'North America Wall' not in r,f'1963 gibt es nur Routen bis 1963: {sorted(r)}')
+    await s.klick(merk='jahr-1');ok((await werte())[3]=='2020','vor 1963 geht es bei 2020 weiter')
+    for z in('gebiet','berg','start','monat','stil'):
+        a=await werte();await s.klick(merk=z+'1');ok(await werte()!=a,'Zeile '+z+' ändert sich')
+    bilder=set();await s.pruefe('andere Gegend')
+    for _ in range(3):
+        for _ in range(3):
+            bilder.add(await g.evaluate('document.querySelector(".bergbild").getAttribute("src")||"ohne"'));ok(await g.evaluate('(async()=>{const b=document.querySelector("img.bergbild");if(!b)return true;await b.decode();return b.naturalWidth>300})()'),'Bild lädt');await s.klick(merk='berg1')
+        await s.klick(merk='gebiet1')
+    ok(len(bilder)>=6 and 'ohne' in bilder,f'Bilder der Berge: {sorted(bilder)}')
+    for _ in range(25):
+        await s.klick('Random climb')
+        a=await g.evaluate('document.querySelector(".zeilen,.kasten").innerText');
+        if 'undefined' in a:ok(False,'Zufall')
+    await s.pruefe('nach 25 mal würfeln')
+    # Team
+    await s.klick(css=F,nach='team');leute=lambda:g.locator('.mitglied h2').all_inner_texts()
+    ok(len(await leute())==2,'zwei Leute am Anfang')
+    await s.klick(merk='weg1');ok(await leute()==['Toni Berger'],'Entfernen');ok(await g.locator('[data-merk="weg0"]').count()==0,'sich selbst kann man nicht entfernen')
+    await s.klick('Random',css='.dazu .gross >> nth=1');await s.klick(merk='vorlage1');await s.klick(merk='aus_vorlage');L=await leute();ok(len(L)==3 and len(set(L))==3,f'gewürfelt und aus Vorlage dazu: {L}')
+    w=await g.locator('.mitglied').nth(2).inner_text();ok('Template, top in the country' in w and w.count('\n7')==2 and w.count('\n5')==8,'Vorlage im Land vorn hat zwei Werte auf 7 und acht auf 5')
+    for _ in range(4):await s.klick(merk='aus_vorlage')
+    await s.pruefe('Team mit sieben Leuten');await s.foto('pruefung/team_sieben.jpg')
+    await s.klick('Random team');ok(2<=len(await leute())<=4 and (await leute())[0]=='Toni Berger','Team würfeln behält einen selbst')
+    await s.klick('Another team');ok(await g.locator('.reiter button').count()==2 and await g.locator(F).count()==0 and 'nobody' in await s.text('.grund'),'weiteres Team, ohne Leute geht es nicht weiter und das steht da')
+    await s.klick(merk='berg1');await s.klick(css='.dazu .gross >> nth=1');await s.pruefe('weiteres Team');await s.foto('team_weiteres.jpg');ok(await g.locator(F).count()==1,'mit Leuten geht es weiter')
+    await s.klick('Another team');await s.klick('Remove this team');ok(await g.locator('.reiter button').count()==2,'weiteres Team wieder weg')
+    # New climber
+    await s.klick('Create new',nach='heimat');n=await s.text('.unterschrift h2')
+    for _ in range(9):await s.klick(merk='land1')
+    ok('Namche' in await s.text('.zeile:nth-child(2) .wert') and await s.text('.unterschrift h2')!=n,'Land ändert Wohnort und Name')
+    await s.klick(css=F,nach='aussehen');ok(await s.text('.zeile .wert')=='Central Asian','die Heimat schlägt das Aussehen vor')
+    await g.locator('.namen input').first.fill('Ł<b>ucja');await g.locator('.namen input').nth(1).fill('Żółć');await g.keyboard.press('Enter');await g.wait_for_timeout(150);ok(await s.text('.unterschrift h2')=='Ł<b>ucja Żółć','geschriebener Name kommt an, auch mit Sonderzeichen')
+    a=await g.evaluate('kopfzeiten.length');await g.locator('.namen input').first.fill('Otto');await s.klick(css=F,nach='talent');ok(await s.text('.unterschrift h2')=='Otto Żółć','Name schreiben und gleich auf Weiter, der Klick geht nicht verloren');await s.klick('Back',nach='aussehen')
+    await s.klick(merk='frau');z=await g.locator('.zeile').count();ok(z==6,'bei Frauen fehlt die Zeile Bart');await s.pruefe('Frau');await s.klick(merk='mann')
+    k=[await g.evaluate('(document.querySelector(".portraet img")||{}).src||""')]
+    for z in('gesicht','haar','haarfarbe','bart','brille','kopf'):
+        await s.klick(merk=z+'1');await g.wait_for_function('a=>{const i=document.querySelector(".portraet img");return i&&i.src!==a}',arg=k[-1],timeout=60000);k.append(await g.evaluate('document.querySelector(".portraet img").src'))
+    ok(len(set(k))==7,'jede Zeile ändert das Bild')
+    a=await g.evaluate('kopfzeiten.length');await s.klick(merk='kopf-1');await g.wait_for_timeout(400);ok(await g.evaluate('kopfzeiten.length')==a,'ein schon gezeichneter Kopf wird nicht noch einmal gezeichnet')
+    print('     Zeit je Kopf hier ohne Grafikkarte, ms:',await g.evaluate('kopfzeiten'),'davon Zusammensetzen',await g.evaluate('kopfbauzeiten'))
+    for _ in range(3):await s.klick('Random look')
+    await s.klick(css=F,nach='talent');frei=lambda:s.text('.faehigkeiten .titelzeile span:last-child')
+    ok(await frei()=='0 points left' and await g.locator('.plus:not([disabled])').count()<=10,'ohne Punkte ist Plus grau')
+    await s.klick(css='.punkt .plus:not([disabled]) >> nth=0');ok(await frei()!='0 points left','Minus gibt Punkte frei: '+await frei());await s.klick('Random talent');await s.pruefe('Talent gewürfelt')
+    await s.klick(css=F,nach='charakter');an=g.locator('.wahl button[aria-pressed="true"]');ok(await an.count()==0 and await g.locator(F).count()==0 and await s.text('.grund')=='Choose 3 more','ohne Charakter geht es nicht weiter und das steht da')
+    await s.klick(merk='FEARLESS');ok(await g.locator('[data-merk="NERVOUS"]').is_disabled(),'ein Gegensatz wird grau')
+    for q in('PATIENT','LOYAL','PROUD','HUMBLE','DECISIVE','VISIONARY'):
+        if await g.locator(f'[data-merk="{q}"]').is_enabled():await s.klick(merk=q)
+    ok(await an.count()==6 and await g.locator('[data-merk="FEMINIST"]').is_disabled(),'höchstens sechs');await s.klick('Random character')
+    await s.klick(css=F,nach='team');ok(len(await leute())>=2,'der neue Kletterer ist im Team');await s.pruefe('Team danach')
+    # Packliste
+    await s.klick(css=F,nach='packliste');gew=lambda:g.locator('.pack .gewicht').all_inner_texts();a=await gew();n=await g.locator('#pack0 .teil').count()
+    await g.locator('#pack0 .teil').first.drag_to(g.locator('.pack').last);await g.wait_for_timeout(200);b=await gew();ok(b[0]!=a[0] and b[-1]!=a[-1] and await g.locator('#pack0 .teil').count()==n-1,f'Teil gezogen, Gewicht {a[0]} auf {b[0]}, unten {a[-1]} auf {b[-1]}')
+    await g.locator('#pack0 .teil').first.click();await g.locator('.pack').nth(1).locator('h2').click();await g.wait_for_timeout(150);ok(await g.locator('#pack0 .teil').count()==n-2,'Teil auch mit zwei Klicks verschoben')
+    await s.klick('Pack again');ok(await gew()==a,'neu packen stellt alles zurück')
+    # Einstellungen und Spielstand
+    await s.klick(merk='menue',nach='menue');await s.klick(merk='speichern');await g.wait_for_timeout(600);ok(await s.text('.menue .haupt')=='Saved' and os.path.exists(ordner+'/spielstand.json'),'Speichern schreibt den Spielstand');ok(os.path.exists(ordner+'/koepfe.json'),'und die Köpfe daneben')
+    team=json.load(open(ordner+'/spielstand.json'))['stand'];ok(team['seite']=='packliste','der Spielstand kennt die Seite')
+    await s.klick('Settings',nach='einstellungen');await s.klick(merk='einheiten1');await s.klick(merk='anzeige1');ok((await werte())[1:]==['Feet and Fahrenheit','Window'],'Einheiten und Anzeige');await s.pruefe('Einstellungen');ok(json.load(open(ordner+'/einstellungen.json'))=={'version':1,'sprache':'en','einheiten':'fuss','anzeige':'fenster'},'werden gemerkt');await s.klick(merk='einheiten1')
+    await s.klick(css=F,nach='packliste');await s.klick('Back',nach='team');await s.klick('Back',nach='ziel');await s.klick('Back',nach='start')
+    await s.klick(css='.start .gross.haupt',nach='ziel');await s.klick('Back',nach='start');await s.klick('Load',nach='packliste');ok(await gew()==a,'Laden bringt alles zurück, Seite und Gewichte')
+    await s.klick(merk='menue',nach='menue');await g.evaluate('document.body.removeAttribute("data-steht")');await g.keyboard.press('Escape');await s.steht('packliste');ok(True,'Escape schließt das Menü')
+    open(ordner+'/spielstand.json','w').write('{kaputt');await s.klick(merk='menue',nach='menue');await s.klick('Load');ok('broken' in await s.text('.menue p'),'ein kaputter Spielstand wird gemeldet');await s.pruefe('Meldung im Menü')
+    ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+
+async def tempo_vorher(neu,ok,ordner):
+    s=await neu(1600,900);F='.fuss .haupt';Z='.fuss .knoepfe:last-child .gross:first-of-type'
+    for runde in range(3):
+        for c,n in(('.start .haupt','ziel'),(F,'team'),('[data-merk="profil0"]','profil'),('.profil .fuss button','heimat'),(F,'aussehen'),(F,'talent'),(F,'charakter'),(F,'team'),(F,'packliste'),('.menueknopf','menue'),('.menue .gross:nth-child(4)','einstellungen'),('.fuss button','packliste'),(Z,'team'),(Z,'ziel'),(Z,'start')):
+            await s.miss(c,n)
+            if runde==0:await s.koepfe()
+
+ABLAUF=[('durchklicken',durchklicken),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher)]
