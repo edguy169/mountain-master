@@ -1,0 +1,1572 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_INDEX_TOWN_WALL",
+ "name": "Index Town Wall",
+ "hoehe": 549,
+ "lat": 47.82398,
+ "lon": -121.56612,
+ "gestein": [
+  {
+   "was": "Upper und Lower Town Wall",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/lower-town-wall/872597"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oberkante Upper Town Wall",
+   "lat": 47.8244,
+   "lon": -121.5662,
+   "z": 549,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/107614477/upper-town-wall"
+  },
+  {
+   "art": "markant",
+   "name": "Parkplatz Lower Town Wall",
+   "lat": 47.8176,
+   "lon": -121.5745,
+   "z": 165,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/godzilla/834807"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_INDEX_TOWN_WALL_TOWN_CRIER",
+   "name": "Town Crier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "Fred Beckey, Dave Beckstead, Leif Patterson",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.8 C2, frei 5.12d",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Lower Town Wall",
+     "lat": 47.8176,
+     "lon": -121.5745,
+     "z": 165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper Town Wall Trail bei Town Crier",
+     "lat": 47.8226,
+     "lon": -121.56645,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Town Crier",
+     "lat": 47.82376,
+     "lon": -121.56585,
+     "z": 375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Town Crier",
+     "lat": 47.82385,
+     "lon": -121.56587,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Town Crier",
+     "lat": 47.82394,
+     "lon": -121.56585,
+     "z": 432,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Town Crier",
+     "lat": 47.82403,
+     "lon": -121.56583,
+     "z": 462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 4 Town Crier",
+     "lat": 47.82412,
+     "lon": -121.56587,
+     "z": 492,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 5 Town Crier",
+     "lat": 47.82421,
+     "lon": -121.56585,
+     "z": 522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante Town Crier",
+     "lat": 47.8243,
+     "lon": -121.56583,
+     "z": 549,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch den Wald zur oberen Wand",
+     "von_z": 165,
+     "bis_z": 300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106857410/town-crier"
+    },
+    {
+     "name": "Steiler Pfad unter die Wand",
+     "von_z": 300,
+     "bis_z": 375,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106857410/town-crier"
+    },
+    {
+     "name": "Kamin mit engem Ausstieg",
+     "von_z": 375,
+     "bis_z": 400,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106857410/town-crier"
+    },
+    {
+     "name": "Dünne Risse, frei 5.11c, sonst technisch C2",
+     "von_z": 400,
+     "bis_z": 432,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106857410/town-crier"
+    },
+    {
+     "name": "Drei Überhänge",
+     "von_z": 432,
+     "bis_z": 462,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106857410/town-crier",
+     "schluessel": true
+    },
+    {
+     "name": "Schmaler Riss in eine Ausbuchtung",
+     "von_z": 462,
+     "bis_z": 492,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106857410/town-crier"
+    },
+    {
+     "name": "Wulst und Bohrhakenleiter",
+     "von_z": 492,
+     "bis_z": 522,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106857410/town-crier"
+    },
+    {
+     "name": "Schmutziger Ausstieg",
+     "von_z": 522,
+     "bis_z": 549,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106857410/town-crier"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106857410/town-crier",
+    "https://publications.americanalpineclub.org/articles/12196735001/North-America-United-States-WashingtonCascade-Mountains-Index-Town-Wall-Town-Crier-Route"
+   ],
+   "gesucht": [
+    "Index Town Wall Town Crier 1966 first ascent route pitches description",
+    "Town Crier Index first ascent April 1966 Beckey Beckstead American Alpine Journal",
+    "Index climbing history 1960s Town Wall first routes Beckey Davis Holland aid lines The Ave"
+   ],
+   "offen": "Fertig im April 1966, frei erst 2007. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_INDEX_TOWN_WALL_WATERWAY_LEFT",
+   "name": "Waterway Left",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1967,
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, erste Länge C2+, frei 5.11d",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Lower Town Wall",
+     "lat": 47.8176,
+     "lon": -121.5745,
+     "z": 165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper Town Wall Trail bei Waterway",
+     "lat": 47.8226,
+     "lon": -121.56595,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Waterway",
+     "lat": 47.82376,
+     "lon": -121.56535,
+     "z": 375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Waterway",
+     "lat": 47.82385,
+     "lon": -121.56536,
+     "z": 410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Waterway",
+     "lat": 47.82394,
+     "lon": -121.56535,
+     "z": 445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Waterway",
+     "lat": 47.82403,
+     "lon": -121.56533,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 4 Waterway",
+     "lat": 47.82412,
+     "lon": -121.56536,
+     "z": 515,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante Waterway",
+     "lat": 47.82421,
+     "lon": -121.56535,
+     "z": 549,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch den Wald zur oberen Wand",
+     "von_z": 165,
+     "bis_z": 300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106793626/waterway"
+    },
+    {
+     "name": "Steiler Pfad unter die Wand",
+     "von_z": 300,
+     "bis_z": 375,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106793626/waterway"
+    },
+    {
+     "name": "Überhang und dünner Riss in eine lange Verschneidung",
+     "von_z": 375,
+     "bis_z": 410,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106793626/waterway"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 410,
+     "bis_z": 445,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106793626/waterway"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 445,
+     "bis_z": 480,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106793626/waterway"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 480,
+     "bis_z": 515,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106793626/waterway"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 515,
+     "bis_z": 549,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106793626/waterway"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/106793626/waterway",
+    "https://rakkup.com/guidebook/index-rock-climbing/waterway/c39586"
+   ],
+   "gesucht": [
+    "Index Town Wall Waterway 1967 route first ascent pitches description Index Washington",
+    "\"Waterway\" Index Upper Town Wall first ascent 1967 OR 1968 Davenport Stoddard Waterway Left",
+    "Index climbing history 1960s Town Wall first routes Beckey Davis Holland aid lines The Ave"
+   ],
+   "offen": "Nur die erste Länge ist beschrieben. Das Jahr 1967 steht im alten Bestand (AAJ), Mountain Project nennt für Waterway 1968 Davenport und Stoddard. Linie und Werte grob geschätzt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_INDEX_TOWN_WALL_THE_AVE",
+   "name": "The Ave",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11d (frei)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Lower Town Wall",
+     "lat": 47.8176,
+     "lon": -121.5745,
+     "z": 165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper Town Wall Trail bei The Ave",
+     "lat": 47.8226,
+     "lon": -121.5669,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg The Ave",
+     "lat": 47.82376,
+     "lon": -121.5663,
+     "z": 375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 The Ave",
+     "lat": 47.82385,
+     "lon": -121.56632,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 The Ave",
+     "lat": 47.82394,
+     "lon": -121.5663,
+     "z": 465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 The Ave",
+     "lat": 47.82403,
+     "lon": -121.56628,
+     "z": 510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante The Ave",
+     "lat": 47.82412,
+     "lon": -121.56632,
+     "z": 549,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch den Wald zur oberen Wand",
+     "von_z": 165,
+     "bis_z": 300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route"
+    },
+    {
+     "name": "Steiler Pfad unter die Wand",
+     "von_z": 300,
+     "bis_z": 375,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route"
+    },
+    {
+     "name": "Untere Längen",
+     "von_z": 375,
+     "bis_z": 420,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route"
+    },
+    {
+     "name": "Mittlere Längen",
+     "von_z": 420,
+     "bis_z": 465,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route"
+    },
+    {
+     "name": "Obere Längen",
+     "von_z": 465,
+     "bis_z": 510,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 510,
+     "bis_z": 549,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/105836583/davis-holland-route",
+    "https://www.mountainproject.com/route/202477152/river-of-deceit"
+   ],
+   "gesucht": [
+    "Index \"The Ave\" 1969 first ascent Lower Town Wall route description",
+    "\"The Ave\" Index Upper Town Wall pitches Kloke 1969 aid free 5.13",
+    "Index climbing history 1960s Town Wall first routes Beckey Davis Holland aid lines The Ave",
+    "Davis-Holland route Index Upper Town Wall first ascent pitches description",
+    "Index Washington Abraxas Upper Town Wall free ascent Rynkiewicz 2023 original aid first ascent 1972"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr aus dem alten Bestand (Mountaineers 1969), frei erst 2023. Linie und Werte grob geschätzt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_INDEX_TOWN_WALL_ABRAXAS",
+   "name": "Abraxas",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1972,
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kunstkletterei, Grad nicht belegt",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Lower Town Wall",
+     "lat": 47.8176,
+     "lon": -121.5745,
+     "z": 165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper Town Wall Trail bei Abraxas",
+     "lat": 47.8226,
+     "lon": -121.5678,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Abraxas",
+     "lat": 47.82376,
+     "lon": -121.5672,
+     "z": 375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Abraxas",
+     "lat": 47.82385,
+     "lon": -121.56722,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Abraxas",
+     "lat": 47.82394,
+     "lon": -121.5672,
+     "z": 465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Abraxas",
+     "lat": 47.82403,
+     "lon": -121.56718,
+     "z": 510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante Abraxas",
+     "lat": 47.82412,
+     "lon": -121.56722,
+     "z": 549,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch den Wald zur oberen Wand",
+     "von_z": 165,
+     "bis_z": 300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/202477152/river-of-deceit"
+    },
+    {
+     "name": "Steiler Pfad unter die Wand",
+     "von_z": 300,
+     "bis_z": 375,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/202477152/river-of-deceit"
+    },
+    {
+     "name": "Erster Teil, technisch",
+     "von_z": 375,
+     "bis_z": 420,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/202477152/river-of-deceit"
+    },
+    {
+     "name": "Zweiter Teil",
+     "von_z": 420,
+     "bis_z": 465,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/202477152/river-of-deceit"
+    },
+    {
+     "name": "Dritter Teil",
+     "von_z": 465,
+     "bis_z": 510,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/202477152/river-of-deceit"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 510,
+     "bis_z": 549,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/202477152/river-of-deceit"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/202477152/river-of-deceit"
+   ],
+   "gesucht": [
+    "Abraxas Index Upper Town Wall 1972 first ascent aid route pitches",
+    "Index Washington Abraxas Upper Town Wall free ascent Rynkiewicz 2023 original aid first ascent 1972",
+    "Index climbing history 1960s Town Wall first routes Beckey Davis Holland aid lines The Ave",
+    "\"The Ave\" Index Upper Town Wall pitches Kloke 1969 aid free 5.13",
+    "Index \"The Ave\" 1969 first ascent Lower Town Wall route description"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr aus dem alten Bestand (Mountaineers 1972), frei erst 2023. Die gleichnamige Route am Smith Rock ist eine andere. Linie und Werte grob geschätzt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_INDEX_TOWN_WALL_DAVIS_HOLLAND",
+   "name": "Davis Holland",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Dan Davis, John Holland",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10c",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Lower Town Wall",
+     "lat": 47.8176,
+     "lon": -121.5745,
+     "z": 165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper Town Wall Trail bei Davis Holland",
+     "lat": 47.8226,
+     "lon": -121.5674,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Davis Holland",
+     "lat": 47.82376,
+     "lon": -121.5668,
+     "z": 375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Davis Holland",
+     "lat": 47.82385,
+     "lon": -121.56682,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Davis Holland",
+     "lat": 47.82394,
+     "lon": -121.5668,
+     "z": 460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Davis Holland",
+     "lat": 47.82403,
+     "lon": -121.56678,
+     "z": 495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante Davis Holland",
+     "lat": 47.82412,
+     "lon": -121.56682,
+     "z": 549,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch den Wald zur oberen Wand",
+     "von_z": 165,
+     "bis_z": 300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route"
+    },
+    {
+     "name": "Steiler Pfad unter die Wand",
+     "von_z": 300,
+     "bis_z": 375,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route"
+    },
+    {
+     "name": "Rampe und rechtsgerichtete Verschneidung, 5.9",
+     "von_z": 375,
+     "bis_z": 420,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route"
+    },
+    {
+     "name": "Steile Verschneidung, 5.10c",
+     "von_z": 420,
+     "bis_z": 460,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route",
+     "schluessel": true
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 460,
+     "bis_z": 495,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route"
+    },
+    {
+     "name": "Buschiges Gelände nach links oben",
+     "von_z": 495,
+     "bis_z": 549,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105836583/davis-holland-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105836583/davis-holland-route",
+    "https://www.summitpost.org/davis-holland/855706",
+    "https://www.climbing.com/travel/davis-holland-to-lovin-arms-510c-index-washington/?scope=anon"
+   ],
+   "gesucht": [
+    "Davis-Holland route Index Upper Town Wall first ascent pitches description",
+    "Index climbing history 1960s Town Wall first routes Beckey Davis Holland aid lines The Ave"
+   ],
+   "offen": "21.6.1964 laut Bericht von Davis, eine Seite nennt 1965. Frei erst 1971. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEX_TOWN_WALL_CITY_PARK",
+   "name": "City Park",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "Roger Johnson, Richard Mathies",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9 C1, frei 5.13c/d",
+   "grad_uiaa": "X",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Lower Town Wall",
+     "lat": 47.8176,
+     "lon": -121.5745,
+     "z": 165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß City Park",
+     "lat": 47.81835,
+     "lon": -121.57139,
+     "z": 185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 City Park",
+     "lat": 47.81847,
+     "lon": -121.57139,
+     "z": 220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 City Park",
+     "lat": 47.81859,
+     "lon": -121.57139,
+     "z": 248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 City Park",
+     "lat": 47.81871,
+     "lon": -121.57139,
+     "z": 276,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg City Park",
+     "lat": 47.81883,
+     "lon": -121.57139,
+     "z": 291,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg über die Gleise zum Wandfuß",
+     "von_z": 165,
+     "bis_z": 185,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106328525/city-park"
+    },
+    {
+     "name": "Dünner Riss mit alten Hakenlöchern, frei 5.13c",
+     "von_z": 185,
+     "bis_z": 220,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106328525/city-park",
+     "schluessel": true
+    },
+    {
+     "name": "Zweite Länge, 5.10",
+     "von_z": 220,
+     "bis_z": 248,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106328525/city-park"
+    },
+    {
+     "name": "Dritte Länge, 5.10",
+     "von_z": 248,
+     "bis_z": 276,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106328525/city-park"
+    },
+    {
+     "name": "Selten gekletterte Schlusslänge, 5.9",
+     "von_z": 276,
+     "bis_z": 291,
+     "baustein": "Leichter Fels",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106328525/city-park"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106328525/city-park",
+    "https://alpinist.com/?p=48458",
+    "https://gripped.com/news/brittany-goris-sends-city-park-thin-5-13-crack/"
+   ],
+   "gesucht": [
+    "City Park Index crack first ascent Skinner 1986 aid first ascent pitch length",
+    "Godzilla Index Lower Town Wall 5.9 first ascent pitch description"
+   ],
+   "offen": "1966 technisch erstbegangen, 1986 von Todd Skinner frei. Punkte geschätzt",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_INDEX_TOWN_WALL_GODZILLA",
+   "name": "Godzilla",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Don Harder, Donn Heller",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9, eine Länge von 32 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Lower Town Wall",
+     "lat": 47.8176,
+     "lon": -121.5745,
+     "z": 165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Godzilla",
+     "lat": 47.81835,
+     "lon": -121.57128,
+     "z": 185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Godzilla",
+     "lat": 47.81847,
+     "lon": -121.57128,
+     "z": 200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand Godzilla",
+     "lat": 47.81859,
+     "lon": -121.57128,
+     "z": 218,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurzer Zustieg",
+     "von_z": 165,
+     "bis_z": 185,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105790717"
+    },
+    {
+     "name": "Rille und Riss rechts von City Park",
+     "von_z": 185,
+     "bis_z": 200,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105790717"
+    },
+    {
+     "name": "Obere Schuppe",
+     "von_z": 200,
+     "bis_z": 218,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105790717"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105790717",
+    "https://summitpost.org/godzilla/834807"
+   ],
+   "gesucht": [
+    "Godzilla Index Lower Town Wall 5.9 first ascent pitch description",
+    "City Park Index crack first ascent Skinner 1986 aid first ascent pitch length"
+   ],
+   "offen": "Jahr nicht belegt. Punkte geschätzt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_INDEX_TOWN_WALL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (DGS)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "etwa 5.8+, drei Längen",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Lower Town Wall",
+     "lat": 47.8176,
+     "lon": -121.5745,
+     "z": 165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper Town Wall Trail bei DGS",
+     "lat": 47.8226,
+     "lon": -121.5682,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg DGS",
+     "lat": 47.82376,
+     "lon": -121.5676,
+     "z": 375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 DGS",
+     "lat": 47.82385,
+     "lon": -121.56762,
+     "z": 430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 DGS",
+     "lat": 47.82394,
+     "lon": -121.5676,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante DGS",
+     "lat": 47.82403,
+     "lon": -121.56758,
+     "z": 549,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch den Wald zur oberen Wand",
+     "von_z": 165,
+     "bis_z": 300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107310316/dgs"
+    },
+    {
+     "name": "Steiler Pfad unter die Wand",
+     "von_z": 300,
+     "bis_z": 375,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107310316/dgs"
+    },
+    {
+     "name": "Rechtsquerung und Riss zum Baumband",
+     "von_z": 375,
+     "bis_z": 430,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107310316/dgs"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 430,
+     "bis_z": 480,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107310316/dgs"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 480,
+     "bis_z": 549,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107310316/dgs"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/107310316/dgs"
+   ],
+   "gesucht": [
+    "Davis-Holland route Index Upper Town Wall first ascent pitches description",
+    "Index climbing history 1960s Town Wall first routes Beckey Davis Holland aid lines The Ave"
+   ],
+   "offen": "Laut Quelle fast der leichteste Weg auf die obere Wand. Jahr nicht belegt. Punkte geschätzt"
+  },
+  {
+   "id": "MM_NEU_INDEX_TOWN_WALL_ABSTIEG",
+   "name": "Üblicher Abstieg (Upper Town Wall)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "etwa 5.8+, drei Längen",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz an der Lower Town Wall",
+     "lat": 47.8176,
+     "lon": -121.5745,
+     "z": 165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Upper Town Wall Trail bei DGS",
+     "lat": 47.8226,
+     "lon": -121.5682,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg DGS",
+     "lat": 47.82376,
+     "lon": -121.5676,
+     "z": 375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 DGS",
+     "lat": 47.82385,
+     "lon": -121.56762,
+     "z": 430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 DGS",
+     "lat": 47.82394,
+     "lon": -121.5676,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante DGS",
+     "lat": 47.82403,
+     "lon": -121.56758,
+     "z": 549,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch den Wald zur oberen Wand",
+     "von_z": 165,
+     "bis_z": 300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107310316/dgs"
+    },
+    {
+     "name": "Steiler Pfad unter die Wand",
+     "von_z": 300,
+     "bis_z": 375,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107310316/dgs"
+    },
+    {
+     "name": "Rechtsquerung und Riss zum Baumband",
+     "von_z": 375,
+     "bis_z": 430,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107310316/dgs"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 430,
+     "bis_z": 480,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107310316/dgs"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 480,
+     "bis_z": 549,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107310316/dgs"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/107310316/dgs"
+   ],
+   "gesucht": [],
+   "offen": "Abseilen über die Route oder zu Fuß über den Upper Town Wall Trail. Gezeichnet ist die Aufstiegslinie",
+   "gleich_wie": "MM_NEU_INDEX_TOWN_WALL_LEICHTESTER_WEG"
+  }
+ ]
+}
