@@ -2,7 +2,7 @@
 
 Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 
-**NASA-Schlüssel:** Die Datei kam mit dem Auftrag nicht an, danach ist gefragt. Bis dahin werden die Lagen geprüft und gesetzt, sie gelten danach unverändert weiter. Alle 16 Karten liegen im Gebiet der NASA-Höhen, die Kacheln stehen schon in den Konfigs.
+**NASA-Schlüssel:** Der Anhang kam mit dem Auftrag nicht an. Seit 23:06 Uhr ist der Schlüssel da und geprüft. Vorher wurden Lagen gesetzt und die Karten ohne NASA-Messung gebaut.
 
 **Wie viel hat die NASA gemessen?** Aus ihren öffentlichen Vorschaubildern geschätzt (Weg von Liste O).
 
