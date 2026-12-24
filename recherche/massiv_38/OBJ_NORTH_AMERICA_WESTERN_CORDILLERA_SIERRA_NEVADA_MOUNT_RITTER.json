@@ -178,7 +178,7 @@
      "quelle": "https://summitpost.org/southeast-glacier/155688"
     },
     {
-     "name": "Felsstufen und Platten links der Abbrüche",
+     "name": "Felsstufen und Platten links der Abbrüche (Klasse 2 bis 3)",
      "von_z": 3093,
      "bis_z": 3276,
      "baustein": "Leichter Fels",
@@ -210,7 +210,7 @@
      "quelle": "https://summitpost.org/southeast-glacier/155688"
     },
     {
-     "name": "Südostgletscher an der Nordseite",
+     "name": "Südostgletscher an der Nordseite (auf dem Schnee oder am rechten Rand über losen Fels)",
      "von_z": 3451,
      "bis_z": 3852,
      "baustein": "Firnhang",
@@ -226,7 +226,7 @@
      "quelle": "https://summitpost.org/southeast-glacier/155688"
     },
     {
-     "name": "Secor Rinne",
+     "name": "Secor Rinne (breite Rinne, rund 27 m breit, die schmale links davon ist Klasse 3 bis 4)",
      "von_z": 3852,
      "bis_z": 3916,
      "baustein": "Rinne",
@@ -262,14 +262,14 @@
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html",
     "https://summitpost.org/southeast-glacier/155688",
-    "https://en.wikipedia.org/wiki/Mount_Ritter"
+    "https://en.wikipedia.org/wiki/Mount_Ritter",
+    "https://www.snwburd.com/bob/emblem/route/ritter.html"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Erste bekannte Begehung dieser Seite 1931 durch eine Gruppe des Sierra Club. Der Führer nimmt an, dass John Muir hier 1872 abgestiegen ist. Norman Clyde ging 1928 die Südseite des Gletschers.",
    "gesucht": [
-    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872",
-    "Mount Ritter climbers guide Minarets yosemite.ca.us library North Face West Arete routes class",
-    "Climber's Guide High Sierra 1954 Ritter Range Mount Ritter first ascent Minarets chapter",
-    "Mount Ritter Southeast Glacier route description class 3 Owens chute Ediza Lake first ascent Clyde"
+    "Mount Ritter Southeast Glacier Route from Ediza Lake step by step description Secor chute",
+    "Mount Ritter Southeast Glacier route description class 3 Owens chute Ediza Lake first ascent Clyde",
+    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -376,7 +376,7 @@
      "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
     },
     {
-     "name": "Oberer Nordgletscher, im Spätsommer blank",
+     "name": "Oberer Nordgletscher, im Spätsommer blank (Eis oder Firn, Pickel und Steigeisen)",
      "von_z": 3627,
      "bis_z": 3750,
      "baustein": "Firnhang",
@@ -392,7 +392,7 @@
      "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
     },
     {
-     "name": "Mittlere Rinne",
+     "name": "Mittlere Rinne (Klasse 3)",
      "von_z": 3750,
      "bis_z": 3840,
      "baustein": "Rinne",
@@ -408,7 +408,7 @@
      "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
     },
     {
-     "name": "Schräges Band nach links",
+     "name": "Schräges Band nach links (unebenes Band)",
      "von_z": 3840,
      "bis_z": 3870,
      "baustein": "Quergang",
@@ -424,7 +424,7 @@
      "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
     },
     {
-     "name": "Schmale Rampe schräg links, oft mit Schnee",
+     "name": "Schmale Rampe schräg links, oft mit Schnee (rund 1,5 m breit)",
      "von_z": 3870,
      "bis_z": 3935,
      "baustein": "Rinne",
@@ -440,7 +440,7 @@
      "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
     },
     {
-     "name": "Grat nach Westen zum Gipfel",
+     "name": "Grat nach Westen zum Gipfel (letzte rund 30 m)",
      "von_z": 3935,
      "bis_z": 4008,
      "baustein": "Felsgrat",
@@ -461,14 +461,14 @@
     "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html",
     "https://www.summitpost.org/view_object.php?object_id=158592",
     "https://www.mountainproject.com/route/105810186/north-face",
-    "https://en.wikipedia.org/wiki/Mount_Ritter"
+    "https://en.wikipedia.org/wiki/Mount_Ritter",
+    "https://summitpost.org/north-face/158592"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. John Muir allein im Oktober 1872.",
    "gesucht": [
-    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872",
+    "Mount Ritter North Face route description Ritter-Banner saddle chute ramp trip report",
     "Mount Ritter climbers guide Minarets yosemite.ca.us library North Face West Arete routes class",
-    "Climber's Guide High Sierra 1954 Ritter Range Mount Ritter first ascent Minarets chapter",
-    "Mount Ritter Southeast Glacier route description class 3 Owens chute Ediza Lake first ascent Clyde"
+    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -543,7 +543,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Schuttfächer ins untere Becken",
+     "name": "Schuttfächer ins untere Becken (30 bis 40 Minuten)",
      "von_z": 3412,
      "bis_z": 3500,
      "baustein": "Weg und Geröll",
@@ -591,7 +591,7 @@
      "quelle": "https://www.summitpost.org/route/438342/west-slope.html"
     },
     {
-     "name": "Rampe links aus der Rinne auf den Südgrat",
+     "name": "Rampe links aus der Rinne auf den Südgrat (rund 30 m unter dem Rinnenende nach links)",
      "von_z": 3700,
      "bis_z": 3829,
      "baustein": "Leichter Fels",
@@ -607,7 +607,7 @@
      "quelle": "https://www.summitpost.org/route/438342/west-slope.html"
     },
     {
-     "name": "Südgrat",
+     "name": "Südgrat (knapp 400 m Gehstrecke, erst abwärts zum Sattel)",
      "von_z": 3829,
      "bis_z": 3876,
      "baustein": "Felsgrat",
@@ -646,8 +646,8 @@
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. In keiner gelesenen Quelle gibt es eine Route namens West Ridge. Eingetragen ist der bekannte Weg von Westen über den Westhang und den Südgrat, den Theodore Solomons 1892 zuerst ging.",
    "gesucht": [
+    "Mount Ritter West Slope / West Ridge route description from west side class 4",
     "\"Mount Ritter\" \"west ridge\" climb Secor class 4 first ascent",
-    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872",
     "Mount Ritter climbers guide Minarets yosemite.ca.us library North Face West Arete routes class"
    ],
    "vor_1963": true,
@@ -904,7 +904,7 @@
      "quelle": "https://summitpost.org/southeast-glacier/155688"
     },
     {
-     "name": "Felsstufen und Platten links der Abbrüche",
+     "name": "Felsstufen und Platten links der Abbrüche (Klasse 2 bis 3)",
      "von_z": 3093,
      "bis_z": 3276,
      "baustein": "Leichter Fels",
@@ -936,7 +936,7 @@
      "quelle": "https://summitpost.org/southeast-glacier/155688"
     },
     {
-     "name": "Südostgletscher an der Nordseite",
+     "name": "Südostgletscher an der Nordseite (auf dem Schnee oder am rechten Rand über losen Fels)",
      "von_z": 3451,
      "bis_z": 3852,
      "baustein": "Firnhang",
@@ -952,7 +952,7 @@
      "quelle": "https://summitpost.org/southeast-glacier/155688"
     },
     {
-     "name": "Secor Rinne",
+     "name": "Secor Rinne (breite Rinne, rund 27 m breit, die schmale links davon ist Klasse 3 bis 4)",
      "von_z": 3852,
      "bis_z": 3916,
      "baustein": "Rinne",
@@ -987,12 +987,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html",
-    "https://summitpost.org/southeast-glacier/155688"
+    "https://summitpost.org/southeast-glacier/155688",
+    "https://en.wikipedia.org/wiki/Mount_Ritter",
+    "https://www.snwburd.com/bob/emblem/route/ritter.html"
    ],
    "offen": "Derselbe Weg wie die Southeast Glacier Route. Der Führer nennt ihn den leichtesten vom Ediza Lake.",
    "gesucht": [
+    "Mount Ritter Southeast Glacier Route from Ediza Lake step by step description Secor chute",
     "Mount Ritter Southeast Glacier route description class 3 Owens chute Ediza Lake first ascent Clyde",
-    "Climber's Guide High Sierra 1954 Ritter Range Mount Ritter first ascent Minarets chapter",
     "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872"
    ],
    "vor_1963": true,
@@ -1128,13 +1130,13 @@
    "quellen": [
     "https://www.summitpost.org/mount-ritter/climbers-log/150499/d-93554",
     "https://summitpost.org/southeast-glacier/155688",
-    "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html"
+    "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html",
+    "https://summitpost.org/where-s-all-the-snow/849840"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Die Owens Rinne liegt höher am Gletscher als die Secor Rinne und gilt als der sanftere Weg. Wegpunkte stehen in Aufstiegsrichtung.",
    "gesucht": [
-    "Mount Ritter Southeast Glacier route description class 3 Owens chute Ediza Lake first ascent Clyde",
-    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872",
-    "\"Mount Ritter\" \"west ridge\" climb Secor class 4 first ascent"
+    "Mount Ritter Owens Chute descent loose description Southeast Glacier",
+    "Mount Ritter Southeast Glacier route description class 3 Owens chute Ediza Lake first ascent Clyde"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
