@@ -24,10 +24,10 @@ internal static class BewegungHilfe
     /// <summary>Jemand mit überall demselben Können, einzelne Werte lassen sich ändern.</summary>
     public static Geher Mensch(int koennen, Weltjahr? jahr = null, params (Faehigkeit F, int Wert)[] sonst)
     {
-        var k = new Kletterer { Nummer = ++_nummer, Vorname = "Probe " + _nummer };
+        var k = new Kletterer { Nummer = ++_nummer, Vorname = "Probe " + _nummer, Geburtstag = new DateOnly(1935, 1, 1) };
         for (int i = 0; i < Begriffe.AnzahlFaehigkeiten; i++) k.Koennen[i] = (byte)koennen;
         foreach (var (f, w) in sonst) k[f] = w;
-        return new Geher(k, new Koerper(k), jahr is null ? null : Ausstattung.Neueste(jahr, Alles)) { KenntWeg = true };
+        return new Geher(k, new Koerper(k, KoerperHilfe.Regeln), jahr is null ? null : Ausstattung.Neueste(jahr, Alles)) { KenntWeg = true };
     }
 
     /// <summary>Eine erfundene Stelle an einem echten Feld.</summary>
