@@ -52,6 +52,9 @@ public sealed record Anspruch(Faehigkeit Faehigkeit, int Schwerste)
 /// <summary>Welche Stufe die Leute eines gewürfelten Teams haben (P334).</summary>
 public static class Teamwahl
 {
+    public const int HoechstensDarunter = 1;
+    /// <summary>Das Können liegt höchstens einen Punkt unter der schwersten Stelle (Entscheidung vom 24.12.2026, L5), auch wenn sich schwächere Leute auf der Route noch wohlfühlen würden.</summary>
+    public static bool Nah(Vorlage vorlage, Anspruch anspruch) => vorlage.Werte()[(int)anspruch.Faehigkeit] >= anspruch.Schwerste - HoechstensDarunter;
     /// <summary>Hat eine Route keinen Verlauf in der Karte, zählt nur ihre schwerste Stelle.</summary>
     public static bool Gewachsen(Vorlage vorlage, Anspruch anspruch) => vorlage.Werte()[(int)anspruch.Faehigkeit] >= anspruch.Schwerste;
 
@@ -69,7 +72,7 @@ public static class Teamwahl
             return stufen;
         }
         for (var s = Vorlagenstufe.Amateur; s <= Vorlagenstufe.ImLandVorn; s++)
-            if (new Vorlage(anspruch.Schwerpunkt, s) is var v && (passt?.Invoke(v) ?? Gewachsen(v, anspruch)))
+            if (new Vorlage(anspruch.Schwerpunkt, s) is var v && Nah(v, anspruch) && (passt?.Invoke(v) ?? Gewachsen(v, anspruch)))
             {
                 Array.Fill(stufen, s);
                 return stufen;

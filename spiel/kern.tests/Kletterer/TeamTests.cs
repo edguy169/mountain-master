@@ -36,7 +36,7 @@ public static class TeamTests
             var werte = team.Select(k => (int)k[a.Faehigkeit]).ToList();
             int elite = werte.Count(w => w == 8);
             // Es ist die niedrigste Stufe, die über die ganze Route reicht. Ohne Verlauf zählt die schwerste Stelle
-            bool Reicht(int st) => route.Felder.Length > 1 ? kern.Passt(route.Id, new Vorlage(a.Schwerpunkt, (Vorlagenstufe)st)) : a.Schwerste <= st;
+            bool Reicht(int st) => a.Schwerste - st <= 1 && (route.Felder.Length > 1 ? kern.Passt(route.Id, new Vorlage(a.Schwerpunkt, (Vorlagenstufe)st)) : a.Schwerste <= st);
             int soll = 4; while (soll < 7 && !Reicht(soll)) soll++;
             bool zuSchwer = !Reicht(soll); Ist.Wahr(elite == (zuSchwer ? 1 : 0), $"{route.Id}: {elite} Elite bei {a.Schwerste}");
             if (route.Abschnitte.Length == 0) ohneAbschnitte.Add(route.Id);
@@ -95,12 +95,12 @@ public static class TeamTests
 
         Gegend("massiv_09_yosemite");
         const string nose = "ROUTE_EL_CAPITAN_THE_NOSE";
-        // Seit Schritt 4d hat die Nose keine Stelle mit kaum Rissen mehr. Nach der Wohlfühlregel aus S4a reichen damit Amateure, das ist als offene Frage in EICHEN.md eingetragen (L5)
-        Soll(nose, Faehigkeit.Fels, new[] { 4, 4, 4 }, "Nose");
+        // Seit Schritt 4d hat die Nose mit Haken keine Stelle über 6 mehr. Das Können liegt höchstens einen Punkt darunter (L5)
+        Soll(nose, Faehigkeit.Fels, new[] { 5, 5, 5 }, "Nose");
         Soll("ROUTE_EL_CAPITAN_SALATH_WALL", Faehigkeit.Fels, new[] { 5, 5, 5 }, "Salathé Wall");
         Soll("ROUTE_HALF_DOME_SNAKE_DIKE", Faehigkeit.Fels, new[] { 5, 5, 5 }, "Snake Dike");
         Ist.Gleich(8, kern.Anspruch(nose, frei: true).Schwerste, "Nose frei");
-        Ist.Wahr(kern.Zufallsteam(nose, 3, frei: true).All(k => k[Faehigkeit.Fels] >= 7), "frei: mindestens im Land vorn");      // Elite braucht sie nach der Wohlfühlregel nicht mehr, siehe EICHEN.md L5
+        Ist.Wahr(kern.Zufallsteam(nose, 3, frei: true).All(k => k[Faehigkeit.Fels] >= 7), "frei: mindestens im Land vorn");      // höchstens einen Punkt unter der 8
         Ist.Wirft<ArgumentException>(() => kern.Zufallsteam("GIBT_ES_NICHT", 2), "Route unbekannt");
 
         Gegend("massiv_06_eiger_moench_jungfrau");

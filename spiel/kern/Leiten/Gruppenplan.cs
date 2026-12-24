@@ -7,7 +7,7 @@ using Linie = MountainMaster.Kern.Linien.Linie;
 namespace MountainMaster.Kern.Leiten;
 
 /// <summary>Was jemandem an einem Plan nicht passt (P182).</summary>
-public enum Einwand : byte { ZuSchwer, ZuGefaehrlich, ZuUnbekannt }
+public enum Planeinwand : byte { ZuSchwer, ZuGefaehrlich, ZuUnbekannt }
 
 /// <summary>Ein Weg, über den die Gruppe redet.</summary>
 /// <param name="Von">Stelle in der Gruppe, wer ihn eingebracht hat.</param>
@@ -22,7 +22,7 @@ public sealed record Gruppenvorschlag(Linie Linie, int Von, double WieDieIdee);
 /// <param name="Einwaende">Wem an der Idee was nicht passt.</param>
 /// <param name="Aufgaben">Wer sich um Route, Wetter und Packen kümmert, Stellen in der Gruppe. Zu zweit null.</param>
 /// <param name="Anfuehrer">Stelle in der Gruppe, -1 ohne.</param>
-public sealed record Gruppenergebnis(int Planer, IReadOnlyList<Gruppenvorschlag> Vorschlaege, IReadOnlyList<IReadOnlyList<Moeglichkeit>> Sicht, IReadOnlyList<double> Grenzen, int Gewaehlt, IReadOnlyList<int> Kommt, IReadOnlyList<int> SagtAb, IReadOnlyList<(int Wer, Einwand Was)> Einwaende,
+public sealed record Gruppenergebnis(int Planer, IReadOnlyList<Gruppenvorschlag> Vorschlaege, IReadOnlyList<IReadOnlyList<Moeglichkeit>> Sicht, IReadOnlyList<double> Grenzen, int Gewaehlt, IReadOnlyList<int> Kommt, IReadOnlyList<int> SagtAb, IReadOnlyList<(int Wer, Planeinwand Was)> Einwaende,
     (int Route, int Wetter, int Packen)? Aufgaben, int Anfuehrer);
 
 /// <summary>
@@ -43,7 +43,7 @@ public sealed class Gruppenplan
         var v = Vorschlaege(gruppe, planer, ideeVon, idee, starts, ziele, tag, haken); Erklaere(gruppe, v);
         var sicht = gruppe.Select((_, i) => (IReadOnlyList<Moeglichkeit>)v.Select(x => Sieht(gruppe, i, x.Linie, wann, haken)).ToArray()).ToArray(); var grenzen = pers.Select((p, i) => _l.E.Grenze(p, new Zielumstand(gruppe[i].Ziel, Familie: gruppe[i].Familie, NachScheitern: gruppe[i].NachScheitern))).ToArray();
         var gibt = spieler is { } s ? (pers.First(p => p.Nummer == s.Wer), s.Nr) : ((Person, int)?)null; var (plan, kommt, ab, _) = _l.PlanEinigen(pers, sicht, pers[planer], grenzen, gibt);
-        var ein = new List<(int, Einwand)>(); for (int i = 0; i < gruppe.Count; i++) { var m = sicht[i][0]; if (_l.E.Gefahr(pers[i], m) > grenzen[i]) ein.Add((wer[i].Nummer, m.Summe is < -2 ? Einwand.ZuSchwer : m.WegWeit ? Einwand.ZuUnbekannt : Einwand.ZuGefaehrlich)); }
+        var ein = new List<(int, Planeinwand)>(); for (int i = 0; i < gruppe.Count; i++) { var m = sicht[i][0]; if (_l.E.Gefahr(pers[i], m) > grenzen[i]) ein.Add((wer[i].Nummer, m.Summe is < -2 ? Planeinwand.ZuSchwer : m.WegWeit ? Planeinwand.ZuUnbekannt : Planeinwand.ZuGefaehrlich)); }
         return new(planer, v, sicht, grenzen, plan, kommt.Select(p => p.Nummer).ToArray(), ab.Select(p => p.Nummer).ToArray(), ein, Lagerplaner.Aufgaben(wer), Lagerplaner.Anfuehrer(wer, (a, b) => pers[a].Vertrauen(pers[b])));
     }
 
