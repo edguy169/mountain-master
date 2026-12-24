@@ -230,7 +230,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Khan Tengri (7010 m), 6, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_KHAN_TENGRI.json`
 - [x] Jengish Chokusu (7439 m), 4, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_JENGISH_CHOKUSU.json`
-- [ ] Military Topographers Peak (6873 m), 4, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_MILITARY_TOPOGRAPHERS_PEAK.json`
+- [x] Military Topographers Peak (6873 m), 4, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_MILITARY_TOPOGRAPHERS_PEAK.json`
 - [ ] Marble Wall (6400 m), 2, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_MARBLE_WALL.json`
 - [ ] Gorky Peak (6050 m), 2, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_GORKY_PEAK.json`
 - [ ] Chapaev Peak (6371 m), 1, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_CHAPAEV_PEAK.json`
