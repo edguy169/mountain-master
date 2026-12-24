@@ -1,0 +1,654 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_KAWAGEBO",
+ "name": "Kawagebo",
+ "hoehe": 6740,
+ "lat": 28.43833,
+ "lon": 98.6825,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Mingyong-Gletscher 1990",
+   "lat": 28.459,
+   "lon": 98.735,
+   "z": 3800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel über dem Mingyong-Gletscher",
+   "lat": 28.4485,
+   "lon": 98.701,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager III 1990",
+   "lat": 28.442,
+   "lon": 98.705,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Kawagebo",
+   "lat": 28.43833,
+   "lon": 98.6825,
+   "z": 6740,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Kawagarbo"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KAWAGEBO_NORTHEAST_RIDGE_ATTEMPT_LINE",
+   "name": "Mingyong-Gletscher und Nordostgrat (Versuch 1990/91)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 1990,
+   "erstbegeher": "Akademischer Alpenklub Kyoto mit chinesischen Bergsteigern, höchster Punkt 28. Dezember 1990",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Mingyong-Gletscher (3800 m)",
+     "lat": 28.459,
+     "lon": 98.735,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Gletscher, Lager I",
+     "lat": 28.453,
+     "lon": 98.718,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel über dem Mingyong-Gletscher, Lager II",
+     "lat": 28.4485,
+     "lon": 98.701,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken, Lager III",
+     "lat": 28.442,
+     "lon": 98.705,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat, Lager IV",
+     "lat": 28.442,
+     "lon": 98.692,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhe 6470 m",
+     "lat": 28.4405,
+     "lon": 98.686,
+     "z": 6470,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Gletscher",
+     "von_z": 3800,
+     "bis_z": 4600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/where-shepherds-stop-the-1991-tragedy-on-kawagarbo/"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    },
+    {
+     "name": "Kurz hinab ins Becken",
+     "von_z": 5300,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    },
+    {
+     "name": "Flanke zum Grat",
+     "von_z": 5100,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 5900,
+     "bis_z": 6470,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/",
+    "https://explorersweb.com/where-shepherds-stop-the-1991-tragedy-on-kawagarbo/",
+    "https://www.163.com/dy/article/D22PDFED0524M59R.html",
+    "https://en.wikipedia.org/wiki/Kawagarbo"
+   ],
+   "offen": "Höchster Punkt 6470 m. Lawine im Januar 1991 tötete 17 Menschen im Lager III. Vom Sattel geht es runter ins Becken. 1989 kam man nur bis etwa 4350 m, 1996 bis etwa 6240 m. Seit 2001 gesperrt, unbestiegen. Das Jahr 1980 in der alten Liste ist nicht belegt. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/ (Lager und Höhen)",
+    "Seite geöffnet https://explorersweb.com/where-shepherds-stop-the-1991-tragedy-on-kawagarbo/ (1990/91)",
+    "Seite geöffnet https://www.163.com/dy/article/D22PDFED0524M59R.html (1989 und 1996)",
+    "Kawagebo Meili Snow Mountain expeditions history 1987 1988 1989 1991 1996 Japanese avalanche northeast ridge Clinch 1988 east face American attempt"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_KAWAGEBO_EAST_FACE_ATTEMPT_LINE",
+   "name": "Ostseite (amerikanische Versuche 1988 und 1989)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "Nicholas Clinch, Tom und Robert Hornbein und andere",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager der Amerikaner",
+     "lat": 28.425,
+     "lon": 98.735,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Gletscher",
+     "lat": 28.43,
+     "lon": 98.712,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1989 (etwa 5640 m)",
+     "lat": 28.432,
+     "lon": 98.698,
+     "z": 5640,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4300,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199029902/Asia-ChinaSoutheastern-China-Kang-Karpo-Attempt"
+    },
+    {
+     "name": "Tiefer Schnee gegen den Gipfel",
+     "von_z": 5200,
+     "bis_z": 5640,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199029902/Asia-ChinaSoutheastern-China-Kang-Karpo-Attempt"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199029902/Asia-ChinaSoutheastern-China-Kang-Karpo-Attempt",
+    "https://en.wikipedia.org/wiki/Kawagarbo"
+   ],
+   "offen": "Nur Jahr, Team und 18500 Fuß belegt. Welche Bergseite, ist nicht beschrieben, Linie ganz geschätzt. Das Jahr 1968 in der alten Liste ist nicht belegt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199029902/Asia-ChinaSoutheastern-China-Kang-Karpo-Attempt (1989)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Kawagarbo (Clinch 1988 bis 1993)",
+    "Kawagebo Meili Snow Mountain expeditions history 1987 1988 1989 1991 1996 Japanese avalanche northeast ridge Clinch 1988 east face American attempt",
+    "Kang Karpo 1988 1989 Clinch American reconnaissance Mingyong glacier east face Hornbein attempt; Mianzimu attempt AAJ 1992 1993"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KAWAGEBO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (unbestiegen): Nordostgrat bis zum Gipfel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Niemand, unbestiegen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Mingyong-Gletscher (3800 m)",
+     "lat": 28.459,
+     "lon": 98.735,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Gletscher, Lager I",
+     "lat": 28.453,
+     "lon": 98.718,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel über dem Mingyong-Gletscher, Lager II",
+     "lat": 28.4485,
+     "lon": 98.701,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken, Lager III",
+     "lat": 28.442,
+     "lon": 98.705,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat, Lager IV",
+     "lat": 28.442,
+     "lon": 98.692,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhe 6470 m",
+     "lat": 28.4405,
+     "lon": 98.686,
+     "z": 6470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kawagebo",
+     "lat": 28.43833,
+     "lon": 98.6825,
+     "z": 6740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Gletscher",
+     "von_z": 3800,
+     "bis_z": 4600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/where-shepherds-stop-the-1991-tragedy-on-kawagarbo/"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    },
+    {
+     "name": "Kurz hinab ins Becken",
+     "von_z": 5300,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    },
+    {
+     "name": "Flanke zum Grat",
+     "von_z": 5100,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 5900,
+     "bis_z": 6470,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    },
+    {
+     "name": "Gipfelaufbau, nie begangen",
+     "von_z": 6470,
+     "bis_z": 6740,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/",
+    "https://explorersweb.com/where-shepherds-stop-the-1991-tragedy-on-kawagarbo/"
+   ],
+   "offen": "Der Berg ist unbestiegen und seit 2001 gesperrt. Bis 6470 m nach dem Versuch 1990, darüber geschätzt. Vom Sattel geht es kurz runter.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/ (Versuch 1990)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KAWAGEBO_ABSTIEG",
+   "name": "Abstieg über den Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Niemand",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Mingyong-Gletscher (3800 m)",
+     "lat": 28.459,
+     "lon": 98.735,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Gletscher, Lager I",
+     "lat": 28.453,
+     "lon": 98.718,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel über dem Mingyong-Gletscher, Lager II",
+     "lat": 28.4485,
+     "lon": 98.701,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken, Lager III",
+     "lat": 28.442,
+     "lon": 98.705,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat, Lager IV",
+     "lat": 28.442,
+     "lon": 98.692,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhe 6470 m",
+     "lat": 28.4405,
+     "lon": 98.686,
+     "z": 6470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kawagebo",
+     "lat": 28.43833,
+     "lon": 98.6825,
+     "z": 6740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Gletscher",
+     "von_z": 3800,
+     "bis_z": 4600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/where-shepherds-stop-the-1991-tragedy-on-kawagarbo/"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    },
+    {
+     "name": "Kurz hinab ins Becken",
+     "von_z": 5300,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    },
+    {
+     "name": "Flanke hinab",
+     "von_z": 5100,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/",
+     "abseilen": true,
+     "hoehe_m": 300
+    },
+    {
+     "name": "Grat abklettern",
+     "von_z": 5900,
+     "bis_z": 6470,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+    },
+    {
+     "name": "Vom Gipfel, nie begangen",
+     "von_z": 6470,
+     "bis_z": 6740,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/",
+     "abseilen": true,
+     "hoehe_m": 150
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/"
+   ],
+   "offen": "Vom Gipfel ist noch nie jemand abgestiegen. Geschätzt. Abschnitte in Aufstiegsrichtung, auf dem Hinweg geht es vom Sattel kurz runter.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-southeastern-china-kang-karpo-tragedy-1991/ (Route)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
