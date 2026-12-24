@@ -12,7 +12,99 @@ Stand 24.12.2026. Alle fünf Pakete sind fertig und hochgeladen. S6.4 (die Seite
 | S6.3 3D-Ansicht | fertig | Alle sieben Punkte, siehe Abschnitt S6.3 |
 | S6.4 Seiten am Spiel | fertig | Eine ganze Tour vom Start bis zum Bericht, siehe Abschnitt S6.4 |
 
-Der Abschnitt zu S6.4 kommt mit dem Abschluss.
+# S6.4, die Seiten hängen am Spiel
+
+Man spielt jetzt eine ganze Tour vom Start bis zum Bericht. Beispielwerte gibt es keine mehr, der Ordner `kern/Seiten/Beispiel/` ist gelöscht. Die echten Werte liefert `kern/Seiten/Spiel/`.
+
+| Punkt | Was jetzt geht |
+|---|---|
+| 1 Vor der Tour | Drei Gebiete mit allen Bergen und den Routen, die es im gewählten Jahr gab. Eigene Linie, Team, Vorlagen, gewürfelte Teams passend zur Route, neuer Kletterer, bis zu fünf weitere Teams, Packliste vom Planer, zwei Modi. Start climb beginnt die echte Tour |
+| 2 Ende in der Wand (P340) | Der Knopf sperrt nicht mehr. Darüber steht, dass die Route in der Wand endet, dass es keinen Gipfel gibt und man abseilt. Gesperrt ist nur, wo man nicht abseilen kann, und das steht auf dem Knopf. Die neue Route mit 354 m am El Capitan zählt etwa 298 statt 630 |
+| 3 Am Berg | Szenen, Gespräche und Entscheidungen aus S5a, mit Zeit und Meinung des eigenen Kletterers. Only danger, Skip to the end, Route ändern |
+| 4 Expedition und Basislager | Lager und Leute, wer heute was tut, Etappen selbst gehen, Gipfelteam schicken oder zurückrufen, ein Tag, eine Woche oder bis etwas passiert. Am Ausgangspunkt warten, Fernglas, zuschauen, was herunterkommt, zu zweit erkunden |
+| 5 Notfall, andere Teams | Notfälle kommen als Szene mit rotem Streifen und eigenen Knöpfen. Andere Gruppen stehen auf der 3D-Karte, die eigenen weiteren Teams auch in der Liste |
+| 6 Bericht | Was wirklich war. Auch für Expeditionen, mit Gipfeln, Verletzten, Toten und wer allein hinauslief |
+| 7 Everest | Echte Karte `massiv_01_everest`, das Standbild ist weg |
+| 8 Laden | siehe Zeiten |
+| 9 Probe | siehe Geprüft |
+
+**An den Betreuer: `massive/` kann aus diesem Projekt verschwinden.** Das Spiel nimmt eine Karte aus `massive/`, und wenn sie dort fehlt, aus `mountain-master-maps` daneben. Der Everest läuft schon so. Einige Prüfungen anderer Pakete suchen Yosemite und Eiger noch fest in `massive/`, für sie muss vorher `werkzeug/karten_holen.sh` laufen. Fehlt eine Karte ganz, steht das Gebiet nicht zur Wahl.
+
+## Geprüft
+
+| Prüfung | Ergebnis |
+|---|---|
+| 200 ganze Touren über die Oberfläche mit zufälligen Entscheidungen, in Chrome, vier Läufe zu je 50 | alle vier grün, 4.233 Schritte, 65 mal zugemacht und wieder geladen, je rund 6 Minuten, kein Abbruch, keine Sackgasse |
+| Weitere 800 ganze Touren ohne Fenster, nur über die Seiten | Die ersten 580 fanden vier echte Fehler, alle behoben (siehe unten). Die letzten 220 auf dem fertigen Stand ohne Fehler, 126 mal geladen |
+| Gesamtlauf aller Prüfungen und Proben | 493 in Ordnung, 0 rot, rund 13 Minuten. Danach nur noch kleine Änderungen, dafür die Prüfungen der Seiten, Szenen und Texte einzeln |
+| Jede Seite in beiden Größen, Englisch und Deutsch, mit echten Werten | nichts abgeschnitten, nichts übereinander |
+| Speichern und Laden, Rückfragen, Speichern geht schief | grün |
+| Kein Beispielwert mehr | der Ordner ist weg, die Probe sucht nach fehlenden Texten und leeren Lücken |
+| Nichts aus dem Internet | bestätigt |
+
+## Zeiten
+
+Rechner mit zwei Kernen, ohne Grafikkarte. Gemessen ist deshalb alles außer dem Malen des Bergs und der Köpfe.
+
+| Was | Vorher | Jetzt | Grenze |
+|---|---|---|---|
+| Eiger als erste Gegend | 8,3 s | 4,7 s | 5 s |
+| Everest als erste Gegend | neu | 3,8 s | 5 s |
+| Yosemite als erste Gegend | | 2,1 s | 5 s |
+| Nächste Szene am Berg | | Mitte 47 bis 57 ms, 98 von 100 unter 1 s, längste 3,5 s | 1 s |
+| Seite wechseln | | Mitte 30 bis 45 ms, längster 142 ms | 0,2 s |
+| Eine Woche warten in den Alpen | 4 s | unter 0,5 s | |
+
+**Woran der Eiger lag.** Die Hälfte der Zeit im Kern ging dafür weg, auszurechnen, was man von welcher Route aus sieht, für die Bilder vom Berg. Das geht jetzt mit denselben Ergebnissen in weniger als der halben Zeit (300.000 Blicke und alle Bilder verglichen, kein Unterschied).
+
+**Warten im Lager.** Eine Woche in den Alpen dauerte 4 Sekunden, weil jede Freizeitgruppe am Berg mitgerechnet wurde. Jetzt ist es weniger als eine halbe.
+
+## Dabei gefunden und behoben
+
+- Wer am Ausgangspunkt nur wartete, erfror im Winter am Everest, weil das Spiel ihn im Freien schlafen ließ. Jetzt schläft man dort wie im Basislager.
+- Ging das Speichern schief, verschwand die Frage dazu gleich wieder hinter der nächsten Szene.
+- Beim Klick auf Szenen wurde mitten in der Rechnung gespeichert, jetzt einmal danach.
+- Köpfe blieben leer, wenn gleich danach ein Fenster aufging.
+- Wer mitten in einer Frage auf „Only danger“ stellte, speicherte und lud, konnte nicht mehr antworten.
+- „Go“ auf einer Expedition rechnete die Etappe bis zum Ende durch, statt sie Szene für Szene zu zeigen. Jetzt spielt man sie selbst, dafür gibt es eine eigene Prüfung. Wer einmal „Only danger“ wählt, behält das für die nächsten Etappen.
+- Half die eigene zweite Seilschaft einem Verletzten, ließ sich der Spielstand danach nicht mehr laden (`Notfall/BergtourNotfall.cs`).
+- Half man einem anderen Team, war die eigene Tour sofort zu Ende, und auf einer Expedition blieb das Spiel stehen. Jetzt geht man mit, bis die anderen unten sind, und gehört danach wieder zur eigenen Tour.
+- Die Tagesmeldung im Basislager erzählte den Weg der anderen, als wäre man selbst dabei gewesen („You are at Camp 2“). Jetzt steht dort nur, was man selbst erlebt oder im eigenen Lager mitbekommen hat.
+- „Who does what today?“ ragte bei vielen Leuten aus der Seite, und auf der Zeichnung vom Berg lagen Schilder und Knopf auf der Linie.
+- Jede Tagesmeldung stand manchmal zwei Tage lang da, und auf Etappen hieß es „to the top“, obwohl es nur bis zum nächsten Lager geht.
+- Schilder in der 3D-Ansicht trugen im englischen Spiel deutsche Namen.
+- Beim neuen Kletterer schoben die neuen Gruppen Likes, Never does und Favorite areas die Knöpfe aus dem Bild. Die Liste lässt sich jetzt blättern.
+- Ein Kopf wurde jeden Tag neu gezeichnet. Jetzt nur, wenn man einen Unterschied sieht.
+
+## Annahmen in S6.4 (so eingebaut)
+
+- Eine Tour beginnt am 1. des Monats. Wie der Ausgangspunkt heißt, kommt vom nächsten Lagerplatz oder der nächsten Hütte.
+- Allein heißt, nur man selbst. Kommt jemand dazu, wird daraus Alpinstil.
+- Selbstständig, mit Hochträgern und Belagerung laufen als Expedition mit Lagern, der Spieler leitet sie. Gibt es auf der Linie keine Plätze für Lager, fragt das Spiel, ob sie in einem Zug gehen wollen.
+- Eine Expedition dauert höchstens anderthalbmal so lang, wie der Leiter plant, zwischen 14 und 90 Tagen.
+- Höchstens sechs Teams.
+- Unter „Who does what today?“ sind bis sechs Leute alle ausgewählt, in größeren Gruppen erst einmal nur der erste.
+- Wer die Tour überlebt, ist beim nächsten New climb noch im Team, ausgeruht und gesund.
+- Alle im Team kennen die Bilder vom Berg, nicht nur der Spieler.
+- Solange man unten wartet, zählen von Freizeitgruppen nur die Spuren, so wie bei denen vor der Tour.
+- Ein Berg ohne Foto zeigt den Umriss der Route.
+- Die Zeile Tempo ist weg. Das Spiel fragt am Berg danach und kennt es vorher nicht.
+
+## Fragen zu S6.4 mit Vorschlag
+
+1. **Kleine Expedition, der Zweite will nicht mit.** Zu zweit endet eine Expedition manchmal am ersten Tag mit „Nobody left who can go for the summit“, weil der andere zu schwach ist oder nicht will. Vorschlag: Leitet der Spieler, fragt das Spiel erst, ob er allein weitergeht oder abbricht (S4e).
+2. **Ansehen nach einer Expedition.** Im Bericht einer Expedition fehlt, was sie wert war, denn dafür gibt es noch keinen gemeinsamen Verlauf aller Etappen. Vorschlag: S4b und S4e liefern ihn, die Zeile kommt dann von selbst.
+3. **Anderen helfen.** Die Zeit mit der fremden Gruppe wird gerechnet, aber nicht erzählt. Man sagt ja, und die nächste Szene kommt, wenn alle unten sind. Vorschlag: S5a erzählt sie in zwei oder drei Szenen, entscheiden darf dabei die fremde Gruppe.
+4. **Wie lange eine Etappe dauert.** Beim Einteilen steht „Prepare the route, Camp 1, about 9 hours“, unterwegs schätzt der Kletterer für dasselbe Stück 3 bis 7 Tage, weil er im Eisbruch jeden Fehlversuch mitrechnet. Oft kehrt die Gruppe dann um, und selbst geht es schlechter als gerechnet. Vorschlag: S4e nimmt für beides dieselbe Schätzung.
+5. **Namen von Routen.** Einige Routen in den Karten tragen noch Notizen im Namen („Briten und Italiener 1958: Weg nur dem Namen nach belegt“), und viele haben keinen englischen Namen. Vorschlag: Der Kartenbau trennt die Notiz ab und liefert englische Namen mit.
+
+## Offen aus S6.4
+
+- Der Lauf des Fensters unter Windows.
+- Einzelne Szenen dauern länger als 1 Sekunde, etwa 1 bis 2 von 100. Die Zeit geht in die Rechnung der anderen Gruppen und in lange Etappen, die man überspringt (S4a, S4d).
+- „Let X suggest“ für eine eigene Linie braucht in großen Wänden bis 5 Sekunden (S2).
+- Die schweren Tage der anderen Teams (S4d) sind noch nicht dabei, die Seiten brauchen dafür nichts Neues.
+- Prüfung der Sprachdateien meldet einen Hinweis zu `texte/abenteuer.en.json`, das gehört zum laufenden Stand von S8.
 
 # Ältere Abschnitte (S6.0 bis S6.3)
 
