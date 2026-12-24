@@ -290,11 +290,11 @@
     "https://www.ukclimbing.com/news/item.php?id=69270",
     "https://alpinist.com/?p=51710"
    ],
-   "offen": "Jahr, Datum, Erstbegeher, Verlauf und Schlüsselstellen belegt (AAJ 2014, Nachtrag). Höhen der Stellen am Grat geschätzt. Józefowicz erlitt Erfrierungen.",
+   "offen": "Die Quelle nennt 500-m-Rinne bis 60 Grad, Plateau 5700 m, zwei Tage am Grat, Felsstufe UIAA VI- und 15 m Eis 80 Grad. Wo am Grat die Stufen liegen, nennt keine Quelle, ihre Höhen sind geschätzt.",
    "gesucht": [
+    "Hagshu southeast ridge 1989 Polish first ascent Józefowicz Załuski grań południowo-wschodnia opis",
     "Hagshu 6515 m climbing history north face first ascent Kishtwar",
-    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
-    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal"
    ]
   },
   {
@@ -373,23 +373,23 @@
    ],
    "abschnitte": [
     {
-     "name": "Vom Basislager über den Gletscher ins Becken unter der Wand, zwei Tage",
+     "name": "Zwei Tage vom Basislager auf der Zanskarseite über steile Gletscher unter die Wand",
      "von_z": 4400,
      "bis_z": 5200,
-     "baustein": "Flacher Gletscher",
+     "baustein": "Gletscherbruch",
      "fels": 0,
-     "eis": 2,
-     "steil_grad": 25,
+     "eis": 3,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1990-91_files/AJ%201990%20248-254%20India.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
     },
     {
-     "name": "Vom Becken zur Randkluft",
+     "name": "Zur Randkluft der von Eisbrüchen zerrissenen Ost-Nordost-Wand",
      "von_z": 5200,
      "bis_z": 5500,
      "baustein": "Randkluft",
@@ -405,26 +405,10 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
     },
     {
-     "name": "Untere Wand zwischen Seracs und Rinnen",
+     "name": "Linie in der Wandmitte zwischen den Seracs, Firn um 55 Grad bis zum ersten Biwak",
      "von_z": 5500,
      "bis_z": 5800,
-     "baustein": "Rinne",
-     "fels": 0,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": true,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
-    },
-    {
-     "name": "Mittlere Wand bis zum zweiten Biwak",
-     "von_z": 5800,
-     "bis_z": 6100,
-     "baustein": "Eiswand",
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 4,
      "steil_grad": 55,
@@ -437,15 +421,31 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
     },
     {
-     "name": "Zwei Längen schottisch 4 über dem zweiten Biwak und Ausstieg",
+     "name": "Weiter in der Wandmitte bis zum zweiten Biwak auf einer kleinen Schulter",
+     "von_z": 5800,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Schwerste Stelle: ein paar Längen schottisch 4 über dem zweiten Biwak, Ausstieg am Nordgipfel",
      "von_z": 6100,
      "bis_z": 6330,
-     "baustein": "Steiles und dünnes Eis",
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 3,
      "eis": 5,
-     "steil_grad": 70,
-     "griffe": 2,
-     "haken": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": true,
      "gefahr": null,
@@ -460,11 +460,11 @@
      "fels": 2,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 2,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
     }
@@ -476,11 +476,11 @@
     "https://www.mef.org.uk/expeditions/hagshu-peak-expedition",
     "https://www.harishkapadia.com/?p=5469"
    ],
-   "offen": "Die alte Kennung sagt Nordostwand, die Quellen Ostwand oder Ost-Nordost-Wand. Jahr, Datum, Namen belegt, Biwakhöhen nicht, alle Zwischenhöhen geschätzt. Vom Nordgipfel geht es kurz in den Sattel runter.",
+   "offen": "Drei Tage, zwei Biwaks, 1200 m TD mit viel 55 Grad Firn. Weitere Einzelheiten zum Verlauf nennt keine Quelle, Höhen geschätzt. Die Höhe des Bergs wird auch mit 6657 m angegeben. Nach dem Nordgipfel geht es kurz runter in den Sattel.",
    "gesucht": [
+    "Hagshu east-northeast face 1989 British Booth Holliday Hopper route account bivouacs Alpine Journal",
     "Hagshu 6515 m climbing history north face first ascent Kishtwar",
-    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
-    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal"
    ]
   },
   {
@@ -566,7 +566,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg über den Hagshu-Gletscher",
+     "name": "Vom vorgeschobenen Lager über den Gletscher zum Wandfuß",
      "von_z": 4400,
      "bis_z": 5180,
      "baustein": "Flacher Gletscher",
@@ -582,7 +582,7 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
     },
     {
-     "name": "Rund 300 m seilfrei bis zum steilsten Teil",
+     "name": "Rund 300 m seilfrei",
      "von_z": 5180,
      "bis_z": 5550,
      "baustein": "Eiswand",
@@ -593,15 +593,15 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
     },
     {
-     "name": "Sehr steiles, von Spindrift poliertes Eis",
+     "name": "Mehrere Längen sehr steiles, von Spindrift poliertes, glasig sprödes Eis",
      "von_z": 5550,
      "bis_z": 6000,
-     "baustein": "Steiles und dünnes Eis",
+     "baustein": "Eiswand",
      "fels": 0,
      "eis": 7,
      "steil_grad": 85,
@@ -609,55 +609,53 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
     },
     {
-     "name": "Obere Wand, härter als erwartet, ohne guten Biwakplatz, Rippe mit festem Fels",
+     "name": "Obere Wand bis zur schmalen Rippe (Biwak 6320 m), Ankunft nach rund 23 Stunden",
      "von_z": 6000,
      "bis_z": 6320,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 3,
      "eis": 6,
      "steil_grad": 75,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.petzl.com/DK/en/Sport/News/2014-11-17/Hagshu-2014--New-route-up-the-north-face"
-    },
-    {
-     "name": "Zum Nordgipfel und über Sattel und Grat zum Hauptgipfel",
-     "von_z": 6320,
-     "bis_z": 6515,
-     "baustein": "Firngrat",
-     "fels": 2,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 2,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+     "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
+    },
+    {
+     "name": "Fels zum Nordgipfel, dann der Grat zum höheren Südgipfel",
+     "von_z": 6320,
+     "bis_z": 6515,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/",
     "https://www.planetmountain.com/en/news/alpinism/hagshu-north-face-first-ascent-by-ales-cesen-luka-lindic-and-marko-prezelj.html",
     "https://www.petzl.com/DK/en/Sport/News/2014-11-17/Hagshu-2014--New-route-up-the-north-face",
     "https://www.ukclimbing.com/news/item.php?id=69270"
    ],
-   "offen": "Jahr, Erstbegeher, Grad, Länge, Lager 4400 und 4660 m und Biwak 6320 m belegt. Die Slowenen geben für den Hauptgipfel 6657 m an, die Liste 6515 m. Wandhöhen dazwischen geschätzt. Vom Nordgipfel geht es kurz in den Sattel runter.",
+   "offen": "1350 m, ED 70 bis 90 Grad. Einzelne Seillängen nennt keine gelesene Quelle. Höhe des Bergs wird auch mit 6657 m angegeben. Nach dem Nordgipfel geht es kurz runter in den Sattel.",
    "gesucht": [
-    "Hagshu 6515 m climbing history north face first ascent Kishtwar",
-    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
-    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+    "Hagshu north face Prezelj Lindič Česen 2014 severna stena opis smeri raztežaji bivak"
    ]
   },
   {
@@ -699,17 +697,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Eishang über der Randkluft",
-     "lat": 33.55361,
-     "lon": 76.47194,
-     "z": 5400,
+     "name": "1. Biwak auf verschneitem Felssporn (5450 m)",
+     "lat": 33.55333,
+     "lon": 76.47144,
+     "z": 5450,
      "genau": "geschätzt"
     },
     {
-     "name": "Mittlere Felsstufe",
+     "name": "2. Biwak auf verwehtem Schneeband (5850 m)",
      "lat": 33.55111,
      "lon": 76.4675,
      "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "3. Biwak auf schmaler Dreiecksleiste (6100 m)",
+     "lat": 33.55035,
+     "lon": 76.46625,
+     "z": 6100,
      "genau": "geschätzt"
     },
     {
@@ -759,7 +764,7 @@
      "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
     },
     {
-     "name": "Randkluft und glasiger Eishang",
+     "name": "Glasige Eishänge mit Schneestaub bis zum ersten Biwak auf einem Felssporn",
      "von_z": 5150,
      "bis_z": 5450,
      "baustein": "Eiswand",
@@ -770,12 +775,12 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
     },
     {
-     "name": "Steile Schwachstelle mit Eiszapfen rechts der schottisch wirkenden Rinne, schweres Mixed",
+     "name": "Steiles Mixed rechts neben der schottisch wirkenden Rinne, die in einem überhängenden Kessel endet und voll Spindrift ist",
      "von_z": 5450,
      "bis_z": 5850,
      "baustein": "Fels mit Schnee und Eis",
@@ -791,14 +796,30 @@
      "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
     },
     {
-     "name": "Heikle Mixedlängen und harte Eishänge zum Gipfelaufbau",
+     "name": "Unter Überhängen nach links, dann Mixedlängen",
      "von_z": 5850,
-     "bis_z": 6150,
-     "baustein": "Steiles und dünnes Eis",
-     "fels": 4,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
      "eis": 5,
-     "steil_grad": 65,
+     "steil_grad": 70,
      "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+    },
+    {
+     "name": "Harte Eishänge zum Gipfelaufbau und Querung nach rechts über glasiges Eis",
+     "von_z": 6000,
+     "bis_z": 6150,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
@@ -807,15 +828,15 @@
      "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
     },
     {
-     "name": "Querung nach rechts auf die slowenische Spur, steiler sonniger Fels zum Nordgipfel",
+     "name": "An den rechten Rand des Gipfelaufbaus, auf der slowenischen Spur steiler sonniger Fels zum Nordgipfel",
      "von_z": 6150,
      "bis_z": 6330,
-     "baustein": "Leichter Fels",
-     "fels": 4,
+     "baustein": "Steile Wand",
+     "fels": 5,
      "eis": 3,
      "steil_grad": 65,
-     "griffe": 2,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
@@ -823,33 +844,31 @@
      "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
     },
     {
-     "name": "Sattel und langer Grat zum Hauptgipfel",
+     "name": "Leicht in den Sattel und langer, anstrengender Grat zum Hauptgipfel",
      "von_z": 6330,
      "bis_z": 6515,
      "baustein": "Firngrat",
      "fels": 2,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 2,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://himalayanclub.org/hj/70/12/hagshu-northeast-face",
     "https://www.mef.org.uk/uploads/uploads/MEF-14-10.pdf",
     "https://www.planetmountain.com/en/news/alpinism/hagshu-ne-face-new-kishtwar-climb-by-mick-fowler-and-paul-ramsden.html"
    ],
-   "offen": "Jahr, Erstbegeher und Verlauf belegt, Grad nur als ED, Schwierigkeitswerte geschätzt. Keine Höhen der Biwaks veröffentlicht. Vom Nordgipfel geht es kurz in den Sattel runter.",
+   "offen": "Tag für Tag nach dem Bericht im Himalayan Journal. Seillängenzahlen und Höhen der Biwaks nennt er nicht, die Höhen sind geschätzt. Nach dem Nordgipfel geht es kurz runter in den Sattel.",
    "gesucht": [
-    "Hagshu 6515 m climbing history north face first ascent Kishtwar",
-    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
-    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+    "Fowler Ramsden 2014 Hagshu northeast face route day by day bivouac Himalayan Journal"
    ]
   },
   {
@@ -928,23 +947,23 @@
    ],
    "abschnitte": [
     {
-     "name": "Vom Basislager über den Gletscher ins Becken unter der Wand, zwei Tage",
+     "name": "Zwei Tage vom Basislager auf der Zanskarseite über steile Gletscher unter die Wand",
      "von_z": 4400,
      "bis_z": 5200,
-     "baustein": "Flacher Gletscher",
+     "baustein": "Gletscherbruch",
      "fels": 0,
-     "eis": 2,
-     "steil_grad": 25,
+     "eis": 3,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1990-91_files/AJ%201990%20248-254%20India.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
     },
     {
-     "name": "Vom Becken zur Randkluft",
+     "name": "Zur Randkluft der von Eisbrüchen zerrissenen Ost-Nordost-Wand",
      "von_z": 5200,
      "bis_z": 5500,
      "baustein": "Randkluft",
@@ -960,26 +979,10 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
     },
     {
-     "name": "Untere Wand zwischen Seracs und Rinnen",
+     "name": "Linie in der Wandmitte zwischen den Seracs, Firn um 55 Grad bis zum ersten Biwak",
      "von_z": 5500,
      "bis_z": 5800,
-     "baustein": "Rinne",
-     "fels": 0,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": true,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
-    },
-    {
-     "name": "Mittlere Wand bis zum zweiten Biwak",
-     "von_z": 5800,
-     "bis_z": 6100,
-     "baustein": "Eiswand",
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 4,
      "steil_grad": 55,
@@ -992,15 +995,31 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
     },
     {
-     "name": "Zwei Längen schottisch 4 über dem zweiten Biwak und Ausstieg",
+     "name": "Weiter in der Wandmitte bis zum zweiten Biwak auf einer kleinen Schulter",
+     "von_z": 5800,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Schwerste Stelle: ein paar Längen schottisch 4 über dem zweiten Biwak, Ausstieg am Nordgipfel",
      "von_z": 6100,
      "bis_z": 6330,
-     "baustein": "Steiles und dünnes Eis",
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 3,
      "eis": 5,
-     "steil_grad": 70,
-     "griffe": 2,
-     "haken": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": true,
      "gefahr": null,
@@ -1015,11 +1034,11 @@
      "fels": 2,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 2,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
     }
@@ -1033,9 +1052,9 @@
    ],
    "offen": "Die Briten nannten die Kletterei verhältnismäßig leicht, aber ernst. Damit die leichteste bekannte Linie (Einschätzung). Vom Nordgipfel geht es kurz in den Sattel runter.",
    "gesucht": [
+    "Hagshu east-northeast face 1989 British Booth Holliday Hopper route account bivouacs Alpine Journal",
     "Hagshu 6515 m climbing history north face first ascent Kishtwar",
-    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
-    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal"
    ],
    "gleich_wie": "ROUTE_MX_HAGSHU_BRITISH_PERMITTED_ASCENT_NE_FACE"
   },
@@ -1214,9 +1233,9 @@
    ],
    "offen": "Die Slowenen gingen von hier nach Norden zurück zum Basislager, Fowler brauchte mit Biwak unter den Schwierigkeiten insgesamt rund sieben Tage für die Runde. Eingetragen ist die Linie nach Süden wie 1989. Höhen geschätzt.",
    "gesucht": [
+    "Hagshu southeast ridge 1989 Polish first ascent Józefowicz Załuski grań południowo-wschodnia opis",
     "Hagshu 6515 m climbing history north face first ascent Kishtwar",
-    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
-    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal"
    ]
   }
  ]
