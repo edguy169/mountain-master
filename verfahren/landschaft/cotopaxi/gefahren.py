@@ -89,6 +89,11 @@ def rechnen(nr):
             cnt=np.zeros((1,h,w),np.uint16);i10,j10=np.nonzero(r['stufe']==st)
             if len(i10):
                 na=np.radians(r['nach'][i10,j10]);i25=np.clip(((i10*10+5+30*(-np.cos(na)))/C).astype(int),0,h-1);j25=np.clip(((j10*10+5+30*np.sin(na))/C).astype(int),0,w-1)      # 30 m zur Leeseite: Norden ist Zeile 0, also -cos nach oben
+                fertig=np.zeros(len(i10),bool)      # ein runder Rand ist breiter als 30 m: weiter zur Leeseite, bis die Zelle wirklich unter der Wechte liegt, sonst läuft der Abbruch auf die falsche Flanke
+                for m_ in (30,45,60,75,90,105,120):
+                    ia=np.clip(((i10*10+5+m_*(-np.cos(na)))/C).astype(int),0,h-1);ja=np.clip(((j10*10+5+m_*np.sin(na))/C).astype(int),0,w-1);nimm=~fertig&(z[ia,ja]<z10[i10,j10]-12);i25[nimm]=ia[nimm];j25[nimm]=ja[nimm];fertig|=nimm
+                i10,j10,i25,j25=i10[fertig],j10[fertig],i25[fertig],j25[fertig]
+                if not len(i10):O[name]=np.zeros((h,w),'u1');continue
                 gi,gj=(i10*10/100).astype(np.int64),(j10*10/100).astype(np.int64);key=np.full(z.size,-1,np.int64);key[i25*w+j25]=gi*100000+gj;zs4,zc4,_=zonen(key.reshape(h,w),1)      # je rund 100 m Grat eine Quelle
                 L.faelle(h,w,zeiger(z),C,len(zs4)-1,zeiger(zs4),zeiger(zc4),40,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),zeiger(cnt),None,None,None,None,None,None,0,13+st,None,1)
             O[name]=np.minimum(cnt[0],255).astype('u1')
