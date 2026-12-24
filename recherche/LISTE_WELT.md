@@ -959,7 +959,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Margherita Peak (5109 m), 2, `recherche/massiv_191/OBJ_EAST_AFRICA_RWENZORI_MARGHERITA_PEAK.json`
 - [x] Mount Speke (4890 m), 2, `recherche/massiv_191/OBJ_EAST_AFRICA_RWENZORI_MOUNT_SPEKE.json`
-- [ ] Mount Baker (4844 m), 2, `recherche/massiv_191/OBJ_EAST_AFRICA_RWENZORI_MOUNT_BAKER.json`
+- [x] Mount Baker (4844 m), 2, `recherche/massiv_191/OBJ_EAST_AFRICA_RWENZORI_MOUNT_BAKER.json`
 - [ ] Mount Emin (4798 m), 2, `recherche/massiv_191/OBJ_AFRICA_EAST_AFRICA_MOUNT_EMIN.json`
 - [ ] Mount Gessi (4715 m), 2, `recherche/massiv_191/OBJ_AFRICA_EAST_AFRICA_MOUNT_GESSI.json`
 - [ ] Mount Luigi di Savoia (4627 m), 2, `recherche/massiv_191/OBJ_AFRICA_EAST_AFRICA_MOUNT_LUIGI_DI_SAVOIA.json`

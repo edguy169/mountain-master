@@ -1,0 +1,925 @@
+{
+ "ziel": "OBJ_EAST_AFRICA_RWENZORI_MOUNT_BAKER",
+ "name": "Mount Baker",
+ "hoehe": 4844,
+ "lat": 0.36179,
+ "lon": 29.89286,
+ "gestein": [
+  {
+   "was": "Gipfelstock",
+   "gestein": "Gneis, Amphibolit und metamorpher Schiefer",
+   "fest": "mittel",
+   "quelle": "https://cambridge.org/core/journals/journal-of-glaciology/article/british-ruwenzori-expedition-1952-glaciological-observationspreliminary-report/EDD2625B1A1CC1D46E6733D7A097052D"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Edward Peak",
+   "lat": 0.36179,
+   "lon": 29.89286,
+   "z": 4844,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+  },
+  {
+   "art": "huette",
+   "name": "Kitandara-Hütte",
+   "lat": 0.34896,
+   "lon": 29.88694,
+   "z": 4023,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.rwenzoritrekkingexpeditions.com/mount-emin-mount-gessi-mount-speke-mount-stanley-mount-baker-mount-luigi/"
+  },
+  {
+   "art": "scharte",
+   "name": "Freshfield-Pass",
+   "lat": 0.3475,
+   "lon": 29.89116,
+   "z": 4250,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Scott-Elliot-Pass",
+   "lat": 0.37037,
+   "lon": 29.88859,
+   "z": 4372,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_BAKER_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE",
+   "name": "Südgrat vom Freshfield-Pass",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Luigi Amedeo von Savoyen",
+    "Joseph Petigax",
+    "César Ollier"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kitandara-Hütte",
+     "lat": 0.34896,
+     "lon": 29.88694,
+     "z": 4023,
+     "genau": "belegt"
+    },
+    {
+     "name": "Freshfield-Pass",
+     "lat": 0.3475,
+     "lon": 29.89116,
+     "z": 4250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgrat",
+     "lat": 0.355,
+     "lon": 29.892,
+     "z": 4443,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "lat": 0.359,
+     "lon": 29.8925,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Edward Peak",
+     "lat": 0.36179,
+     "lon": 29.89286,
+     "z": 4844,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Pass",
+     "von_z": 4023,
+     "bis_z": 4250,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    },
+    {
+     "name": "Abzweig vom Hauptweg auf den Rücken",
+     "von_z": 4250,
+     "bis_z": 4443,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    },
+    {
+     "name": "Anhaltende Kraxelei am Grat",
+     "von_z": 4443,
+     "bis_z": 4650,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    },
+    {
+     "name": "Oberer Grat zum Edward Peak",
+     "von_z": 4650,
+     "bis_z": 4844,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf",
+    "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm"
+   ],
+   "gesucht": [
+    "Mount Baker Ruwenzori north face first ascent Shipton Tilman 1932 route south ridge Edward Peak normal route Freshfield",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf (Juni 1906 Edward und Semper)",
+    "Seite geöffnet https://www.rwenzoritrekkingexpeditions.com/mount-emin-mount-gessi-mount-speke-mount-stanley-mount-baker-mount-luigi/ (Edward Peak über Freshfield Pass)",
+    "uib.no Beschreibung Edward Peak aus den Suchtreffern"
+   ],
+   "offen": "Die Besteigung im Juni 1906 ist belegt, dass sie genau über den heutigen Weg vom Freshfield-Pass lief, ist wahrscheinlich. Gratpunkte geschätzt.",
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_MOUNT_BAKER_EDWARD_PEAK_TRAVERSE_RIDGE_ROUTE",
+   "name": "Vom Scott-Elliot-Pass über den Grat und Semper (Cameron)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Una Cameron"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grat",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scott-Elliot-Pass",
+     "lat": 0.37037,
+     "lon": 29.88859,
+     "z": 4372,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aufstieg zum Grat",
+     "lat": 0.3665,
+     "lon": 29.891,
+     "z": 4482,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Semper Peak",
+     "lat": 0.36317,
+     "lon": 29.89346,
+     "z": 4794,
+     "genau": "belegt"
+    },
+    {
+     "name": "Edward Peak",
+     "lat": 0.36179,
+     "lon": 29.89286,
+     "z": 4844,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Pass zum Wandfuß",
+     "von_z": 4372,
+     "bis_z": 4482,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Aufstieg auf den Grat",
+     "von_z": 4482,
+     "bis_z": 4794,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Grat zum Edward Peak",
+     "von_z": 4794,
+     "bis_z": 4844,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf",
+    "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf (Cameron Januar 1938)",
+    "Mount Baker Ruwenzori north face first ascent Shipton Tilman 1932 route south ridge Edward Peak normal route Freshfield",
+    "Rwenzori climbing routes Margherita Alexandra Speke Baker Emin Gessi guide Osmaston Pasteur routes grades",
+    "Seite geöffnet https://www.rwenzoritrekkingexpeditions.com/mount-emin-mount-gessi-mount-speke-mount-stanley-mount-baker-mount-luigi/ (Edward Peak)"
+   ],
+   "offen": "Cameron stieg im Januar 1938 vom Pass zum Grat und weiter über Semper und Edward nach Kitandara. Wegpunkte und Schwierigkeit geschätzt.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_BAKER_NORDWAND",
+   "name": "Nordwand aus dem Bujuku-Tal (Shipton und Tilman)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1932,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Eric Shipton",
+    "Bill Tilman"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "schwere Kletterei",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bujuku-Hütte",
+     "lat": 0.38482,
+     "lon": 29.88793,
+     "z": 3962,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 0.37,
+     "lon": 29.893,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": 0.3655,
+     "lon": 29.8932,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Edward Peak",
+     "lat": 0.36179,
+     "lon": 29.89286,
+     "z": 4844,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Tal zum Wandfuß",
+     "von_z": 3962,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Schwere Felswand",
+     "von_z": 4300,
+     "bis_z": 4700,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 62,
+     "griffe": "klein",
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf"
+    },
+    {
+     "name": "Grat zum höchsten Punkt",
+     "von_z": 4700,
+     "bis_z": 4844,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "Shipton Tilman Mount Baker Ruwenzori north face 1932 rock climb from Bujuku",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf (Februar 1932)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf (Nordwand nicht empfohlen)"
+   ],
+   "offen": "Belegt sind Seilschaft, Jahr und dass es eine schwere Felskletterei ist. Linie, Wegpunkte und Grad geschätzt.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_BAKER_DEUTSCHE_ROUTE_1938",
+   "name": "Deutsche Route vom Scott-Elliot-Pass (1938)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "große Schwierigkeiten",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Scott-Elliot-Pass",
+     "lat": 0.37037,
+     "lon": 29.88859,
+     "z": 4372,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unteres Biwak am Pass",
+     "lat": 0.369,
+     "lon": 29.889,
+     "z": 4470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": 0.3655,
+     "lon": 29.892,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Edward Peak",
+     "lat": 0.36179,
+     "lon": 29.89286,
+     "z": 4844,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Biwak",
+     "von_z": 4372,
+     "bis_z": 4470,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Steile Flanke zum Grat",
+     "von_z": 4470,
+     "bis_z": 4750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Über den Grat zum Edward Peak",
+     "von_z": 4750,
+     "bis_z": 4844,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf (German 1938 Baker)"
+   ],
+   "offen": "Die Namen der deutschen Erstbegeher sind nicht belegt. Biwakhöhe aus dem Bericht, Linie und Grade geschätzt. Die Route von Cameron liegt südlich davon.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_BAKER_FIRMIN_RINNE",
+   "name": "Rinne neben dem Vorgipfel (Firmin und Neylan)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1953,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Firmin",
+    "Neylan"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Rinne und Grat",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Scott-Elliot-Pass",
+     "lat": 0.37037,
+     "lon": 29.88859,
+     "z": 4372,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Rinne",
+     "lat": 0.3672,
+     "lon": 29.8905,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat beim Vorgipfel",
+     "lat": 0.3655,
+     "lon": 29.8915,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Semper Peak",
+     "lat": 0.36317,
+     "lon": 29.89346,
+     "z": 4794,
+     "genau": "belegt"
+    },
+    {
+     "name": "Edward Peak",
+     "lat": 0.36179,
+     "lon": 29.89286,
+     "z": 4844,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Rinne",
+     "von_z": 4372,
+     "bis_z": 4480,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Rinne zum Grat",
+     "von_z": 4480,
+     "bis_z": 4700,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 48,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Umgehung des Vorgipfels und Grat",
+     "von_z": 4700,
+     "bis_z": 4844,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf (Firmin Neylan 1953)"
+   ],
+   "offen": "Verlauf nur grob belegt, Wegpunkte und Grade geschätzt. Abstieg damals über den gewöhnlichen Weg.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_BAKER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südgrat vom Freshfield-Pass)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1906,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Luigi Amedeo von Savoyen",
+    "Joseph Petigax",
+    "César Ollier"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kitandara-Hütte",
+     "lat": 0.34896,
+     "lon": 29.88694,
+     "z": 4023,
+     "genau": "belegt"
+    },
+    {
+     "name": "Freshfield-Pass",
+     "lat": 0.3475,
+     "lon": 29.89116,
+     "z": 4250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgrat",
+     "lat": 0.355,
+     "lon": 29.892,
+     "z": 4443,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "lat": 0.359,
+     "lon": 29.8925,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Edward Peak",
+     "lat": 0.36179,
+     "lon": 29.89286,
+     "z": 4844,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Pass",
+     "von_z": 4023,
+     "bis_z": 4250,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    },
+    {
+     "name": "Abzweig vom Hauptweg auf den Rücken",
+     "von_z": 4250,
+     "bis_z": 4443,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    },
+    {
+     "name": "Anhaltende Kraxelei am Grat",
+     "von_z": 4443,
+     "bis_z": 4650,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    },
+    {
+     "name": "Oberer Grat zum Edward Peak",
+     "von_z": 4650,
+     "bis_z": 4844,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf",
+    "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm"
+   ],
+   "gesucht": [
+    "Mount Baker Ruwenzori north face first ascent Shipton Tilman 1932 route south ridge Edward Peak normal route Freshfield",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf (Juni 1906 Edward und Semper)",
+    "Seite geöffnet https://www.rwenzoritrekkingexpeditions.com/mount-emin-mount-gessi-mount-speke-mount-stanley-mount-baker-mount-luigi/ (Edward Peak über Freshfield Pass)",
+    "uib.no Beschreibung Edward Peak aus den Suchtreffern"
+   ],
+   "offen": "Gleiche Linie wie der Südgrat.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_BAKER_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_BAKER_ABSTIEG",
+   "name": "Üblicher Abstieg (Südgrat zum Freshfield-Pass)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Luigi Amedeo von Savoyen",
+    "Joseph Petigax",
+    "César Ollier"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kitandara-Hütte",
+     "lat": 0.34896,
+     "lon": 29.88694,
+     "z": 4023,
+     "genau": "belegt"
+    },
+    {
+     "name": "Freshfield-Pass",
+     "lat": 0.3475,
+     "lon": 29.89116,
+     "z": 4250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgrat",
+     "lat": 0.355,
+     "lon": 29.892,
+     "z": 4443,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "lat": 0.359,
+     "lon": 29.8925,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Edward Peak",
+     "lat": 0.36179,
+     "lon": 29.89286,
+     "z": 4844,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Pass",
+     "von_z": 4023,
+     "bis_z": 4250,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    },
+    {
+     "name": "Abzweig vom Hauptweg auf den Rücken",
+     "von_z": 4250,
+     "bis_z": 4443,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    },
+    {
+     "name": "Anhaltende Kraxelei am Grat",
+     "von_z": 4443,
+     "bis_z": 4650,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    },
+    {
+     "name": "Oberer Grat zum Edward Peak",
+     "von_z": 4650,
+     "bis_z": 4844,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/4000mtn/baker.html",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf",
+    "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm"
+   ],
+   "gesucht": [
+    "Mount Baker Ruwenzori north face first ascent Shipton Tilman 1932 route south ridge Edward Peak normal route Freshfield",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf (Juni 1906 Edward und Semper)",
+    "Seite geöffnet https://www.rwenzoritrekkingexpeditions.com/mount-emin-mount-gessi-mount-speke-mount-stanley-mount-baker-mount-luigi/ (Edward Peak über Freshfield Pass)",
+    "uib.no Beschreibung Edward Peak aus den Suchtreffern"
+   ],
+   "offen": "Gleiche Linie abwärts.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_BAKER_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE"
+  }
+ ]
+}
