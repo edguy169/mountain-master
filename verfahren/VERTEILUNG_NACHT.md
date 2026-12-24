@@ -190,9 +190,9 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 
 - [x] 79.1 Kanadische Rockies, Mount Robson, 113 km²
 - [x] 80.1 Kanadische Rockies, Mount Assiniboine, 113 km²
-- [ ] 81.1 Banff und Bow Valley, 551 km²
-- [ ] 82.1 Kanadische Rockies, Mount Temple, 337 km²
-- [ ] 83.1 Kanadische Rockies, North Twin Peak, 528 km²
+- [x] 81.1 Banff und Bow Valley, 551 km²
+- [x] 82.1 Kanadische Rockies, Mount Temple, 337 km²
+- [x] 83.1 Kanadische Rockies, North Twin Peak, 528 km²
 - [ ] 84.1 Kanadische Rockies, Mount Edith Cavell, 113 km²
 - [ ] 198.1 Bugaboos, 148 km²
 - [ ] 215.1 Selkirk Mountains, 113 km²

@@ -1,0 +1,936 @@
+{
+ "nr": 78,
+ "name": "Kanadische Rockies, Mount Temple",
+ "ordner": "massiv_78_kanadische_rockies_mount_temple",
+ "stueck": "82.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  78
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32611,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2300,
+ "schneegrenze": 2750,
+ "hauptwind_grad": 281,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 2,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Quarzit am Fuß der Bow Range",
+    "gestein": "Quarzit",
+    "fest": 1,
+    "umkreis": [
+     51.36,
+     -116.27,
+     8000
+    ],
+    "z": [
+     1500,
+     2600
+    ]
+   },
+   {
+    "name": "Quarzit am Mount Temple",
+    "gestein": "Quarzit",
+    "fest": 1,
+    "umkreis": [
+     51.354,
+     -116.198,
+     3500
+    ],
+    "z": [
+     1700,
+     3000
+    ]
+   },
+   {
+    "name": "Quarzit am unteren Westgrat des Hungabee",
+    "gestein": "Quarzit",
+    "fest": 1,
+    "umkreis": [
+     51.332,
+     -116.296,
+     800
+    ],
+    "z": [
+     2400,
+     2950
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Temple",
+   "lat": 51.351132,
+   "lon": -116.205931,
+   "z": 3544,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_TEMPLE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 82 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Hungabee",
+   "lat": 51.333478,
+   "lon": -116.285186,
+   "z": 3492,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_HUNGABEE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 117 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Victoria",
+   "lat": 51.377494,
+   "lon": -116.307634,
+   "z": 3464,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_VICTORIA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 92 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Lefroy",
+   "lat": 51.361725,
+   "lon": -116.279791,
+   "z": 3423,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_LEFROY",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 55 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Stephen",
+   "lat": 51.398775,
+   "lon": -116.436184,
+   "z": 3199,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_STEPHEN",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 47 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a005": 4,
+  "e01a007": 4,
+  "Mount Lefroy, Nordostwand": 4
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gipfel_heben": true,
+ "grenze_punkte": [
+  {
+   "name": "Kicking Horse River unter dem Mount Hurd",
+   "lat": 51.341,
+   "lon": -116.574,
+   "art": "tal"
+  },
+  {
+   "name": "Ottertail River",
+   "lat": 51.3275,
+   "lon": -116.538,
+   "art": "tal"
+  },
+  {
+   "name": "Ottertail River und McArthur Creek",
+   "lat": 51.309,
+   "lon": -116.488,
+   "art": "tal"
+  },
+  {
+   "name": "Seitental nördlich vom Mount Owen",
+   "lat": 51.322,
+   "lon": -116.463,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel nördlich vom Mount Owen",
+   "lat": 51.343,
+   "lon": -116.425,
+   "art": "pass"
+  },
+  {
+   "name": "McArthur Creek",
+   "lat": 51.327,
+   "lon": -116.393,
+   "art": "tal"
+  },
+  {
+   "name": "McArthur Pass",
+   "lat": 51.3458,
+   "lon": -116.3625,
+   "art": "pass"
+  },
+  {
+   "name": "Lake McArthur",
+   "lat": 51.336,
+   "lon": -116.348,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm zwischen Schaffer und Biddle",
+   "lat": 51.3345,
+   "lon": -116.3215,
+   "art": "pass"
+  },
+  {
+   "name": "Opabin Lake",
+   "lat": 51.336,
+   "lon": -116.312,
+   "art": "tal"
+  },
+  {
+   "name": "Opabin Pass",
+   "lat": 51.32913,
+   "lon": -116.30246,
+   "art": "pass"
+  },
+  {
+   "name": "Tokumm Creek",
+   "lat": 51.317,
+   "lon": -116.292,
+   "art": "tal"
+  },
+  {
+   "name": "Wenkchemna Pass",
+   "lat": 51.3185,
+   "lon": -116.2752,
+   "art": "pass"
+  },
+  {
+   "name": "Tal der zehn Gipfel",
+   "lat": 51.318,
+   "lon": -116.242,
+   "art": "tal"
+  },
+  {
+   "name": "Moraine Lake",
+   "lat": 51.3215,
+   "lon": -116.187,
+   "art": "tal"
+  },
+  {
+   "name": "Moraine Creek",
+   "lat": 51.345,
+   "lon": -116.171,
+   "art": "tal"
+  },
+  {
+   "name": "Moraine Creek an der Straße",
+   "lat": 51.357,
+   "lon": -116.158,
+   "art": "tal"
+  },
+  {
+   "name": "Moraine Creek unten",
+   "lat": 51.3645,
+   "lon": -116.135,
+   "art": "tal"
+  },
+  {
+   "name": "Bow River",
+   "lat": 51.38,
+   "lon": -116.115,
+   "art": "tal"
+  },
+  {
+   "name": "Bow River bei Lake Louise",
+   "lat": 51.4135,
+   "lon": -116.1785,
+   "art": "tal"
+  },
+  {
+   "name": "Bath Creek",
+   "lat": 51.441,
+   "lon": -116.215,
+   "art": "tal"
+  },
+  {
+   "name": "Kicking Horse Pass",
+   "lat": 51.4525,
+   "lon": -116.292,
+   "art": "tal"
+  },
+  {
+   "name": "Wapta Lake",
+   "lat": 51.4385,
+   "lon": -116.354,
+   "art": "tal"
+  },
+  {
+   "name": "Kicking Horse unter den Spiral Tunnels",
+   "lat": 51.426,
+   "lon": -116.425,
+   "art": "tal"
+  },
+  {
+   "name": "Field",
+   "lat": 51.397,
+   "lon": -116.497,
+   "art": "tal"
+  },
+  {
+   "name": "Kicking Horse bei der Emerald Lake Road",
+   "lat": 51.38,
+   "lon": -116.53,
+   "art": "tal"
+  }
+ ],
+ "wege_bis_z": 2650,
+ "osm_ohne": [
+  "Mount Temple Route",
+  "Mount Temple, South West Ridge Route",
+  "Mount Victoria Route",
+  "Mount Victoria North Peak",
+  "Hungabee Route",
+  "Mount Lefroy Route",
+  "Mount Stephen Route",
+  "Mounts Aberdeen and Haddo Routes",
+  "Cathedral Mountain Route",
+  "Mount Whyte Route",
+  "Narao Peak Route",
+  "Mount Niblock Route",
+  "Wenkchemna Peak Route",
+  "Little Odaray Route",
+  "Wastach Peak Route",
+  "Sheol Mountain Route",
+  "Yukness Mountain Route",
+  "Mount Schaffer Route",
+  "Wiwaxy Peaks Route",
+  "Wiwaxy Crag Route",
+  "Divide Mountain Route",
+  "Consummation Peak Route",
+  "Devil's Thumb Route",
+  "Mount Owen Route",
+  "Park Mountain Route",
+  "Mount Perren Route",
+  "Mount Little Route",
+  "Mount Bowlen Route",
+  "Neil Colgan Hut Route",
+  "Little Temple Route",
+  "Little Temple Alt Route",
+  "Wenkchemna Pass/Opabin Pass Route (Mountaineering)",
+  "Tower of Babel Route",
+  "Unity Peak Route",
+  "Alternative Route (easy)",
+  "Panorama Peak Route"
+ ],
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_STEPHEN_EAST_FACE": {
+   "punkte": [
+    [
+     "Fuß der Ostnordostwand",
+     51.40326,
+     -116.42186,
+     1993
+    ],
+    [
+     "Unterer Wandteil",
+     51.40295,
+     -116.4236,
+     2083
+    ],
+    [
+     "Biwak in der Wand",
+     51.4026,
+     -116.4251,
+     2281
+    ],
+    [
+     "Oberkante der Ostwand",
+     51.4021,
+     -116.4278,
+     2633
+    ],
+    [
+     "Obere Wand",
+     51.4011,
+     -116.4315,
+     2790
+    ],
+    [
+     "Gipfel Mount Stephen",
+     51.39907,
+     -116.4362,
+     3182
+    ]
+   ],
+   "enden": [
+    2083,
+    2281,
+    2633
+   ]
+  },
+  "ROUTE_MOUNT_VICTORIA_NORTH_FACE": {
+   "punkte": [
+    [
+     "Zustieg aus dem Watchtower Creek",
+     51.3987,
+     -116.317,
+     2312
+    ],
+    [
+     "Punkt auf 2475 m",
+     51.3962,
+     -116.3147,
+     2475
+    ],
+    [
+     "Fuß des zerrissenen Gletschers",
+     51.3945,
+     -116.314,
+     2614
+    ],
+    [
+     "Punkt auf 2827 m",
+     51.3912,
+     -116.3132,
+     2827
+    ],
+    [
+     "Bank unter der steilsten Wand",
+     51.3893,
+     -116.3134,
+     3010
+    ],
+    [
+     "Rechts neben dem Eiswulst",
+     51.3873,
+     -116.3146,
+     3235
+    ],
+    [
+     "Victoria Nordgipfel",
+     51.38503,
+     -116.31265,
+     3373
+    ]
+   ],
+   "enden": [
+    2614,
+    3010,
+    3235
+   ]
+  },
+  "ROUTE_MOUNT_LEFROY_EAST_RIDGE": {
+   "punkte": [
+    [
+     "Sattel zwischen Mitre und Lefroy",
+     51.3648,
+     -116.267,
+     2627
+    ],
+    [
+     "Unterer Ostgrat",
+     51.3653,
+     -116.2703,
+     2898
+    ],
+    [
+     "Ostgrat Mitte",
+     51.3653,
+     -116.274,
+     3151
+    ],
+    [
+     "Ostschulter",
+     51.3643,
+     -116.2768,
+     3317
+    ],
+    [
+     "Gipfel Mount Lefroy",
+     51.36179,
+     -116.27996,
+     3415
+    ]
+   ],
+   "enden": [
+    2898,
+    3151,
+    3317
+   ]
+  },
+  "MM_NEU_MOUNT_LEFROY_NORDGRAT_AEMMER": {
+   "punkte": [
+    [
+     "Victoria-Gletscher unter dem Nordgrat",
+     51.3724,
+     -116.2872,
+     2534
+    ],
+    [
+     "Punkt auf 2790 m",
+     51.3721,
+     -116.2822,
+     2790
+    ],
+    [
+     "Fuß der senkrechten Wand",
+     51.3716,
+     -116.279,
+     2902
+    ],
+    [
+     "Hänge über der Wand",
+     51.37,
+     -116.2782,
+     3053
+    ],
+    [
+     "Nordgrat erreicht",
+     51.367,
+     -116.2778,
+     3227
+    ],
+    [
+     "Oberer Nordgrat",
+     51.364,
+     -116.2782,
+     3339
+    ],
+    [
+     "Gipfel Mount Lefroy",
+     51.36179,
+     -116.27996,
+     3415
+    ]
+   ],
+   "enden": [
+    2902,
+    3053,
+    3227,
+    3339
+   ]
+  },
+  "MM_NEU_MOUNT_TEMPLE_SQUASHED_BONES": {
+   "punkte": [
+    [
+     "Lake Annette",
+     51.36602,
+     -116.21024,
+     1964
+    ],
+    [
+     "Geröll unter dem Ostnordostpfeiler",
+     51.363,
+     -116.1925,
+     2370
+    ],
+    [
+     "Fuß des Ostnordostpfeilers",
+     51.3599,
+     -116.1915,
+     2731
+    ],
+    [
+     "Kopf des Pfeilers",
+     51.3571,
+     -116.1925,
+     3028
+    ],
+    [
+     "Fuß der Black Towers",
+     51.35528,
+     -116.19458,
+     3211
+    ],
+    [
+     "Ausstieg aus den Black Towers",
+     51.3528,
+     -116.2006,
+     3340
+    ],
+    [
+     "Gipfel Mount Temple",
+     51.35109,
+     -116.20653,
+     3519
+    ]
+   ],
+   "enden": [
+    2370,
+    2731,
+    3028,
+    3211,
+    3340
+   ]
+  },
+  "ROUTE_MOUNT_TEMPLE_GREENWOODJONES_ROUTE": {
+   "punkte": [
+    [
+     "Lake Annette",
+     51.36602,
+     -116.21024,
+     1964
+    ],
+    [
+     "Ausgang des Sphinx-Kessels",
+     51.3613,
+     -116.1975,
+     2351
+    ],
+    [
+     "Kamm der Quarzitrippe",
+     51.3588,
+     -116.1975,
+     2586
+    ],
+    [
+     "Freistehender Quarzitturm und grünes Schieferband",
+     51.3569,
+     -116.1985,
+     3008
+    ],
+    [
+     "Beginn der oberen Kalkwand",
+     51.3563,
+     -116.198,
+     3143
+    ],
+    [
+     "Nische unter dem Gratende",
+     51.3559,
+     -116.1975,
+     3208
+    ],
+    [
+     "Oberes Gratende am Ostgrat",
+     51.3555,
+     -116.1971,
+     3248
+    ],
+    [
+     "Ostrand des Gipfelgletschers am Ostgrat",
+     51.3528,
+     -116.2003,
+     3349
+    ],
+    [
+     "Gipfel Mount Temple",
+     51.35109,
+     -116.20653,
+     3519
+    ]
+   ],
+   "enden": [
+    2351,
+    2586,
+    3008,
+    3143,
+    3208,
+    3248,
+    3349
+   ]
+  },
+  "ROUTE_MOUNT_LEFROY_NORTH_FACE": {
+   "punkte": [
+    [
+     "Gletscher unter der Nordwand",
+     51.37271,
+     -116.26989,
+     2271
+    ],
+    [
+     "Randkluft der Nordwand",
+     51.3714,
+     -116.2714,
+     2364
+    ],
+    [
+     "Punkt auf 2787 m",
+     51.37,
+     -116.2732,
+     2787
+    ],
+    [
+     "Nordwand, Mitte",
+     51.36803,
+     -116.2742,
+     3058
+    ],
+    [
+     "Ausstieg der Nordwand",
+     51.36506,
+     -116.27753,
+     3318
+    ],
+    [
+     "Gipfel Mount Lefroy",
+     51.36179,
+     -116.27996,
+     3415
+    ]
+   ],
+   "enden": [
+    2364,
+    3058,
+    3318
+   ]
+  },
+  "ROUTE_MOUNT_VICTORIA_SOUTHEAST_RIDGE_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Abbot Pass (Platz der früheren Hütte)",
+     51.36398,
+     -116.28944,
+     2893
+    ],
+    [
+     "Oberkante des Felsaufschwungs über dem Pass",
+     51.36496,
+     -116.29448,
+     3089
+    ],
+    [
+     "Beginn des langen Grats",
+     51.36699,
+     -116.29798,
+     3246
+    ],
+    [
+     "Gratmitte",
+     51.37155,
+     -116.30271,
+     3293
+    ],
+    [
+     "Die Sichel",
+     51.3722,
+     -116.30392,
+     3326
+    ],
+    [
+     "Punkt auf 3314 m",
+     51.3734,
+     -116.3046,
+     3314
+    ],
+    [
+     "Felsstufe nach der Sichel",
+     51.37466,
+     -116.30534,
+     3348
+    ],
+    [
+     "Gipfel Mount Victoria",
+     51.37749,
+     -116.30773,
+     3461
+    ]
+   ],
+   "enden": [
+    3089,
+    3246,
+    3293,
+    3326,
+    3348
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach Satellitenbild, Höhenlinien und den Beschreibungen der Recherche",
+ "leichteste_frei_grund": {
+  "e01a005": "Die Routen „Icarus Buttress“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a007": "Die Route „Stringing Up the Lights“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Mount Lefroy, Nordostwand": "Die Route „Nordwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a005": 4,
+  "e01a007": 4,
+  "e02a011": 4
+ },
+ "gipfel_dazu": [
+  {
+   "name": "Cathedral Mountain",
+   "lat": 51.396971,
+   "lon": -116.39028,
+   "z": 3189,
+   "suche_m": 60
+  },
+  {
+   "name": "Cathedral Crags",
+   "lat": 51.405536,
+   "lon": -116.394479,
+   "z": 3073,
+   "suche_m": 60
+  },
+  {
+   "name": "Cathedral Shoulder",
+   "lat": 51.415454,
+   "lon": -116.382485,
+   "z": 2895,
+   "suche_m": 60
+  },
+  {
+   "name": "Collier Peak",
+   "lat": 51.391178,
+   "lon": -116.302685,
+   "z": 3215,
+   "suche_m": 60
+  },
+  {
+   "name": "The Mitre",
+   "lat": 51.364678,
+   "lon": -116.263082,
+   "z": 2886,
+   "suche_m": 60
+  },
+  {
+   "name": "Mount Huber",
+   "lat": 51.370193,
+   "lon": -116.312269,
+   "z": 3354,
+   "suche_m": 60
+  },
+  {
+   "name": "Mount Niblock",
+   "lat": 51.417926,
+   "lon": -116.272581,
+   "z": 2977,
+   "suche_m": 60
+  },
+  {
+   "name": "Mount Whyte",
+   "lat": 51.408215,
+   "lon": -116.272735,
+   "z": 2993,
+   "suche_m": 60
+  },
+  {
+   "name": "Narao Peak",
+   "lat": 51.412338,
+   "lon": -116.315232,
+   "z": 2974,
+   "suche_m": 60
+  },
+  {
+   "name": "Odaray Mountain",
+   "lat": 51.360538,
+   "lon": -116.387245,
+   "z": 3159,
+   "suche_m": 60
+  },
+  {
+   "name": "Eiffel Peak",
+   "lat": 51.332133,
+   "lon": -116.235972,
+   "z": 3084,
+   "suche_m": 60
+  },
+  {
+   "name": "Mount Aberdeen",
+   "lat": 51.380272,
+   "lon": -116.247672,
+   "z": 3152,
+   "suche_m": 60
+  },
+  {
+   "name": "Glacier Peak",
+   "lat": 51.350513,
+   "lon": -116.284347,
+   "z": 3302,
+   "suche_m": 60
+  },
+  {
+   "name": "Ringrose Peak",
+   "lat": 51.341869,
+   "lon": -116.289865,
+   "z": 3292,
+   "suche_m": 60
+  },
+  {
+   "name": "Stephen SE1",
+   "lat": 51.393011,
+   "lon": -116.425116,
+   "z": 3136,
+   "suche_m": 60
+  },
+  {
+   "name": "East Wiwaxy Peak",
+   "lat": 51.366208,
+   "lon": -116.330644,
+   "z": 2705,
+   "suche_m": 60
+  },
+  {
+   "name": "West Wiwaxy Peak",
+   "lat": 51.36862,
+   "lon": -116.335781,
+   "z": 2697,
+   "suche_m": 60
+  },
+  {
+   "name": "Yukness Mountain",
+   "lat": 51.345204,
+   "lon": -116.306182,
+   "z": 2847,
+   "suche_m": 60
+  },
+  {
+   "name": "Vanguard Peak",
+   "lat": 51.403461,
+   "lon": -116.367695,
+   "z": 2454,
+   "suche_m": 60
+  },
+  {
+   "name": "Pope's Peak",
+   "lat": 51.403272,
+   "lon": -116.29524,
+   "z": 3163,
+   "suche_m": 60
+  },
+  {
+   "name": "Pinnacle Mountain",
+   "lat": 51.339155,
+   "lon": -116.230257,
+   "z": 2937,
+   "suche_m": 60
+  },
+  {
+   "name": "Little Odaray",
+   "lat": 51.351758,
+   "lon": -116.376377,
+   "z": 2955,
+   "suche_m": 60
+  },
+  {
+   "name": "Mount Victoria North Peak",
+   "lat": 51.385347,
+   "lon": -116.312617,
+   "z": 3388,
+   "suche_m": 60
+  }
+ ],
+ "namen": {
+  "Unnamed": ""
+ },
+ "offen_punkte": [
+  "Kanada hat in diesem Gebiet keine genauen Höhen (die 2-m-Höhen beginnen erst weiter südlich). Die ganze Karte steht auf 30-m-Höhen, Felsstufen wie der Big Step und die Black Towers sind darin geglättet.",
+  "Den fünf Zielbergen fehlten in den groben Höhen 25 bis 73 m, sie sind auf ihre echte Höhe angehoben.",
+  "23 Nebengipfel sind auf die Höhe der Landkarte (OpenStreetMap) angehoben, bei Odaray Mountain, Yukness Mountain, Cathedral Crags, The Mitre, Ringrose Peak und West Wiwaxy Peak fehlten dafür 105 bis 143 m. Beim Nordgipfel des Mount Victoria gilt die Höhe der Recherche (3388 m), die Landkarte nennt 3416 m.",
+  "Beim Pinnacle Mountain gilt die Höhe der Landkarte (2937 m), eine zweite Quelle wurde nicht gelesen.",
+  "Der Wenkchemna Peak (3170 m) ist in den groben Höhen nur ein Absatz im Grat und hat deshalb keinen eigenen Gipfelpunkt.",
+  "Baumgrenze 2300 m nach Wikipedia (Banff National Park). Die Schneegrenze 2750 m ist geschätzt.",
+  "Gestein ist oben brüchiger Kalk, am Fuß der Berge um Lake Louise und Lake O'Hara bis 2600 m und am Mount Temple bis 3000 m Quarzit. Die Höhengrenze ist nach der Recherche geschätzt, eine geologische Karte ist nicht eingearbeitet.",
+  "Die Kletterlinien der Landkarte (Mount Temple, Victoria, Lefroy, Hungabee, Stephen und Nebengipfel) sind nicht als Wanderweg gezeichnet. Über 2650 m gibt es keine Wanderwege.",
+  "Der Weg vom Lake Oesa zum Abbot Pass ist deshalb im oberen Teil Geröll ohne Weg.",
+  "In den Nordwänden von Temple, Lefroy, Victoria und Stephen sind die Linien nach Satellitenbild, Höhenlinien und Beschreibung gelegt, der genaue Verlauf ist geschätzt.",
+  "Die Abbot Pass Hut wurde 2022 abgebaut und steht hier als Hütte ab 1922.",
+  "Die Messung der Fließgeschwindigkeit zeigt auf den kleinen Gletschern keine Spaltenzonen. Spalten, die die Recherche nur in Worten nennt (Victoria-Gletscher), fehlen als eigene Stufe.",
+  "Die Grenze läuft von Hand gesetzt durch die Täler und über McArthur Pass, Opabin Pass und Wenkchemna Pass, damit das ganze Becken am Lake O'Hara und die Moraine Lake Road zur Karte gehören."
+ ]
+}

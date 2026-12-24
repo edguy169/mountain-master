@@ -37,3 +37,7 @@
 - **Steiler Kamm wird zur Säge (Liste H, 25.12.2026, nicht geändert).** `hoehen_putzen.py`, `grat_nachformen` bei 5 m Raster. Vorschlag: Schalter `breite_m`. Umgehung: mehrere Linien nebeneinander.
 
 - **`grenze_dazu` wirkt mit `grenze_ring` nicht (Liste H, 25.12.2026, nicht geändert).** `grenze.py`, `ring`.
+
+- **Nachformen braucht bei sehr großen Karten zu viel Speicher (Liste G, 25.12.2026, nicht geändert).** `wandform.py` und `tuerme.py` mit `profil` rechnen über die ganze Karte und brechen bei rund 600 km² auf 5 m ab. Vorschlag: nur im Ausschnitt rechnen. Umgehung: `formen`, `grat_nachformen`, `tuerme` ohne `profil`.
+
+- **Löcher in den groben Höhen, Kanada (Liste G, 25.12.2026).** An sehr steilen Bergen fehlen bis 530 m. Das frei nutzbare CDEM von NRCan hat dort Werte, Beispiel `verfahren/nacht/flicken_83_1.py`. Vorschlag: eigene Quelle `quellen/cdem.py`.
