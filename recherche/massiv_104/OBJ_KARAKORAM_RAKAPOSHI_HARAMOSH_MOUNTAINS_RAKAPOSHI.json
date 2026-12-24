@@ -137,7 +137,7 @@
    "frei_bis_1962": true,
    "grad_original": "Eis bis 50 bis 60 Grad",
    "grad_uiaa": "Eis 50 bis 60 Grad",
-   "wert_fels": 3,
+   "wert_fels": 4,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "grat",
@@ -194,41 +194,41 @@
    ],
    "abschnitte": [
     {
-     "name": "Gunti-Gletscher bis zum Spornfuß",
+     "name": "Gunti-Gletscher zum Fuß des Südwestsporns",
      "von_z": 4267,
      "bis_z": 4900,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/rakaposhi/173510"
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
     },
     {
-     "name": "Unterer Sporn mit großem Gratturm",
+     "name": "Sporn mit Felsrippe neben einem Hängegletscher bis zum großen Turm aus Fels und Schnee (rund 90 m, mit Fixseil)",
      "von_z": 4900,
      "bis_z": 5800,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
+     "fels": 4,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 2,
+     "steil_grad": 55,
+     "griffe": 3,
      "haken": 1,
-     "fest": "normal",
+     "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/the-climbing-history-of-rakaposhi/"
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
     },
     {
-     "name": "Steiler Eishang (600 m) zum Mönchskopf",
+     "name": "Mönchskopf, Eis- und Schneewand mit 50 bis 60 Grad, in zwei Tagen von unten bis oben versichert, Lager 4 obenauf",
      "von_z": 5800,
-     "bis_z": 6340,
+     "bis_z": 6400,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
@@ -237,54 +237,71 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/rakaposhi/173510"
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
     },
     {
-     "name": "Südwestgrat bis zum oberen Lager",
-     "von_z": 6340,
+     "name": "Erste der drei großen Gratstufen bis Lager 5 (rund 7010 m)",
+     "von_z": 6400,
+     "bis_z": 7010,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
+    },
+    {
+     "name": "Zweite Stufe zum Lager 6 (rund 7315 m)",
+     "von_z": 7010,
      "bis_z": 7315,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": "wetter",
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/the-climbing-history-of-rakaposhi/"
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
     },
     {
-     "name": "Schlussanstieg zum höchsten Punkt",
+     "name": "Über ein Schneebecken und dann den Grat zum Gipfel",
      "von_z": 7315,
      "bis_z": 7788,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/the-climbing-history-of-rakaposhi/"
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://explorersweb.com/the-climbing-history-of-rakaposhi/",
     "https://en.wikipedia.org/wiki/Rakaposhi",
-    "https://www.summitpost.org/rakaposhi/173510"
+    "https://www.summitpost.org/rakaposhi/173510",
+    "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
    ],
-   "offen": "Erstbesteigung. Der alte Bestand nennt 1963, belegt ist 1958. Ohne Flaschensauerstoff, mit Lagerkette.",
+   "offen": "Nach Banks im Himalayan Journal. Länge und Neigung der Gratstufen nennt er nicht, Höhen aus Fußangaben umgerechnet.",
    "gesucht": [
+    "Rakaposhi 1958 Banks Patey southwest spur first ascent camps Monk's Head gendarme account",
     "Rakaposhi all routes first ascent 1958 southwest spur, northwest ridge 1979, north ridge, east ridge, north face history",
-    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019",
-    "Rakaposhi 2019 Hiraide Nakajima south face southeast ridge route description difficulty altitude"
+    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019"
    ]
   },
   {
@@ -463,13 +480,14 @@
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-pakistan-karakoram-rakaposhi-second-ascent-by-new-route-northwest-and-southwest-ridges/",
     "https://www.summitpost.org/rakaposhi/173510",
-    "https://explorersweb.com/the-climbing-history-of-rakaposhi/"
+    "https://explorersweb.com/the-climbing-history-of-rakaposhi/",
+    "https://publications.americanalpineclub.org/articles/12198065102"
    ],
-   "offen": "Zwischen Lager 3 und der Terrasse geht es rund 60 m runter. Der alte Bestand nennt 1972, belegt ist 1979.",
+   "offen": "Der AAJ-Bericht nennt Lager 1 am Gratfuß, rund 3000 m Fixseil, vier rechts umgangene Gratürme, die Schulter des Nonnenkopfs, 60 m Abstieg auf die Terrasse, sechs bis acht Stunden Querung zum Sattel und 18 Stunden Gipfeltag. Seillängen und Grade nennt keine Quelle. Nach der Schulter geht es kurz runter auf die Schneeterrasse.",
    "gesucht": [
+    "Rakaposhi 1979 północno-zachodnia grań Kowalewski wyprawa polsko-pakistańska obozy opis",
     "Rakaposhi all routes first ascent 1958 southwest spur, northwest ridge 1979, north ridge, east ridge, north face history",
-    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019",
-    "Rakaposhi 2019 Hiraide Nakajima south face southeast ridge route description difficulty altitude"
+    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019"
    ]
   },
   {
@@ -541,113 +559,129 @@
    ],
    "abschnitte": [
     {
-     "name": "Rinne vom Gletscher auf den Grat",
+     "name": "Schneehang und Gulmet-Gletscher bis unter den Grat",
      "von_z": 3660,
+     "bis_z": 4600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-rakaposhi/"
+    },
+    {
+     "name": "Rinne hinauf, die die ersten Wechten und Felsstufen des Grats umgeht (Grat bei rund 5500 m)",
+     "von_z": 4600,
      "bis_z": 5500,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/rakaposhi/173510"
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-rakaposhi/"
     },
     {
-     "name": "Grat bis unter den Felsgürtel",
+     "name": "Grat zum Lager bei rund 5940 m und weiter bis rund 6550 m",
      "von_z": 5500,
      "bis_z": 6500,
      "baustein": "Firngrat",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": null,
-     "markant": true,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-rakaposhi/"
     },
     {
-     "name": "Umgehung des Felsgürtels durch eine Rinne",
+     "name": "Felsgürtel, in vier Stunden überwunden",
      "von_z": 6500,
      "bis_z": 7010,
-     "baustein": "Rinne",
-     "fels": 3,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
      "eis": 4,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/rakaposhi/173510"
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-rakaposhi/"
     },
     {
-     "name": "Eisabbruch zum Hochlager",
+     "name": "Eisabbruch bei 7010 m, Hochlager rund 7400 m",
      "von_z": 7010,
-     "bis_z": 7300,
+     "bis_z": 7400,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 5,
-     "steil_grad": 65,
+     "steil_grad": 70,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "serac",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-rakaposhi/"
     },
     {
-     "name": "Oberer Grat zum Biwak",
-     "von_z": 7300,
+     "name": "Knietiefer Schnee zu einem Felspfeiler und Biwak unter dem Gipfelfelsgürtel",
+     "von_z": 7400,
      "bis_z": 7600,
-     "baustein": "Firngrat",
+     "baustein": "Firnhang",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/the-climbing-history-of-rakaposhi/"
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-rakaposhi/"
     },
     {
-     "name": "Felsband am Schluss",
+     "name": "Gipfelfelsgürtel (5.8 A2), dann über Schnee zum Gipfelgrat",
      "von_z": 7600,
      "bis_z": 7788,
      "baustein": "Steile Wand",
      "fels": 7,
-     "eis": 4,
-     "steil_grad": 70,
+     "eis": 3,
+     "steil_grad": 75,
      "griffe": 2,
      "haken": 2,
-     "fest": "normal",
+     "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-rakaposhi/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://explorersweb.com/the-climbing-history-of-rakaposhi/",
     "https://www.summitpost.org/rakaposhi/173510",
     "https://americanalpineclub.org/publications/aaj/the-north-face-of-rakaposhi/"
    ],
-   "offen": "Der alte Bestand nennt 1972, belegt ist 1979. Erste Begehung im Alpinstil 1984 durch Blanchard, Cheesmond und Doyle. Herrligkoffer scheiterte hier vorher zweimal.",
+   "offen": "Verlauf nach den Wiederholern von 1984 (AAJ), die der japanischen Linie folgten. Höhen aus Fußangaben, Grad nur für den Gipfelgürtel genannt.",
    "gesucht": [
+    "ラカポシ 北稜 1979 早稲田大学 大谷映芳 山下松司 初登 キャンプ 岩壁帯",
     "Rakaposhi all routes first ascent 1958 southwest spur, northwest ridge 1979, north ridge, east ridge, north face history",
-    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019",
-    "Rakaposhi 2019 Hiraide Nakajima south face southeast ridge route description difficulty altitude"
+    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019"
    ]
   },
   {
@@ -750,13 +784,14 @@
    "quellen": [
     "https://explorersweb.com/the-climbing-history-of-rakaposhi/",
     "https://www.summitpost.org/rakaposhi/173510",
-    "https://en.wikipedia.org/wiki/Rakaposhi"
+    "https://en.wikipedia.org/wiki/Rakaposhi",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1986_files/AJ%201986%2046-48%20Scott%20Karakoram.pdf"
    ],
-   "offen": "Endet auf dem Ostgipfel (7010 m), der Gratübergang zum Hauptgipfel ist nie gelungen. Fellner starb im Abstieg.",
+   "offen": "Die Quellen nennen nur den Aufstieg über den Nordnordostgrat zum Ostgipfel. Abschnitte nennt keine, der Verlauf bleibt grob und geschätzt.",
    "gesucht": [
+    "Rakaposhi 1985 Ostgrat Ostgipfel Koblmüller Pressl Fellner Alpinstil",
     "Rakaposhi all routes first ascent 1958 southwest spur, northwest ridge 1979, north ridge, east ridge, north face history",
-    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019",
-    "Rakaposhi 2019 Hiraide Nakajima south face southeast ridge route description difficulty altitude"
+    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019"
    ],
    "endet_unter_gipfel": true
   },
@@ -852,13 +887,14 @@
    "stufe": "C",
    "quellen": [
     "https://explorersweb.com/the-climbing-history-of-rakaposhi/",
-    "https://en.wikipedia.org/wiki/Rakaposhi"
+    "https://en.wikipedia.org/wiki/Rakaposhi",
+    "https://publications.americanalpineclub.org/articles/12195705400"
    ],
-   "offen": "Versuch. Belegt ist nur, dass die Gruppe nach dem Südwestsporn den Nordwestgrat probierte. Umkehrhöhe geschätzt.",
+   "offen": "1947 über den Vorgipfel Secord Peak und ein Stück weiter auf dem Grat, für Träger zu schwer. Der Hauptversuch ging danach an den Südwestsporn. Einzelheiten nennt keine gelesene Quelle.",
    "gesucht": [
+    "Rakaposhi 1947 Tilman Secord attempt northwest ridge Biro glacier high point gendarme",
     "Rakaposhi all routes first ascent 1958 southwest spur, northwest ridge 1979, north ridge, east ridge, north face history",
-    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019",
-    "Rakaposhi 2019 Hiraide Nakajima south face southeast ridge route description difficulty altitude"
+    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019"
    ]
   },
   {
@@ -890,6 +926,13 @@
      "lat": 36.10361,
      "lon": 74.50361,
      "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 der Südwand (5200 m)",
+     "lat": 36.11278,
+     "lon": 74.5033,
+     "z": 5200,
      "genau": "geschätzt"
     },
     {
@@ -930,39 +973,55 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher ins Becken unter der Wand",
+     "name": "Gletscherzunge ins Becken unter der Wand",
      "von_z": 3660,
      "bis_z": 4600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215498"
+    },
+    {
+     "name": "Eisbruch und untere Südwand zum Lager 1 (5200 m)",
+     "von_z": 4600,
+     "bis_z": 5200,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://pioletsdor.net/index.php/en/home/2020-honoured-ascents/114-rakaposhi-7-788m"
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215498"
     },
     {
-     "name": "Südwand bis zum Lager",
-     "von_z": 4600,
+     "name": "Seracs umgehen, Schneegrat und Wand zum Lager 2 (6200 m)",
+     "von_z": 5200,
      "bis_z": 6200,
      "baustein": "Firnhang",
-     "fels": 1,
+     "fels": 0,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
+     "markant": false,
+     "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://pioletsdor.net/index.php/en/home/2020-honoured-ascents/114-rakaposhi-7-788m"
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215498"
     },
     {
-     "name": "Eiswand auf den Südostgrat",
+     "name": "Eiswand mit Eisschrauben auf den Südostgrat",
      "von_z": 6200,
      "bis_z": 6600,
      "baustein": "Eiswand",
@@ -978,18 +1037,34 @@
      "quelle": "https://publications.americanalpineclub.org/articles/13201215498"
     },
     {
-     "name": "Südostgrat mit tiefem Schnee",
+     "name": "Südostgrat zum Lager 3 (6800 m)",
      "von_z": 6600,
-     "bis_z": 7400,
+     "bis_z": 6800,
      "baustein": "Firngrat",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215498"
+    },
+    {
+     "name": "Langer Gipfeltag, 1000 m bei tiefem Schnee, bis zum Anschluss an den Südwestgrat",
+     "von_z": 6800,
+     "bis_z": 7400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
      "alle_tage": null,
      "quelle": "https://publications.americanalpineclub.org/articles/13201215498"
     },
@@ -1001,26 +1076,24 @@
      "fels": 1,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://publications.americanalpineclub.org/articles/13201215498"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201215498",
     "https://pioletsdor.net/index.php/en/home/2020-honoured-ascents/114-rakaposhi-7-788m",
     "https://explorersweb.com/the-climbing-history-of-rakaposhi/"
    ],
-   "offen": "Neue Linie, Piolet d Or 2020. Lage der Wand im Gelände geschätzt.",
+   "offen": "Nach Nakajima im AAJ. Hangneigungen nennt er nicht.",
    "gesucht": [
-    "Rakaposhi all routes first ascent 1958 southwest spur, northwest ridge 1979, north ridge, east ridge, north face history",
-    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019",
-    "Rakaposhi 2019 Hiraide Nakajima south face southeast ridge route description difficulty altitude"
+    "ラカポシ 南壁 南東稜 2019 平出和也 中島健郎 キャンプ 雪壁 ルート"
    ]
   },
   {
@@ -1199,13 +1272,12 @@
    "quellen": [
     "https://explorersweb.com/the-climbing-history-of-rakaposhi/",
     "https://www.summitpost.org/rakaposhi/173510",
-    "https://en.wikipedia.org/wiki/Rakaposhi"
+    "https://en.wikipedia.org/wiki/Rakaposhi",
+    "https://publications.americanalpineclub.org/articles/12198728702"
    ],
-   "offen": "Variante des Nordwestgrats, mündet auf 6000 m in die Route von 1979. Zwischen Lager 3 und Terrasse geht es runter.",
+   "offen": "Der AAJ-Bericht nennt den kürzeren Weg rechts vom Versuch 1964 auf den Grat bei 6000 m und danach die polnische Linie. Weitere Abschnitte nennt keine Quelle. Nach der Schulter geht es kurz runter auf die Schneeterrasse.",
    "gesucht": [
-    "Rakaposhi all routes first ascent 1958 southwest spur, northwest ridge 1979, north ridge, east ridge, north face history",
-    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019",
-    "Rakaposhi 2019 Hiraide Nakajima south face southeast ridge route description difficulty altitude"
+    "Rakaposhi 1986 Dutch expedition northwest ridge van den Boogaard de Koning second ascent"
    ]
   },
   {
@@ -1220,7 +1292,7 @@
    "frei_bis_1962": true,
    "grad_original": "Eis bis 50 bis 60 Grad",
    "grad_uiaa": "Eis 50 bis 60 Grad",
-   "wert_fels": 3,
+   "wert_fels": 4,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "grat",
@@ -1277,41 +1349,41 @@
    ],
    "abschnitte": [
     {
-     "name": "Gunti-Gletscher bis zum Spornfuß",
+     "name": "Gunti-Gletscher zum Fuß des Südwestsporns",
      "von_z": 4267,
      "bis_z": 4900,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/rakaposhi/173510"
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
     },
     {
-     "name": "Unterer Sporn mit großem Gratturm",
+     "name": "Sporn mit Felsrippe neben einem Hängegletscher bis zum großen Turm aus Fels und Schnee (rund 90 m, mit Fixseil)",
      "von_z": 4900,
      "bis_z": 5800,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
+     "fels": 4,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 2,
+     "steil_grad": 55,
+     "griffe": 3,
      "haken": 1,
-     "fest": "normal",
+     "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/the-climbing-history-of-rakaposhi/"
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
     },
     {
-     "name": "Steiler Eishang (600 m) zum Mönchskopf",
+     "name": "Mönchskopf, Eis- und Schneewand mit 50 bis 60 Grad, in zwei Tagen von unten bis oben versichert, Lager 4 obenauf",
      "von_z": 5800,
-     "bis_z": 6340,
+     "bis_z": 6400,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
@@ -1320,54 +1392,71 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/rakaposhi/173510"
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
     },
     {
-     "name": "Südwestgrat bis zum oberen Lager",
-     "von_z": 6340,
+     "name": "Erste der drei großen Gratstufen bis Lager 5 (rund 7010 m)",
+     "von_z": 6400,
+     "bis_z": 7010,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
+    },
+    {
+     "name": "Zweite Stufe zum Lager 6 (rund 7315 m)",
+     "von_z": 7010,
      "bis_z": 7315,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": "wetter",
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/the-climbing-history-of-rakaposhi/"
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
     },
     {
-     "name": "Schlussanstieg zum höchsten Punkt",
+     "name": "Über ein Schneebecken und dann den Grat zum Gipfel",
      "von_z": 7315,
      "bis_z": 7788,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/the-climbing-history-of-rakaposhi/"
+     "quelle": "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://explorersweb.com/the-climbing-history-of-rakaposhi/",
     "https://en.wikipedia.org/wiki/Rakaposhi",
-    "https://www.summitpost.org/rakaposhi/173510"
+    "https://www.summitpost.org/rakaposhi/173510",
+    "https://www.himalayanclub.org/hj/21/6/rakaposhi-climbed/"
    ],
    "offen": "Gilt als leichtester Weg, trotzdem ernst und steil.",
    "gesucht": [
+    "Rakaposhi 1958 Banks Patey southwest spur first ascent camps Monk's Head gendarme account",
     "Rakaposhi all routes first ascent 1958 southwest spur, northwest ridge 1979, north ridge, east ridge, north face history",
-    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019",
-    "Rakaposhi 2019 Hiraide Nakajima south face southeast ridge route description difficulty altitude"
+    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019"
    ],
    "gleich_wie": "ROUTE_RAKAPOSHI_SOUTHWEST_SPUR_FIRST_ASCENT_ROUTE"
   },
@@ -1529,9 +1618,9 @@
    ],
    "offen": "Abseilhöhe nach der Höhe des Eishangs geschätzt.",
    "gesucht": [
+    "Rakaposhi 1958 Banks Patey southwest spur first ascent camps Monk's Head gendarme account",
     "Rakaposhi all routes first ascent 1958 southwest spur, northwest ridge 1979, north ridge, east ridge, north face history",
-    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019",
-    "Rakaposhi 2019 Hiraide Nakajima south face southeast ridge route description difficulty altitude"
+    "Rakaposhi north ridge 1979 Waseda Japanese Otani camps altitude; Rakaposhi east ridge 1984 1985 ascent; Rakaposhi new route 1995 2019"
    ]
   }
  ]
