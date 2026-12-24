@@ -1,0 +1,540 @@
+{
+ "ziel": "OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_DON_BOSCO",
+ "name": "Cerro Don Bosco",
+ "hoehe": 2515,
+ "lat": -49.75706,
+ "lon": -73.41707,
+ "gestein": [
+  {
+   "was": "Südwand und Ostgrat",
+   "gestein": "nicht belegt, Fels und Eis",
+   "fest": "brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-cerro-don-bosco-patagonia/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Cerro Don Bosco",
+   "lat": -49.75706,
+   "lon": -73.41707,
+   "z": 2515,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://www.perrosalpinos.cl/imagenes/relatosdelosperros/altodelosarrieros/guias/Guia%20de%20Cerros%20de%20Patagonia.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager IV von 1957",
+   "lat": -49.75,
+   "lon": -73.335,
+   "z": 950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 4,
+   "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-cerro-don-bosco-patagonia/"
+  },
+  {
+   "art": "markant",
+   "name": "Hochfläche Altiplano Italia",
+   "lat": -49.757,
+   "lon": -73.45,
+   "z": 1925,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CERRO_DON_BOSCO_HISTORIC_EXPEDITION_NORMAL_LINE",
+   "name": "Ostgrat (Erstbesteigung 1957)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1957,
+   "erstbegeher": "Eduardo Klenk, Andrés Pastewski, Jorge Peterek",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "schwierig (Eis und Fels)",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager IV an der Gletschermündung",
+     "lat": -49.75,
+     "lon": -73.335,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Gletscher zum Ostgrat",
+     "lat": -49.752,
+     "lon": -73.355,
+     "z": 1216,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostende des Grats",
+     "lat": -49.7545,
+     "lon": -73.372,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Gratgipfel",
+     "lat": -49.7558,
+     "lon": -73.3975,
+     "z": 2182,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem Gipfelaufbau",
+     "lat": -49.7565,
+     "lon": -73.406,
+     "z": 2187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": -49.757,
+     "lon": -73.41,
+     "z": 2297,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Don Bosco",
+     "lat": -49.75706,
+     "lon": -73.41707,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Lager IV zum Grat",
+     "von_z": 950,
+     "bis_z": 1600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-cerro-don-bosco-patagonia/"
+    },
+    {
+     "name": "Unterer Ostgrat aus Eis und Fels",
+     "von_z": 1600,
+     "bis_z": 2182,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-cerro-don-bosco-patagonia/"
+    },
+    {
+     "name": "Gratstück mit Scharte",
+     "von_z": 2182,
+     "bis_z": 2187,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-cerro-don-bosco-patagonia/"
+    },
+    {
+     "name": "Schwieriger Eis und Felsgrat zum höchsten Punkt",
+     "von_z": 2187,
+     "bis_z": 2515,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-cerro-don-bosco-patagonia/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cerro Don Bosco 1957 primera ascensión Klenk Pastewski Peterek Hielo Continental",
+    "Cerro Don Bosco Patagonien erste Besteigung 1957 Pastewski Peterek Glaciar Upsala ascensión Don Bosco andinistas argentinos",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-cerro-don-bosco-patagonia/ east ridge 1957",
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/cerro/3051/Don_Bosco/mapa primera ascensión 1957"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-cerro-don-bosco-patagonia/",
+    "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap",
+    "http://www.perrosalpinos.cl/imagenes/relatosdelosperros/altodelosarrieros/guias/Guia%20de%20Cerros%20de%20Patagonia.pdf",
+    "https://www.andeshandbook.org/montanismo/cerro/3051/Don_Bosco/mapa"
+   ],
+   "offen": "Belegt sind Ostgrat aus Eis und Fels, Lager IV an der Mündung des Don-Bosco-Gletschers, Nebengipfel am 3. und höchster Punkt am 4. Februar 1957. Die Liste nennt 1970. Grad, Werte und Wegpunkte geschätzt."
+  },
+  {
+   "id": "ROUTE_CERRO_DON_BOSCO_MAJOR_FACE_RIDGE_ROUTE",
+   "name": "Südwand (1990)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "nicht genannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr schwierig",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher südlich des Berges",
+     "lat": -49.773,
+     "lon": -73.4,
+     "z": 1121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": -49.764,
+     "lon": -73.417,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -49.762,
+     "lon": -73.417,
+     "z": 1790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand",
+     "lat": -49.76,
+     "lon": -73.417,
+     "z": 2063,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg",
+     "lat": -49.7595,
+     "lon": -73.417,
+     "z": 2143,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Don Bosco",
+     "lat": -49.75706,
+     "lon": -73.41707,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 1121,
+     "bis_z": 1650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://www.perrosalpinos.cl/imagenes/relatosdelosperros/altodelosarrieros/guias/Guia%20de%20Cerros%20de%20Patagonia.pdf"
+    },
+    {
+     "name": "Untere Südwand",
+     "von_z": 1650,
+     "bis_z": 2063,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.perrosalpinos.cl/imagenes/relatosdelosperros/altodelosarrieros/guias/Guia%20de%20Cerros%20de%20Patagonia.pdf"
+    },
+    {
+     "name": "Obere Südwand zum höchsten Punkt",
+     "von_z": 2063,
+     "bis_z": 2515,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "http://www.perrosalpinos.cl/imagenes/relatosdelosperros/altodelosarrieros/guias/Guia%20de%20Cerros%20de%20Patagonia.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Cerro Don Bosco 1957 primera ascensión Klenk Pastewski Peterek Hielo Continental",
+    "Cerro Don Bosco Patagonien erste Besteigung 1957 Pastewski Peterek Glaciar Upsala ascensión Don Bosco andinistas argentinos",
+    "Cerro Don Bosco south face 1990 first ascent Patagonia new route",
+    "Cerro Don Bosco parete sud 1990 prima salita Patagonia Upsala",
+    "Cerro Don Bosco pared sur primera escalada 1990 glaciar Upsala andinismo",
+    "Cerro Don Bosco Patagonia first ascent 1961 Shipton Hielo Sur andeshandbook"
+   ],
+   "quellen": [
+    "http://www.perrosalpinos.cl/imagenes/relatosdelosperros/altodelosarrieros/guias/Guia%20de%20Cerros%20de%20Patagonia.pdf"
+   ],
+   "offen": "Belegt nur durch eine Zeile im Führer nach Jill Neate (Südwand, sehr schwierig, 1990). Erstbegeher, Verlauf, Werte und Wegpunkte fehlen und sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_DON_BOSCO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von Westen (Shipton 1961, geschätzt)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "erstbegeher": "Eric Shipton, Jack Ewer, Eduardo García, Cedomir Marangunic",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Hochfläche Altiplano Italia",
+     "lat": -49.757,
+     "lon": -73.45,
+     "z": 1925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang unten",
+     "lat": -49.757,
+     "lon": -73.437,
+     "z": 2092,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang oben",
+     "lat": -49.757,
+     "lon": -73.424,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Don Bosco",
+     "lat": -49.75706,
+     "lon": -73.41707,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnplateau von Westen",
+     "von_z": 1925,
+     "bis_z": 2092,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap"
+    },
+    {
+     "name": "Sanfter Westhang",
+     "von_z": 2092,
+     "bis_z": 2299,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap"
+    },
+    {
+     "name": "Kurzer Aufschwung zum höchsten Punkt",
+     "von_z": 2299,
+     "bis_z": 2515,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap 25 January Don Bosco",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20250-258%20Shipton%20Patagonia.pdf Don Bosco",
+    "Cerro Don Bosco Patagonia first ascent 1961 Shipton Hielo Sur andeshandbook"
+   ],
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20250-258%20Shipton%20Patagonia.pdf"
+   ],
+   "offen": "Belegt sind die zweite Besteigung am 25. Januar 1961 und der Zug zur Hochfläche westlich der Kette. Wer aus der Gruppe oben war und wo genau sie aufstieg, ist nicht beschrieben. Linie nach dem Gelände geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_DON_BOSCO_ABSTIEG",
+   "name": "Abstieg nach Westen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "erstbegeher": "Eric Shipton, Jack Ewer, Eduardo García, Cedomir Marangunic",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Hochfläche Altiplano Italia",
+     "lat": -49.757,
+     "lon": -73.45,
+     "z": 1925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang unten",
+     "lat": -49.757,
+     "lon": -73.437,
+     "z": 2092,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang oben",
+     "lat": -49.757,
+     "lon": -73.424,
+     "z": 2299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Don Bosco",
+     "lat": -49.75706,
+     "lon": -73.41707,
+     "z": 2515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnplateau von Westen",
+     "von_z": 1925,
+     "bis_z": 2092,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap"
+    },
+    {
+     "name": "Sanfter Westhang",
+     "von_z": 2092,
+     "bis_z": 2299,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap"
+    },
+    {
+     "name": "Kurzer Aufschwung zum höchsten Punkt",
+     "von_z": 2299,
+     "bis_z": 2515,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap 25 January Don Bosco",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20250-258%20Shipton%20Patagonia.pdf Don Bosco",
+    "Cerro Don Bosco Patagonia first ascent 1961 Shipton Hielo Sur andeshandbook"
+   ],
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20250-258%20Shipton%20Patagonia.pdf"
+   ],
+   "offen": "Belegt sind die zweite Besteigung am 25. Januar 1961 und der Zug zur Hochfläche westlich der Kette. Wer aus der Gruppe oben war und wo genau sie aufstieg, ist nicht beschrieben. Linie nach dem Gelände geschätzt."
+  }
+ ]
+}
