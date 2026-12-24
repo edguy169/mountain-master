@@ -6,22 +6,29 @@ namespace MountainMaster.Kern.Karriere.Fern;
 /// <summary>
 /// Schreibt aus einer fertigen Karte ihr Etappenblatt (WM-E). Die Karte wird nur gelesen. Alles, was Zeit und Chance bestimmt, kommt unverändert mit, deshalb rechnet der Kern auf dem Blatt dasselbe wie auf der Karte.
 /// </summary>
-public static class Blattbauer
+public static partial class Blattbauer
 {
     /// <summary>Eine Linie, wie der Sucher sie findet, noch mit Feldnummern der Karte.</summary>
     public sealed record Rohlinie(string Id, string Ziel, int[] Felder, bool InDerWand, int Von = -1, int Nach = -1);
 
     /// <param name="linien">Mögliche neue Linien, siehe <see cref="Liniensucher"/>.</param>
-    public static Etappenblatt Baue(Massiv m, Gelaende g, Lagerregeln lager, Linienregeln regeln, IReadOnlyList<Rohlinie> linien, IReadOnlyList<Einblick> einblicke)
+    public static Etappenblatt Baue(Massiv m, Gelaende g, Lagerregeln lager, Linienregeln regeln, IReadOnlyList<Rohlinie> linien, IReadOnlyList<Einblick> einblicke) => Baue(m, g, lager, regeln, linien, einblicke, null, g.Routen);
+
+    /// <param name="nur">Nur diese Felder statt allem, was an den Routen hängt.</param>
+    private static Etappenblatt Baue(Massiv m, Gelaende g, Lagerregeln lager, Linienregeln regeln, IReadOnlyList<Rohlinie> linien, IReadOnlyList<Einblick> einblicke, IReadOnlySet<int>? nur, IReadOnlyList<Route> alleRouten)
     {
         var drin = new bool[g.N]; void Dazu(IEnumerable<int> l) { foreach (int f in l) if (f >= 0) drin[f] = true; }
-        foreach (var r in g.Routen) Dazu(r.Felder); foreach (var l in linien) Dazu(l.Felder);
-        // Wer woanders hinuntergeht, muss unten zurück zum Ausgangspunkt (P323). Hinunter geht es auf dem leichtesten Weg oder auf einer anderen Route mit demselben Ende
-        var fuesse = new Dictionary<int, HashSet<int>>(); void Zurueck(int unten, int start) { if (unten == start) return; if (!fuesse.TryGetValue(unten, out var l)) fuesse[unten] = l = new(); l.Add(start); }
-        foreach (var gruppe in g.Routen.Where(r => r.Felder.Length > 1).GroupBy(r => r.Felder[^1])) { var ab = gruppe.OrderByDescending(r => r.LeichtesterWeg).ThenBy(r => Math.Max(r.WertFels, r.WertEis)).ThenBy(r => r.LaengeM).Take(4).Select(r => r.Felder[0]).Distinct().ToArray(); foreach (int unten in ab) foreach (var r in gruppe) Zurueck(unten, r.Felder[0]); }
-        foreach (var (unten, starts) in fuesse) foreach (var weg in Bewegung.Fussweg.Viele(g, unten, starts)) Dazu(weg);
-        // Der Gipfel und die Plätze gleich daneben gehören dazu, auch wenn eine Route kurz davor aufhört
-        foreach (var o in g.Orte) if (o.Feld >= 0 && !drin[o.Feld] && g.Nachbarn(o.Feld).ToArray().Any(n => drin[n])) drin[o.Feld] = true;
+        if (nur is not null) Dazu(nur);
+        else
+        {
+            foreach (var r in g.Routen) Dazu(r.Felder); foreach (var l in linien) Dazu(l.Felder);
+            // Wer woanders hinuntergeht, muss unten zurück zum Ausgangspunkt (P323). Hinunter geht es auf dem leichtesten Weg oder auf einer anderen Route mit demselben Ende
+            var fuesse = new Dictionary<int, HashSet<int>>(); void Zurueck(int unten, int start) { if (unten == start) return; if (!fuesse.TryGetValue(unten, out var l)) fuesse[unten] = l = new(); l.Add(start); }
+            foreach (var gruppe in g.Routen.Where(r => r.Felder.Length > 1).GroupBy(r => r.Felder[^1])) { var ab = gruppe.OrderByDescending(r => r.LeichtesterWeg).ThenBy(r => Math.Max(r.WertFels, r.WertEis)).ThenBy(r => r.LaengeM).Take(4).Select(r => r.Felder[0]).Distinct().ToArray(); foreach (int unten in ab) foreach (var r in gruppe) Zurueck(unten, r.Felder[0]); }
+            foreach (var (unten, starts) in fuesse) foreach (var weg in Bewegung.Fussweg.Viele(g, unten, starts)) Dazu(weg);
+            // Der Gipfel und die Plätze gleich daneben gehören dazu, auch wenn eine Route kurz davor aufhört
+            foreach (var o in g.Orte) if (o.Feld >= 0 && !drin[o.Feld] && g.Nachbarn(o.Feld).ToArray().Any(n => drin[n])) drin[o.Feld] = true;
+        }
         var karte = Enumerable.Range(0, g.N).Where(f => drin[f]).ToArray(); int n = karte.Length; var nr = new Dictionary<int, int>(n); for (int i = 0; i < n; i++) nr[karte[i]] = i;
 
         var haenge = karte.Select(f => g.LawinenHang[f]).Where(h => h != 0).Distinct().OrderBy(h => h).ToArray(); var hang = Haenge(g, haenge.ToHashSet()); int ganz = n + haenge.Length;
@@ -43,9 +50,9 @@ public static class Blattbauer
         }
 
         int[] Ins(int[] f) => f.Select(x => x < 0 ? -1 : nr[x]).ToArray();
-        var routen = g.Routen.Select(r => r.ImBlatt(Ins(r.Felder))).ToArray();
+        var routen = alleRouten.Select(r => r.ImBlatt(Ins(r.Felder))).ToArray();
         var orte = g.Orte.Where(o => o.Feld >= 0 && nr.ContainsKey(o.Feld)).Select((o, i) => o with { Nr = i, Feld = nr[o.Feld] }).ToArray();
-        var enden = g.Routen.Where(r => r.Felder.Length > 1).Select(r => r.Felder[^1]).Concat(linien.Select(l => l.Felder[^1])).Distinct().Where(f => Wandende.Von(g, f, regeln) == Linienende.InDerWand).Select(f => nr[f]).OrderBy(f => f).ToArray();
+        var enden = alleRouten.Where(r => r.Felder.Length > 1).Select(r => r.Felder[^1]).Concat(linien.Select(l => l.Felder[^1])).Distinct().Where(f => Wandende.Von(g, f, regeln) == Linienende.InDerWand).Select(f => nr[f]).OrderBy(f => f).ToArray();
         var schutz = new byte[ganz]; for (int i = 0; i < n; i++) schutz[i] = (byte)lager.Schutz(g, karte[i]);
         return new Etappenblatt
         {

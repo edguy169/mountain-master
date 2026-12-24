@@ -18,7 +18,7 @@ public readonly record struct Einblick(int Route, int Linie, float Direkt, float
 /// Das Etappenblatt einer Karte (WM-E, P345): jedes Stück Wand, durch das eine Route oder eine mögliche neue Linie geht, mit allem, was Zeit und Chance dort bestimmt. Mehr braucht eine ferne Tour nicht.
 /// Ein Feld liegt genau einmal darin, auch wenn mehrere Routen darüber gehen. Routen sind Listen von Feldern, in Stücke von rund 100 m und in Etappen teilt sie dieselbe Rechnung wie auf der Karte (<see cref="Bewegung.Weg"/>).
 /// </summary>
-public sealed class Etappenblatt
+public sealed partial class Etappenblatt
 {
     /// <summary>Ändert sich das Format, werden alle Blätter neu geschrieben.</summary>
     public const int Format = 1;

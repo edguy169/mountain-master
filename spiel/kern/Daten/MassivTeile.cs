@@ -57,6 +57,13 @@ public sealed class Route
         WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = felder, Abschnitte = Abschnitte, Linie = Array.Empty<(double, double, double)>(),
     };
 
+    /// <summary>In dieser Welt war jemand früher da als in der Geschichte.</summary>
+    internal Route Begangen(int jahr, string wer) => new()
+    {
+        Nr = Nr, Id = Id, Ziel = Ziel, Name = Name, Jahr = jahr, Vor1963 = false, Erstbegeher = wer, Versuch = false, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe, GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
+        WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = Felder, Abschnitte = Abschnitte, Linie = Linie,
+    };
+
     /// <summary>
     /// Woran man den leichtesten Weg und den üblichen Abstieg erkennt (P335): am Namen, oder, wo er einen eigenen Namen hat ("East Ledges"), an dem Satz,
     /// mit dem die Recherche ihn so nennt. "Leichteste Route der Südwand" ist nicht gemeint.
