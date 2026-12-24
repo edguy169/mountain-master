@@ -9,7 +9,7 @@
    "was": "ganze Wand",
    "gestein": "Granit",
    "fest": "normal",
-   "quelle": "https://www.mountainproject.com/area/107335134/lands-end"
+   "quelle": "https://climbing-history.org/climb/2557"
   }
  ],
  "orte": [
@@ -38,7 +38,7 @@
   }
  ],
  "bemerkung_orte": "Keine Hütte in der Wand. Hotel Buttress ist bei fast jeder Tide erreichbar, Longships Zawn nur um Niedrigwasser.",
- "bemerkung_fehlend": "UK Climbing führt 183 Routen. Erfasst sind 10. Die Routenliste dort ließ sich nicht öffnen, leichte und ältere Routen außer dem Long Climb fehlen deshalb. Nicht erfasst ist auch Yankee Doodle (E2, ohne Angaben).",
+ "bemerkung_fehlend": "Es gibt viel mehr Routen als die hier erfassten. Die Routenliste bei UK Climbing war beim Öffnen leer, leichte und ältere Routen außer dem Long Climb fehlen deshalb. Nicht erfasst ist auch Yankee Doodle (E2, ohne Angaben).",
  "neue_ziele": [],
  "routen": [
   {
@@ -136,7 +136,7 @@
     "https://www.thecrag.com/en/climbing/united-kingdom/lands-end/route/319378449",
     "https://www.mountainproject.com/route/107335150/long-climb"
    ],
-   "offen": "Länge 85 m laut theCrag, 300 Fuß laut Mountain Project. 5, 7 oder 8 Seillängen je nach Quelle. Einzelne Seillängengrade sind nicht belegt. Lage am Fels und Höhen sind geschätzt.",
+   "offen": "Länge 85 m laut theCrag, 300 Fuß laut Mountain Project. 5 oder 7 Seillängen je nach Quelle. Einzelne Seillängengrade sind nicht belegt. Lage am Fels und Höhen sind geschätzt.",
    "gesucht": [
     "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/lands-end/route/319378449 Land's End Long Climb",
     "Seite geöffnet https://www.mountainproject.com/route/107335150/long-climb Long Climb"
@@ -205,12 +205,12 @@
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/116737094/longships-wall",
-    "https://www.ukclimbing.com/logbook/crags/lands_end-211/antenna-69692"
+    "https://www.ukclimbing.com/logbook/crags/lands_end-211"
    ],
-   "offen": "Jahr der Erstbegehung nicht belegt. Länge laut Quelle 45 m, das Gelände ist dort niedriger. Nur bei Niedrigwasser zugänglich. Lage am Fels und Höhen sind geschätzt.",
+   "offen": "Jahr der Erstbegehung nicht belegt. Länge laut Quelle 45 m, das Gelände ist dort niedriger. Zugang durch Abseilen. Lage am Fels und Höhen sind geschätzt.",
    "gesucht": [
-    "Longships Wall E3 Land's End climb first ascent pitches Longships Zawn",
-    "Seite geöffnet https://www.mountainproject.com/route/116737094/longships-wall Longships Wall"
+    "Seite geöffnet https://www.mountainproject.com/route/116737094/longships-wall Longships Wall",
+    "Seite geöffnet https://www.ukclimbing.com/logbook/crags/lands_end-211 Longships Wall"
    ],
    "vor_1963": null
   },
@@ -465,7 +465,7 @@
    ],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "E6",
+   "grad_original": "E8 6b/c (Erstbegeher), E6 (climbing-history)",
    "grad_uiaa": "IX",
    "wert_fels": 8,
    "wert_eis": 0,
@@ -475,11 +475,12 @@
    "abschnitte": [],
    "stufe": "C",
    "quellen": [
-    "https://climbing-history.org/climb/2557"
+    "https://climbing-history.org/climb/2557",
+    "https://www.climbing.de/news/cornish-controversy-drilled-cam-slots-30520.html"
    ],
    "offen": "Begangen am 9. August 2009. Einige Schlitze für Sicherungen sind gebohrt. Welche Wand, ist nicht belegt. Ohne Linie, weil nicht einmal die Wand bekannt ist.",
    "gesucht": [
-    "The First and Last Wall climbing-history"
+    "\"The First and Last Wall\" Land's End Mark Edwards 2009 E6"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -506,7 +507,7 @@
    "quellen": [
     "https://www.ukclimbing.com/logbook/crags/lands_end-211"
    ],
-   "offen": "Nur Name und Grad belegt, Jahr und Erstbegeher nicht. Ohne Linie, weil nicht einmal die Wand bekannt ist.",
+   "offen": "Nur Name und Grad belegt, Jahr und Erstbegeher nicht. Laut einem Kommentar von 2014 ist der Pfeiler mit dieser Route ab halber Höhe weggebrochen. Ohne Linie, weil nicht einmal die Wand bekannt ist.",
    "gesucht": [
     "Seite geöffnet https://www.ukclimbing.com/logbook/crags/lands_end-211 Black Wednesday"
    ],

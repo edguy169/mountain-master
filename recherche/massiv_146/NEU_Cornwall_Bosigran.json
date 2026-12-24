@@ -9,7 +9,7 @@
    "was": "ganze Wand",
    "gestein": "Granit",
    "fest": "fest",
-   "quelle": "https://Ukclimbing.Com/articles/page.php?id=2971"
+   "quelle": "allgemeines Wissen, nicht eigens belegt"
   }
  ],
  "orte": [
@@ -34,11 +34,11 @@
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://mountainproject.com/area/106933140/bosigran"
+   "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
   }
  ],
  "bemerkung_orte": "Keine Hütte in der Wand. Brutvögel können einzelne Seillängen sperren.",
- "bemerkung_fehlend": "Mountain Project führt 16, theCrag 22 Routen nur an der Hauptwand. Erfasst sind 10. Nicht erfasst sind zum Beispiel Alison Rib, Autumn Flakes, Zig Zag, Paragon, Thin Wall Special, The Ghost und die Routen der Great Zawn.",
+ "bemerkung_fehlend": "theCrag führt 22 Routen allein an der Hauptwand. Erfasst sind 10. Nicht erfasst sind zum Beispiel Zig Zag, Autumn Flakes, Paragon, Thin Wall Special, The Ghost und die Routen der Great Zawn.",
  "neue_ziele": [],
  "routen": [
   {
@@ -137,9 +137,10 @@
     "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312",
     "https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/"
    ],
-   "offen": "Längen 23, 16 und 18 m belegt, der genaue Verlauf nicht. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag.",
+   "offen": "Laut theCrag 57 m in 3 Seillängen, der genaue Verlauf ist nicht belegt. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag. Der Verlauf stammt aus dem ersten Durchgang und wurde bei der Nachprüfung nicht vollständig neu gelesen.",
    "gesucht": [
-    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312 Nameless"
+    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312 Nameless",
+    "Seite geöffnet https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/ Nameless"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -200,7 +201,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://mountainproject.com/route/117037807/beowulf"
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     },
     {
      "name": "Querung nach links über dem Überhang und schwere Rille",
@@ -216,7 +217,7 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://mountainproject.com/route/117037807/beowulf"
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     },
     {
      "name": "Zweite Rille zum großen Standband",
@@ -232,17 +233,18 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://mountainproject.com/route/117037807/beowulf"
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://mountainproject.com/route/117037807/beowulf",
-    "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
+    "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312",
+    "https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/"
    ],
-   "offen": "UK E2 5c laut theCrag, Mountain Project führt E3 5b. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag.",
+   "offen": "Laut theCrag E2 5c, 61 m in 3 Seillängen. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag. Der Verlauf stammt aus dem ersten Durchgang und wurde bei der Nachprüfung nicht vollständig neu gelesen.",
    "gesucht": [
-    "Suicide Wall Bosigran E1 Biven pitches description traverse"
+    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312 Beowulf",
+    "Seite geöffnet https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/ Beowulf"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -291,7 +293,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Schräge Schwachstelle nach rechts unter die schwarze Wand (Coal Face)",
+     "name": "Leichte Schwachstelle über eine Rampe an den Fuß der schwarzen Wand (Coal Face)",
      "von_z": 30,
      "bis_z": 52,
      "baustein": "Steile Wand",
@@ -307,7 +309,7 @@
      "quelle": "https://mountainproject.com/route/117037720/suicide-wall"
     },
     {
-     "name": "Zweite Seillänge",
+     "name": "Schräger Riss nach links oben über die schwarze Wand",
      "von_z": 52,
      "bis_z": 65,
      "baustein": "Steile Wand",
@@ -323,7 +325,7 @@
      "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     },
     {
-     "name": "Schwerste Stelle an der schwarzen Wand, spärlich gesichert",
+     "name": "Nach links an Schuppen und in die Verschneidung, schwerste Stelle",
      "von_z": 65,
      "bis_z": 80,
      "baustein": "Steile Wand",
@@ -357,14 +359,15 @@
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312",
     "https://mountainproject.com/route/117037720/suicide-wall",
+    "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312",
     "https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/"
    ],
-   "offen": "Die erste Seillänge kann über den Start von Bow Wall umgangen werden. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag.",
+   "offen": "64 m laut theCrag, 76 m in 4 Seillängen laut Mountain Project. Die erste Seillänge kann umgangen werden. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag.",
    "gesucht": [
-    "Suicide Wall Bosigran E1 Biven pitches description traverse",
-    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312 Suicide Wall"
+    "Seite geöffnet https://mountainproject.com/route/117037720/suicide-wall Suicide Wall",
+    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312 Suicide Wall",
+    "Seite geöffnet https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/ Suicide Wall"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -462,11 +465,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/117036818/bow-wall",
-    "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
+    "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312",
+    "https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/"
    ],
-   "offen": "Zwei Seillängen zu je 26 m. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag.",
+   "offen": "Zwei Seillängen zu je 26 m. theCrag nennt neben Brown 1957 auch Biven und Peck 1958. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag.",
    "gesucht": [
-    "Seite geöffnet https://www.mountainproject.com/route/117036818/bow-wall Bow Wall"
+    "Seite geöffnet https://www.mountainproject.com/route/117036818/bow-wall Bow Wall",
+    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312 Bow Wall",
+    "Seite geöffnet https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/ Bow Wall"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -566,14 +572,14 @@
    "stufe": "C",
    "quellen": [
     "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312",
-    "https://www.ukclimbing.com/articles/destinations/commando_ridge_bosigran-15734",
-    "https://www.mountainproject.com/route/112939541",
-    "https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/"
+    "https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/",
+    "https://www.ukclimbing.com/articles/destinations/commando_ridge_bosigran-15734"
    ],
-   "offen": "Mountain Project nennt die Erstbegeher unbekannt, theCrag nennt die drei Genannten. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag.",
+   "offen": "Laut theCrag 56 m in 3 Seillängen. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag. Der Verlauf stammt aus dem ersten Durchgang und wurde bei der Nachprüfung nicht vollständig neu gelesen.",
    "gesucht": [
-    "Bosigran Doorpost first ascent Andrews pitches description",
-    "Seite geöffnet https://www.mountainproject.com/route/112939541 Doorpost"
+    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312 Doorpost",
+    "Seite geöffnet https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/ Doorpost",
+    "Seite geöffnet https://www.ukclimbing.com/articles/destinations/commando_ridge_bosigran-15734 Doorpost"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -634,7 +640,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/route/18198919"
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     },
     {
      "name": "Zweite Seillänge",
@@ -650,7 +656,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/route/18198919"
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     },
     {
      "name": "Kraftraubender Ausstieg",
@@ -671,13 +677,13 @@
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/route/18198919",
     "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312",
     "https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/"
    ],
-   "offen": "Rechte Seite der Hauptwand. Lässt sich mit Doorpost verbinden. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag.",
+   "offen": "Rechte Seite der Hauptwand. 64 m in 3 Seillängen, auch in zweien kletterbar. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag. Der Verlauf stammt aus dem ersten Durchgang und wurde bei der Nachprüfung nicht vollständig neu gelesen.",
    "gesucht": [
-    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/route/18198919 Little Brown Jug"
+    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312 Little Brown Jug",
+    "Seite geöffnet https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/ Little Brown Jug"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -777,7 +783,7 @@
    "quellen": [
     "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
    ],
-   "offen": "Nur Längen und Grade belegt, Verlauf geschätzt. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag.",
+   "offen": "Nur Länge und Grad belegt, Verlauf geschätzt. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag. Der Verlauf stammt aus dem ersten Durchgang und wurde bei der Nachprüfung nicht vollständig neu gelesen.",
    "gesucht": [
     "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312 Doorway"
    ],
@@ -897,9 +903,10 @@
     "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312",
     "https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/"
    ],
-   "offen": "Welche Seillänge die Verschneidung ist, ist nicht belegt. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag.",
+   "offen": "58 m in 4 Seillängen. Welche Seillänge die Verschneidung ist, ist nicht belegt. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag. Der Verlauf stammt aus dem ersten Durchgang und wurde bei der Nachprüfung nicht vollständig neu gelesen.",
    "gesucht": [
-    "Anvil Chorus Bosigran VS 4c pitches corner description"
+    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312 Anvil Chorus",
+    "Seite geöffnet https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/ Anvil Chorus"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -960,7 +967,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=861"
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     },
     {
      "name": "Querung nach links und steile Wand unter den Kamin",
@@ -976,7 +983,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=861"
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     },
     {
      "name": "Ausladender Kamin",
@@ -992,7 +999,7 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=861"
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     },
     {
      "name": "Ansteigendes ausgesetztes Band zum Ausstieg",
@@ -1008,17 +1015,18 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=861"
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312",
-    "https://www.ukclimbing.com/logbook/c.php?i=861"
+    "https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/"
    ],
    "offen": "Länge laut Quelle 73 m. Die erste Seillänge wurde laut climber.co.uk von Mallory hinzugefügt. Höhen und Lage in der Wand sind geschätzt, die Reihenfolge von links nach rechts folgt der Nummerierung bei theCrag.",
    "gesucht": [
-    "Seite geöffnet https://www.ukclimbing.com/logbook/c.php?i=861 Ledge Climb"
+    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312 Ledge Climb",
+    "Seite geöffnet https://www.climber.co.uk/outdoor/bosigran-a-crag-for-life/ Ledge Climb"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1030,7 +1038,7 @@
    "wichtig": "A",
    "jahr": 1902,
    "erstbegeher": [
-    "Arthur Andrews und Gefährten"
+    "Arthur Andrews"
    ],
    "rang_bis_1962": 3,
    "frei_bis_1962": true,
@@ -1115,13 +1123,11 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.ukclimbing.com/articles/destinations/commando_ridge_bosigran-15734",
-    "https://www.mountainproject.com/v/112961642"
+    "https://www.ukclimbing.com/articles/destinations/commando_ridge_bosigran-15734"
    ],
-   "offen": "Etwa 161 m in 8 bis 9 Seillängen. UKC nennt 140 Höhenmeter, das passt schlecht zum Gelände, die Höhen sind geschätzt. Mountain Project nennt 1902 und 1905.",
+   "offen": "161 m in 9 Seillängen. UKC nennt 140 Höhenmeter, das passt schlecht zum Gelände, die Höhen sind geschätzt.",
    "gesucht": [
-    "Seite geöffnet https://www.ukclimbing.com/articles/destinations/commando_ridge_bosigran-15734 Commando Ridge",
-    "Bosigran climbing Commando Ridge Doorpost first ascent pitches"
+    "Seite geöffnet https://www.ukclimbing.com/articles/destinations/commando_ridge_bosigran-15734 Commando Ridge"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt",
@@ -1180,12 +1186,12 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://mountainproject.com/area/106933140/bosigran"
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://mountainproject.com/area/106933140/bosigran"
+    "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
    ],
    "offen": "Verlauf und Höhen geschätzt.",
    "gesucht": [],
@@ -1245,14 +1251,14 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://mountainproject.com/area/106933140/bosigran"
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://mountainproject.com/area/106933140/bosigran"
+    "https://www.thecrag.com/en/climbing/united-kingdom/bosigran/area/103329312"
    ],
-   "offen": "Gleiche Linie wie der leichteste Weg.",
+   "offen": "Verlauf und Höhen geschätzt.",
    "gesucht": [],
    "vor_1963": null,
    "endet_unter_gipfel": false,
