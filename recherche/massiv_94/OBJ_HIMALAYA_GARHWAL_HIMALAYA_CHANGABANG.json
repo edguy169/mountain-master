@@ -1,0 +1,1486 @@
+{
+ "ziel": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_CHANGABANG",
+ "name": "Changabang",
+ "hoehe": 6864,
+ "lat": 30.49936,
+ "lon": 79.92553,
+ "gestein": [
+  {
+   "was": "Westwand, Südsporn und Grate",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://explorersweb.com/top-10-expeditions-of-2022-5-changabang-first-repeat-boardman-tasker-route/"
+  },
+  {
+   "was": "Südsporn Sockel",
+   "gestein": "morscher Fels",
+   "fest": "brüchig",
+   "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/gli-80-anni-di-ugo-manera.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Changabang",
+   "lat": 30.49936,
+   "lon": 79.92553,
+   "z": 6864,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Changabang"
+  },
+  {
+   "art": "scharte",
+   "name": "Shipton Col",
+   "lat": 30.487,
+   "lon": 79.9198,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel Changabang-Kalanka",
+   "lat": 30.5021,
+   "lon": 79.9325,
+   "z": 6557,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+  },
+  {
+   "art": "scharte",
+   "name": "Bagini Col",
+   "lat": 30.503,
+   "lon": 79.917,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216473"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Bagini-Gletscher",
+   "lat": 30.53,
+   "lon": 79.905,
+   "z": 4550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Rhamani-Gletscher",
+   "lat": 30.47,
+   "lon": 79.9,
+   "z": 5240,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Kopf des Changabang-Gletschers",
+   "lat": 30.489,
+   "lon": 79.93,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CHANGABANG_EAST_FACE_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südostflanke und Ostgrat über Shipton Col, Erstbesteigung 1974",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Chris Bonington, Martin Boysen, Dougal Haston, Balwant Sandhu, Doug Scott, Tashi Chewang (indisch-britische Expedition), 4. Juni 1974",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad in den gelesenen Quellen; steile Schnee- und Eisflanke, messerscharfer Eisgrat",
+   "grad_uiaa": "Eis bis 55 Grad, Fels bis IV am Col (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Rhamani-Gletscher",
+     "lat": 30.47,
+     "lon": 79.9,
+     "z": 5240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shipton Col",
+     "lat": 30.487,
+     "lon": 79.9198,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Kopf des Changabang-Gletschers",
+     "lat": 30.489,
+     "lon": 79.93,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eiswand",
+     "lat": 30.4975,
+     "lon": 79.9345,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Changabang und Kalanka",
+     "lat": 30.5021,
+     "lon": 79.9325,
+     "z": 6557,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Mitte",
+     "lat": 30.5012,
+     "lon": 79.9275,
+     "z": 6690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Changabang",
+     "lat": 30.49936,
+     "lon": 79.92553,
+     "z": 6864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gezackter Grat und steile Flanke zum Shipton Col, rund 300 m Fixseil",
+     "von_z": 5240,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    },
+    {
+     "name": "Abstieg vom Col auf den oberen Changabang-Gletscher (runter)",
+     "von_z": 5900,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    },
+    {
+     "name": "Flanke zum Sattel: Schneerampen, Eisrinne, Eisstufe, Schneehang",
+     "von_z": 5500,
+     "bis_z": 6557,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    },
+    {
+     "name": "Messerscharfer Eisgrat, einen Tag lang",
+     "von_z": 6557,
+     "bis_z": 6864,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197508100",
+    "https://himalayanclub.org/hj/33/17/mountain-by-moonlight-the-ascent-of-changabang-1974/",
+    "https://en.wikipedia.org/wiki/Changabang"
+   ],
+   "offen": "Die Linie geht zwischendurch runter: vom Shipton Col (19500 Fuß) auf den Changabang-Gletscher. Gipfel laut AAJ 4. Juni um 16 Uhr. Der alte Name (Ostwand, Nordostgrat) passt nicht zu den Berichten; gemeint ist die Erstbesteigungslinie. Jahr im alten Stand war 1982, richtig ist 1974. Höhen im Höhenraster geschätzt.",
+   "gesucht": [
+    "Changabang first ascent 1974 Bonington southeast face east ridge Shipton col camps Himalayan Journal; 1976 Japanese southwest ridge; 1981 Italian south pillar Manera",
+    "Changabang north face 1997 Cave Murphy 1998 Russian OR American route west face 1976 south face 1978 history of routes",
+    "Abruf https://publications.americanalpineclub.org/articles/12197508100",
+    "Abruf https://himalayanclub.org/hj/33/17/mountain-by-moonlight-the-ascent-of-changabang-1974/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHANGABANG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostflanke und Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Chris Bonington, Martin Boysen, Dougal Haston, Balwant Sandhu, Doug Scott, Tashi Chewang (indisch-britische Expedition), 4. Juni 1974",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad in den gelesenen Quellen; steile Schnee- und Eisflanke, messerscharfer Eisgrat",
+   "grad_uiaa": "Eis bis 55 Grad, Fels bis IV am Col (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Rhamani-Gletscher",
+     "lat": 30.47,
+     "lon": 79.9,
+     "z": 5240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shipton Col",
+     "lat": 30.487,
+     "lon": 79.9198,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Kopf des Changabang-Gletschers",
+     "lat": 30.489,
+     "lon": 79.93,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eiswand",
+     "lat": 30.4975,
+     "lon": 79.9345,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Changabang und Kalanka",
+     "lat": 30.5021,
+     "lon": 79.9325,
+     "z": 6557,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Mitte",
+     "lat": 30.5012,
+     "lon": 79.9275,
+     "z": 6690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Changabang",
+     "lat": 30.49936,
+     "lon": 79.92553,
+     "z": 6864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gezackter Grat und steile Flanke zum Shipton Col, rund 300 m Fixseil",
+     "von_z": 5240,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    },
+    {
+     "name": "Abstieg vom Col auf den oberen Changabang-Gletscher (runter)",
+     "von_z": 5900,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    },
+    {
+     "name": "Flanke zum Sattel: Schneerampen, Eisrinne, Eisstufe, Schneehang",
+     "von_z": 5500,
+     "bis_z": 6557,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    },
+    {
+     "name": "Messerscharfer Eisgrat, einen Tag lang",
+     "von_z": 6557,
+     "bis_z": 6864,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197508100",
+    "https://himalayanclub.org/hj/33/17/mountain-by-moonlight-the-ascent-of-changabang-1974/",
+    "https://en.wikipedia.org/wiki/Changabang"
+   ],
+   "offen": "Wikipedia nennt Südostflanke und Ostgrat als leichtesten Weg. Gleiche Linie wie die Erstbesteigung; geht am Shipton Col runter.",
+   "gesucht": [
+    "Changabang first ascent 1974 Bonington southeast face east ridge Shipton col camps Himalayan Journal; 1976 Japanese southwest ridge; 1981 Italian south pillar Manera",
+    "Changabang north face 1997 Cave Murphy 1998 Russian OR American route west face 1976 south face 1978 history of routes",
+    "Abruf https://publications.americanalpineclub.org/articles/12197508100",
+    "Abruf https://himalayanclub.org/hj/33/17/mountain-by-moonlight-the-ascent-of-changabang-1974/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CHANGABANG_EAST_FACE_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHANGABANG_ABSTIEG",
+   "name": "Üblicher Abstieg: Ostgrat und Südostflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Chris Bonington, Martin Boysen, Dougal Haston, Balwant Sandhu, Doug Scott, Tashi Chewang (indisch-britische Expedition), 4. Juni 1974",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad in den gelesenen Quellen; steile Schnee- und Eisflanke, messerscharfer Eisgrat",
+   "grad_uiaa": "Eis bis 55 Grad, Fels bis IV am Col (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Rhamani-Gletscher",
+     "lat": 30.47,
+     "lon": 79.9,
+     "z": 5240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shipton Col",
+     "lat": 30.487,
+     "lon": 79.9198,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Kopf des Changabang-Gletschers",
+     "lat": 30.489,
+     "lon": 79.93,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eiswand",
+     "lat": 30.4975,
+     "lon": 79.9345,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Changabang und Kalanka",
+     "lat": 30.5021,
+     "lon": 79.9325,
+     "z": 6557,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Mitte",
+     "lat": 30.5012,
+     "lon": 79.9275,
+     "z": 6690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Changabang",
+     "lat": 30.49936,
+     "lon": 79.92553,
+     "z": 6864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gezackter Grat und steile Flanke zum Shipton Col, rund 300 m Fixseil",
+     "von_z": 5240,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    },
+    {
+     "name": "Abstieg vom Col auf den oberen Changabang-Gletscher (runter)",
+     "von_z": 5900,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    },
+    {
+     "name": "Flanke zum Sattel: Schneerampen, Eisrinne, Eisstufe, Schneehang",
+     "von_z": 5500,
+     "bis_z": 6557,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    },
+    {
+     "name": "Messerscharfer Eisgrat, einen Tag lang",
+     "von_z": 6557,
+     "bis_z": 6864,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197508100",
+    "https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf",
+    "https://en.wikipedia.org/wiki/Changabang"
+   ],
+   "offen": "Abstieg über die Linie der Erstbesteigung, die auch 1997 nach der Nordwand benutzt wurde. Wegpunkte in Aufstiegsrichtung; dazwischen geht es runter.",
+   "gesucht": [
+    "Changabang first ascent 1974 Bonington southeast face east ridge Shipton col camps Himalayan Journal; 1976 Japanese southwest ridge; 1981 Italian south pillar Manera",
+    "Changabang north face 1997 Cave Murphy 1998 Russian OR American route west face 1976 south face 1978 history of routes",
+    "Abruf https://publications.americanalpineclub.org/articles/12197508100",
+    "Abruf https://himalayanclub.org/hj/33/17/mountain-by-moonlight-the-ascent-of-changabang-1974/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CHANGABANG_EAST_FACE_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "ROUTE_CHANGABANG_WEST_FACE_BOARDMANTASKER",
+   "name": "Westwand (Boardman und Tasker 1976)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Peter Boardman und Joe Tasker, 15. Oktober 1976",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Gesamtgrad in den gelesenen Quellen; Mixed-Verschneidung M3/4, freie und technische Längen unter Dächern, über 25 Klettertage",
+   "grad_uiaa": "Fels VI, A2, M4 (Gesamtwert geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": "M4",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Rhamani-Gletscher",
+     "lat": 30.47,
+     "lon": 79.9,
+     "z": 5240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß über dem Bergschrund",
+     "lat": 30.499,
+     "lon": 79.917,
+     "z": 5630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratlager, wo der Grat vom Bagini Col einmündet",
+     "lat": 30.501,
+     "lon": 79.9205,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barriere",
+     "lat": 30.5007,
+     "lon": 79.9225,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstes Wandbiwak",
+     "lat": 30.5002,
+     "lon": 79.9237,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter einem Block",
+     "lat": 30.4998,
+     "lon": 79.9246,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Changabang",
+     "lat": 30.49936,
+     "lon": 79.92553,
+     "z": 6864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und Bergschrund",
+     "von_z": 5240,
+     "bis_z": 5630,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216473"
+    },
+    {
+     "name": "Unterer Teil zum Gratlager, Fels mit Eis",
+     "von_z": 5630,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216473"
+    },
+    {
+     "name": "Granitwand mit Barriere und Guillotine, Haken und Technikklettern",
+     "von_z": 5950,
+     "bis_z": 6370,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216473"
+    },
+    {
+     "name": "Eisfeld, Hörner und Schlüsselloch",
+     "von_z": 6370,
+     "bis_z": 6550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216473"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 6550,
+     "bis_z": 6864,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216473"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216473",
+    "https://explorersweb.com/top-10-expeditions-of-2022-5-changabang-first-repeat-boardman-tasker-route/",
+    "https://en.wikipedia.org/wiki/Changabang"
+   ],
+   "offen": "1976 Zugang über den Bagini Col; die Höhen der Lager stammen vom Zweitbegehungsbericht 2022 (mit deutlichen Varianten), deshalb nur ungefähr. Jahr im alten Stand 1982, richtig 1976. Koordinaten geschätzt.",
+   "gesucht": [
+    "Changabang north face 1997 Cave Murphy 1998 Russian OR American route west face 1976 south face 1978 history of routes",
+    "Changabang first ascent 1974 Bonington southeast face east ridge Shipton col camps Himalayan Journal; 1976 Japanese southwest ridge; 1981 Italian south pillar Manera",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216473",
+    "Abruf https://explorersweb.com/top-10-expeditions-of-2022-5-changabang-first-repeat-boardman-tasker-route/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CHANGABANG_SOUTHWEST_RIDGE",
+   "name": "Südwestgrat (Japaner 1976)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Naoki Toda, Akira Kobayashi, Masahide Aida, Harumi Ohno, Yukio Asano, Teruyoshi Karino (Japanese Alpine Club), Juni 1976",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad in den gelesenen Quellen; 33 Tage Belagerung, langer Felsgrat",
+   "grad_uiaa": "Fels V, A1, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Rhamani-Gletscher",
+     "lat": 30.47,
+     "lon": 79.9,
+     "z": 5240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shipton Col",
+     "lat": 30.487,
+     "lon": 79.9198,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grataufschwung über dem Col",
+     "lat": 30.493,
+     "lon": 79.9204,
+     "z": 6035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat, steiler Teil",
+     "lat": 30.496,
+     "lon": 79.9218,
+     "z": 6430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Changabang",
+     "lat": 30.49936,
+     "lon": 79.92553,
+     "z": 6864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gezackter Grat zum Shipton Col",
+     "von_z": 5240,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197508100"
+    },
+    {
+     "name": "Granitgrat mit Zacken",
+     "von_z": 5900,
+     "bis_z": 6430,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel",
+     "von_z": 6430,
+     "bis_z": 6864,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/",
+    "https://en.wikipedia.org/wiki/Changabang",
+    "https://explorersweb.com/top-10-expeditions-of-2022-5-changabang-first-repeat-boardman-tasker-route/"
+   ],
+   "offen": "Nur Name, Datum (13. Juni 1976, Himalayan Journal) und Mannschaft sind belegt; Verlauf nach dem Gelände und die Werte sind geschätzt. Jahr im alten Stand 1968, richtig 1976.",
+   "gesucht": [
+    "Changabang first ascent 1974 Bonington southeast face east ridge Shipton col camps Himalayan Journal; 1976 Japanese southwest ridge; 1981 Italian south pillar Manera",
+    "Changabang southwest ridge 1976 Toda Japanese American Alpine Journal; direct south face 1978 Porter Bandaka Changabang pitches bivouacs",
+    "Japanese 1976 Changabang southwest ridge Toda Shipton col camps fixed ropes summit June; British 1976 south face expedition second attempt",
+    "Abruf https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CHANGABANG_SOUTH_RIDGE_MANERACASTIGLIA",
+   "name": "Südgrat beziehungsweise Südsporn (Manera und Castiglia 1981)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": "Ugo Manera und Lino Castiglia (italienische Expedition)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad in den gelesenen Quellen",
+   "grad_uiaa": "Fels VI, A1 (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Rhamani-Gletscher",
+     "lat": 30.47,
+     "lon": 79.9,
+     "z": 5240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südsporns",
+     "lat": 30.489,
+     "lon": 79.917,
+     "z": 5630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn Mitte",
+     "lat": 30.4925,
+     "lon": 79.92,
+     "z": 5990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn oben",
+     "lat": 30.4965,
+     "lon": 79.922,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Changabang",
+     "lat": 30.49936,
+     "lon": 79.92553,
+     "z": 6864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel mit brüchigem Fels in Mischgelände",
+     "von_z": 5240,
+     "bis_z": 5990,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/gli-80-anni-di-ugo-manera.html"
+    },
+    {
+     "name": "Steiler Sporn",
+     "von_z": 5990,
+     "bis_z": 6450,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/gli-80-anni-di-ugo-manera.html"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 6450,
+     "bis_z": 6864,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/gli-80-anni-di-ugo-manera.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Changabang",
+    "https://explorersweb.com/top-10-expeditions-of-2022-5-changabang-first-repeat-boardman-tasker-route/",
+    "https://www.planetmountain.com/it/notizie/alpinismo/gli-80-anni-di-ugo-manera.html"
+   ],
+   "offen": "Nur Namen und Route (Südgrat) sind belegt. PlanetMountain nennt 1980, Wikipedia und Explorersweb 1981. Ob der Südgrat oberhalb des Cols mit dem japanischen Südwestgrat zusammenfällt, ist offen. Verlauf und Werte geschätzt.",
+   "gesucht": [
+    "Changabang 1981 Manera Castiglia south ridge Changabang pilastro sud italiani",
+    "Manera Castiglia Changabang 1981 sperone sud prima salita Garhwal spedizione italiana CAI Torino",
+    "Changabang first ascent 1974 Bonington southeast face east ridge Shipton col camps Himalayan Journal; 1976 Japanese southwest ridge; 1981 Italian south pillar Manera",
+    "Abruf https://en.wikipedia.org/wiki/Changabang"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_CHANGABANG_DIRECT_SOUTH_FACE_KURTYKAUREKMACINTYREPORTER",
+   "name": "Direkte Südwand (Kurtyka, MacIntyre, Porter, Żurek 1978)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Voytek Kurtyka, Alex MacIntyre, John Porter, Krzysztof Żurek, 27. September 1978",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Gesamtgrad; Eis Grad 5, lange technische Seillängen, brüchige Stellen",
+   "grad_uiaa": "Fels VI, A3, Eis WI5 (Gesamtwert geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager am Kopf des Changabang-Gletschers",
+     "lat": 30.489,
+     "lon": 79.93,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 30.4925,
+     "lon": 79.9265,
+     "z": 5740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Headwall",
+     "lat": 30.4955,
+     "lon": 79.9262,
+     "z": 6160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld Zyklopenauge",
+     "lat": 30.4975,
+     "lon": 79.9258,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Changabang",
+     "lat": 30.49936,
+     "lon": 79.92553,
+     "z": 6864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5500,
+     "bis_z": 5740,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bandaka-and-changabang/"
+    },
+    {
+     "name": "Unterer Wandteil auf der Linie des englischen Versuchs",
+     "von_z": 5740,
+     "bis_z": 6160,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bandaka-and-changabang/"
+    },
+    {
+     "name": "Headwall mit Hängebiwaks, langes Technikstück, brüchiger Kamin mit Klemmblöcken",
+     "von_z": 6160,
+     "bis_z": 6500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bandaka-and-changabang/"
+    },
+    {
+     "name": "Eisfeld Zyklopenauge und Ausstieg",
+     "von_z": 6500,
+     "bis_z": 6864,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bandaka-and-changabang/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/bandaka-and-changabang/",
+    "https://en.wikipedia.org/wiki/Changabang",
+    "https://explorersweb.com/top-10-expeditions-of-2022-5-changabang-first-repeat-boardman-tasker-route/"
+   ],
+   "offen": "Die Wandhöhe und der Abstieg stehen nicht im Bericht (Abstieg wohl über die Normallinie). Höhen und Koordinaten geschätzt. Jahr im alten Stand 1982, richtig 1978.",
+   "gesucht": [
+    "Changabang southwest ridge 1976 Toda Japanese American Alpine Journal; direct south face 1978 Porter Bandaka Changabang pitches bivouacs",
+    "Changabang north face 1997 Cave Murphy 1998 Russian OR American route west face 1976 south face 1978 history of routes",
+    "Abruf https://americanalpineclub.org/publications/aaj/bandaka-and-changabang/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CHANGABANG_NORTH_FACE",
+   "name": "Nordwand (Cave und Murphy 1997)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "erstbegeher": "Andy Cave und Brendan Murphy (Gipfel 1. Juni 1997); Mick Fowler und Steve Sustad bis zum Gipfelgrat",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED; Eis und Mixed, anhaltend steil, rund 1300 m",
+   "grad_uiaa": "Eis WI5, Mixed M5, Fels V (Einzelwerte geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": "M5",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Bagini-Gletscher",
+     "lat": 30.53,
+     "lon": 79.905,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager gegenüber der Nordwand",
+     "lat": 30.512,
+     "lon": 79.928,
+     "z": 5285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 30.5048,
+     "lon": 79.9255,
+     "z": 5680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Eisfeld",
+     "lat": 30.5025,
+     "lon": 79.9256,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiszunge",
+     "lat": 30.5012,
+     "lon": 79.9258,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Changabang",
+     "lat": 30.49936,
+     "lon": 79.92553,
+     "z": 6864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 4550,
+     "bis_z": 5680,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf"
+    },
+    {
+     "name": "Unterer Wandteil, Mixed und Eis",
+     "von_z": 5680,
+     "bis_z": 6200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf"
+    },
+    {
+     "name": "Eisfelder zur Eiszunge",
+     "von_z": 6200,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf"
+    },
+    {
+     "name": "Ausstieg in Mischgelände zum Gipfel",
+     "von_z": 6500,
+     "bis_z": 6864,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf",
+    "https://www.cs.ubc.ca/~murphyk/Brendan/payne.html",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2019_files/AJ 2019 Vol 123 261-274 India.pdf"
+   ],
+   "offen": "Zweitbegehung 2018 durch Sébastien Ratel und die GMHM mit einer Kombination aus dem Korsystem von 1996 und dieser Linie. Brendan Murphy starb beim Abstieg durch eine Lawine. Höhen in der Wand geschätzt. Jahr im alten Stand 1982, richtig 1997.",
+   "gesucht": [
+    "Changabang north face 1997 Cave Murphy 1998 Russian OR American route west face 1976 south face 1978 history of routes",
+    "Abruf https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf",
+    "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_2019_files/AJ 2019 Vol 123 261-274 India.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CHANGABANG_NORTH_FACE_CORNER_ATTEMPT_LINE",
+   "name": "Nordwand, Verschneidungssystem (Versuch 1996 und 1997)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Versuch Roger Payne, Julie-Ann Clyma, Andy Perkins, Brendan Murphy (1996) und Payne, Clyma (1997, bis zur Eiszunge)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED (Versuch)",
+   "grad_uiaa": "Eis WI5, Mixed M5 (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Bagini-Gletscher",
+     "lat": 30.53,
+     "lon": 79.905,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager gegenüber der Nordwand",
+     "lat": 30.512,
+     "lon": 79.928,
+     "z": 5285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 30.5048,
+     "lon": 79.9255,
+     "z": 5680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidungssystem",
+     "lat": 30.503,
+     "lon": 79.925,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt über dem zweiten Eisfeld",
+     "lat": 30.5012,
+     "lon": 79.925,
+     "z": 6500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 4550,
+     "bis_z": 5680,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf"
+    },
+    {
+     "name": "Verschneidungssystem",
+     "von_z": 5680,
+     "bis_z": 6000,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216473"
+    },
+    {
+     "name": "Eisfelder und Eiszunge",
+     "von_z": 6000,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf",
+    "https://publications.americanalpineclub.org/articles/13201216473"
+   ],
+   "offen": "Kein Gipfelerfolg auf dieser Linie allein; Rückzug im Sturm durch Abseilen. Die Verschneidung wurde 2018 als Teil einer Kombination zum Gipfel genutzt. Höhen geschätzt.",
+   "gesucht": [
+    "Changabang north face 1997 Cave Murphy 1998 Russian OR American route west face 1976 south face 1978 history of routes",
+    "Abruf https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216473"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CHANGABANG_NORTH_FACE_LIGHTNING_ROUTE",
+   "name": "Nordwand, Lightning Route (1998)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Carlos Buhler, Andrei Volkov, Andrei Mariev, Ivan Dusharin, Pavel Chabaline (Ende Mai 1998)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII 5.9 A4 WI4, 5200 Fuß",
+   "grad_uiaa": "UIAA VI, A4, Eis WI4",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Bagini-Gletscher",
+     "lat": 30.53,
+     "lon": 79.905,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager gegenüber der Nordwand",
+     "lat": 30.512,
+     "lon": 79.928,
+     "z": 5285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 30.5048,
+     "lon": 79.9255,
+     "z": 5680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung links",
+     "lat": 30.503,
+     "lon": 79.925,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausbruch nach rechts in die Wand",
+     "lat": 30.5016,
+     "lon": 79.9262,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den zwei Hörnern",
+     "lat": 30.5002,
+     "lon": 79.9258,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Changabang",
+     "lat": 30.49936,
+     "lon": 79.92553,
+     "z": 6864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 4550,
+     "bis_z": 5680,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/russian-style-on-changabang-a-convergence-of-cultures-in-the-garhwal-himalaya/"
+    },
+    {
+     "name": "Verschneidungssystem mit zehn Fixlängen bis zum ersten Hängebiwak",
+     "von_z": 5680,
+     "bis_z": 6000,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/russian-style-on-changabang-a-convergence-of-cultures-in-the-garhwal-himalaya/"
+    },
+    {
+     "name": "Steile Wand mit Technikklettern und gemischten Längen",
+     "von_z": 6000,
+     "bis_z": 6750,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/russian-style-on-changabang-a-convergence-of-cultures-in-the-garhwal-himalaya/"
+    },
+    {
+     "name": "Messerschneide zum Gipfel",
+     "von_z": 6750,
+     "bis_z": 6864,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/russian-style-on-changabang-a-convergence-of-cultures-in-the-garhwal-himalaya/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/russian-style-on-changabang-a-convergence-of-cultures-in-the-garhwal-himalaya/",
+    "https://publications.americanalpineclub.org/articles/13201216473",
+    "https://en.wikipedia.org/wiki/Changabang"
+   ],
+   "offen": "Ob alle fünf oben waren, sagt der Bericht nicht ausdrücklich. Wandzeit 21 Tage. Höhen geschätzt. Jahr im alten Stand 1982, richtig 1998.",
+   "gesucht": [
+    "Changabang north face 1997 Cave Murphy 1998 Russian OR American route west face 1976 south face 1978 history of routes",
+    "Changabang southwest ridge 1976 Toda Japanese American Alpine Journal; direct south face 1978 Porter Bandaka Changabang pitches bivouacs",
+    "Abruf https://americanalpineclub.org/publications/aaj/russian-style-on-changabang-a-convergence-of-cultures-in-the-garhwal-himalaya/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216473"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
