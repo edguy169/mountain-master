@@ -1,0 +1,813 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_TUNDY_SHAGAI_SHAH",
+ "name": "Koh-i-Tundy Shagai Shah",
+ "hoehe": 6121,
+ "lat": 35.7111,
+ "lon": 71.0086,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Suingal-Tal",
+   "lat": 35.715,
+   "lon": 71.05,
+   "z": 3960,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 0,
+   "quelle": "https://americanalpineclub.org/publications/aaj/american-expedition-to-nuristan/"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager 1965",
+   "lat": 35.71097,
+   "lon": 70.99154,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Gratsattel Tundy Parshui",
+   "lat": 35.69897,
+   "lon": 71.01355,
+   "z": 5280,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_KOH_I_TUNDY_SHAGAI_SHAH_FIRST_ASCENT_ROUTE",
+   "name": "Gratsattel und Südsüdost-Gletscher (Erstbesteigung 1965)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Manfred Keierleber, K. Gross, K. Hiller",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis und Firn",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Hochlager unter Punkt 5031",
+     "lat": 35.71097,
+     "lon": 70.99154,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken West",
+     "lat": 35.70097,
+     "lon": 71.00455,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefster Punkt im Grat zum Parshui",
+     "lat": 35.69897,
+     "lon": 71.01355,
+     "z": 5280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsüdost-Gletscher (Biwak 1965)",
+     "lat": 35.70161,
+     "lon": 71.01661,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdost-Gletscher",
+     "lat": 35.70907,
+     "lon": 71.00951,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnschulter unter dem Gipfel",
+     "lat": 35.71085,
+     "lon": 71.00871,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Tundy Shagai Shah",
+     "lat": 35.7111,
+     "lon": 71.0086,
+     "z": 6121,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Hochlager",
+     "von_z": 4800,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Firnanstieg zum Gratsattel",
+     "von_z": 5200,
+     "bis_z": 5280,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Querung auf den Südsüdost-Gletscher",
+     "von_z": 5280,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Gletscherrampe zum Gipfel",
+     "von_z": 5450,
+     "bis_z": 5950,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Gipfelhang Tundy",
+     "von_z": 5950,
+     "bis_z": 6121,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf Koh-i-Tundy Shagai Sha first ascent route",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ Tundy Shagai Shah 26 July 1965",
+    "\"Tundy\" OR \"Toluksay\" Hindu Kush 6121 peak Suingal Parshui valley location Kohe Tunday map coordinates"
+   ],
+   "offen": "Verlauf, Lager 4800 m und Biwak 5450 m belegt (Alpine Journal 1967). Lage des Gipfels und aller Punkte aus dem Höhenraster geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_KOH_I_TUNDY_SHAGAI_SHAH_EAST_FACE_ROUTE_LATER_ASCENT",
+   "name": "Ostwand und Nordgrat (Amerikaner 1968)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Jeff Dozier, Jack Dozier, Erb, Perry Mann, Goldfarb, Wadley, Groesbeek, Buckland, Bill Dozier, Gary Hill",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "höchstens mäßig IV",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Ostwand",
+     "lat": 35.70851,
+     "lon": 71.04501,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I links unter dem Eisbruch",
+     "lat": 35.7091,
+     "lon": 71.03673,
+     "z": 4940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir neben dem Eisbruch",
+     "lat": 35.70978,
+     "lon": 71.02714,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld mit Eissäulen",
+     "lat": 35.71341,
+     "lon": 71.01872,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II am Fuß des Nordgrats",
+     "lat": 35.71704,
+     "lon": 71.0103,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeltplatz im Nordgrat",
+     "lat": 35.71428,
+     "lon": 71.00945,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Gipfelgrat mit Türmen",
+     "lat": 35.71208,
+     "lon": 71.00909,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Tundy Shagai Shah",
+     "lat": 35.7111,
+     "lon": 71.0086,
+     "z": 6121,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hängegletscher unter der Bowling-Rinne",
+     "von_z": 4500,
+     "bis_z": 4940,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/american-expedition-to-nuristan/"
+    },
+    {
+     "name": "Rechts am Eisbruch, unter Wänden ins Couloir",
+     "von_z": 4940,
+     "bis_z": 5200,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/american-expedition-to-nuristan/"
+    },
+    {
+     "name": "Langes Eisfeld mit Büßereis",
+     "von_z": 5200,
+     "bis_z": 5550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/american-expedition-to-nuristan/"
+    },
+    {
+     "name": "Felsaufschwünge im Nordgrat",
+     "von_z": 5550,
+     "bis_z": 5950,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/american-expedition-to-nuristan/"
+    },
+    {
+     "name": "Gewundener Gipfelgrat mit Türmen",
+     "von_z": 5950,
+     "bis_z": 6121,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/american-expedition-to-nuristan/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/american-expedition-to-nuristan/",
+    "https://www.himalayanclub.org/hj/30/33/southwatershed-of-the-afghan-hindu-kush-1967-70/",
+    "https://americanalpineclub.org/publications/aaj/climbs-in-the-cirque-of-the-ibex-nuristan/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/american-expedition-to-nuristan/ Tundy east face",
+    "Seite geöffnet https://www.himalayanclub.org/hj/30/33/southwatershed-of-the-afghan-hindu-kush-1967-70/ Koh-e-Tundy south face 1968",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/climbs-in-the-cirque-of-the-ibex-nuristan/ Tundy east face second ascent 1974"
+   ],
+   "offen": "Erstbegehung der Linie 29.7.1968 (alte Datenbank führte 1974, das war die zweite Begehung). Himalayan Journal nennt dieselbe Besteigung Südwand. Höchstens Schwierigkeit IV.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_I_TUNDY_NORDWAND_1967",
+   "name": "Nordwand (Versuch Amerikaner 1967)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1967,
+   "erstbegeher": "Jeff Dozier und Gefährten (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Nordwand (Parshui-Pass-Seite)",
+     "lat": 35.73182,
+     "lon": 71.0041,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Tundy Nord",
+     "lat": 35.72306,
+     "lon": 71.006,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Eisfelder Nord",
+     "lat": 35.71987,
+     "lon": 71.0067,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Steilwand",
+     "lat": 35.71774,
+     "lon": 71.00716,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr an der senkrechten Stufe",
+     "lat": 35.71668,
+     "lon": 71.00739,
+     "z": 5700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn zum Wandfuß",
+     "von_z": 4700,
+     "bis_z": 5000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Hohe Eisflanke der Nordwand",
+     "von_z": 5000,
+     "bis_z": 5550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Senkrechte Stufe (Umkehr)",
+     "von_z": 5550,
+     "bis_z": 5700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://vault.si.com/vault/1969/07/28/high-above-the-land-of-light"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/30/33/southwatershed-of-the-afghan-hindu-kush-1967-70/",
+    "https://vault.si.com/vault/1969/07/28/high-above-the-land-of-light",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/30/33/southwatershed-of-the-afghan-hindu-kush-1967-70/ Koh-e-Tundy north face 1967",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf Tundy north wall 1500 m ice",
+    "Kohe Tundy 1969 Dozier north face 400-foot wall Sports Illustrated (Treffer der Suche zu Koh-i-Mondi)"
+   ],
+   "offen": "Belegt sind Versuch, Nordwand, etwa 1400 m steiler Schnee und Eis, bis 55 Grad und eine 120 m hohe senkrechte Wand. Umkehrhöhe und Verlauf geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KOH_I_TUNDY_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Gratsattel und Südsüdost-Gletscher (Erstbesteigung 1965))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "Manfred Keierleber, K. Gross, K. Hiller",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis und Firn",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Hochlager unter Punkt 5031",
+     "lat": 35.71097,
+     "lon": 70.99154,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken West",
+     "lat": 35.70097,
+     "lon": 71.00455,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefster Punkt im Grat zum Parshui",
+     "lat": 35.69897,
+     "lon": 71.01355,
+     "z": 5280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsüdost-Gletscher (Biwak 1965)",
+     "lat": 35.70161,
+     "lon": 71.01661,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdost-Gletscher",
+     "lat": 35.70907,
+     "lon": 71.00951,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnschulter unter dem Gipfel",
+     "lat": 35.71085,
+     "lon": 71.00871,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Tundy Shagai Shah",
+     "lat": 35.7111,
+     "lon": 71.0086,
+     "z": 6121,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Hochlager",
+     "von_z": 4800,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Firnanstieg zum Gratsattel",
+     "von_z": 5200,
+     "bis_z": 5280,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Querung auf den Südsüdost-Gletscher",
+     "von_z": 5280,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Gletscherrampe zum Gipfel",
+     "von_z": 5450,
+     "bis_z": 5950,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Gipfelhang Tundy",
+     "von_z": 5950,
+     "bis_z": 6121,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "gesucht": [],
+   "offen": "Die Route der Erstbesteiger nutzt Gletscher und Firn, sie galt ihnen als einziger machbarer Weg. Als leichtester Weg eingeordnet, Vergleich geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_I_TUNDY_SHAGAI_SHAH_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KOH_I_TUNDY_ABSTIEG",
+   "name": "Üblicher Abstieg (Gratsattel und Südsüdost-Gletscher (Erstbesteigung 1965))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "Manfred Keierleber, K. Gross, K. Hiller",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis und Firn",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Hochlager unter Punkt 5031",
+     "lat": 35.71097,
+     "lon": 70.99154,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken West",
+     "lat": 35.70097,
+     "lon": 71.00455,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefster Punkt im Grat zum Parshui",
+     "lat": 35.69897,
+     "lon": 71.01355,
+     "z": 5280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsüdost-Gletscher (Biwak 1965)",
+     "lat": 35.70161,
+     "lon": 71.01661,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdost-Gletscher",
+     "lat": 35.70907,
+     "lon": 71.00951,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnschulter unter dem Gipfel",
+     "lat": 35.71085,
+     "lon": 71.00871,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Tundy Shagai Shah",
+     "lat": 35.7111,
+     "lon": 71.0086,
+     "z": 6121,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Hochlager",
+     "von_z": 4800,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Firnanstieg zum Gratsattel",
+     "von_z": 5200,
+     "bis_z": 5280,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Querung auf den Südsüdost-Gletscher",
+     "von_z": 5280,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Gletscherrampe zum Gipfel",
+     "von_z": 5450,
+     "bis_z": 5950,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    },
+    {
+     "name": "Gipfelhang Tundy",
+     "von_z": 5950,
+     "bis_z": 6121,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20308-312%20Frey%20Hindu%20Kush.pdf",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf derselben Linie ist für 1965 belegt (Rückkehr ins Hochlager am selben Tag).",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_I_TUNDY_SHAGAI_SHAH_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
