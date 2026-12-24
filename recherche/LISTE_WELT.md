@@ -1188,7 +1188,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 243.1 Bhutan Himalaya, Jomolhari (2 Ziele, 4 Einträge)
 
-- [ ] Jomolhari (7326 m), 2, `recherche/massiv_195/OBJ_HIMALAYA_BHUTAN_HIMALAYA_JOMOLHARI.json`
+- [x] Jomolhari (7326 m), 2, `recherche/massiv_195/OBJ_HIMALAYA_BHUTAN_HIMALAYA_JOMOLHARI.json`
 - [ ] Jitchu Drake (6662 m), 2, `recherche/massiv_195/OBJ_HIMALAYA_BHUTAN_HIMALAYA_JITCHU_DRAKE.json`
 
 ### Stück 242.1 Bhutan Himalaya, Gangkhar Puensum (2 Ziele, 4 Einträge)

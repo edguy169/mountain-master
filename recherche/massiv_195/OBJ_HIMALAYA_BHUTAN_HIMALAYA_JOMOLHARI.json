@@ -1,0 +1,1068 @@
+{
+ "ziel": "OBJ_HIMALAYA_BHUTAN_HIMALAYA_JOMOLHARI",
+ "name": "Jomolhari",
+ "hoehe": 7326,
+ "lat": 27.82778,
+ "lon": 89.26778,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager am See unter der Nordwand",
+   "lat": 27.84605,
+   "lon": 89.23022,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Südsattel",
+   "lat": 27.8118,
+   "lon": 89.2572,
+   "z": 5850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Jomolhari",
+   "lat": 27.82778,
+   "lon": 89.26778,
+   "z": 7326,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Jomolhari"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_JOMOLHARI_SOUTH_SOUTHEAST_RIDGE_FIRST_ASCENT_LINE",
+   "name": "Südostsporn und Südgrat von Bhutan (1937)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": "Frederick Spencer Chapman, Pasang Dawa Lama, 21. Mai 1937",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe, Firn und Eis",
+   "grad_uiaa": "Eis WI3",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager im Felskessel (17500 Fuß)",
+     "lat": 27.8025,
+     "lon": 89.29028,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Grat beim Fangzahn",
+     "lat": 27.80389,
+     "lon": 89.27972,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf kleinem Sattel (20000 Fuß)",
+     "lat": 27.81028,
+     "lon": 89.27389,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letztes Lager unter der Eiswand (21500 Fuß)",
+     "lat": 27.8175,
+     "lon": 89.26806,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit dem Südgrat",
+     "lat": 27.82306,
+     "lon": 89.26694,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jomolhari",
+     "lat": 27.82778,
+     "lon": 89.26778,
+     "z": 7326,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg aus dem Kessel zum Grat",
+     "von_z": 5330,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/10/8/the-ascent-of-chomolhari-1937/"
+    },
+    {
+     "name": "Langer Tag über Kessel und Eiswand zum Sattel",
+     "von_z": 5750,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/10/8/the-ascent-of-chomolhari-1937/"
+    },
+    {
+     "name": "Südliche Schneeflanke und Grat",
+     "von_z": 6100,
+     "bis_z": 6550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/10/8/the-ascent-of-chomolhari-1937/"
+    },
+    {
+     "name": "Umgehung des Eisgrats durch Eisblöcke und eine 30-m-Eiswand",
+     "von_z": 6550,
+     "bis_z": 7000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/10/8/the-ascent-of-chomolhari-1937/"
+    },
+    {
+     "name": "Langer Gipfelhang und 150 m scharfer Grat",
+     "von_z": 7000,
+     "bis_z": 7326,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/10/8/the-ascent-of-chomolhari-1937/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/10/8/the-ascent-of-chomolhari-1937/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf",
+    "https://en.wikipedia.org/wiki/Jomolhari"
+   ],
+   "offen": "Lager und Höhen aus dem Bericht (Fuß umgerechnet), ihre Lage am Berg geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/10/8/the-ascent-of-chomolhari-1937/ (Bericht Chapman)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Jomolhari (Südostsporn)",
+    "Jomolhari first ascent 1937 Spencer Chapman south ridge route camps description"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JOMOLHARI_SUEDSATTEL_SUEDGRAT",
+   "name": "Von Tibet über Südsattel und Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Japanisch-chinesische Expedition (1996); Alpinstil: Julie-Ann Clyma, Roger Payne, 7. Mai 2004",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "Eis WI3",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Westseite",
+     "lat": 27.81583,
+     "lon": 89.21889,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 27.81472,
+     "lon": 89.23972,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Eisbruchs",
+     "lat": 27.81556,
+     "lon": 89.25,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsattel",
+     "lat": 27.81028,
+     "lon": 89.25861,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat über den Seracs",
+     "lat": 27.81833,
+     "lon": 89.26556,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharfer Gratteil",
+     "lat": 27.82306,
+     "lon": 89.26694,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jomolhari",
+     "lat": 27.82778,
+     "lon": 89.26778,
+     "z": 7326,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Gletscher zum Eisbruch",
+     "von_z": 5300,
+     "bis_z": 5550,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Etwa 200 m hoher Eisbruch zum Südsattel",
+     "von_z": 5550,
+     "bis_z": 5850,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Serac-Gürtel über dem Sattel",
+     "von_z": 5850,
+     "bis_z": 6650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6650,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Messerscharfer Grat zum Gipfel",
+     "von_z": 7000,
+     "bis_z": 7326,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf",
+    "https://en.wikipedia.org/wiki/Jomolhari",
+    "https://explorersweb.com/forgotten-7000ers-chomolhari/"
+   ],
+   "offen": "Namen der Erstbegeher von 1996 nicht gefunden. Verlauf belegt, Höhen der Zwischenpunkte geschätzt. 2004 vom Sattel in etwa 10 Stunden zum Gipfel.",
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf (Südsattel, Zeiten und Lager)",
+    "Seite geöffnet https://explorersweb.com/forgotten-7000ers-chomolhari/ (Routen)",
+    "Chomolhari south col route 1996 Japanese Chinese expedition icefall"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_JOMOLHARI_NORTHWEST_SPUR_NORTH_SIDE_ROUTE",
+   "name": "Nordwestpfeiler (Prezelj und Lorencic, 2006)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2006,
+   "erstbegeher": "Marko Prezelj, Boris Lorencic, 12. bis 17. Oktober 2006",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED2, M6+, 70 bis 80 Grad, 1950 m",
+   "grad_uiaa": "Eis WI4, Mixed M6+",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": "M6+",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager am See unter der Nordwand",
+     "lat": 27.84611,
+     "lon": 89.23,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Fuß der Nordwand",
+     "lat": 27.83694,
+     "lon": 89.25361,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Couloirs auf der Pfeilerschneide",
+     "lat": 27.83583,
+     "lon": 89.25917,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsriegel",
+     "lat": 27.83056,
+     "lon": 89.26194,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Pfeilers",
+     "lat": 27.82861,
+     "lon": 89.26528,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jomolhari",
+     "lat": 27.82778,
+     "lon": 89.26778,
+     "z": 7326,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuß",
+     "von_z": 5100,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/chomolhari/"
+    },
+    {
+     "name": "Schneerinne und kombiniertes Gelände zur Pfeilerschneide",
+     "von_z": 5500,
+     "bis_z": 5900,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/chomolhari/"
+    },
+    {
+     "name": "Pulverschnee und dünnes Eis, bis M6",
+     "von_z": 5900,
+     "bis_z": 6500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/chomolhari/"
+    },
+    {
+     "name": "Kamin und steile Felsstufen bis M6+",
+     "von_z": 6500,
+     "bis_z": 7050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/chomolhari/"
+    },
+    {
+     "name": "Lange kombinierte Seillängen und tiefer Schnee zum Gipfel",
+     "von_z": 7050,
+     "bis_z": 7326,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/chomolhari/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/climbing-notes/chomolhari/",
+    "https://americanalpineclub.org/publications/aaj/the-winds-of-chomolhari/",
+    "https://explorersweb.com/forgotten-7000ers-chomolhari/"
+   ],
+   "offen": "Lage der Biwaks und Höhen geschätzt. Gipfeltag je nach Quelle unterschiedlich.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-winds-of-chomolhari/ (Nordwestpfeiler)",
+    "Seite geöffnet https://alpinist.com/climbing-notes/chomolhari/ (Nordwestpfeiler)",
+    "Jomolhari north face new route AAJ Prezelj Lindič 2006 2004 Slovenian Ladakh ridge attempt 1970 Indian Bhutanese expedition"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JOMOLHARI_NORDWAND_LINKES_COULOIR_2006",
+   "name": "Linkes Couloir der Nordwand und Ostgrat (2006)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Rok Blagus, Tine Cuder, Matej Kladnik, Samo Krmelj, Gipfel 14. Oktober 2006",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 80 Grad, 1900 m",
+   "grad_uiaa": "Eis WI4",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager am See",
+     "lat": 27.84611,
+     "lon": 89.23,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter der Nordwand",
+     "lat": 27.84667,
+     "lon": 89.2675,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg ins Couloir",
+     "lat": 27.84056,
+     "lon": 89.27056,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloirmitte",
+     "lat": 27.83417,
+     "lon": 89.27417,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat",
+     "lat": 27.82889,
+     "lon": 89.27139,
+     "z": 7100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jomolhari",
+     "lat": 27.82778,
+     "lon": 89.26778,
+     "z": 7326,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Couloir",
+     "von_z": 5100,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/chomolhari/"
+    },
+    {
+     "name": "Schnee-Eis-Couloir",
+     "von_z": 5600,
+     "bis_z": 6350,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/chomolhari/"
+    },
+    {
+     "name": "Steilster Teil bis 80 Grad",
+     "von_z": 6350,
+     "bis_z": 7100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/chomolhari/"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 7100,
+     "bis_z": 7326,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Jomolhari"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/climbing-notes/chomolhari/",
+    "https://en.wikipedia.org/wiki/Jomolhari",
+    "https://alpinist.com/newswire/further-news-on-chomo-lhari/"
+   ],
+   "offen": "Lage und Höhen geschätzt. Explorersweb lässt offen, ob der Hauptgipfel erreicht wurde; Alpinist und Wikipedia sagen ja.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Jomolhari (Nordwandcouloir)",
+    "Chomolhari 2006 Blagus Cuder left couloir north face east ridge",
+    "Seite geöffnet https://alpinist.com/climbing-notes/chomolhari/ (Couloir)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JOMOLHARI_NORDWESTGRAT_VERSUCH_2004",
+   "name": "Versuch am Nordwestgrat (Clyma und Payne, 2004)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Julie-Ann Clyma, Roger Payne",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe, Umkehr bei etwa 6500 m",
+   "grad_uiaa": "Eis WI3",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am heiligen See",
+     "lat": 27.84611,
+     "lon": 89.23,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5430 m",
+     "lat": 27.83778,
+     "lon": 89.24806,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Mischfelspfeiler",
+     "lat": 27.83083,
+     "lon": 89.25111,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt am Eiskamm",
+     "lat": 27.82917,
+     "lon": 89.26083,
+     "z": 6500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Moräne",
+     "von_z": 5100,
+     "bis_z": 5430,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Couloir und Querung auf einen kombinierten Pfeiler",
+     "von_z": 5430,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Eiskamm, Abbruch wegen Sturm",
+     "von_z": 5900,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf",
+    "https://publications.americanalpineclub.org/articles/12200544400"
+   ],
+   "offen": "Höhen aus dem Bericht, Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf (Nordwestgrat, Lager)",
+    "Chomolhari 2004 Clyma Payne northwest ridge attempt 6500m wind",
+    "Jomolhari north face new route AAJ Prezelj Lindič 2006 2004 Slovenian Ladakh ridge attempt 1970 Indian Bhutanese expedition"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JOMOLHARI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südsattel und Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "erstbegeher": "wie Südsattelroute",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "Eis WI3",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Westseite",
+     "lat": 27.81583,
+     "lon": 89.21889,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 27.81472,
+     "lon": 89.23972,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Eisbruchs",
+     "lat": 27.81556,
+     "lon": 89.25,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsattel",
+     "lat": 27.81028,
+     "lon": 89.25861,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat über den Seracs",
+     "lat": 27.81833,
+     "lon": 89.26556,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharfer Gratteil",
+     "lat": 27.82306,
+     "lon": 89.26694,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jomolhari",
+     "lat": 27.82778,
+     "lon": 89.26778,
+     "z": 7326,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Gletscher zum Eisbruch",
+     "von_z": 5300,
+     "bis_z": 5550,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Etwa 200 m hoher Eisbruch zum Südsattel",
+     "von_z": 5550,
+     "bis_z": 5850,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Serac-Gürtel über dem Sattel",
+     "von_z": 5850,
+     "bis_z": 6650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6650,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Messerscharfer Grat zum Gipfel",
+     "von_z": 7000,
+     "bis_z": 7326,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf",
+    "https://en.wikipedia.org/wiki/Jomolhari"
+   ],
+   "offen": "Gleich wie die Route von Tibet. Von Bhutan aus ist der Berg heute nicht freigegeben.",
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf (leichtester Weg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_JOMOLHARI_SUEDSATTEL_SUEDGRAT"
+  },
+  {
+   "id": "MM_NEU_JOMOLHARI_ABSTIEG",
+   "name": "Abstieg über Südgrat, Sattel und Lawinenkegel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2004,
+   "erstbegeher": "Clyma, Payne",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Westseite",
+     "lat": 27.81583,
+     "lon": 89.21889,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Lawinenkegels",
+     "lat": 27.80861,
+     "lon": 89.24694,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsattel",
+     "lat": 27.81028,
+     "lon": 89.25861,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jomolhari",
+     "lat": 27.82778,
+     "lon": 89.26778,
+     "z": 7326,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Basislager",
+     "von_z": 5100,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Lawinenkegel umgeht den größten Teil des Eisbruchs",
+     "von_z": 5500,
+     "bis_z": 5850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    },
+    {
+     "name": "Südgrat und Serac-Gürtel abwärts",
+     "von_z": 5850,
+     "bis_z": 7326,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf"
+   ],
+   "offen": "Ablauf aus dem Bericht, Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_2006_files/AJ%202006%2044-53%20Clyma%20Chomolhari.pdf (Abstieg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
