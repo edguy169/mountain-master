@@ -192,10 +192,10 @@
    "name": "Westgrat (Tiefmattengrat) vom Rifugio Aosta",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1873,
+   "erstbegeher": "A. Giles Puller mit Luigi Carrel sowie Emanuele, Jean-Joseph und Pierre Maquignaz am 18. Juli 1873",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD+ (Wikipedia), Kletterstellen bis II, ein Turm III+ (Bergwelten)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -333,16 +333,21 @@
     "https://www.bergwelten.com/t/b/44181",
     "https://www.alpenverein-muenchen-oberland.de/uploads/images/YQY1aeoodGk4CDgZqGCmWg/dent-d-herens.pdf",
     "https://en.wikipedia.org/wiki/Dent_d'Herens",
-    "https://www.summitpost.org/view_object.php?object_id=150280"
+    "https://www.summitpost.org/view_object.php?object_id=150280",
+    "https://www.summitpost.org/dent-d-h-rens/150280",
+    "https://www.sac-cas.ch/de/die-alpen/die-dent-dherens-7345"
    ],
-   "offen": "Westgrat (Tiefmattengrat) vom Rifugio Aosta. Bergwelten: 16 km Gesamtstrecke, 2003 m Aufstieg, 12 Stunden insgesamt, Abstieg über die Aufstiegsroute (Abseilgerät eventuell nötig), Gletscher bei rund 3000 m, Roter Gendarm P. 3602 m, Eisenpfosten alle 20 m in der oberen Flanke ab etwa 3700 m, Gipfel 4174 m. Der Alpenverein-Artikel und Bergwelten führen den Westgrat als heutigen Standardweg, weil die Südwestflanke selten in Zustand ist; Wikipedia: PD+ (Südwestflanke und Westgrat). Whymper versuchte den Westgrat 1863 einige Tage vor der Erstbesteigung und kehrte wegen losen Gesteins um (Wikipedia); der erste gelungene Aufstieg über den Grat ist in keiner gelesenen Quelle genannt, deshalb Jahr und Begeher offen (die Platzhalterliste nennt keinen sicheren Wert). Die Zwischenhöhe 4100 m am Nordwestgrat und die Lage aller Punkte sind geschätzt, die Hütte (2781 m) hat keine gelesene Koordinate. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Westgrat (Tiefmattengrat) vom Rifugio Aosta. Bergwelten: 16 km Gesamtstrecke, 2003 m Aufstieg, 12 Stunden insgesamt, Abstieg über die Aufstiegsroute (Abseilgerät eventuell nötig), Gletscher bei rund 3000 m, Roter Gendarm P. 3602 m, Eisenpfosten alle 20 m in der oberen Flanke ab etwa 3700 m, Gipfel 4174 m. Der Alpenverein-Artikel und Bergwelten führen den Westgrat als heutigen Standardweg, weil die Südwestflanke selten in Zustand ist; Wikipedia: PD+ (Südwestflanke und Westgrat). Die Zwischenhöhe 4100 m am Nordwestgrat und die Lage aller Punkte sind geschätzt, die Hütte (2781 m) hat keine gelesene Koordinate. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. SummitPost nennt für den Westgrat den 18. Juli 1873. Whymper war 1863 am Grat umgekehrt, die Erstbesteiger 1863 kamen über die Südflanke erst oben auf den Grat.",
    "gesucht": [
     "Dent d'Hérens Nordwand Westgrat Südwestflanke Normalweg Rifugio Aosta Schönbiel Erstbesteigung 1863 Route Grad",
     "Aiguille de la Tsa Cabane des Dix normal route east face Tsa first ascent northwest face 1971 fissure 1976 Arolla",
     "Abruf https://www.bergwelten.com/t/b/44181",
-    "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens"
+    "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens",
+    "Dent d'Hérens first ascent west ridge from Tiefmattenjoch complete Tiefmattengrat first time Finch route history",
+    "Dent d'Hérens Westgrat Tiefmattengrat erste Begehung Jahr Finch 1863 Erstbesteigung Route Westgrat"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_DENT_D_HERENS_NORTH_FACE",

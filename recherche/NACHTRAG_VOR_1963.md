@@ -77,7 +77,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Mischabelgrat (Südsüdostgrat) vom Mischabeljoch-Biwak (`ROUTE_TAESCHHORN_MISCHABELGRAT`)
 - [ ] Dom, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DOM.json`
   - Nordflanke (Normalweg) von der Domhütte (`ROUTE_DOM_NORTH_FLANK_NORMAL_ROUTE`)
-- [ ] Dent d'Hérens, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_D_HERENS.json`
+- [x] Dent d'Hérens, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_D_HERENS.json`
   - Westgrat (Tiefmattengrat) vom Rifugio Aosta (`ROUTE_DENT_D_HERENS_WEST_RIDGE`)
 - [ ] Besso, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BESSO.json`
   - Voie des Dames, Südflanke und Südostgrat (`ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE`)
