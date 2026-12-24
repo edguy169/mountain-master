@@ -99,7 +99,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Westflanke (Normalweg) von der Britanniahütte über den Allalinpass (`MM_NEU_RIMPFISCHHORN_WESTFLANKE_BRITANNIAHUETTE`)
 - [x] Pigne d'Arolla, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PIGNE_D_AROLLA.json`
   - Aufstieg von der Cabane des Dix über den Col du Brenay (Zustieg über den Pas de Chèvres) (`ROUTE_PIGNE_D_AROLLA_NORTH_RIDGE_PAS_DE_CH_VRES_ROUTE`)
-- [ ] L'Évêque, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_L_EVEQUE.json`
+- [x] L'Évêque, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_L_EVEQUE.json`
   - Nordseite und Nordostgrat von der Cabane des Vignettes (Normalweg) (`ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES`)
   - Südwestgrat vom Col de l'Évêque (`ROUTE_L_V_QUE_SOUTHWEST_RIDGE`)
 - [ ] Zumsteinspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZUMSTEINSPITZE_MONTE_ROSA.json`

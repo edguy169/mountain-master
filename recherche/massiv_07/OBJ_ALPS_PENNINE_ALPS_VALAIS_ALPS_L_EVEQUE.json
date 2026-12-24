@@ -50,10 +50,10 @@
    "name": "Nordseite und Nordostgrat von der Cabane des Vignettes (Normalweg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1867,
+   "erstbegeher": "Armin Baltzer und Carl Schröder am 5. August 1867",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "F (SAC französisch), L (SAC deutsch)",
    "grad_uiaa": "I",
    "wert_fels": 0,
@@ -170,26 +170,30 @@
     "https://summitpost.org/ev-que/climbers-log/289101",
     "https://summitpost.org/ev-que/289101",
     "https://www.mountain-forecast.com/peaks/L-Eveque",
-    "https://www.refuges.info/point/1475/refuge-garde/cabane-des-Vignettes/en/geo:45.98983,7.47567"
+    "https://www.refuges.info/point/1475/refuge-garde/cabane-des-Vignettes/en/geo:45.98983,7.47567",
+    "https://www.camptocamp.org/waypoints/38497",
+    "https://whympr.com/fr/summit/17705-leveque"
    ],
-   "offen": "Nordseite und Nordostgrat von der Cabane des Vignettes (SAC-Archiv: F nach französischem, L nach deutschem Führer; die Nordseite ist vergletschert). Der Verlauf stammt aus einer Gulliver-Tourenseite, deren Titel ich nicht gelesen habe: vom Col des Vignettes (dort 3180 m) in weitem Bogen nach Südwesten zum Col de Charmotane (3023 m), dann bei etwa 3300 m entweder nach Osten zum Col de l'Évêque (3386 m) oder direkt über den Nord- und Westhang zum Gipfel; Abstieg auf der Aufstiegsroute mit etwa 150 m Gegenanstieg vom Col de Charmotane zum Col des Vignettes. SummitPost-Tourenbuch: Skitour von der Vignettes-Hütte 3,5 h bis zum Gipfel. Der Weg geht vom Col des Vignettes zum Col de Charmotane runter (3164 auf 3023 m). Die ID nennt nur die Nordwand von der Hütte; dass die Nordwand und der Nordostgrat dieselbe leichte Route sind, steht so im SAC-Archiv (N face and NE ridge). Die Erstbesteigung am 5. August 1867 durch A. Baltzer und C. Schroeder nennt das SAC-Archiv ohne Route, deshalb Jahr und Begeher dieser Route leer. Höhe 3717 m (SAC), 3716 m (SummitPost, mountain-forecast), die Massivliste hat 3738 m. Lagen von Col de Charmotane und Zwischenpunkt, die Höhe 3300 m und die Lage des Col des Vignettes (siehe Pigne d'Arolla) sind geschätzt.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Nordseite und Nordostgrat von der Cabane des Vignettes (SAC-Archiv: F nach französischem, L nach deutschem Führer; die Nordseite ist vergletschert). Der Verlauf stammt aus einer Gulliver-Tourenseite, deren Titel ich nicht gelesen habe: vom Col des Vignettes (dort 3180 m) in weitem Bogen nach Südwesten zum Col de Charmotane (3023 m), dann bei etwa 3300 m entweder nach Osten zum Col de l'Évêque (3386 m) oder direkt über den Nord- und Westhang zum Gipfel; Abstieg auf der Aufstiegsroute mit etwa 150 m Gegenanstieg vom Col de Charmotane zum Col des Vignettes. SummitPost-Tourenbuch: Skitour von der Vignettes-Hütte 3,5 h bis zum Gipfel. Der Weg geht vom Col des Vignettes zum Col de Charmotane runter (3164 auf 3023 m). Die ID nennt nur die Nordwand von der Hütte; dass die Nordwand und der Nordostgrat dieselbe leichte Route sind, steht so im SAC-Archiv (N face and NE ridge). Höhe 3717 m (SAC), 3716 m (SummitPost, mountain-forecast), die Massivliste hat 3738 m. Lagen von Col de Charmotane und Zwischenpunkt, die Höhe 3300 m und die Lage des Col des Vignettes (siehe Pigne d'Arolla) sind geschätzt.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Erstbesteigung am 5. August 1867 über die Nordseite, den heutigen Normalweg (Camptocamp, whympr).",
    "gesucht": [
     "L'Évêque 3716 Cabane des Vignettes north face south-west ridge first ascent",
     "L'Evêque 3717 m SAC route portal from Cabane des Vignettes N face NE ridge route description Col de Charmotane",
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
-    "Abruf https://www.gulliver.it/?p=521502"
+    "Abruf https://www.gulliver.it/?p=521502",
+    "L'Évêque Arolla première ascension 1867 Baltzer Schroeder voie arête sud-ouest versant sud historique whympr"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_L_V_QUE_SOUTHWEST_RIDGE",
    "name": "Südwestgrat vom Col de l'Évêque",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1894,
+   "erstbegeher": "Agnes, Edmund und Howard Barrett, R. A. Robertson, Joseph Quinodoz und Aloys Tembl am 18. August 1894",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "AD+, 4a (SAC franz.), ZS+ (SAC dt.), III/IV (SummitPost)",
    "grad_uiaa": "IV",
    "wert_fels": 4,
@@ -328,16 +332,19 @@
     "https://summitpost.org/ev-que/289101",
     "https://www.bergsteigen.com/touren/hochtour/leveque-suedwestgrat/",
     "https://album.clubalpin-idf.com/-%20Reportages/2016-09%20Valais/index.html",
-    "https://www.summitpost.org/ev-que/climbers-log/289101/d-207422"
+    "https://www.summitpost.org/ev-que/climbers-log/289101/d-207422",
+    "https://whympr.com/fr/summit/17705-leveque"
    ],
-   "offen": "Südwestgrat ab dem Col de l'Évêque (SAC-Archiv: AD+/4a im französischen Führer 2016 und 2017, ZS+/4a im Auswahlführer 2015, ZS+ im deutschen Führer 2014; ab Cabane des Vignettes oder Refuge des Bouquetins; SummitPost: Südwestgrat vom Col de l'Évêque, sehr schöner guter Fels III/IV; Clubalpin Paris 2016: Südwestgrat AD, Luftiger Grat; Bergsteigen.com: von Arolla zum Refuge des Bouquetins, Haut Glacier d'Arolla, Spaltenzone zwischen etwa 3100 und 3300 m, Col de l'Évêque 3379 m, brüchige Felsen II zu P. 3458, bis dorthin etwa 3 h; der Zustieg von der Cabane des Vignettes über einen Teil der Haute Route sei einfach). Der Weg geht von der Hütte zum Col de Charmotane runter (3160 auf 3023 m). Die Höhe des Col de l'Évêque steht mit 3379 m (Bergsteigen), 3386 m (Gulliver) und 3390 m (Compagnia della Cima), hier 3386 m. Der Vorgipfel hat nach SAC etwa 3705 m und ist vom Hauptgipfel durch einen Firnsattel getrennt, dessen Höhe nicht genannt wird, er ist hier nicht als eigener Punkt gesetzt. Erstbegeher und Jahr des Südwestgrats stehen nicht in den gelesenen Quellen (Erstbesteigung des Berges 5. August 1867, Baltzer und Schroeder, Route nicht genannt). Lagen und Höhen der Zwischenpunkte sind geschätzt, ebenso die Einteilung des Grats in Abschnitte.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Südwestgrat ab dem Col de l'Évêque (SAC-Archiv: AD+/4a im französischen Führer 2016 und 2017, ZS+/4a im Auswahlführer 2015, ZS+ im deutschen Führer 2014; ab Cabane des Vignettes oder Refuge des Bouquetins; SummitPost: Südwestgrat vom Col de l'Évêque, sehr schöner guter Fels III/IV; Clubalpin Paris 2016: Südwestgrat AD, Luftiger Grat; Bergsteigen.com: von Arolla zum Refuge des Bouquetins, Haut Glacier d'Arolla, Spaltenzone zwischen etwa 3100 und 3300 m, Col de l'Évêque 3379 m, brüchige Felsen II zu P. 3458, bis dorthin etwa 3 h; der Zustieg von der Cabane des Vignettes über einen Teil der Haute Route sei einfach). Der Weg geht von der Hütte zum Col de Charmotane runter (3160 auf 3023 m). Die Höhe des Col de l'Évêque steht mit 3379 m (Bergsteigen), 3386 m (Gulliver) und 3390 m (Compagnia della Cima), hier 3386 m. Der Vorgipfel hat nach SAC etwa 3705 m und ist vom Hauptgipfel durch einen Firnsattel getrennt, dessen Höhe nicht genannt wird, er ist hier nicht als eigener Punkt gesetzt. Lagen und Höhen der Zwischenpunkte sind geschätzt, ebenso die Einteilung des Grats in Abschnitte.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Erste Begehung des Südwestgrats am 18. August 1894 (whympr, mit Verweis auf das Alpine Journal Band 17).",
    "gesucht": [
     "L'Évêque 3716 Cabane des Vignettes north face south-west ridge first ascent",
     "L'Évêque SW ridge Col de l'Évêque Refuge des Bouquetins AD+ 4a Mitre de l'Évêque arête sud-ouest",
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
-    "Abruf https://summitpost.org/ev-que/289101"
+    "Abruf https://summitpost.org/ev-que/289101",
+    "L'Évêque Arolla première ascension 1867 Baltzer Schroeder voie arête sud-ouest versant sud historique whympr"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_L_V_QUE_SUEDOSTWAND_LINKER_PFEILER_NEUENSCHWANDER",
