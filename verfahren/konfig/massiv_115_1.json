@@ -1,0 +1,950 @@
+{
+ "nr": 96,
+ "name": "Ecuadorian Andes, Illiniza Sur",
+ "ordner": "massiv_96_ecuadorian_andes_illiniza_sur",
+ "stueck": "115.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  96
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32717,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "baumgrenze": 3700,
+ "schneegrenze": 5000,
+ "gras_bis": 4600,
+ "hauptwind_grad": 91,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 3,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Illiniza Sur",
+   "lat": -0.663067,
+   "lon": -78.715779,
+   "z": 5248,
+   "id": "OBJ_ANDES_ECUADORIAN_ANDES_ILLINIZA_SUR",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 150 m neben der Kartenliste"
+  },
+  {
+   "name": "Illiniza Norte",
+   "lat": -0.64923,
+   "lon": -78.72036,
+   "z": 5126,
+   "id": "OBJ_ANDES_ECUADORIAN_ANDES_ILLINIZA_NORTE",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "bild_aufnahmen": [
+  "S2B_17MQV_20240126_0_L2A",
+  "S2B_17MQV_20240624_0_L2A",
+  "S2B_17MQV_20230908_0_L2A",
+  "S2C_17MQV_20260729_0_L2A",
+  "S2B_17MQV_20251206_0_L2A"
+ ],
+ "wegpunkte_berichtigt": {
+  "Hochlager Südwest": [
+   -0.6672,
+   -78.7199,
+   4723
+  ],
+  "Sattel zwischen den Illinizas": [
+   -0.65374,
+   -78.71496,
+   4767
+  ]
+ },
+ "wegpunkte_neu": {
+  "ROUTE_ILLINIZA_SUR_NORTH_NORMAL_GLACIER_ROUTE": {
+   "punkte": [
+    [
+     "Refugio Nuevos Horizontes",
+     -0.65515,
+     -78.71274,
+     4737
+    ],
+    [
+     "Steig über die Moräne",
+     -0.6552,
+     -78.71441,
+     4779
+    ],
+    [
+     "Moränenkamm",
+     -0.65594,
+     -78.71549,
+     4823
+    ],
+    [
+     "Moräne oben",
+     -0.6571,
+     -78.71605,
+     4859
+    ],
+    [
+     "Schutt unter dem Felsriegel",
+     -0.65828,
+     -78.71687,
+     4848
+    ],
+    [
+     "Oberer Nordgletscher",
+     -0.65969,
+     -78.71793,
+     4889
+    ],
+    [
+     "Trichter",
+     -0.66066,
+     -78.71795,
+     4939
+    ],
+    [
+     "Eisrampen neben den Seracs",
+     -0.66112,
+     -78.71681,
+     5058
+    ],
+    [
+     "Hang zwischen den Abbrüchen",
+     -0.66201,
+     -78.71691,
+     5124
+    ],
+    [
+     "Felsband unter dem Gipfel",
+     -0.66212,
+     -78.71647,
+     5162
+    ],
+    [
+     "Gipfelkamm",
+     -0.66275,
+     -78.71591,
+     5235
+    ],
+    [
+     "Gipfel Illiniza Sur",
+     -0.663067,
+     -78.715779,
+     5248
+    ]
+   ],
+   "enden": [
+    4889,
+    5058,
+    5162
+   ]
+  },
+  "MM_NEU_ILLINIZA_SUR_LA_RAMPA": {
+   "punkte": [
+    [
+     "Refugio Nuevos Horizontes",
+     -0.65515,
+     -78.71274,
+     4737
+    ],
+    [
+     "Steig über die Moräne",
+     -0.6552,
+     -78.71441,
+     4779
+    ],
+    [
+     "Moränenkamm",
+     -0.65594,
+     -78.71549,
+     4823
+    ],
+    [
+     "Schutt unter der Nordwand",
+     -0.6575,
+     -78.7157,
+     4859
+    ],
+    [
+     "Fuß der Rampe",
+     -0.659,
+     -78.7152,
+     4941
+    ],
+    [
+     "Felsband unter Cumbre Ambato",
+     -0.6613,
+     -78.7155,
+     5144
+    ],
+    [
+     "Gipfel Illiniza Sur",
+     -0.663067,
+     -78.715779,
+     5248
+    ]
+   ],
+   "enden": [
+    4941,
+    5144
+   ]
+  },
+  "MM_NEU_ILLINIZA_SUR_LA_ARANA": {
+   "punkte": [
+    [
+     "Refugio Nuevos Horizontes",
+     -0.65515,
+     -78.71274,
+     4737
+    ],
+    [
+     "Steig über die Moräne",
+     -0.6552,
+     -78.71441,
+     4779
+    ],
+    [
+     "Moränenkamm",
+     -0.65594,
+     -78.71549,
+     4823
+    ],
+    [
+     "Moräne oben",
+     -0.6571,
+     -78.71605,
+     4859
+    ],
+    [
+     "Schutt unter dem Felsriegel",
+     -0.65828,
+     -78.71687,
+     4848
+    ],
+    [
+     "Paso rocoso",
+     -0.65969,
+     -78.71793,
+     4889
+    ],
+    [
+     "Unter der Westflanke",
+     -0.6607,
+     -78.7188,
+     4892
+    ],
+    [
+     "Querung nach Westen",
+     -0.6618,
+     -78.7192,
+     4908
+    ],
+    [
+     "Westflanke",
+     -0.6626,
+     -78.7176,
+     5110
+    ],
+    [
+     "Gipfel Illiniza Sur",
+     -0.663067,
+     -78.715779,
+     5248
+    ]
+   ],
+   "enden": [
+    4908,
+    5110
+   ]
+  },
+  "MM_NEU_ILLINIZA_SUR_RAZUYAKU_2020": {
+   "punkte": [
+    [
+     "Hochlager Südwest",
+     -0.6672,
+     -78.7199,
+     4723
+    ],
+    [
+     "Einstieg Razuyaku",
+     -0.6652,
+     -78.7184,
+     4844
+    ],
+    [
+     "Querung nach links",
+     -0.6644,
+     -78.7184,
+     4879
+    ],
+    [
+     "Mitte Razuyaku",
+     -0.6637,
+     -78.7175,
+     5097
+    ],
+    [
+     "Gipfel Illiniza Sur",
+     -0.663067,
+     -78.715779,
+     5248
+    ]
+   ],
+   "enden": [
+    4844,
+    5097
+   ]
+  },
+  "MM_NEU_ILLINIZA_SUR_SUEDWEST_1977": {
+   "punkte": [
+    [
+     "Hochlager Südwest",
+     -0.6672,
+     -78.7199,
+     4723
+    ],
+    [
+     "Einstieg Südwestwand 1977",
+     -0.6655,
+     -78.718,
+     4882
+    ],
+    [
+     "Mitte Südwestwand 1977",
+     -0.6643,
+     -78.717,
+     5107
+    ],
+    [
+     "Gipfel Illiniza Sur",
+     -0.663067,
+     -78.715779,
+     5248
+    ]
+   ],
+   "enden": [
+    4882,
+    5107
+   ]
+  },
+  "MM_NEU_ILLINIZA_SUR_SUEDWEST_1983": {
+   "punkte": [
+    [
+     "Hochlager Südwest",
+     -0.6672,
+     -78.7199,
+     4723
+    ],
+    [
+     "Einstieg Südwestwand 1983",
+     -0.6659,
+     -78.7174,
+     4900
+    ],
+    [
+     "Mitte Südwestwand 1983",
+     -0.6648,
+     -78.7165,
+     5070
+    ],
+    [
+     "Gipfel Illiniza Sur",
+     -0.663067,
+     -78.715779,
+     5248
+    ]
+   ],
+   "enden": [
+    4900,
+    5070
+   ]
+  },
+  "ROUTE_ILLINIZA_SUR_SOUTH_TECHNICAL_RIDGE_ROUTE": {
+   "punkte": [
+    [
+     "Lager im Süden",
+     -0.6725,
+     -78.7125,
+     4675
+    ],
+    [
+     "Fuß des Südgrats",
+     -0.669,
+     -78.7136,
+     4812
+    ],
+    [
+     "Unterer Grat",
+     -0.6678,
+     -78.714,
+     4882
+    ],
+    [
+     "Südgrat Mitte",
+     -0.6665,
+     -78.7145,
+     4986
+    ],
+    [
+     "Mittlerer Grat",
+     -0.6652,
+     -78.715,
+     5065
+    ],
+    [
+     "Südgrat oben",
+     -0.664,
+     -78.7155,
+     5153
+    ],
+    [
+     "Gipfel Illiniza Sur",
+     -0.663067,
+     -78.715779,
+     5248
+    ]
+   ],
+   "enden": [
+    4812,
+    4986,
+    5153
+   ]
+  },
+  "MM_NEU_ILLINIZA_SUR_SUEDOSTWAND_FELSROUTEN": {
+   "punkte": [
+    [
+     "Lager Südost",
+     -0.67,
+     -78.7105,
+     4727
+    ],
+    [
+     "Wandfuß Südost",
+     -0.6681,
+     -78.7123,
+     4869
+    ],
+    [
+     "Ausstieg am Grat",
+     -0.6664,
+     -78.7144,
+     5001
+    ]
+   ],
+   "enden": [
+    4869
+   ]
+  },
+  "MM_NEU_ILLINIZA_SUR_OSTGRAT_ZUQUILLO": {
+   "punkte": [
+    [
+     "Refugio Nuevos Horizontes",
+     -0.65515,
+     -78.71274,
+     4737
+    ],
+    [
+     "Stufen unter der Hütte",
+     -0.65526,
+     -78.71212,
+     4742
+    ],
+    [
+     "Fahrspur",
+     -0.65648,
+     -78.71013,
+     4760
+    ],
+    [
+     "Fahrspur Süd",
+     -0.6582,
+     -78.70877,
+     4756
+    ],
+    [
+     "Fahrspur am Hang",
+     -0.66015,
+     -78.70787,
+     4747
+    ],
+    [
+     "Vor dem See",
+     -0.66213,
+     -78.70829,
+     4732
+    ],
+    [
+     "Abzweig am grünen See",
+     -0.66379,
+     -78.70907,
+     4708
+    ],
+    [
+     "Gratfuß",
+     -0.6636,
+     -78.7108,
+     4822
+    ],
+    [
+     "Ostgrat",
+     -0.6633,
+     -78.7133,
+     4982
+    ],
+    [
+     "Ostgrat oben",
+     -0.6632,
+     -78.7149,
+     5113
+    ],
+    [
+     "Gipfel Illiniza Sur",
+     -0.663067,
+     -78.715779,
+     5248
+    ]
+   ],
+   "enden": [
+    4708,
+    4982,
+    5113
+   ]
+  },
+  "MM_NEU_ILLINIZA_SUR_OSTWAND_QUINTERO": {
+   "punkte": [
+    [
+     "Refugio Nuevos Horizontes",
+     -0.65515,
+     -78.71274,
+     4737
+    ],
+    [
+     "Stufen unter der Hütte",
+     -0.65526,
+     -78.71212,
+     4742
+    ],
+    [
+     "Fahrspur",
+     -0.65648,
+     -78.71013,
+     4760
+    ],
+    [
+     "Fahrspur Süd",
+     -0.6582,
+     -78.70877,
+     4756
+    ],
+    [
+     "Fahrspur am Hang",
+     -0.66015,
+     -78.70787,
+     4747
+    ],
+    [
+     "Vor dem See",
+     -0.66213,
+     -78.70829,
+     4732
+    ],
+    [
+     "Am grünen See",
+     -0.66379,
+     -78.70907,
+     4708
+    ],
+    [
+     "Fuß der Ostwand",
+     -0.6652,
+     -78.7118,
+     4869
+    ],
+    [
+     "Ostwand Mitte",
+     -0.6641,
+     -78.7141,
+     5026
+    ],
+    [
+     "Gipfel Illiniza Sur",
+     -0.663067,
+     -78.715779,
+     5248
+    ]
+   ],
+   "enden": [
+    4869,
+    5026
+   ]
+  },
+  "MM_NEU_ILLINIZA_SUR_NORDOST_1974": {
+   "punkte": [
+    [
+     "Refugio Nuevos Horizontes",
+     -0.65515,
+     -78.71274,
+     4737
+    ],
+    [
+     "Schutt im Nordosten",
+     -0.657,
+     -78.7122,
+     4851
+    ],
+    [
+     "Fuß der Nordostseite",
+     -0.6586,
+     -78.7113,
+     4885
+    ],
+    [
+     "Nordostflanke",
+     -0.6603,
+     -78.713,
+     5021
+    ],
+    [
+     "Nordostseite oben",
+     -0.662,
+     -78.7147,
+     5076
+    ],
+    [
+     "Gipfel Illiniza Sur",
+     -0.663067,
+     -78.715779,
+     5248
+    ]
+   ],
+   "enden": [
+    4885,
+    5076
+   ]
+  },
+  "ROUTE_ILLINIZA_NORTE_HISTORIC_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Refugio Nuevos Horizontes",
+     -0.65515,
+     -78.71274,
+     4737
+    ],
+    [
+     "Steig zum Sattel",
+     -0.6551,
+     -78.71312,
+     4743
+    ],
+    [
+     "Steig vor dem Sattel",
+     -0.65452,
+     -78.71385,
+     4750
+    ],
+    [
+     "Sattel zwischen den Illinizas",
+     -0.65374,
+     -78.71496,
+     4767
+    ],
+    [
+     "Grat unten",
+     -0.65288,
+     -78.71519,
+     4805
+    ],
+    [
+     "Grat",
+     -0.65196,
+     -78.71533,
+     4860
+    ],
+    [
+     "Südostgrat",
+     -0.6509,
+     -78.71611,
+     4904
+    ],
+    [
+     "Vorgipfel",
+     -0.6505,
+     -78.71669,
+     4926
+    ],
+    [
+     "Grat oben",
+     -0.6502,
+     -78.71715,
+     4954
+    ],
+    [
+     "Querung",
+     -0.64978,
+     -78.71763,
+     4992
+    ],
+    [
+     "Vor dem Paso",
+     -0.64951,
+     -78.71839,
+     5022
+    ],
+    [
+     "Paso de la Muerte",
+     -0.64928,
+     -78.71878,
+     5034
+    ],
+    [
+     "Querung unter dem Gipfel",
+     -0.64891,
+     -78.7194,
+     5037
+    ],
+    [
+     "Letzte Rinne",
+     -0.64879,
+     -78.72023,
+     5064
+    ],
+    [
+     "Rinne oben",
+     -0.64901,
+     -78.72027,
+     5093
+    ],
+    [
+     "Gipfel Illiniza Norte",
+     -0.64923,
+     -78.72036,
+     5116
+    ]
+   ],
+   "enden": [
+    4767,
+    4904,
+    5034,
+    5064
+   ]
+  },
+  "MM_NEU_ILLINIZA_NORTE_NORDWAND": {
+   "punkte": [
+    [
+     "Refugio Nuevos Horizontes",
+     -0.65515,
+     -78.71274,
+     4737
+    ],
+    [
+     "Hüttenweg",
+     -0.6546,
+     -78.71129,
+     4729
+    ],
+    [
+     "Hüttenweg unten",
+     -0.65275,
+     -78.71022,
+     4662
+    ],
+    [
+     "Hüttenweg an der Rinne",
+     -0.65013,
+     -78.70934,
+     4542
+    ],
+    [
+     "Abzweig zum Arenal",
+     -0.64789,
+     -78.70703,
+     4432
+    ],
+    [
+     "Arenal unten",
+     -0.64879,
+     -78.70974,
+     4460
+    ],
+    [
+     "Arenal",
+     -0.64771,
+     -78.71132,
+     4523
+    ],
+    [
+     "Schotterhang unter der Nordwand",
+     -0.64714,
+     -78.71476,
+     4688
+    ],
+    [
+     "Schotterhang",
+     -0.64684,
+     -78.71794,
+     4830
+    ],
+    [
+     "Nordostschulter",
+     -0.64744,
+     -78.71922,
+     4946
+    ],
+    [
+     "Steiler Fels",
+     -0.64825,
+     -78.72,
+     5013
+    ],
+    [
+     "Fuß der Gipfelpyramide",
+     -0.64879,
+     -78.72023,
+     5064
+    ],
+    [
+     "Rinne oben",
+     -0.64901,
+     -78.72027,
+     5093
+    ],
+    [
+     "Gipfel Illiniza Norte",
+     -0.64923,
+     -78.72036,
+     5116
+    ]
+   ],
+   "enden": [
+    4688,
+    4946,
+    5064
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nach den Steigen der Landkarte (OpenStreetMap), Höhenlinien, Satellitenbild und den Beschreibungen (SummitPost, American Alpine Journal 2021). Linien ohne Steig sind geschätzt.",
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_ILLINIZA_SUR_NORTH_NORMAL_GLACIER_ROUTE",
+   "abschnitt": "Moräne zum Gletscher",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über Moräne, Schutt oder Weg. Steinschlag ist dort nirgends beschrieben, es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "ROUTE_ILLINIZA_SUR_SOUTH_TECHNICAL_RIDGE_ROUTE",
+   "abschnitt": "Zustieg",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über Moräne, Schutt oder Weg. Steinschlag ist dort nirgends beschrieben, es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "MM_NEU_ILLINIZA_SUR_LA_RAMPA",
+   "abschnitt": "Zustieg",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über Moräne, Schutt oder Weg. Steinschlag ist dort nirgends beschrieben, es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "MM_NEU_ILLINIZA_SUR_OSTGRAT_ZUQUILLO",
+   "abschnitt": "Weg zum Grat",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über Moräne, Schutt oder Weg. Steinschlag ist dort nirgends beschrieben, es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "MM_NEU_ILLINIZA_SUR_OSTWAND_QUINTERO",
+   "abschnitt": "Zustieg",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über Moräne, Schutt oder Weg. Steinschlag ist dort nirgends beschrieben, es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "MM_NEU_ILLINIZA_SUR_SUEDOSTWAND_FELSROUTEN",
+   "abschnitt": "Zustieg",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über Moräne, Schutt oder Weg. Steinschlag ist dort nirgends beschrieben, es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "MM_NEU_ILLINIZA_SUR_NORDOST_1974",
+   "abschnitt": "Zustieg",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über Moräne, Schutt oder Weg. Steinschlag ist dort nirgends beschrieben, es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "MM_NEU_ILLINIZA_NORTE_NORDWAND",
+   "abschnitt": "Schräg über Schotter",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Sandiger Schotterhang (Arenal), Steinschlag ist dort nicht beschrieben, es zählt die Rechnung aus dem Gelände"
+  }
+ ],
+ "offen_punkte": [
+  "Die Höhen sind nur auf 30 m genau. Der Gipfel des Illiniza Sur ist um rund 50 m angehoben, die Wände sind in der Karte flacher und niedriger als in Wirklichkeit (Südostwand rund 130 m statt 200 m).",
+  "Hochlager Südwest liegt am Fuß der Südwestwand auf rund 4720 m, die Recherche schätzt 4850 m. Die Lage ist geschätzt, der Bericht nennt keine Höhe.",
+  "Südwestwand: Razuyaku ist die linke Linie, die Routen von 1977 und 1983 liegen rechts davon. Die genauen Linien sind geschätzt.",
+  "Südgrat, Südostwand, Ostgrat, Ostwand, Nordostweg, La Rampa und La Araña sind nach Höhenlinien und Beschreibung gelegt, die Linien sind geschätzt.",
+  "Nordseite des Illiniza Norte folgt dem Steig Descenso por el arenal der Landkarte. Von der Hütte geht es dafür erst den Hüttenweg hinab.",
+  "Gletscher nach fünf klaren Satellitenbildern von 2023 bis 2026 beschnitten, rund 0,3 km². Das Gletscherarchiv nennt noch 4,4 km².",
+  "Die Fläche ist 97 km², die Liste nennt 133 km²."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
