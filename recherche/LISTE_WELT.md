@@ -615,7 +615,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 126.1 Southern Washington Cascades, Mount Adams (1 Ziele, 3 Einträge)
 
-- [ ] Mount Adams (3742 m), 3, `recherche/massiv_100/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_ADAMS.json`
+- [x] Mount Adams (3742 m), 3, `recherche/massiv_100/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_ADAMS.json`
 
 ### Stück 125.1 Southern Washington Cascades, Mount Rainier (1 Ziele, 14 Einträge)
 
