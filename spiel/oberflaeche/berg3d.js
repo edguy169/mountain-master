@@ -9,7 +9,7 @@ const kasten = h('div', '.berg3d', null, [h('div', '.bild', null, [gl, wand, ebe
 karte.hidden = laden.hidden = true;
 wand.style.display = 'none';
 
-let seite = null, rechts = null, ordner = '', stand = '', wissen = null, schnee = null, bild = null, geladen = false, blickNr = null, vorn = false, farbe = 0, t0 = 0, nummer = 0;
+let seite = null, rechts = null, ordner = '', stand = '', wissen = null, schnee = null, bild = null, geladen = false, blickNr = null, vorn = false, farbe = 0, t0 = 0, nummer = 0, erste = true;
 
 // Nur für Proben ohne Grafikkarte: ?bildpunkte=0.3 zeichnet gröber und dafür schneller
 const PROBE = parseFloat(new URLSearchParams(location.search).get('bildpunkte')) || 0;
@@ -32,17 +32,35 @@ async function auspacken(text) {
 function melde() {
   const da = geladen && wissen && bild;
   laden.hidden = !!da;
+  laden.classList.toggle('klein', geladen);
   laden.textContent = t('seite.alle_3d_laedt');
 }
 
-async function lade(neu) {
+/** Solange der Kern noch rechnet, zeigt die Ansicht schon den nackten Berg und lädt sein Gelände. Farben und Linien kommen mit dem Wissen. */
+function vorschau(ziel, route) {
+  const r = A.S.routen, l = r.filter(x => x.id === route), alle = l.length ? l : r.filter(x => x.ziel === ziel && x.wand);
+  A.S.still = true;
+  A.stift(false);
+  A.zustand(0);
+  A.sicht(0, 0, 0);
+  A.sonne(50, 200, 6);
+  A.schilder([]);
+  A.zeig({});
+  A.ich(null);
+  A.blickAuf((alle.length ? alle : r.filter(x => x.ziel === ziel)).flatMap(x => x.felder), 0);
+  A.an(true);
+}
+
+async function lade(neu, ziel, route) {
+  A.an(false);
+  erste = true;
   ordner = neu; geladen = false; wissen = schnee = bild = null; stand = ''; blickNr = null; vorn = false; melde();
   const n = ++nummer;
   try {
     await A.ladeMassiv({ ordner: neu });
     if (n !== nummer) return;
     geladen = true;
-    anwenden(true);
+    if (wissen && bild) anwenden(true); else { vorschau(ziel, route); melde(); }
   } catch (e) { console.error(e); laden.textContent = t('seite.alle_3d_kaputt'); }
 }
 
@@ -50,9 +68,12 @@ async function lade(neu) {
 function anwenden(alles) {
   melde();
   if (!geladen || !wissen || !bild) return;
+  alles = alles || erste;
+  erste = false;
   if (alles || wissen.neu) { A.S.W = wissen.daten; A.feldTex(); wissen.neu = false; }
   if (alles || schnee && schnee.neu) { A.schnee(schnee && schnee.daten || 0); if (schnee) schnee.neu = false; }
   zeichne();
+  A.an(true);        // erst jetzt, sonst lüde die Ansicht Gelände für einen Blick, den niemand sieht
   if (t0) { const seit = t0; t0 = 0; A.fertig(200).then(() => { document.body.setAttribute('data-berg', seite || ''); Bruecke.senden(KANAL, 'da', { ms: Math.round(performance.now() - seit) }); }); }
   else document.body.setAttribute('data-berg', seite || '');
 }
@@ -121,7 +142,7 @@ function legende() {
   unten.append(...links, h('span', '.spaeter', null, rechts || t('seite.alle_3d_blass')));
 }
 
-Bruecke.auf(KANAL, 'gegend', d => { t0 = performance.now(); lade(d.ordner); });
+Bruecke.auf(KANAL, 'gegend', d => { t0 = performance.now(); lade(d.ordner, d.ziel, d.route); });
 Bruecke.auf(KANAL, 'wissen', async d => { const n = nummer, daten = await auspacken(d.daten); if (n !== nummer) return; stand = d.stand; wissen = { daten, neu: true }; anwenden(); });
 Bruecke.auf(KANAL, 'schnee', async d => { const n = nummer, daten = await auspacken(d.daten); if (n !== nummer || !daten && !(schnee && schnee.daten)) return; schnee = { daten, neu: true }; anwenden(); });
 Bruecke.auf(KANAL, 'bild', d => { if (d.seite !== seite) return; bild = d; karte.hidden = true; anwenden(); });
@@ -142,7 +163,7 @@ window.Berg3D = {
       if (name !== 'linie' && name !== 'route') { farbe = 0; vorn = false; A.wandZu(); }
       oben.textContent = '';
       melde();
-      queueMicrotask(() => { A.an(true); Bruecke.senden(KANAL, 'offen', { seite: name, ordner, stand }); });
+      queueMicrotask(() => { Bruecke.senden(KANAL, 'offen', { seite: name, ordner, stand }); });
     }
     steuere();
     legende();

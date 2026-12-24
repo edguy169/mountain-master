@@ -58,8 +58,13 @@ class Seite:
         await e.click(timeout=60000)
         if nach:await s.steht(nach)
         else:await s.g.wait_for_timeout(60)
+    async def berg(s,sekunden=240):
+        """Steht auf der Seite die 3D-Ansicht, wartet er, bis sie fertig gezeichnet ist."""
+        if not await s.g.evaluate('!!document.querySelector("#seite .berg3d")'):return
+        await s.g.wait_for_function('document.body.getAttribute("data-berg")!==null&&!!window.Berg3D',timeout=sekunden*1000);await s.g.evaluate('window.Berg3D.ansicht.fertig(400)')
     async def miss(s,css,nach):
         """Zeit vom Klick, bis die nächste Seite steht, in der Seite selbst gemessen (P324, 0,2 s)."""
+        await s.berg()      # das Betreten einer Gegend hat seine eigene Grenze
         ms=await s.g.evaluate("""([c,n])=>new Promise(f=>{const b=[...document.querySelectorAll(c)].pop(),a=performance.now();document.body.removeAttribute('data-steht');const o=new MutationObserver(()=>{if(document.body.getAttribute('data-steht')===n){o.disconnect();document.body.offsetHeight;f(performance.now()-a)}});o.observe(document.body,{attributes:true});b.click()})""",[css,nach])
         zeiten.append((ms/1000,nach))
     async def koepfe(s):await s.g.wait_for_function('[...document.querySelectorAll(".gesicht")].every(e=>e.querySelector("img"))',timeout=120000)
@@ -67,7 +72,7 @@ class Seite:
     async def pruefe(s,was):
         a=await s.g.evaluate(PRUEF);ok(not a,f'{was}, nichts abgeschnitten oder übereinander'+(''.join('\n       '+x for x in a[:12]) if a else ''))
     async def foto(s,name):
-        await s.koepfe();await s.g.mouse.move(2,2);await s.g.evaluate('document.fonts.ready');await s.g.wait_for_timeout(80);await s.g.screenshot(path=f'{FOTOS}/{name}',type='jpeg',quality=88)
+        await s.koepfe();await s.berg();await s.g.mouse.move(2,2);await s.g.evaluate('document.fonts.ready');await s.g.wait_for_timeout(80);await s.g.screenshot(path=f'{FOTOS}/{name}',type='jpeg',quality=88)
 
 from probe_ablauf import ABLAUF    # was geklickt wird, je Abschnitt eine Funktion
 
@@ -80,7 +85,7 @@ async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path=CHROME,args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--enable-webgl'])
         fremd=[]
-        async def neu(kern,w,h_,punkte=None):
+        async def neu(kern,w,h_,punkte=.35):      # ohne Grafikkarte zeichnet die 3D-Ansicht grob, für Fotos punkte=0
             g=await b.new_page(viewport=dict(width=w,height=h_));fehler=[]
             g.on('pageerror',lambda e:fehler.append(str(e)));g.on('console',lambda m:fehler.append(m.text) if m.type=='error' else None)
             g.on('request',lambda r:fremd.append(r.url) if not r.url.startswith(('http://127.0.0.1','data:','blob:')) else None)

@@ -1,5 +1,6 @@
 """Was die Probe der Oberfläche klickt. Jeder Abschnitt bekommt neu(breite,hoehe) für ein Fenster, ok(ja,text) und den Ordner des Spielers."""
 import os,json
+from probe_berg3d import BERG3D
 VOR=[('start','prototype_start'),('ziel','prototype_climb'),('team','prototype_team'),('heimat','prototype_home'),('aussehen','prototype_look'),('talent','prototype_talent'),('charakter','prototype_character'),('packliste','prototype_packing'),('menue','prototype_menu'),('einstellungen','prototype_settings'),('profil',None)]
 
 async def sprache(s,deutsch):
@@ -223,8 +224,8 @@ async def auf_tour(s,ok,wie,foto):
 async def fotos_tour(neu,ok,ordner):
     for deutsch in(False,True):
         for w,h in((1920,1080),(1280,720)):
-            s=await neu(w,h);await sprache(s,deutsch);wie=f'{"de" if deutsch else "en"} {w}'
+            s=await neu(w,h,0 if not deutsch and w==1920 else .6);await sprache(s,deutsch);wie=f'{"de" if deutsch else "en"} {w}'
             await auf_tour(s,ok,wie,lambda n:f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
             ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]));await s.g.close()
 
-ABLAUF=[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour),('fotos_tour',fotos_tour)]
+ABLAUF=[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour),('fotos_tour',fotos_tour)]+BERG3D

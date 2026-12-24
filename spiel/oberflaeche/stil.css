@@ -385,6 +385,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .feldkarte .kopfzeile span { color: var(--leise); }
 .feldkarte .kopfzeile strong { font-family: var(--schmal); font-size: 18px; color: var(--sand); }
 .kartelaedt { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--schmal); font-size: 24px; color: var(--hell); background: #181D21; }
+.kartelaedt.klein { inset: auto auto 16px 16px; height: auto; padding: 6px 14px; border: 0; border-radius: 3px; font-size: 18px; background: rgba(24, 29, 33, 0.86); }
 .wert.art-achtung, .paar .art-achtung { font-weight: 600; }
 
 .bergplan { flex: 1; min-height: 0; padding: 20px 28px 26px; display: flex; gap: 18px; }
@@ -423,7 +424,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .zweiknoepfe > button { flex: 1; min-width: 0; padding: 0 8px; }
 .gemerkt { display: flex; flex-direction: column; gap: 6px; max-height: 96px; overflow-y: auto; border-top: 1px solid #A59C88; padding-top: 10px; scrollbar-width: thin; }
 .gemerkt > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.gemerkt .hand { font-size: 17px; line-height: 1.2; }
+.gemerkt .hand { font-size: 17px; line-height: 1.5; }
 .in3d { position: absolute; right: 36px; top: 36px; background: rgba(224, 215, 195, 0.92); }
 .ziel .papier { position: relative; }
 .bericht div.bergbild { position: relative; }

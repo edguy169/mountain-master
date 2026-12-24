@@ -202,37 +202,45 @@ function holQ(st,X,Y){const key=st+'_'+X+'_'+Y;if(kq.has(key))return kq.get(key)
 async function holKachel(st,X,Y){const k=await holQ(st,X,Y),n=k.n,h=new Float32Array(n*n);for(let i=0;i<n*n;i++)h[i]=k.z0+k.q[i]*k.zs;return{h,id:k.id,n}}
 function idTex(id,w,h){const d=new Uint8Array(w*h*4);for(let i=0;i<w*h;i++){const v=id[i];d[4*i]=v&255;d[4*i+1]=(v>>8)&255;d[4*i+2]=(v>>16)&255;d[4*i+3]=255}const t=new THREE.DataTexture(d,w,h,THREE.RGBAFormat);t.needsUpdate=true;return t}
 // ---------- Kacheln (Pyramide) ----------
+// Punkte im Bild und Dreiecke sind bei allen Kacheln gleich, samt der Schuerze am Rand, die Ritzen zudeckt. Sie werden einmal gebaut und geteilt
+let teil=null;
+function muster(n){if(teil)return teil;const s=mobil?4:2,g=(n-1)/s+1,uv=new Float32Array((g*g+4*g)*2),ix=[],rand=[];let p=0;for(let i=0;i<g;i++)for(let j=0;j<g;j++){uv[p++]=(j*s+.5)/n;uv[p++]=(i*s+.5)/n}
+ for(let i=0;i<g-1;i++)for(let j=0;j<g-1;j++){const a=i*g+j;ix.push(a,a+g,a+1,a+1,a+g,a+g+1)}
+ for(let e=0;e<4;e++){const st0=g*g+rand.length;for(let q=0;q<g;q++)rand.push(e===0?q:e===1?(g-1)*g+q:e===2?q*g:q*g+g-1);for(let q=0;q<g-1;q++){const a=rand[e*g+q],b=rand[e*g+q+1],c=st0+q,d=st0+q+1;if(e===0||e===3)ix.push(a,c,b,b,c,d);else ix.push(a,b,c,b,d,c)}}
+ for(const a of rand){uv[p++]=uv[2*a];uv[p++]=uv[2*a+1]}return teil={s,g,uv:new THREE.BufferAttribute(uv,2),ix:new THREE.BufferAttribute(new Uint32Array(ix),1),rand}}
 class Kachel{
  constructor(st,X,Y){this.st=st;this.X=X;this.Y=Y;this.z='neu';const r=S.K.pyramide.stufen[st].res;this.res=r;this.x0=X*512*r;this.y0=Y*512*r;this.gr=512*r}
  async lade(){if(this.z!=='neu')return;this.z='lädt';try{const k=await holKachel(this.st,this.X,this.Y),n=513,r=this.res,h=k.h;
-  const nd=new Uint8Array(n*n*4);let lo=1e9,hi=-1e9;for(let i=0;i<n;i++)for(let j=0;j<n;j++){const a=h[i*n+Math.max(j-1,0)],b=h[i*n+Math.min(j+1,n-1)],c=h[Math.max(i-1,0)*n+j],d=h[Math.min(i+1,n-1)*n+j];let nx=(a-b)/(2*r),nz=(c-d)/(2*r),l=1/Math.hypot(nx,1,nz);const o=4*(i*n+j);nd[o]=(nx*l*.5+.5)*255;nd[o+1]=(l*.5+.5)*255;nd[o+2]=(nz*l*.5+.5)*255;nd[o+3]=255;const v=h[i*n+j];if(v<lo)lo=v;if(v>hi)hi=v}
+  const nd=new Uint8Array(n*n*4),q=1/(2*r);let lo=1e9,hi=-1e9;for(let i=0;i<n;i++){const z=i*n,zo=i?z-n:z,zu=i<n-1?z+n:z;for(let j=0;j<n;j++){const v=h[z+j],nx=(h[j?z+j-1:z]-h[j<n-1?z+j+1:z+j])*q,nz=(h[zo+j]-h[zu+j])*q,l=127.5/Math.sqrt(nx*nx+1+nz*nz),o=4*(z+j);nd[o]=nx*l+127.5;nd[o+1]=l+127.5;nd[o+2]=nz*l+127.5;nd[o+3]=255;if(v<lo)lo=v;if(v>hi)hi=v}}
   const tn=new THREE.DataTexture(nd,n,n,THREE.RGBAFormat);tn.minFilter=tn.magFilter=THREE.LinearFilter;tn.needsUpdate=true;const ti=idTex(k.id,n,n);
   // Bild: eigenes oder Ausschnitt des Vorfahren
   let bs=this.st,bx=this.X,by=this.Y,sk=1,ox=0,oy=0;const bis=S.K.bild?S.K.bild.bis_stufe:-1;while(bs>bis&&bs>0){ox=(ox+(bx&1))/2;oy=(oy+(by&1))/2;sk/=2;bx>>=1;by>>=1;bs--}
   let tb=S.bildCache.get(bs+'_'+bx+'_'+by);if(!tb&&bis>=0){S.lade++;tb=new THREE.TextureLoader().loadAsync(S.O+`gelaende/${bs}_${bx}_${by}.jpg`).then(t=>{t.flipY=false;t.minFilter=THREE.LinearMipmapLinearFilter;t.anisotropy=4;t.needsUpdate=true;return t}).finally(()=>{S.lade--;lade()});S.bildCache.set(bs+'_'+bx+'_'+by,tb)}
   const m=mat(false,{tId:{value:ti},tNormal:{value:tn},tBild:{value:null},uIdGr:{value:new THREE.Vector2(n,n)},uBildT:{value:new THREE.Vector4(ox,oy,sk,sk)}});if(tb)tb.then(t=>{m.uniforms.tBild.value=t;neu()}).catch(()=>{});
-  const s=mobil?4:2,g=(n-1)/s+1,pos=new Float32Array((g*g+4*g)*3),uv=new Float32Array((g*g+4*g)*2);let p=0;
-  for(let i=0;i<g;i++)for(let j=0;j<g;j++){pos[3*p]=this.x0+j*s*r;pos[3*p+1]=h[i*s*n+j*s];pos[3*p+2]=this.y0+i*s*r;uv[2*p]=(j*s+.5)/n;uv[2*p+1]=(i*s+.5)/n;p++}
-  const ix=[];for(let i=0;i<g-1;i++)for(let j=0;j<g-1;j++){const a=i*g+j;ix.push(a,a+g,a+1,a+1,a+g,a+g+1)}
-  const tief=r*6+20,rand=[[...Array(g).keys()],[...Array(g).keys()].map(j=>(g-1)*g+j),[...Array(g).keys()].map(i=>i*g),[...Array(g).keys()].map(i=>i*g+g-1)];
-  for(let e=0;e<4;e++){const st0=p;for(const a of rand[e]){pos[3*p]=pos[3*a];pos[3*p+1]=pos[3*a+1]-tief;pos[3*p+2]=pos[3*a+2];uv[2*p]=uv[2*a];uv[2*p+1]=uv[2*a+1];p++}
-   for(let q=0;q<g-1;q++){const a=rand[e][q],b=rand[e][q+1],c=st0+q,d=st0+q+1;if(e===0||e===3)ix.push(a,c,b,b,c,d);else ix.push(a,b,c,b,d,c)}}
-  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('uv',new THREE.BufferAttribute(uv,2));geo.setIndex(new THREE.BufferAttribute(new Uint32Array(ix),1));
+  const {s,g,uv,ix,rand}=muster(n),tief=r*6+20,pos=new Float32Array((g*g+4*g)*3);let p=0;
+  for(let i=0;i<g;i++)for(let j=0;j<g;j++){pos[p]=this.x0+j*s*r;pos[p+1]=h[i*s*n+j*s];pos[p+2]=this.y0+i*s*r;p+=3}
+  for(const a of rand){pos[p]=pos[3*a];pos[p+1]=pos[3*a+1]-tief;pos[p+2]=pos[3*a+2];p+=3}
+  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('uv',uv);geo.setIndex(ix);
   geo.boundingBox=new THREE.Box3(new THREE.Vector3(this.x0,lo-tief,this.y0),new THREE.Vector3(this.x0+this.gr,hi,this.y0+this.gr));geo.boundingSphere=geo.boundingBox.getBoundingSphere(new THREE.Sphere());
   this.mesh=new THREE.Mesh(geo,m);this.mesh.visible=false;this.lo=lo;this.hi=hi;welt.add(this.mesh);this.z='da';neu()}catch(e){this.z='fehlt';console.warn(e)}}
  weg(){if(this.mesh){welt.remove(this.mesh);this.mesh.geometry.dispose();const u=this.mesh.material.uniforms;u.tId.value.dispose();u.tNormal.value.dispose();this.mesh.material.dispose();this.mesh=null}this.z='neu'}
 }
 function gibt(st,X,Y){const v=S.K.pyramide.vorhanden[st];return v&&v.some(a=>a[0]===X&&a[1]===Y)}
 function kachel(st,X,Y){const k=st+'_'+X+'_'+Y;let o=kacheln.get(k);if(!o){o=new Kachel(st,X,Y);kacheln.set(k,o)}o.zuletzt=performance.now();return o}
+const feld6=new THREE.Frustum(),m4=new THREE.Matrix4(),b3=new THREE.Box3();
 function lod(){if(!S.K)return;wandNah();const py=S.K.pyramide,max=py.stufen.length-1,c=kam.position,sicht=[];
- const besuch=(st,X,Y)=>{const k=kachel(st,X,Y);if(k.z==='neu')k.lade();
+ kam.updateMatrixWorld();feld6.setFromProjectionMatrix(m4.multiplyMatrices(kam.projectionMatrix,kam.matrixWorldInverse));
+ // Fein wird nur, was im Bild liegt oder knapp daneben. Hinter der Kamera genuegt die grobe Stufe, so ist eine Gegend viel schneller da
+ const imBild=k=>{const r=k.gr*.12;b3.min.set(k.x0-r,(k.lo??S.K.zmin)-r,k.y0-r);b3.max.set(k.x0+k.gr+r,(k.hi??S.K.zmax)+r,k.y0+k.gr+r);return feld6.intersectsBox(b3)};
+ const besuch=(st,X,Y,nur)=>{const k=kachel(st,X,Y);if(k.z==='neu')k.lade();
   const dx=Math.max(k.x0-c.x,0,c.x-k.x0-k.gr),dz=Math.max(k.y0-c.z,0,c.z-k.y0-k.gr),dy=Math.max(c.y-(k.hi??S.K.zmax),0),d=Math.hypot(dx,dz,dy*.7);
   const fest=S.fest&&S.fest.some(b=>k.x0<b[2]&&k.x0+k.gr>b[0]&&k.y0<b[3]&&k.y0+k.gr>b[1]);
-  if(st<max&&(d<k.gr*(mobil?1.1:1.7)||fest)){const ki=[];for(let a=0;a<2;a++)for(let b=0;b<2;b++)if(gibt(st+1,2*X+b,2*Y+a))ki.push([2*X+b,2*Y+a]);
+  if(st<max&&(d<k.gr*(mobil?1.1:st===max-1?1.2:1.7)||fest)&&imBild(k)){const ki=[];for(let a=0;a<2;a++)for(let b=0;b<2;b++)if(gibt(st+1,2*X+b,2*Y+a))ki.push([2*X+b,2*Y+a]);
    if(ki.length){const ob=ki.map(([x,y])=>kachel(st+1,x,y));ob.forEach(o=>{if(o.z==='neu')o.lade()});if(ob.every(o=>o.z==='da'||o.z==='fehlt')&&(ki.length===4||true)){
      // fehlende Kinder (ausserhalb des Massivs) deckt die Elternkachel nicht mehr ab, dort ist nichts
-     ki.forEach(([x,y])=>besuch(st+1,x,y));return}}}
-  if(k.z==='da'){k.naehe=d;sicht.push(k)}};
+     ki.forEach(([x,y])=>besuch(st+1,x,y,nur));return}
+    ki.forEach(([x,y])=>besuch(st+1,x,y,true))}}      // die feineren gleich mit bestellen, statt Stufe fuer Stufe zu warten
+  if(!nur&&k.z==='da'){k.naehe=d;sicht.push(k)}};
  for(const [X,Y] of py.vorhanden[0])besuch(0,X,Y);
  for(const k of kacheln.values())if(k.mesh)k.mesh.visible=false;for(const k of sicht){k.mesh.visible=true;k.mesh.renderOrder=k.naehe}      // von vorn nach hinten, dann rechnet die Grafikkarte Verdecktes nicht aus
  for(const w of wandnetze){const b=w.box;w.mesh.renderOrder=Math.hypot(Math.max(b[0]-c.x,0,c.x-b[2]),Math.max(b[1]-c.z,0,c.z-b[3]))}
@@ -293,9 +301,10 @@ function verdeckt(x,y,z){const c=kam.position,dx=x-c.x,dy=y-c.y,dz=z-c.z,d=Math.
 let ortEl=[];
 /** Schilder: art gipfel, huette, lager, ort oder depot, dazu name, x, y (in der Karte), z und, wenn bekannt, feld */
 function schilder(l){const s=opt.schild;s.textContent='';ortEl=l.map(o=>{const e=document.createElement('div'),g=o.art==='gipfel';e.className='ort '+(g?'g':'l art-'+o.art);e.textContent=o.name;s.appendChild(e);return{o,e,v:new THREE.Vector3(o.x,o.z+(g?6:2),o.y),p:g&&!o.nah?0:1}});neu()}
-function orte(){const w=cv.clientWidth,h=cv.clientHeight,frei=[],v=new THREE.Vector3();for(const a of ortEl.slice().sort((a,b)=>(a.o.wichtig?-1:a.p)-(b.o.wichtig?-1:b.p)||a.v.distanceTo(kam.position)-b.v.distanceTo(kam.position))){let x,y,ok;const bw=a.o.name.length*7+26;
+function orte(){const w=cv.clientWidth,h=cv.clientHeight,frei=[],v=new THREE.Vector3();if(S.F)for(const l of E.leute){const p=feldOrt(l.feld);if(p&&(!p[2]||l.blass)){const b=l.name.length*7+26;frei.push([p[0]+11+b/2,p[1],b])}}      // Namen anderer Leute haben Vorrang
+ for(const a of ortEl.slice().sort((a,b)=>(a.o.wichtig?-1:a.p)-(b.o.wichtig?-1:b.p)||a.v.distanceTo(kam.position)-b.v.distanceTo(kam.position))){let x,y,ok;const bw=a.o.name.length*7+26;
   if(S.vorn){const p=a.o.feld>=0?wandPunkt(a.o.feld):null;ok=!!p;if(p)[x,y]=p}
-  else{const d=a.v.distanceTo(kam.position);v.copy(a.v).project(kam);ok=v.z<1&&(a.p===0||d<(a.o.weit||3500))&&!(U.uSicht.value.y>0&&!a.o.wichtig&&a.v.distanceTo(U.uIch.value)>U.uSicht.value.y)&&(a.o.wichtig||!verdeckt(a.v.x,a.v.y+12,a.v.z));x=(v.x*.5+.5)*w;y=(-v.y*.5+.5)*h}
+  else{const d=a.v.distanceTo(kam.position);v.copy(a.v).project(kam);ok=v.z<1&&(a.p===0||d<(a.o.weit||3500))&&!(U.uSicht.value.y>0&&!a.o.wichtig&&a.v.distanceTo(U.uIch.value)>U.uSicht.value.y)&&(a.o.wichtig||!verdeckt(a.v.x,a.v.y+(a.p===0?50:12),a.v.z));x=(v.x*.5+.5)*w;y=(-v.y*.5+.5)*h}
   const mx=a.p?x+14+bw/2:x;ok=ok&&x>4&&y>16+(S.obenFrei||0)&&mx+bw/2<w-2&&mx-bw/2>2&&y<h-6;if(ok&&frei.some(f=>Math.abs(f[0]-mx)<(f[2]+bw)/2&&Math.abs(f[1]-y)<24))ok=false;if(ok){frei.push([mx,y,bw]);a.e.style.display='block';a.e.style.left=x+'px';a.e.style.top=y+'px'}else a.e.style.display='none'}}
 // ---------- Linien, eigener Punkt, Ringe, Marken, andere Leute: gezeichnet auf einer eigenen Ebene ueber dem Bild ----------
 const vk=new THREE.Vector3(),fp=f=>[S.F.x[f],S.F.z[f],S.F.y[f]];
@@ -318,7 +327,7 @@ function tafel(x,p,text,blass){schrift(x,14,500);const w=x.measureText(text).wid
 let treffer=[];
 function ebene(){const w=cv.clientWidth,h=cv.clientHeight,c=ec,W=Math.round(w*S.pr),H=Math.round(h*S.pr);if(c.width!==W||c.height!==H){c.width=W;c.height=H}const x=c.getContext('2d');x.setTransform(S.pr,0,0,S.pr,0,0);x.clearRect(0,0,w,h);treffer=[];if(!S.F)return;
  if(S.vorn&&S.zustand===2)for(const r of S.routen)if(r.wand===WV.w.kurz&&!E.linien.some(l=>l.route===r))zieh(x,r.linie_wand.map(p=>wandOrt(p[0],p[1])),'nebenan');
- for(const l of E.linien)zieh(x,linienPunkte(l),l.art);
+ for(const l of E.linien)if(l.art!=='seil')zieh(x,linienPunkte(l),l.art);
  for(const f of E.ringe){const p=feldOrt(f);if(p&&!p[2])kreis(x,p,9,'rgba(255,255,255,.28)','#fff',2.4)}
  const I=E.ich;if(I){const g=gang(I),a=I.pts,i=Math.floor(g),t=g-i,ort=i>=a.length-1?a[a.length-1]:a[i].map((v,k)=>v+(a[i+1][k]-v)*t);U.uIch.value.set(...ort);
   const flach=S.vorn?I.felder.map(wandPunkt):null,auf=S.vorn?null:schirm(ort),teil=(von,bis)=>S.vorn?flach.slice(von,bis+1):a.slice(von,bis+1).map(schirm);
@@ -327,6 +336,7 @@ function ebene(){const w=cv.clientWidth,h=cv.clientHeight,c=ec,W=Math.round(w*S.
   for(const l of I.irr||[])zieh(x,l.map(feldOrt),'irr');
   if(E.frage>=0){const q=feldOrt(E.frage);if(q){kreis(x,q,14,'rgba(24,29,33,.9)','#E8AE5C',2.5);schrift(x,19,700);x.fillStyle='#E8AE5C';x.textAlign='center';x.textBaseline='middle';x.fillText('?',q[0],q[1]+1)}}
   else if(p){kreis(x,p,17,'rgba(232,174,92,.35)');kreis(x,p,9,'#E8AE5C','#14181B',2.5)}}
+ for(const l of E.linien)if(l.art==='seil')zieh(x,linienPunkte(l),l.art);      // das Seil liegt auf der eigenen Linie
  for(const l of E.leute){const p=feldOrt(l.feld);if(!p||p[2]&&!l.blass)continue;x.globalAlpha=l.blass?.5:1;kreis(x,p,7,'#7FA0B0','#14181B',2);x.globalAlpha=1;tafel(x,p,l.name,l.blass)}
  for(const m of E.marken){const p=feldOrt(m.feld);if(!p||p[2])continue;treffer.push([p[0],p[1],m.nr]);const g=m.an?13:11,f=m.art==='gefahr'?'#E8AE5C':'#E58B78';x.beginPath();x.moveTo(p[0],p[1]-g-3);x.lineTo(p[0]+g,p[1]+g*.72);x.lineTo(p[0]-g,p[1]+g*.72);x.closePath();x.lineJoin='round';x.fillStyle=f;x.strokeStyle=m.an?'#fff':'#14181B';x.lineWidth=m.an?3:2;x.fill();x.stroke();schrift(x,14,700);x.fillStyle='#14181B';x.textAlign='center';x.textBaseline='middle';x.fillText('!',p[0],p[1]+1)}
  if(strich)zieh(x,strich.punkte,'strich')}
@@ -423,5 +433,5 @@ function blind(ja){S.blind=ja;U.uPal.value=pal().map(c=>new THREE.Vector3(...c))
 /** Zeichnet, bis alles geladen ist. Fuer Fotos und Pruefungen */
 async function fertig(hoechstens=400){for(let k=0;k<hoechstens;k++){zeichne();await new Promise(r=>setTimeout(r,FOTO?60:20));if(!S.lade&&[...kacheln.values()].every(k=>k.z!=='lädt'))break}zeichne();if(S.vorn){wandZeichne();ebene()}return{ms:Math.round(performance.now()-S.t0),mb:+(S.bytes/1e6).toFixed(1),kacheln:kacheln.size}}
 sonne(45,200);
-return{S,U,R,kam,strg,kacheln:()=>kacheln,hol,ladeMassiv,wert,gefahr,pal,feldTex,zustTex,werte,schnee,felder,sonne,sicht,schilder,zeig,ich,sofort,blickAuf,flug,tippe,stift,an,neu,wandAuf,wandZu,wandFuer,zustand,farbe,blind,fertig,zeichne,hoehe,
+return{S,U,R,kam,strg,kacheln:()=>kacheln,treffer:()=>treffer,hol,ladeMassiv,wert,gefahr,pal,feldTex,zustTex,werte,schnee,felder,sonne,sicht,schilder,zeig,ich,sofort,blickAuf,flug,tippe,stift,an,neu,wandAuf,wandZu,wandFuer,zustand,farbe,blind,fertig,zeichne,hoehe,
  blick(x,y,z,tx,ty,tz){flugz=null;kam.position.set(x,y,z);strg.target.set(tx,ty,tz);strg.update();neu()}}}
