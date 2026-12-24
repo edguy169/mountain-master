@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v2
+# Mountain Master Coding-Plan World Mode v3
 
 Dec 24, 2026 · @Pascal
 
@@ -32,7 +32,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM2.1 | Beziehungen | Vertrauen und Sympathie über Jahre, Streit, Rivalen, Freunde des Betroffenen | P48, P49, P50, P51, P52, P53, P130 | kletterpaar | S4e |
 | WM2.2 | Kennenlernen | Klettergarten, Hütte, Verein, Tour, wen man kennt und was man voneinander weiß | P87, P198, P305, P306 | begegnung, kennenlernen, kennen, zusammen_weg | WM2.1 |
 | WM3.1 | Ziele und Lebenstraum | Was jemand will und wie wichtig es ihm ist, Traum aufgeben oder verschieben | P216, P229, P267, P270, P280 | ziele, traum_weg, bedeutung | WM1.1 |
-| WM3.2 | Saison und Jahre planen | Was dieses Jahr und die nächsten Jahre dran ist, Zeit, Geld und Familie | P217, P218, P228, P288 | saison | WM3.1, WM0.1 |
+| WM3.2 | Saison und Jahre planen | Was dieses Jahr und die nächsten Jahre dran ist, Zeit, Geld und Familie | P217, P218, P228, P288, P343 | saison | WM3.1, WM0.1 |
 | WM3.3 | Route aussuchen und vorbereiten | Wissen über den Berg, Bilder, erkunden, mehrere Versuche, weiterziehen, besseres Angebot | P219, P221, P222, P223, P224, P225, P226, P227, P231 | route_waehlen, versuche, weiterziehen, angebote, umplanen | WM3.2, S4b |
 | WM3.4 | Mitkommen und absagen | Wen man fragt, wer zusagt, wer absagt, was es auslöst | P149, P233, P235, P247, P298 | mitkommen, absagen, einladung | WM3.2, WM2.1 |
 | WM4.1 | Einladungen und eigene Expeditionen | Einladung mit Rechten und Pflichten, Team zusammenstellen, Größe, vorbereiten, einlagern | P84, P133, P232, P241, P242, P243, P245, P248 | organisieren, teamgroesse, einlagern | WM3.4 |
@@ -79,7 +79,7 @@ Es gelten alle Regeln aus dem Coding-Plan des Prototyps (kein Test über 20 Minu
 
 | Was | Wie | Rot, wenn |
 | --- | --- | --- |
-| Tempo der Welt | Drei Spielwochen in einer Welt mit 1.000 Leuten, eine ruhige, eine im Hochsommer und die um den 1. Januar. Einmal 1963 und einmal nach 50 Jahren | über 2 Sekunden oder später langsamer als am Anfang |
+| Tempo der Welt | Zwei Spielwochen in einer Welt mit 1.000 Leuten, eine ruhige und eine im Hochsommer. Einmal 1963 und einmal nach 50 Jahren | über 2 Sekunden oder später langsamer als am Anfang |
 | Spielstand | Nach 10, 30 und 57 Jahren | er schneller wächst als die Zahl der Leute und Ereignisse in der Chronik |
 | Glaubwürdige Geschichte | 20 Welten ohne Spieler bis 2020 | die großen Ziele viel zu früh oder nie fallen |
 | Ganze Karriere | Feste Probekarrieren für Elite, Regional und Hobby | sie hängen bleibt, sich widerspricht oder etwas unmöglich wird |
@@ -90,6 +90,6 @@ Es gelten alle Regeln aus dem Coding-Plan des Prototyps (kein Test über 20 Minu
 | --- | --- | --- |
 | Daten | Bergwerte (A28), Erstbesteigungen (A29), Anmärsche (A39), Orte (A40), Tote bis 1962 (A50) und erstes Dorf (A47) | Als Recherche mit Sonnet, kann sofort losgehen, die Karten brauchen sie nicht |
 | Ereignisse | Viele Lagen zuhause haben noch keinen Text (A49, A10) | Erst zählen, wie oft eine Lage vorkommt, dann schreiben |
-| Tempo | Normale Wochen sind unkritisch, der Vortest brauchte 0,04 Sekunden (P117). Teuer werden können nur der 1. Januar, wenn alle ihr Jahr prüfen und neu planen, und der Hochsommer | Die Januarwoche in WM0.2 messen. Wird es zu viel, plant jeder im Hintergrund über mehrere Tage verteilt, mit demselben Ergebnis |
+| Tempo | Normale Wochen sind unkritisch, der Vortest brauchte 0,04 Sekunden (P117). Seit P343 planen die Leute übers Jahr verteilt, voll wird es nur im Hochsommer | Die Hochsommerwoche in WM0.2 messen |
 | Größe | Alle Karten zusammen sollen höchstens rund 6 GB haben (P329) | Nach der dritten Kartenwelle messen, sonst Grundspiel und Kartenpaket |
 | Zahlen | Fast alles sind Startwerte | Eichen erst am Ende (WM8.3) |
