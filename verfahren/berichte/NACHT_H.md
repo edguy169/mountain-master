@@ -17,6 +17,11 @@ Beginn 24.12.2026, 22:20 Uhr. Eine Zeile je fertige Karte, laufend ergänzt. Dre
 
 Bisher keine.
 
+## Später nachsehen
+
+- 164.1 Spitzkoppe: genaue Lage des höchsten Punkts. Die Karte legt ihn nach den Schatten 260 m südlich von OpenStreetMap.
+- 155.1 Warrumbungles: Einstiege am Crater Bluff und Belougery Spire, nur die Cornerstone Rib ist belegt.
+
 ## Alte Karte Wadi Rum
 
 Kommt nach der Liste.
