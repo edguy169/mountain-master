@@ -1,0 +1,1484 @@
+{
+ "ziel": "OBJ_KARAKORAM_HISPAR_MUZTAGH_DISTAGHIL_SAR",
+ "name": "Distaghil Sar",
+ "hoehe": 7885,
+ "lat": 36.32583,
+ "lon": 75.18833,
+ "gestein": [
+  {
+   "was": "Südwand",
+   "gestein": "Schnee und Eis über Fels, Gestein in den Quellen nicht genannt",
+   "fest": "normal",
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-distaghil-sar-second-ascent/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Kunyang-Gletscher",
+   "lat": 36.262,
+   "lon": 75.172,
+   "z": 4560,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Distaghil Sar Ost (7696 m)",
+   "lat": 36.317,
+   "lon": 75.2127,
+   "z": 7696,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Yazghil Dome Süd (7324 m)",
+   "lat": 36.308,
+   "lon": 75.232,
+   "z": 7324,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_DISTAGHIL_SAR_WEST_SOUTH_FACE_SOUTHWEST_RIDGE",
+   "name": "Westliche Südwand und Südwestgrat (Österreicher 1960)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Günther Stärker und Diether Marchart, Expedition Wolfgang Stefan (9. Juni 1960)",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt; Eisrinne, Lawinenhänge, fast senkrechte Eisstufe",
+   "grad_uiaa": "III (geschätzt), Eis bis 85 Grad kurz",
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kunyang-Gletscher 1960 (4560 m)",
+     "lat": 36.262,
+     "lon": 75.172,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": 36.285,
+     "lon": 75.17,
+     "z": 4730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I am Bergschrund (5740 m)",
+     "lat": 36.30627,
+     "lon": 75.173,
+     "z": 5740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisturm und Rinne (6300 m)",
+     "lat": 36.31205,
+     "lon": 75.17561,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II jenseits der großen Spalte (6500 m)",
+     "lat": 36.314,
+     "lon": 75.176,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III am Westgrat (7010 m)",
+     "lat": 36.31904,
+     "lon": 75.176,
+     "z": 7010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau am Grat (7450 m)",
+     "lat": 36.3235,
+     "lon": 75.182,
+     "z": 7450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Distaghil Sar",
+     "lat": 36.32508,
+     "lon": 75.18774,
+     "z": 7885,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4560,
+     "bis_z": 4730,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Steiles Eiscouloir, 90 m Fixseil, 9 m senkrechte Eisstufe über Lager I",
+     "von_z": 4730,
+     "bis_z": 5740,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Lawinenhänge, Eisturm und breite Mulde, lange Querung unter Séracs",
+     "von_z": 5740,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1961_files/AJ 1961 1 - 8 Stefan Distaghil Sar.pdf"
+    },
+    {
+     "name": "Große Spalte mit 9 m hoher, fast senkrechter Lippe (Strickleiter)",
+     "von_z": 6300,
+     "bis_z": 6360,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Lange Spur zum Grat, oben steiler Eishang",
+     "von_z": 6360,
+     "bis_z": 7010,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Grat: Plateau, lange Querung in weichem Schnee, Fels und Couloir",
+     "von_z": 7010,
+     "bis_z": 7750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Breiter Kamm und scharfe Eisschneide zum Gipfelturm",
+     "von_z": 7750,
+     "bis_z": 7885,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1961_files/AJ 1961 1 - 8 Stefan Distaghil Sar.pdf",
+    "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf"
+   ],
+   "offen": "Abstieg in der Nacht mit schweren Erfrierungen. Die Quellen nennen den oberen Grat teils Westgrat, teils Südwestgrat. Lagen geschätzt.",
+   "gesucht": [
+    "Distaghil Sar climbing history 1957 1959 1960 Austrian first ascent 1980 east summit 1982 Spanish 1988 1998 attempts",
+    "Disteghil Sar Erstbesteigung 1960 Stärker Marchart Route Lager Höhen Südflanke Westgrat Chronik himalaya-info",
+    "Seite geöffnet https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/ (Bericht Stärker)",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1961_files/AJ 1961 1 - 8 Stefan Distaghil Sar.pdf (Bericht Stefan)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf (Chronik)"
+   ]
+  },
+  {
+   "id": "MM_NEU_DISTAGHIL_VARIANTE_1982",
+   "name": "Österreicherroute mit Variante rechts (Spanier 1982, zweite Besteigung)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Ramón Biosca und Jaume Matas, Expedition Joaquim Prunés (31. Juli 1982)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; nur Schnee und Eis, viel Fixseil",
+   "grad_uiaa": "Eis um 55 Grad",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1982 auf der Seitenmoräne (4450 m)",
+     "lat": 36.256,
+     "lon": 75.168,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I am Wandfuß (5000 m)",
+     "lat": 36.293,
+     "lon": 75.171,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir rechts der Stefan-Route (5500 m)",
+     "lat": 36.30359,
+     "lon": 75.17811,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II (5900 m)",
+     "lat": 36.30786,
+     "lon": 75.17978,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III (6600 m)",
+     "lat": 36.31509,
+     "lon": 75.17661,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV am Westgrat (7250 m)",
+     "lat": 36.32167,
+     "lon": 75.17845,
+     "z": 7250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Distaghil Sar",
+     "lat": 36.32508,
+     "lon": 75.18774,
+     "z": 7885,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Wandfuß",
+     "von_z": 4450,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/40/21/climbs-in-disteghil-s-a-r-group/"
+    },
+    {
+     "name": "Couloir rechts der Route von 1960",
+     "von_z": 5000,
+     "bis_z": 5900,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-distaghil-sar-second-ascent/"
+    },
+    {
+     "name": "Wand bis Lager III",
+     "von_z": 5900,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-distaghil-sar-second-ascent/"
+    },
+    {
+     "name": "Hang zum Westgrat",
+     "von_z": 6600,
+     "bis_z": 7250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-distaghil-sar-second-ascent/"
+    },
+    {
+     "name": "Westgrat zum Gipfel in weichem Schnee",
+     "von_z": 7250,
+     "bis_z": 7885,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-distaghil-sar-second-ascent/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-distaghil-sar-second-ascent/",
+    "https://www.himalayanclub.org/hj/40/21/climbs-in-disteghil-s-a-r-group/",
+    "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf"
+   ],
+   "offen": "Oberhalb Lager II gleich wie 1960. Ein Dritter kehrte 50 m unter dem Gipfel um. Lagen geschätzt.",
+   "gesucht": [
+    "Distaghil Sar climbing history 1957 1959 1960 Austrian first ascent 1980 east summit 1982 Spanish 1988 1998 attempts",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-pakistan-distaghil-sar-second-ascent/ (zweite Besteigung)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/40/21/climbs-in-disteghil-s-a-r-group/ (Prunés)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf (Chronik 1982)"
+   ]
+  },
+  {
+   "id": "ROUTE_DISTAGHIL_SAR_SOUTHEAST_RIDGE",
+   "name": "Südostsattel und Südostgrat (Schweizer 1959), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "Versuch: Schweizer Expedition unter Raymond Lambert, bis rund 7000 m",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad",
+   "grad_uiaa": "Eis um 50 Grad",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kunyang-Gletscher, Ausgangslager",
+     "lat": 36.262,
+     "lon": 75.173,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (5250 m)",
+     "lat": 36.27428,
+     "lon": 75.20211,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II am Südostsattel (5950 m)",
+     "lat": 36.27272,
+     "lon": 75.22338,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat (6350 m)",
+     "lat": 36.285,
+     "lon": 75.228,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (rund 7000 m)",
+     "lat": 36.3029,
+     "lon": 75.22328,
+     "z": 7000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 4560,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf"
+    },
+    {
+     "name": "Eishang zum Südostsattel",
+     "von_z": 5250,
+     "bis_z": 5950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf"
+    },
+    {
+     "name": "Langer Südostgrat",
+     "von_z": 5950,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf",
+    "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/",
+    "https://en.wikipedia.org/wiki/Distaghil_Sar"
+   ],
+   "offen": "Abbruch wegen Wetter. Der Grat ist viel länger als die Südwand. Lagen geschätzt.",
+   "gesucht": [
+    "Distaghil Sar climbing history 1957 1959 1960 Austrian first ascent 1980 east summit 1982 Spanish 1988 1998 attempts",
+    "Disteghil Sar Erstbesteigung 1960 Stärker Marchart Route Lager Höhen Südflanke Westgrat Chronik himalaya-info",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf (1959)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_DISTAGHIL_SAR_EAST_FACE_TO_EAST_SUMMIT",
+   "name": "Südflanke und Ostgipfelwand zum Ostgipfel (Polen 1980)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Polnische Expedition unter Ryszard Kowalewski (Ostgipfel 26. Juli 1980, Alpinstil)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; Gipfelwand 600 m, unten mit der Matterhorn-Nordwand verglichen",
+   "grad_uiaa": "IV bis V (geschätzt), Eis um 60 Grad",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager oberer Kunyang-Gletscher (4350 m)",
+     "lat": 36.25,
+     "lon": 75.165,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Depot am Fuß der Südwand (5100 m)",
+     "lat": 36.28065,
+     "lon": 75.20167,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak (5800 m)",
+     "lat": 36.292,
+     "lon": 75.214,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak (6500 m)",
+     "lat": 36.303,
+     "lon": 75.217,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter der Gipfelwand (rund 7070 m)",
+     "lat": 36.306,
+     "lon": 75.219,
+     "z": 7070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel (7696 m)",
+     "lat": 36.31691,
+     "lon": 75.21259,
+     "z": 7700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4350,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198129902"
+    },
+    {
+     "name": "Südostflanke zum Eisplateau",
+     "von_z": 5100,
+     "bis_z": 6900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf"
+    },
+    {
+     "name": "Plateau und Sattel",
+     "von_z": 6900,
+     "bis_z": 7070,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198129902"
+    },
+    {
+     "name": "600 m Gipfelwand zum Ostgipfel",
+     "von_z": 7070,
+     "bis_z": 7696,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198129902"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198129902",
+    "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf",
+    "https://wikiwand.com/pl/articles/Distaghil_Sar",
+    "https://www.mef.org.uk/uploads/uploads/MEF-08-19A.pdf"
+   ],
+   "offen": "Endet am Ostgipfel (7696 m), nicht am Hauptgipfel. MEF 2008 nennt für 1980 den Südostgrat statt der Ostwand; 1983 und 1992 wurde der Ostgipfel erneut erreicht (Italiener 1983). Lagen geschätzt.",
+   "gesucht": [
+    "Distaghil Sar East 1980 Polish east face first ascent Kurczab Heinrich camps wspinanie 1983 Italian",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198129902 (Polen 1980)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf (1980)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/40/21/climbs-in-disteghil-s-a-r-group/ (Italiener 1983)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DISTAGHIL_SUEDWAND_BRITEN_1957",
+   "name": "Südwand Richtung Westsattel (Briten 1957), erster Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1957,
+   "erstbegeher": "Versuch: Alfred Gregory, Dennis Davis und Gefährten, bis rund 6550 m",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad",
+   "grad_uiaa": "Eis um 50 Grad",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1957 (4570 m)",
+     "lat": 36.264,
+     "lon": 75.17,
+     "z": 4570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (4940 m)",
+     "lat": 36.29046,
+     "lon": 75.16833,
+     "z": 4940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe und Couloir in der Südwand (5600 m)",
+     "lat": 36.3049,
+     "lon": 75.16961,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III über dem Säbel-Sérac (6100 m)",
+     "lat": 36.30963,
+     "lon": 75.17278,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV unter Séracs (6550 m)",
+     "lat": 36.31459,
+     "lon": 75.17361,
+     "z": 6550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 4570,
+     "bis_z": 4940,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/12/disteghil-sar/"
+    },
+    {
+     "name": "Flache Rippe, dann Couloir rechts davon",
+     "von_z": 4940,
+     "bis_z": 6100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/12/disteghil-sar/"
+    },
+    {
+     "name": "Tiefschnee zwischen Spalten und Séracs",
+     "von_z": 6100,
+     "bis_z": 6550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/12/disteghil-sar/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/21/12/disteghil-sar/",
+    "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf",
+    "https://mef.org.uk/expeditions/disteghil-sar-1957"
+   ],
+   "offen": "Sturm beendete den Versuch; der Westsattel wurde nicht erreicht. Die Österreicher folgten 1960 dieser Linie. Lagen geschätzt.",
+   "gesucht": [
+    "Distaghil Sar climbing history 1957 1959 1960 Austrian first ascent 1980 east summit 1982 Spanish 1988 1998 attempts",
+    "Disteghil Sar Erstbesteigung 1960 Stärker Marchart Route Lager Höhen Südflanke Westgrat Chronik himalaya-info",
+    "Seite geöffnet https://www.himalayanclub.org/hj/21/12/disteghil-sar/ (Bericht Davis)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf (1957)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DISTAGHIL_NORDWESTWAND_NEUSEELAENDER_1996",
+   "name": "Nordwestwand vom Malangutti-Gletscher (Neuseeländer 1996), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1996,
+   "erstbegeher": "Versuch: neuseeländische Expedition; drei von sechs starben im Sturm",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad bekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Malangutti-Becken westlich des Gipfels",
+     "lat": 36.32151,
+     "lon": 75.12826,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 36.32865,
+     "lon": 75.16098,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angenommener höchster Punkt am Nordwestgrat (rund 6700 m)",
+     "lat": 36.33509,
+     "lon": 75.17811,
+     "z": 6700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Becken zum Wandfuß",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-08-19A.pdf"
+    },
+    {
+     "name": "Wand zum Grat",
+     "von_z": 5900,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-08-19A.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-08-19A.pdf",
+    "https://publications.americanalpineclub.org/articles/12200927200"
+   ],
+   "offen": "Belegt ist nur: 1996 Vorstoß Richtung Nordwestwand beim Nordgrat, drei Tote im Sturm. Geschätzt sind Zustieg, ganzer Verlauf, höchster Punkt und Grade.",
+   "gesucht": [
+    "Distaghil Sar north face 1988 1998 British attempt 2008 UK-Canadian north ridge 1991 French attempt",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-08-19A.pdf (Versuche von Norden)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200927200 (Nordgrat)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DISTAGHIL_NORDWAND_BRITEN_1998",
+   "name": "Nordwand über den Malangutti-Gletscher (Briten 1998), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1998,
+   "erstbegeher": "Versuch: Jonathan Pratt und Andy Collins",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bis zum Fels gekommen",
+   "grad_uiaa": "Gletscher",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Malangutti (4200 m)",
+     "lat": 36.38491,
+     "lon": 75.09489,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Gletscher",
+     "lat": 36.35491,
+     "lon": 75.11155,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt im Spaltenbruch (angenommen)",
+     "lat": 36.33752,
+     "lon": 75.12205,
+     "z": 5300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzunge",
+     "von_z": 4200,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-98-14.pdf"
+    },
+    {
+     "name": "Unpassierbarer Spalten- und Séracbruch",
+     "von_z": 4700,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-98-14.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-98-14.pdf",
+    "https://alpinejournal.org.uk/Contents/Contents_1999_files/AJ 1999 252-256 Pakistan Notes*.pdf",
+    "https://en.wikipedia.org/wiki/Distaghil_Sar"
+   ],
+   "offen": "Die Wand selbst wurde nie erreicht. Wikipedia nennt auch 1988 einen Versuch an der Nordwand, ohne Einzelheiten. Lagen und Höhen geschätzt.",
+   "gesucht": [
+    "Distaghil Sar north face 1988 1998 British attempt 2008 UK-Canadian north ridge 1991 French attempt",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-98-14.pdf (Bericht 1998)",
+    "Seite geöffnet https://alpinejournal.org.uk/Contents/Contents_1999_files/AJ 1999 252-256 Pakistan Notes*.pdf (Pakistan 1998)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DISTAGHIL_NORDGRAT_2008",
+   "name": "Zustieg zum Nordgrat vom Yazghil-Gletscher (2008), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2008,
+   "erstbegeher": "Versuch: Bruce Normand, Ben Cheek, Peter Thompson, Don Bowie (bis P. 6247)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad",
+   "grad_uiaa": "Eis um 50 Grad",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Yazghil-Gletscher (3700 m)",
+     "lat": 36.42581,
+     "lon": 75.21628,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (4800 m)",
+     "lat": 36.37419,
+     "lon": 75.18997,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Depot auf dem Gletscher (5200 m)",
+     "lat": 36.36611,
+     "lon": 75.19031,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherende (5400 m)",
+     "lat": 36.35984,
+     "lon": 75.19398,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 6247, höchster Punkt",
+     "lat": 36.356,
+     "lon": 75.188,
+     "z": 6227,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Yazghil-Gletscher",
+     "von_z": 3900,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-08-19A.pdf"
+    },
+    {
+     "name": "Gletscherbruch mit Lawinenbahnen",
+     "von_z": 4800,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-08-19A.pdf"
+    },
+    {
+     "name": "Flanke zum Punkt 6247",
+     "von_z": 5400,
+     "bis_z": 6227,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-08-19A.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-08-19A.pdf",
+    "https://publications.americanalpineclub.org/articles/12200927200"
+   ],
+   "offen": "Der Nordgrat selbst wurde nicht erreicht. Die Lage von Punkt 6247 und der Lager ist geschätzt.",
+   "gesucht": [
+    "Distaghil Sar north face 1988 1998 British attempt 2008 UK-Canadian north ridge 1991 French attempt",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-08-19A.pdf (Bericht 2008)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200927200 (AAJ 2009)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DISTAGHIL_SAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Route der Erstbesteiger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Günther Stärker und Diether Marchart, Expedition Wolfgang Stefan (9. Juni 1960)",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt; Eisrinne, Lawinenhänge, fast senkrechte Eisstufe",
+   "grad_uiaa": "III (geschätzt), Eis bis 85 Grad kurz",
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kunyang-Gletscher 1960 (4560 m)",
+     "lat": 36.262,
+     "lon": 75.172,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": 36.285,
+     "lon": 75.17,
+     "z": 4730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I am Bergschrund (5740 m)",
+     "lat": 36.30627,
+     "lon": 75.173,
+     "z": 5740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisturm und Rinne (6300 m)",
+     "lat": 36.31205,
+     "lon": 75.17561,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II jenseits der großen Spalte (6500 m)",
+     "lat": 36.314,
+     "lon": 75.176,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III am Westgrat (7010 m)",
+     "lat": 36.31904,
+     "lon": 75.176,
+     "z": 7010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau am Grat (7450 m)",
+     "lat": 36.3235,
+     "lon": 75.182,
+     "z": 7450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Distaghil Sar",
+     "lat": 36.32508,
+     "lon": 75.18774,
+     "z": 7885,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4560,
+     "bis_z": 4730,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Steiles Eiscouloir, 90 m Fixseil, 9 m senkrechte Eisstufe über Lager I",
+     "von_z": 4730,
+     "bis_z": 5740,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Lawinenhänge, Eisturm und breite Mulde, lange Querung unter Séracs",
+     "von_z": 5740,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1961_files/AJ 1961 1 - 8 Stefan Distaghil Sar.pdf"
+    },
+    {
+     "name": "Große Spalte mit 9 m hoher, fast senkrechter Lippe (Strickleiter)",
+     "von_z": 6300,
+     "bis_z": 6360,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Lange Spur zum Grat, oben steiler Eishang",
+     "von_z": 6360,
+     "bis_z": 7010,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Grat: Plateau, lange Querung in weichem Schnee, Fels und Couloir",
+     "von_z": 7010,
+     "bis_z": 7750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Breiter Kamm und scharfe Eisschneide zum Gipfelturm",
+     "von_z": 7750,
+     "bis_z": 7885,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1961_files/AJ 1961 1 - 8 Stefan Distaghil Sar.pdf",
+    "https://www.himalaya-info.org/PDF-Dateien/Disteghil%20Sar.pdf"
+   ],
+   "offen": "Beide belegten Besteigungen des Hauptgipfels nutzten diesen Weg. Lagen geschätzt.",
+   "gleich_wie": "ROUTE_DISTAGHIL_SAR_WEST_SOUTH_FACE_SOUTHWEST_RIDGE",
+   "gesucht": [
+    "Distaghil Sar climbing history 1957 1959 1960 Austrian first ascent 1980 east summit 1982 Spanish 1988 1998 attempts",
+    "Disteghil Sar Erstbesteigung 1960 Stärker Marchart Route Lager Höhen Südflanke Westgrat Chronik himalaya-info",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Distaghil_Sar (Besteigungen)"
+   ]
+  },
+  {
+   "id": "MM_NEU_DISTAGHIL_SAR_ABSTIEG",
+   "name": "Abstieg auf dem Aufstiegsweg durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Günther Stärker und Diether Marchart, Expedition Wolfgang Stefan (9. Juni 1960)",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt; Eisrinne, Lawinenhänge, fast senkrechte Eisstufe",
+   "grad_uiaa": "III (geschätzt), Eis um 50 Grad, eine Abseilstelle",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kunyang-Gletscher 1960 (4560 m)",
+     "lat": 36.262,
+     "lon": 75.172,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": 36.285,
+     "lon": 75.17,
+     "z": 4730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I am Bergschrund (5740 m)",
+     "lat": 36.30627,
+     "lon": 75.173,
+     "z": 5740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisturm und Rinne (6300 m)",
+     "lat": 36.31205,
+     "lon": 75.17561,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II jenseits der großen Spalte (6500 m)",
+     "lat": 36.314,
+     "lon": 75.176,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III am Westgrat (7010 m)",
+     "lat": 36.31904,
+     "lon": 75.176,
+     "z": 7010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau am Grat (7450 m)",
+     "lat": 36.3235,
+     "lon": 75.182,
+     "z": 7450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Distaghil Sar",
+     "lat": 36.32508,
+     "lon": 75.18774,
+     "z": 7885,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4560,
+     "bis_z": 4730,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Steiles Eiscouloir, 90 m Fixseil, 9 m senkrechte Eisstufe über Lager I",
+     "von_z": 4730,
+     "bis_z": 5740,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Lawinenhänge, Eisturm und breite Mulde, lange Querung unter Séracs",
+     "von_z": 5740,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1961_files/AJ 1961 1 - 8 Stefan Distaghil Sar.pdf"
+    },
+    {
+     "name": "Abseilen und Leiter an der großen Spalte",
+     "von_z": 6300,
+     "bis_z": 6360,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/",
+     "abseilen": true,
+     "hoehe_m": 60
+    },
+    {
+     "name": "Lange Spur zum Grat, oben steiler Eishang",
+     "von_z": 6360,
+     "bis_z": 7010,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Grat: Plateau, lange Querung in weichem Schnee, Fels und Couloir",
+     "von_z": 7010,
+     "bis_z": 7750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    },
+    {
+     "name": "Breiter Kamm und scharfe Eisschneide zum Gipfelturm",
+     "von_z": 7750,
+     "bis_z": 7885,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayanclub.org/hj/22/15/disteghil-s-ar-1960/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1961_files/AJ 1961 1 - 8 Stefan Distaghil Sar.pdf"
+   ],
+   "offen": "1960 stiegen beide Gipfelleute auf dem Aufstiegsweg ab; Spalte und Eisstufen mit Seil und Leiter. Lagen geschätzt.",
+   "gleich_wie": "ROUTE_DISTAGHIL_SAR_WEST_SOUTH_FACE_SOUTHWEST_RIDGE"
+  }
+ ]
+}
