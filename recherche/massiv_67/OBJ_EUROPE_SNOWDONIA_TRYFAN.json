@@ -1,0 +1,1153 @@
+{
+ "ziel": "OBJ_EUROPE_SNOWDONIA_TRYFAN",
+ "name": "Tryfan",
+ "hoehe": 917,
+ "lat": 53.11494,
+ "lon": -3.99753,
+ "gestein": [
+  {
+   "was": "Tryfan",
+   "gestein": "Rhyolith",
+   "fest": "fest",
+   "quelle": "https://climbing-history.org/climb/1077/the-wrinkled-retainer"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Cannon Stone",
+   "lat": 53.1188,
+   "lon": -3.9976,
+   "z": 640,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukscrambles.com/wales-scrambles/tryfan-north-ridge-scramble/"
+  },
+  {
+   "art": "markant",
+   "name": "Milestone Buttress",
+   "lat": 53.12086,
+   "lon": -3.99808,
+   "z": 400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/climbing/united-kingdom/snowdonia/milestone-buttress"
+  },
+  {
+   "art": "scharte",
+   "name": "Bwlch Tryfan",
+   "lat": 53.1088,
+   "lon": -3.9981,
+   "z": 700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Tryfan"
+  },
+  {
+   "art": "ort",
+   "name": "Ogwen Cottage",
+   "lat": 53.124,
+   "lon": -4.02,
+   "z": 301,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Tryfan"
+  },
+  {
+   "art": "gipfel",
+   "name": "Tryfan",
+   "lat": 53.11494,
+   "lon": -3.99753,
+   "z": 917,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Tryfan"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_TRYFAN_NORTH_RIDGE",
+   "name": "North Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Scramble Grade 1",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkbucht an der A5",
+     "lat": 53.124,
+     "lon": -3.9997,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Links vorbei am Milestone Buttress",
+     "lat": 53.1215,
+     "lon": -3.9988,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cannon Stone",
+     "lat": 53.1188,
+     "lon": -3.9976,
+     "z": 640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordturm",
+     "lat": 53.1164,
+     "lon": -3.9976,
+     "z": 830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tryfan (Adam und Eva)",
+     "lat": 53.11494,
+     "lon": -3.99753,
+     "z": 917,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und Blockfeld",
+     "von_z": 300,
+     "bis_z": 400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/snowdonia/tryfan-via-north-ridge/"
+    },
+    {
+     "name": "Breiter Grat zum Cannon Stone",
+     "von_z": 400,
+     "bis_z": 640,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-north-ridge/155492"
+    },
+    {
+     "name": "Durchgehende Kraxelei",
+     "von_z": 640,
+     "bis_z": 830,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukscrambles.com/wales-scrambles/tryfan-north-ridge-scramble/"
+    },
+    {
+     "name": "Nordturm, Scharte und Gipfelaufbau",
+     "von_z": 830,
+     "bis_z": 917,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukscrambles.com/wales-scrambles/tryfan-north-ridge-scramble/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Tryfan North Ridge scramble route description Milestone layby Cannon stone Adam and Eve summit",
+    "Tryfan North Ridge and South Ridge first recorded ascent climbing history nineteenth century",
+    "Tryfan North Ridge first climbed Bingley 1801 history of the route up Tryfan"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/the-north-ridge/155492",
+    "https://en.wikipedia.org/wiki/Tryfan",
+    "https://www.10adventures.com/hikes/snowdonia/tryfan-via-north-ridge/",
+    "https://www.ukscrambles.com/wales-scrambles/tryfan-north-ridge-scramble/"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Die erste verzeichnete Besteigung des Bergs ist von 1801, der Weg dabei ist unklar. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_TRYFAN_SOUTH_RIDGE",
+   "name": "South Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Scramble Grade 1",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bwlch Tryfan",
+     "lat": 53.1088,
+     "lon": -3.9981,
+     "z": 700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter beim Far South Peak",
+     "lat": 53.1118,
+     "lon": -3.9985,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tryfan (Adam und Eva)",
+     "lat": 53.11494,
+     "lon": -3.99753,
+     "z": 917,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockiger Pfad vom Sattel",
+     "von_z": 700,
+     "bis_z": 800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Tryfan"
+    },
+    {
+     "name": "Felsige Schlussstufe",
+     "von_z": 800,
+     "bis_z": 917,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tryfan/150335"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Tryfan South Ridge route description Bwlch Tryfan to summit Far South Peak",
+    "Tryfan North Ridge and South Ridge first recorded ascent climbing history nineteenth century",
+    "Tryfan South Ridge from Bwlch Tryfan easiest ascent Haskett Smith 1895 history"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Tryfan",
+    "https://www.summitpost.org/tryfan/150335",
+    "https://www.mudandroutes.com/routes/all-the-routes-up-tryfan/"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_TRYFAN_GROOVED_ARETE",
+   "name": "Grooved Arete",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1911,
+   "erstbegeher": "E. W. Steeple, G. Barlow, A. H. Doughty, H. Bowron und A. Woodhead, April 1911",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "HVD 4a",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg GA an der Heather Terrace",
+     "lat": 53.116,
+     "lon": -3.99585,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band in halber Höhe",
+     "lat": 53.1158,
+     "lon": -3.9963,
+     "z": 790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand The Haven",
+     "lat": 53.1156,
+     "lon": -3.9966,
+     "z": 835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knights Slab",
+     "lat": 53.1155,
+     "lon": -3.99675,
+     "z": 855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Grooved Arete",
+     "lat": 53.1153,
+     "lon": -3.9971,
+     "z": 890,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Polierte Ecke und Rinne mit Dach",
+     "von_z": 720,
+     "bis_z": 790,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    },
+    {
+     "name": "Grosse Rinne zum Haven",
+     "von_z": 790,
+     "bis_z": 835,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    },
+    {
+     "name": "Knights Move auf der Schachbrettplatte",
+     "von_z": 835,
+     "bis_z": 855,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    },
+    {
+     "name": "Ecke und steile Rippe",
+     "von_z": 855,
+     "bis_z": 890,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Grooved Arete Tryfan East Face climb pitches Heather Terrace Knight's Slab description first ascent",
+    "Grooved Arete Tryfan first ascent year who first climbed it history",
+    "Seite geöffnet: https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf (Grooved Arete)"
+   ],
+   "quellen": [
+    "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf",
+    "https://www.summitpost.org/grooved-arete/157928"
+   ],
+   "offen": "Acht Seillängen, rund 240 m. Ein Reisebericht nennt die 1930er Jahre, der Kletterführer 1911. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TRYFAN_MILESTONE_BUTTRESS_DIRECT_ROUTE",
+   "name": "Milestone Buttress, Direct Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1910,
+   "erstbegeher": "G. Barlow und H. Priestley-Smith, 1910",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Very Difficult",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg polierter Fingerriss",
+     "lat": 53.12095,
+     "lon": -3.99835,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes grosses Band",
+     "lat": 53.1208,
+     "lon": -3.99825,
+     "z": 430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bucht nach dem Hangelquergang",
+     "lat": 53.12065,
+     "lon": -3.99815,
+     "z": 460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Milestone Buttress",
+     "lat": 53.1205,
+     "lon": -3.99805,
+     "z": 480,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fingerriss und Überlappung",
+     "von_z": 400,
+     "bis_z": 430,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    },
+    {
+     "name": "Rinne, Block und Hangelquergang",
+     "von_z": 430,
+     "bis_z": 460,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106067647/milestone-direct"
+    },
+    {
+     "name": "Schlusskamin",
+     "von_z": 460,
+     "bis_z": 480,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Milestone Buttress Direct Route Tryfan climb pitch description first ascent 1910",
+    "Milestone Buttress Direct Route pitches chimney hand traverse Barlow Priestley-Smith 1910",
+    "Seite geöffnet: https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf (Milestone Buttress Direct)"
+   ],
+   "quellen": [
+    "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf",
+    "https://en.wikipedia.org/wiki/Tryfan",
+    "https://www.mountainproject.com/route/106067647/milestone-direct",
+    "https://www.thecrag.com/climbing/united-kingdom/snowdonia/milestone-buttress"
+   ],
+   "offen": "Je nach Quelle 75 bis 85 m und Very Difficult oder Hard Very Difficult. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TRYFAN_PINNACLE_RIB_ROUTE_SECOND_PINNACLE_RIB",
+   "name": "Pinnacle Rib Route (Second Pinnacle Rib)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1894,
+   "erstbegeher": "J. Thompson und H. Hughes, 1894",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Very Difficult",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts an der Heidebucht",
+     "lat": 53.11465,
+     "lon": -3.9962,
+     "z": 740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosser Stand in der Rippe",
+     "lat": 53.1147,
+     "lon": -3.99665,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band über der Yellow Slab",
+     "lat": 53.11475,
+     "lon": -3.9969,
+     "z": 830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Schlusswand",
+     "lat": 53.1148,
+     "lon": -3.99715,
+     "z": 865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Thompson's Chimney",
+     "lat": 53.11488,
+     "lon": -3.99735,
+     "z": 895,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne und steile Rippe",
+     "von_z": 740,
+     "bis_z": 800,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    },
+    {
+     "name": "Runde Kante und Querung nach links",
+     "von_z": 800,
+     "bis_z": 830,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/tryfan-491/pinnacle_rib_route-34311"
+    },
+    {
+     "name": "Geschwungene Rippe",
+     "von_z": 830,
+     "bis_z": 865,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    },
+    {
+     "name": "Thompson's Chimney",
+     "von_z": 865,
+     "bis_z": 895,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pinnacle Rib Second Pinnacle Rib Tryfan East Face climb description first ascent",
+    "Second Pinnacle Rib Tryfan first ascent 1900s history Pinnacle Rib Route first climbed by",
+    "Seite geöffnet: https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf (Pinnacle Rib Route)"
+   ],
+   "quellen": [
+    "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf",
+    "https://www.ukclimbing.com/logbook/crags/tryfan-491/pinnacle_rib_route-34311",
+    "https://www.thecrag.com/en/climbing/united-kingdom/snowdonia/tryfan-east-face"
+   ],
+   "offen": "Rund 165 bis 180 m, sechs oder sieben Seillängen. FPR ist auch hier in den Fels geritzt, gemeint ist die zweite Rippe. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TRYFAN_THE_WRINKLED_RETAINER",
+   "name": "The Wrinkled Retainer",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "John Redhead mit C. Shorter, 3. April 1980",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E5 6c",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "verschneidung",
+   "wegpunkte": [
+    {
+     "name": "Einstieg beim alten Baum",
+     "lat": 53.12075,
+     "lon": -3.99775,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der glatten Verschneidung",
+     "lat": 53.12068,
+     "lon": -3.99772,
+     "z": 410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Wrinkled Retainer",
+     "lat": 53.12055,
+     "lon": -3.99768,
+     "z": 435,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Boulderstart",
+     "von_z": 400,
+     "bis_z": 410,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    },
+    {
+     "name": "Schwere Verschneidung bis oben",
+     "von_z": 410,
+     "bis_z": 435,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Wrinkled Retainer Tryfan climb grade first ascent 1980 Terrace Wall description",
+    "Wrinkled Retainer Redhead Shorter 1980 Milestone Buttress Soapgut tree groove",
+    "Seite geöffnet: https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf (Wrinkled Retainer)"
+   ],
+   "quellen": [
+    "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf",
+    "https://climbing-history.org/climb/1077/the-wrinkled-retainer"
+   ],
+   "offen": "Eine Seillänge von 35 m am Milestone Buttress, auch The Slash genannt. Die Lage am Pfeiler ist frei geschätzt. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TRYFAN_HEATHER_TERRACE_EAST_FACE_APPROACH_LINE",
+   "name": "Heather Terrace (Zustieg zur Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Pfad, leichte Kraxelstellen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Gwern Gof Uchaf",
+     "lat": 53.121,
+     "lon": -3.983,
+     "z": 366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter Tryfan Bach",
+     "lat": 53.1195,
+     "lon": -3.9915,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Rinne zum Band",
+     "lat": 53.1185,
+     "lon": -3.9947,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Heather Terrace unter der Ostwand",
+     "lat": 53.116,
+     "lon": -3.9956,
+     "z": 715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südende der Terrasse beim Sattel",
+     "lat": 53.1118,
+     "lon": -3.997,
+     "z": 725,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Hof am Tryfan Bach vorbei",
+     "von_z": 366,
+     "bis_z": 520,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    },
+    {
+     "name": "Zaun und steile Rinne",
+     "von_z": 520,
+     "bis_z": 660,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf"
+    },
+    {
+     "name": "Breites Band mit Heide und Blöcken",
+     "von_z": 660,
+     "bis_z": 715,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.grough.co.uk/magazine/2018/06/28/thinking-of-heading-up-tryfan-read-this-first"
+    },
+    {
+     "name": "Auslauf zum Sattel",
+     "von_z": 715,
+     "bis_z": 725,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hillcraftguidedwalking.com/2012/06/25/83-one-man-and-his-dog-on-heather-terrace-tryfan/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Tryfan Heather Terrace East Face approach path description start below North Ridge",
+    "Heather Terrace Tryfan history first used by early climbers East Face 1890s",
+    "Seite geöffnet: https://hillcraftguidedwalking.com/2012/06/25/83-one-man-and-his-dog-on-heather-terrace-tryfan/ (Heather Terrace)"
+   ],
+   "quellen": [
+    "https://rockfax.com/wp-content/uploads/intros/north-wales-climbs-preview.pdf",
+    "https://www.grough.co.uk/magazine/2018/06/28/thinking-of-heading-up-tryfan-read-this-first",
+    "https://hillcraftguidedwalking.com/2012/06/25/83-one-man-and-his-dog-on-heather-terrace-tryfan/"
+   ],
+   "offen": "Zustieg, keine eigene Gipfelroute. Jahr nicht belegt, 1894 starteten schon Kletterwege von der Terrasse. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_SNOWDONIA_TRYFAN_LEICHTESTER_WEG",
+   "name": "Südgrat über Cwm Bochlwyd (leichtester Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Scramble Grade 1",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ogwen Cottage",
+     "lat": 53.124,
+     "lon": -4.02,
+     "z": 301,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cwm Bochlwyd",
+     "lat": 53.1135,
+     "lon": -4.0065,
+     "z": 612,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bwlch Tryfan",
+     "lat": 53.1088,
+     "lon": -3.9981,
+     "z": 700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter beim Far South Peak",
+     "lat": 53.1118,
+     "lon": -3.9985,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tryfan (Adam und Eva)",
+     "lat": 53.11494,
+     "lon": -3.99753,
+     "z": 917,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad ins Cwm Bochlwyd",
+     "von_z": 301,
+     "bis_z": 612,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Tryfan"
+    },
+    {
+     "name": "Anstieg zum Sattel",
+     "von_z": 612,
+     "bis_z": 700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Tryfan"
+    },
+    {
+     "name": "Südgrat unten",
+     "von_z": 700,
+     "bis_z": 800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mudandroutes.com/routes/all-the-routes-up-tryfan/"
+    },
+    {
+     "name": "Südgrat oben mit den Händen",
+     "von_z": 800,
+     "bis_z": 917,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mudandroutes.com/routes/all-the-routes-up-tryfan/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Tryfan South Ridge route description Bwlch Tryfan to summit Far South Peak",
+    "Tryfan South Ridge from Bwlch Tryfan easiest ascent Haskett Smith 1895 history"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Tryfan",
+    "https://www.summitpost.org/tryfan/150335",
+    "https://www.mudandroutes.com/routes/all-the-routes-up-tryfan/"
+   ],
+   "offen": "Schon 1895 als leichtester Anstieg beschrieben. Ganz ohne Hände geht es nicht. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_SNOWDONIA_TRYFAN_ABSTIEG",
+   "name": "Abstieg über Südgrat und Cwm Bochlwyd",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Scramble Grade 1",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ogwen Cottage",
+     "lat": 53.124,
+     "lon": -4.02,
+     "z": 301,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cwm Bochlwyd",
+     "lat": 53.1135,
+     "lon": -4.0065,
+     "z": 612,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bwlch Tryfan",
+     "lat": 53.1088,
+     "lon": -3.9981,
+     "z": 700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter beim Far South Peak",
+     "lat": 53.1118,
+     "lon": -3.9985,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tryfan (Adam und Eva)",
+     "lat": 53.11494,
+     "lon": -3.99753,
+     "z": 917,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad ins Cwm Bochlwyd",
+     "von_z": 301,
+     "bis_z": 612,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Tryfan"
+    },
+    {
+     "name": "Anstieg zum Sattel",
+     "von_z": 612,
+     "bis_z": 700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Tryfan"
+    },
+    {
+     "name": "Südgrat unten",
+     "von_z": 700,
+     "bis_z": 800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mudandroutes.com/routes/all-the-routes-up-tryfan/"
+    },
+    {
+     "name": "Südgrat oben mit den Händen",
+     "von_z": 800,
+     "bis_z": 917,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mudandroutes.com/routes/all-the-routes-up-tryfan/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Tryfan South Ridge from Bwlch Tryfan easiest ascent Haskett Smith 1895 history"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Tryfan",
+    "https://www.mudandroutes.com/routes/all-the-routes-up-tryfan/"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg, hinunter. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_SNOWDONIA_TRYFAN_LEICHTESTER_WEG"
+  }
+ ]
+}

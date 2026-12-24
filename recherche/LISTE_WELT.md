@@ -294,7 +294,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 60.1 Snowdonia (2 Ziele, 18 Einträge)
 
 - [x] Snowdon (1085 m), 11, `recherche/massiv_66/OBJ_EUROPE_SNOWDONIA_SNOWDON.json`
-- [ ] Tryfan (917 m), 7, `recherche/massiv_67/OBJ_EUROPE_SNOWDONIA_TRYFAN.json`
+- [x] Tryfan (917 m), 7, `recherche/massiv_67/OBJ_EUROPE_SNOWDONIA_TRYFAN.json`
 
 ### Stück 59.1 Lake District (2 Ziele, 26 Einträge)
 
