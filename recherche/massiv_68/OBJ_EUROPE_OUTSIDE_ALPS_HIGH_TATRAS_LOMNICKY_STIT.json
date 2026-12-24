@@ -1,0 +1,1112 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_LOMNICKY_STIT",
+ "name": "Lomnický štít",
+ "hoehe": 2634,
+ "lat": 49.19527,
+ "lon": 20.2132,
+ "gestein": [
+  {
+   "was": "Gipfelmassiv",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://de.wikipedia.org/wiki/Lomnick%C3%BD_%C5%A1t%C3%ADt"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Lomnický štít",
+   "lat": 49.19527,
+   "lon": 20.2132,
+   "z": 2634,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://drytooling.pl/baza/gory/935-lomnica"
+  },
+  {
+   "art": "huette",
+   "name": "Téryho chata",
+   "lat": 49.1905,
+   "lon": 20.198,
+   "z": 2015,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.robertvrlak.com/vystup-na-lomnicky-stit-oblubene-trasy/"
+  },
+  {
+   "art": "scharte",
+   "name": "Lomnické sedlo",
+   "lat": 49.189,
+   "lon": 20.2148,
+   "z": 2190,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://horskyvodca.sk/lomnicky-stit"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_LOMNICKY_STIT_RECORDED_SUMMIT_ASCENT",
+   "name": "Erste belegte Besteigung aus der Malá Studená dolina",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1793,
+   "erstbegeher": "Robert Townson mit zwei Gamsjägern",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Malá Studená dolina",
+     "lat": 49.185,
+     "lon": 20.202,
+     "z": 1740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kessel unter der Südwestflanke",
+     "lat": 49.1915,
+     "lon": 20.2095,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Geröll",
+     "lat": 49.1928,
+     "lon": 20.2118,
+     "z": 2346,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne und Grat unter dem Gipfel",
+     "lat": 49.1943,
+     "lon": 20.213,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lomnický štít",
+     "lat": 49.19527,
+     "lon": 20.2132,
+     "z": 2634,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Malá Studená dolina",
+     "von_z": 1740,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://horskyvodca.sk/lomnicky-stit"
+    },
+    {
+     "name": "Geröll und Schutt im oberen Tal",
+     "von_z": 2150,
+     "bis_z": 2346,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://horskyvodca.sk/lomnicky-stit"
+    },
+    {
+     "name": "Steiler brüchiger Fels der Südseite",
+     "von_z": 2346,
+     "bis_z": 2470,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://horskyvodca.sk/lomnicky-stit"
+    },
+    {
+     "name": "Felsrinne und Grat",
+     "von_z": 2470,
+     "bis_z": 2580,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://horskyvodca.sk/lomnicky-stit"
+    },
+    {
+     "name": "Gipfelblöcke",
+     "von_z": 2580,
+     "bis_z": 2634,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://horskyvodca.sk/lomnicky-stit"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://horskyvodca.sk/lomnicky-stit",
+    "https://de.wikipedia.org/wiki/Lomnick%C3%BD_%C5%A1t%C3%ADt",
+    "https://drytooling.pl/baza/gory/935-lomnica",
+    "https://en.wikipedia.org/wiki/Lomnick%C3%BD_%C5%A1t%C3%ADt"
+   ],
+   "offen": "Belegt sind Jahr, Townson und der Aufstieg aus der Malá Studená dolina. Die genaue Linie ist nicht überliefert, Wegpunkte, Abschnitte und Feldwert 3 sind geschätzt. Tag je nach Quelle 16. oder 17. August. Vorher vielleicht schon Bergleute von der Nordseite.",
+   "gesucht": [
+    "Lomnický štít prvý výstup 1793 Townson Jordánova cesta normálna cesta z Lomnického sedla zostup",
+    "Lomnický štít normálka popis Lomnické sedlo Emericiho nárek reťaze žľab vrchol trasa",
+    "Robert Townson 1793 Travels in Hungary ascent Lomnitz peak route Kohlbach valley Five Lakes hunters"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LOMNICKY_STIT_STANISAWSKI",
+   "name": "Stanisławski-Weg durch die linke Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1929,
+   "erstbegeher": "Wiesław Stanisławski, Antoni Kenar, Aleksander Stanecki",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Téryho chata",
+     "lat": 49.1905,
+     "lon": 20.198,
+     "z": 2015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand links",
+     "lat": 49.1956,
+     "lon": 20.2108,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräger Riss in der linken Wandhälfte",
+     "lat": 49.1959,
+     "lon": 20.2115,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordwestgrat",
+     "lat": 49.1961,
+     "lon": 20.2122,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lomnický štít",
+     "lat": 49.19527,
+     "lon": 20.2132,
+     "z": 2634,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Téryho chata unter die Westwand",
+     "von_z": 2015,
+     "bis_z": 2270,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://tatry.nfo.sk/tlacsteny.php?kod=04580943:Lomnick%C3%BD-%C5%A1t%C3%ADt:2633"
+    },
+    {
+     "name": "Langer Riss schräg von rechts nach links",
+     "von_z": 2270,
+     "bis_z": 2440,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horydoly.cz/horolezci/orlowski-v-zapadni-lomnici.html"
+    },
+    {
+     "name": "Oberer Teil des Risses zum Grat",
+     "von_z": 2440,
+     "bis_z": 2480,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horydoly.cz/horolezci/orlowski-v-zapadni-lomnici.html"
+    },
+    {
+     "name": "Nordwestgrat zum Gipfel",
+     "von_z": 2480,
+     "bis_z": 2634,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.encyklopedia.sk/encyklopedia/?pojem=Lomnick%C3%BD_%C5%A1t%C3%ADt"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.horydoly.cz/horolezci/orlowski-v-zapadni-lomnici.html",
+    "http://tatry.nfo.sk/tlacsteny.php?kod=04580943:Lomnick%C3%BD-%C5%A1t%C3%ADt:2633",
+    "https://www.encyklopedia.sk/encyklopedia/?pojem=Lomnick%C3%BD_%C5%A1t%C3%ADt",
+    "https://james.sk/jclshow.asp?Id=31"
+   ],
+   "offen": "Erster Durchstieg der Westwand am 8. August 1929, endet am Nordwestgrat etwa auf halbem Weg zum Gipfel. Ein späterer Weg von Puškáš wird oft fälschlich Stanisławski genannt. Wegpunkte und Höhen geschätzt.",
+   "gesucht": [
+    "Lomnický štít Stanislawského cesta 1929 popis dĺžky polica diagonálna trhlina hrebeň Stredohrot",
+    "Lomnický štít západná stena horolezecké cesty prvovýstup Weberova Stanisławského cesta Hokejka história",
+    "James Hazucha Západná stena Lomnického štítu história prvovýstupy Birkenmajerova cesta 1930 Stanisławski 1929 výška steny"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LOMNICKY_STIT_BIRKENMAJER",
+   "name": "Birkenmajer-Weg durch die Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Wincenty Birkenmajer, Kazimierz Kupczyk",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V+ (drytooling.pl)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Téryho chata",
+     "lat": 49.1905,
+     "lon": 20.198,
+     "z": 2015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg rechts vom Stanisławski-Weg",
+     "lat": 49.1952,
+     "lon": 20.2109,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den Gelben Flecken",
+     "lat": 49.1953,
+     "lon": 20.2116,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der Kupczyk-Wand",
+     "lat": 49.1953,
+     "lon": 20.212,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lomnický štít",
+     "lat": 49.19527,
+     "lon": 20.2132,
+     "z": 2634,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Westwand",
+     "von_z": 2015,
+     "bis_z": 2270,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://tatry.nfo.sk/tlacsteny.php?kod=04580943:Lomnick%C3%BD-%C5%A1t%C3%ADt:2633"
+    },
+    {
+     "name": "Kamine und Bänder im unteren Teil",
+     "von_z": 2270,
+     "bis_z": 2370,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6387-droga-birkenmajera-lomnica"
+    },
+    {
+     "name": "Quergang und Kaminrinne",
+     "von_z": 2370,
+     "bis_z": 2430,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://najednejlinie.pl/tatry/droga-birkenmajera-na-lomnicy/"
+    },
+    {
+     "name": "Helle wasserpolierte Kupczyk-Wand",
+     "von_z": 2430,
+     "bis_z": 2480,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6387-droga-birkenmajera-lomnica"
+    },
+    {
+     "name": "Rinnen und Platten zum Gipfel",
+     "von_z": 2480,
+     "bis_z": 2634,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/2546-lomnica-droga-birkenmajera-wariant-motyki-i-sawickiego"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://drytooling.pl/baza/topo/tatry/6387-droga-birkenmajera-lomnica",
+    "https://drytooling.pl/baza/topo/tatry/2546-lomnica-droga-birkenmajera-wariant-motyki-i-sawickiego",
+    "https://najednejlinie.pl/tatry/droga-birkenmajera-na-lomnicy/",
+    "https://james.sk/jclshow.asp?Id=31",
+    "https://drytooling.pl/baza/gory/935-lomnica"
+   ],
+   "offen": "Erste Route durch die Westwand direkt zum Gipfel, 21. Juni 1930, nach Versuchen 1929. Die Kupczyk-Wand wird heute auch mit VI+ bewertet. Reihenfolge von Quergang und Kaminen, Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Birkenmajerova cesta Lomnický štít západná stena popis obťažnosť V prvovýstup Birkenmajer Kupczyk",
+    "Birkenmajer Kupczyk 1930 Łomnica zachodnia ściana przebieg drogi żółte płomienie biała ścianka opis",
+    "droga Birkenmajera Łomnica trawers Korosadowicza ścianka Kupczyka Żółte Plamy wyciągi opis komin filarek"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LOMNICKY_STIT_HOKEJKA",
+   "name": "Hokejka durch die Mitte der Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": "František Plšek, Václav Zachoval",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V+ A1 (1950), heute frei VI+ bis VII-",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lomnické sedlo",
+     "lat": 49.189,
+     "lon": 20.2148,
+     "z": 2190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Téryho kuloár unter der Westwand",
+     "lat": 49.195,
+     "lon": 20.2103,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waagrechter Riss Kříž",
+     "lat": 49.1951,
+     "lon": 20.2113,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang in Form eines Hockeyschlägers",
+     "lat": 49.1952,
+     "lon": 20.2119,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kessel unter dem Gipfel",
+     "lat": 49.1953,
+     "lon": 20.2126,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lomnický štít",
+     "lat": 49.19527,
+     "lon": 20.2132,
+     "z": 2634,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über Ketten in das Téryho kuloár unter die Wand",
+     "von_z": 2190,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=307"
+    },
+    {
+     "name": "Große Verschneidung und Kamin",
+     "von_z": 2300,
+     "bis_z": 2400,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horydoly.cz/horolezci/hokejka-nejkrasnejsi-cesta-vysokych-tater.html"
+    },
+    {
+     "name": "Ausgesetzter Quergang zum Riss Kříž",
+     "von_z": 2400,
+     "bis_z": 2425,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horydoly.cz/horolezci/hokejka-nejkrasnejsi-cesta-vysokych-tater.html"
+    },
+    {
+     "name": "Verschneidung und Plattenbogen",
+     "von_z": 2425,
+     "bis_z": 2485,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://tatry.nfo.sk/tlacsteny.php?kod=04580943:Lomnick%C3%BD-%C5%A1t%C3%ADt:2633"
+    },
+    {
+     "name": "Überhang der Hokejka",
+     "von_z": 2485,
+     "bis_z": 2505,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://tatry.nfo.sk/tlacsteny.php?kod=04580943:Lomnick%C3%BD-%C5%A1t%C3%ADt:2633"
+    },
+    {
+     "name": "Verschneidungen und Risse darüber",
+     "von_z": 2505,
+     "bis_z": 2560,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://tatry.nfo.sk/tlacsteny.php?kod=04580943:Lomnick%C3%BD-%C5%A1t%C3%ADt:2633"
+    },
+    {
+     "name": "Durch den Kessel zum Gipfel",
+     "von_z": 2560,
+     "bis_z": 2634,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horydoly.cz/horolezci/hokejka-nejkrasnejsi-cesta-vysokych-tater.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.horydoly.cz/horolezci/hokejka-nejkrasnejsi-cesta-vysokych-tater.html",
+    "http://tatry.nfo.sk/tlacsteny.php?kod=04580943:Lomnick%C3%BD-%C5%A1t%C3%ADt:2633",
+    "https://www.climber.com.pl/?strona=post&id=307",
+    "https://james.sk/jclshow.asp?Id=31"
+   ],
+   "offen": "Erstbegehung am 22. August 1950 in 12 Stunden, etwa 300 m in 9 Seillängen. Feldwert 7 ist der heutige freie Grad. Wann erstmals frei geklettert wurde, ist offen. Höhen und Lage geschätzt, Haken je Abschnitt geschätzt.",
+   "gesucht": [
+    "Hokejka Lomnický štít popis dĺžky kút plotne previs žľab kotol vrchol 1950 Plšek Zachoval",
+    "Hokejka Lomnica 1. dĺžka kút 4. dĺžka traverz 5. dĺžka spára 6. dĺžka previs zárez kotol pruzincan popis trasy",
+    "Lomnický štít západná stena horolezecké cesty prvovýstup Weberova Stanisławského cesta Hokejka história"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LOMNICKY_STIT_MOTYKA_OSTWAND",
+   "name": "Motyka-Weg durch die Ostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": "Stanisław Motyka, Jan Sawicki",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V (drytooling.pl)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Skalnaté pleso",
+     "lat": 49.1895,
+     "lon": 20.234,
+     "z": 1751,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Ostwand",
+     "lat": 49.1945,
+     "lon": 20.218,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Schneekessel unter der steilen Wand",
+     "lat": 49.1948,
+     "lon": 20.2168,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselkamin",
+     "lat": 49.195,
+     "lon": 20.216,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Abstiegsgrat bei den Ketten",
+     "lat": 49.1945,
+     "lon": 20.2142,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lomnický štít",
+     "lat": 49.19527,
+     "lon": 20.2132,
+     "z": 2634,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Skalnaté pleso um den Felssporn",
+     "von_z": 1751,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://taternik.eu/lomnica-2634m-wsch-sciana-droga-motyki-v-uiaa/"
+    },
+    {
+     "name": "Untere Stufe und Rinne in den Schneekessel",
+     "von_z": 2050,
+     "bis_z": 2180,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6256-motyka-lomnica-tatry"
+    },
+    {
+     "name": "Verschneidung mit kleiner Rampe",
+     "von_z": 2180,
+     "bis_z": 2240,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6256-motyka-lomnica-tatry"
+    },
+    {
+     "name": "Überhängender Kamin, Schlüsselstelle",
+     "von_z": 2240,
+     "bis_z": 2290,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6256-motyka-lomnica-tatry"
+    },
+    {
+     "name": "Rinnen und Grasbänder der oberen Wand",
+     "von_z": 2290,
+     "bis_z": 2530,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/2016/02/08/lomnica-droga-motyki-v/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2530,
+     "bis_z": 2634,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sakwa.org.pl/2016/02/08/lomnica-droga-motyki-v/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://drytooling.pl/baza/topo/tatry/6256-motyka-lomnica-tatry",
+    "http://taternik.eu/lomnica-2634m-wsch-sciana-droga-motyki-v-uiaa/",
+    "https://sakwa.org.pl/2016/02/08/lomnica-droga-motyki-v/",
+    "https://drytooling.pl/baza/gory/935-lomnica"
+   ],
+   "offen": "Erstbegehung am 13. Juli 1932, Wand rund 600 m hoch, Weglänge etwa 800 m. Die Beschreibung stammt großenteils von Winterbegehungen. Höhen der Stellen und Lage geschätzt.",
+   "gesucht": [
+    "Łomnica Droga Motyki wschodnia ściana 1932 Motyka Sawicki opis Lejkowy Kocioł wyciągi",
+    "Łomnica wschodnia ściana pierwsze przejście Korosadowicz Droga Motyki 1932 Lejkowy Kocioł przebieg",
+    "Łomnica Droga Motyki zimą śnieżny kociołek komin trawniki kocioł wyjście na grań wierzchołek opis przejścia"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LOMNICKY_STIT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg vom Lomnické sedlo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I (tatryportal.sk), mit Kette Stellen II+ bis III (robertvrlak.com)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lomnické sedlo",
+     "lat": 49.189,
+     "lon": 20.2148,
+     "z": 2190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttrücken Richtung Lomnická kopa",
+     "lat": 49.1918,
+     "lon": 20.215,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lomnická kopa",
+     "lat": 49.1933,
+     "lon": 20.2149,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter dem Pfeiler mit Ketten",
+     "lat": 49.1945,
+     "lon": 20.2137,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lomnický štít",
+     "lat": 49.19527,
+     "lon": 20.2132,
+     "z": 2634,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig über den runden Schuttrücken",
+     "von_z": 2190,
+     "bis_z": 2440,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/lomnicky-stit-s-horskym-vodcom/"
+    },
+    {
+     "name": "Felsgrat und Quergang unter die Rinne",
+     "von_z": 2440,
+     "bis_z": 2530,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/lomnicky-stit-s-horskym-vodcom/"
+    },
+    {
+     "name": "Emericiho nárek mit Ketten",
+     "von_z": 2530,
+     "bis_z": 2590,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.robertvrlak.com/vystup-na-lomnicky-stit-oblubene-trasy/"
+    },
+    {
+     "name": "Pfeiler zur Gipfelterrasse",
+     "von_z": 2590,
+     "bis_z": 2634,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.robertvrlak.com/vystup-na-lomnicky-stit-oblubene-trasy/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.tatryportal.sk/tury-horsky-vodca/lomnicky-stit-s-horskym-vodcom/",
+    "https://www.robertvrlak.com/vystup-na-lomnicky-stit-oblubene-trasy/",
+    "https://horsky-vodca.com/lomnicky-stit/vystupove-trasy-na-lomnicky-stit/klasicka-trasa-na-lomnicky-stit/",
+    "https://drytooling.pl/baza/gory/935-lomnica"
+   ],
+   "offen": "Mit Ketten und Klammern gesichert. Seit wann so begangen, ist offen. Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Lomnický štít normálka popis Lomnické sedlo Emericiho nárek reťaze žľab vrchol trasa",
+    "Lomnický štít prvý výstup 1793 Townson Jordánova cesta normálna cesta z Lomnického sedla zostup"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_LOMNICKY_STIT_ABSTIEG",
+   "name": "Abstieg zum Lomnické sedlo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lomnické sedlo",
+     "lat": 49.189,
+     "lon": 20.2148,
+     "z": 2190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttrücken Richtung Lomnická kopa",
+     "lat": 49.1918,
+     "lon": 20.215,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lomnická kopa",
+     "lat": 49.1933,
+     "lon": 20.2149,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter dem Pfeiler mit Ketten",
+     "lat": 49.1945,
+     "lon": 20.2137,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lomnický štít",
+     "lat": 49.19527,
+     "lon": 20.2132,
+     "z": 2634,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig über den runden Schuttrücken",
+     "von_z": 2190,
+     "bis_z": 2440,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/lomnicky-stit-s-horskym-vodcom/"
+    },
+    {
+     "name": "Felsgrat und Quergang unter die Rinne",
+     "von_z": 2440,
+     "bis_z": 2530,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/lomnicky-stit-s-horskym-vodcom/"
+    },
+    {
+     "name": "Emericiho nárek mit Ketten",
+     "von_z": 2530,
+     "bis_z": 2590,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.robertvrlak.com/vystup-na-lomnicky-stit-oblubene-trasy/"
+    },
+    {
+     "name": "Pfeiler zur Gipfelterrasse",
+     "von_z": 2590,
+     "bis_z": 2634,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.robertvrlak.com/vystup-na-lomnicky-stit-oblubene-trasy/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.tatryportal.sk/tury-horsky-vodca/lomnicky-stit-s-horskym-vodcom/",
+    "https://www.robertvrlak.com/vystup-na-lomnicky-stit-oblubene-trasy/"
+   ],
+   "offen": "Üblicher Abstieg, gleiche Linie wie der leichteste Weg.",
+   "gesucht": [
+    "Lomnický štít normálka popis Lomnické sedlo Emericiho nárek reťaze žľab vrchol trasa"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_LOMNICKY_STIT_LEICHTESTER_WEG"
+  }
+ ],
+ "bemerkung_fehlend": "Nicht eingetragen sind der Jordan-Weg von 1900 und der Birkenmajer-Pfeiler vom Lomnické sedlo (keine durchgehende große Wand), dazu die Nordwand (rund 600 m, keine Route mit bekanntem Verlauf gefunden), spätere Westwandwege wie Puškáš und die Erstdurchsteigung der Ostwand (Verlauf nicht gefunden)."
+}
