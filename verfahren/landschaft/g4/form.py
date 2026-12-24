@@ -166,6 +166,25 @@ def retten(lab,X,Y,Z,zlo,zhi,area,n,frei,freih):
                         u2=tuple(np.concatenate(x) for x in zip(u,punkte(q2)));fertig=versuch(u2)
                         if fertig:weg=[q,q2];break
                     if fertig:break
+        if not fertig:      # letzter Weg: das Feld bekommt Punkt für Punkt etwas von seinen Nachbarn, solange die selbst noch passen (oder schon vorher Ausnahmen waren)
+            u=p;nimm=[]
+            for _ in range(12):
+                best=None;da=set(zip(*[x.tolist() for x in u]));ka={(i+a_,j+b_) for i,j in da for a_,b_ in ((1,0),(-1,0),(0,1),(0,-1))}-da
+                for i,j in sorted(ka):
+                    if not(0<=i<lab.shape[0] and 0<=j<lab.shape[1]) or lab[i,j]<0:continue
+                    q=int(lab[i,j]);v=punkte(q);w_=[(x,y) for x,y in zip(*[x.tolist() for x in v]) if (x,y)!=(i,j) and (x,y) not in da]
+                    if len(w_)<2:continue
+                    r=(np.array([x for x,_ in w_]),np.array([y for _,y in w_]));t=(np.append(u[0],i),np.append(u[1],j))
+                    if not ganz(r) or not (gut(r) or (q<n and frei[q])):continue
+                    M=mess(t);note=float(M['L'][0]/M['W'][0])
+                    if best is None or note<best[0]:best=(note,t,(i,j))
+                if best is None:break
+                u=best[1]
+                if gut(u):fertig=u;break
+            if fertig:
+                andere=set(np.unique(lab[u]).tolist())-{f};setz(u,f)
+                for q in andere:kasten.pop(q,None) if q<n else None
+                geloest+=1;continue
         if not fertig:off.append(p);continue
         nr=[f]+weg
         for k,t in enumerate(fertig):

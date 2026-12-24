@@ -174,14 +174,20 @@ def stufen_masken(z,res,ids=None,F=None,maske=None,dom=None,punkte=(),linien=(),
     from scipy import ndimage as ndi
     def dehnen(m,meter):
         k=2*max(1,int(round(meter/res)))+1;return cv2.dilate(m.astype('u1'),cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(k,k)))>0
-    zs=cv2.blur(z,(3,3));gy,gx=np.gradient(zs,res);steil=np.degrees(np.arctan(np.hypot(gx,gy)))>30;del gx,gy,zs
+    steil=np.zeros(z.shape,bool)      # in Streifen, spart Speicher, Ergebnis gleich
+    for r0 in range(0,z.shape[0],1024):
+        a0=max(0,r0-4);b0=min(z.shape[0],r0+1024);zs=cv2.blur(np.asarray(z[a0:min(z.shape[0],b0+4)]),(3,3));gy,gx=np.gradient(zs,res);steil[r0:b0]=(np.degrees(np.arctan(np.hypot(gx,gy)))>30)[r0-a0:b0-a0]
+    del gx,gy,zs
     fein=steil.copy()
     if maske is not None:fein|=dehnen(maske>=128,40)      # Wand und Wandfuß
     if ids is not None and F is not None:
-        ok=ids!=LEER;f=np.zeros(z.shape,bool);ii=ids[ok].astype(np.int64)
-        f[ok]=(F['art'][ii]==0)|(F['art'][ii]==2)|(F['routen'][ii]>0);fein|=dehnen(f,10)
-        if gletscher is None and 'gletscher' in F:gletscher=np.zeros(z.shape,bool);gletscher[ok]=F['gletscher'][ii]>0
-        del f,ii
+        f=np.zeros(z.shape,bool);gn=gletscher is None and 'gletscher' in F
+        if gn:gletscher=np.zeros(z.shape,bool)
+        for r0 in range(0,z.shape[0],1024):
+            sl=slice(r0,r0+1024);ok=ids[sl]!=LEER;ii=ids[sl][ok].astype(np.int64);f[sl][ok]=(F['art'][ii]==0)|(F['art'][ii]==2)|(F['routen'][ii]>0)
+            if gn:gletscher[sl][ok]=F['gletscher'][ii]>0
+        fein|=dehnen(f,10)
+        del f,ii,ok
     p=np.zeros(z.shape,'u1')
     for x,y in punkte:
         i,j=int(round(y/res)),int(round(x/res))

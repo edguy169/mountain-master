@@ -17,3 +17,9 @@ Für G4, die Karten 18.2 (Großglockner und Zillertaler Alpen, Nr. 24) und 18.1 
 | `gefahren.py` | Wechten brechen zur richtigen Seite ab (Nord und Süd waren vertauscht) | Nachtrag vom 24.12.2026, 14:10 Uhr | ist im gemeinsamen Programm schon drin |
 | `gefahren.py`, `streifen` | Spalten und Wechten in Streifen mit 3 km Rand | 18.2 ist 106 km breit, das passte nicht in den Speicher | ja |
 | `packung.py`, `ausschnitt.py` | Sehr kleine Ausschnitte, Gestein im Ausschnitt | Probe an der Pallavicinirinne | ja |
+| `erweitern.py` (neu), `grenze.py` (`dazu_fein`) | Ein schon geteiltes Stück bekommt Gelände dazu, die fertigen Teile bleiben gleich | Einige Hütten lagen knapp hinter der Grenze, ein Neubau hätte Stunden gekostet | ja |
+| `laden.py`, `nachbar` und `anschluss`; `stueck.py`, `am_nachbarn` und `nachbar_eintragen` | Das zweite Stück übernimmt Grenze und Höhen vom schon gebauten Nachbarn, danach tragen beide ihre Felder am Rand gegenseitig ein | P312, 18.1 und 18.2 berühren sich am Wipptal | ja, für alle Gebiete mit mehreren Karten |
+| `stueck.py`, `nebeneinander` | Kleine Teile werden gleichzeitig gebaut, soweit der Speicher reicht | Bauzeit | ja |
+| `stueck.py`, `einheit_je_berg`, `inseln`, `klippen`, `zipfel` | Teilung nach Bergen, sparsamer im Speicher | 18.2 ist das größte Stück bisher | ja |
+| `bau.py`, `rest_aufloesen` | Rechnet nur im Fenster jedes Rests | war bei großen Teilen der langsamste Schritt, Ergebnis gleich | ja |
+| `laden.py`, OpenStreetMap | Wartet geduldig, wenn der Dienst zu viele Anfragen meldet | sonst fehlten Teile | ja |

@@ -1031,7 +1031,11 @@ class Massiv:
         am=cv2.dilate(s.aus.astype('u1'),cv2.getStructuringElement(cv2.MORPH_CROSS,(3,3)))>0;s.grenzreste=[(p[0]+s.fen[0],p[1]+s.fen[2]) for p in off if am[p].any()] if s.aus.any() else [];off=len(off)
         for w in s.W:
             if not w['W'].get('selbst'):continue
-            a,e=w['off'],w['off']+w['n'];X,Y=np.nan_to_num(w['X']),np.nan_to_num(w['Y']);g_,o2=form.retten(w['lab'],X,Y,w['Z'].astype('f4'),(w['Z']-w['dh']/2).astype('f4'),(w['Z']+w['dh']/2).astype('f4'),form.wandflaeche(w['X'],w['Y'],w['g'],w['ds'],w['dh']),w['n'],frei[a:e],freih[a:e]);ge+=g_;off+=len(o2)
+            a,e=w['off'],w['off']+w['n'];X,Y=np.nan_to_num(w['X']),np.nan_to_num(w['Y']);g_,o2=form.retten(w['lab'],X,Y,w['Z'].astype('f4'),(w['Z']-w['dh']/2).astype('f4'),(w['Z']+w['dh']/2).astype('f4'),form.wandflaeche(w['X'],w['Y'],w['g'],w['ds'],w['dh']),w['n'],frei[a:e],freih[a:e]);ge+=g_
+            for p in o2:      # ein kleiner Zipfel am Rand des Netzes, der zu keinem Nachbarn passt, fällt weg, das Gelände darunter gehört dann zum nächsten Wandfeld
+                g2=w['g'].copy();g2[p]=False;sp=np.unique(p[1])
+                if len(p[0])<=12 and g2[:,sp].any(0).all() and ndi.label(g2)[1]==1 and ndi.binary_fill_holes(g2).sum()==g2.sum():w['g'][p]=False;w['lab'][p]=-1;ge+=1
+                else:off+=1
         print('Form gerettet: Felder',ge,'ohne Loesung',off,flush=True);return ge>0
     def formen(s,teilen,runden=44):
         # Formregeln (form.py): keine schmalen Streifen, hoechstens rund 100 m hoch

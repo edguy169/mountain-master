@@ -65,57 +65,57 @@
  "gipfel": [
   {
    "name": "Großglockner",
-   "lat": 47.07453,
-   "lon": 12.69385,
+   "lat": 47.07455,
+   "lon": 12.69388,
    "z": 3798,
    "id": "OBJ_ALPS_HOHE_TAUERN_GROSSGLOCKNER"
   },
   {
    "name": "Kleinglockner",
-   "lat": 47.07389,
-   "lon": 12.69611,
+   "lat": 47.07418,
+   "lon": 12.69468,
    "z": 3770,
    "id": "OBJ_ALPS_EASTERN_ALPS_GLOCKNER_GROUP_KLEINGLOCKNER"
   },
   {
    "name": "Großvenediger",
-   "lat": 47.10889,
-   "lon": 12.34639,
+   "lat": 47.10927,
+   "lon": 12.34534,
    "z": 3657,
    "id": "OBJ_ALPS_HOHE_TAUERN_GROSSVENEDIGER"
   },
   {
    "name": "Großes Wiesbachhorn",
-   "lat": 47.15694,
-   "lon": 12.755,
+   "lat": 47.1567,
+   "lon": 12.75495,
    "z": 3564,
    "id": "OBJ_ALPS_HOHE_TAUERN_GROSSES_WIESBACHHORN"
   },
   {
    "name": "Hochfeiler",
-   "lat": 46.97252,
-   "lon": 11.72767,
+   "lat": 46.9724,
+   "lon": 11.72759,
    "z": 3509,
    "id": "OBJ_ALPS_ZILLERTAL_ALPS_HOCHFEILER"
   },
   {
    "name": "Großer Möseler",
-   "lat": 46.99245,
+   "lat": 46.99247,
    "lon": 11.78178,
    "z": 3480,
    "id": "OBJ_ALPS_ZILLERTAL_ALPS_GROSSER_MOSELER"
   },
   {
    "name": "Olperer",
-   "lat": 47.05306,
-   "lon": 11.65889,
+   "lat": 47.05331,
+   "lon": 11.65872,
    "z": 3476,
    "id": "OBJ_ALPS_ZILLERTAL_ALPS_OLPERER"
   },
   {
    "name": "Hochgall",
-   "lat": 46.9125,
-   "lon": 12.14167,
+   "lat": 46.91085,
+   "lon": 12.14025,
    "z": 3436,
    "id": "OBJ_ALPS_RIESERFERNER_GROUP_HOCHGALL"
   }
@@ -1295,5 +1295,14 @@
   }
  ],
  "hauptwind_grad": 284,
- "einheit_je_berg": true
+ "einheit_je_berg": true,
+ "leichteste_frei": {
+  "e07a087": 4
+ },
+ "leichteste_frei_grund": {
+  "e07a087": "Die Route „Nordwand (Welzenbach, Wien)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e07a087": 4
+ }
 }
