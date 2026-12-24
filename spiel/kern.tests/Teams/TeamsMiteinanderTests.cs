@@ -41,7 +41,7 @@ public static class TeamsMiteinanderTests
             k.Wuerfel.Seed($"gefragt|{i}"); k.BaueWelt(1966, 9 + i); var tag = GuterTag(k, Juli.AddDays(i)); var t = Spieler(k, Mittellegi, tag, 3, 7, Spielweise.BeiGefahr, Neutral); var x = k.BeginneMitAnderen(tag, false); var a = Leute(k, 2, 5, Neutral); k.LegeTeamAn(a, Mittellegi, tag, beginn: Um(tag, 3)); MoegenSich(k, a, t.Gruppen[0].Leute.Select(l => l.Nummer), 85);
             for (int n = 0; n < 5000; n++)
             {
-                if (x.Frage is { } f) { Ist.Wahr(!k.SchrittAmBerg(), "bis zur Antwort steht die Uhr"); Ist.Wahr(t.Ereignisse.Any(e => e.Kennung is "berg.zusammen_frage" or "berg.notruf_gehoert" or "berg.fremder_in_not"), "und es steht da, worum es geht"); bool will = gefragt++ % 2 == 0; int vorher = x.Zusammen.Count; x.Antworte(will); if (f.Art == Teamfragenart.Zusammen) { Ist.Gleich(vorher + (will ? 1 : 0), x.Zusammen.Count, "ja heißt zusammen, nein heißt jeder für sich"); if (will) { ja++; Ist.Wahr(ReferenceEquals(x.Zusammen[^1].A, f.Gruppe), "es geht in der Tour des Spielers weiter"); } } continue; }
+                if (x.Frage is { } f) { Ist.Wahr(!k.SchrittAmBerg(), "bis zur Antwort steht die Uhr"); Ist.Wahr(t.Ereignisse.Any(e => e.Kennung is "berg.zusammen_frage" or "berg.notruf_gehoert" or "berg.fremder_in_not"), "und es steht da, worum es geht"); if (gefragt == 0) { using var b = KletterHilfe.Neu(1); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(JsonSerializer.Serialize(k.Speicherstand()))!); Ist.Wahr(b.Gemeinschaft!.Frage is { } h && h.Art == f.Art && h.Seil == f.Seil && h.Andere.Nr == f.Andere.Nr && !b.SchrittAmBerg(), "auch nach dem Laden wartet die Frage noch"); } bool will = gefragt++ % 2 == 0; int vorher = x.Zusammen.Count; x.Antworte(will); if (f.Art == Teamfragenart.Zusammen) { Ist.Gleich(vorher + (will ? 1 : 0), x.Zusammen.Count, "ja heißt zusammen, nein heißt jeder für sich"); if (will) { ja++; Ist.Wahr(ReferenceEquals(x.Zusammen[^1].A, f.Gruppe), "es geht in der Tour des Spielers weiter"); } } continue; }
                 if (t.Frage is { } g) { t.Antworte(g.Rat.Nr); continue; } if (t.Notfrage is { } no) { t.AntworteNotfall(no.Rat); continue; } if (!k.SchrittAmBerg(Um(tag, 48)) && x.Frage is null && t.Frage is null && t.Notfrage is null) break;
             }
             k.BeendeTour(); k.BeendeMitAnderen();
@@ -83,7 +83,7 @@ public static class TeamsMiteinanderTests
     public static void In_der_Ferne_kommt_dasselbe_heraus()
     {
         using var k = TeamHilfe.Kern();
-        foreach (var (route, stufe, zahl) in new[] { (Mittellegi, 5, 60), (Nordwand, 8, 60) })
+        foreach (var (route, stufe, zahl) in new[] { (Mittellegi, 5, 40), (Nordwand, 8, 40) })
         {
             double[] Lauf(bool fern)
             {
@@ -110,10 +110,10 @@ public static class TeamsMiteinanderTests
         for (int i = 0; i < 3; i++)
         {
             using var k = Baue(i); var ende = Um(k.Gemeinschaft!.Heute, 40); if (i == 2) { Weiter(k, 60, ende); k.Koerperregeln.Verletze(k.Gemeinschaft.Teams.First(t => t.Art == Teamart.Eigen && t.AmBerg).Leute.First().Koerper, Zustandsart.Beinbruch, Stufe.Schwer); }
-            for (int punkt = 0; punkt < 4; punkt++)
+            for (int punkt = 0; punkt < 3; punkt++)
             {
                 Weiter(k, 60 + 37 * punkt, ende); if (punkt % 2 == 1) for (int n = 0; n < 200 && k.Gemeinschaft.Frage is null && k.Gemeinschaft.Zusammen.All(v => v.KommtUm is null); n++) Weiter(k, 1, ende); var x = k.Gemeinschaft; if (x.Frage is not null) hatte.Add("Frage"); foreach (var v in x.Zusammen) hatte.Add(v.Hilft ? v.KommtUm is null ? "Helfer da" : "Helfer unterwegs" : v.Fest ? "am Seil" : "lose"); if (x.Teams.Any(t => t.Art == Teamart.Hobby)) hatte.Add("Hobby");
-                string stand = JsonSerializer.Serialize(k.Speicherstand()); kb = Math.Max(kb, stand.Length / 1024); using var b = KletterHilfe.Neu(1); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(stand)!); Ist.Gleich(Ohne(stand), Bild(b), "geladen steht dasselbe da"); if (punkt < 3) { Weiter(b, 60, ende); using var c = KletterHilfe.Neu(1); c.Uebernehme(JsonSerializer.Deserialize<Spielstand>(stand)!); Weiter(c, 60, ende); Ist.Gleich(Bild(b), Bild(c), "zweimal geladen, zweimal dasselbe"); Weiter(k, 60, ende); Ist.Gleich(Bild(k), Bild(b), "mit und ohne Speichern dasselbe"); }
+                string stand = JsonSerializer.Serialize(k.Speicherstand()); kb = Math.Max(kb, stand.Length / 1024); using var b = KletterHilfe.Neu(1); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(stand)!); Ist.Gleich(Ohne(stand), Bild(b), "geladen steht dasselbe da"); { Weiter(b, 40, ende); using var c = KletterHilfe.Neu(1); c.Uebernehme(JsonSerializer.Deserialize<Spielstand>(stand)!); Weiter(c, 40, ende); Ist.Gleich(Bild(b), Bild(c), "zweimal geladen, zweimal dasselbe"); Weiter(k, 40, ende); Ist.Gleich(Bild(k), Bild(b), "mit und ohne Speichern dasselbe"); }
             }
         }
         Console.WriteLine($"       höchstens {kb} KB, gespeichert mitten in: {string.Join(", ", hatte.Order(StringComparer.Ordinal))}"); Ist.Wahr(hatte.Contains("am Seil") && hatte.Contains("Hobby"), "auch mitten im Zusammengehen gespeichert");

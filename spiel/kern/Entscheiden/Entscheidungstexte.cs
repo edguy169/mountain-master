@@ -17,7 +17,7 @@ public static class Entscheidungstexte
     {
         "entscheiden.haltung_dafuer", "entscheiden.haltung_geht_mit", "entscheiden.haltung_murrt", "entscheiden.haltung_widerspricht", "entscheiden.haltung_weigert_sich", "entscheiden.haltung_kehrt_mit_um", "entscheiden.haltung_geht_allein_weiter",
     };
-    private static readonly string[] Staende = { "entscheiden.stand_unterwegs", "entscheiden.stand_unten", "entscheiden.stand_braucht_hilfe", "entscheiden.stand_alle_tot", "entscheiden.stand_sitzt_fest", "entscheiden.stand_am_ziel", "entscheiden.stand_gerettet" };
+    private static readonly string[] Staende = { "entscheiden.stand_unterwegs", "entscheiden.stand_unten", "entscheiden.stand_braucht_hilfe", "entscheiden.stand_alle_tot", "entscheiden.stand_sitzt_fest", "entscheiden.stand_am_ziel", "entscheiden.stand_gerettet", "entscheiden.stand_bei_anderen" };
     private static readonly string[] Weisen = { "entscheiden.weise_selbst", "entscheiden.weise_bei_gefahr", "entscheiden.weise_ueberspringen" };
     private static readonly string[] Meinungen = { "entscheiden.meinung_wohl", "entscheiden.meinung_zu_heiss", "entscheiden.meinung_zu_gefaehrlich", "entscheiden.meinung_niemals" };
 
