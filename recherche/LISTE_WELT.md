@@ -1399,11 +1399,11 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 244.1 Südgrönland, Tasermiut (5 Ziele, 8 Einträge)
 
-- [ ] Nalumasortoq (2046 m), 2, `recherche/massiv_196/OBJ_ARCTIC_GREENLAND_NALUMASORTOQ.json`
-- [ ] Ulamertorsuaq (1831 m), 2, `recherche/massiv_196/OBJ_ARCTIC_GREENLAND_ULAMERTORSUAQ.json`
-- [ ] Ketil (1715 m), 2, `recherche/massiv_196/OBJ_ARCTIC_GREENLAND_KETIL.json`
-- [ ] Hermelnbjerg (1912 m), 1, `recherche/massiv_196/OBJ_ARCTIC_GREENLAND_HERMELNBJERG.json`
-- [ ] Agdlerussakasit (1751 m), 1, `recherche/massiv_249/OBJ_ARCTIC_GREENLAND_AGDLERUSSAKASIT.json`
+- [x] Nalumasortoq (2046 m), 2, `recherche/massiv_196/OBJ_ARCTIC_GREENLAND_NALUMASORTOQ.json`
+- [x] Ulamertorsuaq (1831 m), 2, `recherche/massiv_196/OBJ_ARCTIC_GREENLAND_ULAMERTORSUAQ.json`
+- [x] Ketil (1715 m), 2, `recherche/massiv_196/OBJ_ARCTIC_GREENLAND_KETIL.json`
+- [x] Hermelnbjerg (1912 m), 1, `recherche/massiv_196/OBJ_ARCTIC_GREENLAND_HERMELNBJERG.json`
+- [x] Agdlerussakasit (1751 m), 1, `recherche/massiv_249/OBJ_ARCTIC_GREENLAND_AGDLERUSSAKASIT.json`
 
 ### Stück 302.1 Schweizerland (1 Ziele, 1 Einträge)
 

@@ -1,0 +1,1213 @@
+{
+ "ziel": "OBJ_ARCTIC_GREENLAND_ULAMERTORSUAQ",
+ "name": "Ulamertorsuaq",
+ "hoehe": 1831,
+ "lat": 60.37417,
+ "lon": -44.54389,
+ "gestein": [
+  {
+   "was": "Westwand und Pfeiler",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201213646.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 60.37417,
+   "lon": -44.54389,
+   "z": 1831,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/112103770/war-and-poetry"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Wandfuß",
+   "lat": 60.37557,
+   "lon": -44.55443,
+   "z": 738,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.mountainproject.com/route/112103770/war-and-poetry"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_ULAMERTORSUAQ_SOUTH_FACE_MOBY_DICK",
+   "name": "Westwand, Moby Dick",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Kurt Albert, Stefan Glowacz, Helmut Gargitter, Hans Martin Götz, Didi Langen, Ben Masterson, Walter Obergolser",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c+ A1, 1200 m",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": 60.37557,
+     "lon": -44.55443,
+     "z": 738,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenzone",
+     "lat": 60.37508,
+     "lon": -44.5513,
+     "z": 1043,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarzer Mann",
+     "lat": 60.37484,
+     "lon": -44.5503,
+     "z": 1229,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Säule mit Rissen",
+     "lat": 60.37445,
+     "lon": -44.54711,
+     "z": 1590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.37417,
+     "lon": -44.54389,
+     "z": 1831,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsbänder",
+     "von_z": 738,
+     "bis_z": 1043,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick"
+    },
+    {
+     "name": "Dreizehn Plattenlängen",
+     "von_z": 1043,
+     "bis_z": 1229,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick"
+    },
+    {
+     "name": "Risse an der Säule",
+     "von_z": 1229,
+     "bis_z": 1590,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick"
+    },
+    {
+     "name": "Gipfelausstieg",
+     "von_z": 1590,
+     "bis_z": 1831,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick",
+    "https://www.planetmountain.com/en/news/alpinism/brazilians-blaze-big-new-climb-ulamertorsuaq-greenland.html",
+    "https://publications.americanalpineclub.org/articles/13201213646.pdf"
+   ],
+   "offen": "Die Liste nannte Südwand und 1990, richtig ist Westwand und 1994. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick (Schwarzer Mann column)",
+    "Seite geöffnet: https://www.planetmountain.com/en/news/alpinism/brazilians-blaze-big-new-climb-ulamertorsuaq-greenland.html (first ascended in 1994)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201213646.pdf (Moby Dick)",
+    "Ulamertorsuaq routes Moby Dick War and Poetry first ascent year climbers west face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ULAMERTORSUAQ_WAR_AND_POETRY",
+   "name": "Westwand, War and Poetry (Genfer Verschneidung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Christian Dalphin, Michel Piola, Jean Probst, Bernard Wietlisbach",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b A4, frei 5.12c, 31 Seillängen",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstiegsbänder",
+     "lat": 60.37308,
+     "lon": -44.55956,
+     "z": 729,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung nach rechts",
+     "lat": 60.37323,
+     "lon": -44.55464,
+     "z": 967,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lange Verschneidung",
+     "lat": 60.3735,
+     "lon": -44.5503,
+     "z": 1373,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Verschneidung",
+     "lat": 60.37383,
+     "lon": -44.54709,
+     "z": 1616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.37417,
+     "lon": -44.54389,
+     "z": 1831,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bänder",
+     "von_z": 729,
+     "bis_z": 967,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112103770/war-and-poetry"
+    },
+    {
+     "name": "Heraus in die Wand",
+     "von_z": 967,
+     "bis_z": 1373,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112103770/war-and-poetry"
+    },
+    {
+     "name": "Rechtsverschneidung",
+     "von_z": 1373,
+     "bis_z": 1616,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112103770/war-and-poetry"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 1616,
+     "bis_z": 1831,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213646.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214488",
+    "https://www.mountainproject.com/route/112103770/war-and-poetry",
+    "https://publications.americanalpineclub.org/articles/13201213646.pdf"
+   ],
+   "offen": "Erstbegangen 1983, frei 1998 (eine Quelle: 1999). Die alte Liste nannte 1990. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201214488 (Geneva Diedre 1983)",
+    "Seite geöffnet: https://www.mountainproject.com/route/112103770/war-and-poetry (middle of west face)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201213646.pdf (Geneva Diedre)",
+    "Ulamertorsuaq routes Moby Dick War and Poetry first ascent year climbers west face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ULAMERTORSUAQ_WESTWAND_1977",
+   "name": "Westwand, Weg der Erstbesteiger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "erstbegeher": "Nürnberger Grönland Expedition, Leitung Herbert Voll",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV+ bis VI-, 850 m",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kar im Südwesten",
+     "lat": 60.36922,
+     "lon": -44.5582,
+     "z": 717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 60.37068,
+     "lon": -44.55292,
+     "z": 1078,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 60.37174,
+     "lon": -44.54974,
+     "z": 1469,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.37417,
+     "lon": -44.54389,
+     "z": 1831,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau",
+     "von_z": 717,
+     "bis_z": 1078,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986"
+    },
+    {
+     "name": "Wand",
+     "von_z": 1078,
+     "bis_z": 1469,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 1469,
+     "bis_z": 1831,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986",
+    "https://en.wikipedia.org/wiki/Ulamertorsuaq"
+   ],
+   "offen": "Wikipedia nennt 1977, die Übersicht der Zeitschrift führt 1978. Linie ganz geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986 (west face 850 m)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Ulamertorsuaq (First ascent 1977)",
+    "Ulamertorsuaq 1977 first ascent French OR Italian expedition; Ulamertorsuaq routes Magic Tromblon Honey Buttress Quajanaq list"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_ULAMERTORSUAQ_NORDWEST_1978",
+   "name": "Nordwestwand der Tiroler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": "Tiroler Grönland Expedition, Leitung Gernot Pollhammer",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V/VI A2, 1100 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kar im Nordwesten",
+     "lat": 60.37898,
+     "lon": -44.55265,
+     "z": 727,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwestwand",
+     "lat": 60.37689,
+     "lon": -44.5492,
+     "z": 1069,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwestwand",
+     "lat": 60.37567,
+     "lon": -44.54703,
+     "z": 1489,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.37417,
+     "lon": -44.54389,
+     "z": 1831,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 727,
+     "bis_z": 1069,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986"
+    },
+    {
+     "name": "Wandflucht",
+     "von_z": 1069,
+     "bis_z": 1489,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1489,
+     "bis_z": 1831,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986"
+   ],
+   "offen": "Belegt sind Wand, Jahr, Höhe und Grad. Namen der Seilschaft fehlen, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986 (northwest face 1100 m)",
+    "Ulamertorsuaq 1977 first ascent French OR Italian expedition; Ulamertorsuaq routes Magic Tromblon Honey Buttress Quajanaq list",
+    "Tasermiut fjord Nalumasortoq Ulamertorsuaq Ketil routes first ascent list overview"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ULAMERTORSUAQ_PITERAQ",
+   "name": "Westwand, Piteraq",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Torben Redder, Jens Søndergaard, Lars Haugen, Matthias Körner",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A3+ 5.9, frei 7c mit einem Pendler",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg zwischen den Klassikern",
+     "lat": 60.37451,
+     "lon": -44.55697,
+     "z": 724,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Steilwand",
+     "lat": 60.37431,
+     "lon": -44.55207,
+     "z": 1010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Rissreihe",
+     "lat": 60.37417,
+     "lon": -44.54935,
+     "z": 1460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.37417,
+     "lon": -44.54389,
+     "z": 1831,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 724,
+     "bis_z": 1010,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213646.pdf"
+    },
+    {
+     "name": "Hauptwand",
+     "von_z": 1010,
+     "bis_z": 1460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213646.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1460,
+     "bis_z": 1831,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213646.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201213646.pdf",
+    "https://americanalpineclub.org/publications/aaj/ulamertorsuaq-piteraq-nearly-free-ascent/",
+    "https://www.planetmountain.com/en/news/alpinism/ulamertorsuaq-swiss-attempt-to-free-climb-piteraq-in-greenland.html"
+   ],
+   "offen": "Jahr 2000 laut Zeitschrift, eine andere Quelle nennt 2008. Ein fünfter Name fehlt. Liegt zwischen Moby Dick und War and Poetry. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12200126602/North-America-Greenland-Cape-Farewell-Region-Ulamertorssuaq-Piteraq-and-Little-Ulamertorssuaq-Mosquito-Attack-New-Routes (first ascent Piteraq)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201213646.pdf (line, Heart, offwidth)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/ulamertorsuaq-piteraq-nearly-free-ascent/ (between Moby Dick and Geneva Diedre)",
+    "Piteraq Ulamertorsuaq free attempt 2015 Schüpbach Zak",
+    "Ulamertorsuaq routes Moby Dick War and Poetry first ascent year climbers west face"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_ULAMERTORSUAQ_KEEP_PANIC",
+   "name": "Nordwestwand Nordgipfel, Keep Panic Please",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Tomas Brt, Vlado Linek, Jan Smolen",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIII, 1270 m",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Nordgipfel",
+     "lat": 60.38656,
+     "lon": -44.55721,
+     "z": 750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Gletscherrand",
+     "lat": 60.38354,
+     "lon": -44.55273,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Überhang",
+     "lat": 60.38191,
+     "lon": -44.54868,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 60.37972,
+     "lon": -44.545,
+     "z": 1760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Seillängen",
+     "von_z": 750,
+     "bis_z": 1000,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+    },
+    {
+     "name": "Schwere Mitte",
+     "von_z": 1000,
+     "bis_z": 1350,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+    },
+    {
+     "name": "Über den Überhang zum Nordgipfel",
+     "von_z": 1350,
+     "bis_z": 1760,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+   ],
+   "offen": "Juni und Juli 2012, sieben Tage in der Wand. Endet auf dem Nordgipfel. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html (NW face of N summit)",
+    "Keep Panic Please Ulamertorsuaq 2012 Smolen",
+    "Ulamertorsuaq routes Moby Dick War and Poetry first ascent year climbers west face"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ULAMERTORSUAQ_QUJANAQ",
+   "name": "Südostpfeiler Nordgipfel, Qujanaq",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2016,
+   "erstbegeher": "Carlos Molina, Georg Hoedle, Martin Lopez Abad",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a, 700 m",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südostpfeilers",
+     "lat": 60.37527,
+     "lon": -44.53599,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 60.37705,
+     "lon": -44.5396,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 60.37845,
+     "lon": -44.54243,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 60.37972,
+     "lon": -44.545,
+     "z": 1760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 1100,
+     "bis_z": 1350,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214488"
+    },
+    {
+     "name": "Schwerste Längen",
+     "von_z": 1350,
+     "bis_z": 1560,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214488"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "von_z": 1560,
+     "bis_z": 1760,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214488"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214488"
+   ],
+   "offen": "2016, 20 Bohrhaken, gebohrte Abseilpiste. Endet am Pfeiler des Nordgipfels. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201214488 (southeast pillar north peak)",
+    "Qujanaq southeast pillar Ulamertorssuaq 2016 Molina",
+    "Ulamertorsuaq routes Moby Dick War and Poetry first ascent year climbers west face"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ULAMERTORSUAQ_QUAJANAQ",
+   "name": "Westwand, Quajanaq",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2018,
+   "erstbegeher": "Vinicius Todero, Marcos Costa",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c+/8a, 1000 m, 28 Seillängen",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg wie Moby Dick",
+     "lat": 60.37584,
+     "lon": -44.55427,
+     "z": 701,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Neue Linie links",
+     "lat": 60.37548,
+     "lon": -44.55047,
+     "z": 1042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberwand links",
+     "lat": 60.37516,
+     "lon": -44.54838,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.37417,
+     "lon": -44.54389,
+     "z": 1831,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Längen mit Moby Dick und Magic Tromblon",
+     "von_z": 701,
+     "bis_z": 1042,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/brazilians-blaze-big-new-climb-ulamertorsuaq-greenland.html"
+    },
+    {
+     "name": "Neue Risse mit breitem Ende",
+     "von_z": 1042,
+     "bis_z": 1434,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/brazilians-blaze-big-new-climb-ulamertorsuaq-greenland.html"
+    },
+    {
+     "name": "Scharfe Kante und Ausstieg",
+     "von_z": 1434,
+     "bis_z": 1831,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/brazilians-blaze-big-new-climb-ulamertorsuaq-greenland.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/brazilians-blaze-big-new-climb-ulamertorsuaq-greenland.html",
+    "https://www.thecrag.com/en/climbing/arctic-region/area/715715937"
+   ],
+   "offen": "August 2018, teilt Stücke mit Moby Dick und Magic Tromblon. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.planetmountain.com/en/news/alpinism/brazilians-blaze-big-new-climb-ulamertorsuaq-greenland.html (Quajanaq 1000 m)",
+    "thecrag Ulamertorsuaq Quajanaq 7c+/8a",
+    "Ulamertorsuaq 1977 first ascent French OR Italian expedition; Ulamertorsuaq routes Magic Tromblon Honey Buttress Quajanaq list"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ULAMERTORSUAQ_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westwand von 1977",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "erstbegeher": "Nürnberger Grönland Expedition, Leitung Herbert Voll",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV+ bis VI-, 850 m",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kar im Südwesten",
+     "lat": 60.36922,
+     "lon": -44.5582,
+     "z": 717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 60.37068,
+     "lon": -44.55292,
+     "z": 1078,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 60.37174,
+     "lon": -44.54974,
+     "z": 1469,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.37417,
+     "lon": -44.54389,
+     "z": 1831,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau",
+     "von_z": 717,
+     "bis_z": 1078,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986"
+    },
+    {
+     "name": "Wand",
+     "von_z": 1078,
+     "bis_z": 1469,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 1469,
+     "bis_z": 1831,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986",
+    "https://en.wikipedia.org/wiki/Ulamertorsuaq"
+   ],
+   "offen": "Niedrigster belegter Grad. Linie wie der Erstbesteigerweg, geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986 (IV+ to VI-)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Ulamertorsuaq (West Side)",
+    "Tasermiut fjord Nalumasortoq Ulamertorsuaq Ketil routes first ascent list overview"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_ULAMERTORSUAQ_WESTWAND_1977"
+  },
+  {
+   "id": "MM_NEU_ULAMERTORSUAQ_ABSTIEG",
+   "name": "Abseilen über Moby Dick",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Erstbegeher von Moby Dick",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": 60.37579,
+     "lon": -44.55443,
+     "z": 738,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenzone",
+     "lat": 60.3753,
+     "lon": -44.5513,
+     "z": 1043,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarzer Mann",
+     "lat": 60.37506,
+     "lon": -44.5503,
+     "z": 1229,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Säule mit Rissen",
+     "lat": 60.37467,
+     "lon": -44.54711,
+     "z": 1590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.37417,
+     "lon": -44.54389,
+     "z": 1831,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandfuß",
+     "von_z": 738,
+     "bis_z": 1043,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick",
+     "abseilen": true,
+     "hoehe_m": 300
+    },
+    {
+     "name": "Platten",
+     "von_z": 1043,
+     "bis_z": 1229,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick",
+     "abseilen": true,
+     "hoehe_m": 250
+    },
+    {
+     "name": "Säule",
+     "von_z": 1229,
+     "bis_z": 1590,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick",
+     "abseilen": true,
+     "hoehe_m": 320
+    },
+    {
+     "name": "Vom Gipfel",
+     "von_z": 1590,
+     "bis_z": 1831,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick",
+     "abseilen": true,
+     "hoehe_m": 211
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick"
+   ],
+   "offen": "Laut Bericht kann man die Route abseilen. Punkte geschätzt, in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12199620502/North-America-Greenland-Ulamertorssuaq-Moby-Dick (abseil the route)",
+    "Ulamertorsuaq descent rappel Moby Dick",
+    "Ulamertorsuaq routes Moby Dick War and Poetry first ascent year climbers west face"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1078 @@
+{
+ "ziel": "OBJ_ARCTIC_GREENLAND_KETIL",
+ "name": "Ketil",
+ "hoehe": 1715,
+ "lat": 60.41083,
+ "lon": -44.49667,
+ "gestein": [
+  {
+   "was": "West- und Südwand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "http://www.bigwall.dk/uk-ketil.htm"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 60.41083,
+   "lon": -44.49667,
+   "z": 1715,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://www.bigwall.dk/uk-ketil.htm"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Wandfuß",
+   "lat": 60.42071,
+   "lon": -44.52053,
+   "z": 626,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "http://www.bigwall.dk/uk-ketil.htm"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KETIL_SOUTH_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Südwand der Erstbesteiger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Österreichische Gruppe, Leitung Thomas Abermann",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kar unter der Südwand",
+     "lat": 60.40107,
+     "lon": -44.50087,
+     "z": 783,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Kamine",
+     "lat": 60.40366,
+     "lon": -44.49923,
+     "z": 1072,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Band",
+     "lat": 60.40707,
+     "lon": -44.49734,
+     "z": 1388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.41083,
+     "lon": -44.49667,
+     "z": 1715,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 783,
+     "bis_z": 1072,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.bigwall.dk/uk-ketil.htm"
+    },
+    {
+     "name": "Kamine nach rechts",
+     "von_z": 1072,
+     "bis_z": 1388,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 1388,
+     "bis_z": 1715,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.bigwall.dk/uk-ketil.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www.bigwall.dk/uk-ketil.htm",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1976_files/AJ%201976%20206-212%20Fordham%20Greenland.pdf",
+    "https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984"
+   ],
+   "offen": "Juli 1974. Die alte Liste nannte 1990. Leichtester bekannter Weg. Grad und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.alpinejournal.org.uk/Contents/Contents_1976_files/AJ%201976%20206-212%20Fordham%20Greenland.pdf (18 first ascents 1974)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984 (first ascent 1974 south face)",
+    "Seite geöffnet: https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html (old belays)",
+    "Ketil Pingasut 1974 Abermann Austrian first ascent south face Tiroler Ketil Expedition"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KETIL_SUEDWAND_DIREKT",
+   "name": "Südwand direkt der Franzosen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "Französische Gruppe des Club Alpin, Leitung F. Guillot",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD sup, 1000 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand Mitte",
+     "lat": 60.40139,
+     "lon": -44.496,
+     "z": 776,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 60.40409,
+     "lon": -44.49596,
+     "z": 1092,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand",
+     "lat": 60.40706,
+     "lon": -44.49614,
+     "z": 1388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.41083,
+     "lon": -44.49667,
+     "z": 1715,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg",
+     "von_z": 776,
+     "bis_z": 1092,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/"
+    },
+    {
+     "name": "Mittelwand",
+     "von_z": 1092,
+     "bis_z": 1388,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/"
+    },
+    {
+     "name": "Oben",
+     "von_z": 1388,
+     "bis_z": 1715,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20271%20Brooke%20Polar.pdf"
+   ],
+   "offen": "Am 5. und 6. August, zweite Besteigung des Berges, wahrscheinlich 1974. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/ (direct south face)",
+    "Seite geöffnet: https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20271%20Brooke%20Polar.pdf (August 1974)",
+    "Ketil Pingasut 1974 Abermann Austrian first ascent south face Tiroler Ketil Expedition"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_KETIL_GREAT_DIHEDRAL",
+   "name": "Westwand, Franzosenroute in der großen Verschneidung",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Maurice Barrard, Dominique Marchal, Georges Narbaud, Yves Payrau, Gérard Vellay",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr schwer, frei bis 5.11, rund 1500 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 60.42071,
+     "lon": -44.52053,
+     "z": 626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gabelung der Verschneidung",
+     "lat": 60.42074,
+     "lon": -44.51976,
+     "z": 681,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des grauen Pfeilers",
+     "lat": 60.41507,
+     "lon": -44.50729,
+     "z": 1147,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem höchsten Punkt",
+     "lat": 60.41377,
+     "lon": -44.50517,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.41083,
+     "lon": -44.49667,
+     "z": 1715,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Große Verschneidung",
+     "von_z": 626,
+     "bis_z": 681,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984"
+    },
+    {
+     "name": "Grauer Pfeiler mit breiten Rissen",
+     "von_z": 681,
+     "bis_z": 1147,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200024300/North-America-Greenland-Tasermiut-Fjord-Ketil-West-Face"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 1147,
+     "bis_z": 1434,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197647403/North-America-Greenland-Apostelens-Tommel-Finger-and-Ketil-West-Face-South-Greenland"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 1434,
+     "bis_z": 1715,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200024300/North-America-Greenland-Tasermiut-Fjord-Ketil-West-Face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197647403/North-America-Greenland-Apostelens-Tommel-Finger-and-Ketil-West-Face-South-Greenland",
+    "https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984",
+    "http://publications.americanalpineclub.org/articles/12200024300/North-America-Greenland-Tasermiut-Fjord-Ketil-West-Face",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20271%20Brooke%20Polar.pdf"
+   ],
+   "offen": "7. bis 11. August 1975. Der Name Great Dihedral ist dieser Route zugeordnet, er selbst steht in keiner Quelle. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984 (French route dihedral)",
+    "Apostelens Tommel Finger and Ketil West Face Barrard 1975",
+    "Seite geöffnet: http://publications.americanalpineclub.org/articles/12200024300/North-America-Greenland-Tasermiut-Fjord-Ketil-West-Face (gray pillar)",
+    "Ketil Tasermiut first ascent 1974 French west face routes Piola Ketil pillar Great dihedral"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KETIL_KATALANEN",
+   "name": "Westwand, Katalanenroute",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Xavier Martín, Xavier Nicolau, Emili Ortega, Jordi Veraguer",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A3, 1200 m",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand rechts",
+     "lat": 60.42209,
+     "lon": -44.51946,
+     "z": 591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Ast der Verschneidung",
+     "lat": 60.42186,
+     "lon": -44.51678,
+     "z": 891,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zickzackdach",
+     "lat": 60.41806,
+     "lon": -44.50811,
+     "z": 1111,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat der Katalanen",
+     "lat": 60.41444,
+     "lon": -44.50325,
+     "z": 1419,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.41083,
+     "lon": -44.49667,
+     "z": 1715,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsam mit den Franzosen",
+     "von_z": 591,
+     "bis_z": 891,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984"
+    },
+    {
+     "name": "Rechter Ast",
+     "von_z": 891,
+     "bis_z": 1111,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984"
+    },
+    {
+     "name": "Querung am Dach",
+     "von_z": 1111,
+     "bis_z": 1419,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.bigwall.dk/uk-ketil.htm"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 1419,
+     "bis_z": 1715,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984",
+    "http://www.bigwall.dk/uk-ketil.htm",
+    "http://publications.americanalpineclub.org/articles/12200916602/Tasermiut-Fjord-Ketil-2010m-Catalan-Route-Second-Ascent-First-Alpine-Style"
+   ],
+   "offen": "5. bis 29. Juli 1984 mit Fixseilen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984 (Catalan route)",
+    "Ketil Catalan Route second ascent first alpine style",
+    "bigwall.dk Climbing in South Greenland Michael Hjorth Ketil south face Austrians 1974 French west face 1974 Catalan route Piola",
+    "Ketil Tasermiut first ascent 1974 French west face routes Piola Ketil pillar Great dihedral"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KETIL_PIOLA",
+   "name": "Westwand, Directissime",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1984,
+   "erstbegeher": "Michel Piola, Christian Dalphin, Nicholas Schenkel",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg links der großen Verschneidung",
+     "lat": 60.41879,
+     "lon": -44.52459,
+     "z": 674,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Wandmitte",
+     "lat": 60.41742,
+     "lon": -44.52176,
+     "z": 994,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Oberwand",
+     "lat": 60.41414,
+     "lon": -44.50981,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.41083,
+     "lon": -44.49667,
+     "z": 1715,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterwand",
+     "von_z": 674,
+     "bis_z": 994,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199620800"
+    },
+    {
+     "name": "Mittelwand",
+     "von_z": 994,
+     "bis_z": 1330,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199620800"
+    },
+    {
+     "name": "Oberwand",
+     "von_z": 1330,
+     "bis_z": 1715,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199620800"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199620800",
+    "http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986"
+   ],
+   "offen": "1984 von Piola als Directissime genannt. Grad und Linie unbekannt, geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12199620800 (Directisime 1984)",
+    "Seite geöffnet: http://publications.americanalpineclub.org/articles/12198809300/Mountaineering-in-Greenland-19771986 (Swiss new route 1984)",
+    "Ketil Tasermiut first ascent 1974 French west face routes Piola Ketil pillar Great dihedral"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KETIL_TURBO",
+   "name": "Südwand, Turbo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Tomas Brt, Vlado Linek, Jan Smolen",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIII+ A2, 1450 m, 25 Seillängen",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kamine links unten",
+     "lat": 60.40144,
+     "lon": -44.49867,
+     "z": 798,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Y",
+     "lat": 60.40409,
+     "lon": -44.49715,
+     "z": 1093,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Schlusswand",
+     "lat": 60.40759,
+     "lon": -44.49667,
+     "z": 1443,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.41083,
+     "lon": -44.49667,
+     "z": 1715,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kaminreihe schräg rechts",
+     "von_z": 798,
+     "bis_z": 1093,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+    },
+    {
+     "name": "Direkt hinauf",
+     "von_z": 1093,
+     "bis_z": 1443,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+    },
+    {
+     "name": "Schlusswand",
+     "von_z": 1443,
+     "bis_z": 1715,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+   ],
+   "offen": "Juni 2012, zwei Biwaks. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html (Turbo South Face)",
+    "Turbo Ketil south face Brt Linek Smolen 2012",
+    "Ketil Tasermiut first ascent 1974 French west face routes Piola Ketil pillar Great dihedral"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KETIL_FRANZOSEN_2004",
+   "name": "Südwand, französische Route von 2004",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2004,
+   "erstbegeher": "Französische Gruppe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand rechts",
+     "lat": 60.40145,
+     "lon": -44.49158,
+     "z": 763,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Wandmitte",
+     "lat": 60.40397,
+     "lon": -44.49372,
+     "z": 1065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Oberwand",
+     "lat": 60.40684,
+     "lon": -44.49525,
+     "z": 1393,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.41083,
+     "lon": -44.49667,
+     "z": 1715,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterwand",
+     "von_z": 763,
+     "bis_z": 1065,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+    },
+    {
+     "name": "Mittelwand",
+     "von_z": 1065,
+     "bis_z": 1393,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+    },
+    {
+     "name": "Oberwand",
+     "von_z": 1393,
+     "bis_z": 1715,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+   ],
+   "offen": "Nur als französische Route von 2004 erwähnt. Grad und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html (2004 French Route)",
+    "Ketil south face 2004 French route",
+    "Ketil Tasermiut first ascent 1974 French west face routes Piola Ketil pillar Great dihedral"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KETIL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Österreichische Gruppe, Leitung Thomas Abermann",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kar unter der Südwand",
+     "lat": 60.40107,
+     "lon": -44.50087,
+     "z": 783,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Kamine",
+     "lat": 60.40366,
+     "lon": -44.49923,
+     "z": 1072,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Band",
+     "lat": 60.40707,
+     "lon": -44.49734,
+     "z": 1388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.41083,
+     "lon": -44.49667,
+     "z": 1715,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 783,
+     "bis_z": 1072,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.bigwall.dk/uk-ketil.htm"
+    },
+    {
+     "name": "Kamine nach rechts",
+     "von_z": 1072,
+     "bis_z": 1388,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 1388,
+     "bis_z": 1715,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.bigwall.dk/uk-ketil.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www.bigwall.dk/uk-ketil.htm",
+    "https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984"
+   ],
+   "offen": "Laut bigwall.dk der leichteste Weg, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.alpinejournal.org.uk/Contents/Contents_1976_files/AJ%201976%20206-212%20Fordham%20Greenland.pdf (Austrians)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12198618503/North-America-Greenland-Ketil-West-Face-Southwest-Greenland-1984 (south face)",
+    "Ketil Tasermiut first ascent 1974 French west face routes Piola Ketil pillar Great dihedral"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_KETIL_SOUTH_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KETIL_ABSTIEG",
+   "name": "Abseilen durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "erstbegeher": "Tomas Brt, Vlado Linek, Jan Smolen",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand rechts",
+     "lat": 60.40167,
+     "lon": -44.49158,
+     "z": 763,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Wandmitte",
+     "lat": 60.40419,
+     "lon": -44.49372,
+     "z": 1065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Oberwand",
+     "lat": 60.40706,
+     "lon": -44.49525,
+     "z": 1393,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.41083,
+     "lon": -44.49667,
+     "z": 1715,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterste Abseillängen",
+     "von_z": 763,
+     "bis_z": 1065,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html",
+     "abseilen": true,
+     "hoehe_m": 300
+    },
+    {
+     "name": "Mittlere Abseillängen",
+     "von_z": 1065,
+     "bis_z": 1393,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html",
+     "abseilen": true,
+     "hoehe_m": 320
+    },
+    {
+     "name": "Vom Gipfel",
+     "von_z": 1393,
+     "bis_z": 1715,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html",
+     "abseilen": true,
+     "hoehe_m": 295
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html"
+   ],
+   "offen": "2012 über die französische Route abgeseilt. Punkte geschätzt, in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://www.planetmountain.com/en/news/climbing/new-difficult-rock-climbs-in-greenland.html (abseiled down the French Route)",
+    "Ketil descent abseil French route",
+    "Ketil Tasermiut first ascent 1974 French west face routes Piola Ketil pillar Great dihedral"
+   ]
+  }
+ ]
+}

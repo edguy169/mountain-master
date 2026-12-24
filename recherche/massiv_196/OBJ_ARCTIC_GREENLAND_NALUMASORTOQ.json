@@ -1,0 +1,1143 @@
+{
+ "ziel": "OBJ_ARCTIC_GREENLAND_NALUMASORTOQ",
+ "name": "Nalumasortoq",
+ "hoehe": 2046,
+ "lat": 60.38528,
+ "lon": -44.46444,
+ "gestein": [
+  {
+   "was": "Pfeiler und Wände",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 60.38528,
+   "lon": -44.46444,
+   "z": 2046,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.planetmountain.com/en/news/alpinism/mount-nalumasortoq-climbing-above-tasermiut-fjord-in-greenland.html"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Wandfuß",
+   "lat": 60.38245,
+   "lon": -44.47437,
+   "z": 1118,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.planetmountain.com/en/news/alpinism/mount-nalumasortoq-climbing-above-tasermiut-fjord-in-greenland.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NALUMASORTOQ_SOUTH_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Südwand, erste Franzosenroute",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Französische Gruppe des Club Alpin, Leitung F. Guillot",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 1000 m",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kar unter der Südwand",
+     "lat": 60.37864,
+     "lon": -44.46681,
+     "z": 1149,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 60.38017,
+     "lon": -44.46534,
+     "z": 1384,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 60.38204,
+     "lon": -44.46444,
+     "z": 1755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.38528,
+     "lon": -44.46444,
+     "z": 2046,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 1149,
+     "bis_z": 1384,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 1384,
+     "bis_z": 1755,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1755,
+     "bis_z": 2046,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20271%20Brooke%20Polar.pdf"
+   ],
+   "offen": "Jahr wahrscheinlich 1974. Die alte Liste nannte 1990. Wo in der Südwand steht nicht, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/ (south face 3300 ft TD)",
+    "Seite geöffnet: https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20271%20Brooke%20Polar.pdf (Tasermiut August)",
+    "Nalumasortoq routes British Route Non c'è due senza tre Gold Fever Planeta Spisek Flying Viking left pillar central pillar right pillar first ascents"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_NALUMASORTOQ_LEFT_PILLAR",
+   "name": "Linker Pfeiler, Britenroute",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1995,
+   "erstbegeher": "Anderson, Dring, Dring, Tattersall",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E4 A2, 19 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des linken Pfeilers",
+     "lat": 60.38245,
+     "lon": -44.47437,
+     "z": 1118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "lat": 60.38312,
+     "lon": -44.472,
+     "z": 1375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bananenband",
+     "lat": 60.3842,
+     "lon": -44.46822,
+     "z": 1637,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des linken Pfeilers",
+     "lat": 60.38461,
+     "lon": -44.4668,
+     "z": 1831,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsrisse",
+     "von_z": 1118,
+     "bis_z": 1375,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tasermiut-fjord-ulamertorssuaq-1830m-war-and-poverty-on-sight-ascent-ketil-pyramid-ca-1600m-south-face-grmoland-nalumatorsoq-2045m-british-route-on-sight-ascent-hermelnda/"
+    },
+    {
+     "name": "Pfeilermitte",
+     "von_z": 1375,
+     "bis_z": 1637,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tasermiut-fjord-ulamertorssuaq-1830m-war-and-poverty-on-sight-ascent-ketil-pyramid-ca-1600m-south-face-grmoland-nalumatorsoq-2045m-british-route-on-sight-ascent-hermelnda/"
+    },
+    {
+     "name": "Letzte vier Seillängen",
+     "von_z": 1637,
+     "bis_z": 1831,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/tasermiut-fjord-ulamertorssuaq-1830m-war-and-poverty-on-sight-ascent-ketil-pyramid-ca-1600m-south-face-grmoland-nalumatorsoq-2045m-british-route-on-sight-ascent-hermelnda/",
+    "https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/",
+    "https://www.planetmountain.com/en/news/alpinism/mount-nalumasortoq-climbing-above-tasermiut-fjord-in-greenland.html"
+   ],
+   "offen": "Die alte Liste nannte 1967, das passt nicht. Frei bis 5.12+ seit 2002. Endet auf dem Pfeiler. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/tasermiut-fjord-ulamertorssuaq-1830m-war-and-poverty-on-sight-ascent-ketil-pyramid-ca-1600m-south-face-grmoland-nalumatorsoq-2045m-british-route-on-sight-ascent-hermelnda/ (British Route 1995)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/ (Original Left Pillar)",
+    "Nalumasortoq routes British Route Non c'è due senza tre Gold Fever Planeta Spisek Flying Viking left pillar central pillar right pillar first ascents"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NALUMASORTOQ_NON_CE_DUE",
+   "name": "Rechter Pfeiler, Non c'è due senza tre",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Jerome Arpin, Mario Manica, Francesco Vaudo",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED 6c A3, 850 m",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des rechten Pfeilers",
+     "lat": 60.38015,
+     "lon": -44.46929,
+     "z": 1143,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeband unten",
+     "lat": 60.38112,
+     "lon": -44.46836,
+     "z": 1284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Verschneidung",
+     "lat": 60.38259,
+     "lon": -44.46698,
+     "z": 1603,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des rechten Pfeilers",
+     "lat": 60.3843,
+     "lon": -44.46536,
+     "z": 1870,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Schneehang",
+     "von_z": 1143,
+     "bis_z": 1284,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/mount-nalumasortoq-climbing-above-tasermiut-fjord-in-greenland.html"
+    },
+    {
+     "name": "Große Verschneidung",
+     "von_z": 1284,
+     "bis_z": 1603,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/mount-nalumasortoq-climbing-above-tasermiut-fjord-in-greenland.html"
+    },
+    {
+     "name": "Obere Risse",
+     "von_z": 1603,
+     "bis_z": 1870,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/mount-nalumasortoq-climbing-above-tasermiut-fjord-in-greenland.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/mount-nalumasortoq-climbing-above-tasermiut-fjord-in-greenland.html",
+    "https://publications.americanalpineclub.org/articles/13201215410"
+   ],
+   "offen": "Gipfel des Pfeilers am 01.06.2000. Erste freie Begehung 2003, 5.11+. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.planetmountain.com/en/news/alpinism/mount-nalumasortoq-climbing-above-tasermiut-fjord-in-greenland.html (third pillar west face)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201215410 (Righthand Pillar)",
+    "Nalumasortoq routes British Route Non c'è due senza tre Gold Fever Planeta Spisek Flying Viking left pillar central pillar right pillar first ascents"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NALUMASORTOQ_LA_CURA",
+   "name": "Mittlerer Pfeiler Süd, La Cura",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "erstbegeher": "Federica Mingolla, Edoardo Saccaro",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b+ A2, 525 m, 14 Seillängen",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter dem mittleren Pfeiler",
+     "lat": 60.38174,
+     "lon": -44.46945,
+     "z": 1301,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Der Bogen",
+     "lat": 60.38266,
+     "lon": -44.46829,
+     "z": 1545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand",
+     "lat": 60.38358,
+     "lon": -44.46713,
+     "z": 1694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des mittleren Pfeilers",
+     "lat": 60.38448,
+     "lon": -44.4659,
+     "z": 1855,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bis zum Bogen",
+     "von_z": 1301,
+     "bis_z": 1545,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215410"
+    },
+    {
+     "name": "Rechte Wand",
+     "von_z": 1545,
+     "bis_z": 1694,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215410"
+    },
+    {
+     "name": "Schlussrisse",
+     "von_z": 1694,
+     "bis_z": 1855,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215410"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215410",
+    "https://www.thecrag.com/en/climbing/arctic-region/area/219333834"
+   ],
+   "offen": "August 2019, vier Seillängen nicht frei. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201215410 (La Cura 525 m)",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/arctic-region/area/219333834 (south face of Nalu)",
+    "Nalumasortoq routes British Route Non c'è due senza tre Gold Fever Planeta Spisek Flying Viking left pillar central pillar right pillar first ascents"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NALUMASORTOQ_CHEESE_FINGER",
+   "name": "Mittlerer Pfeiler West, Cheese Finger at Three O'Clock",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "erstbegeher": "Berthet, Brambati, Dalphin, Flugi, Vitali",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b A3",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des mittleren Pfeilers West",
+     "lat": 60.38149,
+     "lon": -44.47296,
+     "z": 1125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westseite Mitte",
+     "lat": 60.38284,
+     "lon": -44.46955,
+     "z": 1488,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Pfeilerkopf",
+     "lat": 60.38392,
+     "lon": -44.46709,
+     "z": 1708,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des mittleren Pfeilers",
+     "lat": 60.38448,
+     "lon": -44.4659,
+     "z": 1855,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 1125,
+     "bis_z": 1488,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215410"
+    },
+    {
+     "name": "Westseite",
+     "von_z": 1488,
+     "bis_z": 1708,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215410"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "von_z": 1708,
+     "bis_z": 1855,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215410"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215410",
+    "https://www.planetmountain.com/en/news/alpinism/mount-nalumasortoq-climbing-above-tasermiut-fjord-in-greenland.html"
+   ],
+   "offen": "1996, Westseite neben La Cura. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201215410 (Cheese Finger)",
+    "Seite geöffnet: https://www.planetmountain.com/en/news/alpinism/mount-nalumasortoq-climbing-above-tasermiut-fjord-in-greenland.html (second pillar 1996)",
+    "Nalumasortoq routes British Route Non c'è due senza tre Gold Fever Planeta Spisek Flying Viking left pillar central pillar right pillar first ascents"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NALUMASORTOQ_CONSPIRACY_PLANET",
+   "name": "Rechter Pfeiler, Conspiracy Planet",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Fluder, Golab, Piecuch, Tomaszewski",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII A3+",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts am rechten Pfeiler",
+     "lat": 60.37929,
+     "lon": -44.46769,
+     "z": 1125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte rechts",
+     "lat": 60.38137,
+     "lon": -44.46656,
+     "z": 1483,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Dach",
+     "lat": 60.38246,
+     "lon": -44.4663,
+     "z": 1709,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des rechten Pfeilers",
+     "lat": 60.3843,
+     "lon": -44.46536,
+     "z": 1870,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1125,
+     "bis_z": 1483,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215410"
+    },
+    {
+     "name": "Steiler Mittelteil",
+     "von_z": 1483,
+     "bis_z": 1709,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215410"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1709,
+     "bis_z": 1870,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215410"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215410"
+   ],
+   "offen": "Belegt sind Pfeiler, Jahr, Namen und Grad. Linie geschätzt. Freier Grad nicht bekannt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201215410 (Conspiracy Planet VII A3+)",
+    "Nalumasortoq Planeta Spisek Conspiracy Planet Golab Piecuch 2000",
+    "Nalumasortoq routes British Route Non c'è due senza tre Gold Fever Planeta Spisek Flying Viking left pillar central pillar right pillar first ascents"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NALUMASORTOQ_EKSTRA_LAGRET",
+   "name": "Linker Pfeiler, Ekstra Lagret",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2002,
+   "erstbegeher": "Steve Su, Chris Chitty, Ari Menitove",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.11a A2, 750 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts der Britenroute",
+     "lat": 60.38179,
+     "lon": -44.47347,
+     "z": 1121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräger Riss",
+     "lat": 60.38306,
+     "lon": -44.47062,
+     "z": 1437,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bananenband",
+     "lat": 60.3842,
+     "lon": -44.46822,
+     "z": 1637,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des linken Pfeilers",
+     "lat": 60.38461,
+     "lon": -44.4668,
+     "z": 1831,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linksschräge Risse",
+     "von_z": 1121,
+     "bis_z": 1437,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/"
+    },
+    {
+     "name": "Zum Band",
+     "von_z": 1437,
+     "bis_z": 1637,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/"
+    },
+    {
+     "name": "Gemeinsame Schlussseillängen",
+     "von_z": 1637,
+     "bis_z": 1831,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/",
+    "https://americanalpineclub.org/publications/aaj/tasermiut-fjord-ulamertorssuaq-1830m-war-and-poverty-on-sight-ascent-ketil-pyramid-ca-1600m-south-face-grmoland-nalumatorsoq-2045m-british-route-on-sight-ascent-hermelnda/"
+   ],
+   "offen": "2002, 14 Seillängen, die letzten vier wie die Britenroute. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/ (Ekstra Lagret)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/tasermiut-fjord-ulamertorssuaq-1830m-war-and-poverty-on-sight-ascent-ketil-pyramid-ca-1600m-south-face-grmoland-nalumatorsoq-2045m-british-route-on-sight-ascent-hermelnda/ (Left Pillar)",
+    "Nalumasortoq routes British Route Non c'è due senza tre Gold Fever Planeta Spisek Flying Viking left pillar central pillar right pillar first ascents"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NALUMASORTOQ_PEDO_DE_PLACER",
+   "name": "Pedo de Placer",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2016,
+   "erstbegeher": "Carlos Molina, Georg Hoedle, Martin Lopez Abad",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a, 550 m",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg links der Pfeiler",
+     "lat": 60.38378,
+     "lon": -44.47379,
+     "z": 1233,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte links",
+     "lat": 60.38417,
+     "lon": -44.4706,
+     "z": 1467,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Ausstieg",
+     "lat": 60.38447,
+     "lon": -44.46849,
+     "z": 1664,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf links der Pfeiler",
+     "lat": 60.38462,
+     "lon": -44.46743,
+     "z": 1786,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1233,
+     "bis_z": 1467,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214488"
+    },
+    {
+     "name": "Schwerste Stellen",
+     "von_z": 1467,
+     "bis_z": 1664,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 83,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214488"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1664,
+     "bis_z": 1786,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214488"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214488"
+   ],
+   "offen": "Juli 2016, Abstieg über die spanische Route links davon. Wo genau, steht nicht. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201214488 (Pedo de Placer)",
+    "Pedo de Placer Nalumasortoq topo 2016",
+    "Nalumasortoq routes British Route Non c'è due senza tre Gold Fever Planeta Spisek Flying Viking left pillar central pillar right pillar first ascents"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NALUMASORTOQ_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südsattel und Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Französische Gruppe des Club Alpin, Leitung F. Guillot",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Talgrund im Südwesten",
+     "lat": 60.37945,
+     "lon": -44.46873,
+     "z": 1086,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsattel",
+     "lat": 60.37447,
+     "lon": -44.44256,
+     "z": 1313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter im Osten",
+     "lat": 60.38528,
+     "lon": -44.45843,
+     "z": 1643,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 60.38528,
+     "lon": -44.46444,
+     "z": 2046,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang zum Sattel",
+     "von_z": 1086,
+     "bis_z": 1313,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 1313,
+     "bis_z": 1643,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/"
+    },
+    {
+     "name": "Gipfelblöcke",
+     "von_z": 1643,
+     "bis_z": 2046,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20271%20Brooke%20Polar.pdf"
+   ],
+   "offen": "Belegt ist nur Südsattel und Ostgrat. Jahr wahrscheinlich 1974, Alpinstil. Eine Gipfeldatenbank nennt Österreicher 1974 als erste auf dem Berg. Grad und Verlauf geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-greenland-ketil-and-other-peaks-tasermiut-fjord/ (south col and east ridge)",
+    "Seite geöffnet: https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20271%20Brooke%20Polar.pdf (CAF 1974)",
+    "Tasermiut fjord Nalumasortoq Ulamertorsuaq Ketil routes first ascent list overview"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_NALUMASORTOQ_ABSTIEG",
+   "name": "Abseilen über die Britenroute",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Steve Su, Chris Chitty, Ari Menitove",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des linken Pfeilers",
+     "lat": 60.38267,
+     "lon": -44.47437,
+     "z": 1118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "lat": 60.38334,
+     "lon": -44.472,
+     "z": 1375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bananenband",
+     "lat": 60.38442,
+     "lon": -44.46822,
+     "z": 1637,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des linken Pfeilers",
+     "lat": 60.38461,
+     "lon": -44.4668,
+     "z": 1831,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterste Abseillängen",
+     "von_z": 1118,
+     "bis_z": 1375,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/",
+     "abseilen": true,
+     "hoehe_m": 260
+    },
+    {
+     "name": "Mittlere Abseillängen",
+     "von_z": 1375,
+     "bis_z": 1637,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/",
+     "abseilen": true,
+     "hoehe_m": 250
+    },
+    {
+     "name": "Obere Abseillängen",
+     "von_z": 1637,
+     "bis_z": 1831,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/",
+     "abseilen": true,
+     "hoehe_m": 200
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/",
+    "https://americanalpineclub.org/publications/aaj/tasermiut-fjord-ulamertorssuaq-1830m-war-and-poverty-on-sight-ascent-ketil-pyramid-ca-1600m-south-face-grmoland-nalumatorsoq-2045m-british-route-on-sight-ascent-hermelnda/"
+   ],
+   "offen": "Von den Kletterern 2002 so benutzt. Punkte geschätzt, in Aufstiegsrichtung. Endet auf dem Pfeiler.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/nalumasortoq-new-route-and-other-ascents/ (rappelled the British Route)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/tasermiut-fjord-ulamertorssuaq-1830m-war-and-poverty-on-sight-ascent-ketil-pyramid-ca-1600m-south-face-grmoland-nalumatorsoq-2045m-british-route-on-sight-ascent-hermelnda/ (British Route)",
+    "Nalumasortoq routes British Route Non c'è due senza tre Gold Fever Planeta Spisek Flying Viking left pillar central pillar right pillar first ascents"
+   ],
+   "endet_unter_gipfel": true
+  }
+ ]
+}
