@@ -1,0 +1,2299 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_HUASCARAN_SUR",
+ "name": "Huascarán Sur",
+ "hoehe": 6768,
+ "lat": -9.12123,
+ "lon": -77.6043,
+ "gestein": [
+  {
+   "was": "Gipfelwand der Ostseite",
+   "gestein": "Granit",
+   "fest": "brüchig",
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "ort",
+   "name": "Musho",
+   "lat": -9.16973,
+   "lon": -77.67253,
+   "z": 3024,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Musho-Seite",
+   "lat": -9.13393,
+   "lon": -77.64676,
+   "z": 4200,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Huascarán",
+   "lat": -9.13877,
+   "lon": -77.63538,
+   "z": 4620,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "Hütte",
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Moränenlager",
+   "lat": -9.13912,
+   "lon": -77.63122,
+   "z": 4750,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1",
+   "lat": -9.12843,
+   "lon": -77.62208,
+   "z": 5320,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 unter der Garganta",
+   "lat": -9.11733,
+   "lon": -77.61756,
+   "z": 5850,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "scharte",
+   "name": "Garganta",
+   "lat": -9.11456,
+   "lon": -77.61402,
+   "z": 6010,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Huascarán Sur",
+   "lat": -9.12123,
+   "lon": -77.6043,
+   "z": 6768,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 in der Spalte (Eispalast)",
+   "lat": -9.11999,
+   "lon": -77.59814,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+  }
+ ],
+ "bemerkung_orte": "Lage der Lager auf der Westseite nach OpenStreetMap. Baujahr der Hütte nicht gefunden.",
+ "bemerkung_fehlend": "Nicht aufgenommen, weil zu wenig bekannt: Weg der Katalanen aus dem Osten zur Garganta (Jahrbuch 1981), direkte Westwand von 1977. Routen am Nordgipfel gehören nicht zu diesem Ziel.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA",
+   "name": "Normalweg über die Garganta und die Nordwestflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": [
+    "Franz Bernard",
+    "Philipp Borchers",
+    "Erwin Hein",
+    "Hermann Hoerlin",
+    "Erwin Schneider"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD bis AD",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Musho",
+     "lat": -9.16973,
+     "lon": -77.67253,
+     "z": 3024,
+     "genau": "belegt"
+    },
+    {
+     "name": "Basislager Musho-Seite",
+     "lat": -9.13393,
+     "lon": -77.64676,
+     "z": 4200,
+     "genau": "belegt"
+    },
+    {
+     "name": "Refugio Huascarán",
+     "lat": -9.13877,
+     "lon": -77.63538,
+     "z": 4620,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -9.13912,
+     "lon": -77.63122,
+     "z": 4750,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": -9.12843,
+     "lon": -77.62208,
+     "z": 5320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 2 unter der Garganta",
+     "lat": -9.11733,
+     "lon": -77.61756,
+     "z": 5850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Garganta",
+     "lat": -9.11456,
+     "lon": -77.61402,
+     "z": 6010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestflanke",
+     "lat": -9.11584,
+     "lon": -77.61024,
+     "z": 6347,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Huascarán Sur",
+     "lat": -9.12123,
+     "lon": -77.6043,
+     "z": 6768,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Musho zum Basislager",
+     "von_z": 3024,
+     "bis_z": 4200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Felsplatten bis zur Moräne",
+     "von_z": 4200,
+     "bis_z": 4750,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Gletscher zu Lager 1",
+     "von_z": 4750,
+     "bis_z": 5320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Eisbruch",
+     "von_z": 5320,
+     "bis_z": 5800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Zur Garganta",
+     "von_z": 5800,
+     "bis_z": 6010,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Steiler Hang der Nordwestflanke",
+     "von_z": 6010,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 6450,
+     "bis_z": 6768,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72",
+    "https://www.andeshandbook.org/en/details/hill/54"
+   ],
+   "offen": "20. Juli 1932. Lage von Wegen und Lagern nach der heutigen Karte, 1932 lief die Linie durch den damaligen Gletscher. Eiswerte und Rang geschätzt. Lager 2 wurde 1997 und 1999 von Eisschlag getroffen.",
+   "gesucht": [
+    "Huascarán Garganta normal route camp 1 camp 2 altitude description",
+    "Huascarán 1932 Borchers Schneider ruta de la Garganta campamentos primera ascensión",
+    "andeshandbook Huascarán Sur cronología de rutas primera ascensión"
+   ],
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": [
+    "Franz Bernard",
+    "Philipp Borchers",
+    "Erwin Hein",
+    "Hermann Hoerlin",
+    "Erwin Schneider"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD bis AD",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Musho",
+     "lat": -9.16973,
+     "lon": -77.67253,
+     "z": 3024,
+     "genau": "belegt"
+    },
+    {
+     "name": "Basislager Musho-Seite",
+     "lat": -9.13393,
+     "lon": -77.64676,
+     "z": 4200,
+     "genau": "belegt"
+    },
+    {
+     "name": "Refugio Huascarán",
+     "lat": -9.13877,
+     "lon": -77.63538,
+     "z": 4620,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -9.13912,
+     "lon": -77.63122,
+     "z": 4750,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": -9.12843,
+     "lon": -77.62208,
+     "z": 5320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 2 unter der Garganta",
+     "lat": -9.11733,
+     "lon": -77.61756,
+     "z": 5850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Garganta",
+     "lat": -9.11456,
+     "lon": -77.61402,
+     "z": 6010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestflanke",
+     "lat": -9.11584,
+     "lon": -77.61024,
+     "z": 6347,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Huascarán Sur",
+     "lat": -9.12123,
+     "lon": -77.6043,
+     "z": 6768,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Musho zum Basislager",
+     "von_z": 3024,
+     "bis_z": 4200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Felsplatten bis zur Moräne",
+     "von_z": 4200,
+     "bis_z": 4750,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Gletscher zu Lager 1",
+     "von_z": 4750,
+     "bis_z": 5320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Eisbruch",
+     "von_z": 5320,
+     "bis_z": 5800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Zur Garganta",
+     "von_z": 5800,
+     "bis_z": 6010,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Steiler Hang der Nordwestflanke",
+     "von_z": 6010,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 6450,
+     "bis_z": 6768,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+   ],
+   "offen": "Gleich wie der Normalweg.",
+   "gesucht": [
+    "Huascarán Garganta normal route camp 1 camp 2 altitude description"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_HUASCAR_N_SUR_NORMAL_ROUTE_VIA_LA_GARGANTA",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HUASCARAN_SUR_ABSTIEG",
+   "name": "Abstieg über die Garganta",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "wie Aufstieg, mit Abseilstelle",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Musho",
+     "lat": -9.16973,
+     "lon": -77.67253,
+     "z": 3024,
+     "genau": "belegt"
+    },
+    {
+     "name": "Basislager Musho-Seite",
+     "lat": -9.13393,
+     "lon": -77.64676,
+     "z": 4200,
+     "genau": "belegt"
+    },
+    {
+     "name": "Refugio Huascarán",
+     "lat": -9.13877,
+     "lon": -77.63538,
+     "z": 4620,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -9.13912,
+     "lon": -77.63122,
+     "z": 4750,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": -9.12843,
+     "lon": -77.62208,
+     "z": 5320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 2 unter der Garganta",
+     "lat": -9.11733,
+     "lon": -77.61756,
+     "z": 5850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Garganta",
+     "lat": -9.11456,
+     "lon": -77.61402,
+     "z": 6010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestflanke",
+     "lat": -9.11584,
+     "lon": -77.61024,
+     "z": 6347,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Huascarán Sur",
+     "lat": -9.12123,
+     "lon": -77.6043,
+     "z": 6768,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Musho zum Basislager",
+     "von_z": 3024,
+     "bis_z": 4200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Felsplatten bis zur Moräne",
+     "von_z": 4200,
+     "bis_z": 4750,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Gletscher zu Lager 1",
+     "von_z": 4750,
+     "bis_z": 5320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Eisbruch abklettern",
+     "von_z": 5320,
+     "bis_z": 5550,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Abseilstelle im Eisbruch",
+     "von_z": 5550,
+     "bis_z": 5580,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72",
+     "abseilen": true,
+     "hoehe_m": 30
+    },
+    {
+     "name": "Eisbruch oben",
+     "von_z": 5580,
+     "bis_z": 5800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Zur Garganta",
+     "von_z": 5800,
+     "bis_z": 6010,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Steiler Hang der Nordwestflanke",
+     "von_z": 6010,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 6450,
+     "bis_z": 6768,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+   ],
+   "offen": "Lage und Höhe der Abseilstelle geschätzt.",
+   "gesucht": [
+    "Huascarán Garganta normal route camp 1 camp 2 altitude description"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_HUASCAR_N_SUR_NORTHEAST_SPANISH_RIDGE",
+   "name": "Nordostgrat, Weg der Spanier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": [
+    "Salvador Rivas",
+    "Antonio Pérez Ayuso",
+    "Pedro Acuña",
+    "Fortunato Mautino"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager zwischen Huascarán und Chopicalqui",
+     "lat": -9.0991,
+     "lon": -77.58884,
+     "z": 5427,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Chopicalqui",
+     "lat": -9.10207,
+     "lon": -77.5925,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat unten",
+     "lat": -9.10368,
+     "lon": -77.59712,
+     "z": 6065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": -9.1079,
+     "lon": -77.60136,
+     "z": 6175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": -9.11051,
+     "lon": -77.60207,
+     "z": 6517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordostgrat",
+     "lat": -9.11311,
+     "lon": -77.60278,
+     "z": 6594,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huascarán Sur",
+     "lat": -9.12123,
+     "lon": -77.6043,
+     "z": 6768,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sattel",
+     "von_z": 5427,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-nudo-ayacachi-cordillera-vilcanota-huascaran-from-the-east/"
+    },
+    {
+     "name": "Eisgrat über dem Sattel",
+     "von_z": 5600,
+     "bis_z": 6175,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1986/PDF/AAJ_1986_28_60_081.pdf"
+    },
+    {
+     "name": "Schwerer Aufschwung mit Fixseilen",
+     "von_z": 6175,
+     "bis_z": 6517,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-nudo-ayacachi-cordillera-vilcanota-huascaran-from-the-east/"
+    },
+    {
+     "name": "Langer Grat zum Gipfel",
+     "von_z": 6517,
+     "bis_z": 6768,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1986/PDF/AAJ_1986_28_60_081.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-nudo-ayacachi-cordillera-vilcanota-huascaran-from-the-east/",
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1986/PDF/AAJ_1986_28_60_081.pdf",
+    "https://publications.americanalpineclub.org/articles/12197923002"
+   ],
+   "offen": "18. Juli 1961, zweite Gruppe (Anglada, Pons, Guillamón) am 20. Juli. Die Quellen nennen Fixseile und künstliches Klettern, aber keinen Grad und keine Höhen. Werte, Ort der schweren Stelle und Linie geschätzt. Ein Bericht nennt ihn Ostgrat. Acuña starb beim Abstieg.",
+   "gesucht": [
+    "Huascarán Sur northeast ridge 1961 Spanish route first ascent",
+    "Huascarán arista noreste ruta española 1961 Anglada Pons Guillamón pared este",
+    "andeshandbook Huascarán Sur cronología de rutas primera ascensión"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_SHIELD_ROUTE",
+   "name": "Westwand (Escudo), linke Kante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Broth",
+    "Merler",
+    "Segger"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, in Führern D+",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Musho",
+     "lat": -9.16973,
+     "lon": -77.67253,
+     "z": 3024,
+     "genau": "belegt"
+    },
+    {
+     "name": "Basislager Musho-Seite",
+     "lat": -9.13393,
+     "lon": -77.64676,
+     "z": 4200,
+     "genau": "belegt"
+    },
+    {
+     "name": "Refugio Huascarán",
+     "lat": -9.13877,
+     "lon": -77.63538,
+     "z": 4620,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": -9.12843,
+     "lon": -77.62208,
+     "z": 5320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager in der Canaleta",
+     "lat": -9.124,
+     "lon": -77.6184,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Schildkante",
+     "lat": -9.11739,
+     "lon": -77.61827,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schildkante",
+     "lat": -9.11814,
+     "lon": -77.61546,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Schilds",
+     "lat": -9.11888,
+     "lon": -77.61264,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter über dem Schild",
+     "lat": -9.11967,
+     "lon": -77.60965,
+     "z": 6485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huascarán Sur",
+     "lat": -9.12123,
+     "lon": -77.6043,
+     "z": 6768,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Musho zum Basislager",
+     "von_z": 3024,
+     "bis_z": 4200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Felsplatten bis zur Moräne",
+     "von_z": 4200,
+     "bis_z": 4750,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Gletscher zu Lager 1",
+     "von_z": 4750,
+     "bis_z": 5320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Eisbruch",
+     "von_z": 5320,
+     "bis_z": 5650,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Zustieg zum Schild",
+     "von_z": 5650,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face-the-shield/316790"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 5800,
+     "bis_z": 5850,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face-the-shield/316790"
+    },
+    {
+     "name": "Schildkante",
+     "von_z": 5850,
+     "bis_z": 6250,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face-the-shield/316790"
+    },
+    {
+     "name": "Gipfelhänge",
+     "von_z": 6250,
+     "bis_z": 6768,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face-the-shield/316790"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/west-face-the-shield/316790",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ%202008%20329-340%20Blanca%20Huayhuash.pdf",
+    "https://alpinist.com/?p=56360"
+   ],
+   "offen": "Jahr und Namen nur durch einen Satz im Alpine Journal 2008 gestützt, dort geht es um den Zustieg von 1969. 1969 stiegen laut AAJ auch Kanadier durch die Nordwestflanke nahe dem Westgrat. 1971 wird die zweite Begehung eines Westsporns gemeldet. Linie geschätzt.",
+   "gesucht": [
+    "Huascarán Sur West Ridge Shield route first ascent AAJ description",
+    "Huascarán west face Shield 1969 first ascent Escudo route climbers",
+    "Broth Merler Segger 1969 Huascarán west route Shield"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_HUASCAR_N_SUR_WEST_RIDGE_DIRECT_LOMO_FINO",
+   "name": "Westwand direkt, Lomo Fino",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2007,
+   "erstbegeher": [
+    "Michael Ybarra",
+    "Silvio Sparano"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, 60 bis 65 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Musho",
+     "lat": -9.16973,
+     "lon": -77.67253,
+     "z": 3024,
+     "genau": "belegt"
+    },
+    {
+     "name": "Basislager Musho-Seite",
+     "lat": -9.13393,
+     "lon": -77.64676,
+     "z": 4200,
+     "genau": "belegt"
+    },
+    {
+     "name": "Refugio Huascarán",
+     "lat": -9.13877,
+     "lon": -77.63538,
+     "z": 4620,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": -9.12843,
+     "lon": -77.62208,
+     "z": 5320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager in der Canaleta",
+     "lat": -9.124,
+     "lon": -77.6184,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß rechts am Schild",
+     "lat": -9.12396,
+     "lon": -77.61634,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": -9.12328,
+     "lon": -77.61379,
+     "z": 6077,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg rechts der Schildspitze",
+     "lat": -9.12237,
+     "lon": -77.61035,
+     "z": 6400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von Musho zum Basislager",
+     "von_z": 3024,
+     "bis_z": 4200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Felsplatten bis zur Moräne",
+     "von_z": 4200,
+     "bis_z": 4750,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Gletscher zu Lager 1",
+     "von_z": 4750,
+     "bis_z": 5320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Eisbruch",
+     "von_z": 5320,
+     "bis_z": 5650,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/72"
+    },
+    {
+     "name": "Zustieg zum Wandfuß",
+     "von_z": 5650,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56360"
+    },
+    {
+     "name": "Steile Eiswand, 10 Seillängen",
+     "von_z": 5800,
+     "bis_z": 6400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 63,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56360"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=56360",
+    "https://summitpost.org/west-face-the-shield/316790"
+   ],
+   "offen": "Juli 2007. Die beiden erreichten den Gipfel nicht. Laut einem Leserbeitrag stiegen Matt Wells und ein Partner schon im Juli 1977 direkt durch die Westwand. Linie geschätzt.",
+   "gesucht": [
+    "Huascarán Sur arista oeste 1969 Escudo primera ascensión Lomo Fino 2007",
+    "Huascarán Sur West Ridge Shield route first ascent AAJ description",
+    "Huascarán west face Shield 1969 first ascent Escudo route climbers"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HUASCARAN_SUR_OSTWAND_DIREKT_1972",
+   "name": "Ostwand, Direttissima der Österreicher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": [
+    "Erich Lackner",
+    "Sepp Hasitschka",
+    "Roland Schulz",
+    "Christoph Pollet",
+    "Eduard Koblmüller"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis 50 bis 60 Grad, Fels IV und V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ulta",
+     "lat": -9.1202,
+     "lon": -77.5542,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 an der Moräne",
+     "lat": -9.11826,
+     "lon": -77.58569,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 in der Spalte (Eispalast)",
+     "lat": -9.11999,
+     "lon": -77.59814,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Eiswand",
+     "lat": -9.12042,
+     "lon": -77.6012,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aufs Gipfelplateau",
+     "lat": -9.12073,
+     "lon": -77.60346,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huascarán Sur",
+     "lat": -9.12123,
+     "lon": -77.6043,
+     "z": 6768,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada Ulta zur Moräne",
+     "von_z": 4300,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Eiswand, 40 bis 55 Grad",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Steilstes Eis unter dem Fels",
+     "von_z": 6200,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Vereiste Gipfelfelswand",
+     "von_z": 6300,
+     "bis_z": 6650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 6650,
+     "bis_z": 6768,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+   ],
+   "offen": "Sommer 1972 (Juli). Etwas nördlich der Falllinie des Gipfels, Höhen der Lager aus dem Bericht, Lage geschätzt. Abstieg über den Normalweg.",
+   "gesucht": [
+    "Huascarán east face 1971 New Zealanders first ascent Camino del Enfermo AAJ description",
+    "Huascarán Sur east face 1971 Camino del Enfermo ANZUS route Turbera AAJ"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HUASCAR_N_SUR_EAST_FACE_ANZUS_ROUTE",
+   "name": "Ostwand, ANZUS-Route (linker Wandteil)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ulta Süd",
+     "lat": -9.1444,
+     "lon": -77.5642,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Südostseite",
+     "lat": -9.1374,
+     "lon": -77.57354,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des linken Wandteils",
+     "lat": -9.12739,
+     "lon": -77.5926,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -9.12608,
+     "lon": -77.59509,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": -9.12405,
+     "lon": -77.59895,
+     "z": 6270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Gipfelplateau",
+     "lat": -9.12186,
+     "lon": -77.60313,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huascarán Sur",
+     "lat": -9.12123,
+     "lon": -77.6043,
+     "z": 6768,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch durch die Quebrada Ulta",
+     "von_z": 4400,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1975/PDF/AAJ_1975_20_1_095.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5000,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1975/PDF/AAJ_1975_20_1_095.pdf"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Rinnen und Eis in Wandmitte",
+     "von_z": 5900,
+     "bis_z": 6270,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Felsiger oberer Teil",
+     "von_z": 6270,
+     "bis_z": 6650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 6650,
+     "bis_z": 6768,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1975/PDF/AAJ_1975_20_1_095.pdf",
+    "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+   ],
+   "offen": "1971, Gruppe aus Australien, Neuseeland und den USA, Namen nicht gefunden. Zweite Begehung am 9. Juli 1974. Grade und Verlauf nicht gefunden, Werte an die Nachbarroute angelehnt und Linie geschätzt. Möglicherweise dieselbe Unternehmung wie die Erstbegehung des Südostgrats 1971.",
+   "gesucht": [
+    "Huascarán Sur east face 1971 Camino del Enfermo ANZUS route Turbera AAJ",
+    "Huascarán east face 1971 New Zealanders first ascent Camino del Enfermo AAJ description",
+    "ANZUS expedition 1971 Huascarán east face New Zealand climbers Australian American"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HUASCAR_N_SUR_EAST_FACE_CAMINO_DEL_ENFERMO",
+   "name": "Ostwand, Camino del Enfermo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ulta",
+     "lat": -9.1202,
+     "lon": -77.5542,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 an der Moräne",
+     "lat": -9.11826,
+     "lon": -77.58569,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des rechten Wandteils",
+     "lat": -9.11618,
+     "lon": -77.59458,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Wandteil",
+     "lat": -9.11873,
+     "lon": -77.60011,
+     "z": 5943,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg rechts oben",
+     "lat": -9.11987,
+     "lon": -77.60259,
+     "z": 6470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huascarán Sur",
+     "lat": -9.12123,
+     "lon": -77.6043,
+     "z": 6768,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada Ulta zur Moräne",
+     "von_z": 4300,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5100,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Rechter Wandteil",
+     "von_z": 5500,
+     "bis_z": 5943,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Steile Ausstiegsfelsen",
+     "von_z": 5943,
+     "bis_z": 6470,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 6470,
+     "bis_z": 6768,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197203000/Huascarns-East-FaceCamino-del-Enfermo",
+    "https://alpinejournal.org.uk/Contents/Contents_1974_files/AJ%201974%2039-41%20Koblmuller%20Huascaran.pdf"
+   ],
+   "offen": "Jahr aus dem alten Datensatz, an keiner gelesenen Quelle geprüft. Der genannte Jahrbuchartikel ließ sich nicht öffnen. Erstbegeher, Grad und Verlauf unbekannt. Linie und Werte geschätzt, nur die Wand ist bekannt.",
+   "gesucht": [
+    "Huascarán Sur east face 1971 Camino del Enfermo ANZUS route Turbera AAJ",
+    "Huascarán east face 1971 New Zealanders first ascent Camino del Enfermo AAJ description",
+    "\"Camino del Enfermo\" Huascarán pared este ruta 1971"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_HUASCAR_N_SUR_NORTH_NORTHEAST_FACE_TURBERA",
+   "name": "Nordnordostwand, Turbera",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2007,
+   "erstbegeher": [
+    "Jordi Corominas",
+    "Oriol Baró"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD+ M5 A1",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager 1",
+     "lat": -9.12843,
+     "lon": -77.62208,
+     "z": 5320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Wandfuß unter der Nordnordostwand",
+     "lat": -9.10256,
+     "lon": -77.60653,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Schneefelder",
+     "lat": -9.10561,
+     "lon": -77.60626,
+     "z": 5867,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufen neben dem Hängegletscher",
+     "lat": -9.11036,
+     "lon": -77.60584,
+     "z": 6284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nahe dem Nordostgrat",
+     "lat": -9.11672,
+     "lon": -77.60527,
+     "z": 6591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huascarán Sur",
+     "lat": -9.12123,
+     "lon": -77.6043,
+     "z": 6768,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuß",
+     "von_z": 5320,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huascaran-sur-yurbera-and-nevado-copa-mostro-africano-to-southwest-ridge/"
+    },
+    {
+     "name": "Untere Schneefelder",
+     "von_z": 5500,
+     "bis_z": 5867,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huascaran-sur-yurbera-and-nevado-copa-mostro-africano-to-southwest-ridge/"
+    },
+    {
+     "name": "Kurze Felsstufen und steiles Eis",
+     "von_z": 5867,
+     "bis_z": 6284,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huascaran-sur-yurbera-and-nevado-copa-mostro-africano-to-southwest-ridge/"
+    },
+    {
+     "name": "Obere Schneefelder",
+     "von_z": 6284,
+     "bis_z": 6591,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huascaran-sur-yurbera-and-nevado-copa-mostro-africano-to-southwest-ridge/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 6591,
+     "bis_z": 6768,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huascaran-sur-yurbera-and-nevado-copa-mostro-africano-to-southwest-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huascaran-sur-yurbera-and-nevado-copa-mostro-africano-to-southwest-ridge/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2008_files/AJ%202008%20329-340%20Blanca%20Huayhuash.pdf"
+   ],
+   "offen": "2007, nicht 1971 wie im alten Datensatz. Etwa 1200 m, zwei Biwaks, Abstieg über die Garganta. Das Alpine Journal nennt zusätzlich Enrique Muñoz. Ort der Felsstufen und Linie geschätzt.",
+   "gesucht": [
+    "Turbera Huascarán Corominas Baró 2007 cara norte vía",
+    "Huascarán Sur east face 1971 Camino del Enfermo ANZUS route Turbera AAJ",
+    "andeshandbook Huascarán Sur cronología de rutas primera ascensión"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUASCARAN_SUR_SUEDOSTGRAT_1971",
+   "name": "Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Matara-Seite",
+     "lat": -9.1444,
+     "lon": -77.5642,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Südostgrat",
+     "lat": -9.136,
+     "lon": -77.579,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Grat",
+     "lat": -9.136,
+     "lon": -77.5834,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": -9.13311,
+     "lon": -77.59351,
+     "z": 6340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": -9.12645,
+     "lon": -77.5989,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem höchsten Punkt",
+     "lat": -9.12306,
+     "lon": -77.60322,
+     "z": 6677,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Huascarán Sur",
+     "lat": -9.12123,
+     "lon": -77.6043,
+     "z": 6768,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quebrada Matara",
+     "von_z": 4400,
+     "bis_z": 5200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197856200/South-America-Peru-Cordillera-Blanca-Huascarn-Southeast-Ridge-and-Peaks-in-Quebrada-Ulta"
+    },
+    {
+     "name": "Unterer Grat und Spalten",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198121302/South-America-PeruCordillera-Blanca-Huascarn-Southeast-Ridge-Attempt"
+    },
+    {
+     "name": "Firngrat mit kurzen Steilstufen",
+     "von_z": 5600,
+     "bis_z": 6340,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198121302/South-America-PeruCordillera-Blanca-Huascarn-Southeast-Ridge-Attempt"
+    },
+    {
+     "name": "Brüchiger Grat",
+     "von_z": 6340,
+     "bis_z": 6500,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198121302/South-America-PeruCordillera-Blanca-Huascarn-Southeast-Ridge-Attempt"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6500,
+     "bis_z": 6768,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197856200/South-America-Peru-Cordillera-Blanca-Huascarn-Southeast-Ridge-and-Peaks-in-Quebrada-Ulta"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198121302/South-America-PeruCordillera-Blanca-Huascarn-Southeast-Ridge-Attempt",
+    "https://publications.americanalpineclub.org/articles/12197856200/South-America-Peru-Cordillera-Blanca-Huascarn-Southeast-Ridge-and-Peaks-in-Quebrada-Ulta"
+   ],
+   "offen": "Erstbegehung 1971 durch Neuseeländer, Namen nicht gefunden. Zweite Begehung im Juni, veröffentlicht 1978. Werte und Linie geschätzt. Möglicherweise dieselbe Unternehmung wie die ANZUS-Route.",
+   "gesucht": [
+    "Huascarán Sur southeast ridge first ascent Japanese OR German AAJ"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HUASCARAN_SUR_SUEDWESTGRAT_VERSUCH",
+   "name": "Südwestgrat bis auf den Südpfeiler (Österreicher)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Hansjörg Moser",
+    "Ulrich Schwabe",
+    "Karl Gabl",
+    "Raimund Margreiter"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager über Carhuaz",
+     "lat": -9.15024,
+     "lon": -77.63459,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Grat",
+     "lat": -9.13543,
+     "lon": -77.61958,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Steilstück",
+     "lat": -9.12824,
+     "lon": -77.61231,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Südpfeilers",
+     "lat": -9.12436,
+     "lon": -77.60838,
+     "z": 6300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Grat zu Lager 1",
+     "von_z": 4300,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huascaran-southwest-ridge/"
+    },
+    {
+     "name": "Schwieriger Eisgrat mit Fixseilen",
+     "von_z": 5200,
+     "bis_z": 5850,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huascaran-southwest-ridge/"
+    },
+    {
+     "name": "Kurze Steilstufen zum Pfeilerkopf",
+     "von_z": 5850,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huascaran-southwest-ridge/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-huascaran-southwest-ridge/"
+   ],
+   "offen": "Endet am 18. Juli auf dem Südpfeiler, nicht am Gipfel. Jahr steht nicht im Text (Jahrbuch 1974). Ob der Grat zum Südgipfel gehört, ist aus dem Gipfelnamen Huascarán geschlossen. Höhen ab Lager 1 aus Fußangaben umgerechnet oder geschätzt, Linie geschätzt.",
+   "gesucht": []
+  }
+ ]
+}

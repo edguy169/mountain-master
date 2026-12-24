@@ -800,7 +800,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 95.1 Cordillera Blanca, Huascarán Sur (10 Ziele, 47 Einträge)
 
-- [ ] Huascarán Sur (6768 m), 7, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_HUASCARAN_SUR.json`
+- [x] Huascarán Sur (6768 m), 7, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_HUASCARAN_SUR.json`
 - [ ] Alpamayo (5947 m), 6, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_ALPAMAYO.json`
 - [ ] Taulliraju (5830 m), 7, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_TAULLIRAJU.json`
 - [ ] Chacraraju (6112 m), 6, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_CHACRARAJU.json`
