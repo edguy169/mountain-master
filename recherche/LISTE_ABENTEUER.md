@@ -24,4 +24,4 @@ Jedes Abenteuer hat genau eine Route (P46). Stehen in `daten/routen.json` zwei E
 - [ ] South Island Alpine Traverse, 1, `recherche/abenteuer/ADV_OCEANIA_NEW_ZEALAND_SOUTH_ISLAND_ALPINE_TRAVERSE.json`.
 - [ ] Taklamakan Desert Crossing, 1, `recherche/abenteuer/ADV_ASIA_TAKLAMAKAN_TAKLAMAKAN_DESERT_CROSSING.json`.
 - [ ] Thar Desert Crossing, 1, `recherche/abenteuer/ADV_ASIA_THAR_DESERT_THAR_DESERT_CROSSING.json`.
-- [ ] Ténéré Crossing, 1, `recherche/abenteuer/ADV_AFRICA_TENERE_TENERE_CROSSING.json`.
+- [x] Ténéré Crossing, 1, `recherche/abenteuer/ADV_AFRICA_TENERE_TENERE_CROSSING.json`.
