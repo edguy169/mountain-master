@@ -163,10 +163,13 @@ public sealed class Erzaehler
     /// <summary>Der Vorname, bei zwei Leuten mit demselben Vornamen der ganze.</summary>
     public string Name(int wer) { if (_k.Kartei.Finde(wer) is not { } k) return "?"; foreach (int l in _leute) if (l != wer && _k.Kartei.Finde(l)?.Vorname == k.Vorname) return k.Name; return k.Vorname; }
 
+    /// <summary>In einer Expedition: Welches Lager steht an diesem Feld? 0 ist das Basislager.</summary>
+    internal Func<int, int?>? Lager { get; init; }
     /// <summary>Name des Orts. Ohne Namen nennt er die Höhe.</summary>
     public string Ortsname(int ort, bool? englisch = null)
     {
         bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; var g = _k.Gelaende!; if (ort >= 0) return _namen.Ort(g.Ordner, g.Orte[ort].Name, en);
+        if (Lager?.Invoke(-1 - ort) is { } lager) return lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager));
         return _k.Texte.HoleIn(en, "szene.ort_hoehe", ("hoehe", _fmt.Meter(Math.Round(g.Z[-1 - ort] / 10.0) * 10)));
     }
     public string Linienname(string linie, bool? englisch = null) { bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; return _k.Gelaende!.Route(linie) is { } r ? _namen.Route(_k.Gelaende.Ordner, r, en) : _k.Texte.HoleIn(en, "szene.eigene_linie"); }
@@ -177,6 +180,7 @@ public sealed class Erzaehler
         int h = (int)Math.Round(uhr, MidpointRounding.AwayFromZero) % 24; bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; return _k.Texte.HoleIn(en, h < 12 ? "seite.fmt_uhr_vormittag" : "seite.fmt_uhr_nachmittag", ("stunde", en ? (h + 11) % 12 + 1 : h));
     }
 
+    internal void WieBisher(Erzaehler alt) { _zahl = alt._zahl; foreach (var (k, v) in alt._dran) _dran[k] = v; }
     internal JsonObject Speichern() => new() { ["zahl"] = _zahl, ["leute"] = new JsonArray(_leute.Select(x => (JsonNode?)x).ToArray()), ["dran"] = new JsonObject(_dran.Where(x => _zahl - x.Value < 4000).OrderBy(x => x.Value).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value))) };
     internal void Laden(JsonObject o) { _zahl = o["zahl"]!.GetValue<int>(); _leute.Clear(); _leute.AddRange(o["leute"]!.AsArray().Select(x => x!.GetValue<int>())); _dran.Clear(); foreach (var (k, v) in o["dran"]!.AsObject()) _dran[k] = v!.GetValue<int>(); }
 }

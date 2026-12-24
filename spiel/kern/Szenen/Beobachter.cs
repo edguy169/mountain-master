@@ -61,6 +61,8 @@ public sealed class Beobachter
         Ja("berg.fels_vereist", fels && w.Vereist && w.Nass > 0); Ja("berg.fels_nass", fels && !w.Vereist && w.Nass > 0); Ja("berg.fels_bruechig", fels && st.Klettern && r.Festigkeit(f, tag) >= 3);
         Ja("berg.eis_weich", eis && !firn && st.Klettern && w.Grad > 0); Ja("berg.eis_hart", eis && st.Klettern && w.Grad < _r.EisHartUnter);
         Ja("berg.spuren", !st.Klettern && tief >= Schneestufe.Knietief, leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Kraft))!.Nummer);
+        // Eine Spur, die nicht von ihnen selbst ist
+        Ja("berg.fremde_spur", !g.Abwaerts && r.AufSchnee(f, tag, tief) && welt.Spuren.Stand(f, tag, uhr) == Spurstand.Gut && _t.Verlauf.Stuecke.All(x => Array.IndexOf(x.Felder, f) < 0));
         var u = Umgebung.Aus(welt.Wetter, welt.Zone, G.Z[f], tag, uhr); Ja("berg.grosse_kaelte", u.Gefuehlt < _r.KaelteUnter); Ja("berg.hitze", w.Grad >= _r.HitzeAb);
         if (r.Stecken is { } s && st.Klettern && !g.Abwaerts) { var x = s.An(f); Ja("berg.haken_stecken", x.Plaetze > 0 && x.Gut * 2 >= x.Plaetze); Ja("berg.alte_haken", x.Plaetze > 0 && x.Alt > x.Gut); }
         // Eine Warnung gibt es nur, wenn sie jemand erkennt (P104). Es zählt der, der am besten schätzt
@@ -68,7 +70,7 @@ public sealed class Beobachter
         int? Sieht(Gefahrenart was, byte[]? stufe) { Mitglied? m = null; foreach (var l in leute) if ((m is null || l.Koerper.Koennen(Faehigkeit.Risiko) > m.Koerper.Koennen(Faehigkeit.Risiko)) && (l.Karte is not { } k || st.Glieder.Any(y => (stufe is null || stufe[y.Feld] >= _r.GefahrAb) && k.Gefahr(y.Feld) != Wissensstufe.Grau && (was == Gefahrenart.Keine || (k.Uebersehen(y.Feld) & was) == 0)))) m = l; return m?.Nummer; }
         void Warnt(string kennung, bool gibt, Gefahrenart was, byte[]? stufe) { if (gibt && Sieht(was, stufe) is { } wer) aus[kennung] = wer; }
         if (stein && w.Gefroren) { if (Sieht(Gefahrenart.Steinschlag, G.StufeStein) is not null) aus["berg.rinne_ruhig"] = null; } else Warnt("berg.steinschlag_voraus", stein, Gefahrenart.Steinschlag, G.StufeStein);
-        Warnt("berg.lawinenhang_voraus", lawine && r.V.Schnee(tag, uhr).Neuschnee(f) >= 10, Gefahrenart.Lawine, G.StufeLawine); Warnt("berg.serac_voraus", serac, Gefahrenart.Serac, G.StufeSerac); Warnt("berg.spalten_voraus", spalten >= 2, Gefahrenart.Keine, null); Ja("berg.randkluft", kluft);
+        Warnt("berg.lawinenhang_voraus", lawine && r.V.Schnee(tag, uhr).Neuschnee(f) >= 10, Gefahrenart.Lawine, G.StufeLawine); Warnt("berg.serac_voraus", serac, Gefahrenart.Serac, G.StufeSerac); Warnt("berg.spalten_voraus", spalten >= 2, Gefahrenart.Keine, null); Ja("berg.randkluft", kluft); Ja("berg.schneebruecke", spalten > 0 && r.AufSchnee(f, tag, tief) && !st.Klettern);
         Mitglied? we = null; foreach (var l in leute) if (st.Glieder.Any(y => _t.V.U.Gefahren.Wechten.Haengt(y.Feld, tag) > 0 && _t.V.U.Gefahren.SiehtWechte(l.Geher, y.Feld, tag, w.SchlechteSicht))) { we = l; break; }
         if (we is not null) aus["berg.wechte_voraus"] = we.Nummer;
         if (_t.V.Erwartet(g.Feld, g.Jetzt, g.Jetzt.AddHours(6), _t.V.MerktStunden(leute)) is var kommt && Vorausschau.Grob(w) is Bergwetter.Gut or Bergwetter.Wind && kommt is Bergwetter.Schnee or Bergwetter.WindSchnee or Bergwetter.Sturm or Bergwetter.Gewitter) aus["berg.wetter_kippt"] = leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Risiko))!.Nummer;
@@ -110,6 +112,7 @@ public sealed class Beobachter
                 case "berg.gescheitert" when g.Seile.Any(s => s.Fehlversuche >= 3 && s.Leute.Any(l => l.Nummer == wer)): Statt("berg.gescheitert_wieder", wer); break;
                 case "berg.platz_erreicht" when g.Abwaerts && e.Werte[0] is int ziel and >= 0 && _k.Gelaende!.Orte[ziel].Art == "gipfel": break;
                 case "berg.platz_erreicht" when Markant(e.Werte[0]) is var (allein, eigen) && (allein || eigen): if (!allein) aus.Add(new(e)); Statt("berg.markante_stelle", null, new[] { e.Werte[0] }); break;
+                case "berg.zurueck" when _t.Verlauf.Stuecke.Count == 0: break;               // sie sind gar nicht erst losgegangen
                 case "berg.zurueck" when g.Leute.Any(l => !l.Lebt) || _t.Verlauf.Teilnehmer.Count > g.Leute.Count && _t.Gruppen.Any(x => x != g && x.Stand is Gruppenstand.BrauchtHilfe or Gruppenstand.AlleTot or Gruppenstand.SitztFest): Statt("berg.zurueck_ohne", null, new[] { e.Werte[0] }); break;
                 case "berg.zurueck": aus.Add(new(e)); Statt("berg.tour_zu_ende"); break;
                 case "berg.wetter_besser" when vor.Wetter == Bergwetter.Sturm: Statt("berg.sturm_vorbei"); break;
@@ -144,6 +147,7 @@ public sealed class Beobachter
             else if (klettern && s.Seil == Seilart.OhneSeil && s.Wert >= 3 && _k.Gelaende!.Steil[f] >= _r.SteilOhneSeil) Neu("berg.ohne_seil", _spieler, wann: ab, wo: f);
             else if (klettern && s.Abwaerts && s.Wert >= 4) Neu("berg.abklettern", wann: ab, wo: f);
             if (klettern && !s.Abwaerts && s.Seil == Seilart.Gesichert && s.Wert >= 4 && s.Leute.Length > 1 && s.Felder.Count(x => _t.V.U.Rechnung.Risse(x) >= 3) * 2 > s.Felder.Length) Neu("berg.kaum_sicherung", erster, wann: ab, wo: f);
+            if (s.FixseilGelegt > 0) Neu("berg.fixseil_liegt", wann: ab, wo: f);
             if (vor.Dunkel && jetzt.Dunkel) Neu("berg.dunkel_weiter", wann: ab, wo: f);
             if (s.Geschafft && klettern && Gefragt is { } q && q.Ab == s.Abwaerts && s.Wert >= q.Wert && s.Art != Fortbewegung.Abseilen) { Neu("berg.stelle_geschafft", erster); Gefragt = null; }
             (seil, art) = (s.Seil, s.Art);
@@ -162,7 +166,7 @@ public sealed class Beobachter
         // 5 Nacht und Morgen
         if (!erst && !gegangen && _t.Verlauf.Rasten.Count > 0 && _t.Verlauf.Rasten[^1] is var rast && rast.Leute.Contains(_spieler) && (g.Jetzt - vor.Jetzt).TotalHours >= 3 && _t.V.Lage(g.Feld, vor.Jetzt.AddHours((g.Jetzt - vor.Jetzt).TotalHours / 2)).Dunkel && g.Stand == Gruppenstand.Unterwegs)
         {
-            Neu("berg.nacht", unterkunft: Bett(g), wann: g.Jetzt.AddHours(-4)); if (!jetzt.Dunkel) Neu("berg.morgen", unterkunft: Bett(g));
+            string? bett = Bett(g); if (bett == "schneehoehle") Neu("berg.schneehoehle", wann: vor.Jetzt.AddHours(2)); else if (bett == "windmauer") Neu("berg.windmauer", wann: vor.Jetzt.AddHours(1)); Neu("berg.nacht", unterkunft: bett, wann: g.Jetzt.AddHours(-4)); if (!jetzt.Dunkel) Neu("berg.morgen", unterkunft: Bett(g));
             if (jetzt.Wetter is Bergwetter.Sturm or Bergwetter.Gewitter or Bergwetter.WindSchnee && _t.Verlauf.Rasten.Where(x => x.Feld == g.Feld && x.Leute.Contains(_spieler)).Select(x => x.Von).Distinct().Count() is >= 2 and var naechte) Neu("berg.sitzen_fest", werte: new object[] { naechte });
         }
         // 6 Kopf, Kraft und Vorrat
@@ -180,10 +184,10 @@ public sealed class Beobachter
         if (vor.Leute.Count > 1 && g.Leute.Count(l => l.Lebt) == 0 && abgestuerzt < 2) Neu("berg.seilschaft_tot");
         // 8 Beraten
         foreach (var b in beraten) Beratung(b, Neu);
-        // 9 Vorhersage, einmal am Tag
-        if (g.Jetzt.Hour >= 5 && g.Jetzt.Date != Vorhersagetag.Date && g.Lebende.Any())
+        // 9 Vorhersage, einmal am Tag. Am Berg kommt sie nur mit dem Funkgerät
+        if (g.Jetzt.Hour >= 5 && g.Jetzt.Date != Vorhersagetag.Date && g.Funk && g.Lebende.Any())
         {
-            var welt = _k.Welt!; var d = DateOnly.FromDateTime(g.Jetzt); var x = welt.Vorhersage.Fuer(welt.Zone, d, 1, Wetterquelle.NurHimmel, g.Lebende.Max(l => l.Koerper.Koennen(Faehigkeit.Risiko)));
+            var welt = _k.Welt!; var d = DateOnly.FromDateTime(g.Jetzt); var x = welt.Vorhersage.Fuer(welt.Zone, d, 1, Wetterquelle.Radio, g.Lebende.Max(l => l.Koerper.Koennen(Faehigkeit.Risiko)));
             if (Vorhersagetag.Date == g.Jetzt.Date.AddDays(-1) && FuerMorgen == Phase.Gut && x[0] != Phase.Gut) Neu("berg.vorhersage_falsch"); else if (x[0] == Phase.Gut && x[1] != Phase.Gut) Neu("berg.vorhersage_schlecht"); (Vorhersagetag, FuerMorgen) = (g.Jetzt, x[1]);
         }
         // 10 Lange allein, langer Abstieg, stille Momente
@@ -218,9 +222,9 @@ public sealed class Beobachter
         if (g.Lebende.FirstOrDefault(l => l.Nummer != _spieler) is { } spricht) neu("berg.gipfel_worte", spricht.Nummer, null, null, null);
     }
 
-    private static string? Will(Was w) => w switch { Was.Weiter or Was.Schnell or Was.Allein => "berg.will_weiter", Was.Umkehren => "berg.will_umkehren", Was.Warten => "berg.will_warten", Was.Biwak => "berg.will_biwakieren", Was.Umweg => "berg.will_umweg", Was.Haken => "berg.will_haken", _ => null };
+    private static string? Will(Was w, bool abwaerts) => abwaerts && w is Was.Weiter or Was.Schnell or Was.Allein ? null : w switch { Was.Weiter or Was.Schnell or Was.Allein => "berg.will_weiter", Was.Umkehren => "berg.will_umkehren", Was.Warten => "berg.will_warten", Was.Biwak => "berg.will_biwakieren", Was.Umweg => "berg.will_umweg", Was.Haken => "berg.will_haken", _ => null };
     /// <summary>Als Ereignis, was jemand will, null wenn es nichts zu sagen gibt.</summary>
-    internal static string? Wunsch(Moeglichkeit m) => Will(m.Art);
+    internal static string? Wunsch(Moeglichkeit m, bool abwaerts) => Will(m.Art, abwaerts);
 
     private void Beratung(Beratung b, Neuheit neu)
     {
@@ -228,7 +232,7 @@ public sealed class Beobachter
         int f = -1; for (int i = 0; i < n; i++) if (g.Fuehrer is { } fu && b.Leute[i].Nummer == fu.Nummer) f = i; bool verschieden = will.Distinct().Count() > 1;
         if (verschieden)
         {
-            int a = Array.FindIndex(will, w => w == plan), c = Array.FindIndex(will, w => w != plan); if (a >= 0 && c >= 0) { neu("berg.uneinig", b.Leute[a].Nummer, wen: b.Leute[c].Nummer); if (Will(will[c]) is { } was && b.Leute[c].Nummer != _spieler) neu(was, b.Leute[c].Nummer); }
+            int a = Array.FindIndex(will, w => w == plan), c = Array.FindIndex(will, w => w != plan); if (a >= 0 && c >= 0) { neu("berg.uneinig", b.Leute[a].Nummer, wen: b.Leute[c].Nummer); if (Will(will[c], g.Abwaerts) is { } was && b.Leute[c].Nummer != _spieler) neu(was, b.Leute[c].Nummer); }
             if (f >= 0 && will[f] == plan) neu("berg.fuehrer_entscheidet", b.Leute[f].Nummer); else if (e.Einig) neu("berg.einig");
         }
         if (plan == Was.Pause) neu("berg.rast"); else if (plan == Was.Schnell) neu("berg.schnell"); else if (plan == Was.Suchen && g.WeissVerirrt) neu("berg.weg_nicht_gefunden");

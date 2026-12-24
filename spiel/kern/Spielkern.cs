@@ -151,7 +151,7 @@ public sealed partial class Spielkern : IDisposable
         _laedt = false;
         if (!ReferenceEquals(altesMassiv, Massiv)) altesMassiv?.Dispose();
     }
-    private static readonly string[] TeileImStand = { WeltAmBerg.ImStand, BewegungImStand, LagerImStand, LinienImStand, Kartei.ImStand, KoerperImStand, BergtourImStand, SzenenImStand, ExpeditionImStand, MarschImStand, BeziehungenImStand, NotfallImStand, TeamsImStand, "werte" };
+    private static readonly string[] TeileImStand = { WeltAmBerg.ImStand, BewegungImStand, LagerImStand, LinienImStand, Kartei.ImStand, KoerperImStand, BergtourImStand, SzenenImStand, LagerszenenImStand, ExpeditionImStand, MarschImStand, BeziehungenImStand, NotfallImStand, TeamsImStand, "werte" };
 
     /// <summary>Unter diesem Namen steht im Spielstand, welche Teile er hat.</summary>
     public const string TeileListe = "teile";

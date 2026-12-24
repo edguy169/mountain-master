@@ -21,14 +21,30 @@ public sealed partial class Spielkern
     /// <summary>Die Tour ist vorbereitet, und die Gruppe ist losgegangen. Ab hier läuft sie in Szenen. Gibt es noch keinen Spieler in der Gruppe, wird aus der Sicht des Ersten erzählt.</summary>
     public Szenenfolge BeginneSzenen(int? spieler = null)
     {
-        var t = Bergtour ?? throw new InvalidOperationException("Es läuft keine Tour"); int wer = spieler ?? t.Gruppen.SelectMany(g => g.Leute).FirstOrDefault(l => l.Spieler)?.Nummer ?? t.Gruppen[0].Leute[0].Nummer; return Szenen = new Szenenfolge(this, t, Szenenregeln, Bergnamen, wer);
+        var t = Bergtour ?? throw new InvalidOperationException("Es läuft keine Tour"); int wer = spieler ?? t.Gruppen.SelectMany(g => g.Leute).FirstOrDefault(l => l.Spieler)?.Nummer ?? t.Gruppen[0].Leute[0].Nummer; var neu = new Szenenfolge(this, t, Szenenregeln, Bergnamen, wer);
+        // Auf der nächsten Etappe oder der nächsten Tour weiß er noch, welche Sätze gerade erst dran waren
+        if (_szenen?.Erzaehler is { } vorher && vorher.Spieler == wer) neu.Erzaehler.WieBisher(vorher); return Szenen = neu;
     }
 
     /// <summary>So ist die Spielweise eingestellt, bis der Spieler etwas anderes wählt (P36).</summary>
     public Spielweise Voreinstellung(Mitglied spieler, Weg auf, Weg ab, DateTime wann) => Szenenfolge.Voreinstellung(Vorausschau, Szenenregeln, spieler, auf, ab, wann);
 
-    private void SpeichereSzenen(JsonObject stand) { if (Szenen is not null) stand[SzenenImStand] = Szenen.Speichern(); }
+    private const string LagerszenenImStand = "szenen_lager"; private Lagerszenen? _lagerszenen;
+    /// <summary>Was die Expedition jeden Tag meldet, null ohne Expedition oder wenn es noch keiner lesen will.</summary>
+    public Lagerszenen? Lagerszenen => _lagerszenen is not null && ReferenceEquals(_lagerszenen.Expedition, Expedition) ? _lagerszenen : null;
+    /// <summary>Ab jetzt wird erzählt, was in der Expedition passiert. Nach jedem Tag gibt <see cref="Lagerszenen.Tag"/> die Szene dazu.</summary>
+    public Lagerszenen BeginneLagerszenen(int spieler) => _lagerszenen = new Lagerszenen(this, Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"), Szenenregeln, Bergnamen, spieler);
+
+    private void SpeichereSzenen(JsonObject stand) { if (Szenen is not null) stand[SzenenImStand] = Szenen.Speichern(); if (Lagerszenen is not null) stand[LagerszenenImStand] = Lagerszenen.Speichern(); }
 
     /// <summary>Nach der Tour laden, denn sie gehören zu ihr. Ältere Spielstände haben keine, dann beginnt das Erzählen neu.</summary>
-    private void LadeSzenen(JsonObject stand) => Szenen = Bergtour is not null && stand[SzenenImStand] is JsonObject o ? Szenenfolge.Laden(o, this, Bergtour, Szenenregeln, Bergnamen) : null;
+    private void LadeSzenen(JsonObject stand)
+    {
+        try
+        {
+            Szenen = Bergtour is not null && stand[SzenenImStand] is JsonObject o ? Szenenfolge.Laden(o, this, Bergtour, Szenenregeln, Bergnamen) : null;
+            _lagerszenen = Expedition is not null && stand[LagerszenenImStand] is JsonObject l ? MountainMaster.Kern.Szenen.Lagerszenen.Laden(l, this, Expedition, Szenenregeln, Bergnamen) : null;
+        }
+        catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException) { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
+    }
 }

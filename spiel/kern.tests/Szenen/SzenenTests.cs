@@ -185,4 +185,31 @@ public static class SzenenTests
         }
         Console.WriteLine("       " + string.Join(", ", kam.Select(x => $"{x.Key} {x.Value}")));
     }
+
+    [Pruefung("test")]
+    public static void Die_Tage_einer_Expedition_werden_erzaehlt()
+    {
+        using var k = KletterHilfe.Neu(3); Ist.Wahr(k.Betrete(Ort.Eiger).Ok, "Gegend"); k.BaueWelt(1970, 3); var tag = new DateOnly(1970, 7, 1); const string guggi = "ROUTE_JUNGFRAU_GUGGI_ROUTE"; var route = k.Gelaende!.Route(guggi) ?? k.Gelaende.Routen.First(r => r.Id.Contains("GUGGI") && r.Felder.Length > 1);
+        var l = Enumerable.Range(0, 6).Select(i => { var p = k.NeuerKletterer(new Vorlage(Schwerpunkt.EisMixed, Vorlagenstufe.SehrGut), 1970).Fertig(k.Kartei, k.Wuerfel); var m = k.Mitglied(p.Nummer, Ausstattung.Neueste(k.Welt!.Jahr, Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, "biwaksack", "schlafsack"), 10); m.Ziel = Zielgewicht.Gross; return new Mitglied(m.Geher, m.Wesen) { Karte = m.Karte, Blick = m.Blick, Ziel = m.Ziel, Spieler = i == 1 }; }).ToArray();
+        var ht = new HashSet<int>(); var v = k.PlaneExpedition(l[0].Nummer, l, ht, Kern.Linien.Linie.Aus(route), tag) ?? throw new PruefungFehlt("kein Plan"); var x = k.BeginneExpedition(v, l, ht, l[0].Nummer, tag, 40, 2); var z = k.BeginneLagerszenen(l[1].Nummer); int tage = 0, szenen = 0; var letzte = new List<string>();
+        while (x.Stand == Kern.Leiten.Expeditionsstand.Laeuft && ++tage < 60)
+        {
+            k.RechneTag(); if (z.Tag() is not { } s) continue; szenen++; Ist.Wahr(s.Saetze.Count() is >= 1 and <= 4, "höchstens vier Sätze"); foreach (var y in s.Saetze) { Sauber(z.Erzaehler.Text(y), y.Kennung); Ist.Wahr(!letzte.TakeLast(12).Contains(y.Schluessel), "keiner kurz hintereinander zweimal"); letzte.Add(y.Schluessel); } if (tage <= 8) Console.WriteLine($"       {s.Tag:d. M.} {z.Erzaehler.Ortsname(s.Ort)}. {string.Join(" ", s.Saetze.Select(z.Erzaehler.Text))}");
+            if (tage == 5) { string stand = JsonSerializer.Serialize(k.Speicherstand()); using var b = KletterHilfe.Neu(1); b.Betrete(Ort.Eiger); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(stand)!); Ist.Gleich(z.Tagebuch.Count, b.Lagerszenen!.Tagebuch.Count, "das Tagebuch ist wieder da"); }
+        }
+        Console.WriteLine($"       {tage} Tage, {szenen} mit etwas zu erzählen"); Ist.Wahr(szenen > 2, "es gibt etwas zu erzählen");
+    }
+
+    [Pruefung("test")]
+    public static void Frag_mich_haelt_an_wenn_sich_jemand_verletzt()
+    {
+        int gefragt = 0, ohne = 0;
+        for (int i = 0; i < 4; i++)
+            foreach (bool verletzt in new[] { false, true })
+            {
+                using var k = Szenentouren.Kern(Szenentouren.Alle[2], 700 + i, Spielweise.BeiGefahr, 2, 8); var f = k.Szenen!; var g = k.Bergtour!.Gruppen[0]; bool schon = false; if (verletzt) k.Bergtour.Nachgesehen += _ => { if (!schon && g.Stelle > 2) { schon = true; k.Koerperregeln.Verletze(g.Leute[1].Koerper, Zustandsart.Handgelenk, Stufe.Leicht); } };
+                while (f.Weiter() is { } s) { if (s.Wahlen.Count == 0) continue; if (k.Bergtour.Frage is { Lage: Lagenart.Koerper, Rat.Art: Wunschart.Gern }) { if (verletzt) gefragt++; else ohne++; } f.Waehle(Szenentouren.Rat(s)); }
+            }
+        Console.WriteLine($"       {gefragt} Fragen, weil sich jemand verletzt hat, {ohne} ohne Verletzung"); Ist.Wahr(gefragt >= 2 && ohne == 0, "nach einer Verletzung wird gefragt, auch wenn sich der Kletterer wohlfühlt");
+    }
 }

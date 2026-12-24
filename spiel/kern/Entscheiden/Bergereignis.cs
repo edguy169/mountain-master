@@ -248,6 +248,7 @@ public static class Bergereignisse
         new("berg.nacht", Ereignisgruppe.Lager, true, Keine, Keine, "Eine Nacht am Berg vergeht"),
         new("berg.morgen", Ereignisgruppe.Lager, true, Keine, Keine, "Der Morgen nach einer Nacht am Berg"),
         new("berg.vorrat_leer", Ereignisgruppe.Lager, false, Keine, Keine, "Es ist nichts mehr zu essen da"),
+        new("berg.windmauer", Ereignisgruppe.Lager, false, Keine, Keine, "Man baut eine Mauer aus Schnee gegen den Wind"),
 
         // Leiten
         new("berg.plan_steht", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Der Leiter sagt, wie es weitergeht"),
