@@ -141,7 +141,10 @@ public static class NeuerKlettererTests
         var kern = KletterHilfe.Neu(23);
         var n = Gueltig(kern);
         n.SetzeHeimat("INDIAN", "Darjeeling");
-        Ist.Wahr(n.Sherpa, "in Darjeeling ist jeder Sherpa");
+        n.SherpaGewaehlt = false;
+        Ist.Wahr(n.SherpaMoeglich && !n.Sherpa && n.Namensliste != Namen.Sherpa, "in Darjeeling darf man wählen");
+        n.SherpaGewaehlt = true;
+        Ist.Wahr(n.Sherpa && n.Namensliste == Namen.Sherpa, "Sherpa gewählt");
         Ist.Folge(new[] { 20, 30, 40, 50, 65 }, n.PunkteWahl, "Sherpa mit 20");
         n.Alter = 18;
         Ist.Folge(new[] { 20, 30 }, n.PunkteWahl, "Sherpa mit 18");
@@ -165,6 +168,23 @@ public static class NeuerKlettererTests
         frau.Vorname = "Gertrud";
         frau.WuerfleAussehen(new Zufall(9));
         Ist.Wahr(frau.Pruefe().Count == 0 && frau.Aussehen.Bart == "", "Frauen ohne Bart");
+    }
+
+    [Pruefung]
+    public static void In_Darjeeling_wird_gut_die_Haelfte_Sherpa()
+    {
+        var kern = KletterHilfe.Neu(25);
+        var r = new Zufall(3);
+        int sherpas = 0, da = 0;
+        for (int i = 0; i < 200000 && da < 1000; i++)
+        {
+            var n = new NeuerKletterer(kern.Anlage, kern.Kartei);
+            n.WuerfleHeimat(r);
+            if (n.Land != "INDIAN" || n.Heimat != "Darjeeling") continue;
+            da++;
+            if (n.Sherpa) sherpas++;
+        }
+        Ist.Wahr(da >= 200 && sherpas > da * .45 && sherpas < da * .65, $"{sherpas} von {da}");
     }
 
     [Pruefung]

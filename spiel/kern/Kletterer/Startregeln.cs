@@ -10,6 +10,8 @@ public static class Startregeln
 {
     public const int ErstesJahr = 1963;
     public const int AlterVon = 18, AlterBis = 23;
+    /// <summary>Leute aus Vorlagen und gewürfelten Teams (P334, Startwerte).</summary>
+    public const int VorlageAlterVon = 20, VorlageEliteAlterVon = 25, VorlageAlterBis = 40;
     public const int KoerperHoechstens = 2, CharakterVon = 3, CharakterBis = 6;
     /// <summary>Wie viele Vorlieben die anderen höchstens bekommen (daten/eigenschaften_verteilung.json "anzahl").</summary>
     public const int MagHoechstens = 4, MachtNieHoechstens = 2, GegendHoechstens = 2;
@@ -25,6 +27,13 @@ public static class Startregeln
     public static IReadOnlyList<int> Alter(string land, int jahr) =>
         !Aufnahme(land, jahr) ? Array.Empty<int>() : Staatskader(land, jahr) ? new[] { 20, 21, 22, 23 } : new[] { 18, 19, 20, 21, 22, 23 };
 
+    public static IReadOnlyList<int> AlterNachVorlage(string land, int jahr, Vorlagenstufe stufe)
+    {
+        if (!Aufnahme(land, jahr)) return Array.Empty<int>();
+        int von = stufe == Vorlagenstufe.Elite ? VorlageEliteAlterVon : VorlageAlterVon;
+        return Enumerable.Range(von, VorlageAlterBis - von + 1).ToArray();
+    }
+
     /// <summary>Welche Punkte man in diesem Alter wählen kann.</summary>
     public static IReadOnlyList<int> Punkte(string land, bool sherpa, int alter, int jahr)
     {
@@ -33,8 +42,12 @@ public static class Startregeln
         return alter < 20 ? new[] { 14, 20, 30 } : new[] { 20, 30, 40, 50 };
     }
 
-    public static bool TalentErlaubt(string land, int jahr, Talentstufe t) =>
-        !Staatskader(land, jahr) || t is not (Talentstufe.Niedrig or Talentstufe.Normal);
+    /// <summary>
+    /// Im Staatskader kein niedriges und normales Talent. Aus der Sowjetunion gilt das nur bis 23, darüber nur
+    /// kein niedriges; aus China immer (Konzept "Vorher ausgesiebt").
+    /// </summary>
+    public static bool TalentErlaubt(string land, int jahr, Talentstufe t, int alter = AlterVon) =>
+        !Staatskader(land, jahr) || (t != Talentstufe.Niedrig && (t != Talentstufe.Normal || (land != "CHINESE" && alter > AlterBis)));
 
     /// <summary>Höchster Wert je Punktzahl. Ab 65 entscheidet allein das Talent.</summary>
     public static int HoechstwertDurchPunkte(int punkte) => punkte switch { <= 14 => 3, <= 20 => 4, <= 30 => 5, <= 40 => 6, <= 50 => 7, _ => 10 };

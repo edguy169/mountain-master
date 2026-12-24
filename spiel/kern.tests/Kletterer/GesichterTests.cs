@@ -82,7 +82,7 @@ public static class GesichterTests
     public static void Gewuerfelte_Leute_haben_eigene_Gesichter_und_Frisuren_ihrer_Zeit()
     {
         var kern = KletterHilfe.Neu(54);
-        var team = kern.Zufallsteam(400);
+        var team = Teams.Mitkletterer(kern.Anlage, kern.Kartei, kern.Wuerfel, 400);
         Ist.Gleich(400, team.Select(k => k.Zahl).Distinct().Count(), "jeder sein eigenes Gesicht");
         foreach (var k in team)
             foreach (int jahr in new[] { 1963, 1975, 1984, 1999, 2004, 2020 })

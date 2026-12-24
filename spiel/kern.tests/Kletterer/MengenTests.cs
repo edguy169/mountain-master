@@ -14,7 +14,7 @@ public static class MengenTests
         _ = kern.Anlage;
         long vorher = GC.GetTotalMemory(true);
         var uhr = Stopwatch.StartNew();
-        kern.Zufallsteam(anzahl);
+        Teams.Mitkletterer(kern.Anlage, kern.Kartei, kern.Wuerfel, anzahl);
         double erzeugen = uhr.Elapsed.TotalSeconds;
         long speicher = GC.GetTotalMemory(true) - vorher;
 
@@ -74,7 +74,8 @@ public static class MengenTests
             Directory.Delete(ordner, true);
             var kartei = new Kartei();
             var r = new Zufall(5);
-            Teams.Gewuerfelt(anlage, kartei, r, 500);
+            Teams.Mitkletterer(anlage, kartei, r, 500);
+            Teams.Gewuerfelt(anlage, kartei, r, Anspruch.Aus(8, 0, 3000), 100);
             foreach (var v in Vorlage.Alle) Teams.AusVorlage(anlage, kartei, r, v);
             var n = NeuerKletterer.Gewuerfelt(anlage, kartei, r);
             n.Fertig(kartei, r);

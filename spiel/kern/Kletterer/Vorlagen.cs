@@ -9,10 +9,7 @@ public sealed record Vorlage(Schwerpunkt Schwerpunkt, Vorlagenstufe Stufe)
     /// <summary>So viel liegt alles andere unter der Stufe.</summary>
     public const int Abstand = 2;
 
-    /// <summary>
-    /// ANNAHME: Der Allrounder hat keine Fähigkeiten eines Schwerpunkts. Bei ihm stehen alle zehn um so viel unter
-    /// der Stufe. Offene Frage im Bericht S2.
-    /// </summary>
+    /// <summary>Der Allrounder hat keine Fähigkeiten eines Schwerpunkts, bei ihm stehen alle zehn um so viel unter der Stufe (P334).</summary>
     public const int AllrounderAbstand = 1;
 
     public static readonly IReadOnlyList<Vorlage> Alle =
@@ -38,8 +35,14 @@ public static class Teams
     /// </summary>
     public static double Frauenanteil(int jahr) => jahr >= 2020 ? .20 : jahr >= 1990 ? .15 : jahr >= 1980 ? .10 : .05;
 
-    /// <summary>Legt so viele gewürfelte Kletterer an, wie mit den Zufallsknöpfen, das Land aber nach den Anteilen (P82).</summary>
-    public static List<Kletterer> Gewuerfelt(Anlage anlage, Kartei kartei, Zufall r, int anzahl, int jahr = Startregeln.ErstesJahr)
+    /// <summary>Das Team zur Route (P334): Leute aus Vorlagen, Stufe nach <see cref="Teamwahl"/>. Die Figur des Spielers zählt nicht mit.</summary>
+    public static List<Kletterer> Gewuerfelt(Anlage anlage, Kartei kartei, Zufall r, Anspruch anspruch, int anzahl, int jahr = Startregeln.ErstesJahr, Vorlagenstufe? stufe = null) =>
+        Teamwahl.Stufen(anspruch, anzahl, stufe).Select(s => AusVorlage(anlage, kartei, r, new Vorlage(anspruch.Schwerpunkt, s), jahr)).ToList();
+
+    /// <summary>
+    /// Kletterer der Welt ohne Bezug zu einer Route: wie mit den Zufallsknöpfen, das Land aber nach den Anteilen (P82).
+    /// </summary>
+    public static List<Kletterer> Mitkletterer(Anlage anlage, Kartei kartei, Zufall r, int anzahl, int jahr = Startregeln.ErstesJahr)
     {
         var team = new List<Kletterer>(anzahl);
         for (int i = 0; i < anzahl; i++)

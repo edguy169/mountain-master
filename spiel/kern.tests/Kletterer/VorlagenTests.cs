@@ -37,8 +37,9 @@ public static class VorlagenTests
                 Ist.Gleich(Math.Max(1, soll), (int)k.Koennen[f], $"{v} Fähigkeit {f}");
             }
             Ist.Wahr(Hoechstwerte.Passt(k.Talent, k.Schwerpunkt, k.Koennen), "Grenzen des Talents");
-            Ist.Wahr(Startregeln.TalentErlaubt(k.Land, jahr, k.Talent), "Talent im Staatskader");
-            Ist.Wahr(k.Alter(new DateOnly(jahr, 1, 1)) is >= 18 and <= 23, "Alter");
+            int alter = k.Alter(new DateOnly(jahr, 1, 1));
+            Ist.Wahr(Startregeln.TalentErlaubt(k.Land, jahr, k.Talent, alter), "Talent im Staatskader");
+            Ist.Wahr(alter >= (v.Stufe == Vorlagenstufe.Elite ? 25 : 20) && alter <= 40, $"{v.Stufe} mit {alter}");
             var hat = k.Eigenschaften.Select(nr => e[nr]).ToList();
             Ist.Wahr(hat.Count(x => x.Art == EigenschaftArt.Charakter) is >= 3 and <= 6, "Charakter");
             Ist.Wahr(hat.Count(x => x.Art == EigenschaftArt.Koerper) <= 2, "Körper");
@@ -55,7 +56,7 @@ public static class VorlagenTests
     public static void Ein_Zufallsteam_ist_gueltig_und_uebersteht_das_Speichern()
     {
         var kern = KletterHilfe.Neu(42);
-        var team = kern.Zufallsteam(60);
+        var team = Teams.Mitkletterer(kern.Anlage, kern.Kartei, kern.Wuerfel, 60);
         Ist.Gleich(60, team.Count, "so viele wie verlangt");
         Ist.Gleich(60, kern.Kartei.Anzahl, "alle in der Kartei");
         foreach (var k in team) Ist.Wahr(Hoechstwerte.Passt(k.Talent, k.Schwerpunkt, k.Koennen), "Grenzen");
@@ -68,11 +69,22 @@ public static class VorlagenTests
     public static void Mitkletterer_kommen_nach_den_Laenderanteilen()
     {
         var kern = KletterHilfe.Neu(44);
-        Ist.Gleich(13.0, kern.Anlage.LandAnteil("SWISS", 1963), "Schweiz 1963");
-        Ist.Wahr(Math.Abs(kern.Anlage.LandAnteil("SPANISH", 1975) - 1.875) < 1e-9, "zwischen den Jahren gleichmäßig");
-        var team = kern.Zufallsteam(3000);
+        Ist.Gleich(12.79, kern.Anlage.LandAnteil("SWISS", 1963), "Schweiz 1963");
+        Ist.Wahr(Math.Abs(kern.Anlage.LandAnteil("SPANISH", 1975) - (1.46 + 2.2) / 2) < 1e-9, "zwischen den Jahren gleichmäßig");
+        var team = Teams.Mitkletterer(kern.Anlage, kern.Kartei, kern.Wuerfel, 3000);
         double schweiz = team.Count(k => k.Land == "SWISS") / 30.0;
         Ist.Wahr(schweiz is > 10 and < 16, $"Schweizer {schweiz:0.0} %");
+    }
+
+    [Pruefung]
+    public static void Jedes_Jahrzehnt_ergibt_hundert_Prozent_mit_Suedkorea()
+    {
+        var a = KletterHilfe.Kern.Anlage;
+        foreach (int jahr in new[] { 1963, 1970, 1980, 1990, 2000, 2010, 2020 })
+        {
+            Ist.Wahr(Math.Abs(a.Laender.Sum(l => a.LandAnteil(l, jahr)) - 100) < 1e-6, $"Summe {jahr}");
+            Ist.Gleich(jahr == 1963 ? 1.61 : 2.38, a.LandAnteil("SOUTH_KOREAN", jahr), $"Südkorea {jahr}");
+        }
     }
 
     [Pruefung]

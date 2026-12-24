@@ -138,10 +138,11 @@ public sealed class Anlage
     public Talentstufe WuerfleTalentstufe(Zufall r, string land, bool sherpa, int alter, int jahr)
     {
         double[] g = { 40, 30, 20, 9, 1 };
-        // Mit 18 und 19 hat niemand niedriges Talent, bei Sherpas und Chinesen nie, im Ostblock bis 1989 nicht.
-        if (alter < 20 || sherpa || land == "CHINESE") g[0] = 0;
+        // Mit 18 und 19 hat niemand niedriges Talent, bei Sherpas und Chinesen nie, in der Sowjetunion bis 1989 nicht,
+        // in Osteuropa ab 24 nicht.
+        if (alter < 20 || sherpa || land == "CHINESE" || (alter >= 24 && Startregeln.TalentRegion(land, "") == "Osteuropa")) g[0] = 0;
         var erlaubt = Enum.GetValues<Talentstufe>();
-        return r.Choices(erlaubt, erlaubt.Select(t => Startregeln.TalentErlaubt(land, jahr, t) ? g[(int)t] : 0).ToList())[0];
+        return r.Choices(erlaubt, erlaubt.Select(t => Startregeln.TalentErlaubt(land, jahr, t, alter) ? g[(int)t] : 0).ToList())[0];
     }
 
     /// <summary>Startpunkte nach den Anteilen der Tabelle, nur unter den erlaubten.</summary>

@@ -33,7 +33,7 @@ public sealed class NeuerKletterer
     public string Land { get; private set; } = "GERMAN";
     public string Heimat { get; private set; }
     public int Alter { get; set; } = 20;
-    /// <summary>Nur wirksam, wo es Sherpas gibt. In Darjeeling ist es jeder (P207).</summary>
+    /// <summary>Nur wirksam, wo es Sherpas gibt. Gewürfelt nach den Anteilen am Ort, der Spieler darf wählen (P310, P334).</summary>
     public bool SherpaGewaehlt { get; set; }
 
     // Aussehen
@@ -117,8 +117,7 @@ public sealed class NeuerKletterer
 
     /// <summary>Kann man hier Sherpa sein?</summary>
     public bool SherpaMoeglich => HeimatGibtEs && _a.Namen.Anteile(Land, Heimat, Math.Max(Startregeln.ErstesJahr, Jahr - Alter + 18)).ContainsKey(Namen.Sherpa);
-    public bool SherpaImmer => Land == "INDIAN" && Heimat == "Darjeeling";
-    public bool Sherpa => SherpaImmer || (SherpaGewaehlt && SherpaMoeglich);
+    public bool Sherpa => SherpaGewaehlt && SherpaMoeglich;
 
     /// <summary>Die Namensliste: bei Sherpas die ihre, sonst die zuletzt gewürfelte, sonst die häufigste am Ort.</summary>
     public string Namensliste
@@ -132,6 +131,9 @@ public sealed class NeuerKletterer
                 .Where(x => x.Key != Namen.Sherpa).OrderByDescending(x => x.Value).ThenBy(x => x.Key, StringComparer.Ordinal).First().Key;
         }
     }
+
+    /// <summary>Welches Alter geht: beim eigenen neuen Kletterer 18 bis 23, bei Vorlagen 20 bis 40, Elite ab 25 (P334).</summary>
+    public IReadOnlyList<int> AlterWahl => Vorlage is null ? Startregeln.Alter(Land, Jahr) : Startregeln.AlterNachVorlage(Land, Jahr, Vorlage.Stufe);
 
     public IReadOnlyList<int> PunkteWahl => Startregeln.Punkte(Land, Sherpa, Alter, Jahr);
     public int Hoechstwert(Faehigkeit f) =>
@@ -151,7 +153,7 @@ public sealed class NeuerKletterer
     {
         string land = _wieAndere ? _a.WuerfleLandNachAnteil(r, Jahr) : r.Choice(_a.Laender.Where(l => Startregeln.Aufnahme(l, Jahr)).ToList());
         SetzeHeimat(land, _a.WuerfleOrt(r, land));
-        Alter = r.Choice(Startregeln.Alter(land, Jahr));
+        Alter = r.Choice(AlterWahl);
         var anteile = _a.Namen.Anteile(Land, Heimat, Math.Max(Startregeln.ErstesJahr, Jahr - Alter + 18));
         SherpaGewaehlt = anteile.TryGetValue(Namen.Sherpa, out double s) && r.Random() * anteile.Values.Sum() < s;
     }
@@ -225,9 +227,9 @@ public sealed class NeuerKletterer
         if (!_a.Laender.Contains(Land)) { Nein(TextRef.Von("kletterer.fehler_land")); return; }
         if (!HeimatGibtEs) Nein(TextRef.Von("kletterer.fehler_ort"));
         if (!Startregeln.Aufnahme(Land, Jahr)) Nein(TextRef.Von("kletterer.fehler_china_zu"));
-        else if (!Startregeln.Alter(Land, Jahr).Contains(Alter))
+        else if (!AlterWahl.Contains(Alter))
         {
-            var a = Startregeln.Alter(Land, Jahr);
+            var a = AlterWahl;
             Nein(TextRef.Von("kletterer.fehler_alter", ("von", a[0]), ("bis", a[^1])));
         }
     }
@@ -258,7 +260,7 @@ public sealed class NeuerKletterer
     {
         void Nein(TextRef t, string? bezug = null) => l.Add(new Einwand(NeuerSchritt.Talent, t, bezug));
         if (!Enum.IsDefined(Talent) || !Enum.IsDefined(Schwerpunkt)) { Nein(TextRef.Von("kletterer.fehler_talent")); return; }
-        if (!Startregeln.TalentErlaubt(Land, Jahr, Talent)) Nein(TextRef.Von("kletterer.fehler_talent_kader"));
+        if (!Startregeln.TalentErlaubt(Land, Jahr, Talent, Alter)) Nein(TextRef.Von("kletterer.fehler_talent_kader"));
         if (Vorlage is null && !PunkteWahl.Contains(Punkte)) { Nein(TextRef.Von("kletterer.fehler_punkte", ("punkte", Punkte))); return; }
         if (Werte.Length != Begriffe.AnzahlFaehigkeiten) { Nein(TextRef.Von("kletterer.fehler_talent")); return; }
         bool werteGehen = true;

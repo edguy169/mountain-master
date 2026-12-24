@@ -1,6 +1,6 @@
 # Bericht S2, Kletterer
 
-Stand 24.12.2026. Alle vier Pakete sind fertig und hochgeladen. Der letzte Gesamtlauf hatte 93 Prüfungen ohne Fehler, alle Proben sind gleich wie die Vorlagen. Gelaufen ist alles unter Linux, nicht unter Windows.
+Stand 24.12.2026. Alle vier Pakete und der Nachtrag S2.5 sind fertig und hochgeladen. Der letzte Gesamtlauf hatte 114 Prüfungen ohne Fehler, alle Proben sind gleich wie die Vorlagen. Gelaufen ist alles unter Linux, nicht unter Windows.
 
 ## Die vier Pakete
 
@@ -25,17 +25,58 @@ Beim Rechnen wird keine Datei gelesen oder geschrieben. Geprüft, indem die Date
 
 Die beiden Tests „alte gegen junge Woche“ und „30 Jahre“ kommen erst mit den Spielwochen. Ihr Platz ist `spiel/kern.tests/Kletterer/LangzeitTests.cs`.
 
-## Fragen, jeweils mit Vorschlag
+## Nachtrag S2.5: Das Team passt zur Route
+
+| Punkt | Stand |
+|---|---|
+| Gewürfeltes Team zur Route, Obergrenze nach P334 | fertig |
+| Alter 20 bis 40 bei Vorlagen und Teams, Elite ab 25, eigener Kletterer 18 bis 23 | fertig |
+| Darjeeling nach den Anteilen der Namensdaten, der Spieler darf wählen | fertig |
+| Südkorea in den Länderanteilen | fertig |
+| Allrounder, volle Namenlisten, Vorlieben (Antworten 3, 4, 7) | waren schon so |
+
+Mit dem Nachtrag umgesetzt, weil es im Konzept steht: Aus Osteuropa hat ab 24 niemand niedriges Talent. Aus der Sowjetunion ist bis 1989 ab 24 auch normales Talent möglich.
+
+Die Stelle für das genaue Einschätzen nach P170 (S4.1) ist `Teamwahl.Gewachsen` in `spiel/kern/Kletterer/Teamwahl.cs`.
+
+### Geprüft: jede Route einmal gewürfelt
+
+Nie mehr als ein Elite, Schwerpunkt passt, zu leicht gibt Amateur, zu schwer gibt einen Elite und sonst Land vorn.
+
+| Stufe des Teams | Yosemite (71 Routen) | Eiger, Mönch, Jungfrau (67 Routen) |
+|---|---|---|
+| Amateur | 17 | 34 |
+| guter Amateur | 2 | 15 |
+| sehr gut | 30 | 11 |
+| im Land vorn | 2 | 1 |
+| Land vorn und ein Elite | 20 | 6 |
+| Leute für Eis und Mixed | 0 | 46 |
+
+Routen ohne schwerste Stelle (dort kommt ein Amateur Team):
+
+- El Capitan, Wanderweg (`MM_NEU_EL_CAPITAN_WANDERWEG`)
+- Lost Arrow, Seilquergang (`MM_NEU_LOST_ARROW_SEILQUERGANG`)
+- Mount Watkins, Nordrücken (`MM_NEU_MOUNT_WATKINS_NORDRUECKEN`)
+
+### Südkorea, die Rechnung
+
+| Spalte | Rechnung | Anteil |
+|---|---|---|
+| 1963 | 10 von 620 erzeugten Kletterern zum Start | 1,61 % |
+| 1970 bis 2020 | 1 von 42 Neuen je Jahr (Nachwuchs 37 bis 47, Mitte 42) | 2,38 % |
+
+Die anderen 34 Länder sind in jeder Spalte im gleichen Verhältnis verkleinert, jede Spalte ergibt 100 %.
+
+Nebenwirkung: Der Probelauf am Ende von `verfahren/spiel/namen.py` (nur beim direkten Starten) bricht jetzt ab, weil er für Südkorea keine Bergregion findet. Die Proben und das Spiel sind nicht betroffen. Die Vorlage bleibt laut Auftrag unverändert.
+
+## Offene Fragen, jeweils mit Vorschlag
 
 | Nr. | Frage | Jetzt gebaut | Vorschlag |
 |---|---|---|---|
-| 1 | Ein gewürfeltes Team besteht aus Anfängern wie ein neuer Kletterer. Willst du beim Würfeln auch die Stufe (Amateur bis Elite) wählen können? | nein | Ja, Stufe wählbar, Typ gewürfelt |
-| 2 | Wie alt sind Leute aus Vorlagen und Zufallsteam? Im Konzept steht dafür nichts. | 18 bis 23 | 20 bis 40 |
-| 3 | Welche Werte hat ein Allrounder aus der Vorlage? Er hat keinen Schwerpunkt. | alle zehn Fähigkeiten 1 unter der Stufe | so lassen |
-| 4 | Manche Namenlisten sind sehr klein. Sherpas reichen für rund 1.700 Leute, die tibetische Liste nur für 20. | Ist eine Liste voll, wird eine andere Heimat gewürfelt | Ein Recherche Chat ergänzt Namen, bevor es Tausende Kletterer gibt |
-| 5 | Darjeeling. An einer Stelle im Konzept ist dort jeder Sherpa, an einer anderen gut die Hälfte. | jeder | Gut die Hälfte, der Spieler darf wählen |
-| 6 | Südkorea fehlt in der Tabelle der Länderanteile und kommt deshalb in keinem Zufallsteam vor. | 0 % | Der Recherche Chat ergänzt die Zeile |
-| 7 | Darf der Spieler beim Erstellen auch Vorlieben wählen (mag, macht nie, Gegend)? Der Entwurf der Seite zeigt nur Körper und Charakter. | Sie werden gewürfelt, wählen wäre möglich | Im Prototyp nur würfeln |
+| 1 | Zählen Haken beim Würfeln? Sie ändern die Stufe bei 39 Routen in Yosemite und 25 am Eiger. Stellen nur mit Bohrhaken zählen dabei als leicht (Wert 4), die Japaner-Direttissima am Eiger bekommt so nur gute Amateure | Ja, alle Haken zählen, wie bei „schaffst du“ | Haken in Rissen zählen, reine Bohrhakenstellen beim Würfeln nicht |
+| 2 | Ab welcher Höhe zählt statt Fels oder Eis die Höhe? | ab 7.000 m Gipfel, wie bei Vereinen und Stiftungen | so lassen |
+| 3 | Gemischte Routen: Welche Leute kommen? Felsleute wären im Eis oft zu schwach | Eis und Mixed, sobald das Eis höchstens 1 unter dem Fels liegt | so lassen |
+| 4 | Stellt der Spieler selbst auf Elite, sind dann alle Elite? | ja, seine Wahl gilt für alle | so lassen |
 
 ## Annahmen, weil das Konzept nichts sagt
 
@@ -56,5 +97,5 @@ Die beiden Tests „alte gegen junge Woche“ und „30 Jahre“ kommen erst mit
 ## Für den Oberflächen Chat (S6)
 
 - Die Angaben zum Zeichnen liefert `Spielkern.Bild(kletterer, datum, befinden)`. Form, Frisur, Bart, Miene, Alter und Helm sind fertig gerechnet. Die Farben und Maße für den Zeichner (bisher in `oberflaeche/gesichter/wuerfel.py`) muss die Oberfläche noch daraus machen.
-- Neuer Kletterer über `Spielkern.NeuerKletterer()`, Prüfen mit `Pruefe()`, Anlegen mit `Fertig()`. Vorlagen über `Vorlage.Alle`, Zufallsteam über `Spielkern.Zufallsteam(anzahl)`.
+- Neuer Kletterer über `Spielkern.NeuerKletterer()`, Prüfen mit `Pruefe()`, Anlegen mit `Fertig()`. Vorlagen über `Vorlage.Alle`, Zufallsteam über `Spielkern.Zufallsteam(route, anzahl, jahr, stufe, frei)`, die Gegend muss betreten sein. `stufe` nur, wenn der Spieler sie selbst umstellt. `Spielkern.Anspruch(route)` sagt, was die Route verlangt.
 - Die Namen aller Auswahlen (Frisur, Haarfarbe, Bart, Kopf, Herkunft, Stufen, Länder) stehen in `Bezeichnungen.cs` und in beiden Sprachdateien.

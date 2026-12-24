@@ -40,7 +40,22 @@ public sealed partial class Spielkern
         Anlage.Gesichter.Bild(k, heute.Year, k.Eigenschaften.Select(nr => Eigenschaften[nr].Code).ToList(), befinden,
             k.Wahl is { } w ? Anlage.Gesicht(w.Typ, k.Frau, w.Gesicht).Mager : null);
 
-    public List<Kletterer> Zufallsteam(int anzahl, int jahr = Startregeln.ErstesJahr) => Teams.Gewuerfelt(Anlage, Kartei, Wuerfel, anzahl, jahr);
+    /// <summary>
+    /// Ein Klick gibt ein Team, das zur gewählten Route passt (P334). <paramref name="stufe"/> nur, wenn der Spieler sie
+    /// selbst umgestellt hat. Die Gegend der Route muss betreten sein.
+    /// </summary>
+    public List<Kletterer> Zufallsteam(string route, int anzahl, int jahr = Startregeln.ErstesJahr, Vorlagenstufe? stufe = null, bool frei = false) =>
+        Teams.Gewuerfelt(Anlage, Kartei, Wuerfel, Anspruch(route, frei), anzahl, jahr, stufe);
+
+    /// <summary>Was die Route von einem Team verlangt.</summary>
+    public Anspruch Anspruch(string route, bool frei = false)
+    {
+        var g = Gelaende ?? throw new InvalidOperationException("Keine Gegend betreten");
+        var r = g.Route(route) ?? throw new ArgumentException("Diese Route gibt es hier nicht: " + route);
+        // Manche Routen haben keine Linie, deshalb zählt der höchste Punkt aller Routen an diesem Berg.
+        double gipfel = g.RoutenAmZiel(r.Ziel).SelectMany(nr => g.Routen[nr].Linie).Select(p => p.Z).DefaultIfEmpty(0).Max();
+        return MountainMaster.Kern.Anspruch.Aus(r, gipfel, frei);
+    }
 
     private void SpeichereKletterer(JsonObject stand)
     {
