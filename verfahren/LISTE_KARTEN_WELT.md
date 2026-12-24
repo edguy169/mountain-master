@@ -310,7 +310,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 159.1 Tasmanien, Cradle Mountain | 1 | 113 | Copernicus 30 m |
 | [ ] | 160.1 Tasmanien, Frenchmans Cap | 1 | 113 | Copernicus 30 m |
 | [ ] | 217.1 Lord Howe Island | 1 | 113 | Copernicus 30 m |
-| [ ] | 216.1 Sudirman Range | 2 | 148 | Copernicus 30 m |
+| [x] | 216.1 Sudirman Range | 2 | 148 | Copernicus 30 m |
 | [ ] | 286.1 Jayawijaya Mountains, Puncak Mandala | 1 | 113 | Copernicus 30 m |
 | [ ] | 287.1 Jayawijaya Mountains, Puncak Trikora | 1 | 113 | Copernicus 30 m |
 

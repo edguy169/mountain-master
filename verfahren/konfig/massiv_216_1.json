@@ -1,0 +1,199 @@
+{
+ "nr": 176,
+ "name": "Sudirman Range",
+ "ordner": "massiv_176_sudirman_range",
+ "stueck": "216.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  176
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32753,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "baumgrenze": 3800,
+ "schneegrenze": 4850,
+ "gras_bis": 4450,
+ "hauptwind_grad": 92,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Puncak Jaya",
+   "lat": -4.07861,
+   "lon": 137.15944,
+   "z": 4884,
+   "id": "OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_JAYA",
+   "suche_m": 150
+  },
+  {
+   "name": "Ngga Pulu",
+   "lat": -4.06241,
+   "lon": 137.18135,
+   "z": 4862,
+   "id": "OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_NGGA_PULU",
+   "suche_m": 150,
+   "lage": "höchste Stelle der gemessenen Höhen, Kartenliste und Recherche lagen 350 und 630 m daneben"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "offen_punkte": [
+  "Baumgrenze 3800 m, Wiese bis 4450 m und Schneegrenze 4850 m sind geschätzt. Lage des Puncak Jaya nach der Recherche auf dem höchsten Punkt des Kalkkamms.",
+  "Der höchste Punkt des Ngga Pulu ist nach den Radarhöhen gesetzt, 350 m neben der Recherche. Die Wege sind ans Gelände angepasst und geschätzt."
+ ],
+ "bild_klar": true,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "orte_korrektur": {
+  "Ngga Pulu|Basislager": {
+   "lat": -4.0708,
+   "lon": 137.165,
+   "z": 4254
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_NGGA_PULU_NORTHWALL_FIRN_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager bei den Seen",
+     -4.0708,
+     137.165,
+     4254
+    ],
+    [
+     "Zwischenpunkt Talboden",
+     -4.0718,
+     137.169,
+     4266
+    ],
+    [
+     "Meren-Tal",
+     -4.0727,
+     137.1745,
+     4318
+    ],
+    [
+     "Zwischenpunkt Gletscherschliff",
+     -4.0725,
+     137.1768,
+     4377
+    ],
+    [
+     "Ende des Meren-Tals",
+     -4.0705,
+     137.1772,
+     4456
+    ],
+    [
+     "Rand des Nordwandfirns",
+     -4.066,
+     137.181,
+     4639
+    ],
+    [
+     "Höchster Punkt",
+     -4.06241,
+     137.18135,
+     4862
+    ]
+   ],
+   "enden": [
+    4318,
+    4456,
+    4639
+   ]
+  },
+  "ROUTE_PUNCAK_JAYA_EAST_RIDGE": {
+   "punkte": [
+    [
+     "Basislager im Gelben Tal",
+     -4.069376,
+     137.1604,
+     4282
+    ],
+    [
+     "Zwischenpunkt Tal",
+     -4.0735,
+     137.1625,
+     4270
+    ],
+    [
+     "Sattel im Ostgrat",
+     -4.0776,
+     137.1642,
+     4478
+    ],
+    [
+     "Unterer Ostgrat",
+     -4.0785,
+     137.1633,
+     4636
+    ],
+    [
+     "Ostgrat Mitte",
+     -4.0789,
+     137.1621,
+     4739
+    ],
+    [
+     "Steilstufe im Ostgrat",
+     -4.0786,
+     137.1607,
+     4806
+    ],
+    [
+     "Höchster Punkt",
+     -4.07861,
+     137.15942,
+     4882
+    ]
+   ],
+   "enden": [
+    4478,
+    4636,
+    4739,
+    4806
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach dem Gelände: durch das Meren Tal von Süden, Ostgrat vom Basislager im Gelben Tal aus",
+ "folgt_route": {
+  "MM_NEU_NGGA_PULU_LEICHTESTER_WEG": "ROUTE_NGGA_PULU_NORTHWALL_FIRN_FIRST_ASCENT_ROUTE",
+  "MM_NEU_NGGA_PULU_ABSTIEG": "ROUTE_NGGA_PULU_NORTHWALL_FIRN_FIRST_ASCENT_ROUTE",
+  "MM_NEU_PUNCAK_JAYA_LEICHTESTER_WEG": "ROUTE_PUNCAK_JAYA_HARRER_NORMAL_ROUTE",
+  "MM_NEU_PUNCAK_JAYA_ABSTIEG": "ROUTE_PUNCAK_JAYA_HARRER_NORMAL_ROUTE"
+ }
+}
