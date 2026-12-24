@@ -1,0 +1,1229 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SMITH_ROCK_THE_DIHEDRALS",
+ "name": "The Dihedrals",
+ "hoehe": 839,
+ "lat": 44.3665,
+ "lon": -121.14564,
+ "gestein": [
+  {
+   "was": "ganze Wand",
+   "gestein": "verschweißter Tuff",
+   "fest": "normal",
+   "quelle": "https://gripped.com/?p=12355"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Stand auf dem Band am Cinnamon Slab",
+   "lat": 44.36669,
+   "lon": -121.14522,
+   "z": 842,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/106063719/cinnamon-slab"
+  },
+  {
+   "art": "markant",
+   "name": "Wandfuß der Dihedrals",
+   "lat": 44.3665,
+   "lon": -121.14564,
+   "z": 815,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105789917/chain-reaction"
+  }
+ ],
+ "bemerkung_orte": "Keine Hütten oder Lager am Fels. Brutschutz kann Teile sperren.",
+ "bemerkung_fehlend": "Die Wand hat viele weitere Routen, zum Beispiel Crossfire, Moondance, Karate Wall, Last Waltz und Karot Tots. Höhe 839 m aus der Massivliste, dort als ungefähr geführt. Die Koordinate ist jetzt die von Mountain Project.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_THE_DIHEDRALS_TO_BOLT_OR_NOT_TO_BE",
+   "name": "To Bolt Or Not To Be",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Jean-Baptiste Tribout"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.14a (YDS), 41 m, 14 Bohrhaken",
+   "grad_uiaa": "X+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "To Bolt Einstieg auf dem spitzen Block",
+     "lat": 44.3665,
+     "lon": -121.146,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "To Bolt Querung am vierten Haken",
+     "lat": 44.36651,
+     "lon": -121.145995,
+     "z": 825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "To Bolt Schuppe am elften Haken",
+     "lat": 44.36652,
+     "lon": -121.14599,
+     "z": 844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "To Bolt Umlenker an der Kante",
+     "lat": 44.36653,
+     "lon": -121.145985,
+     "z": 856,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seitgriffe an kleinen Verschneidungen über die ersten drei Haken",
+     "von_z": 815,
+     "bis_z": 825,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105880873/to-bolt-or-not-to-be"
+    },
+    {
+     "name": "Querung nach rechts an scharfen kleinen Leisten",
+     "von_z": 825,
+     "bis_z": 829,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105880873/to-bolt-or-not-to-be"
+    },
+    {
+     "name": "Lange Folge schmaler Leisten bis zur großen Schuppe",
+     "von_z": 829,
+     "bis_z": 844,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105880873/to-bolt-or-not-to-be"
+    },
+    {
+     "name": "Schritt nach links und ansteigende Querung zur Kante",
+     "von_z": 844,
+     "bis_z": 856,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105880873/to-bolt-or-not-to-be"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainproject.com/route/105880873/to-bolt-or-not-to-be",
+    "https://climbing-history.org/climb/1575/a",
+    "https://www.planetmountain.com/en/news/climbing/climbing-video-nina-caprez-on-to-bolt-or-not-to-be-at-smith-rock.html"
+   ],
+   "offen": "Alan Watts hat die Linie eingebohrt (planetmountain nennt 1984). Mountain Project nennt als ersten Durchstieg den 7. November 1986, climbing-history den 11. November. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "To Bolt or Not to Be 5.14a Smith Rock Tribout 1986 route length bolts description",
+    "To Bolt or Not to Be beta crux arete liebacking headwall Watts bolted Dihedrals 14 bolts",
+    "To Bolt or Not to Be Tribout November 1986 first 5.14a America 41 m Smith Rock history Watts"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_THE_DIHEDRALS_CHAIN_REACTION",
+   "name": "Chain Reaction",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": [
+    "Alan Watts"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12c (YDS), 12 m, 4 Bohrhaken",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Chain Reaction Einstieg",
+     "lat": 44.3665,
+     "lon": -121.14572,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chain Reaction Schlüsselstelle an der Kante",
+     "lat": 44.36651,
+     "lon": -121.145715,
+     "z": 819,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chain Reaction Dachkante",
+     "lat": 44.36652,
+     "lon": -121.14571,
+     "z": 824,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chain Reaction Umlenker",
+     "lat": 44.36653,
+     "lon": -121.145705,
+     "z": 827,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Senkrechte bis überhängende Kante, schwerste Züge zwischen zweitem und drittem Haken",
+     "von_z": 815,
+     "bis_z": 824,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105789917/chain-reaction"
+    },
+    {
+     "name": "Sprung über das Dach am Ende",
+     "von_z": 824,
+     "bis_z": 827,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105789917/chain-reaction"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105789917/chain-reaction",
+    "https://climbing-history.org/climb/1861/a"
+   ],
+   "offen": "Mountain Project nennt Februar 1983, climbing-history März 1983. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Chain Reaction 5.12c Smith Rock Dihedrals Alan Watts first ascent February 1983 length bolts crux",
+    "Chain Reaction Smith Rock climbing description overhanging arete bolts huecos final dyno Watts history",
+    "Chain Reaction arete Smith Rock first sport climb 1983 Watts bolted on rappel story"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_DIHEDRALS_HEINOUS_CLING",
+   "name": "Heinous Cling",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": [
+    "Alan Watts"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12c (YDS), 33 m, unterer Teil 5.12a bis 20 m",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Heinous Cling Einstieg",
+     "lat": 44.36651,
+     "lon": -121.1456,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Heinous Cling erster Umlenker",
+     "lat": 44.36652,
+     "lon": -121.145595,
+     "z": 835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Heinous Cling oberer Umlenker",
+     "lat": 44.36653,
+     "lon": -121.14559,
+     "z": 848,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil mit kleinen Leisten an fünf Bohrhaken",
+     "von_z": 815,
+     "bis_z": 835,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/109930142/heinous-cling-start?print=1"
+    },
+    {
+     "name": "Oberer Teil mit wenigen Haken und weiten Abständen",
+     "von_z": 835,
+     "bis_z": 848,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105789081/heinous-cling-full"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105789081/heinous-cling-full",
+    "https://mountainproject.com/route/109930142/heinous-cling-start?print=1"
+   ],
+   "offen": "Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Heinous Cling Smith Rock 5.12c Alan Watts 1984 pitch description bolts anchor"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_DIHEDRALS_DARKNESS_AT_NOON",
+   "name": "Darkness at Noon",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": [
+    "Alan Watts"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.13a (YDS), 34 m, 10 Bohrhaken",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Darkness at Noon Einstieg",
+     "lat": 44.3665,
+     "lon": -121.14566,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Darkness at Noon halbe Höhe",
+     "lat": 44.36651,
+     "lon": -121.145655,
+     "z": 832,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Darkness at Noon Umlenker",
+     "lat": 44.36652,
+     "lon": -121.14565,
+     "z": 849,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange durchgehend schwere Wand zwischen Chain Reaction und Heinous Cling",
+     "von_z": 815,
+     "bis_z": 849,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sendage.com/climb/darkness-at-noon-dihedrals-smith-rock-or-usa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing-history.org/climb/1862",
+    "https://sendage.com/climb/darkness-at-noon-dihedrals-smith-rock-or-usa"
+   ],
+   "offen": "Verlauf nur grob bekannt, Linie geschätzt. Höhen geschätzt.",
+   "gesucht": [
+    "Darkness at Noon 5.13a Smith Rock Alan Watts first ascent Dihedrals description"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_DIHEDRALS_SUNSHINE_DIHEDRAL",
+   "name": "Sunshine Dihedral",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12a (YDS), 2 Seillängen",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Sunshine Dihedral Einstieg",
+     "lat": 44.36652,
+     "lon": -121.1459,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sunshine Dihedral Stand",
+     "lat": 44.36653,
+     "lon": -121.145895,
+     "z": 831,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sunshine Dihedral Ausstieg",
+     "lat": 44.36654,
+     "lon": -121.14589,
+     "z": 845,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spreizen in der Verschneidung, unten nur dürftig zu sichern",
+     "von_z": 815,
+     "bis_z": 831,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rakkup.com/guidebook/smith-rock-climbing/sunshine-dihedral/c10410"
+    },
+    {
+     "name": "Obere Seillänge in der Verschneidung",
+     "von_z": 831,
+     "bis_z": 845,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105816334/sunshine-dihedral"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105816334/sunshine-dihedral",
+    "https://rakkup.com/guidebook/smith-rock-climbing/sunshine-dihedral/c10410"
+   ],
+   "offen": "Erste freie Begehung 1981 durch Alan Watts und Alan Lester. Wer die Route vorher zum ersten Mal kletterte, ist nicht gefunden. Ein anderer Führer nennt 5.11d. Länge und Lage der schwersten Stelle geschätzt.",
+   "gesucht": [
+    "Sunshine Dihedral Smith Rock 5.12 two pitches first ascent free description"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_DIHEDRALS_MOONSHINE_DIHEDRAL",
+   "name": "Moonshine Dihedral",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9 (YDS), 27 m, 2 Seillängen",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Moonshine Dihedral Einstieg",
+     "lat": 44.36653,
+     "lon": -121.14553,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moonshine Dihedral Ende der ersten schweren Stelle",
+     "lat": 44.36654,
+     "lon": -121.145525,
+     "z": 821,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moonshine Dihedral Stand",
+     "lat": 44.36655,
+     "lon": -121.14552,
+     "z": 830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moonshine Dihedral Ketten",
+     "lat": 44.36656,
+     "lon": -121.145515,
+     "z": 842,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwerste Stelle gleich unten mit Fingerklemmern",
+     "von_z": 815,
+     "bis_z": 821,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105790283/moonshine-dihedral"
+    },
+    {
+     "name": "Spreizen in der Verschneidung, überall gut zu sichern",
+     "von_z": 821,
+     "bis_z": 836,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105790283/moonshine-dihedral"
+    },
+    {
+     "name": "Schlussmeter zu den Ketten",
+     "von_z": 836,
+     "bis_z": 842,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105790283/moonshine-dihedral"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105790283/moonshine-dihedral"
+   ],
+   "offen": "Erste freie Begehung November 1972 durch Dean Fry und Jeff Thomas. Erste Begehung davor nicht gefunden. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Moonshine Dihedral Smith Rock 5.9 two pitches first ascent Dean Fry Jeff Thomas 1972 description rappel"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_DIHEDRALS_LATIN_LOVER",
+   "name": "Latin Lover",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Jean Marc Troussier"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12a (YDS), 21 m",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Latin Lover Einstieg",
+     "lat": 44.36657,
+     "lon": -121.14545,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Latin Lover Querung oben",
+     "lat": 44.36658,
+     "lon": -121.145445,
+     "z": 832,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Latin Lover Umlenker",
+     "lat": 44.36659,
+     "lon": -121.14544,
+     "z": 836,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Technische Wand an winzigen Knöpfen in der kastenförmigen Nische",
+     "von_z": 815,
+     "bis_z": 832,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105789753/latin-lover"
+    },
+    {
+     "name": "Heikle dünne Querung beim letzten Haken",
+     "von_z": 832,
+     "bis_z": 834,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/"
+    },
+    {
+     "name": "Zum Umlenker",
+     "von_z": 834,
+     "bis_z": 836,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105789753/latin-lover",
+    "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/"
+   ],
+   "offen": "Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Latin Lover 5.12a Smith Rock Troussier 1986 technical dihedral description"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_DIHEDRALS_WATTS_TOTS",
+   "name": "Watts Tots",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": [
+    "Alan Watts"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12b (YDS), 23 m, 5 Bohrhaken",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Watts Tots Einstieg",
+     "lat": 44.36655,
+     "lon": -121.14538,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Watts Tots halbe Höhe",
+     "lat": 44.36656,
+     "lon": -121.145375,
+     "z": 827,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Watts Tots Umlenker",
+     "lat": 44.36657,
+     "lon": -121.14537,
+     "z": 838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Senkrechte, fast strukturlose Wand",
+     "von_z": 815,
+     "bis_z": 838,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbing-history.org/climb/1860",
+    "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/"
+   ],
+   "offen": "Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Watts Tots 5.12b Smith Rock 1983 face route length bolts description"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_DIHEDRALS_LATEST_RAGE",
+   "name": "Latest Rage",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": [
+    "Alan Watts"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12b (YDS), 23 m",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Latest Rage Einstieg rechts der Kante",
+     "lat": 44.36656,
+     "lon": -121.14534,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Latest Rage auf der Kante",
+     "lat": 44.36657,
+     "lon": -121.145335,
+     "z": 818,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Latest Rage Umlenker",
+     "lat": 44.36658,
+     "lon": -121.14533,
+     "z": 838,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von rechts in die Kante hinein",
+     "von_z": 815,
+     "bis_z": 818,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105814483/latest-rage"
+    },
+    {
+     "name": "Durchgehend technische Kantenkletterei",
+     "von_z": 818,
+     "bis_z": 838,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105814483/latest-rage"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105814483/latest-rage"
+   ],
+   "offen": "Schwierigkeit des unteren Stücks, Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Latest Rage 5.12b arete Karate Wall Smith Rock first ascent year length"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_DIHEDRALS_KARATE_CRACK",
+   "name": "Karate Crack",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10a (YDS), 12 m",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Karate Crack Einstieg",
+     "lat": 44.36662,
+     "lon": -121.14528,
+     "z": 828,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karate Crack Ende des Risses",
+     "lat": 44.36663,
+     "lon": -121.145275,
+     "z": 838,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karate Crack Stand im Kamin",
+     "lat": 44.36664,
+     "lon": -121.14527,
+     "z": 840,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hakenförmig gebogener Handriss",
+     "von_z": 828,
+     "bis_z": 837,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/karate-crack-peapod-cave-cinnamon-toast/372902"
+    },
+    {
+     "name": "Quergang am oberen Ende des Risses",
+     "von_z": 837,
+     "bis_z": 839,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/karate-crack-peapod-cave-cinnamon-toast/372902"
+    },
+    {
+     "name": "In den Kamin zu den Umlenkern",
+     "von_z": 839,
+     "bis_z": 840,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/karate-crack-peapod-cave-cinnamon-toast/372902"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/karate-crack-peapod-cave-cinnamon-toast/372902"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Am Ende klettert man im Kamin ein Stück ab. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Karate Crack Smith Rock Dihedrals 5.10a first ascent length description"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_DIHEDRALS_CINNAMON_SLAB",
+   "name": "Cinnamon Slab",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Bob Bauman"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.6 (YDS), 24 m, 2 Seillängen",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Cinnamon Slab Einstieg am Fuß der Verschneidung",
+     "lat": 44.36668,
+     "lon": -121.14522,
+     "z": 828,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cinnamon Slab Stand auf dem guten Band",
+     "lat": 44.36669,
+     "lon": -121.145215,
+     "z": 842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cinnamon Slab oberer Umlenker",
+     "lat": 44.3667,
+     "lon": -121.14521,
+     "z": 852,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Hand und Faustriss zum Stand",
+     "von_z": 828,
+     "bis_z": 842,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106063719/cinnamon-slab"
+    },
+    {
+     "name": "Kurze Wandstelle",
+     "von_z": 842,
+     "bis_z": 847,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106063719/cinnamon-slab"
+    },
+    {
+     "name": "Flache Verschneidung zum Umlenker",
+     "von_z": 847,
+     "bis_z": 852,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106063719/cinnamon-slab"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106063719/cinnamon-slab"
+   ],
+   "offen": "Laut Mountain Project von Bob Bauman in den 1960er Jahren, das genaue Jahr fehlt. theCrag nennt 37 m statt 24 m. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Cinnamon Slab Smith Rock 5.6 trad two pitches Bauman description"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_DIHEDRALS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Left Slab Crack)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.4 (YDS)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Left Slab Crack Einstieg",
+     "lat": 44.3667,
+     "lon": -121.14512,
+     "z": 828,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Left Slab Crack halbe Höhe",
+     "lat": 44.36671,
+     "lon": -121.145115,
+     "z": 837,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Left Slab Crack Ausstieg",
+     "lat": 44.36672,
+     "lon": -121.14511,
+     "z": 846,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Riss in der flachen Platte",
+     "von_z": 828,
+     "bis_z": 846,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/united-states/smith-rocks-state-park/area/12576577/routes"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/united-states/smith-rocks-state-park/area/12576577/routes"
+   ],
+   "offen": "Name und Grad sind belegt. Länge, Verlauf und Lage geschätzt. Jahr und Erstbegeher nicht bekannt.",
+   "gesucht": [
+    "Left Slab Crack 5.4 Smith Rock Dihedrals easy trad description descent"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_THE_DIHEDRALS_ABSTIEG",
+   "name": "Abstieg, zweimal Abseilen über Cinnamon Slab",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Zweimal Abseilen mit einem Seil",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Abseilfahrt",
+     "lat": 44.36667,
+     "lon": -121.14523,
+     "z": 828,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenstand auf dem Band",
+     "lat": 44.36668,
+     "lon": -121.14522,
+     "z": 840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Abseilpunkt",
+     "lat": 44.3667,
+     "lon": -121.14521,
+     "z": 852,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zweites Abseilen zum Boden",
+     "von_z": 828,
+     "bis_z": 840,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106063719/cinnamon-slab",
+     "abseilen": true,
+     "hoehe_m": 12
+    },
+    {
+     "name": "Erstes Abseilen vom oberen Umlenker",
+     "von_z": 840,
+     "bis_z": 852,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106063719/cinnamon-slab",
+     "abseilen": true,
+     "hoehe_m": 12
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/106063719/cinnamon-slab"
+   ],
+   "offen": "Von den anderen Routen wird meist am Umlenker abgelassen. Höhen geschätzt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  }
+ ]
+}
