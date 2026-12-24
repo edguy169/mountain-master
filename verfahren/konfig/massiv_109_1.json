@@ -1,0 +1,921 @@
+{
+ "nr": 96,
+ "name": "Ecuadorian Andes, Chimborazo",
+ "ordner": "massiv_96_ecuadorian_andes_chimborazo",
+ "stueck": "109.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  96
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32717,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "bild_aufnahmen": [
+  "S2B_17MQU_20240126_0_L2A",
+  "S2B_17MQU_20230908_0_L2A",
+  "S2B_17MQU_20251206_0_L2A",
+  "S2C_17MQU_20260729_0_L2A",
+  "S2A_17MQU_20240808_0_L2A"
+ ],
+ "bild_grund": "Aufnahmen von Hand gewählt. In den selbst gewählten lag am Carihuairazo Neuschnee, der als Gletscher gezählt wurde. Sein Gletscher ist heute fast verschwunden.",
+ "baumgrenze": 3800,
+ "schneegrenze": 5000,
+ "gras_bis": 4600,
+ "gras_grund": "Das Gras des Páramo reicht am Chimborazo bis etwa 4600 m, geschätzt nach dem Satellitenbild. Ohne die Angabe hörte es bei 4200 m auf.",
+ "hauptwind_grad": 90,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Chimborazo",
+   "lat": -1.468818,
+   "lon": -78.817544,
+   "z": 6263,
+   "id": "OBJ_ANDES_ECUADORIAN_ANDES_CHIMBORAZO",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 40 m neben der Kartenliste"
+  },
+  {
+   "name": "Carihuairazo",
+   "lat": -1.40773,
+   "lon": -78.75122,
+   "z": 5018,
+   "id": "OBJ_ANDES_ECUADORIAN_ANDES_CARIHUAIRAZO",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 159 m neben der Kartenliste"
+  }
+ ],
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_CARIHUAIRAZO_MAXIMA_1951",
+   "abschnitt": "Südwestgrat",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Als Felsgrat springt die Linie in den groben Höhen auf Gratfelder daneben und macht Zacken. Der Wert bleibt gleich."
+  },
+  {
+   "route": "ROUTE_CHIMBORAZO_EL_CASTILLO_WHYMPER_NORMAL_ROUTE",
+   "abschnitt": "Geröll zum Castillo",
+   "setze": {
+    "gefahr_stufe": 3
+   },
+   "grund": "El Corredor unter den Felswänden ist die bekannte Steinschlagstelle des Chimborazo. Ihretwegen wird früh abgestiegen und heute oft über das Campo Alto gegangen."
+  },
+  {
+   "route": "MM_NEU_CHIMBORAZO_NORD_UEBER_CASTILLO",
+   "abschnitt": "Geröll zum Castillo",
+   "setze": {
+    "gefahr_stufe": 3
+   },
+   "grund": "El Corredor unter den Felswänden ist die bekannte Steinschlagstelle des Chimborazo. Ihretwegen wird früh abgestiegen und heute oft über das Campo Alto gegangen."
+  },
+  {
+   "route": "ROUTE_CHIMBORAZO_WHYMPER_DIRECT_EL_CORREDOR",
+   "abschnitt": "Der Korridor",
+   "setze": {
+    "gefahr_stufe": 3
+   },
+   "grund": "El Corredor unter den Felswänden ist die bekannte Steinschlagstelle des Chimborazo. Ihretwegen wird früh abgestiegen und heute oft über das Campo Alto gegangen."
+  },
+  {
+   "route": "MM_NEU_CARIHUAIRAZO_MAXIMA_1951",
+   "abschnitt": "Gipfelturm",
+   "setze": {
+    "fest": "brüchig"
+   },
+   "grund": "Der Gipfelturm des Carihuairazo ist laut Recherche brüchiges Vulkangestein."
+  },
+  {
+   "route": "MM_NEU_CARIHUAIRAZO_WESTGLETSCHER",
+   "abschnitt": "Gipfelturm",
+   "setze": {
+    "fest": "brüchig"
+   },
+   "grund": "Der Gipfelturm des Carihuairazo ist laut Recherche brüchiges Vulkangestein."
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "orte_korrektur": {
+  "Hochlager El Castillo": {
+   "lat": -1.465405,
+   "lon": -78.837939,
+   "z": 5321
+  },
+  "Lager Südwest": {
+   "lat": -1.4117,
+   "lon": -78.76,
+   "z": 4613
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_CHIMBORAZO_EL_CASTILLO_WHYMPER_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Refugio Carrel",
+     -1.47523,
+     -78.84582,
+     4846
+    ],
+    [
+     "Punkt auf 4920 m",
+     -1.4744,
+     -78.8428,
+     4920
+    ],
+    [
+     "Refugio Whymper",
+     -1.47285,
+     -78.83874,
+     5031
+    ],
+    [
+     "Punkt auf 5073 m",
+     -1.4709,
+     -78.8382,
+     5073
+    ],
+    [
+     "Punkt auf 5147 m",
+     -1.4693,
+     -78.8365,
+     5147
+    ],
+    [
+     "El Corredor",
+     -1.4679,
+     -78.8354,
+     5252
+    ],
+    [
+     "Punkt auf 5343 m",
+     -1.4675,
+     -78.834,
+     5343
+    ],
+    [
+     "El Castillo",
+     -1.4662,
+     -78.8333,
+     5476
+    ],
+    [
+     "Punkt auf 5537 m",
+     -1.4658,
+     -78.8323,
+     5537
+    ],
+    [
+     "Punkt auf 5613 m",
+     -1.466,
+     -78.8311,
+     5613
+    ],
+    [
+     "Westgrat",
+     -1.4659,
+     -78.8296,
+     5719
+    ],
+    [
+     "Punkt auf 5889 m",
+     -1.4661,
+     -78.8273,
+     5889
+    ],
+    [
+     "Oberer Grat",
+     -1.4664,
+     -78.8256,
+     6021
+    ],
+    [
+     "Punkt auf 6091 m",
+     -1.4668,
+     -78.8247,
+     6091
+    ],
+    [
+     "Veintimilla",
+     -1.467477,
+     -78.822635,
+     6223
+    ],
+    [
+     "Punkt auf 6219 m",
+     -1.4686,
+     -78.8188,
+     6219
+    ],
+    [
+     "Gipfel Chimborazo (Whymper)",
+     -1.468818,
+     -78.817544,
+     6263
+    ]
+   ],
+   "enden": [
+    5031,
+    5476,
+    5719,
+    6021,
+    6223
+   ]
+  },
+  "ROUTE_CHIMBORAZO_WHYMPER_DIRECT_EL_CORREDOR": {
+   "punkte": [
+    [
+     "Refugio Carrel",
+     -1.47523,
+     -78.84582,
+     4846
+    ],
+    [
+     "Punkt auf 4920 m",
+     -1.4744,
+     -78.8428,
+     4920
+    ],
+    [
+     "Refugio Whymper",
+     -1.47285,
+     -78.83874,
+     5031
+    ],
+    [
+     "Punkt auf 5073 m",
+     -1.4709,
+     -78.8382,
+     5073
+    ],
+    [
+     "Punkt auf 5147 m",
+     -1.4693,
+     -78.8365,
+     5147
+    ],
+    [
+     "El Corredor",
+     -1.4679,
+     -78.8354,
+     5252
+    ],
+    [
+     "Punkt auf 5418 m",
+     -1.4673,
+     -78.833,
+     5418
+    ],
+    [
+     "Südwestflanke unten",
+     -1.467,
+     -78.8303,
+     5638
+    ],
+    [
+     "Punkt auf 5815 m",
+     -1.4669,
+     -78.828,
+     5815
+    ],
+    [
+     "Südwestflanke oben",
+     -1.4668,
+     -78.8258,
+     6011
+    ],
+    [
+     "Veintimilla",
+     -1.467477,
+     -78.822635,
+     6223
+    ],
+    [
+     "Punkt auf 6219 m",
+     -1.4686,
+     -78.8188,
+     6219
+    ],
+    [
+     "Gipfel Chimborazo (Whymper)",
+     -1.468818,
+     -78.817544,
+     6263
+    ]
+   ],
+   "enden": [
+    5031,
+    5252,
+    5638,
+    6011,
+    6223
+   ]
+  },
+  "MM_NEU_CHIMBORAZO_MURALLAS_ROJAS_1880": {
+   "punkte": [
+    [
+     "Lager Nordseite",
+     -1.451,
+     -78.83,
+     5016
+    ],
+    [
+     "Punkt auf 5249 m",
+     -1.4546,
+     -78.8317,
+     5249
+    ],
+    [
+     "Unter den roten Wänden",
+     -1.4577,
+     -78.8291,
+     5449
+    ],
+    [
+     "Punkt auf 5603 m",
+     -1.46,
+     -78.829,
+     5603
+    ],
+    [
+     "Punkt auf 5822 m",
+     -1.4622,
+     -78.8268,
+     5822
+    ],
+    [
+     "Nordwestflanke",
+     -1.4636,
+     -78.8246,
+     5969
+    ],
+    [
+     "Punkt auf 6146 m",
+     -1.4655,
+     -78.8233,
+     6146
+    ],
+    [
+     "Veintimilla",
+     -1.467477,
+     -78.822635,
+     6223
+    ],
+    [
+     "Punkt auf 6219 m",
+     -1.4686,
+     -78.8188,
+     6219
+    ],
+    [
+     "Gipfel Chimborazo (Whymper)",
+     -1.468818,
+     -78.817544,
+     6263
+    ]
+   ],
+   "enden": [
+    5449,
+    5969,
+    6223
+   ]
+  },
+  "MM_NEU_CHIMBORAZO_NORD_UEBER_CASTILLO": {
+   "punkte": [
+    [
+     "Refugio Whymper",
+     -1.47285,
+     -78.83874,
+     5031
+    ],
+    [
+     "Punkt auf 5073 m",
+     -1.4709,
+     -78.8382,
+     5073
+    ],
+    [
+     "Punkt auf 5147 m",
+     -1.4693,
+     -78.8365,
+     5147
+    ],
+    [
+     "El Corredor",
+     -1.4679,
+     -78.8354,
+     5252
+    ],
+    [
+     "Punkt auf 5343 m",
+     -1.4675,
+     -78.834,
+     5343
+    ],
+    [
+     "El Castillo",
+     -1.4662,
+     -78.8333,
+     5476
+    ],
+    [
+     "Punkt auf 5602 m",
+     -1.4658,
+     -78.8313,
+     5602
+    ],
+    [
+     "Punkt auf 5666 m",
+     -1.4651,
+     -78.8301,
+     5666
+    ],
+    [
+     "Querung nach Norden",
+     -1.4646,
+     -78.8289,
+     5723
+    ],
+    [
+     "Punkt auf 5777 m",
+     -1.4642,
+     -78.8282,
+     5777
+    ],
+    [
+     "Punkt auf 5836 m",
+     -1.4651,
+     -78.8277,
+     5836
+    ],
+    [
+     "Punkt auf 5895 m",
+     -1.4662,
+     -78.8272,
+     5895
+    ],
+    [
+     "Nordwestschulter",
+     -1.4664,
+     -78.8257,
+     6013
+    ],
+    [
+     "Veintimilla",
+     -1.467477,
+     -78.822635,
+     6223
+    ],
+    [
+     "Punkt auf 6219 m",
+     -1.4686,
+     -78.8188,
+     6219
+    ],
+    [
+     "Gipfel Chimborazo (Whymper)",
+     -1.468818,
+     -78.817544,
+     6263
+    ]
+   ],
+   "enden": [
+    5476,
+    5723,
+    6013,
+    6223
+   ]
+  },
+  "MM_NEU_CHIMBORAZO_THIELMANN_GLETSCHER": {
+   "punkte": [
+    [
+     "Refugio Whymper",
+     -1.47285,
+     -78.83874,
+     5031
+    ],
+    [
+     "Punkt auf 5084 m",
+     -1.4703,
+     -78.8381,
+     5084
+    ],
+    [
+     "Campo Alto",
+     -1.4655,
+     -78.8379,
+     5323
+    ],
+    [
+     "Punkt auf 5303 m",
+     -1.464,
+     -78.8352,
+     5303
+    ],
+    [
+     "Fuß des Thielmann Gletschers",
+     -1.4631,
+     -78.832,
+     5463
+    ],
+    [
+     "Thielmann Gletscher Mitte",
+     -1.4634,
+     -78.8299,
+     5647
+    ],
+    [
+     "Punkt auf 5836 m",
+     -1.4646,
+     -78.8275,
+     5836
+    ],
+    [
+     "Ausstieg aus dem Gletscher",
+     -1.4659,
+     -78.8256,
+     6007
+    ],
+    [
+     "Veintimilla",
+     -1.467477,
+     -78.822635,
+     6223
+    ],
+    [
+     "Punkt auf 6219 m",
+     -1.4686,
+     -78.8188,
+     6219
+    ],
+    [
+     "Gipfel Chimborazo (Whymper)",
+     -1.468818,
+     -78.817544,
+     6263
+    ]
+   ],
+   "enden": [
+    5463,
+    5647,
+    6007,
+    6223
+   ]
+  },
+  "MM_NEU_CHIMBORAZO_WESTWAND_1996": {
+   "punkte": [
+    [
+     "Refugio Carrel",
+     -1.47523,
+     -78.84582,
+     4846
+    ],
+    [
+     "Punkt auf 4949 m",
+     -1.4738,
+     -78.8415,
+     4949
+    ],
+    [
+     "Fuß der Westwand",
+     -1.471,
+     -78.8364,
+     5099
+    ],
+    [
+     "Punkt auf 5267 m",
+     -1.4702,
+     -78.8335,
+     5267
+    ],
+    [
+     "Westwand Mitte",
+     -1.4693,
+     -78.8309,
+     5490
+    ],
+    [
+     "Punkt auf 5726 m",
+     -1.4686,
+     -78.8285,
+     5726
+    ],
+    [
+     "Westwand oben",
+     -1.468,
+     -78.8261,
+     5939
+    ],
+    [
+     "Veintimilla",
+     -1.467477,
+     -78.822635,
+     6223
+    ],
+    [
+     "Punkt auf 6219 m",
+     -1.4686,
+     -78.8188,
+     6219
+    ],
+    [
+     "Gipfel Chimborazo (Whymper)",
+     -1.468818,
+     -78.817544,
+     6263
+    ]
+   ],
+   "enden": [
+    5099,
+    5490,
+    5939,
+    6223
+   ]
+  },
+  "MM_NEU_CHIMBORAZO_SUEDWESTWAND_1984": {
+   "punkte": [
+    [
+     "Refugio Carrel",
+     -1.47523,
+     -78.84582,
+     4846
+    ],
+    [
+     "Fuß der Südwestwand",
+     -1.4774,
+     -78.8352,
+     5145
+    ],
+    [
+     "Punkt auf 5197 m",
+     -1.4774,
+     -78.8288,
+     5197
+    ],
+    [
+     "Südwestwand Mitte",
+     -1.4753,
+     -78.8246,
+     5523
+    ],
+    [
+     "Südwestwand oben",
+     -1.4731,
+     -78.8214,
+     5905
+    ],
+    [
+     "Punkt auf 6149 m",
+     -1.471,
+     -78.8193,
+     6149
+    ],
+    [
+     "Gipfel Chimborazo (Whymper)",
+     -1.468818,
+     -78.817544,
+     6263
+    ]
+   ],
+   "enden": [
+    5145,
+    5523,
+    5905
+   ]
+  },
+  "MM_NEU_CHIMBORAZO_NORDGRAT_1968": {
+   "punkte": [
+    [
+     "Lager Nordseite",
+     -1.451,
+     -78.83,
+     5016
+    ],
+    [
+     "Punkt auf 5234 m",
+     -1.451,
+     -78.825,
+     5234
+    ],
+    [
+     "Punkt auf 5222 m",
+     -1.4533,
+     -78.822,
+     5222
+    ],
+    [
+     "Fuß des Nordgrats",
+     -1.4553,
+     -78.8206,
+     5266
+    ],
+    [
+     "Punkt auf 5491 m",
+     -1.4577,
+     -78.8189,
+     5491
+    ],
+    [
+     "Nordgrat Mitte",
+     -1.4613,
+     -78.8176,
+     5766
+    ],
+    [
+     "Nordgrat oben",
+     -1.4648,
+     -78.8176,
+     6132
+    ],
+    [
+     "Gipfel Chimborazo (Whymper)",
+     -1.468818,
+     -78.817544,
+     6263
+    ]
+   ],
+   "enden": [
+    5266,
+    5766,
+    6132
+   ]
+  },
+  "ROUTE_CARIHUAIRAZO_HISTORIC_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Lager im Süden",
+     -1.42,
+     -78.75,
+     4392
+    ],
+    [
+     "Punkt auf 4564 m",
+     -1.4165,
+     -78.7485,
+     4564
+    ],
+    [
+     "Gletscher im Süden",
+     -1.414,
+     -78.7474,
+     4700
+    ],
+    [
+     "Punkt auf 4810 m",
+     -1.4122,
+     -78.7468,
+     4810
+    ],
+    [
+     "Nebengipfel Mocha",
+     -1.4106,
+     -78.74657,
+     4921
+    ]
+   ],
+   "enden": [
+    4700
+   ]
+  },
+  "MM_NEU_CARIHUAIRAZO_MAXIMA_1951": {
+   "punkte": [
+    [
+     "Lager Südwest",
+     -1.4117,
+     -78.76,
+     4613
+    ],
+    [
+     "Punkt auf 4709 m",
+     -1.4112,
+     -78.757,
+     4709
+    ],
+    [
+     "Südwestgrat Fuß",
+     -1.41,
+     -78.755,
+     4756
+    ],
+    [
+     "Südwestgrat",
+     -1.409,
+     -78.7532,
+     4850
+    ],
+    [
+     "Fuß des Gipfelturms",
+     -1.4084,
+     -78.7518,
+     4945
+    ],
+    [
+     "Gipfel Carihuairazo Maxima",
+     -1.40771,
+     -78.75124,
+     5019
+    ]
+   ],
+   "enden": [
+    4756,
+    4850,
+    4945
+   ]
+  },
+  "MM_NEU_CARIHUAIRAZO_WESTGLETSCHER": {
+   "punkte": [
+    [
+     "Lager Südwest",
+     -1.4117,
+     -78.76,
+     4613
+    ],
+    [
+     "Punkt auf 4640 m",
+     -1.4095,
+     -78.7597,
+     4640
+    ],
+    [
+     "Fuß des Westgletschers",
+     -1.4071,
+     -78.7581,
+     4707
+    ],
+    [
+     "Punkt auf 4750 m",
+     -1.4066,
+     -78.7555,
+     4750
+    ],
+    [
+     "Punkt auf 4820 m",
+     -1.4077,
+     -78.7543,
+     4820
+    ],
+    [
+     "Westgletscher oben",
+     -1.4079,
+     -78.753,
+     4883
+    ],
+    [
+     "Fuß des Turms von Westen",
+     -1.408,
+     -78.7522,
+     4935
+    ],
+    [
+     "Gipfel Carihuairazo Maxima",
+     -1.40771,
+     -78.75124,
+     5019
+    ]
+   ],
+   "enden": [
+    4707,
+    4883,
+    4935
+   ]
+  }
+ },
+ "wegpunkte_grund": "Lagen nach Landkarte (OpenStreetMap), Satellitenbild und Höhenlinien neu gesetzt. Die Linien bleiben geschätzt.",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
