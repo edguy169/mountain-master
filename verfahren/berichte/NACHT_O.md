@@ -26,7 +26,7 @@ Die ersten vier brauchen den Schlüssel also nicht und werden zuerst gebaut.
 
 - **Hindukusch und Kokshaal-Too.** Alle 36 Gipfellagen der Recherche am Gelände geprüft. Jede sitzt auf einem echten Gipfel. Die Kartenliste war bei 29 falsch oder ungenau, bis 96 km. Berichtigt in `daten/massivliste.json`.
 - **Höhen.** Bei Marchech, Langar Zom, Warg, Spurditsch und Pik Sabor passt die Höhe der Recherche zum Gelände, die der Kartenliste nicht. Ebenfalls berichtigt.
-- **221.1 geteilt.** Neun Berge stehen in Nuristan (jetzt 221.1), Mir Samir 80 km westlich (neu 221.2), Koh-e-Ka-Safed 4 km neben Bandaka (jetzt in 222.1).
+- **221.1 geteilt.** Neun Berge stehen in Nuristan (jetzt 221.1), Mir Samir 87 km südwestlich (neu 221.2), Koh-e-Ka-Safed 4 km neben Bandaka (jetzt in 222.1).
 
 ## Annahmen je Karte
 
