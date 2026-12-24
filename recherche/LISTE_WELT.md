@@ -1466,7 +1466,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 213.1 Cordillera Darwin, Monte Italia (1 Ziele, 2 Einträge)
 
-- [ ] Monte Italia (2350 m), 2, `recherche/massiv_172/OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_ITALIA.json`
+- [x] Monte Italia (2350 m), 2, `recherche/massiv_172/OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_ITALIA.json`
 
 ### Stück 212.1 Cordillera Darwin, Monte Darwin (1 Ziele, 2 Einträge)
 

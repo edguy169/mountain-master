@@ -1,0 +1,682 @@
+{
+ "ziel": "OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_ITALIA",
+ "name": "Monte Italia",
+ "hoehe": 2062,
+ "lat": -54.87693,
+ "lon": -69.22981,
+ "gestein": [
+  {
+   "was": "Nordwand und Gipfelaufbau",
+   "gestein": "Granit unter Eis",
+   "fest": "normal",
+   "quelle": "https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "ort",
+   "name": "Puerto Olla (Ausgangspunkt 1956)",
+   "lat": -54.936,
+   "lon": -69.135,
+   "z": 39,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 von 1956",
+   "lat": -54.916,
+   "lon": -69.175,
+   "z": 690,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Monte Italia",
+   "lat": -54.87693,
+   "lon": -69.22981,
+   "z": 2062,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_ITALIA_HISTORIC_EXPEDITION_NORMAL_LINE",
+   "name": "Italiener 1956 von Puerto Olla (Expedition De Agostini)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Luigi Carrel",
+    "Camillo Pellissier",
+    "Luigi Barmasse"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Ufer bei Puerto Olla",
+     "lat": -54.936,
+     "lon": -69.135,
+     "z": 39,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 in einer windgeschützten Mulde",
+     "lat": -54.916,
+     "lon": -69.175,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Spaltengletschers",
+     "lat": -54.906,
+     "lon": -69.177,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishochfläche östlich des Berges",
+     "lat": -54.884,
+     "lon": -69.21,
+     "z": 1409,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eiswände",
+     "lat": -54.881,
+     "lon": -69.22,
+     "z": 1610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Eispilzes",
+     "lat": -54.878,
+     "lon": -69.2283,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Italia",
+     "lat": -54.87693,
+     "lon": -69.22981,
+     "z": 2062,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald und Moräne zum Lager 1",
+     "von_z": 39,
+     "bis_z": 690,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Steiler Gletscher mit Eistürmen",
+     "von_z": 690,
+     "bis_z": 1200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Weite Eishochfläche",
+     "von_z": 1200,
+     "bis_z": 1610,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Blankeiswände mit gehackten Stufen",
+     "von_z": 1610,
+     "bis_z": 1920,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Eispilz mit Überhängen",
+     "von_z": 1920,
+     "bis_z": 2062,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf La scalata ai Monti Sarmiento e Italia 1956",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/exploring-americas-southern-tip/ Monte Italia Pellissier Carrel Barmasse",
+    "Monte Italia Beagle 1956 De Agostini Pellissier Carrel Barmasse cresta salita spedizione",
+    "Monte Italia Cordillera Darwin primera ascensión monte Francés Italia expedición 1956"
+   ],
+   "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf",
+    "https://americanalpineclub.org/publications/aaj/exploring-americas-southern-tip/",
+    "https://publications.americanalpineclub.org/articles/12196351403/Tierra-del-Fuego"
+   ],
+   "offen": "Gipfel am 10.03.1956 laut De Agostini. Lager 690 m, Gletscher bis etwa 1200 m, Hochfläche, Eiswände und Eispilz sind belegt, die genaue Lage der Punkte und die Schwierigkeit sind geschätzt. De Agostini nennt Höhen bis etwa 2150 m vor dem Pilz, heutige Angaben liegen bei 2062 m, die Höhen wurden darauf angepasst. Ein Autor von 2020 hält die Besteigung von 1956 nur für behauptet."
+  },
+  {
+   "id": "ROUTE_MONTE_ITALIA_MAJOR_FACE_RIDGE_ROUTE",
+   "name": "Erstbesteigung 1937 Teufel und Zuck (Linie unbekannt)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1937,
+   "erstbegeher": [
+    "Hans Teufel",
+    "Stefan Zuck"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lagune unter dem Italia Gletscher",
+     "lat": -54.902,
+     "lon": -69.272,
+     "z": 386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Südwestgrat",
+     "lat": -54.894,
+     "lon": -69.252,
+     "z": 962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": -54.889,
+     "lon": -69.237,
+     "z": 1528,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestlicher Vorgipfel",
+     "lat": -54.886,
+     "lon": -69.2357,
+     "z": 1828,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor dem Hauptgipfel",
+     "lat": -54.882,
+     "lon": -69.233,
+     "z": 1732,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Italia",
+     "lat": -54.87693,
+     "lon": -69.22981,
+     "z": 2062,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Italia Gletscher",
+     "von_z": 386,
+     "bis_z": 962,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193822702/Tierra-del-Fuego"
+    },
+    {
+     "name": "Firnflanke zum Grat",
+     "von_z": 962,
+     "bis_z": 1528,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193822702/Tierra-del-Fuego"
+    },
+    {
+     "name": "Vereister Grat",
+     "von_z": 1528,
+     "bis_z": 2062,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193822702/Tierra-del-Fuego"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193822702/Tierra-del-Fuego Zuck Teufel 1937 Monte Italia",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/ first ascent of Cerro Italia 1937",
+    "Cerro Italia 2062 Teufel Zuck 1937 Feuerland Erstbesteigung Darwin Kordillere Expedition",
+    "Monte Italia Cordillera Darwin Tierra del Fuego first ascent 2350 m Italian expedition"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12193822702/Tierra-del-Fuego",
+    "https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/"
+   ],
+   "offen": "Die Besteigung 1937 ist belegt, der Verlauf steht nirgends. Linie, Höhen und Schwierigkeit sind vollständig geschätzt. Der alte Eintrag (Wand oder Grat, 1980) hatte keine Quelle und wurde dieser Besteigung zugeordnet. Die granitene Nordwand ist laut 2020 noch unbestiegen. Vom Vorgipfel kurz runter in die Scharte.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_ITALIA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Linie von 1956)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Luigi Carrel",
+    "Camillo Pellissier",
+    "Luigi Barmasse"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Ufer bei Puerto Olla",
+     "lat": -54.936,
+     "lon": -69.135,
+     "z": 39,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 in einer windgeschützten Mulde",
+     "lat": -54.916,
+     "lon": -69.175,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Spaltengletschers",
+     "lat": -54.906,
+     "lon": -69.177,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishochfläche östlich des Berges",
+     "lat": -54.884,
+     "lon": -69.21,
+     "z": 1409,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eiswände",
+     "lat": -54.881,
+     "lon": -69.22,
+     "z": 1610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Eispilzes",
+     "lat": -54.878,
+     "lon": -69.2283,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Italia",
+     "lat": -54.87693,
+     "lon": -69.22981,
+     "z": 2062,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald und Moräne zum Lager 1",
+     "von_z": 39,
+     "bis_z": 690,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Steiler Gletscher mit Eistürmen",
+     "von_z": 690,
+     "bis_z": 1200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Weite Eishochfläche",
+     "von_z": 1200,
+     "bis_z": 1610,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Blankeiswände mit gehackten Stufen",
+     "von_z": 1610,
+     "bis_z": 1920,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Eispilz mit Überhängen",
+     "von_z": 1920,
+     "bis_z": 2062,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf via normale 1956",
+    "Monte Italia Tierra del Fuego climbing expedition north ridge OR west face Italia glacier ascent",
+    "2011 2014 2022 ascent Monte Italia Beagle Channel climbers summit granite yacht expedition",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71 Monte Italia leichtester Weg, keine spätere Besteigung gelistet",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/ spätere Besteigungen Monte Italia"
+   ],
+   "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf",
+    "https://americanalpineclub.org/publications/aaj/exploring-americas-southern-tip/"
+   ],
+   "offen": "Kein Weg am Berg ist leicht, andere dokumentierte Linien gibt es nicht. Gleiche Linie wie 1956.",
+   "gleich_wie": "ROUTE_MONTE_ITALIA_HISTORIC_EXPEDITION_NORMAL_LINE"
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_ITALIA_ABSTIEG",
+   "name": "Abstieg über die Linie von 1956",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Luigi Carrel",
+    "Camillo Pellissier",
+    "Luigi Barmasse"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Ufer bei Puerto Olla",
+     "lat": -54.936,
+     "lon": -69.135,
+     "z": 39,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 in einer windgeschützten Mulde",
+     "lat": -54.916,
+     "lon": -69.175,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Spaltengletschers",
+     "lat": -54.906,
+     "lon": -69.177,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishochfläche östlich des Berges",
+     "lat": -54.884,
+     "lon": -69.21,
+     "z": 1409,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eiswände",
+     "lat": -54.881,
+     "lon": -69.22,
+     "z": 1610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Eispilzes",
+     "lat": -54.878,
+     "lon": -69.2283,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Italia",
+     "lat": -54.87693,
+     "lon": -69.22981,
+     "z": 2062,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald und Moräne zum Lager 1",
+     "von_z": 39,
+     "bis_z": 690,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Steiler Gletscher mit Eistürmen",
+     "von_z": 690,
+     "bis_z": 1200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Weite Eishochfläche",
+     "von_z": 1200,
+     "bis_z": 1610,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Blankeiswände mit gehackten Stufen",
+     "von_z": 1610,
+     "bis_z": 1920,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Eispilz mit Überhängen",
+     "von_z": 1920,
+     "bis_z": 2062,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf discesa dal Monte Italia",
+    "Monte Italia Tierra del Fuego 2280 m Puerto Olla ventisquero Italia cumbre ascenso Cerro Italia",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/exploring-americas-southern-tip/ descent Monte Italia",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196351403/Tierra-del-Fuego Cerros Italia and Francia 1956",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193822702/Tierra-del-Fuego descent 1937"
+   ],
+   "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf",
+    "https://americanalpineclub.org/publications/aaj/exploring-americas-southern-tip/"
+   ],
+   "offen": "Kein Weg am Berg ist leicht, andere dokumentierte Linien gibt es nicht. Gleiche Linie wie 1956. Wird vom Gipfel runter in umgekehrter Richtung begangen.",
+   "gleich_wie": "ROUTE_MONTE_ITALIA_HISTORIC_EXPEDITION_NORMAL_LINE"
+  }
+ ]
+}
