@@ -93,7 +93,8 @@ public static class KoerperTests
         Nah(20, Regeln.NachtBringt(k, 4, ImZelt, Luft(3000), false), 1e-9, "Schlaf zählt nach Stunden");
         // Ein Ruhetag im Basislager samt Nacht bringt rund 70 (P119)
         var b = Neu(5, ("energie", 0)); Regeln.Raste(b, 10, new Rastplatz(Platzart.Basislager), Luft(5300), R); Regeln.Schlafe(b, 8, new Rastplatz(Platzart.Basislager), Luft(5300), R); Nah(70, b.Energie, 1e-9, "Ruhetag im Basislager");
-        Nah(40 * 1.12, Regeln.NachtBringt(Neu(Mensch(5, eigenschaften: "FAST_RECOVERY")), 8, ImZelt, Luft(3000), false), 1e-9, "schnelle Erholung"); Nah(40 * .92, Regeln.NachtBringt(Neu(Mensch(5, alter: 45)), 8, ImZelt, Luft(3000), false), 1e-9, "mit 45 noch 92 %");
+        Nah(40 * 1.12, Regeln.NachtBringt(Neu(Mensch(5, eigenschaften: "FAST_RECOVERY")), 8, ImZelt, Luft(3000), false), 1e-9, "schnelle Erholung"); foreach (var (alter, kraft, ausdauer) in new[] { (40, 10, 10), (55, 9.5, 9.8), (65, 8.9, 9.6), (80, 7.6, 8.4) }) { var alt = Neu(Mensch(10, alter: alter)); Regeln.BeginneTour(alt, new Zufall(1), Mai1963); Nah(kraft, alt.Koennen(Faehigkeit.Kraft), 1e-9, $"Kraft höchstens mit {alter}"); Nah(ausdauer, alt.Koennen(Faehigkeit.Ausdauer), 1e-9, $"Ausdauer höchstens mit {alter}"); }
+        Nah(40 * .92, Regeln.NachtBringt(Neu(Mensch(5, alter: 45)), 8, ImZelt, Luft(3000), false), 1e-9, "mit 45 noch 92 %");
     }
 
     [Pruefung]

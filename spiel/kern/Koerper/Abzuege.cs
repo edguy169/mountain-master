@@ -94,6 +94,7 @@ public sealed partial class Koerperregeln
         if (k._dauer.Count > 0 && (f is not (Faehigkeit.Fels or Faehigkeit.Eis) || feldwert >= _dauerAbWert)) s += DauerAbzug(k, i);
         // Mehr als das Alter oder ein Herzschaden zulässt, geht nicht
         if (f == Faehigkeit.Ausdauer && k.Herzschaden) s = Math.Max(s, k.Wer[f] - _herzHoechstens);
+        if (k.Alt > 0 && (f is Faehigkeit.Kraft or Faehigkeit.Ausdauer)) s = Math.Max(s, k.Wer[f] - (f == Faehigkeit.Kraft ? _alterKraft : _alterAusdauer)[k.Alt]);
         return s;
     }
 

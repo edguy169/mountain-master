@@ -140,8 +140,9 @@ public sealed partial class Koerperregeln
     }
 
     /// <summary>Das Glück der Tour bei Höhe und Kälte, einmal je Tour und Person (P63, P64).</summary>
-    public void BeginneTour(Koerper k, Zufall r)
+    public void BeginneTour(Koerper k, Zufall r, DateOnly? tag = null)
     {
+        if (tag is { } t) Altert(k, t);
         k.HoehenGlueck = ZieheHoehenGlueck(k.Wer[Faehigkeit.Hoehe], r);
         k.FrostGlueck = r.Uniform(_frostGlueckVon, _frostGlueckBis);
     }
@@ -334,6 +335,7 @@ public sealed partial class Koerperregeln
     public void Tagesende(Koerper k, in Tageslage t, Zufall r, List<Koerpermeldung>? m = null)
     {
         if (k.Tot) return;
+        Altert(k, t.Tag);
         double hoch = Math.Max(t.Schlafhoehe, t.HoechsterPunkt ?? k.HoechsterHeute);
         PasseAn(k, t.Schlafhoehe, hoch, k.SchliefMitFlasche, m);
         Oedem(k, t, r, m);
@@ -345,6 +347,9 @@ public sealed partial class Koerperregeln
         if (!k.Tot && k.FrostUnbemerkt && r.Random() < k.Koennen(Faehigkeit.Ueberleben) * _merktJePunkt) Nachsehen(k, m);
         k.SchliefMitFlasche = false; k.HoechsterHeute = 0; k.OedemAufgehalten = Math.Max(0, k.OedemAufgehalten - 24); k.BlendStunden = 0; k.KletterStunden = 0; k.Ueber8000 = 0; k.WarErschoepft = false;
     }
+
+    /// <summary>Merkt sich das Alter, wenn es zählt. Geschieht von selbst an jedem Tagesende und zu Beginn einer Tour.</summary>
+    private static void Altert(Koerper k, DateOnly tag) => k.Alt = k.Wer.Alter(tag) is var a and > 45 ? a : 0;
 
     /// <summary>Nur Anpassung, Höhenkrankheit und Auszehrung eines Tages, ohne Würfel. Damit plant man die Tage zum Anpassen (P172, P173).</summary>
     public void TagNurHoehe(Koerper k, double schlaf, double hoch, bool flasche)

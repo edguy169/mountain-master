@@ -80,6 +80,9 @@ public sealed partial class Koerper
     public bool Tot => Ursache != Todesursache.Keine;
     public Todesursache Ursache { get; internal set; }
 
+    /// <summary>Alter in Jahren, sobald es zählt (über 45), sonst 0. Kraft und Ausdauer lassen dann nach.</summary>
+    internal int Alt { get; set; }
+
     // Was nur über einen Tag oder eine Rast läuft
     internal double RastStunden { get; set; }
     internal double HoechsterHeute { get; set; }
@@ -133,6 +136,7 @@ public sealed partial class Koerper
         yield return ("schmerz", 0, () => Schmerztabletten, v => Schmerztabletten = (int)v);
         yield return ("flasche", 0, () => Flasche ? 1 : 0, v => Flasche = v != 0);
         yield return ("tot", 0, () => (int)Ursache, v => Ursache = Enum.IsDefined((Todesursache)(byte)v) ? (Todesursache)(byte)v : throw new FormatException("tot"));
+        yield return ("alt", 0, () => Alt, v => Alt = (int)v);
         yield return ("rast", 0, () => RastStunden, v => RastStunden = v);
         yield return ("hoch", 0, () => HoechsterHeute, v => HoechsterHeute = v);
         yield return ("heiss_h", 0, () => HitzeStunden, v => HitzeStunden = v);
