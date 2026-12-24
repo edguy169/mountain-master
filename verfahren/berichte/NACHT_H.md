@@ -22,3 +22,5 @@ Kommt nach der Liste.
 ## Fragen mit Vorschlag
 
 1. Great White Throne (Zion): neben der Südseite (5.7) bleibt ein Weg mit Fels 4 offen, das Programm sperrt neben Routen erst ab 50 Grad Steilheit. Beide Prüfungen sagen trotzdem ja. Vorschlag: so lassen und erst ändern, wenn die Sperre im gemeinsamen Programm einmal überarbeitet wird.
+2. Black Canyon: In der Kartenliste (`daten/massivliste.json`) stehen die Höhen falsch, North Chasm View Wall 2.216 m (Laserscan am Rand 2.358 m) und Painted Wall 0 m (Laserscan 2.402 m). Die Karte selbst hat die richtigen. Vorschlag: beide Werte in der Liste durch die des Laserscans ersetzen, sobald niemand mehr gleichzeitig daran arbeitet.
+3. Castleton Tower: The Rectory, The Priest und The Nuns stehen daneben, haben aber keine Recherche und fehlen. Vorschlag: so lassen, bei Bedarf später nachforschen.

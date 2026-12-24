@@ -23,3 +23,9 @@
 
 - **Löcher in dünnen Türmen auf den Bildern (Liste H, 24.12.2026, behoben).** `strahl.c` machte zu große Schritte, `bilder.py` zeigte Löcher und Haken, die nicht in der Karte sind. Wer sie noch sieht: `/tmp/strahl.so` löschen.
 - **J, 24.12.2026.** `bau.py`, Abseilstellen: Liegt ein Wanderpfad der Landkarte auf einem Feld über 60 Grad, wird daraus auf dem leichtesten Weg ohne Meldung eine Abseilstelle (Pedraforca, drei Stellen). Umgangen durch leicht verlegte Linie. Vorschlag: Warnzeile mit `!`, wenn eine Route mit Wert 1 oder 2 so eine Stelle bekommt.
+
+- **Wandnetze fehlen im Wandbild (Liste H, 24.12.2026, nicht geändert).** `bilder.py`, `blick()` zeichnet nur das Gelände. Türme mit eigenem feinem Netz (The Titan) sehen dort zerschlitzt aus. Vorschlag: Netze mitzeichnen.
+
+- **Turmprogramm bricht ab, wenn die Schneide neben dem Grat liegt (Liste H, 24.12.2026, nicht geändert).** `nadel.py`, Vorgabe `rinne_m` 4 ist zu klein. Vorschlag: leere Säulen abfangen. Umgehung: `rinne_m` 25, `fuss_sprung` 2.5, `fuss_grad` 50.
+
+- **Namen wie „Punkt 2.466“ (Liste H, 24.12.2026, nicht geändert).** Ein so gesetzter Name über `namen` gilt in `pruefen.py` als namenlos und braucht dann 100 m Schartenhöhe. Umgehung: anderer Name.
