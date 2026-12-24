@@ -68,7 +68,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Fleischbank (2186 m), 23, `recherche/massiv_18/OBJ_ALPS_KAISER_MOUNTAINS_FLEISCHBANK.json`
 - [x] Predigtstuhl (2116 m), 12, `recherche/massiv_18/OBJ_ALPS_KAISER_MOUNTAINS_PREDIGTSTUHL.json`
 - [ ] Kleine Halt (2116 m), 9, `recherche/massiv_18/OBJ_ALPS_KAISER_MOUNTAINS_KLEINE_HALT.json`
-- [ ] Totenkirchl (2190 m), 6, `recherche/massiv_18/OBJ_ALPS_KAISER_MOUNTAINS_TOTENKIRCHL.json`
+- [x] Totenkirchl (2190 m), 6, `recherche/massiv_18/OBJ_ALPS_KAISER_MOUNTAINS_TOTENKIRCHL.json`
 
 ## Stück 16.1 Berchtesgadener Alpen (3 Ziele, 15 Einträge)
 

@@ -1,0 +1,1857 @@
+{
+ "ziel": "OBJ_ALPS_KAISER_MOUNTAINS_TOTENKIRCHL",
+ "name": "Totenkirchl",
+ "hoehe": 2190,
+ "lat": 47.57,
+ "lon": 12.31194,
+ "gestein": [
+  {
+   "was": "Berg",
+   "gestein": "Wettersteinkalk",
+   "fest": "normal",
+   "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499249"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Totenkirchl",
+   "lat": 47.56784,
+   "lon": 12.31434,
+   "z": 2190,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+  },
+  {
+   "art": "huette",
+   "name": "Stripsenjochhaus",
+   "lat": 47.5779,
+   "lon": 12.3075,
+   "z": 1577,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+  },
+  {
+   "art": "markant",
+   "name": "Dritte Terrasse",
+   "lat": 47.56814,
+   "lon": 12.3135,
+   "z": 2110,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.stadler-markus.de/hidrive-copy/images/klettern/alpinklettern/pdfs/kaisergebirge/totenkirchl_z.pdf"
+  }
+ ],
+ "bemerkung_orte": "Der Turm ist im Höhenraster viel zu niedrig (rund 280 m). Alle Wandpunkte sind geschätzt.",
+ "bemerkung_fehlend": "Weitere Routen am Sockel und in der Westwand fehlen (Westpfeiler, 24 Volt, Rue de Berlin, Und ewig lockt das Weib).",
+ "routen": [
+  {
+   "id": "ROUTE_TOTENKIRCHL_FUEHRERWEG_NORMAL_ROUTE",
+   "name": "Führerweg (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1881,
+   "erstbegeher": "C. Babenstuber und Th. Widauer; Erstbesteigung des Berges 1881 durch G. Merzbacher mit M. Soyer",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "III, 460 m, 13 Seillängen",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Sockel",
+     "lat": 47.5715,
+     "lon": 12.3122,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Terrasse",
+     "lat": 47.571,
+     "lon": 12.312,
+     "z": 1870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Terrasse",
+     "lat": 47.5706,
+     "lon": 12.3119,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Terrasse",
+     "lat": 47.5703,
+     "lon": 12.3119,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel und untere Kamine",
+     "von_z": 1730,
+     "bis_z": 1870,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499249"
+    },
+    {
+     "name": "Schrofen zur zweiten Terrasse",
+     "von_z": 1870,
+     "bis_z": 2010,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499249"
+    },
+    {
+     "name": "Wandstufen III",
+     "von_z": 2010,
+     "bis_z": 2110,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499249"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2110,
+     "bis_z": 2190,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499249"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499249",
+    "https://www.summitpost.org/view_object.php?object_id=152931"
+   ],
+   "offen": "Punkte geschätzt, Verlauf über die drei Terrassen",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TOTENKIRCHL_WINKLER_GULLY_HISTORIC_ACCESS",
+   "name": "Winklerschlucht",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1886,
+   "erstbegeher": "Georg Winkler, allein (24. April 1886)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Schneefeld am Beginn der Winklerschlucht",
+     "lat": 47.5694,
+     "lon": 12.3101,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enge der Schlucht",
+     "lat": 47.5692,
+     "lon": 12.3112,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zur Karlspitze",
+     "lat": 47.5692,
+     "lon": 12.3122,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Terrasse",
+     "lat": 47.5701,
+     "lon": 12.3121,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneerinne",
+     "von_z": 1700,
+     "bis_z": 1850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://assets.bergundsteigen.com/2024/09/bergundsteigen-128_seite-88-93-dokumente-der-demut.pdf"
+    },
+    {
+     "name": "Schlucht III",
+     "von_z": 1850,
+     "bis_z": 2000,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://assets.bergundsteigen.com/2024/09/bergundsteigen-128_seite-88-93-dokumente-der-demut.pdf"
+    },
+    {
+     "name": "Südseite zur dritten Terrasse",
+     "von_z": 2000,
+     "bis_z": 2110,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://assets.bergundsteigen.com/2024/09/bergundsteigen-128_seite-88-93-dokumente-der-demut.pdf"
+    },
+    {
+     "name": "Gipfelaufbau von Süden",
+     "von_z": 2110,
+     "bis_z": 2190,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://assets.bergundsteigen.com/2024/09/bergundsteigen-128_seite-88-93-dokumente-der-demut.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://assets.bergundsteigen.com/2024/09/bergundsteigen-128_seite-88-93-dokumente-der-demut.pdf",
+    "https://Summitpost.org/west-face-d-lfer-route-vi/695735"
+   ],
+   "offen": "Winkler ging durch die Schlucht, der weitere Weg zum Gipfel ist angenommen",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TOTENKIRCHL_WEST_FACE_DUELFER_ROUTE",
+   "name": "Dülfer-Führe (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Hans Dülfer und Willy von Redwitz",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "6+, 550 m Kletterlänge, 600 m Wand",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Dülfer-Führe (Westwand)",
+     "lat": 47.5698,
+     "lon": 12.31,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dülfer-Führe (Westwand), Vorbau aus der Winklerschlucht oben",
+     "lat": 47.5699,
+     "lon": 12.3106,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dülfer-Führe (Westwand), Risse bis zum Nasenquergang oben",
+     "lat": 47.5702,
+     "lon": 12.3109,
+     "z": 1970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dülfer-Führe (Westwand), Nasenquergang oben",
+     "lat": 47.5701,
+     "lon": 12.3114,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau aus der Winklerschlucht",
+     "von_z": 1720,
+     "bis_z": 1830,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    },
+    {
+     "name": "Risse bis zum Nasenquergang",
+     "von_z": 1830,
+     "bis_z": 1970,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    },
+    {
+     "name": "Nasenquergang",
+     "von_z": 1970,
+     "bis_z": 2090,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    },
+    {
+     "name": "Ausstiegsrisse und Kamin",
+     "von_z": 2090,
+     "bis_z": 2190,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf",
+    "https://Summitpost.org/west-face-d-lfer-route-vi/695735",
+    "https://www.ukclimbing.com/logbook/c.php?i=147248"
+   ],
+   "offen": "Grad ist die heutige freie Bewertung, damals mit Seilquergang",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TOTENKIRCHL_WEST_FACE_MEINUNGSFREIHEIT",
+   "name": "Meinungsfreiheit",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "Ch. Groeber und A. Hell",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Meinungsfreiheit",
+     "lat": 47.5703,
+     "lon": 12.3101,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Meinungsfreiheit, Plattensockel oben",
+     "lat": 47.5704,
+     "lon": 12.3108,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Meinungsfreiheit, Zentrale Wand oben",
+     "lat": 47.5702,
+     "lon": 12.3113,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plattensockel",
+     "von_z": 1760,
+     "bis_z": 1920,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Zentrale Wand",
+     "von_z": 1920,
+     "bis_z": 2060,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2060,
+     "bis_z": 2190,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=152931"
+   ],
+   "offen": "Lage an der Wand geschätzt",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TOTENKIRCHL_WEST_FACE_FELSENWUNDER",
+   "name": "Felsenwunder",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "nicht gefunden",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Felsenwunder",
+     "lat": 47.5694,
+     "lon": 12.3104,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsenwunder, Gelbe Zone unten oben",
+     "lat": 47.5697,
+     "lon": 12.3109,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsenwunder, Überhangzone oben",
+     "lat": 47.5699,
+     "lon": 12.3114,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gelbe Zone unten",
+     "von_z": 1760,
+     "bis_z": 1920,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499249"
+    },
+    {
+     "name": "Überhangzone",
+     "von_z": 1920,
+     "bis_z": 2070,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499249"
+    },
+    {
+     "name": "Platten oben",
+     "von_z": 2070,
+     "bis_z": 2190,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499249"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499249"
+   ],
+   "offen": "Route in den gelesenen Quellen nicht gefunden. Lage und Grad geschätzt",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_TOTENKIRCHL_EAST_FACE_DIRECT_EAST_WALL",
+   "name": "Direkte Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "nicht gefunden",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Fuß der Ostwand",
+     "lat": 47.5704,
+     "lon": 12.3135,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Ostwand",
+     "lat": 47.5702,
+     "lon": 12.3128,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Ostgipfelaufbau",
+     "lat": 47.5701,
+     "lon": 12.3123,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Ostwand",
+     "von_z": 1800,
+     "bis_z": 1960,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499249"
+    },
+    {
+     "name": "Steile Mittelzone",
+     "von_z": 1960,
+     "bis_z": 2100,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499249"
+    },
+    {
+     "name": "Gipfelwand von Osten",
+     "von_z": 2100,
+     "bis_z": 2190,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499249"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499249"
+   ],
+   "offen": "Route in den gelesenen Quellen nicht gefunden. Lage und Grad geschätzt",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_TOTENKIRCHL_PIAZ",
+   "name": "Piaz-Weg (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1908,
+   "erstbegeher": "Tita Piaz, J. Klammer, R. Schietzold und F. Schroffenegger",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Piaz-Weg (Westwand)",
+     "lat": 47.5708,
+     "lon": 12.3103,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piaz-Weg (Westwand), Unterer Kamin oben",
+     "lat": 47.5707,
+     "lon": 12.311,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piaz-Weg (Westwand), Piazwand oben",
+     "lat": 47.5704,
+     "lon": 12.3115,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Kamin",
+     "von_z": 1750,
+     "bis_z": 1900,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Piazwand",
+     "von_z": 1900,
+     "bis_z": 2070,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Ausstieg zur dritten Terrasse",
+     "von_z": 2070,
+     "bis_z": 2190,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=152931",
+    "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+   ],
+   "offen": "Lage an der Wand geschätzt",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TOTENKIRCHL_PETERS_EIDENSCHINK",
+   "name": "Peters-Eidenschink (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1943,
+   "erstbegeher": "Otto Eidenschink und Rudolf Peters",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "6+ A0",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Peters-Eidenschink (Westwand)",
+     "lat": 47.5699,
+     "lon": 12.3098,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Peters-Eidenschink (Westwand), Einstiegsrisse oben",
+     "lat": 47.5701,
+     "lon": 12.3104,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Peters-Eidenschink (Westwand), Große Wand oben",
+     "lat": 47.5704,
+     "lon": 12.3109,
+     "z": 1970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Peters-Eidenschink (Westwand), Quergang oben",
+     "lat": 47.5702,
+     "lon": 12.3115,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsrisse",
+     "von_z": 1730,
+     "bis_z": 1860,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    },
+    {
+     "name": "Große Wand",
+     "von_z": 1860,
+     "bis_z": 1970,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    },
+    {
+     "name": "Quergang",
+     "von_z": 1970,
+     "bis_z": 2100,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    },
+    {
+     "name": "Schlussverschneidung",
+     "von_z": 2100,
+     "bis_z": 2190,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf",
+    "https://www.stadler-markus.de/hidrive-copy/images/klettern/alpinklettern/pdfs/kaisergebirge/totenkirchl_z.pdf"
+   ],
+   "offen": "Grad ist die freie Bewertung mit A0",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TOTENKIRCHL_Z",
+   "name": "Z (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2008,
+   "erstbegeher": "Jörg Meyer und Benno Keill",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "9, A0, 600 m",
+   "grad_uiaa": "IX",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Z (Westwand)",
+     "lat": 47.5701,
+     "lon": 12.3099,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Z (Westwand), Linker Pfeiler oben",
+     "lat": 47.5704,
+     "lon": 12.3105,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Z (Westwand), Verbindung am Quergang oben",
+     "lat": 47.5704,
+     "lon": 12.311,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Z (Westwand), Kompakte Platten oben",
+     "lat": 47.5703,
+     "lon": 12.3115,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linker Pfeiler",
+     "von_z": 1720,
+     "bis_z": 1860,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    },
+    {
+     "name": "Verbindung am Quergang",
+     "von_z": 1860,
+     "bis_z": 1980,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    },
+    {
+     "name": "Kompakte Platten",
+     "von_z": 1980,
+     "bis_z": 2080,
+     "baustein": "Platte",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 5,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    },
+    {
+     "name": "Z-Riss",
+     "von_z": 2080,
+     "bis_z": 2190,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.panico.de/media/wysiwyg/Topo_des_Monats/Topo_des_Monats-08_2023_Totenkirchl.pdf",
+    "https://www.stadler-markus.de/hidrive-copy/images/klettern/alpinklettern/pdfs/kaisergebirge/totenkirchl_z.pdf"
+   ],
+   "offen": "Endet auf der dritten Terrasse, die letzten Meter über den Führerweg",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TOTENKIRCHL_CHRIST_FICK_KAMIN",
+   "name": "Christ-Fick-Kamin (bis zur ersten Terrasse)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1891,
+   "erstbegeher": "F. Christ und H. Fick",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "4+, 160 m, Stelle 5 A0",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg im Sockel",
+     "lat": 47.5716,
+     "lon": 12.3113,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kaminmitte",
+     "lat": 47.5713,
+     "lon": 12.3114,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Terrasse",
+     "lat": 47.571,
+     "lon": 12.3118,
+     "z": 1870,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Kamin 5",
+     "von_z": 1720,
+     "bis_z": 1800,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/austria/area/2127102591"
+    },
+    {
+     "name": "Oberer Kamin 4+",
+     "von_z": 1800,
+     "bis_z": 1870,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/austria/area/2127102591"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/climbing/austria/area/2127102591"
+   ],
+   "offen": "Endet auf der ersten Terrasse, nicht am Gipfel",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TOTENKIRCHL_HEROLDWEG",
+   "name": "Heroldweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1895,
+   "erstbegeher": "G. Herold, allein",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Nordostflanke",
+     "lat": 47.5719,
+     "lon": 12.3128,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band über dem Sockel",
+     "lat": 47.5712,
+     "lon": 12.3129,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Terrasse von Nordosten",
+     "lat": 47.5706,
+     "lon": 12.3123,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne im Sockel",
+     "von_z": 1760,
+     "bis_z": 1890,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Bänder und Stufen",
+     "von_z": 1890,
+     "bis_z": 2020,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Gipfelwand über die dritte Terrasse",
+     "von_z": 2020,
+     "bis_z": 2190,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=152931",
+    "https://www.thecrag.com/de/klettern/austria/area/12499249"
+   ],
+   "offen": "Verlauf geschätzt",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TOTENKIRCHL_LEUCHS_OSTWAND",
+   "name": "Leuchs-Weg (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1902,
+   "erstbegeher": "Georg Leuchs und A. Schulz",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Ostwand",
+     "lat": 47.5699,
+     "lon": 12.3136,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräges Band",
+     "lat": 47.5705,
+     "lon": 12.313,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östliche Schulter",
+     "lat": 47.5702,
+     "lon": 12.3125,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsplatten",
+     "von_z": 1830,
+     "bis_z": 1950,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Ostwandrinnen",
+     "von_z": 1950,
+     "bis_z": 2070,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Schlusskletterei",
+     "von_z": 2070,
+     "bis_z": 2190,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=152931",
+    "https://www.thecrag.com/de/klettern/austria/area/12499249"
+   ],
+   "offen": "Verlauf geschätzt",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TOTENKIRCHL_DUELFERKAMIN",
+   "name": "Dülfer-Kamin (Nordost)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1911,
+   "erstbegeher": "Hans Dülfer und L. Hanstein",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "V+",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter dem Kamin",
+     "lat": 47.5714,
+     "lon": 12.3125,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kaminausstieg",
+     "lat": 47.5708,
+     "lon": 12.3123,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Terrasse Nordost",
+     "lat": 47.5705,
+     "lon": 12.3121,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dülferkamin V+",
+     "von_z": 1800,
+     "bis_z": 1950,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Stufen zur Terrasse",
+     "von_z": 1950,
+     "bis_z": 2030,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Oberer Berg wie Führerweg",
+     "von_z": 2030,
+     "bis_z": 2190,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=152931",
+    "https://www.thecrag.com/de/klettern/austria/area/12499249"
+   ],
+   "offen": "Verlauf geschätzt, oben wie der Führerweg",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TOTENKIRCHL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über den Führerweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1881,
+   "erstbegeher": "wie der Führerweg",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Sockel",
+     "lat": 47.5715,
+     "lon": 12.3122,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Terrasse",
+     "lat": 47.571,
+     "lon": 12.312,
+     "z": 1870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Terrasse",
+     "lat": 47.5706,
+     "lon": 12.3119,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Terrasse",
+     "lat": 47.5703,
+     "lon": 12.3119,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel und untere Kamine",
+     "von_z": 1730,
+     "bis_z": 1870,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Schrofen zur zweiten Terrasse",
+     "von_z": 1870,
+     "bis_z": 2010,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Wandstufen III",
+     "von_z": 2010,
+     "bis_z": 2110,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2110,
+     "bis_z": 2190,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=152931",
+    "https://www.thecrag.com/de/klettern/austria/area/12499249"
+   ],
+   "offen": "Gleiche Linie wie der Führerweg",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TOTENKIRCHL_FUEHRERWEG_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TOTENKIRCHL_ABSTIEG",
+   "name": "Üblicher Abstieg über den Führerweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, Abseilen",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Sockels",
+     "lat": 47.5716,
+     "lon": 12.3124,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Terrasse mit Abseilstand",
+     "lat": 47.5709,
+     "lon": 12.3121,
+     "z": 1865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Terrasse mit Abseilstand",
+     "lat": 47.5705,
+     "lon": 12.312,
+     "z": 2005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Terrasse am Gipfelaufbau",
+     "lat": 47.5702,
+     "lon": 12.312,
+     "z": 2105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Totenkirchl",
+     "lat": 47.57,
+     "lon": 12.31194,
+     "z": 2190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel, Abklettern und Abseilen",
+     "von_z": 1720,
+     "bis_z": 1865,
+     "baustein": "Kamin",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931",
+     "abseilen": true,
+     "hoehe_m": 60
+    },
+    {
+     "name": "Abklettern II bis III",
+     "von_z": 1865,
+     "bis_z": 2005,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    },
+    {
+     "name": "Abseilstufe unter der dritten Terrasse",
+     "von_z": 2005,
+     "bis_z": 2105,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931",
+     "abseilen": true,
+     "hoehe_m": 40
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2105,
+     "bis_z": 2190,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=152931"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=152931",
+    "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/1480_Topo_e49a30e8-9b07-4169-8e3b-c794537c4cec_undewiglocktdasweib.pdf"
+   ],
+   "offen": "Von unten nach oben beschrieben, beim Abstieg wird abgeseilt. Abseilhöhen geschätzt",
+   "gesucht": [
+    "thecrag Totenkirchl Routen Erstbegehung Führerweg Piaz Dülfer Westwand",
+    "Totenkirchl Erstbegehungen Geschichte Piazweg Schmidrinne Christ-Fick Heroldweg Nordwand Peters-Eidenschink Dülfer Ostwand 1881",
+    "Georg Winkler Totenkirchl 1886 Winklerschlucht Alleinbegehung Westseite",
+    "Totenkirchl \"Felsenwunder\" OR \"Direkte Ostwand\" Westwand Kletterroute Erstbegehung 1986",
+    "Totenkirchl Westwand Peters Eidenschink 1943 Piaz 1908 Christ-Fick 1891 Heroldweg 1895 Ostwand Leuchs"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
