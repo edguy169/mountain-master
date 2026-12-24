@@ -18,3 +18,15 @@ Konzept v450, Abschnitt „Abenteuer ohne Klettern“ (P46, P331, P339, P344), d
 **Rechnen und vergleichen.** Je Abenteuer 200 Durchläufe mit zwei Teams (Können 5 und 8): Tage, wie viele ankommen, Tote. Zum Vergleich Südpol 45 bis 69 Tage, Nordpol 58, Grönland quer 25 bis 49, Taklamakan 59, Amazonas zu Fuß rund 860, Patagonien längs 53 bis 98 mit vielen Sturmtagen. Was nicht passt, in `spiel/EICHEN.md`, nicht an den Zahlen drehen.
 
 **Fertig heißt:** Südpol, Taklamakan und Amazonas laufen als Text ganz durch, alle 20 lassen sich starten und beenden, Beispiele im Bericht `spiel/BERICHT_S8.md`. Regeln, die im Konzept fehlen, nicht erfinden, sondern als Frage mit Vorschlag vorlegen.
+
+## Abnahme S8.1 (24.12.2026)
+
+Angenommen, alle 18 Fragen gelten wie vorgeschlagen. Offen fürs Eichen: Es stirbt fast niemand und in Patagonien, Neuseeland und auf Grönland geht es zu schnell (U1 bis U8). Das wird erst nach S8.1b neu beurteilt, weil dort noch elf Gefahren fehlen.
+
+## S8.1b Gefahren und Sätze der Abenteuer (freigegeben)
+
+1. **Die elf Gefahren** nach Frage 1: Flüsse, Wildwasser, offenes Wasser, Drift, brechendes Eis, Lawinen, Steinschlag, steile Stellen, Eis am Weg, Tiere, Menschen. Kleine Chance je Abschnitt und Stufe, Folgen mit den vorhandenen Regeln vom Berg. Wer es kann, merkt es vorher und weicht aus (Orientierung, Risikoeinschätzung, Überleben). Fluss: Umweg von einem Tag oder hindurch und nass, mit der Gefahr mitgerissen zu werden. Drift: schiebt je Nacht ein paar Kilometer zurück oder vor. Tiere und Menschen als Szene, selten mit Folgen. Zahlen in `daten/abenteuer.json`, als Startwerte.
+2. **Fragen 2, 3, 4, 13, 18:** Verletzten auf dem Schlitten mit zwei Helfern ziehen, Kamel trägt einen Verletzten, Kamele sterben ohne Wasser nach rund 10 Tagen, Sturm im Dschungel ist nur Regen, Rettung an den Polen ab den Jahren mit Flügen selten.
+3. **Sätze.** Alle 24 fehlenden Ereignisse auf Englisch in `spiel/texte/`, im selben Ton wie `berg.en.json` (trocken, einfach, du-Form). Die mit „häufig“ mit mindestens 12 Fassungen, die anderen mit 4 bis 6. Dazu eigene Fassungen für Nebel, Hitze und Zelt in der Wüste und Sätze zu den elf Gefahren. Keine Gedankenstriche.
+4. **Neu rechnen:** dieselbe Tabelle mit 200 Durchläufen, dazu Tote und Rettungen. Vergleich mit echten Unglücken nur als Hinweis in `EICHEN.md`, nicht an Zahlen drehen.
+5. **Nebenbei:** Die Prüfung der Höhen erwartet in der Fränkischen Schweiz 2 m, die neue Karte hat 1 m. Nachziehen.

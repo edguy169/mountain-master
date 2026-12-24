@@ -52,7 +52,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | FIX-2 | Funde der Prüfungen beheben, Körper, Lager, Leute. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026) |
 | FIX-3 | Funde der Prüfungen beheben, Spielstand, Seiten, Oberfläche. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026) |
 | S6 | Programmieren, Oberfläche: alle Seiten, 3D-Ansicht, Anschluss an das Spiel. Auftrag `spiel/AUFTRAG_S6.md` | S6.0 bis S6.3 angenommen (24.12.2026). S6.4 (Seiten an das Spiel hängen) freigegeben, siehe Nachtrag im Auftrag. Offen ist der Lauf unter Windows |
-| S8a | Abenteuer im Kern (S8.1). Auftrag `spiel/AUFTRAG_S8.md` | Fertig (24.12.2026), wartet auf Prüfung. Alle 20 Abenteuer laufen von Anfang bis Ende, mit und ohne Spieler. Südpol, Taklamakan und Amazonas passen zu echten Zeiten, Patagonien, Grönland quer und Neuseeland gehen zu schnell (`spiel/EICHEN.md`, U1 bis U8). 18 Fragen mit Vorschlag und 24 fehlende Sätze in `spiel/BERICHT_S8.md`, Beispiele in `spiel/BERICHT_S8_TEXTE.md` |
+| S8a | Abenteuer im Kern (S8.1). Auftrag `spiel/AUFTRAG_S8.md` | Fertig, geprüft und angenommen (24.12.2026), Fragen wie vorgeschlagen. S8.1b (Gefahren und Sätze) freigegeben |
 | RED 2 | Zwei Prüfungen für S4 und S5. Auftrag `spiel/AUFTRAG_RED.md`, Runde 2 | Freigegeben am 24.12.2026 |
 | WM-G | World Mode, Gerüst samt Kalender. Auftrag `spiel/AUFTRAG_WM.md` | Freigegeben am 24.12.2026 |
 | WM-E | World Mode, Etappenblätter und ferne Touren (P345). Auftrag `spiel/AUFTRAG_WM.md` | Freigegeben am 24.12.2026 |
