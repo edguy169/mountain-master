@@ -21,6 +21,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 107.1 Garhwal Himalaya, Panchachuli II | NASA 8 m (79 % gemessen), sonst Copernicus | 159 km² | 71.520 | 4, 2 | 11,2 | ja, ja | 14 Punkte gesetzt, größter Fehler 340 m (Lager 1 Meola), keiner auf der falschen Seite |
 | 242.1 Bhutan Himalaya, Gangkhar Puensum | NASA 8 m (94 % gemessen), sonst Copernicus | 359 km² | 96.356 | 6, 4 | 19,0 | ja, ja | alle 6 Linien von Hand. Lager 1 am Kula Kangri lag 2 km falsch auf der Bhutanseite, zwei Punkte am Gangkhar Puensum 300 bis 400 m neben dem Südgrat |
 | 243.1 Bhutan Himalaya, Jomolhari | NASA 8 m (86 % gemessen), sonst Copernicus | 241 km² | 76.865 | 10, 3 | 12,6 | ja, ja | 49 Punkte gesetzt, rund 20 deutlich falsch. Route 1988 am Jitchu Drake lag 1,5 bis 3 km falsch in der Westmulde, drei Basislager 3 bis 4 km |
+| 292.1 Namcha Barwa Himal | NASA 8 m (85 % gemessen), sonst Copernicus | 149 km² | 78.343 | 3, 2 | 15,3 | ja, ja | alle 9 Punkte der Erstbesteigung neu gelegt, Basislager lag 2,6 km falsch, Lager 2 bis 4 im falschen Tal |
 
 ## Gipfellagen, vor dem Bau geprüft
 
@@ -49,6 +50,7 @@ Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.0
 - 107.1: Gneis, Baumgrenze 3.800, Schneegrenze 5.300. Gipfel 122 m gehoben. Der Westsporn mündet bei 6.750 m in den Kamm (geschätzt). Die Nordostwand hat im Gelände nur rund 37 Grad, die Berichte nennen 75 bis 90.
 - 242.1: Granit, Baumgrenze 4.000, Schneegrenze 5.400. Beide Gipfel rund 70 m gehoben, rund um den Gangkhar Puensum fehlt die NASA, dort ist das Gelände weicher. Er ist unbestiegen, leichtester Weg und Abstieg verweisen deshalb auf den Versuch von 1986, oberhalb rund 6.900 m gibt es keine Linie. Der Schalter folgt_route mit null wirkt bei leichtestem Weg und Abstieg nicht.
 - 243.1: Gneis (geschätzt), Baumgrenze 4.100, Schneegrenze 5.300. Jitchu Drake steht auf dem höchsten Punkt, am Gipfelgrat fehlt die NASA. Nord- und Südgipfel dort geschätzt.
+- 292.1: **Der Gipfelaufbau ist nachgeformt, nicht gemessen.** In rund 3 mal 3 km um den Gipfel zeigen NASA, Copernicus, ASTER und ALOS nur ein Loch. Höhe, Lage und die Grate zum Naipun stimmen, die Flanken sehen künstlich aus. Gneis, Baumgrenze 4.200, Schneegrenze 4.800 geschätzt.
 
 ## Fehler im Programm, behoben
 
