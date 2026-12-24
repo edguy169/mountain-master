@@ -23,7 +23,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Südroute über den Glacier des Glaciers von der Italienischen Seite (`MM_NEU_AIGUILLE_DES_GLACIERS_SUED_UEBER_GLACIER_DES_GLACIERS`)
   - Nordgrat (in der Quelle ohne Nordostgrat, nächste belegte Linie) (`ROUTE_AIGUILLE_DES_GLACIERS_NORTHEAST_RIDGE`)
   - Westnordwestwand (in der Quelle ohne Nordwand, nächste belegte Wand) (`ROUTE_AIGUILLE_DES_GLACIERS_NORTH_FACE`)
-- [ ] Aiguille du Tour, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_TOUR.json`
+- [x] Aiguille du Tour, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_TOUR.json`
   - Couloir de la Table vom Refuge Albert Premier zum Col Purtscheller und zum Gipfel (`ROUTE_AIGUILLE_DU_TOUR_COULOIR_DE_LA_TABLE`)
 - [ ] Aiguille de Bionnassay, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BIONNASSAY.json`
   - Überschreitung Bionnassay bis Mont Blanc (Aufstieg über den Südgrat) (`ROUTE_AIGUILLE_DE_BIONNASSAY_BIONNASSAYMONT_BLANC_TRAVERSE`)

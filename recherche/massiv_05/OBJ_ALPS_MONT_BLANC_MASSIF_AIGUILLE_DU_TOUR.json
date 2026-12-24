@@ -565,10 +565,10 @@
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD+ (SummitPost), AD (inalto), Schnee, Eis und leichter Fels am Ende, 300 m Rinne",
    "grad_uiaa": "Fels II, Eis 45 Grad, geschätzt",
    "wert_fels": 2,
@@ -661,14 +661,19 @@
     "https://www.ukclimbing.com/logbook/crags/aiguille_du_tour-2312/couloir_de_la_table-37920",
     "https://www.ukclimbing.com/logbook/c.php?i=37451",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/2002/alpine_tour/783/",
-    "https://www.inalto.org/en/points-of-interest/aiguille-du-tour"
+    "https://www.inalto.org/en/points-of-interest/aiguille-du-tour",
+    "https://www.bergundtal.ch/Aiguilles-du-Tour/Berge-Schweiz-41",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/7735/alpine_tour/786/"
    ],
    "gesucht": [
     "Aiguille du Tour first ascent 1865 normal route Albert Premier hut north face Tour glacier route history",
     "Aiguille du Tour éperon Table du Roc couloir de la Table Dreyfus Ichac 1926 itinéraire AD",
-    "Aiguille du Tour Heathcote Andenmatten 1864 Cabane du Trient Col Purtscheller first ascent history"
+    "Aiguille du Tour Heathcote Andenmatten 1864 Cabane du Trient Col Purtscheller first ascent history",
+    "Aiguille du Tour couloir de la Table première ascension 1900 1930 histoire Col Purtscheller couloir",
+    "camptocamp Aiguille du Tour voie normale couloir de la Table historique 1ère ascension Javelle Beraneck 1875 col Purtscheller refuge Albert 1er",
+    "Aiguille du Tour Couloir Table Erstbegehung SAC Die Alpen Trient Gebiet Purtschellerjoch Tafelcouloir 1920"
    ],
-   "offen": "Jahr und Erstbegeher der Rinne fehlen, die 1926-Angabe gehört zum Sporn, nicht zur Rinne. Der Grad ist bei SummitPost PD+, bei inalto AD. Neigung der Rinne ist nicht genannt und aus dem Grad geschätzt. Der Fuß liegt 3383 minus 300 m, die Lagen sind aus dem Höhengitter geschätzt. SummitPost nennt Steinschlag auf beiden Zustiegen und die Rinne als den sichereren und schnelleren Zugang zum Grat."
+   "offen": "Jahr und Erstbegeher der Rinne fehlen, die 1926-Angabe gehört zum Sporn, nicht zur Rinne. Der Grad ist bei SummitPost PD+, bei inalto AD. Neigung der Rinne ist nicht genannt und aus dem Grad geschätzt. Der Fuß liegt 3383 minus 300 m, die Lagen sind aus dem Höhengitter geschätzt. SummitPost nennt Steinschlag auf beiden Zustiegen und die Rinne als den sichereren und schnelleren Zugang zum Grat. Nachtrag 1963. vor_1963 true als Einschätzung: Die Arête de la Table begann 1911 im unteren Couloir de la Table (bergundtal), die Rinne ist der kurze leichte Zugang zum Col Purtscheller in einem seit 1864 viel begangenen Gebiet. Ein Datum der ersten Begehung der ganzen Rinne ist nicht gefunden."
   },
   {
    "id": "ROUTE_AIGUILLE_DU_TOUR_AR_TE_DE_LA_TABLE",
