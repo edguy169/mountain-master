@@ -1,0 +1,887 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_WHITCOMBE",
+ "name": "Mount Whitcombe",
+ "hoehe": 2650,
+ "lat": -43.21609,
+ "lon": 170.91281,
+ "gestein": [
+  {
+   "was": "Ostwand (Ramsay Face)",
+   "gestein": "nicht benannt, extrem brüchig",
+   "fest": "lose",
+   "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/original-ramsay-face-route"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mount Whitcombe",
+   "lat": -43.21609,
+   "lon": 170.91281,
+   "z": 2650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_WHITCOMBE_NORMAL_GLACIER_SNOW_ICE_ROUTE",
+   "name": "North East Ridge (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": "Roger Chester, Alan Willis, Bill Mirams",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 2+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Erewhon Peak",
+     "lat": -43.21343,
+     "lon": 170.92126,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Erewhon Peak und Whitcombe",
+     "lat": -43.2145,
+     "lon": 170.918,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Schneide im Nordostgrat",
+     "lat": -43.2152,
+     "lon": 170.9155,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Whitcombe",
+     "lat": -43.21609,
+     "lon": 170.91281,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurz runter in den Sattel",
+     "von_z": 2440,
+     "bis_z": 2330,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge"
+    },
+    {
+     "name": "Kurze ausgesetzte Schneide",
+     "von_z": 2330,
+     "bis_z": 2450,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2450,
+     "bis_z": 2650,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge",
+    "https://natlib.govt.nz/records/22608187",
+    "https://teara.govt.nz/en/mountaineering/print"
+   ],
+   "offen": "Dezember 1931, mit Überschreitung. Beginnt am Erewhon Peak und geht zuerst kurz runter.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Whitcombe first ascent 1931 traverse route Ramsay Face 1962 VUWTC North Ridge climbnz",
+    "Mount Evans Ramsay Face first ascent 1934 climbnz Red Lion routes Mount Whitcombe neighbour",
+    "Mount Whitcombe North East Ridge Erewhon Col 1931 Chester Willis Mirams traverse, Middle Peak route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_WHITCOMBE_RAMSAY_FACE",
+   "name": "Original Ramsay Face Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Mike Gill, Ian Cave, John Nicholls, Phil Houghton",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 5",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Untere Ramsay Moräne",
+     "lat": -43.2215,
+     "lon": 170.926,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttbänder der Ramsay Face",
+     "lat": -43.22,
+     "lon": 170.921,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler in der Ramsay Face",
+     "lat": -43.2188,
+     "lon": 170.9175,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Niedriger Gipfel",
+     "lat": -43.2178,
+     "lon": 170.9145,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Whitcombe",
+     "lat": -43.21609,
+     "lon": 170.91281,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Schuttbänder",
+     "von_z": 1300,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/original-ramsay-face-route"
+    },
+    {
+     "name": "Steiler werdender Pfeiler",
+     "von_z": 1750,
+     "bis_z": 2200,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 58,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/original-ramsay-face-route"
+    },
+    {
+     "name": "Fast senkrechte letzte 60 Meter",
+     "von_z": 2200,
+     "bis_z": 2540,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/original-ramsay-face-route"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 2540,
+     "bis_z": 2650,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/original-ramsay-face-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/original-ramsay-face-route",
+    "https://alpinist.com/newswire/first-winter-ascent-of-severe-kiwi-face-solo/"
+   ],
+   "offen": "Februar 1962. Sehr brüchig, Steinschlag hat die Route verändert, nicht wiederholt. Der Pfeiler führt zum niedrigen Gipfel, die Fortsetzung zum Hauptgipfel ist angenommen.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Whitcombe first ascent 1931 traverse route Ramsay Face 1962 VUWTC North Ridge climbnz",
+    "Whitcombe Ramsay Face 1962 Gill Cave Leviathan McKinnon rockfall buttress low peak",
+    "Mount Evans Ramsay Face first ascent 1934 climbnz Red Lion routes Mount Whitcombe neighbour"
+   ],
+   "jahr_genau": "belegt",
+   "fest": "lose"
+  },
+  {
+   "id": "MM_NEU_MOUNT_WHITCOMBE_LEVIATHAN",
+   "name": "Leviathan (Ramsay Face)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2007,
+   "erstbegeher": "Guy McKinnon",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 5, WI4",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß von Leviathan",
+     "lat": -43.222,
+     "lon": 170.925,
+     "z": 1320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Firnbänder",
+     "lat": -43.2205,
+     "lon": 170.9205,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisstufen in der Wand",
+     "lat": -43.2192,
+     "lon": 170.9165,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg rechts vom niedrigen Gipfel",
+     "lat": -43.218,
+     "lon": 170.9143,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Whitcombe",
+     "lat": -43.21609,
+     "lon": 170.91281,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnbänder",
+     "von_z": 1320,
+     "bis_z": 1780,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/leviathan"
+    },
+    {
+     "name": "Eisstufen",
+     "von_z": 1780,
+     "bis_z": 2220,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/leviathan"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2220,
+     "bis_z": 2540,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/leviathan"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 2540,
+     "bis_z": 2650,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/leviathan"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/leviathan",
+    "https://alpinist.com/newswire/first-winter-ascent-of-severe-kiwi-face-solo/"
+   ],
+   "offen": "Juli 2007 allein, erste Winterbegehung der Wand, 1300 m knapp links der Originalroute.",
+   "vor_1963": false,
+   "gesucht": [
+    "Whitcombe Ramsay Face 1962 Gill Cave Leviathan McKinnon rockfall buttress low peak",
+    "Mount Whitcombe first ascent 1931 traverse route Ramsay Face 1962 VUWTC North Ridge climbnz"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_WHITCOMBE_MIDDLE_PEAK_ROUTE",
+   "name": "Middle Peak Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1972,
+   "erstbegeher": "John Stanton, Bryan Pooley",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ramsay Gletscher unter der Felsrippe",
+     "lat": -43.2245,
+     "lon": 170.918,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lose Felsrippe",
+     "lat": -43.223,
+     "lon": 170.9145,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": -43.2205,
+     "lon": 170.911,
+     "z": 2600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lose Rippe unten",
+     "von_z": 1500,
+     "bis_z": 2000,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/middle-peak-route"
+    },
+    {
+     "name": "Rippe zum Middle Peak",
+     "von_z": 2000,
+     "bis_z": 2600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/middle-peak-route"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/middle-peak-route"
+   ],
+   "offen": "März 1972. Endet am Middle Peak, Steinschlag.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_WHITCOMBE_MIDDLE_PEAK_WEST",
+   "name": "Middle Peak, West Side",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1951,
+   "erstbegeher": "Alec Whitten-Hannah, Maurice Bishop",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 2-",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kopf des Leeb Gletschers",
+     "lat": -43.222,
+     "lon": 170.904,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westseite des Middle Peak",
+     "lat": -43.221,
+     "lon": 170.908,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": -43.2205,
+     "lon": 170.911,
+     "z": 2600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn",
+     "von_z": 2150,
+     "bis_z": 2400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/middle-peak-west-side"
+    },
+    {
+     "name": "Fels zum Gipfelchen",
+     "von_z": 2400,
+     "bis_z": 2600,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/middle-peak-west-side"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-southern-alps/mt-whitcombe/middle-peak-west-side"
+   ],
+   "offen": "Endet am Middle Peak.",
+   "vor_1963": true,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_WHITCOMBE_VANE_STREAM",
+   "name": "High Peak über den Leeb Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": "Roger Chester, Alan Willis, Bill Mirams",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 2-",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Zustieg von der Vane Stream",
+     "lat": -43.224,
+     "lon": 170.895,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leeb Gletscher",
+     "lat": -43.221,
+     "lon": 170.904,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn unter dem Westaufbau",
+     "lat": -43.2175,
+     "lon": 170.91,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Whitcombe",
+     "lat": -43.21609,
+     "lon": 170.91281,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 1800,
+     "bis_z": 2200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/high-peak-vane-stream-leeb-glacier"
+    },
+    {
+     "name": "Firnhang",
+     "von_z": 2200,
+     "bis_z": 2480,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/high-peak-vane-stream-leeb-glacier"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 2480,
+     "bis_z": 2650,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/high-peak-vane-stream-leeb-glacier"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/high-peak-vane-stream-leeb-glacier"
+   ],
+   "offen": "Dezember 1931 nach climbnz von der ersten Gruppe begangen, 1978 durch Dave Clark, Philip Castle und Rob Munster von der Wanganui Seite.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Whitcombe North East Ridge Erewhon Col 1931 Chester Willis Mirams traverse, Middle Peak route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_WHITCOMBE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (North East Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": "Roger Chester, Alan Willis, Bill Mirams",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Erewhon Peak",
+     "lat": -43.21343,
+     "lon": 170.92126,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Erewhon Peak und Whitcombe",
+     "lat": -43.2145,
+     "lon": 170.918,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Schneide im Nordostgrat",
+     "lat": -43.2152,
+     "lon": 170.9155,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Whitcombe",
+     "lat": -43.21609,
+     "lon": 170.91281,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurz runter in den Sattel",
+     "von_z": 2440,
+     "bis_z": 2330,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge"
+    },
+    {
+     "name": "Kurze ausgesetzte Schneide",
+     "von_z": 2330,
+     "bis_z": 2450,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2450,
+     "bis_z": 2650,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge"
+   ],
+   "offen": "Nach Grad und Beschreibung der übliche Weg, zuerst kurz runter in den Sattel.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Whitcombe North East Ridge Erewhon Col 1931 Chester Willis Mirams traverse, Middle Peak route"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_WHITCOMBE_NORMAL_GLACIER_SNOW_ICE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_WHITCOMBE_ABSTIEG",
+   "name": "Abstieg über den North East Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Erewhon Peak",
+     "lat": -43.21343,
+     "lon": 170.92126,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Erewhon Peak und Whitcombe",
+     "lat": -43.2145,
+     "lon": 170.918,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Schneide im Nordostgrat",
+     "lat": -43.2152,
+     "lon": 170.9155,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Whitcombe",
+     "lat": -43.21609,
+     "lon": 170.91281,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurz runter in den Sattel",
+     "von_z": 2440,
+     "bis_z": 2330,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge"
+    },
+    {
+     "name": "Kurze ausgesetzte Schneide",
+     "von_z": 2330,
+     "bis_z": 2450,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2450,
+     "bis_z": 2650,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-whitcombe/north-east-ridge"
+   ],
+   "offen": "Zurück wie im Aufstieg oder über Menace Gap, am Ende kurz runter und wieder hinauf.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Whitcombe North East Ridge Erewhon Col 1931 Chester Willis Mirams traverse, Middle Peak route"
+   ],
+   "gleich_wie": "ROUTE_MOUNT_WHITCOMBE_NORMAL_GLACIER_SNOW_ICE_ROUTE"
+  }
+ ]
+}

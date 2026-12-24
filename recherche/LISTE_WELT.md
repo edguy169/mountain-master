@@ -773,7 +773,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 51.1 Neuseeländische Alpen, Mount Whitcombe (2 Ziele, 4 Einträge)
 
-- [ ] Mount Whitcombe (2650 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_WHITCOMBE.json`
+- [x] Mount Whitcombe (2650 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_WHITCOMBE.json`
 - [ ] Mount Evans (2620 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_EVANS.json`
 
 ### Stück 53.1 Arthur’s Pass (2 Ziele, 0 Einträge)
