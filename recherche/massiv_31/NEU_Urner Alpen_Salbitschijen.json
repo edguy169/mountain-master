@@ -1,0 +1,948 @@
+{
+ "ziel": "NEU|Urner Alpen|Salbitschijen",
+ "name": "Salbitschijen",
+ "hoehe": 2981,
+ "lat": 46.68047,
+ "lon": 8.52942,
+ "gestein": [
+  {
+   "was": "Grate und Wände",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/alpine-climbing/suedgrat-salbitschijen-1579"
+  },
+  {
+   "was": "Couloir des Normalwegs",
+   "gestein": "Loses Gestein",
+   "fest": "brüchig",
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1950_files/AJ57 1950 547-554 Langley-Cook Salbitschijen.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Salbitschijen",
+   "lat": 46.68047,
+   "lon": 8.52942,
+   "z": 2981,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/salbitschijen/150824"
+  },
+  {
+   "art": "huette",
+   "name": "Salbithütte (SAC)",
+   "lat": 46.675,
+   "lon": 8.5427,
+   "z": 2105,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/w-ridge/157744"
+  },
+  {
+   "art": "lager",
+   "name": "Salbitbiwak (SAC)",
+   "lat": 46.677,
+   "lon": 8.5209,
+   "z": 2402,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/w-ridge/157744"
+  },
+  {
+   "art": "markant",
+   "name": "Salbitzahn",
+   "lat": 46.6785,
+   "lon": 8.5298,
+   "z": 2728,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/alpine-climbing/suedgrat-salbitschijen-1579"
+  },
+  {
+   "art": "markant",
+   "name": "Zwillingsturm",
+   "lat": 46.6795,
+   "lon": 8.5297,
+   "z": 2920,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zwillingsturm-salbit-2023/alpine-climbing/niedermann-1567"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_SALBITSCHIJEN_LEICHTESTER_WEG",
+   "name": "Normalweg durch das Couloir nördlich des Ostgrats",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "T5, Kletterstellen 2 bis 2c, Gipfelnadel etwa IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Salbithütte",
+     "lat": 46.675,
+     "lon": 8.5427,
+     "z": 2105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloirs",
+     "lat": 46.682,
+     "lon": 8.5385,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir",
+     "lat": 46.6828,
+     "lon": 8.5352,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Firn auf der Nordseite",
+     "lat": 46.6826,
+     "lon": 8.5322,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter der Nadel",
+     "lat": 46.6814,
+     "lon": 8.5305,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salbitschijen (Gipfelnadel)",
+     "lat": 46.68047,
+     "lon": 8.52942,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Fuß des Couloirs",
+     "von_z": 2105,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/mountain-hiking/descent-from-salbitschijen-1565"
+    },
+    {
+     "name": "Langes steiles Steincouloir",
+     "von_z": 2400,
+     "bis_z": 2800,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1950_files/AJ57 1950 547-554 Langley-Cook Salbitschijen.pdf"
+    },
+    {
+     "name": "Kleines Gletscherplateau",
+     "von_z": 2800,
+     "bis_z": 2870,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/mountain-hiking/descent-from-salbitschijen-1565"
+    },
+    {
+     "name": "Loser Fels zum Treffpunkt der Grate",
+     "von_z": 2870,
+     "bis_z": 2966,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1950_files/AJ57 1950 547-554 Langley-Cook Salbitschijen.pdf"
+    },
+    {
+     "name": "Gipfelnadel an der Ostseite, etwa 15 m",
+     "von_z": 2966,
+     "bis_z": 2981,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1950_files/AJ57 1950 547-554 Langley-Cook Salbitschijen.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/mountain-hiking/descent-from-salbitschijen-1565",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1950_files/AJ57 1950 547-554 Langley-Cook Salbitschijen.pdf",
+    "https://summitpost.org/salbitschijen/150824"
+   ],
+   "offen": "Erstbesteigung in vier Suchen nicht gefunden, sicher vor 1950 (Bericht im Alpine Journal). SAC gibt 2985 m an, die Liste 2981 m. Zwischenhöhen geschätzt. Feldwert IV für die Nadel nach dem SAC-Archiv (Gipfelnadel 4).",
+   "gesucht": [
+    "Salbitschijen Westgrat Erstbegehung Südgrat Ostgrat Normalroute Klettern Salbit Hütte",
+    "Salbitschijen Geschichte Westgrat Erstbegehung 1948 Südgrat 1935 Ostgrat Erstbegehung Niedermann Route Südwand Villiger",
+    "Salbitschijen Ostgrat Erstbegehung Jahr Normalroute Couloir Salbitbiwak Höhe Villiger-Pfeiler Erstbegehung",
+    "Salbitschijen Erstbesteigung Gipfelnadel erstmals bestiegen Jahr"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_SALBITSCHIJEN_ABSTIEG",
+   "name": "Abstieg über die Nordseite und das Couloir zur Salbithütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "T5, Kletterstellen 2 bis 2c, Gipfelnadel etwa IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Salbithütte",
+     "lat": 46.675,
+     "lon": 8.5427,
+     "z": 2105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloirs",
+     "lat": 46.682,
+     "lon": 8.5385,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir",
+     "lat": 46.6828,
+     "lon": 8.5352,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Firn auf der Nordseite",
+     "lat": 46.6826,
+     "lon": 8.5322,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter der Nadel",
+     "lat": 46.6814,
+     "lon": 8.5305,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salbitschijen (Gipfelnadel)",
+     "lat": 46.68047,
+     "lon": 8.52942,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Fuß des Couloirs",
+     "von_z": 2105,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/mountain-hiking/descent-from-salbitschijen-1565"
+    },
+    {
+     "name": "Langes steiles Steincouloir",
+     "von_z": 2400,
+     "bis_z": 2800,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1950_files/AJ57 1950 547-554 Langley-Cook Salbitschijen.pdf"
+    },
+    {
+     "name": "Kleines Gletscherplateau",
+     "von_z": 2800,
+     "bis_z": 2870,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/mountain-hiking/descent-from-salbitschijen-1565"
+    },
+    {
+     "name": "Loser Fels zum Treffpunkt der Grate",
+     "von_z": 2870,
+     "bis_z": 2966,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1950_files/AJ57 1950 547-554 Langley-Cook Salbitschijen.pdf"
+    },
+    {
+     "name": "Gipfelnadel an der Ostseite, etwa 15 m",
+     "von_z": 2966,
+     "bis_z": 2981,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1950_files/AJ57 1950 547-554 Langley-Cook Salbitschijen.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/mountain-hiking/descent-from-salbitschijen-1565",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1950_files/AJ57 1950 547-554 Langley-Cook Salbitschijen.pdf",
+    "https://summitpost.org/salbitschijen/150824"
+   ],
+   "offen": "SAC: dem Grat rund 150 m folgen, nach Norden zum Gletscherplateau und ins Couloir. Im Couloir rechts halten, Altschnee kann in den Bach brechen.",
+   "gesucht": [
+    "Salbitschijen Westgrat Erstbegehung Südgrat Ostgrat Normalroute Klettern Salbit Hütte",
+    "Salbitschijen Geschichte Westgrat Erstbegehung 1948 Südgrat 1935 Ostgrat Erstbegehung Niedermann Route Südwand Villiger",
+    "Salbitschijen Ostgrat Erstbegehung Jahr Normalroute Couloir Salbitbiwak Höhe Villiger-Pfeiler Erstbegehung",
+    "Salbitschijen Erstbesteigung Gipfelnadel erstmals bestiegen Jahr"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_SALBITSCHIJEN_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_SALBITSCHIJEN_OSTGRAT",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1925,
+   "erstbegeher": "M. Hofmann, K. Meier und W. Weckert",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "AD, V (4c) mit A0, rund 400 m, 14 bis 15 Seillängen",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Salbithütte",
+     "lat": 46.675,
+     "lon": 8.5427,
+     "z": 2105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostgrats beim freistehenden Turm",
+     "lat": 46.6805,
+     "lon": 8.5362,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "lat": 46.6806,
+     "lon": 8.5345,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Platte (Schlüsselstelle)",
+     "lat": 46.6806,
+     "lon": 8.5325,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": 46.6805,
+     "lon": 8.5308,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salbitschijen (Gipfelnadel)",
+     "lat": 46.68047,
+     "lon": 8.52942,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Einstieg",
+     "von_z": 2105,
+     "bis_z": 2580,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge/842635"
+    },
+    {
+     "name": "Grat, Längen 3c bis 4b",
+     "von_z": 2580,
+     "bis_z": 2770,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge/842635"
+    },
+    {
+     "name": "Steile Platte mit Hakenleiter oder Pendler",
+     "von_z": 2770,
+     "bis_z": 2800,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge/842635"
+    },
+    {
+     "name": "Oberer Grat, Längen 3c bis 4a, Gipfelnadel",
+     "von_z": 2800,
+     "bis_z": 2981,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge/842635"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/east-ridge/842635",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/archive"
+   ],
+   "offen": "Französisch 4c als V gerechnet, A0 nicht frei bewertet. Höhen geschätzt.",
+   "gesucht": [
+    "Salbitschijen Westgrat Erstbegehung Südgrat Ostgrat Normalroute Klettern Salbit Hütte",
+    "Salbitschijen Geschichte Westgrat Erstbegehung 1948 Südgrat 1935 Ostgrat Erstbegehung Niedermann Route Südwand Villiger",
+    "Salbitschijen Ostgrat Erstbegehung Jahr Normalroute Couloir Salbitbiwak Höhe Villiger-Pfeiler Erstbegehung",
+    "Salbitschijen Erstbesteigung Gipfelnadel erstmals bestiegen Jahr"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_SALBITSCHIJEN_SUEDGRAT",
+   "name": "Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "erstbegeher": "Alfred Amstad, Otto Amstad und Guido Masetto",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "6a (5c obligatorisch), 18 Seillängen, 500 m; ältere Führung 5a A0",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Salbithütte",
+     "lat": 46.675,
+     "lon": 8.5427,
+     "z": 2105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Südgrat",
+     "lat": 46.6775,
+     "lon": 8.53,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Salbitzahn",
+     "lat": 46.6785,
+     "lon": 8.5298,
+     "z": 2728,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwillingsturm",
+     "lat": 46.6795,
+     "lon": 8.5297,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zustieg zur Gipfelnadel",
+     "lat": 46.6801,
+     "lon": 8.5295,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salbitschijen (Gipfelnadel)",
+     "lat": 46.68047,
+     "lon": 8.52942,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Rinne zum Einstieg",
+     "von_z": 2105,
+     "bis_z": 2580,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/alpine-climbing/suedgrat-salbitschijen-1579"
+    },
+    {
+     "name": "Grat bis zum Zahn",
+     "von_z": 2580,
+     "bis_z": 2728,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/alpine-climbing/suedgrat-salbitschijen-1579"
+    },
+    {
+     "name": "Platten, Risse und Verschneidungen zum Zwillingsturm",
+     "von_z": 2728,
+     "bis_z": 2920,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/alpine-climbing/suedgrat-salbitschijen-1579"
+    },
+    {
+     "name": "Grat zur Gipfelnadel",
+     "von_z": 2920,
+     "bis_z": 2981,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/alpine-climbing/suedgrat-salbitschijen-1579"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/alpine-climbing/suedgrat-salbitschijen-1579",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1950_files/AJ57 1950 547-554 Langley-Cook Salbitschijen.pdf",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/archive"
+   ],
+   "offen": "Französisch 6a als VI+ bis VII- gerechnet, Stelle heute frei. Vor 1963 wohl mit Haken (A0), Feldwert 7 gilt für die freie Fassung.",
+   "gesucht": [
+    "Salbitschijen Westgrat Erstbegehung Südgrat Ostgrat Normalroute Klettern Salbit Hütte",
+    "Salbitschijen Geschichte Westgrat Erstbegehung 1948 Südgrat 1935 Ostgrat Erstbegehung Niedermann Route Südwand Villiger",
+    "Salbitschijen Ostgrat Erstbegehung Jahr Normalroute Couloir Salbitbiwak Höhe Villiger-Pfeiler Erstbegehung",
+    "Salbitschijen Erstbesteigung Gipfelnadel erstmals bestiegen Jahr"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_SALBITSCHIJEN_WESTGRAT",
+   "name": "Westgrat über die Türme",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": "B. Favre, E. Favre und L. Henchoz",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "VI+/VII- und A0 (Hakenleiter, frei etwa VII+), 36 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Salbitbiwak",
+     "lat": 46.677,
+     "lon": 8.5209,
+     "z": 2402,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm",
+     "lat": 46.6788,
+     "lon": 8.5218,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Turm",
+     "lat": 46.6794,
+     "lon": 8.5236,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Turm",
+     "lat": 46.6798,
+     "lon": 8.5252,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierter Turm",
+     "lat": 46.6801,
+     "lon": 8.5266,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünfter Turm",
+     "lat": 46.6803,
+     "lon": 8.528,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salbitschijen (Gipfelnadel)",
+     "lat": 46.68047,
+     "lon": 8.52942,
+     "z": 2981,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erster Turm, steile Risse (VI+) und sechs Längen IV bis V",
+     "von_z": 2402,
+     "bis_z": 2600,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/w-ridge/157744"
+    },
+    {
+     "name": "Zweiter Turm, Risse V+ und VI",
+     "von_z": 2600,
+     "bis_z": 2700,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/w-ridge/157744"
+    },
+    {
+     "name": "Dritter und vierter Turm, bis VI+ und A0, Abseilstellen",
+     "von_z": 2700,
+     "bis_z": 2830,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/w-ridge/157744"
+    },
+    {
+     "name": "Fünfter Turm und Hakenleiter (Schlüsselstelle)",
+     "von_z": 2830,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/w-ridge/157744"
+    },
+    {
+     "name": "Letzte Längen III bis V und Gipfelnadel",
+     "von_z": 2900,
+     "bis_z": 2981,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/w-ridge/157744"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/w-ridge/157744",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1950_files/AJ57 1950 547-554 Langley-Cook Salbitschijen.pdf",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/archive"
+   ],
+   "offen": "Juni 1948, dreieinhalb Tage (Alpine Journal). Der zweite Turm wurde schon 1930 bestiegen. Rang 3 wegen mehrtägiger Begehung mit Biwaks, ob Seile fest blieben ist offen. Turmhöhen geschätzt.",
+   "gesucht": [
+    "Salbitschijen Westgrat Erstbegehung Südgrat Ostgrat Normalroute Klettern Salbit Hütte",
+    "Salbitschijen Geschichte Westgrat Erstbegehung 1948 Südgrat 1935 Ostgrat Erstbegehung Niedermann Route Südwand Villiger",
+    "Salbitschijen Ostgrat Erstbegehung Jahr Normalroute Couloir Salbitbiwak Höhe Villiger-Pfeiler Erstbegehung",
+    "Salbitschijen Erstbesteigung Gipfelnadel erstmals bestiegen Jahr"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_SALBITSCHIJEN_NIEDERMANN",
+   "name": "Zwillingsturm Südostwand, Niedermann",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Max Niedermann und Franz Anderrüthi",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "6a (5c+), 14 Seillängen, 380 m",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter dem Zwillingsturm",
+     "lat": 46.6782,
+     "lon": 8.5318,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 46.6786,
+     "lon": 8.5313,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Doppelverschneidung",
+     "lat": 46.679,
+     "lon": 8.5306,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Zwillingsturm",
+     "lat": 46.6795,
+     "lon": 8.5297,
+     "z": 2920,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste fünf Längen mit großem Klemmblock",
+     "von_z": 2550,
+     "bis_z": 2680,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zwillingsturm-salbit-2023/alpine-climbing/niedermann-1567"
+    },
+    {
+     "name": "Wand und Verschneidungen",
+     "von_z": 2680,
+     "bis_z": 2850,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zwillingsturm-salbit-2023/alpine-climbing/niedermann-1567"
+    },
+    {
+     "name": "Briefkastenschlupf und Ausstieg",
+     "von_z": 2850,
+     "bis_z": 2920,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zwillingsturm-salbit-2023/alpine-climbing/niedermann-1567"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zwillingsturm-salbit-2023/alpine-climbing/niedermann-1567",
+    "https://summitpost.org/salbitschijen/150824",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/salbitschijen-1622/archive"
+   ],
+   "offen": "SAC nennt 1956 und 2003 ohne Erklärung, 1956 als Erstbegehung angenommen. Endet am Zwillingsturm, abseilen oder weiter über den Südgrat.",
+   "gesucht": [
+    "Salbitschijen Westgrat Erstbegehung Südgrat Ostgrat Normalroute Klettern Salbit Hütte",
+    "Salbitschijen Geschichte Westgrat Erstbegehung 1948 Südgrat 1935 Ostgrat Erstbegehung Niedermann Route Südwand Villiger",
+    "Salbitschijen Ostgrat Erstbegehung Jahr Normalroute Couloir Salbitbiwak Höhe Villiger-Pfeiler Erstbegehung",
+    "Salbitschijen Erstbesteigung Gipfelnadel erstmals bestiegen Jahr"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_orte": "Baujahre von Hütte und Biwak nicht gelesen. Das Höhenraster liest die Türme und die Nadel ungenau.",
+ "bemerkung_fehlend": "Nicht eingetragen, weil ohne gelesenen Verlauf: Villiger-Pfeiler, Clock and Stock, Südostwand des ersten Westgratturms (1972), Gipfelnadel direkte Südwand, Nordgrat und weitere Routen aus dem SAC-Archiv."
+}
