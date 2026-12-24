@@ -1124,7 +1124,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 219.1 High Hindu Kush, Noshaq (21 Ziele, 37 Einträge)
 
-- [ ] Noshaq (7492 m), 4, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_NOSHAQ.json`
+- [x] Noshaq (7492 m), 4, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_NOSHAQ.json`
 - [ ] Tirich Mir (7708 m), 3, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_TIRICH_MIR.json`
 - [ ] Saraghrar (7349 m), 3, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_SARAGHRAR.json`
 - [ ] Lunkho-i-Dosare (6901 m), 3, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_LUNKHO_I_DOSARE.json`

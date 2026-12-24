@@ -1,0 +1,1987 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_NOSHAQ",
+ "name": "Noshaq",
+ "hoehe": 7492,
+ "lat": 36.43278,
+ "lon": 71.83,
+ "gestein": [
+  {
+   "was": "Grat zum Südsattel und zum Vorgipfel",
+   "gestein": "nicht bestimmt, loser Fels, am Gletscher dunkler Schiefer",
+   "fest": "brüchig",
+   "quelle": "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Noshaq",
+   "lat": 36.43278,
+   "lon": 71.83,
+   "z": 7492,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Qadzi-Deh-Tal",
+   "lat": 36.45389,
+   "lon": 71.75611,
+   "z": 4550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/34/38/british-expedition-to-the-noshaq-region-1974/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 auf dem Westsporn",
+   "lat": 36.43667,
+   "lon": 71.78528,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197349401/Asia-Hindu-Kush-Pakistani-Afghan-Frontier-Noshaq"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 auf dem Westsporn",
+   "lat": 36.43417,
+   "lon": 71.79917,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197349401/Asia-Hindu-Kush-Pakistani-Afghan-Frontier-Noshaq"
+  },
+  {
+   "art": "markant",
+   "name": "Felsriegel unter Lager 3",
+   "lat": 36.4325,
+   "lon": 71.80611,
+   "z": 6650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 über dem Felsriegel",
+   "lat": 36.43083,
+   "lon": 71.81056,
+   "z": 6950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197349401/Asia-Hindu-Kush-Pakistani-Afghan-Frontier-Noshaq"
+  },
+  {
+   "art": "markant",
+   "name": "Westgipfel",
+   "lat": 36.42972,
+   "lon": 71.81694,
+   "z": 7250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/30/28/austrian-hindu-kush-expedition-1969/"
+  },
+  {
+   "art": "markant",
+   "name": "Mittelgipfel",
+   "lat": 36.43028,
+   "lon": 71.82194,
+   "z": 7370,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1960 am Zufluss Mandalaz",
+   "lat": 36.58806,
+   "lon": 71.77389,
+   "z": 3080,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 1960",
+   "lat": 36.51,
+   "lon": 71.75611,
+   "z": 3800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 1960 auf der Moräne",
+   "lat": 36.45917,
+   "lon": 71.75222,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+  },
+  {
+   "art": "scharte",
+   "name": "Südsattel nordöstlich des Asp-e-Safed",
+   "lat": 36.40611,
+   "lon": 71.81083,
+   "z": 6130,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "markant",
+   "name": "Ende des Felsgrats von Süden",
+   "lat": 36.4225,
+   "lon": 71.82194,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+  },
+  {
+   "art": "markant",
+   "name": "Ostgipfel",
+   "lat": 36.43361,
+   "lon": 71.83806,
+   "z": 7290,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "lager",
+   "name": "Babu-Lager am oberen Tirich-Gletscher",
+   "lat": 36.35361,
+   "lon": 71.82139,
+   "z": 4640,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Gletscher unter dem Sattel",
+   "lat": 36.39361,
+   "lon": 71.84222,
+   "z": 5270,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 von Süden",
+   "lat": 36.41083,
+   "lon": 71.82028,
+   "z": 6280,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 oben am Felsgrat",
+   "lat": 36.42361,
+   "lon": 71.82139,
+   "z": 7070,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+  },
+  {
+   "art": "markant",
+   "name": "Darban-Plateau unter der Nordwand",
+   "lat": 36.44111,
+   "lon": 71.82639,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-noshaq-north-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak in der Nordwand",
+   "lat": 36.43472,
+   "lon": 71.825,
+   "z": 7200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-noshaq-north-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Italiener",
+   "lat": 36.47556,
+   "lon": 71.86833,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197146002"
+  },
+  {
+   "art": "markant",
+   "name": "Umkehrpunkt des Nordwandversuchs",
+   "lat": 36.44361,
+   "lon": 71.82417,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197146002"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NOSHAQ_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südsattel und Südgrat (Erstbesteigung 1960)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Goro Iwatsubo, Toshiaki Sakai (Japan, Leitung Yajiro Sakato)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1960 am Zufluss Mandalaz",
+     "lat": 36.58806,
+     "lon": 71.77389,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 1960",
+     "lat": 36.51,
+     "lon": 71.75611,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 1960 auf der Moräne",
+     "lat": 36.45917,
+     "lon": 71.75222,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken unter dem Südsattel",
+     "lat": 36.40611,
+     "lon": 71.79722,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsattel nordöstlich des Asp-e-Safed",
+     "lat": 36.40611,
+     "lon": 71.81083,
+     "z": 6130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat über dem Südsattel",
+     "lat": 36.4125,
+     "lon": 71.81472,
+     "z": 6430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld über der Felsstufe",
+     "lat": 36.42,
+     "lon": 71.82194,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 36.42972,
+     "lon": 71.81694,
+     "z": 7250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 36.43028,
+     "lon": 71.82194,
+     "z": 7370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.43278,
+     "lon": 71.83,
+     "z": 7492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Schiefergeröll im Qadzi-Deh-Tal",
+     "von_z": 3080,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+    },
+    {
+     "name": "Oberer Gletscher mit Spalten bis unter die Engstelle",
+     "von_z": 4500,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+    },
+    {
+     "name": "Steiler Hang mit Windharsch zum Südsattel",
+     "von_z": 5700,
+     "bis_z": 6130,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+    },
+    {
+     "name": "Grat über dem Sattel mit losem Fels und Harsch",
+     "von_z": 6130,
+     "bis_z": 6430,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+    },
+    {
+     "name": "Felsstufe unter dem Vorgipfel",
+     "von_z": 6430,
+     "bis_z": 6800,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+    },
+    {
+     "name": "Schneefeld und östlicher Seitengrat zum Gipfelgrat",
+     "von_z": 6800,
+     "bis_z": 7250,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+    },
+    {
+     "name": "Gipfelgrat über Westgipfel und Mittelgipfel",
+     "von_z": 7250,
+     "bis_z": 7492,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1967/PDF/AAJ_1967_15_2_417.pdf"
+   ],
+   "offen": "Wegpunkte aus Karte und Höhenraster geschätzt, Lage der Lager 3 und 4 von 1960 nicht genannt. Grade stehen in keiner Quelle, Werte aus der Beschreibung geschätzt. Am 17.8.1960 Japaner, am 27.8.1960 Polen auf demselben Weg. Die alte Kennung heißt West Ridge, gemeint ist der Weg über den Südsattel.",
+   "gesucht": [
+    "Noszak 1960 polska wyprawa droga pierwszego wejścia 1971 południowo-zachodnia grań nowe drogi",
+    "Seite geöffnet https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/ (Erstbesteigungsweg 1960 über den Südsattel)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Erstbesteigungsweg 1960 über den Südsattel)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NOSHAQ_AUSTRIAN_ROUTE_SOUTHEAST_RIDGE",
+   "name": "Westsporn (österreichischer Weg, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Gerald Gruber, Hofpointner, Jungmair, Pilz, Rudolf Pischinger, Schober, Werner (Österreich)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt, leichter Weg mit Felsriegel",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Qadzi-Deh-Tal",
+     "lat": 36.45389,
+     "lon": 71.75611,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westsporns",
+     "lat": 36.43833,
+     "lon": 71.77806,
+     "z": 5190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Westsporn",
+     "lat": 36.43667,
+     "lon": 71.78528,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem Westsporn",
+     "lat": 36.43417,
+     "lon": 71.79917,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsriegel unter Lager 3",
+     "lat": 36.4325,
+     "lon": 71.80611,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 über dem Felsriegel",
+     "lat": 36.43083,
+     "lon": 71.81056,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 36.42972,
+     "lon": 71.81694,
+     "z": 7250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 36.43028,
+     "lon": 71.82194,
+     "z": 7370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.43278,
+     "lon": 71.83,
+     "z": 7492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und toter Gletscher vom Basislager zum Sporn",
+     "von_z": 4550,
+     "bis_z": 5190,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/34/38/british-expedition-to-the-noshaq-region-1974/"
+    },
+    {
+     "name": "Unterer Westsporn, Geröll und loser Fels",
+     "von_z": 5190,
+     "bis_z": 5500,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200434400/Asia-Afghanistan-Noshaq-7492m-First-Ascent-in-25-Years"
+    },
+    {
+     "name": "Westsporn zwischen Lager 1 und Lager 2",
+     "von_z": 5500,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197349401/Asia-Hindu-Kush-Pakistani-Afghan-Frontier-Noshaq"
+    },
+    {
+     "name": "Sporn unter dem Felsriegel",
+     "von_z": 6300,
+     "bis_z": 6650,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+    },
+    {
+     "name": "Felsriegel mit steiler Eisrinne",
+     "von_z": 6650,
+     "bis_z": 6950,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+    },
+    {
+     "name": "Langer Schneerücken zur Westschulter",
+     "von_z": 6950,
+     "bis_z": 7250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/34/38/british-expedition-to-the-noshaq-region-1974/"
+    },
+    {
+     "name": "Schneegrat über den Mittelgipfel",
+     "von_z": 7250,
+     "bis_z": 7370,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    },
+    {
+     "name": "Plateau und flacher Hang mit Steinen zum Hauptgipfel",
+     "von_z": 7370,
+     "bis_z": 7492,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.himalayanclub.org/hj/30/28/austrian-hindu-kush-expedition-1969/",
+    "https://publications.americanalpineclub.org/articles/12197349401/Asia-Hindu-Kush-Pakistani-Afghan-Frontier-Noshaq",
+    "https://publications.americanalpineclub.org/articles/12197145700",
+    "https://en.wikipedia.org/wiki/Noshaq"
+   ],
+   "offen": "Wegpunkte aus Karte und Höhenraster geschätzt, Lagerhöhen nach den Berichten (Tenti 5.500, 6.300, 7.000 m, Österreicher 1969 nur 5.500 und 6.600 m). Grade nicht genannt. Erste Winterbesteigung 13.2.1973 (Zawada, Piotrowski) laut Himalayan Journal über die Westschulter, Wikipedia nennt die Nordwand.",
+   "gesucht": [
+    "Noshaq west ridge normal route camps Qadzi Deh glacier description",
+    "Seite geöffnet https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/ (Westsporn, Winterbesteigung)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Westsporn 1963)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NOSHAQ_NOSHAQ_TRAVERSE",
+   "name": "Überschreitung Westgipfel, Hauptgipfel, Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "erstbegeher": "Gerald Gruber, Rudolf Pischinger (Österreich)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Qadzi-Deh-Tal",
+     "lat": 36.45389,
+     "lon": 71.75611,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westsporns",
+     "lat": 36.43833,
+     "lon": 71.77806,
+     "z": 5190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Westsporn",
+     "lat": 36.43667,
+     "lon": 71.78528,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem Westsporn",
+     "lat": 36.43417,
+     "lon": 71.79917,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsriegel unter Lager 3",
+     "lat": 36.4325,
+     "lon": 71.80611,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 über dem Felsriegel",
+     "lat": 36.43083,
+     "lon": 71.81056,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 36.42972,
+     "lon": 71.81694,
+     "z": 7250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 36.43028,
+     "lon": 71.82194,
+     "z": 7370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor dem Ostgipfel",
+     "lat": 36.43389,
+     "lon": 71.83389,
+     "z": 7240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 36.43361,
+     "lon": 71.83806,
+     "z": 7290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.43278,
+     "lon": 71.83,
+     "z": 7492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Westsporn",
+     "von_z": 4550,
+     "bis_z": 5190,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Westrippe unten",
+     "von_z": 5190,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Felsriegel der Westrippe",
+     "von_z": 6300,
+     "bis_z": 6950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+    },
+    {
+     "name": "Rücken zum Westgipfel",
+     "von_z": 6950,
+     "bis_z": 7250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gratstück über den Mittelgipfel",
+     "von_z": 7250,
+     "bis_z": 7370,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Querung unter dem Hauptgipfel nach Osten in die Scharte (runter)",
+     "von_z": 7370,
+     "bis_z": 7240,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Grat zum Ostgipfel",
+     "von_z": 7240,
+     "bis_z": 7290,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Zurück über die Scharte zum Hauptgipfel (runter und wieder rauf)",
+     "von_z": 7290,
+     "bis_z": 7492,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://publications.americanalpineclub.org/articles/12196423401"
+   ],
+   "offen": "Reihenfolge so gelegt, dass der Ostgipfel als Abstecher vor dem Hauptgipfel liegt (runter in die Scharte), damit die Linie am höchsten Punkt endet. Die alte Liste nennt 1984 als erste Überschreitung, dazu fand sich keine Quelle. Belegt ist die Begehung aller drei Gipfel am 21.8.1963, ob der Ostgipfel nach dem Hauptgipfel kam, ist geschätzt. Nur Gruber und Pischinger erreichten den Ostgipfel. Höhe des Ostgipfels am Raster 7.290 m, die Berichte nennen 7.480 m.",
+   "gesucht": [
+    "Noshaq traverse 1984 main summit east central west traverse expedition Hindu Kush",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Überschreitung 1963)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Noshaq (Nebengipfel 1963)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NOSHAQ_SOUTHWEST_FACE_RIDGE_NEW_LINE",
+   "name": "Südwestflanke, neue Linie (Versuch 1971)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Südwestflanke",
+     "lat": 36.41278,
+     "lon": 71.7925,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestrippe",
+     "lat": 36.41583,
+     "lon": 71.80472,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südwesthang",
+     "lat": 36.42306,
+     "lon": 71.81389,
+     "z": 6700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rippe in der Südwestflanke",
+     "von_z": 5300,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/32/7/the-polish-hindu-kush-and-pamir-expedition-1971/"
+    },
+    {
+     "name": "Oberer Teil der Flanke",
+     "von_z": 6000,
+     "bis_z": 6700,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/32/7/the-polish-hindu-kush-and-pamir-expedition-1971/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayanclub.org/hj/32/7/the-polish-hindu-kush-and-pamir-expedition-1971/",
+    "https://www.himalayanclub.org/hj/22/19/ascent-of-noshaq/"
+   ],
+   "offen": "Nur der Name ist belegt, aus der alten Liste. Der dort genannte Bericht über die polnische Expedition 1971 erwähnt weder Route noch Versuch am Noshaq (nur eine abgesagte Besteigung). Linie und Werte ganz geschätzt.",
+   "gesucht": [
+    "Noszak 1960 polska wyprawa droga pierwszego wejścia 1971 południowo-zachodnia grań nowe drogi",
+    "Ношак восхождение 1971 юго-западная стена польская экспедиция Ношак маршрут гребень Гиндукуш",
+    "Noshaq new route south face OR southwest face Polish 1971 Japanese Czech first ascent American Alpine Journal Noshaq north face Tirich glacier side",
+    "Seite geöffnet https://himalayanclub.org/hj/32/7/the-polish-hindu-kush-and-pamir-expedition-1971/ (Südwestflanke 1971)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_NOSHAQ_SUEDANSTIEG_TIRICH",
+   "name": "Südanstieg vom oberen Tirich-Gletscher (Pakistan)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Wolfgang Stefan mit zwei Gefährten (Österreich)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Babu-Lager am oberen Tirich-Gletscher",
+     "lat": 36.35361,
+     "lon": 71.82139,
+     "z": 4640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Gletscher unter dem Sattel",
+     "lat": 36.39361,
+     "lon": 71.84222,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 von Süden",
+     "lat": 36.41083,
+     "lon": 71.82028,
+     "z": 6280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 oben am Felsgrat",
+     "lat": 36.42361,
+     "lon": 71.82139,
+     "z": 7070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 36.42972,
+     "lon": 71.81694,
+     "z": 7250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 36.43028,
+     "lon": 71.82194,
+     "z": 7370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.43278,
+     "lon": 71.83,
+     "z": 7492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher vom Babu-Lager",
+     "von_z": 4640,
+     "bis_z": 5270,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    },
+    {
+     "name": "Flanke zum Hauptgrat nordöstlich des Südsattels",
+     "von_z": 5270,
+     "bis_z": 6280,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 245-249 Lawford Asia.pdf"
+    },
+    {
+     "name": "Felsiger Grat bis Lager 2",
+     "von_z": 6280,
+     "bis_z": 7070,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    },
+    {
+     "name": "Schneegrat zum Vorgipfel",
+     "von_z": 7070,
+     "bis_z": 7250,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    },
+    {
+     "name": "Kamm über den Mittelgipfel",
+     "von_z": 7250,
+     "bis_z": 7370,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    },
+    {
+     "name": "Gipfelplateau mit Steinen",
+     "von_z": 7370,
+     "bis_z": 7492,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 245-249 Lawford Asia.pdf",
+    "https://www.himalayanclub.org/hj/31/46/expeditions-and-notes-31/"
+   ],
+   "offen": "Lage der Lager geschätzt. Der Bericht sagt, der Weg ging über den Hauptgrat bis nordöstlich des Südsattels und traf dort den alten Weg. Grad nicht genannt. Die Namen der beiden Begleiter sind nur teilweise belegt (Harold Nave, Dieter Eger).",
+   "gesucht": [
+    "Noshaq 1971 Stefan first ascent from Pakistan side Tirich glacier Nobaisum Zom col south ridge",
+    "Seite geöffnet https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/ (Südanstieg 1971)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NOSHAQ_NORDWAND",
+   "name": "Nordwand (Konstanzer Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Hubert Weinzierle, Matthias Avirovic, Hans Christoph Engele, Helmut Rüdele (Deutschland)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis 45 bis 50 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Qadzi-Deh-Tal",
+     "lat": 36.45389,
+     "lon": 71.75611,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westsporns",
+     "lat": 36.43833,
+     "lon": 71.77806,
+     "z": 5190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Westsporn",
+     "lat": 36.43667,
+     "lon": 71.78528,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem Westsporn",
+     "lat": 36.43417,
+     "lon": 71.79917,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsriegel unter Lager 3",
+     "lat": 36.4325,
+     "lon": 71.80611,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 über dem Felsriegel",
+     "lat": 36.43083,
+     "lon": 71.81056,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe unter dem Westgipfel nach Norden",
+     "lat": 36.435,
+     "lon": 71.81167,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Darban-Plateau unter der Nordwand",
+     "lat": 36.44111,
+     "lon": 71.82639,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in der Nordwand",
+     "lat": 36.43472,
+     "lon": 71.825,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zwischen West- und Hauptgipfel",
+     "lat": 36.43139,
+     "lon": 71.825,
+     "z": 7380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.43278,
+     "lon": 71.83,
+     "z": 7492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt bis zum Westsporn",
+     "von_z": 4550,
+     "bis_z": 5190,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+    },
+    {
+     "name": "Westsporn bis Lager 2",
+     "von_z": 5190,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-noshaq-north-face/"
+    },
+    {
+     "name": "Felsriegel mit Wassereisrinne",
+     "von_z": 6300,
+     "bis_z": 6950,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+    },
+    {
+     "name": "Absteigende Querung an der Nordseite des Westgipfels (runter)",
+     "von_z": 6950,
+     "bis_z": 6800,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-noshaq-north-face/"
+    },
+    {
+     "name": "Querung hinunter aufs Darban-Plateau (runter)",
+     "von_z": 6800,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-noshaq-north-face/"
+    },
+    {
+     "name": "Nordwand mit blankem Eis, Felsrippen und Seracs bis zum Biwak",
+     "von_z": 6500,
+     "bis_z": 7200,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-noshaq-north-face/"
+    },
+    {
+     "name": "Oberer Wandteil zum Gipfelgrat",
+     "von_z": 7200,
+     "bis_z": 7380,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+    },
+    {
+     "name": "Gipfelgrat nach Osten",
+     "von_z": 7380,
+     "bis_z": 7492,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-noshaq-north-face/",
+    "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+   ],
+   "offen": "Die Route geht vom Westsporn erst an der Nordseite runter aufs Plateau und dann die Wand hoch. Wegpunkte geschätzt. Die Wand ist laut Bericht meist 45 bis 50 Grad mit viel blankem Eis. Summit 24.8.1978 laut Expeditionsbericht. Die Lage des Darban-Plateaus und des Biwaks (7.200 m) ist geschätzt, das Jahrbuch nennt 21.325 und 23.625 Fuß.",
+   "gesucht": [
+    "Noshaq new route south face OR southwest face Polish 1971 Japanese Czech first ascent American Alpine Journal Noshaq north face Tirich glacier side",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-noshaq-north-face/ (Nordwand)",
+    "Seite geöffnet https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track (Nordwand)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NOSHAQ_NORDVERSUCH_1970",
+   "name": "Nordwand, italienischer Versuch aus dem Udren-Tal",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Silvano Castelnuovo, Luciano Gilardoni, Riccardo Soresini, Bruno De Angeli, Elio Scarabelli, Marco Zappa, Leitung Rino Zocchi (Italien)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Italiener",
+     "lat": 36.47556,
+     "lon": 71.86833,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfall unter der Nordseite",
+     "lat": 36.45806,
+     "lon": 71.82889,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt des Nordwandversuchs",
+     "lat": 36.44361,
+     "lon": 71.82417,
+     "z": 6400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom Basislager zum Eisfall, rund 400 m hoch",
+     "von_z": 4800,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197146002"
+    },
+    {
+     "name": "Eisflanke der Nordseite",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197146002"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197146002"
+   ],
+   "offen": "Belegt sind Anmarsch über das Udren-Tal, ein 400 m hoher Eisfall, drei Lager an der Nordwand und rund 6.400 m Höhe. Die Linie ist geschätzt. Das Jahr steht nicht im Bericht (erschienen 1971).",
+   "gesucht": [
+    "Noshaq new route south face OR southwest face Polish 1971 Japanese Czech first ascent American Alpine Journal Noshaq north face Tirich glacier side",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-pakistani-afghan-frontier-m8-and-attempt-on-noshaq/ (Nordwandversuch)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_NOSHAQ_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westsporn (österreichischer Weg, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Gerald Gruber, Hofpointner, Jungmair, Pilz, Rudolf Pischinger, Schober, Werner (Österreich)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt, leichter Weg mit Felsriegel",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Qadzi-Deh-Tal",
+     "lat": 36.45389,
+     "lon": 71.75611,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westsporns",
+     "lat": 36.43833,
+     "lon": 71.77806,
+     "z": 5190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Westsporn",
+     "lat": 36.43667,
+     "lon": 71.78528,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem Westsporn",
+     "lat": 36.43417,
+     "lon": 71.79917,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsriegel unter Lager 3",
+     "lat": 36.4325,
+     "lon": 71.80611,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 über dem Felsriegel",
+     "lat": 36.43083,
+     "lon": 71.81056,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 36.42972,
+     "lon": 71.81694,
+     "z": 7250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 36.43028,
+     "lon": 71.82194,
+     "z": 7370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.43278,
+     "lon": 71.83,
+     "z": 7492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und toter Gletscher vom Basislager zum Sporn",
+     "von_z": 4550,
+     "bis_z": 5190,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/34/38/british-expedition-to-the-noshaq-region-1974/"
+    },
+    {
+     "name": "Unterer Westsporn, Geröll und loser Fels",
+     "von_z": 5190,
+     "bis_z": 5500,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200434400/Asia-Afghanistan-Noshaq-7492m-First-Ascent-in-25-Years"
+    },
+    {
+     "name": "Westsporn zwischen Lager 1 und Lager 2",
+     "von_z": 5500,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197349401/Asia-Hindu-Kush-Pakistani-Afghan-Frontier-Noshaq"
+    },
+    {
+     "name": "Sporn unter dem Felsriegel",
+     "von_z": 6300,
+     "bis_z": 6650,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+    },
+    {
+     "name": "Felsriegel mit steiler Eisrinne",
+     "von_z": 6650,
+     "bis_z": 6950,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+    },
+    {
+     "name": "Langer Schneerücken zur Westschulter",
+     "von_z": 6950,
+     "bis_z": 7250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/34/38/british-expedition-to-the-noshaq-region-1974/"
+    },
+    {
+     "name": "Schneegrat über den Mittelgipfel",
+     "von_z": 7250,
+     "bis_z": 7370,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    },
+    {
+     "name": "Plateau und flacher Hang mit Steinen zum Hauptgipfel",
+     "von_z": 7370,
+     "bis_z": 7492,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.himalayanclub.org/hj/30/28/austrian-hindu-kush-expedition-1969/",
+    "https://publications.americanalpineclub.org/articles/12197349401/Asia-Hindu-Kush-Pakistani-Afghan-Frontier-Noshaq",
+    "https://publications.americanalpineclub.org/articles/12197145700",
+    "https://en.wikipedia.org/wiki/Noshaq"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Wegpunkte aus Karte und Höhenraster geschätzt, Lagerhöhen nach den Berichten (Tenti 5.500, 6.300, 7.000 m, Österreicher 1969 nur 5.500 und 6.600 m). Grade nicht genannt. Erste Winterbesteigung 13.2.1973 (Zawada, Piotrowski) laut Himalayan Journal über die Westschulter, Wikipedia nennt die Nordwand.",
+   "gesucht": [
+    "Noshaq west ridge normal route camps Qadzi Deh glacier description",
+    "Seite geöffnet https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/ (Westsporn, Winterbesteigung)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Westsporn 1963)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NOSHAQ_AUSTRIAN_ROUTE_SOUTHEAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_NOSHAQ_ABSTIEG",
+   "name": "Üblicher Abstieg: Westsporn (österreichischer Weg, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Gerald Gruber, Hofpointner, Jungmair, Pilz, Rudolf Pischinger, Schober, Werner (Österreich)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt, leichter Weg mit Felsriegel",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Qadzi-Deh-Tal",
+     "lat": 36.45389,
+     "lon": 71.75611,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westsporns",
+     "lat": 36.43833,
+     "lon": 71.77806,
+     "z": 5190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Westsporn",
+     "lat": 36.43667,
+     "lon": 71.78528,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem Westsporn",
+     "lat": 36.43417,
+     "lon": 71.79917,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsriegel unter Lager 3",
+     "lat": 36.4325,
+     "lon": 71.80611,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 über dem Felsriegel",
+     "lat": 36.43083,
+     "lon": 71.81056,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 36.42972,
+     "lon": 71.81694,
+     "z": 7250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 36.43028,
+     "lon": 71.82194,
+     "z": 7370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.43278,
+     "lon": 71.83,
+     "z": 7492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und toter Gletscher vom Basislager zum Sporn",
+     "von_z": 4550,
+     "bis_z": 5190,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/34/38/british-expedition-to-the-noshaq-region-1974/"
+    },
+    {
+     "name": "Unterer Westsporn, Geröll und loser Fels",
+     "von_z": 5190,
+     "bis_z": 5500,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200434400/Asia-Afghanistan-Noshaq-7492m-First-Ascent-in-25-Years"
+    },
+    {
+     "name": "Westsporn zwischen Lager 1 und Lager 2",
+     "von_z": 5500,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197349401/Asia-Hindu-Kush-Pakistani-Afghan-Frontier-Noshaq"
+    },
+    {
+     "name": "Sporn unter dem Felsriegel",
+     "von_z": 6300,
+     "bis_z": 6650,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+    },
+    {
+     "name": "Felsriegel mit steiler Eisrinne",
+     "von_z": 6650,
+     "bis_z": 6950,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/36/27/noshaq-a-route-off-the-beaten-track"
+    },
+    {
+     "name": "Langer Schneerücken zur Westschulter",
+     "von_z": 6950,
+     "bis_z": 7250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/34/38/british-expedition-to-the-noshaq-region-1974/"
+    },
+    {
+     "name": "Schneegrat über den Mittelgipfel",
+     "von_z": 7250,
+     "bis_z": 7370,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    },
+    {
+     "name": "Plateau und flacher Hang mit Steinen zum Hauptgipfel",
+     "von_z": 7370,
+     "bis_z": 7492,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.himalayanclub.org/hj/30/28/austrian-hindu-kush-expedition-1969/",
+    "https://publications.americanalpineclub.org/articles/12197349401/Asia-Hindu-Kush-Pakistani-Afghan-Frontier-Noshaq",
+    "https://publications.americanalpineclub.org/articles/12197145700",
+    "https://en.wikipedia.org/wiki/Noshaq"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Wegpunkte aus Karte und Höhenraster geschätzt, Lagerhöhen nach den Berichten (Tenti 5.500, 6.300, 7.000 m, Österreicher 1969 nur 5.500 und 6.600 m). Grade nicht genannt. Erste Winterbesteigung 13.2.1973 (Zawada, Piotrowski) laut Himalayan Journal über die Westschulter, Wikipedia nennt die Nordwand.",
+   "gesucht": [
+    "Noshaq west ridge normal route camps Qadzi Deh glacier description",
+    "Seite geöffnet https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/ (Westsporn, Winterbesteigung)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Westsporn 1963)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NOSHAQ_AUSTRIAN_ROUTE_SOUTHEAST_RIDGE"
+  }
+ ]
+}
