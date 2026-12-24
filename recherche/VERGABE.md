@@ -13,7 +13,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M6 Asien 3 | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026 mit Nacharbeit Verlauf, 13 Ziele mit 96 Einträgen, 48 neu gefundene Routen (dazu je Ziel leichtester Weg und Abstieg) |
 | M7 Europa 1 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 18 Ziele, 187 Einträge, 11 neu gefundene Routen (dazu je Ziel leichtester Weg und Abstieg), 19 ohne genauen Verlauf, alle Kartenlinien geschätzt |
 | M8 Europa 2 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 23 Ziele, 145 Routen, 64 neu |
-| M9 Europa 3 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M9 Europa 3 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026 |
 | M10 Japan | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 18 Ziele, 146 Routen, 124 neu, Namen in lateinischer Schrift |
 | M11 Kaukasus | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 11 Ziele, 134 Routen, 84 neu |
 | M12 Klettergärten weltweit 1 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 16 Ziele, 157 Routen, 149 neu. Geprüft, nur die Stichprobe im Netz fehlt noch |

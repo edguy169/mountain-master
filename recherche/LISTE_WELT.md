@@ -417,7 +417,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 157.1 Chibinen (1 Ziele, 0 Einträge)
 
-- [ ] Juditschwumtschorr (1200 m), 0, `recherche/massiv_124/NEU_Chibinen_Juditschwumtschorr.json`
+- [x] Juditschwumtschorr (1200 m), 0, `recherche/massiv_124/NEU_Chibinen_Juditschwumtschorr.json`
 
 ## Block M10 Japan (Phase 2: 8 Stücke, 18 Ziele, 22 Einträge)
 
