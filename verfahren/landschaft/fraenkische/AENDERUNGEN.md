@@ -23,6 +23,7 @@ Ausgangspunkt ist das gemeinsame Programm nach Schritt 4c. `form.py`, `pruefen.p
 | `klettergarten.py`, `gelaende_stueckweise` (neu) | Schreibt das Gelände Kachel für Kachel, gleiches Format | Mit 1 m statt 2 m passt die 34 km breite Karte sonst nicht in den Speicher (G8) | für sehr breite Karten |
 | `stueck.py`, `zusammen` | Große Raster liegen auf der Platte statt im Speicher. Die Maske für die Ansicht bleibt unter der Schwelle, ab der sie das Gelände verschiebt | wie oben | für Klettergärten |
 | `ansicht/berg.js` (gemeinsam) | Bei der Art Klettergarten zeigt die feinste Stufe jeden Punkt. Die Neigung wird ab der Kamera gerechnet, das entfernt ein Punktmuster auf breiten Karten | Blöcke ohne Netz sahen spitz aus (G8) | **ja** |
+| `stueck.py`, `bau` | Ein Netz rund um einen Turm wiederholt am Ende seine erste Säule | Am Krottenseer Turm blieb an der Naht ein feiner Spalt (G8) | **ja** |
 | `routenbild.py` (neu) | Bilder der Wände von vorn und jede Route einzeln | Zum Prüfen | ja |
 | `bau.sh` | Eigener Ablauf für diese Karte | | nein |
 

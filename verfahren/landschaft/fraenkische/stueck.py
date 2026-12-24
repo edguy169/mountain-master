@@ -207,6 +207,9 @@ def bau_einheit(nr,e,nur_routen=False):
         for a in w['W'].get('ansichten',[{'name':w['name'],'blick_grad':0,'s':[-1e9,1e9]}]):      # Eintrag in der Liste der Waende wie in ausgabe.py, kleine Netze stehen nicht darin
             m=g&(w['sm']>=a['s'][0])&(w['sm']<=a['s'][1])
             if m.any():q['liste'].append(dict(name=a['name'],wand=w['kurz'],mitte=[round(float(w['X'][m].mean())+dx,1),round(float(w['Y'][m].mean())+dy,1),round(float(w['Z'][m].mean()),1)],blick_grad=a['blick_grad'],breite=round(float(a['s'][1]-a['s'][0]) if abs(a['s'][0])<1e8 else w['nu']*w['ds']),hoehe=round(float(w['Z'][m].max()-w['Z'][m].min())),s=a['s']))
+        if w.get('zu'):      # Netz rund um einen Turm: die erste Säule steht am Ende noch einmal, sonst bleibt an der Naht ein Spalt
+            q['nu']=w['nu']+1
+            for k in ('g','lab','X','Y','steil'):q[k]=np.concatenate([q[k],q[k][:,:1]],1)
         q['bild']=M.ansicht_bild(w,baum,aid,ast,ids.astype(np.uint32)) if (q['selbst'] and q['liste']) else None;W.append(q)
     ff=M.felsfarbe;K_=M.K
     E=dict(einheit=e,fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,z_neu=B.KG().unterbau(M) if K_.get('felsen') else None,W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
