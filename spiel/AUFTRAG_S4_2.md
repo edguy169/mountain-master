@@ -90,3 +90,12 @@ Aus `BERICHT_S4c.md`, „Was noch fehlt“:
 ## Abnahme S4e vom 24.12.2026
 
 Die Expedition ist angenommen, alle eigenen Prüfungen sind grün. Die vier Fragen gelten wie vorgeschlagen. Offen für das Eichen: Der erste Gipfel am Everest kommt rund drei Wochen später als geplant, deshalb scheitern mittelgroße, starke Teams 1963 zu oft (T3).
+
+## Abnahme S4d vom 24.12.2026
+
+Andere Teams sind angenommen. Alle acht Fragen gelten wie vorgeschlagen, Nr. 7 und T8 bis T10 kommen beim Eichen dran, Nr. 8 gehört in den World Mode.
+
+## Nachtrag S4.6b, Ausreden und Tempo (Chat von S4d)
+
+1. **Steine losgetreten.** Verantwortungslose und Stolze reden sich heraus, alle anderen geben es zu. Folgen für die Beziehung wie im Konzept, Ereignisse `steine_losgetreten` und `ausrede` auslösen.
+2. **Umwege schneller suchen.** `Linienplaner.Umwege` soll die Karte des Kletterers nicht für jede Stelle neu lesen, wenn `Markiere` sie eben gelesen hat. S4b ist fertig, die Stelle in `kern/Linien` darfst du ändern. Ergebnis muss gleich bleiben, geprüft an denselben Touren vorher und nachher. Ziel ist ein Tag mit 100 Leuten deutlich unter 3 Sekunden.
