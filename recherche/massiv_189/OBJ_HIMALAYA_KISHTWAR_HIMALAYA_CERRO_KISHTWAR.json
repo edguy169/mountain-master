@@ -1,0 +1,1162 @@
+{
+ "ziel": "OBJ_HIMALAYA_KISHTWAR_HIMALAYA_CERRO_KISHTWAR",
+ "name": "Cerro Kishtwar",
+ "hoehe": 6155,
+ "lat": 33.34194,
+ "lon": 76.57389,
+ "gestein": [
+  {
+   "was": "Pfeiler und Kopfwand der Nordwestwand (Huber 2017)",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://huberbuam.de/en/alpine-highlights/details/cerro-kishtwar.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 4000 m an der Nordseite des Haptal-Gletschers",
+   "lat": 33.39,
+   "lon": 76.53,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12199423801/Cerro-Kishtwar"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Ostseite 3900 m (Tschechen/Slowenen 2015, Japaner 2018)",
+   "lat": 33.33,
+   "lon": 76.635,
+   "z": 3900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/the-sparrow-and-the-pigeon/"
+  },
+  {
+   "art": "lager",
+   "name": "Gletscher am Kopf des Haptal-Tals unter der Nordwestwand (5000 m)",
+   "lat": 33.34611,
+   "lon": 76.56167,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12199423801/Cerro-Kishtwar"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager 5050 m unter der Nordwestwand",
+   "lat": 33.34556,
+   "lon": 76.56194,
+   "z": 5050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214649"
+  },
+  {
+   "art": "lager",
+   "name": "Schneeterrasse 5450 m unter dem Granitpfeiler",
+   "lat": 33.34361,
+   "lon": 76.57056,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214649"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager 5000 m (Yoniverse)",
+   "lat": 33.34333,
+   "lon": 76.56083,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf der Gletscherterrasse 5400 m",
+   "lat": 33.33944,
+   "lon": 76.56861,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte im Nordgrat (Biwak 5800 m)",
+   "lat": 33.34556,
+   "lon": 76.57583,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Cerro Kishtwar",
+   "lat": 33.34194,
+   "lon": 76.57389,
+   "z": 6155,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CERRO_KISHTWAR_FOWLER_SUSTAD_FIRST_ASCENT_ROUTE",
+   "name": "Nordwestwand über die Eisrampe und den Nordgrat (Fowler, Sustad)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1993,
+   "erstbegeher": "Mick Fowler und Steve Sustad (Großbritannien), Gipfel 19. September 1993, Alpinstil mit drei Biwaks",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, VI A3, 1300 m (AAJ 1994, AAJ 2012)",
+   "grad_uiaa": "VI und A3, Eis bis 90 Grad geschätzt",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher am Kopf des Haptal-Tals unter der Nordwestwand (5000 m)",
+     "lat": 33.34611,
+     "lon": 76.56167,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft am Fuß der Nordwestwand",
+     "lat": 33.34417,
+     "lon": 76.56639,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf der Eisrampe (5500 m)",
+     "lat": 33.34528,
+     "lon": 76.57139,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Nordgrat (Biwak 5800 m)",
+     "lat": 33.34556,
+     "lon": 76.57583,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Nordgrat unter dem Nordwestgipfel (6000 m)",
+     "lat": 33.3428,
+     "lon": 76.5744,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Kishtwar",
+     "lat": 33.34194,
+     "lon": 76.57389,
+     "z": 6155,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher am Wandfuß und Randkluft, dort brach ein Eisgerät",
+     "von_z": 5000,
+     "bis_z": 5200,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199423801/Cerro-Kishtwar"
+    },
+    {
+     "name": "Auffällige Rampe von links nach rechts, Pulverschnee auf 70 Grad steilen Platten",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199423801/Cerro-Kishtwar"
+    },
+    {
+     "name": "Oberer Teil der Rampe bis zur tiefen Scharte im Nordsporn",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199423801/Cerro-Kishtwar"
+    },
+    {
+     "name": "Am rechten Rand der Nordostwand, links vom Nordsporn, senkrechte und überhängende Stellen (A3)",
+     "von_z": 5800,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199423801/Cerro-Kishtwar"
+    },
+    {
+     "name": "Mischgelände zum Nordwestgipfel und kurze Querung zum höheren Südostgipfel",
+     "von_z": 6000,
+     "bis_z": 6155,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199423801/Cerro-Kishtwar",
+    "https://publications.americanalpineclub.org/articles/12201228700",
+    "https://thebmc.co.uk/burdet-lama-siegrist-climb-cerro-kishtwar",
+    "https://www.mef.org.uk/expeditions/cerro-kishtwar"
+   ],
+   "offen": "Jahr, Erstbegeher, Biwakhöhen (5500, 5800, 6000 m), Start auf 5000 m und Grad VI A3 stehen im AAJ. Die Höhe des Südostgipfels wird mit 6155 (GPS), 6173, 6200 und 6220 m angegeben. Das Höhenraster kappt den Gipfel (höchster Punkt 5980 m), die Liste nennt 33.34832/76.57631, dort liegt das Raster noch tiefer, deshalb liegt der Gipfel hier auf dem Rasterhöchstpunkt. Lage aller Wegpunkte geschätzt, Aufteilung der Schwierigkeit auf die Abschnitte geschätzt.",
+   "gesucht": [
+    "Cerro Kishtwar climbing history new routes northwest face east face AAJ",
+    "Cerro Kishtwar 1992 Perkins Murphy northwest face attempt; 1991 Fowler Morrison attempt",
+    "Cerro Kishtwar new route 2019 OR 2022 OR 2023 climbers Kishtwar Himalaya first ascent south face"
+   ]
+  },
+  {
+   "id": "ROUTE_CERRO_KISHTWAR_YONIVERSE",
+   "name": "Yoniverse (rechte Nordwestwand und oberer Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2011,
+   "erstbegeher": "Denis Burdet, Robert Frost, David Lama, Stephan Siegrist, 28. September 2011, zweite Besteigung des Bergs",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI5, 6a, 1200 m",
+   "grad_uiaa": "VI, Eis WI5",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager 5000 m (Yoniverse)",
+     "lat": 33.34333,
+     "lon": 76.56083,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf der Gletscherterrasse 5400 m",
+     "lat": 33.33944,
+     "lon": 76.56861,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Eisrinne am Südgrat",
+     "lat": 33.34028,
+     "lon": 76.57306,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Kishtwar",
+     "lat": 33.34194,
+     "lon": 76.57389,
+     "z": 6155,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom vorgeschobenen Lager zur Gletscherterrasse",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+    },
+    {
+     "name": "Schmale schräge Eisrinne, erste sechs Längen Eis und Styropor mit seltenen Felsständen",
+     "von_z": 5400,
+     "bis_z": 5650,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+    },
+    {
+     "name": "Die Rinne steilt bis 85 Grad auf und biegt zum Südgrat",
+     "von_z": 5650,
+     "bis_z": 5900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+    },
+    {
+     "name": "Senkrechter Fels bis 6a und Südgrat zum Südostgipfel, dazu ein überhängendes Dach im Trockenklettern",
+     "von_z": 5900,
+     "bis_z": 6155,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/burdet-lama-siegrist-climb-cerro-kishtwar"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201228700",
+    "https://thebmc.co.uk/burdet-lama-siegrist-climb-cerro-kishtwar",
+    "https://www.planetmountain.com/en/news/alpinism/cerro-kishtwar-new-route-in-himalaya-climbed-by-thomas-huber-stephan-siegrist-julian-zanker.html",
+    "https://publications.americanalpineclub.org/articles/13201214649"
+   ],
+   "offen": "Jahr, Erstbegeher, Grad, Länge und Lagerhöhen belegt. Abschnittsgrenzen und Wegpunktlagen geschätzt. Der Nordwestgipfel (5 m niedriger) wurde über den Grat mit einmal Abseilen mitgenommen.",
+   "gesucht": [
+    "Cerro Kishtwar climbing history new routes northwest face east face AAJ",
+    "Cerro Kishtwar 1992 Perkins Murphy northwest face attempt; 1991 Fowler Morrison attempt",
+    "Cerro Kishtwar new route 2019 OR 2022 OR 2023 climbers Kishtwar Himalaya first ascent south face"
+   ]
+  },
+  {
+   "id": "ROUTE_CERRO_KISHTWAR_LIGHT_BEFORE_WISDOM",
+   "name": "Ostwand: Light Before Wisdom",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2015,
+   "erstbegeher": "Hayden Kennedy (USA), Urban Novak und Marko Prezelj (Slowenien), Manu Pellissier (Frankreich), 5. bis 8. Oktober 2015, erste Begehung der Ostwand",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, 5.11 A2 WI6 M6, 1200 m",
+   "grad_uiaa": "VI+ und A2, WI6, M6",
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager auf dem Gletscher östlich der Wand",
+     "lat": 33.34028,
+     "lon": 76.59472,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand, gegrabene Schneeleiste (1. Nacht)",
+     "lat": 33.34111,
+     "lon": 76.585,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Band im Steilschnee (2. Nacht)",
+     "lat": 33.34167,
+     "lon": 76.57639,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wächte unter dem Gipfel",
+     "lat": 33.3418,
+     "lon": 76.5744,
+     "z": 6120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Kishtwar",
+     "lat": 33.34194,
+     "lon": 76.57389,
+     "z": 6155,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom vorgeschobenen Lager zum Wandfuß",
+     "von_z": 4650,
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-sparrow-and-the-pigeon/"
+    },
+    {
+     "name": "Erster Wandtag überwiegend Fels, Risse bis 5.11 und A2",
+     "von_z": 4950,
+     "bis_z": 5200,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-sparrow-and-the-pigeon/"
+    },
+    {
+     "name": "Vier Längen Rampe mit hartem Eis, breiter Riss und Kamin mit steilem Eis",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 8,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-sparrow-and-the-pigeon/"
+    },
+    {
+     "name": "Rund 600 m in einem Zug bis zum Band, Steilschnee und Mischgelände bis in die Nacht",
+     "von_z": 5600,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-sparrow-and-the-pigeon/"
+    },
+    {
+     "name": "Platten unter Neuschnee (30 m) und die Wächte zum Gipfel",
+     "von_z": 6000,
+     "bis_z": 6155,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-sparrow-and-the-pigeon/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-sparrow-and-the-pigeon/",
+    "https://www.planetmountain.com/en/news/alpinism/cerro-kishtwar-and-chomochior-new-climbs-in-the-himalaya-by-kennedy-novak-pellissier-and-prezelj.html",
+    "https://huberbuam.de/en/alpine-highlights/details/cerro-kishtwar.html"
+   ],
+   "offen": "Jahr, Erstbegeher, Grad und Länge belegt. Höhen der Biwaks nicht veröffentlicht, alle Höhen zwischen Wandfuß und Gipfel geschätzt. Abstieg der Erstbegeher über die Südhänge in das östliche Couloir, nicht über diese Linie.",
+   "gesucht": [
+    "Cerro Kishtwar climbing history new routes northwest face east face AAJ",
+    "Cerro Kishtwar Narumi Sato Yamamoto 2018 All Izz Well northeast face",
+    "Cerro Kishtwar new route 2019 OR 2022 OR 2023 climbers Kishtwar Himalaya first ascent south face"
+   ]
+  },
+  {
+   "id": "ROUTE_CERRO_KISHTWAR_HAR_HAR_MAHADEV",
+   "name": "Nordwestwand direkt: Har Har Mahadev (Mittelpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "erstbegeher": "Thomas Huber (Deutschland), Stephan Siegrist und Julian Zanker (Schweiz), Gipfel 14. Oktober 2017, sieben Tage im Kapselstil mit drei Portaledge-Lagern",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M6 80 Grad unten, Kopfwand 24 Längen bis 6b und A3+",
+   "grad_uiaa": "VII und A3+, M6",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager 5050 m unter der Nordwestwand",
+     "lat": 33.34556,
+     "lon": 76.56194,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeterrasse 5450 m unter dem Granitpfeiler",
+     "lat": 33.34361,
+     "lon": 76.57056,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Portaledge-Lager in der Mitte der Kopfwand",
+     "lat": 33.3425,
+     "lon": 76.57278,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Kopfwand",
+     "lat": 33.3422,
+     "lon": 76.5734,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Kishtwar",
+     "lat": 33.34194,
+     "lon": 76.57389,
+     "z": 6155,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eis- und Mischteil, 400 m bis M6 und 80 Grad, Schlüsselstelle das überhängende Devils Hole",
+     "von_z": 5050,
+     "bis_z": 5450,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214649"
+    },
+    {
+     "name": "Untere Kopfwand, Granitpfeiler mit technischer Kletterei",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214649"
+    },
+    {
+     "name": "Obere Kopfwand, bis 6b und A3+, mit Nieten und Cliffhaken",
+     "von_z": 5750,
+     "bis_z": 6050,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214649"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel",
+     "von_z": 6050,
+     "bis_z": 6155,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/cerro-kishtwar-new-route-in-himalaya-climbed-by-thomas-huber-stephan-siegrist-julian-zanker.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214649",
+    "https://www.planetmountain.com/en/news/alpinism/cerro-kishtwar-new-route-in-himalaya-climbed-by-thomas-huber-stephan-siegrist-julian-zanker.html",
+    "https://huberbuam.de/en/alpine-highlights/details/cerro-kishtwar.html",
+    "https://gripped.com/?p=22843"
+   ],
+   "offen": "Jahr, Erstbegeher, Grad, Lagerhöhen 5050 und 5450 m belegt. Höhen innerhalb der Kopfwand geschätzt. Die Linie liegt rechts vom Versuch von 1991 und kommt ihm erst weit oben nahe. Sieben Nieten und acht Cliff-Bohrungen im Vorstieg.",
+   "gesucht": [
+    "Cerro Kishtwar climbing history new routes northwest face east face AAJ",
+    "Cerro Kishtwar 1992 Perkins Murphy northwest face attempt; 1991 Fowler Morrison attempt",
+    "Cerro Kishtwar new route 2019 OR 2022 OR 2023 climbers Kishtwar Himalaya first ascent south face"
+   ]
+  },
+  {
+   "id": "ATTEMPT_CERRO_KISHTWAR_1991_013",
+   "name": "Versuch 1991 in der Mitte der Nordwestwand",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Brendan Murphy und Andy Perkins (Großbritannien), ab 1. Oktober 1991, 17 Tage im Kapselstil",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "28 Längen, A3 und schottisch 6",
+   "grad_uiaa": "A3, Mixed schottisch 6",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager 4400 m (1991)",
+     "lat": 33.36833,
+     "lon": 76.5475,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher am Kopf des Haptal-Tals unter der Nordwestwand (5000 m)",
+     "lat": 33.34611,
+     "lon": 76.56167,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Portaledge-Lager in der Mitte der Kopfwand",
+     "lat": 33.3425,
+     "lon": 76.57278,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1991, rund 100 m unter dem Gipfel",
+     "lat": 33.3424,
+     "lon": 76.5732,
+     "z": 6060,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Lager den Haptal-Gletscher hinauf zum Wandfuß",
+     "von_z": 4400,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-and-jammu-cerro-kishtwar-attempt/"
+    },
+    {
+     "name": "Sockel und gerundeter Mittelpfeiler, linke Seite, ständig Spindrift",
+     "von_z": 5000,
+     "bis_z": 5750,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214649"
+    },
+    {
+     "name": "Oberer Pfeiler bis zum Wandende, Umkehr ohne Essen",
+     "von_z": 5750,
+     "bis_z": 6060,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-and-jammu-cerro-kishtwar-attempt/",
+    "https://publications.americanalpineclub.org/articles/12201228700",
+    "https://publications.americanalpineclub.org/articles/13201214649"
+   ],
+   "offen": "Versuch, keine fertige Route. Der AAJ nennt als Höchstpunkt 6100 m an der Nordostseite bei 6220 m Berghöhe, andere Berichte sagen rund 100 m unter dem Gipfel. Hier 6060 m eingetragen. Lage geschätzt.",
+   "gesucht": [
+    "Cerro Kishtwar climbing history new routes northwest face east face AAJ",
+    "Cerro Kishtwar 1992 Perkins Murphy northwest face attempt; 1991 Fowler Morrison attempt",
+    "Cerro Kishtwar new route 2019 OR 2022 OR 2023 climbers Kishtwar Himalaya first ascent south face"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_KISHTWAR_AAL_IZZ_WELL",
+   "name": "Nordostwand: Aal Izz Well",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Genki Narumi, Yusuke Sato, Hiroki Yamamoto (Japan), 19. bis 25. September 2018, fünfte Besteigung",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, WI5, M6, 1500 m",
+   "grad_uiaa": "M6 (Fels V bis VI), WI5",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Nordostwand",
+     "lat": 33.34611,
+     "lon": 76.59694,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Schneerinne",
+     "lat": 33.34361,
+     "lon": 76.585,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "1. Biwak, ausgehacktes Band",
+     "lat": 33.34472,
+     "lon": 76.57694,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberwand unter der Gipfelwächte",
+     "lat": 33.3422,
+     "lon": 76.5747,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Kishtwar",
+     "lat": 33.34194,
+     "lon": 76.57389,
+     "z": 6155,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "500 m leichte Schneerinne, seilfrei",
+     "von_z": 4650,
+     "bis_z": 5150,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=48326"
+    },
+    {
+     "name": "Eissäule und rund 250 m Eis, weiter oben dünn und steiler, am ersten Tag rund 1000 m",
+     "von_z": 5150,
+     "bis_z": 5650,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215088/Aal-Izz-Well-The-Northeast-Face-of-Cerro-Kishtwar"
+    },
+    {
+     "name": "Steiler Mittelteil mit dünner Eissäule und Mischgelände",
+     "von_z": 5650,
+     "bis_z": 6000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215088/Aal-Izz-Well-The-Northeast-Face-of-Cerro-Kishtwar"
+    },
+    {
+     "name": "Dünn vereiste Plattenwand, heikle Mixedlänge, kurzer Breitriss und Wächte",
+     "von_z": 6000,
+     "bis_z": 6155,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215088/Aal-Izz-Well-The-Northeast-Face-of-Cerro-Kishtwar"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215088/Aal-Izz-Well-The-Northeast-Face-of-Cerro-Kishtwar",
+    "https://alpinist.com/?p=48326",
+    "https://pioletsdor.net/index.php/en/archives/2019/2018-significant-ascents"
+   ],
+   "offen": "Jahr, Erstbegeher, Grad und Länge belegt. Biwakhöhen nicht veröffentlicht, alle Höhen geschätzt. Abstieg durch Abseilen (rund zehn bis zum Biwak, dann etwa zwanzig bis zum Wandfuß).",
+   "gesucht": [
+    "Cerro Kishtwar Narumi Sato Yamamoto 2018 All Izz Well northeast face",
+    "Cerro Kishtwar climbing history new routes northwest face east face AAJ",
+    "Cerro Kishtwar new route 2019 OR 2022 OR 2023 climbers Kishtwar Himalaya first ascent south face"
+   ]
+  },
+  {
+   "id": "MM_NEU_CERRO_KISHTWAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Yoniverse (rechte Nordwestwand und Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Denis Burdet, Robert Frost, David Lama, Stephan Siegrist, 28. September 2011, zweite Besteigung des Bergs",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI5, 6a, 1200 m",
+   "grad_uiaa": "VI, Eis WI5",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager 5000 m (Yoniverse)",
+     "lat": 33.34333,
+     "lon": 76.56083,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf der Gletscherterrasse 5400 m",
+     "lat": 33.33944,
+     "lon": 76.56861,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Eisrinne am Südgrat",
+     "lat": 33.34028,
+     "lon": 76.57306,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Kishtwar",
+     "lat": 33.34194,
+     "lon": 76.57389,
+     "z": 6155,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher vom vorgeschobenen Lager zur Gletscherterrasse",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+    },
+    {
+     "name": "Schmale schräge Eisrinne, erste sechs Längen Eis und Styropor mit seltenen Felsständen",
+     "von_z": 5400,
+     "bis_z": 5650,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+    },
+    {
+     "name": "Die Rinne steilt bis 85 Grad auf und biegt zum Südgrat",
+     "von_z": 5650,
+     "bis_z": 5900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+    },
+    {
+     "name": "Senkrechter Fels bis 6a und Südgrat zum Südostgipfel, dazu ein überhängendes Dach im Trockenklettern",
+     "von_z": 5900,
+     "bis_z": 6155,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/burdet-lama-siegrist-climb-cerro-kishtwar"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201228700",
+    "https://thebmc.co.uk/burdet-lama-siegrist-climb-cerro-kishtwar",
+    "https://www.planetmountain.com/en/news/alpinism/cerro-kishtwar-new-route-in-himalaya-climbed-by-thomas-huber-stephan-siegrist-julian-zanker.html",
+    "https://publications.americanalpineclub.org/articles/13201214649"
+   ],
+   "offen": "Kein leichter Weg bekannt. Yoniverse hat unter den begangenen Linien die niedrigsten Grade (WI5, 6a) und gilt hier als leichtester Weg (Einschätzung).",
+   "gesucht": [
+    "Cerro Kishtwar climbing history new routes northwest face east face AAJ",
+    "Cerro Kishtwar 1992 Perkins Murphy northwest face attempt; 1991 Fowler Morrison attempt",
+    "Cerro Kishtwar new route 2019 OR 2022 OR 2023 climbers Kishtwar Himalaya first ascent south face"
+   ],
+   "gleich_wie": "ROUTE_CERRO_KISHTWAR_YONIVERSE"
+  },
+  {
+   "id": "MM_NEU_CERRO_KISHTWAR_ABSTIEG",
+   "name": "Abstieg: Abseilen über Yoniverse",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "wie Yoniverse 2011",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "26 Abseilfahrten bis zum Lager",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager 5000 m (Yoniverse)",
+     "lat": 33.34333,
+     "lon": 76.56083,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf der Gletscherterrasse 5400 m",
+     "lat": 33.33944,
+     "lon": 76.56861,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Eisrinne am Südgrat",
+     "lat": 33.34028,
+     "lon": 76.57306,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Kishtwar",
+     "lat": 33.34194,
+     "lon": 76.57389,
+     "z": 6155,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Lager 5400 m über den Gletscher hinab (Folgetag)",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201228700"
+    },
+    {
+     "name": "Abseilen durch die Eisrinne",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201228700",
+     "abseilen": true,
+     "hoehe_m": 500
+    },
+    {
+     "name": "Abseilen vom Gipfel über den Südgrat zur Rinne",
+     "von_z": 5900,
+     "bis_z": 6155,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201228700",
+     "abseilen": true,
+     "hoehe_m": 255
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201228700",
+    "https://thebmc.co.uk/burdet-lama-siegrist-climb-cerro-kishtwar"
+   ],
+   "offen": "26 Abseilfahrten, Rückkehr zum Lager nach Einbruch der Dunkelheit (AAJ). Aufteilung der Höhen geschätzt. Die Erstbegeher der Ostwand stiegen 2015 über die Südhänge ins östliche Couloir ab.",
+   "gesucht": [
+    "Cerro Kishtwar climbing history new routes northwest face east face AAJ",
+    "Cerro Kishtwar new route 2019 OR 2022 OR 2023 climbers Kishtwar Himalaya first ascent south face",
+    "Cerro Kishtwar 1992 Perkins Murphy northwest face attempt; 1991 Fowler Morrison attempt"
+   ]
+  }
+ ]
+}
