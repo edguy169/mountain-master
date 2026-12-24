@@ -188,8 +188,9 @@ public sealed class Tourwertung
         {
             case Fortbewegung.Abseilen: return (0, true);
             case Fortbewegung.MitHaken: return (MitHaken(s), false);
+            case Fortbewegung.Pendeln: return (s.Wert, false);
             case Fortbewegung.AmFixseil when s.Fixseil == Fixseilherkunft.Eigenes:
-                var gelegt = v.Stuecke.Where(x => x.Art is Fortbewegung.Frei or Fortbewegung.MitHaken && !x.Abwaerts && Zeit(v, x) < Zeit(v, s) && x.Felder.Any(f => Array.IndexOf(s.Felder, f) >= 0)).Select(x => Geklettert(v, x)).ToArray();
+                var gelegt = v.Stuecke.Where(x => x.Art is Fortbewegung.Frei or Fortbewegung.MitHaken or Fortbewegung.Pendeln && !x.Abwaerts && Zeit(v, x) < Zeit(v, s) && x.Felder.Any(f => Array.IndexOf(s.Felder, f) >= 0)).Select(x => Geklettert(v, x)).ToArray();
                 return gelegt.Length > 0 ? (gelegt.Max(x => x.Wert), gelegt.All(x => x.Frei)) : (s.Wert, true);
             default: return (s.Wert, true);
         }

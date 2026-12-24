@@ -44,7 +44,7 @@ public enum Unfallursache : byte { Sturz, Steinschlag, Eisschlag, Lawine, Spalte
 public enum Unfallfolge : byte { Heil, Leicht, Schwer, Tot }
 
 /// <summary>Was bei einem gehaltenen Sturz genau geschah, fürs Erzählen. Am Ausgang ändert es nichts.</summary>
-public enum Hergang : byte { Normal, WechteBricht, FixseilReisst, HakenReisst }
+public enum Hergang : byte { Normal, WechteBricht, FixseilReisst, HakenReisst, PendelAngeschlagen }
 
 /// <summary>Ein Sturz oder Treffer.</summary>
 /// <param name="HoeheM">Wie tief er gefallen ist, 0 wenn er nicht fiel.</param>

@@ -135,6 +135,7 @@ public sealed class Gelaende
                     if (!amFeld.TryGetValue(r.Felder[i], out var l)) amFeld[r.Felder[i]] = l = new List<int>();
                     l.Add(r.Nr);
                 }
+            foreach (var p in r.Pendel) _pendel.TryAdd((r.Felder[p.Glied], r.Felder[p.Glied + 1]), p.Als(r));
             var glied = _abschnittJeGlied[r.Nr] = new int[r.Felder.Length];
             Array.Fill(glied, -1);
             for (int a = 0; a < r.Abschnitte.Length; a++)
@@ -185,6 +186,13 @@ public sealed class Gelaende
 
     public ReadOnlySpan<int> Nachbarn(int feld) => Berg.NachbarnVon(feld);
     public bool SindNachbarn(int a, int b) => Berg.Schritt(a, b) >= 0;
+    /// <summary>Kommt man mit einem Pendel von a nach b (P346)? Was in einer Route steht, gilt, sonst zählt das Gelände. Sonst null.</summary>
+    public Bewegung.Pendel? PendelVon(int a, int b) => _pendel.TryGetValue((a, b), out var p) ? p : Pendeln?.Von(this, a, b);
+    /// <summary>Die Regeln dafür. Sie kommen dazu, sobald sich hier jemand bewegt.</summary>
+    internal Bewegung.Pendelregeln? Pendeln { get; set; }
+    internal bool PendelInRoute(int a, int b) => _pendel.ContainsKey((a, b));
+    internal IEnumerable<Bewegung.Pendel> PendelInRouten => _pendel.Values;
+    private readonly Dictionary<(int, int), Bewegung.Pendel> _pendel = new();
 
     public Route? Route(string id) => _routeNachId.GetValueOrDefault(id);
     /// <summary>Nummern der Routen an einem Berg (Kennung OBJ_...).</summary>

@@ -170,6 +170,54 @@
   "5": {"person": "er", "leute": "viele", "text": "Again {wer} has to give up at the same spot. Nobody says what everybody is thinking."},
   "6": {"person": "er", "text": "{wer} has now fought this place long enough to give it a name. It is not a nice one."}
  },
+ "berg.pendel": {
+  "1": "The rock above is blank. Across and a little lower there is a crack. That leaves the rope, and a run across the wall.",
+  "2": "No holds, no cracks, nothing. But over there, lower down, it goes on. You could swing across on the rope.",
+  "3": "The line ends here and starts again across the wall, further down. In between there is only smooth rock and air.",
+  "4": "Climbing will not get you over there. Lowering off and running across the wall might.",
+  "5": "Lower off, run, grab the crack. It sounds simple as long as nobody looks down."
+ },
+ "berg.pendel_klappt": {
+  "1": {"person": "du", "text": "You run across the wall, the rope hums, and your hand closes on the crack. It holds."},
+  "2": {"person": "du", "text": "One last long step through the air, then your fingers sit in the crack. You breathe again."},
+  "3": {"person": "du", "text": "You swing back, you swing over, you let your feet run. This time the edge is where your hand is."},
+  "4": {"person": "du", "text": "You hang on to the far side with one hand and laugh out loud. Nobody saw it, but it was good."},
+  "5": {"person": "er", "text": "{wer} runs along the wall like a man late for a train and catches the edge."},
+  "6": {"person": "er", "text": "{wer} swings over, reaches out and stays there. The rope goes slack between you."},
+  "7": {"person": "er", "text": "A few long steps across the smooth rock, a grab, and {wer} is over."},
+  "8": {"person": "er", "text": "{wer} hangs on the far side and waves with the free hand."}
+ },
+ "berg.king_swing": {
+  "1": {"person": "du", "text": "The King Swing. You run back and forth over a thousand feet of air, further every time, until you get hold of the edge at the far side. There is no bigger swing on this wall."},
+  "2": {"person": "du", "text": "They call it the King Swing, and now you know why. Half the wall goes past under your feet before your hand finds the edge."},
+  "3": {"person": "du", "text": "You run, the wall ends, for a moment you are flying above the trees. Then you have the edge. That was the King Swing."},
+  "4": {"person": "er", "text": "The King Swing. {wer} runs across the wall far below the stand, gets smaller, turns, runs back and catches the edge at last."},
+  "5": {"person": "er", "text": "{wer} takes the King Swing at a full run, disappears around the corner and does not come back. That is how it should be."},
+  "6": {"person": "er", "text": "Four times {wer} runs across the wall with the valley underneath. The fourth time the hand stays on the edge. That was the King Swing."}
+ },
+ "berg.pendel_daneben": {
+  "1": {"person": "du", "text": "You reach for the crack and close your hand on air. Then the rope takes you back to where you started."},
+  "2": {"person": "du", "text": "An arm's length short. You swing back and hang there like washing."},
+  "3": {"person": "du", "text": "You get two fingers on the edge. Two are not enough."},
+  "4": {"person": "du", "text": "Too slow. Back across the wall, and once more."},
+  "5": {"person": "er", "text": "{wer} runs, reaches and misses, and comes swinging back."},
+  "6": {"person": "er", "text": "{wer} touches the edge and does not get hold of it. Back again."},
+  "7": {"person": "er", "text": "It looks good right up to the last step. Then {wer} sails past you in the other direction."}
+ },
+ "berg.pendel_angeschlagen": {
+  "1": {"person": "du", "text": "You lose your feet, the rope turns you around, and the wall gets you with your back first."},
+  "2": {"person": "du", "text": "You miss the crack and swing into the corner. The corner does not move."},
+  "3": {"person": "du", "text": "You stumble in the middle of the run and scrape along the rock until the rope has had enough."},
+  "4": {"person": "er", "text": "{wer} trips, spins and hits the wall with a sound you do not like."},
+  "5": {"person": "er", "text": "{wer} misses the hold and crashes into the rock on the way back."},
+  "6": {"person": "er", "text": "The rope swings {wer} back faster than anyone can run. The wall stops it."}
+ },
+ "berg.pendel_hinueber": {
+  "1": "The rope hangs tight across now. No running this time, you just let yourselves across.",
+  "2": "What was a race for the first one is work for the second. Hand over hand along the rope, slowly.",
+  "3": "The rope goes from stand to stand, and along it comes everything else, the people first and the sacks after them.",
+  "4": "One is over, the rest is rope work. It takes a while and nobody makes a show of it."
+ },
  "berg.andere_steigt_vor": {
   "1": {"person": "er", "text": "{wer} takes the sharp end of the rope and does not make a speech about it."},
   "2": {"person": "er", "text": "{wer} unties, ties in at the front and starts sorting gear. So that is settled."},

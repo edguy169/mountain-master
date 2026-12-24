@@ -26,6 +26,8 @@ public static partial class Blattbauer
             var fuesse = new Dictionary<int, HashSet<int>>(); void Zurueck(int unten, int start) { if (unten == start) return; if (!fuesse.TryGetValue(unten, out var l)) fuesse[unten] = l = new(); l.Add(start); }
             foreach (var gruppe in g.Routen.Where(r => r.Felder.Length > 1).GroupBy(r => r.Felder[^1])) { var ab = gruppe.OrderByDescending(r => r.LeichtesterWeg).ThenBy(r => Math.Max(r.WertFels, r.WertEis)).ThenBy(r => r.LaengeM).Take(4).Select(r => r.Felder[0]).Distinct().ToArray(); foreach (int unten in ab) foreach (var r in gruppe) Zurueck(unten, r.Felder[0]); }
             foreach (var (unten, starts) in fuesse) foreach (var weg in Bewegung.Fussweg.Viele(g, unten, starts)) Dazu(weg);
+            // Hinter einem Pendel führt der Rückweg gerade hinunter (P346)
+            foreach (var kette in g.Routen.Select(r => r.Felder).Concat(linien.Select(l => l.Felder))) for (int i = 1; i < kette.Length; i++) if (kette[i] >= 0 && kette[i - 1] >= 0 && (g.PendelVon(kette[i - 1], kette[i]) is not null || !g.SindNachbarn(kette[i - 1], kette[i]))) Dazu(Bewegung.Fussweg.Abseilen(g, kette[i], kette.Take(i).ToHashSet()));
             // Der Gipfel und die Plätze gleich daneben gehören dazu, auch wenn eine Route kurz davor aufhört
             foreach (var o in g.Orte) if (o.Feld >= 0 && !drin[o.Feld] && g.Nachbarn(o.Feld).ToArray().Any(n => drin[n])) drin[o.Feld] = true;
         }

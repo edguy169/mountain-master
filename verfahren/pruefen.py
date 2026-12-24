@@ -1,5 +1,6 @@
 """Schritt 6: liest ein Massiv nur ueber das gespeicherte Format und prueft es nach Abschnitt 8 der Regeln. python3 verfahren/pruefen.py NN"""
 import sys,os,json,gzip,struct,glob,numpy as np
+import pendel as PE
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
 import packung as PK
 class Daten:
@@ -85,7 +86,7 @@ def pruefen(nr):
             st['ohne']=st.get('ohne',0)+1
             if r['felder'] or r.get('linie'):bad+=1;print('   Route %s: ohne belegte Linie, hat aber Felder'%r['name'])
             continue
-        k=r['felder'];br=sum(1 for x,y in zip(k,k[1:]) if (min(x,y),max(x,y)) not in nb);ohne=np.ones(len(k),bool);[ohne.__setitem__(slice(a_['felder_von'],a_['felder_bis']+1),False) for a_ in r['abschnitte'] if a_.get('abseilen') and a_.get('felder_bis',-1)>=a_.get('felder_von',0)];mx=int(D.F['fels'][np.array(k)[ohne]].max()) if ohne.any() else 0;st[r.get('stufe','C')]=st.get(r.get('stufe','C'),0)+1
+        k=r['felder'];sp_=PE.spruenge(r);br=sum(1 for i_,(x,y) in enumerate(zip(k,k[1:])) if (min(x,y),max(x,y)) not in nb and i_ not in sp_);pf=PE.fehler(r,D.F);[print('  ',t) for t in pf];br+=len(pf);ohne=np.ones(len(k),bool);[ohne.__setitem__(slice(a_['felder_von'],a_['felder_bis']+1),False) for a_ in r['abschnitte'] if a_.get('abseilen') and a_.get('felder_bis',-1)>=a_.get('felder_von',0)];mx=int(D.F['fels'][np.array(k)[ohne]].max()) if ohne.any() else 0;st[r.get('stufe','C')]=st.get(r.get('stufe','C'),0)+1
         me=int(D.F['eis'][np.array(k)[ohne]].max()) if ohne.any() else 0
         if br or mx!=r['wert_fels'] or me!=(r.get('wert_eis') or 0):bad+=1;print('   Route %s: Lücken in der Kette %d, schwerstes Feld %d, Grad %s, im Eis %d, Grad %s'%(r['name'],br,mx,r['wert_fels'],me,r.get('wert_eis') or 0))
     print('3. Routen %d (belegt %d, teilweise %d, geschätzt %d, davon ohne belegte Linie und deshalb ohne Felder %d), dazu Verweise auf eine Route (leichtester Weg, Abstieg) %d, davon fehlerhaft %d'%(len(D.routen)-st.get('folgt',0),st['A'],st['B'],st['C'],st.get('ohne',0),st.get('folgt',0),bad))

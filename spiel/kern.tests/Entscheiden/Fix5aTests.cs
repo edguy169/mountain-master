@@ -72,9 +72,10 @@ public static class Fix5aTests
         {
             var (tour, gr) = Nose(nr, true, 7); int umgestellt = 0;
             tour.Nachgesehen = b => { if (umgestellt > 0) foreach (var m in b.Moeglich[0].Where(m => m.Art == Was.Haken)) { danach++; Ist.Wahr(!m.Stilbruch, "kein Stilbruch mehr"); } }; tour.Beginne(gr); int n = 0;
-            while (tour.Schritt() && ++n < 3000) umgestellt = tour.Ereignisse.Count(e => e.Kennung == "berg.umgestellt_auf_haken"); Ist.Wahr(umgestellt <= 1, umgestellt + " Mal umgestellt"); gezogen += umgestellt; if (umgestellt > 0) Ist.Wahr(tour.Gruppen.All(x => !x.Frei), "der Schalter ist aus"); Ist.Wahr(tour.Verlauf.FreiGeplant, "geplant war es frei");
+            while (tour.Schritt() && ++n < 3000) umgestellt = Math.Max(tour.Ereignisse.Count(e => e.Kennung == "berg.umgestellt_auf_haken"), tour.Ereignisse.Any(e => e.Kennung == "berg.pendel_klappt") ? 1 : 0); Ist.Wahr(umgestellt <= 1, umgestellt + " Mal umgestellt"); gezogen += umgestellt;      // ein Pendel zählt genauso (P346)
+            if (umgestellt > 0) Ist.Wahr(tour.Gruppen.All(x => !x.Frei), "der Schalter ist aus"); Ist.Wahr(tour.Verlauf.FreiGeplant, "geplant war es frei");
         }
-        Console.WriteLine($"       {gezogen} von 6 zogen sich hoch, danach {danach} Mal Haken zur Wahl"); Ist.Wahr(gezogen >= 3 && danach > 0, "das kommt vor");
+        Console.WriteLine($"       {gezogen} von 6 zogen sich hoch oder pendelten, danach {danach} Mal Haken zur Wahl"); Ist.Wahr(gezogen >= 3 && danach > 0, "das kommt vor");
     }
     /// <summary>Zwei Leute vor The Nose 1963, noch nicht losgegangen.</summary>
     private static (Bergtour, Berggruppe) Nose(int nr, bool frei, int stufe)

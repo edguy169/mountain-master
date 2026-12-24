@@ -20,6 +20,8 @@ public sealed record Linienmeinung(double Stunden, int Tage, double LaengeM, dou
     public Linienende Ende { get; init; }
     /// <summary>Hält am Ende nach seiner Meinung ein Stand zum Abseilen? Zählt nur, wenn sie in der Wand aufhört.</summary>
     public bool KannAbseilen { get; init; } = true;
+    /// <summary>Muss man unterwegs einmal hinüberpendeln (P346)?</summary>
+    public bool Pendelt { get; init; }
 }
 
 /// <summary>Sucht er auch Routen, die in der Wand enden (P340)? Für den Spieler und alle anderen gleich.</summary>

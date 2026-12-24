@@ -25,7 +25,7 @@ public sealed partial class Unterwegs
 
     public Unterwegs(Gefahrenlage gefahren, Stellenrechnung rechnung, System.Text.Json.JsonElement entscheiden)
     {
-        Rechnung = rechnung; Gefahren = gefahren; Sicherung = new Sicherung(rechnung); Treffer = new Treffer(gefahren.R); _r = rechnung.R; _v = rechnung.V; _g = rechnung.G; _welt = _v.Welt;
+        Rechnung = rechnung; Gefahren = gefahren; Sicherung = new Sicherung(rechnung); Treffer = new Treffer(gefahren.R); _r = rechnung.R; _v = rechnung.V; _g = rechnung.G; _welt = _v.Welt; _g.Pendeln = _r.Pendeln;
         Fixseile = new Fixseile(_welt, _r); Seilschaften = new Seilschaften(_r);
         var e = entscheiden.GetProperty("verirren");
         _verfehlt = Bewegungsregeln.Z(e, "je_stelle_bei_orientierung_5"); _verfehltWeniger = Bewegungsregeln.Z(e, "je_punkt_weniger_mal"); _verfehltMehr = Bewegungsregeln.Z(e, "je_punkt_mehr_mal"); _verfehltNacht = Bewegungsregeln.Z(e, "nachts_mal"); _verfehltSchnell = Bewegungsregeln.Z(e, "schnell_mal");
@@ -62,6 +62,7 @@ public sealed partial class Unterwegs
         bool nach = wie.Nachziehen && Ausstattung.Beste(leute, Teil.Nachzug) is not null;
         var last = leute.Select(l => nach ? 0 : Rechnung.LastAnteil(l, st, tag, uhr)).ToArray();
         if (last.Any(a => a > _r.LastHoechstens + 1e-9)) return Versuchsplan.Nein(Hindernis.ZuVielLast);
+        if (st.Pendel is { } pendel) return Pendle(leute, st, pendel, wie, tag, uhr, last, lauf);
         if (wie.AmFixseil) return AmFixseil(leute, st, wie, tag, uhr, last);
 
         bool spur = Spur(st, tag, uhr) == Spurstand.Gut;
@@ -261,7 +262,7 @@ public sealed partial class Unterwegs
                 if (k.Mit) for (int j = 0; j < sturz.Length; j++) if (j != i) sturz[j] = sturz[j].Und(Sturzausgang.NurAbsturz.Mal(dran * faellt * n * k.Ausgang.Absturz));
             }
             // Im Mittel über alles, was herauskommen kann: Nur wer es schafft, braucht die ganze Zeit
-            stunden = einzeln ? DauerEinzeln(je, ganz, hoechstens) : ende * ganz + fehl * _r.FehlversuchStunden;
+            stunden = einzeln ? DauerEinzeln(je, ganz, hoechstens) : ende * ganz + fehl * (plan.FehlStunden ?? _r.FehlversuchStunden) + (1 - ende) * plan.Ablassen;
         }
         var droht = new Bedrohung[leute.Count];
         var ge = ReferenceEquals(karte, Niemand) ? new Bedrohung[leute.Count] : Drohen(leute, st, wie, tag, uhr, stunden, karte, vorn, !st.Klettern ? 1 : wie.AmFixseil ? 0 : ende);

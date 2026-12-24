@@ -43,6 +43,25 @@ public static class Fussweg
         return ziele.Where(z => fertig[z]).Select(z => { var l = new List<int>(); for (int x = z; x >= 0; x = vor[x]) l.Add(x); l.Reverse(); return l.ToArray(); });
     }
 
+    /// <summary>
+    /// Von einem Feld in der Wand gerade hinunter zum nächsten dieser Ziele (P346). Hinauf geht es dabei nur, wo es gar nicht anders geht. Leer, wenn es keinen Weg gibt.
+    /// ANNAHME: Zur Seite kommt man beim Abseilen schlechter, deshalb zählt der Weg quer das Dreifache.
+    /// </summary>
+    public static int[] Abseilen(Gelaende g, int von, IReadOnlySet<int> ziele)
+    {
+        var b = g.Berg; var weit = new Dictionary<int, double> { [von] = 0 }; var vor = new Dictionary<int, int> { [von] = -1 }; var fertig = new HashSet<int>(); var offen = new PriorityQueue<int, double>(); offen.Enqueue(von, 0);
+        while (offen.TryDequeue(out int f, out _))
+        {
+            if (!fertig.Add(f)) continue; if (f != von && ziele.Contains(f)) { var l = new List<int>(); for (int x = f; x >= 0; x = vor[x]) l.Add(x); l.Reverse(); return l.ToArray(); }
+            for (int s = b.NachbarVon[f]; s < b.NachbarVon[f + 1]; s++)
+            {
+                int n = b.Nachbar[s]; if (fertig.Contains(n)) continue; double x = (double)g.X[f] - g.X[n], y = (double)g.Y[f] - g.Y[n], dz = (double)g.Z[n] - g.Z[f], quer = Math.Sqrt(x * x + y * y); bool wand = Math.Max(g.Fels[n], g.Eis[n]) >= 3;
+                double neu = weit[f] + (dz > 0 ? dz * (wand ? 50 : 5) : -dz) + quer * (wand ? 3 : 1); if (!weit.TryGetValue(n, out double alt) || neu < alt) { weit[n] = neu; vor[n] = f; offen.Enqueue(n, neu); }
+            }
+        }
+        return Array.Empty<int>();
+    }
+
     /// <summary>Wie ungern man dort geht. Eine Kletterstelle zählt so viel, dass man lieber weit außen herum läuft.</summary>
     private static double Mal(Gelaende g, int f)
     {

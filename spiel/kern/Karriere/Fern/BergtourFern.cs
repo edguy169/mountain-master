@@ -54,8 +54,8 @@ public sealed partial class Bergtour
     /// <summary>Den Rückweg derselben Route plant eine ferne Gruppe erst, wenn sie ihn braucht, aber so, wie sie es beim Losgehen getan hätte: ausgeruht wie damals.</summary>
     private void PlaneSpaeter(Berggruppe g, DateTime gut)
     {
-        var auf = g.Auf; var leute = g.Leute.ToArray(); var kraft = leute.Select(l => l.Koerper.Energie).ToArray();
-        g.ZurueckSpaeter = () => { var jetzt = leute.Select(l => l.Koerper.Energie).ToArray(); for (int i = 0; i < jetzt.Length; i++) leute[i].Koerper.Energie = kraft[i]; try { return PlanHinunter(g, auf.Zurueck(), gut); } finally { for (int i = 0; i < jetzt.Length; i++) leute[i].Koerper.Energie = jetzt[i]; } };
+        var hinab = g.Umgekehrt ? g.Weg : g.Auf.Zurueck(g.Stelle, _u.Fixseile.Liegt); var leute = g.Leute.ToArray(); var kraft = leute.Select(l => l.Koerper.Energie).ToArray();
+        g.ZurueckSpaeter = () => { var jetzt = leute.Select(l => l.Koerper.Energie).ToArray(); for (int i = 0; i < jetzt.Length; i++) leute[i].Koerper.Energie = kraft[i]; try { return PlanHinunter(g, hinab, gut); } finally { for (int i = 0; i < jetzt.Length; i++) leute[i].Koerper.Energie = jetzt[i]; } };
     }
 
     // Gab es ab hier schon keinen Umweg, gibt es weiter oben auf derselben Linie am selben Tag auch keinen

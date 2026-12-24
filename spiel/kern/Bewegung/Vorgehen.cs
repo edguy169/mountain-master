@@ -56,6 +56,10 @@ public sealed record Kletterplan(Geher Wer, bool Vorn, bool Wuerfelt, Punktstand
 public sealed record Versuchsplan(Hindernis Hindernis, double Stunden, IReadOnlyList<Kletterplan> Leute, double HakenVerbraucht, double Bohrhaken = 0, double NurSicherung = 0, double GriffGehalten = 0, Zwischensicherung? Sichert = null)
 {
     public bool Geht => Hindernis == Hindernis.Keins;
+    /// <summary>So lange dauert ein Versuch, der nicht klappt, wenn dafür eine eigene Zeit gilt (Pendeln), sonst null.</summary>
+    public double? FehlStunden { get; init; }
+    /// <summary>Stunden fürs Ablassen vor dem ersten Versuch beim Pendeln. In <see cref="Stunden"/> sind sie schon dabei.</summary>
+    public double Ablassen { get; init; }
     internal static Versuchsplan Nein(Hindernis h) => new(h, 0, Array.Empty<Kletterplan>(), 0);
 }
 

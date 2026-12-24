@@ -70,17 +70,17 @@ public sealed class Stellenrechnung
     // ---- Summe ------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Die Summe an einem Feld: Können minus Schwere und alles, was dazukommt oder abgeht. Nicht dabei sind das Seil von oben, das Ziehen und die Nerven ohne Seil.</summary>
-    public Punktstand Summe(Geher wer, int f, DateOnly tag, double uhr, bool abwaerts = false, bool spur = false, double lastAnteil = 0, string? linie = null)
+    public Punktstand Summe(Geher wer, int f, DateOnly tag, double uhr, bool abwaerts = false, bool spur = false, double lastAnteil = 0, string? linie = null, int? pendel = null)
     {
         var w = V.Um(f, tag, uhr); var p = R.Punkte;
-        int fels = G.Fels[f], eis = fels > 0 && Eisanteil(f, tag, uhr) <= 0 ? 0 : G.Eis[f], wert = Math.Max(fels, eis);
+        int fels = pendel ?? G.Fels[f], eis = fels > 0 && Eisanteil(f, tag, uhr) <= 0 ? 0 : G.Eis[f], wert = Math.Max(fels, eis);
         bool vereist = w.Vereist && fels > 0;
         if (vereist) eis = Math.Max(eis, fels);                       // Vereister Fels wird zu Fels mit Eis, das Eiskönnen zählt mit
         double sf = double.NaN, se = double.NaN;
         var a = wer.Ausstattung;
         if (fels > 0)
         {
-            var m = _kraftForm[G.Baustein[f]] ? R.KoennenFelsKraft : R.KoennenFels;
+            var m = pendel is null && _kraftForm[G.Baustein[f]] ? R.KoennenFelsKraft : R.KoennenFels;
             sf = m.Fels * wer.Koennen(Faehigkeit.Fels, fels) + m.Kraft * wer.Koennen(Faehigkeit.Kraft, fels) - R.Schwere(fels);
             if (vereist)
             {
@@ -146,11 +146,15 @@ public sealed class Stellenrechnung
     /// <summary>Die Summe an einer Stelle. Es zählt das Feld, an dem es für ihn am schwersten ist. In einer Stelle, in der geklettert wird, zählen nur die Kletterfelder.</summary>
     public Punktstand Summe(Geher wer, Stelle st, DateOnly tag, double uhr, bool abwaerts = false, bool spur = false, double lastAnteil = 0)
     {
+        if (st.Pendel is not null) return Pendeln(wer, st, tag, uhr, lastAnteil);
         var b = new Punktstand(double.PositiveInfinity, st.FeldVon, double.NaN, double.NaN);
         foreach (var g in st.Glieder)
             if (!st.Klettern || Schwerster(g.Feld) >= 3) { var x = Summe(wer, g.Feld, tag, uhr, abwaerts, spur, lastAnteil, st.Linie); if (x.Summe < b.Summe) b = x; }
         return b;
     }
+
+    /// <summary>Die Summe beim Pendeln (P346): wie an einer Stelle im Fels, nur dass die Schwere von der Weite kommt.</summary>
+    public Punktstand Pendeln(Geher wer, Stelle st, DateOnly tag, double uhr, double lastAnteil = 0) => Summe(wer, st.Pendel!.Nach, tag, uhr, false, false, lastAnteil, st.Linie, st.Wert);
 
     /// <summary>Die Summe beim Klettern mit Haken: 55 % Fels, 30 % Risikoeinschätzung, 15 % Ausdauer gegen den Wert mit Haken.</summary>
     /// <param name="eigene">Haben sie selbst Haken dabei? Dann nutzen sie angeschlagene nicht.</param>

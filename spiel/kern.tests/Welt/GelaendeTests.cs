@@ -88,7 +88,7 @@ public static class GelaendeTests
                 Ist.Gleich(r.OhneLinie, r.Felder.Length == 0, "ohne Linie heißt ohne Felder, " + r.Id);
                 for (int i = 0; i < r.Felder.Length; i++)
                 {
-                    Ist.Wahr(i == 0 || g.SindNachbarn(r.Felder[i - 1], r.Felder[i]), $"{r.Id}, Glied {i} ist Nachbar des vorigen");
+                    Ist.Wahr(i == 0 || g.SindNachbarn(r.Felder[i - 1], r.Felder[i]) || r.Pendel.Any(p => p.Glied == i - 1), $"{r.Id}, Glied {i} ist Nachbar des vorigen oder kommt nach einem Pendel");
                     Ist.Wahr(g.RoutenAmFeld(r.Felder[i]).Contains(r.Nr), "Feld kennt seine Route");
                     int p = g.PlatzInRoute(r.Nr, r.Felder[i]);
                     Ist.Wahr(p >= 0 && p <= i && r.Felder[p] == r.Felder[i], "Platz in der Kette");

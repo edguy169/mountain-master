@@ -53,7 +53,7 @@ public static class Liniensucher
                 foreach (int w in b.Waende)
                 {
                     if (stufe.GetValueOrDefault(b.Ziel) >= JeStufe) break;
-                    var (unten, oben) = raender[w]; if (unten.Length == 0) continue; int start = b.Starts.MinBy(s => Weit(g, s, unten[0])); var inDerWand = new Bergbild.Suchart { Darf = f => g.Wand[f] == w + 1 };
+                    var (unten, oben) = raender[w]; if (unten.Length == 0) continue; int start = b.Starts.MinBy(s => Weit(g, s, unten[0])); var inDerWand = new Bergbild.Suchart { Pendeln = true, Darf = f => g.Wand[f] == w + 1 };
                     if (oben.Length > 0)
                     {
                         bild.OhneAufschlag(); var funde = new List<int[]>(); for (int i = 0; i < JeWand && bild.Suche(unten, oben, inDerWand) is { Length: > 1 } l; i++) { funde.Add(l); bild.Verteuere(l, mal); } bild.OhneAufschlag();
@@ -63,7 +63,7 @@ public static class Liniensucher
                 }
                 foreach (int s in b.Starts)
                 {
-                    if (stufe.GetValueOrDefault(b.Ziel) >= JeStufe) break; bild.OhneAufschlag(); var hier = new Bergbild.Suchart { Darf = Dort(s, b.Oben) };
+                    if (stufe.GetValueOrDefault(b.Ziel) >= JeStufe) break; bild.OhneAufschlag(); var hier = new Bergbild.Suchart { Pendeln = true, Darf = Dort(s, b.Oben) };
                     for (int i = 0; i < 2 && bild.Suche(new[] { s }, new[] { b.Oben }, hier) is { Length: > 1 } l; i++) { Dazu(b, l, false); bild.Verteuere(l, mal); }
                 }
             }

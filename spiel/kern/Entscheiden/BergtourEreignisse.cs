@@ -41,10 +41,11 @@ public sealed partial class Bergtour
     // ---- An einer Stelle -------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Was beim Klettern auffällt: wer vorsteigt, wer ans Seil will, wer gezogen wird, Bohrhaken und ausgebrochene Griffe.</summary>
-    private void Erzaehle(Berggruppe g, Seilschaft seil, Mitglied[] l, Stellenblick b, Ergebnis e, bool vorherOhneSeil)
+    private void Erzaehle(Berggruppe g, Stelle st, Seilschaft seil, Mitglied[] l, Stellenblick b, Ergebnis e, bool vorherOhneSeil)
     {
         foreach (int nr in e.Griffe) if (l.Any(x => x.Nummer == nr && x.Lebt)) Melde(g, "berg.griff_bricht", new[] { nr });
         if (e.Bohrhaken >= .5) Melde(g, "berg.bohrhaken");
+        if (st.Pendel is { } pendel) { ErzaehlePendel(g, pendel, l, b, e); return; }
         if (l.Length < 2) return;
         if (vorherOhneSeil && !b.Abseilen && b.Wie.Seil != Seilart.OhneSeil && !b.Wie.AmFixseil) { int w = 0; for (int i = 1; i < l.Length; i++) if ((b.Summe[i] ?? 9) < (b.Summe[w] ?? 9)) w = i; Melde(g, "berg.will_seil", new[] { l[w].Nummer }); }
         if (e.Vorn is not { } vorn) return;
@@ -53,6 +54,21 @@ public sealed partial class Bergtour
             // Ziehen zählt wie geholfen (P130). ANNAHME: einmal je Paar und Tour, sonst wären zwei nach einer langen Wand enge Freunde
             var zweiter = l.First(x => x.Nummer != vorn); Melde(g, "berg.ziehen", new[] { vorn, zweiter.Nummer }); var zieht = l.First(x => x.Nummer == vorn); if (zieht.Lebt && zweiter.Lebt && zieht.Zog.Add(zweiter.Nummer)) HatGeholfen?.Invoke(zieht, zweiter);
         }
+    }
+
+    /// <summary>Wie das Pendeln ausging (P346). Wer anschlägt, von dem erzählt schon der Unfall.</summary>
+    private void ErzaehlePendel(Berggruppe g, Pendel p, Mitglied[] l, Stellenblick b, Ergebnis e)
+    {
+        if (e.Ausgang == Ausgang.Fehlversuch && e.Wer is { } wer) Melde(g, "berg.pendel_daneben", new[] { wer.Wer.Nummer }); if (e.Ausgang != Ausgang.Geschafft) return;
+        if (e.Vorn is { } vorn) Melde(g, p.Name == Pendel.KingSwing ? "berg.king_swing" : "berg.pendel_klappt", new[] { vorn }); if (l.Length > 1 || b.Wie.AmFixseil) Melde(g, "berg.pendel_hinueber");
+    }
+
+    /// <summary>
+    /// Nach einem Pendel ist die Route für sie nicht mehr frei (P47, P126). ANNAHME: Deshalb kehrt niemand vor dem Pendel um. Wo es das gibt, führt die Route nicht anders weiter, also pendeln sie, und danach dürfen sie sich auch an Haken hochziehen.
+    /// </summary>
+    private void Hinuebergependelt(Berggruppe g)
+    {
+        if (!g.Frei) return; g.Hochgezogen = true; g.PlanAuf = null; Plane(g, g.Gut);
     }
 
     /// <summary>

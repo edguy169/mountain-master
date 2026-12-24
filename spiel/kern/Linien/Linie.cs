@@ -74,7 +74,7 @@ public sealed class Linie
         return new Linie(route.Id, Linienart.Route, (int[])route.Felder.Clone(), null, route, -1);
     }
 
-    /// <summary>Eine neue Linie über diese Felder. Jedes muss Nachbar des vorigen sein.</summary>
+    /// <summary>Eine neue Linie über diese Felder. Jedes muss Nachbar des vorigen sein oder sich von dort mit einem Pendel erreichen lassen (P346).</summary>
     /// <param name="ergaenzt">Je Feld, ob der Kletterer es in eine Lücke gesetzt hat. Ohne Angabe keines.</param>
     public static Linie Neu(Gelaende g, string id, Linienart art, IReadOnlyList<int> felder, IReadOnlyList<bool>? ergaenzt = null, int von = -1)
     {
@@ -84,7 +84,7 @@ public sealed class Linie
         for (int i = 0; i < felder.Count; i++)
         {
             if (felder[i] < 0 || felder[i] >= g.N) throw new ArgumentException($"Feld {felder[i]} gibt es hier nicht", nameof(felder));
-            if (i > 0 && !g.SindNachbarn(felder[i - 1], felder[i])) throw new ArgumentException($"Feld {felder[i]} liegt nicht neben Feld {felder[i - 1]}", nameof(felder));
+            if (i > 0 && !g.SindNachbarn(felder[i - 1], felder[i]) && g.PendelVon(felder[i - 1], felder[i]) is null) throw new ArgumentException($"Feld {felder[i]} liegt nicht neben Feld {felder[i - 1]}", nameof(felder));
         }
         return new Linie(id, art, felder.ToArray(), ergaenzt?.ToArray(), null, von);
     }
@@ -120,7 +120,10 @@ public sealed class Linie
 
     /// <summary>Der Weg zum Klettern, eingeteilt in Stellen und Etappen. Bei einer Route gelten ihre eigenen Angaben zu Länge und Abseilen.</summary>
     public Weg Weg(Gelaende g, Bewegungsregeln regeln, bool abwaerts = false, Func<int, bool>? steht = null) =>
-        Route is not null ? Bewegung.Weg.Auf(g, Route, regeln, abwaerts, steht) : Bewegung.Weg.Ueber(g, abwaerts ? Zurueck(_felder.Length - 1) : _felder, regeln, steht, Id);
+        Route is not null ? Bewegung.Weg.Auf(g, Route, regeln, abwaerts, steht) : abwaerts && Pendelt(g) ? Bewegung.Weg.Ueber(g, _felder, regeln, steht, Id).Hinunter(Id) : Bewegung.Weg.Ueber(g, abwaerts ? Zurueck(_felder.Length - 1) : _felder, regeln, steht, Id);
+
+    /// <summary>Kommt in dieser Linie ein Pendel vor?</summary>
+    public bool Pendelt(Gelaende g) { if (Route is { Pendel.Length: > 0 }) return true; for (int i = 1; i < _felder.Length; i++) if (!g.SindNachbarn(_felder[i - 1], _felder[i])) return true; return false; }
 
     // ---- Spielstand -----------------------------------------------------------------------------------------------------------------
 

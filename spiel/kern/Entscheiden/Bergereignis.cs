@@ -125,6 +125,12 @@ public static class Bergereignisse
         new("berg.haken_reisst", Ereignisgruppe.Seil, false, new[] { "wer" }, Keine, "Beim Sturz reißen ein oder mehrere Haken aus, der nächste hält"),
         new("berg.seil_kuerzer", Ereignisgruppe.Seil, false, Keine, Keine, "Man musste das Seil abschneiden und hat nur noch einen Teil davon"),
         new("berg.flicken_misslingt", Ereignisgruppe.Seil, false, new[] { "wer" }, Keine, "Das Flicken klappt nicht"),
+        new("berg.pendel", Ereignisgruppe.Seil, false, Keine, Keine, "Die Linie führt nur mit einem Pendel weiter, drüben liegt tiefer ein Riss oder Absatz (P346)"),
+        new("berg.pendel_klappt", Ereignisgruppe.Seil, false, new[] { "wer" }, Keine, "Er pendelt hinüber und hält sich fest (P346)"),
+        new("berg.king_swing", Ereignisgruppe.Seil, false, new[] { "wer" }, Keine, "Er schafft den King Swing an der Nose (P346)"),
+        new("berg.pendel_daneben", Ereignisgruppe.Seil, false, new[] { "wer" }, Keine, "Er greift beim Pendeln daneben und schwingt zurück (P346)"),
+        new("berg.pendel_angeschlagen", Ereignisgruppe.Seil, false, new[] { "wer" }, Keine, "Er verfehlt beim Pendeln das Ziel und schlägt an die Wand (P346)"),
+        new("berg.pendel_hinueber", Ereignisgruppe.Seil, false, Keine, Keine, "Einer ist drüben, die anderen lassen sich am Seil hinüber (P346)"),
 
         // Wetter
         new("berg.wetter_kippt", Ereignisgruppe.Wetter, true, new[] { "wer" }, Keine, "Er merkt, dass das Wetter umschlägt"),

@@ -3,6 +3,13 @@ namespace MountainMaster.Kern;
 /// <summary>Ein Abschnitt einer Route. Seine Felder sind die Glieder <see cref="FelderVon"/> bis <see cref="FelderBis"/> der Kette (-1 heißt, er hat kein eigenes).</summary>
 public sealed record Abschnitt(string Name, double Von, double Bis, string Baustein, int Fels, int Eis, int Haken, bool Markant, int FelderVon, int FelderBis, bool Abseilen, double HoeheM);
 
+/// <summary>Ein Pendel in einer Route (P346): vom Feld an der Stelle <paramref name="Glied"/> der Kette zum nächsten, auch wenn sich die beiden nicht berühren.</summary>
+/// <param name="Name">Eigener Name wie "King Swing", sonst null.</param>
+public sealed record Routenpendel(int Glied, string? Name, double SeitlichM, double TieferM)
+{
+    public Bewegung.Pendel Als(Route r) => new(r.Felder[Glied], r.Felder[Glied + 1], SeitlichM, TieferM, Name);
+}
+
 /// <summary>Eine echte Route oder ein Versuch aus routen.json, so weit das Spiel sie braucht. Quellen und Bemerkungen bleiben in der Datei.</summary>
 public sealed class Route
 {
@@ -38,6 +45,8 @@ public sealed class Route
     /// <summary>Die Kette der Felder vom Einstieg bis zum Ende.</summary>
     public required int[] Felder { get; init; }
     public required Abschnitt[] Abschnitte { get; init; }
+    /// <summary>Die Pendel, von unten nach oben. Karten ohne diese Angabe haben keine.</summary>
+    public Routenpendel[] Pendel { get; internal set; } = Array.Empty<Routenpendel>();
     /// <summary>Der genaue Weg, je Punkt x, y, z in Metern.</summary>
     public required (double X, double Y, double Z)[] Linie { get; init; }
 
@@ -46,7 +55,7 @@ public sealed class Route
     {
         Nr = Nr, Id = Id, Ziel = Ziel, Name = Name, Jahr = Jahr, Vor1963 = Vor1963, Erstbegeher = Erstbegeher, Versuch = Versuch, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe,
         GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
-        WertFels = q.WertFels, WertEis = q.WertEis, Wand = q.Wand, LaengeM = q.LaengeM, Hoehenmeter = q.Hoehenmeter, OhneLinie = q.OhneLinie, Felder = q.Felder, Abschnitte = q.Abschnitte, Linie = q.Linie,
+        WertFels = q.WertFels, WertEis = q.WertEis, Wand = q.Wand, LaengeM = q.LaengeM, Hoehenmeter = q.Hoehenmeter, OhneLinie = q.OhneLinie, Felder = q.Felder, Abschnitte = q.Abschnitte, Pendel = q.Pendel, Linie = q.Linie,
     };
 
     /// <summary>Derselbe Eintrag im Etappenblatt (WM-E): mit den Feldnummern des Blatts und ohne die genaue Linie, die nur die Ansicht braucht.</summary>
@@ -54,7 +63,7 @@ public sealed class Route
     {
         Nr = Nr, Id = Id, Ziel = Ziel, Name = Name, Jahr = Jahr, Vor1963 = Vor1963, Erstbegeher = Erstbegeher, Versuch = Versuch, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe,
         GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
-        WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = felder, Abschnitte = Abschnitte, Linie = Array.Empty<(double, double, double)>(),
+        WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = felder, Abschnitte = Abschnitte, Pendel = Pendel, Linie = Array.Empty<(double, double, double)>(),
     };
 
     /// <summary>Am 1. Januar 1963 hat sie noch niemand geklettert. Ab da ist die Welt frei, also ist sie nur eine mögliche Linie (P6).</summary>
@@ -66,7 +75,7 @@ public sealed class Route
     private Route Mit(int? jahr, string? wer) => new()
     {
         Nr = Nr, Id = Id, Ziel = Ziel, Name = Name, Jahr = jahr, Vor1963 = false, Erstbegeher = wer, Versuch = false, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe, GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
-        WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = Felder, Abschnitte = Abschnitte, Linie = Linie,
+        WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = Felder, Abschnitte = Abschnitte, Pendel = Pendel, Linie = Linie,
     };
 
     /// <summary>

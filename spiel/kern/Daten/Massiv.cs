@@ -274,6 +274,7 @@ public sealed partial class Massiv : IDisposable
         Abschnitte = Liste(e, "abschnitte").Select(a => new Abschnitt(Text(a, "name") ?? "", Komma(a, "von") ?? 0, Komma(a, "bis") ?? 0, Text(a, "baustein") ?? "",
             Zahl(a, "fels") ?? 0, Zahl(a, "eis") ?? 0, Zahl(a, "haken") ?? 0, JaNein(a, "markant") ?? false, Zahl(a, "felder_von") ?? 0, Zahl(a, "felder_bis") ?? -1,
             JaNein(a, "abseilen") ?? false, Komma(a, "hoehe_m") ?? 0)).ToArray(),
+        Pendel = Liste(e, "pendel").Select(p => new Routenpendel(Zahl(p, "glied") ?? -1, Text(p, "name"), Komma(p, "seitlich_m") ?? 0, Komma(p, "tiefer_m") ?? 0)).Where(p => p.Glied >= 0 && p.Glied + 1 < felder.Length).ToArray(),
         Linie = Liste(e, "linie").Where(p => p.ValueKind == JsonValueKind.Array && p.GetArrayLength() >= 3).Select(p => (p[0].GetDouble(), p[1].GetDouble(), p[2].GetDouble())).ToArray(),
     };
 

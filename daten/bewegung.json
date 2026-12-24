@@ -202,6 +202,23 @@
   "fehler_sturm_mal": 2
  },
  "blitz": {"_": "P125, nur im Gewitter und nur auf Gratfeldern und Gipfeln", "je_stunde": 0.0015, "tot": 0.2},
+ "pendeln": {
+  "_": "P346, Hinüberpendeln. Ablassen wie eine Seillänge abseilen (P125), dann Versuche. Chance nach der normalen Tabelle für eine Stelle im Fels (P44)",
+  "wand_ab_grad": 60,
+  "seitlich_hoechstens_m": 30,
+  "tiefer_hoechstens_m": 45,
+  "_tiefer_hoechstens_m": "ANNAHME: höchstens eine Seillänge, denn abgelassen wird wie eine Seillänge abseilen. Gilt nur für neue Linien, was in einer Route steht, gilt immer",
+  "wert_bis_m": [[10, 3], [20, 4], [30, 5]],
+  "ablassen_minuten": 20,
+  "versuch_minuten": 10,
+  "hinueberlassen_minuten": 20,
+  "suche_stunden": 0.1,
+  "_suche_stunden": "ANNAHME: So viel zählt ein Pendel, wenn jemand eine Linie sucht, mal seinem Wert wie bei einer Kletterstelle. Die Suche rechnet in Stunden zu Fuß, das ist etwa ein Fünftel der echten Zeit",
+  "ziel_risse_bis": 2,
+  "_ziel_risse_bis": "ANNAHME: ein Riss zum Festhalten ist da, wo die Karte gute oder dünne Risse nennt (1 oder 2)",
+  "ziel_formen": ["Riss", "Verschneidung", "Kamin"],
+  "_ziel_formen": "ANNAHME: Ein Band oder Absatz ist ein Feld, auf dem man biwakieren kann, oder eine dieser Formen"
+ },
  "fixseil": {
   "_": "P69, P99",
   "stueck_m": 50,

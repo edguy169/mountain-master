@@ -226,6 +226,7 @@ public sealed partial class Fernblick
 
     private Stellenblick? Rechne(IReadOnlyList<Mitglied> seil, Kopf[] k, Stelle st, Technik technik, DateTime wann, bool abwaerts, Stellenlauf? lauf, bool nachziehen, bool neuland)
     {
+        if (st.Pendel is not null) return _vor.RechneGenau(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
         foreach (var x in k) if (!x.Heil) return _vor.RechneGenau(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
         if (k.Length > 4 || _u.Fixseile.Anzahl > 0 && _u.Fixseile.Liegt(st) || lauf is not null && k.Any(x => lauf.IstOben(x.G))) return _vor.RechneGenau(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
         _vorratStelle = 0; int n = k.Length; var (tag, uhr) = Vorausschau.Zeit(wann); var m = Von(st); var l = Lage(m, tag, uhr); var hell = _welt.Wetter.Hell(_welt.Zone, tag); bool dunkel = hell is not var (hv, hb) || uhr < hv || uhr >= hb; var gang = technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal;

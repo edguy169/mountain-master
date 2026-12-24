@@ -72,6 +72,7 @@ public sealed class Bewegungsregeln
     public Hakenregeln Haken { get; }
     public Sicherungsregeln Sichern { get; }
     public Abseilregeln Abseilen { get; }
+    public Pendelregeln Pendeln { get; }
     public Fixseilregeln Fixseil { get; }
     public Etappenregeln Etappen { get; }
     public Nassregeln Nass { get; }
@@ -128,7 +129,7 @@ public sealed class Bewegungsregeln
         Punkte = new Punktwerte(d.GetProperty("punkte"), Z(l, "schwer_punkte"));
         Haken = new Hakenregeln(d.GetProperty("mit_haken"));
         Sichern = new Sicherungsregeln(d.GetProperty("sicherung"), d.GetProperty("gleichzeitig"), d.GetProperty("sturz_im_firn"));
-        Abseilen = new Abseilregeln(d.GetProperty("abseilen")); Fixseil = new Fixseilregeln(d.GetProperty("fixseil")); Etappen = new Etappenregeln(d.GetProperty("etappen")); Nass = new Nassregeln(d.GetProperty("nass")); Eisanteil = new Eisanteilregeln(d.GetProperty("eisanteil"));
+        Abseilen = new Abseilregeln(d.GetProperty("abseilen")); Pendeln = new Pendelregeln(d.GetProperty("pendeln")); Fixseil = new Fixseilregeln(d.GetProperty("fixseil")); Etappen = new Etappenregeln(d.GetProperty("etappen")); Nass = new Nassregeln(d.GetProperty("nass")); Eisanteil = new Eisanteilregeln(d.GetProperty("eisanteil"));
         BlitzJeStunde = Z(d.GetProperty("blitz"), "je_stunde"); BlitzTot = Z(d.GetProperty("blitz"), "tot"); FesterSchneeBisGrad = Z(d.GetProperty("fester_schnee"), "hoechstens_grad");
 
         var z = d.GetProperty("ausruestung_zeit");

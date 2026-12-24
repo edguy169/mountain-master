@@ -73,8 +73,8 @@
   {
    "art": "lager",
    "name": "Camp IV",
-   "lat": 37.73,
-   "lon": -119.63597,
+   "lat": 37.730552,
+   "lon": -119.637363,
    "z": 1895,
    "genau": "geschätzt",
    "baujahr": null,
@@ -106,8 +106,8 @@
   {
    "art": "markant",
    "name": "Great Roof",
-   "lat": 37.73007,
-   "lon": -119.63637,
+   "lat": 37.730516,
+   "lon": -119.637291,
    "z": 1945,
    "genau": "geschätzt",
    "baujahr": null,
@@ -381,6 +381,20 @@
      "saeule_m": -35
     },
     {
+     "name": "Pendelstand über der Sickle Ledge",
+     "lat": 37.729369,
+     "lon": -119.636966,
+     "z": 1461,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Stovelegs",
+     "lat": 37.72923,
+     "lon": -119.636767,
+     "z": 1448,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Stovelegs",
      "lat": 37.72952,
      "lon": -119.63666,
@@ -414,27 +428,24 @@
     },
     {
      "name": "Eagle Ledge nach dem King Swing",
-     "lat": 37.72997,
-     "lon": -119.636,
-     "z": 1800,
-     "genau": "geschätzt",
-     "saeule_m": -25
+     "lat": 37.730432,
+     "lon": -119.637196,
+     "z": 1790,
+     "genau": "geschätzt"
     },
     {
      "name": "Camp IV",
-     "lat": 37.73,
-     "lon": -119.63597,
+     "lat": 37.730552,
+     "lon": -119.637363,
      "z": 1895,
-     "genau": "geschätzt",
-     "saeule_m": -25
+     "genau": "geschätzt"
     },
     {
      "name": "Great Roof",
-     "lat": 37.73007,
-     "lon": -119.63637,
+     "lat": 37.730516,
+     "lon": -119.637291,
      "z": 1945,
-     "genau": "geschätzt",
-     "saeule_m": -10
+     "genau": "geschätzt"
     },
     {
      "name": "Camp V",
@@ -605,7 +616,25 @@
     "https://climbing-history.org/crag/8023/el-capitan",
     "https://en.wikipedia.org/wiki/El_Capitan"
    ],
-   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt. Freie Grade der einzelnen Abschnitte teils geschätzt. Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge. Rang und frei bis 1962: Erstbegehung 1958 mit eigenen Fixseilen über viele Wochen, die zweite Begehung 1960 ging in einem Zug ohne Fixseile. Aus allgemein bekanntem Wissen eingetragen, nicht aus einer gelesenen Quelle."
+   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt. Freie Grade der einzelnen Abschnitte teils geschätzt. Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge. Rang und frei bis 1962: Erstbegehung 1958 mit eigenen Fixseilen über viele Wochen, die zweite Begehung 1960 ging in einem Zug ohne Fixseile. Aus allgemein bekanntem Wissen eingetragen, nicht aus einer gelesenen Quelle. Eagle Ledge, Camp IV und Great Roof liegen seit dem 24.12.2026 links vom Boot Flake (Lage links vom Boot Flake belegt, Meter geschätzt).",
+   "pendel": [
+    {
+     "von": "Pendelstand über der Sickle Ledge",
+     "nach": "Beginn der Stovelegs",
+     "name": null,
+     "seitlich_m": 14,
+     "tiefer_m": 13,
+     "genau": "Pendel belegt, Weite und Tiefe geschätzt"
+    },
+    {
+     "von": "Boot Flake",
+     "nach": "Eagle Ledge nach dem King Swing",
+     "name": "King Swing",
+     "seitlich_m": 30,
+     "tiefer_m": 15,
+     "genau": "belegt, Tiefe geschätzt"
+    }
+   ]
   },
   {
    "id": "ROUTE_EL_CAPITAN_SALATH_WALL",
@@ -3964,6 +3993,20 @@
      "saeule_m": 350
     },
     {
+     "name": "Pendelstand über der Mazatlan Ledge",
+     "lat": 37.730482,
+     "lon": -119.634467,
+     "z": 1579,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Risse rechts nach dem Pendel",
+     "lat": 37.730547,
+     "lon": -119.63433,
+     "z": 1564,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Calaveras Ledges",
      "lat": 37.73057,
      "lon": -119.6343,
@@ -4110,7 +4153,17 @@
     "https://peakvisor.com/peak/el-capitan.html",
     "https://publications.americanalpineclub.org/articles/12196533100"
    ],
-   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt. Belegt sind Jahr, Erstbegeher, Grad, Länge, der wandernde Verlauf am Diorit und das Gestein. Namen und Lage der Bänder sind aus dem Gedächtnis eingetragen, der Bericht im American Alpine Journal war nicht abrufbar. Rein technische Route, der freie Wert ist geschätzt. Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge."
+   "offen": "Koordinaten und Höhen der Wegpunkte sind aus der Lage in der Wand und der Zahl der Seillängen geschätzt und auf das Höhenmodell gesetzt. Belegt sind Jahr, Erstbegeher, Grad, Länge, der wandernde Verlauf am Diorit und das Gestein. Namen und Lage der Bänder sind aus dem Gedächtnis eingetragen, der Bericht im American Alpine Journal war nicht abrufbar. Rein technische Route, der freie Wert ist geschätzt. Die Angabe haken stammt aus dem technischen Grad der Route und dem Baustein des Abschnitts, nicht aus einer Beschreibung jeder Länge.",
+   "pendel": [
+    {
+     "von": "Pendelstand über der Mazatlan Ledge",
+     "nach": "Risse rechts nach dem Pendel",
+     "name": null,
+     "seitlich_m": 8,
+     "tiefer_m": 16,
+     "genau": "Pendel belegt, Weite und Tiefe geschätzt"
+    }
+   ]
   },
   {
    "id": "ROUTE_EL_CAPITAN_TANGERINE_TRIP",
@@ -5209,10 +5262,17 @@
      "saeule_m": -690
     },
     {
+     "name": "Pendelstand der drei Pendel",
+     "lat": 37.732972,
+     "lon": -119.641479,
+     "z": 1715,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Drei Pendel nach rechts zur linksseitigen Verschneidung",
-     "lat": 37.73294,
-     "lon": -119.64156,
-     "z": 1700,
+     "lat": 37.73263,
+     "lon": -119.641482,
+     "z": 1708,
      "genau": "geschätzt",
      "saeule_m": -665
     },
@@ -5367,7 +5427,17 @@
     "Mirage El Cap aid route trip report West Buttress Lurking Fear"
    ],
    "offen": "Lage zwischen West Face und Lurking Fear belegt, Längenbeschreibung von einem Wiederholer. Das Jahrbuch nennt 33 Bohrlöcher. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
-   "nachtrag": true
+   "nachtrag": true,
+   "pendel": [
+    {
+     "von": "Pendelstand der drei Pendel",
+     "nach": "Drei Pendel nach rechts zur linksseitigen Verschneidung",
+     "name": null,
+     "seitlich_m": 19,
+     "tiefer_m": 7,
+     "genau": "Pendel belegt, Weite und Tiefe geschätzt"
+    }
+   ]
   },
   {
    "id": "MM_NEU_EL_CAPITAN_SQUEEZE_PLAY",
@@ -5595,6 +5665,20 @@
      "saeule_m": -505
     },
     {
+     "name": "Pendelstand über Timbuktu",
+     "lat": 37.731942,
+     "lon": -119.640437,
+     "z": 1799,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nach dem Pendel zur Verschneidung",
+     "lat": 37.732012,
+     "lon": -119.640827,
+     "z": 1769,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Flache senkrechte Verschneidung",
      "lat": 37.73205,
      "lon": -119.64093,
@@ -5752,7 +5836,17 @@
     "Never Never Land El Cap trip report solo Muir Salathe"
    ],
    "offen": "Gemeinsamer Anfang mit der Aquarian Wall bis Timbuktu. Ausstieg über der Thanksgiving Ledge ist nicht beschrieben. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
-   "nachtrag": true
+   "nachtrag": true,
+   "pendel": [
+    {
+     "von": "Pendelstand über Timbuktu",
+     "nach": "Nach dem Pendel zur Verschneidung",
+     "name": null,
+     "seitlich_m": 20,
+     "tiefer_m": 30,
+     "genau": "Pendel belegt, Weite und Tiefe geschätzt"
+    }
+   ]
   },
   {
    "id": "MM_NEU_EL_CAPITAN_WINGS_OF_STEEL",
@@ -6205,11 +6299,18 @@
     },
     {
      "name": "Pendel nach links",
-     "lat": 37.7316,
-     "lon": -119.63924,
-     "z": 1730,
+     "lat": 37.731668,
+     "lon": -119.639338,
+     "z": 1741,
      "genau": "geschätzt",
      "saeule_m": -395
+    },
+    {
+     "name": "Pendelstand unter dem Window",
+     "lat": 37.731556,
+     "lon": -119.639142,
+     "z": 1764,
+     "genau": "geschätzt"
     },
     {
      "name": "The Window",
@@ -6370,7 +6471,17 @@
     "Cosmos El Cap aid route pitches Salathe left side trip report"
    ],
    "offen": "Lage zwischen Dihedral Wall und Excalibur aus dem Einstieg an La Escuela geschlossen. Höhen der Wegpunkte aus den Seillängen geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Zwischendurch geht es kurz runter (Pendel oder Quergang).",
-   "nachtrag": true
+   "nachtrag": true,
+   "pendel": [
+    {
+     "von": "Pendelstand unter dem Window",
+     "nach": "Pendel nach links",
+     "name": null,
+     "seitlich_m": 11,
+     "tiefer_m": 23,
+     "genau": "Pendel belegt, Weite und Tiefe geschätzt"
+    }
+   ]
   },
   {
    "id": "MM_NEU_EL_CAPITAN_SON_OF_HEART",
@@ -6875,27 +6986,24 @@
     },
     {
      "name": "Quergang zur Nose",
-     "lat": 37.73006,
-     "lon": -119.63634,
-     "z": 1885,
-     "genau": "geschätzt",
-     "saeule_m": -65
+     "lat": 37.730461,
+     "lon": -119.637215,
+     "z": 1875,
+     "genau": "geschätzt"
     },
     {
      "name": "Camp IV",
-     "lat": 37.73,
-     "lon": -119.63597,
+     "lat": 37.730552,
+     "lon": -119.637363,
      "z": 1895,
-     "genau": "geschätzt",
-     "saeule_m": -25
+     "genau": "geschätzt"
     },
     {
      "name": "Great Roof",
-     "lat": 37.73007,
-     "lon": -119.63637,
+     "lat": 37.730516,
+     "lon": -119.637291,
      "z": 1945,
-     "genau": "geschätzt",
-     "saeule_m": -10
+     "genau": "geschätzt"
     },
     {
      "name": "Camp V",
@@ -7055,7 +7163,7 @@
     "Triple Direct El Capitan pitch by pitch Mammoth Terraces Grey Ledges Camp IV",
     "Triple Direct El Cap trip report Muir section to the Nose traverse"
    ],
-   "offen": "Verbindet Salathé (Längen 1 bis 10), Muir Wall und Nose. Das Jahr 1969 und die Erstbegeher sind belegt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "offen": "Verbindet Salathé (Längen 1 bis 10), Muir Wall und Nose. Das Jahr 1969 und die Erstbegeher sind belegt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Eagle Ledge, Camp IV und Great Roof liegen seit dem 24.12.2026 links vom Boot Flake (Lage links vom Boot Flake belegt, Meter geschätzt).",
    "nachtrag": true
   },
   {
@@ -7561,35 +7669,31 @@
     },
     {
      "name": "Pendel in Länge 12",
-     "lat": 37.72995,
-     "lon": -119.63617,
-     "z": 1770,
-     "genau": "geschätzt",
-     "saeule_m": -45
+     "lat": 37.730234,
+     "lon": -119.636988,
+     "z": 1785,
+     "genau": "geschätzt"
     },
     {
      "name": "Eagle Ledge nach dem King Swing",
-     "lat": 37.72997,
-     "lon": -119.636,
-     "z": 1800,
-     "genau": "geschätzt",
-     "saeule_m": -25
+     "lat": 37.730432,
+     "lon": -119.637196,
+     "z": 1790,
+     "genau": "geschätzt"
     },
     {
      "name": "Camp IV",
-     "lat": 37.73,
-     "lon": -119.63597,
+     "lat": 37.730552,
+     "lon": -119.637363,
      "z": 1895,
-     "genau": "geschätzt",
-     "saeule_m": -25
+     "genau": "geschätzt"
     },
     {
      "name": "Great Roof",
-     "lat": 37.73007,
-     "lon": -119.63637,
+     "lat": 37.730516,
+     "lon": -119.637291,
      "z": 1945,
-     "genau": "geschätzt",
-     "saeule_m": -10
+     "genau": "geschätzt"
     },
     {
      "name": "Camp V",
@@ -7781,8 +7885,18 @@
     "Grape Race El Capitan Nose variation 1975 Porter pitches Gray Bands",
     "Grape Race to Tribal Rite El Cap trip report"
    ],
-   "offen": "Beginnt mit dreieinhalb Längen der Nose und mündet nach Länge 12 wieder in sie. Darüber folgt die Nose. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
-   "nachtrag": true
+   "offen": "Beginnt mit dreieinhalb Längen der Nose und mündet nach Länge 12 wieder in sie. Darüber folgt die Nose. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Eagle Ledge, Camp IV und Great Roof liegen seit dem 24.12.2026 links vom Boot Flake (Lage links vom Boot Flake belegt, Meter geschätzt).",
+   "nachtrag": true,
+   "pendel": [
+    {
+     "von": "Pendel in Länge 12",
+     "nach": "Eagle Ledge nach dem King Swing",
+     "name": null,
+     "seitlich_m": 18,
+     "tiefer_m": 5,
+     "genau": "Pendel belegt, Weite und Tiefe geschätzt"
+    }
+   ]
   },
   {
    "id": "MM_NEU_EL_CAPITAN_NEW_DAWN",
@@ -8012,6 +8126,20 @@
      "saeule_m": 238
     },
     {
+     "name": "Pendelstand über dem Great White Shark",
+     "lat": 37.729648,
+     "lon": -119.635674,
+     "z": 1676,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Feine Risse nach dem Pendel",
+     "lat": 37.729723,
+     "lon": -119.635423,
+     "z": 1672,
+     "genau": "geschätzt"
+    },
+    {
      "name": "The Rubber Band Man, Länge 8",
      "lat": 37.72977,
      "lon": -119.6355,
@@ -8154,7 +8282,17 @@
     "South Seas El Cap 1979 Sutton Bermudez first ascent"
    ],
    "offen": "Zehn eigene Längen belegt, danach Pacific Ocean Wall. Die Höhe der Einmündung ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
-   "nachtrag": true
+   "nachtrag": true,
+   "pendel": [
+    {
+     "von": "Pendelstand über dem Great White Shark",
+     "nach": "Feine Risse nach dem Pendel",
+     "name": null,
+     "seitlich_m": 14,
+     "tiefer_m": 4,
+     "genau": "Pendel belegt, Weite und Tiefe geschätzt"
+    }
+   ]
   },
   {
    "id": "MM_NEU_EL_CAPITAN_EL_NINO",
@@ -9871,6 +10009,20 @@
      "saeule_m": 196
     },
     {
+     "name": "Pendelstand auf der Platte",
+     "lat": 37.729387,
+     "lon": -119.635018,
+     "z": 1353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platte nach dem Pendel",
+     "lat": 37.729229,
+     "lon": -119.635217,
+     "z": 1343,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Fuß von Space, linker Rand der Nische",
      "lat": 37.72935,
      "lon": -119.63531,
@@ -10044,7 +10196,17 @@
     "Neptune El Capitan newest aid route first ascent line pitches Tom Evans"
    ],
    "offen": "Länge für Länge belegt aus dem Bericht eines Wiederholers: Platte, Space, Dawn Direct, Gelände der Tempest, South Seas, Pillar of the Community, Pacific Ocean Wall bis Island in the Sky, dann über Every Man for Himself und drei Längen der Tempest. Seitliche Lage geschätzt, die Tempest ist noch nicht eingetragen. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
-   "nachtrag": true
+   "nachtrag": true,
+   "pendel": [
+    {
+     "von": "Pendelstand auf der Platte",
+     "nach": "Platte nach dem Pendel",
+     "name": null,
+     "seitlich_m": 12,
+     "tiefer_m": 11,
+     "genau": "Pendel belegt, Weite und Tiefe geschätzt"
+    }
+   ]
   },
   {
    "id": "MM_NEU_EL_CAPITAN_DIRECT_LINE",
@@ -10103,11 +10265,10 @@
     },
     {
      "name": "Triple Direct Ledge unter Camp IV",
-     "lat": 37.72998,
-     "lon": -119.63606,
+     "lat": 37.730461,
+     "lon": -119.637215,
      "z": 1870,
-     "genau": "geschätzt",
-     "saeule_m": -38
+     "genau": "geschätzt"
     },
     {
      "name": "Quergang unter dem Muir-Dach",
@@ -10219,7 +10380,7 @@
     "The Direct Line Platinum Wall pitch by pitch Rob Miller Muir roof traverse",
     "Direct Line El Capitan free topo slab pitches start Pine Line Triple Direct Ledge"
    ],
-   "offen": "Belegt: Beginn links der Nose, 22 Plattenlängen, über den Half Dollar und Standing Rock zum Triple Direct Ledge, obere Hälfte über die PreMuir oder The Shaft, gebohrte Längen an der Kante zwischen Muir und Nose. Seitliche Lage geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "offen": "Belegt: Beginn links der Nose, 22 Plattenlängen, über den Half Dollar und Standing Rock zum Triple Direct Ledge, obere Hälfte über die PreMuir oder The Shaft, gebohrte Längen an der Kante zwischen Muir und Nose. Seitliche Lage geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Eagle Ledge, Camp IV und Great Roof liegen seit dem 24.12.2026 links vom Boot Flake (Lage links vom Boot Flake belegt, Meter geschätzt).",
    "nachtrag": true
   },
   {
@@ -11527,35 +11688,31 @@
     },
     {
      "name": "Jardine Traverse an der Nose",
-     "lat": 37.72997,
-     "lon": -119.63628,
-     "z": 1765,
-     "genau": "geschätzt",
-     "saeule_m": -14
+     "lat": 37.730234,
+     "lon": -119.636988,
+     "z": 1775,
+     "genau": "geschätzt"
     },
     {
      "name": "Länge vor der Eagle Ledge",
-     "lat": 37.72996,
-     "lon": -119.63595,
-     "z": 1815,
-     "genau": "geschätzt",
-     "saeule_m": -30
+     "lat": 37.730557,
+     "lon": -119.637394,
+     "z": 1810,
+     "genau": "geschätzt"
     },
     {
      "name": "Camp IV",
-     "lat": 37.73,
-     "lon": -119.63597,
+     "lat": 37.730552,
+     "lon": -119.637363,
      "z": 1895,
-     "genau": "geschätzt",
-     "saeule_m": -25
+     "genau": "geschätzt"
     },
     {
      "name": "Um das Great Roof herum",
-     "lat": 37.73016,
-     "lon": -119.6368,
-     "z": 1955,
-     "genau": "geschätzt",
-     "saeule_m": 8
+     "lat": 37.73022,
+     "lon": -119.636908,
+     "z": 1945,
+     "genau": "geschätzt"
     },
     {
      "name": "Camp V",
@@ -11675,7 +11832,7 @@
     "Seite geöffnet: https://americanalpineclub.org/publications/aaj/el-capitan-ephemeron/ (Ephemeron)",
     "Ephemeron El Capitan route pitches first ascent line near Zodiac"
    ],
-   "offen": "Belegt: eigener Einstieg rechts der Nose, nach rund 500 Fuß zwei Längen mit Central Scrutinizer, Dolt Tower, Jardine Traverse, Camp IV, um das Great Roof zum Camp V, dort verlässt sie die Nose, folgt Mediterraneo und geht durch neues Gelände zum Gipfel. Die Lage der oberen Längen ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Zwischendurch geht es kurz runter (Pendel oder Quergang).",
+   "offen": "Belegt: eigener Einstieg rechts der Nose, nach rund 500 Fuß zwei Längen mit Central Scrutinizer, Dolt Tower, Jardine Traverse, Camp IV, um das Great Roof zum Camp V, dort verlässt sie die Nose, folgt Mediterraneo und geht durch neues Gelände zum Gipfel. Die Lage der oberen Längen ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Zwischendurch geht es kurz runter (Pendel oder Quergang). Eagle Ledge, Camp IV und Great Roof liegen seit dem 24.12.2026 links vom Boot Flake (Lage links vom Boot Flake belegt, Meter geschätzt).",
    "nachtrag": true
   },
   {
@@ -13555,6 +13712,20 @@
      "saeule_m": -62
     },
     {
+     "name": "Pendelstand der Schlüssellänge",
+     "lat": 37.729046,
+     "lon": -119.637,
+     "z": 1394,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüssellänge nach dem Pendel",
+     "lat": 37.729317,
+     "lon": -119.637323,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Schlüssellänge 6 an Cliffs",
      "lat": 37.72962,
      "lon": -119.63698,
@@ -13697,7 +13868,17 @@
     "American Alpine Journal Quo Vadis Yosemite El Capitan new route Slovenian"
    ],
    "offen": "Belegt: Einstieg zwischen Muir Wall und Dorn Direct, an den Mammoth Terraces vorbei, noch mehrmals über die Muir Wall, Ausstieg im Dach. Die Lage dazwischen und die Höhen sind geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
-   "nachtrag": true
+   "nachtrag": true,
+   "pendel": [
+    {
+     "von": "Pendelstand der Schlüssellänge",
+     "nach": "Schlüssellänge nach dem Pendel",
+     "name": null,
+     "seitlich_m": 28,
+     "tiefer_m": 3,
+     "genau": "Pendel belegt, Weite und Tiefe geschätzt"
+    }
+   ]
   },
   {
    "id": "MM_NEU_EL_CAPITAN_DISORDERLY_CONDUCT",

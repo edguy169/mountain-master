@@ -291,8 +291,8 @@ public sealed partial class Bergtour
         void Dazu() { n.Retter = Math.Max(1, r.Regeln.TruppLeute - n.RetterVerletzt); n.Unterwegs = n.Art != Notart.InDerSpalte; n.BisStelle = int.MaxValue; n.Entschieden = true; Melde(g, "berg.rettung_da"); }
     }
     /// <summary>Kommt auf dem Weg hinunter keine Kletterei mehr?</summary>
-    private static bool AmFussDerRoute(Berggruppe g) { var (weg, ab) = Hinab(g); for (int i = ab; i < weg.Stellen.Count; i++) if (weg.Stellen[i].Klettern) return false; return true; }
-    private static (Weg Weg, int Ab) Hinab(Berggruppe g) { if (g.Abwaerts) return (g.Weg, g.Stelle); var z = g.Auf.Zurueck(); return (z, z.Stellen.Count - g.Stelle); }
+    private bool AmFussDerRoute(Berggruppe g) { var (weg, ab) = Hinab(g); for (int i = ab; i < weg.Stellen.Count; i++) if (weg.Stellen[i].Klettern) return false; return true; }
+    private (Weg Weg, int Ab) Hinab(Berggruppe g) => g.Abwaerts ? (g.Weg, g.Stelle) : (Rueckzug(g), g.Auf.Stellen.Count - g.Stelle);
 
     // ---- Hinunterbringen (P72) ---------------------------------------------------------------------------------------------------------------------------
 

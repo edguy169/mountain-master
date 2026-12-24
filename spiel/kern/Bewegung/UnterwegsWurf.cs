@@ -243,7 +243,7 @@ public sealed partial class Unterwegs
             else continue;
             if (!einzeln) break;
         }
-        double t = scheitert.Count == 0 ? plan.Stunden * rest : einzeln && scheitert.Count < reihe.Length ? Math.Max(plan.Stunden * rest, _r.FehlversuchStunden) : _r.FehlversuchStunden;
+        double fehlt = plan.FehlStunden is double pf ? plan.Ablassen + pf : _r.FehlversuchStunden, t = scheitert.Count == 0 ? plan.Stunden * rest : einzeln && scheitert.Count < reihe.Length ? Math.Max(plan.Stunden * rest, fehlt) : fehlt;
         Gefahren.Kletternde.Klettert(leute, st.Glieder.Where(g => _g.Fels[g.Feld] > 0 && Rechnung.Festigkeit(g.Feld, tag) >= 2).Select(g => g.Feld).ToArray(), tag, uhr, t);
         var a = new Lauf(leute, tag, uhr, wurf);
         if (scheitert.Count == 0) Durchlauf(a, st, wie, t, wie.AmFixseil ? -1 : Math.Max(0, Array.FindIndex(plan.Leute.ToArray(), k => k.Vorn)), null); else Durchlauf(a, An(st, plan.Leute[scheitert[0].I].Punkte.Feld), wie, t, -1, null);
@@ -255,8 +255,8 @@ public sealed partial class Unterwegs
             if (!sturz) continue;
             stuerzt = true; var k = plan.Leute[i]; double nach = t * wurf.Random();
             if (wie.AmFixseil) { foreach (var s in Fixseile.An(st, tag).Where(s => s.Zustand != Geraetezustand.Gut).Take(1).ToArray()) Fixseile.Entferne(s.Nr); }
-            bool ab = Faellt(a, i, k.Ausgang, k.Vorn || k.Mit ? _r.Sichern.SeillaengeM / 2 : 5, nach);
-            var u = a.Unfaelle[i][^1]; if (!ab && wie.AmFixseil) a.Unfaelle[i][^1] = u with { Hergang = Hergang.FixseilReisst };
+            bool ab = Faellt(a, i, k.Ausgang, st.Pendel is { } p ? p.SeitlichM : k.Vorn || k.Mit ? _r.Sichern.SeillaengeM / 2 : 5, nach);
+            var u = a.Unfaelle[i][^1]; if (!ab && wie.AmFixseil) a.Unfaelle[i][^1] = u with { Hergang = Hergang.FixseilReisst }; else if (!ab && st.Pendel is not null) a.Unfaelle[i][^1] = u with { Hergang = Hergang.PendelAngeschlagen };
             else if (!ab && k.Vorn && plan.Sichert is { } z && Ausstattung.Beste(leute, Teil.Seil) is { } am && Zeigt(leute[i], st, tag, uhr, lauf.Versuche, 1) < Sicherung.WarHakenGerissen(z, am, leute.Where((_, j) => j != i).Select(l => l.Koennen(Faehigkeit.Kraft)).DefaultIfEmpty(0).Max(), u.Folge)) a.Unfaelle[i][^1] = u with { Hergang = Hergang.HakenReisst };
             if (ab && k.Mit) for (int j = 0; j < leute.Count; j++) if (j != i && !a.Tot[j]) a.Neu(j, new Unfall(Unfallursache.Sturz, Unfallfolge.Tot, Math.Max(100, lauf.UeberBoden), false, nach));
             if (!ab && !einzeln && !wie.AmFixseil && Ausstattung.Beste(leute, Teil.Seil) is { } seil && wurf.Random() < _r.Sichern.SeilLeidet) seil.Zustand = (Geraetezustand)Math.Min((int)Geraetezustand.Kaputt, (int)seil.Zustand + 1);
@@ -357,7 +357,7 @@ public sealed partial class Unterwegs
         (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr);
         if (leute.Count > 0 && Ausstattung.Beste(leute, Teil.Seil) is null) return Nein(Hindernis.KeinSeil);
         if (leute.Count == 0) return Nein(Hindernis.KannNichtMehr);
-        if (leute.Any(l => l.Tot || !l.Koerper.KannAbseilen)) return Nein(Hindernis.Abseilen);
+        if (st.Pendel is not null || leute.Any(l => l.Tot || !l.Koerper.KannAbseilen)) return Nein(Hindernis.Abseilen);
         var (t, haken, fehler, klemmt) = FrageAbseilen(leute, st, tag, uhr, standSteckt);
         var a = new Lauf(leute, tag, uhr, wurf); var wie = new Vorgehen { Abwaerts = true };
         Durchlauf(a, st, wie, t, -1, null);

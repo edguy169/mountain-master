@@ -8923,6 +8923,133 @@
     "ort"
    ],
    "person": []
+  },
+  {
+   "nr": 457,
+   "regel": [
+    "P346"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Linie führt nur mit einem Pendel weiter, drüben liegt tiefer ein Riss oder Absatz",
+   "auswahl": [
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Ablassen, laufen, den Riss packen",
+   "kennung": "berg.pendel",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 458,
+   "regel": [
+    "P346"
+   ],
+   "wo": "Am Berg",
+   "wann": "Er pendelt hinüber und hält sich fest",
+   "auswahl": [],
+   "beispiel": "Ein letzter langer Schritt durch die Luft, dann hält der Riss",
+   "kennung": "berg.pendel_klappt",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 459,
+   "regel": [
+    "P346"
+   ],
+   "wo": "Am Berg",
+   "wann": "Er schafft den King Swing an der Nose",
+   "auswahl": [],
+   "beispiel": "Das war der King Swing",
+   "kennung": "berg.king_swing",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 460,
+   "regel": [
+    "P346"
+   ],
+   "wo": "Am Berg",
+   "wann": "Er greift beim Pendeln daneben und schwingt zurück",
+   "auswahl": [
+    "weiter",
+    "rasten",
+    "umkehren"
+   ],
+   "beispiel": "Zwei Finger an der Kante sind zu wenig",
+   "kennung": "berg.pendel_daneben",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 461,
+   "regel": [
+    "P346"
+   ],
+   "wo": "Am Berg",
+   "wann": "Er verfehlt beim Pendeln das Ziel und schlägt an die Wand",
+   "auswahl": [
+    "weiter",
+    "rasten",
+    "umkehren"
+   ],
+   "beispiel": "Die Ecke gibt nicht nach",
+   "kennung": "berg.pendel_angeschlagen",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 462,
+   "regel": [
+    "P346"
+   ],
+   "wo": "Am Berg",
+   "wann": "Einer ist drüben, die anderen lassen sich am Seil hinüber",
+   "auswahl": [],
+   "beispiel": "Diesmal rennt keiner",
+   "kennung": "berg.pendel_hinueber",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
   }
  ]
 }

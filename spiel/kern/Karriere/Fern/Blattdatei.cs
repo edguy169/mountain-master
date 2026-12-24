@@ -55,6 +55,8 @@ public static class Blattdatei
         }
         w.Write(b.Orte.Length); foreach (var o in b.Orte) { w.Write(o.Art); w.Write(o.Name); w.Write(o.X); w.Write(o.Y); w.Write(o.Z); w.Write(o.Feld); Vielleicht(w, o.Baujahr); Vielleicht(w, o.Lager); Text(w, o.Dienst); Text(w, o.Unterkunft); Text(w, o.NebengipfelVon); Vielleicht(w, o.Abriss); }
         w.Write(b.Linien.Length); foreach (var l in b.Linien) { w.Write(l.Id); w.Write(l.Ziel); Kette(w, l.Felder); w.Write((byte)l.Fels); w.Write((byte)l.Eis); w.Write((byte)l.Gefahr); w.Write(l.LaengeM); w.Write(l.Hoehenmeter); w.Write(l.Stunden); w.Write(l.InDerWand); w.Write(l.Von); w.Write(l.Nach); }
+        // Die Pendel stehen ganz hinten und nur, wenn es welche gibt. So bleiben ältere Blätter lesbar
+        var pendel = b.Routen.SelectMany((r, i) => r.Pendel.Select(p => (Route: i, P: p))).ToArray(); if (pendel.Length == 0) return; w.Write(pendel.Length); foreach (var (r, p) in pendel) { w.Write(r); w.Write(p.Glied); Text(w, p.Name); w.Write(p.SeitlichM); w.Write(p.TieferM); }
     }
 
     private static void Texte(BinaryWriter w, string[] l) { w.Write(l.Length); foreach (string s in l) w.Write(s); }
@@ -99,6 +101,7 @@ public static class Blattdatei
         }
         var orte = new Bergort[r.ReadInt32()]; for (int i = 0; i < orte.Length; i++) { string art = r.ReadString(), name = r.ReadString(); double x = r.ReadDouble(), y = r.ReadDouble(), z = r.ReadDouble(); int feld = r.ReadInt32(); int? bau = Vielleicht(r), lager = Vielleicht(r); string? dienst = Text(r), unter = Text(r), neben = Text(r); orte[i] = new Bergort(i, art, name, x, y, z, feld, bau, lager, dienst, unter, neben, Vielleicht(r)); }
         var linien = new Blattlinie[r.ReadInt32()]; for (int i = 0; i < linien.Length; i++) linien[i] = new Blattlinie(r.ReadString(), r.ReadString(), Kette(r), r.ReadByte(), r.ReadByte(), r.ReadByte(), r.ReadDouble(), r.ReadDouble(), r.ReadDouble(), r.ReadBoolean(), r.ReadInt32(), r.ReadInt32());
+        if (r.BaseStream.ReadByte() is >= 0 and var b0) { int zahl = b0 | r.ReadByte() << 8 | r.ReadByte() << 16 | r.ReadByte() << 24; for (; zahl > 0; zahl--) { var x = routen[r.ReadInt32()]; x.Pendel = x.Pendel.Append(new Routenpendel(r.ReadInt32(), Text(r), r.ReadDouble(), r.ReadDouble())).ToArray(); } }
         return new Etappenblatt { Ordner = kopf.Ordner, Name = kopf.Name, Kartenversion = kopf.Kartenversion, KartenN = kopf.KartenN, Kartenstand = kopf.Kartenstand, Stueck = stueck, Nr = nr, Suedhalbkugel = sued, HauptwindGrad = wind, Baumgrenze = baum, Schneegrenze = schnee, N = n, Hangfelder = hang, AufKarte = karte, Spalten = spalten, Schutz = schutz, WandEnden = enden, Verzeichnis = verz, Nachbarn = paare, Routen = routen, Orte = orte, Linien = linien, Blickquelle = () => { using var q = Offen(datei, ab + lang, datei.Length - ab - lang); return Blicke(q); } };
     }
 

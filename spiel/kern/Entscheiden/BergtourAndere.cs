@@ -43,7 +43,8 @@ public sealed partial class Bergtour
     /// <summary>Eine Gruppe, die für eine Weile mit einer anderen am selben Seil ging, geht ab hier wieder für sich weiter.</summary>
     internal void Weiter(Berggruppe g, Berggruppe mit)
     {
-        g.Weg = ReferenceEquals(mit.Weg, mit.Auf) ? g.Auf : mit.Umgekehrt ? g.Auf.Zurueck() : g.Ab; g.Stelle = Math.Min(mit.Stelle, g.Weg.Stellen.Count); g.Abwaerts = mit.Abwaerts; g.Umgekehrt = mit.Umgekehrt; g.ObenUm = mit.ObenUm; g.Jetzt = mit.Jetzt; g.TagFertig = mit.TagFertig; g.LetztesWetter = mit.LetztesWetter; g.LetzterKoerper = Koerperstand(g); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; g.GefragtAn = -1;
+        g.Weg = ReferenceEquals(mit.Weg, mit.Auf) ? g.Auf : mit.Umgekehrt ? g.Auf.ZurueckWie(mit.Weg) : g.Ab; g.Stelle = Math.Min(mit.Stelle, g.Weg.Stellen.Count); g.Abwaerts = mit.Abwaerts; g.Umgekehrt = mit.Umgekehrt; g.ObenUm = mit.ObenUm; g.Jetzt = mit.Jetzt; g.TagFertig = mit.TagFertig; g.LetztesWetter = mit.LetztesWetter; g.LetzterKoerper = Koerperstand(g); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; g.GefragtAn = -1;
+        if (g.Umgekehrt && g.Auf.HatPendel && !ReferenceEquals(g.PlanZurueck?.Weg, g.Weg)) g.PlanZurueck = PlanHinunter(g, g.Weg, g.Gut);
         g.Stand = mit.Stand; if (!Gruppen.Contains(g)) Gruppen.Add(g);
     }
 

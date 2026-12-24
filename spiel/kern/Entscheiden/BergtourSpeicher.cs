@@ -54,7 +54,7 @@ public sealed partial class Bergtour
     /// <param name="offen">Worüber diese Gruppe gerade redet, während der Spieler überlegt.</param>
     private static JsonObject Speichern(Berggruppe g, Lagenart? offen, bool notOffen)
     {
-        var wege = new[] { g.Auf, g.Ab, g.Auf.Zurueck() };
+        var wege = new[] { g.Auf, g.Ab, g.PlanZurueck!.Weg };
         var o = new JsonObject
         {
             ["leute"] = new JsonArray(g.Leute.Select(l => (JsonNode?)Speichern(l)).ToArray()), ["art"] = (int)g.Art, ["auf"] = Speichern(g.Auf), ["ab"] = g.SeiltAb ? JsonValue.Create(Abseilen) : Speichern(g.Ab), ["weg"] = Array.FindIndex(wege, w => ReferenceEquals(w, g.Weg)), ["stelle"] = g.Stelle, ["jetzt"] = g.Jetzt, ["beginn"] = g.Beginn, ["technik"] = (int)g.Technik, ["stand"] = (int)g.Stand,
@@ -65,7 +65,7 @@ public sealed partial class Bergtour
         };
         if (offen is not null || g.FrageOffen) o["frage"] = 1; else if (notOffen || g.NotfrageOffen) o["frage"] = 2;
         if (g.Fuehrer is { } f) o["fuehrer"] = f.Nummer; if (g.Umkehrzeit is { } u) o["umkehrzeit"] = u; if (g.ObenUm is { } ob) o["oben_um"] = ob; if (g.Hilflos is { } h) o["hilflos"] = h;
-        if (g.Gedacht is { } gd) o["gedacht"] = Feld(gd); if (g.Angesagt is { } an) o["angesagt"] = Feld(an); if (g.GlaubtenSeit is { } gs) o["glaubten_seit"] = gs; SpeichereNot(o, g); return o;
+        if (wege[2].AbPendel >= 0) o["ab_pendel"] = wege[2].AbPendel; if (g.Gedacht is { } gd) o["gedacht"] = Feld(gd); if (g.Angesagt is { } an) o["angesagt"] = Feld(an); if (g.GlaubtenSeit is { } gs) o["glaubten_seit"] = gs; SpeichereNot(o, g); return o;
     }
 
     /// <summary>Stellt eine Tour wieder her. Körper, Karten und der Berg müssen schon geladen sein.</summary>
@@ -82,7 +82,7 @@ public sealed partial class Bergtour
         var m = x!["merker"]!.AsArray().Select(y => y!.GetValue<bool>()).ToArray(); var z = Nummern(x["zahlen"]);
         var auf = LadeWeg(x["auf"]!, false); var g = new Berggruppe { Auf = auf, Ab = x["ab"] is JsonValue ab && ab.TryGetValue(out string? wie) && wie == Abseilen ? auf.Abgeseilt() : LadeWeg(x["ab"]!, true), Art = (Gruppenart)x["art"]!.GetValue<int>(), Beginn = x["beginn"]!.GetValue<DateTime>(), Zelt = m[2], Frei = m[3], Neuland = m[4], Nachziehen = m[5], Auftrag = m[6], Gipfeltag = m[14], NurHin = m.Length > 15 && m[15], NurHinunter = m.Length > 16 && m[16], Funk = m.Length > 17 && m[17], SchautOben = m.Length > 18 && m[18] };
         g.Nr = Gruppen.Count; g.Leute.AddRange(x["leute"]!.AsArray().Select(y => LadeMitglied(y!.AsObject(), geher, alle))); Mitglied Wer(int nr) => g.Leute.First(l => l.Nummer == nr);
-        var wege = new[] { g.Auf, g.Ab, g.Auf.Zurueck() }; g.Weg = wege[x["weg"]!.GetValue<int>()]; g.Stelle = x["stelle"]!.GetValue<int>(); g.Jetzt = x["jetzt"]!.GetValue<DateTime>(); g.Technik = (Technik)x["technik"]!.GetValue<int>(); g.Stand = (Gruppenstand)x["stand"]!.GetValue<int>();
+        var wege = new[] { g.Auf, g.Ab, g.Auf.Hinunter(x["ab_pendel"]?.GetValue<int>() ?? -1) }; g.Weg = wege[x["weg"]!.GetValue<int>()]; g.Stelle = x["stelle"]!.GetValue<int>(); g.Jetzt = x["jetzt"]!.GetValue<DateTime>(); g.Technik = (Technik)x["technik"]!.GetValue<int>(); g.Stand = (Gruppenstand)x["stand"]!.GetValue<int>();
         (g.Abwaerts, g.Umgekehrt, g.NeuEntscheiden, g.UmkehrGefragt, g.Kletterten, g.KartenNeu) = (m[0], m[1], m[7], m[8], m[9], m[10]); (g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen) = (m[11], m[12], m[13]); g.Anlass = (Lagenart)z[0]; g.LetztesWetter = (Bergwetter)z[1]; (g.LetzterKoerper, g.GefragtAn, g.TagFertig, g.Warten, g.Zusammengebrochen, g.OhneFortschritt, g.NachtFuer) = (z[2], z[3], DateOnly.FromDayNumber(z[4]), z[5], z[6], z[7], z[8]); if (z.Length > 13) (g.GedachtAn, g.SackgasseAn, g.Daheim, g.Hoehle, g.HoehleMisslang) = (z[9], z[10], z[11], z[12], z[13]); if (m.Length > 20) (g.KeinZurueck, g.SpurWeg) = (m[19], m[20]);
         g.Gedacht = x["gedacht"] is { } gd ? Nummern(gd) : null; g.Angesagt = x["angesagt"] is { } an ? Nummern(an) : null; g.GlaubtenSeit = x["glaubten_seit"]?.GetValue<DateTime>();
         g.Haken = x["haken"]!.GetValue<double>(); g.DunkelGefragt = x["dunkel_gefragt"]!.GetValue<DateTime>(); g.Gut = x["gut"]!.GetValue<DateTime>(); g.NachtBringt = Zahlen(x["nacht"]); g.NachtWeg = g.Weg; var p = x["plan"]!; g.PlanAuf = LadePlan(p[0], g.Auf); g.PlanAb = LadePlan(p[1], g.Ab); g.PlanZurueck = LadePlan(p[2], wege[2]);

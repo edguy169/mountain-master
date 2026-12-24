@@ -1,0 +1,50 @@
+{
+ "berg.pendel": {
+  "1": "Über euch ist der Fels blank. Drüben, ein Stück tiefer, ist ein Riss. Bleibt nur das Seil und ein Anlauf quer über die Wand.",
+  "2": "Keine Griffe, keine Risse, nichts. Aber dort drüben, weiter unten, geht es weiter. Mit dem Seil könnte man hinüberschwingen.",
+  "3": "Hier hört die Linie auf, und quer drüben fängt sie tiefer wieder an. Dazwischen sind nur glatter Fels und Luft.",
+  "4": "Kletternd kommt man da nicht hinüber. Ablassen und quer über die Wand laufen, das könnte gehen.",
+  "5": "Ablassen, laufen, den Riss packen. Das klingt einfach, solange keiner hinunterschaut."
+ },
+ "berg.pendel_klappt": {
+  "1": "Du läufst quer über die Wand, das Seil summt, und deine Hand schließt sich um den Riss. Er hält.",
+  "2": "Ein letzter langer Schritt durch die Luft, dann sitzen deine Finger im Riss. Du atmest wieder.",
+  "3": "Zurück, hinüber, und du lässt die Füße laufen. Diesmal ist die Kante dort, wo deine Hand ist.",
+  "4": "Du hängst drüben an einer Hand und lachst laut. Gesehen hat es keiner, aber es war gut.",
+  "5": "{wer} rennt die Wand entlang, als führe gleich der letzte Zug, und erwischt die Kante.",
+  "6": "{wer} schwingt hinüber, greift zu und bleibt dort. Zwischen euch wird das Seil locker.",
+  "7": "Ein paar lange Schritte über den glatten Fels, ein Griff, und {wer} ist drüben.",
+  "8": "{wer} hängt auf der anderen Seite und winkt mit der freien Hand."
+ },
+ "berg.king_swing": {
+  "1": "Der King Swing. Du rennst hin und her über dreihundert Metern Luft, jedes Mal ein Stück weiter, bis du drüben die Kante zu fassen bekommst. Einen größeren Schwung gibt es an dieser Wand nicht.",
+  "2": "Sie nennen ihn King Swing, und jetzt weißt du, warum. Unter deinen Füßen zieht die halbe Wand vorbei, bevor deine Hand die Kante findet.",
+  "3": "Du rennst, die Wand ist zu Ende, einen Augenblick lang fliegst du über den Bäumen. Dann hast du die Kante. Das war der King Swing.",
+  "4": "Der King Swing. {wer} rennt tief unter dem Stand quer über die Wand, wird kleiner, dreht um, rennt zurück und erwischt endlich die Kante.",
+  "5": "{wer} nimmt den King Swing in vollem Lauf, verschwindet um die Ecke und kommt nicht zurück. So soll es sein.",
+  "6": "Viermal rennt {wer} über die Wand, unter sich das ganze Tal. Beim vierten Mal bleibt die Hand an der Kante. Das war der King Swing."
+ },
+ "berg.pendel_daneben": {
+  "1": "Du greifst nach dem Riss und hast nur Luft in der Hand. Dann holt dich das Seil den ganzen Weg zurück.",
+  "2": "Eine Armlänge zu kurz. Du schwingst zurück und hängst da wie die Wäsche.",
+  "3": "Zwei Finger hast du an der Kante. Zwei sind zu wenig.",
+  "4": "Zu langsam. Zurück über die Wand, und noch einmal.",
+  "5": "{wer} läuft, greift daneben und kommt wieder angeschwungen.",
+  "6": "{wer} berührt die Kante und bekommt sie nicht zu fassen. Wieder zurück.",
+  "7": "Bis zum letzten Schritt sieht es gut aus. Dann segelt {wer} in der anderen Richtung an euch vorbei."
+ },
+ "berg.pendel_angeschlagen": {
+  "1": "Dir rutschen die Füße weg, das Seil dreht dich herum, und die Wand erwischt dich im Rücken.",
+  "2": "Du verfehlst den Riss und schwingst in die Ecke. Die Ecke gibt nicht nach.",
+  "3": "Mitten im Lauf stolperst du und schrammst am Fels entlang, bis das Seil genug hat.",
+  "4": "{wer} stolpert, dreht sich und schlägt an die Wand. Das Geräusch gefällt dir nicht.",
+  "5": "{wer} verfehlt den Griff und prallt auf dem Rückweg an den Fels.",
+  "6": "Das Seil holt {wer} schneller zurück, als einer laufen kann. Die Wand hält es auf."
+ },
+ "berg.pendel_hinueber": {
+  "1": "Jetzt ist das Seil quer gespannt. Diesmal rennt keiner, ihr lasst euch einfach hinüber.",
+  "2": "Was für den Ersten ein Wettlauf war, ist für den Zweiten Arbeit. Hand für Hand am Seil entlang, langsam.",
+  "3": "Das Seil geht von Stand zu Stand, und daran kommt alles andere hinüber, zuerst die Leute und dann die Säcke.",
+  "4": "Einer ist drüben, der Rest ist Seilarbeit. Es dauert eine Weile, und keiner macht viel Wesens darum."
+ }
+}

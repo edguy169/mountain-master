@@ -59,7 +59,7 @@ public sealed partial class Spielkern
     {
         _linienbuch = null; _linienplaner = null;
         if (Welt is null || stand[LinienImStand] is not JsonObject o) return;       // ältere Spielstände haben noch keine
-        try { Linienbuch.Laden(o); }
+        Gelaende!.Pendeln = Unterwegs.Regeln.Pendeln; try { Linienbuch.Laden(o); }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or ArgumentException or InvalidDataException or IndexOutOfRangeException)
         { _linienbuch = null; throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
     }

@@ -62,7 +62,8 @@ public sealed class Linienplaner
         {
             if (f < 0 || f >= _g.N) continue;                                       // neben dem Berg
             if (felder.Count > 0 && felder[^1] == f) continue;
-            if (felder.Count > 0 && !_g.SindNachbarn(felder[^1], f))
+            // Wer eine Route nachzeichnet, pendelt dort, wo sie es tut (P346)
+            if (felder.Count > 0 && !_g.SindNachbarn(felder[^1], f) && !_g.PendelInRoute(felder[^1], f))
             {
                 if (!gelesen) { _bild.Lies(karte, wer, tag); gelesen = true; }
                 var l = Fuelle(felder[^1], f);
@@ -79,8 +80,8 @@ public sealed class Linienplaner
         double Weit(int p, int q) { double x = _g.X[p] - _g.X[q], y = _g.Y[p] - _g.Y[q], z = _g.Z[p] - _g.Z[q]; return Math.Sqrt(x * x + y * y + z * z); }
         double erlaubt = Weit(a, b) * Regeln.KorridorMal + Regeln.KorridorPlusM;
         _bild.OhneAufschlag();
-        return _bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { ZuSchwerMal = Regeln.ZuSchwerMal, Darf = f => Weit(a, f) + Weit(f, b) <= erlaubt })
-            ?? _bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { ZuSchwerMal = Regeln.ZuSchwerMal })
+        return _bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { Pendeln = true, ZuSchwerMal = Regeln.ZuSchwerMal, Darf = f => Weit(a, f) + Weit(f, b) <= erlaubt })
+            ?? _bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { Pendeln = true, ZuSchwerMal = Regeln.ZuSchwerMal })
             ?? throw new InvalidOperationException($"Von Feld {a} zu Feld {b} führt kein Weg");       // alle Felder hängen zusammen (P109)
     }
 
@@ -163,7 +164,7 @@ public sealed class Linienplaner
         var aus = new List<Vorschlag>(); var gesehen = new List<HashSet<int>>();
         var enden = _g.Wandnetze[netz].FeldJePunkt.Where(f => f >= 0 && _g.Wand[f] == netz + 1 && !_bild.Grau[f] && !_bild.ZuSchwer[f] && SeiltAb(f)).Distinct().Where(f => Wandende.Von(_g, f, Regeln) == Linienende.InDerWand).OrderByDescending(f => _g.Z[f]).ThenBy(f => f).ToArray();
         var unten = Rand(netz).Unten.Where(f => !_bild.Grau[f] && !_bild.ZuSchwer[f]).ToArray();
-        var art = new Bergbild.Suchart { NurBekanntes = true, Darf = f => _g.Wand[f] == netz + 1 };
+        var art = new Bergbild.Suchart { Pendeln = true, NurBekanntes = true, Darf = f => _g.Wand[f] == netz + 1 };
         _bild.OhneAufschlag();
         foreach (var r in BekannteKurze(netz).OrderByDescending(r => r.Hoehenmeter).ThenBy(r => r.Nr))
         {
@@ -295,7 +296,7 @@ public sealed class Linienplaner
             int[]? beste = null; double anteil = 0;
             foreach (int extra in new[] { 0, 1, 3, 10, 40 })
             {
-                var l = _bild.Suche(starts, ziele, new Bergbild.Suchart { GrauExtra = extra, Darf = darf });
+                var l = _bild.Suche(starts, ziele, new Bergbild.Suchart { Pendeln = true, GrauExtra = extra, Darf = darf });
                 if (l is null || l.Length < 2) break;
                 double a = (double)l.Count(f => _bild.Grau[f]) / l.Length;
                 if (beste is null || a < anteil - .001) { beste = l; anteil = a; }
@@ -316,7 +317,7 @@ public sealed class Linienplaner
     /// <summary>Seine Meinung zu einer Linie. Vorher muss seine Karte gelesen sein, das tut <see cref="Beurteile"/> oder jede Suche.</summary>
     private Linienmeinung Meinung(Linie l)
     {
-        double schwerste = 0, drueber = double.NegativeInfinity, gefahr = 0, bohr = 0, lang = 0, auf = 0; int grau = 0; bool haken = false;
+        double schwerste = 0, drueber = double.NegativeInfinity, gefahr = 0, bohr = 0, lang = 0, auf = 0; int grau = 0; bool haken = false, pendelt = l.Route is { Pendel.Length: > 0 };
         foreach (var x in Weg.Glieder(_g, l.Felder, 1))
         {
             int f = x.Feld;
@@ -326,11 +327,12 @@ public sealed class Linienplaner
             haken |= _bild.MitHaken[f];
             if (_g.Art[f] == Gelaende.Klettern && _g.Fels[f] >= 3 && _bild.Riss(f) == 4 && Bergbild.Ganz(_bild.Schwer[f]) >= 8) bohr += x.LaengeM / _bewegung.Haken.MeterJeTeil;
         }
+        for (int i = 1; i < l.Anzahl; i++) if (!_g.SindNachbarn(l.Felder[i - 1], l.Felder[i]) && _g.PendelVon(l.Felder[i - 1], l.Felder[i]) is { } p) { pendelt = true; schwerste = Math.Max(schwerste, _bewegung.Pendeln.Wert(p.SeitlichM)); drueber = Math.Max(drueber, _bild.PendelDrueber(p)); }
         var traut = drueber <= .5 ? Zutrauen.Schafft : drueber <= Regeln.SchwerBis + .5 ? Zutrauen.Schwer : Zutrauen.ZuSchwer;       // gerundet höchstens gleich, höchstens 2 darüber (P325)
         double unbekannt = (double)grau / l.Anzahl, stunden = _bild.Stunden(l.Felder, _welt.Jahr.Jahr, _steckt);
         bool sicher = unbekannt <= _welt.Regeln.GrauHoechstens(_bild.Wer.Blick);
         int tage = Math.Max(1, (int)Math.Ceiling(stunden / Regeln.StundenAmTag));
-        var m = new Linienmeinung(stunden, tage, lang, auf, schwerste, traut, haken, _bild.LinieGefahr(l.Felder), gefahr, unbekannt, sicher, (int)Math.Round(bohr), Array.Empty<TextRef>()) { Ende = Wandende.Von(_g, l.Ziel, Regeln), KannAbseilen = SeiltAb(l.Ziel) };
+        var m = new Linienmeinung(stunden, tage, lang, auf, schwerste, traut, haken, _bild.LinieGefahr(l.Felder), gefahr, unbekannt, sicher, (int)Math.Round(bohr), Array.Empty<TextRef>()) { Ende = Wandende.Von(_g, l.Ziel, Regeln), KannAbseilen = SeiltAb(l.Ziel), Pendelt = pendelt };
         return m with { Saetze = Saetze(l, m) };
     }
 
@@ -357,6 +359,7 @@ public sealed class Linienplaner
         if (m.Zutrauen == Zutrauen.Schwer) Sagt("linie.schwer");
         if (m.Tage > 1 && !l.Felder.Any(f => _g.Lager[f] >= 1 && !_bild.Grau[f])) Sagt("linie.kein_schlafplatz");
         if (m.MitHaken) Sagt("linie.mit_haken");
+        if (m.Pendelt) Sagt("linie.mit_pendel");
         if (m.TrautSich && m.Unbekannt > 0) Sagt("linie.etwas_unbekannt");
         if (m.Zutrauen == Zutrauen.Schafft && m.TrautSich) Sagt("linie.schafft");
         if (m.SchlimmsteGefahr <= Regeln.GefahrRuhigBis && m.TrautSich) Sagt("linie.ruhig");
@@ -437,7 +440,7 @@ public sealed class Linienplaner
             double alt = Math.Max(_bild.Kosten(linie.Ab(0).AsSpan(a, b - a + 1), art0), .25);
             var art = new Bergbild.Suchart
             {
-                HoechstensKosten = alt * Regeln.UmwegMal,
+                Pendeln = true, HoechstensKosten = alt * Regeln.UmwegMal,
                 Darf = f => !wo.Contains(f) && (bisher.Contains(f) || (linie.Platz(f) < 0 && !_bild.Grau[f] && Schlimm(f, stelle.Art) <= grenze)),
             };
             for (int versuch = 0; versuch < Regeln.Umwege * 2 && aus.Count < Regeln.Umwege; versuch++)

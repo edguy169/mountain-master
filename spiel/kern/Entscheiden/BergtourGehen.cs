@@ -34,7 +34,7 @@ public sealed partial class Bergtour
     /// <summary>Alle Seile versuchen die nächste Stelle. Sie klettern nebeneinander, es dauert so lange wie das langsamste.</summary>
     private void Gehe(Berggruppe g, List<Mitglied> leute)
     {
-        if (MussWarten(g)) return;
+        if (MussWarten(g)) return; OhnePendelseil(g);
         var st = g.Weg.Stellen[g.Stelle]; bool vorherKlettern = g.Seile.Count > 0 && g.Kletterten;
         if (g.Seile.Count == 0 || vorherKlettern != st.Klettern || g.Seile.Sum(s => s.Leute.Count(l => l.Lebt)) != leute.Count || !st.Klettern && g.Seile.Any(s => !s.Drueber && s.Leute.Count(l => l.Lebt) > AmSeil(g, out _)))
         {
@@ -50,18 +50,19 @@ public sealed partial class Bergtour
             if (b is null) { halt = true; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; dauer = Math.Max(dauer, .1); continue; }
             var wie = b.Wie; if (wie.MitHaken && HaengtBis(g, l, b) is double h) wie = wie with { HoechstensStunden = h };
             var koerper = l.Select(x => x.Geher).ToArray(); bool ohneSeil = koerper.Any(x => x.Zuletzt == Seilart.OhneSeil);
+            if (st.Pendel is { Zurueck: false } && !wie.AmFixseil && seil.Lauf.Versuche == 0 && ReferenceEquals(seil, g.Seile[0])) Melde(g, "berg.pendel");
             var e = b.Abseilen ? _u.SeileAb(koerper, st, tag, uhr, _w) : _u.Versuche(koerper, st, wie, tag, uhr, _w, seil.Lauf, g.Stelle);
             if (e.Ausgang == Ausgang.NichtMoeglich) { halt = true; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; dauer = Math.Max(dauer, .1); continue; }
             double stunden = e.Stunden; dauer = Math.Max(dauer, stunden);
             Schreibe(g, st, l, wie, b.Abseilen, e, stunden); Trage(g, l, e.Stuecke, danach);
-            if (e.Haken > 0) g.Haken += e.Haken; if (st.Klettern) Erzaehle(g, seil, l, b, e, ohneSeil);
+            if (e.Haken > 0) g.Haken += e.Haken; if (st.Klettern) Erzaehle(g, st, seil, l, b, e, ohneSeil);
             switch (e.Ausgang)
             {
                 case Ausgang.Geschafft:
                     seil.Drueber = true; g.Zusammengebrochen = 0; if (e.SeilKlemmt) dauer += SeilKlemmt(g, st, l);
                     foreach (var x in l) if (x.Karte is { } ka) { g.KartenNeu = true; ka.Geklettert(st.Glieder.Select(y => y.Feld)); } if (b.Draussen >= GefaehrlichAb || b.Sturz >= GefaehrlichAb) foreach (var x in l) danach.Add(() => Erlebe(g, x, Erlebnis.GefaehrlicheStelle)); break;
                 case Ausgang.Teilweise: break;
-                case Ausgang.Fehlversuch or Ausgang.Sturz: seil.Fehlversuche++; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.Gescheitert; if (e.Wer is { } wer) Melde(g, "berg.gescheitert", new[] { wer.Wer.Nummer }); break;
+                case Ausgang.Fehlversuch or Ausgang.Sturz: seil.Fehlversuche++; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.Gescheitert; if (e.Wer is { } wer && st.Pendel is null) Melde(g, "berg.gescheitert", new[] { wer.Wer.Nummer }); break;
                 default: halt = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Not; break;
             }
         }
@@ -73,6 +74,7 @@ public sealed partial class Bergtour
         if (!st.Klettern && (g.Verirrt || V.Lage(st.FeldVon, beginn).SchlechteSicht && _w.Random() < _u.VerfehltChance(leute.Select(l => l.Geher).ToArray(), V.Lage(st.FeldVon, beginn), g.Technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal)))
         { g.Verirrt = true; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf(); } return; }
         if (Rettung?.Vorbei is not null) Findet(g, st);
+        if (st.Pendel is { Zurueck: false }) Hinuebergependelt(g);
         g.Stelle++; g.OhneFortschritt = 0; g.Warten = 0; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf { UeberBoden = st.Klettern && s.Lauf.UeberBoden < 1000 ? s.Lauf.UeberBoden + Math.Abs(st.Hoehenmeter) : 1000 }; s.Fehlversuche = 0; }
         if (st.Ort >= 0 && g.Stelle < g.Weg.Stellen.Count) { Melde(g, "berg.platz_erreicht", null, new object[] { st.Ort, Uhr(g) }); UeberGipfel(g, st.Ort); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; }
     }
@@ -95,7 +97,7 @@ public sealed partial class Bergtour
         Verlauf.Stuecke.Add(new Tourstueck
         {
             Leute = l.Select(x => x.Nummer).ToArray(), Tag = tag, Uhr = uhr, Stunden = stunden, Felder = st.Glieder.Select(x => x.Feld).ToArray(), Linie = st.Linie, Abwaerts = g.Abwaerts, Seil = wie.Seil, Wert = st.Wert, HoechsterPunkt = hoch, Geschafft = da,
-            Art = abseilen ? Fortbewegung.Abseilen : !st.Klettern ? Fortbewegung.Gehen : wie.AmFixseil ? Fortbewegung.AmFixseil : wie.MitHaken ? Fortbewegung.MitHaken : Fortbewegung.Frei, MitFlasche = l.Where(x => x.Koerper.Flasche).Select(x => x.Nummer).ToArray(),
+            Art = abseilen ? Fortbewegung.Abseilen : !st.Klettern ? Fortbewegung.Gehen : wie.AmFixseil ? Fortbewegung.AmFixseil : st.Pendel is not null ? Fortbewegung.Pendeln : wie.MitHaken ? Fortbewegung.MitHaken : Fortbewegung.Frei, MitFlasche = l.Where(x => x.Koerper.Flasche).Select(x => x.Nummer).ToArray(),
             Haken = e.Haken, FixseilGelegt = e.FixseilStuecke, Fixseil = wie.AmFixseil && !abseilen ? SeilVon?.Invoke(g, st) ?? Fixseilherkunft.Keins : Fixseilherkunft.Keins, Fehlversuche = e.Ausgang is Ausgang.Fehlversuch or Ausgang.Sturz ? 1 : 0,
         });
     }
@@ -128,7 +130,7 @@ public sealed partial class Bergtour
         {
             string? was = u.Ursache switch
             {
-                Unfallursache.Sturz => u.Folge == Unfallfolge.Tot && !u.Gehalten ? "berg.absturz" : u.Hergang == Hergang.WechteBricht ? "berg.wechte_bricht" : u.Hergang == Hergang.FixseilReisst ? "berg.fixseil_reisst" : u.Hergang == Hergang.HakenReisst ? "berg.haken_reisst" : u.Folge == Unfallfolge.Heil ? "berg.beinahe" : "berg.sturz", Unfallursache.Steinschlag => u.Folge == Unfallfolge.Heil ? "berg.steinschlag" : "berg.stein_trifft",
+                Unfallursache.Sturz => u.Folge == Unfallfolge.Tot && !u.Gehalten ? "berg.absturz" : u.Hergang == Hergang.WechteBricht ? "berg.wechte_bricht" : u.Hergang == Hergang.FixseilReisst ? "berg.fixseil_reisst" : u.Hergang == Hergang.HakenReisst ? "berg.haken_reisst" : u.Hergang == Hergang.PendelAngeschlagen ? "berg.pendel_angeschlagen" : u.Folge == Unfallfolge.Heil ? "berg.beinahe" : "berg.sturz", Unfallursache.Steinschlag => u.Folge == Unfallfolge.Heil ? "berg.steinschlag" : "berg.stein_trifft",
                 Unfallursache.Eisschlag => u.Folge == Unfallfolge.Heil ? "berg.eisschlag" : "berg.eis_trifft", Unfallursache.Lawine => "berg.lawine_trifft", Unfallursache.Spalte => "berg.in_der_spalte", _ => "berg.blitz",
             };
             Melde(g, was, was is "berg.steinschlag" or "berg.eisschlag" ? null : new[] { m.Nummer });

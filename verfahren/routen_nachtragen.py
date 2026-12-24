@@ -13,7 +13,7 @@ import sys,os,json,gzip,struct,math,glob,hashlib,subprocess,time,types,heapq,num
 from scipy.spatial import cKDTree
 from scipy import ndimage as ndi
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
-import packung as PK,form,bau as B,widerspruch as WI
+import packung as PK,form,bau as B,widerspruch as WI,pendel as PE
 from pruefen import Daten
 from laden import konfig
 from pyproj import Transformer
@@ -21,7 +21,7 @@ LEER=0xFFFFFFFF
 # ---------- was steht in der Recherche, was ist eingebaut ----------
 def kennzahlen(r):
     h=lambda x:hashlib.sha256(json.dumps(x,sort_keys=True,ensure_ascii=False).encode()).hexdigest()[:16]
-    li=[[(p['lat'],p['lon'],p['z']) for p in r['wegpunkte']],r.get('verlauf'),r.get('folgt') or r.get('gleich_wie'),[(a['von_z'],a['bis_z']) for a in r['abschnitte']]]
+    li=[[(p['lat'],p['lon'],p['z']) for p in r['wegpunkte']],r.get('verlauf'),r.get('folgt') or r.get('gleich_wie'),[(a['von_z'],a['bis_z']) for a in r['abschnitte']]]+([r['pendel']] if r.get('pendel') else [])
     we=[[{k:a.get(k) for k in ('baustein','fels','eis','griffe','haken','fest','markant','gefahr','abseilen','hoehe_m')} for a in r['abschnitte']],r.get('wert_fels'),r.get('wert_eis')]
     ko=[{k:r.get(k) for k in KOPF},[a['name'] for a in r['abschnitte']],[p['name'] for p in r['wegpunkte']]]
     return dict(linie=h(li),werte=h(we),kopf=h(ko))
@@ -47,8 +47,8 @@ def folgt(D,r):
         z=n
     return z
 def festhalten(nr,ordner,routen):
-    """nach einem Bau: diese Recherche ist eingebaut (ausgabe.py und stueck.py rufen das auf)"""
-    drin={r['id'] for r in routen};s={r['id']:kennzahlen(r) for D in recherche(nr) for r in D['routen'] if r['id'] in drin};json.dump(s,open(ordner+'recherche_stand.json','w'),ensure_ascii=False,indent=0,sort_keys=True)
+    """nach einem Bau: diese Recherche ist eingebaut (ausgabe.py und stueck.py rufen das auf). Pendel kennt der Bau nicht, sie kommen erst beim nächsten Nachtragen in die Karte (P346)"""
+    drin={r['id'] for r in routen};mit={r['id'] for r in routen if r.get('pendel')};s={r['id']:kennzahlen(r if r['id'] in mit else {k:v for k,v in r.items() if k!='pendel'}) for D in recherche(nr) for r in D['routen'] if r['id'] in drin};json.dump(s,open(ordner+'recherche_stand.json','w'),ensure_ascii=False,indent=0,sort_keys=True)
 class Karte:
     def __init__(s,nr):
         s.nr=nr;s.D=Daten(nr);D=s.D;s.O=D.O;s.K=D.kopf;s.kfg=konfig(nr);s.n=s.n_alt=D.n;s.F={k:np.array(v) for k,v in D.F.items()};s.routen=D.routen;s.orte=D.orte;s.res=s.K['raster']['res']
@@ -116,17 +116,18 @@ class Karte:
         return None
     def verlauf(s,D,r,versatz=0.):
         """Punkte der Linie: je Punkt Ort, Abschnitt und Netzpunkt (Netz, Zeile, Säule) oder Feld im Gelände"""
-        ab=r['abschnitte'];wp=[(*s.lokal(p['lat'],p['lon']),float(p['z'])) for p in r['wegpunkte']];P=[];gel=r.get('verlauf')=='gelaende';h=None if gel else s.hand(D['ziel']);ob=np.array([a['bis_z'] for a in ab])
+        ab=r['abschnitte'];wp=[(*s.lokal(p['lat'],p['lon']),float(p['z'])) for p in r['wegpunkte']];P=[];gel=r.get('verlauf')=='gelaende';pe=PE.paare(r);h=None if gel else s.hand(D['ziel']);ob=np.array([a['bis_z'] for a in ab])
         if h is not None:      # von Hand gesetzte Wand: gerade Linie in der Wand zwischen den Wegpunkten, Abschnitte nach der Höhe (wie bau.py, routen)
-            k=s.netz(h);g=k['g'];vu=np.argwhere(g);b3=cKDTree(np.stack([k['X'][g],k['Y'][g],k['Z'][g]*3],1));b2=cKDTree(np.stack([vu[:,1]*k['ds'],vu[:,0]*k['dh']],1));px=[tuple(vu[b3.query([x,y,z*3])[1]]) for x,y,z in wp];weg=[];n=sum(max(abs(a[0]-b[0]),abs(a[1]-b[1]),1) for a,b in zip(px,px[1:]));q=0
-            for (v0,u0),(v1,u1) in zip(px,px[1:]):
-                m=max(abs(v1-v0),abs(u1-u0),1)
-                for i in range(m):
+            k=s.netz(h);g=k['g'];vu=np.argwhere(g);b3=cKDTree(np.stack([k['X'][g],k['Y'][g],k['Z'][g]*3],1));b2=cKDTree(np.stack([vu[:,1]*k['ds'],vu[:,0]*k['dh']],1));px=[tuple(vu[b3.query([x,y,z*3])[1]]) for x,y,z in wp];weg=[];n=sum(max(abs(a[0]-b[0]),abs(a[1]-b[1]),1) for a,b in zip(px,px[1:]));q=0;nm=[p['name'] for p in r['wegpunkte']];spr={}
+            for n_,((v0,u0),(v1,u1)) in enumerate(zip(px,px[1:])):
+                m=max(abs(v1-v0),abs(u1-u0),1);x_=pe.get((nm[n_],nm[n_+1]))
+                if x_:spr[len(weg)+1]=x_
+                for i in range(1 if x_ else m):
                     t=q/n;q+=1;v=int(round(v0+(v1-v0)*i/m));u=int(round(u0+(u1-u0)*i/m+versatz/k['ds']*min(1.,t/.08,(1-t)/.08)))      # eigene Linie daneben: an Einstieg und Ausstieg gleich, dazwischen versetzt
                     if not(0<=u<g.shape[1] and 0<=v<g.shape[0] and g[v,u]):v,u=vu[b2.query([u*k['ds'],v*k['dh']])[1]]
                     if not weg or weg[-1]!=(v,u):weg.append((int(v),int(u)))
             weg.append(tuple(int(x) for x in px[-1]));ai=np.maximum.accumulate(np.clip(np.searchsorted(ob,[k['h0']+v*k['dh'] for v,u in weg],side='left'),0,len(ab)-1))
-            for (v,u),j in zip(weg,ai):P.append(dict(p=(float(k['X'][v,u]),float(k['Y'][v,u]),float(k['Z'][v,u])),j=int(j),n=(h,v,u),f=None))
+            for q,((v,u),j) in enumerate(zip(weg,ai)):P.append(dict(p=(float(k['X'][v,u]),float(k['Y'][v,u]),float(k['Z'][v,u])),j=int(j),n=(h,v,u),f=None,pendel=spr.get(q)))
             r['_wp']=[(float(k['X'][a]),float(k['Y'][a])) for a in px];return P
         N,(Z,fe,frei,i0,j0)=s.ort_nahe(wp);res=s.res;korr=0;W=[];nam=[]
         for (x,y,z),p in zip(wp,r['wegpunkte']):      # passt ein Wegpunkt nicht zum Gelände, gilt die nächste Stelle mit seiner Höhe, höchstens 600 m weit (wie bau.py)
@@ -154,7 +155,11 @@ class Karte:
                 if d<60 or not frei[i,j]:wi,v,u=map(int,N[1][q]);k=s.netz(wi);return dict(p=(float(k['X'][v,u]),float(k['Y'][v,u]),float(k['Z'][v,u])),n=(wi,v,u),f=None)
             return dict(p=(x,y,float(Z[i,j])),n=None,f=int(fe[i,j]))
         for a_ in range(len(W)-1):
-            A,E=W[a_],W[a_+1];leicht=gel or (s.stueck and max(mx(ab[q]) for q in range(sek(a_+1e-5,A[2]),sek(a_+1-1e-5,E[2])+1))<=2)
+            A,E=W[a_],W[a_+1];x_=pe.get((nam[a_]['name'],nam[a_+1]['name']))
+            if x_:      # Pendel: nur der Stand, der nächste Punkt liegt drüben
+                for t_,w_ in ((a_,A),(a_+1,E)):o=punkt(*w_,False);o['j']=sek(t_,w_[2]);o['pendel']=x_ if t_>a_ else None;P.append(o)
+                continue
+            leicht=gel or (s.stueck and max(mx(ab[q]) for q in range(sek(a_+1e-5,A[2]),sek(a_+1-1e-5,E[2])+1))<=2)
             if leicht:
                 k=s.gelweg(punkt(*A,True)['f'],punkt(*E,True)['f'])
                 for q,f in enumerate(k):P.append(dict(p=tuple(float(s.F[c][f]) for c in 'xyz'),n=None,f=f,j=sek(a_+q/max(len(k)-1,1),float(s.F['z'][f]))))
@@ -172,11 +177,12 @@ class Karte:
             if f==a and s.F['wand'][a]==0 and neu[baum.query(o['p'])[1]]:f=b
         return f
     def kette(s,P):
-        ket=[];sek=[]
+        ket=[];sek=[];s._pendel={}
         for o in P:
-            f=s.feld(o)
+            f=s.feld(o);x=o.get('pendel')
             if ket and ket[-1]==f:continue
-            if ket and f not in s.nb(ket[-1]):
+            if x:s._pendel[ket[-1],f]=x
+            elif ket and f not in s.nb(ket[-1]):
                 for g in s.bfs(ket[-1],f)[1:-1]:ket.append(g);sek.append(o['j'])
             ket.append(f);sek.append(o['j'])
         k=[];j=[];wo={}      # keine Schleifen
@@ -250,10 +256,11 @@ class Karte:
     def flicke(s,r,f,g):
         k=r['felder'];i=k.index(f);v,n=(k[i-1] if i else None),(k[i+1] if i+1<len(k) else None)
         for neu in ([f],[g,f],[f,g],[g]):
-            if (v is None or neu[0] in s.nb(v)) and (n is None or neu[-1] in s.nb(n)):break
+            if (v is None or neu[0] in s.nb(v) or i-1 in PE.spruenge(r)) and (n is None or neu[-1] in s.nb(n) or i in PE.spruenge(r)):break
         else:raise RuntimeError('Route %s bekommt eine Lücke'%r['name'])
         r['felder']=k[:i]+neu+k[i+1:]
         if len(neu)==2:
+            for x in r.get('pendel') or []:x['glied']+=x['glied']>=i
             for a in r['abschnitte']:
                 if a['felder_bis']<a['felder_von']:continue
                 if a['felder_von']>i:a['felder_von']+=1
@@ -381,6 +388,7 @@ class Karte:
                 e['felder']=k[:i]+n_+k[i+1:];s.F['routen'][g]+=1
                 if f not in n_:s.F['routen'][f]-=1
                 if len(n_)==2:
+                    for x in e.get('pendel') or []:x['glied']+=x['glied']>=i
                     for b in e['abschnitte']:
                         if b['felder_bis']<b['felder_von']:continue
                         if b['felder_von']>i:b['felder_von']+=1
@@ -479,6 +487,9 @@ class Karte:
                 else:ab.append(dict(b,felder_von=v,felder_bis=z))
                 js.append(x)
         wn=r.get('_wpn') or r['wegpunkte'];e.update(wand=s.kurz[wi] if wi is not None else None,laenge_m=int(sum(math.dist(a,b) for a,b in zip(lin,lin[1:]))),hoehenmeter=int(lin[-1][2]-lin[0][2]),felder=[int(f) for f in k],wegpunkte=[dict(name=p['name'],x=round(x,1),y=round(y,1),z=p['z'],lat=p['lat'],lon=p['lon'],genau=p.get('genau')) for p,(x,y) in zip(wn,r['_wp'])],abschnitte=ab,linie=lin,linie_wand=lw,_js=js)
+        pl=[dict(glied=i,name=x.get('name'),seitlich_m=x['seitlich_m'],tiefer_m=x['tiefer_m']) for i,q_ in enumerate(zip(e['felder'],e['felder'][1:])) for x in [s._pendel.get(q_)] if x]
+        if pl:e['pendel']=pl
+        if len(pl)<len(r.get('pendel') or []):print('  HINWEIS %s: %d von %d Pendeln haben in der Karte keinen Platz (Stand und Ziel liegen im selben Feld)'%(r['name'],len(r['pendel'])-len(pl),len(r['pendel'])))
         if r.get('_korr'):e['offen']+=' %d von %d Wegpunkten lagen nicht auf ihrer Höhe und sind an die nächste Stelle mit dieser Höhe verschoben.'%(r['_korr'],len(r['wegpunkte']))
         return e
     def nur_werte(s,D,r,e,melde):
@@ -541,7 +552,8 @@ class Karte:
         for r in s.routen:
             k=r['felder']
             if not k:continue
-            if any(b not in s.nb(a) for a,b in zip(k,k[1:])):Fe.append('Lücke in '+r['name'])
+            if any(b not in s.nb(a) and i not in PE.spruenge(r) for i,(a,b) in enumerate(zip(k,k[1:]))):Fe.append('Lücke in '+r['name'])
+            Fe+=PE.fehler(r,F)
             if not s.hat_wert(r):Fe.append('%s: schwerste Stelle %s statt %s'%(r['name'],s.maxwert(r),(r['wert_fels'],r['wert_eis'])))
         z=s.zaehle();ab_=np.flatnonzero(z!=F['routen']);Fe+=['Zahl der Routen im Feld %d: %d statt %d'%(f,F['routen'][f],z[f]) for f in ab_[:5]]
         for f in sorted(s.ge_f):

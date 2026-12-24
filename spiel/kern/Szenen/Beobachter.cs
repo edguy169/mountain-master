@@ -146,7 +146,7 @@ public sealed class Beobachter
             else if (s.Seil != Seilart.OhneSeil && (seil is null or Seilart.OhneSeil)) Neu("berg.ans_seil", wann: ab, wo: f);
             else if (klettern && s.Seil == Seilart.OhneSeil && s.Wert >= 3 && _k.Gelaende!.Steil[f] >= _r.SteilOhneSeil) Neu("berg.ohne_seil", _spieler, wann: ab, wo: f);
             else if (klettern && s.Abwaerts && s.Wert >= 4) Neu("berg.abklettern", wann: ab, wo: f);
-            if (klettern && !s.Abwaerts && s.Seil == Seilart.Gesichert && s.Wert >= 4 && s.Leute.Length > 1 && s.Felder.Count(x => _t.V.U.Rechnung.Risse(x) >= 3) * 2 > s.Felder.Length) Neu("berg.kaum_sicherung", erster, wann: ab, wo: f);
+            if (klettern && s.Art != Fortbewegung.Pendeln && !s.Abwaerts && s.Seil == Seilart.Gesichert && s.Wert >= 4 && s.Leute.Length > 1 && s.Felder.Count(x => _t.V.U.Rechnung.Risse(x) >= 3) * 2 > s.Felder.Length) Neu("berg.kaum_sicherung", erster, wann: ab, wo: f);
             if (s.FixseilGelegt > 0) Neu("berg.fixseil_liegt", wann: ab, wo: f);
             if (vor.Dunkel && jetzt.Dunkel) Neu("berg.dunkel_weiter", wann: ab, wo: f);
             if (s.Geschafft && klettern && Gefragt is { } q && q.Ab == s.Abwaerts && s.Wert >= q.Wert && s.Art != Fortbewegung.Abseilen) { Neu("berg.stelle_geschafft", erster); Gefragt = null; }

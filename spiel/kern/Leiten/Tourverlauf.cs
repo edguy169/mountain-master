@@ -20,6 +20,8 @@ public enum Fortbewegung : byte
     MitHaken,
     AmFixseil,
     Abseilen,
+    /// <summary>Hinübergependelt (P346), auch das ist nicht frei (P47).</summary>
+    Pendeln,
 }
 
 /// <summary>Wer das Fixseil gelegt hat, an dem man hing.</summary>

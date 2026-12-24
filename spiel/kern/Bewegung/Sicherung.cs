@@ -44,6 +44,9 @@ public sealed class Sicherung
         return true;
     }
 
+    /// <summary>Lässt sich an diesem Feld ein fester Stand bauen? Mit eigener Felssicherung immer. Zu mehreren reichen steckende Haken, wer allein ist, braucht eigene (P140).</summary>
+    public bool StandMoeglich(IReadOnlyList<Geher> leute, int feld) => Ausstattung.Beste(leute, Teil.Seil) is not null && (Ausstattung.Beste(leute, Teil.Felssicherung) is not null || leute.Count > 1 && JeSeillaenge(feld, false) >= S.StandTeile);
+
     /// <summary>
     /// Wie viele Teile der Vorsteiger in dieser Stelle je Seillänge legt und wie gut sie halten (P124). Der Spieler stellt das nie ein.
     /// </summary>

@@ -195,8 +195,8 @@ public sealed partial class Bergtour
         // 5 umkehren, bis zum nächsten Platz dahinter
         if (!g.Abwaerts)
         {
-            var z = g.Auf.Zurueck(); int an = z.Stellen.Count - ab;
-            if (an >= z.Stellen.Count) Dazu(new Wahl(Was.Umkehren), _ => new Moeglichkeit(Was.Umkehren) { ZumZiel = false });
+            var z = Rueckzug(g); int an = g.Auf.Stellen.Count - ab;
+            if (ab == 0) Dazu(new Wahl(Was.Umkehren), _ => new Moeglichkeit(Was.Umkehren) { ZumZiel = false });
             else if (Blick(b, Technik.Ueblich, jetzt, z, an, true) is { } x)
                 Dazu(new Wahl(Was.Umkehren), i => { var (s, p) = Wo(i); return new Moeglichkeit(Was.Umkehren) { ZumZiel = false, Stunden = g.PlanZurueck!.StundenAb[an], Chance = x[s].Schlimm[p], Summe = x[s].Summe[p], Wetter = x[s].Wetter, Nacht = x[s].ImDunkeln, Rueckweg = Math.Min(Math.Min(9, energie[i] / Math.Max(.01, x[s].Energie[p] + BisSicher(g, leute, leute[i], z, x[s].Bis))), LuftReicht(leute[i], x[s].Stunden + LuftStunden(g, leute, leute[i], z, x[s].Bis, g.PlanZurueck!, false))), VorratKnapp = leute[i].Rationen < 1, WegWeit = leute[i].Rationen < 1 && Tage(g.PlanZurueck!.StundenAb[an]) > 1 }; }, z.Stellen[x[0].Bis - 1].FeldBis);
         }
@@ -363,7 +363,7 @@ public sealed partial class Bergtour
     }
     private Moeglichkeit? AlleinZurueck(Berggruppe g, Mitglied l)
     {
-        var z = g.Abwaerts ? g.Weg : g.Auf.Zurueck(); int an = g.Abwaerts ? g.Stelle : z.Stellen.Count - g.Stelle; if (an >= z.Stellen.Count) return new Moeglichkeit(Was.Umkehren) { ZumZiel = false };
+        var z = g.Abwaerts ? g.Weg : Rueckzug(g); int an = g.Abwaerts ? g.Stelle : g.Auf.Stellen.Count - g.Stelle; if (an >= z.Stellen.Count) return new Moeglichkeit(Was.Umkehren) { ZumZiel = false };
         return V.Stueck(new[] { l }, z, an, Technik.Ueblich, g.Jetzt, true, g.Zelt) is { } x ? new Moeglichkeit(Was.Umkehren) { ZumZiel = false, Chance = x.Schlimm[0], Summe = x.Summe[0], Wetter = x.Wetter, Nacht = x.ImDunkeln, KeineRettung = KeineRettung(z.Stellen[x.Bis - 1].FeldBis), Rueckweg = Math.Min(LuftReicht(l, x.Stunden + LuftStunden(g, new[] { l }, l, z, x.Bis, g.Abwaerts ? g.Plan : g.PlanZurueck!, false)), Math.Min(9, l.Koerper.Energie / Math.Max(.01, x.Energie[0]))) } : null;
     }
 
@@ -380,10 +380,25 @@ public sealed partial class Bergtour
         (n.GesehenFeld, n.GesehenUm, g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt, g.Feld, g.Jetzt); n.LetzterKoerper = Koerperstand(n); g.LetzterKoerper = Koerperstand(g); Gruppen.Add(n); return n;
     }
 
+    /// <summary>
+    /// Der Weg zurück auf der eigenen Linie, von da aus, wo sie gerade stehen. Haben sie ein Pendel hinter sich, an dem kein Seil mehr hängt, geht es drüben gerade hinunter (P346). Der Plan dafür wird gleich mit gemacht.
+    /// </summary>
+    private Weg Rueckzug(Berggruppe g)
+    {
+        if (g.Umgekehrt) return g.Weg; if (!g.Auf.HatPendel) return g.Auf.Zurueck();
+        var w = g.Auf.Zurueck(g.Stelle, _u.Fixseile.Liegt); if (!ReferenceEquals(g.PlanZurueck?.Weg, w)) { g.PlanZurueck = null; g.PlanZurueck = PlanHinunter(g, w, g.Gut); } return w;
+    }
+    /// <summary>Auf dem Rückweg ist das Seil am Pendel nicht mehr da. Dann seilen sie von hier gerade hinunter ab.</summary>
+    private void OhnePendelseil(Berggruppe g)
+    {
+        if (!g.Abwaerts || !g.Umgekehrt || g.Naechste.Pendel is not { Zurueck: true } || _u.Fixseile.Liegt(g.Naechste)) return;
+        g.Weg = g.Auf.Hinunter(g.Auf.Stellen.Count - 1 - g.Stelle); g.PlanZurueck = null; g.PlanZurueck = PlanHinunter(g, g.Weg, g.Gut); g.Seile.Clear();
+    }
+
     private void KehreUm(Berggruppe g)
     {
-        Melde(g, "berg.umkehr", null, new object[] { OrtAn(g.Feld) }); int an = g.Auf.Zurueck().Stellen.Count - g.Stelle;
-        g.Weg = g.Auf.Zurueck(); g.Stelle = an; g.Abwaerts = true; g.Umgekehrt = true; g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = -1; g.OhneFortschritt = 0; g.Verirrt = g.VerirrtGemerkt = false;      // zurück geht es auf der eigenen Spur
+        Melde(g, "berg.umkehr", null, new object[] { OrtAn(g.Feld) }); int an = g.Auf.Stellen.Count - g.Stelle;
+        g.Weg = Rueckzug(g); g.Stelle = an; g.Abwaerts = true; g.Umgekehrt = true; g.Seile.Clear(); g.Technik = Technik.Ueblich; g.GefragtAn = -1; g.OhneFortschritt = 0; g.Verirrt = g.VerirrtGemerkt = false;      // zurück geht es auf der eigenen Spur
     }
 
     /// <summary>Sie tun, was beschlossen ist.</summary>

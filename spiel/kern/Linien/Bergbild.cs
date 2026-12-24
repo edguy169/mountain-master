@@ -31,6 +31,7 @@ public sealed class Bergbild
     private readonly bool[] _grau, _zu, _mitHaken;
     private readonly int[] _vor, _runde, _haufen, _platz, _sperre, _ziel;
     private readonly List<int> _teurer = new();
+    private Dictionary<int, Pendel[]>? _pendel;
     private int _rundeNr, _sperreNr = 1, _zielNr, _laenge;
 
     public Plankopf Wer { get; private set; }
@@ -117,9 +118,11 @@ public sealed class Bergbild
     {
         if (felder.Count < 2) return 0;
         double t = 0, gehen = _r.GehMischung(Wer.Ausdauer, Wer.Blick.Eis, Wer.Blick.Orientierung, false);
+        int vorher = -1;
         foreach (var x in Weg.Glieder(_g, felder, 1))
         {
-            int f = x.Feld;
+            int f = x.Feld; if (vorher >= 0 && !_g.SindNachbarn(vorher, f) && _g.PendelVon(vorher, f) is not null) { vorher = f; t += _r.Pendeln.Ablassen + _r.Pendeln.Versuch + _r.Pendeln.Hinueberlassen; continue; }
+            vorher = f;
             if (_mitHaken[f])
             {
                 double da = steckt?.Invoke(f) ?? 0;
@@ -152,6 +155,8 @@ public sealed class Bergbild
         public double ZuSchwerMal { get; init; }
         /// <summary>Nur Felder, für die das stimmt.</summary>
         public Func<int, bool>? Darf { get; init; }
+        /// <summary>Denkt er auch ans Hinüberpendeln (P346)? Wer eine Linie durch eine Wand sucht, ja, wer einen Weg zu Fuß sucht, nicht.</summary>
+        public bool Pendeln { get; init; }
         /// <summary>Weiter wird nicht gesucht.</summary>
         public double HoechstensKosten { get; init; } = double.PositiveInfinity;
     }
@@ -162,11 +167,16 @@ public sealed class Bergbild
         double t = 0;
         for (int i = 1; i < felder.Length; i++)
         {
-            int s = _b.Schritt(felder[i - 1], felder[i]);
+            int s = _b.Schritt(felder[i - 1], felder[i]); if (s < 0) { t += _g.PendelVon(felder[i - 1], felder[i]) is { } p ? PendelKosten(p) : 0; continue; }
             t += _b.Stunden[s] * (K(felder[i - 1], art) + K(felder[i], art)) / 2;
         }
         return t;
     }
+
+    /// <summary>Was ein Pendel in der Suche kostet. Es dauert eine feste Zeit und zählt wie eine Stelle mit seinem Wert, dazu kommt, was das Ziel für ihn besonders macht.</summary>
+    private double PendelKosten(Pendel p) => _r.Pendeln.SuchStunden * (1 + .25 * (_r.Pendeln.Wert(p.SeitlichM) - 1)) * _aufschlag[p.Nach];
+    /// <summary>So weit liegt ein Pendel über seinem Können.</summary>
+    public double PendelDrueber(Pendel p) => _r.Pendeln.Wert(p.SeitlichM) - Wer.Blick.Fels;
 
     private double K(int f, Suchart a) => _mal[f] * _aufschlag[f] * (_grau[f] ? 1 + a.GrauExtra : 1) * (_zu[f] && a.ZuSchwerMal > 0 ? a.ZuSchwerMal : 1);
 
@@ -204,6 +214,14 @@ public sealed class Bergbild
                 if (_sperre[g] == _sperreNr || (nieZuSchwer && _zu[g]) || (art.NurBekanntes && _grau[g]) || (art.Darf is not null && !art.Darf(g))) continue;
                 Trage(g, w + _b.Stunden[s] * (kf + K(g, art)) / 2, f);
             }
+            // Wohin er pendelt, das muss er gesehen haben
+            if (art.Pendeln && (_pendel ??= Pendelnetz.Von(_g, _r.Pendeln)).TryGetValue(f, out var drueben))
+                foreach (var p in drueben)
+                {
+                    int g = p.Nach; if (_runde[g] == _rundeNr && _platz[g] < 0) continue;
+                    if (_sperre[g] == _sperreNr || _grau[g] || (nieZuSchwer && (_zu[g] || PendelDrueber(p) >= _w.ZuSchwerAb)) || (art.Darf is not null && !art.Darf(g))) continue;
+                    Trage(g, w + PendelKosten(p), f);
+                }
         }
         return null;
     }
