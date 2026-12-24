@@ -1,0 +1,1572 @@
+{
+ "nr": 147,
+ "name": "Battert",
+ "ordner": "massiv_147_battert",
+ "stueck": "181.1",
+ "art": "Klettergarten",
+ "welle": 3,
+ "landschaft": "klettergarten",
+ "epsg": 32632,
+ "halbkugel": "N",
+ "scan_quellen": [
+  "baden_wuerttemberg",
+  "copernicus"
+ ],
+ "hoehen_name": "DGM1, Landesamt für Geoinformation und Landentwicklung Baden-Württemberg (1 m)",
+ "hinweise_hoehen": [
+  "Höhen: DGM1, Landesamt für Geoinformation und Landentwicklung Baden-Württemberg, Laserscan 1 m (Datenlizenz Deutschland Namensnennung 2.0, www.lgl-bw.de)",
+  "Lage der Felsen und Wege: OpenStreetMap"
+ ],
+ "hauptwind_grad": 222,
+ "baumgrenze": 1450,
+ "gestein": {
+  "standard": "Porphyrkonglomerat, verkieselt",
+  "fest": 0
+ },
+ "felsfarbe": [
+  0.62,
+  0.53,
+  0.47
+ ],
+ "gipfel": [
+  {
+   "id": "NEU|Donautal und Battert|Battertfelsen",
+   "name": "Falkenwand",
+   "lat": 48.776845,
+   "lon": 8.254714,
+   "z": 548
+  }
+ ],
+ "wege_zwischen": [
+  "weg_batterthuette"
+ ],
+ "felsen": [
+  {
+   "nullpunkt": [
+    445252,
+    5402940
+   ],
+   "recherche": "NEU_Donautal und Battert_Battertfelsen",
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 11,
+   "hoehe_m": 11,
+   "glatt": 3,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "suche": 8000,
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5,
+   "kurz": "battert",
+   "name": "Battertfelsen",
+   "umkreis_m": 100,
+   "fuss": [
+    [
+     -285,
+     -35
+    ],
+    [
+     -150,
+     -15
+    ],
+    [
+     -60,
+     -15
+    ],
+    [
+     0,
+     -25
+    ],
+    [
+     100,
+     -20
+    ],
+    [
+     200,
+     -10
+    ]
+   ],
+   "tiefe": 20,
+   "teile": [
+    {
+     "nullpunkt": [
+      445252,
+      5402940
+     ],
+     "recherche": "NEU_Donautal und Battert_Battertfelsen",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 8,
+     "hoehe_m": 11,
+     "glatt": 3,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "suche": 8000,
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "falkenwand",
+     "name": "Falkenwand",
+     "fuss": [
+      [
+       -27,
+       -31.5
+      ],
+      [
+       -24,
+       -36
+      ],
+      [
+       -18,
+       -35.5
+      ],
+      [
+       -14,
+       -33.5
+      ],
+      [
+       -10,
+       -33
+      ],
+      [
+       -6,
+       -33.5
+      ],
+      [
+       -2.5,
+       -37.5
+      ],
+      [
+       2,
+       -40.5
+      ],
+      [
+       6,
+       -42.5
+      ],
+      [
+       10,
+       -44
+      ],
+      [
+       14,
+       -44.8
+      ],
+      [
+       17.5,
+       -44.8
+      ],
+      [
+       19.8,
+       -43.3
+      ],
+      [
+       22,
+       -43
+      ],
+      [
+       24.5,
+       -42.9
+      ],
+      [
+       27,
+       -41
+      ],
+      [
+       26.5,
+       -38.5
+      ],
+      [
+       24.5,
+       -36.5
+      ]
+     ],
+     "oben": [
+      [
+       -23,
+       -25
+      ],
+      [
+       -21,
+       -26
+      ],
+      [
+       -18,
+       -26
+      ],
+      [
+       -14,
+       -24
+      ],
+      [
+       -10,
+       -24
+      ],
+      [
+       -6,
+       -25
+      ],
+      [
+       -3,
+       -28
+      ],
+      [
+       1,
+       -31
+      ],
+      [
+       5.5,
+       -32
+      ],
+      [
+       9.5,
+       -34.5
+      ],
+      [
+       13.5,
+       -36
+      ],
+      [
+       16.5,
+       -37
+      ],
+      [
+       17.8,
+       -37.6
+      ],
+      [
+       18.7,
+       -37.8
+      ],
+      [
+       19.2,
+       -37.8
+      ],
+      [
+       19.6,
+       -37.5
+      ],
+      [
+       19.6,
+       -36.8
+      ],
+      [
+       18.5,
+       -35.5
+      ]
+     ],
+     "tiefe": 16,
+     "absatz_m": 5,
+     "oben_plus": 2.5,
+     "streifen": [
+      {
+       "name": "Neue Falkenwand",
+       "bei": [
+        -1.5,
+        -38.2
+       ]
+      },
+      {
+       "name": "Freundschaft",
+       "bei": [
+        5.2,
+        -42
+       ]
+      },
+      {
+       "name": "Hallweg",
+       "bei": [
+        11.8,
+        -44
+       ]
+      },
+      {
+       "name": "Bockgrat",
+       "bei": [
+        21,
+        -43.2
+       ]
+      }
+     ]
+    },
+    {
+     "nullpunkt": [
+      445252,
+      5402940
+     ],
+     "recherche": "NEU_Donautal und Battert_Battertfelsen",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 7.5,
+     "hoehe_m": 9,
+     "glatt": 3,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "suche": 8000,
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "sass_maor",
+     "name": "Sass Maor und Cima della Madonna",
+     "fuss": [
+      [
+       -44.8,
+       -26.3
+      ],
+      [
+       -45,
+       -30
+      ],
+      [
+       -43.5,
+       -34
+      ],
+      [
+       -41.8,
+       -37.5
+      ],
+      [
+       -40.3,
+       -40.8
+      ]
+     ],
+     "oben": [
+      [
+       -40.2,
+       -27.4
+      ],
+      [
+       -40,
+       -29
+      ],
+      [
+       -37,
+       -31
+      ],
+      [
+       -35,
+       -32.7
+      ],
+      [
+       -34.4,
+       -34.4
+      ]
+     ],
+     "tiefe": 14,
+     "absatz_m": 6,
+     "oben_plus": 0.7,
+     "streifen": [
+      {
+       "name": "Kuhkamin",
+       "reihen": 3,
+       "bei": [
+        -42.5,
+        -34
+       ]
+      }
+     ]
+    },
+    {
+     "nullpunkt": [
+      445252,
+      5402940
+     ],
+     "recherche": "NEU_Donautal und Battert_Battertfelsen",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 11,
+     "hoehe_m": 11,
+     "glatt": 3,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "suche": 8000,
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "blockgrat",
+     "name": "Blockgrat",
+     "fuss": [
+      [
+       27,
+       -41
+      ],
+      [
+       30,
+       -43.5
+      ],
+      [
+       33,
+       -47
+      ],
+      [
+       36,
+       -51.5
+      ],
+      [
+       39,
+       -55
+      ],
+      [
+       44,
+       -55.7
+      ],
+      [
+       50,
+       -54
+      ],
+      [
+       54.5,
+       -50
+      ],
+      [
+       56,
+       -46
+      ],
+      [
+       50,
+       -41.5
+      ],
+      [
+       46.5,
+       -38
+      ],
+      [
+       45,
+       -34
+      ],
+      [
+       41,
+       -30
+      ]
+     ],
+     "oben": [
+      [
+       28.5,
+       -35
+      ],
+      [
+       31,
+       -36
+      ],
+      [
+       33,
+       -37.5
+      ],
+      [
+       34.5,
+       -38.5
+      ],
+      [
+       36,
+       -39
+      ],
+      [
+       37.5,
+       -39.5
+      ],
+      [
+       38.5,
+       -39.8
+      ],
+      [
+       39,
+       -39.5
+      ],
+      [
+       39.5,
+       -39
+      ],
+      [
+       39,
+       -38.2
+      ],
+      [
+       37.5,
+       -37
+      ],
+      [
+       35,
+       -35
+      ],
+      [
+       31,
+       -31.5
+      ]
+     ],
+     "tiefe": 22,
+     "absatz_m": 9,
+     "oben_plus": 0.3,
+     "streifen": [
+      {
+       "name": "Blockgrat",
+       "bei": [
+        43,
+        -55
+       ]
+      },
+      {
+       "name": "Südostverschneidung",
+       "bei": [
+        48,
+        -41
+       ]
+      }
+     ]
+    },
+    {
+     "nullpunkt": [
+      445252,
+      5402940
+     ],
+     "recherche": "NEU_Donautal und Battert_Battertfelsen",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 7.5,
+     "hoehe_m": 9,
+     "glatt": 3,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "suche": 8000,
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "fermeda",
+     "name": "Fermeda",
+     "fuss": [
+      [
+       70.5,
+       -31
+      ],
+      [
+       71.5,
+       -35
+      ],
+      [
+       73,
+       -38.8
+      ],
+      [
+       76.3,
+       -40.2
+      ],
+      [
+       80,
+       -39.2
+      ],
+      [
+       84.5,
+       -37.7
+      ],
+      [
+       88,
+       -35
+      ],
+      [
+       88.5,
+       -31
+      ]
+     ],
+     "oben": [
+      [
+       74.3,
+       -27.3
+      ],
+      [
+       75,
+       -28
+      ],
+      [
+       75.8,
+       -28.8
+      ],
+      [
+       76.7,
+       -29.4
+      ],
+      [
+       78,
+       -30.1
+      ],
+      [
+       79.5,
+       -30.9
+      ],
+      [
+       81,
+       -30.8
+      ],
+      [
+       81.5,
+       -29.8
+      ]
+     ],
+     "tiefe": 14,
+     "absatz_m": 6,
+     "oben_plus": 0.1,
+     "streifen": [
+      {
+       "name": "Wespenkante",
+       "reihen": 3,
+       "bei": [
+        75,
+        -39
+       ]
+      }
+     ]
+    },
+    {
+     "nullpunkt": [
+      445252,
+      5402940
+     ],
+     "recherche": "NEU_Donautal und Battert_Battertfelsen",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 7.5,
+     "hoehe_m": 9,
+     "glatt": 3,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "suche": 8000,
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "bismarck",
+     "name": "Bismarckmassiv",
+     "fuss": [
+      [
+       79.5,
+       -28.5
+      ],
+      [
+       83.3,
+       -29.7
+      ],
+      [
+       87,
+       -31
+      ],
+      [
+       90,
+       -33
+      ],
+      [
+       92.3,
+       -34.6
+      ],
+      [
+       95,
+       -35.7
+      ],
+      [
+       98,
+       -32.5
+      ],
+      [
+       98.7,
+       -27.5
+      ]
+     ],
+     "oben": [
+      [
+       81,
+       -18.8
+      ],
+      [
+       83.5,
+       -20.8
+      ],
+      [
+       86,
+       -22
+      ],
+      [
+       88.3,
+       -23.4
+      ],
+      [
+       90.5,
+       -24.9
+      ],
+      [
+       92.3,
+       -26
+      ],
+      [
+       93.6,
+       -26.2
+      ],
+      [
+       93.8,
+       -25.2
+      ]
+     ],
+     "tiefe": 16,
+     "absatz_m": 6,
+     "oben_plus": 0.1,
+     "streifen": [
+      {
+       "name": "Bismarckgrat",
+       "bei": [
+        95,
+        -35
+       ]
+      }
+     ]
+    },
+    {
+     "nullpunkt": [
+      445252,
+      5402940
+     ],
+     "recherche": "NEU_Donautal und Battert_Battertfelsen",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 7.5,
+     "hoehe_m": 9,
+     "glatt": 3,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "suche": 8000,
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "disgrazia",
+     "name": "Disgrazia",
+     "fuss": [
+      [
+       113,
+       -12
+      ],
+      [
+       115,
+       -17.5
+      ],
+      [
+       116.5,
+       -22.5
+      ],
+      [
+       119,
+       -27
+      ],
+      [
+       123.5,
+       -29.8
+      ],
+      [
+       127.5,
+       -31.6
+      ]
+     ],
+     "oben": [
+      [
+       121,
+       -11
+      ],
+      [
+       121.5,
+       -13.5
+      ],
+      [
+       122,
+       -15
+      ],
+      [
+       122.8,
+       -16
+      ],
+      [
+       124,
+       -16.7
+      ],
+      [
+       125.8,
+       -17
+      ]
+     ],
+     "tiefe": 20,
+     "absatz_m": 8,
+     "oben_plus": 2,
+     "streifen": [
+      {
+       "name": "Kühnkante",
+       "bei": [
+        120,
+        -27.5
+       ]
+      }
+     ]
+    },
+    {
+     "nullpunkt": [
+      445252,
+      5402940
+     ],
+     "recherche": "NEU_Donautal und Battert_Battertfelsen",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 11,
+     "hoehe_m": 11,
+     "glatt": 3,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "suche": 8000,
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "badener_wand",
+     "name": "Badener Wand",
+     "fuss": [
+      [
+       -283,
+       -22
+      ],
+      [
+       -279,
+       -29
+      ],
+      [
+       -275,
+       -34.5
+      ],
+      [
+       -270,
+       -41
+      ],
+      [
+       -265.5,
+       -46
+      ],
+      [
+       -261,
+       -51
+      ],
+      [
+       -255,
+       -55
+      ],
+      [
+       -248,
+       -55
+      ],
+      [
+       -242,
+       -55.5
+      ],
+      [
+       -236,
+       -58
+      ],
+      [
+       -230,
+       -61.5
+      ],
+      [
+       -224,
+       -63
+      ]
+     ],
+     "oben": [
+      [
+       -270.5,
+       -23
+      ],
+      [
+       -269,
+       -28
+      ],
+      [
+       -267,
+       -31
+      ],
+      [
+       -264.5,
+       -34.5
+      ],
+      [
+       -260,
+       -36.5
+      ],
+      [
+       -255.5,
+       -37.5
+      ],
+      [
+       -251,
+       -40.5
+      ],
+      [
+       -246,
+       -41.5
+      ],
+      [
+       -241,
+       -43.5
+      ],
+      [
+       -236,
+       -45
+      ],
+      [
+       -231,
+       -47.5
+      ],
+      [
+       -227.5,
+       -50.5
+      ]
+     ],
+     "tiefe": 24,
+     "absatz_m": 8,
+     "oben_plus": 2
+    }
+   ],
+   "lage_quelle": "Lage nach der Landkarte (OpenStreetMap) und dem Laserscan.",
+   "pfad": [
+    [
+     -66,
+     -76
+    ],
+    [
+     -63,
+     -72
+    ],
+    [
+     -65,
+     -69
+    ],
+    [
+     -56,
+     -68
+    ],
+    [
+     -54,
+     -64
+    ],
+    [
+     -52,
+     -61
+    ],
+    [
+     -54,
+     -55
+    ],
+    [
+     -52,
+     -51
+    ],
+    [
+     -47,
+     -51
+    ],
+    [
+     -44,
+     -47
+    ],
+    [
+     -57,
+     -35
+    ],
+    [
+     -58,
+     -26
+    ],
+    [
+     -41,
+     -21
+    ],
+    [
+     -56,
+     -20
+    ],
+    [
+     -55,
+     -16
+    ],
+    [
+     -47,
+     -9
+    ],
+    [
+     -55,
+     -3
+    ],
+    [
+     -67,
+     -4
+    ],
+    [
+     -72,
+     6
+    ],
+    [
+     -72,
+     8
+    ],
+    [
+     -70,
+     11
+    ],
+    [
+     -70,
+     13
+    ],
+    [
+     -73,
+     18
+    ],
+    [
+     -77,
+     19
+    ],
+    [
+     -81,
+     15
+    ],
+    [
+     -87,
+     18
+    ],
+    [
+     -87,
+     26
+    ],
+    [
+     -90,
+     33
+    ],
+    [
+     -100,
+     36
+    ],
+    [
+     -111,
+     41
+    ],
+    [
+     -114,
+     50
+    ],
+    [
+     -108,
+     57
+    ],
+    [
+     -105,
+     63
+    ],
+    [
+     -62,
+     46
+    ],
+    [
+     -48,
+     32
+    ],
+    [
+     -49,
+     23
+    ],
+    [
+     -38,
+     14
+    ],
+    [
+     -11,
+     13
+    ],
+    [
+     3,
+     10
+    ]
+   ]
+  }
+ ],
+ "linien": {
+  "MM_NEU_BATTERT_KUHKAMIN": {
+   "wand": "sass_maor",
+   "bei": [
+    [
+     -42.5,
+     -34
+    ],
+    [
+     -38,
+     -32.5
+    ],
+    [
+     -33.3,
+     -33
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_BATTERT_BISMARCKGRAT": {
+   "wand": "bismarck",
+   "bei": [
+    [
+     95,
+     -35
+    ],
+    [
+     94.5,
+     -31.5
+    ],
+    [
+     93.5,
+     -28.5
+    ],
+    [
+     92.3,
+     -26
+    ],
+    [
+     79,
+     -15
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.4,
+    0.7,
+    1,
+    1
+   ],
+   "hang_ab": 1,
+   "umweg": {
+    "3": [
+     [
+      90,
+      -24.5
+     ],
+     [
+      87,
+      -21.8
+     ],
+     [
+      84,
+      -19.7
+     ]
+    ]
+   }
+  },
+  "MM_NEU_BATTERT_BOCKGRAT": {
+   "wand": "falkenwand",
+   "bei": [
+    [
+     18,
+     -45
+    ],
+    [
+     20,
+     -40.5
+    ],
+    [
+     18,
+     -37.5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_BATTERT_HALLWEG": {
+   "wand": "falkenwand",
+   "bei": [
+    [
+     11.8,
+     -44.4
+    ],
+    [
+     11.6,
+     -40
+    ],
+    [
+     11.4,
+     -37
+    ],
+    [
+     11.2,
+     -35
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.3,
+    0.65,
+    1
+   ]
+  },
+  "MM_NEU_BATTERT_BLOCKGRAT": {
+   "wand": "blockgrat",
+   "bei": [
+    [
+     43,
+     -55
+    ],
+    [
+     41.5,
+     -45
+    ],
+    [
+     37.5,
+     -39.5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.6,
+    1
+   ]
+  },
+  "MM_NEU_BATTERT_WESPENKANTE": {
+   "wand": "fermeda",
+   "bei": [
+    [
+     75,
+     -39.5
+    ],
+    [
+     75,
+     -33
+    ],
+    [
+     75.5,
+     -29
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.35,
+    1
+   ]
+  },
+  "MM_NEU_BATTERT_FREUNDSCHAFT": {
+   "wand": "falkenwand",
+   "bei": [
+    [
+     5.2,
+     -42
+    ],
+    [
+     5.1,
+     -38
+    ],
+    [
+     5,
+     -35
+    ],
+    [
+     4.8,
+     -31.7
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.3,
+    0.65,
+    1
+   ]
+  },
+  "MM_NEU_BATTERT_SUEDOSTVERSCHNEIDUNG": {
+   "wand": "blockgrat",
+   "bei": [
+    [
+     49,
+     -41.5
+    ],
+    [
+     43,
+     -39.5
+    ],
+    [
+     39,
+     -38.2
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_BATTERT_NEUE_FALKENWAND": {
+   "wand": "falkenwand",
+   "bei": [
+    [
+     -4.2,
+     -35
+    ],
+    [
+     -4.6,
+     -30
+    ],
+    [
+     -5,
+     -25.5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ],
+   "spalten": [
+    18,
+    29
+   ]
+  },
+  "MM_NEU_BATTERT_KUEHNKANTE": {
+   "wand": "disgrazia",
+   "bei": [
+    [
+     120,
+     -27.5
+    ],
+    [
+     122.3,
+     -22
+    ],
+    [
+     123,
+     -16
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_BATTERT_LEICHTESTER_WEG": {
+   "hang": 1,
+   "bei": [
+    [
+     -66,
+     -76
+    ],
+    [
+     -81,
+     15
+    ],
+    [
+     4.5,
+     3
+    ],
+    [
+     -6.5,
+     -22.5
+    ]
+   ],
+   "umweg": {
+    "0": [
+     [
+      -63,
+      -72
+     ],
+     [
+      -65,
+      -69
+     ],
+     [
+      -56,
+      -68
+     ],
+     [
+      -54,
+      -64
+     ],
+     [
+      -52,
+      -61
+     ],
+     [
+      -54,
+      -55
+     ],
+     [
+      -52,
+      -51
+     ],
+     [
+      -47,
+      -51
+     ],
+     [
+      -44,
+      -47
+     ],
+     [
+      -57,
+      -35
+     ],
+     [
+      -58,
+      -26
+     ],
+     [
+      -41,
+      -21
+     ],
+     [
+      -56,
+      -20
+     ],
+     [
+      -55,
+      -16
+     ],
+     [
+      -47,
+      -9
+     ],
+     [
+      -55,
+      -3
+     ],
+     [
+      -67,
+      -4
+     ],
+     [
+      -72,
+      6
+     ],
+     [
+      -72,
+      8
+     ],
+     [
+      -70,
+      11
+     ],
+     [
+      -70,
+      13
+     ],
+     [
+      -73,
+      18
+     ],
+     [
+      -77,
+      19
+     ]
+    ],
+    "1": [
+     [
+      -87,
+      18
+     ],
+     [
+      -87,
+      26
+     ],
+     [
+      -90,
+      33
+     ],
+     [
+      -100,
+      36
+     ],
+     [
+      -111,
+      41
+     ],
+     [
+      -114,
+      50
+     ],
+     [
+      -108,
+      57
+     ],
+     [
+      -105,
+      63
+     ],
+     [
+      -62,
+      46
+     ],
+     [
+      -48,
+      32
+     ],
+     [
+      -49,
+      23
+     ],
+     [
+      -38,
+      14
+     ],
+     [
+      -11,
+      13
+     ],
+     [
+      3,
+      10
+     ]
+    ],
+    "2": [
+     [
+      5,
+      -2
+     ],
+     [
+      5,
+      -13
+     ],
+     [
+      -4,
+      -19
+     ]
+    ]
+   }
+  },
+  "MM_NEU_BATTERT_ABSTIEG": "folgt:MM_NEU_BATTERT_LEICHTESTER_WEG"
+ },
+ "bild_monate": [
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "orte_lage": {
+  "Bergwachthütte über der Falkenwand": {
+   "lat": 48.7768772,
+   "lon": 8.2549951,
+   "z": 547
+  },
+  "Falkenwand Wandfuß": {
+   "lat": 48.776639,
+   "lon": 8.254853,
+   "z": 495
+  },
+  "Badener Wand": {
+   "lat": 48.776733,
+   "lon": 8.251299,
+   "z": 545
+  }
+ },
+ "gelaende_heben": false,
+ "bild_hell": 0.65,
+ "osm_ohne": [
+  ""
+ ],
+ "feldgroesse_m": 38,
+ "offen_punkte": [
+  "Lage und Umriss der Felsen stammen aus der Landkarte und dem Laserscan. Wo die einzelnen Routen in der Wand laufen, ist geschätzt, die Reihenfolge von links nach rechts folgt der Routenliste der Battert Kletterer.",
+  "Die Recherche setzte den Bockgrat an den linken Rand der Falkenwand. Nach der Routenliste ist er die rechte Kante, dort liegt er jetzt.",
+  "Der Kuhkamin ist nur als Name und Grad belegt. Er liegt geschätzt in der Rinne zwischen Sass Maor und Cima della Madonna.",
+  "Am Blockgrat steht zwischen dem kleinen Vorturm und der Hauptwand in Wirklichkeit ein tiefer Spalt, über den man spreizt. Auf der Karte ist diese Stelle ein schmaler Absatz, weil das Gelände keinen so engen Spalt zeigen kann.",
+  "Die Falkenwand ist im Laserscan rund 50 m hoch, die Führer nennen 60 m. Es gelten die gemessenen Höhen.",
+  "Der leichteste Weg führt über die Felsentreppe westlich der Falkenwand, so wie sie in der Landkarte steht. Die Recherche hatte die Treppe weiter östlich vermutet.",
+  "Die Badener Wand hat in der Recherche keine Route. Sie ist als Fels mit geschätzten Schwierigkeiten gebaut. Die Sperrzeiten wegen der Wanderfalken sind nicht eingetragen.",
+  "Beim Gestein widersprechen sich die Quellen, genannt werden Quarzporphyr und verkieseltes Gestein aus Porphyrschutt. Eingetragen ist verkieseltes Porphyrkonglomerat, für das Klettern ist beides fester Fels."
+ ]
+}

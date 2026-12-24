@@ -12,6 +12,7 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | Stück | Name | Felder | Routen | Anmerkung |
 |---|---|---|---|---|
 | 182.1 | Donautal | 991 | 24 | Beide Prüfungen ja. Routen am Schaufelsen lagen bis 200 m daneben, berichtigt. Lage einiger Linien geschätzt. |
+| 181.1 | Battert | 493 | 12 | Beide Prüfungen ja. Alle Wegpunkte lagen daneben, berichtigt. Linien in den Wänden geschätzt. |
 
 ## Hängt
 
