@@ -110,3 +110,12 @@ Eine Datei je Abenteuer in `recherche/abenteuer/`, Name wie in `recherche/LISTE_
 
 Die Abschnitte schließen lückenlos aneinander an, vom km 0 bis `laenge_km`. Der Boden entscheidet das Tempo (P96), die Gefahren die Ereignisse.
 
+## Jede Route einzeln suchen (24.12.2026)
+
+Beim Prüfen fiel auf, dass manche Chats nur vier oder fünf Sammelsuchen je Berg machen und dieselbe Suchliste in alle Routen kopieren. Jahr und Erstbegeher stimmen dann meist, aber der Verlauf bleibt grob, und die schwerste Stelle liegt auf der Karte am falschen Ort. Deshalb gilt:
+
+- Für jede Route mit Stufe A oder B in `wichtig` mindestens eine eigene Suche mit ihrem Namen, die nach dem Verlauf fragt (Seillängen, Topo, Beschreibung, Tourenbericht).
+- `gesucht` enthält nur Suchen, die dieser Route gegolten haben. Sammelsuchen zum ganzen Berg höchstens zusätzlich.
+- Steht der Verlauf in einer Quelle, kommen ihre Abschnitte mit Längen und Graden hinein, nicht nur unterer, mittlerer und oberer Wandteil.
+- Endet eine Route nicht am Gipfel, sondern an einem Turm, Grat oder Band, steht das dabei (`endet_unter_gipfel`).
+
