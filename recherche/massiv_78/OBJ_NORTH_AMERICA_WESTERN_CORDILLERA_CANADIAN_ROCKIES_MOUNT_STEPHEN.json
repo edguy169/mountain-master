@@ -1,0 +1,1029 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_STEPHEN",
+ "name": "Mount Stephen",
+ "hoehe": 3199,
+ "lat": 51.39907,
+ "lon": -116.4362,
+ "offen": "",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Sedimentgestein aus dem Kambrium, stellenweise Quarzit",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Stephen"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Stephen",
+   "lat": 51.39907,
+   "lon": -116.4362,
+   "z": 3199,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mount-stephen/155053"
+  },
+  {
+   "art": "markant",
+   "name": "Schulter mit Biwakplatz",
+   "lat": 51.39035,
+   "lon": -116.44739,
+   "z": 2443,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fixkabel am Nordgrat",
+   "lat": 51.41393,
+   "lon": -116.4362,
+   "z": 1755,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://canadianrockieslifestyle.blogspot.com/2011/08/mt-stephen-north-ridge-iii-57.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_STEPHEN_SOUTHWEST_SLOPES_NORMAL_ROUTE",
+   "name": "Südwesthänge (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1887,
+   "erstbegeher": "James J. McArthur, T. Riley",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "UIAA III, schwieriges Gehgelände",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Pfad ab Field",
+     "lat": 51.38859,
+     "lon": -116.47278,
+     "z": 1647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hänge oberhalb der Fossilien",
+     "lat": 51.38797,
+     "lon": -116.45721,
+     "z": 1985,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südwestrücken",
+     "lat": 51.38874,
+     "lon": -116.4524,
+     "z": 2212,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schulter mit Biwakplatz",
+     "lat": 51.39035,
+     "lon": -116.44739,
+     "z": 2443,
+     "genau": "belegt"
+    },
+    {
+     "name": "Geröllfeld",
+     "lat": 51.39359,
+     "lon": -116.44173,
+     "z": 2815,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Gipfelaufbaus",
+     "lat": 51.39537,
+     "lon": -116.4397,
+     "z": 2989,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Stephen",
+     "lat": 51.39907,
+     "lon": -116.4362,
+     "z": 3199,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldpfad und Geröll zu den Fossilschichten",
+     "von_z": 1647,
+     "bis_z": 1985,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Steile Schiefer- und Felsbänder",
+     "von_z": 1985,
+     "bis_z": 2212,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.crossna.org/thread-24105-21-1.html"
+    },
+    {
+     "name": "Rote Felsbänder zur Schulter",
+     "von_z": 2212,
+     "bis_z": 2443,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Rinne durch das Band und großes Geröllfeld",
+     "von_z": 2443,
+     "bis_z": 2815,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Geröll zum Gipfelaufbau",
+     "von_z": 2815,
+     "bis_z": 2989,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Gipfelaufbau und ausgesetzter Grat mit Sprung über eine Scharte",
+     "von_z": 2989,
+     "bis_z": 3199,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Mount Stephen southwest slopes normal route Field fossil beds summit scramble description",
+    "Mount Stephen southwest ridge 1887 McArthur ascent from Field account fossil gully",
+    "Mt Stephen scramble Kane southwest slopes summit ridge notch rock bands trip report"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Stephen",
+    "https://www.summitpost.org/route/167736/stephens-scramble.html",
+    "https://www.crossna.org/thread-24105-21-1.html",
+    "https://summitpost.org/mount-stephen/155053"
+   ],
+   "offen": "Linie folgt dem Weg in OpenStreetMap. 9. September 1887. Zwischen 1887 und 1892 stürzte oben viel Fels ab, die Erstbesteiger trafen es schwieriger an. Genehmigung wegen der Fossilien nötig.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_STEPHEN_NORTH_RIDGE",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "III 5.7, von anderen IV",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordgrats mit Fixkabel",
+     "lat": 51.41393,
+     "lon": -116.4362,
+     "z": 1755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgürtel unter dem Nordgletscher",
+     "lat": 51.412,
+     "lon": -116.4388,
+     "z": 2053,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band rechts des Gletschers",
+     "lat": 51.407,
+     "lon": -116.438,
+     "z": 2269,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, Gratschulter",
+     "lat": 51.404,
+     "lon": -116.4388,
+     "z": 2666,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": 51.402,
+     "lon": -116.4364,
+     "z": 2952,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Stephen",
+     "lat": 51.39907,
+     "lon": -116.4362,
+     "z": 3199,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsgürtel mit 50 m Kabel",
+     "von_z": 1755,
+     "bis_z": 2053,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://acmgmcrarc.blogspot.com/2006/06/mcr-north-ridge-mt-stephen.html"
+    },
+    {
+     "name": "Leichter Fels unter Eisschlag",
+     "von_z": 2053,
+     "bis_z": 2269,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://canadianrockieslifestyle.blogspot.com/2011/08/mt-stephen-north-ridge-iii-57.html"
+    },
+    {
+     "name": "Gratkletterei mit Türmen und Biwakbändern",
+     "von_z": 2269,
+     "bis_z": 2666,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://acmgmcrarc.blogspot.com/2006/06/mcr-north-ridge-mt-stephen.html"
+    },
+    {
+     "name": "Vereiste Rinne links des Grats",
+     "von_z": 2666,
+     "bis_z": 2952,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://canadianrockieslifestyle.blogspot.com/2011/08/mt-stephen-north-ridge-iii-57.html"
+    },
+    {
+     "name": "Brüchige Kamine zum Gipfel",
+     "von_z": 2952,
+     "bis_z": 3199,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://canadianrockieslifestyle.blogspot.com/2011/08/mt-stephen-north-ridge-iii-57.html"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Mount Stephen north ridge climb first ascent Canadian Rockies Field",
+    "Mt Stephen North Ridge 5.7 Selected Alpine Climbs seracs cable IV trip report summitpost",
+    "\"Stephen\" \"North Ridge\" 1893 OR 1960s first ascent Canadian Alpine Journal Mount Stephen north side Locke"
+   ],
+   "quellen": [
+    "https://canadianrockieslifestyle.blogspot.com/2011/08/mt-stephen-north-ridge-iii-57.html",
+    "https://acmgmcrarc.blogspot.com/2006/06/mcr-north-ridge-mt-stephen.html",
+    "https://en.wikipedia.org/wiki/Mount_Stephen",
+    "https://summitpost.org/mount-stephen/155053"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden, das alte Jahr 1893 ist nicht belegt. Verlauf in Worten belegt, Linie im Höhenraster geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_STEPHEN_EAST_FACE",
+   "name": "Ostwand (The Accomplice)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "erstbegeher": "Jonny Simms, Chris Brazeau",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.11+, 20 Seillängen",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostnordostwand",
+     "lat": 51.40326,
+     "lon": -116.42186,
+     "z": 1983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 51.40275,
+     "lon": -116.42466,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in der Wand",
+     "lat": 51.402,
+     "lon": -116.4281,
+     "z": 2653,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 51.40103,
+     "lon": -116.43172,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Stephen",
+     "lat": 51.39907,
+     "lon": -116.4362,
+     "z": 3199,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsecke und brüchige Bänder",
+     "von_z": 1983,
+     "bis_z": 2180,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=8959"
+    },
+    {
+     "name": "Steile Seillängen rechts in der Wand",
+     "von_z": 2180,
+     "bis_z": 2653,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=8959"
+    },
+    {
+     "name": "Steiler guter Fels mit der Schlüsselstelle",
+     "von_z": 2653,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=8959"
+    },
+    {
+     "name": "Gehgelände zum Gipfel",
+     "von_z": 2800,
+     "bis_z": 3199,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=8959"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Mount Stephen east face climbing route first ascent Yoho",
+    "\"The Accomplice\" Mount Stephen Apocalyptic Wall Brazeau Simms first ascent VI 5.11",
+    "Mount Stephen \"Great Wall of China\" east face attempts history before 2014"
+   ],
+   "quellen": [
+    "https://gripped.com/?p=8959",
+    "https://alpinist.com/?p=51975"
+   ],
+   "offen": "5. bis 7. August 2014, erste Durchsteigung der Wand. Das alte Jahr 1950 passt nicht dazu. Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_STEPHEN_GREAT_WESTERN",
+   "name": "Great Western (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2003,
+   "erstbegeher": "Scott Semple, Rob Owens",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "V WI5R M7",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "eiswand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Extra Lite an der Straße",
+     "lat": 51.41673,
+     "lon": -116.44482,
+     "z": 1266,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefer Einschnitt",
+     "lat": 51.41256,
+     "lon": -116.44197,
+     "z": 1875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwei Eissäulen",
+     "lat": 51.40839,
+     "lon": -116.43882,
+     "z": 2203,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, Gratschulter",
+     "lat": 51.404,
+     "lon": -116.4388,
+     "z": 2666,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": 51.402,
+     "lon": -116.4364,
+     "z": 2952,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Stephen",
+     "lat": 51.39907,
+     "lon": -116.4362,
+     "z": 3199,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisfall Extra Lite",
+     "von_z": 1266,
+     "bis_z": 1875,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200424600"
+    },
+    {
+     "name": "Einschnitt mit Klemmblock und erste Eissäule",
+     "von_z": 1875,
+     "bis_z": 2203,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200424600"
+    },
+    {
+     "name": "Schneerinnen zum Nordgrat",
+     "von_z": 2203,
+     "bis_z": 2666,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200424600"
+    },
+    {
+     "name": "Nordgrat und Rinne westlich",
+     "von_z": 2666,
+     "bis_z": 2952,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200424600"
+    },
+    {
+     "name": "Kurze Rinne östlich des Grats",
+     "von_z": 2952,
+     "bis_z": 3199,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200424600"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200424600",
+    "https://alpinist.com/newswire/storied-canadian-rockies-wall-finally-climbed/"
+   ],
+   "offen": "8. und 9. April 2003. Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_STEPHEN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwesthänge)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1887,
+   "erstbegeher": "James J. McArthur, T. Riley",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "UIAA III, schwieriges Gehgelände",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Pfad ab Field",
+     "lat": 51.38859,
+     "lon": -116.47278,
+     "z": 1647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hänge oberhalb der Fossilien",
+     "lat": 51.38797,
+     "lon": -116.45721,
+     "z": 1985,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südwestrücken",
+     "lat": 51.38874,
+     "lon": -116.4524,
+     "z": 2212,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schulter mit Biwakplatz",
+     "lat": 51.39035,
+     "lon": -116.44739,
+     "z": 2443,
+     "genau": "belegt"
+    },
+    {
+     "name": "Geröllfeld",
+     "lat": 51.39359,
+     "lon": -116.44173,
+     "z": 2815,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Gipfelaufbaus",
+     "lat": 51.39537,
+     "lon": -116.4397,
+     "z": 2989,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Stephen",
+     "lat": 51.39907,
+     "lon": -116.4362,
+     "z": 3199,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldpfad und Geröll zu den Fossilschichten",
+     "von_z": 1647,
+     "bis_z": 1985,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Steile Schiefer- und Felsbänder",
+     "von_z": 1985,
+     "bis_z": 2212,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.crossna.org/thread-24105-21-1.html"
+    },
+    {
+     "name": "Rote Felsbänder zur Schulter",
+     "von_z": 2212,
+     "bis_z": 2443,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Rinne durch das Band und großes Geröllfeld",
+     "von_z": 2443,
+     "bis_z": 2815,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Geröll zum Gipfelaufbau",
+     "von_z": 2815,
+     "bis_z": 2989,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Gipfelaufbau und ausgesetzter Grat mit Sprung über eine Scharte",
+     "von_z": 2989,
+     "bis_z": 3199,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Stephen",
+    "https://www.summitpost.org/route/167736/stephens-scramble.html",
+    "https://www.crossna.org/thread-24105-21-1.html",
+    "https://summitpost.org/mount-stephen/155053"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_STEPHEN_SOUTHWEST_SLOPES_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_STEPHEN_ABSTIEG",
+   "name": "Abstieg (Südwesthänge)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1887,
+   "erstbegeher": "James J. McArthur, T. Riley",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "UIAA III, schwieriges Gehgelände",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Pfad ab Field",
+     "lat": 51.38859,
+     "lon": -116.47278,
+     "z": 1647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hänge oberhalb der Fossilien",
+     "lat": 51.38797,
+     "lon": -116.45721,
+     "z": 1985,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südwestrücken",
+     "lat": 51.38874,
+     "lon": -116.4524,
+     "z": 2212,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schulter mit Biwakplatz",
+     "lat": 51.39035,
+     "lon": -116.44739,
+     "z": 2443,
+     "genau": "belegt"
+    },
+    {
+     "name": "Geröllfeld",
+     "lat": 51.39359,
+     "lon": -116.44173,
+     "z": 2815,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Gipfelaufbaus",
+     "lat": 51.39537,
+     "lon": -116.4397,
+     "z": 2989,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Stephen",
+     "lat": 51.39907,
+     "lon": -116.4362,
+     "z": 3199,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldpfad und Geröll zu den Fossilschichten",
+     "von_z": 1647,
+     "bis_z": 1985,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Steile Schiefer- und Felsbänder",
+     "von_z": 1985,
+     "bis_z": 2212,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.crossna.org/thread-24105-21-1.html"
+    },
+    {
+     "name": "Rote Felsbänder zur Schulter",
+     "von_z": 2212,
+     "bis_z": 2443,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Rinne durch das Band und großes Geröllfeld",
+     "von_z": 2443,
+     "bis_z": 2815,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Geröll zum Gipfelaufbau",
+     "von_z": 2815,
+     "bis_z": 2989,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    },
+    {
+     "name": "Gipfelaufbau und ausgesetzter Grat mit Sprung über eine Scharte",
+     "von_z": 2989,
+     "bis_z": 3199,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167736/stephens-scramble.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Stephen",
+    "https://www.summitpost.org/route/167736/stephens-scramble.html",
+    "https://www.crossna.org/thread-24105-21-1.html",
+    "https://summitpost.org/mount-stephen/155053"
+   ],
+   "offen": "Üblicher Abstieg, Wegpunkte in Aufstiegsrichtung.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_STEPHEN_SOUTHWEST_SLOPES_NORMAL_ROUTE"
+  }
+ ]
+}
