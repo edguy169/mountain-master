@@ -12,3 +12,8 @@ Ausgangspunkt ist die Kopie von `verfahren/landschaft/patagonien/` vom 24.12.202
 | `bau.py`, `nordgestein` | Gestein und Festigkeit nach Umrissen (`gestein.gebiete`) statt nach einer Linie | Granit, Gneis, Kalk und Schiefer liegen hier nebeneinander | ja, die Linie ist ein Sonderfall davon |
 | `stueck.py`, `einheiten` | `einheit_haupt: false`, Berge mit Routen müssen nicht in eine einzige Einheit | 62 Ziele wären eine Einheit mit über 400 km² | ja |
 | `gefahren.py` | Abbruch der Wechten: Nord und Süd waren vertauscht (Nachtrag vom 24.12.2026, 14:10 Uhr) | Fehler im gemeinsamen Programm | dort schon behoben |
+| `hoehen.py` | Im sehr Steilen (ab 50 Grad, über 2.500 m) zusätzlich das Oberflächenmodell der IGN | Das Geländemodell schneidet schmale Nadeln ab, zum Beispiel am Dent du Géant | ja, für die Alpen mit französischen Daten |
+| `bau.py`, `recherche_alle` | Lage der Wegpunkte je Route und der Orte aus `konfig/massiv_NN_wege.json` | Die Recherche hat viele Lagen geschätzt, etliche davon auf der falschen Bergseite. Am Geländebild von Hand gesetzt, die Recherche bleibt unverändert | ja |
+| `bau.py` | `folgt_auch` in der Konfig, doppelte Einträge derselben Linie werden Verweise | Zwei Routen dürfen nicht genau dieselben Felder haben | ja |
+| `bau.py` | Abseilabschnitt ohne eigenes Feld wird ein gewöhnlicher Abschnitt | Sonst meldet die Prüfung eine Abseilstelle ohne Feld | ja |
+| `ausschnitt.py` (neu) | Kleiner Ausschnitt mit eigenem Arbeitsordner | Schneller ausprobieren | ja |
