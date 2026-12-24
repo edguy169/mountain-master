@@ -40,6 +40,7 @@ S4a hat die Expedition Tag für Tag und einen Teil des Basislagers schon gebaut.
 - **Basislager** (P78, P119, P120): Lage ansehen, alles aus der Liste, was man an einem Tag tun kann, Aufträge des Leiters, Dauerliste, Arzt, „Weiter, bis etwas passiert“ mit allen Gründen zum Anhalten.
 - **Beziehungen auf der Tour** eintragen, S4a meldet sie nur.
 - **Schon gebaut in FIX-2 und FIX-3, nur anschließen:** Hochträger als Leute mit vier Stufen und Ausrüstung (`BERICHT_FIX2.md`, K4), zwei Speichermodi samt Speichern von selbst (`BERICHT_FIX3.md`, K5), Abnutzung (`BERICHT_FIX2.md`, K11). Nichts davon neu bauen, nur dafür sorgen, dass die Expedition es benutzt.
+- **Beobachten** (P168, P221, P104): Tagelang zuschauen, wie oft im Hang etwas abgeht, ist in `Lernen.Zuschauen` gerechnet, wird aber nirgends aufgerufen. Im Basislager und auf jeder Tour kann man einen Tag mit dem Fernglas schauen, mehrere Tage beobachten oder eine Erkundungstour machen. Das Wissen landet auf der eigenen Karte.
 - **Zu schwache Expedition** (P342, entschieden am 24.12.2026): Alle zwei Wochen rechnet der Leiter nach, ob die Zeit nach seiner Schätzung noch für den Gipfel reicht. Reicht sie nicht, sucht er ein kleineres Ziel oder bricht ab. Das ist Frage 4 aus `BERICHT_S4a.md`.
 - Danach die Expeditionen aus `BERICHT_S4a.md` noch einmal rechnen, am Everest mit der echten Karte `massiv_01_everest` aus dem Kartenprojekt, sobald sie da ist.
 
