@@ -79,7 +79,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 17.1 Allgäuer und Lechtaler Alpen (6 Ziele, 3 Einträge)
 
 - [x] Großer Krottenkopf (2656 m), 0, `recherche/massiv_20/NEU_Allgäuer Alpen_Großer Krottenkopf.json`
-- [ ] Mädelegabel (2645 m), 0, `recherche/massiv_20/NEU_Allgäuer Alpen_Mädelegabel.json`
+- [x] Mädelegabel (2645 m), 0, `recherche/massiv_20/NEU_Allgäuer Alpen_Mädelegabel.json`
 - [ ] Trettachspitze (2595 m), 0, `recherche/massiv_20/NEU_Allgäuer Alpen_Trettachspitze.json`
 - [ ] Hochvogel (2592 m), 0, `recherche/massiv_20/NEU_Allgäuer Alpen_Hochvogel.json`
 - [ ] Höfats (2259 m), 0, `recherche/massiv_20/NEU_Allgäuer Alpen_Höfats.json`
