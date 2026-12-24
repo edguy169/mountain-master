@@ -30,7 +30,7 @@ Beide legen ihren Teil davon als Allererstes an und laden ihn hoch, noch ohne Re
 | S3b | `Koerper` je Kletterer | Energie, Verfassung, Hunger, Durst, Kälte, Höhe und Anpassung, Krankheit, Verletzungen. Dazu eine Abfrage, wie viel schlechter jemand gerade bei einer Fähigkeit ist und wie viel langsamer |
 | S3a | `Stueck`, das Ergebnis einer Bewegung | Stunden, Höhe von und bis, Art (gehen, spuren, klettern, sichern, abseilen, warten), Last, Zahl der Fehlversuche, Sturz mit Höhe. S3b macht daraus Energie, Kälte und Verletzung |
 
-Schnee kommt aus S1.5. Ist es noch nicht hochgeladen, eine Stelle anlegen, die feste Werte liefert, und sie austauschen, sobald S1.5 da ist.
+Schnee, Lawinenstufe je Hang, weich oder hart und Spuren sind fertig (S1.5, `Welt.Schnee`, `Welt.Spuren`, siehe `spiel/BERICHT_S1.md`). Es fehlt nur fester Schnee: Je Höhenstufe und Monat gibt es eine Schneegrenze, darüber gilt der Boden als harter Firn. Das baut S3a mit S3.1 als markierte Annahme.
 
 Gerechnet wird für jeden am Berg gleich, ob Spieler oder nicht. Entscheiden, ob jemand weitergeht oder umkehrt, kommt erst in S4. S3 liefert dafür nur Ergebnisse: was passiert, wenn jemand etwas tut, und wie hoch die Chance darauf ist. Beides muss abfragbar sein, die Chance auch ohne zu würfeln.
 
@@ -61,6 +61,8 @@ Ab S3 bekommt jede Regel mindestens eine feste Lage mit festen Leuten, z. B. Stu
 ## Tempo, bei jedem Paket
 
 Dateien nur beim Start und beim Betreten einer Gegend lesen, geschrieben wird nur beim Speichern. Nachschlagen statt in Schleifen suchen. Jede Probe schreibt ihre Zeit mit, und ein Zähler prüft, dass während der Rechnung keine Datei gelesen oder geschrieben wird. Dazu messen: ein Tag am Eiger für 2, 20 und 100 Leute. Die Zeit darf nur mit der Zahl der Leute wachsen. Im Spielstand steht je Kletterer nur der aktuelle Stand. Rot wird sofort umgebaut.
+
+Fallen Zahlen auf, die nicht realistisch sind, kommen sie in `spiel/EICHEN.md`. Eingestellt wird später.
 
 ## Bericht
 
