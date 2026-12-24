@@ -1,0 +1,1677 @@
+{
+ "ziel": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_SHIVLING",
+ "name": "Shivling",
+ "hoehe": 6543,
+ "lat": 30.87694,
+ "lon": 79.06556,
+ "gestein": [
+  {
+   "was": "Ostpfeiler und Nordpfeiler",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/12199712300"
+  },
+  {
+   "was": "Westgrat",
+   "gestein": "Fels und Eis, stellenweise lose",
+   "fest": "brüchig",
+   "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Shivling",
+   "lat": 30.87974,
+   "lon": 79.06256,
+   "z": 6543,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Shivling_(mountain)"
+  },
+  {
+   "art": "ort",
+   "name": "Tapovan",
+   "lat": 30.93083,
+   "lon": 79.08283,
+   "z": 4420,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%203-6%20Scott%20Gangotri.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Shivling Westgipfel",
+   "lat": 30.87583,
+   "lon": 79.05811,
+   "z": 6038,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/40/13/shivling/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SHIVLING_WEST_RIDGE_NORMAL_ROUTE",
+   "name": "Westgrat (Erstbesteigung 1974, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Laxman Singh, Ang Tharkey, Pemba Tharkey, Pasang Sherpa, Dorje unter Hukam Singh, 3. Juni 1974",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; Eis, loser Fels, Fixseile über 2 km beim Erstbegang",
+   "grad_uiaa": "Fels III, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Tapovan",
+     "lat": 30.93083,
+     "lon": 79.08283,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Westfuß",
+     "lat": 30.895,
+     "lon": 79.04478,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke",
+     "lat": 30.88389,
+     "lon": 79.04728,
+     "z": 5220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Westgrat",
+     "lat": 30.8775,
+     "lon": 79.05172,
+     "z": 5475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 30.8775,
+     "lon": 79.05561,
+     "z": 5925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfeleisfeld",
+     "lat": 30.87694,
+     "lon": 79.06033,
+     "z": 6180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shivling",
+     "lat": 30.87974,
+     "lon": 79.06256,
+     "z": 6543,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Gletscherschutt",
+     "von_z": 4420,
+     "bis_z": 4920,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Firnflanke",
+     "von_z": 4920,
+     "bis_z": 5220,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Aufschwung zum Grat",
+     "von_z": 5220,
+     "bis_z": 5925,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 5925,
+     "bis_z": 6180,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Steiles Eis zum Gipfel",
+     "von_z": 6180,
+     "bis_z": 6543,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "https://en.wikipedia.org/wiki/Shivling_(mountain)",
+    "https://huberbuam.de/en/alpine-highlights/details/shivling.html",
+    "https://publications.americanalpineclub.org/articles/12199712300"
+   ],
+   "offen": "Verlauf und Höhen am Gelände geschätzt. Der AAJ nennt den Grat durch Eisschlag sehr gefährlich.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "Abruf https://huberbuam.de/en/alpine-highlights/details/shivling.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHIVLING_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Laxman Singh, Ang Tharkey, Pemba Tharkey, Pasang Sherpa, Dorje unter Hukam Singh, 3. Juni 1974",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; Eis, loser Fels, Fixseile über 2 km beim Erstbegang",
+   "grad_uiaa": "Fels III, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Tapovan",
+     "lat": 30.93083,
+     "lon": 79.08283,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Westfuß",
+     "lat": 30.895,
+     "lon": 79.04478,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke",
+     "lat": 30.88389,
+     "lon": 79.04728,
+     "z": 5220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Westgrat",
+     "lat": 30.8775,
+     "lon": 79.05172,
+     "z": 5475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 30.8775,
+     "lon": 79.05561,
+     "z": 5925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfeleisfeld",
+     "lat": 30.87694,
+     "lon": 79.06033,
+     "z": 6180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shivling",
+     "lat": 30.87974,
+     "lon": 79.06256,
+     "z": 6543,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Gletscherschutt",
+     "von_z": 4420,
+     "bis_z": 4920,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Firnflanke",
+     "von_z": 4920,
+     "bis_z": 5220,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Aufschwung zum Grat",
+     "von_z": 5220,
+     "bis_z": 5925,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 5925,
+     "bis_z": 6180,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Steiles Eis zum Gipfel",
+     "von_z": 6180,
+     "bis_z": 6543,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "https://en.wikipedia.org/wiki/Shivling_(mountain)",
+    "https://huberbuam.de/en/alpine-highlights/details/shivling.html",
+    "https://publications.americanalpineclub.org/articles/12199712300"
+   ],
+   "offen": "Meistbegangener Weg.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "Abruf https://huberbuam.de/en/alpine-highlights/details/shivling.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SHIVLING_WEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SHIVLING_ABSTIEG",
+   "name": "Üblicher Abstieg: Westseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Laxman Singh, Ang Tharkey, Pemba Tharkey, Pasang Sherpa, Dorje unter Hukam Singh, 3. Juni 1974",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; Eis, loser Fels, Fixseile über 2 km beim Erstbegang",
+   "grad_uiaa": "Fels III, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Tapovan",
+     "lat": 30.93083,
+     "lon": 79.08283,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Westfuß",
+     "lat": 30.895,
+     "lon": 79.04478,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke",
+     "lat": 30.88389,
+     "lon": 79.04728,
+     "z": 5220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Westgrat",
+     "lat": 30.8775,
+     "lon": 79.05172,
+     "z": 5475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 30.8775,
+     "lon": 79.05561,
+     "z": 5925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfeleisfeld",
+     "lat": 30.87694,
+     "lon": 79.06033,
+     "z": 6180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shivling",
+     "lat": 30.87974,
+     "lon": 79.06256,
+     "z": 6543,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Gletscherschutt",
+     "von_z": 4420,
+     "bis_z": 4920,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Firnflanke",
+     "von_z": 4920,
+     "bis_z": 5220,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Aufschwung zum Grat",
+     "von_z": 5220,
+     "bis_z": 5925,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 5925,
+     "bis_z": 6180,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Steiles Eis zum Gipfel",
+     "von_z": 6180,
+     "bis_z": 6543,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "https://en.wikipedia.org/wiki/Shivling_(mountain)",
+    "https://huberbuam.de/en/alpine-highlights/details/shivling.html",
+    "https://publications.americanalpineclub.org/articles/12199712300"
+   ],
+   "offen": "Abstieg über die Aufstiegslinie, auch von den Begehern des Ostgrats 1981 genutzt. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "Abruf https://huberbuam.de/en/alpine-highlights/details/shivling.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SHIVLING_WEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_SHIVLING_EAST_RIDGE",
+   "name": "Ostpfeiler und Ostgrat (1981)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "Doug Scott, Greg Child, Georges Bettembourg, Rick White, Gipfel 15. Juni 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.10, A2, 56 Seillängen (TD+)",
+   "grad_uiaa": "Fels VI+, A3",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Gangotri-Gletscher",
+     "lat": 30.88,
+     "lon": 79.092,
+     "z": 4490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers",
+     "lat": 30.87805,
+     "lon": 79.07617,
+     "z": 5335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler Mitte",
+     "lat": 30.88028,
+     "lon": 79.06867,
+     "z": 5785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratkopf",
+     "lat": 30.88,
+     "lon": 79.06478,
+     "z": 6195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shivling",
+     "lat": 30.87974,
+     "lon": 79.06256,
+     "z": 6543,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Pfeilerfuß",
+     "von_z": 4490,
+     "bis_z": 5335,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%203-6%20Scott%20Gangotri.pdf"
+    },
+    {
+     "name": "Granitpfeiler mit Rissen",
+     "von_z": 5335,
+     "bis_z": 5785,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199712300"
+    },
+    {
+     "name": "Verschneite Felsschneiden",
+     "von_z": 5785,
+     "bis_z": 6195,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%203-6%20Scott%20Gangotri.pdf"
+    },
+    {
+     "name": "Eisgrat zum Gipfel",
+     "von_z": 6195,
+     "bis_z": 6543,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%203-6%20Scott%20Gangotri.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%203-6%20Scott%20Gangotri.pdf",
+    "https://publications.americanalpineclub.org/articles/12199712300",
+    "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+   ],
+   "offen": "Rund 60 Seillängen laut Scott, 56 laut AAJ. A2 bis A3m, als A3 nicht gezählt, die freie Schwierigkeit zählt.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1982_files/AJ%201982%203-6%20Scott%20Gangotri.pdf",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHIVLING_NORTH_PILLAR_JAPANESE_ROUTE",
+   "name": "Nordpfeiler, japanische Route (1980)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Fujita, Kubo, Yamamoto, 1980",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "52 Seillängen, 3000 m Fixseil, 1200 m",
+   "grad_uiaa": "Fels VI, A2 (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Tapovan",
+     "lat": 30.93083,
+     "lon": 79.08283,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordpfeilers",
+     "lat": 30.89,
+     "lon": 79.06811,
+     "z": 5220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Pfeiler",
+     "lat": 30.88333,
+     "lon": 79.06394,
+     "z": 6020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Gipfelwand",
+     "lat": 30.88139,
+     "lon": 79.06255,
+     "z": 6275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shivling",
+     "lat": 30.87974,
+     "lon": 79.06256,
+     "z": 6543,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 4420,
+     "bis_z": 5220,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Nordpfeiler, Granit",
+     "von_z": 5220,
+     "bis_z": 6020,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Schräge Terrasse und Rampe",
+     "von_z": 6020,
+     "bis_z": 6275,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214450.pdf"
+    },
+    {
+     "name": "Gipfelbereich",
+     "von_z": 6275,
+     "bis_z": 6543,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214450.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "https://publications.americanalpineclub.org/articles/13201214450.pdf",
+    "https://publications.americanalpineclub.org/articles/12200137003",
+    "https://www.himalayanclub.org/hj/38/12/the-gangotri-expedition/"
+   ],
+   "offen": "Der Himalayan Journal beschreibt die Linie von 1980 über Westgrat, Querung unter dem Gipfelfeld und Nordgrat. Schwierigkeiten geschätzt.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "Abruf https://huberbuam.de/en/alpine-highlights/details/shivling.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHIVLING_NORTHEAST_FACE",
+   "name": "Nordostwand (Italiener 1986)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "Paolo Bernascone, Fabrizio Manoni, Enrico Rosso, 1986",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, A1, 85 bis 90 Grad, 1300 m",
+   "grad_uiaa": "Fels VI, A1, Eis 90 Grad",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Tapovan",
+     "lat": 30.93083,
+     "lon": 79.08283,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 30.88916,
+     "lon": 79.07033,
+     "z": 5075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand Mitte",
+     "lat": 30.885,
+     "lon": 79.06894,
+     "z": 5610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand oben",
+     "lat": 30.88222,
+     "lon": 79.06533,
+     "z": 6105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shivling",
+     "lat": 30.87974,
+     "lon": 79.06256,
+     "z": 6543,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 4420,
+     "bis_z": 5075,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Unteres Eisfeld",
+     "von_z": 5075,
+     "bis_z": 5610,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Steile Mixedzone, bis 90 Grad",
+     "von_z": 5610,
+     "bis_z": 6105,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6105,
+     "bis_z": 6543,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "https://en.wikipedia.org/wiki/Shivling_(mountain)"
+   ],
+   "offen": "Grad und Länge aus der Bildlegende, Verlauf geschätzt.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "Abruf https://en.wikipedia.org/wiki/Shivling_(mountain)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHIVLING_SHIVA_S_LINE",
+   "name": "Shiva's Line, direkter Nordpfeiler (2000)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Thomas Huber, Iwan Wolf, Gipfel 31. Mai 2000",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10+ (laut anderer Angabe 5.11), A4, M6, 70 Grad, 1443 m",
+   "grad_uiaa": "Fels VII, A4, M6",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": "M6",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Tapovan",
+     "lat": 30.93083,
+     "lon": 79.08283,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordpfeilers",
+     "lat": 30.89,
+     "lon": 79.06811,
+     "z": 5220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Pfeiler",
+     "lat": 30.88333,
+     "lon": 79.06394,
+     "z": 6020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Gipfelwand",
+     "lat": 30.88139,
+     "lon": 79.06255,
+     "z": 6275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shivling",
+     "lat": 30.87974,
+     "lon": 79.06256,
+     "z": 6543,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 4420,
+     "bis_z": 5220,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://huberbuam.de/en/alpine-highlights/details/shivling.html"
+    },
+    {
+     "name": "Unterer Pfeiler (Linie Kammerlander und Hainz)",
+     "von_z": 5220,
+     "bis_z": 6020,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://huberbuam.de/en/alpine-highlights/details/shivling.html"
+    },
+    {
+     "name": "Rampensystem um die überhängende Wand",
+     "von_z": 6020,
+     "bis_z": 6275,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://huberbuam.de/en/alpine-highlights/details/shivling.html"
+    },
+    {
+     "name": "Gipfelwand direkt, rund 400 m neu",
+     "von_z": 6275,
+     "bis_z": 6543,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200137003"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://huberbuam.de/en/alpine-highlights/details/shivling.html",
+    "https://publications.americanalpineclub.org/articles/12200137003",
+    "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+   ],
+   "offen": "A4 technisch, als 8 eingetragen. Ausgezeichnet mit dem Piolet d’Or.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://huberbuam.de/en/alpine-highlights/details/shivling.html",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHIVLING_SHIVA_S_ICE",
+   "name": "Shiva's Ice (2017)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Simon Gietl, Vittorio Messini, Oktober 2017",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI5, M6, 1100 m",
+   "grad_uiaa": "M6, WI5",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Tapovan",
+     "lat": 30.93083,
+     "lon": 79.08283,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostflanke",
+     "lat": 30.88916,
+     "lon": 79.07033,
+     "z": 5075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinne",
+     "lat": 30.885,
+     "lon": 79.06894,
+     "z": 5610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe unter der Gipfelwand",
+     "lat": 30.88333,
+     "lon": 79.06394,
+     "z": 6020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shivling",
+     "lat": 30.87974,
+     "lon": 79.06256,
+     "z": 6543,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 4420,
+     "bis_z": 5075,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214450.pdf"
+    },
+    {
+     "name": "Rinne zur Nordostflanke",
+     "von_z": 5075,
+     "bis_z": 5610,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214450.pdf"
+    },
+    {
+     "name": "Eis und Mixed, WI5 M6",
+     "von_z": 5610,
+     "bis_z": 6020,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214450.pdf"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 6020,
+     "bis_z": 6543,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214450.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214450.pdf",
+    "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "https://planetmountain.com/en/news/shivling-the-video-of-simon-gietl-and-vittorio-messini-climbing-shivas-ice/48519"
+   ],
+   "offen": "Kürzt die japanische Route ab. Verlauf geschätzt.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "Abruf https://en.wikipedia.org/wiki/Shivling_(mountain)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHIVLING_NORTH_FACE_TO_NORTHWEST_RIDGE",
+   "name": "Nordwand zum Nordwestgrat (2005)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2005,
+   "erstbegeher": "Kazuya Hiraide, Kei Taniguchi, 2005",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV+/V, 70 Grad, 1400 m",
+   "grad_uiaa": "Fels V, Eis 70 Grad",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Tapovan",
+     "lat": 30.93083,
+     "lon": 79.08283,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 30.88916,
+     "lon": 79.05644,
+     "z": 5070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand Mitte",
+     "lat": 30.88528,
+     "lon": 79.05894,
+     "z": 5615,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat",
+     "lat": 30.88194,
+     "lon": 79.05894,
+     "z": 6070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shivling",
+     "lat": 30.87974,
+     "lon": 79.06256,
+     "z": 6543,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 4420,
+     "bis_z": 5070,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Nordwand",
+     "von_z": 5070,
+     "bis_z": 5615,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Steiles Mixed zum Grat",
+     "von_z": 5615,
+     "bis_z": 6070,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Nordwestgrat zum Gipfel",
+     "von_z": 6070,
+     "bis_z": 6543,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "https://en.wikipedia.org/wiki/Shivling_(mountain)"
+   ],
+   "offen": "Grad und Länge aus der Bildlegende, Verlauf geschätzt.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "Abruf https://en.wikipedia.org/wiki/Shivling_(mountain)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHIVLING_SUEDTIROLER_START",
+   "name": "Nordostpfeiler mit Südtiroler Einstieg (1993)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1993,
+   "erstbegeher": "Hans Kammerlander, Christoph Hainz, 1993, oben über die japanische Route",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1100 m",
+   "grad_uiaa": "Fels VII, A2 (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Tapovan",
+     "lat": 30.93083,
+     "lon": 79.08283,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostpfeilers",
+     "lat": 30.88916,
+     "lon": 79.07033,
+     "z": 5075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler Mitte Nordost",
+     "lat": 30.885,
+     "lon": 79.06894,
+     "z": 5610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Pfeiler",
+     "lat": 30.88333,
+     "lon": 79.06394,
+     "z": 6020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Gipfelwand",
+     "lat": 30.88139,
+     "lon": 79.06255,
+     "z": 6275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shivling",
+     "lat": 30.87974,
+     "lon": 79.06256,
+     "z": 6543,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 4420,
+     "bis_z": 5075,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Neuer Einstiegspfeiler",
+     "von_z": 5075,
+     "bis_z": 5610,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+    },
+    {
+     "name": "Pfeiler bis zur Schulter",
+     "von_z": 5610,
+     "bis_z": 6020,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://huberbuam.de/en/alpine-highlights/details/shivling.html"
+    },
+    {
+     "name": "Japanische Route: Rampe",
+     "von_z": 6020,
+     "bis_z": 6275,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214450.pdf"
+    },
+    {
+     "name": "Gipfelbereich",
+     "von_z": 6275,
+     "bis_z": 6543,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214450.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/",
+    "https://huberbuam.de/en/alpine-highlights/details/shivling.html",
+    "https://publications.americanalpineclub.org/articles/12200137003"
+   ],
+   "offen": "Wikipedia führt ihn als Nordpfeiler. Schwierigkeiten geschätzt.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_SHIVLING_WESTGIPFEL_SO",
+   "name": "Westgipfel über den Südostgrat (1983)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Chris Bonington, Jim Fotheringham, 1983",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; Alpinstil",
+   "grad_uiaa": "Fels V, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südwestlicher Wandfuß",
+     "lat": 30.86583,
+     "lon": 79.05005,
+     "z": 5385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 30.87166,
+     "lon": 79.05533,
+     "z": 5825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 30.87583,
+     "lon": 79.05811,
+     "z": 6038,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Südostgrat",
+     "von_z": 5385,
+     "bis_z": 5825,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/13/shivling/"
+    },
+    {
+     "name": "Oberer Grat zum Westgipfel",
+     "von_z": 5825,
+     "bis_z": 6038,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/13/shivling/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayanclub.org/hj/40/13/shivling/",
+    "https://en.wikipedia.org/wiki/Shivling_(mountain)"
+   ],
+   "offen": "Nebengipfel. Abstieg über den Westgrat der Nordwand. Verlauf geschätzt.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SHIVLING_SHIVAS_RIDGE",
+   "name": "Shiva's Ridge auf der Westseite (Crook und Walton)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Martin Crook, Nick Walton, 1995",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alpin D, Schlüsselstelle 5 (französisch), 25 Seillängen",
+   "grad_uiaa": "Fels V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Grats",
+     "lat": 30.8775,
+     "lon": 79.05172,
+     "z": 5475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat Mitte Shiva",
+     "lat": 30.8775,
+     "lon": 79.05561,
+     "z": 5925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende am Westgrat",
+     "lat": 30.87694,
+     "lon": 79.06033,
+     "z": 6180,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 5475,
+     "bis_z": 5925,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199625403"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 5925,
+     "bis_z": 6180,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199625403"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199625403",
+    "https://en.wikipedia.org/wiki/Shivling_(mountain)"
+   ],
+   "offen": "Belegt sind Name, Seillängen und Grad auf der Westseite. Wo der Grat endet und das genaue Jahr sind unsicher, der Bericht erschien 1996.",
+   "gesucht": [
+    "Shivling climbing history first ascent 1974 west ridge; east ridge 1981 Scott; north pillar 1980 Japanese; northeast face 1986; Shiva's Line 2000",
+    "Abruf https://explorersweb.com/climbing-history-of-the-peaks-of-the-2024-cutting-edge-grants-part-1-shivling/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
