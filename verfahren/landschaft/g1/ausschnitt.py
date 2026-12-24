@@ -14,5 +14,7 @@ np.save(B+'bild.npy',np.load(A+'bild.npy',mmap_mode='r')[i0//2:i1//2,j0//2:j1//2
 Ti=Transformer.from_crs(K['epsg'],4326,always_xy=True);xa,yb=x0+j0*res,y1-i0*res;h,w=i1-i0,j1-j0;G['ziel'][2]=xa;G['ziel'][5]=yb;G['form']=[h,w];E=[Ti.transform(x,y) for x in (xa,xa+w*res) for y in (yb,yb-h*res)];G['B']=[min(e[1] for e in E),min(e[0] for e in E),max(e[1] for e in E),max(e[0] for e in E)];json.dump(G,open(B+'gitter.json','w'))
 gg=json.load(open(A+'grob.json'));gz=np.load(A+'grob.npy');st=np.zeros(gz.shape,bool);r=gg['ziel'][0];st[int((gg['ziel'][5]-yb+400)/r):int((gg['ziel'][5]-yb+h*res-400)/r),int((xa+400-gg['ziel'][2])/r):int((xa+w*res-400-gg['ziel'][2])/r)]=True;np.save(B+'grob.npy',gz);np.save(B+'stueck.npy',st);json.dump(gg,open(B+'grob.json','w'))
 c=[(xa+400,yb-400),(xa+w*res-400,yb-400),(xa+w*res-400,yb-h*res+400),(xa+400,yb-h*res+400)];L=[[round(v,5) for v in Ti.transform(*p)[::-1]]+[1000] for p in c+c[:1]];json.dump(dict(stueck=K['stueck'],km2=0,regel='Probe',linie=L),open(B+'grenze.json','w'))
-for f in ('osm.json','bild.json'):shutil.copy(A+f,B+f)
+for f in ('osm.json','bild.json'):
+    if os.path.exists(A+f):shutil.copy(A+f,B+f)
+    elif f=='osm.json':json.dump(dict(punkte=[],wege=[],wasser_flaechen=[],wasser_linien=[]),open(B+f,'w'))
 print('Ausschnitt',(h,w),round(h*w*res*res/1e6,1),'km²')

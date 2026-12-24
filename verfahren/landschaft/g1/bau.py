@@ -17,7 +17,7 @@ BAUSTEIN=["Weg und Geröll","Flacher Gletscher","Gletscherbruch","Randkluft","Fi
 ART=["Wanderweg","Gehgelände","Klettern","Wasser"];FEST=["fest","normal","brüchig","sehr brüchig"];HERK=["gemessen","belegt","berechnet","geschätzt"]
 f32=lambda a:np.ascontiguousarray(a,np.float32)
 SERAC=(1/2000.,1/300.,1/60.)      # Treffer je Tag durch Eisschlag fuer die drei Stufen der Anzeige, fuer alle Massive gleich
-LEICHT_ABSTIEG=('Leichtester Weg','Üblicher Abstieg','Leichteste Route')
+LEICHT_ABSTIEG=('Leichtester Weg','Üblicher Abstieg','Leichteste Route','Abstieg')
 STEIN_FEST=(.005,.025,.12,.5)      # P103: getroffen je Stunde in Prozent bei einem halben Hektar steilem Fels darueber, nach der Festigkeit (fest, normal, bruechig, sehr bruechig)
 STEIN_BREIT=25.      # Breite der Bahn in Metern, fuer die das gilt (Gitter der Eichung am Gouter in referenz/rechnung/stein.py)
 STEIN=(.01,.04,.12)   # Grenzen der drei Stufen der Anzeige in Prozent je Stunde, fuer alle Massive gleich: 3 ab dem Wert fuer bruechigen Fels unter einem halben Hektar
@@ -477,6 +477,7 @@ class Massiv:
             zk=F['z'][np.array(S['ket'])].astype('f8');return float(np.max(np.maximum.accumulate(zk)-zk))
         def folgt(D,r):
             """Leichtester Weg und ueblicher Abstieg, die einer Route folgen, sind keine eigenen Routen (P336): Kennung dieser Route"""
+            if r['id'] in s.K.get('folgt_auch',{}):return s.K['folgt_auch'][r['id']]      # dieselbe Route steht zweimal in der Recherche (Konfig, mit Grund)
             if not str(r['name']).startswith(LEICHT_ABSTIEG):return None
             if r.get('folgt') or r.get('gleich_wie'):return r.get('folgt') or r.get('gleich_wie')
             w_=[(p['lat'],p['lon']) for p in r['wegpunkte']]
@@ -773,7 +774,7 @@ class Massiv:
             jn=[]
             for j_,a in enumerate(r['abschnitte']):
                 st_=[l for l in lauf if l[0]==j_];jn+=[j_]*max(len(st_),1)
-                if not st_:ab.append(dict(name=a['name'],von=a['von_z'],bis=a['bis_z'],baustein=a['baustein'],fels=a['fels'],eis=a.get('eis',0),haken=a.get('haken',0),markant=a.get('markant',False),felder_von=0,felder_bis=-1,**(dict(abseilen=True,hoehe_m=int(a.get('hoehe_m') or 0)) if a.get('abseilen') else {})))
+                if not st_:ab.append(dict(name=a['name'],von=a['von_z'],bis=a['bis_z'],baustein=a['baustein'],fels=a['fels'],eis=a.get('eis',0),haken=a.get('haken',0),markant=a.get('markant',False),felder_von=0,felder_bis=-1))      # eine Abseilstelle, fuer die im Modell kein eigenes Feld liegt (oft nur 10 m), ist hier ein gewoehnlicher Abschnitt ohne Feld
                 for _,m_,v_,b_ in st_:
                     if m_:
                         fu,fo=ket[v_],ket[b_];un=[round(float(F['x'][fu]),1),round(float(F['y'][fu]),1),round(float(F['zmin'][fu]),1)];ob_=[round(float(F['x'][fo]),1),round(float(F['y'][fo]),1),round(float(F['zmax'][fo]),1)]
@@ -1265,6 +1266,21 @@ class Massiv:
                     for r in D['routen']:
                         for a in r['abschnitte']:
                             if r['id']==q['route'] and a['name'].startswith(q['abschnitt']):a.update(q['setze'])
+            wf=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','konfig','massiv_%02d_wege.json'%int(s.K['nr']))
+            if os.path.exists(wf):      # Lage der Wegpunkte je Route, von Hand auf die richtige Bergseite gesetzt (massiv_NN_wege.json)
+                N=json.load(open(wf,encoding='utf8'))
+                for D in s._rech:
+                    for r in D['routen']:
+                        w=N['routen'].get(r['id'])
+                        if not w:continue
+                        assert len(w)==len(r['wegpunkte']),r['id']
+                        um={p['z']:x[2] for p,x in zip(r['wegpunkte'],w)}
+                        for a in r['abschnitte']:
+                            for k_ in ('von_z','bis_z'):a[k_]=um.get(a.get(k_),a.get(k_))
+                        for p,x in zip(r['wegpunkte'],w):p['lat'],p['lon'],p['z']=x
+                    for o in D.get('orte',[]):
+                        x=N['orte'].get('%s|%s'%(o['name'],o['z']))
+                        if x:o['lat'],o['lon'],o['z']=x
             kw={(q['name'],q.get('z')):q for q in s.K.get('wegpunkte_korrektur',[])}      # Wegpunkte, deren geschätzte Lage nicht zum Gelände passt (Konfig, mit Grund). Die Recherche selbst bleibt, wie sie ist
             for D in s._rech:
                 for p in [p for r in D['routen'] for p in r['wegpunkte']]+D.get('orte',[]):

@@ -22,11 +22,13 @@ def _hol(u):
         except requests.RequestException:pass
         time.sleep(2+3*i)
     raise RuntimeError('keine Antwort '+u[:200])
-def ign(ebene,epsg,ziel,form,res,q=2.5,block=700):
+def ign(ebene,epsg,ziel,form,res,q=2.5,block=700,nur=None):
     """Dienst der IGN in Blöcken, feiner geholt als das Gitter und gemittelt"""
     z=np.full(form,np.nan,'f4');h,w=form
     def eins(k):
-        r,c=k;hh,ww=min(block,h-r),min(block,w-c);t=ziel*rasterio.Affine.translation(c,r);l=transform_bounds('EPSG:%d'%epsg,'EPSG:2154',t.c,t.f-hh*res,t.c+ww*res,t.f,densify_pts=21)
+        r,c=k;hh,ww=min(block,h-r),min(block,w-c)
+        if nur is not None and not nur[r:r+hh,c:c+ww].any():return
+        t=ziel*rasterio.Affine.translation(c,r);l=transform_bounds('EPSG:%d'%epsg,'EPSG:2154',t.c,t.f-hh*res,t.c+ww*res,t.f,densify_pts=21)
         x0,y1=math.floor(l[0]/10)*10-20,math.ceil(l[3]/10)*10+20;n,m=int((l[2]+20-x0)/q)+1,int((y1-l[1]+20)/q)+1
         with MemoryFile(_hol(WMS%(ebene,x0,y1-m*q,x0+n*q,y1,n,m))) as f,f.open() as s:a=s.read(1).astype('f4')
         a[(a<150)|(a>4850)]=np.nan;o=np.full((hh,ww),np.nan,'f4')
@@ -71,7 +73,12 @@ def laden(nr,B,epsg,ziel,form,res):
         p=A+'roh_'+n+'.npy'
         if not os.path.exists(p):t=time.time();a=f();np.save(p,a);print('Höhen',n,round(float(np.isfinite(a).mean())*100,1),'% des Kastens,',round(time.time()-t),'s',flush=True)
         return np.load(p,mmap_mode='r')
-    z=np.array(roh('hd',lambda:ign(HD%'MNT',epsg,ziel,form,res)));qu=np.where(np.isfinite(z),1,0).astype('u1')
+    z=np.array(roh('hd',lambda:ign(HD%'MNT',epsg,ziel,form,res)))
+    # Das Geländemodell schneidet freistehende Nadeln teils ab (Dent du Géant 40 m). Im steilen Gelände (ab 50 Grad) über der Baumgrenze gilt dort die Oberfläche (MNS), sonst nicht (Wald, Häuser)
+    o=roh('hdo',lambda:ign(HD%'MNS',epsg,ziel,form,res,nur=(z>2500)));n_=0
+    for r in range(0,form[0],500):
+        s=slice(r,r+500);zz=z[s];oo=o[s];gy,gx=np.gradient(oo,res);m=(zz>2500)&(oo-zz>4)&(oo-zz<150)&(np.nan_to_num(np.hypot(gx,gy))>1.2);zz[m]=oo[m];z[s]=zz;n_+=int(m.sum())
+    R.append('Nadeln aus der Oberfläche statt aus dem Geländemodell: %d Punkte'%n_);qu=np.where(np.isfinite(z),1,0).astype('u1')
     for n,nm,f in (('ch','swissALTI3D',lambda:laender.schweiz(B,epsg,ziel,form,res)),('vda','DTM Aostatal',lambda:aosta(epsg,ziel,form,res)),('rge','RGE ALTI',lambda:ign('ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES',epsg,ziel,form,res))):
         if n=='rge' and not (np.isnan(z)&(np.load(A+'dom.npy')>0)).any():continue      # wird hier nicht gebraucht, die drei feinen Quellen decken alles
         b=roh(n,f);neu=~np.isfinite(z)&np.isfinite(b);qu[neu]={'ch':2,'vda':3,'rge':4}[n];z=verbinden(z,b,res,nm,R)
