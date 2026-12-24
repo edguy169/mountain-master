@@ -18,6 +18,7 @@ public sealed class Linienregeln
     public readonly double DirektWandAbM, DirektAbweichung, DirektBohrhaken, GipfelNahM, GipfelNahTiefer;
     public readonly int ErkundenLeute, ErkundenTage, Plaetze;
     public readonly double KastenM, WandAnteil;
+    public readonly double EndeDarueberM, EndeUmkreisM, KurzMindestensM; public readonly int AbseilenRissBis;
 
     public Linienregeln(JsonElement d)
     {
@@ -28,6 +29,7 @@ public sealed class Linienregeln
         var u = d.GetProperty("umweg"); Umwege = (int)Z(u, "hoechstens"); FensterM = Bewegungsregeln.L(u, "fenster_m"); UmwegMal = Z(u, "hoechstens_mal"); UmMindestens = Z(u, "um_mindestens"); GleichBis = Z(u, "gleich_bis");
         var m = d.GetProperty("meinung"); SchwerBis = Z(m, "schwer_bis"); GefahrGrossAb = Z(m, "gefahr_gross_ab"); GefahrRuhigBis = Z(m, "gefahr_ruhig_bis"); StundenAmTag = Z(m, "stunden_am_tag");
         var r = d.GetProperty("direttissima"); DirektWandAbM = Z(r, "wand_ab_m"); DirektAbweichung = Z(r, "abweichung_anteil"); DirektBohrhaken = Z(r, "bohrhaken_je_100_m"); GipfelNahM = Z(r, "gipfel_nah_m"); GipfelNahTiefer = Z(r, "gipfel_nah_tiefer_m");
+        var n = d.GetProperty("ende"); EndeDarueberM = Z(n, "darueber_m"); EndeUmkreisM = Z(n, "umkreis_m"); AbseilenRissBis = (int)Z(n, "abseilen_riss_bis"); KurzMindestensM = Z(d.GetProperty("kurz"), "mindestens_m");
         WandAnteil = Z(d.GetProperty("wand"), "unten_oben_anteil");
         var e = d.GetProperty("erkunden"); ErkundenLeute = (int)Z(e, "leute"); ErkundenTage = (int)Z(e, "tage"); KastenM = Z(e, "kasten_m"); Plaetze = (int)Z(e, "plaetze");
     }

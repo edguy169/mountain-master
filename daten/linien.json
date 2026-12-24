@@ -1,5 +1,5 @@
 {
- "stand": "S4.3, zu P136, P333, P168, P170, P193, P325. Alles mit ANNAHME sind Startwerte, die nicht im Konzept stehen",
+ "stand": "S4.3, zu P136, P333, P168, P170, P193, P325, P340. Alles mit ANNAHME sind Startwerte, die nicht im Konzept stehen",
  "neu_ab_anteil": 0.3,
  "luecke": {"_": "ANNAHME: Eine Lücke im Strich füllt er in der Nähe. Gesucht wird, wo der Weg über ein Feld höchstens korridor_mal so lang ist wie die Luftlinie, plus korridor_plus_m. Findet er nichts, überall. Zu Schweres nimmt er nur, wenn nichts anderes da ist (zählt zu_schwer_mal so viel)", "korridor_mal": 1.6, "korridor_plus_m": 120, "zu_schwer_mal": 10},
  "stellen": {"_": "ANNAHME: So viele der schwersten und der gefährlichsten Stellen werden markiert, jede höchstens so lang wie eine Stelle (P105) und nicht mehr als abstand leichter als die schlimmste. Schwer zählt ab 3 (Klettern), Gefahr ab der niedrigsten Stufe", "je_art": 3, "laenge_m": 100, "schwer_ab": 3, "schwer_abstand": 1, "gefahr_ab": 2, "gefahr_abstand": 1.5},
@@ -7,5 +7,7 @@
  "meinung": {"_": "Schwer bis 2 Punkte darüber aus P325. ANNAHME: Ab wann er eine Linie gefährlich oder ruhig nennt (seine Schätzung von 0 bis 10) und wie viele Stunden man an einem Tag klettert (wie bei den Probetouren in S3)", "schwer_bis": 2, "gefahr_gross_ab": 5, "gefahr_ruhig_bis": 2, "stunden_am_tag": 10},
  "direttissima": {"_": "P193. ANNAHME: Endet eine Route der Karte auf dem Grat höchstens so weit neben und unter dem Gipfel, zählt sie als bis zum Gipfel geklettert", "gipfel_nah_m": 150, "gipfel_nah_tiefer_m": 100, "wand_ab_m": 300, "abweichung_anteil": 0.1, "bohrhaken_je_100_m": 3},
  "wand": {"_": "ANNAHME: Wer durch eine Wand will, steigt im unteren Teil ein und oben aus, jeweils dieser Anteil der Wandhöhe. Sonst wäre der günstigste Weg der niedrige Rand der Wand", "unten_oben_anteil": 0.35},
+ "ende": {"_": "P340. ANNAHME: Eine Linie hört mitten in der Wand auf, wenn dieselbe Wand im Umkreis noch so weit hinaufgeht. Abseilen geht, wo Haken halten, also bis zu dünnen Rissen (P123)", "darueber_m": 100, "umkreis_m": 150, "abseilen_riss_bis": 2},
+ "kurz": {"_": "P340: kurze Routen, wenn die ganze Wand zu schwer ist oder nur ein Tag Zeit ist. ANNAHME: Unter einer Seillänge schlägt er keine vor", "mindestens_m": 50},
  "erkunden": {"_": "Zwei Leute und drei Tage aus P171. ANNAHME: Von so vielen möglichen Plätzen werden die nächsten geprüft, aus jedem Kästchen einer", "leute": 2, "tage": 3, "kasten_m": 250, "plaetze": 400}
 }

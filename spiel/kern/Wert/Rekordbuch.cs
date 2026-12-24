@@ -92,6 +92,12 @@ public sealed class Rekordbuch
         };
     }
 
+    /// <summary>Neue Linien, die auf keiner Karte stehen und seit dem Anfang dieses Jahres jemand geklettert hat. Wer sie später wiederholt oder verlängert, hat keine ganz neue Route (P340).</summary>
+    public IReadOnlyList<(string Id, int[] Felder)> Eigene => _eigene;
+    private readonly List<(string Id, int[] Felder)> _eigene = new(); private readonly HashSet<int> _eigeneFelder = new();
+    /// <summary>Geht über dieses Feld schon so eine Linie?</summary>
+    public bool Eigenes(int feld) => _eigeneFelder.Contains(feld);
+
     /// <summary>Hat man sich auf dieser Route bei der ersten Begehung an Haken hochgezogen? Die Karte sagt es bis 1962, sonst zählt eine schwere Stelle mit Rissen oder Bohrhaken.</summary>
     private static bool MitHaken(Route r) => r.Abschnitte.Any(a => a.Haken > 0 && a.Fels >= 7) || (r.Abschnitte.Length == 0 && r.WertFels >= 7);
 
@@ -155,6 +161,7 @@ public sealed class Rekordbuch
             bool warNurHaken = g.Frei && !g.NeueRoute && AnRoute(g.Weg).Frei == 0 && g.Rechnung.Stelle >= 7;
             _route[g.Weg] = AnRoute(g.Weg).Dazu(g.Frei, winter, ohneFlasche, l.Rang, l.Stunden);
             if (warNurHaken) FreieWeltweit++;
+            if (g.NeueRoute && i == 0 && g.Felder.Count > 1 && _g.Route(g.Weg) is null && _eigene.All(x => x.Id != g.Weg)) { _eigene.Add((g.Weg, g.Felder.ToArray())); _eigeneFelder.UnionWith(g.Felder); }
             if (g.Ort < 0) continue;
             _berg[Kennung(g.Berg)] = AmBerg(g.Ort).Dazu(g.Frei, winter, ohneFlasche, l.Rang, 0);
             _menschen[Kennung(g.Berg)] = _menschen.GetValueOrDefault(Kennung(g.Berg)) + menschen;

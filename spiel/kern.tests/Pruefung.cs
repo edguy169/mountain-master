@@ -18,6 +18,12 @@ public sealed class PruefungFehlt : Exception
     public PruefungFehlt(string text) : base(text) { }
 }
 
+/// <summary>Hier fehlt etwas, ohne das die Prüfung nicht laufen kann, etwa eine Karte aus dem Kartenprojekt. Sie zählt dann weder als grün noch als rot, steht aber da.</summary>
+public sealed class PruefungFaelltAus : Exception
+{
+    public PruefungFaelltAus(string text) : base(text) { }
+}
+
 public static class Ist
 {
     public static void Wahr(bool bedingung, string text) { if (!bedingung) throw new PruefungFehlt(text); }
@@ -68,6 +74,7 @@ public static class PruefungLauf
             var uhr = Stopwatch.StartNew();
             string? fehler = null;
             try { m.Invoke(null, null); }
+            catch (TargetInvocationException e) when (e.InnerException is PruefungFaelltAus) { aus.WriteLine($"fällt aus {name}: {e.InnerException.Message}"); continue; }
             catch (TargetInvocationException e) { fehler = e.InnerException is PruefungFehlt ? e.InnerException.Message : $"{e.InnerException?.GetType().Name}: {e.InnerException?.Message}"; }
             uhr.Stop();
             var z = new Zeitmessung(name, attr!.Grenze, uhr.Elapsed.TotalSeconds);

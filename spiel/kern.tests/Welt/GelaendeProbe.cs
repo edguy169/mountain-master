@@ -20,7 +20,7 @@ internal static class Probenhilfe
         {
             if (Geladen.TryGetValue(ordner, out var g)) return g;
             var b = new LadeBericht();
-            var m = DatenLader.LadeMassiv(Ort.Wurzel(), ordner, b);
+            var m = Massiv.Lade(Ort.Karte(ordner) ?? throw new PruefungFaelltAus($"die Karte {ordner} liegt nur in mountain-master-maps und ist hier nicht da"), b);
             if (m is null || !b.Ok) throw new PruefungFehlt("Laden meldet Fehler: " + b);
             return Geladen[ordner] = new Gelaende(m);
         }

@@ -1,6 +1,7 @@
 {
- "stand": "S4.5, Zahlen aus P126, P127, P189 bis P191, P193, P212, P316 bis P318. Bergwerte und Ansehen je Bergwert stehen in startansehen_1963.json, der Zuschlag für wenig bestiegene Achttausender in achttausender_zuschlag.json, Überschreitungen in ueberschreitungen_1963.json, der Winter in jahreszeiten.json, die Direttissima in linien.json. Alles mit ANNAHME steht nicht im Konzept",
+ "stand": "S4.5, Zahlen aus P126, P127, P189 bis P191, P193, P212, P316 bis P318, P340. Bergwerte und Ansehen je Bergwert stehen in startansehen_1963.json, der Zuschlag für wenig bestiegene Achttausender in achttausender_zuschlag.json, Überschreitungen in ueberschreitungen_1963.json, der Winter in jahreszeiten.json, die Direttissima in linien.json. Alles mit ANNAHME steht nicht im Konzept",
  "stufe_mal": {"bis_4": 0.2, "ab_5": [0.5, 1, 2, 3, 5, 7, 10, 15, 23], "jede_weitere": 1.5},
+ "laenge": {"_": "P340: Ab so vielen Höhenmetern vom Einstieg bis zum Ende zählt eine Route voll, darunter anteilig", "voll_ab_m": 500},
  "umstaende": {
   "hoehe": [{"ab_m": 7000, "stufen": 1}, {"ab_m": 8000, "stufen": 2, "nur_ohne_flasche": true}, {"ab_m": 8500, "stufen": 3, "nur_ohne_flasche": true}],
   "gefahr": [{"ab": 0.01, "stufen": 1}, {"ab": 0.03, "stufen": 2}, {"ab": 0.06, "stufen": 3}],

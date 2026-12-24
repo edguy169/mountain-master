@@ -7,6 +7,17 @@ public static class Ort
 {
     public const string Yosemite = "massiv_09_yosemite";
     public const string Eiger = "massiv_06_eiger_moench_jungfrau";
+    /// <summary>Liegt nur im Kartenprojekt.</summary>
+    public const string WadiRum = "massiv_128_wadi_rum";
+
+    /// <summary>
+    /// Der Hauptordner, unter dem diese Karte liegt: hier im Projekt oder im Kartenprojekt mountain-master-maps, wenn es daneben liegt oder MM_KARTEN dorthin zeigt. null, wenn sie fehlt.
+    /// </summary>
+    public static string? Karte(string ordner)
+    {
+        string w = Wurzel(); var neben = new[] { Environment.GetEnvironmentVariable("MM_KARTEN"), Path.Combine(w, "..", "mountain-master-maps"), Path.Combine(w, "..", "edguy169", "mountain-master-maps") };
+        return new[] { Path.Combine(w, "massive") }.Concat(neben.Where(x => !string.IsNullOrEmpty(x))).Select(x => Path.GetFullPath(Path.Combine(x!, ordner))).FirstOrDefault(x => File.Exists(Path.Combine(x, "massiv.json")));
+    }
 
     public static string Wurzel(string? vorgabe = null)
     {

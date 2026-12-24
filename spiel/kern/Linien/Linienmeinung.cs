@@ -14,7 +14,24 @@ public enum Zutrauen : byte { Schafft, Schwer, ZuSchwer }
 /// <param name="Bohrhaken">So viele Bohrhaken bräuchte er nach seiner Meinung.</param>
 /// <param name="Saetze">Was er sagt, das Wichtigste zuerst, höchstens drei Sätze.</param>
 public sealed record Linienmeinung(double Stunden, int Tage, double LaengeM, double AufstiegM, double Schwerste, Zutrauen Zutrauen, bool MitHaken, double Gefahr, double SchlimmsteGefahr, double Unbekannt, bool TrautSich,
-    int Bohrhaken, IReadOnlyList<TextRef> Saetze);
+    int Bohrhaken, IReadOnlyList<TextRef> Saetze)
+{
+    /// <summary>Wo sie aufhört (P340).</summary>
+    public Linienende Ende { get; init; }
+    /// <summary>Hält am Ende nach seiner Meinung ein Stand zum Abseilen? Zählt nur, wenn sie in der Wand aufhört.</summary>
+    public bool KannAbseilen { get; init; } = true;
+}
+
+/// <summary>Sucht er auch Routen, die in der Wand enden (P340)? Für den Spieler und alle anderen gleich.</summary>
+public enum Kurz : byte
+{
+    /// <summary>Nur bis oben.</summary>
+    Nie,
+    /// <summary>Auch kurze, wenn ihm die ganze Wand zu schwer ist.</summary>
+    WennZuSchwer,
+    /// <summary>Er hat nur einen Tag Zeit. Was länger dauert, fällt weg, und kurze kommen dazu, wenn die ganze Wand zu schwer oder zu lang ist.</summary>
+    NurEinTag,
+}
 
 public enum Markierungsart : byte { Schwer, Gefahr }
 

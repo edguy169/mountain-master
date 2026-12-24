@@ -33,6 +33,14 @@ public sealed record Stufenrechnung(int Stelle, int Hoehe, int Gefahrstufen, dou
 public sealed record Gipfelleistung(Bergangabe Berg, int Ort, string Weg, bool NeueRoute, bool Frei, Stufenrechnung Rechnung, IReadOnlyList<Rekord> Rekorde)
 {
     public int Stufe => Rechnung.Stufe;
+    /// <summary>Vom Einstieg bis zum Ende. Bei einer Verlängerung nur die neuen (P340).</summary>
+    public double Hoehenmeter { get; init; }
+    /// <summary>Wie viel die Länge zählt: ab 500 Höhenmetern voll, darunter anteilig. Für den ersten Menschen auf einem Gipfel immer voll (P340).</summary>
+    public double Laenge { get; init; } = 1;
+    /// <summary>Sie hört in der Wand auf, ohne Gipfel.</summary>
+    public bool InDerWand { get; init; }
+    /// <summary>Die Felder, über die es hinaufging.</summary>
+    public IReadOnlyList<int> Felder { get; init; } = Array.Empty<int>();
     public double RekordeMal => Rekorde.Aggregate(1.0, (a, r) => a * r.Mal);
     public bool HatRekord => Rekorde.Any(r => r.Zaehlt);
     /// <summary>Für den Ruhm zählt nur, was die Leute draußen verstehen, eine erste Frau dort wie eine Erstbesteigung.</summary>
@@ -41,19 +49,19 @@ public sealed record Gipfelleistung(Bergangabe Berg, int Ort, string Weg, bool N
 
 /// <summary>
 /// Eine Leistung: ein Gipfel, oder mehrere in einem Zug als eine einzige (P316).
-/// Wert = Berg mal Stufe mal Rekorde mal Rang, dazu große Preise (P127).
+/// Wert = Berg mal Stufe mal Länge mal Rekorde mal Rang, dazu große Preise (P127, P340).
 /// </summary>
 /// <param name="Rang">1 Belagerung bis 6 allein ohne Seil (P126), nach dem, was wirklich passiert ist.</param>
 /// <param name="Ueberschreitung">Zuschlag für alles zusammen, 1 wenn es keine war.</param>
 public sealed record Leistung(IReadOnlyList<Gipfelleistung> Gipfel, int Rang, double RangMal, double Ueberschreitung, Rekordstufe? UeberschreitungStufe, IReadOnlyList<Preis> Preise, double Stunden = 0)
 {
     public int Stufe => Gipfel.Max(g => g.Stufe);
-    public double OhnePreise(Wertregeln r) => Gipfel.Sum(g => g.Berg.Szene * r.StufeMal(g.Stufe) * g.RekordeMal) * Ueberschreitung * RangMal;
+    public double OhnePreise(Wertregeln r) => Gipfel.Sum(g => g.Berg.Szene * r.StufeMal(g.Stufe) * g.Laenge * g.RekordeMal) * Ueberschreitung * RangMal;
     /// <summary>Was die ganze Leistung fürs Ansehen in der Szene wert ist, vor dem Verteilen im Team.</summary>
     public double Wert(Wertregeln r) => OhnePreise(r) + Preise.Sum(p => p.Wert);
 
     /// <summary>
-    /// Punkte für den Ruhm, ohne Vermarktung und Anteil: Berg mal Rekorde plus ein Zehntel der Preise. Ohne Rekord gibt es keinen, außer bei einem Drama (P191).
+    /// Punkte für den Ruhm, ohne Vermarktung und Anteil: Berg mal Länge mal Rekorde plus ein Zehntel der Preise. Ohne Rekord gibt es keinen, außer bei einem Drama (P191).
     /// </summary>
     /// <param name="drama">Ein Unglück, eine Rettung oder ein knappes Überleben. Das zählt wie ein Rekord mal 2.</param>
     /// <param name="ersterAusDemLand">Nur am Everest. Dort zählt es wie eine Erstbesteigung und nicht noch einmal, weil erst wenige oben waren.</param>
@@ -72,7 +80,7 @@ public sealed record Leistung(IReadOnlyList<Gipfelleistung> Gipfel, int Rang, do
                 double besteigung = g.Rekorde.Where(x => x.Art is Rekordart.Berg or Rekordart.Route or Rekordart.WenigeOben or Rekordart.ErsteFrau).Select(x => x.Art == Rekordart.ErsteFrau ? r.FrauRuhm : x.Mal).DefaultIfEmpty(1).Max();
                 mal = mal / besteigung * Math.Max(besteigung, r.LandRuhm);
             }
-            summe += g.Berg.Ruhm * mal;
+            summe += g.Berg.Ruhm * g.Laenge * mal;
         }
         return summe * (alle ? Ueberschreitung : 1) * (drama ? r.Drama : 1) + preise;
     }

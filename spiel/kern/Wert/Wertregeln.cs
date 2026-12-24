@@ -23,6 +23,8 @@ public sealed class Wertregeln
 {
     private readonly double[] _abFuenf; private readonly double _bisVier, _jedeWeitere;
     private readonly (double Ab, int Stufen, bool NurOhne)[] _hoehe; private readonly (double Ab, int Stufen)[] _gefahr;
+    /// <summary>Ab so vielen Höhenmetern zählt eine Route voll (P340).</summary>
+    public readonly double LaengeVollM;
     public readonly int Winter, Winter8000, Gescheitert, GescheitertAb, FremdesFixseil;
     public readonly double[] Berg, Route, OhneSauerstoff, WinterMal, WinterRoute, RangBerg, RangRoute, Rang;
     public readonly double Zeit, ZeitHoechstens, Direttissima, Drama, FreiJeBegehung, FreiBergMehr, FrauRuhm, FrauGipfel, FrauWand, LandRuhm;
@@ -49,6 +51,7 @@ public sealed class Wertregeln
         static double Z(JsonElement e, string n) => e.GetProperty(n).GetDouble();
         static double[] L(JsonElement e, string n) => e.GetProperty(n).EnumerateArray().Select(x => x.GetDouble()).ToArray();
         var s = d.GetProperty("stufe_mal"); _bisVier = Z(s, "bis_4"); _abFuenf = L(s, "ab_5"); _jedeWeitere = Z(s, "jede_weitere");
+        LaengeVollM = Z(d.GetProperty("laenge"), "voll_ab_m");
         var u = d.GetProperty("umstaende");
         _hoehe = u.GetProperty("hoehe").EnumerateArray().Select(e => (Z(e, "ab_m"), e.GetProperty("stufen").GetInt32(), e.TryGetProperty("nur_ohne_flasche", out var o) && o.GetBoolean())).ToArray();
         _gefahr = u.GetProperty("gefahr").EnumerateArray().Select(e => (Z(e, "ab"), e.GetProperty("stufen").GetInt32())).ToArray();
@@ -93,6 +96,8 @@ public sealed class Wertregeln
 
     /// <summary>Wie viel die Stufe der Tour zählt.</summary>
     public double StufeMal(int stufe) => stufe <= 4 ? _bisVier : stufe - 5 < _abFuenf.Length ? _abFuenf[stufe - 5] : _abFuenf[^1] * Math.Pow(_jedeWeitere, stufe - 4 - _abFuenf.Length);
+    /// <summary>Wie viel die Länge zählt, höchstens 1 (P340).</summary>
+    public double Laenge(double hoehenmeter) => Math.Clamp(hoehenmeter / LaengeVollM, 0, 1);
     public int HoeheStufen(double m, bool flasche) { int s = 0; foreach (var (ab, st, nurOhne) in _hoehe) if (m >= ab && !(nurOhne && flasche)) s = Math.Max(s, st); return s; }
     /// <param name="tot">So oft sterben dort auch gute Leute, 0 bis 1 je Begehung.</param>
     public int GefahrStufen(double tot) { int s = 0; foreach (var (ab, st) in _gefahr) if (tot >= ab) s = Math.Max(s, st); return s; }

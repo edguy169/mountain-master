@@ -138,3 +138,82 @@ Alle Zahlen dazu stehen in `daten/linien.json` und `daten/tourwert.json` und sin
 - `spiel/kern/Linien/` und `spiel/kern/Wert/`, Prüfungen in den gleichnamigen Ordnern unter `spiel/kern.tests/`.
 - Nur diese Prüfungen: `kern.tests tests --filter Lini` und `--filter Wert`.
 - Zum Ansehen: `kern.tests blindprobe`, `linien ORDNER` und `wert ORDNER JAHR`.
+
+# Nachtrag S4.5b, Länge und Routen, die in der Wand enden (P340)
+
+Stand 24.12.2026, Konzept v449. Fertig, unter Linux geprüft und hochgeladen. Der eine Gesamtlauf hatte 390 Prüfungen ohne Fehler, alle Proben sind gleich, zusammen knapp 4 Minuten. Unter Windows ist nichts gelaufen.
+
+## Was jetzt gilt
+
+| Regel | So gebaut | Prüfung in |
+|---|---|---|
+| Länge zählt mit | Höhenmeter vom Einstieg bis zum Ende, geteilt durch 500, höchstens 1. Gilt für Ansehen und Ruhm, große Preise bleiben ganz. Die 500 steht in `daten/tourwert.json` | `LaengeTests` |
+| Erster auf einem Gipfel | Immer voller Wert, der Nächste anteilig | `LaengeTests` |
+| Mehrere Gipfel in einem Zug | Die Länge zählt nur bis zum ersten, danach voll | `LaengeTests` |
+| Ende in der Wand | Zählt als neue Route ohne Gipfel, wenn sie so geplant war, dort zu Ende geklettert ist und man dort abseilen kann | `LaengeTests` |
+| Umkehren | Bleibt ein Versuch, auch wenn man zufällig am Ende einer kurzen Route umkehrt, die noch niemand gemacht hat | `LaengeTests` |
+| Verlängern | Endet es wieder in der Wand, zählen nur die neuen Meter. Bis oben ist es eine eigene neue Route, auch wenn nur ein kurzes Stück fehlte | `LaengeTests` |
+| Kurze Route in einer langen | Es zählt nur die lange. Das stimmte vorher nicht, wenn die kurze ganz in der langen steckt, und ist behoben | `LaengeTests` |
+| Gemalte Linie | Darf in der Wand enden. Der Kletterer sagt, dass es keinen Gipfel gibt und dass man abseilt, oder dass dort nichts hält | `KurzeRoutenTests` |
+| Vorschläge | Kurze Routen kommen dazu, wenn die ganze Wand zu schwer ist, er keinen Weg nach oben findet oder nur einen Tag hat | `KurzeRoutenTests` |
+
+Kurze Routen vorschlagen dauert in der Eiger-Nordwand 0,08 bis 0,22 Sekunden, erlaubt ist 1 Sekunde.
+
+## Probe an echten Routen
+
+Zu zweit, frei, als neue Route.
+
+| Route | Höhe | Stufe | Wert im Spiel | Im Konzept |
+|---|---|---|---|---|
+| Goldfinger | 108 m | 6 | 26 | 16 |
+| Inferno | 140 m | 7 | 67 | 42 |
+| Towering Inferno | 388 m | 7 | 186 | 116 |
+| Eiger-Nordwand mit Stufe 8 wie im Konzept | 1.600 m | 8 | 630 | 630 |
+
+- **Wadi Rum weicht ab.** Höhe und Stufe stimmen genau. Der Unterschied kommt nur vom Berg. Das Konzept rechnet in der Tabelle mit Bergwert 25, fürs Ansehen zählt ein Berg mit Bergwert 25 aber 40 (P317). Siehe Frage 1.
+- **Eiger-Nordwand.** Die Rechnung bleibt bei 630, die Länge ändert dort nichts. Auf der neuen Karte kommt die Heckmair-Route aber nur auf Stufe 7, weil sie mit 2,0 % zu ungefährlich ist. Als neue Route wären das 420. Das lag schon vorher an der Gefahr und steht als L1 in `spiel/EICHEN.md`.
+- **Die Karte erkennt echte kurze Routen.** Neben Goldfinger und Inferno enden auch Central Pillar of Frenzy, Stoner's Highway und Paradise Lost im Yosemite-Tal in der Wand, dazu am Eiger zum Beispiel Löcherspiel und Magic Mushroom.
+
+## Geänderte Beispielwerte in alten Prüfungen
+
+- Der Wanderweg auf den El Capitan bringt jetzt 0 statt 14. Er fängt 34 m höher an, als er aufhört.
+- Sonst musste kein alter Wert geändert werden. Kurze Wege sind aber überall weniger wert als vorher, der Normalweg am Mönch zum Beispiel 2 statt 4 und Astroman frei 66 statt 222.
+
+## Fragen mit Vorschlag
+
+| Nr. | Worum es im Spiel geht | Jetzt gebaut | Vorschlag |
+|---|---|---|---|
+| 1 | **Beispiele aus Wadi Rum.** Die Tabelle im Konzept nennt 16, 42 und 116, das Spiel rechnet 26, 67 und 186 | Mit 40 fürs Ansehen, wie bei jedem Berg mit Bergwert 25 | Die drei Zahlen im Konzept ändern, das Spiel bleibt so |
+| 2 | **Verlängern kann weniger bringen als aufhören.** Wer eine 300 m hohe Route wiederholt und 20 m neu dranhängt, bekommt nur die 20 m. Hätte er am alten Ende aufgehört, wäre es mehr gewesen | Nur die neuen Meter, wie im Konzept. Auch die schwerste Stelle und die Gefahr zählen nur dort, sonst wären 20 leichte Meter über einer schweren Route viel wert | Er bekommt mindestens so viel wie für die Wiederholung der kurzen Route |
+| 3 | **Großer Preis für kurze Routen.** Wer so schwer klettert wie noch niemand, bekommt 1.500 extra. Das geht jetzt auch auf einer Route von 224 m am El Capitan, die sonst 283 wert ist | Der Preis gilt auch dort, denn große Preise bleiben unverändert | Diesen Preis nur für Routen geben, die bis oben gehen |
+
+## Annahmen
+
+- **In der Wand** heißt, dieselbe Wand geht im Umkreis von 150 m noch mindestens 100 m höher und man kommt nicht gleich daneben heraus. Viele Routen der Karte enden ein paar Meter unter dem Rand, die zählen als oben.
+- **Abseilen** geht bei guten und dünnen Rissen, im Eis, wo ein Stand steckt oder wo man Bohrhaken setzt. Das ist dieselbe Grenze wie beim Schlafplatz in der Wand (P123).
+- **Einstieg** ist ohne Gipfel der Fuß der Wand, auf einen Gipfel die erste Kletterstelle. Der Weg dorthin zählt nie mit. Bei Routen der Karte gilt die Höhe aus der Karte.
+- **Ein Stück einer bekannten Route** ist keine eigene Route und bringt nichts.
+- **Rekorde für den ganzen Berg** (Winter, frei, allein) gibt es in der Wand nicht, nur die für die Route. Der Preis für eine Wand ohne Seil gilt auch nur bis oben.
+- **Vorschläge** haben mindestens 50 m und passen bei einem Tag samt Abseilen in 10 Stunden.
+- **Eigene neue Linien** merkt sich das Rekordbuch jetzt mit Verlauf. Wer sie wiederholt oder verlängert, hat keine ganz neue Route, auch wenn sie bei ihm anders heißt.
+
+## Was die anderen Chats noch anschließen müssen
+
+Ihre Ordner waren gesperrt. Bis dahin merkt man im Spiel nur die Länge.
+
+**Touren am Berg und andere Kletterer** (S4a ist abgenommen, die Vorschläge für andere Kletterer passen zu S4d, der Rest braucht einen kleinen Nachtrag)
+
+- `Tourverlauf.Ziellinie` muss beim Losgehen gesetzt sein, bisher macht das nur die Beispieltour. Ohne sie zählt keine eigene Route, die in der Wand endet. Die Linie muss dazu im `Linienbuch` stehen. Umplanen am Berg darf `Ziellinie` nicht ändern.
+- Andere Kletterer bekommen kurze Routen mit `Vorschlaege(..., kurz: Kurz.WennZuSchwer)` oder `Kurz.NurEinTag`. Liegt der Start nicht am Fuß der Wand, gehört `wand:` dazu. Bei der Suche nach einem anderen Weg zum Gipfel bleibt es ohne.
+- Am Ende einer solchen Linie müssen sie abseilen. Ob die Tour das schon kann, habe ich nicht geprüft.
+
+**S6**
+
+- `Bergansicht.Plane` nimmt eine Linie bisher nur an, wenn sie oben ankommt. `Linienplaner.Ende(linie, karte, wer)` sagt, wo sie aufhört und ob das geht.
+- `SchlageVor` braucht dafür `kurz: Kurz.WennZuSchwer`, bei nur einem Tag Zeit `Kurz.NurEinTag`.
+- Neue Texte sind `linie.kein_gipfel` und `linie.kein_stand`.
+
+## Für die Prüfungen
+
+- Wadi Rum liegt nur im Kartenprojekt. Die Prüfung findet die Karte, wenn `mountain-master-maps` neben diesem Projekt liegt oder `MM_KARTEN` dorthin zeigt. Fehlt sie, steht dort „fällt aus“, und sie zählt weder als grün noch als rot. Die Regeln selbst sind auch an El Capitan und Eiger geprüft.
+- Nur diese Prüfungen: `--filter LaengeTests` und `--filter KurzeRouten`. Zum Ansehen: `kern.tests enden ORDNER` und `kern.tests kurze ORDNER ROUTE JAHR`.

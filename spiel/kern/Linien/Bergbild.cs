@@ -205,19 +205,22 @@ public sealed class Bergbild
     /// <summary>Von einem Feld zu vielen Zielen in einem Zug, je Ziel der günstigste Weg oder null.</summary>
     public int[]?[] SucheAlle(int start, IReadOnlyList<int> ziele, Suchart art)
     {
-        // Ein Ziel, das es nicht gibt: Die Suche läuft durch, bis alles Erreichbare gefunden ist. Danach stehen alle Wege da
-        Suche(new[] { start }, ReadOnlySpan<int>.Empty, art);
+        SucheAlles(new[] { start }, art);
         var aus = new int[ziele.Count][];
-        for (int k = 0; k < aus.Length; k++)
-        {
-            int f = ziele[k];
-            if (_runde[f] != _rundeNr || _platz[f] >= 0) continue;
-            var l = new List<int>();
-            for (int x = f; x >= 0; x = _vor[x]) l.Add(x);
-            l.Reverse();
-            aus[k] = l.ToArray();
-        }
+        for (int k = 0; k < aus.Length; k++) if (WegZu(ziele[k]) is { } w) aus[k] = w;
         return aus;
+    }
+
+    /// <summary>Sucht alles, was er von dort erreicht. Danach sagt <see cref="WegZu"/> den günstigsten Weg zu jedem Feld, bis zur nächsten Suche.</summary>
+    public void SucheAlles(ReadOnlySpan<int> starts, Suchart art) => Suche(starts, ReadOnlySpan<int>.Empty, art);     // ohne Ziel läuft sie durch, bis alles Erreichbare gefunden ist
+    public bool Erreicht(int f) => _runde[f] == _rundeNr && _platz[f] < 0;
+    public int[]? WegZu(int f)
+    {
+        if (!Erreicht(f)) return null;
+        var l = new List<int>();
+        for (int x = f; x >= 0; x = _vor[x]) l.Add(x);
+        l.Reverse();
+        return l.ToArray();
     }
 
     private void Trage(int f, double weit, int vor)

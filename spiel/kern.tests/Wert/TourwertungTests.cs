@@ -17,7 +17,7 @@ public static class TourwertungTests
     private const string Nordwand = "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", Westflanke = "MM_NEU_EIGER_LEICHTESTER_WEG", Nose = "ROUTE_EL_CAPITAN_THE_NOSE", Salathe = "ROUTE_EL_CAPITAN_SALATH_WALL";
     private static readonly Dictionary<string, Unterwegs> Fertig = new();
 
-    private sealed class Buehne
+    internal sealed class Buehne
     {
         public readonly Unterwegs U; public readonly Gelaende G; public readonly Tourwertung W; public readonly Linienbuch Linien; public readonly HashSet<int> Frauen = new(); public Wertregeln R => W.Regeln;
         public Buehne(string gegend, int jahr, string? gipfel = null, Bergangabe? alsob = null)
@@ -30,7 +30,7 @@ public static class TourwertungTests
     }
 
     /// <summary>Schreibt eine Tour mit, so wie es S4 am Berg tut.</summary>
-    private sealed class Schreiber
+    internal sealed class Schreiber
     {
         public readonly Tourverlauf V; private readonly Buehne _b; private DateOnly _tag; private double _uhr = 4;
         public Schreiber(Buehne b, DateOnly tag, bool expedition, string? ziel, string? linie, params (int Wer, Tourrolle Rolle)[] leute)
@@ -102,7 +102,7 @@ public static class TourwertungTests
         var v = new Schreiber(b, new(1963, 9, 1), false, "El Capitan", route, Freunde).Route(route, Zwei, Fortbewegung.MitHaken).V; b.W.Merke(v); Ist.Wahr(Hat(P(route).Leistungen[0], Rekordart.Route, Rekordstufe.Wiederholung), "dann die erste Wiederholung"); b.W.Merke(v);
         Ist.Wahr(!P(route).Leistungen[0].Gipfel[0].Rekorde.Any(r => r.Art == Rekordart.Route), "danach zählt nur noch die Schwere");
         Ist.Wahr(!Hat(P(Nose).Leistungen[0], Rekordart.Route, Rekordstufe.Erster) && !P(Nose).Leistungen[0].Gipfel[0].NeueRoute, "die Nose gab es 1963 schon");
-        var weg = "MM_NEU_EL_CAPITAN_WANDERWEG"; var w = b.W.Rechne(new Schreiber(b, new(1963, 9, 1), false, "El Capitan", weg, Freunde).Route(weg, Zwei).Oben("El Capitan", Zwei).V).Leute[0]; BewegungHilfe.Nahe(70 * .2, w.Ansehen, .01, "der Wanderweg bringt fast nichts");
+        var weg = "MM_NEU_EL_CAPITAN_WANDERWEG"; var w = b.W.Rechne(new Schreiber(b, new(1963, 9, 1), false, "El Capitan", weg, Freunde).Route(weg, Zwei).Oben("El Capitan", Zwei).V).Leute[0]; Ist.Gleich(0.0, w.Ansehen, "der Wanderweg fängt höher an, als der Gipfel liegt, und bringt nichts (P340)");
     }
 
     [Pruefung]
@@ -138,7 +138,7 @@ public static class TourwertungTests
         {
             string berg = b.R.AngabeZu(r.Ziel)!.Name; if (b.G.Orte.All(o => o.Art != "gipfel" || o.Name != berg)) continue;
             Leistung? L(Fortbewegung a) { var s = new Schreiber(b, new(jahr, 7, 20), false, berg, r.Id, Freunde).Route(r.Id, Zwei, a); if (r.Felder.Contains(b.G.Orte[b.Ort(berg)].Feld)) s.Oben(berg, Zwei); return b.W.Rechne(s.V).Beste; }
-            string T(Leistung? l) => l is null ? "nichts" : $"Stufe {l.Stufe} ({l.Gipfel[0].Rechnung.Stelle}+{l.Gipfel[0].Rechnung.Gefahrstufen}), Rekorde mal {l.Gipfel[0].RekordeMal:0.##}, Wert {l.Wert(b.R):0}";
+            string T(Leistung? l) => l is null ? "nichts" : $"Stufe {l.Stufe} ({l.Gipfel[0].Rechnung.Stelle}+{l.Gipfel[0].Rechnung.Gefahrstufen}), Länge {l.Gipfel[0].Laenge:0.##} ({l.Gipfel[0].Hoehenmeter:0} m), Rekorde mal {l.Gipfel[0].RekordeMal:0.##}, Wert {l.Wert(b.R):0}{(l.Gipfel[0].InDerWand ? ", in der Wand" : "")}";
             aus.WriteLine($"{r.Name,-52} {r.Jahr,4}  frei {T(L(Fortbewegung.Frei))}  |  mit Haken {T(L(Fortbewegung.MitHaken))}  |  Gefahr {L(Fortbewegung.Frei)?.Gipfel[0].Rechnung.Gefahr:P1}");
         }
     }

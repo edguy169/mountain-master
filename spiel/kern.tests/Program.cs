@@ -22,6 +22,8 @@ try
         case "umkehr": MountainMaster.Tests.Entscheiden.Umkehrtouren.ErstAnders = args.Contains("--erst"); if (Option("--nr") is string un) { foreach (var f in MountainMaster.Tests.Entscheiden.Umkehrtouren.Alle) if (f.Tour.Name.Contains(Option("--nur") ?? "")) { var e = MountainMaster.Tests.Entscheiden.Umkehrtouren.Lauf(f, int.Parse(un), int.Parse(Option("--stufe") ?? f.Passend.ToString()), Console.Out); Console.WriteLine($"{e.Stand} {e.Stunden:0.0} h"); } } else MountainMaster.Tests.Entscheiden.Umkehrtouren.Tabelle(int.Parse(Option("--zahl") ?? "1000"), Console.Out, Option("--nur") ?? "", Option("--stufe") is string us ? int.Parse(us) : null); return 0;   // mit Umkehren, Auftrag S4.1
         case "stufen": MountainMaster.Tests.Entscheiden.Umkehrtouren.Stufen(Console.Out, Option("--nur") ?? ""); return 0;   // P334, Auftrag S4.1
         case "linien": MountainMaster.Tests.Linien.Linienversuch.Zeige(args[1], Console.Out); return 0;   // zum Ansehen, S4.3
+        case "enden": MountainMaster.Tests.Linien.Linienversuch.Enden(args[1], Console.Out); return 0;   // zum Ansehen, S4.5b
+        case "kurze": MountainMaster.Tests.Linien.Linienversuch.Kurze(args[1], args[2], int.Parse(args[3]), Console.Out); return 0;   // zum Ansehen, S4.5b
         case "wert": MountainMaster.Tests.Wert.TourwertungTests.Tabelle(args[1], int.Parse(args[2]), Console.Out); return 0;   // zum Ansehen, S4.5
         case "blindprobe": MountainMaster.Tests.Linien.Blindprobe.Lauf(Console.Out, Option("--schreib")); return 0;   // P136, Auftrag S4
         case "bruecke-liste": Console.Write(new Spielkern(Ort.Wurzel(Option("--repo")), 1).Bruecke.Beschreibung()); return 0;

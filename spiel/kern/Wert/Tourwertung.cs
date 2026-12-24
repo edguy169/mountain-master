@@ -59,16 +59,17 @@ public sealed class Tourwertung
                 double t = v.Seit(g.Tag, g.Uhr);
                 if (Zug(t) == zug.Key && t >= ab && ziele.All(z => z.Ort != g.Ort)) ziele.Add(new(t, g.Tag, g.Ort, g.Ort, g.Leute, g.Chef));
             }
-            if (ziele.Count == 0 && WandZuEnde(v, stuecke) is { } w) ziele.Add(w);
+            if (ziele.Count == 0 && OhneGipfel(v, stuecke) is { } w) ziele.Add(w);
             if (ziele.Count > 0) aus.Add(Bewerte(v, k, stuecke, ziele, ab));
         }
         return aus;
     }
 
     /// <summary>
-    /// Am El Capitan hören die Routen am oberen Rand der Wand auf und nicht am Gipfel. Dort zählt eine Route, wenn man sie bis zu ihrem Ende geklettert ist, und eine neue Linie, wenn sie den Rand erreicht (Annahme).
+    /// Was ohne Gipfel zählt: die eigene Linie, wenn sie dort zu Ende ist, wo es vor dem Losgehen geplant war (P340), sonst die Route, die man bis zu ihrem Ende geklettert ist. Am El Capitan hören die Routen am oberen Rand der Wand auf, dort zählt auch eine neue Linie, die den Rand erreicht (Annahme).
+    /// Wer umkehrt, hat nur einen Versuch gemacht. Steckt eine Route in einer längeren, zählt nur die lange.
     /// </summary>
-    private Ankunft? WandZuEnde(Tourverlauf v, Tourstueck[] stuecke)
+    private Ankunft? OhneGipfel(Tourverlauf v, Tourstueck[] stuecke)
     {
         var auf = stuecke.Where(s => !s.Abwaerts).ToArray();
         var felder = auf.SelectMany(s => s.Felder).ToHashSet();
@@ -77,24 +78,50 @@ public sealed class Tourwertung
             var s = auf.Last(x => x.Felder.Contains(feld)); var (tag, uhr) = Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden);
             return _gipfelNachId.TryGetValue(ziel, out int ort) ? new Ankunft(v.Seit(tag, uhr), tag, -1, ort, s.Leute, null) : null;
         }
-        Route? beste = null; double neu = _l.NeuAb;
+        if (Geplant(v, auf, felder) is { } geplant) return geplant;
+        Route? beste = null; int gemacht = 0;
         foreach (int nr in felder.SelectMany(f => _g.RoutenAmFeld(f)).Distinct().OrderBy(n => n))
         {
             var r = _g.Routen[nr];
             if (r.Versuch || r.Felder.Length < 2 || !felder.Contains(r.Felder[^1]) || !Neuheit.Klettert(_g, r.Felder, _u.Regeln.KletternAb)) continue;
-            double a = Neuheit.Neu(Neuheit.Zaehlt(_g, r.Felder), felder);
-            if (a < neu) (beste, neu) = (r, a);
+            var z = Neuheit.Zaehlt(_g, r.Felder); int n = z.Count(felder.Contains);
+            if (1 - (double)n / z.Count >= _l.NeuAb || n <= gemacht) continue;
+            // Mitten in der Wand hat noch niemand aufgehört: Dann war es nur eine Route, wenn es genau so geplant war
+            if (Buch.AnRoute(r.Id).Begangen == 0 && v.Ziellinie != r.Id && Ende(r.Felder[^1]) == Linienende.InDerWand) continue;
+            (beste, gemacht) = (r, n);
         }
-        if (beste is not null) return An(beste.Felder[^1], beste.Ziel);
+        if (beste is not null && Ende(beste.Felder[^1]) != Linienende.InDerWand) return An(beste.Felder[^1], beste.Ziel);
         foreach (int f in felder.Where(f => _g.Wand[f] > 0).GroupBy(f => _g.Wand[f] - 1).OrderByDescending(x => x.Count()).Select(x => x.Key).Take(1))
         {
             if (!HoertAuf(f)) continue;
             if (felder.Count(x => _g.Wand[x] == f + 1) <= felder.Count / 2) continue;     // wie bei RoutenDerWand: wer oben nur ein paar Felder der Wand streift (Westflanke am Eiger), hat sie nicht geklettert
             var oben = Linienplaner.Rand(_g, f, _l.WandAnteil).Oben.Where(felder.Contains).ToArray();
-            if (oben.Length > 0) return An(oben.MaxBy(x => _g.Z[x]), RoutenDerWand(f).GroupBy(r => r.Ziel).OrderByDescending(x => x.Count()).First().Key);
+            if (oben.Length > 0) return An(oben.MaxBy(x => _g.Z[x]), ZielDerWand(f)!);
         }
-        return null;
+        return beste is null ? null : An(beste.Felder[^1], beste.Ziel);
     }
+
+    /// <summary>
+    /// Die eigene Linie aus dem Plan, die ohne Gipfel aufhört (P340). Es muss dort zu Ende sein, wo es vor dem Losgehen geplant war, und in der Wand muss man dort abseilen können. Wer nur ein Stück einer bekannten Route klettert, hat nichts Neues gemacht.
+    /// </summary>
+    private Ankunft? Geplant(Tourverlauf v, Tourstueck[] auf, HashSet<int> felder)
+    {
+        if (v.Ziellinie is not { } id || _linie(id) is not { Route: null } l || !felder.Contains(l.Ziel)) return null;
+        if (Neuheit.Neu(Neuheit.Zaehlt(_g, l.Felder), felder) >= _l.NeuAb) return null;
+        if (Ende(l.Ziel) == Linienende.InDerWand && !KannAbseilen(l.Ziel, auf.Any(s => s.Bohrhaken + s.BohrhakenAmStand > 0 && s.Felder.Contains(l.Ziel)))) return null;
+        var s = auf.Last(x => x.Felder.Contains(l.Ziel)); var (tag, uhr) = Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden); double um = v.Seit(tag, uhr);
+        var kette = Kette(auf.Where(x => Zeit(v, x) < um));
+        var w = Weg(kette, id, -1);
+        if (!w.Neu && Buch.AnRoute(w.Id).Begangen == 0 || !w.Neu && _g.Route(w.Id) is not null) return null;
+        int ort = v.Zielgipfel ?? (ZielDerWand(_g.Wand[l.Ziel] - 1) is { } ziel ? _gipfelNachId.GetValueOrDefault(ziel, -1) : -1);
+        return ort < 0 ? null : new Ankunft(um, tag, -1, ort, s.Leute, null);
+    }
+
+    private readonly Dictionary<int, Linienende> _ende = new();
+    private Linienende Ende(int feld) { if (!_ende.TryGetValue(feld, out var x)) _ende[feld] = x = Wandende.Von(_g, feld, _l); return x; }
+    private bool KannAbseilen(int feld, bool bohrhaken) => Wandende.KannAbseilen(_g, feld, _u.Rechnung.Risse(feld), bohrhaken, Wandende.StehtStand(_g, feld, r => Buch.AnRoute(r.Id).Begangen > 0) || Buch.Eigenes(feld), _l);
+    private string? ZielDerWand(int netz) => netz < 0 ? null : RoutenDerWand(netz).GroupBy(r => r.Ziel).OrderByDescending(x => x.Count()).FirstOrDefault()?.Key;
+    private static List<int> Kette(IEnumerable<Tourstueck> stuecke) { var f = new List<int>(); foreach (var s in stuecke) foreach (int x in s.Felder) if (f.Count == 0 || f[^1] != x) f.Add(x); return f; }
     private IEnumerable<Route> RoutenDerWand(int netz) => _g.Routen.Where(r => !r.Versuch && r.Felder.Length > 1 && r.Felder.Count(f => _g.Wand[f] == netz + 1) > r.Felder.Length / 2);
     private bool HoertAuf(int netz)
     {
@@ -103,10 +130,10 @@ public sealed class Tourwertung
         return _wandHoertAuf[netz] = r.Length > 0 && r.Count(q => !q.Felder.Any(gipfel.Contains)) > r.Length / 2;
     }
 
-    private Geleistet Bewerte(Tourverlauf v, int k, Tourstueck[] stuecke, List<Ankunft> ziele, double ab)
+    private Geleistet Bewerte(Tourverlauf v, int k, Tourstueck[] stuecke, List<Ankunft> ziele, double start)
     {
         var letzte = stuecke.Where(s => Zeit(v, s) < ziele[^1].Um).ToArray();
-        int rang = Rang(v, k, letzte, ab); bool ohneSeil = rang == 6;
+        int rang = Rang(v, k, letzte, start); bool ohneSeil = rang == 6;
         bool flasche = v.Von(k).Any(s => s.MitFlasche.Contains(k));
         var gipfel = new List<Gipfelleistung>(); var wieOft = new List<int>(); double vorher = double.NegativeInfinity; (int, int)? gerade = null; bool winter = false;
         for (int i = 0; i < ziele.Count; i++)
@@ -115,32 +142,36 @@ public sealed class Tourwertung
             // Zum ersten Gipfel zählt nur der Weg hinauf, danach alles, was ihn mit dem vorigen verbindet
             var teil = stuecke.Where(s => Zeit(v, s) >= vorher && Zeit(v, s) < z.Um && (i > 0 || !s.Abwaerts)).ToArray();
             vorher = z.Um;
-            var felder = new List<int>(); foreach (var s in teil) foreach (int f in s.Felder) if (felder.Count == 0 || felder[^1] != f) felder.Add(f);
+            var felder = Kette(teil);
             if (z.Ort >= 0 && _g.Orte[z.Ort].Feld is int gf and >= 0 && (felder.Count == 0 || felder[^1] != gf) && felder.Count > 0 && _g.SindNachbarn(felder[^1], gf)) felder.Add(gf);
             var berg = Buch.Gipfel(z.BergOrt); var b = Buch.AmBerg(z.BergOrt); bool istWinter = _r.IstWinter(z.Tag, berg.Breite); winter |= istWinter;
             var geklettert = teil.Select(s => Geklettert(v, s)).ToArray();
             int stelle = geklettert.Select(x => x.Wert).DefaultIfEmpty(0).Max(); bool frei = geklettert.All(x => x.Frei), fremd = teil.Any(s => s.Art == Fortbewegung.AmFixseil && s.Fixseil == Fixseilherkunft.Fremdes && !s.Abwaerts);
             int verbindung = -1;
             if (i > 0) wieOft.Add(verbindung = Buch.Verbindung(ziele[i - 1].Ort, z.Ort, stelle));
-            var (weg, neu) = Weg(felder, teil, z, i > 0 ? verbindung : -1);
+            var (weg, neu, ab) = Weg(felder, LinieVon(teil, z, felder), i > 0 ? verbindung : -1);
+            bool inDerWand = z.Ort < 0 && felder.Count > 0 && Ende(felder[^1]) == Linienende.InDerWand;
+            // Eine Verlängerung, die wieder in der Wand aufhört, zählt nur für sich, als wäre sie eine eigene kurze Route (P340)
+            var zaehlt = felder; if (ab > 0) { zaehlt = felder.GetRange(ab, felder.Count - ab); stelle = NeueStelle(v, teil, zaehlt.Skip(1).ToHashSet()); }
             var an = verbindung >= 0 ? new Bisher { Begangen = Math.Max(verbindung, Buch.AnRoute(weg).Begangen), Frei = 2, HoechsterRang = 5, Winter = verbindung } : Buch.AnRoute(weg);
-            double tot = _gefahr.JeBegehung(felder, ohneSeil);
+            double tot = _gefahr.JeBegehung(zaehlt, ohneSeil);
             bool erster = neu || (z.Ort >= 0 && b.Begangen == 0);
             var rechnung = new Stufenrechnung(stelle, _r.HoeheStufen(berg.Hoehe, flasche), _r.GefahrStufen(tot), tot, istWinter ? _r.WinterStufen(berg.Hoehe) : 0,
                 erster && Buch.Gescheitert(berg.Id, felder.ToHashSet()) >= _r.GescheitertAb ? _r.Gescheitert : 0, fremd ? _r.FremdesFixseil : 0);
-            var rekorde = Rekorde(z, berg, b, an, neu, frei, istWinter, flasche, rang, i == 0 ? z.Um - ab : 0, k, weg);
+            var rekorde = Rekorde(z, berg, b, an, neu, frei, istWinter, flasche, rang, i == 0 ? z.Um - start : 0, k, weg, inDerWand);
             if (neu && z.Ort >= 0 && _g.Orte[z.Ort].Feld >= 0)
             {
                 var d = Direttissima.Miss(_g, felder, _g.Orte[z.Ort].Feld, _l); var drin = felder.ToHashSet();
                 double bohr = v.Stuecke.Where(s => s.Felder.Any(drin.Contains)).Sum(s => s.Bohrhaken);
                 if (d.Gerade && bohr / d.WandhoeheM * 100 <= _l.DirektBohrhaken && !Buch.GeradeGemacht(d.Wand, _g.Orte[z.Ort].Feld)) { rekorde.Add(new(Rekordart.Direttissima, Rekordstufe.Erster, _r.Direttissima)); gerade = (d.Wand, _g.Orte[z.Ort].Feld); }
             }
-            gipfel.Add(new Gipfelleistung(berg, z.Ort, weg, neu, frei, rechnung, rekorde));
+            double hoch = Hoehenmeter(felder, weg, z.Ort >= 0, ab);
+            gipfel.Add(new Gipfelleistung(berg, z.Ort, weg, neu, frei, rechnung, rekorde) { Felder = felder, InDerWand = inDerWand, Hoehenmeter = hoch, Laenge = Laenge(hoch, i > 0, z.Ort >= 0 && b.Begangen == 0) });
         }
         double ueber = 1; Rekordstufe? stufe = null;
         if (ziele.Count > 1) (stufe, ueber) = Buch.Ueberschreitung(wieOft);
         else if (ziele[0].Ort >= 0 && gipfel[0].Berg.Hoehe >= _r.UeberEinBergAb && AndereSeite(v, stuecke, ziele[0].Um)) (stufe, ueber) = Buch.Ueberschreitung(new[] { Buch.Ueberschritten(ziele[0].Ort) });
-        var l = new Leistung(gipfel, rang, _r.RangMal(rang, gipfel.Max(x => x.Berg.Hoehe)), ueber, stufe, Array.Empty<Preis>(), ziele[^1].Um - ab);
+        var l = new Leistung(gipfel, rang, _r.RangMal(rang, gipfel.Max(x => x.Berg.Hoehe)), ueber, stufe, Array.Empty<Preis>(), ziele[^1].Um - start);
         return new Geleistet(l with { Preise = Preise(l, winter, flasche, ziele) }, winter, !flasche, ziele, stuecke, gerade);
     }
 
@@ -164,22 +195,74 @@ public sealed class Tourwertung
         return s.Wert > 0 ? Math.Min(s.Wert, w) : w;
     }
 
-    /// <summary>Über welche Route er hinaufkam und ob sie neu ist (P136).</summary>
-    /// <param name="verbindung">Bei einer Überschreitung, wie oft es diese Verbindung schon gab. Sonst -1.</param>
-    private (string Weg, bool Neu) Weg(List<int> felder, Tourstueck[] teil, Ankunft z, int verbindung)
+    // ---- Länge und Verlängern (P340) --------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Ab 500 Höhenmetern zählt eine Route voll. Wer als Erster auf einem Gipfel steht, bekommt immer alles, und in einem Zug zählt die Länge nur bis zum ersten Gipfel.</summary>
+    private double Laenge(double hoehenmeter, bool weitererGipfel, bool ersterAufDemGipfel) => weitererGipfel || ersterAufDemGipfel ? 1 : _r.Laenge(hoehenmeter);
+    /// <param name="ab">Ab diesem Glied ist es eine Verlängerung, davor war schon jemand.</param>
+    private double Hoehenmeter(IReadOnlyList<int> felder, string weg, bool gipfel, int ab)
     {
+        if (ab > 0) return Math.Max(0, (double)_g.Z[felder[^1]] - _g.Z[felder[ab]]);
+        return _g.Route(weg) is { Felder.Length: > 1 } r && Neuheit.Neu(Neuheit.Zaehlt(_g, r.Felder), felder.ToHashSet()) < _l.NeuAb ? Wandende.Hoehenmeter(_g, r) : Wandende.Hoehenmeter(_g, felder, gipfel);
+    }
+
+    /// <summary>Die schwerste Stelle nur auf den neuen Metern.</summary>
+    private int NeueStelle(Tourverlauf v, Tourstueck[] teil, HashSet<int> neu)
+    {
+        int hoch = 0;
+        foreach (var s in teil)
+        {
+            var f = s.Felder.Where(neu.Contains).ToArray();
+            if (f.Length > 0) hoch = Math.Max(hoch, Geklettert(v, s with { Felder = f, Wert = Math.Min(s.Wert, f.Max(x => Math.Max((int)_g.Fels[x], _g.Eis[x]))) }).Wert);
+        }
+        return hoch;
+    }
+
+    /// <summary>Hört diese Route mitten in der Wand auf und geht die Linie darüber hinaus weiter? Dann das Glied der Linie, an dem die Route zu Ende ist, sonst -1.</summary>
+    private int GehtWeiter(IReadOnlyList<int> route, List<int> linie, HashSet<int> drin)
+    {
+        if (route.Count < 2 || !drin.Contains(route[^1]) || Ende(route[^1]) != Linienende.InDerWand) return -1;
+        int i = linie.LastIndexOf(route[^1]);
+        return i < linie.Count - 1 && _g.Z[linie[^1]] > _g.Z[route[^1]] && Neuheit.Neu(Neuheit.Zaehlt(_g, route), drin) < _l.NeuAb ? i : -1;
+    }
+
+    /// <summary>Die längste schon gemachte kurze Route, die ganz in dieser Linie steckt, als Glied, an dem sie aufhört. 0 heißt keine.</summary>
+    private int Verlaengert(List<int> felder, HashSet<int> drin)
+    {
+        int ab = 0;
+        foreach (int nr in drin.SelectMany(f => _g.RoutenAmFeld(f)).Distinct()) if (_g.Routen[nr] is { Versuch: false } r && Buch.AnRoute(r.Id).Begangen > 0) ab = Math.Max(ab, GehtWeiter(r.Felder, felder, drin));
+        foreach (var (_, f) in Buch.Eigene) ab = Math.Max(ab, GehtWeiter(f, felder, drin));
+        return ab;
+    }
+
+    /// <summary>Die Kennung der geplanten Linie, auf der sie unterwegs waren, sonst ein eigener Name für diesen Weg.</summary>
+    private string LinieVon(Tourstueck[] teil, Ankunft z, List<int> felder) => teil.Select(s => s.Linie).Where(s => s is not null && _g.Route(s) is null).GroupBy(s => s).OrderByDescending(x => x.Count()).FirstOrDefault()?.Key ?? $"neu|{Buch.Gipfel(z.BergOrt).Name}|{(felder.Count > 0 ? felder[felder.Count / 2] : -1)}";
+
+    /// <summary>Über welche Route er hinaufkam und ob sie neu ist (P136, P340).</summary>
+    /// <param name="linie">Kennung, wenn es keine Route der Karte ist.</param>
+    /// <param name="verbindung">Bei einer Überschreitung, wie oft es diese Verbindung schon gab. Sonst -1.</param>
+    /// <returns>Ab ist das Glied, ab dem die Meter zählen: 0, außer bei einer Verlängerung, die wieder in der Wand aufhört.</returns>
+    private (string Id, bool Neu, int Ab) Weg(List<int> felder, string linie, int verbindung)
+    {
+        var drin = felder.ToHashSet(); bool wandende = felder.Count > 0 && Ende(felder[^1]) == Linienende.InDerWand;
         bool klettert = Neuheit.Klettert(_g, felder, _u.Regeln.KletternAb);
-        var (gleiche, anders) = Neuheit.Aehnlichste(_g, felder, r => !r.Versuch); bool dieselbe = gleiche is not null && anders < _l.NeuAb;
-        string linie = teil.Select(s => s.Linie).Where(s => s is not null && _g.Route(s) is null).GroupBy(s => s).OrderByDescending(x => x.Count()).FirstOrDefault()?.Key ?? $"neu|{Buch.Gipfel(z.BergOrt).Name}|{(felder.Count > 0 ? felder[felder.Count / 2] : -1)}";
-        if (verbindung >= 0) return (dieselbe ? gleiche!.Id : linie, verbindung == 0 && klettert);
-        bool neu = klettert && Neuheit.NeueFelder(_g, felder, r => Buch.AnRoute(r.Id).Begangen > 0) >= _l.NeuAb && !(dieselbe && Buch.AnRoute(gleiche!.Id).Begangen > 0) && Buch.AnRoute(linie).Begangen == 0;
-        if (dieselbe) return (gleiche!.Id, neu);
-        return neu || Buch.AnRoute(linie).Begangen > 0 ? (linie, neu) : (Neuheit.Aehnlichste(_g, felder, r => Buch.AnRoute(r.Id).Begangen > 0).Route?.Id ?? linie, false);
+        // Eine kurze Route, über die es hinausgeht, ist nicht dieselbe. Wer in der Wand aufhört, hat auch keine gemacht, die bis oben geht (P340)
+        var (gleiche, anders) = Neuheit.Aehnlichste(_g, felder, r => !r.Versuch && GehtWeiter(r.Felder, felder, drin) < 0 && !(wandende && (Ende(r.Felder[^1]) != Linienende.InDerWand || Neuheit.Neu(Neuheit.Zaehlt(_g, r.Felder), drin) >= _l.NeuAb))); bool dieselbe = gleiche is not null && anders < _l.NeuAb;
+        if (verbindung >= 0) return (dieselbe ? gleiche!.Id : linie, verbindung == 0 && klettert, 0);
+        double Neues(IEnumerable<int> f) => Neuheit.NeueFelder(_g, f, r => Buch.AnRoute(r.Id).Begangen > 0, Buch.Eigenes);
+        // Hat in diesem Spiel schon jemand dieselbe neue Linie geklettert, ist es eine Wiederholung, auch wenn sie bei ihm anders heißt
+        if (!dieselbe && Buch.AnRoute(linie).Begangen == 0 && Buch.Eigene.FirstOrDefault(e => GehtWeiter(e.Felder, felder, drin) < 0 && Neuheit.Neu(Neuheit.Zaehlt(_g, felder), e.Felder) < _l.NeuAb && Neuheit.Neu(Neuheit.Zaehlt(_g, e.Felder), drin) < _l.NeuAb) is { Id: { } schon }) return (schon, false, 0);
+        bool gemacht = dieselbe ? Buch.AnRoute(gleiche!.Id).Begangen > 0 : Buch.AnRoute(linie).Begangen > 0;
+        int ab = klettert && !gemacht ? Verlaengert(felder, drin) : 0;
+        if (ab > 0 && Neues(felder.Skip(ab + 1)) >= _l.NeuAb) return (dieselbe ? gleiche!.Id : linie, true, wandende ? ab : 0);
+        bool neu = klettert && !gemacht && Neues(felder) >= _l.NeuAb && Buch.AnRoute(linie).Begangen == 0;
+        if (dieselbe) return (gleiche!.Id, neu, 0);
+        return neu || Buch.AnRoute(linie).Begangen > 0 ? (linie, neu, 0) : (Neuheit.Aehnlichste(_g, felder, r => Buch.AnRoute(r.Id).Begangen > 0).Route?.Id ?? linie, false, 0);
     }
 
     private static Rekordstufe Stufe(int wieOft) => wieOft == 0 ? Rekordstufe.Erster : wieOft == 1 ? Rekordstufe.Wiederholung : Rekordstufe.Danach;
 
-    private List<Rekord> Rekorde(Ankunft z, Bergangabe berg, Bisher b, Bisher an, bool neu, bool frei, bool winter, bool flasche, int rang, double stunden, int k, string weg)
+    private List<Rekord> Rekorde(Ankunft z, Bergangabe berg, Bisher b, Bisher an, bool neu, bool frei, bool winter, bool flasche, int rang, double stunden, int k, string weg, bool inDerWand = false)
     {
         var aus = new List<Rekord>(); bool gipfel = z.Ort >= 0;
         void Dazu(Rekordart a, Rekordstufe s, double mal) { if (mal != 1) aus.Add(new(a, s, mal)); }
@@ -205,18 +288,19 @@ public sealed class Tourwertung
         {
             var amBerg = (Rekordart.Winter, Stufe(b.Winter), _r.WinterMal[(int)Stufe(b.Winter)]);
             var aufDerRoute = (Rekordart.WinterRoute, neu ? Rekordstufe.Erster : Stufe(an.Winter), _r.WinterRoute[neu ? 0 : (int)Stufe(an.Winter)]);
-            if (gipfel || b.Winter > 0) Hoeher(amBerg, aufDerRoute); else Dazu(aufDerRoute.Item1, aufDerRoute.Item2, aufDerRoute.Item3);
+            if (gipfel || (b.Winter > 0 && !inDerWand)) Hoeher(amBerg, aufDerRoute); else Dazu(aufDerRoute.Item1, aufDerRoute.Item2, aufDerRoute.Item3);
         }
         if (frei && !neu && an.ErstMitHaken && an.Frei <= 1)
         {
-            var s = Stufe(an.Frei); var amBerg = b.Begangen > 0 && b.Frei <= 1 && (gipfel || b.Frei == 0) ? Stufe(b.Frei) : Rekordstufe.Danach;
+            var s = Stufe(an.Frei); var amBerg = b.Begangen > 0 && b.Frei <= 1 && !inDerWand && (gipfel || b.Frei == 0) ? Stufe(b.Frei) : Rekordstufe.Danach;
             Hoeher((Rekordart.FreiRoute, s, _r.Frei(s, false, Buch.FreieWeltweit)), (Rekordart.FreiBerg, amBerg, _r.Frei(amBerg, true, Buch.FreieWeltweit) is var m && amBerg == Rekordstufe.Danach ? 1 : m));
         }
+        // Wer in der Wand aufhört, hat auf der Route etwas geschafft, aber nicht auf dem Berg (P340).
         // Rang: nicht auf unbestiegenen Bergen, bei einer neuen Route nur, wenn es ihn auf dem ganzen Berg noch nicht gab (P126)
         if (rang >= _r.RangRekordAb && b.Begangen > 0)
         {
             Rekordstufe Art(Bisher x) => rang > x.HoechsterRang ? Rekordstufe.Erster : rang == x.HoechsterRang && x.MitDiesemRang == 1 ? Rekordstufe.Wiederholung : Rekordstufe.Danach;
-            var sb = Art(b); var sr = neu || an.Begangen == 0 ? Rekordstufe.Danach : Art(an);
+            var sb = inDerWand ? Rekordstufe.Danach : Art(b); var sr = neu || an.Begangen == 0 ? Rekordstufe.Danach : Art(an);
             Hoeher((Rekordart.RangBerg, sb, _r.RangBerg[(int)sb]), (Rekordart.RangRoute, sr, _r.RangRoute[(int)sr]));
         }
         if (stunden > 0 && an.BesteZeit is double alt && stunden <= alt * _r.ZeitHoechstens) Dazu(Rekordart.Zeit, Rekordstufe.Erster, _r.Zeit);
@@ -274,7 +358,7 @@ public sealed class Tourwertung
                 if (l.UeberschreitungStufe is not null) Nimm("ueberschreitung_achttausender", _r.Preis("ueberschreitung_achttausender"));
             }
             bool wand = false;
-            if (l.Rang == 6 && g.Rechnung.Stelle >= _r.WandOhneSeilAbWert && WandHoehe(g) >= _r.WandOhneSeilAbM && b.Ruhm >= 25)
+            if (l.Rang == 6 && !g.InDerWand && g.Rechnung.Stelle >= _r.WandOhneSeilAbWert && WandHoehe(g) >= _r.WandOhneSeilAbM && b.Ruhm >= 25)
             {
                 int? echt = _r.WandOhneSeilInEcht(b.Name); string merken = "wand_ohne_seil|" + b.Name;
                 if (Buch.NochDa(merken, echt))
@@ -359,11 +443,13 @@ public sealed class Tourwertung
         int Stelle() => linie.Felder.Max(f => Math.Max((int)_g.Eis[f], !v.FreiGeplant && _g.Fels[f] >= 7 ? Math.Min(_g.Fels[f], _u.Regeln.Haken.Wert(_u.Rechnung.Risse(f))) : _g.Fels[f]));
         bool flasche = v.Stuecke.Any(s => s.MitFlasche.Length > 0), winter = _r.IstWinter(v.Stuecke[^1].Tag, berg.Breite); double tot = _gefahr.JeBegehung(linie.Felder), beste = 0;
         var versuche = _g.RoutenAmZiel(berg.Id).Select(nr => _g.Routen[nr]).Where(x => x.Versuch && x.Jahr < Buch.Jahr && x.Felder.Length > 0).ToArray(); var drin = linie.Felder.ToHashSet();
-        double? AufDerLinie() => versuche.Where(x => Neuheit.Neu(Neuheit.Zaehlt(_g, x.Felder), drin) < _l.NeuAb).Select(x => (double?)x.Felder.Max(f => _g.Z[f])).DefaultIfEmpty(null).Max();
+        // Wer eine kurze Route verlängern wollte, war erst darüber höher als alle davor (P340)
+        int ab = neu ? Verlaengert(linie.Felder.ToList(), drin) : 0; double lang = Laenge(Hoehenmeter(linie.Felder, linie.Id, _g.OrteAmFeld(linie.Ziel).Contains(ort), Ende(linie.Ziel) == Linienende.InDerWand ? ab : 0), false, b.Begangen == 0), schon = ab > 0 ? _g.Z[linie.Felder[ab]] : 0;
+        double? AufDerLinie() => versuche.Where(x => Neuheit.Neu(Neuheit.Zaehlt(_g, x.Felder), drin) < _l.NeuAb).Select(x => (double?)x.Felder.Max(f => _g.Z[f])).Append(ab > 0 ? schon : null).Max();
         void Pruefe(double mal, double? bisher)
         {
             int stufe = Stelle() + _r.HoeheStufen(berg.Hoehe, flasche) + _r.GefahrStufen(tot) + (winter ? _r.WinterStufen(berg.Hoehe) : 0);
-            beste = Math.Max(beste, Anteilig(berg.Szene * _r.StufeMal(stufe) * mal, (hoehe - basis) / (oben - basis), bisher is double x ? (x - basis) / (oben - basis) : null));
+            beste = Math.Max(beste, Anteilig(berg.Szene * _r.StufeMal(stufe) * lang * mal, (hoehe - basis) / (oben - basis), bisher is double x ? (x - basis) / (oben - basis) : null));
         }
         if (b.Begangen == 0) Pruefe(_r.Berg[0], b.HoechsterPunkt); else if (neu) Pruefe(_r.Route[0], AufDerLinie());
         if (berg.Hauptgipfel8000 && b.Begangen > 0)
@@ -414,12 +500,16 @@ public sealed class Tourwertung
             bool mitHaken = !frei && bekannt.Any(f => bild.MitHaken[f]);
             var z = new Ankunft(0, gipfeltag, ort, ort >= 0 ? ort : ziel, Array.Empty<int>(), null); var berg = Buch.Gipfel(z.BergOrt); var b = Buch.AmBerg(z.BergOrt); bool winter = _r.IstWinter(gipfeltag, berg.Breite);
             int verbindung = vorher >= 0 ? Buch.Verbindung(vorher, ort, stelle) : -1; if (vorher >= 0) wieOft.Add(verbindung); vorher = ort;
-            var (weg, neu) = Weg(felder, Array.Empty<Tourstueck>(), z, verbindung);
+            var (weg, neu, ab) = Weg(felder, linie.Id, verbindung); bool inDerWand = ort < 0 && Ende(felder[^1]) == Linienende.InDerWand;
+            // In der Wand aufhören zählt nur auf einer ganzen Route, und wo er nach seiner Meinung abseilen kann (P340)
+            if (inDerWand && linie.Route is null && ((!neu && _g.Route(weg)?.Felder[^1] != linie.Ziel && Buch.AnRoute(linie.Id).Begangen == 0) || !Wandende.KannAbseilen(_g, linie.Ziel, bild.Riss(linie.Ziel), bild.Wer.Bohrzeug, Wandende.StehtStand(_g, linie.Ziel, r => Buch.AnRoute(r.Id).Begangen > 0) || Buch.Eigenes(linie.Ziel), _l))) return null;
+            if (ab > 0) { var nur = felder.Skip(ab + 1).Where(f => !bild.Grau[f]).ToArray(); stelle = nur.Select(f => Bergbild.Ganz(frei ? bild.Schwer[f] : bild.Wert(f))).DefaultIfEmpty(0).Max(); schlimm = nur.Select(f => bild.Gefahr[f]).DefaultIfEmpty(0).Max(); }
             var an = verbindung >= 0 ? new Bisher { Begangen = verbindung, Frei = 2, HoechsterRang = 5, Winter = verbindung } : Buch.AnRoute(weg);
             var rechnung = new Stufenrechnung(stelle, _r.HoeheStufen(berg.Hoehe, flasche), _r.GeschaetzteGefahrStufen(schlimm), 0, winter ? _r.WinterStufen(berg.Hoehe) : 0, 0, 0);
-            var rekorde = Rekorde(z, berg, b, an, neu, !mitHaken, winter, flasche, rang, 0, -1, weg);
+            var rekorde = Rekorde(z, berg, b, an, neu, !mitHaken, winter, flasche, rang, 0, -1, weg, inDerWand);
             if (neu && ort >= 0 && Direttissima.Miss(_g, felder, _g.Orte[ort].Feld, _l) is { Gerade: true } d && !Buch.GeradeGemacht(d.Wand, _g.Orte[ort].Feld)) rekorde.Add(new(Rekordart.Direttissima, Rekordstufe.Erster, _r.Direttissima));
-            gipfel.Add(new Gipfelleistung(berg, ort, weg, neu, !mitHaken, rechnung, rekorde));
+            double hoch = Hoehenmeter(felder, weg, ort >= 0, ab);
+            gipfel.Add(new Gipfelleistung(berg, ort, weg, neu, !mitHaken, rechnung, rekorde) { Felder = felder, InDerWand = inDerWand, Hoehenmeter = hoch, Laenge = Laenge(hoch, gipfel.Count > 0, ort >= 0 && b.Begangen == 0) });
         }
         double ueber = 1; Rekordstufe? stufe = null; if (wieOft.Count > 0) (stufe, ueber) = Buch.Ueberschreitung(wieOft);
         return new Leistung(gipfel, rang, _r.RangMal(rang, gipfel.Max(x => x.Berg.Hoehe)), ueber, stufe, Array.Empty<Preis>());

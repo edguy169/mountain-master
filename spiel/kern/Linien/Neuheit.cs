@@ -25,24 +25,27 @@ public static class Neuheit
     public static double Neu(HashSet<int> a, ICollection<int> b) { int n = 0; foreach (int f in a) if (!b.Contains(f)) n++; return a.Count == 0 ? 0 : (double)n / a.Count; }
 
     /// <summary>Anteil der Felder, über die noch keine dieser Routen geht.</summary>
-    public static double NeueFelder(Gelaende g, IEnumerable<int> felder, Func<Route, bool> welche)
+    /// <param name="auchSchon">Felder, die sonst noch jemand kennt, etwa von einer eigenen Linie aus diesem Spiel.</param>
+    public static double NeueFelder(Gelaende g, IEnumerable<int> felder, Func<Route, bool> welche, Func<int, bool>? auchSchon = null)
     {
         var z = Zaehlt(g, felder); int n = 0;
-        foreach (int f in z) if (!g.RoutenAmFeld(f).Any(r => welche(g.Routen[r]))) n++;
+        foreach (int f in z) if (!g.RoutenAmFeld(f).Any(r => welche(g.Routen[r])) && auchSchon?.Invoke(f) != true) n++;
         return z.Count == 0 ? 0 : (double)n / z.Count;
     }
 
-    /// <summary>Die Route der Karte, der die Felder am ähnlichsten sind, mit dem Anteil neuer Felder. Ohne gemeinsames Feld gibt es keine.</summary>
+    /// <summary>Die Route der Karte, der die Felder am ähnlichsten sind, mit dem Anteil neuer Felder. Ohne gemeinsames Feld gibt es keine. Passen zwei gleich gut, zählt die, von der am wenigsten fehlt, sonst wäre eine kurze Route dieselbe wie die lange, in der sie steckt (P340).</summary>
     public static (Route? Route, double Neu) Aehnlichste(Gelaende g, IEnumerable<int> felder, Func<Route, bool>? welche = null)
     {
         var z = Zaehlt(g, felder);
-        Route? beste = null; double neu = 1;
+        Route? beste = null; double neu = 1, fehlt = 1;
         foreach (int nr in z.SelectMany(f => g.RoutenAmFeld(f)).Distinct().OrderBy(n => n))
         {
             var r = g.Routen[nr];
             if (r.GleichWie is not null || (welche is not null && !welche(r))) continue;
             double a = Neu(z, r.Felder.ToHashSet());
-            if (a < neu) (beste, neu) = (r, a);
+            if (a > neu || a >= 1) continue;
+            double b = Neu(Zaehlt(g, r.Felder), z);
+            if (a < neu || b < fehlt) (beste, neu, fehlt) = (r, a, b);
         }
         return (beste, neu);
     }
