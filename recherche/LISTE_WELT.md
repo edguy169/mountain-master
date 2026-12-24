@@ -528,7 +528,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 179.1 Calanques (2 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
 - [x] Grande Candelle (454 m), 0, `recherche/massiv_145/NEU_Calanques_Grande Candelle.json`
-- [ ] En-Vau, 0, `recherche/massiv_145/NEU_Calanques_En-Vau.json`
+- [x] En-Vau, 0, `recherche/massiv_145/NEU_Calanques_En-Vau.json`
 
 ### Stück 182.1 Donautal und Battert, Stuhlfels (2 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
