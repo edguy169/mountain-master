@@ -73,7 +73,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Dritte Kartenwelle vorbereitet (24.12.2026).** Der Rest der Welt sind 270 Karten in 17 Paketen, Aufteilung in `verfahren/LISTE_KARTEN_WELT.md`. Der Auftraggeber wartet damit, bis das gemeinsame Bauprogramm fertig ist (24.12.2026). Das beginnt, sobald die Dolomiten fertig sind.
 
-**Coding-Plan World Mode v1 (24.12.2026).** 39 Pakete in neun Strängen, `konzept/Codingplan_World_Mode_v1.md`. Noch nicht freigegeben, beginnt nach der Abnahme des Prototyps.
+**Coding-Plan World Mode v2 (24.12.2026).** 39 Pakete in neun Strängen, `konzept/Codingplan_World_Mode_v2.md`. Noch nicht freigegeben, beginnt nach der Abnahme des Prototyps.
 
 **Was zum Prototyp gehört (24.12.2026, vom Auftraggeber).** Alles außer dem World Mode, also auch Abenteuer und der ganze Expeditionsmodus. Neu im Coding-Plan v8 sind S4.7 (Anmarsch und Basislager), S4.8 (Hochträger, Speichermodi, Abnutzung) und S8 (Abenteuer). Die übrigen 20 Abenteuerkarten sind freigegeben, Auftrag in `verfahren/AUFTRAG_ABENTEUERKARTEN.md`.
 

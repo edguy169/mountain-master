@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v1
+# Mountain Master Coding-Plan World Mode v2
 
 Dec 24, 2026 · @Pascal
 
@@ -21,7 +21,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | Nr. | Paket | Was es kann | Konzept | Vorlage in verfahren/spiel | Braucht |
 | --- | --- | --- | --- | --- | --- |
 | WM0.1 | Kalender | Wochenplan und Tage, Jahreszeiten, Übergang zwischen Zuhause, Reise und Berg, Speichern | P77, P78, P11, P246 | jahreszeit | S4e |
-| WM0.2 | Welt im Takt | Die Welt läuft Woche für Woche. Fern nur das Ergebnis je Etappe, nah genau. Höchstens 2 Sekunden je Spielwoche mit 1.000 Leuten | P91, P93, P115, P116, P117, P122, P167 | am_selben_berg, etappen | WM0.1, S4d |
+| WM0.2 | Welt im Takt | Gerechnet wird nur, wer am Berg ist oder gerade etwas entscheidet. Wer zuhause ist, kostet nichts, Geld und Training werden nachgerechnet, wenn sie jemand braucht. Fern nur das Ergebnis je Etappe, nah genau | P91, P93, P115, P116, P117, P122, P167 | am_selben_berg, etappen | WM0.1, S4d |
 | WM0.3 | Reisen | Wege, Kosten und Dauer je Jahr, Anmarsch, Hausberge, gute Reisezeit | P73, P74, P76, P131, P132, P244 | anmarsch, reisezeit | WM0.1 |
 | WM0.4 | Alle Karten | Gegenden nachladen und wieder vergessen, Nachbarstücke, verlassene Lager, was vorher am Berg war | P312, P329, P115, P118 | karten | WM0.2 |
 | WM1.1 | Die Welt am 1. Januar 1963 | 149 vorgefertigte und viele gewürfelte Kletterer, ihre Erfolge, Partner, Bekannte und schon geplanten Expeditionen | P204, P209, P212, P230, P274 | figuren, bekannte, startansehen, zum_start, frauen | S2 |
@@ -79,7 +79,7 @@ Es gelten alle Regeln aus dem Coding-Plan des Prototyps (kein Test über 20 Minu
 
 | Was | Wie | Rot, wenn |
 | --- | --- | --- |
-| Tempo der Welt | Eine Spielwoche mit 1.000 Leuten, einmal 1963 und einmal nach 50 Jahren | über 2 Sekunden oder später langsamer als am Anfang |
+| Tempo der Welt | Drei Spielwochen in einer Welt mit 1.000 Leuten, eine ruhige, eine im Hochsommer und die um den 1. Januar. Einmal 1963 und einmal nach 50 Jahren | über 2 Sekunden oder später langsamer als am Anfang |
 | Spielstand | Nach 10, 30 und 57 Jahren | er schneller wächst als die Zahl der Leute und Ereignisse in der Chronik |
 | Glaubwürdige Geschichte | 20 Welten ohne Spieler bis 2020 | die großen Ziele viel zu früh oder nie fallen |
 | Ganze Karriere | Feste Probekarrieren für Elite, Regional und Hobby | sie hängen bleibt, sich widerspricht oder etwas unmöglich wird |
@@ -90,6 +90,6 @@ Es gelten alle Regeln aus dem Coding-Plan des Prototyps (kein Test über 20 Minu
 | --- | --- | --- |
 | Daten | Bergwerte (A28), Erstbesteigungen (A29), Anmärsche (A39), Orte (A40), Tote bis 1962 (A50) und erstes Dorf (A47) | Als Recherche mit Sonnet, kann sofort losgehen, die Karten brauchen sie nicht |
 | Ereignisse | Viele Lagen zuhause haben noch keinen Text (A49, A10) | Erst zählen, wie oft eine Lage vorkommt, dann schreiben |
-| Tempo | 1.000 Leute mit eigenem Kopf in 2 Sekunden je Woche | In WM0.2 als Erstes messen, bevor viel darauf gebaut wird |
+| Tempo | Normale Wochen sind unkritisch, der Vortest brauchte 0,04 Sekunden (P117). Teuer werden können nur der 1. Januar, wenn alle ihr Jahr prüfen und neu planen, und der Hochsommer | Die Januarwoche in WM0.2 messen. Wird es zu viel, plant jeder im Hintergrund über mehrere Tage verteilt, mit demselben Ergebnis |
 | Größe | Alle Karten zusammen sollen höchstens rund 6 GB haben (P329) | Nach der dritten Kartenwelle messen, sonst Grundspiel und Kartenpaket |
 | Zahlen | Fast alles sind Startwerte | Eichen erst am Ende (WM8.3) |
