@@ -1,0 +1,1498 @@
+{
+ "ziel": "OBJ_ALPS_BREGAGLIA_RANGE_PIZ_CENGALO",
+ "name": "Piz Cengalo",
+ "hoehe": 3369,
+ "lat": 46.29491,
+ "lon": 9.60196,
+ "gestein": [
+  {
+   "was": "Bergeller Granit. Nordseite nach den Bergstürzen 2011 und 2017 sehr gefährlich",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/piz-cengalo-frana-la-parete-nord-nord-est.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Rifugio Gianetti",
+   "lat": 46.28417,
+   "lon": 9.59694,
+   "z": 2534,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+  },
+  {
+   "art": "huette",
+   "name": "Capanna Sciora",
+   "lat": 46.306,
+   "lon": 9.609,
+   "z": 2118,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Sasc Fura",
+   "lat": 46.306,
+   "lon": 9.589,
+   "z": 1904,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PIZ_CENGALO_CENGALO_PASS_SOUTH_RIDGE_NORMAL_ROUTE",
+   "name": "Normalweg über Colle del Cengalo und Westsüdwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1866,
+   "jahr_genau": "belegt",
+   "erstbegeher": "D. W. Freshfield und C. C. Tucker mit François Devouassoud",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "F bis PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Gianetti",
+     "lat": 46.28417,
+     "lon": 9.59694,
+     "z": 2534,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle del Cengalo",
+     "lat": 46.29361,
+     "lon": 9.59194,
+     "z": 3039,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsüdwestrücken",
+     "lat": 46.294,
+     "lon": 9.5975,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Rifugio Gianetti zum Colle del Cengalo",
+     "von_z": 2534,
+     "bis_z": 3039,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    },
+    {
+     "name": "Breiter Westsüdwestgrat, Blockfels",
+     "von_z": 3039,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    },
+    {
+     "name": "Schnee und Blockfels zum Gipfel",
+     "von_z": 3200,
+     "bis_z": 3369,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Piz_Cengalo",
+    "https://www.summitpost.org/pizzo-cengalo/152386"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "25. Juli 1866. Die Linie der Erstbesteiger im Einzelnen ist angenommen."
+  },
+  {
+   "id": "MM_NEU_PIZ_CENGALO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westsüdwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1866,
+   "jahr_genau": "belegt",
+   "erstbegeher": "D. W. Freshfield und Gefährten",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "F bis PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Gianetti",
+     "lat": 46.28417,
+     "lon": 9.59694,
+     "z": 2534,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle del Cengalo",
+     "lat": 46.29361,
+     "lon": 9.59194,
+     "z": 3039,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsüdwestrücken",
+     "lat": 46.294,
+     "lon": 9.5975,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Rifugio Gianetti zum Colle del Cengalo",
+     "von_z": 2534,
+     "bis_z": 3039,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    },
+    {
+     "name": "Breiter Westsüdwestgrat, Blockfels",
+     "von_z": 3039,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    },
+    {
+     "name": "Schnee und Blockfels zum Gipfel",
+     "von_z": 3200,
+     "bis_z": 3369,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/pizzo-cengalo/152386",
+    "https://www.gulliver.it/itinerari/cengalo-pizzo-gaiser-lehmann/"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_PIZ_CENGALO_CENGALO_PASS_SOUTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_PIZ_CENGALO_ABSTIEG",
+   "name": "Abstieg zum Rifugio Gianetti",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1866,
+   "jahr_genau": "belegt",
+   "erstbegeher": "D. W. Freshfield und Gefährten",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "F bis PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Gianetti",
+     "lat": 46.28417,
+     "lon": 9.59694,
+     "z": 2534,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle del Cengalo",
+     "lat": 46.29361,
+     "lon": 9.59194,
+     "z": 3039,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsüdwestrücken",
+     "lat": 46.294,
+     "lon": 9.5975,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Rifugio Gianetti zum Colle del Cengalo",
+     "von_z": 2534,
+     "bis_z": 3039,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    },
+    {
+     "name": "Breiter Westsüdwestgrat, Blockfels",
+     "von_z": 3039,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    },
+    {
+     "name": "Schnee und Blockfels zum Gipfel",
+     "von_z": 3200,
+     "bis_z": 3369,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/pizzo-cengalo/152386",
+    "https://www.gulliver.it/itinerari/cengalo-pizzo-gaiser-lehmann/"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert. Unter dem Colle zwei Abseilstellen.",
+   "gleich_wie": "ROUTE_PIZ_CENGALO_CENGALO_PASS_SOUTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_PIZ_CENGALO_NORTHWEST_PILLAR_GAISER_LEHMANN",
+   "name": "Nordwestpfeiler (Gaiser-Lehmann)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Fred Gaiser und Bertl Lehmann",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD, V+, eine Stelle VI-",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Capanna Sciora",
+     "lat": 46.306,
+     "lon": 9.609,
+     "z": 2118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg über dem Gletscher",
+     "lat": 46.30056,
+     "lon": 9.59528,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Selletta im Sockel",
+     "lat": 46.2985,
+     "lon": 9.5965,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diedre und Platten",
+     "lat": 46.29694,
+     "lon": 9.5975,
+     "z": 2843,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröllzone am Pfeilerkopf",
+     "lat": 46.295,
+     "lon": 9.6,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Cengalogletscher",
+     "von_z": 2118,
+     "bis_z": 2300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cengalo-pizzo-gaiser-lehmann/"
+    },
+    {
+     "name": "Brüchiger Sockel, Rinne zur Scharte",
+     "von_z": 2300,
+     "bis_z": 2560,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cengalo-pizzo-gaiser-lehmann/"
+    },
+    {
+     "name": "Diedre und Lamellen",
+     "von_z": 2560,
+     "bis_z": 2843,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cengalo-pizzo-gaiser-lehmann/"
+    },
+    {
+     "name": "Plattige Risse mit der Schlüsselstelle",
+     "von_z": 2843,
+     "bis_z": 3150,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cengalo-pizzo-gaiser-lehmann/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3150,
+     "bis_z": 3369,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cengalo-pizzo-gaiser-lehmann/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.gulliver.it/itinerari/cengalo-pizzo-gaiser-lehmann/",
+    "https://www.ukhillwalking.com/logbook/hills/pizzo_cengalo-9091/northwest_pillar_gaiser-lehmann-102651",
+    "https://www.summitpost.org/pizzo-cengalo/152386"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "15. Juli 1937. Die Liste führt 1930. Seit den Bergstürzen 2011 und 2017 gefährdet."
+  },
+  {
+   "id": "MM_NEU_PIZ_CENGALO_BORGHESE",
+   "name": "Nordwand (Via Borghese)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1897,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Scipione Borghese mit Martin Schocher und Christian Schnitzler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD",
+   "grad_uiaa": 5,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Capanna Sciora",
+     "lat": 46.306,
+     "lon": 9.609,
+     "z": 2118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß am Bondascagletscher",
+     "lat": 46.30056,
+     "lon": 9.60333,
+     "z": 2411,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Rinne",
+     "lat": 46.29667,
+     "lon": 9.60361,
+     "z": 2859,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels- und Firnrippe",
+     "lat": 46.2955,
+     "lon": 9.6028,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Bondascagletscher",
+     "von_z": 2118,
+     "bis_z": 2411,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-1897-8355/"
+    },
+    {
+     "name": "Zentrale Rinne nach links oben",
+     "von_z": 2411,
+     "bis_z": 2859,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/pizzo_cengalo-9091/north_face_classic_route_via_borghese-229181"
+    },
+    {
+     "name": "Rippe aus Fels und Schnee",
+     "von_z": 2859,
+     "bis_z": 3150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/pizzo_cengalo-9091/north_face_classic_route_via_borghese-229181"
+    },
+    {
+     "name": "Gipfelhang mit Wächte",
+     "von_z": 3150,
+     "bis_z": 3369,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-1897-8355/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/pizzo_cengalo-9091/north_face_classic_route_via_borghese-229181",
+    "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-1897-8355/"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "29. Juni 1897. Bergsturz 2011 hat die Wand stark verändert."
+  },
+  {
+   "id": "MM_NEU_PIZ_CENGALO_SPIGOLO_VINCI",
+   "name": "Spigolo Vinci (Südsüdwestgrat über Punta Angela)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Alfonso Vinci, P. Riva und E. Bernasconi",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD, VI+, frei 6a",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Gianetti",
+     "lat": 46.28417,
+     "lon": 9.59694,
+     "z": 2534,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Spigolo",
+     "lat": 46.28861,
+     "lon": 9.59833,
+     "z": 2811,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstelle Diedro Nero",
+     "lat": 46.29,
+     "lon": 9.5995,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punta Angela",
+     "lat": 46.292,
+     "lon": 9.601,
+     "z": 3215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Rifugio Gianetti zum Einstieg",
+     "von_z": 2534,
+     "bis_z": 2811,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cengalo-pizzo-punta-angela-spigolo-vinci/"
+    },
+    {
+     "name": "Untere Längen mit Schlüsselseillänge",
+     "von_z": 2811,
+     "bis_z": 2900,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cengalo-pizzo-punta-angela-spigolo-vinci/"
+    },
+    {
+     "name": "Diedro Nero",
+     "von_z": 2900,
+     "bis_z": 2980,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cengalo-pizzo-punta-angela-spigolo-vinci/"
+    },
+    {
+     "name": "Gratschneide zur Punta Angela",
+     "von_z": 2980,
+     "bis_z": 3215,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cengalo-pizzo-punta-angela-spigolo-vinci/"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3215,
+     "bis_z": 3369,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/cengalo-pizzo-punta-angela-spigolo-vinci/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.gulliver.it/itinerari/cengalo-pizzo-punta-angela-spigolo-vinci/",
+    "https://www.summitpost.org/pizzo-cengalo/152386"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "16. Oktober 1939 laut Gulliver, andere nennen den 16. August. Heute meist nur bis Punta Angela."
+  },
+  {
+   "id": "ROUTE_PIZ_CENGALO_NORTH_COULOIR_CENGALO_BADILE_LINE",
+   "name": "Nordcouloir zwischen Cengalo und Badile",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Capanna Sciora",
+     "lat": 46.306,
+     "lon": 9.609,
+     "z": 2118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Couloirs",
+     "lat": 46.299,
+     "lon": 9.5945,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle del Cengalo von Norden",
+     "lat": 46.29444,
+     "lon": 9.591,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Gletscher zum Couloir",
+     "von_z": 2118,
+     "bis_z": 2400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Cengalo"
+    },
+    {
+     "name": "Steile Eisrinne",
+     "von_z": 2400,
+     "bis_z": 3040,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Cengalo"
+    },
+    {
+     "name": "Westsüdwestgrat zum Gipfel",
+     "von_z": 3040,
+     "bis_z": 3369,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Cengalo",
+    "https://www.summitpost.org/pizzo-cengalo/152386"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "Nur der Name ist belegt. Das Jahr 1881 aus der Liste ist nicht bestätigt, Verlauf angenommen."
+  },
+  {
+   "id": "ROUTE_PIZ_CENGALO_NORTH_FACE_VIA_PLACCO",
+   "name": "Nordwandpfeiler (Via Attilio Piacco)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Antonio und Gianni Rusconi, Giuliano Fabbrica, Heinz Steinkötter und Giorgio Tessari",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Capanna Sciora",
+     "lat": 46.306,
+     "lon": 9.609,
+     "z": 2118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordpfeiler",
+     "lat": 46.30056,
+     "lon": 9.6015,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 46.2972,
+     "lon": 9.6018,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 2118,
+     "bis_z": 2420,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.angeloelli.it/alpinisti/file/Rusconi%20Antonio.html"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2420,
+     "bis_z": 2870,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.angeloelli.it/alpinisti/file/Rusconi%20Antonio.html"
+    },
+    {
+     "name": "Oberer Pfeiler zum Gipfel",
+     "von_z": 2870,
+     "bis_z": 3369,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.angeloelli.it/alpinisti/file/Rusconi%20Antonio.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www.angeloelli.it/alpinisti/file/Rusconi%20Antonio.html",
+    "https://www.cima-asso.it/blog/author/davide-birillo-valsecchi/page/7/",
+    "https://www.planetmountain.com/it/notizie/alpinismo/piz-cengalo-frana-la-parete-nord-nord-est.html"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "Winterbegehung 4. bis 15. Februar 1971. Die Liste schreibt Placco, richtig ist Piacco. Durch den Bergsturz 2011 teils zerstört. Verlauf angenommen."
+  },
+  {
+   "id": "ROUTE_PIZ_CENGALO_NORTHWEST_PILLAR_GUGIATTI",
+   "name": "Nordwestpfeiler (Gugiatti)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1972,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Gugiatti",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": 6,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Capanna Sciora",
+     "lat": 46.306,
+     "lon": 9.609,
+     "z": 2118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sockel links vom Gaiserpfeiler",
+     "lat": 46.2995,
+     "lon": 9.5975,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Pfeilerkante",
+     "lat": 46.2962,
+     "lon": 9.599,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2118,
+     "bis_z": 2350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/dalla-val-bondasca-11869/"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2350,
+     "bis_z": 3000,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/dalla-val-bondasca-11869/"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3369,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/dalla-val-bondasca-11869/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/dalla-val-bondasca-11869/",
+    "https://www.summitpost.org/pizzo-cengalo/152386"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr aus der Liste, nicht bestätigt. Gefunden wurde nur eine Gugiatti Route an der Ostwand."
+  },
+  {
+   "id": "MM_NEU_PIZ_CENGALO_GUGIATTI_OSTWAND",
+   "name": "Ostwand (Via Gugiatti)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ermanno und Franco Gugiatti",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis V",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Gianetti",
+     "lat": 46.28417,
+     "lon": 9.59694,
+     "z": 2534,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 46.29167,
+     "lon": 9.605,
+     "z": 2910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostpfeiler",
+     "lat": 46.2935,
+     "lon": 9.6042,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Ostwand",
+     "von_z": 2534,
+     "bis_z": 2910,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://masinoclimbing.blogspot.com/2007/03/cengalo-via-gugiatti-prima-invernale.html"
+    },
+    {
+     "name": "Risse und Platten",
+     "von_z": 2910,
+     "bis_z": 3150,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://masinoclimbing.blogspot.com/2007/03/cengalo-via-gugiatti-prima-invernale.html"
+    },
+    {
+     "name": "Firste zum Gipfel",
+     "von_z": 3150,
+     "bis_z": 3369,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://masinoclimbing.blogspot.com/2007/03/cengalo-via-gugiatti-prima-invernale.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://masinoclimbing.blogspot.com/2007/03/cengalo-via-gugiatti-prima-invernale.html",
+    "https://www.summitpost.org/pizzo-cengalo/152386"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "450 Meter. Kaum wiederholt."
+  },
+  {
+   "id": "MM_NEU_PIZ_CENGALO_KASPER_KOCH",
+   "name": "Nordpfeiler Ost (Kasper-Koch)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Kasper und Koch",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Capanna Sciora",
+     "lat": 46.306,
+     "lon": 9.609,
+     "z": 2118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostpfeiler",
+     "lat": 46.2995,
+     "lon": 9.6055,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 46.2965,
+     "lon": 9.6045,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2118,
+     "bis_z": 2500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    },
+    {
+     "name": "Pfeiler, 600 Meter",
+     "von_z": 2500,
+     "bis_z": 3100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3100,
+     "bis_z": 3369,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/pizzo-cengalo/152386",
+    "https://www.planetmountain.com/it/notizie/alpinismo/piz-cengalo-frana-la-parete-nord-nord-est.html"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "Nur Name, Grad und Länge belegt. Jahr unbekannt. Durch Bergsturz teils zerstört."
+  },
+  {
+   "id": "MM_NEU_PIZ_CENGALO_BONACOSSA_POLVARA",
+   "name": "Südostwand (Bonacossa-Polvara)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Aldo Bonacossa und Polvara",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ab AD+",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Gianetti",
+     "lat": 46.28417,
+     "lon": 9.59694,
+     "z": 2534,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostwand",
+     "lat": 46.29,
+     "lon": 9.603,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.2925,
+     "lon": 9.603,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Cengalo",
+     "lat": 46.29491,
+     "lon": 9.60196,
+     "z": 3369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 2534,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2900,
+     "bis_z": 3120,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 3120,
+     "bis_z": 3369,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pizzo-cengalo/152386"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/pizzo-cengalo/152386",
+    "https://summitpost.org/mountain/152386"
+   ],
+   "gesucht": [
+    "Pizzo Cengalo vie di arrampicata parete nord ovest pilastro prima salita Gaiser Lehmann Gugiatti via Attilio Piacco",
+    "Piz Cengalo Nordwestpfeiler Nordpfeiler Südgrat Erstbegehung Bergell Routen Bergsturz 2017",
+    "Pizzo Cengalo spigolo Vinci prima salita Vinci Riva Bernasconi 1939 parete sud vie",
+    "Pizzo Cengalo parete nord via Borghese Schnitzler Schocher 1897 Attilio Piacco Kasper Koch via Placco 1971 cresta est Bonacossa",
+    "Pizzo Cengalo Kasper Koch pilastro prima salita; Bonacossa Polvara parete sud est; cresta est Bonacossa Prochownick anno"
+   ],
+   "offen": "Nur der Name ist belegt, dazu eine Schwierigkeit ab AD+. Jahr unbekannt."
+  }
+ ],
+ "bemerkung_orte": "Lage der Hütten geschätzt.",
+ "bemerkung_fehlend": "Ostgrat (Bonacossa und Prochownick, D, 250 m) und Südgrat Bonacossa nicht aufgenommen. Gipfelhöhe im Höhenmodell zu niedrig."
+}
