@@ -9,7 +9,7 @@
    "was": "ganzer Turm",
    "gestein": "verschweißter Tuff (vulkanische Asche)",
    "fest": "normal",
-   "quelle": "https://spokesman.com/stories/2007/jun/24/face-of-stone"
+   "quelle": "https://climbing-history.org/climb/1861/a"
   }
  ],
  "orte": [
@@ -45,7 +45,7 @@
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://www.summitpost.org/route/157716/pioneer-route.html"
+   "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
   },
   {
    "art": "markant",
@@ -82,7 +82,7 @@
   }
  ],
  "bemerkung_orte": "Keine Hütten oder Lager am Fels. Brutschutz sperrt meist Februar bis August.",
- "bemerkung_fehlend": "Der Turm hat laut Spokesman (2007) 37 Routen nach 1960 und 24 Varianten, erfasst sind 9. Nicht erfasst sind zum Beispiel Spank the Monkey, Rising Expectations, Northwest Passage und Monkey Off My Back. Massivliste nennt 894 m, das ist der Boden am Turmfuß. SummitPost nennt 1036 m. Das 30-m-Höhenraster zeigt den Turm nicht.",
+ "bemerkung_fehlend": "Erfasst sind 9 Routen. Nicht erfasst sind zum Beispiel Spank the Monkey, Rising Expectations, Northwest Passage und Monkey Off My Back. Massivliste nennt 894 m, das ist der Boden am Turmfuß. Das 30-m-Höhenraster zeigt den Turm nicht.",
  "neue_ziele": [],
  "routen": [
   {
@@ -198,7 +198,7 @@
      "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
     },
     {
-     "name": "Panic Point, aus der Höhle an Bohrhaken auf den Nasenblock",
+     "name": "Aus der Höhle an Bohrhaken auf den Nasenblock",
      "von_z": 983,
      "bis_z": 991,
      "baustein": "Steile Wand",
@@ -233,15 +233,13 @@
    "stufe": "A",
    "quellen": [
     "https://www.mountainproject.com/route/105791058/pioneer-route",
-    "https://www.summitpost.org/route/157716/pioneer-route.html",
-    "https://www.summitpost.org/smith-monkey-face/151478",
-    "https://spokesman.com/stories/2007/jun/24/face-of-stone"
+    "https://www.summitpost.org/smith-monkey-face/151478"
    ],
-   "offen": "Widerspruch in den Quellen. Mountain Project und Spokesman nennen die Pioneer Route die erste Linie auf den Turm (1. Januar 1960). SummitPost sagt, die erste Begehung lief über eine alte Hakenleiter an der Nordwestecke und die Westhöhle. Jahr und Namen der Erstbegehung sind belegt, die Linie der Erstbegehung nicht sicher. Alpinstil (Rang 4) und alle Höhen sind geschätzt.",
+   "offen": "Mountain Project nennt Januar 1960. SummitPost nennt 1960 als erste Begehung des Turms, ordnet sie aber keiner Linie zu. Alpinstil (Rang 4) und alle Höhen sind geschätzt.",
    "gesucht": [
-    "Monkey Face Pioneer Route Smith Rock bolt ladder mouth pitch description first ascent January 1960 Staender",
-    "Monkey Face first ascent 1960 original line northwest corner West Side Cave Bohn Fraser Staender history Pioneer Route",
-    "Monkey Face Pioneer Route topo Bohn Street Panic Point 5.7 A0 beta"
+    "Seite geöffnet https://www.mountainproject.com/route/105791058/pioneer-route Pioneer Route",
+    "Seite geöffnet https://www.summitpost.org/smith-monkey-face/151478 Pioneer Route",
+    "Monkey Face Pioneer Route 1960 Bohn Fraser Staender bolt ladder"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -346,16 +344,16 @@
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.mountainproject.com/route/105918222/east-face",
+    "https://www.summitpost.org/route/278476/east-face.html",
     "https://summitpost.org/east-face/278476",
-    "https://gripped.com/news/mike-doyle-trad-climbs-east-face-monkey-face-5-13d/",
-    "https://climbingnarc.com/2009/05/will-stanhope-does-2nd-all-gear-ascent-of-east-face-of-monkey-face/"
+    "https://www.mountainproject.com/route/105918222/east-face",
+    "https://gripped.com/?p=25763"
    ],
-   "offen": "Jahr der freien Begehung durch Alan Watts widersprüchlich (Gripped nach Watts 1983 untere und 1984 obere Seillänge, Climbing Narcissist 1985, SummitPost 1986). Stände und Höhen geschätzt.",
+   "offen": "Jahr der freien Begehung durch Alan Watts widersprüchlich (SummitPost 1986, Gripped nennt 1983 für die erste Seillänge). Stände und Höhen geschätzt.",
    "gesucht": [
-    "Monkey Face East Face Smith Rock first ascent 1964 aid route pitches free 1985 Monkey Space",
-    "Monkey Face East Face crack Watts first free 1985 Trotter redpoint pitch 2 5.13d topo",
-    "Monkey Face East Face aid climb trip report pitch 3 to summit Schmitz Bjorkman"
+    "Monkey Face East Face 5.13d Schmitz Bjorkman 1964 first ascent pitches Watts free",
+    "East Face Monkey Face Sonnie Trotter gear ascent 5.13d crack history",
+    "Schmitz Bjorkman 1964 aid ascent Monkey Face east side Smith Rock"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -460,14 +458,14 @@
    "stufe": "A",
    "quellen": [
     "https://mountainproject.com/route/109007955/just-do-it",
-    "https://www.planetmountain.com/en/news/climbing/adam-ondra-onsights-just-do-it-smith-rock-america-first-8c-plus.html",
+    "https://www.summitpost.org/smith-monkey-face/151478",
     "https://climbing-history.org/climb/69"
    ],
    "offen": "Alan Watts bohrte die Linie 1989 ein, erste freie und damit erste Begehung April 1992. Endet am Umlenker unter dem Gipfel. Höhen geschätzt.",
    "gesucht": [
-    "\"Just Do It\" 5.14c Monkey Face Tribout 1992 route length description crux Watts",
-    "Just Do It Monkey Face 18 bolts east arete white rock red headwall beta Ondra onsight",
-    "Alan Watts history Just Do It bolted 1989 Tribout redpoint April 1992 Smith Rock"
+    "Seite geöffnet https://mountainproject.com/route/109007955/just-do-it Just Do It",
+    "Seite geöffnet https://www.summitpost.org/smith-monkey-face/151478 Just Do It",
+    "Just Do It 5.14c Smith Rock Tribout 1992 first ascent"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -593,14 +591,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/v/oregon/smith_rock/monkey_face/105824076",
     "https://www.summitpost.org/route/166514/west-face-aid-route.html",
+    "https://www.mountainproject.com/v/oregon/smith_rock/monkey_face/105824076",
     "https://www.mountainproject.com/route/122708669/west-face-crack-west-face-p1",
-    "https://www.summitpost.org/smith-monkey-face/151478"
+    "https://www.summitpost.org/view_object.php?object_id=160082"
    ],
    "offen": "Jahr und Erstbegeher der technischen Route nicht gefunden. Alan Watts kletterte die erste Seillänge 1981 frei. Ob dies die alte Linie von 1960 ist, sagt keine Quelle. Seillängenzahl widersprüchlich (3 oder 4). Höhen geschätzt.",
    "gesucht": [
-    "Monkey Face West Face aid route Smith Rock first ascent pitches West Side Cave summitpost"
+    "Seite geöffnet https://www.summitpost.org/route/166514/west-face-aid-route.html West Face"
    ],
    "vor_1963": null
   },
@@ -616,7 +614,7 @@
    ],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "5.8+ C0 (YDS), 5 Seillängen",
+   "grad_original": "5.8 C0 (YDS), 5 Seillängen",
    "grad_uiaa": "VI-, C0",
    "wert_fels": 6,
    "wert_eis": 0,
@@ -624,14 +622,14 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg West Face Variation an der angelehnten Schuppe",
+     "name": "Einstieg West Face Variation",
      "lat": 44.37044,
      "lon": -121.1436,
      "z": 890,
      "genau": "geschätzt"
     },
     {
-     "name": "Erster Stand über der Schuppe",
+     "name": "Erster Stand der West Face Variation",
      "lat": 44.37045,
      "lon": -121.14355,
      "z": 925,
@@ -675,7 +673,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Spreizen und Handriss an der angelehnten Schuppe",
+     "name": "Riss und Verschneidung der ersten Seillänge",
      "von_z": 890,
      "bis_z": 925,
      "baustein": "Riss",
@@ -691,7 +689,7 @@
      "quelle": "https://www.summitpost.org/view_object.php?object_id=160082"
     },
     {
-     "name": "Flacher Hang und breite Rinne mit einem Haken und einem Bohrhaken",
+     "name": "Geschlitzte Rampe zu einem steilen Dach",
      "von_z": 925,
      "bis_z": 948,
      "baustein": "Rinne",
@@ -707,7 +705,7 @@
      "quelle": "https://www.summitpost.org/view_object.php?object_id=160082"
     },
     {
-     "name": "Luftiger Quergang nach links über eine Platte an dünnem Riss zur Bohn Street",
+     "name": "Quergang nach links über eine Platte zur Bohn Street",
      "von_z": 948,
      "bis_z": 968,
      "baustein": "Quergang",
@@ -736,10 +734,10 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+     "quelle": "https://www.mountainproject.com/v/108226292"
     },
     {
-     "name": "Panic Point, aus der Höhle an Bohrhaken auf den Nasenblock",
+     "name": "Aus der Höhle an Bohrhaken auf den Nasenblock",
      "von_z": 983,
      "bis_z": 991,
      "baustein": "Steile Wand",
@@ -752,7 +750,7 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+     "quelle": "https://www.mountainproject.com/v/108226292"
     },
     {
      "name": "Über den Nasenblock zum Gipfelabsatz und leicht zum Gipfel",
@@ -768,7 +766,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+     "quelle": "https://www.mountainproject.com/v/108226292"
     }
    ],
    "stufe": "A",
@@ -776,9 +774,9 @@
     "https://www.mountainproject.com/v/108226292",
     "https://www.summitpost.org/view_object.php?object_id=160082"
    ],
-   "offen": "Erste freie Begehung 1967 durch dieselben. Ab Bohn Street wie die Pioneer Route. Höhen geschätzt.",
+   "offen": "Erste freie Begehung 1967 durch dieselben. Die Quelle nennt 5 Seillängen, beschreibt aber nur drei. Ab Bohn Street wie die Pioneer Route. Höhen geschätzt.",
    "gesucht": [
-    "Monkey Face West Face Variation Bauman Ashworth 1965 free 1967 pitch description"
+    "Seite geöffnet https://www.mountainproject.com/v/108226292 West Face Variation"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -859,7 +857,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+     "quelle": "https://www.mountainproject.com/route/105791523/monkey-space"
     },
     {
      "name": "Um die Ecke und die Wand mit alten Haken zur Bohn Street",
@@ -875,7 +873,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+     "quelle": "https://www.mountainproject.com/route/105791523/monkey-space"
     },
     {
      "name": "Von der Bohn Street nach links und hinauf in die Westhöhle",
@@ -929,11 +927,12 @@
    "stufe": "A",
    "quellen": [
     "https://www.mountainproject.com/route/105791523/monkey-space",
-    "https://www.summitpost.org/route/164404/monkey-space.html"
+    "https://www.summitpost.org/smith-monkey-face/151478"
    ],
-   "offen": "Erste freie Begehung April 1979 durch Chris Jones und Bill Ramsey. SummitPost zählt 3 Seillängen samt der ersten der Pioneer Route. Höhen und Grad der Schlussplatte geschätzt.",
+   "offen": "Erste freie Begehung April 1979 durch Chris Jones und Bill Ramsey. Höhen und Grad der Schlussplatte geschätzt.",
    "gesucht": [
-    "Monkey Space Monkey Face 5.11b free route McGown 1978 Chris Jones Bill Ramsey 1979 pitches"
+    "Seite geöffnet https://www.mountainproject.com/route/105791523/monkey-space Monkey Space",
+    "Seite geöffnet https://www.summitpost.org/smith-monkey-face/151478 Monkey Space"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1042,7 +1041,7 @@
    ],
    "offen": "Jahr nicht gefunden. Vor 1963 ausgeschlossen, weil Watts erst später kletterte. Die Seillänge nach der Westhöhle ist in der Quelle nicht beschrieben, sie ist geschätzt wie bei Monkey Space. Höhen geschätzt.",
    "gesucht": [
-    "The Northwest Corner Monkey Face 5.12a three pitches Alan Watts first ascent year pitch grades"
+    "\"The Northwest Corner\" Monkey Face Smith Rock 5.12a three pitches Alan Watts"
    ],
    "vor_1963": false
   },
@@ -1093,7 +1092,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Haarriss mit drei Bohrhaken",
+     "name": "Unterer Riss, Verlauf geschätzt",
      "von_z": 875,
      "bis_z": 902,
      "baustein": "Riss",
@@ -1106,7 +1105,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/117983209/moving-in-stereo"
+     "quelle": "https://rakkup.com/guidebook/smith-rock-climbing/astro-monkey/c10461"
     },
     {
      "name": "Weitere Risse an der Westseite, Verlauf nicht beschrieben",
@@ -1144,12 +1143,11 @@
    "stufe": "C",
    "quellen": [
     "https://rakkup.com/guidebook/smith-rock-climbing/astro-monkey/c10461",
-    "https://rockclimbing.com/routes/North_America/United_States/Oregon/Smith_Rock/10__Monkey_Face_Area",
-    "https://www.mountainproject.com/route/117983209/moving-in-stereo"
+    "https://www.mountainproject.com/area/105791048/s-monkey-face"
    ],
-   "offen": "Nur Name, Wandseite, Grad und der Einstieg sind belegt. Linie geschätzt. Welche Seillänge die schwerste ist, ist offen. Ein Bildtext sagt, dass Kletterer von hier in Monkey Space weiterstiegen, deshalb endet die Linie an der Bohn Street. Mountain Project nennt womöglich 5.12a.",
+   "offen": "Nur Name, Wandseite, Grad und Seillängenzahl sind belegt (rakkup 5.11d und 5 Seillängen, Mountain Project 5.12a und 6). Linie samt Einstieg geschätzt.",
    "gesucht": [
-    "Astro Monkey Monkey Face Smith Rock 6 pitches 5.12a first ascent pitch description"
+    "Seite geöffnet https://rakkup.com/guidebook/smith-rock-climbing/astro-monkey/c10461 Astro Monkey"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -1188,7 +1186,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Abzweig des Schuppenrisses der Nordwand",
+     "name": "Erste Rast an der Kante",
      "lat": 44.37045,
      "lon": -121.14347,
      "z": 945,
@@ -1243,7 +1241,7 @@
      "quelle": "https://www.mountainproject.com/route/105891922/the-backbone"
     },
     {
-     "name": "Erste schwere Stelle nach der Rast am Schuppenriss",
+     "name": "Schwere Stelle nach der Rast",
      "von_z": 945,
      "bis_z": 965,
      "baustein": "Steile Wand",
@@ -1282,7 +1280,7 @@
    ],
    "offen": "Jahr nicht gefunden. Vor 1963 ausgeschlossen (Watts und Kauk). Grad der oberen Kante und alle Höhen geschätzt. Der Direkteinstieg ganz von unten ist nicht erfasst.",
    "gesucht": [
-    "The Backbone 5.13a Monkey Face Ron Kauk first ascent Alan Watts arete four pitches"
+    "The Backbone 5.13a Monkey Face Smith Rock Kauk Watts arete pitches"
    ],
    "vor_1963": false
   },
@@ -1399,7 +1397,7 @@
      "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
     },
     {
-     "name": "Panic Point, aus der Höhle an Bohrhaken auf den Nasenblock",
+     "name": "Aus der Höhle an Bohrhaken auf den Nasenblock",
      "von_z": 983,
      "bis_z": 991,
      "baustein": "Steile Wand",
@@ -1434,9 +1432,7 @@
    "stufe": "A",
    "quellen": [
     "https://www.mountainproject.com/route/105791058/pioneer-route",
-    "https://www.summitpost.org/route/157716/pioneer-route.html",
-    "https://www.summitpost.org/smith-monkey-face/151478",
-    "https://spokesman.com/stories/2007/jun/24/face-of-stone"
+    "https://www.summitpost.org/smith-monkey-face/151478"
    ],
    "offen": "Gleiche Linie wie die Pioneer Route.",
    "gesucht": [],
@@ -1523,7 +1519,9 @@
     "https://www.mountainproject.com/route/105791058/pioneer-route"
    ],
    "offen": "Höhen geschätzt. Andere Möglichkeit ist kurzes Abseilen in die Höhle und eine Seilbrücke zum Hauptfels.",
-   "gesucht": [],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/105791058/pioneer-route Abstieg"
+   ],
    "vor_1963": null
   }
  ]

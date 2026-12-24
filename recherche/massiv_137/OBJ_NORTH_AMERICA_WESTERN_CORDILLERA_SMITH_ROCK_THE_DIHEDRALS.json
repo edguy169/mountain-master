@@ -9,7 +9,7 @@
    "was": "ganze Wand",
    "gestein": "verschweißter Tuff",
    "fest": "normal",
-   "quelle": "https://gripped.com/?p=12355"
+   "quelle": "https://climbing-history.org/climb/1861/a"
   }
  ],
  "orte": [
@@ -33,7 +33,7 @@
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://www.mountainproject.com/route/105789917/chain-reaction"
+   "quelle": "https://mountainproject.com/route/105789917/chain-reaction"
   }
  ],
  "bemerkung_orte": "Keine Hütten oder Lager am Fels. Brutschutz kann Teile sperren.",
@@ -66,14 +66,14 @@
      "genau": "geschätzt"
     },
     {
-     "name": "To Bolt Querung am vierten Haken",
+     "name": "To Bolt Querung",
      "lat": 44.36651,
      "lon": -121.145995,
      "z": 825,
      "genau": "geschätzt"
     },
     {
-     "name": "To Bolt Schuppe am elften Haken",
+     "name": "To Bolt Schuppe",
      "lat": 44.36652,
      "lon": -121.14599,
      "z": 844,
@@ -89,7 +89,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Seitgriffe an kleinen Verschneidungen über die ersten drei Haken",
+     "name": "Unterer Teil an kleinen Griffen",
      "von_z": 815,
      "bis_z": 825,
      "baustein": "Steile Wand",
@@ -102,7 +102,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://mountainproject.com/route/105880873/to-bolt-or-not-to-be"
+     "quelle": "https://climbing-history.org/climb/1575/a"
     },
     {
      "name": "Querung nach rechts an scharfen kleinen Leisten",
@@ -118,7 +118,7 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://mountainproject.com/route/105880873/to-bolt-or-not-to-be"
+     "quelle": "https://climbing-history.org/climb/1575/a"
     },
     {
      "name": "Lange Folge schmaler Leisten bis zur großen Schuppe",
@@ -134,7 +134,7 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://mountainproject.com/route/105880873/to-bolt-or-not-to-be"
+     "quelle": "https://climbing-history.org/climb/1575/a"
     },
     {
      "name": "Schritt nach links und ansteigende Querung zur Kante",
@@ -150,20 +150,20 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://mountainproject.com/route/105880873/to-bolt-or-not-to-be"
+     "quelle": "https://climbing-history.org/climb/1575/a"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://mountainproject.com/route/105880873/to-bolt-or-not-to-be",
     "https://climbing-history.org/climb/1575/a",
-    "https://www.planetmountain.com/en/news/climbing/climbing-video-nina-caprez-on-to-bolt-or-not-to-be-at-smith-rock.html"
+    "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/",
+    "https://mountainproject.com/route/105880873/to-bolt-or-not-to-be"
    ],
-   "offen": "Alan Watts hat die Linie eingebohrt (planetmountain nennt 1984). Mountain Project nennt als ersten Durchstieg den 7. November 1986, climbing-history den 11. November. Höhen und Lage geschätzt.",
+   "offen": "Alan Watts hat die Linie eingebohrt. Höhen und Lage geschätzt.",
    "gesucht": [
-    "To Bolt or Not to Be 5.14a Smith Rock Tribout 1986 route length bolts description",
-    "To Bolt or Not to Be beta crux arete liebacking headwall Watts bolted Dihedrals 14 bolts",
-    "To Bolt or Not to Be Tribout November 1986 first 5.14a America 41 m Smith Rock history Watts"
+    "Seite geöffnet https://climbing-history.org/climb/1575/a To Bolt Or Not To Be",
+    "Seite geöffnet https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/ To Bolt Or Not To Be",
+    "To Bolt or Not to Be 5.14a Tribout 1986 Smith Rock"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -180,7 +180,7 @@
    ],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "5.12c (YDS), 12 m, 4 Bohrhaken",
+   "grad_original": "5.12c (YDS), 12 m",
    "grad_uiaa": "IX-",
    "wert_fels": 8,
    "wert_eis": 0,
@@ -218,7 +218,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Senkrechte bis überhängende Kante, schwerste Züge zwischen zweitem und drittem Haken",
+     "name": "Senkrechte bis überhängende Kante",
      "von_z": 815,
      "bis_z": 824,
      "baustein": "Felsgrat",
@@ -231,10 +231,10 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105789917/chain-reaction"
+     "quelle": "https://climbing-history.org/climb/1861/a"
     },
     {
-     "name": "Sprung über das Dach am Ende",
+     "name": "Dachkante am Ende",
      "von_z": 824,
      "bis_z": 827,
      "baustein": "Dach und Überhang",
@@ -247,19 +247,20 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105789917/chain-reaction"
+     "quelle": "https://climbing-history.org/climb/1861/a"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.mountainproject.com/route/105789917/chain-reaction",
-    "https://climbing-history.org/climb/1861/a"
+    "https://climbing-history.org/climb/1861/a",
+    "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/",
+    "https://mountainproject.com/route/105789917/chain-reaction"
    ],
    "offen": "Mountain Project nennt Februar 1983, climbing-history März 1983. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Chain Reaction 5.12c Smith Rock Dihedrals Alan Watts first ascent February 1983 length bolts crux",
-    "Chain Reaction Smith Rock climbing description overhanging arete bolts huecos final dyno Watts history",
-    "Chain Reaction arete Smith Rock first sport climb 1983 Watts bolted on rappel story"
+    "Seite geöffnet https://climbing-history.org/climb/1861/a Chain Reaction",
+    "Seite geöffnet https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/ Chain Reaction",
+    "Chain Reaction 5.12c Smith Rock arete Watts 1983"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -323,7 +324,7 @@
      "quelle": "https://mountainproject.com/route/109930142/heinous-cling-start?print=1"
     },
     {
-     "name": "Oberer Teil mit wenigen Haken und weiten Abständen",
+     "name": "Oberer Teil",
      "von_z": 835,
      "bis_z": 848,
      "baustein": "Steile Wand",
@@ -336,17 +337,18 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105789081/heinous-cling-full"
+     "quelle": "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.mountainproject.com/route/105789081/heinous-cling-full",
-    "https://mountainproject.com/route/109930142/heinous-cling-start?print=1"
+    "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/",
+    "https://mountainproject.com/route/109930142/heinous-cling-start?print=1",
+    "https://climbing-history.org/climber/723/a"
    ],
-   "offen": "Höhen und Lage geschätzt.",
+   "offen": "Für den ersten Umlenker nennt Mountain Project 20 m, theCrag 30 m. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Heinous Cling Smith Rock 5.12c Alan Watts 1984 pitch description bolts anchor"
+    "Seite geöffnet https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/ Heinous Cling"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -413,11 +415,13 @@
    "stufe": "B",
    "quellen": [
     "https://climbing-history.org/climb/1862",
+    "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/",
     "https://sendage.com/climb/darkness-at-noon-dihedrals-smith-rock-or-usa"
    ],
    "offen": "Verlauf nur grob bekannt, Linie geschätzt. Höhen geschätzt.",
    "gesucht": [
-    "Darkness at Noon 5.13a Smith Rock Alan Watts first ascent Dihedrals description"
+    "Darkness at Noon 5.13a Smith Rock Watts 1985 climbing-history",
+    "Seite geöffnet https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/ Darkness at Noon"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -502,9 +506,7 @@
    ],
    "offen": "Erste freie Begehung 1981 durch Alan Watts und Alan Lester. Wer die Route vorher zum ersten Mal kletterte, ist nicht gefunden. Ein anderer Führer nennt 5.11d. Länge und Lage der schwersten Stelle geschätzt.",
    "gesucht": [
-    "Sunshine Dihedral Smith Rock 5.12 two pitches first ascent free description",
-    "Sunshine Dihedral Smith Rock first ascent aid 1960s history before Watts free 1981",
-    "Alan Watts Alan Lester 1981 free Sunshine Dihedral original aid route first climbed by"
+    "Sunshine Dihedral Smith Rock 5.12 two pitches first free ascent Watts Lester"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -611,9 +613,8 @@
    ],
    "offen": "Erste freie Begehung November 1972 durch Dean Fry und Jeff Thomas. Erste Begehung davor nicht gefunden. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Moonshine Dihedral Smith Rock 5.9 two pitches first ascent Dean Fry Jeff Thomas 1972 description rappel",
-    "Moonshine Dihedral Smith Rock first aid ascent year who climbed it before 1972",
-    "Jeff Thomas Dean Fry 1972 Smith Rock free climbing history Moonshine Dihedral Oregon Rock"
+    "Moonshine Dihedral Smith Rock 5.9 two pitches Fry Thomas 1972",
+    "Seite geöffnet https://cascadeclimbers.com/forum/topic/72231-dean-fry Moonshine Dihedral"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -629,7 +630,7 @@
    ],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "5.12a (YDS), 21 m",
+   "grad_original": "5.12a (YDS), 20 m",
    "grad_uiaa": "VIII+",
    "wert_fels": 8,
    "wert_eis": 0,
@@ -654,13 +655,13 @@
      "name": "Latin Lover Umlenker",
      "lat": 44.36659,
      "lon": -121.14544,
-     "z": 836,
+     "z": 835,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Technische Wand an winzigen Knöpfen in der kastenförmigen Nische",
+     "name": "Technische Wand",
      "von_z": 815,
      "bis_z": 832,
      "baustein": "Platte",
@@ -673,10 +674,10 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105789753/latin-lover"
+     "quelle": "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/"
     },
     {
-     "name": "Heikle dünne Querung beim letzten Haken",
+     "name": "Dünne Querung im oberen Teil",
      "von_z": 832,
      "bis_z": 834,
      "baustein": "Quergang",
@@ -710,12 +711,11 @@
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.mountainproject.com/route/105789753/latin-lover",
     "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/"
    ],
    "offen": "Höhen und Lage geschätzt.",
    "gesucht": [
-    "Latin Lover 5.12a Smith Rock Troussier 1986 technical dihedral description"
+    "Seite geöffnet https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/ Latin Lover"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -786,7 +786,8 @@
    ],
    "offen": "Höhen und Lage geschätzt.",
    "gesucht": [
-    "Watts Tots 5.12b Smith Rock 1983 face route length bolts description"
+    "Watts Tots 5.12b Smith Rock 1983 Alan Watts first ascent",
+    "Seite geöffnet https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/ Watts Tots"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -797,13 +798,11 @@
    "name": "Latest Rage",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": 1984,
-   "erstbegeher": [
-    "Alan Watts"
-   ],
+   "jahr": null,
+   "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "5.12b (YDS), 23 m",
+   "grad_original": "5.12b (YDS)",
    "grad_uiaa": "VIII+",
    "wert_fels": 8,
    "wert_eis": 0,
@@ -847,7 +846,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105814483/latest-rage"
+     "quelle": "https://rakkup.com/guidebook/smith-rock-climbing/latest-rage/c10400"
     },
     {
      "name": "Durchgehend technische Kantenkletterei",
@@ -863,16 +862,17 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105814483/latest-rage"
+     "quelle": "https://rakkup.com/guidebook/smith-rock-climbing/latest-rage/c10400"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.mountainproject.com/route/105814483/latest-rage"
+    "https://rakkup.com/guidebook/smith-rock-climbing/latest-rage/c10400",
+    "https://www.thecrag.com/routes/at/12576577/with-gear-style/sport/"
    ],
-   "offen": "Schwierigkeit des unteren Stücks, Höhen und Lage geschätzt.",
+   "offen": "Jahr, Erstbegeher und Länge nicht belegt. Schwierigkeit des unteren Stücks, Höhen und Lage geschätzt.",
    "gesucht": [
-    "Latest Rage 5.12b arete Karate Wall Smith Rock first ascent year length"
+    "Latest Rage 5.12b Smith Rock arete Alan Watts first ascent"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -976,9 +976,8 @@
    ],
    "offen": "Erste Begehung 1966 durch D. Caldwell und B. Babcock, erste freie 1973 durch Dean Fry und Steve Lyford. Am Ende klettert man im Kamin ein Stück ab. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Karate Crack Smith Rock Dihedrals 5.10a first ascent length description",
-    "Karate Crack Smith Rock first free ascent who 1970s",
-    "Karate Crack Smith Rock history Oregon Rock Jeff Thomas cover first ascent"
+    "Seite geöffnet https://summitpost.org/karate-crack-peapod-cave-cinnamon-toast/372902 Karate Crack",
+    "Seite geöffnet https://cascadeclimbers.com/forum/topic/72231-dean-fry Karate Crack"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true,
@@ -1076,13 +1075,12 @@
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.mountainproject.com/route/106063719/cinnamon-slab"
+    "https://www.mountainproject.com/route/106063719/cinnamon-slab",
+    "https://open-tacos-3kyf6na7z-openbeta-dev.vercel.app/climb/9d72dd04-3630-5669-aba0-adfd6317e4f5/cinnamon-slab"
    ],
-   "offen": "Laut Mountain Project von Bob Bauman in den 1960er Jahren, das genaue Jahr fehlt. theCrag nennt 37 m statt 24 m. Höhen und Lage geschätzt.",
+   "offen": "Laut Mountain Project von Bob Bauman in den 1960er Jahren, das genaue Jahr fehlt. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Cinnamon Slab Smith Rock 5.6 trad two pitches Bauman description",
-    "Bob Bauman first ascent Cinnamon Slab Smith Rock year 1960s",
-    "Smith Rock history 1960s Bauman brothers first ascents Dihedrals Cinnamon Slab Karate Crack"
+    "Cinnamon Slab Smith Rock 5.6 trad two pitches Bauman rappel"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -1140,32 +1138,30 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/es/escalar/united-states/smith-rocks-state-park/area/12576577/routes"
+     "quelle": "https://rakkup.com/guidebook/smith-rock-climbing/left-slab-crack/c10392"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.thecrag.com/es/escalar/united-states/smith-rocks-state-park/area/12576577/routes"
+    "https://rakkup.com/guidebook/smith-rock-climbing/left-slab-crack/c10392"
    ],
    "offen": "Name und Grad sind belegt. Länge, Verlauf und Lage geschätzt. Jahr und Erstbegeher nicht bekannt.",
    "gesucht": [
-    "Left Slab Crack 5.4 Smith Rock Dihedrals easy trad description descent",
-    "Left Slab Crack Smith Rock 5.4 length first ascent",
-    "Smith Rock beginner trad Left Slab Crack Night Flight Ginger Snap wall feet anchor"
+    "Left Slab Crack Smith Rock 5.4 Dihedrals trad"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_THE_DIHEDRALS_ABSTIEG",
-   "name": "Abstieg, zweimal Abseilen über Cinnamon Slab",
+   "name": "Abstieg, Abseilen über Cinnamon Slab",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": null,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "Zweimal Abseilen mit einem Seil",
+   "grad_original": "Abseilen",
    "grad_uiaa": "I",
    "wert_fels": 0,
    "wert_eis": 0,
@@ -1209,7 +1205,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/106063719/cinnamon-slab",
+     "quelle": "https://www.mountainproject.com/v/cry-babies/105802285",
      "abseilen": true,
      "hoehe_m": 12
     },
@@ -1227,16 +1223,16 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/106063719/cinnamon-slab",
+     "quelle": "https://www.mountainproject.com/v/cry-babies/105802285",
      "abseilen": true,
      "hoehe_m": 12
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/route/106063719/cinnamon-slab"
+    "https://www.mountainproject.com/v/cry-babies/105802285"
    ],
-   "offen": "Von den anderen Routen wird meist am Umlenker abgelassen. Höhen geschätzt.",
+   "offen": "Abseilen über Cinnamon Slab ist belegt, die Zahl der Abseilstellen ist geschätzt. Höhen geschätzt.",
    "gesucht": [],
    "vor_1963": null,
    "endet_unter_gipfel": true
