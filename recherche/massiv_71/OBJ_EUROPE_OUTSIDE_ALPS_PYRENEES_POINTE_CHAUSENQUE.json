@@ -1,0 +1,1290 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POINTE_CHAUSENQUE",
+ "name": "Pointe Chausenque",
+ "hoehe": 3204,
+ "lat": 42.77361,
+ "lon": -0.14167,
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Kalk mit Ophitadern",
+   "fest": "brüchig",
+   "quelle": "https://whympr.com/fr/route/23980-vignemale-pointe-de-chausenque-eperon-nw"
+  }
+ ],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "Col de Chausenque",
+   "lat": 42.7731,
+   "lon": -0.1406,
+   "z": 3147,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/glacier-of-ossoue/508332"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge des Oulettes de Gaube",
+   "lat": 42.789,
+   "lon": -0.144,
+   "z": 2151,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://whympr.com/fr/route/25506-vignemale-pointe-de-chausenque-couloir-arlaud-souriac"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de Baysselance",
+   "lat": 42.7783,
+   "lon": -0.127,
+   "z": 2651,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/glacier-of-ossoue/508332"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pointe Chausenque",
+   "lat": 42.77361,
+   "lon": -0.14167,
+   "z": 3204,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Pointe_Chausenque"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_POINTE_CHAUSENQUE_NORMAL_ROUTE_FROM_OSSOUE_GLACIER",
+   "name": "Normalweg über den Ossoue Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD- (II)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Baysselance",
+     "lat": 42.7783,
+     "lon": -0.127,
+     "z": 2651,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg auf den Ossoue Gletscher",
+     "lat": 42.774,
+     "lon": -0.133,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Épaule",
+     "lat": 42.7722,
+     "lon": -0.1385,
+     "z": 3012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Chausenque",
+     "lat": 42.7731,
+     "lon": -0.1406,
+     "z": 3147,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Chausenque",
+     "lat": 42.77361,
+     "lon": -0.14167,
+     "z": 3204,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Geröll zum Gletscher",
+     "von_z": 2651,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-of-ossoue/508332"
+    },
+    {
+     "name": "Über den Ossoue Gletscher, Spalten nahe der Épaule",
+     "von_z": 2800,
+     "bis_z": 3012,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-of-ossoue/508332"
+    },
+    {
+     "name": "Firn hinauf in den Col de Chausenque",
+     "von_z": 3012,
+     "bis_z": 3147,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-of-ossoue/508332"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 3147,
+     "bis_z": 3204,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chausenque-pointe-de/508326"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pointe Chausenque voie normale glacier d'Ossoue Piton Carré arête 3204 m itinéraire",
+    "Pointe Chausenque face nord voie classique Vignemale première ascension couloir de l'Y",
+    "Punta Chausenque ruta normal desde Baysselance glaciar de Ossoue collado Piton Carré reseña"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/chausenque-pointe-de/508326",
+    "https://summitpost.org/glacier-of-ossoue/508332",
+    "https://www.esquidetravesia.net/rutas/pirineos/gavarnie-ordesa-bielsa/punta-chausenque-y-piton-carre-por-ossoue/5-31-74/",
+    "https://en.wikipedia.org/wiki/Pointe_Chausenque"
+   ],
+   "offen": "Wann und von wem dieser Weg zuerst gegangen wurde, ist nicht belegt. Der Gipfel wurde am 30.6.1822 von Vincent de Chausenque mit einem Führer über den Grat vom Petit Vignemale erreicht. Dieser Grat ist nicht eigens eingetragen, weil er keine Wandroute ist. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_POINTE_CHAUSENQUE_NORTH_FACE_CLASSIC_DIRECT_LINE",
+   "name": "Direkte Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "ED",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Mitte",
+     "lat": 42.7778,
+     "lon": -0.1425,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 42.7766,
+     "lon": -0.1422,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 42.7754,
+     "lon": -0.142,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 42.7745,
+     "lon": -0.1418,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Chausenque",
+     "lat": 42.77361,
+     "lon": -0.14167,
+     "z": 3204,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über den Gletscher",
+     "von_z": 2151,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/vignemale-massif/151265"
+    },
+    {
+     "name": "Nasser Fels im unteren Teil",
+     "von_z": 2600,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/forums/rock_talk/le_vignemale_pyrenees-109127"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2950,
+     "bis_z": 3204,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/forums/rock_talk/le_vignemale_pyrenees-109127"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Pointe de Chausenque face nord directe voie rocher ouverture Vignemale topo longueurs éperon Boyrie Simpson 1945",
+    "\"Pointe de Chausenque Face Nord directe\" ED première ascension par Rainier Munsch Ravier Vignemale 300 m",
+    "histoire conquête Vignemale voies face nord Pointe de Chausenque Face Nord directe ED Par le couloir en Y première ascension liste 1933 1945 1965"
+   ],
+   "quellen": [
+    "https://www.ukhillwalking.com/forums/rock_talk/le_vignemale_pyrenees-109127",
+    "https://www.summitpost.org/vignemale-massif/151265",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/"
+   ],
+   "offen": "Belegt sind nur Wandseite, Grad ED und eine Länge von 300 m (Forum) oder 600 m (SummitPost). Erstbegeher und Jahr wurden nicht sicher gelesen. Die Liste nennt 1930, dafür gibt es keine Quelle. Die Werte je Abschnitt sind geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_POINTE_CHAUSENQUE_COULOIR_DE_L_Y",
+   "name": "Couloir en Y",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg im Couloir de Gaube",
+     "lat": 42.779,
+     "lon": -0.1462,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gabelung zum Couloir du Y",
+     "lat": 42.7773,
+     "lon": -0.1463,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enge in der linken Rinne",
+     "lat": 42.7755,
+     "lon": -0.1452,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg beim Glacier d’Ossoue",
+     "lat": 42.7737,
+     "lon": -0.1432,
+     "z": 3122,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über den Gletscher",
+     "von_z": 2151,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Couloir_de_Gaube"
+    },
+    {
+     "name": "Unteres Couloir de Gaube",
+     "von_z": 2600,
+     "bis_z": 2850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Couloir_de_Gaube"
+    },
+    {
+     "name": "Linker Ast der Rinne",
+     "von_z": 2850,
+     "bis_z": 3122,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Couloir_de_Gaube"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "\"couloir en Y\" Vignemale Chausenque Piton Carré première ascension goulotte longueurs topo",
+    "Vignemale couloir en Y première ascension 1960s Ravier Bellefon \"couloir en Y\" face nord Piton Carré TD+ 600 m par qui",
+    "Pointe Chausenque face nord voie classique Vignemale première ascension couloir de l'Y"
+   ],
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/Couloir_de_Gaube",
+    "https://www.ukhillwalking.com/forums/rock_talk/le_vignemale_pyrenees-109127"
+   ],
+   "offen": "Die Rinne endet zwischen Piton Carré und Pointe Chausenque am Ossoue Gletscher, nicht auf dem Gipfel. Erstbegeher und Jahr wurden nicht gefunden. Die Liste nennt 1965, dafür gibt es keine Quelle. Winkel und Werte je Abschnitt sind geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POINTE_CHAUSENQUE_EPERON_NORD_OUEST",
+   "name": "Nordwestpfeiler (Éperon Nord-Ouest)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1945,
+   "erstbegeher": "François Boyrie und Jo Simpson, 4. Juli 1945",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 6a",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg beim dunklen Gendarm im Couloir de Gaube",
+     "lat": 42.7783,
+     "lon": -0.1461,
+     "z": 2710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des ersten Dièdre",
+     "lat": 42.7778,
+     "lon": -0.1452,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gesims unter den orangen Überhängen",
+     "lat": 42.7769,
+     "lon": -0.1445,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große schräge Verschneidung zurück zur Kante",
+     "lat": 42.7762,
+     "lon": -0.1439,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 42.775,
+     "lon": -0.143,
+     "z": 3070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Chausenque",
+     "lat": 42.77361,
+     "lon": -0.14167,
+     "z": 3204,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch und 100 bis 150 m im Couloir de Gaube",
+     "von_z": 2151,
+     "bis_z": 2710,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/23980-vignemale-pointe-de-chausenque-eperon-nw"
+    },
+    {
+     "name": "Wand mit Kristallen und Dièdre",
+     "von_z": 2710,
+     "bis_z": 2800,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/23980-vignemale-pointe-de-chausenque-eperon-nw"
+    },
+    {
+     "name": "Leichtere Zone und zwei Längen gerade empor",
+     "von_z": 2800,
+     "bis_z": 2900,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://terrainspyreneens.unblog.fr/vignemale-pointe-chausenque-eperon-nord-ouest/"
+    },
+    {
+     "name": "Gesims unter den orangen Überhängen mit der schwersten Stelle",
+     "von_z": 2900,
+     "bis_z": 2980,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/23980-vignemale-pointe-de-chausenque-eperon-nw"
+    },
+    {
+     "name": "Dreißig Meter Riss schräg nach links zur Kante",
+     "von_z": 2980,
+     "bis_z": 3070,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/23980-vignemale-pointe-de-chausenque-eperon-nw"
+    },
+    {
+     "name": "Auf der breiten Schneide drei Längen zum Gipfel",
+     "von_z": 3070,
+     "bis_z": 3204,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://terrainspyreneens.unblog.fr/vignemale-pointe-chausenque-eperon-nord-ouest/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pointe de Chausenque face nord directe voie rocher ouverture Vignemale topo longueurs éperon Boyrie Simpson 1945",
+    "histoire conquête Vignemale voies face nord Pointe de Chausenque Face Nord directe ED Par le couloir en Y première ascension liste 1933 1945 1965"
+   ],
+   "quellen": [
+    "https://whympr.com/fr/route/23980-vignemale-pointe-de-chausenque-eperon-nw",
+    "http://terrainspyreneens.unblog.fr/vignemale-pointe-chausenque-eperon-nord-ouest/",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/"
+   ],
+   "offen": "Der Grad 6a stammt von camptocamp, die Stelle dafür ist geschätzt. Die Länge wird mit 600 bis 700 m angegeben. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POINTE_CHAUSENQUE_ARLAUD_AIGUILLE_DES_GLACIERS",
+   "name": "Arlaud Weg über die Aiguille des Glaciers",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1933,
+   "erstbegeher": "Jean Arlaud, Jean Lescamela und Pierre Souriac, 7. August 1933",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft zwischen Aiguille und Pointe",
+     "lat": 42.7777,
+     "lon": -0.1398,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Aiguille des Glaciers",
+     "lat": 42.7762,
+     "lon": -0.1396,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille des Glaciers",
+     "lat": 42.7752,
+     "lon": -0.1397,
+     "z": 2933,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat zum Gipfel",
+     "lat": 42.7743,
+     "lon": -0.1406,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Chausenque",
+     "lat": 42.77361,
+     "lon": -0.14167,
+     "z": 3204,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über den Oulettes Gletscher",
+     "von_z": 2151,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/25506-vignemale-pointe-de-chausenque-couloir-arlaud-souriac"
+    },
+    {
+     "name": "Unterer Teil der Rinne",
+     "von_z": 2650,
+     "bis_z": 2800,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pyrenees.ouvaton.org/Pyreneisme/QuiEstCePic/Arlaud-Souriac.htm"
+    },
+    {
+     "name": "Von Westen auf die Aiguille des Glaciers",
+     "von_z": 2800,
+     "bis_z": 2933,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/344052/fr/vignemale-aiguille-des-glaciers"
+    },
+    {
+     "name": "Grat zur Pointe Chausenque",
+     "von_z": 2933,
+     "bis_z": 3204,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pyrenees.ouvaton.org/Pyreneisme/QuiEstCePic/Arlaud-Souriac.htm"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Couloir Arlaud Souriac Pointe Chausenque goulotte description longueurs Aiguille des Glaciers arête nord-ouest",
+    "histoire conquête Vignemale voies face nord Pointe de Chausenque Face Nord directe ED Par le couloir en Y première ascension liste 1933 1945 1965"
+   ],
+   "quellen": [
+    "https://pyrenees.ouvaton.org/Pyreneisme/QuiEstCePic/Arlaud-Souriac.htm",
+    "https://www.camptocamp.org/waypoints/344052/fr/vignemale-aiguille-des-glaciers",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/"
+   ],
+   "offen": "Die Berichte über die erste Besteigung sind nach Angabe der Quelle ungenau. Der Weg in der Rinne und am Grat ist nur grob bekannt, die Werte sind geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POINTE_CHAUSENQUE_COULOIR_ARLAUD_SOURIAC",
+   "name": "Couloir Arlaud Souriac",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": "P. de Bellefon und M. Haegelin, August 1960",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, V/5-, 80°",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": "V/5-",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": 42.7776,
+     "lon": -0.1399,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüssellänge",
+     "lat": 42.7768,
+     "lon": -0.1402,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der engen Eisrinne",
+     "lat": 42.7756,
+     "lon": -0.1404,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Couloir",
+     "lat": 42.7745,
+     "lon": -0.1407,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Chausenque",
+     "lat": 42.77361,
+     "lon": -0.14167,
+     "z": 3204,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über den Oulettes Gletscher",
+     "von_z": 2151,
+     "bis_z": 2660,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/25506-vignemale-pointe-de-chausenque-couloir-arlaud-souriac"
+    },
+    {
+     "name": "Randkluft und erste Länge in verblasenem Schnee",
+     "von_z": 2660,
+     "bis_z": 2760,
+     "baustein": "Randkluft",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/25506-vignemale-pointe-de-chausenque-couloir-arlaud-souriac"
+    },
+    {
+     "name": "Schlüssellänge, kombiniert mit wenig Eis, 80 bis 90 Grad",
+     "von_z": 2760,
+     "bis_z": 2800,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/25506-vignemale-pointe-de-chausenque-couloir-arlaud-souriac"
+    },
+    {
+     "name": "Sechs Seillängen in der Eisrinne mit 70 bis 80 Grad",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/25506-vignemale-pointe-de-chausenque-couloir-arlaud-souriac"
+    },
+    {
+     "name": "Ausstieg über Eisstufe und Rinne mit 55 bis 60 Grad",
+     "von_z": 3000,
+     "bis_z": 3204,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pyrenaica.emf.eus/wp-content/uploads/hemeroteka/168/pdf/pyrenaica_168_38.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Couloir Arlaud Souriac Pointe Chausenque goulotte description longueurs Aiguille des Glaciers arête nord-ouest",
+    "\"couloir en Y\" Vignemale Chausenque Piton Carré première ascension goulotte longueurs topo"
+   ],
+   "quellen": [
+    "https://whympr.com/fr/route/25506-vignemale-pointe-de-chausenque-couloir-arlaud-souriac",
+    "https://www.summitpost.org/vignemale-massif/151265",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/",
+    "https://pyrenaica.emf.eus/wp-content/uploads/hemeroteka/168/pdf/pyrenaica_168_38.pdf"
+   ],
+   "offen": "Eine andere Angabe sagt, Arlaud habe 1933 die Rinne benutzt. Die Liste der Erstbegehungen nennt für das ganze Couloir 1960. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POINTE_CHAUSENQUE_VOIE_DE_LA_DIAGONALE",
+   "name": "Diagonalweg in der Nordwand (Voie de la Diagonale)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1945,
+   "erstbegeher": "Philippe Marchant, Robert Ollivier und L. Thiard, 12. Juli 1945",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts der Mitte",
+     "lat": 42.7779,
+     "lon": -0.144,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Rampe",
+     "lat": 42.7769,
+     "lon": -0.143,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Diagonale",
+     "lat": 42.7758,
+     "lon": -0.1415,
+     "z": 2910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rampe",
+     "lat": 42.7748,
+     "lon": -0.1409,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Chausenque",
+     "lat": 42.77361,
+     "lon": -0.14167,
+     "z": 3204,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über den Gletscher",
+     "von_z": 2151,
+     "bis_z": 2620,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/"
+    },
+    {
+     "name": "Schräg ansteigende Bänder",
+     "von_z": 2620,
+     "bis_z": 2910,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/"
+    },
+    {
+     "name": "Oberer Teil zum Gipfel",
+     "von_z": 2910,
+     "bis_z": 3204,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "histoire conquête Vignemale voies face nord Pointe de Chausenque Face Nord directe ED Par le couloir en Y première ascension liste 1933 1945 1965"
+   ],
+   "quellen": [
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/",
+    "https://www.summitpost.org/vignemale-massif/151265"
+   ],
+   "offen": "Belegt sind Name, Grad TD, 600 m, Jahr und Erstbegeher. Der Verlauf wurde in keiner Quelle beschrieben, die Linie folgt nur dem Namen und die Werte sind geschätzt. Weitere neue Routen wie Mixed Emotions sind nicht eingetragen. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POINTE_CHAUSENQUE_LEICHTESTER_WEG",
+   "name": "Normalweg (leichtester Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD- (II)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Baysselance",
+     "lat": 42.7783,
+     "lon": -0.127,
+     "z": 2651,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg auf den Ossoue Gletscher",
+     "lat": 42.774,
+     "lon": -0.133,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Épaule",
+     "lat": 42.7722,
+     "lon": -0.1385,
+     "z": 3012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Chausenque",
+     "lat": 42.7731,
+     "lon": -0.1406,
+     "z": 3147,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Chausenque",
+     "lat": 42.77361,
+     "lon": -0.14167,
+     "z": 3204,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Geröll zum Gletscher",
+     "von_z": 2651,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-of-ossoue/508332"
+    },
+    {
+     "name": "Über den Ossoue Gletscher, Spalten nahe der Épaule",
+     "von_z": 2800,
+     "bis_z": 3012,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-of-ossoue/508332"
+    },
+    {
+     "name": "Firn hinauf in den Col de Chausenque",
+     "von_z": 3012,
+     "bis_z": 3147,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-of-ossoue/508332"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 3147,
+     "bis_z": 3204,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chausenque-pointe-de/508326"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pointe Chausenque voie normale glacier d'Ossoue Piton Carré arête 3204 m itinéraire",
+    "Punta Chausenque ruta normal desde Baysselance glaciar de Ossoue collado Piton Carré reseña"
+   ],
+   "quellen": [
+    "https://summitpost.org/glacier-of-ossoue/508332",
+    "https://www.summitpost.org/chausenque-pointe-de/508326"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "gleich_wie": "ROUTE_POINTE_CHAUSENQUE_NORMAL_ROUTE_FROM_OSSOUE_GLACIER"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POINTE_CHAUSENQUE_ABSTIEG",
+   "name": "Abstieg über den Ossoue Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "wie der Aufstieg",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Baysselance",
+     "lat": 42.7783,
+     "lon": -0.127,
+     "z": 2651,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg auf den Ossoue Gletscher",
+     "lat": 42.774,
+     "lon": -0.133,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Épaule",
+     "lat": 42.7722,
+     "lon": -0.1385,
+     "z": 3012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Chausenque",
+     "lat": 42.7731,
+     "lon": -0.1406,
+     "z": 3147,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pointe Chausenque",
+     "lat": 42.77361,
+     "lon": -0.14167,
+     "z": 3204,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über Geröll zum Gletscher",
+     "von_z": 2651,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-of-ossoue/508332"
+    },
+    {
+     "name": "Über den Ossoue Gletscher, Spalten nahe der Épaule",
+     "von_z": 2800,
+     "bis_z": 3012,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-of-ossoue/508332"
+    },
+    {
+     "name": "Firn hinauf in den Col de Chausenque",
+     "von_z": 3012,
+     "bis_z": 3147,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-of-ossoue/508332"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 3147,
+     "bis_z": 3204,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/chausenque-pointe-de/508326"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Punta Chausenque ruta normal desde Baysselance glaciar de Ossoue collado Piton Carré reseña"
+   ],
+   "quellen": [
+    "https://summitpost.org/glacier-of-ossoue/508332",
+    "https://www.summitpost.org/chausenque-pointe-de/508326"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hinunter. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "gleich_wie": "ROUTE_POINTE_CHAUSENQUE_NORMAL_ROUTE_FROM_OSSOUE_GLACIER"
+  }
+ ]
+}
