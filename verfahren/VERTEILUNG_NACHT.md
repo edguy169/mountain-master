@@ -178,7 +178,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 206.1 Saint Elias Mountains, Mount Vancouver, 113 km², Gipfel weit weg: Mount Vancouver 2,7 km
 - [x] 267.1 Wrangell Mountains, 366 km²
 - [x] 209.1 Baffin Island, Auyuittuq, 519 km²
-- [ ] 240.1 Baffin Island, Walker Citadel, 214 km², Gipfel weit weg: Walker Citadel 20,8 km, Gipfel weit weg: Polar Sun Spire 15,4 km
+- [x] 240.1 Baffin Island, Walker Citadel, 214 km², Gipfel weit weg: Walker Citadel 20,8 km, Gipfel weit weg: Polar Sun Spire 15,4 km
 - [ ] 241.1 Baffin Island, Scott Island towers, 113 km², Gipfel weit weg: Scott Island towers 1,6 km
 - [ ] 270.1 Ellesmere Island, Barbeau Peak, 113 km²
 - [ ] 271.1 Ellesmere Island, Commonwealth Mountain, 113 km²
