@@ -23,10 +23,12 @@ public static class Blindprobe
         new("Einer, der jedes Feld kennt", new(new Blick(8, 7, 8, 7), 8, true, true)),       // nur zum Vergleich: Liegt es am Wissen oder an der Suche?
     };
 
-    public static void Lauf(TextWriter aus)
+    /// <summary>Mit <paramref name="datei"/> kommen die gefundenen Linien am El Capitan samt Feldern in eine JSON-Datei (zweiter Test nach P319).</summary>
+    public static void Lauf(TextWriter aus, string? datei = null)
     {
         foreach (var (gegend, berg, route, titel, zumGipfel) in new[] { (Ort.Yosemite, "El Capitan", "Nose", "El Capitan", false), (Ort.Eiger, "Eiger", "Heckmair", "Eiger-Nordwand", true) })
         {
+            if (datei is not null && gegend != Ort.Yosemite) continue;
             var welt = BewegungHilfe.Welt(gegend, 1963, 1); var g = welt.Gelaende;
             int netz = g.Routen.First(r => r.Felder.Length > 20 && r.Name.Contains(route)).Felder.Where(f => g.Wand[f] > 0).GroupBy(f => g.Wand[f] - 1).OrderByDescending(x => x.Count()).First().Key;
             int gipfel = g.Orte.First(o => o.Art == "gipfel" && o.Name == berg).Feld;
@@ -61,6 +63,13 @@ public static class Blindprobe
                 aus.WriteLine($"  {w.Name}: {neu} verschiedene Linien");
             }
             aus.WriteLine($"  {suchen} Suchen in {uhr.Elapsed.TotalSeconds:0.0} s, zusammen {gefunden.Count} Linien");
+            if (datei is not null)
+                File.WriteAllText(datei, System.Text.Json.JsonSerializer.Serialize(new
+                {
+                    stand = "Zweiter Test am El Capitan (P319), gesucht vom Spiel (spiel/kern.tests, blindprobe), bevor die neu recherchierten Routen in der Karte standen",
+                    regel = "Gefunden gilt eine echte Route, wenn weniger als 30 % der Felder anders sind", wand = g.Wandnetze[netz].Kurz, routen_in_der_karte = echte.Select(r => r.Id).ToArray(),
+                    linien = gefunden.Select((l, i) => new { nr = i + 1, kletterer = l.Wer, fels = l.Felder.Max(f => g.Fels[f]), felder = l.Felder }).ToArray(),
+                }, new System.Text.Json.JsonSerializerOptions { Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping }));
             var am = echte.Select(r => (Route: r, Beste: gefunden.Select(l => (l.Wer, Gleich: 1 - Neuheit.Neu(l.Zaehlt, r.Felder.ToHashSet()))).OrderByDescending(x => x.Gleich).FirstOrDefault(),
                 Daneben: gefunden.Select(l => l.Zaehlt.Count(f => r.Felder.Contains(f) || r.Felder.Any(x => g.SindNachbarn(x, f))) / (double)l.Zaehlt.Count).DefaultIfEmpty(0).Max())).ToArray();
             aus.WriteLine($"  Echte Routen gefunden: {am.Count(x => x.Beste.Gleich > 1 - plan.Regeln.NeuAb)} von {echte.Length}. Auf der Route oder direkt daneben (mindestens 70 %): {am.Count(x => x.Daneben > 1 - plan.Regeln.NeuAb)}");
