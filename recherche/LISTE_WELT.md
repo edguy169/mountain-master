@@ -537,7 +537,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 184.1 Fontainebleau (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Cuvier und Trois Pignons, 0, `recherche/massiv_149/NEU_Fontainebleau_Cuvier und Trois Pignons.json`
+- [x] Cuvier und Trois Pignons, 0, `recherche/massiv_149/NEU_Fontainebleau_Cuvier und Trois Pignons.json`
 
 ## Block M13 Klettergärten weltweit 2 (Phase 2: 15 Stücke, 17 Ziele, 19 Einträge)
 
