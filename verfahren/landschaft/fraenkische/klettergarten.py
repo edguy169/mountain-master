@@ -10,6 +10,8 @@ H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);sys.path.inser
 from laden import konfig,arbeit
 import form
 DS=.5;DH=.5      # Punktabstand im Wandnetz in Metern. 4 m wären bei 15 m Wandhöhe vier Zeilen
+SCHUERZE=1.5     # so weit reicht das Netz unter den Wandfuß in den Boden, KAPPE so weit oben über die Kante nach hinten: Netz und Gelände überdecken sich, es bleibt keine Lücke
+KAPPE=.75
 PMIN=6.3         # kleinstes Feld im Wandnetz in Metern je Richtung, kleiner lässt die Formregel nicht zu
 # ---------- Rohdaten ----------
 def dgm1(kx,ky):
@@ -71,12 +73,15 @@ def laden_kg(nr):
         if not n:continue
         nr_=len(inf)+1;E_[s][lab>0]=nr_;ii,jj=np.nonzero(lab>0);ii=ii+s[0].start;jj=jj+s[1].start;inf.append(dict(nr=nr_,name='weg',weg=True,zeilen=[int(ii.min()),int(ii.max())+1],spalten=[int(jj.min()),int(jj.max())+1],km2=round(len(ii)*res*res/1e6,3)))
     # nur was in einem Stück zusammenhängt (die Wege kreuzen sich, einzelne Zellen fallen weg)
-    lab,n=ndi.label(E_>0);gr=np.bincount(lab.ravel());gr[0]=0;print('Stücke',sorted(gr[1:].tolist(),reverse=True)[:6]);E_[(lab!=gr.argmax())]=0;del lab
-    dom=np.where(E_>0,1,np.where(nah>0,2,0)).astype('u1');np.save(A+'einheit.npy',E_);np.save(A+'dom.npy',dom);json.dump(inf,open(A+'einheiten.json','w'));np.save(A+'wegstuecke.npy',np.array(stk,dtype=object),allow_pickle=True);print('Einheiten',len(inf),'Fläche km²',round(float((dom==1).sum())*res*res/1e6,2),flush=True)
+    n,lab=cv2.connectedComponents((E_>0).astype('u1'),connectivity=4,ltype=cv2.CV_32S);gr=sum(np.bincount(lab[r:r+1024].ravel(),minlength=n) for r in range(0,h,1024));gr[0]=0;print('Stücke',sorted(gr[1:].tolist(),reverse=True)[:6]);E_[(lab!=gr.argmax())]=0;del lab
+    dom=nah*np.uint8(2);dom[E_>0]=1;np.save(A+'einheit.npy',E_);np.save(A+'dom.npy',dom);json.dump(inf,open(A+'einheiten.json','w'));np.save(A+'wegstuecke.npy',np.array(stk,dtype=object),allow_pickle=True);print('Einheiten',len(inf),'Fläche km²',round(float((dom==1).sum())*res*res/1e6,2),flush=True)
     c=max(cv2.findContours((dom==1).astype('u1'),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE)[0],key=len);c=cv2.approxPolyDP(c,1.5,True)[:,0].astype(float);c=np.concatenate([c,c[:1]])
     # Höhen: grob überall, dann der Laserscan in jeder Kilometerkachel, die das Gebiet berührt
-    z,_,_=d.dem(*B,K['epsg'],res,hma=False) if False else (None,None,None);zg,zl,_=d.dem(*B,K['epsg'],20,hma=False);g=list(zl)[:6]
-    yy=((g[5]-(y1-(np.arange(h)+.5)*res))/20-.5).astype('f4');xx=(((x0+(np.arange(w)+.5)*res)-g[2])/20-.5).astype('f4');z=cv2.remap(np.nan_to_num(zg,nan=float(np.nanmedian(zg))).astype('f4'),np.broadcast_to(xx[None],(h,w)).copy(),np.broadcast_to(yy[:,None],(h,w)).copy(),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE);del xx,yy
+    zg,zl,_=d.dem(*B,K['epsg'],20,hma=False);g=list(zl)[:6];zg=np.nan_to_num(zg,nan=float(np.nanmedian(zg))).astype('f4');z=np.lib.format.open_memmap(A+'z.npy','w+','f4',(h,w))
+    xx=(((x0+(np.arange(w)+.5)*res)-g[2])/20-.5).astype('f4')
+    for r in range(0,h,1024):      # in Streifen, eine breite Karte mit 1 m passt sonst nicht in den Speicher
+        yy=((g[5]-(y1-(np.arange(r,min(h,r+1024))+.5)*res))/20-.5).astype('f4');m_=len(yy)
+        for c0 in range(0,w,16000):q=xx[c0:c0+16000];z[r:r+m_,c0:c0+16000]=cv2.remap(zg,np.broadcast_to(q[None],(m_,len(q))).copy(),np.broadcast_to(yy[:,None],(m_,len(q))).copy(),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
     n=0;fehlt=[]
     for kx in range(int(x0//1000),int(x1//1000)+1):
         for ky in range(int(y0//1000),int(y1//1000)+1):
@@ -84,8 +89,8 @@ def laden_kg(nr):
             if a1<=a0 or b1<=b0 or not (dom[a0:a1,b0:b1]>0).any():continue
             q=dgm1(kx,ky)
             if q is None:fehlt.append((kx,ky));continue
-            q=q.reshape(500,2,500,2).mean((1,3)) if res==2 else cv2.resize(q,None,fx=1/res,fy=1/res,interpolation=cv2.INTER_AREA);oi=a0-int((y1-(ky+1)*1000)/res);oj=b0-int((kx*1000-x0)/res);t=q[oi:oi+a1-a0,oj:oj+b1-b0];ok=np.isfinite(t);z[a0:a1,b0:b1][ok]=t[ok];n+=1
-    np.save(A+'z.npy',z);print('Höhen',z.shape,float(z.min()),float(z.max()),'Kacheln Laserscan',n,'fehlen',fehlt,flush=True)
+            q=q if res==1 else q.reshape(500,2,500,2).mean((1,3)) if res==2 else cv2.resize(q,None,fx=1/res,fy=1/res,interpolation=cv2.INTER_AREA);oi=a0-int((y1-(ky+1)*1000)/res);oj=b0-int((kx*1000-x0)/res);t=q[oi:oi+a1-a0,oj:oj+b1-b0];ok=np.isfinite(t);z[a0:a1,b0:b1][ok]=t[ok];n+=1
+    z.flush();print('Höhen',z.shape,'Kacheln Laserscan',n,'fehlen',fehlt,flush=True)
     lo,la=TI.transform(x0+(c[:,0]+.5)*res,y1-(c[:,1]+.5)*res);json.dump(dict(regel='Umgebung der fünf Felsen (rund 100 m um jeden Fels) und die Wege dazwischen. Im Klettergarten gibt es keine Grenze im Tal.',km2=round(float((dom==1).sum())*res*res/1e6,2),linie=[[round(float(a),5),round(float(b),5),int(round(float(z[int(q),int(p)])))] for a,b,(p,q) in zip(la,lo,c)]),open(A+'grenze.json','w'));print('Randlinie',len(c),'Punkte',flush=True)
     del z,dom,E_
     if not os.path.exists(A+'bild.npy'):
@@ -168,7 +173,10 @@ def wand(s,W,wi):
     fu=P[np.arange(nu),ia];ob=P[np.arange(nu),ib]
     def glatt(v,lo):      # keine einzelnen Zacken, sonst entstehen Schlitze im Netz
         k=lambda m:int(m/DS)//2*2+1;v=ndi.median_filter(v,k(5),mode=md);return ndi.grey_closing(v,k(7),mode=md) if lo else ndi.grey_opening(v,k(7),mode=md)
-    fu2=glatt(fu,False);ob2=glatt(ob,True);h0=math.floor(fu2.min());nv=int((math.ceil(ob2.max())-h0)/DH)+1;hh=h0+np.arange(nv)*DH;g=(hh[:,None]>=fu2[None])&(hh[:,None]<=ob2[None])
+    fu2=glatt(fu,False)-SCHUERZE
+    # Oberkante: nie höher als der Fels (sonst stehen oben Platten in der Luft) und nirgends steiler als 2 zu 1, dann gibt es weder Zacken noch Schlitze
+    ob2=ndi.median_filter(ob,int(1.5/DS)//2*2+1,mode=md);kk=np.arange(-int(8/DS),int(8/DS)+1);ob2=np.min([np.roll(ob2,q) if zu else ob2[np.clip(np.arange(nu)-q,0,nu-1)] for q in kk]+W.get('flanke',2.)*DS*np.abs(kk)[:,None],0);ob2=np.minimum(ndi.gaussian_filter1d(ob2,.8/DS,mode=md),ob+.25)
+    h0=math.floor(fu2.min());nv=int((math.ceil(ob2.max())-h0)/DH)+1;hh=h0+np.arange(nv)*DH;g=(hh[:,None]>=fu2[None])&(hh[:,None]<=ob2[None])
     hoch=ob2-fu2;mind=W.get('mind_hoehe',7.5);gut=hoch>=mind;l,c=ndi.label(gut)
     if zu:gut[:]=True
     else:
@@ -196,17 +204,79 @@ def wand(s,W,wi):
     zl=np.flatnonzero(g.any(1));WT,g,hh,ZZ=WT[zl[0]:zl[-1]+1],g[zl[0]:zl[-1]+1],hh[zl[0]:zl[-1]+1],ZZ[zl[0]:zl[-1]+1];nv=len(hh)
     l,c=ndi.label(g)
     if c>1:g=l==np.bincount(l[l>0]).argmax()
+    # Kappe: die oberste Zeile liegt ein Stück hinter der Kante auf dem Fels, auf einem schmalen Turm höchstens bis zum höchsten Punkt
+    WS=WT.copy();obv=np.array([np.flatnonzero(g[:,u])[-1] for u in range(nu)]);k_=np.zeros(nu)
+    for u in range(nu):
+        t_=WT[obv[u],u]+np.arange(.25,KAPPE+.01,.25);z_=bei(B[u,0]+n[u,0]*t_,B[u,1]+n[u,1]*t_);z0_=hh[obv[u]];ok=np.flatnonzero((z_<z0_-1.2)|(z_>z0_+1.6));e_=ok[0] if len(ok) else len(t_);k_[u]=t_[e_-1]-WT[obv[u],u] if e_ else 0
+        if zu and e_:k_[u]=min(k_[u],t_[int(np.argmax(z_[:e_]))]-WT[obv[u],u]+.5)
+    k_=ndi.gaussian_filter1d(ndi.minimum_filter1d(k_,3,mode=md),1.,mode=md)
+    dn=(np.roll(n,-1,0)-np.roll(n,1,0) if zu else np.gradient(n,axis=0)*2);dB=(np.roll(B,-1,0)-np.roll(B,1,0) if zu else np.gradient(B,axis=0)*2);lB=np.hypot(*dB.T)+1e-6;kr=np.maximum(-(dn*dB).sum(1)/lB**2,1e-3);k_=np.clip(np.minimum(k_,.9/kr-WT[obv,np.arange(nu)]),0,None)      # an engen Ecken laufen die Säulen zusammen, dort endet die Kappe vor dem Schnittpunkt
+    # die Kappe biegt sich auf den obersten 1,5 m nach hinten, überall in derselben Tiefe unter der wahren Kante, sonst gäbe es Rippen
+    oc=np.clip(ndi.gaussian_filter1d(obv.astype(float),2.,mode=md)*DH,(obv-.2)*DH,(obv+1)*DH);an=np.clip((np.arange(nv)[:,None]*DH-(oc[None]-1.5))/1.,0,1);an[obv,np.arange(nu)]=1
+    WT=WT+an*k_[None];n1=np.maximum(np.roll(obv,1),np.roll(obv,-1)) if zu else np.maximum(np.r_[obv[0],obv[:-1]],np.r_[obv[1:],obv[-1]])
+    kante=np.stack([B[:,q]+n[:,q]*WT[obv,np.arange(nu)] for q in (0,1)],1);vers=np.zeros((2,)+g.shape)
+    for u in range(nu):      # neben einer höheren Säule läuft die Kante schräg zu deren oberstem Punkt hinauf statt in Stufen
+        o_=[q%nu if zu else q for q in (u-1,u+1) if zu or 0<=q<nu];o_=max(o_,key=lambda q:obv[q])
+        for v in range(obv[u]+1,n1[u]+1):
+            f_=(v-obv[u])/(obv[o_]-obv[u]);WT[v,u]=WT[obv[u],u];g[v,u]=True;WS[v,u]=WS[obv[u],u];vers[:,v,u]=(kante[o_]-kante[u])*f_
     # Steilheit aus dem Verlauf der Säule, tiefer als die Nachbarschaft heißt Rinne oder Verschneidung
-    dt=np.gradient(ndi.gaussian_filter1d(WT,1./DH,axis=0),axis=0)/DH;st=np.degrees(np.arctan2(1.,np.maximum(dt,0))).astype('f4');st[~g]=0
-    tief=(ndi.gaussian_filter1d(WT,1.5/DS,axis=1,mode=md)-ndi.gaussian_filter1d(WT,9/DS,axis=1,mode=md));tief=np.where(g,tief,0).astype('f4')
+    dt=np.gradient(ndi.gaussian_filter1d(WS,1./DH,axis=0),axis=0)/DH;st=np.degrees(np.arctan2(1.,np.maximum(dt,0))).astype('f4');st[~g]=0
+    tief=(ndi.gaussian_filter1d(WS,1.5/DS,axis=1,mode=md)-ndi.gaussian_filter1d(WS,9/DS,axis=1,mode=md));tief=np.where(g,tief,0).astype('f4')
     import bau as BA
     sm=np.broadcast_to(ss_[None],g.shape).astype('f4');riss=BA.rausch(sm/9.,ZZ/5.,48+wi)*.6+BA.rausch(sm/21.,ZZ/3.,57+wi)*.4      # Kalk: Löcher und waagerechte Bänder, geschätzt
-    w=dict(name=W['name'],kurz=W['kurz'],W=W,nu=nu,nv=nv,ds=float(ss[1]-ss[0]),dh=DH,h0=float(hh[0]),s0=float(ss_[0]),g=g,Z=ZZ,WT=WT,B=B,nn=n,steil=st,form=tief,riss=riss,grat=np.zeros(g.shape,bool),gest=np.zeros(g.shape,'u1'),fest=np.full(g.shape,s.K['gestein']['fest'],'u1'),sm=sm,wi=wi,zu=zu,fest_form=True)
+    w=dict(name=W['name'],kurz=W['kurz'],W=W,nu=nu,nv=nv,ds=float(ss[1]-ss[0]),dh=DH,h0=float(hh[0]),s0=float(ss_[0]),g=g,Z=ZZ,WT=WT,B=B,nn=n,steil=st,form=tief,riss=riss,grat=np.zeros(g.shape,bool),gest=np.zeros(g.shape,'u1'),fest=np.full(g.shape,s.K['gestein']['fest'],'u1'),sm=sm,wi=wi,zu=zu,fest_form=True,vers=vers,kante_xy=B+n*WS[obv,np.arange(nu)][:,None])
     lage(s,w,WT);nu_=np.stack([n[:,0],-n[:,1]],1);w['nor']=nu_.astype('f4');bl=W['blick'] if 'blick' in W else int(round(math.degrees(math.atan2(n[:,0].sum(),n[:,1].sum()))))%360;W['ansichten']=[dict(name=W['name'],blick_grad=bl,s=[round(float(ss_[0]),1),round(float(ss_[-1]),1)])];felder_teilen(s,w);return w
 def lage(s,w,WT):
     """Punkte im Raster der Karte (x nach Osten, y nach Süden) aus der Tiefe je Säule"""
-    a=s.aff;X=w['B'][None,:,0]+w['nn'][None,:,0]*WT;Y=w['B'][None,:,1]+w['nn'][None,:,1]*WT;w['X']=(((X-a[2])/a[0]-.5)*s.res).astype('f4');w['Y']=(((Y-a[5])/a[4]-.5)*s.res).astype('f4');w['X'][~w['g']]=np.nan;w['Y'][~w['g']]=np.nan
+    a=s.aff;X=w['B'][None,:,0]+w['nn'][None,:,0]*WT+w['vers'][0];Y=w['B'][None,:,1]+w['nn'][None,:,1]*WT+w['vers'][1];w['X']=(((X-a[2])/a[0]-.5)*s.res).astype('f4');w['Y']=(((Y-a[5])/a[4]-.5)*s.res).astype('f4');w['X'][~w['g']]=np.nan;w['Y'][~w['g']]=np.nan
     w['flaeche']=form.wandflaeche(w['X'],w['Y'],w['g'],w['ds'],w['dh'])
+def ruhig(z):
+    """Nur für die Ausgabe: steile Blöcke ohne Netz (Neigung über rund 45 Grad) leicht geglättet, sonst stehen dort bei 1 m Gitter Sägezähne"""
+    z=np.array(z,'f4');gx=cv2.Sobel(z,cv2.CV_32F,1,0,scale=.125);gy=cv2.Sobel(z,cv2.CV_32F,0,1,scale=.125);m=np.clip((np.hypot(gx,gy)-.9)/.6,0,1);m=cv2.GaussianBlur(m,(0,0),1.);return z+m*(cv2.GaussianBlur(z,(0,0),.9)-z)
+def unterbau(s):
+    """Gelände unter und direkt vor den Netzen: das Gitter der Karte (2 m) ist für kleine Felsen zu grob, seine schrägen Dreiecke schauten neben und vor der feinen Wand heraus.
+    Unter dem Netz liegt es deshalb tiefer als die Wand (tiefster Punkt des Laserscans im Umkreis von 2,5 m, nie unter dem Wandfuß), vor dem Fuß zählt nur der Boden und nicht der Fels daneben.
+    Rückgabe Fenster und Höhen für die Ausgabe. Felder und Werte ändern sich nicht."""
+    z=ruhig(s.z);a=s.aff;res=s.res
+    for w in s.W:
+        g=w['g'];zu=w['zu'];nu=w['nu'];un=np.argmax(g,0);iu=np.arange(nu);fx,fy=w['X'][un,iu],w['Y'][un,iu];ks=int(round(SCHUERZE/w['dh']));uf=np.minimum(un+ks,g.shape[0]-1);fx=np.where(np.isfinite(w['X'][uf,iu]),w['X'][uf,iu],fx);fy=np.where(np.isfinite(w['Y'][uf,iu]),w['Y'][uf,iu],fy);fz=w['h0']+uf*w['dh']      # Wandfuß ohne Schürze
+        x0,x1=np.nanmin(w['X'])-12,np.nanmax(w['X'])+12;y0,y1=np.nanmin(w['Y'])-12,np.nanmax(w['Y'])+12;j0,j1=max(1,int(x0/res)),min(s.nx-2,int(x1/res)+1);i0,i1=max(1,int(y0/res)),min(s.ny-2,int(y1/res)+1);ii,jj=np.mgrid[i0:i1,j0:j1];px,py=jj*res,ii*res
+        ue=np.round(a[2]+(j0+.5)*a[0]-8);un_=np.round(a[5]+(i1+.5)*a[4]-8);Z=fein(ue,un_,np.round(a[2]+(j1+.5)*a[0]+8),np.round(a[5]+(i0+.5)*a[4]+8));zo=un_+Z.shape[0];mi=ndi.minimum_filter(Z,footprint=np.hypot(*np.mgrid[-3:4,-3:4])<=(1.05 if s.res<=1 else 2.6))
+        E=a[2]+(jj+.5)*a[0];N=a[5]+(ii+.5)*a[4];q=lambda A,o=1:ndi.map_coordinates(A,[zo-N-.5,E-ue-.5],order=o,mode='nearest');tief=q(mi);kl=q(ndi.minimum_filter(Z,3) if res>1 else Z)
+        d,k=cKDTree(np.stack([fx,fy],1)).query(np.stack([px.ravel(),py.ravel()],1));d=d.reshape(px.shape);k=k.reshape(px.shape);v=(px-fx[k])*w['nor'][k,0]+(py-fy[k])*w['nor'][k,1]      # v: wie weit hinter der Fußlinie
+        netz=np.zeros(s.z.shape,'u1');s.fuellen(netz,w);netz=netz[i0:i1,j0:j1]>0;rand=np.minimum(k,nu-1-k)*w['ds']<(1.6 if zu else 2.)
+        alt=z[i0:i1,j0:j1];neu=alt.copy();unter=(netz|((v>0)&(d<1.5*res)))&~rand;neu[unter]=np.minimum(alt,np.maximum(fz[k]-.4,tief-.2))[unter];vor=(~netz)&(v<=.3)&(d<2*res)&~(rand&(v>0));neu[vor]=np.minimum(alt,np.minimum(kl+.2,fz[k]+.3))[vor]
+        kb=w['kante_xy'];kx=((kb[:,0]-a[2])/a[0]-.5)*res;ky=((kb[:,1]-a[5])/a[4]-.5)*res;kq=cKDTree(np.stack([kx,ky],1)).query(np.stack([px.ravel(),py.ravel()],1))[1].reshape(px.shape);hint=unter&((px-kx[kq])*w['nor'][kq,0]+(py-ky[kq])*w['nor'][kq,1]>.1);neu[hint]=alt[hint]      # hinter der Oberkante bleibt der Fels stehen, sonst schaut man von hinten in eine hohle Schale
+        z[i0:i1,j0:j1]=neu
+    return z
+def gelaende_stueckweise(O,z,ids,dom,res,bild=None,bild_bis=-1,bild_kb=10):
+    """Schreibt die Pyramide wie packung.gelaende (MMK2), aber Kachel für Kachel, damit eine 34 km breite Karte mit 1 m in den Speicher passt.
+    Fein ist alles im Stück und in seinem Streifen, sonst zählt die grobe Stufe. Kacheln gibt es nur, wo dom über null ist."""
+    import packung as PK
+    KA=PK.KACHEL;ny,nx=z.shape;nst=PK.stufen_zahl(nx,ny);z0=float(math.floor(min(float(z[r:r+2048].min()) for r in range(0,ny,2048))/10)*10-10);zs=.1;stufen=[];vorh={};mb=0;zahl=[];eltern={};k10=max(1,int(10/res))
+    for s_ in range(nst):
+        f=2**(nst-1-s_);n_y=len(range(0,ny,f));n_x=len(range(0,nx,f));stufen.append(dict(stufe=s_,res=float(res*f),nx=n_x,ny=n_y));vorh[str(s_)]=[];im=None
+        if bild is not None and s_<=bild_bis:im=cv2.resize(bild,(math.ceil(nx/f),math.ceil(ny/f)),interpolation=cv2.INTER_AREA if f>bild_kb else cv2.INTER_LINEAR)
+        neu={};n0=nn=0
+        for Y in range(math.ceil((n_y-1)/KA)):
+            for X in range(math.ceil((n_x-1)/KA)):
+                a0,a1=Y*KA*f,min(ny,(Y*KA+KA)*f+1);b0,b1=X*KA*f,min(nx,(X*KA+KA)*f+1)
+                if not (dom[a0:a1,b0:b1]>0).any():continue
+                hz=np.empty((len(range(a0,a1,f)),len(range(b0,b1,f))),'f4');st=max(f,1024//f*f)
+                for r in range(a0,a1,st):      # Mittel über f mal f, jeder f-te Punkt, in Streifen
+                    e=min(a1,r+st);p0,p1=max(0,r-f),min(ny,e+f);q0,q1=max(0,b0-f),min(nx,b1+f);t=np.asarray(z[p0:p1,q0:q1]);t=cv2.blur(t,(f,f),borderType=cv2.BORDER_REPLICATE) if f>1 else t;t=t[r-p0:e-p0:f,b0-q0:b1-q0:f];hz[(r-a0)//f:(r-a0)//f+len(t)]=t
+                pad=lambda a:np.pad(a,((0,KA+1-a.shape[0]),(0,KA+1-a.shape[1])),mode='edge');qt=np.round((pad(hz).astype('f8')-z0)/zs).astype(np.int64);it=pad(ids[a0:a1:f,b0:b1:f]);assert qt.min()>=0 and qt.max()<65536
+                if s_==0:rek=qt;d=PK.mmk2(qt,it,z0,zs)
+                else:
+                    e=eltern[(X//2,Y//2)];h0=(X&1)*256;v0=(Y&1)*256;pr=PK.hoch(e[v0:v0+257,h0:h0+257]);r=qt-pr
+                    if s_>nst-3:      # grob ist zwei Stufen unter der feinsten
+                        m_=max(1,k10//f);o1,o2=max(0,a0//f-m_)*f,max(0,b0//f-m_)*f;nah=pad(cv2.dilate((dom[o1:a1+m_*f:f,o2:b1+m_*f:f]>0).astype('u1'),np.ones((2*m_+1,)*2,'u1'))[(a0-o1)//f:,(b0-o2)//f:][:hz.shape[0],:hz.shape[1]]);r[nah==0]=0;n0+=int((nah==0).sum())
+                    nn+=r.size;rek=pr+r;d=PK.mmk2(rek,it,z0,zs,e,X,Y)
+                if s_<nst-1:neu[(X,Y)]=rek
+                open(O+'gelaende/%d_%d_%d.mmk'%(s_,X,Y),'wb').write(d);mb+=len(d);vorh[str(s_)].append([X,Y])
+                if im is not None:fn=O+'gelaende/%d_%d_%d.jpg'%(s_,X,Y);cv2.imwrite(fn,PK.ausschnitt(im,X,Y,KA)[:KA,:KA],[cv2.IMWRITE_JPEG_QUALITY,84]);mb+=os.path.getsize(fn)
+        eltern=neu;zahl.append(dict(stufe=s_,kacheln=len(vorh[str(s_)]),ohne_eigene_hoehe=round(n0/max(nn,1),3)));print('Stufe',s_,'Kacheln',len(vorh[str(s_)]),flush=True)
+    return stufen,vorh,z0,zs,mb,zahl,dict(fein=1.,mittel=0.,grob=0.)
 def mass(w,lab=None):
     lab=w['lab'] if lab is None else lab;g=lab>=0;l=lab[g];n=int(l.max())+1;S,lo,hi=form.summen(l,w['X'][g],w['Y'][g],w['Z'][g],w['flaeche'][g],n);return form.masse(S,lo-DH/2,hi+DH/2)
 def recherche(s,W):return json.load(open(os.path.join(H,'..','..','..','recherche','massiv_%02d'%s.K['nr'],W['recherche']+'.json'),encoding='utf8'))
@@ -401,8 +471,8 @@ def routen(s):
                 if f not in nb[k3[-1]]:
                     z=kurz(k3[-1],f,lambda y:F['art'][y]<2)
                     if z is None:continue
-                    k3+=[y for y in z[1:-1] if y not in k3]
-                if f not in k3:k3.append(f)
+                    for y in z[1:-1]:k3=k3[:k3.index(y)+1] if y in k3 else k3+[y]      # läuft der Weg in ein Feld zurück, fällt die Schleife weg
+                k3=k3[:k3.index(f)+1] if f in k3 else k3+[f]
             k2=k3;print('  Pfad',r['name'],'Felder',k2,'Art',F['art'][k2].tolist(),'Fels',F['fels'][k2].tolist(),flush=True)
             for f in k2:
                 if F['art'][f]==2:F['art'][f]=1;F['fels'][f]=0;F['griffe'][f]=0;F['haken'][f]=0;F['baustein'][f]=0      # der Pfad ist belegt, dort geht man

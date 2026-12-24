@@ -6,7 +6,7 @@
  "welle": 2,
  "stueck": "39.1",
  "epsg": 25832,
- "res": 2,
+ "res": 1,
  "bild_res": 10,
  "bild_monate": [
   6,
@@ -723,8 +723,11 @@
      ]
     }
    ],
-   "suche": 6000,
-   "lage_quelle": "Reihenfolge und Einstieg nach den Punkten in OpenStreetMap, im Modell bis rund 10 m verschoben, weil ein Feld mindestens 6 m breit sein muss."
+   "suche": 12000,
+   "lage_quelle": "Reihenfolge und Einstieg nach den Punkten in OpenStreetMap, im Modell bis rund 10 m verschoben, weil ein Feld mindestens 6 m breit sein muss.",
+   "flanke": 3.5,
+   "mind_hoehe": 5.5,
+   "suche_start": 8
   },
   {
    "kurz": "waldkopf",
@@ -879,7 +882,8 @@
      "bei": [
       2,
       5
-     ]
+     ],
+     "reihen": 2
     },
     {
      "name": "West",
@@ -1064,7 +1068,7 @@
   ],
   "MM_NEU_WALDKOPF_ABSTIEG": "folgt:MM_NEU_WALDKOPF_FEISTE_FAEUSTE"
  },
- "maske_ansicht_teiler": 4,
+ "maske_ansicht_teiler": 8,
  "hinweise_hoehen": [
   "Höhen: Bayerische Vermessungsverwaltung, www.geodaten.bayern.de (DGM1, CC BY 4.0)",
   "Höhen abseits der Felsen: Copernicus DEM GLO-30 (ESA, DLR, Airbus)",

@@ -208,8 +208,8 @@ def bau_einheit(nr,e,nur_routen=False):
             m=g&(w['sm']>=a['s'][0])&(w['sm']<=a['s'][1])
             if m.any():q['liste'].append(dict(name=a['name'],wand=w['kurz'],mitte=[round(float(w['X'][m].mean())+dx,1),round(float(w['Y'][m].mean())+dy,1),round(float(w['Z'][m].mean()),1)],blick_grad=a['blick_grad'],breite=round(float(a['s'][1]-a['s'][0]) if abs(a['s'][0])<1e8 else w['nu']*w['ds']),hoehe=round(float(w['Z'][m].max()-w['Z'][m].min())),s=a['s']))
         q['bild']=M.ansicht_bild(w,baum,aid,ast,ids.astype(np.uint32)) if (q['selbst'] and q['liste']) else None;W.append(q)
-    ff=M.felsfarbe
-    E=dict(einheit=e,fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
+    ff=M.felsfarbe;K_=M.K
+    E=dict(einheit=e,fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,z_neu=B.KG().unterbau(M) if K_.get('felsen') else None,W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
         sekunden=round(time.time()-t0),speicher_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024),warn=getattr(M,'routen_warn',[]),verdeckt=getattr(M,'verdeckt',[]),geraten=getattr(M,'geraten',[]),gesperrt=getattr(M,'sperren',None))
     pickle.dump(E,open(arbeit(nr)+'einheit_%02d.pkl'%e,'wb'),protocol=4);print('Einheit',e,'fertig: Felder',E['nf'],'davon Gelände',E['n0'],'Wandnetze',len(W),'Routen',len(E['routen']),'Sekunden',E['sekunden'],'Speicher MB',E['speicher_mb'],flush=True)
 def routen_verbinden(routen,P,F,raus,verschoben):
@@ -277,6 +277,11 @@ def routen_verbinden(routen,P,F,raus,verschoben):
     for r in out:
         if r['felder']:seh.setdefault((r['ziel'],frozenset(r['felder'])),[]).append(r['name'])
     print('Gleiche Routen am selben Berg',[v for v in seh.values() if len(v)>1],flush=True);return out,sorted(set(raus)),sorted(set(verschoben))
+def leer_auf_platte(datei,form):
+    """großes Gitter der Feldnummern als Datei statt im Speicher (Karten mit 1 m über viele Kilometer)"""
+    G=np.lib.format.open_memmap(datei,'w+',np.int32,form)
+    for r in range(0,form[0],1024):G[r:r+1024]=-1
+    return G
 def zusammen(nr,nur=None):
     """setzt die Einheiten zum Stück zusammen und schreibt es nach FORMAT.md: Geländefelder aller Einheiten zuerst, dann die Wandfelder;
     Nachbarn über die Grenzen der Einheiten; Nebengipfel (P215); Randlinie und Randfelder (P312); Kacheln nur dort, wo das Stück oder sein Streifen liegt."""
@@ -295,7 +300,7 @@ def zusammen(nr,nur=None):
         if not os.path.exists(zj) or os.path.getmtime(zj)<os.path.getmtime(A+'einheit_%02d.pkl'%e):
             E=pickle.load(open(A+'einheit_%02d.pkl'%e,'rb'));json.dump(dict(n0=E['n0'],nf=E['nf'],nw=len(E['W']),sekunden=E['sekunden'],speicher_mb=E['speicher_mb']),open(zj,'w'));del E
         zahl[e]=json.load(open(zj))
-    N0=sum(z['n0'] for z in zahl.values());NF=sum(z['nf'] for z in zahl.values());G=np.full((ny,nx),-1,np.int32);MB=np.zeros((ny,nx),'u1');raus=[];verschoben=[];F=None;PP=[];PL=[];PZ=[];routen=[];orte=[];wk_alle=[];wl=[];ak_alle=[];dateien=[];adateien=[];avon=[];bilder=[];to=0;wo=N0;wz=0;mb=0;ff=[];namen={};warn=[];sek=0;spmax=0
+    N0=sum(z['n0'] for z in zahl.values());NF=sum(z['nf'] for z in zahl.values());G=np.full((ny,nx),-1,np.int32) if ny*nx<2e8 else leer_auf_platte(A+'felder_gitter.npy',(ny,nx));MB=np.zeros((ny,nx),'u1');raus=[];verschoben=[];F=None;PP=[];PL=[];PZ=[];routen=[];orte=[];wk_alle=[];wl=[];ak_alle=[];dateien=[];adateien=[];avon=[];bilder=[];to=0;wo=N0;wz=0;mb=0;ff=[];namen={};unterbau=[];warn=[];sek=0;spmax=0
     def neuname(n):      # Namen von Waenden sind im ganzen Stueck eindeutig
         if n in namen_e:return namen_e[n]
         b=re.sub(r' \d+$','',n);namen[b]=namen.get(b,0)+1;namen_e[n]=b if namen[b]==1 else '%s %d'%(b,namen[b]);return namen_e[n]
@@ -321,6 +326,7 @@ def zusammen(nr,nur=None):
         if wk:
             d=PK.mmw_packen(wk,wb);fn='waende/netze_%02d.mmw'%e;open(O+fn,'wb').write(d);mb+=len(d);dateien.append(fn);wk_alle+=wk      # MMW3, gepackt (Schritt 4c)
         if ak:bilder.append((e,ak,ab));adateien.append('waende/ansichten_%02d.mmw'%e);avon.append(len(ak_alle));ak_alle+=ak
+        if E.get('z_neu') is not None:unterbau.append((E['fen'],E['z_neu']))      # Klettergarten: Gelände unter den Netzen
         raus+=[tuple(q) for q in E.get('raus',[])];verschoben+=[tuple(q) for q in E.get('verschoben',[])]
         for r in E['routen']:
             r=dict(r);r['_e']=e;r['felder']=[int(m[f]) for f in r['felder']];r['wegpunkte']=[dict(p,x=round(p['x']+dx,1),y=round(p['y']+dy,1)) for p in r['wegpunkte']];r['linie']=[[round(p[0]+dx,1),round(p[1]+dy,1),p[2]] for p in r['linie']]
@@ -363,14 +369,14 @@ def zusammen(nr,nur=None):
     gr=json.load(open(A+'grenze.json'));json.dump(dict(stueck=st,regel=gr.get('regel'),flaeche_km2=round(float(drin.sum())*res*res/1e6,1),flaeche_liste_km2=SK[st].get('km2'),streifen_km=K.get('streifen_m',2000)/1000,linie=gr['linie'],nachbarn=[dict(stueck=sn,name=SK[sn]['name'],gebaut=False,felder=int((wer==k+1).sum())) for k,sn in enumerate(nb)],felder_ohne_nachbarstueck=int((wer==0).sum()),felder=len(rf),satz=12,hinweis='Solange ein Nachbarstück nicht gebaut ist, steht als Nachbarfeld 4294967295.'),open(O+'rand.json','w'),ensure_ascii=False)
     print('Randfelder',len(rf),'je Nachbarstueck',np.bincount(wer,minlength=len(nb)+1).tolist(),flush=True)
     # 4. Nebengipfel (P215)
-    z=np.load(A+'z.npy');osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),p['name'],p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and p.get('name')];hp=[(*lok(q['lat'],q['lon']),q['id'],q['name']) for q in K['gipfel']]
+    z=np.load(A+'z.npy',mmap_mode='c' if K.get('felsen') else None);osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),p['name'],p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and p.get('name')];hp=[(*lok(q['lat'],q['lon']),q['id'],q['name']) for q in K['gipfel']]
     NGL=NG.finden(z,res,drin&(G>=0),nam,hp);ng_out=[]
     for r in NGL:
         f=int(G[r['i'],r['j']]);la_,lo_=welt(r['x'],r['y']);orte.append(dict(art='gipfel',name=r['name'],x=round(r['x'],1),y=round(r['y'],1),z=round(r['z']),feld=f,hoehe_echt=round(r['z']),hoehe_modell=round(float(F['zmax'][f])),baujahr=None,lager=None,quelle='Höhengitter, Name OpenStreetMap' if r['benannt'] else 'Höhengitter',herkunft='belegt',nebengipfel_von=r['von'],schartenhoehe=r['schartenhoehe'],hoehe_karte=r['hoehe_karte']))
         ng_out.append(dict(name=r['name'],hoehe=round(r['z']),lat=round(float(la_),6),lon=round(float(lo_),6),nebengipfel_von=r['von'],schartenhoehe=r['schartenhoehe'],benannt=r['benannt'],feld=f))
     json.dump(ng_out,open(A+'nebengipfel.json','w'),ensure_ascii=False);print('Nebengipfel',len(NGL),'davon mit Namen',sum(r['benannt'] for r in NGL),flush=True)
     # 5. Gelaende: Kacheln nur dort, wo das Stueck oder sein Streifen liegt
-    KA_=AU.KACHEL;ids=G.astype(np.int64);ids[G<0]=0xFFFFFFFF;ids=ids.astype(np.uint32);del G;nst=PK.stufen_zahl(nx,ny);bis=max(nst-2,0);img=None;kb=int(K.get('bild_res',res)/res)
+    KA_=AU.KACHEL;ids=np.asarray(G).view(np.uint32);del G;nst=PK.stufen_zahl(nx,ny);img=None;kb=int(K.get('bild_res',res)/res);bis=max(nst-1-int(math.log2(kb)),0) if K.get('felsen') else max(nst-2,0)      # -1 heißt als Zahl ohne Vorzeichen schon kein Feld
     if os.path.exists(A+'bild.npy'):
         b=np.load(A+'bild.npy').astype('f4');zb=z[::kb,::kb][:b.shape[0],:b.shape[1]];gy,gx=np.gradient(zb,res*kb);nz=1/np.sqrt(1+gx*gx+gy*gy);sch=np.clip(-gx*nz*.25-gy*nz*.45+nz*.86,0,1);b/=(.45+.55*ndi.gaussian_filter(sch,2/kb))[...,None];p995=float(np.percentile(b[::7,::7],99.5))
         b=b/p995*.97;np.clip(b,0,1,out=b);img=(b**.8*255).astype('u1')[...,::-1];del b,gx,gy,nz,sch
@@ -380,8 +386,11 @@ def zusammen(nr,nur=None):
     if felsfarbe is None:felsfarbe=K.get('felsfarbe')
     # Gelaende in Stufen (Schritt 4c): fein an Routen, Wegen, Orten, Waenden und im Steilen, sonst grober, Feldnummern je Punkt wie bisher. Kacheln nur ueber dem Stueck und seinem Streifen
     linien=[r['linie'] for r in routen if r.get('linie')];punkte=[(o['x'],o['y']) for o in orte if o.get('art') in ('huette','lager','gipfel','scharte','markant','ort')]
-    stufen,vorh,z0,zs,mb_,stz,anteil=PK.gelaende(O,z,ids,res,F=F,maske=MB,dom=dom,punkte=punkte,linien=linien,da=dom>0,bild=img,bild_bis=bis,bild_kb=kb);mb+=mb_;hat_bild=img is not None;del img
-    cv2.imwrite(O+'gelaende/maske.png',MB);cv2.imwrite(O+'gelaende/maske_ansicht.png',(lambda k:MB[:ny//k*k,:nx//k*k].reshape(ny//k,k,nx//k,k).max((1,3)))(int(K.get('maske_ansicht_teiler',2))));cv2.imwrite(O+'gelaende/gebiet.png',(drin*255).astype('u1'));zmin,zmax=float(z[dom>0].min()),float(z[dom>0].max());del z,ids
+    for (i0_,i1_,j0_,j1_),zn in unterbau:t_=z[i0_:i1_,j0_:j1_];m_=np.abs(zn-t_)>.01;t_[m_]=np.minimum(t_,zn)[m_]
+    if unterbau:MA=np.minimum(MB,100)      # die Ansicht soll dort nichts mehr verschieben
+    else:MA=MB
+    stufen,vorh,z0,zs,mb_,stz,anteil=B.KG().gelaende_stueckweise(O,z,ids,dom,res,bild=img,bild_bis=bis,bild_kb=kb) if K.get('felsen') else PK.gelaende(O,z,ids,res,F=F,maske=MB,dom=dom,punkte=punkte,linien=linien,da=dom>0,bild=img,bild_bis=bis,bild_kb=kb);mb+=mb_;hat_bild=img is not None;del img
+    cv2.imwrite(O+'gelaende/maske.png',MB);cv2.imwrite(O+'gelaende/maske_ansicht.png',(lambda k:MA[:ny//k*k,:nx//k*k].reshape(ny//k,k,nx//k,k).max((1,3)))(int(K.get('maske_ansicht_teiler',2))));cv2.imwrite(O+'gelaende/gebiet.png',drin.astype('u1')*np.uint8(255));zz_=[z[r:r+1024][dom[r:r+1024]>0] for r in range(0,ny,1024)];zmin,zmax=float(min(q.min() for q in zz_ if len(q))),float(max(q.max() for q in zz_ if len(q)));del z,ids,zz_
     # 6. Felder, Nachbarn, Routen, Orte, Kopf
     sp=[];von=0
     for f_ in ('felder.bin','nachbarn.bin','felder.mmf','nachbarn.mmn'):

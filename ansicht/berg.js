@@ -8,9 +8,9 @@ const PALB=[[.6,.6,.6],[.99,.91,.14],[.74,.87,.15],[.48,.82,.32],[.21,.72,.47],[
 const GEF=[[.3,.68,.32],[.93,.85,.25],[.95,.55,.15],[.82,.16,.14]],ARTF=[[.86,.78,.56],[.7,.76,.8],null,[.25,.5,.9]];
 const GRAU=[.55,.56,.58],BLASS=[.84,.82,.77],BLASSE=[1,.56,.28,0],HW=[0,4,6,8,4];      // wie im Shader: nie gesehen grau, unsicher sehr blass, ziemlich sicher blass, bekannt volle Farbe (P110)
 export const FARBEN={PAL,PALB,GEF};
-const VS=`out vec2 vUv;out vec3 vWelt;out vec3 vN;uniform sampler2D uMaske,tNormal;uniform vec2 uMaskeGr,uGr;uniform float uRes,uHatMaske;
+const VS=`out vec2 vUv;out vec3 vWelt;out vec3 vN;out vec3 vNah;uniform vec3 uKamera;uniform sampler2D uMaske,tNormal;uniform vec2 uMaskeGr,uGr;uniform float uRes,uHatMaske;
 // was ueber das Massiv hinausragt, faellt auf den Rand zusammen. So braucht der Shader kein discard, und die Grafikkarte kann Verdecktes vorher aussortieren
-void main(){vUv=uv;vec4 w=modelMatrix*vec4(position,1.);w.xz=clamp(w.xz,vec2(0.),uGr);vWelt=w.xyz;vN=normal;
+void main(){vUv=uv;vec4 w=modelMatrix*vec4(position,1.);w.xz=clamp(w.xz,vec2(0.),uGr);vWelt=w.xyz;vNah=w.xyz-uKamera;vN=normal;      // vNah zaehlt ab der Kamera: weit weg vom Nullpunkt (30 km) sind die Zahlen von vWelt zu grob fuer die Neigung der Flaeche, das gab ein Punktmuster
 float tief=0.;
 #ifndef WAND
  // unter einem Wandnetz (Maske 255) tritt das Gelaende ganz in den Berg zurueck, so gibt es weder Loecher noch doppelte Flaechen. Die Maske wird je Zelle gelesen,
@@ -26,7 +26,7 @@ float tief=0.;
 }`;
 const FS=`precision highp float;precision highp sampler2D;
 uniform sampler2D tId,tNormal,tBild,uFeld,uZust,uMaske,uSchatten;uniform vec2 uIdGr,uGr,uMaskeGr;uniform vec4 uBildT;uniform vec3 uSonne,uKamera,uMaus,uPal[11],uGef[4];
-uniform vec3 uIch,uSicht;uniform float uNacht,uKlar,uWarm,uHover,uZustand,uFarbe,uSchnee,uFeldB,uRes,uHatMaske,uFeldN;uniform vec3 uFels;uniform int uPick;in vec2 vUv;in vec3 vWelt;in vec3 vN;layout(location=0) out vec4 farbe;
+uniform vec3 uIch,uSicht;uniform float uNacht,uKlar,uWarm,uHover,uZustand,uFarbe,uSchnee,uFeldB,uRes,uHatMaske,uFeldN;uniform vec3 uFels;uniform int uPick;uniform float uFein;in vec2 vUv;in vec3 vWelt;in vec3 vN;in vec3 vNah;layout(location=0) out vec4 farbe;
 float fid(ivec2 p){p=clamp(p,ivec2(0),ivec2(uIdGr)-1);vec4 c=texelFetch(tId,p,0);return floor(c.r*255.+.5)+floor(c.g*255.+.5)*256.+floor(c.b*255.+.5)*65536.;}
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
@@ -65,7 +65,7 @@ void main(){
  float fs=smoothstep(.74,.56,n.y);if(uHatMaske>.5)fs=max(fs,anWand(vWelt.xz));
  // das Luftbild liegt von oben auf dem Gelaende und zieht sich an steilen Flaechen in die Laenge: entscheidend ist die Flaeche, die wirklich gezeichnet wird
  // (in groben Kacheln ist die Steilheit aus den Hoehen glatter als die Flaeche). Ab rund 55 Grad Felsstruktur statt gestrecktem Bild
- vec3 ng=normalize(cross(dFdx(vWelt),dFdy(vWelt)));fs=max(fs,smoothstep(.62,.48,abs(ng.y)));if(fs>.002)alb=mix(alb,fels(vWelt,dist),fs);
+ if(uFein<.5){vec3 ng=normalize(cross(dFdx(vNah),dFdy(vNah)));fs=max(fs,smoothstep(.62,.48,abs(ng.y)));}if(fs>.002)alb=mix(alb,fels(vWelt,dist),fs);
  if(schnee>0.)alb=mix(alb,vec3(.95,.96,.99),schnee*smoothstep(.55,.8,n.y)*(.6+.4*fbm(vWelt.xz*.01)));
 #endif
  float sch=texture(uSchatten,vWelt.xz/uGr).r;float dif=max(dot(n,uSonne),0.);
@@ -153,7 +153,7 @@ const szene=new THREE.Scene(),kam=new THREE.PerspectiveCamera(38,1,8,160000),str
 strg.enableDamping=true;strg.dampingFactor=.09;strg.maxPolarAngle=Math.PI*.497;strg.zoomSpeed=1.1;strg.screenSpacePanning=false;strg.addEventListener('change',neu);
 const U={uFeld:{value:null},uZust:{value:null},uMaske:{value:null},uSchatten:{value:null},uFeldB:{value:1024},uGr:{value:new THREE.Vector2(1,1)},uMaskeGr:{value:new THREE.Vector2(1,1)},uRes:{value:4},
  uSonne:{value:new THREE.Vector3(.3,.8,.5)},uKamera:{value:new THREE.Vector3()},uMaus:{value:new THREE.Vector3(1e9,0,0)},uHover:{value:-1},uZustand:{value:0},uFarbe:{value:0},uSchnee:{value:0},uNacht:{value:0},uKlar:{value:1},uWarm:{value:0},uIch:{value:new THREE.Vector3(1e9,0,0)},uSicht:{value:new THREE.Vector3(0,0,0)},uPick:{value:0},
- uFels:{value:new THREE.Vector3(.78,.74,.68)},uPal:{value:PAL.map(c=>new THREE.Vector3(...c))},uGef:{value:GEF.map(c=>new THREE.Vector3(...c))},uHatMaske:{value:0},uFeldN:{value:1}};
+ uFels:{value:new THREE.Vector3(.78,.74,.68)},uPal:{value:PAL.map(c=>new THREE.Vector3(...c))},uGef:{value:GEF.map(c=>new THREE.Vector3(...c))},uHatMaske:{value:0},uFeldN:{value:1},uFein:{value:0}};
 function mat(wand,un){return new THREE.ShaderMaterial({glslVersion:THREE.GLSL3,vertexShader:(wand?'#define WAND\n':'')+VS,fragmentShader:(wand?'#define WAND\n':'')+FS,uniforms:Object.assign({},U,un),side:THREE.DoubleSide,polygonOffset:!wand,polygonOffsetFactor:wand?0:4,polygonOffsetUnits:wand?0:8})}      // Gelaende liegt beim Zeichnen knapp hinter den Wandnetzen
 // ---------- Himmel ----------
 const himmel=new THREE.Mesh(new THREE.SphereGeometry(150000,24,12),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,uniforms:{uSonne:U.uSonne,uNacht:U.uNacht,uWarm:U.uWarm,uSicht:U.uSicht},vertexShader:'varying vec3 r;void main(){r=position;gl_Position=projectionMatrix*viewMatrix*vec4(position+cameraPosition,1.);}',
@@ -203,11 +203,12 @@ async function holKachel(st,X,Y){const k=await holQ(st,X,Y),n=k.n,h=new Float32A
 function idTex(id,w,h){const d=new Uint8Array(w*h*4);for(let i=0;i<w*h;i++){const v=id[i];d[4*i]=v&255;d[4*i+1]=(v>>8)&255;d[4*i+2]=(v>>16)&255;d[4*i+3]=255}const t=new THREE.DataTexture(d,w,h,THREE.RGBAFormat);t.needsUpdate=true;return t}
 // ---------- Kacheln (Pyramide) ----------
 // Punkte im Bild und Dreiecke sind bei allen Kacheln gleich, samt der Schuerze am Rand, die Ritzen zudeckt. Sie werden einmal gebaut und geteilt
-let teil=null;
-function muster(n){if(teil)return teil;const s=mobil?4:2,g=(n-1)/s+1,uv=new Float32Array((g*g+4*g)*2),ix=[],rand=[];let p=0;for(let i=0;i<g;i++)for(let j=0;j<g;j++){uv[p++]=(j*s+.5)/n;uv[p++]=(i*s+.5)/n}
+// Klettergaerten sind klein und haben Felsen von wenigen Metern: ihre feinste Stufe zeigt jeden Punkt, sonst waeren es spitze Dreiecke
+const teile={};
+function muster(n,fein){const s=mobil?4:fein?1:2;if(teile[s])return teile[s];const g=(n-1)/s+1,uv=new Float32Array((g*g+4*g)*2),ix=[],rand=[];let p=0;for(let i=0;i<g;i++)for(let j=0;j<g;j++){uv[p++]=(j*s+.5)/n;uv[p++]=(i*s+.5)/n}
  for(let i=0;i<g-1;i++)for(let j=0;j<g-1;j++){const a=i*g+j;ix.push(a,a+g,a+1,a+1,a+g,a+g+1)}
  for(let e=0;e<4;e++){const st0=g*g+rand.length;for(let q=0;q<g;q++)rand.push(e===0?q:e===1?(g-1)*g+q:e===2?q*g:q*g+g-1);for(let q=0;q<g-1;q++){const a=rand[e*g+q],b=rand[e*g+q+1],c=st0+q,d=st0+q+1;if(e===0||e===3)ix.push(a,c,b,b,c,d);else ix.push(a,b,c,b,d,c)}}
- for(const a of rand){uv[p++]=uv[2*a];uv[p++]=uv[2*a+1]}return teil={s,g,uv:new THREE.BufferAttribute(uv,2),ix:new THREE.BufferAttribute(new Uint32Array(ix),1),rand}}
+ for(const a of rand){uv[p++]=uv[2*a];uv[p++]=uv[2*a+1]}return teile[s]={s,g,uv:new THREE.BufferAttribute(uv,2),ix:new THREE.BufferAttribute(new Uint32Array(ix),1),rand}}
 class Kachel{
  constructor(st,X,Y){this.st=st;this.X=X;this.Y=Y;this.z='neu';const r=S.K.pyramide.stufen[st].res;this.res=r;this.x0=X*512*r;this.y0=Y*512*r;this.gr=512*r}
  async lade(){if(this.z!=='neu')return;this.z='lädt';try{const k=await holKachel(this.st,this.X,this.Y),n=513,r=this.res,h=k.h;
@@ -216,8 +217,9 @@ class Kachel{
   // Bild: eigenes oder Ausschnitt des Vorfahren
   let bs=this.st,bx=this.X,by=this.Y,sk=1,ox=0,oy=0;const bis=S.K.bild?S.K.bild.bis_stufe:-1;while(bs>bis&&bs>0){ox=(ox+(bx&1))/2;oy=(oy+(by&1))/2;sk/=2;bx>>=1;by>>=1;bs--}
   let tb=S.bildCache.get(bs+'_'+bx+'_'+by);if(!tb&&bis>=0){S.lade++;tb=new THREE.TextureLoader().loadAsync(S.O+`gelaende/${bs}_${bx}_${by}.jpg`).then(t=>{t.flipY=false;t.minFilter=THREE.LinearMipmapLinearFilter;t.anisotropy=4;t.needsUpdate=true;return t}).finally(()=>{S.lade--;lade()});S.bildCache.set(bs+'_'+bx+'_'+by,tb)}
-  const m=mat(false,{tId:{value:ti},tNormal:{value:tn},tBild:{value:null},uIdGr:{value:new THREE.Vector2(n,n)},uBildT:{value:new THREE.Vector4(ox,oy,sk,sk)}});if(tb)tb.then(t=>{m.uniforms.tBild.value=t;neu()}).catch(()=>{});
-  const {s,g,uv,ix,rand}=muster(n),tief=r*6+20,pos=new Float32Array((g*g+4*g)*3);let p=0;
+  const m=mat(false,{tId:{value:ti},tNormal:{value:tn},tBild:{value:null},uIdGr:{value:new THREE.Vector2(n,n)},uBildT:{value:new THREE.Vector4(ox,oy,sk,sk)},uFein:{value:S.K.art==='Klettergarten'&&this.st===S.K.pyramide.stufen.length-1&&!mobil?1:0}});      // ist jeder Punkt gezeichnet, passt die Steilheit aus den Hoehen genau zur Flaeche
+if(tb)tb.then(t=>{m.uniforms.tBild.value=t;neu()}).catch(()=>{});
+  const {s,g,uv,ix,rand}=muster(n,S.K.art==='Klettergarten'&&this.st===S.K.pyramide.stufen.length-1),tief=r*6+20,pos=new Float32Array((g*g+4*g)*3);let p=0;
   for(let i=0;i<g;i++)for(let j=0;j<g;j++){pos[p]=this.x0+j*s*r;pos[p+1]=h[i*s*n+j*s];pos[p+2]=this.y0+i*s*r;p+=3}
   for(const a of rand){pos[p]=pos[3*a];pos[p+1]=pos[3*a+1]-tief;pos[p+2]=pos[3*a+2];p+=3}
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('uv',uv);geo.setIndex(ix);

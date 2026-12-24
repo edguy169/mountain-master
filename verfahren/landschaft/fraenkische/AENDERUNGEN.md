@@ -18,6 +18,11 @@ Ausgangspunkt ist das gemeinsame Programm nach Schritt 4c. `form.py`, `pruefen.p
 | `bau.py`, `bauen_form` | `feldgroesse_m` begrenzt die Feldgröße im Gelände (hier 45 m) | Kleine Umgebung | ja, als Zahl in der Konfig |
 | `bau.py`, `formen` und `bauen_routen` | Fertig geteilte Netze (`fest_form`) werden nicht noch einmal umgeformt | Sonst legt das Programm die kleinen Felder zusammen | für Klettergärten |
 | `stueck.py`, `zusammen` | Quellenangaben, Felsfarbe, Breite des Streifens und Feinheit der Maske für die Ansicht kommen aus der Konfig | Dort standen feste Angaben für die Schweiz. Die Maske wäre 17.000 Punkte breit, das lädt nicht jede Grafikkarte | **ja** |
+| `klettergarten.py`, `wand` | Netz reicht 1,5 m unter den Wandfuß. Oberkante nie höher als der Fels und nirgends steiler als die Konfig erlaubt (`flanke`), neben höheren Säulen läuft sie schräg statt in Stufen | Gezackte Lücken unten, Stufen und Platten in der Luft oben (G8) | für Klettergärten |
+| `klettergarten.py`, `unterbau` und `ruhig` (neu) | Nur in der Ausgabe: Gelände unter und vor dem Netz liegt tiefer als die Wand, hinter der Oberkante bleibt es stehen, steile Blöcke ohne Netz sind leicht geglättet. Felder und Werte bleiben gleich | Grobe Dreiecke neben und vor der Wand (G8) | **ja**, überall, wo ein Netz feiner ist als das Gelände |
+| `klettergarten.py`, `gelaende_stueckweise` (neu) | Schreibt das Gelände Kachel für Kachel, gleiches Format | Mit 1 m statt 2 m passt die 34 km breite Karte sonst nicht in den Speicher (G8) | für sehr breite Karten |
+| `stueck.py`, `zusammen` | Große Raster liegen auf der Platte statt im Speicher. Die Maske für die Ansicht bleibt unter der Schwelle, ab der sie das Gelände verschiebt | wie oben | für Klettergärten |
+| `ansicht/berg.js` (gemeinsam) | Bei der Art Klettergarten zeigt die feinste Stufe jeden Punkt. Die Neigung wird ab der Kamera gerechnet, das entfernt ein Punktmuster auf breiten Karten | Blöcke ohne Netz sahen spitz aus (G8) | **ja** |
 | `routenbild.py` (neu) | Bilder der Wände von vorn und jede Route einzeln | Zum Prüfen | ja |
 | `bau.sh` | Eigener Ablauf für diese Karte | | nein |
 
