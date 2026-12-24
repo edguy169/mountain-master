@@ -137,9 +137,13 @@ public sealed partial class Expedition
     /// <summary>Oben im letzten Lager: warten auf Wetter, aber nicht länger, als die Höhe es zulässt.</summary>
     private void Oben_(Gipfelangriff an, Expeditionsteilnehmer[] team)
     {
-        if (an.Zurueck) return; if (team.Any(x => x.M.Koerper.Hoehenkrankheit >= 46 || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel) || team.Length < 2 && Leute.Count > 1) { an.Zurueck = true; return; }
-        int wo = team.Min(x => x.Wo); if (wo < Letztes) { if (wo > Plan.Gross + 1 && team.All(x => x.Heute == Tagwerk.Ruhen) && ++an.Gewartet > 3) an.Zurueck = true; return; } if (Berg.Wetter(Heute) == Phase.Gut) return; double essen = Letztes == 0 ? 99 : Lager[Letztes].Rationen / team.Length, luft = Plan.Flaschen ? Lager[Letztes].Flaschen / team.Length / 1.5 - 1 : 0;
-        if (L.WieLangeWarten(HoeheVon(Letztes), essen, luft) is { } t && an.Gewartet++ >= t) an.Zurueck = true;
+        if (an.Zurueck) return; if (team.Any(x => x.M.Koerper.Hoehenkrankheit >= 46 || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel || Schwer(x)) || team.Length < 2 && Leute.Count > 1) { an.Zurueck = true; return; }
+        int wo = team.Min(x => x.Wo); if (wo < Letztes) { if (wo > Plan.Gross + 1 && team.All(x => x.Heute == Tagwerk.Ruhen) && ++an.Gewartet > 3) an.Zurueck = true; return; } if (Berg.Wetter(Heute) == Phase.Gut) return; WartetOben(an, team.Length);
+    }
+    /// <summary>Noch eine Nacht im letzten Lager, rund um 8.000 m also höchstens eine oder zwei (P177). Danach geht es hinunter.</summary>
+    private bool WartetOben(Gipfelangriff an, int leute)
+    {
+        double essen = Letztes == 0 ? 99 : Lager[Letztes].Rationen / leute, luft = Plan.Flaschen ? Lager[Letztes].Flaschen / leute / 1.5 - 1 : 0; if (L.WieLangeWarten(HoeheVon(Letztes), essen, luft) is { } t && an.ObenGewartet++ >= t) an.Zurueck = true; return !an.Zurueck;
     }
 
     private void NachVersuch(Gipfelangriff an)
@@ -181,7 +185,7 @@ public sealed partial class Expedition
     {
         ["beginn"] = Beginn.DayNumber, ["heute"] = Heute.DayNumber, ["frist"] = Frist, ["leiter"] = Leiter, ["stand"] = (int)Stand, ["versuche"] = Versuche, ["selbst"] = SelbstEinteilen, ["reserve"] = Reserve, ["gipfel_m"] = Gipfelhoehe, ["gelaende"] = (int)Gelaende, ["gehtage"] = Gehtage, ["fuer_andere"] = NurDieExpedition,
         ["zahlen"] = new JsonArray(_pauseBis, _arbeitstage, _ungefaehrlich, _unglueck, _letztesUnglueck, _naechsterAngriff), ["ruhte"] = _ruhteVorDemSteilen, ["plan"] = JsonSerializer.SerializeToNode(PlanStand.Von(Plan)), ["lager"] = new JsonArray(Lager.Select(l => (JsonNode?)l.Speichern()).ToArray()), ["leute"] = new JsonArray(Leute.Select(l => (JsonNode?)l.Speichern(mitglied)).ToArray()),
-        ["angriff"] = Angriff is not { } a ? null : new JsonObject { ["leute"] = JsonSerializer.SerializeToNode(a.Leute), ["helfer"] = JsonSerializer.SerializeToNode(a.Helfer), ["weg"] = JsonSerializer.SerializeToNode(a.Weg), ["gewartet"] = a.Gewartet, ["zurueck"] = a.Zurueck, ["geschafft"] = a.Geschafft },
+        ["angriff"] = Angriff is not { } a ? null : new JsonObject { ["leute"] = JsonSerializer.SerializeToNode(a.Leute), ["helfer"] = JsonSerializer.SerializeToNode(a.Helfer), ["weg"] = JsonSerializer.SerializeToNode(a.Weg), ["gewartet"] = a.Gewartet, ["oben"] = a.ObenGewartet, ["zurueck"] = a.Zurueck, ["geschafft"] = a.Geschafft },
         ["oben"] = new JsonArray(Gipfel.Select(g => (JsonNode?)new JsonObject { ["tag"] = g.Tag.DayNumber, ["wer"] = JsonSerializer.SerializeToNode(g.Leute) }).ToArray()), ["lagerfrage"] = LagerFrage?.Lager, ["wege"] = LagerFrage is null ? null : JsonSerializer.SerializeToNode(LagerFrage.Value.Wege), ["folgen"] = JsonSerializer.SerializeToNode(Folgen),
         ["gefragt"] = new JsonArray(_gefragt.Select(g => (JsonNode?)new JsonArray(g.Key.Item1, g.Key.Item2, g.Value.Lage, g.Value.Ja ? 1 : 0, (int)g.Value.Grund)).ToArray()),
     };
@@ -195,7 +199,7 @@ public sealed partial class Expedition
         static T L<T>(JsonNode? n) => n.Deserialize<T>()!; var z = L<int[]>(o["zahlen"]);
         var x = new Expedition(planer, koerper, gemuet, basis, berg, L<PlanStand>(o["plan"]).Plan(), DateOnly.FromDayNumber(L<int>(o["beginn"])), L<int>(o["frist"]), L<double>(o["reserve"]), wurf) { Heute = DateOnly.FromDayNumber(L<int>(o["heute"])), Leiter = L<int>(o["leiter"]), Stand = (Expeditionsstand)L<int>(o["stand"]), Versuche = L<int>(o["versuche"]), SelbstEinteilen = L<bool>(o["selbst"]), Gipfelhoehe = L<double>(o["gipfel_m"]), Gelaende = (Gipfelgelaende)L<int>(o["gelaende"]), Gehtage = L<double>(o["gehtage"]), NurDieExpedition = L<bool>(o["fuer_andere"]), _pauseBis = z[0], _arbeitstage = z[1], _ungefaehrlich = z[2], _unglueck = z[3], _letztesUnglueck = z[4], _naechsterAngriff = z[5], _ruhteVorDemSteilen = L<bool>(o["ruhte"]) };
         foreach (var l in o["lager"]!.AsArray()) x.Lager.Add(Expeditionslager.Laden(l!.AsObject())); foreach (var l in o["leute"]!.AsArray()) x.Leute.Add(Expeditionsteilnehmer.Laden(l!.AsObject(), mitglied));
-        if (o["angriff"] is JsonObject a) x.Angriff = new() { Leute = L<int[]>(a["leute"]), Helfer = L<int[]>(a["helfer"]), Weg = L<int[]>(a["weg"]), Gewartet = L<int>(a["gewartet"]), Zurueck = L<bool>(a["zurueck"]), Geschafft = L<bool>(a["geschafft"]) };
+        if (o["angriff"] is JsonObject a) x.Angriff = new() { Leute = L<int[]>(a["leute"]), Helfer = L<int[]>(a["helfer"]), Weg = L<int[]>(a["weg"]), Gewartet = L<int>(a["gewartet"]), ObenGewartet = L<int>(a["oben"]), Zurueck = L<bool>(a["zurueck"]), Geschafft = L<bool>(a["geschafft"]) };
         foreach (var g in o["oben"]!.AsArray()) x.Gipfel.Add((DateOnly.FromDayNumber(L<int>(g!["tag"])), L<int[]>(g["wer"]))); if (o["lagerfrage"] is { } f) x.LagerFrage = (L<int>(f), L<Ausweg[]>(o["wege"])); x.Folgen.AddRange(L<Beziehungsfolge[]>(o["folgen"])); foreach (var g in o["gefragt"]!.AsArray()) { var q = L<int[]>(g); x._gefragt[(q[0], q[1])] = (q[2], q[3] == 1, (Absagegrund)q[4]); }
         return x;
     }

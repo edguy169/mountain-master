@@ -145,10 +145,11 @@ public sealed partial class Expedition
 
     // ---- Gipfeltag (P177) -----------------------------------------------------------------------------------------------------------------------------------
 
+    public Action<string>? Diag;
     private void Gipfelgang(List<Expeditionsteilnehmer> t)
     {
         if (Angriff is not { } an) return; var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen && Lager[Letztes].Flaschen >= t.Count); bool luft = Plan.Flaschen && Lager[Letztes].Flaschen >= t.Count;
-        if (luft) { double je = Math.Min(2, Math.Floor(Lager[Letztes].Flaschen / t.Count)); foreach (var x in t) { for (int i = 0; i < je; i++) x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; } Lager[Letztes].Flaschen -= je * t.Count; }
+        double je = 0; if (luft) { je = Math.Min(2, Math.Floor(Lager[Letztes].Flaschen / t.Count)); foreach (var x in t) { for (int i = 0; i < je; i++) x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; } Lager[Letztes].Flaschen -= je * t.Count; }
         var chef = Jetzt(Chef); var pers = t.Select(Jetzt).ToArray(); var f = L.Gruppenfuehrer(pers, b.Schwerste, chef, b.Eis); var fuehrer = Von(f.Nummer); double hinauf = b.Stunden * t.Max(Tempo), hinunter = b.StundenHinunter * t.Max(Tempo);
         double los = L.Aufbruch(f, hinauf) ?? 0, umkehr = L.Umkehrzeit(f.Nummer == Leiter ? f : chef, 18.5, hinunter), oben = Math.Max(0, los) + hinauf * _w.Uniform(.9, 1.25); Melde("berg.umkehrzeit_ausgemacht", Math.Max(0, los), Letztes, werte: new object[] { umkehr }, dazu: Nr(t));
         void Schluss(bool geschafft) { foreach (var x in t) { x.M.Koerper.Flasche = false; } an.Zurueck = true; an.Geschafft = geschafft; }
@@ -158,8 +159,9 @@ public sealed partial class Expedition
         {
             pers = t.Where(x => x.M.Lebt).Select(Jetzt).ToArray(); if (pers.Length == 0) { Schluss(false); return; } double rest = halb == 0 ? hinauf : hinauf / 2;
             var wege = pers.Select(p => { var x = Von(p.Nummer); double kosten = Kosten(x, rest, hinunter, b); return (IReadOnlyList<Moeglichkeit>)new[] { Sicht(b, p, kosten <= 0 ? 9 : x.M.Koerper.Energie / kosten) with { Stunden = rest, Chance = b.Chance * (halb == 0 ? 1 : .6) }, new Moeglichkeit(Was.Umkehren) { Stunden = hinunter * halb / 2, Chance = b.Chance * .2 * halb, ZumZiel = false } }; }).ToArray();
+            if (Diag is not null) Diag($"halb {halb} Std {rest:0.0} hinunter {hinunter:0.0} E {string.Join(",", pers.Select(p => $"{Von(p.Nummer).M.Koerper.Energie:0}"))} Kosten {string.Join(",", pers.Select(p => $"{Kosten(Von(p.Nummer), rest, hinunter, b):0}"))} Gefahr {string.Join(",", pers.Select((p, i) => $"{E.Gefahr(p, wege[i][0]):0}/{E.Grenze(p, new Zielumstand(Von(p.Nummer).M.Ziel, MehrAlsHalb: halb > 0)):0}"))} luft {luft}");
             var be = E.Einigen(pers, wege, pers.Select(p => E.Grenze(p, new Zielumstand(Von(p.Nummer).M.Ziel, MehrAlsHalb: halb > 0))).ToArray(), Lagenart.NeueStelle, pers.FirstOrDefault(p => p.Nummer == fuehrer.Nummer), Gruppenart.Expedition, auftrag: true, eis: b.Eis);
-            if (be.Plan != 0 || be.Haltungen.Any(h => h == Haltung.WeigertSich)) { if (halb == 0) { Schluss(false); Melde("berg.umkehr", los, Letztes, werte: new[] { Ort(Letztes) }, dazu: Nr(t)); } else Um(los + hinauf / 2); return; }
+            if (be.Plan != 0 || be.Haltungen.Any(h => h == Haltung.WeigertSich)) { if (halb == 0) { foreach (var x in t) x.M.Koerper.Flasche = false; if (luft) Lager[Letztes].Flaschen += je * t.Count; /* noch nicht wieder bei Kräften: eine Nacht mehr, wenn die Höhe es zulässt, sonst hinunter */ if (WartetOben(an, t.Count)) { Melde("berg.ruhetag", los, Letztes, dazu: Nr(t)); return; } Schluss(false); Melde("berg.umkehr", los, Letztes, werte: new[] { Ort(Letztes) }, dazu: Nr(t)); } else Um(los + hinauf / 2); return; }
             foreach (var x in t.Where(x => x.M.Lebt).ToArray()) { Geht(x, Letztes, Letztes + 1, hinauf / 2, Math.Max(0, los) + halb * hinauf / 2, .3, b); Trifft(x, b, 9 + halb * 3, t, .3); }
             if (t.Any(x => !x.M.Lebt || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel || x.M.Koerper.Energie <= 8)) { Um(los + hinauf * (halb + 1) / 2); return; }
         }
@@ -215,7 +217,7 @@ public sealed partial class Expedition
                 bool luft = Plan.Flaschen && l.Hoehe > Basislager.FlascheAb && l.Flaschen >= .5 && (Angriff?.Leute.Contains(x.Nummer) == true || i == Math.Min(NaechstesLager, Letztes) - 1); if (luft) { l.Flaschen -= Sauerstoff.JeStundeSchlaf * 8.0 / Sauerstoff.Voll; k.Sauerstoff.Lade(); k.Flasche = true; }      // hoch oben schlafen sie mit Flasche, das bringt mehr als mit Flasche zu arbeiten
                 if (ruht) K.Raste(k, 8, platz, Berg.Luft(l.Hoehe, Heute, 12), _w, Meldungen); K.Schlafe(k, 9, platz, Berg.Luft(l.Hoehe, Heute, 2), _w, Meldungen); k.Flasche = false; k.Sauerstoff.LeereWeg();
                 K.Tagesende(k, new Tageslage(Heute, l.Hoehe, i == 0 ? Aufenthalt.Basislager : Aufenthalt.Berg, Rationen: satt, Wasser: satt > 0 || i == 0, Bergtag: !ruht, Pflege: Koerperregeln.Schlimmste(k) > Stufe.Keine ? pflege : 0), _w, Meldungen); G.Tag(k, x.M.Gemuet, x.M.Wesen, hier.Length == 1, sturm && i > 0, hier.Length, i == 0 && ruht, hier.Any(o => o != x && x.M.Naehe(o.Nummer) >= Naehe.Freund));
-                x.KrankGestern = vorher; if (!x.M.Lebt) Tot(x, Todesgrund.Krankheit, 23, hier); else if (vorher < 24 && k.Hoehenkrankheit >= 24 && vorher < k.Hoehenkrankheit) x.Schwieg = false;
+                x.OhneEssen = satt <= 0 && i > 0 ? x.OhneEssen + 1 : 0; x.KrankGestern = vorher; if (!x.M.Lebt) Tot(x, Todesgrund.Krankheit, 23, hier); else if (vorher < 24 && k.Hoehenkrankheit >= 24 && vorher < k.Hoehenkrankheit) x.Schwieg = false;
             }
         }
         foreach (int z in Berg.Zerstoert(Heute, Lager, _w).Where(z => z > 0 && z <= Letztes && Lager[z].Steht)) { Lager[z].Steht = false; Lager[z].MaterialKg *= .2; Lager[z].Rationen *= .3; Lager[z].Flaschen *= .5; _zerstoert.Add(z); Melde("berg.lager_weg", 2, z, werte: new[] { Ort(z) }); foreach (var x in Da.Where(x => x.Wo == z)) x.Wo = z - 1; }
