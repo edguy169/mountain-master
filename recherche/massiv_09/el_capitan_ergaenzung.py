@@ -642,3 +642,50 @@ SUCHEN_3 = {
 for _r in NEU:
     for _q in SUCHEN_3.get(_r['name'],[]):
         if _q not in _r['gesucht']: _r['gesucht'].append(_q)
+SUCHEN_4 = {
+ "Mr. Midwest": [
+  "Mr. Midwest Bissell King first free ascent El Capitan 2016 pitches"
+ ],
+ "Triple Direct": [
+  "Triple Direct El Capitan pitch by pitch Mammoth Terraces Grey Ledges Camp IV",
+  "Triple Direct El Cap trip report Muir section to the Nose traverse"
+ ],
+ "Cosmos": [
+  "Cosmos El Capitan Jim Dunn 1972 solo route line",
+  "Cosmos El Cap aid route pitches Salathe left side trip report"
+ ],
+ "Horse Chute": [
+  "Horse Chute El Capitan route 1974 pitches Dihedral Wall",
+  "Horse Chute El Cap Porter first ascent line description West Buttress"
+ ],
+ "Flight of the Albatross": [
+  "Flight of the Albatross El Capitan 1993 Kohl route pitches",
+  "Flight of the Albatross El Cap Heart Route Salathe aid line description"
+ ],
+ "Grape Race": [
+  "Grape Race El Capitan Nose variation 1975 Porter pitches Gray Bands",
+  "Grape Race to Tribal Rite El Cap trip report"
+ ],
+ "New Dawn": [
+  "New Dawn El Capitan Charlie Porter 1972 route line El Cap Tower",
+  "New Dawn El Cap trip report Wall of Early Morning Light approach pitches"
+ ],
+ "South Seas": [
+  "South Seas El Capitan route description Pacific Ocean Wall start Black Tower pitches",
+  "South Seas El Cap 1979 Sutton Bermudez first ascent"
+ ],
+ "El Niño": [
+  "El Niño El Capitan free route pitch by pitch North America Wall Huber variation",
+  "El Niño El Cap topo Black Cave Royal Arch free climbing report"
+ ],
+ "Continental Drift": [
+  "Continental Drift El Capitan 1997 route pitches New Jersey Turnpike",
+  "Continental Drift El Cap aid route first ascent Gerberding Footstool"
+ ],
+ "Atlantic Ocean Wall": [
+  "Atlantic Ocean Wall El Capitan 1985 Middendorf Bosque route pitches"
+ ]
+}
+for _r in NEU:
+    for _q in SUCHEN_4.get(_r['name'],[]):
+        if _q not in _r['gesucht']: _r['gesucht'].append(_q)
