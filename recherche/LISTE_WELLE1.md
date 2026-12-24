@@ -94,7 +94,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Aiguille du Chardonnet (3824 m), 4, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_CHARDONNET.json`
 - [x] Aiguille de Blaitière (3522 m), 4, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BLAITIERE.json`
 - [x] Aiguille du Fou (3501 m), 4, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_FOU.json`
-- [ ] Dent du Géant (4013 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DENT_DU_GEANT.json`
+- [x] Dent du Géant (4013 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DENT_DU_GEANT.json`
 - [ ] Aiguille du Grépon (3502 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_GREPON.json`
 - [ ] Aiguille du Moine (3412 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MOINE.json`
 - [ ] Aiguille de Roc (3409 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_ROC.json`
