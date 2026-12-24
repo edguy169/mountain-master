@@ -4,7 +4,7 @@ Stand 24.12.2026. Auftrag in `spiel/AUFTRAG_S4_2.md` (Teil S4e) samt Ergänzung 
 
 ## Kurz gesagt
 
-Alles aus dem Auftrag ist gebaut, unter Linux geprüft und hochgeladen. @@GESAMT@@ Unter Windows ist nichts gelaufen. Alles rechnet im Kern, in der Oberfläche ist davon noch nichts angeschlossen.
+Alles aus dem Auftrag ist gebaut, unter Linux geprüft und hochgeladen. Der eine Gesamtlauf am Ende hatte 446 Prüfungen in Ordnung und zwei Fehler, alle Proben sind gleich. Er dauerte knapp neun Minuten. Der eine kam von mir und ist behoben, ein neues Ereignis fehlte in der Liste der Szenen. Der andere kommt aus S5a und bleibt offen: Die Prüfung der Texte findet einen Text, den noch niemand benutzt (`szene.weiter`, „Weiter“). Wahrscheinlich ist er für einen Knopf gedacht, deshalb habe ich ihn nicht gelöscht. Dieselbe Prüfung versteht jetzt auch Schlüssel, von denen im Code nur der Anfang steht. Geprüft wurde auf dem Stand vor den letzten Uploads der anderen Chats. Unter Windows ist nichts gelaufen. Alles rechnet im Kern, in der Oberfläche ist davon noch nichts angeschlossen.
 
 | Was | Stand | Geprüft mit |
 |---|---|---|
