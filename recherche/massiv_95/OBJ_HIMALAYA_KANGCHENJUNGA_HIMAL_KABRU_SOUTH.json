@@ -1,0 +1,919 @@
+{
+ "ziel": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU_SOUTH",
+ "name": "Kabru South",
+ "hoehe": 7318,
+ "lat": 27.60848,
+ "lon": 88.11121,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Fels unter Eis, Gestein in den Berichten nicht genannt",
+   "fest": "normal",
+   "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Chaurikhang",
+   "lat": 27.555,
+   "lon": 88.145,
+   "z": 4360,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager am See Omine Chu",
+   "lat": 27.56333,
+   "lon": 88.13694,
+   "z": 4940,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 unter dem Südgrat des Kabru Dome",
+   "lat": 27.57806,
+   "lon": 88.13167,
+   "z": 5550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 auf dem oberen Kabrugletscher",
+   "lat": 27.58722,
+   "lon": 88.12111,
+   "z": 5860,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 auf dem Eisfeld unter der Eiswand",
+   "lat": 27.60694,
+   "lon": 88.12333,
+   "z": 6580,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Kabru South und Kabru North",
+   "lat": 27.61167,
+   "lon": 88.11528,
+   "z": 7050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Kabru South",
+   "lat": 27.60848,
+   "lon": 88.11121,
+   "z": 7318,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Kabru"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Ramche",
+   "lat": 27.59972,
+   "lon": 88.06361,
+   "z": 4610,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+  },
+  {
+   "art": "markant",
+   "name": "Materialdepot",
+   "lat": 27.60361,
+   "lon": 88.06806,
+   "z": 4700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 in der Westwand",
+   "lat": 27.60917,
+   "lon": 88.07806,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 über dem zweiten Serachang",
+   "lat": 27.60694,
+   "lon": 88.08778,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 in der Westwand",
+   "lat": 27.60694,
+   "lon": 88.09861,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+  },
+  {
+   "art": "markant",
+   "name": "Unteres Ende des Trichters (The Funnel)",
+   "lat": 27.60833,
+   "lon": 88.1025,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+  },
+  {
+   "art": "markant",
+   "name": "Der Balkon unter der Gipfelpyramide",
+   "lat": 27.60722,
+   "lon": 88.10806,
+   "z": 7100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KABRU_SOUTH_SOUTH_SOUTHEAST_APPROACH_HISTORIC_NORMAL_LINE",
+   "name": "Von Sikkim über den Kabrugletscher und den Nordgrat (Indien 1994)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "S. P. Malik und N. Arshad mit insgesamt 13 Leuten am 12. Mai 1994 (Expedition der indischen Armee unter H. S. Chauhan)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Gesamtgrad, Eis- und Firnroute mit Fixseilen",
+   "grad_uiaa": "III (geschätzt), Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chaurikhang",
+     "lat": 27.555,
+     "lon": 88.145,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am See Omine Chu",
+     "lat": 27.56333,
+     "lon": 88.13694,
+     "z": 4940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter dem Südgrat des Kabru Dome",
+     "lat": 27.57806,
+     "lon": 88.13167,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem oberen Kabrugletscher",
+     "lat": 27.58722,
+     "lon": 88.12111,
+     "z": 5860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf dem Eisfeld unter der Eiswand",
+     "lat": 27.60694,
+     "lon": 88.12333,
+     "z": 6580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Kabru South und Kabru North",
+     "lat": 27.61167,
+     "lon": 88.11528,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kabru South",
+     "lat": 27.60848,
+     "lon": 88.11121,
+     "z": 7318,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zum vorgeschobenen Lager",
+     "von_z": 4360,
+     "bis_z": 4940,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Steile Rinne über dem Kabrugletscher, dann Querung nach Nordosten",
+     "von_z": 4940,
+     "bis_z": 5550,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "13 Seillängen Fixseil, Steinschlag und überhängende Seracs",
+     "von_z": 5550,
+     "bis_z": 5860,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Kabru-Eisbruch, 75 Seillängen Fixseil",
+     "von_z": 5860,
+     "bis_z": 6580,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Eisfeld und rund 450 m Schnee- und Eiswand zum Sattel",
+     "von_z": 6580,
+     "bis_z": 7050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Nordgrat mit Wechte zum Gipfel",
+     "von_z": 7050,
+     "bis_z": 7318,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/",
+    "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/",
+    "https://publications.americanalpineclub.org/articles/12200540300"
+   ],
+   "offen": "Die vorhandene Liste nennt eine historische Linie von 1930 (Süd und Südost). Dafür gibt es keinen Beleg, die Erstbesteigung war 1994. Die Linie ist aus den Lagern rekonstruiert.",
+   "gesucht": [
+    "Kabru climbing history first ascent Cooke 1935 Kabru North route south ridge west face; Kabru South first ascent Sikkim",
+    "Kabru west face new route 2004 Serbian OR 2015 OR 2023 expedition Kabru South Nepal side first ascent",
+    "Kabru I west face 2025 Hamor Meroi Benet new route camps altitude difficulties",
+    "Abruf https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_KABRU_SOUTH_WEST_FACE_HIMALAYAN_CLUB_KOLKATA_ROUTE_2023",
+   "name": "Westwand, Diamonds on the Soles of the Shoes (2023)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2023,
+   "erstbegeher": "Peter Hámor, Nives Meroi, Romano Benet und Bojan Jan am 12. Mai 2023",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+, 60 Grad; 2.800 m",
+   "grad_uiaa": "Eis bis 65 Grad, Fels IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ramche",
+     "lat": 27.59972,
+     "lon": 88.06361,
+     "z": 4610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Materialdepot",
+     "lat": 27.60361,
+     "lon": 88.06806,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 in der Westwand",
+     "lat": 27.60917,
+     "lon": 88.07806,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem zweiten Serachang",
+     "lat": 27.60694,
+     "lon": 88.08778,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 in der Westwand",
+     "lat": 27.60694,
+     "lon": 88.09861,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Ende des Trichters (The Funnel)",
+     "lat": 27.60833,
+     "lon": 88.1025,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Der Balkon unter der Gipfelpyramide",
+     "lat": 27.60722,
+     "lon": 88.10806,
+     "z": 7100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kabru South",
+     "lat": 27.60848,
+     "lon": 88.11121,
+     "z": 7318,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Yalung-Gletscher queren",
+     "von_z": 4610,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+    },
+    {
+     "name": "Sehr brüchige Felswand und lockeres 500 m Couloir",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+    },
+    {
+     "name": "Eisbruch mit zwei Serachängen",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+    },
+    {
+     "name": "Gletscher mit gefährlichen Spalten",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+    },
+    {
+     "name": "Zum Trichter",
+     "von_z": 6200,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+    },
+    {
+     "name": "Trichter, blankes Eis 60 Grad und steiler, kurze Mixedstelle",
+     "von_z": 6500,
+     "bis_z": 7100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+    },
+    {
+     "name": "Harter Schnee und Gipfelpyramide",
+     "von_z": 7100,
+     "bis_z": 7318,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/",
+    "https://himalayan-database.climbing-history.org/expedition/KABS23101/2023"
+   ],
+   "offen": "Die Liste nennt einen Klub aus Kolkata, das stimmt nicht: die Erstbegeher waren Hámor, Meroi, Benet und Jan. Alpinstil ohne Fixseil.",
+   "gesucht": [
+    "Kabru west face new route 2004 Serbian OR 2015 OR 2023 expedition Kabru South Nepal side first ascent",
+    "Kabru climbing history first ascent Cooke 1935 Kabru North route south ridge west face; Kabru South first ascent Sikkim",
+    "Kabru I west face 2025 Hamor Meroi Benet new route camps altitude difficulties",
+    "Abruf https://americanalpineclub.org/publications/aaj/kabru-south-west-face/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KABRU_SOUTH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: von Sikkim über den Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "S. P. Malik und N. Arshad mit insgesamt 13 Leuten am 12. Mai 1994 (Expedition der indischen Armee unter H. S. Chauhan)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Gesamtgrad, Eis- und Firnroute mit Fixseilen",
+   "grad_uiaa": "III (geschätzt), Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chaurikhang",
+     "lat": 27.555,
+     "lon": 88.145,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am See Omine Chu",
+     "lat": 27.56333,
+     "lon": 88.13694,
+     "z": 4940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter dem Südgrat des Kabru Dome",
+     "lat": 27.57806,
+     "lon": 88.13167,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem oberen Kabrugletscher",
+     "lat": 27.58722,
+     "lon": 88.12111,
+     "z": 5860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf dem Eisfeld unter der Eiswand",
+     "lat": 27.60694,
+     "lon": 88.12333,
+     "z": 6580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Kabru South und Kabru North",
+     "lat": 27.61167,
+     "lon": 88.11528,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kabru South",
+     "lat": 27.60848,
+     "lon": 88.11121,
+     "z": 7318,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zum vorgeschobenen Lager",
+     "von_z": 4360,
+     "bis_z": 4940,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Steile Rinne über dem Kabrugletscher, dann Querung nach Nordosten",
+     "von_z": 4940,
+     "bis_z": 5550,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "13 Seillängen Fixseil, Steinschlag und überhängende Seracs",
+     "von_z": 5550,
+     "bis_z": 5860,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Kabru-Eisbruch, 75 Seillängen Fixseil",
+     "von_z": 5860,
+     "bis_z": 6580,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Eisfeld und rund 450 m Schnee- und Eiswand zum Sattel",
+     "von_z": 6580,
+     "bis_z": 7050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Nordgrat mit Wechte zum Gipfel",
+     "von_z": 7050,
+     "bis_z": 7318,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/",
+    "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/",
+    "https://publications.americanalpineclub.org/articles/12200540300"
+   ],
+   "offen": "Weg der Erstbesteiger. Dass er der leichteste ist, ist eine Einschätzung.",
+   "gesucht": [
+    "Kabru climbing history first ascent Cooke 1935 Kabru North route south ridge west face; Kabru South first ascent Sikkim",
+    "Kabru west face new route 2004 Serbian OR 2015 OR 2023 expedition Kabru South Nepal side first ascent",
+    "Kabru I west face 2025 Hamor Meroi Benet new route camps altitude difficulties",
+    "Abruf https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_KABRU_SOUTH_SOUTH_SOUTHEAST_APPROACH_HISTORIC_NORMAL_LINE"
+  },
+  {
+   "id": "MM_NEU_KABRU_SOUTH_ABSTIEG",
+   "name": "Abstieg: nach Sikkim",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "S. P. Malik und N. Arshad mit insgesamt 13 Leuten am 12. Mai 1994 (Expedition der indischen Armee unter H. S. Chauhan)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Gesamtgrad, Eis- und Firnroute mit Fixseilen",
+   "grad_uiaa": "III (geschätzt), Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chaurikhang",
+     "lat": 27.555,
+     "lon": 88.145,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am See Omine Chu",
+     "lat": 27.56333,
+     "lon": 88.13694,
+     "z": 4940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter dem Südgrat des Kabru Dome",
+     "lat": 27.57806,
+     "lon": 88.13167,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem oberen Kabrugletscher",
+     "lat": 27.58722,
+     "lon": 88.12111,
+     "z": 5860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf dem Eisfeld unter der Eiswand",
+     "lat": 27.60694,
+     "lon": 88.12333,
+     "z": 6580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Kabru South und Kabru North",
+     "lat": 27.61167,
+     "lon": 88.11528,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kabru South",
+     "lat": 27.60848,
+     "lon": 88.11121,
+     "z": 7318,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zum vorgeschobenen Lager",
+     "von_z": 4360,
+     "bis_z": 4940,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Steile Rinne über dem Kabrugletscher, dann Querung nach Nordosten",
+     "von_z": 4940,
+     "bis_z": 5550,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "13 Seillängen Fixseil, Steinschlag und überhängende Seracs",
+     "von_z": 5550,
+     "bis_z": 5860,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Kabru-Eisbruch, 75 Seillängen Fixseil",
+     "von_z": 5860,
+     "bis_z": 6580,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Eisfeld und rund 450 m Schnee- und Eiswand zum Sattel",
+     "von_z": 6580,
+     "bis_z": 7050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    },
+    {
+     "name": "Nordgrat mit Wechte zum Gipfel",
+     "von_z": 7050,
+     "bis_z": 7318,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/",
+    "https://americanalpineclub.org/publications/aaj/kabru-south-west-face/",
+    "https://publications.americanalpineclub.org/articles/12200540300"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg. Beim Abstieg durch die Westwand wurde 2023 viel an Eisschlingen abgeseilt.",
+   "gesucht": [
+    "Kabru climbing history first ascent Cooke 1935 Kabru North route south ridge west face; Kabru South first ascent Sikkim",
+    "Kabru west face new route 2004 Serbian OR 2015 OR 2023 expedition Kabru South Nepal side first ascent",
+    "Kabru I west face 2025 Hamor Meroi Benet new route camps altitude difficulties",
+    "Abruf https://www.himalayanclub.org/hj/52/5/kabru-mountain-of-the-gods/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_KABRU_SOUTH_SOUTH_SOUTHEAST_APPROACH_HISTORIC_NORMAL_LINE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten. Die Lagen sind am Höhengitter geschätzt, nur die Gipfel haben feste Koordinaten. Baujahre gibt es nicht, es sind Lagerplätze.",
+ "bemerkung_fehlend": "Fehlt: Zahlengrade, die Grade sind aus den Beschreibungen geschätzt. Fehlt: Höhe des versetzten Lagers 1 von 2023."
+}
