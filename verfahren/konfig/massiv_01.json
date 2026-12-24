@@ -1,0 +1,1212 @@
+{
+ "nr": 1,
+ "name": "Everest-Gegend, Khumbu",
+ "ordner": "massiv_01_everest",
+ "stueck": "1.1",
+ "art": "Massiv",
+ "welle": 1,
+ "grenzen": null,
+ "epsg": 32645,
+ "res": 10,
+ "hoehen": "hma",
+ "hoehen_name": "NASA HMA 8 m (Kachel 677, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "rgi": 15,
+ "bild_monate": [
+  10,
+  11
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 270,
+ "baumgrenze": 4000,
+ "schneegrenze": 5600,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Makalu und Kangchungtse",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     27.889,
+     87.087,
+     8000
+    ]
+   },
+   {
+    "name": "Ama Dablam",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     27.861,
+     86.861,
+     3000
+    ]
+   },
+   {
+    "name": "Baruntse",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     27.8717,
+     86.98,
+     4000
+    ]
+   },
+   {
+    "name": "Chamlang",
+    "gestein": "Gneis",
+    "fest": 2,
+    "umkreis": [
+     27.7758,
+     86.98,
+     6000
+    ]
+   },
+   {
+    "name": "Mera Peak",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     27.709,
+     86.868,
+     5000
+    ]
+   },
+   {
+    "name": "Cholatse",
+    "gestein": "Gneis",
+    "fest": 2,
+    "umkreis": [
+     27.92,
+     86.766,
+     2500
+    ]
+   },
+   {
+    "name": "Taboche",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     27.8975,
+     86.779,
+     2300
+    ]
+   },
+   {
+    "name": "Lobuche East",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     27.958,
+     86.791,
+     2500
+    ]
+   },
+   {
+    "name": "Pumori und Lingtren",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     28.0155,
+     86.828,
+     3500
+    ]
+   },
+   {
+    "name": "Nuptse",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     27.966,
+     86.885,
+     4500
+    ],
+    "z": [
+     5800,
+     8000
+    ]
+   },
+   {
+    "name": "Imja Tse",
+    "gestein": "Gneis",
+    "fest": 2,
+    "umkreis": [
+     27.9208,
+     86.935,
+     1800
+    ]
+   },
+   {
+    "name": "Lhotse Südwand",
+    "gestein": "Gneis",
+    "fest": 2,
+    "umkreis": [
+     27.945,
+     86.935,
+     1700
+    ]
+   },
+   {
+    "name": "Everest-Serie",
+    "gestein": "Schiefer",
+    "fest": 2,
+    "umkreis": [
+     27.9885,
+     86.925,
+     1900
+    ],
+    "z": [
+     7600,
+     8200
+    ]
+   },
+   {
+    "name": "Gelbes Band am Everest",
+    "gestein": "Marmor (Gelbes Band)",
+    "fest": 1,
+    "umkreis": [
+     27.988,
+     86.925,
+     3000
+    ],
+    "z": [
+     8200,
+     8600
+    ]
+   },
+   {
+    "name": "Gelbes Band an der Lhotse-Flanke",
+    "gestein": "Marmor (Gelbes Band)",
+    "fest": 1,
+    "umkreis": [
+     27.9688,
+     86.9245,
+     500
+    ],
+    "z": [
+     7450,
+     7650
+    ]
+   },
+   {
+    "name": "Gipfelpyramide",
+    "gestein": "Kalk",
+    "fest": 1,
+    "umkreis": [
+     27.988,
+     86.925,
+     3000
+    ],
+    "z": [
+     8600,
+     9000
+    ]
+   }
+  ],
+  "text": "Kreise und Höhen geschätzt nach den Gesteinsangaben der Recherche, keine geologische Karte"
+ },
+ "gipfel": [
+  {
+   "name": "Mount Everest",
+   "lat": 27.98809,
+   "lon": 86.9252,
+   "z": 8849,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "suche_m": 30
+  },
+  {
+   "name": "Lhotse",
+   "lat": 27.96209,
+   "lon": 86.93376,
+   "z": 8516,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE",
+   "suche_m": 30
+  },
+  {
+   "name": "Makalu",
+   "lat": 27.88977,
+   "lon": 87.08865,
+   "z": 8485,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MAKALU",
+   "suche_m": 30
+  },
+  {
+   "name": "Lhotse Middle",
+   "lat": 27.96074,
+   "lon": 86.93824,
+   "z": 8410,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_MIDDLE",
+   "suche_m": 20
+  },
+  {
+   "name": "Lhotse Shar",
+   "lat": 27.95831,
+   "lon": 86.94281,
+   "z": 8383,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE_SHAR",
+   "suche_m": 30
+  },
+  {
+   "name": "Nuptse",
+   "lat": 27.96694,
+   "lon": 86.88719,
+   "z": 7861,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_NUPTSE",
+   "suche_m": 30
+  },
+  {
+   "name": "Kangchungtse",
+   "lat": 27.91596,
+   "lon": 87.0783,
+   "z": 7678,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_KANGCHUNGTSE",
+   "suche_m": 30
+  },
+  {
+   "name": "Chamlang",
+   "lat": 27.77542,
+   "lon": 86.97955,
+   "z": 7319,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHAMLANG",
+   "suche_m": 30
+  },
+  {
+   "name": "Pumori",
+   "lat": 28.01526,
+   "lon": 86.82784,
+   "z": 7161,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_PUMORI",
+   "suche_m": 30
+  },
+  {
+   "name": "Baruntse",
+   "lat": 27.87192,
+   "lon": 86.97984,
+   "z": 7129,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_BARUNTSE",
+   "suche_m": 30
+  },
+  {
+   "name": "Ama Dablam",
+   "lat": 27.86102,
+   "lon": 86.8616,
+   "z": 6812,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_AMA_DABLAM",
+   "suche_m": 30
+  },
+  {
+   "name": "Lingtren",
+   "lat": 28.02784,
+   "lon": 86.85468,
+   "z": 6713,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LINGTREN",
+   "suche_m": 30
+  },
+  {
+   "name": "Taboche",
+   "lat": 27.89748,
+   "lon": 86.77905,
+   "z": 6495,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_TABOCHE",
+   "suche_m": 30
+  },
+  {
+   "name": "Mera Peak",
+   "lat": 27.70937,
+   "lon": 86.86808,
+   "z": 6476,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MERA_PEAK",
+   "suche_m": 30
+  },
+  {
+   "name": "Cholatse",
+   "lat": 27.9202,
+   "lon": 86.7665,
+   "z": 6440,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_CHOLATSE",
+   "suche_m": 30
+  },
+  {
+   "name": "Imja Tse",
+   "lat": 27.92084,
+   "lon": 86.93541,
+   "z": 6165,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_IMJA_TSE",
+   "suche_m": 30
+  },
+  {
+   "name": "Lobuche East",
+   "lat": 27.95897,
+   "lon": 86.79021,
+   "z": 6119,
+   "id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LOBUCHE_EAST",
+   "suche_m": 30
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {},
+ "grob_rand": [
+  0.2,
+  0.15,
+  0.15,
+  0.25
+ ],
+ "grenze_aussen": [
+  [
+   27.6345,
+   86.8636
+  ]
+ ],
+ "bild_teile": 5,
+ "bild_anzahl": 4,
+ "hma_kacheln": [
+  677
+ ],
+ "grat_nachformen": [
+  {
+   "name": "Lhotse Middle, Kamm zwischen Lhotse und Lhotse Shar",
+   "flanke": 62,
+   "punkte": [
+    [
+     27.96173,
+     86.9361,
+     8393
+    ],
+    [
+     27.9611,
+     86.9372,
+     8330
+    ],
+    [
+     27.96075,
+     86.9382,
+     8410
+    ],
+    [
+     27.96,
+     86.9396,
+     8330
+    ],
+    [
+     27.9593,
+     86.9412,
+     8320
+    ],
+    [
+     27.95831,
+     86.94281,
+     8383
+    ]
+   ],
+   "grund": "Dort misst die NASA nichts, Copernicus liegt 200 m zu tief. Lage nach dem Kamm zwischen beiden Gipfeln, Höhe aus der Massivliste, Scharten geschätzt"
+  }
+ ],
+ "einheiten_gruppen": [
+  [
+   "Mount Everest",
+   "Lhotse",
+   "Lhotse Middle",
+   "Lhotse Shar",
+   "Nuptse"
+  ],
+  [
+   "Makalu",
+   "Kangchungtse"
+  ],
+  [
+   "Cholatse",
+   "Taboche",
+   "Lobuche East"
+  ],
+  [
+   "Pumori",
+   "Lingtren"
+  ]
+ ],
+ "einheit_klein_km2": 60,
+ "einheit_gross_km2": 260,
+ "wegpunkte_berichtigt": {
+  "Lager 3 der Japaner 1980 (6905)": [
+   28.00623,
+   86.91817,
+   6905
+  ],
+  "Lager 4 der Japaner 1980 (7700)": [
+   27.99774,
+   86.92031,
+   7700
+  ],
+  "Lager 5 der Japaner 1980 im Japanischen Couloir (8230)": [
+   27.99233,
+   86.92113,
+   8230
+  ],
+  "Oberes Ende der Fixseile der Japaner 1980 (8450)": [
+   27.99025,
+   86.92124,
+   8450
+  ],
+  "Lager 3 West der Amerikaner 1963 (7250)": [
+   27.99655,
+   86.8896,
+   7250
+  ],
+  "Westschulter 1963 (7450)": [
+   27.99187,
+   86.90822,
+   7450
+  ],
+  "Lager 4 West auf dem Westgrat (7650)": [
+   27.99151,
+   86.91005,
+   7650
+  ],
+  "Lager 3 der Jugoslawen 1979 (7170)": [
+   27.99817,
+   86.88909,
+   7170
+  ],
+  "Lager 2 der Jugoslawen 1979 auf dem Westgrat (6770)": [
+   28.00241,
+   86.88522,
+   6770
+  ],
+  "Lager 5 der Jugoslawen 1979 auf dem Westgrat (8100)": [
+   27.99097,
+   86.91513,
+   8100
+  ],
+  "Lager 4 der Kanadier 1986 auf dem Sporn (7300)": [
+   27.99655,
+   86.8896,
+   7250
+  ],
+  "Lager 5 der Kanadier 1986 (7620)": [
+   27.99151,
+   86.90984,
+   7620
+  ],
+  "Einstieg Hornbein-Couloir (8000)": [
+   27.99395,
+   86.92032,
+   8000
+  ],
+  "Lager 5 der Amerikaner 1963 im Hornbein-Couloir (8290)": [
+   27.99142,
+   86.92073,
+   8290
+  ],
+  "Hornbein-Couloir, Ausstieg (8500)": [
+   27.98962,
+   86.92124,
+   8500
+  ],
+  "Lager 6 der Kanadier 1986 am Fuß des Hornbein-Couloirs (8170)": [
+   27.99233,
+   86.92022,
+   8170
+  ],
+  "Lager 1 der Australier 1984 (5800)": [
+   28.04593,
+   86.8925,
+   5800
+  ],
+  "Lager 2 der Australier 1984 (6900)": [
+   28.00849,
+   86.9201,
+   6900
+  ],
+  "Lager 3 der Australier 1984 am Eingang des Großen Couloirs (7500)": [
+   28.00136,
+   86.92235,
+   7500
+  ],
+  "Lager 4 der Australier 1984 im Großen Couloir (8150)": [
+   27.99486,
+   86.92479,
+   8150
+  ],
+  "Nordsattel": [
+   28.01318,
+   86.92447,
+   7020
+  ],
+  "Nordgrat 7400 (Lager der Chinesen 1960)": [
+   28.00876,
+   86.92733,
+   7400
+  ],
+  "Lager V der Briten 1922 am Nordgrat (25,000 ft)": [
+   28.00623,
+   86.92906,
+   7620
+  ],
+  "Lager 6 der Chinesen 1960 (8100)": [
+   28.00136,
+   86.93242,
+   8100
+  ],
+  "Lager 7 der Chinesen 1960 am Nordostgrat (8500)": [
+   27.99305,
+   86.93018,
+   8500
+  ],
+  "Höchster Punkt 1922, Finch und Bruce (27,300 ft)": [
+   27.9954,
+   86.92937,
+   8321
+  ],
+  "Biwak 1 Messner 1980 auf dem Nordgrat (7800)": [
+   28.00416,
+   86.93028,
+   7800
+  ],
+  "Biwak 2 Messner 1980 unter dem Nordostgrat (8200)": [
+   27.99558,
+   86.92754,
+   8200
+  ],
+  "Nortons Umkehrpunkt 1924 im Großen Couloir": [
+   27.99089,
+   86.92632,
+   8573
+  ],
+  "Erste Stufe": [
+   27.99287,
+   86.93008,
+   8500
+  ],
+  "Fuß der Zweiten Stufe": [
+   27.99197,
+   86.92907,
+   8575
+  ],
+  "Oberkante der Zweiten Stufe": [
+   27.99134,
+   86.92856,
+   8605
+  ],
+  "Dritte Stufe": [
+   27.98989,
+   86.92713,
+   8690
+  ],
+  "Lager 5 der Japaner 1995 auf dem Nordostgrat (7850)": [
+   28.00028,
+   86.94076,
+   7850
+  ],
+  "Erster Felszacken am Nordostgrat": [
+   27.9954,
+   86.93374,
+   8170
+  ],
+  "Höchster Punkt der Briten 1982 hinter dem zweiten Felszacken (8250)": [
+   27.99477,
+   86.93303,
+   8250
+  ],
+  "Höchster Punkt der Versuche im Nord-Nordost-Couloir (rund 8000)": [
+   27.99829,
+   86.93771,
+   8000
+  ],
+  "Lager 3 der Briten 1975 (7000)": [
+   27.9795,
+   86.91301,
+   7000
+  ],
+  "Lager 5 der Briten 1975 (7770)": [
+   27.9814,
+   86.92073,
+   7770
+  ],
+  "Lager 6 der Briten 1975 über dem Felsband (8320)": [
+   27.98393,
+   86.92338,
+   8320
+  ],
+  "Lager 5 der Polen 1980 über dem Felsband (8300)": [
+   27.98204,
+   86.9246,
+   8300
+  ],
+  "Lager 4 der Polen 1980 (8050)": [
+   27.97978,
+   86.92429,
+   8050
+  ],
+  "Lager 3 der Polen 1980 (7200)": [
+   27.9759,
+   86.9186,
+   7200
+  ],
+  "Lager 2 der Amerikaner 1983 auf dem Pfeiler (6250)": [
+   27.98241,
+   86.95754,
+   6250
+  ],
+  "Lager 3 der Amerikaner 1983 (6700)": [
+   27.98196,
+   86.95043,
+   6700
+  ],
+  "Lager 4 der Amerikaner 1983 (7160)": [
+   27.98196,
+   86.94494,
+   7160
+  ],
+  "Hochlager der Amerikaner 1983 (8000)": [
+   27.98304,
+   86.93466,
+   8000
+  ],
+  "Basislager Süd im Khumbu": [
+   28.0044,
+   86.857,
+   5364
+  ],
+  "Basislager im Khumbu am Fuß des Eisbruchs (Nuptse 1979)": [
+   27.99969,
+   86.86661,
+   5500
+  ],
+  "Lager 3 an der Lhotse-Flanke": [
+   27.96904,
+   86.91922,
+   7162
+  ],
+  "Gelbes Band": [
+   27.96877,
+   86.92359,
+   7467
+  ],
+  "Genfer Sporn": [
+   27.97121,
+   86.92888,
+   7920
+  ],
+  "Südsattel": [
+   27.97338,
+   86.93101,
+   7906
+  ],
+  "Balkon": [
+   27.98231,
+   86.92978,
+   8400
+  ],
+  "Südgipfel": [
+   27.98538,
+   86.92602,
+   8750
+  ],
+  "Hillary Step": [
+   27.98664,
+   86.92551,
+   8790
+  ],
+  "Lager 4 an der Schildkröte (Turtle)": [
+   27.96706,
+   86.92888,
+   7900
+  ],
+  "Lager 5 der Russen 2001 am Nordgrat des Lhotse": [
+   27.96679,
+   86.93152,
+   8120
+  ],
+  "Schneekuppe am Ende der Fixseile 1998": [
+   27.9574,
+   86.94769,
+   8019
+  ],
+  "Schneekuppe vor dem Gipfelaufbau": [
+   27.95731,
+   86.94779,
+   8000
+  ],
+  "Kerbe, an der die Japaner 1965 umkehrten": [
+   27.95786,
+   86.94576,
+   8150
+  ],
+  "Höchster Punkt der Russen 2000 (unbenanntes Lager, rund 7000 m)": [
+   27.95244,
+   86.94007,
+   7000
+  ],
+  "Biwak 1 an der Westwand 1981": [
+   27.88436,
+   87.07381,
+   6700
+  ],
+  "Biwak 2 an der Westwand 1981": [
+   27.88635,
+   87.08001,
+   7200
+  ],
+  "Biwak 3 an der Westwand 1981 über dem dritten Eisfeld": [
+   27.8868,
+   87.08225,
+   7600
+  ],
+  "Biwak 4 an der Westwand 1981": [
+   27.88698,
+   87.08377,
+   7800
+  ],
+  "Höchster Punkt der Westwand 1981 (rund 7900 m)": [
+   27.88878,
+   87.0854,
+   7900
+  ],
+  "Südostgipfel": [
+   27.8858,
+   87.08946,
+   8010
+  ],
+  "Nordostgrat über dem Französischen Couloir": [
+   27.89049,
+   87.08926,
+   8400
+  ],
+  "Lager 5 der Franzosen 1971 in einer Scharte": [
+   27.88427,
+   87.08245,
+   7650
+  ],
+  "Lager 6 der Franzosen 1971": [
+   27.884,
+   87.08367,
+   7700
+  ],
+  "Pfeilerkopf am Südostgrat mit rotem Granitabbruch": [
+   27.88833,
+   87.08763,
+   8300
+  ],
+  "Höchster Punkt der Amerikaner 1954": [
+   27.87433,
+   87.09656,
+   7150
+  ],
+  "Flache Stelle auf dem Gratrücken (Lager 2 der Franzosen 1984)": [
+   27.9569,
+   86.79265,
+   6000
+  ],
+  "Vorgipfel (Ostgipfel nach der Himalayan Database)": [
+   27.9587,
+   86.79092,
+   6080
+  ],
+  "Oberkante der Ostwand am Ostgrat": [
+   27.9578,
+   86.79224,
+   6000
+  ],
+  "Biwak 2 der Ukrainer 2014 unter dem Ostgrat": [
+   27.95762,
+   86.79265,
+   5950
+  ],
+  "Fuß der Nordostwand": [
+   27.95962,
+   86.79956,
+   5220
+  ],
+  "Biwak der Amerikaner 1991 auf unsicherer Moräne": [
+   27.9577,
+   86.78787,
+   5700
+  ],
+  "Lager 2 der Amerikaner 1991 auf dem unteren Pfeiler": [
+   27.95888,
+   86.78899,
+   5950
+  ],
+  "Fuß der Rinne links in der Ostwand": [
+   27.95682,
+   86.79845,
+   5400
+  ],
+  "Vereinigung mit der Route von 1961 (Bonington-Route)": [
+   27.96486,
+   86.88801,
+   7500
+  ],
+  "Scharte am Gipfelgrat westlich des Hauptgipfels (Umkehrpunkt 2008)": [
+   27.96658,
+   86.88618,
+   7700
+  ],
+  "Höchster Punkt der Kanadier 1981 (6400 m)": [
+   27.95917,
+   86.88171,
+   6400
+  ],
+  "Lager 1 der Kanadier 1981": [
+   27.95294,
+   86.8807,
+   6100
+  ],
+  "Lager 3 der Koreaner 1986 knapp unter dem Südgrat": [
+   27.75908,
+   86.98219,
+   6430
+  ],
+  "Nordwestgipfel (höchster Punkt der Amerikaner 1991)": [
+   27.95888,
+   86.7898,
+   6061
+  ],
+  "Nordgipfel Baruntse Nord (Kali Himal)": [
+   27.87752,
+   86.97323,
+   6990
+  ],
+  "Südwestgipfel": [
+   27.91831,
+   86.93115,
+   6083
+  ],
+  "Gipfel Mera Central": [
+   27.70901,
+   86.86849,
+   6443
+  ],
+  "Gipfel Mera West": [
+   27.71341,
+   86.85124,
+   6242
+  ],
+  "Nuptse Nup II (Nordwestgipfel, West II)": [
+   27.96955,
+   86.88149,
+   7714
+  ],
+  "Gipfel Kangchungtse": [
+   27.91596,
+   87.0783,
+   7678
+  ],
+  "Gipfel Cholatse": [
+   27.9202,
+   86.7665,
+   6440
+  ],
+  "Gipfel Pumori": [
+   28.01526,
+   86.82784,
+   7161
+  ],
+  "Gipfel Lingtren": [
+   28.02784,
+   86.85468,
+   6713
+  ],
+  "Gipfel Imja Tse": [
+   27.92084,
+   86.93541,
+   6165
+  ],
+  "Gipfel Baruntse": [
+   27.87192,
+   86.97984,
+   7129
+  ],
+  "Gipfel Lhotse": [
+   27.96209,
+   86.93376,
+   8516
+  ],
+  "Gipfel Taboche": [
+   27.89748,
+   86.77905,
+   6495
+  ],
+  "Gipfel Ama Dablam": [
+   27.86102,
+   86.8616,
+   6812
+  ],
+  "Gipfel Lhotse Middle": [
+   27.96074,
+   86.93824,
+   8410
+  ],
+  "Hauptgipfel des Lhotse (Beginn des Grats zum Lhotse Middle)": [
+   27.96209,
+   86.93376,
+   8516
+  ],
+  "Gipfel Lhotse Shar": [
+   27.95831,
+   86.94281,
+   8383
+  ],
+  "Gipfel Mera North": [
+   27.70937,
+   86.86808,
+   6476
+  ],
+  "Gipfel Lobuche East": [
+   27.95897,
+   86.79021,
+   6119
+  ],
+  "Gipfel Chamlang": [
+   27.77542,
+   86.97955,
+   7319
+  ],
+  "Gipfel Everest": [
+   27.98809,
+   86.9252,
+   8849
+  ],
+  "Gipfel Makalu": [
+   27.88977,
+   87.08865,
+   8485
+  ],
+  "Gipfel Nuptse": [
+   27.96694,
+   86.88719,
+   7861
+  ],
+  "Fuß des Felsbands der Südwestwand (8200)": [
+   27.98357,
+   86.92307,
+   8200
+  ]
+ },
+ "orte_zusatz": [
+  {
+   "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "art": "lager",
+   "name": "Lager 2 der Briten 1953 im Eisbruch (5900)",
+   "lat": 27.99355,
+   "lon": 86.87089,
+   "z": 5900,
+   "lager": 2,
+   "genau": "geschätzt",
+   "quelle": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition (Höhe, Lage am Gelände geschätzt)"
+  },
+  {
+   "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "art": "lager",
+   "name": "Lager 3 der Briten 1953 am oberen Ende des Eisbruchs (6200)",
+   "lat": 27.98499,
+   "lon": 86.88351,
+   "z": 6170,
+   "lager": 3,
+   "genau": "geschätzt",
+   "quelle": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition (Höhe, Lage am Gelände geschätzt)"
+  },
+  {
+   "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "art": "lager",
+   "name": "Lager 4 der Briten 1953, vorgeschobenes Basislager im Westlichen Cwm (6400)",
+   "lat": 27.97967,
+   "lon": 86.89847,
+   "z": 6400,
+   "lager": 3,
+   "genau": "geschätzt",
+   "quelle": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition (Höhe, Lage am Gelände geschätzt)"
+  },
+  {
+   "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "art": "lager",
+   "name": "Lager 5 der Briten 1953 am Fuß der Lhotse-Flanke (6700)",
+   "lat": 27.97011,
+   "lon": 86.90915,
+   "z": 6700,
+   "lager": 3,
+   "genau": "geschätzt",
+   "quelle": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition (Höhe, Lage am Gelände geschätzt)"
+  },
+  {
+   "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "art": "lager",
+   "name": "Lager 6 der Briten 1953 an der Lhotse-Flanke (7000)",
+   "lat": 27.96903,
+   "lon": 86.91647,
+   "z": 7000,
+   "lager": 2,
+   "genau": "geschätzt",
+   "quelle": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition (Höhe, Lage am Gelände geschätzt)"
+  },
+  {
+   "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "art": "lager",
+   "name": "Lager 7 der Briten 1953 an der Lhotse-Flanke (7300)",
+   "lat": 27.96868,
+   "lon": 86.92115,
+   "z": 7300,
+   "lager": 2,
+   "genau": "geschätzt",
+   "quelle": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition (Höhe, Lage am Gelände geschätzt)"
+  },
+  {
+   "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "art": "lager",
+   "name": "Lager 8 der Briten 1953 auf dem Südsattel (7900)",
+   "lat": 27.97338,
+   "lon": 86.9305,
+   "z": 7900,
+   "lager": 3,
+   "genau": "geschätzt",
+   "quelle": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition (Höhe, Lage am Gelände geschätzt)"
+  },
+  {
+   "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "art": "lager",
+   "name": "Lager 9 der Briten 1953 am Südostgrat (8500)",
+   "lat": 27.98285,
+   "lon": 86.92785,
+   "z": 8500,
+   "lager": 2,
+   "genau": "geschätzt",
+   "quelle": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition (Höhe nach Hunt rund 8500 m aus dem Gedächtnis, nicht nachgelesen)"
+  }
+ ],
+ "lager_ohne_wert": 2,
+ "schnee_ab": 5000,
+ "waende_auto": {
+  "steil": 65,
+  "hoch": 80,
+  "stueck": 12
+ },
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zwischenpunkte": [
+  {
+   "von": "Basislager Süd im Khumbu",
+   "nach": "Lager 1 über dem Eisbruch",
+   "punkte": [
+    [
+     "Fuß des Khumbu-Eisbruchs",
+     28.00122,
+     86.86783,
+     5450
+    ],
+    [
+     "Khumbu-Eisbruch 1",
+     28.0,
+     86.8695,
+     5573
+    ],
+    [
+     "Khumbu-Eisbruch 2",
+     27.9975,
+     86.8715,
+     5706
+    ],
+    [
+     "Khumbu-Eisbruch 3",
+     27.995,
+     86.873,
+     5825
+    ],
+    [
+     "Khumbu-Eisbruch 4",
+     27.993,
+     86.8745,
+     5938
+    ],
+    [
+     "Khumbu-Eisbruch 5",
+     27.9905,
+     86.8765,
+     6011
+    ]
+   ],
+   "abschnitt": {
+    "name": "Vom Basislager über den Gletscher zum Fuß des Eisbruchs",
+    "bis_z": 5450,
+    "baustein": "Flacher Gletscher",
+    "fels": 0,
+    "eis": 1,
+    "steil_grad": 8,
+    "gefahr": null,
+    "quelle": "Verlauf am Gelände gesetzt"
+   }
+  },
+  {
+   "von": "Basislager im Khumbu am Fuß des Eisbruchs (Nuptse 1979)",
+   "nach": "Lager 1 über dem Eisbruch",
+   "punkte": [
+    [
+     "Khumbu-Eisbruch 1",
+     28.0,
+     86.8695,
+     5573
+    ],
+    [
+     "Khumbu-Eisbruch 2",
+     27.9975,
+     86.8715,
+     5706
+    ],
+    [
+     "Khumbu-Eisbruch 3",
+     27.995,
+     86.873,
+     5825
+    ],
+    [
+     "Khumbu-Eisbruch 4",
+     27.993,
+     86.8745,
+     5938
+    ],
+    [
+     "Khumbu-Eisbruch 5",
+     27.9905,
+     86.8765,
+     6011
+    ]
+   ]
+  },
+  {
+   "von": "Balkon",
+   "nach": "Südgipfel",
+   "punkte": [
+    [
+     "Südostgrat, Lager 9 von 1953",
+     27.98285,
+     86.92785,
+     8505
+    ],
+    [
+     "Südostgrat unter dem Südgipfel",
+     27.9841,
+     86.9261,
+     8668
+    ]
+   ]
+  }
+ ],
+ "lawine_faktor": 0.5,
+ "lawine_faktor_grund": "Annahme: im Khumbu ist es von Oktober bis Mai trocken und windig, der meiste Schnee fällt im Monsun, wenn niemand steigt. Gilt nur für die Stufe der Anzeige, die Zahl der Hänge je Feld bleibt",
+ "luecke_glatt": [
+  [
+   27.9585,
+   86.957,
+   1900
+  ]
+ ]
+}
