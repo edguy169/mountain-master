@@ -1,0 +1,810 @@
+{
+ "ziel": "OBJ_ALPS_BERNINA_RANGE_PIZ_ZUPO",
+ "name": "Piz Zupò",
+ "hoehe": 3996,
+ "lat": 46.36833,
+ "lon": 9.93111,
+ "gestein": [
+  {
+   "was": "Zwillingsgipfel zum Piz Argient, Eis und Fels",
+   "gestein": "Gneis",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/piz-zup/456413"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Rifugio Marco e Rosa",
+   "lat": 46.3756,
+   "lon": 9.9125,
+   "z": 3609,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/piz-zup/climbers-log/456413"
+  },
+  {
+   "art": "biwak",
+   "name": "Bivacco Pansera",
+   "lat": 46.362,
+   "lon": 9.945,
+   "z": 3549,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/piz-zup/456413"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PIZ_ZUP_NORMAL_ROUTE_FROM_FUORCLA_DAL_ZUP",
+   "name": "Südwestgrat von der Fuorcla dal Zupò",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1863,
+   "jahr_genau": "belegt",
+   "erstbegeher": "L. Enderlin und Serardi mit Badrutt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F bis PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Fuorcla dal Zupò",
+     "lat": 46.371,
+     "lon": 9.925,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcola Ovest dello Zupò",
+     "lat": 46.3685,
+     "lon": 9.9285,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Zupò",
+     "lat": 46.36833,
+     "lon": 9.93111,
+     "z": 3996,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnterrasse vom Rifugio Marco e Rosa",
+     "von_z": 3609,
+     "bis_z": 3750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-zup/climbers-log/456413"
+    },
+    {
+     "name": "Hang zur Scharte",
+     "von_z": 3750,
+     "bis_z": 3840,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    },
+    {
+     "name": "Kurzer Südwestgrat",
+     "von_z": 3840,
+     "bis_z": 3996,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Piz_Zup%C3%B2",
+    "https://www.summitpost.org/piz-zup/456413",
+    "https://summitpost.org/piz-zup/climbers-log/456413"
+   ],
+   "gesucht": [
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868"
+   ],
+   "offen": "9. Juli 1863."
+  },
+  {
+   "id": "MM_NEU_PIZ_ZUPO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1863,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Enderlin, Serardi und Badrutt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Fuorcla dal Zupò",
+     "lat": 46.371,
+     "lon": 9.925,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcola Ovest dello Zupò",
+     "lat": 46.3685,
+     "lon": 9.9285,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Zupò",
+     "lat": 46.36833,
+     "lon": 9.93111,
+     "z": 3996,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnterrasse vom Rifugio Marco e Rosa",
+     "von_z": 3609,
+     "bis_z": 3750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-zup/climbers-log/456413"
+    },
+    {
+     "name": "Hang zur Scharte",
+     "von_z": 3750,
+     "bis_z": 3840,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    },
+    {
+     "name": "Kurzer Südwestgrat",
+     "von_z": 3840,
+     "bis_z": 3996,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Piz_Zup%C3%B2",
+    "https://www.summitpost.org/piz-zup/456413"
+   ],
+   "gesucht": [
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868"
+   ],
+   "offen": "Gleiche Linie wie der Südwestgrat.",
+   "gleich_wie": "ROUTE_PIZ_ZUP_NORMAL_ROUTE_FROM_FUORCLA_DAL_ZUP"
+  },
+  {
+   "id": "MM_NEU_PIZ_ZUPO_ABSTIEG",
+   "name": "Abstieg über den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1863,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Enderlin, Serardi und Badrutt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Fuorcla dal Zupò",
+     "lat": 46.371,
+     "lon": 9.925,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcola Ovest dello Zupò",
+     "lat": 46.3685,
+     "lon": 9.9285,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Zupò",
+     "lat": 46.36833,
+     "lon": 9.93111,
+     "z": 3996,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnterrasse vom Rifugio Marco e Rosa",
+     "von_z": 3609,
+     "bis_z": 3750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/piz-zup/climbers-log/456413"
+    },
+    {
+     "name": "Hang zur Scharte",
+     "von_z": 3750,
+     "bis_z": 3840,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    },
+    {
+     "name": "Kurzer Südwestgrat",
+     "von_z": 3840,
+     "bis_z": 3996,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Piz_Zup%C3%B2",
+    "https://www.summitpost.org/piz-zup/456413"
+   ],
+   "gesucht": [
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868"
+   ],
+   "offen": "Gleiche Linie, in Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "ROUTE_PIZ_ZUP_NORMAL_ROUTE_FROM_FUORCLA_DAL_ZUP"
+  },
+  {
+   "id": "ROUTE_PIZ_ZUP_NORTHWEST_RIDGE",
+   "name": "Nordnordwestgrat (italienischer Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1871,
+   "jahr_genau": "belegt",
+   "erstbegeher": "D. W. Freshfield mit H. Devouassoud",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD-",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Forcola Nord dello Zupò",
+     "lat": 46.371,
+     "lon": 9.9305,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratmitte",
+     "lat": 46.3697,
+     "lon": 9.9308,
+     "z": 3920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Zupò",
+     "lat": 46.36833,
+     "lon": 9.93111,
+     "z": 3996,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnterrasse zur Nordscharte",
+     "von_z": 3609,
+     "bis_z": 3840,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 3840,
+     "bis_z": 3920,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3920,
+     "bis_z": 3996,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/piz-zup/456413"
+   ],
+   "gesucht": [
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868",
+    "Piz Zupò Freshfield 1871 cresta nord normale italiana Forcola Nord Marco e Rosa difficoltà",
+    "Piz Zupò NNW ridge Forcola Nord Freshfield Devouassoud 1871 ascent"
+   ],
+   "offen": "14. August 1871. Die Liste führt 1869."
+  },
+  {
+   "id": "MM_NEU_PIZ_ZUPO_SUEDWAND",
+   "name": "Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Alfredo Corti und L. Valesini",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD bis AD",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fellariagletscher",
+     "lat": 46.363,
+     "lon": 9.934,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Südwand",
+     "lat": 46.365,
+     "lon": 9.9315,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.3667,
+     "lon": 9.9314,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Zupò",
+     "lat": 46.36833,
+     "lon": 9.93111,
+     "z": 3996,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Fellariagletscher zum Wandfuss",
+     "von_z": 3450,
+     "bis_z": 3550,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    },
+    {
+     "name": "Untere Südwand",
+     "von_z": 3550,
+     "bis_z": 3780,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    },
+    {
+     "name": "Obere Südwand",
+     "von_z": 3780,
+     "bis_z": 3996,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/piz-zup/456413",
+    "https://en.wikipedia.org/wiki/Piz_Zup%C3%B2"
+   ],
+   "gesucht": [
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868"
+   ],
+   "offen": "13. August 1906. Keine ernsten Schwierigkeiten bei guten Verhältnissen. Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_PIZ_ZUPO_SUEDSPORN",
+   "name": "Südsporn zum Südostgrat (Zippert)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1908,
+   "jahr_genau": "belegt",
+   "erstbegeher": "C. Golay und J. Englert mit Christian Zippert",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fellariagletscher",
+     "lat": 46.363,
+     "lon": 9.934,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Südsporns",
+     "lat": 46.3645,
+     "lon": 9.9335,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 46.367,
+     "lon": 9.9325,
+     "z": 3870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Zupò",
+     "lat": 46.36833,
+     "lon": 9.93111,
+     "z": 3996,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Fuss des Sporns",
+     "von_z": 3450,
+     "bis_z": 3520,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    },
+    {
+     "name": "Sporn mit losem Fels",
+     "von_z": 3520,
+     "bis_z": 3870,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 3870,
+     "bis_z": 3996,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/piz-zup/456413",
+    "https://en.wikipedia.org/wiki/Piz_Zup%C3%B2"
+   ],
+   "gesucht": [
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868"
+   ],
+   "offen": "21. September 1908. Wegen Steinschlag nicht empfohlen. Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_PIZ_ZUPO_SUEDOSTGRAT",
+   "name": "Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1880,
+   "jahr_genau": "belegt",
+   "erstbegeher": "D. Marinelli, H. Grass und B. Pedranzini",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD bis AD",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivacco Pansera",
+     "lat": 46.362,
+     "lon": 9.945,
+     "z": 3549,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Südostgrats",
+     "lat": 46.364,
+     "lon": 9.94,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südöstlicher Vorgipfel",
+     "lat": 46.3665,
+     "lon": 9.934,
+     "z": 3924,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Zupò",
+     "lat": 46.36833,
+     "lon": 9.93111,
+     "z": 3996,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Bivacco Pansera zum Grat",
+     "von_z": 3549,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    },
+    {
+     "name": "Langer Grat zum Vorgipfel",
+     "von_z": 3600,
+     "bis_z": 3924,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3924,
+     "bis_z": 3996,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-zup/456413"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/piz-zup/456413",
+    "https://en.wikipedia.org/wiki/Piz_Zup%C3%B2"
+   ],
+   "gesucht": [
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868"
+   ],
+   "offen": "4. August 1880. Zwischen Vorgipfel und Hauptgipfel liegt eine Senke."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Nordostwand (200 m) nicht aufgenommen, sie ist niedriger als 300 m."
+}
