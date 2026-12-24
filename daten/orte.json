@@ -158,10 +158,10 @@
    "art": "Massiv",
    "land": "Nepal",
    "lage": [
-    28.5441,
-    83.9961
+    28.5372,
+    83.9771
    ],
-   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "lage_aus": "Massivliste",
    "ort": "Pokhara",
    "herkunft": "abgeleitet",
    "ort_herkunft": "geschätzt"
@@ -4034,7 +4034,8 @@
    ],
    "ab": 1949,
    "herkunft": "belegt",
-   "quelle": "https://en.wikipedia.com/wiki/Gaucher_Airport"
+   "quelle": "https://en.wikipedia.com/wiki/Gaucher_Airport",
+   "hinweis": "Lage aus Kenntnis"
   },
   {
    "kennung": "FLUG_POKHARA",
@@ -4047,7 +4048,8 @@
    ],
    "ab": 1958,
    "herkunft": "belegt",
-   "quelle": "https://Www.wikipedia.org/wiki/Pokhara_Airport"
+   "quelle": "https://Www.wikipedia.org/wiki/Pokhara_Airport",
+   "hinweis": "Lage aus Kenntnis"
   },
   {
    "kennung": "FLUG_LUKLA",
@@ -4060,7 +4062,8 @@
    ],
    "ab": 1964,
    "herkunft": "belegt",
-   "quelle": "https://godigit.com/international-travel-insurance/airports/airports-in-nepal.amp.html"
+   "quelle": "https://godigit.com/international-travel-insurance/airports/airports-in-nepal.amp.html",
+   "hinweis": "Lage aus Kenntnis"
   },
   {
    "kennung": "FLUG_SKARDU",
@@ -4115,7 +4118,8 @@
    ],
    "ab": 1971,
    "herkunft": "belegt",
-   "quelle": "https://en.wikipedia.org/wiki/Kilimanjaro_International_Airport"
+   "quelle": "https://en.wikipedia.org/wiki/Kilimanjaro_International_Airport",
+   "hinweis": "Lage aus Kenntnis"
   },
   {
    "kennung": "HAFEN_GENUA",
@@ -4283,7 +4287,51 @@
     69.212
    ],
    "ab": 1960,
-   "herkunft": "geschätzt"
+   "herkunft": "belegt",
+   "quelle": "https://en.wikipedia.org/wiki/Kabul_International_Airport",
+   "hinweis": "Lage aus Kenntnis"
+  },
+  {
+   "kennung": "FLUG_TUMLINGTAR",
+   "name": "Tumlingtar",
+   "art": "Flugplatz",
+   "land": "Nepal",
+   "lage": [
+    27.315,
+    87.193
+   ],
+   "ab": 1972,
+   "herkunft": "belegt",
+   "quelle": "https://en.wikipedia.org/wiki/Tumlingtar_Airport",
+   "hinweis": "Lage aus Kenntnis"
+  },
+  {
+   "kennung": "FLUG_TAPLEJUNG",
+   "name": "Suketar (Taplejung)",
+   "art": "Flugplatz",
+   "land": "Nepal",
+   "lage": [
+    27.3508,
+    87.695
+   ],
+   "ab": 1976,
+   "herkunft": "belegt",
+   "quelle": "https://en.wikipedia.org/wiki/Birendra",
+   "lage_quelle": "https://Www.Wikipedia.org/wiki/Suketar_Airport"
+  },
+  {
+   "kennung": "FLUG_BAJHANG",
+   "name": "Chainpur in Bajhang",
+   "art": "Flugplatz",
+   "land": "Nepal",
+   "lage": [
+    29.5383,
+    81.1839
+   ],
+   "ab": 1976,
+   "herkunft": "belegt",
+   "quelle": "https://en.wikipedia.org/wiki/Bajhang_Airport",
+   "lage_quelle": "https://en.wikipedia.org/wiki/List_of_airports_in_Nepal"
   },
   {
    "kennung": "FLUG_DELHI",
@@ -4295,7 +4343,8 @@
     77.1
    ],
    "ab": 1930,
-   "herkunft": "geschätzt"
+   "herkunft": "geschätzt",
+   "hinweis": "Lage aus Kenntnis"
   },
   {
    "kennung": "FLUG_RAWALPINDI",
@@ -4307,7 +4356,8 @@
     73.099
    ],
    "ab": 1947,
-   "herkunft": "geschätzt"
+   "herkunft": "geschätzt",
+   "hinweis": "Lage aus Kenntnis"
   },
   {
    "kennung": "FLUG_TALKEETNA",
@@ -4319,7 +4369,8 @@
     -150.094
    ],
    "ab": 1940,
-   "herkunft": "geschätzt"
+   "herkunft": "geschätzt",
+   "hinweis": "Lage aus Kenntnis"
   },
   {
    "kennung": "FLUG_LHASA",
@@ -4331,7 +4382,9 @@
     90.912
    ],
    "ab": 1965,
-   "herkunft": "geschätzt"
+   "herkunft": "belegt",
+   "quelle": "https://en.wikipedia.org/wiki/Lhasa_Gonggar_Airport",
+   "hinweis": "Lage aus Kenntnis"
   },
   {
    "kennung": "FLUG_USHUAIA",
@@ -4343,7 +4396,8 @@
     -68.296
    ],
    "ab": 1950,
-   "herkunft": "geschätzt"
+   "herkunft": "geschätzt",
+   "hinweis": "Lage aus Kenntnis"
   }
  ],
  "wohnorte": [
@@ -6555,8 +6609,8 @@
    "massiv": 11,
    "ort": "Pokhara",
    "lage": [
-    28.5441,
-    83.9961
+    28.5372,
+    83.9771
    ],
    "herkunft": "abgeleitet"
   },
