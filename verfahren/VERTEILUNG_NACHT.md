@@ -262,7 +262,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 64.1 Pyrenäen, Pic du Midi d'Ossau, 643 km²
 - [x] 65.1 Pyrenäen, Aneto, 317 km²
 - [x] 66.1 Pyrenäen, Mallos de Riglos, 113 km²
-- [ ] 67.1 Katalonische Berge, Pedraforca, 113 km²
+- [x] 67.1 Katalonische Berge, Pedraforca, 113 km²
 - [ ] 68.1 Katalonische Berge, Montserrat, 113 km²
 - [ ] 69.1 Picos de Europa, 147 km²
 - [ ] 153.1 Sierra Nevada, 113 km²

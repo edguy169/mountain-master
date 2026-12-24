@@ -1,0 +1,229 @@
+{
+ "nr": 72,
+ "name": "Katalonische Berge, Pedraforca",
+ "ordner": "massiv_72_katalonische_berge_pedraforca",
+ "stueck": "67.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  72
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32631,
+ "hoehen": [
+  "spanien",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2200,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 305,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Pedraforca",
+   "lat": 42.23994,
+   "lon": 1.70294,
+   "z": 2506,
+   "id": "NEU|Katalonische Berge|Pedraforca",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "wegpunkte_neu": {
+  "MM_NEU_PEDRAFORCA_ESTASEN": {
+   "punkte": [
+    [
+     "Einstieg rechts der großen Pyramide",
+     42.2424,
+     1.70646,
+     1925
+    ],
+    [
+     "Über dem Dit d'en Riambau",
+     42.24154,
+     1.70636,
+     2103
+    ],
+    [
+     "Obere Rinne",
+     42.24093,
+     1.70625,
+     2248
+    ],
+    [
+     "Fuß der oberen Verschneidung",
+     42.24023,
+     1.70611,
+     2328
+    ],
+    [
+     "Calderer",
+     42.239016,
+     1.706195,
+     2497
+    ]
+   ],
+   "enden": [
+    1946,
+    2017,
+    2103,
+    2118,
+    2229,
+    2278,
+    2328,
+    2378
+   ]
+  },
+  "MM_NEU_PEDRAFORCA_ANGLADA_GUILLAMON": {
+   "punkte": [
+    [
+     "Einstieg in der Mitte der Calderer-Wand",
+     42.2424,
+     1.70719,
+     1961
+    ],
+    [
+     "Unterer Wandteil",
+     42.24136,
+     1.70711,
+     2104
+    ],
+    [
+     "Mittlerer Wandteil",
+     42.2406,
+     1.7069,
+     2252
+    ],
+    [
+     "Oberer Wandteil",
+     42.2401,
+     1.70671,
+     2380
+    ],
+    [
+     "Calderer",
+     42.239016,
+     1.706195,
+     2497
+    ]
+   ],
+   "enden": [
+    2104,
+    2252,
+    2380
+   ]
+  },
+  "MM_NEU_PEDRAFORCA_HOMEDES": {
+   "punkte": [
+    [
+     "Einstieg in der Nordwand des Calderer",
+     42.2417,
+     1.70808,
+     1985
+    ],
+    [
+     "Untere Risse",
+     42.24109,
+     1.70794,
+     2142
+    ],
+    [
+     "Große Verschneidungen",
+     42.24056,
+     1.70765,
+     2297
+    ],
+    [
+     "Calderer",
+     42.239016,
+     1.706195,
+     2497
+    ]
+   ],
+   "enden": [
+    2142,
+    2297
+   ]
+  },
+  "MM_NEU_PEDRAFORCA_PANY_HAUS": {
+   "punkte": [
+    [
+     "Einstieg in der Südwand",
+     42.2336,
+     1.70684,
+     2116
+    ],
+    [
+     "Unterer Plattenteil",
+     42.23395,
+     1.70686,
+     2255
+    ],
+    [
+     "Oberer Wandteil",
+     42.2344,
+     1.70689,
+     2355
+    ],
+    [
+     "Pollegó Inferior",
+     42.235629,
+     1.707028,
+     2443
+    ]
+   ],
+   "enden": [
+    2255,
+    2355
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nordwand und Südwand nach dem Gelände (Höhen des IGN auf 5 m) und den Namen der Landkarte gelegt, Wegbeschreibung der Via Estasen nach gulliver.it. Einstiege am Wandfuß, Höhen der Punkte dem Gelände angepasst.",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wandnamen": [
+  {
+   "name": "Calderer",
+   "lat": 42.24072,
+   "lon": 1.70986,
+   "umkreis": 150
+  },
+  {
+   "name": "Pollegó Inferior",
+   "lat": 42.23563,
+   "lon": 1.70703,
+   "umkreis": 250
+  }
+ ],
+ "offen_punkte": [
+  "Die drei Routen der Nordwand enden am Calderer, so steht es in der Recherche. Die Beschreibung der Via Estasen nennt den Ausstieg auf den Grat zwischen Calderer und Hauptgipfel. Vorschlag, den Calderer als Ende zu behalten.",
+  "Die genaue Linie der Via Homedes und der Directíssima Anglada-Guillamon ließ sich nicht belegen. Beide liegen geschätzt in der Nordwand des Calderer, die Directíssima in der Wandmitte, die Homedes östlich davon. Manche Führer führen die Homedes am Pollegó Superior. Vorschlag, die Lage so zu lassen, bis ein Führer mit Wandbild vorliegt.",
+  "Die Via Estasen beginnt im Gelände auf 1925 m statt 1892 m, die Via Homedes auf 1985 m und die Directíssima auf 1961 m. Die Höhen der Wegpunkte sind an das gemessene Gelände angepasst.",
+  "Pany-Haus am Pollegó Inferior. Die Südwand beginnt im Gelände bei 2116 m statt 2160 m. Die Linie liegt geschätzt unter dem Gipfel.",
+  "Der Abstieg lag in der Recherche mit dem unteren Ende der Geröllrinne auf dem Ostgrat des Calderer, rund 300 m zu weit nördlich. Er führt jetzt durch die Tartera zwischen den beiden Gipfeln zur Enforcadura, wie es die Landkarte zeigt.",
+  "Der leichteste Weg liegt an zwei Stellen wenige Meter neben dem Pfad der Landkarte (an der Bauma de la Rua Gran und an der Felsstufe über dem Coll del Verdet), weil der Pfad dort im Höhenraster durch ein senkrechtes Feld liefe und das Spiel daraus eine Abseilstelle gemacht hätte.",
+  "Die Karte ist mit 34 Quadratkilometern kleiner als in der Kartenliste (113). Sie reicht rundherum bis in die Täler von Gósol, Saldes und Gresolet und bis zum Sattel El Collell. Vorschlag, es dabei zu belassen.",
+  "Höhen aus dem spanischen Landesmodell mit 5 m Rasterweite (IGN, MDT05). Katalonien bietet auch ein Modell mit 2 m an, die Karte rechnet aber mit 5 m, deshalb wurde es nicht eingebaut."
+ ]
+}
