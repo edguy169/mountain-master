@@ -12,10 +12,13 @@ for f in sys.argv[1:]:
         if not any(w in i for i in ids):F.append('fehlt: '+w)
     for r in L:
         n=r['id'][-40:];p=r.get('wegpunkte') or [];a=r.get('abschnitte') or [];h=[q['z'] for q in p]
-        if len(p)<3:F.append(n+': weniger als 3 Wegpunkte')
+        # Vorgabe des Auftraggebers 24.12.2026: ein Eintrag, der nicht gebaut wird, darf ohne Linie bleiben (nur Stufe C)
+        if r.get('ohne_linie'):
+            if p or a or r.get('stufe')!='C' or not r.get('offen'):F.append(n+': ohne_linie braucht Stufe C, offen und keine Linie')
+        elif len(p)<3:F.append(n+': weniger als 3 Wegpunkte')
         if any(y<x for x,y in zip(h,h[1:])) and 'runter' not in (r.get('offen') or ''):F.append(n+': Wegpunkt tiefer als der vorige')
         if any(not(-90<=q['lat']<=90 and -180<=q['lon']<=180) for q in p):F.append(n+': Lage ungültig')
-        if not a:F.append(n+': keine Abschnitte')
+        if not a and not r.get('ohne_linie'):F.append(n+': keine Abschnitte')
         F+=[f'{n}: Lücke zwischen {x["name"]} und {y["name"]}' for x,y in zip(a,a[1:]) if x['bis_z']!=y['von_z']]
         F+=[f'{n}: Baustein {x["baustein"]}' for x in a if x['baustein'] not in BAU]
         for x in a:
