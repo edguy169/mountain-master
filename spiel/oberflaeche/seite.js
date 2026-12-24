@@ -11,7 +11,7 @@
     var aktiv = war ? war.getAttribute('data-merk') : null;
     var rollen = {};
     platz.querySelectorAll('[id]').forEach(function (e) { rollen[e.id] = [e.scrollLeft, e.scrollTop]; });
-    window.Koepfe.vergiss();
+    if (platz === unten) window.Koepfe.vergiss();       // unter einem Fenster bleibt die Seite zu sehen, ihre Köpfe werden fertig
     var inhalt = B.seiten[seite](werte[seite]);
     platz.textContent = '';
     (Array.isArray(inhalt) ? inhalt : [inhalt]).forEach(function (e) { platz.appendChild(e); });

@@ -92,7 +92,7 @@ public abstract class WerteSeite : Seite
 
     public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke)
     {
-        string? weiter = _tun[art](daten);
+        string? weiter = Kern.InEinemZug(() => _tun[art](daten)); bool speichern = Kern.NachDemKlick | _entscheidungen.Contains(art);
         if (weiter is null)
         {
             if (art == "start_fragen")
@@ -109,7 +109,7 @@ public abstract class WerteSeite : Seite
             Zeige(weiter);
             if (offen is not null) Zeige(offen);
         }
-        if (_entscheidungen.Contains(art)) Kern.NachEntscheidung();
+        if (speichern) Kern.NachEntscheidung();
 
         void Zeige(string seite)
         {

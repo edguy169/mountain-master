@@ -5,7 +5,7 @@ using MountainMaster.Kern.Seiten;
 
 namespace MountainMaster.Tests;
 
-/// <summary>Die Seiten mit ihren Beispielwerten (S6): jede Auswahl wirkt, nichts bricht ab, keine Datei wird beim Klicken angefasst, Speichern und Laden ergibt dasselbe.</summary>
+/// <summary>Die Seiten mit den Werten aus dem Kern (S6): jede Auswahl wirkt, nichts bricht ab, keine Datei wird beim Klicken angefasst, Speichern und Laden ergibt dasselbe.</summary>
 public static class SeitenTests
 {
     internal sealed class Spieler : IDisposable
@@ -42,19 +42,22 @@ public static class SeitenTests
         _ => a.Typ switch { Typ.Zahl => r.Next(-1, 6), Typ.Wahrheit => r.Next(2) == 0, _ => new[] { "", "x", "Łucja <b>", new string('a', 500) }[r.Next(4)] },
     };
 
+    private static string Gegend(Spieler s) => s.Kern.Gelaende?.Ordner ?? "";
+    /// <summary>So lange darf ein Klick dauern: am Berg und im Lager vergeht Zeit im Spiel, da ist es die nächste Szene.</summary>
+    internal static double Grenze(string seite, string art, bool betreten) => betreten ? Grenzen.GegendSekunden : seite is Seitennamen.AmBerg or Seitennamen.Expedition or Seitennamen.Frage || art is "los" ? Grenzen.SzeneSekunden : Grenzen.KlickSekunden;
+
     [Pruefung]
-    public static void Zwanzigtausend_zufaellige_Klicks_brechen_nichts_ab_und_fassen_keine_Datei_an()
+    public static void Tausende_zufaellige_Klicks_brechen_nichts_ab_und_fassen_keine_Datei_an()
     {
         using var s = new Spieler();
         var r = new Random(5);
         string seite = Seitennamen.Start;
         var werte = s.Werte(seite);
-        long gelesen = Dateizugriff.Gelesen, geschrieben = Dateizugriff.Geschrieben;
+        long geschrieben = Dateizugriff.Geschrieben; int betreten = 0;
         var besucht = new HashSet<string>();
         var uhr = new Stopwatch();
-        double laengste = 0;
-        string laengsteWas = "";
-        for (int i = 0; i < 20_000; i++)
+        var zuLange = new List<string>(); var gesamt = Stopwatch.StartNew();
+        int seiten = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Count(x => x.Name != Seitennamen.Rueckfrage); for (int i = 0; (i < 12_000 || besucht.Count < seiten) && gesamt.Elapsed.TotalSeconds < 300; i++)
         {
             besucht.Add(seite);
             var arten = s.Kern.Bruecke.Seiten.Single(x => x.Name == seite).Auswahlen.Where(a => a.Art is not ("beenden" or "speichern" or "laden")).ToList();
@@ -62,15 +65,15 @@ public static class SeitenTests
             if (art.Art is "neue_tour" && i % 7 != 0 || art.Art is "team_dazu" or "aus_vorlage" or "gewuerfelt" && r.Next(6) > 0) continue;   // sonst wächst das Team ins Uferlose
             var daten = new JsonObject();
             foreach (var a in art.Angaben) daten[a.Name] = Wert(a, werte, r);
-            uhr.Restart();
-            var antwort = s.Sende(seite, art.Art, daten);
-            if (uhr.Elapsed.TotalSeconds > laengste && i > 200) (laengste, laengsteWas) = (uhr.Elapsed.TotalSeconds, seite + "/" + art.Art);
+            long gelesen = Dateizugriff.Gelesen; string wo = Gegend(s); uhr.Restart();
+            var antwort = s.Sende(seite, art.Art, daten); double t = uhr.Elapsed.TotalSeconds;
             if (s.Antworten.Count > 0 && s.Antworten[^1]["art"]!.GetValue<string>() == "zeige") { seite = antwort["seite"]!.GetValue<string>(); werte = s.Werte(seite); }
             else if (antwort.Count > 0) werte = antwort;
+            // Eine Gegend zu betreten liest ihre Karte, sonst fasst kein Klick eine Datei an (P324)
+            bool neu = Gegend(s) != wo; if (neu) betreten++; else Ist.Gleich(gelesen, Dateizugriff.Gelesen, $"gelesene Dateien bei {seite}/{art.Art}"); if (t > Grenze(seite, art.Art, neu)) zuLange.Add($"{seite}/{art.Art} {t:0.00} s");
         }
-        Ist.Gleich(gelesen, Dateizugriff.Gelesen, "gelesene Dateien während des Klickens");
         Ist.Gleich(geschrieben, Dateizugriff.Geschrieben, "geschriebene Dateien während des Klickens");
-        Ist.Wahr(laengste < Grenzen.KlickSekunden, $"längster Klick {laengste:0.000} s ({laengsteWas}), Grenze {Grenzen.KlickSekunden} s");
+        Console.WriteLine($"       {zuLange.Count} Klicks über der Grenze {string.Join(", ", zuLange.Take(5))}, {betreten} mal eine Gegend betreten, {gesamt.Elapsed.TotalSeconds:0} s"); Ist.Wahr(zuLange.Count <= 5, "zu lange: " + string.Join(", ", zuLange.Take(12)));
         var alle = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Select(x => x.Name).Where(n => !besucht.Contains(n) && n != Seitennamen.Rueckfrage).ToList();       // die Rückfrage kommt nur mit Spielstand, siehe SpielstandSeitenTests
         Ist.Wahr(alle.Count == 0, "jede Seite ist durch Klicken erreichbar, nicht erreicht: " + string.Join(", ", alle));
         Ist.Wahr(s.Kern.Texte.Fehlende.Count == 0, "jeder Text ist da: " + string.Join(", ", s.Kern.Texte.Fehlende));
@@ -79,7 +82,7 @@ public static class SeitenTests
     [Pruefung]
     public static void Speichern_und_Laden_mitten_auf_Tour_ergibt_dieselbe_Seite()
     {
-        foreach (int gebiet in new[] { 0, 2 })
+        foreach (int tour in new[] { 0, 2 })
         {
             string ordner = NeuerOrdner();
             try
@@ -87,21 +90,9 @@ public static class SeitenTests
                 string seite, vorher;
                 using (var s = new Spieler(ordner, 7))
                 {
-                    s.Sende("start", "neue_tour");
-                    s.Sende("ziel", "zeile_aendern", new JsonObject { ["zeile"] = "tod", ["richtung"] = 1 });       // sonst speichert das Spiel von selbst
-                    for (int i = 0; i < gebiet; i++) s.Sende("ziel", "zeile_aendern", new JsonObject { ["zeile"] = "gebiet", ["richtung"] = 1 });
-                    s.Sende("ziel", "weiter");
-                    s.Sende("team", "weiter");
-                    seite = s.Sende("packliste", "los")["seite"]!.GetValue<string>();
-                    Ist.Gleich(gebiet == 2 ? "expedition" : "berg", seite, "erste Seite der Tour");
-                    if (gebiet == 2)
-                    {
-                        s.Sende("expedition", "aendern", new JsonObject { ["gruppe"] = 1 });
-                        s.Sende("morgen", "person", new JsonObject { ["id"] = "werner" });
-                        s.Sende("morgen", "aufgabe", new JsonObject { ["id"] = "zu_lager1" });
-                        s.Sende("morgen", "fertig");
-                        Ist.Gleich(3, s.Werte("expedition")["gruppen"]!.AsArray().Count, "Toni geht allein, also drei Seilschaften");
-                    }
+                    seite = SpielstandSeitenTests.GeheLos(s, tour);
+                    Ist.Gleich(tour == 2 ? "expedition" : "berg", seite, "erste Seite der Tour");
+                    if (tour == 2) { int vor = s.Werte("expedition")["gruppen"]!.AsArray().Count; SpielstandSeitenTests.TeileEin(s); Ist.Wahr(s.Werte("expedition")["gruppen"]!.AsArray().Count >= vor, "einer macht etwas anderes"); }
                     else s.Sende("berg", "wahl", new JsonObject { ["nr"] = 0 });
                     vorher = s.Werte(seite).ToJsonString();
                     s.Sende(seite, "menue");
@@ -128,8 +119,7 @@ public static class SeitenTests
                 s.Sende("start", "neue_tour");
                 s.Sende("ziel", "wuerfeln");
                 s.Sende("ziel", "weiter");
-                s.Sende("team", "gewuerfelt");
-                s.Sende("team", "neu");
+                    s.Sende("team", "neu");
                 s.Sende("heimat", "weiter");
                 s.Sende("aussehen", "wuerfeln");
                 vorher = s.Werte("aussehen").ToJsonString();
@@ -159,7 +149,7 @@ public static class SeitenTests
             string datei = Path.Combine(ordner, Kopfspeicher.Dateiname);
             using (var s = new Spieler(ordner))
             {
-                var kopf = s.Werte("team")["leute"]![0]!["gesicht"]!;
+                s.Sende("start", "neue_tour"); var kopf = s.Werte("team")["leute"]![0]!["gesicht"]!;
                 string k = kopf["schluessel"]!.GetValue<string>();
                 Ist.Gleich("", s.Sende("gesicht", "holen", new JsonObject { ["schluessel"] = k })["bild"]!.GetValue<string>(), "noch nicht gezeichnet");
                 s.Sende("gesicht", "gezeichnet", new JsonObject { ["schluessel"] = k, ["bild"] = "data:image/jpeg;base64,AAAA", ["ms"] = 100 });

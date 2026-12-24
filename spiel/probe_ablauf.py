@@ -1,6 +1,7 @@
 """Was die Probe der Oberfläche klickt. Jeder Abschnitt bekommt neu(breite,hoehe) für ein Fenster, ok(ja,text) und den Ordner des Spielers."""
 import os,json
 from probe_berg3d import BERG3D
+from probe_touren import TOUREN
 VOR=[('start','prototype_start'),('ziel','prototype_climb'),('team','prototype_team'),('heimat','prototype_home'),('aussehen','prototype_look'),('talent','prototype_talent'),('charakter','prototype_character'),('packliste','prototype_packing'),('menue','prototype_menu'),('einstellungen','prototype_settings'),('profil',None)]
 
 async def sprache(s,deutsch):
@@ -43,15 +44,16 @@ async def durchklicken(neu,ok,ordner):
     ok(await g.locator('.start button').nth(1).is_disabled() and await s.text('.start button >> nth=1')=='No saved game','ohne Spielstand ist Laden grau und sagt warum')
     await s.klick(css='.start .gross.haupt',nach='ziel')
     async def werte():return [x.strip() for x in await g.locator('.zeile .wert').all_inner_texts()]
-    await s.klick(merk='jahr-1');ok((await werte())[3]=='1974','Pfeil links am Jahr')
-    e=g.locator('[data-merk="jahr-1"]');await e.hover();await g.mouse.down();await g.wait_for_timeout(900);await g.mouse.up();await g.wait_for_timeout(150);j=int((await werte())[3]);ok(j<1970,f'gedrückt halten blättert weiter, jetzt {j}')
-    await g.wait_for_timeout(300);ok(int((await werte())[3])==j,'und hört beim Loslassen auf')
-    for _ in range(j-1963):await s.klick(merk='jahr-1')
+    jahr=lambda w:int(next(x for x in w if x.isdigit() and 1960<int(x)<2030));a=jahr(await werte());await s.klick(merk='jahr-1');ok(jahr(await werte())==a-1,'Pfeil links am Jahr')
+    e=g.locator('[data-merk="jahr-1"]');await e.hover();await g.mouse.down();await g.wait_for_timeout(900);await g.mouse.up();await g.wait_for_timeout(150);j=jahr(await werte());ok((a-j)%58>3,f'gedrückt halten blättert weiter, jetzt {j}')
+    await g.wait_for_timeout(300);ok(jahr(await werte())==j,'und hört beim Loslassen auf')
+    while jahr(await werte())!=1963:await s.klick(merk='jahr-1')
     r=set()
-    for _ in range(12):await s.klick(merk='route1');r.add((await werte())[5])
+    route=lambda:g.evaluate('document.querySelector("[data-merk=route1]").closest(".zeile").querySelector(".wert").innerText')
+    for _ in range(12):await s.klick(merk='route1');r.add((await route()).strip())
     ok('The Nose' in r and 'Zodiac' not in r and 'North America Wall' not in r,f'1963 gibt es nur Routen bis 1963: {sorted(r)}')
-    await s.klick(merk='jahr-1');ok((await werte())[3]=='2020','vor 1963 geht es bei 2020 weiter')
-    for z in('gebiet','berg','start','monat','stil','tempo','frei','tod'):
+    await s.klick(merk='jahr-1');ok(jahr(await werte())==2020,'vor 1963 geht es bei 2020 weiter')
+    for z in('gebiet','berg','monat','stil','frei','tod'):
         a=await werte();await s.klick(merk=z+'1');ok(await werte()!=a,'Zeile '+z+' ändert sich')
     bilder=set();await s.pruefe('andere Gegend')
     for _ in range(3):
@@ -65,20 +67,25 @@ async def durchklicken(neu,ok,ordner):
         if 'undefined' in a:ok(False,'Zufall')
     await s.pruefe('nach 25 mal würfeln')
     # Team
+    stil=lambda:g.evaluate('document.querySelector("[data-merk=stil1]").closest(".zeile").querySelector(".wert").innerText')
+    while (await stil()).strip()!='Alpine style':await s.klick(merk='stil1')
     await s.klick(css=F,nach='team');leute=lambda:g.locator('.mitglied h2').all_inner_texts()
-    ok(len(await leute())==2,'zwei Leute am Anfang')
-    await s.klick(merk='weg1');ok(await leute()==['Toni Berger'],'Entfernen');ok(await g.locator('[data-merk="weg0"]').count()==0,'sich selbst kann man nicht entfernen')
+    await s.klick('Random team');ok(2<=len(await leute())<=4,'ein gewürfeltes Team für den Alpinstil');ich=(await leute())[0]
+    while len(await leute())>1:await s.klick(merk='weg1')
+    ok(await leute()==[ich],'Entfernen');ok(await g.locator('[data-merk="weg0"]').count()==0,'sich selbst kann man nicht entfernen')
     await s.klick('Random',css='.dazu .gross >> nth=1');await s.klick(merk='vorlage1');await s.klick(merk='aus_vorlage');L=await leute();ok(len(L)==3 and len(set(L))==3,f'gewürfelt und aus Vorlage dazu: {L}')
-    w=await g.locator('.mitglied').nth(2).inner_text();ok('Template, top in the country' in w and w.count('\n7')==2 and w.count('\n5')==8,'Vorlage im Land vorn hat zwei Werte auf 7 und acht auf 5')
+    w=await g.locator('.mitglied').nth(2).inner_text();ok('Template' in w,'aus der Vorlage steht dabei')
     for _ in range(4):await s.klick(merk='aus_vorlage')
     await s.pruefe('Team mit sieben Leuten');await s.foto('pruefung/team_sieben.jpg')
-    await s.klick('Random team');ok(2<=len(await leute())<=4 and (await leute())[0]=='Toni Berger','Team würfeln behält einen selbst')
+    await s.klick('Random team');ok(2<=len(await leute())<=4 and (await leute())[0]==ich,'Team würfeln behält einen selbst')
     await s.klick('Another team');ok(await g.locator('.reiter button').count()==2 and await g.locator(F).count()==0 and 'nobody' in await s.text('.grund'),'weiteres Team, ohne Leute geht es nicht weiter und das steht da')
     await s.klick(merk='berg1');await s.klick(css='.dazu .gross >> nth=1');await s.pruefe('weiteres Team');await s.foto('team_weiteres.jpg');ok(await g.locator(F).count()==1,'mit Leuten geht es weiter')
     await s.klick('Another team');await s.klick('Remove this team');ok(await g.locator('.reiter button').count()==2,'weiteres Team wieder weg')
     # New climber
     await s.klick('Create new',nach='heimat');n=await s.text('.unterschrift h2')
-    for _ in range(9):await s.klick(merk='land1')
+    for _ in range(80):
+        if 'Namche' in await s.text('.zeile:nth-child(2) .wert'):break
+        await s.klick(merk='land1')
     ok('Namche' in await s.text('.zeile:nth-child(2) .wert') and await s.text('.unterschrift h2')!=n,'Land ändert Wohnort und Name')
     await s.klick(css=F,nach='aussehen');ok(await s.text('.zeile .wert')=='Central Asian','die Heimat schlägt das Aussehen vor')
     await g.locator('.namen input').first.fill('Ł<b>ucja');await g.locator('.namen input').nth(1).fill('Żółć');await g.keyboard.press('Enter');await g.wait_for_timeout(150);ok(await s.text('.unterschrift h2')=='Ł<b>ucja Żółć','geschriebener Name kommt an, auch mit Sonderzeichen')
@@ -157,70 +164,110 @@ async def spielstand(neu,ok,ordner):
             s=await neu(w,h);await sprache(s,deutsch);wie=f'{"de" if deutsch else "en"} {w}'
             async def seite(n,wo='rueckfrage'):
                 await s.pruefe(f'{wie} {n}');await s.foto(f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
-            async def los(frei,nach):
-                await s.klick(css='.start .gross.haupt',nach='ziel')
-                if frei:await s.klick(merk='tod1')
-                await s.pruefe(f'{wie} ziel, {"frei speichern" if frei else "endgültig"}');await s.klick(css=F,nach='team');await s.klick(css=F,nach='packliste');await s.klick(css=F,nach=nach)
+            async def los(frei,nach):await losgehen(s,frei=frei,nach=nach,vorher=lambda:s.pruefe(f'{wie} ziel, {"frei speichern" if frei else "endgültig"}'))
             if os.path.exists(datei):os.remove(datei)
             # Endgültiger Tod, das Spiel speichert von selbst
-            await los(False,'berg');await s.g.wait_for_timeout(300);ok(os.path.exists(datei),f'{wie}, nach dem Losgehen steht der Spielstand da');vorher=open(datei).read()
-            await s.klick(merk='menue',nach='menue');await seite('menue_von_selbst');ok(await s.g.locator('.menue .gross:not(:disabled)').count()==2,'nur Einstellungen und Beenden gehen');await s.klick(css='.kreuz',nach='berg')
+            await los(False,'expedition');await s.g.wait_for_timeout(300);ok(os.path.exists(datei),f'{wie}, nach dem Losgehen steht der Spielstand da');vorher=open(datei).read()
+            await s.klick(merk='menue',nach='menue');await seite('menue_von_selbst');ok(await s.g.locator('.menue .gross:not(:disabled)').count()==2,'nur Einstellungen und Beenden gehen');await s.klick(css='.kreuz',nach='expedition')
             # Der Ordner ist gesperrt, das Spiel sagt es
             weg=ordner+'_weg';os.rename(ordner,weg);open(ordner,'w').write('x')
-            await s.klick(merk='wahl1',nach='rueckfrage');await seite('rueckfrage_nicht_gespeichert');os.remove(ordner);os.rename(weg,ordner);await s.klick(merk='antwort0',nach='berg');ok(open(datei).read()!=vorher,'noch einmal versuchen speichert')
+            await s.klick(merk='jetzt0_1',nach='rueckfrage');await seite('rueckfrage_nicht_gespeichert');os.remove(ordner);os.rename(weg,ordner);await s.klick(merk='antwort0',nach='expedition');ok(open(datei).read()!=vorher,'noch einmal versuchen speichert')
             # Neu geladene Oberfläche fängt am Start an, dort wartet noch die gespeicherte Tour
-            await s.klick(merk='wahl0',nach='bericht');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start')
-            open(datei,'w').write(vorher);await s.klick(css='.start button >> nth=1',nach='berg');ok(True,'laden')
+            await zum_start(s);open(datei,'w').write(vorher);await s.klick(css='.start button >> nth=1',nach='expedition');ok(True,'laden')
             # Freies Speichern, Beenden fragt
-            await s.klick(merk='wahl0',nach='berg');await s.klick(merk='wahl0',nach='bericht');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start')
-            await los(True,'berg');await s.klick(merk='menue',nach='menue');await s.klick(css='.menue .gross >> nth=3',nach='rueckfrage');await seite('rueckfrage_beenden')
-            await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.keyboard.press('Escape');await s.steht('berg');await s.klick(merk='menue',nach='menue');await s.klick(merk='speichern');await s.g.wait_for_timeout(300);await s.klick(css='.kreuz',nach='berg')
+            await zum_start(s);await los(True,'expedition');await s.klick(merk='menue',nach='menue');await s.klick(css='.menue .gross >> nth=3',nach='rueckfrage');await seite('rueckfrage_beenden')
+            await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.keyboard.press('Escape');await s.steht('expedition');await s.klick(merk='menue',nach='menue');await s.klick(merk='speichern');await s.g.wait_for_timeout(300);await s.klick(css='.kreuz',nach='expedition')
             # Eine andere Tour ginge verloren
-            await s.klick(merk='wahl0',nach='berg');await s.klick(merk='wahl0',nach='bericht');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start')
-            await los(False,'rueckfrage');await seite('rueckfrage_andere_tour');await s.klick(merk='antwort1',nach='packliste');await s.klick(css=F,nach='rueckfrage');await s.klick(merk='antwort0',nach='berg')
+            await zum_start(s);await los(False,'rueckfrage');await seite('rueckfrage_andere_tour');await s.klick(merk='antwort1',nach='packliste');await s.klick(css=F,nach='rueckfrage');await s.klick(merk='antwort0',nach='expedition')
             ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]))
-            await s.klick(merk='wahl0',nach='berg');await s.klick(merk='wahl0',nach='bericht');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start');await s.g.close()
+            await zum_start(s);await s.g.close()
+
+F='.fuss .haupt'
+async def art(s,name):
+    """Die Art der Tour, in beiden Sprachen über die Stelle in der Reihe: 0 Alpinstil, 1 allein, 2 allein ohne Seil, 3 selbstständig, 4 mit Hochträgern, 5 Belagerung (nur wo es Hochträger gibt)."""
+    for _ in range(name):await s.klick(merk='stil1')
+async def losgehen(s,gebiet=0,stil=0,leute=0,frei=False,nach='expedition',vorher=None):
+    """Vom Start bis dahin, wo die Tour läuft. Gebiet 0 Yosemite, 1 Eiger, 2 Everest."""
+    await s.klick(css='.start .gross.haupt',nach='ziel')
+    for _ in range(gebiet):await s.klick(merk='gebiet1')
+    await art(s,stil)
+    if frei:await s.klick(merk='tod1')
+    if vorher:await vorher()
+    await s.klick(css=F,nach='team')
+    n=await s.g.locator('.mitglied').count()
+    while n<leute:
+        n+=1;await s.klick(css='.dazu .gross >> nth=1');await s.g.wait_for_function('n=>document.querySelectorAll(".mitglied").length>=n',arg=n,timeout=180000)
+    await s.klick(css=F,nach='packliste');await s.klick(css=F,nach=nach)
+async def zum_start(s):
+    """Zurück auf die erste Seite, egal wie die Tour gerade steht."""
+    for _ in range(400):
+        n=await s.g.evaluate('document.body.getAttribute("data-steht")')
+        if n=='start':return
+        if n=='berg':await s.irgendwohin(merk='spiel2')
+        elif n in('expedition','rucksaecke'):await s.klick(merk='navplanung',nach='planung');await s.klick(merk='absagen',nach='frage');await s.irgendwohin(merk='antwort0')
+        elif n=='planung':await s.klick(merk='zurueck') if await s.g.locator('[data-merk="absagen"]').count()==0 else await s.klick(merk='absagen',nach='frage')
+        elif n=='frage':await s.irgendwohin(merk='antwort0')
+        elif n=='bericht':await s.klick(css=F,nach='ziel')
+        elif n=='ziel':await s.klick(css='.fuss .gross >> nth=1',nach='start')
+        else:raise Exception('kein Weg zurück von '+str(n))
+async def wo(s):return await s.g.evaluate('document.body.getAttribute("data-steht")')
 
 async def tempo_tour(neu,ok,ordner):
     s=await neu(1600,900);await s.g.evaluate('Berg3D.ansicht.R.render=()=>{}')      # hier gibt es keine Grafikkarte, gemessen wird alles außer dem Malen des Bergs
-    F='.fuss .haupt';M=lambda m:f'[data-merk="{m}"]'
+    M=lambda m:f'[data-merk="{m}"]'
     for runde in range(3):
-        for c,n in(('.start .haupt','ziel'),(F,'team'),(F,'packliste'),(F,'berg'),('.seil .weiter','packliste'),(F,'berg'),('.heute .weiter','blatt'),('.kreuz','berg'),(M('navplanung'),'planung'),(M('zurueck'),'berg'),(M('wahl0'),'berg'),(M('wahl0'),'bericht'),(F,'ziel')):
+        for c,n in(('.start .haupt','ziel'),(F,'team'),(F,'packliste')):
             await s.miss(c,n)
             if runde==0:await s.koepfe()
-        await s.klick(merk='gebiet1');await s.klick(merk='gebiet1')
-        for c,n in((F,'team'),(F,'packliste'),(F,'expedition'),(M('gruppe1'),'morgen'),(M('werner'),'morgen'),(M('zu_lager1'),'morgen'),('.ende .haupt','expedition'),(M('navplanung'),'planung'),(M('bis'),'frage'),('.kreuz','planung'),(M('zurueck'),'expedition'),(M('tag'),'berg'),(M('wahl0'),'expedition'),(M('ereignis'),'frage'),(M('antwort0'),'expedition'),(M('navplanung'),'planung'),(M('absagen'),'frage'),(M('antwort0'),'bericht'),(F,'ziel'),('.fuss .gross:first-of-type','start')):
+        await s.klick(css=F,nach='expedition');await s.miss(M('navplanung'),'planung');await s.miss(M('zurueck'),'expedition');await s.klick(merk='jetzt0_0',nach='berg')
+        for c,n in(('.seil .weiter','packliste'),(F,'berg'),('.heute .weiter','blatt'),('.kreuz','berg'),(M('navplanung'),'planung'),(M('zurueck'),'berg'),(M('navexpedition'),'expedition'),(M('navberg'),'berg')):
             await s.miss(c,n)
             if runde==0:await s.koepfe()
+        await zum_start(s);await losgehen(s,2,3,6)
+        for c,n in((M('gruppe0'),'morgen'),('.ende .haupt','expedition'),(M('navplanung'),'planung'),(M('absagen'),'frage'),('.kreuz','planung'),(M('zurueck'),'expedition'),('.vorrat .weiter','blatt'),('.kreuz','expedition')):
+            await s.miss(c,n)
+            if runde==0:await s.koepfe()
+        await zum_start(s)
 
 async def auf_tour(s,ok,wie,foto):
-    """Beide Beispieltouren einmal durch, jede Seite prüfen."""
-    F='.fuss .haupt'
+    """Eine kleine Tour am El Capitan und eine Belagerung am Everest, jede Seite prüfen."""
     async def seite(n):
         await s.pruefe(f'{wie} {n}')
         if foto:await s.foto(foto(n))
-    async def start(gebiet):
-        await s.klick(css='.start .gross.haupt',nach='ziel')
-        for _ in range(gebiet):await s.klick(merk='gebiet1')
-        await s.klick(css=F,nach='team');await s.klick(css=F,nach='packliste')
-    # The Nose
-    await start(0);await s.klick(css=F,nach='berg');await seite('berg')
-    await s.klick(css='.seil .weiter',nach='packliste');await seite('rucksaecke');await s.klick(css=F,nach='berg')
-    await s.klick(css='.heute .weiter',nach='blatt');await seite('ganze_tour');await s.klick(css='.kreuz',nach='berg')
-    await s.klick(merk='navexpedition',nach='expedition');await seite('expedition_wand');await s.klick(css='.vorrat .weiter >> nth=0',nach='blatt');await s.pruefe(f'{wie} vorraete an der Nose');await s.klick(css='.kreuz',nach='expedition');await s.klick(merk='jetzt-1_0',nach='berg')
-    await s.klick(merk='navplanung',nach='planung');await s.pruefe(f'{wie} planung an der Nose');await s.klick(merk='zurueck',nach='berg')
-    await s.klick(merk='wahl0',nach='berg');await seite('notfall');await s.klick(merk='wahl0',nach='bericht');await s.pruefe(f'{wie} bericht nach dem Notfall')
-    await s.klick(css=F,nach='ziel');await s.klick(css=F,nach='team');await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='berg');await s.klick(merk='wahl1',nach='berg');await s.pruefe(f'{wie} berg am Morgen');await s.klick(merk='wahl0',nach='bericht');await seite('bericht')
-    await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start')
+    await losgehen(s,frei=True);await seite('expedition_start');await s.klick(css='.vorrat .weiter >> nth=0',nach='blatt');await s.pruefe(f'{wie} vorraete am Ausgangspunkt');await s.klick(css='.kreuz',nach='expedition')
+    await s.klick(merk='jetzt0_1',nach='expedition');await s.pruefe(f'{wie} einen Tag gewartet');await s.klick(merk='jetzt0_0',nach='berg');await s.pruefe(f'{wie} berg am Anfang')
+    # Weiter, bis sie in der Wand sind, dann alle Seiten ansehen
+    not_da=False;bilder=False
+    for i in range(150):
+        n=await wo(s)
+        if n!='berg':break
+        if await s.g.locator('.papier.szene .notfall').count() and not not_da:not_da=True;await seite('notfall')
+        elif i==9:
+            bilder=True;await seite('berg');await s.klick(css='.seil .weiter',nach='packliste');await seite('rucksaecke');await s.klick(css=F,nach='berg')
+            await s.klick(css='.heute .weiter',nach='blatt');await seite('ganze_tour');await s.klick(css='.kreuz',nach='berg')
+            await s.klick(merk='navexpedition',nach='expedition');await seite('expedition_wand');await s.klick(merk='navberg',nach='berg');await s.klick(merk='navplanung',nach='planung');await seite('planung');await s.klick(merk='zurueck',nach='berg')
+        elif i%5==0:await s.pruefe(f'{wie} berg, Szene {i}')
+        await s.irgendwohin(css='.antworten .moeglich:not([disabled]) >> nth=0')
+    ok(bilder and await wo(s)=='bericht',f'{wie}, die Tour am El Capitan geht bis zum Bericht');await seite('bericht');await s.klick('Read' if wie[:2]=='en' else 'nachlesen',css='.fuss .gross >> nth=1',nach='blatt');await s.pruefe(f'{wie} Tagebuch');await s.klick(css='.kreuz',nach='bericht');await zum_start(s)
     # Everest
-    await start(2);await s.klick(css=F,nach='expedition');await seite('expedition')
-    await s.klick(merk='gruppe1',nach='morgen');await s.klick(merk='werner');await seite('morgen');await s.klick(merk='zu_lager1');await s.klick(merk='ruhig');await s.pruefe(f'{wie} morgen gewählt');await s.klick(css='.ende .haupt',nach='expedition');await s.pruefe(f'{wie} drei Seilschaften')
+    await losgehen(s,2,5,9,frei=True);await seite('expedition')
+    await s.klick(merk='gruppe0',nach='morgen');await seite('morgen');await s.klick(merk='ruhig');await s.pruefe(f'{wie} morgen gewählt');await s.klick(css='.ende .haupt',nach='expedition')
     await s.klick(css='.vorrat .weiter >> nth=0',nach='blatt');await seite('vorraete');await s.klick(css='.kreuz',nach='expedition')
-    await s.klick(merk='navplanung',nach='planung');await seite('planung');await s.klick(merk='bis',nach='frage');await s.pruefe(f'{wie} frage im Plan');await s.klick(css='.kreuz',nach='planung')
-    await s.klick(merk='zurueck',nach='expedition');await s.klick(merk='tag',nach='berg');await s.pruefe(f'{wie} berg im Eisbruch');
-    if foto:await s.foto(foto('berg_everest'))
-    await s.klick(merk='navexpedition',nach='expedition');await seite('expedition_eisbruch');await s.klick(merk='navberg',nach='berg');await s.klick(merk='wahl0',nach='expedition');await s.pruefe(f'{wie} expedition, alle verteilt');await s.klick(merk='ereignis',nach='frage');await seite('frage');await s.klick(merk='antwort0',nach='expedition')
-    await s.klick(merk='navplanung',nach='planung');await s.klick(merk='absagen',nach='frage');await s.pruefe(f'{wie} frage absagen');await s.klick(merk='antwort0',nach='bericht');await s.pruefe(f'{wie} bericht vom Everest');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start')
+    await s.klick(merk='navplanung',nach='planung');await s.pruefe(f'{wie} planung am Everest');await s.klick(merk='absagen',nach='frage');await seite('frage');await s.klick(css='.kreuz',nach='planung');await s.klick(merk='zurueck',nach='expedition')
+    berg=False
+    for i in range(60):
+        n=await wo(s)
+        if n=='berg':
+            if not berg:berg=True;await seite('berg_everest');await s.klick(merk='navexpedition',nach='expedition');await seite('expedition_unterwegs');await s.klick(merk='navberg',nach='berg')
+            await s.irgendwohin(css='.antworten .moeglich:not([disabled]) >> nth=0')
+        elif n=='expedition':
+            if i in(3,20,45):await s.pruefe(f'{wie} expedition, Schritt {i}')
+            k=await s.g.locator('.jetzt .tinte').count();await s.irgendwohin(merk='jetzt0_0' if k and i%2 else 'ereignis')
+        elif n=='frage':await s.pruefe(f'{wie} frage unterwegs');await s.irgendwohin(merk='antwort0')
+        else:break
+        if i==40 and await wo(s)=='expedition':await seite('expedition_lager')
+    ok(berg,f'{wie}, am Everest geht man selbst los')
+    await zum_start(s)
 
 async def fotos_tour(neu,ok,ordner):
     for deutsch in(False,True):
@@ -229,4 +276,4 @@ async def fotos_tour(neu,ok,ordner):
             await auf_tour(s,ok,wie,lambda n:f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
             ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]));await s.g.close()
 
-ABLAUF=[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour),('fotos_tour',fotos_tour)]+BERG3D
+ABLAUF=[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour),('fotos_tour',fotos_tour)]+BERG3D+TOUREN

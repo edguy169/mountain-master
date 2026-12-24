@@ -74,7 +74,13 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .unterschrift h2 { font-size: 34px; line-height: 1.05; font-weight: 700; }
 .unterschrift span { flex: none; }
 .bergbild { width: 100%; flex: none; object-fit: cover; display: block; }
-.bergbild.ohne { display: grid; place-items: center; border: 1.5px dashed #A59C88; color: #5C574B; font-size: 18px; }
+.bergbild.ohne { background: linear-gradient(#D9E0DE, #EFE8D8); }
+.linien .berggrund { fill: #CFC4AC; stroke: #6B6454; stroke-width: 1.4; stroke-linejoin: round; }
+.linien .berglinie { fill: none; stroke: #B23A2C; stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+.linien .berglinie.offen { stroke-width: 3; stroke-dasharray: 7 7; }
+.linien .zelt { fill: #B23A2C; stroke: #23221E; stroke-width: 1.6; }
+.linien .zelt.geplant { fill: #E0D7C3; stroke-dasharray: 3 2.5; }
+.linien .hier { fill: #E8AE5C; stroke: #23221E; stroke-width: 2; }
 
 /* ---- Köpfe ---- */
 .gesicht { display: block; flex: none; overflow: hidden; background: #6F858E; }
@@ -251,15 +257,19 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .bergkarte h2 { font-size: 25px; line-height: 1; font-weight: 700; }
 .bergkarte .spaeter { color: #45423A; }
 .zeichnungsflaeche { position: absolute; left: 22px; bottom: 0; width: 716px; height: 372px; }
-.zeichnungsflaeche > img, .linien { position: absolute; inset: 0; }
-.lagerschild { position: absolute; font-size: 15px; line-height: 1.25; color: #45423A; white-space: nowrap; }
+.linien { position: absolute; inset: 0; width: 100%; height: 100%; }
+.bergbild.ohne .linien { position: static; }
+.lagerschild { position: absolute; display: flex; align-items: center; gap: 8px; font-size: 15px; line-height: 1.2; color: #45423A; white-space: nowrap; }
 .lagerschild strong { font-size: 16px; font-weight: 600; color: var(--tinte); }
-.lagerschild .koepfe { position: absolute; right: 100%; top: 4px; margin-right: 10px; }
+.lagerschild .koepfe { gap: 0; }
+.lagerschild .koepfe .gesicht + .gesicht { margin-left: -9px; }
+.lagerschild .vorrat { margin-left: 8px; }
 .koepfe .gesicht { flex: none; }
-.lagerschild .koepfe.darunter { position: static; margin: 4px 0 0; }
-.lagerschild.hier { background: #E0D7C3; padding: 0 6px 4px; border-radius: 3px; }
+.lagerschild.hier { background: #E0D7C3; padding: 2px 7px; border-radius: 3px; }
+.kasten.team .andere { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--rand); }
 .team { flex: 1; padding: 16px 20px 10px; }
-.gruppen { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.gruppen { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow-y: auto; }
+.gruppen > * { flex-shrink: 0; }
 .gruppen.viele { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; padding-right: 8px; }
 .gruppe { flex: 1 0 auto; display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 6px 0; }
 .gruppe:only-child { flex: none; }
@@ -288,7 +298,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .dialog .blatt { padding: 28px 38px; gap: 18px; }
 .dialog h2 { font-size: 31px; line-height: 1.1; font-weight: 700; }
 .dialog h3 { font-size: 21px; font-weight: 600; }
-.dialog .wer { display: flex; flex-wrap: wrap; gap: 10px; }
+.dialog .wer { max-height: 384px; overflow-y: auto; display: flex; flex-wrap: wrap; gap: 10px; }
 .person { display: flex; align-items: center; gap: 11px; height: 54px; padding: 0 16px 0 9px; border-radius: 4px; font-size: 17px; font-weight: 600; background: rgba(255, 255, 255, 0.28); border: 1px solid #5B564A; color: var(--tinte); }
 .person > span:last-child:not(.gesicht) { font-size: 15px; font-weight: 400; }
 .zwei { display: flex; gap: 30px; }
@@ -328,8 +338,6 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .ansicht { position: relative; width: 833px; flex: none; overflow: hidden; background: #181D21; border-right: 1px solid var(--kante); }
 .ansicht > img { position: absolute; left: 0; top: 0; width: 833px; height: 816px; }
 /* Der Lichtkreis der Lampe, sein Mittelpunkt liegt auf dem eigenen Ort */
-.nacht { position: absolute; inset: 0; background: radial-gradient(circle at var(--x) var(--y), rgba(255, 214, 140, 0.10) 0, rgba(12, 16, 28, 0.30) 48px, rgba(9, 12, 22, 0.86) 84px, rgba(9, 12, 22, 0.90) 100%); }
-.ortsschild { position: absolute; padding: 2px 9px; border-radius: 3px; background: rgba(24, 29, 33, 0.80); color: var(--weiss); font-size: 15px; font-weight: 500; white-space: nowrap; }
 .legende { position: absolute; left: 0; right: 0; bottom: 0; height: 60px; padding: 0 20px; display: flex; align-items: center; gap: 8px; background: #181D21; border-top: 1px solid var(--kastenrand); font-size: 15px; color: #D5DBDE; }
 .legende .spaeter { margin-left: auto; color: var(--leise); }
 .legende .klein { height: 40px; }
@@ -337,17 +345,22 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .farben span { width: 24px; height: 24px; display: grid; place-items: center; font-size: 14px; font-weight: 600; color: var(--schiefer); }
 .farben .hell { color: #FFFFFF; }
 .muster { width: 24px; height: 24px; background-color: #C9C2B4; background-image: radial-gradient(circle, #23221E 1.7px, transparent 2px), radial-gradient(circle, #23221E 1.7px, transparent 2px); background-size: 12px 12px, 24px 24px; background-position: 0 0, 0 0; }
-.szenenspalte { flex: 1; min-width: 0; padding: 20px 26px 22px; display: flex; flex-direction: column; gap: 16px; }
+.szenenspalte { flex: 1; min-width: 0; padding: 20px 26px 22px; display: flex; flex-direction: column; gap: 16px; overflow-y: auto; }
+.szenenspalte > * { flex-shrink: 0; }
 .szene .blatt { padding: 0; }
 .szene .inhalt { padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 16px; }
 .szene h1 { font-size: 34px; line-height: 1.05; font-weight: 700; }
 .szene p { font-size: 18px; line-height: 1.5; }
 .szene .hand { font-size: 20px; line-height: 1.35; }
 .szene .antworten { padding-top: 4px; }
+.szene .moeglich { flex-wrap: wrap; gap: 2px 14px; padding: 8px 16px; }
+.szene .moeglich .was { white-space: nowrap; }
+.szene .moeglich .zeit { margin-left: auto; text-align: right; }
+.szene .meint, .szene .dunkelwarnung { flex-basis: 100%; font-size: 15px; }
 .notfall { display: flex; align-items: center; gap: 9px; padding: 9px 28px; background: #8E2F24; color: #FBF3EA; font-family: var(--schmal); font-size: 19px; font-weight: 600; letter-spacing: 0.05em; }
 .zitat { display: flex; align-items: center; gap: 13px; }
 .seil { flex: none; padding: 16px 20px; gap: 8px; }
-.heute { flex: 1; min-height: 0; padding: 16px 20px 12px; gap: 10px; }
+.heute { flex: 1 0 auto; padding: 16px 20px 12px; gap: 10px; }
 .dinge { display: flex; flex-direction: column; gap: 5px; }
 .dinge > div { display: flex; gap: 16px; }
 .dinge .uhr { width: 58px; flex: none; color: var(--leise); }
@@ -356,11 +369,11 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .bericht { gap: 48px; }
 .bericht .papier { width: 760px; flex: none; }
 .bericht .bergbild { height: 640px; }
-.ergebnis { flex: 1; padding: 10px 26px; }
+.ergebnis { flex: 1; min-height: 0; overflow-y: auto; padding: 10px 26px; }
 .ergebniszeile { display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--kante); font-size: 18px; }
-.ergebniszeile .name { color: var(--hell); }
+.ergebniszeile .name { color: var(--hell); white-space: nowrap; }
 .ergebniszeile .wert { font-weight: 600; text-align: right; }
-.ergebniszeile .stand { font-weight: 600; }
+.ergebniszeile .stand { font-weight: 600; white-space: normal; }
 
 /* ---- Der Berg in 3D (S6.3) ---- */
 .berg3d { position: absolute; inset: 0; display: flex; flex-direction: column; background: #181D21; color: var(--weiss); }

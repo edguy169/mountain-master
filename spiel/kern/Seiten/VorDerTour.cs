@@ -11,7 +11,7 @@ public sealed class StartSeite : WerteSeite
         new Angabe("daten_ok", Typ.Wahrheit, "nein, wenn beim Start eine Datei des Spiels fehlte oder kaputt war"),
         new Angabe("meldungen", Typ.Liste, "fertige Texte zu Problemen beim Start oder beim Laden, sonst leer"))
     {
-        Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { kern.Werte.NeueTour(); kern.Ansicht.Vergiss(); return Seitennamen.Ziel; });
+        Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { if (!kern.Werte.Bereit) return null; kern.Werte.NeueTour(); return Seitennamen.Ziel; });
         Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung)", _ => kern.Lade() ? kern.Ablauf.Seite : null);
         Auswahl("einstellungen", "Settings (Antwort zeige)", _ => Seitennamen.Einstellungen);
         Auswahl("beenden", "Quit, das Fenster schließt sich (keine Antwort)", _ => kern.Beende() ? Nichts : Seitennamen.Rueckfrage);
@@ -33,7 +33,8 @@ public sealed class ZielSeite : WerteSeite
         new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText),
         new Angabe("titel", Typ.Text, "Berg und Route"),
         new Angabe("zeit", Typ.Text, "Monat und Jahr"),
-        new Angabe("bild", Typ.Text, "Datei des Standbilds in bild/, leer wenn es keins gibt"),
+        new Angabe("bild", Typ.Text, "Datei des Fotos in bild/, leer wenn es keins gibt"),
+        new Angabe("profil", Typ.Liste, "Umriss der Route von der Seite für Berge ohne Foto, Punkte mit x und y von 0 bis 1"),
         new Angabe("karte", Typ.Wahrheit, "ja, wenn es den Berg in 3D gibt"))
     {
         MitMenue();
@@ -76,6 +77,9 @@ public sealed class TeamSeite : WerteSeite
     }
 
     protected override JsonObject Werte() => W.Team();
+
+    /// <summary>Während man sein Team ansieht, betritt der Kern schon die Gegend. Danach gehen gewürfelte Leute, Packliste und Losgehen sofort.</summary>
+    public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke) { base.BeiAuswahl(art, daten, bruecke); if (art == "start_fragen") W.Vorbereiten(); }
 }
 
 /// <summary>Was die vier Schritte von New climber gemeinsam haben: links das Bild mit Name, unten Zufall, Zurück und Weiter.</summary>
@@ -87,12 +91,14 @@ public abstract class NeuSeite : WerteSeite
             new("name", Typ.Text, "Vor- und Nachname"),
             new("wer", Typ.Text, "Alter und Ort"),
             new("gesicht", Typ.Objekt, "Kopf für den Zeichner, mit schluessel, angaben, ton und farbe"),
+            new("kann_weiter", Typ.Wahrheit, "nein, solange auf dieser Seite etwas nicht passt"),
+            new("grund", Typ.Text, "warum es nicht weitergeht, sonst leer"),
         }.Concat(mehr).ToArray())
     {
         MitMenue();
         Auswahl("wuerfeln", "Der Knopf mit dem Würfel (Antwort werte)", _ => { wuerfeln(W); return null; });
         Auswahl("zurueck", "Back (Antwort zeige)", _ => zurueck);
-        Auswahl("weiter", weiter == Seitennamen.Team ? "Done (Antwort zeige)" : "Next (Antwort zeige)", _ => { if (weiter == Seitennamen.Team) W.NeuFertig(); return weiter; });
+        Auswahl("weiter", weiter == Seitennamen.Team ? "Done (Antwort zeige)" : "Next (Antwort zeige)", _ => { if (!Werte()["kann_weiter"]!.GetValue<bool>()) return null; if (weiter == Seitennamen.Team) W.NeuFertig(); return weiter; });
     }
 
     protected void MitZeilen(Action<ISeitenwerte, string, int> aendern) =>
@@ -140,9 +146,7 @@ public sealed class TalentSeite : NeuSeite
 public sealed class CharakterSeite : NeuSeite
 {
     public CharakterSeite(Spielkern kern) : base(kern, Seitennamen.Charakter, "New climber, Schritt 4, Charakter und Körper", Seitennamen.Talent, Seitennamen.Team, w => w.CharakterWuerfeln(),
-        new Angabe("gruppen", Typ.Liste, "Charakter und Körper, je name, stand (fertiger Text, wie viele gewählt sind) und eigenschaften mit id, name, an und frei (nein, wenn ein Gegensatz gewählt oder die Grenze erreicht ist)"),
-        new Angabe("kann_weiter", Typ.Wahrheit, "nein, solange zu wenige gewählt sind"),
-        new Angabe("grund", Typ.Text, "warum es nicht weitergeht, sonst leer"))
+        new Angabe("gruppen", Typ.Liste, "Charakter, Körper und Vorlieben, je name, stand (fertiger Text, wie viele gewählt sind) und eigenschaften mit id, name, an und frei (nein, wenn ein Gegensatz gewählt oder die Grenze erreicht ist)"))
         => Auswahl("eigenschaft", "Eine Eigenschaft an- oder abwählen (Antwort werte)", d => { W.EigenschaftUmschalten(Text(d, "id")); return null; }, new Angabe("id", Typ.Text, "id der Eigenschaft"));
     protected override JsonObject Werte() => W.Charakter();
 }

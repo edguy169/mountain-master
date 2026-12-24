@@ -220,24 +220,7 @@ public sealed class Massiv : IDisposable
         {
             int soll = Zahl(kopf, "routen") ?? r.GetArrayLength();
             if (soll != r.GetArrayLength()) b.Fehler(kurz + "/routen.json", "massiv.routenzahl", ("hat", r.GetArrayLength()), ("soll", soll));
-            var liste = new List<Route>();
-            foreach (var e in r.EnumerateArray())
-            {
-                string id = Text(e, "id") ?? $"Nr. {liste.Count}";
-                var felder = Feldkette(e);
-                if (felder is null) { b.Fehler(kurz + "/routen.json", "massiv.route_ohne_felder", ("id", id)); felder = Array.Empty<int>(); }
-                liste.Add(LiesRoute(e, liste.Count, id, felder));
-            }
-            // Leichtester Weg und üblicher Abstieg, die einer Route folgen, stehen nur als Verweis in der Karte (folgt, P336). Hier bekommen sie deren Felder, Linie und Werte.
-            var nachId = new Dictionary<string, Route>(StringComparer.Ordinal);
-            foreach (var x in liste) if (x.Folgt is null) nachId.TryAdd(x.Id, x);
-            for (int i = 0; i < liste.Count; i++)
-                if (liste[i].Folgt is string ziel)
-                {
-                    if (nachId.TryGetValue(ziel, out var q)) liste[i] = liste[i].WieRoute(q);
-                    else b.Fehler(kurz + "/routen.json", "massiv.route_folgt", ("id", liste[i].Id), ("folgt", ziel));
-                }
-            Routen = liste.ToArray();
+            Routen = LiesRouten(r, kurz, b);
         }
         var o = orte.RootElement;
         if (o.ValueKind != JsonValueKind.Array) b.Fehler(kurz + "/orte.json", "massiv.keine_liste");
@@ -245,6 +228,34 @@ public sealed class Massiv : IDisposable
             Orte = o.EnumerateArray().Select((e, i) => new Bergort(i, Text(e, "art") ?? "ort", Text(e, "name") ?? "", Komma(e, "x") ?? 0, Komma(e, "y") ?? 0, Komma(e, "z") ?? 0,
                 Zahl(e, "feld") ?? -1, Zahl(e, "baujahr"), Zahl(e, "lager"), Text(e, "dienst"), Text(e, "unterkunft"), Text(e, "nebengipfel_von"), Zahl(e, "abriss"))).ToArray();
         return true;
+    }
+
+    private static Route[] LiesRouten(JsonElement r, string kurz, LadeBericht b)
+    {
+        var liste = new List<Route>();
+        foreach (var e in r.EnumerateArray())
+        {
+            string id = Text(e, "id") ?? $"Nr. {liste.Count}";
+            var felder = Feldkette(e);
+            if (felder is null) { b.Fehler(kurz + "/routen.json", "massiv.route_ohne_felder", ("id", id)); felder = Array.Empty<int>(); }
+            liste.Add(LiesRoute(e, liste.Count, id, felder));
+        }
+        // Leichtester Weg und üblicher Abstieg, die einer Route folgen, stehen nur als Verweis in der Karte (folgt, P336). Hier bekommen sie deren Felder, Linie und Werte.
+        var nachId = new Dictionary<string, Route>(StringComparer.Ordinal);
+        foreach (var x in liste) if (x.Folgt is null) nachId.TryAdd(x.Id, x);
+        for (int i = 0; i < liste.Count; i++)
+            if (liste[i].Folgt is string ziel)
+            {
+                if (nachId.TryGetValue(ziel, out var q)) liste[i] = liste[i].WieRoute(q);
+                else b.Fehler(kurz + "/routen.json", "massiv.route_folgt", ("id", liste[i].Id), ("folgt", ziel));
+            }
+        return liste.ToArray();
+    }
+
+    /// <summary>Nur die Routen einer Karte, ohne Gelände, für die Auswahl vor der Tour (S6.4). Leer, wenn die Karte fehlt.</summary>
+    public static Route[] LiesNurRouten(string ordner, LadeBericht b)
+    {
+        string kurz = "massive/" + Path.GetFileName(ordner.TrimEnd('/', '\\')); using var routen = LeseJson(ordner, kurz, "routen.json", b); return routen is null || routen.RootElement.ValueKind != JsonValueKind.Array ? Array.Empty<Route>() : LiesRouten(routen.RootElement, kurz, b);
     }
 
     /// <summary>Die Felder einer Route, null wenn es keine Liste gibt. Was keine ganze Zahl ist, wird zu -1 und später gemeldet.</summary>

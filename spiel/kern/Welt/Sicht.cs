@@ -11,7 +11,7 @@ public sealed class Sicht
 
     private readonly Gelaende _g;
     private readonly Hoehengitter _h;
-    private readonly double _weit;
+    private readonly double _weit; internal double Weit => _weit;
     private static readonly double[] T = Anteile();
 
     public Sicht(Gelaende g, Wissensregeln regeln)
@@ -20,6 +20,8 @@ public sealed class Sicht
         _h = g.Hoehen ?? new Hoehengitter(1, 1, 1, new float[1]);
         _weit = regeln.SichtHoechstensM;
     }
+
+    private static readonly double[] Sin = Enumerable.Range(0, 512).Select(g => Math.Sin(g * Bogen)).ToArray(), Cos = Enumerable.Range(0, 512).Select(g => Math.Cos(g * Bogen)).ToArray();      // Richtung und Neigung stehen in ganzen Grad da
 
     private static double[] Anteile()
     {
@@ -30,24 +32,23 @@ public sealed class Sicht
     }
 
     /// <summary>Sieht man das Feld von diesem Punkt aus? Gibt die Entfernung in Metern oder -1.</summary>
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveOptimization)]      // beim Betreten einer Gegend sofort schnell, nicht erst nach einer Sekunde
     public double Entfernung((double X, double Y, double Z) von, int feld)
     {
         double nx = 0, ny = 0, nz = 1;                                  // Richtung, in die das Feld schaut
         if (_g.Richtung[feld] != 255)
         {
-            double a = _g.Richtung[feld] * 2.0 * Bogen, b = _g.Steil[feld] * Bogen;
-            nx = Math.Sin(a) * Math.Sin(b); ny = -Math.Cos(a) * Math.Sin(b); nz = Math.Cos(b);
+            int a = _g.Richtung[feld] * 2, b = _g.Steil[feld];
+            nx = Sin[a] * Sin[b]; ny = -Cos[a] * Sin[b]; nz = Cos[b];
         }
         double dx = _g.X[feld] + nx * 8 - von.X, dy = _g.Y[feld] + ny * 8 - von.Y, dz = _g.Z[feld] + nz * 8 - von.Z;
-        double e = Math.Sqrt(dx * dx + dy * dy + dz * dz);
+        double q = dx * dx + dy * dy + dz * dz; if (q > _weit * _weit * 1.001) return -1; double e = Math.Sqrt(q);
         if (!(e < _weit) || !(-(dx * nx + dy * ny + dz * nz) > .05 * e)) return -1;
-        for (int i = 0; i < Proben; i++)
-        {
-            double d = e * T[i];
-            if (!(d > 50)) continue;
-            if (!(d < e - 50)) break;
-            if (_h.An(von.X + dx * T[i], von.Y + dy * T[i]) > von.Z + dz * T[i] + 6) return -1;
-        }
+        // Es zählen die Proben, die weiter als 50 m von beiden Enden weg sind. Erst grob, dann fein: ein Grat im Weg fällt so nach wenigen Proben auf, das Ergebnis ist dasselbe
+        int ab = 0, bis = Proben; while (ab < Proben && !(e * T[ab] > 50)) ab++; for (int i = ab; i < Proben; i++) if (!(e * T[i] < e - 50)) { bis = i; break; }
+        for (int schritt = 32; schritt > 0; schritt >>= 1)
+            for (int i = ab + (schritt == 32 ? 0 : schritt), weiter = schritt == 32 ? 32 : 2 * schritt; i < bis; i += weiter)
+                if (_h.An(von.X + dx * T[i], von.Y + dy * T[i]) > von.Z + dz * T[i] + 6) return -1;
         return e;
     }
 

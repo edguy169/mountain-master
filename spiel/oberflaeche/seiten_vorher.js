@@ -19,7 +19,7 @@
       h('div', '.links', null, [
         h('img', '.logo', { src: 'bild/logo.png', alt: t('allgemein.logo'), draggable: 'false' }),
         B.gross(t('seite.start_tour'), s('start', 'neue_tour'), 'haupt'),
-        h('button', '.gross', { bei: s('start', 'laden'), aus: !d.kann_laden }, d.kann_laden ? t('seite.start_laden') : t('seite.start_kein_spielstand')),
+        h('button', '.gross', { bei: s('start', 'laden'), aus: !d.kann_laden, merk: 'laden' }, d.kann_laden ? t('seite.start_laden') : t('seite.start_kein_spielstand')),
         B.gross(t('seite.start_einstellungen'), s('start', 'einstellungen')),
         B.gross(t('seite.start_beenden'), s('start', 'beenden')),
         d.meldungen.length ? h('div', '.meldungen', null, d.meldungen.map(function (m) { return h('p', '', null, m); })) : null,
@@ -33,7 +33,7 @@
     return [
       tourkopf('ziel', 0),
       h('main', '.haupt-links.ziel', null, [
-        B.papier('', [B.bergbild(d.bild, d.titel), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)]), d.karte ? h('button', '.tinte.in3d', { bei: s('ziel', 'in_3d'), merk: 'in_3d' }, t('seite.alle_in_3d')) : null]),
+        B.papier('', [B.bergbild(d.bild, d.titel, d.profil), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)]), d.karte ? h('button', '.tinte.in3d', { bei: s('ziel', 'in_3d'), merk: 'in_3d' }, t('seite.alle_in_3d')) : null]),
         h('section', '.rechts-spalte', null, [
           h('div', '.kasten', null, zeilen('ziel', d.zeilen)),
           B.fuss(B.gross(t('seite.ziel_wuerfeln'), s('ziel', 'wuerfeln'), '', 'wuerfel'),
@@ -110,7 +110,7 @@
 
   B.seiten.aussehen = function (d) {
     function feld(schluessel, wert, merk) {
-      var e = h('input', '', { type: 'text', value: wert, maxlength: 24, spellcheck: 'false', 'aria-label': t(schluessel), merk: merk });
+      var e = h('input', '', { type: 'text', value: wert, maxlength: 30, spellcheck: 'false', 'aria-label': t(schluessel), merk: merk });
       e.addEventListener('change', function () { Bruecke.senden('aussehen', 'name_schreiben', { vorname: vor.value, nachname: nach.value }); });
       e.addEventListener('keydown', function (x) { if (x.key === 'Enter') e.blur(); });
       return e;
@@ -197,7 +197,7 @@
       d.auf_tour ? B.kopf(t('seite.packliste_rucksaecke'), null, 0, s('packliste', 'menue')) : tourkopf('packliste', 2),
       h('main', '.haupt-ganz.packen', null, [
         h('div', '.spalten', { id: 'spalten' }, d.spalten.map(spalte)),
-        B.fuss(B.gross(t('seite.packliste_neu_packen'), s('packliste', 'neu_packen')),
+        B.fuss(d.auf_tour ? null : B.gross(t('seite.packliste_neu_packen'), s('packliste', 'neu_packen')),
           d.auf_tour ? B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck'), 'haupt') : [B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck')), B.gross(t('seite.packliste_los'), s('packliste', 'los'), 'haupt')])
       ])
     ];

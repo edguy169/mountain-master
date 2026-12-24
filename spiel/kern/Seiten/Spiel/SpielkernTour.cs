@@ -1,0 +1,71 @@
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Linien;
+using MountainMaster.Kern.Seiten;
+using Linie = MountainMaster.Kern.Linien.Linie;
+
+namespace MountainMaster.Kern;
+
+/// <summary>Was die Seiten brauchen, um aus der Auswahl eine Tour zu bauen (S6.4). Gerechnet wird mit denselben Bausteinen, mit denen auch die anderen Teams losgehen.</summary>
+public sealed partial class Spielkern
+{
+    /// <summary>Alles weg, was zur letzten Tour gehört. Die Gegend bleibt geladen, die Welt entsteht für die nächste Tour neu.</summary>
+    internal void RaeumeTourAb()
+    {
+        Gemeinschaft?.Schluss(); Gemeinschaft = null; if (Expedition is not null) BeendeExpedition(); BeendeMarsch(); BeendeTour(); VergissKoerper(); Welt = null; Ansicht.Vergiss();
+    }
+
+    /// <summary>Der Weg hinauf und der hinunter. Endet die Linie in der Wand, wird abgeseilt (P340), sonst geht es auf dem leichtesten Weg hinunter, notfalls auf dem eigenen.</summary>
+    internal (Weg Auf, Weg Ab) Wege(Linie linie, string ziel, int wer)
+    {
+        var auf = linie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht); if (InDerWand(linie.Ziel)) return (auf, auf.Abgeseilt()); if (linie.Route is { } r) return (auf, Abstieg(r)); return (auf, Hinueber(linie, ziel, wer));
+    }
+    /// <summary>Eine eigene Linie hört selten genau dort auf, wo der Abstieg anfängt. Gesucht wird, was die Figur auf ihrer Karte dorthin findet.</summary>
+    private Weg Hinueber(Linie linie, string ziel, int wer)
+    {
+        var g = Gelaende!; var k = Kartei[wer]; var bild = Linienplaner.Bild.Lies(Welt!.Karte(wer), Plankopf.Von(k, Eigenschaften)); bild.SucheAlles(new[] { linie.Ziel }, new Bergbild.Suchart { Darf = f => bild.Drueber(f) <= 0 }); int[]? bester = null;
+        foreach (var r in g.RoutenAmZiel(ziel).Select(n => g.Routen[n]).Where(r => r.LeichtesterWeg && r.Felder.Length > 1))
+        {
+            // Dort, wo er auf den Abstieg trifft, geht er auf ihm weiter
+            for (int i = r.Felder.Length - 1; i > 0; i--) if (r.Felder[i] == linie.Ziel || bild.Erreicht(r.Felder[i])) { var w = r.Felder[i] == linie.Ziel ? new[] { linie.Ziel } : bild.WegZu(r.Felder[i])!; var ganz = w.Concat(r.Felder[..i].Reverse()).ToArray(); if (bester is null || ganz.Length < bester.Length) bester = ganz; break; }
+        }
+        return bester is null || bester.Length < 2 ? linie.Weg(g, Unterwegs.Regeln, true, Welt.Jahr.Steht) : Weg.Ueber(g, bester, Unterwegs.Regeln, Welt.Jahr.Steht, "abstieg");
+    }
+
+    /// <summary>Was jemand trägt, wenn er losgeht.</summary>
+    internal sealed record Rucksack(int Wer, Ausstattung Ausstattung, double Kg, double Rationen);
+
+    /// <summary>Ein Mitglied mit seinen Sachen. Der Spieler wird am Berg gefragt, alle anderen entscheiden selbst.</summary>
+    internal Mitglied MitgliedMit(Rucksack r, bool spieler)
+    {
+        var m = Mitglied(r.Wer, r.Ausstattung, r.Kg); if (spieler) m = new Mitglied(m.Geher, m.Wesen) { Karte = m.Karte, Blick = m.Blick, Gemuet = m.Gemuet, Spieler = true, Vertraut = m.Vertraut, Mag = m.Mag, Steht = m.Steht }; m.Ziel = Zielgewicht.Gross; m.Rationen = r.Rationen; return m;
+    }
+
+    /// <summary>Die eigene Seilschaft am Ausgangspunkt, fertig zum Losgehen. Wann sie aufbricht, rechnet wie bei allen der, der am besten plant (P177).</summary>
+    internal Berggruppe StelleGruppe(IReadOnlyList<Rucksack> leute, int ich, Weg auf, Weg ab, DateOnly tag, bool frei, bool neuland, bool neu)
+    {
+        // Nach einer Erkundung sind sie schon da, dann bleibt jeder, wie es ihm geht
+        if (neu) BeginneTour(leute.Select(l => l.Wer), auf.Stellen[0].FeldVon, tag); var m = leute.Select(l => MitgliedMit(l, l.Wer == ich)).ToArray();
+        var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = tag.ToDateTime(TimeOnly.MinValue).AddHours(Aufbruch(m, auf)), Frei = frei, Neuland = neuland, Nachziehen = m.Any(x => x.Geher.Ausstattung.Hat(Teil.Nachzug)) }; g.Leute.AddRange(m); return g;
+    }
+
+    /// <summary>Am Berg wird der Weg geändert (P333). Bis dorthin, wo sie sind, bleibt er gleich. Was schon gegangen ist, zählt weiter.</summary>
+    internal bool LenkeUm(Linie neu, string ziel, int wer)
+    {
+        if (Bergtour is not { } t || t.Gruppen.FirstOrDefault(g => g.Leute.Any(l => l.Nummer == wer)) is not { Abwaerts: false } gr || gr.Stand != Gruppenstand.Unterwegs) return false; var (auf, ab) = Wege(neu, ziel, wer); int hier = 0, bisher = 0, stelle = 0; for (int i = 0; i < gr.Stelle; i++) hier += gr.Auf.Stellen[i].Glieder.Length;
+        // Der neue Weg ist manchmal anders in Stellen geteilt. Dann fangen sie an der letzten davor wieder an, das sind höchstens 100 m
+        for (int i = 0; i < auf.Stellen.Count && bisher <= hier; i++) { stelle = i; bisher += auf.Stellen[i].Glieder.Length; }
+        t.PlaneUm(gr, auf, ab, stelle); Szenen?.Umgeplant(); return true;
+    }
+
+    /// <summary>
+    /// Die eigenen Leute warten unten, dort begegnet man niemandem. Teams mit Namen, Firmen und Expeditionen gehen in dieser Zeit weiter, grob gerechnet wie alles, was weit weg ist (P93).
+    /// ANNAHME: Von den Freizeitgruppen dieser Tage bleiben nur die Spuren, genauso wie von denen vor der Tour (P115). Am letzten Morgen sind wieder neue unterwegs.
+    /// </summary>
+    internal void UntenBis(DateOnly tag)
+    {
+        if (Gemeinschaft is not { } x || x.Heute >= tag) return; bool hobby = _hobby; int tage = tag.DayNumber - x.Heute.DayNumber; _hobby = false; x.RaeumeAuf(alleHobbys: true); x.WeitWeg = _ => true;
+        try { var bis = tag.ToDateTime(TimeOnly.MinValue); for (int i = 0; i < 200_000 && SchrittAmBerg(bis); i++) { } } finally { _hobby = hobby; x.WeitWeg = null; }
+        if (hobby) Andrang.LegeSpuren(tag, tage); if (x.Heute < tag) NeuerTagAmBerg(tag);
+    }
+}

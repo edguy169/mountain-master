@@ -15,6 +15,7 @@ try
         case "proben": return Proben();
         case "alles": { int a = Tests(null); int b = Proben(); return a | b; }
         case "bruecke-stdio": return BrueckeStdio();
+        case "ganze": return MountainMaster.Tests.GanzeTour.Lauf(int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "10"), Option("--gebiet") is string ge ? int.Parse(ge) : null, Console.Out) == 0 ? 0 : 1;   // ganze Touren über die Brücke, S6.4
         case "protokoll-absturz": return ProtokollTests.StuerzeAb(Option("--pfad")!);   // Hilfe für ProtokollTests, stürzt mit Absicht ab
         case "tour": foreach (var t in MountainMaster.Tests.Bewegung.Probetouren.Alle) if (t.Name.Contains(args[1])) { var e = MountainMaster.Tests.Bewegung.Probetouren.Lauf(t, int.Parse(Option("--nr") ?? "0"), !args.Contains("--ruhig"), null, true, Console.Out); Console.WriteLine($"{e.Ende} {e.Gesamt:0.0} h"); } return 0;
         case "blick": foreach (var t in MountainMaster.Tests.Bewegung.Probetouren.Alle) if (args.Length > 1 && t.Name.Contains(args[1])) MountainMaster.Tests.Bewegung.Probetouren.Blick(t, Console.Out); return 0;
@@ -68,7 +69,7 @@ int Proben()
 // Hilfe für den Test der Oberfläche unter Linux: liest je Zeile eine Nachricht von stdin und schreibt jede Antwort als eine Zeile nach stdout.
 int BrueckeStdio()
 {
-    using var kern = new Spielkern(Ort.Wurzel(Option("--repo")), 1, null, Option("--einstellungen"));
+    using var kern = new Spielkern(Ort.Wurzel(Option("--repo")), long.Parse(Option("--saat") ?? "1"), null, Option("--einstellungen"));
     kern.Starte(Option("--gegend") ?? Ort.Yosemite);
     kern.Bruecke.AnOberflaeche += t => Console.Out.WriteLine(t);
     string? zeile;

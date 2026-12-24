@@ -17,7 +17,6 @@ public sealed partial class Bergansicht
     private WeltAmBerg? _welt;
     private string _figur = "";
     private readonly HashSet<string> _bilder = new();
-    private readonly HashSet<string> _gegangen = new();
     private int _stand;
 
     public Bergansicht(Spielkern kern) => _kern = kern;
@@ -52,7 +51,7 @@ public sealed partial class Bergansicht
             if (!b.Ok || _kern.Gelaende is null) { Kaputt = true; return false; }
         }
         if (!Passt(q)) _kern.BaueWelt(q.Jahr, q.Saat);
-        if (!ReferenceEquals(_welt, _kern.Welt)) { _welt = _kern.Welt; _bilder.Clear(); _gegangen.Clear(); VergissLinie(); }
+        if (!ReferenceEquals(_welt, _kern.Welt)) { _welt = _kern.Welt; _bilder.Clear(); VergissLinie(); }
         _figur = Figur(q);
         ZeigeBilder(q);
         _stand++;
@@ -74,21 +73,12 @@ public sealed partial class Bergansicht
     /// Annahme (Frage im Bericht S6): Im Prototyp fällt alles vor der Tour weg, auch das Besorgen von Bildern (P323). Deshalb hat die Figur die Bilder des Bergs schon angeschaut,
     /// die es in diesem Jahr zu kaufen gab (P223). Alles darauf ist unsicher.
     /// </summary>
-    private void ZeigeBilder(Bergfrage q)
+    private void ZeigeBilder(Bergfrage q) => LerneBilder(q.Wer, q.Ziel);
+    /// <summary>Dasselbe für jeden, der mitgeht.</summary>
+    internal void LerneBilder(int wer, string ziel)
     {
-        if (!_bilder.Add($"{q.Wer}|{q.Ziel}")) return;
-        var rs = Welt.Routensicht;
-        var gibt = rs.GibtBild(Welt.Jahr.AnteilBilder(q.Ziel)).ToHashSet();
-        var karte = Welt.Karte(q.Wer);
-        foreach (int seite in G.RoutenAmZiel(q.Ziel).SelectMany(r => G.Routen[r].Felder).Distinct().Select(rs.SeiteVon).Distinct().Where(gibt.Contains).Order())
-            Welt.Lernen.Bild(karte, q.Kopf.Blick, rs.BildFelder(seite), "seite " + seite);
-    }
-
-    /// <summary>Was man gegangen ist, kennt man (P221). Bis S5.1 den Tag am Berg selbst schreibt, lernt die Figur es hier aus ihrem Platz auf der Linie.</summary>
-    private void LerneWeg(Bergfrage q, Tourort ort, Linie l)
-    {
-        for (int i = 0; i <= Math.Min(ort.Glied, l.Anzahl - 1); i++)
-            if (_gegangen.Add($"{q.Wer}|{l.Felder[i]}")) { Welt.Lernen.Geklettert(Welt.Karte(q.Wer), q.Kopf.Blick, new[] { l.Felder[i] }, "tour " + l.Felder[i]); _stand++; }
+        if (_kern.Welt is not { } w || !_bilder.Add($"{wer}|{ziel}")) return; var rs = w.Routensicht; var gibt = rs.GibtBild(w.Jahr.AnteilBilder(ziel)).ToHashSet(); var karte = w.Karte(wer); var blick = Kern.Welt.Blick.Von(_kern.Kartei[wer], _kern.Eigenschaften);
+        foreach (int seite in w.Gelaende.RoutenAmZiel(ziel).SelectMany(r => w.Gelaende.Routen[r].Felder).Distinct().Select(rs.SeiteVon).Distinct().Where(gibt.Contains).Order()) w.Lernen.Bild(karte, blick, rs.BildFelder(seite), "seite " + seite);
     }
 
     // ---- Wissen je Feld -------------------------------------------------------------------------------------------------------------------
@@ -109,8 +99,8 @@ public sealed partial class Bergansicht
         return (int)Math.Clamp(Math.Round(da + (bild.Gefahr[f] - wahr) / Gewicht[art], MidpointRounding.AwayFromZero), 1, 3);
     }
 
-    /// <summary>Kennung des Wissens, damit es nicht noch einmal geschickt wird, wenn sich nichts geändert hat.</summary>
-    private string Wissensstand(Bergfrage q) => $"{q.Gegend}|{q.Jahr}|{_figur}|{_stand}";
+    /// <summary>Kennung des Wissens, damit es nicht noch einmal geschickt wird, wenn sich nichts geändert hat. Dazulernen kann sie mit jedem Tag und jeder Szene.</summary>
+    private string Wissensstand(Bergfrage q) => $"{q.Gegend}|{q.Jahr}|{_figur}|{_stand}|{q.Tag}|{_kern.Szenen?.Tagebuch.Count}";
 
     private JsonObject Wissen(Bergfrage q)
     {
@@ -397,7 +387,6 @@ public sealed partial class Bergansicht
     public void Schicke(Bruecke b, string seite, string hat)
     {
         if (Frage is not { } q || !Offen(q)) return;
-        if (seite is Seitennamen.AmBerg or Seitennamen.Bericht && _kern.Werte.Tourort is { } ort) LerneWeg(q, ort, Aus(ort.Linie));
         if (hat != Wissensstand(q)) b.Senden(Seitennamen.Berg3D, "wissen", Wissen(q));
         if (seite == Seitennamen.AmBerg) b.Senden(Seitennamen.Berg3D, "schnee", Schnee(q, _kern.Werte.Tourort?.Stunde ?? Mittag));
         else b.Senden(Seitennamen.Berg3D, "schnee", new JsonObject { ["daten"] = "" });

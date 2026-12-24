@@ -29,7 +29,7 @@ internal static class Program
         int i = Array.IndexOf(args, "--repo");
         if (i >= 0 && i + 1 < args.Length) return Path.GetFullPath(args[i + 1]);
         for (var d = new DirectoryInfo(AppContext.BaseDirectory); d is not null; d = d.Parent)
-            if (Directory.Exists(Path.Combine(d.FullName, "daten")) && Directory.Exists(Path.Combine(d.FullName, "massive"))) return d.FullName;
+            if (Directory.Exists(Path.Combine(d.FullName, "daten")) && Directory.Exists(Path.Combine(d.FullName, "spiel"))) return d.FullName;
         return Directory.GetCurrentDirectory();
     }
 }

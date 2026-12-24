@@ -162,7 +162,7 @@ himmel.frustumCulled=false;himmel.renderOrder=1e9;szene.add(himmel);
 const welt=new THREE.Group();szene.add(welt);let kacheln=new Map(),wandnetze=[];
 async function ladeMassiv(e){
  for(const k of kacheln.values())k.weg();kacheln=new Map();kq.clear();while(welt.children.length)welt.remove(welt.children[0]);wandnetze=[];S.paint=[];S.route=null;S.hover=-1;S.W=null;WV.w=null;S.vorn=false;E=leereEbene();
- const O=BASIS+e.ordner+'/';S.O=O;const K=S.K=await hol(O+'massiv.json','json');const fjp=hol(O+'felder.json','json'),[fj,fb,nb,ro,or]=await Promise.all([fjp,fjp.then(fj=>fj.datei?hol(O+fj.datei,'gz').then(b=>felderAus(b,fj)):hol(O+'felder.bin')),opt.ohneNachbarn?null:hol(O+'nachbarn.json','json').then(nj=>nj.datei?hol(O+nj.datei,'gz').then(nachbarnAus):hol(O+'nachbarn.bin')),hol(O+'routen.json','json'),hol(O+'orte.json','json')]);
+ const O=(e.basis||BASIS)+e.ordner+'/';S.O=O;const K=S.K=await hol(O+'massiv.json','json');const fjp=hol(O+'felder.json','json'),[fj,fb,nb,ro,or]=await Promise.all([fjp,fjp.then(fj=>fj.datei?hol(O+fj.datei,'gz').then(b=>felderAus(b,fj)):hol(O+'felder.bin')),opt.ohneNachbarn?null:hol(O+'nachbarn.json','json').then(nj=>nj.datei?hol(O+nj.datei,'gz').then(nachbarnAus):hol(O+'nachbarn.bin')),hol(O+'routen.json','json'),hol(O+'orte.json','json')]);
  S.fj=fj;S.n=fj.n;S.F=spalten(fj,fb);S.routen=ro.map(r=>{if(!r.folgt)return r;const z=ro.find(q=>q.id===r.folgt);return z?{...z,id:r.id,name:r.name,offen:r.offen,quellen:r.quellen,folgt:r.folgt}:r}).filter(r=>r.felder.length||!r.folgt);S.orte=or;
  if(nb)nachbarliste(nb);
  U.uGr.value.set(K.groesse[0],K.groesse[1]);if(K.felsfarbe)U.uFels.value.set(...K.felsfarbe);U.uRes.value=K.raster.res;U.uMaskeGr.value.set(K.raster.nx,K.raster.ny);

@@ -19,32 +19,38 @@ public static class DatenLader
     }
 
     /// <summary>Lädt die ausgewählte Gegend. Die Auswahl entscheidet, nicht die Reihenfolge in massive/index.json.</summary>
-    public static Massiv? LadeMassiv(string wurzel, string massivOrdner, LadeBericht bericht) => Massiv.Lade(Path.Combine(wurzel, "massive", massivOrdner), bericht);
+    public static Massiv? LadeMassiv(string wurzel, string massivOrdner, LadeBericht bericht) => Massiv.Lade(Karten.Pfad(wurzel, massivOrdner), bericht);
 
     /// <summary>Welche Gegenden es gibt (massive/index.json). Fehlt der Ordner einer Gegend auf diesem Rechner, ist sie nur nicht auswählbar.</summary>
     public static IReadOnlyList<Gegend> LadeGegenden(string wurzel, LadeBericht bericht)
     {
         const string anzeige = "massive/index.json";
-        string datei = Path.Combine(wurzel, "massive", "index.json");
         var liste = new List<Gegend>();
-        if (!File.Exists(datei)) { bericht.Fehler(anzeige, "laden.index_fehlt"); return liste; }
+        if (!File.Exists(Path.Combine(wurzel, "massive", "index.json"))) { bericht.Fehler(anzeige, "laden.index_fehlt"); return liste; }
+        LiesIndex(wurzel, Path.Combine(wurzel, "massive", "index.json"), anzeige, liste, bericht);
+        // Was nur im Kartenprojekt liegt, kommt dazu
+        foreach (string o in Karten.Ordner(wurzel).Skip(1)) if (File.Exists(Path.Combine(o, "index.json"))) { var mehr = new List<Gegend>(); LiesIndex(wurzel, Path.Combine(o, "index.json"), Path.GetFileName(o) + "/index.json", mehr, bericht); liste.AddRange(mehr.Where(g => liste.All(x => x.Ordner != g.Ordner))); }
+        return liste;
+    }
+
+    private static void LiesIndex(string wurzel, string datei, string anzeige, List<Gegend> liste, LadeBericht bericht)
+    {
         try
         {
             using var doc = JsonDocument.Parse(Dateizugriff.LiesAlles(datei));
             bericht.DateienGelesen++;
-            if (doc.RootElement.ValueKind != JsonValueKind.Array || doc.RootElement.GetArrayLength() == 0) { bericht.Fehler(anzeige, "laden.index_leer"); return liste; }
+            if (doc.RootElement.ValueKind != JsonValueKind.Array || doc.RootElement.GetArrayLength() == 0) { bericht.Fehler(anzeige, "laden.index_leer"); return; }
             foreach (var e in doc.RootElement.EnumerateArray())
             {
                 string T(string n) => e.TryGetProperty(n, out var v) && v.ValueKind == JsonValueKind.String ? v.GetString()! : "";
                 int Z(string n) => e.TryGetProperty(n, out var v) && v.ValueKind == JsonValueKind.Number && v.TryGetInt32(out int i) ? i : 0;
                 if (e.ValueKind != JsonValueKind.Object || T("ordner").Length == 0) { bericht.Fehler(anzeige, "laden.index_ohne_ordner"); continue; }
                 if (T("art") == "Abenteuer") continue;      // eigene Kartenart (FORMAT.md, Abenteuer), das Spiel kann sie noch nicht laden
-                liste.Add(new Gegend(Z("nr"), T("ordner"), T("name"), T("art"), Z("felder"), Z("routen"), Z("version"), Directory.Exists(Path.Combine(wurzel, "massive", T("ordner")))));
+                liste.Add(new Gegend(Z("nr"), T("ordner"), T("name"), T("art"), Z("felder"), Z("routen"), Z("version"), Directory.Exists(Karten.Pfad(wurzel, T("ordner")))));
             }
         }
         catch (JsonException e) { Kaputt(bericht, anzeige, e); }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { bericht.Fehler(anzeige, "laden.nicht_lesbar", ("grund", e.Message)); }
-        return liste;
     }
 
     public static Datenbestand LadeDaten(string wurzel, LadeBericht bericht)

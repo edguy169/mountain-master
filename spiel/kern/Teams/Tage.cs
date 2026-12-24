@@ -9,9 +9,11 @@ namespace MountainMaster.Kern.AndereTeams;
 public sealed partial class Gemeinschaft
 {
     /// <summary>Wer fertig ist, geht heim. Teams des Spielers bleiben mit ihrem Verlauf stehen.</summary>
-    internal void RaeumeAuf()
+    /// <param name="alleHobbys">Auch Freizeitgruppen, die noch am Berg sind. Das ist für Tage, an denen der Spieler unten wartet und keinem begegnet.</param>
+    internal void RaeumeAuf(bool alleHobbys = false)
     {
-        foreach (var t in Teams.Where(t => t.Art == Teamart.Hobby && !t.AmBerg && !Zusammen.Any(v => v.TeamA == t || v.TeamB == t)).ToArray())
+        if (alleHobbys) foreach (var v in Zusammen.Where(v => v.TeamA.Art == Teamart.Hobby || v.TeamB.Art == Teamart.Hobby).ToArray()) Trenne(v);
+        foreach (var t in Teams.Where(t => t.Art == Teamart.Hobby && (alleHobbys || !t.AmBerg) && !Zusammen.Any(v => v.TeamA == t || v.TeamB == t)).ToArray())
         {
             Teams.Remove(t); foreach (var l in t.Leute) _teamVon.Remove(l.Nummer); foreach (var g in t.Tour!.Gruppen) { if (_wo.Remove(g, out var b)) Raeume(b); _laesstVor.Remove(g); } foreach (var k in _erlaubt.Keys.Where(k => k.Von == t.Nr || k.Wer == t.Nr).ToArray()) _erlaubt.Remove(k); Fort?.Invoke(t);
         }

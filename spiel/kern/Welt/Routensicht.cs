@@ -1,3 +1,5 @@
+using System.Runtime.CompilerServices;
+
 namespace MountainMaster.Kern.Welt;
 
 /// <summary>
@@ -37,6 +39,8 @@ public sealed class Routensicht
         Felder = Routen.SelectMany(r => g.Routen[r].Felder).Distinct().OrderBy(f => f).ToArray();
         var stelle = new Dictionary<int, int>();
         for (int i = 0; i < Felder.Length; i++) stelle[Felder[i]] = i;
+        // Nach Kacheln von 1 km, damit man von einem Punkt aus nur ansieht, was überhaupt nah genug liegt
+        var kacheln = Enumerable.Range(0, Felder.Length).GroupBy(i => (X: (int)Math.Floor(g.X[Felder[i]] / Kachel), Y: (int)Math.Floor(g.Y[Felder[i]] / Kachel))).Select(x => (x.Key.X, x.Key.Y, Stellen: x.ToArray())).ToArray();
         Zahl = new int[n][]; Neben = new bool[n][]; Linien = new int[n][];
         Parallel.For(0, n, k =>
         {
@@ -45,7 +49,7 @@ public sealed class Routensicht
             foreach (double q in Punkte)
             {
                 var p = Sicht.Augen(r.Linie[(int)(q * (r.Linie.Length - 1))]);
-                for (int i = 0; i < Felder.Length; i++) if (sicht.Entfernung(p, Felder[i]) >= 0) z[i]++;
+                Zaehle(p, kacheln, z);
             }
             var w = Neben[k] = new bool[Felder.Length];
             foreach (int f in r.Felder)
@@ -76,16 +80,32 @@ public sealed class Routensicht
         Reihe = _bilder.Keys.OrderBy(q => q).OrderByDescending(q => _bilder[q].Mittel).ToArray();      // OrderBy hält Gleiche in ihrer Reihenfolge
     }
 
+    private const double Kachel = 1000;
+    private static double Weg(double p, int k) => Math.Max(0, Math.Max(k * Kachel - p, p - (k + 1) * Kachel));
+    [MethodImpl(MethodImplOptions.AggressiveOptimization)]
+    private void Zaehle((double X, double Y, double Z) p, (int X, int Y, int[] Stellen)[] kacheln, int[] z)
+    {
+        double weit = _sicht.Weit + 10; foreach (var (kx, ky, stellen) in kacheln) { double x = Weg(p.X, kx), y = Weg(p.Y, ky); if (x * x + y * y > weit * weit) continue; foreach (int i in stellen) if (_sicht.Entfernung(p, Felder[i]) >= 0) z[i]++; }
+    }
+
     public bool Sieht(int zeile, int stelle) => Zahl[zeile][stelle] > 0;
 
+    private readonly System.Collections.Concurrent.ConcurrentDictionary<(int, int), int[]> _naechste = new();
+    /// <summary>Welche Gipfel für ein Feld in diesem Quadrat von 1 km überhaupt der nächste sein können, in ihrer Reihenfolge.</summary>
+    private int[] InDerNaehe(int kx, int ky) => _naechste.GetOrAdd((kx, ky), k =>
+    {
+        double Fern(double p, int q) => Math.Max(Math.Abs(p - q * Kachel), Math.Abs(p - (q + 1) * Kachel)); double hoechstens = double.PositiveInfinity; foreach (var (x, y) in _gipfel) { double a = Fern(x, k.Item1), b = Fern(y, k.Item2); hoechstens = Math.Min(hoechstens, a * a + b * b); }
+        return Enumerable.Range(0, _gipfel.Length).Where(i => { double a = Weg(_gipfel[i].X, k.Item1), b = Weg(_gipfel[i].Y, k.Item2); return a * a + b * b <= hoechstens; }).ToArray();
+    });
+
     /// <summary>Bergseite eines beliebigen Felds, auch abseits der Routen. Ohne Gipfel zählt nur die Himmelsrichtung.</summary>
+    [MethodImpl(MethodImplOptions.AggressiveOptimization)]
     public int SeiteVon(int feld)
     {
-        int g = 0;
-        double nah = double.PositiveInfinity;
-        for (int i = 0; i < _gipfel.Length; i++)
+        int g = 0; double nah = double.PositiveInfinity, fx = _g.X[feld], fy = _g.Y[feld];
+        foreach (int i in InDerNaehe((int)Math.Floor(fx / Kachel), (int)Math.Floor(fy / Kachel)))
         {
-            double dx = _g.X[feld] - _gipfel[i].X, dy = _g.Y[feld] - _gipfel[i].Y, d = dx * dx + dy * dy;
+            double dx = fx - _gipfel[i].X, dy = fy - _gipfel[i].Y, d = dx * dx + dy * dy;
             if (d < nah) { nah = d; g = i; }
         }
         return g * 4 + (_g.Richtung[feld] * 2 + 45) % 360 / 90;
@@ -107,6 +127,7 @@ public sealed class Routensicht
         return w;
     }
 
+    public int Beste(int seite) => Routen[_bilder[seite].Route];
     private readonly Dictionary<int, int[]> _ganzeSeite = new();
 
     /// <summary>Alles, was man auf dem Bild einer Bergseite sieht, auch abseits der Routen: die ganze Seite, so wie man sie vom besten Platz sieht.</summary>
@@ -114,9 +135,32 @@ public sealed class Routensicht
     {
         lock (_ganzeSeite)
         {
-            if (!_ganzeSeite.TryGetValue(seite, out var f)) _ganzeSeite[seite] = f = VonRoute(Routen[_bilder[seite].Route]).Where(x => SeiteVon(x) == seite).ToArray();
+            if (!_ganzeSeite.TryGetValue(seite, out var f)) _ganzeSeite[seite] = f = Zeige(_g.Routen[Routen[_bilder[seite].Route]].Linie, seite);
             return f;
         }
+    }
+
+    private int[]? _seiten;
+    private int[] AlleSeiten() { var s = new int[_g.N]; Parallel.For(0, _g.N / 4096 + 1, t => { for (int f = t * 4096; f < Math.Min(_g.N, (t + 1) * 4096); f++) s[f] = SeiteVon(f); }); return s; }
+
+    /// <summary>Dasselbe wie <see cref="VonRoute"/>, nur gleich auf eine Bergseite beschränkt. So muss nicht erst die ganze Gegend angesehen werden.</summary>
+    private int[] Zeige((double X, double Y, double Z)[] linie, int seite)
+    {
+        const int Stueck = 4096; if (linie.Length == 0) return Array.Empty<int>(); var augen = Punkte.Select(q => (int)(q * (linie.Length - 1))).Distinct().Select(i => Sicht.Augen(linie[i])).ToArray(); double weit = _sicht.Weit + 10; var teile = new List<int>[_g.N / Stueck + 1]; var seiten = _seiten ??= AlleSeiten();
+        Parallel.For(0, teile.Length, t =>
+        {
+            var l = teile[t] = new List<int>();
+            for (int f = t * Stueck; f < Math.Min(_g.N, (t + 1) * Stueck); f++)
+            {
+                if (seiten[f] != seite) continue; bool da = false;
+                foreach (var p in augen)
+                {
+                    double x = _g.X[f] - p.X, y = _g.Y[f] - p.Y; if (x * x + y * y > weit * weit) continue; if (_sicht.Entfernung(p, f) >= 0) { da = true; break; }
+                }
+                if (da) l.Add(f);
+            }
+        });
+        return teile.SelectMany(x => x).ToArray();
     }
 
     /// <summary>Alle Felder, die man von fünf Punkten einer Route aus sieht. Das zeigen die Bilder eines Freunds, der dort war (P221).</summary>

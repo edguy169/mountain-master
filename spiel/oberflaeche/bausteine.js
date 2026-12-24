@@ -119,12 +119,23 @@
   }
 
   /** Bild eines Bergs. Gibt es keins, steht das da. */
-  function bergbild(datei, titel) {
-    return datei ? h('img', '.bergbild', { src: 'bild/' + datei, alt: titel, draggable: 'false' }) : h('div', '.bergbild.ohne', null, t('seite.alle_kein_bild'));
+  /** Ein Foto des Bergs, sonst der Umriss der Route von der Seite. */
+  function bergbild(datei, titel, profil) {
+    if (datei) return h('img', '.bergbild', { src: 'bild/' + datei, alt: titel, draggable: 'false' });
+    return h('div', '.bergbild.ohne', null, umriss(profil.map(function (p) { return [90 + p[0] * 820, 520 - p[1] * 430]; }), 1000, 600));
+  }
+  function svg(name, eigen) { var e = document.createElementNS('http://www.w3.org/2000/svg', name); for (var k in eigen) e.setAttribute(k, eigen[k]); return e; }
+  function pfad(punkte) { return punkte.map(function (p, i) { return (i ? 'L' : 'M') + p[0] + ',' + p[1]; }).join(''); }
+  /** Zeichnet einen Berg aus seiner Linie: links herauf, oben vorbei, rechts hinunter. */
+  function umriss(punkte, breite, hoehe, mehr) {
+    var a = punkte[0], z = punkte[punkte.length - 1], e = svg('svg', { viewBox: '0 0 ' + breite + ' ' + hoehe, 'aria-hidden': 'true', class: 'linien' });
+    var fuss = pfad([[0, a[1] + 14]].concat(punkte, [[(z[0] + breite) / 2, z[1] + (hoehe - z[1]) * .45], [breite, z[1] + (hoehe - z[1]) * .72], [breite, hoehe], [0, hoehe]])) + 'Z';
+    [svg('path', { d: fuss, class: 'berggrund' })].concat(mehr || [svg('path', { d: pfad(punkte), class: 'berglinie' })]).forEach(function (x) { e.appendChild(x); });
+    return e;
   }
 
   window.Bau = {
-    h: h, t: t, zeichen: zeichen, gross: gross, klein: klein, pfeil: pfeil, halten: halten, zeile: zeile, kopf: kopf, fuss: fuss, papier: papier, gesicht: gesicht, bergbild: bergbild,
+    h: h, t: t, zeichen: zeichen, gross: gross, klein: klein, pfeil: pfeil, halten: halten, zeile: zeile, kopf: kopf, fuss: fuss, papier: papier, gesicht: gesicht, bergbild: bergbild, umriss: umriss, svg: svg, pfad: pfad,
     setzeTexte: function (neu) { texte = neu || {}; },
     blaettert: function () { return blaettert; },
     seiten: {},

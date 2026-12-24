@@ -119,6 +119,7 @@ public sealed class Hoehengitter
         int Weit(int kachelnHier, int? n) => Math.Max(kachelnHier * kachel, n is int x ? (int)Math.Round((x - 1) * grob!.Res / res) : 0) + 1; Nx = Weit(_spalten, grob?.Nx); Ny = Weit(_zeilen, grob?.Ny);
     }
 
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
     public float An(double x, double y)
     {
         double a = Math.Round(x / Res), b = Math.Round(y / Res);     // halbe Schritte zur geraden Zahl, wie numpy

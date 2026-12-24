@@ -1,0 +1,115 @@
+using MountainMaster.Kern.Leiten;
+
+namespace MountainMaster.Kern.Seiten.Spiel;
+
+/// <summary>Ein Team vor der Tour. Die Leute stehen in der Kartei, hier nur ihre Nummern.</summary>
+public sealed class TeamStand
+{
+    public List<int> Leute { get; set; } = new();
+    /// <summary>Wohin ein weiteres Team geht (P328). Beim eigenen leer, dort gilt die Auswahl der Tour.</summary>
+    public string Berg { get; set; } = "";
+    public string Route { get; set; } = "";
+}
+
+/// <summary>Ein Teil in einem Rucksack. Ohne Modell ist es Material, Essen oder Gas.</summary>
+public sealed class Packstueck
+{
+    /// <summary>Kennung wie in daten/ausruestung.json, dazu fixseil, abseilhaken und essen.</summary>
+    public string Teil { get; set; } = "";
+    public string Modell { get; set; } = "";
+    /// <summary>Beim Essen die Tagesrationen, sonst die Stückzahl.</summary>
+    public double Menge { get; set; } = 1;
+    public double Kg { get; set; }
+}
+
+/// <summary>Was jemand beim Erstellen eines Kletterers gerade eingestellt hat.</summary>
+public sealed class Entwurfstand
+{
+    public string Land { get; set; } = ""; public string Heimat { get; set; } = ""; public int Alter { get; set; } public bool Sherpa { get; set; } public bool Frau { get; set; }
+    public string Vorname { get; set; } = ""; public string Nachname { get; set; } = ""; public AussehenWahl Aussehen { get; set; } = new();
+    public Talentstufe Talent { get; set; } public Schwerpunkt Schwerpunkt { get; set; } public int Punkte { get; set; } public byte[] Werte { get; set; } = Array.Empty<byte>(); public List<string> Eigenschaften { get; set; } = new();
+    /// <summary>Wen man ändert, 0 bei einem neuen.</summary>
+    public int Nummer { get; set; }
+    /// <summary>Kommt er aus einer Vorlage, zählen keine Punkte. 0 ohne Vorlage.</summary>
+    public int Stufe { get; set; }
+}
+
+/// <summary>Alles, was man vor der Tour gewählt hat. Steht so im Spielstand.</summary>
+public sealed class Zustand
+{
+    /// <summary>Ordner der Karte, Kennung des Bergs und der Route.</summary>
+    public string Gebiet { get; set; } = ""; public string Berg { get; set; } = ""; public string Route { get; set; } = "";
+    public int Jahr { get; set; } = 1963; public int Monat { get; set; } = 6;
+    public Expeditionsart Stil { get; set; } = Expeditionsart.Alpinstil;
+    /// <summary>Niemand zieht sich an einem Haken hoch (P126).</summary>
+    public bool Frei { get; set; }
+    /// <summary>Wie viele Hochträger mitgehen, 0 wo es keine gibt oder der Stil keine hat.</summary>
+    public int Hochtraeger { get; set; }
+    public bool Flaschen { get; set; }
+    /// <summary>Das Spiel speichert von selbst, freies Laden gibt es nicht (P22).</summary>
+    public bool EndgueltigerTod { get; set; } = true;
+    public List<TeamStand> Teams { get; set; } = new();
+    public int GezeigtesTeam { get; set; }
+    /// <summary>Welche Stufe der Vorlagen gezeigt wird, von 0 (Amateur) bis 4 (Elite).</summary>
+    public int Vorlage { get; set; } = 2;
+    /// <summary>Woher jemand kommt, 0 selbst erstellt, sonst seine Stufe, negativ wenn sie gewürfelt ist.</summary>
+    public Dictionary<int, int> Woher { get; set; } = new();
+    public Entwurfstand? Neu { get; set; }
+    public int Profil { get; set; }
+    /// <summary>Je Person ein Rucksack, zuletzt was am Ausgangspunkt bleibt. Null, solange noch keiner gepackt hat.</summary>
+    public List<List<Packstueck>>? Packliste { get; set; }
+    /// <summary>Wofür gepackt ist. Ändert sich etwas davon, packt die Figur neu.</summary>
+    public string GepacktFuer { get; set; } = "";
+    /// <summary>So viele Nächte rechnet der Planer.</summary>
+    public int Naechte { get; set; }
+    /// <summary>Eigene Linien und die Route, wenn sie in der 3D-Ansicht gewählt ist.</summary>
+    public Linienvorrat Linien { get; set; } = new();
+    /// <summary>Startzahl der Welt, aus dem Würfel abgelesen, ohne zu würfeln.</summary>
+    public long Weltsaat { get; set; } = 1;
+}
+
+/// <summary>Was die Seiten über die laufende Tour wissen müssen und nicht schon im Kern steht.</summary>
+public sealed class Tourstand
+{
+    public bool Laeuft { get; set; }
+    /// <summary>Die Szenen laufen. Vorher und dazwischen sind sie am Ausgangspunkt oder in einem Lager.</summary>
+    public bool Unterwegs { get; set; }
+    public bool Expedition { get; set; }
+    /// <summary>Gerade läuft nur eine Erkundung, die eigentliche Tour kommt danach.</summary>
+    public bool Erkundet { get; set; }
+    /// <summary>Die Nummer der eigenen Figur auf dieser Tour.</summary>
+    public int Ich { get; set; }
+    public List<int> Leute { get; set; } = new();
+    public DateOnly Beginn { get; set; }
+    public Tourbericht? Bericht { get; set; }
+    // Was gerade über der Seite liegt
+    public string Frage { get; set; } = "";
+    public string Blatt { get; set; } = "";
+    public int ProfilVon { get; set; }
+    public int MorgenGruppe { get; set; }
+    public List<int> MorgenLeute { get; set; } = new();
+    public string MorgenAufgabe { get; set; } = "";
+    public bool MorgenRuhig { get; set; }
+    /// <summary>Von Hand eingeteilt, sonst gilt der Vorschlag des Leiters.</summary>
+    public List<HandAuftrag> VonHand { get; set; } = new();
+    /// <summary>Die Aufträge des Tages, an dem man gerade selbst unterwegs ist. Gerechnet wird der Tag erst danach.</summary>
+    public List<HandAuftrag> Heute { get; set; } = new();
+    /// <summary>Warum es zuletzt anhielt.</summary>
+    public List<Haltegrund> Gruende { get; set; } = new();
+    /// <summary>Was vom Ausgangspunkt aus und auf früheren Etappen passiert ist. Die Szenen der laufenden Tour stehen im Tagebuch des Kerns.</summary>
+    public List<Tagebucheintrag> Tagebuch { get; set; } = new();
+}
+/// <param name="Ruhig">Gilt an jedem ruhigen Tag, bis man es ändert.</param>
+public sealed record HandAuftrag(int Wer, Tagwerk Was, int Von, int Nach, int Gruppe, bool Leicht = false, int Mit = 0, bool Frei = false, bool Ruhig = false)
+{
+    public Tagesauftrag Auftrag => new(Wer, Was, Von, Nach, Gruppe, Leicht, Mit, Frei);
+    public static HandAuftrag Aus(Tagesauftrag a, bool ruhig = false) => new(a.Wer, a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht, a.Mit, a.Frei, ruhig);
+}
+public sealed record Tagebucheintrag(DateOnly Tag, int Uhr, string Text);
+/// <summary>Die Tour ist zu Ende. Was im Bericht steht, sagt der Kern, hier steht nur, was die 3D-Ansicht dazu zeigt.</summary>
+public sealed class Tourbericht
+{
+    public DateOnly Tag { get; set; }
+    public Planlinie? Linie { get; set; }
+    public int Glied { get; set; }
+}

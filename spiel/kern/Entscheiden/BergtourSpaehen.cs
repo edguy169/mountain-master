@@ -31,7 +31,7 @@ public sealed partial class Bergtour
 
     /// <summary>
     /// Sie bleiben so viele Tage hier und schauen, jeder trägt es in seine eigene Karte ein. Danach ist Morgen, und sie überlegen neu. Gibt, wie viele Tage es waren und an wie vielen davon man etwas sah.
-    /// ANNAHME: Am Ausgangspunkt isst man, was unten liegt, und nicht aus dem Rucksack.
+    /// ANNAHME: Am Ausgangspunkt isst man, was unten liegt, und nicht aus dem Rucksack, und man schläft wie im Basislager einer Expedition.
     /// </summary>
     public (int Tage, int Klar) Spaehe(Berggruppe g, Spaehart art = Spaehart.Fernglas, int tage = 1)
     {
@@ -48,5 +48,5 @@ public sealed partial class Bergtour
     }
     /// <summary>Sie warten am Ausgangspunkt, etwa bis zwei von ihnen von einer Erkundung zurück sind.</summary>
     public void WarteUnten(Berggruppe g, int tage) { if (!Unten(g)) return; var essen = g.Leute.Select(l => l.Rationen).ToArray(); for (int i = 0; i < tage && g.Lebende.Any(); i++) BisMorgen(g); for (int i = 0; i < essen.Length; i++) g.Leute[i].Rationen = essen[i]; if (g.Lebende.Any()) SetzeUmkehrzeit(g); }
-    private void BisMorgen(Berggruppe g) { var (hell, _) = V.Hell(g.Jetzt.Date.AddDays(1).AddHours(12)); Ruhe(g, Math.Max(1, (hell - g.Jetzt).TotalHours), true); }
+    private void BisMorgen(Berggruppe g) { var (hell, _) = V.Hell(g.Jetzt.Date.AddDays(1).AddHours(12)); Ruhe(g, Math.Max(1, (hell - g.Jetzt).TotalHours), true, Unten(g)); }
 }

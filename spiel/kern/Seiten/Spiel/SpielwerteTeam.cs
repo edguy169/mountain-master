@@ -1,0 +1,102 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Leiten;
+
+namespace MountainMaster.Kern.Seiten.Spiel;
+
+// Wer mitgeht, dazu weitere Teams (P323, P328, P334), und das Profil
+public sealed partial class Spielwerte
+{
+    private TeamStand Gezeigt => _z.Teams[Math.Clamp(_z.GezeigtesTeam, 0, _z.Teams.Count - 1)];
+    private bool Eigenes => _z.GezeigtesTeam == 0;
+    private const int HoechstensLeute = 20, HoechstensTeams = 6;           // so viele Kletterer hat die größte Belagerung (P29). Sechs Teams sind eine Annahme, mehr passen nicht nebeneinander
+
+    public JsonObject Team()
+    {
+        Sicher(); var t = Gezeigt; int leeres = _z.Teams.FindIndex(x => x.Leute.Count == 0);
+        return new JsonObject
+        {
+            ["teams"] = _z.Teams.Count < 2 ? new JsonArray() : Texteliste(_z.Teams.Select((_, i) => i == 0 ? T("seite.spiel_eigenes_team") : T("seite.spiel_team_nr", ("nr", i + 1)))),
+            ["gezeigt"] = _z.GezeigtesTeam,
+            ["ziel"] = Eigenes ? new JsonArray() : Liste(new[] { Zeile("berg", "seite.ziel_berg", Bergname(Zielberg(t)), Berge(Gebiet).Count), Zeile("route", "seite.ziel_route", Routenname(t.Route) ?? "", Routen(Zielberg(t)).Count) }),
+            ["leute"] = Liste(t.Leute.Select((n, i) =>
+            {
+                var k = K(n); bool ich = Eigenes && i == 0; int woher = _z.Woher.GetValueOrDefault(n);
+                return new JsonObject
+                {
+                    ["nr"] = i, ["name"] = k.Name, ["wer"] = T(ich ? "seite.spiel_du" : "seite.spiel_alter_ort", ("alter", k.Alter(Anfang)), ("ort", Ortsname(k.Heimat))),
+                    ["woher"] = woher == 0 ? T("seite.spiel_selbst_erstellt") : T(woher > 0 ? "seite.spiel_aus_vorlage" : "seite.spiel_gewuerfelt", ("vorlage", ImSatz(T(Bezeichnungen.Schluessel((Vorlagenstufe)Math.Abs(woher)))))),
+                    ["ich"] = ich, ["werte"] = Faehigkeitsliste(k), ["gesicht"] = Gesicht(k),
+                };
+            })),
+            ["vorlage"] = T(Bezeichnungen.Schluessel(Stufen[_z.Vorlage])), ["kann_weiter"] = leeres < 0, ["grund"] = leeres < 0 ? "" : T("seite.spiel_team_leer", ("nr", leeres + 1)),
+        };
+    }
+    private static readonly Vorlagenstufe[] Stufen = Enum.GetValues<Vorlagenstufe>();
+    private Reiseberg Zielberg(TeamStand t) => ReferenceEquals(t, _z.Teams[0]) ? Berg : Gebiet.Berge.FirstOrDefault(b => b.Id == t.Berg) ?? Berg;
+
+    public void TeamZeigen(int team) { if (team >= 0 && team < _z.Teams.Count) _z.GezeigtesTeam = team; }
+    public void TeamDazu() { Sicher(); if (_t.Laeuft || _z.Teams.Count >= HoechstensTeams) return; var t = new TeamStand { Berg = _z.Berg }; PasseZielAn(t); _z.Teams.Add(t); _z.GezeigtesTeam = _z.Teams.Count - 1; }
+    public void TeamWeg() { if (Eigenes || _t.Laeuft) return; foreach (int n in Gezeigt.Leute.ToArray()) Weg(Gezeigt, n); _z.Teams.RemoveAt(_z.GezeigtesTeam); _z.GezeigtesTeam = 0; }
+    public void TeamZielAendern(string zeile, int richtung)
+    {
+        if (Eigenes || _t.Laeuft) return; var t = Gezeigt; if (zeile == "berg") { t.Berg = Naechstes(Berge(Gebiet), Zielberg(t), richtung).Id; t.Route = Routen(Zielberg(t))[0].Id; } else if (zeile == "route" && Routen(Zielberg(t)) is var r) t.Route = r[Kreis(Math.Max(0, r.ToList().FindIndex(x => x.Id == t.Route)), richtung, r.Count)].Id;
+    }
+
+    /// <summary>Alle neu, passend zur Route, so viele wie der Stil üblicherweise hat (P29). Man selbst bleibt.</summary>
+    public void TeamWuerfeln()
+    {
+        Sicher(); if (_t.Laeuft) return; var t = Gezeigt; foreach (int n in t.Leute.Skip(Eigenes ? 1 : 0).ToArray()) Weg(t, n); if (Eigenes && Allein) SetzeStil(Expeditionsart.Alpinstil);
+        var (von, bis) = !Eigenes ? (2, 4) : _z.Stil switch { Expeditionsart.Belagerung => (8, 12), Expeditionsart.Unterstuetzt => (2, 8), Expeditionsart.Selbststaendig => (2, 6), _ => (2, 4) };
+        int zahl = (int)W.RandInt(von, bis) - (Eigenes ? 1 : 0); foreach (var k in Gewuerfelt(t, zahl, null)) Nimm(t, k, -VorlageVon(k));
+    }
+    private static int VorlageVon(Kletterer k) => k.Koennen.Max() + (k.Schwerpunkt == Schwerpunkt.Allrounder ? 1 : 0) is var s ? Math.Clamp(s, (int)Vorlagenstufe.Amateur, (int)Vorlagenstufe.Elite) : 0;
+
+    /// <summary>Leute, die zur Route passen (P334). Ist die Gegend schon betreten, sieht der Kern dafür die ganze Route an, sonst zählt ihre schwerste Stelle.</summary>
+    private List<Kletterer> Gewuerfelt(TeamStand t, int zahl, Vorlagenstufe? stufe)
+    {
+        var route = ReferenceEquals(t, _z.Teams[0]) ? Zielroute : Zielberg(t).Routen.FirstOrDefault(r => r.Id == t.Route);
+        if (route is not null && _kern.Gelaende?.Ordner == _z.Gebiet && _kern.Welt?.Jahr.Jahr == _z.Jahr) return _kern.Zufallsteam(route.Id, zahl, _z.Jahr, stufe, _z.Frei);
+        return Teams.Gewuerfelt(_kern.Anlage, _kern.Kartei, W, Verlangt(t), zahl, _z.Jahr, stufe);
+    }
+    private Anspruch Verlangt(TeamStand t)
+    {
+        var b = Zielberg(t); var route = ReferenceEquals(t, _z.Teams[0]) ? Zielroute : b.Routen.FirstOrDefault(r => r.Id == t.Route); if (route is not null) return Anspruch.Aus(route, b.Hoehe, _z.Frei);
+        // Eine eigene Linie: was auf ihren Feldern steht, sonst die leichteste Route am Berg
+        if (_kern.Gelaende is { } g && g.Ordner == _z.Gebiet && _z.Linien.Gewaehlt is { } l) return Anspruch.Aus(l.Felder.Max(f => g.Fels[f]), l.Felder.Max(f => g.Eis[f]), b.Hoehe); return Anspruch.Aus(Routen(b)[0], b.Hoehe, _z.Frei);
+    }
+
+    public void VorlageAendern(int richtung) => _z.Vorlage = Kreis(_z.Vorlage, richtung, Stufen.Length);
+    public void AusVorlage() { Sicher(); Dazu(Gezeigt, false); }
+    public void GewuerfeltDazu() { Sicher(); Dazu(Gezeigt, true); }
+    private void Dazu(TeamStand t, bool gewuerfelt)
+    {
+        if (_t.Laeuft || t.Leute.Count >= HoechstensLeute) return; var k = Gewuerfelt(t, 1, gewuerfelt ? null : Stufen[_z.Vorlage])[0]; Nimm(t, k, gewuerfelt ? -VorlageVon(k) : (int)Stufen[_z.Vorlage]);
+    }
+    private void Nimm(TeamStand t, Kletterer k, int woher) { t.Leute.Add(k.Nummer); _z.Woher[k.Nummer] = woher; if (ReferenceEquals(t, _z.Teams[0]) && t.Leute.Count > 1 && Allein) _z.Stil = Expeditionsart.Alpinstil; }
+    private void Weg(TeamStand t, int nummer) { if (!t.Leute.Remove(nummer)) return; _z.Woher.Remove(nummer); if (_kern.Kartei.Finde(nummer) is { } k) _kern.Kartei.Entferne(k); }
+
+    public void PersonWeg(int nr) { if (_t.Laeuft || nr < 0 || nr >= Gezeigt.Leute.Count || nr == 0 && Eigenes) return; Weg(Gezeigt, Gezeigt.Leute[nr]); }     // sich selbst kann man nicht wegschicken
+
+    // ---- Profil -------------------------------------------------------------------------------------------------------------------
+
+    public void ProfilWaehlen(int nr) { _t.ProfilVon = 0; if (nr >= 0 && nr < Gezeigt.Leute.Count) _z.Profil = Gezeigt.Leute[nr]; }
+    public void EigenesProfil() => _t.ProfilVon = _t.Ich;
+    private Kletterer Profilperson { get { int n = _t.Laeuft && _t.ProfilVon > 0 ? _t.ProfilVon : _z.Profil; return _kern.Kartei.Finde(n) is { } k && _z.Teams.Any(t => t.Leute.Contains(n)) ? k : K(_z.Teams[0].Leute[0]); } }
+
+    public JsonObject Profil()
+    {
+        Sicher(); var k = Profilperson; var e = _kern.Eigenschaften; JsonArray Von(params EigenschaftArt[] arten) => Texteliste(k.Eigenschaften.Select(n => e[n]).Where(x => arten.Contains(x.Art)).Select(x => T(Bezeichnungen.Schluessel(x))));
+        return new JsonObject
+        {
+            ["name"] = k.Name, ["wer"] = T("seite.spiel_alter_aus", ("alter", k.Alter(Heute)), ("ort", Ortsname(k.Heimat))),
+            ["angaben"] = Liste(new[] { new JsonObject { ["name"] = T("seite.profil_talent"), ["wert"] = T(Bezeichnungen.Schluessel(k.Talent)) }, new JsonObject { ["name"] = T("seite.profil_schwerpunkt"), ["wert"] = T(Bezeichnungen.Schluessel(k.Schwerpunkt)) } }),
+            ["gesicht"] = Gesicht(k.Nummer), ["werte"] = Faehigkeitsliste(k),
+            ["gruppen"] = Liste(new[]
+            {
+                new JsonObject { ["name"] = T("seite.charakter_charakter"), ["eigenschaften"] = Von(EigenschaftArt.Charakter) }, new JsonObject { ["name"] = T("seite.charakter_koerper"), ["eigenschaften"] = Von(EigenschaftArt.Koerper) },
+                new JsonObject { ["name"] = T("seite.charakter_vorlieben"), ["eigenschaften"] = Von(EigenschaftArt.Mag, EigenschaftArt.MachtNie, EigenschaftArt.Gegend) },
+            }),
+            ["kann_aendern"] = !_t.Laeuft && _t.Bericht is null,
+        };
+    }
+}

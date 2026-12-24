@@ -114,7 +114,7 @@ public sealed class Berg3DSeite : Seite
     public override IReadOnlyList<NachrichtenArt> Liefert { get; } = new[]
     {
         new NachrichtenArt("gegend", "Diese Karte zeigen. Kommt sofort, damit die Oberfläche schon lädt, während der Kern die Gegend betritt",
-            new Angabe("ordner", Typ.Text, "Ordner in massive/"), new Angabe("ziel", Typ.Text, "Kennung des Bergs, damit man ihn schon sieht, bevor der Kern fertig ist"), new Angabe("route", Typ.Text, "Kennung der geplanten Route, kann leer sein")),
+            new Angabe("ordner", Typ.Text, "Ordner der Karte"), new Angabe("nebenan", Typ.Wahrheit, "ja, wenn sie im Kartenprojekt liegt und nicht in massive/"), new Angabe("ziel", Typ.Text, "Kennung des Bergs, damit man ihn schon sieht, bevor der Kern fertig ist"), new Angabe("route", Typ.Text, "Kennung der geplanten Route, kann leer sein")),
         new NachrichtenArt("wissen", "Was die Figur über jedes Feld weiß oder glaubt (P110), nie die Wahrheit",
             new Angabe("stand", Typ.Text, "Kennung, die Oberfläche schickt sie bei offen wieder mit"),
             new Angabe("daten", Typ.Text, "je Feld 4 Byte, gzip und Base64, Aufbau in spiel/BRUECKE.md")),
@@ -156,7 +156,7 @@ public sealed class Berg3DSeite : Seite
         if (a.Frage is not { } q) return;
         if (art == "offen")
         {
-            if (daten["ordner"]!.GetValue<string>() != q.Gegend) bruecke.Senden(Name, "gegend", new JsonObject { ["ordner"] = q.Gegend, ["ziel"] = q.Ziel, ["route"] = _kern.Werte.GeplanteRoute });
+            if (daten["ordner"]!.GetValue<string>() != q.Gegend) bruecke.Senden(Name, "gegend", new JsonObject { ["ordner"] = q.Gegend, ["ziel"] = q.Ziel, ["route"] = _kern.Werte.GeplanteRoute, ["nebenan"] = Karten.IstNebenan(_kern.Wurzel, q.Gegend) });
             bool war = a.Offen(q);
             if (!war) { a.Oeffne(q); Neu(seite, bruecke); }
             a.Schicke(bruecke, seite, daten["stand"]!.GetValue<string>());

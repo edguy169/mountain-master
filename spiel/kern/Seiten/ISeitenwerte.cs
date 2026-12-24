@@ -3,14 +3,17 @@ using System.Text.Json.Nodes;
 namespace MountainMaster.Kern.Seiten;
 
 /// <summary>
-/// Woher die Seiten ihre Werte haben. Die Seiten kennen nur diese Liste. In S6 stehen dahinter feste Beispielwerte
-/// (<see cref="Beispiel.Beispielwerte"/>), später kommen sie aus den Strängen S1 bis S5, ohne dass sich an den Seiten etwas ändert.
+/// Woher die Seiten ihre Werte haben. Die Seiten kennen nur diese Liste, dahinter steht der Kern (<see cref="Spiel.Spielwerte"/>).
 /// Jede Funktion ohne Rückgabe ist eine Auswahl des Spielers.
 /// </summary>
 public interface ISeitenwerte
 {
     /// <summary>Einmal beim Start, wenn die Daten gelesen sind. Danach wird nichts mehr nachgeladen.</summary>
     void Bereite();
+    /// <summary>Nein, wenn beim Start Dateien fehlten. Dann lässt sich keine Tour anfangen.</summary>
+    bool Bereit { get; }
+    /// <summary>Betritt die gewählte Gegend, wenn man noch nicht dort ist. Alles, was mit dem Gelände rechnet, geht danach sofort.</summary>
+    void Vorbereiten();
 
     /// <summary>Alles, was im Spielstand stehen muss, und zurück.</summary>
     JsonObject Stand();
@@ -88,7 +91,7 @@ public interface ISeitenwerte
 
     JsonObject Planung();
     string PlanAendern(string id);
-    void AbsagenFragen();
+    string AbsagenFragen();
 
     JsonObject Frage();
     string Antworte(int nr);
@@ -112,6 +115,8 @@ public interface ISeitenwerte
     string GeplanteRoute { get; }
     /// <summary>Diese Route oder Linie wird geplant, am Berg ist es der neue Weg.</summary>
     void RouteNehmen(Planlinie linie);
+    /// <summary>Ja, solange man am Berg den Weg noch ändern kann.</summary>
+    bool KannUmplanen { get; }
     /// <summary>Wie eine Route in der gewählten Sprache heißt, null wenn nur die Karte einen Namen hat.</summary>
     string? Routenname(string id);
     /// <summary>Datum, Ort, Wetter und Menü links für Seiten, die es auch auf Tour gibt. Leer, solange keine Tour läuft.</summary>

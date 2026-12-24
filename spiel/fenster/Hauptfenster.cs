@@ -85,6 +85,8 @@ public sealed class Hauptfenster : Form
             cw.Settings.IsStatusBarEnabled = false;
             cw.Settings.AreDefaultContextMenusEnabled = false;
             cw.SetVirtualHostNameToFolderMapping(Host, _wurzel, CoreWebView2HostResourceAccessKind.Allow);
+            // Karten, die nicht in massive/ liegen, kommen aus dem Kartenprojekt daneben (S6.4)
+            if (Karten.Nebenan(_wurzel) is { } karten) cw.SetVirtualHostNameToFolderMapping("karten." + Host, karten, CoreWebView2HostResourceAccessKind.Allow);
             cw.WebMessageReceived += BeiNachrichtVonSeite;
             cw.NavigationCompleted += (_, e) =>
             {

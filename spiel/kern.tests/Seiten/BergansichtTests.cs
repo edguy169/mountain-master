@@ -35,7 +35,7 @@ public static class BergansichtTests
     public static void Geschickt_wird_nur_was_die_Figur_weiss()
     {
         using var b = new Betrachter(); b.Sende("ziel", "in_3d"); b.Oeffne("route");
-        var g = b.Kern.Gelaende!; var w = Aus(b.Hole("berg3d", "wissen")!["daten"]!.GetValue<string>()); var k = b.Kern.Welt!.Karte(-1);
+        var g = b.Kern.Gelaende!; var w = Aus(b.Hole("berg3d", "wissen")!["daten"]!.GetValue<string>()); var k = b.Kern.Welt!.Karte(b.Kern.Ansicht.Frage!.Wer);
         Ist.Gleich(g.N * 4, w.Length, "vier Byte je Feld"); int grau = 0, bekannt = 0, anders = 0;
         for (int f = 0; f < g.N; f++)
         {
@@ -63,8 +63,7 @@ public static class BergansichtTests
         b.Sende("berg3d", "strich", new() { ["seite"] = "linie", ["felder"] = new JsonArray(nose.Skip(1).Take(20).Where((_, i) => i is < 5 or > 8).Select(f => (JsonNode?)f).ToArray()) });
         bild = b.Hole("berg3d", "bild")!; var linie = Felder(bild["linien"]!.AsArray().First(l => l!["art"]!.GetValue<string>() == "weg")!["felder"]!);
         for (int i = 1; i < linie.Length; i++) Ist.Wahr(g.SindNachbarn(linie[i - 1], linie[i]), "die Kette hängt zusammen"); Ist.Wahr(bild["linien"]!.AsArray().Any(l => l!["art"]!.GetValue<string>() == "luecke"), "die Lücke ist markiert");
-        Ist.Wahr(bild["marken"]!.AsArray().Count > 0, "schwere Stellen sind markiert"); var w = b.Hole("linie", "werte")!; Ist.Wahr(!w["oben"]!.GetValue<bool>() && w["grund"]!.GetValue<string>() == "Not at the top yet.", "oben ist sie noch nicht");
-        b.Sende("linie", "planen"); Ist.Wahr(b.Hole("linie", "zeige") is null, "vorher lässt sie sich nicht planen");
+        Ist.Wahr(bild["marken"]!.AsArray().Count > 0, "schwere Stellen sind markiert"); var w = b.Hole("linie", "werte")!; Ist.Wahr(w["grund"]!.GetValue<string>().Length > 0, "es steht dabei, dass sie nicht bis oben geht");
         bool umweg = false;
         for (int nr = 0; nr < bild["marken"]!.AsArray().Count && !umweg; nr++)
         {
@@ -83,34 +82,52 @@ public static class BergansichtTests
     [Pruefung]
     public static void Vorschlaege_und_die_Liste_der_Routen_richten_sich_nach_dem_Jahr()
     {
-        using var b = new Betrachter(); b.Zeile("jahr", -12); b.Sende("ziel", "in_3d"); b.Oeffne("route"); var alle = b.Hole("route", "werte")!["routen"]!.AsArray();
+        using var b = new Betrachter(); while (b.Kern.Werte.Ziel()["zeit"]!.GetValue<string>() is var z && int.Parse(z[^4..]) is var j && j != 1963) b.Zeile("jahr", j > 1963 ? -1 : 1); b.Sende("ziel", "in_3d"); b.Oeffne("route"); var alle = b.Hole("route", "werte")!["routen"]!.AsArray();
         Ist.Wahr(alle.All(r => r!["jahr"]!.GetValue<string>() is "" || int.Parse(r["jahr"]!.GetValue<string>()) <= 1963) && alle.Any(r => r!["name"]!.GetValue<string>() == "Salathé Wall"), "1963 gibt es nur, was bis dahin geklettert war, mit den echten Namen");
         b.Sende("route", "vorschlagen"); b.Oeffne("linie"); var v = b.Hole("linie", "werte") ?? throw new Exception("keine Werte"); Ist.Wahr(v["vorschlaege"]!.AsArray().Count is >= 1 and <= 3, "er schlägt bis zu drei Linien vor"); Ist.Wahr(v["oben"]!.GetValue<bool>(), "sie kommen oben an");
-        var linie = Felder(b.Hole("berg3d", "bild")!["linien"]!.AsArray().First(x => x!["art"]!.GetValue<string>() == "weg")!["felder"]!); var wo = b.Kern.Gelaende!; double hoch = wo.Z[linie[^1]] - wo.Z[linie[0]]; Console.WriteLine($"       Vorschlag durch die Wand, {linie.Length} Felder, {hoch:0} m hoch"); Ist.Wahr(hoch > 200 && linie.Count(f => wo.WandVon(f) is not null) * 2 > linie.Length, "der Vorschlag geht durch die Wand, nicht auf dem Wanderweg von hinten");
+        var linie = Felder(b.Hole("berg3d", "bild")!["linien"]!.AsArray().First(x => x!["art"]!.GetValue<string>() == "weg")!["felder"]!); var wo = b.Kern.Gelaende!; double hoch = wo.Z[linie[^1]] - wo.Z[linie[0]]; Console.WriteLine($"       Vorschlag durch die Wand, {linie.Length} Felder, {hoch:0} m hoch, {string.Join(", ", v["wert"]!.AsArray().Select(z => z!["name"] + " " + z["wert"]))}, {v["grund"]}"); Ist.Wahr(hoch > 200 && linie.Count(f => wo.WandVon(f) is not null) * 2 > linie.Length, "der Vorschlag geht durch die Wand, nicht auf dem Wanderweg von hinten");
         if (v["vorschlaege"]!.AsArray().Count > 1) { b.Sende("linie", "vorschlag", new() { ["nr"] = 1 }); Ist.Wahr(b.Hole("linie", "werte")!["vorschlaege"]![1]!["an"]!.GetValue<bool>(), "ein Klick nimmt eine andere"); }
     }
 
+    /// <summary>P340: Eine Linie darf in der Wand enden. Dann steht das da, sie zählt nach ihrer Länge, und der Bericht nennt keinen Gipfel.</summary>
     [Pruefung]
-    public static void Am_Berg_nur_die_eigene_Linie_Nacht_und_der_Weg_des_Punkts()
+    public static void Eine_Linie_darf_in_der_Wand_enden_und_zaehlt_nach_ihrer_Laenge()
     {
-        using var b = new Betrachter(); b.Sende("ziel", "weiter"); b.Sende("team", "weiter"); b.Sende("packliste", "los"); b.Oeffne("berg"); var bild = b.Hole("berg3d", "bild")!; var g = b.Kern.Gelaende!; var ich = bild["ich"]!;
-        int feld = Felder(ich["felder"]!)[ich["glied"]!.GetValue<int>()]; Ist.Gleich("El Cap Tower", g.Orte.First(o => o.Feld == feld).Name, "der Punkt steht, wo die Szene spielt"); Ist.Gleich(0.0, ich["sekunden"]!.GetValue<double>(), "am Anfang läuft nichts");
-        Ist.Wahr(bild["licht"]!["hoch"]!.GetValue<double>() is > 10 and < 50 && bild["licht"]!["richtung"]!.GetValue<double>() > 200, "nachmittags steht die Sonne im Westen"); Ist.Gleich("tour", bild["modus"]!.GetValue<string>(), "am Berg");
-        b.Sende("berg3d", "feld", F(feld, "berg")); Ist.Gleich("sure", b.Hole("berg3d", "feld")!["quelle"]!.GetValue<string>(), "wo man war, weiß man Bescheid");
-        int daneben = g.Nachbarn(feld).ToArray().First(f => !Felder(ich["felder"]!).Contains(f)); b.Sende("berg3d", "feld", F(daneben, "berg")); Ist.Gleich(-1, b.Hole("berg3d", "feld")!["feld"]!.GetValue<int>(), "andere Felder zeigen am Berg nichts (P303)");
-        b.Sende("berg", "wahl", new() { ["nr"] = 0 }); b.Oeffne("berg"); bild = b.Hole("berg3d", "bild")!; Ist.Wahr(bild["ich"]!["sekunden"]!.GetValue<double>() is >= 1 and <= 4, "der Punkt wandert, höchstens vier Sekunden"); Ist.Wahr(bild["licht"]!["hoch"]!.GetValue<double>() < -bild["licht"]!["dunkel"]!.GetValue<double>(), "abends um acht ist es dunkel"); Ist.Gleich(50.0, bild["licht"]!["lampe"]!.GetValue<double>(), "die Lampe reicht 50 m");
-        // Umplanen: was gegangen ist, bleibt, und Nacht stört auf der Karte nicht
-        b.Sende("berg", "umplanen"); b.Oeffne("linie"); Ist.Wahr(b.Hole("berg3d", "bild")!["licht"]!["hoch"]!.GetValue<double>() > 10, "auf der Karte ist es hell"); b.Sende("linie", "loeschen"); var l = b.Hole("berg3d", "bild")!["linien"]!.AsArray(); int gegangen = bild["ich"]!["glied"]!.GetValue<int>() + 1;
-        Ist.Gleich(gegangen, Felder(l.First(x => x!["art"]!.GetValue<string>() == "spur")!["felder"]!).Length, "Löschen geht nur bis dorthin, wo man steht"); b.Sende("linie", "schritt_zurueck"); Ist.Gleich(gegangen, Felder(b.Hole("berg3d", "bild")!["linien"]!.AsArray().First(x => x!["art"]!.GetValue<string>() == "spur")!["felder"]!).Length, "Zurücknehmen auch");
-        b.Sende("linie", "zu_ende"); b.Sende("linie", "planen"); Ist.Gleich("berg", b.Hole("linie", "zeige")!["seite"]!.GetValue<string>(), "danach geht es am Berg weiter"); b.Oeffne("berg"); Ist.Gleich("", b.Hole("berg3d", "bild")!["ich"]!["route"]!.GetValue<string>(), "auf dem neuen Weg");
-        // Bericht mit dem, was die Tour wert war
-        b.Sende("berg", "spielweise", new() { ["nr"] = 2 }); b.Oeffne("bericht"); b.Sende("bericht", "start_fragen"); var namen = b.Hole("bericht", "werte")!["zeilen"]!.AsArray().Select(z => z!["name"]!.GetValue<string>()).ToArray(); Ist.Wahr(namen.Contains("Level") && namen.Contains("Standing among climbers") && namen.Contains("Style"), "die Zeilen aus dem Wert der Tour stehen im Bericht");
+        using var b = new Betrachter(); b.Sende("ziel", "in_3d"); b.Oeffne("route"); var g = b.Kern.Gelaende!; var nose = g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!.Felder; b.Sende("route", "zeichnen"); b.Oeffne("linie");
+        int stand = Enumerable.Range(4, nose.Length - 5).First(i => g.Lager[nose[i]] >= 1 && g.Z[nose[i]] - g.Z[nose[0]] > 150); b.Sende("berg3d", "feld", F(nose[0], "linie")); b.Sende("berg3d", "strich", new() { ["seite"] = "linie", ["felder"] = new JsonArray(nose.Skip(1).Take(stand).Select(f => (JsonNode?)f).ToArray()) });
+        var w = b.Hole("linie", "werte")!; Ist.Wahr(w["oben"]!.GetValue<bool>() && w["grund"]!.GetValue<string>().Contains("no summit", StringComparison.Ordinal), $"sie darf dort enden, und das steht dabei: {w["grund"]}");
+        string kurz = string.Join(", ", w["wert"]!.AsArray().Select(z => z!["name"] + " " + z["wert"]));
+        b.Sende("linie", "planen"); Ist.Gleich("ziel", b.Hole("linie", "zeige")!["seite"]!.GetValue<string>(), "so lässt sie sich planen"); b.Sende("ziel", "weiter"); b.Sende("team", "team_wuerfeln"); b.Sende("team", "weiter"); b.Sende("packliste", "los"); b.Sende("expedition", "jetzt", new() { ["nr"] = 0, ["knopf"] = 0 }); b.Sende("berg", "spielweise", new() { ["nr"] = 2 });
+        b.Sende("bericht", "start_fragen"); var zeilen = b.Hole("bericht", "werte")!["zeilen"]!.AsArray(); string alles = string.Join("; ", zeilen.Select(z => z!["name"] + ": " + z["wert"])); Console.WriteLine($"       Linie über {g.Z[nose[stand]] - g.Z[nose[0]]:0} m, {kurz}. {alles}"); Ist.Wahr(zeilen.All(z => z!["name"]!.GetValue<string>() != "Summit"), "kein Gipfel");
+    }
+
+    [Pruefung]
+    public static void Am_Berg_nur_die_eigene_Linie_und_der_Weg_des_Punkts()
+    {
+        using var b = new Betrachter(); b.Sende("ziel", "weiter"); b.Sende("team", "weiter"); b.Sende("packliste", "los"); b.Sende("expedition", "jetzt", new() { ["nr"] = 0, ["knopf"] = 0 }); b.Oeffne("berg"); var bild = b.Hole("berg3d", "bild")!; var g = b.Kern.Gelaende!; var ich = bild["ich"]!;
+        int Hier(JsonNode i) => Felder(i["felder"]!)[i["glied"]!.GetValue<int>()]; Ist.Gleich(b.Kern.Bergtour!.Gruppen[0].Feld, Hier(ich), "der Punkt steht, wo die Szene spielt"); Ist.Gleich("tour", bild["modus"]!.GetValue<string>(), "am Berg");
+        int feld = Hier(ich); int daneben = g.Nachbarn(feld).ToArray().First(f => !Felder(ich["felder"]!).Contains(f)); b.Sende("berg3d", "feld", F(daneben, "berg")); Ist.Gleich(-1, b.Hole("berg3d", "feld")!["feld"]!.GetValue<int>(), "andere Felder zeigen am Berg nichts (P303)");
+        bool gewandert = false, nacht = false;
+        for (int i = 0; i < 60 && b.Kern.Werte.TourLaeuft && !(gewandert && nacht && b.Kern.Werte.KannUmplanen); i++)
+        {
+            b.Sende("berg", "start_fragen"); var wahl = b.Hole("berg", "werte")!["wahl"]!.AsArray().First(x => x!["geht"]!.GetValue<bool>())!["nr"]!.DeepClone(); b.Sende("berg", "wahl", new() { ["nr"] = wahl }); if (!b.Kern.Werte.TourLaeuft) break; b.Oeffne("berg"); bild = b.Hole("berg3d", "bild")!; double sek = bild["ich"]!["sekunden"]!.GetValue<double>(); Ist.Wahr(sek <= 4, "der Punkt wandert höchstens vier Sekunden"); gewandert |= sek >= 1; Ist.Gleich(b.Kern.Bergtour!.Gruppen[0].Feld, Hier(bild["ich"]!), "und steht wieder, wo die Szene spielt");
+            if (bild["licht"]!["hoch"]!.GetValue<double>() < -bild["licht"]!["dunkel"]!.GetValue<double>()) { nacht = true; Ist.Gleich(50.0, bild["licht"]!["lampe"]!.GetValue<double>(), "die Lampe reicht 50 m"); }
+        }
+        Ist.Wahr(gewandert, "der Punkt ist gewandert"); if (b.Kern.Werte.TourLaeuft) { b.Sende("berg3d", "feld", F(Felder(bild["ich"]!["felder"]!)[bild["ich"]!["glied"]!.GetValue<int>() - 1], "berg")); Ist.Gleich("sure", b.Hole("berg3d", "feld")!["quelle"]!.GetValue<string>(), "wo man war, weiß man Bescheid"); }
+        if (b.Kern.Werte.KannUmplanen)
+        {
+            // Umplanen: was gegangen ist, bleibt, und Nacht stört auf der Karte nicht
+            b.Sende("berg", "umplanen"); b.Oeffne("linie"); Ist.Wahr(b.Hole("berg3d", "bild")!["licht"]!["hoch"]!.GetValue<double>() > 10, "auf der Karte ist es hell"); b.Sende("linie", "loeschen"); var l = b.Hole("berg3d", "bild")!["linien"]!.AsArray(); int gegangen = bild["ich"]!["glied"]!.GetValue<int>() + 1;
+            Ist.Gleich(gegangen, Felder(l.First(x => x!["art"]!.GetValue<string>() == "spur")!["felder"]!).Length, "Löschen geht nur bis dorthin, wo man steht"); b.Sende("linie", "schritt_zurueck"); Ist.Gleich(gegangen, Felder(b.Hole("berg3d", "bild")!["linien"]!.AsArray().First(x => x!["art"]!.GetValue<string>() == "spur")!["felder"]!).Length, "Zurücknehmen auch");
+            b.Sende("linie", "zu_ende"); b.Sende("linie", "planen"); Ist.Gleich("berg", b.Hole("linie", "zeige")!["seite"]!.GetValue<string>(), "danach geht es am Berg weiter"); b.Oeffne("berg"); Ist.Gleich("", b.Hole("berg3d", "bild")!["ich"]!["route"]!.GetValue<string>(), "auf dem neuen Weg");
+        }
+        if (b.Kern.Werte.TourLaeuft) b.Sende("berg", "spielweise", new() { ["nr"] = 2 }); b.Sende("bericht", "start_fragen"); b.Oeffne("bericht"); var namen = b.Hole("bericht", "werte")!["zeilen"]!.AsArray().Select(z => z!["name"]!.GetValue<string>()).ToArray(); Ist.Wahr(namen.Contains("How it ended") && namen.Contains("Time"), "der Bericht hat seine Zeilen");
     }
 
     [Pruefung]
     public static void Andere_Leute_verirrt_Lager_Seile_und_Spuren()
     {
-        using var b = new Betrachter(); b.Sende("ziel", "in_3d"); b.Oeffne("route"); var k = b.Kern; var g = k.Gelaende!; var welt = k.Welt!; var q = k.Ansicht.Frage!; var nose = g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!.Felder; var tag = q.Tag; var karte = welt.Karte(-1);
+        using var b = new Betrachter(); b.Sende("ziel", "in_3d"); b.Oeffne("route"); var k = b.Kern; var g = k.Gelaende!; var welt = k.Welt!; var q = k.Ansicht.Frage!; var nose = g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!.Felder; var tag = q.Tag; var karte = welt.Karte(q.Wer);
         var auge = welt.Sicht.AugenAuf(nose[0]); var sichtbar = welt.Sicht.Sichtbar(auge).Select(x => (x.Feld, x.Entfernung)).ToArray(); int nah = sichtbar.First(x => x.Entfernung is > 200 and < 280).Feld, mittel = sichtbar.First(x => x.Entfernung is > 500 and < 900).Feld, fern = sichtbar.First(x => x.Entfernung is > 1500 and < 4500).Feld, weg = Enumerable.Range(0, g.N).First(f => welt.Sicht.Entfernung(auge, f) < 0);
         AndererAmBerg[] andere = { new("Nah", nah), new("Mittel", mittel, nose[3], 9), new("Fern", fern, nose[4], 10), new("Weg", weg, nose[5], 11), new("Unbekannt", weg) };
         Tourort Ort(double uhr = 12, bool nebel = false, bool glas = false, Verirrung? v = null) => new("probe", new Planlinie { Route = "ROUTE_EL_CAPITAN_THE_NOSE", Gegend = q.Gegend, Ziel = q.Ziel }, 0, 5, uhr, nebel, glas, andere, v);
@@ -121,7 +138,7 @@ public static class BergansichtTests
         var irr = new Verirrung(false, 2, false, new[] { nose[2], mittel }); var o1 = k.Ansicht.Bild(Seitennamen.AmBerg, q, Ort(v: irr)); Ist.Wahr(o1["frage"]!.GetValue<int>() < 0 && o1["ich"]!["irr"]!.AsArray().Count == 0, "solange er es nicht merkt, verrät nichts etwas (P286)");
         Ist.Gleich(nose[2], k.Ansicht.Bild(Seitennamen.AmBerg, q, Ort(v: irr with { Bemerkt = true }))["frage"]!.GetValue<int>(), "bemerkt steht das Fragezeichen an der letzten sicheren Stelle"); var o3 = k.Ansicht.Bild(Seitennamen.AmBerg, q, Ort(v: irr with { Bemerkt = true, Gefunden = true })); Ist.Wahr(o3["frage"]!.GetValue<int>() < 0 && o3["ich"]!["irr"]!.AsArray().Count == 1, "danach ist der Irrweg nachgezeichnet");
         // Ein Lager, das er kennt, eines, das er nicht kennt, ein Seil und eine Spur auf bekannten Feldern
-        welt.Lernen.Geklettert(karte, q.Kopf.Blick, nose[..8], "probe"); k.Lagerbuch.Baue(nose[4], -1, tag, 1); k.Lagerbuch.Baue(nose[12], 7, tag, 1); var weg1 = MountainMaster.Kern.Bewegung.Weg.Ueber(g, nose[..8], k.Unterwegs.Regeln); foreach (var st in weg1.Stellen) if (st.Klettern) k.Unterwegs.Fixseile.Lege(st, tag); welt.Spuren.Tritt(nose[..4], tag, 8);
+        welt.Lernen.Geklettert(karte, q.Kopf.Blick, nose[..8], "probe"); k.Lagerbuch.Baue(nose[4], q.Wer, tag, 1); k.Lagerbuch.Baue(nose[12], 7, tag, 1); var weg1 = MountainMaster.Kern.Bewegung.Weg.Ueber(g, nose[..8], k.Unterwegs.Regeln); foreach (var st in weg1.Stellen) if (st.Klettern) k.Unterwegs.Fixseile.Lege(st, tag); welt.Spuren.Tritt(nose[..4], tag, 8);
         var o4 = k.Ansicht.Bild(Seitennamen.AmBerg, q, Ort()); var schilder = o4["schilder"]!.AsArray().Select(x => x!["name"]!.GetValue<string>()).ToArray(); Ist.Wahr(schilder.Contains("Camp 1") && !schilder.Contains("Camp 2"), "nur Lager, die auf der eigenen Karte stehen (P179)");
         var arten = o4["linien"]!.AsArray().Select(x => x!["art"]!.GetValue<string>()).ToHashSet(); Ist.Wahr(arten.Contains("seil") && arten.Contains("spur"), "Fixseil und Spur sind Linien");
     }

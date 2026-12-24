@@ -14,7 +14,7 @@
 
   <ItemGroup>
     <EmbeddedResource Include="Daten\daten_pflicht.json" />
-    <EmbeddedResource Include="Seiten\Beispiel\*.json" />
+    <EmbeddedResource Include="Seiten\Spiel\*.json" />
   </ItemGroup>
 
 </Project>

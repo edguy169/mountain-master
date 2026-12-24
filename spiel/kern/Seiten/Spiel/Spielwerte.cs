@@ -1,0 +1,128 @@
+using System.Text.Json;
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Leiten;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Seiten.Spiel;
+
+/// <summary>
+/// Die echten Werte hinter allen Seiten (S6.4). Hier steht keine Spielregel: Was man wählt, geht an den Kern, und was der Kern rechnet, wird zu fertigen Zeilen.
+/// Aufgeteilt nach Seiten: Ziel, Team, neuer Kletterer, Packen, Tour, Expedition, Bericht.
+/// </summary>
+public sealed partial class Spielwerte : ISeitenwerte
+{
+    private readonly Spielkern _kern;
+    private readonly Kopfangaben _kopf = new();
+    private Reiseziele? _ziele;
+    private Zustand _z = new();
+    private Tourstand _t = new();
+
+    public Spielwerte(Spielkern kern) => _kern = kern;
+
+    /// <summary>Alle Dateien sind da, und es gibt mindestens ein Gebiet.</summary>
+    public bool Bereit => _ziele is { Gebiete.Count: > 0 };
+
+    public void Bereite()
+    {
+        _kopf.Bereite(); _ziele = null;
+        if (_kern.Daten is not { } d || !_kern.Bericht.Ok) return;
+        _ziele = new Reiseziele(_kern.Wurzel, d, _kern.Bericht);
+    }
+
+    // ---- Kleine Helfer ----------------------------------------------------------------------------------------------------
+
+    private Zufall W => _kern.Wuerfel;
+    private Formate Fmt => _kern.Formate;
+    private string T(string schluessel, params (string, object)[] werte) => _kern.Texte.Hole(schluessel, werte);
+    private bool Englisch => _kern.Texte.Sprache == Texte.Grundsprache;
+    /// <summary>Mitten im Satz schreibt man auf Englisch klein, auf Deutsch bleibt es, wie es ist.</summary>
+    private string ImSatz(string text) => Englisch ? text.ToLowerInvariant() : text;
+    private static int Kreis(int wert, int richtung, int zahl) => zahl == 0 ? 0 : ((wert + Math.Sign(richtung)) % zahl + zahl) % zahl;
+    private static T Naechstes<T>(IReadOnlyList<T> alle, T jetzt, int richtung) { int i = 0; for (; i < alle.Count; i++) if (EqualityComparer<T>.Default.Equals(alle[i], jetzt)) break; return i == alle.Count ? alle[0] : alle[Kreis(i, richtung, alle.Count)]; }
+    private int Wurf(int zahl) => (int)W.RandInt(0, zahl - 1);
+    private static JsonArray Liste(IEnumerable<JsonNode?> x) => new(x.ToArray());
+    private static JsonArray Texteliste(IEnumerable<string> x) => new(x.Select(t => (JsonNode?)JsonValue.Create(t)).ToArray());
+
+    private JsonObject Zeile(string id, string name, string wert, int moeglich = 2) => new() { ["id"] = id, ["name"] = T(name), ["wert"] = wert, ["frei"] = moeglich > 1 };
+    private static JsonObject Paar(string name, string wert, string art = "") => new() { ["name"] = name, ["wert"] = wert, ["art"] = art };
+
+    // ---- Leute ------------------------------------------------------------------------------------------------------------
+
+    private Kletterer K(int nummer) => _kern.Kartei[nummer];
+    private DateOnly Anfang => new(_z.Jahr, _z.Monat, 1);
+    private DateOnly Heute => _t.Laeuft || _t.Bericht is not null ? Tourtag : Anfang;
+
+    /// <summary>In den Daten heißen Städte deutsch. Bergregionen haben überall denselben Namen.</summary>
+    private static readonly Dictionary<string, string> Staedte = new(StringComparer.Ordinal)
+    {
+        ["München"] = "seite.ort_muenchen", ["Köln"] = "seite.ort_koeln", ["Wien"] = "seite.ort_wien", ["Zürich"] = "seite.ort_zuerich", ["Genf"] = "seite.ort_genf", ["Mailand"] = "seite.ort_mailand", ["Turin"] = "seite.ort_turin",
+        ["Bozen"] = "seite.ort_bozen", ["Krakau"] = "seite.ort_krakau", ["Warschau"] = "seite.ort_warschau", ["Prag"] = "seite.ort_prag", ["Brünn"] = "seite.ort_bruenn", ["Moskau"] = "seite.ort_moskau", ["Peking"] = "seite.ort_peking",
+        ["Tiflis"] = "seite.ort_tiflis", ["Kapstadt"] = "seite.ort_kapstadt", ["Tokio"] = "seite.ort_tokio", ["Frunse"] = "seite.ort_frunse",
+    };
+    private string Ortsname(string ort) => Staedte.TryGetValue(ort, out var s) ? T(s) : _kern.Anlage.OrtsName(ort);
+
+    private const int LetztesGeteiltesJahr = 1990;
+    /// <summary>Zur DDR gehören Dresden und die Sächsische Schweiz (Konzept, Lohn und Leben).</summary>
+    private string Landname(string land, string ort) => land != "GERMAN" || _z.Jahr > LetztesGeteiltesJahr ? T(Bezeichnungen.Laender[land]) : T(ort == "Dresden" || ort.Contains("SAXON_SWITZERLAND", StringComparison.Ordinal) ? "seite.land_ddr" : "seite.land_brd");
+
+    private JsonObject Gesicht(Kletterer k, Koerper? koerper = null) => _kopf.Kopf(_kern.Bild(k, Heute, koerper is null ? null : new Befinden(_t.Laeuft ? Tagestufe(Heute.DayNumber - _t.Beginn.DayNumber) : 0, koerper.Energie >= 60 ? 100 : koerper.Energie >= 30 ? 45 : 15, (int)(koerper.Verfassung / 25) * 25, Koerperregeln.Schlimmste(koerper) >= Stufe.Schwer)), k.Nummer);
+    private static readonly int[] Tagestufen = { 0, 2, 5, 10, 18, 30, 45, 60, 80 };
+    /// <summary>Ein Gesicht ändert sich in Stufen. Sonst müsste das ganze Team jeden Tag neu gezeichnet werden, ohne dass man etwas davon sieht.</summary>
+    private static int Tagestufe(int tage) => Tagestufen.Last(t => t <= Math.Max(0, tage));
+    private JsonObject Gesicht(int nummer) => _kern.Kartei.Finde(nummer) is { } k ? Gesicht(k, _t.Laeuft ? _kern.Koerper(nummer) : null) : new JsonObject();
+    private JsonArray Faehigkeitsliste(Kletterer k) => Liste(Enum.GetValues<Faehigkeit>().Select(f => new JsonObject { ["name"] = T(Bezeichnungen.Schluessel(f)), ["wert"] = k[f].ToString() }));
+
+    // ---- Spielstand -------------------------------------------------------------------------------------------------------
+
+    /// <summary>Erst wer wirklich eine Tour anfängt, bekommt Leute. Beim Start soll nichts gewürfelt werden.</summary>
+    private void Sicher() { if (_z.Teams.Count == 0) NeueTour(); }
+
+    public JsonObject Stand() { MerkeEntwurf(); return new() { ["vorher"] = JsonSerializer.SerializeToNode(_z), ["tour"] = JsonSerializer.SerializeToNode(_t) }; }
+
+    /// <summary>Kommt ganz zuletzt, Leute, Welt und Tour hat der Kern dann schon geladen.</summary>
+    public void Uebernehme(JsonObject stand)
+    {
+        var (z, t, n) = (_z, _t, _neu);
+        try
+        {
+            _z = stand["vorher"].Deserialize<Zustand>() ?? throw new FormatException("vorher"); _t = stand["tour"].Deserialize<Tourstand>() ?? new Tourstand(); _neu = null;
+            if (_z.Teams.Count == 0 && !_t.Laeuft && _t.Bericht is null) return;           // gespeichert, bevor eine Tour angefangen war
+            if (_z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0 || _z.Teams.SelectMany(x => x.Leute).Any(i => _kern.Kartei.Finde(i) is null)) throw new FormatException("teams");
+            _ = Berg; if (_z.Neu is { } e) _neu = Entwurf(e); _kern.Ansicht.Vergiss();
+            ZeigeAlles();
+        }
+        catch { (_z, _t, _neu) = (z, t, n); throw; }
+    }
+
+    /// <summary>Rechnet alle Seiten einmal durch. Passt etwas im Spielstand nicht, fällt es hier beim Laden auf und nicht erst beim Klicken.</summary>
+    private void ZeigeAlles()
+    {
+        Ziel(); Team(); Profil(); if (_neu is not null) { Heimat(); Aussehen(); Talent(); Charakter(); }
+        if (_t.Bericht is not null) Bericht(); if (!_t.Laeuft) return;
+        Expedition(); Planung(); Packliste(); if (_t.Unterwegs) AmBerg();
+    }
+
+    public bool TourLaeuft => _t.Laeuft;
+    public bool EndgueltigerTod => _z.EndgueltigerTod;
+
+    /// <summary>Die Welt soll beim Ansehen nichts auswürfeln (§ 70). Ihre Startzahl wird deshalb vom Stand des Würfels abgelesen und bleibt dann.</summary>
+    private long Saat() { long s = 17; foreach (uint x in W.Zustand.Z.Take(8)) s = (s * 31 + x) % int.MaxValue; return Math.Max(1, s); }
+
+    /// <summary>Alles auf Anfang. Wer von der letzten Tour noch lebt, bleibt im Team, ausgeruht und gesund (Annahme, im Bericht S6).</summary>
+    public void NeueTour()
+    {
+        if (!Bereit) return; var alt = _z; bool danach = _t.Bericht is not null; var bleiben = danach ? _t.Leute.Where(n => _kern.Kartei.Finde(n) is not null && !_kern.Koerper(n).Tot).ToList() : new List<int>(); int ich = _t.Ich;
+        _kern.RaeumeTourAb(); _t = new Tourstand(); _neu = null;
+        if (danach && bleiben.Contains(ich))
+        {
+            foreach (var k in _kern.Kartei.Alle.Where(k => !bleiben.Contains(k.Nummer)).ToArray()) _kern.Kartei.Entferne(k);
+            bleiben.Remove(ich); bleiben.Insert(0, ich); _z = new Zustand { Gebiet = alt.Gebiet, Berg = alt.Berg, Route = alt.Route, Jahr = alt.Jahr, Monat = alt.Monat, Stil = alt.Stil, Frei = alt.Frei, Hochtraeger = alt.Hochtraeger, Flaschen = alt.Flaschen, EndgueltigerTod = alt.EndgueltigerTod, Weltsaat = Saat(), Teams = { new TeamStand { Leute = bleiben } }, Woher = alt.Woher.Where(x => bleiben.Contains(x.Key)).ToDictionary(x => x.Key, x => x.Value) };
+            return;
+        }
+        _kern.Kartei.Leeren(); _z = new Zustand { Weltsaat = Saat(), Jahr = 1975, Monat = 6, EndgueltigerTod = danach ? alt.EndgueltigerTod : true, Teams = { new TeamStand() } };
+        var g = _ziele!.Gebiete[0]; _z.Gebiet = g.Karte; NimmBerg(g.Berge[0]);
+        for (int i = 0; i < 2; i++) Dazu(_z.Teams[0], gewuerfelt: true);
+    }
+
+    public JsonObject EigenerKopf() => _t.Laeuft || _t.Bericht is not null ? Gesicht(_t.Ich) : _z.Teams.Count > 0 && _z.Teams[0].Leute.Count > 0 ? Gesicht(_z.Teams[0].Leute[0]) : new JsonObject();
+}

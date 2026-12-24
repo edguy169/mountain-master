@@ -192,16 +192,16 @@ public sealed partial class Bergtour
     // ---- Rasten, schlafen, Tage -------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Sie bleiben, wo sie sind. In der Nacht wird geschlafen, höchstens acht Stunden, davor und am Tag gerastet.</summary>
-    private void Ruhe(Berggruppe g, double stunden, bool lager)
+    private void Ruhe(Berggruppe g, double stunden, bool lager, bool basis = false)
     {
         bool imWinter = false; var gewaermt = new HashSet<int>(); if (lager && g.Medizin > 0) Hoehenmedizin(g);
         while (stunden > .01)
         {
             var leute = g.Lebende.ToList(); if (leute.Count == 0) return; int feld = g.Feld;
             var (was, plaetze, bauen, nass) = V.Nachtlager(leute, feld, g.Zelt, g.Jetzt); if (was == Unterkunft.Huette && lager && !imWinter) { imWinter = true; Winterraum(g, feld); }
-            if (lager && GrabenHoehle(g, leute, feld, was, stunden) is > 0 and var dauert) { stunden -= dauert; continue; }
+            if (lager && !basis && GrabenHoehle(g, leute, feld, was, stunden) is > 0 and var dauert) { stunden -= dauert; continue; }
             if (g.Hoehle == feld && was is not (Unterkunft.Huette or Unterkunft.Zelt)) { was = Unterkunft.Schneehoehle; bauen = 0; nass = false; for (int i = 0; i < plaetze.Length; i++) plaetze[i] = V.L.Nacht(was, leute[i].Geher.Ausstattung.Hat("biwaksack"), plaetze[i].Schlafsack, false, false, kunstfaser: plaetze[i].Kunstfaser).Platz; }
-            if (!lager) for (int i = 0; i < plaetze.Length; i++) plaetze[i] = plaetze[i] with { Schlafsack = Schlafsack.Keiner };
+            if (!lager) for (int i = 0; i < plaetze.Length; i++) plaetze[i] = plaetze[i] with { Schlafsack = Schlafsack.Keiner }; if (basis) (plaetze, bauen, nass) = (leute.Select(_ => new Rastplatz(Platzart.Basislager)).ToArray(), 0, false);          // am Ausgangspunkt schläft man wie im Basislager
             var (hellVon, dunkel) = V.Hell(g.Jetzt); bool nachts = g.Jetzt >= dunkel || g.Jetzt < hellVon; double bis = nachts ? ((g.Jetzt >= dunkel ? V.Hell(g.Jetzt.AddDays(1)).Von : hellVon) - g.Jetzt).TotalHours : (dunkel - g.Jetzt).TotalHours;
             double h = Math.Min(stunden, Math.Max(.05, bis)); bool schlaf = lager && h >= 3 && (nachts || stunden <= 12); if (!schlaf) h = Math.Min(h, 4); else if (h > 8.5) h -= 8;       // erst wach, dann acht Stunden Schlaf bis zum Morgen
             if (schlaf && Math.Min(stunden, Math.Max(.05, bis)) > 8.5) schlaf = false;

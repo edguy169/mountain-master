@@ -21,6 +21,8 @@ public sealed partial class Bergansicht
     private Linienvorrat Vorrat => _kern.Werte.Linien;
     private EigeneKarte Karte(Bergfrage q) => Welt.Karte(q.Wer);
 
+    private Gelaende Hier => _kern.Gelaende ?? throw new InvalidOperationException("Keine Gegend betreten");
+
     private void VergissLinie()
     {
         _aus.Clear(); _start = _feld = _stelle = _gewaehlt = -1; _fest = 0; _route = _umplanen = ""; _war = ("", 0);
@@ -36,11 +38,14 @@ public sealed partial class Bergansicht
         string k = p.Eigene ? string.Join(',', p.Felder) + "|" + string.Join(',', p.Ergaenzt) : p.Route;
         if (_aus.TryGetValue(k, out var l)) return l;
         if (_aus.Count > 200) _aus.Clear();
-        if (!p.Eigene) return _aus[k] = Linie.Aus(G.Route(p.Route) ?? throw new InvalidDataException("Route " + p.Route));
+        if (!p.Eigene) return _aus[k] = Linie.Aus(Hier.Route(p.Route) ?? throw new InvalidDataException("Route " + p.Route));
         var er = new bool[p.Felder.Length];
         foreach (int i in p.Ergaenzt) if (i >= 0 && i < er.Length) er[i] = true;
-        return _aus[k] = Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, p.Felder, er);
+        return _aus[k] = Linie.Neu(Hier, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, p.Felder, er);
     }
+
+    /// <summary>Die Linie zu dem, was geplant ist, in der betretenen Gegend.</summary>
+    internal Linie LinieAus(Planlinie p) => Aus(p);
 
     private Planlinie Plan(Bergfrage q, Linie l)
     {
@@ -266,7 +271,7 @@ public sealed partial class Bergansicht
             var zuFuss = unten.Where(f => { foreach (int n in G.Nachbarn(f)) if (G.Z[n] < G.Z[f] && G.Art[n] <= Gelaende.Gehgelaende) return true; return false; }).ToArray();
             if (zuFuss.Length > 0) unten = zuFuss;
             double kante = oben.Length == 0 ? 0 : oben.Min(f => G.Z[f]);
-            _vorschlaege = Planer.Vorschlaege(Karte(q), q.Kopf, unten, Oben(q).ToArray(), q.Wer, darf: f => G.Wand[f] == netz.Nr + 1 || G.Z[f] >= kante);
+            _vorschlaege = Planer.Vorschlaege(Karte(q), q.Kopf, unten, Oben(q).ToArray(), q.Wer, darf: f => G.Wand[f] == netz.Nr + 1 || G.Z[f] >= kante, kurz: Kurz.WennZuSchwer, wand: netz.Nr);
         }
         // Ohne Wand geht es von unten nach oben, wo er einen Weg sieht
         if (_vorschlaege.Count == 0) _vorschlaege = Planer.Vorschlaege(Karte(q), q.Kopf, Fuesse(q, gewaehlt), Oben(q).ToArray(), q.Wer);
@@ -312,10 +317,10 @@ public sealed partial class Bergansicht
         if (!Vorrat.Gemerkt.Any(p => p.Gegend == e.Gegend && p.Route == e.Route && string.Join(',', p.Felder) == s)) Vorrat.Gemerkt.Add(e);
     }
 
-    /// <summary>Diese Linie wird geplant, vor der Tour als Route und am Berg als neuer Weg. Nein, solange sie nicht oben ankommt.</summary>
+    /// <summary>Diese Linie wird geplant, vor der Tour als Route und am Berg als neuer Weg. Sie darf in der Wand enden, wenn man von dort abseilen kann (P340).</summary>
     public bool Plane(Bergfrage q)
     {
-        if (Entwurf(q) is not { } l || !KommtOben(q, l)) return false;
+        if (Entwurf(q) is not { } l || l.Anzahl < 2 || _umplanen.Length > 0 && _fest > 0 && !_kern.Werte.KannUmplanen || !Planer.Ende(l, Karte(q), q.Kopf).Geht) return false;
         _kern.Werte.RouteNehmen(Vorrat.Entwurf!);
         return true;
     }
@@ -354,7 +359,7 @@ public sealed partial class Bergansicht
     /// <summary>Die Werte der Seite zum Ziehen einer Linie (Vorlage new_route.png).</summary>
     public JsonObject Linienseite(Bergfrage q)
     {
-        var l = Entwurf(q); var zeilen = new JsonArray(); string meinung = "", grund = ""; bool oben = false; var wert = new JsonArray();
+        var l = Entwurf(q); var zeilen = new JsonArray(); string meinung = "", grund = ""; bool oben = false, bis = false; var wert = new JsonArray();
         if (l is not null)
         {
             var m = Planer.Beurteile(l, Karte(q), q.Kopf);
@@ -365,9 +370,10 @@ public sealed partial class Bergansicht
             zeilen.Add(Zeile(T("seite.linie_schlafplaetze"), schlaf == 0 ? T("seite.linie_noch_keine") : Fmt.Zahl(schlaf), schlaf == 0 && m.Tage > 1 ? "achtung" : ""));
             if (nie > 0) zeilen.Add(Zeile(T(nie == 1 ? "seite.linie_nie_eins" : "seite.linie_nie", ("zahl", nie)), "", "achtung"));
             foreach (var z in Wert(q, l)) wert.Add(z);
-            meinung = string.Join(' ', m.Saetze.Select(_kern.Texte.Hole));
-            oben = KommtOben(q, l);
-            grund = oben ? "" : T("seite.linie_nicht_oben");
+            meinung = string.Join(' ', m.Saetze.Where(x => x.Schluessel is not ("linie.kein_gipfel" or "linie.kein_stand")).Select(_kern.Texte.Hole));
+            // Ein Ende in der Wand ist erlaubt, wenn man dort abseilen kann. Dann steht da, was das heißt, statt dass der Knopf gesperrt ist (P340)
+            var (wo, geht) = Planer.Ende(l, Karte(q), q.Kopf); bis = KommtOben(q, l); oben = geht && l.Anzahl > 1;
+            grund = !geht ? T("linie.kein_stand") : bis ? "" : T(wo == Linienende.InDerWand ? "seite.linie_ende_wand" : "seite.linie_ende_unten");
         }
         else if (_keiner) meinung = T("seite.linie_kein_vorschlag");
         var stelle = new JsonObject();
@@ -382,7 +388,7 @@ public sealed partial class Bergansicht
             ["felder"] = l is null ? "" : T(l.Anzahl == 1 ? "seite.linie_ein_feld" : "seite.linie_felder", ("zahl", l.Anzahl)),
             ["zeilen"] = zeilen, ["wert"] = wert, ["meinung"] = meinung, ["feld"] = _feld >= 0 ? Feld(q, _feld) : new JsonObject(), ["stelle"] = stelle,
             ["vorschlaege"] = new JsonArray(_vorschlaege.Select((v, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["an"] = i == _gewaehlt, ["text"] = Schwerste(q, v.Linie), ["art"] = TrautArt[(int)v.Meinung.Zutrauen] == "ok" ? "" : "achtung" }).ToArray()),
-            ["kann_zurueck"] = l is not null && l.Anzahl > Math.Max(1, _fest) || _start >= 0, ["kann_fertig"] = l is not null && !oben, ["oben"] = oben, ["grund"] = grund,
+            ["kann_zurueck"] = l is not null && l.Anzahl > Math.Max(1, _fest) || _start >= 0, ["kann_fertig"] = l is not null && !bis, ["oben"] = oben, ["grund"] = grund,
             ["fertig"] = T("seite.linie_fertig", ("name", q.Name)), ["umplanen"] = _fest > 0,
         };
     }

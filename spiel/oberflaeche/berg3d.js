@@ -51,13 +51,16 @@ function vorschau(ziel, route) {
   A.an(true);
 }
 
-async function lade(neu, ziel, route) {
+/** Karten liegen in massive/ oder im Kartenprojekt daneben. Im Fenster hat das einen eigenen Namen, die Probe reicht es unter /karten/ durch. */
+const NEBENAN = location.protocol === 'https:' ? location.protocol + '//karten.' + location.hostname + '/' : '/karten/';
+
+async function lade(neu, ziel, route, nebenan) {
   A.an(false);
   erste = true;
   ordner = neu; geladen = false; wissen = schnee = bild = null; stand = ''; blickNr = null; vorn = false; melde();
   const n = ++nummer;
   try {
-    await A.ladeMassiv({ ordner: neu });
+    await A.ladeMassiv({ ordner: neu, basis: nebenan ? NEBENAN : '../../massive/' });
     if (n !== nummer) return;
     geladen = true;
     if (wissen && bild) anwenden(true); else { vorschau(ziel, route); melde(); }
@@ -142,7 +145,7 @@ function legende() {
   unten.append(...links, h('span', '.spaeter', null, rechts || t('seite.alle_3d_blass')));
 }
 
-Bruecke.auf(KANAL, 'gegend', d => { t0 = performance.now(); lade(d.ordner, d.ziel, d.route); });
+Bruecke.auf(KANAL, 'gegend', d => { t0 = performance.now(); lade(d.ordner, d.ziel, d.route, d.nebenan); });
 Bruecke.auf(KANAL, 'wissen', async d => { const n = nummer, daten = await auspacken(d.daten); if (n !== nummer) return; stand = d.stand; wissen = { daten, neu: true }; anwenden(); });
 Bruecke.auf(KANAL, 'schnee', async d => { const n = nummer, daten = await auspacken(d.daten); if (n !== nummer || !daten && !(schnee && schnee.daten)) return; schnee = { daten, neu: true }; anwenden(); });
 Bruecke.auf(KANAL, 'bild', d => { if (d.seite !== seite) return; bild = d; karte.hidden = true; anwenden(); });

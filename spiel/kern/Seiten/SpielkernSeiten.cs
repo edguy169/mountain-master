@@ -1,14 +1,14 @@
 using System.Text.Json.Nodes;
 using MountainMaster.Kern.Seiten;
-using MountainMaster.Kern.Seiten.Beispiel;
+using MountainMaster.Kern.Seiten.Spiel;
 
 namespace MountainMaster.Kern;
 
 /// <summary>Was der Rechenkern für die Seiten der Oberfläche hält: ihre Werte, welche gerade gezeigt wird, dazu Speichern, Laden und Beenden aus dem Menü.</summary>
 public sealed partial class Spielkern
 {
-    /// <summary>Woher die Seiten ihre Werte haben (S6 mit festen Beispielwerten).</summary>
-    public ISeitenwerte Werte => _werte ??= new Beispielwerte(this);
+    /// <summary>Woher die Seiten ihre Werte haben.</summary>
+    public ISeitenwerte Werte => _werte ??= new Spielwerte(this);
     private ISeitenwerte? _werte;
     public Formate Formate { get; private set; } = null!;
     public Ablauf Ablauf { get; } = new();
@@ -60,7 +60,7 @@ public sealed partial class Spielkern
 
     private void SpeichereSeiten(JsonObject stand)
     {
-        stand["seite"] = Ablauf.OhneEinstellungen;
+        stand["seite"] = SeiteNachDemLaden(Ablauf.OhneEinstellungen);        // so, wie es nach dem Laden weitergeht
         if (Ablauf.Offen is not null) stand["ueber"] = Ablauf.Offen;
         if (Werte.TourLaeuft) stand[TourImStand] = _tour;
         stand["werte"] = Werte.Stand();
@@ -131,6 +131,7 @@ public sealed partial class Spielkern
     /// <returns>Nein, wenn das Speichern nicht ging. Der Spieler hat dann schon eine Meldung bekommen, aber nur einmal, bis es wieder geht.</returns>
     public bool NachEntscheidung()
     {
+        if (_imKlick) { _nachDemKlick = true; return true; }
         bool laeuft = Werte.TourLaeuft, geendet = _tourLief && !laeuft;
         _tourLief = laeuft;
         if (_beendet || !laeuft && !geendet) return true;
@@ -142,13 +143,19 @@ public sealed partial class Spielkern
         return false;
     }
 
+    private bool _imKlick, _nachDemKlick;
+    /// <summary>Solange ein Klick noch rechnet, wird nicht gespeichert, sonst stünde ein halber Schritt in der Datei. Danach fragt die Seite mit <see cref="NachDemKlick"/>.</summary>
+    internal T InEinemZug<T>(Func<T> klick) { _imKlick = true; _nachDemKlick = false; try { return klick(); } finally { _imKlick = false; } }
+    /// <summary>Hat während des Klicks jemand speichern wollen?</summary>
+    internal bool NachDemKlick { get { bool x = _nachDemKlick; _nachDemKlick = false; return x; } }
+
     /// <summary>Die Tour beginnt. Gibt die erste Seite, oder die Frage, ob die andere gespeicherte Tour weg darf.</summary>
     internal string GeheLos(bool gefragt = false)
     {
         if (!gefragt && Werte.EndgueltigerTod && AndereTourGespeichert) return Frage(new Rueckfrage(Rueckfragenart.LosgehenErsetzt));
         _tour = Guid.NewGuid().ToString("N");
         _tourLief = true;
-        return Werte.TourStarten();
+        string seite = Werte.TourStarten(); _tourLief = Werte.TourLaeuft; return seite;
     }
 
     /// <summary>Speichern im Menü. Gibt die Frage, wenn dabei eine andere Tour verloren ginge, sonst nichts.</summary>

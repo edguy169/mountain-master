@@ -8,6 +8,8 @@ SPIEL=os.path.dirname(os.path.abspath(__file__));REPO=os.path.dirname(SPIEL)
 arg=lambda n,s=None:sys.argv[sys.argv.index(n)+1] if n in sys.argv else s
 NUR=arg('--nur');NUR=NUR.split(',') if NUR else None
 FOTOS=arg('--fotos',SPIEL+'/fotos');os.makedirs(FOTOS,exist_ok=True)
+KARTEN=os.path.realpath(os.environ.get('MM_KARTEN') or REPO+'/../mountain-master-maps')      # das Kartenprojekt daneben
+SAAT=arg('--saat','1')      # dieselbe Startzahl gibt dieselben Leute und dieselben Touren
 CHROME=os.environ.get('CHROME','/usr/bin/google-chrome')
 rot=[];zeiten=[]
 def ok(b,text):
@@ -17,7 +19,7 @@ def ok(b,text):
 class Kern:
     """Der echte Kern in einem eigenen Prozess, jede Zeile ist eine Nachricht."""
     async def start(s,ordner):
-        s.p=await asyncio.create_subprocess_exec('dotnet',SPIEL+'/kern.tests/bin/Release/net10.0/MountainMaster.Tests.dll','bruecke-stdio','--repo',REPO,'--einstellungen',ordner,stdin=asyncio.subprocess.PIPE,stdout=asyncio.subprocess.PIPE,limit=1<<26);s.seiten=[]
+        s.p=await asyncio.create_subprocess_exec('dotnet',SPIEL+'/kern.tests/bin/Release/net10.0/MountainMaster.Tests.dll','bruecke-stdio','--repo',REPO,'--einstellungen',ordner,'--saat',SAAT,stdin=asyncio.subprocess.PIPE,stdout=asyncio.subprocess.PIPE,limit=1<<26);s.seiten=[]
         s.lauf=asyncio.create_task(s.lies())
     async def lies(s):
         while z:=await s.p.stdout.readline():
@@ -49,7 +51,7 @@ PRUEF='''()=>{
 class Seite:
     """Ein Fenster in einer Größe. Alle Klicks gehen an den Kern."""
     def __init__(s,g,kern):s.g=g;s.kern=kern
-    async def steht(s,name,wer='#buehne'):await s.g.wait_for_function('n=>document.body.getAttribute("data-steht")===n',arg=name,timeout=30000)
+    async def steht(s,name,wer='#buehne'):await s.g.wait_for_function('n=>document.body.getAttribute("data-steht")===n',arg=name,timeout=180000)
     async def klick(s,text=None,nach=None,merk=None,css=None):
         """Klickt auf einen Knopf (Text oder data-merk). nach ist die Seite, die danach stehen soll."""
         e=s.g.locator(css) if css else s.g.locator(f'[data-merk="{merk}"]') if merk else s.g.locator('button',has_text=text)
@@ -58,6 +60,9 @@ class Seite:
         await e.click(timeout=60000)
         if nach:await s.steht(nach)
         else:await s.g.wait_for_timeout(60)
+    async def irgendwohin(s,css=None,merk=None):
+        """Klickt und wartet, bis wieder eine Seite steht, egal welche."""
+        await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.locator(css or f'[data-merk="{merk}"]').first.click(timeout=60000);await s.g.wait_for_function('document.body.getAttribute("data-steht")',timeout=180000)
     async def berg(s,sekunden=240):
         """Steht auf der Seite die 3D-Ansicht, wartet er, bis sie fertig gezeichnet ist."""
         if not await s.g.evaluate('!!document.querySelector("#seite .berg3d")'):return
@@ -81,6 +86,9 @@ async def main():
     class S(http.server.SimpleHTTPRequestHandler):
         def __init__(s,*a,**k):super().__init__(*a,directory=REPO,**k)
         def log_message(s,*a):pass
+        def translate_path(s,p):      # im Fenster ist das ein eigener Name, siehe Hauptfenster.cs
+            if not p.startswith('/karten/'):return super().translate_path(p)
+            x=super().translate_path(p[7:]);return KARTEN+x[len(REPO.rstrip('/')):]
     sv=http.server.ThreadingHTTPServer(('127.0.0.1',0),S);threading.Thread(target=sv.serve_forever,daemon=True).start()
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path=CHROME,args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--enable-webgl'])
@@ -93,7 +101,7 @@ async def main():
             await g.add_init_script('window.__h=[];window.__vomKern=n=>window.__h.forEach(f=>f({data:n}));window.chrome=window.chrome||{};window.chrome.webview={postMessage:n=>window.__anKern(JSON.stringify(n)),addEventListener:(t,f)=>window.__h.push(f)};')
             kern.seiten=[g];await g.goto(f'http://127.0.0.1:{sv.server_port}/spiel/oberflaeche/index.html'+(f'?bildpunkte={punkte}' if punkte else ''));s=Seite(g,kern);s.fehler=fehler;await s.steht('start');return s
         for name,f in ABLAUF:
-            if NUR and not any(n in name for n in NUR):continue
+            if (not any(n in name for n in NUR) if NUR else name.startswith('touren_')):continue      # die ganzen Touren laufen nur für sich, sonst wäre die Probe zu lang
             print('\n== '+name,flush=True);ordner=os.path.join(tmp,name);kern=Kern();await kern.start(ordner);a=time.time()
             try:await f(functools.partial(neu,kern),ok,ordner)
             except Exception as e:

@@ -1,0 +1,91 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Leiten;
+using MountainMaster.Kern.Linien;
+using Teil = MountainMaster.Kern.Bewegung.Teil;
+
+namespace MountainMaster.Kern.Seiten.Spiel;
+
+// Die Packliste (P140, P325). Was mitmuss, rechnet der Planer, der Spieler schiebt es zwischen den Rucksäcken hin und her
+public sealed partial class Spielwerte
+{
+    private const string Essen = "essen";
+    private string Packschluessel => string.Join('|', _z.Gebiet, _z.Berg, _z.Linien.Gewaehlt is { Eigene: true } l ? string.Join(',', l.Felder) : Zielroute?.Id, _z.Jahr, _z.Monat, _z.Stil, _z.Frei, _z.Hochtraeger, string.Join(',', _z.Teams[0].Leute));
+    /// <summary>Die Linie, die man vorhat.</summary>
+    private Planlinie Planlinie => _z.Linien.Gewaehlt ?? new Planlinie { Route = _z.Route, Gegend = _z.Gebiet, Ziel = _z.Berg };
+
+    public void NeuPacken() { if (_t.Laeuft) return; Sicher(); _z.Packliste = null; Packe(); }
+    /// <summary>Hat sich an Route, Zeit oder Team etwas geändert, wird neu gepackt. Sonst bleibt, was der Spieler verschoben hat.</summary>
+    private void Packe()
+    {
+        if (_z.Packliste is not null && _z.GepacktFuer == Packschluessel || !Betritt()) return; var leute = _z.Teams[0].Leute.Select(K).ToArray(); int n = leute.Length; var linie = _kern.Ansicht.LinieAus(Planlinie); var (auf, ab) = _kern.Wege(linie, _z.Berg, leute[0].Nummer);
+        var liste = _kern.Lagerplaner.Packliste; var rechnung = _kern.Unterwegs.Rechnung; double ration = _kern.Lagerregeln.RationKg, hoch = auf.Stellen.Max(s => (double)_kern.Gelaende!.Z[s.FeldBis]);
+        var p = liste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => ((double)k[Faehigkeit.Fels], (double)k[Faehigkeit.Eis])).ToArray(), _z.Jahr, (Stil)(5 - (int)_z.Stil), _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: _z.Hochtraeger);
+        var packs = leute.Select(_ => new List<Packstueck>()).ToList(); var bleibt = new List<Packstueck>(); var gemeinsam = new List<Packstueck>();
+        foreach (var z in p.Zeilen.Where(z => !z.FuerHochtraeger))
+        {
+            double je = z.Kg / z.Menge; bool eigen = z.Modell is not null && liste.Markt.Teil(z.Teil).FuerJeden && z.Menge == n && z.Teil != Teil.Seil;
+            if (z.Modell is null) { var x = new Packstueck { Teil = z.Teil, Menge = z.Menge, Kg = z.Kg }; if (MitLagern) bleibt.Add(x); else gemeinsam.Add(x); continue; }              // Fixseil und Haken zum Abseilen
+            for (int i = 0; i < z.Menge; i++) { var x = new Packstueck { Teil = z.Teil, Modell = z.Modell.Id, Kg = je }; if (eigen) packs[i].Add(x); else gemeinsam.Add(x); }
+        }
+        // Essen für alle Nächte und einen Tag mehr. Mit Lagern essen sie, was dort liegt
+        if (!MitLagern) foreach (var x in packs) x.Add(new Packstueck { Teil = Essen, Menge = p.Naechte + 1, Kg = (p.Naechte + 1) * ration });
+        var kann = Kann(leute, hoch); foreach (var x in gemeinsam.OrderByDescending(x => x.Kg)) packs[Enumerable.Range(0, n).MinBy(i => (packs[i].Sum(y => y.Kg) + x.Kg) / kann[i])].Add(x);
+        packs.Add(bleibt); _z.Packliste = packs; _z.Naechte = p.Naechte; _z.GepacktFuer = Packschluessel;
+    }
+    private double[] Kann(IReadOnlyList<Kletterer> leute, double hoehe) => leute.Select(k => _kern.Unterwegs.Regeln.KannTragen(k[Faehigkeit.Kraft], hoehe, Bewegungsregeln.Lastgelaende.Steil)).ToArray();
+
+    private string Teilname(Packstueck x)
+    {
+        if (x.Teil == Essen) return T(x.Menge == 1 ? "seite.spiel_teil_essen_eins" : "seite.spiel_teil_essen", ("zahl", Fmt.Zahl(x.Menge, 1))); if (x.Modell.Length == 0) return T(x.Teil == Kern.Packliste.Fixseil ? "seite.spiel_teil_fixseil" : "seite.spiel_teil_abseilhaken", ("zahl", Fmt.Zahl(x.Menge)));
+        var t = _kern.Lagerplaner.Packliste.Markt.Teil(x.Teil); return T(t.Modelle.FirstOrDefault(m => m.Id == x.Modell)?.TextSchluessel ?? t.TextSchluessel);
+    }
+
+    public JsonObject Packliste()
+    {
+        Sicher(); if (!_t.Laeuft) Packe(); var leute = _t.Laeuft ? Seilschaft.Select(m => m.Nummer).ToList() : _z.Teams[0].Leute; var packs = _t.Laeuft ? Rucksaecke() : _z.Packliste ?? leute.Select(_ => new List<Packstueck>()).Append(new()).ToList();
+        double hoch = _kern.Gelaende is { } g && _kern.Ansicht.LinieAus(Planlinie) is var l ? l.Felder.Max(f => (double)g.Z[f]) : Berg.Hoehe; var kann = Kann(leute.Select(K).ToArray(), hoch); bool gezogen = packs.Any(p => p.Any(x => x.Teil == Teil.Nachzug));
+        return new JsonObject
+        {
+            ["auf_tour"] = _t.Laeuft,
+            ["spalten"] = Liste(packs.Select((teile, i) =>
+            {
+                double kg = teile.Sum(x => x.Kg); bool person = i < leute.Count; var o = new JsonObject { ["name"] = person ? K(leute[i]).Name : T("seite.spiel_bleibt", ("ort", Startort)), ["gewicht"] = Fmt.Gewicht(kg), ["zu_viel"] = person && !gezogen && kg > kann[i], ["teile"] = Liste(teile.Select(x => new JsonObject { ["name"] = Teilname(x), ["gewicht"] = Fmt.Gewicht(x.Kg) })) };
+                if (person) o["gesicht"] = Gesicht(leute[i]); return o;
+            })),
+        };
+    }
+
+    public void Verschieben(int von, int teil, int nach)
+    {
+        if (_t.Laeuft) { GibWeiter(von, teil, nach); return; } if (_z.Packliste is not { } p || von < 0 || von >= p.Count || nach < 0 || nach >= p.Count || von == nach || teil < 0 || teil >= p[von].Count) return;
+        var x = p[von][teil]; p[von].RemoveAt(teil); if (x.Teil == Essen && p[nach].FirstOrDefault(y => y.Teil == Essen) is { } da) { da.Menge += x.Menge; da.Kg += x.Kg; } else p[nach].Add(x);
+    }
+
+    // ---- Losgehen ------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Aus der Packliste wird, was jeder wirklich dabeihat. Gegessen wird gemeinsam, egal wer das Essen trägt.</summary>
+    private List<Spielkern.Rucksack> Gepackt()
+    {
+        Packe(); var leute = _z.Teams[0].Leute; var p = _z.Packliste!; double essen = p.SkipLast(1).Sum(x => x.Where(y => y.Teil == Essen).Sum(y => y.Menge)) / leute.Count; var markt = _kern.Lagerplaner.Packliste.Markt;
+        return leute.Select((nr, i) =>
+        {
+            var a = new Ausstattung(); foreach (var x in p[i].Where(x => x.Modell.Length > 0)) a[x.Teil] = new Geraet(markt.Teil(x.Teil).Modelle.First(m => m.Id == x.Modell)) { Gekauft = _z.Jahr };
+            return new Spielkern.Rucksack(nr, a, p[i].Sum(x => x.Kg), essen);
+        }).ToList();
+    }
+
+    // ---- Unterwegs -------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Was die Leute gerade dabeihaben, ohne eine Spalte für das, was unten liegt.</summary>
+    private List<List<Packstueck>> Rucksaecke() => Seilschaft.Select(m =>
+    {
+        var l = m.Geher.Ausstattung.Alle.Where(x => x.Geraet.Zustand != Geraetezustand.Kaputt).Select(x => new Packstueck { Teil = x.Teil, Modell = x.Geraet.Modell.Id, Kg = x.Geraet.Modell.Kg }).ToList(); if (m.Rationen > .05) l.Add(new Packstueck { Teil = Essen, Menge = Math.Round(m.Rationen, 1), Kg = m.Rationen * _kern.Lagerregeln.RationKg }); return l;
+    }).ToList();
+    /// <summary>Einer gibt einem anderen aus seiner Seilschaft etwas. Hat der es schon, geht es nicht. Essen teilen sie sowieso.</summary>
+    private void GibWeiter(int von, int teil, int nach)
+    {
+        var l = Seilschaft; if (von < 0 || von >= l.Count || nach < 0 || nach >= l.Count || von == nach) return; var r = Rucksaecke()[von]; if (teil < 0 || teil >= r.Count || r[teil].Modell.Length == 0) return; var (a, b) = (l[von].Geher, l[nach].Geher); string t = r[teil].Teil; if (a.Ausstattung[t] is not { } g || b.Ausstattung.Hat(t)) return;
+        b.Ausstattung[t] = g; a.Ausstattung[t] = null; a.LastKg = Math.Max(0, a.LastKg - g.Modell.Kg); b.LastKg += g.Modell.Kg; _kern.Vorausschau.Vergiss();
+    }
+}
