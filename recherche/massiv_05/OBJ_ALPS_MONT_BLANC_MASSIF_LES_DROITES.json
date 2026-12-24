@@ -1,0 +1,2395 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_LES_DROITES",
+ "name": "Les Droites",
+ "hoehe": 4000,
+ "lat": 45.9318,
+ "lon": 6.9894,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.com/wiki/Droites"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Les Droites",
+   "lat": 45.9318,
+   "lon": 6.9894,
+   "z": 4000,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Couvercle",
+   "lat": 45.91708,
+   "lon": 6.95514,
+   "z": 2687,
+   "genau": "geschätzt",
+   "baujahr": 1904,
+   "lager": "CAMP_ALPS_COUVERCLE",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge d'Argentière",
+   "lat": 45.95653,
+   "lon": 6.99653,
+   "z": 2771,
+   "genau": "geschätzt",
+   "baujahr": 1933,
+   "lager": "CAMP_ALPS_ARGENTIERE",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwand, Argentière-Gletscher",
+   "lat": 45.93653,
+   "lon": 6.98903,
+   "z": 3000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 4.000 m aus daten/massivliste.json und Wikipedia, die Koordinate nach SummitPost (45,9318 Nord, 6,9894 Ost), die Koordinate der Massivliste liegt im Höhengitter bei 3.330 m und damit weit unter dem Gipfel, das Gitter glättet die Nadel (am Gipfel nur etwa 3.730 m). Hüttenhöhen aus der Hüttenliste (Couvercle 1904, Argentière 1933), Lage aus Gitterpunkten gleicher Höhe. Der Fuß der Nordwand (rund 3.000 m) und alle Zwischenpunkte der Nordwand sind Gitterpunkte der gewollten Höhe, ihre Lage ist je nach Route nur grob, die Nordwandrouten sind in der Breite verschoben, um sie zu trennen.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Verlauf, Länge, Grad und Erstbegeher von Les Talibans, Éperon oriental, Maria Callas Memorium, Goulotte Parkin (nur Namen aus den Daten), Grad und Verlauf von Barnoud-Marsigny, Boivin-Gabarrou, Jackson, Rhem-Vimal, Goulotte Tristan (nur Wikimedia-Beschriftung), Jahr der Messner-Route (nur Daten). Die Wikimedia-Seite ließ sich nur als Suchergebnis lesen (Abruf scheiterte). Erstbegeher aus daten/routen.json (Andreas Bühler, Corrado Monti) stimmen mit den gelesenen Quellen nicht überein. Nicht aufgenommen: Écaille épique 2011, Baptistoune 1994, Couzy-Salson, Westgipfel-Routen, Überschreitung der Droites (Verlauf nur zum Teil gelesen).",
+ "routen": [
+  {
+   "id": "ROUTE_LES_DROITES_NORMAL_ROUTE_NORTHEAST_RIDGE",
+   "name": "Normalweg von Süden, Couvercle, Südwestpfeiler zum Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1876,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Henri Cordier, Thomas Middlemore, John Oakley Maund, Johann Jaun und Andreas Maurer, 7. August 1876",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (Wikipedia), III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.91708,
+     "lon": 6.95514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher unter der Südwand (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.921,
+     "lon": 6.979,
+     "z": 2962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, 3350 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.9258,
+     "lon": 6.989,
+     "z": 3337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler, 3596 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.9278,
+     "lon": 6.989,
+     "z": 3596,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscherrand vom Couvercle (Teilhöhen geschätzt)",
+     "von_z": 2687,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Talèfre-Gletscher mit Spalten zum Fuß der Südwand (Teilhöhen geschätzt)",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Schneehang und schräge Rinne zum Pfeiler, Steinschlag ab dem späten Vormittag (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Gemischter Pfeiler der Südwand, III, meist leichter (Teilhöhen geschätzt)",
+     "von_z": 3350,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Schneegrat zur Gipfelkante, dann leichter Weg nach links zum Hauptgipfel (Teilhöhen geschätzt)",
+     "von_z": 3800,
+     "bis_z": 4000,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=65169"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/south-ridge-normal-route/155934",
+    "https://en.wikipedia.com/wiki/Droites",
+    "https://www.ukclimbing.com/logbook/c.php?i=65169",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites normal route Brèche des Droites east ridge Couvercle Talèfre first ascent 1876 Cordier Kennedy grade AD",
+    "Abruf https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites"
+   ],
+   "offen": "SummitPost (Südgrat, Normalweg) nennt gemischt III, meist leichter, 600 m, dreieinhalb Stunden Kletterzeit, sechs bis sieben Stunden ab der Couvercle-Hütte, Erstbegehung am 7.8.1876 durch Cordier, Middlemore, Maund, Jaun und Maurer. Wikipedia nennt als leichtesten Weg den Ostgrat (Gletscherzustieg, dann Felskletterei, AD), SummitPost warnt vor Steinschlag in der schrägen Rinne am Nachmittag und im großen Hang zur Scharte am späten Vormittag. Der Name Andreas Bühler in daten/routen.json (1876) ist in den Quellen nicht belegt, Andreas Maurer war dabei. Der Daten-Name der Route (Nordostgrat) passt nicht zur Südseiten-Linie der Quellen, die hier beschrieben ist. Teilhöhen und Verlauf der Mitte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_CLASSIC",
+   "name": "Cornuau-Davaille, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "jahr_genau": "belegt",
+   "erstbegeher": "P. Cornuau und M. Davaille, 5. bis 10. September 1955",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "V A1 (SummitPost), IV 5.9 A1 WI4+/5 (Alpinist)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cornuau-Davaille, Mitte, 3350 m (Höhe und Lage geschätzt)",
+     "lat": 45.93392,
+     "lon": 6.989,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cornuau-Davaille, Mitte, 3650 m (Höhe und Lage geschätzt)",
+     "lat": 45.9324,
+     "lon": 6.98915,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und Eishang zum Wandfuß (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_droites-3496/cornau-davaille-65176"
+    },
+    {
+     "name": "Eisfelder und Mixedstufen der linken Wandhälfte, 60 bis 70 Grad im Mittel (Teilhöhen geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/cornuau-davaille-classic-route/155938"
+    },
+    {
+     "name": "Obere Wand, Rissklettern und Technik, A1 (Teilhöhen geschätzt)",
+     "von_z": 3750,
+     "bis_z": 3950,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_droites-3496/cornau-davaille-65176"
+    },
+    {
+     "name": "Gipfelgrat (Teilhöhen geschätzt)",
+     "von_z": 3950,
+     "bis_z": 4000,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/cornuau-davaille-classic-route/155938"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/les_droites-3496/cornau-davaille-65176",
+    "https://Summitpost.org/cornuau-davaille-classic-route/155938",
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.gulliver.it/?p=358681",
+    "https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites \"Éperon Tournier\" OR \"Tournier Spur\" first ascent 1950s \"Talibans\" \"Maria Callas\" \"Rhem\" north face Droites route list",
+    "Abruf https://www.ukclimbing.com/logbook/crags/les_droites-3496/cornau-davaille-65176"
+   ],
+   "offen": "UKC nennt 1000 m, die Originalroute der Nordwand, lange als schwerste Mixedroute der Alpen, mit heutigem Gerät an einem Tag möglich, Erstbegehung durch P. Cornau und M. Davaille am 10. September 1955. SummitPost nennt 5. bis 10.9.1955, Ph. Conuau und M. Davaille, extremes Mixed, bis 70 Grad (Scottish 4/5), im Mittel 60 Grad, V, A1, 1050 m, 10 bis 20 Stunden. Alpinist nennt IV, 5.9, A1, WI4+/5, 1000 m, Erstbegehung über fünf Tage vor der Zeit der modernen Eisgeräte. Die Schreibweise des Namens wechselt (Cornuau, Cornau, Conuau). In daten/routen.json steht 1915 als Erstbegehungsjahr mit dem Namen Corrado Monti, die Quellen nennen 1955 und andere Namen, daher gilt 1955. Der genaue Verlauf steht in keiner gelesenen Quelle, die Teilhöhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_MESSNER_ROUTE_NORTH_FACE",
+   "name": "Messner-Rampe, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1969, Name Messner)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "75 bis 80 Grad (Rockfax)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Messner-Rampe, Mitte, 3250 m (Höhe und Lage geschätzt)",
+     "lat": 45.93464,
+     "lon": 6.989,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Messner-Rampe, Mitte, 3600 m (Höhe und Lage geschätzt)",
+     "lat": 45.9326,
+     "lon": 6.98911,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und steile Rinne (Messner-Couloir), 60 bis 85 Grad (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3250,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites"
+    },
+    {
+     "name": "Messner-Rampe zum Haupt-Eisfeld, bis 80 Grad, bei dünnem Eis gemischt (Teilhöhen geschätzt)",
+     "von_z": 3250,
+     "bis_z": 3600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=65177"
+    },
+    {
+     "name": "Weiter durch die obere Wand zum Gipfel (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 3600,
+     "bis_z": 4000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=65177"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites",
+    "https://www.ukclimbing.com/logbook/c.php?i=65177",
+    "https://www.ukclimbing.com/logbook/crags/les_droites-3496/the_colton-brooks-65179",
+    "https://www.thebmc.co.uk/second-first-ascents-on-les-droites",
+    "https://www.ukclimbing.com/news/item.php?id=60339"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Abruf https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites",
+    "Abruf https://www.ukclimbing.com/logbook/crags/les_droites-3496/the_colton-brooks-65179"
+   ],
+   "offen": "Nur der Name ist belegt. Mountain Project beschreibt das Messner-Couloir als Einstieg über die Randkluft (60 bis 85 Grad), Rockfax (UKC, Ginat) die Messner-Rampe, 75 bis 80 Grad an manchen Stellen, bei dünnem Eis gemischt, als Weg zum Haupt-Eisfeld. Das Jahr 1969 stammt aus daten/routen.json (Quelle AAC, nicht gelesen), kein Erstbegeher ist belegt, Reinhold Messner nur aus dem Routennamen. Der Verlauf über die Rampe hinaus steht in keiner gelesenen Quelle, die oberen Abschnitte sind geschätzt. Ein Messner-Pfeiler wird im UKC-Bericht über die Écaille épique erwähnt, er ist hier nicht gemeint."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_COLTONBROOKS",
+   "name": "Colton-Brooks, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Nick Colton und Colin Brooks, 1977",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5 M (UKC), TD (Gulliver)",
+   "grad_uiaa": "VI",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colton-Brooks, Mitte, 3300 m (Höhe und Lage geschätzt)",
+     "lat": 45.93428,
+     "lon": 6.989,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colton-Brooks, Mitte, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.93227,
+     "lon": 6.9892,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft, dann steile Eisschlieren gerade hinauf zum zentralen Eisfeld, rund 100 m (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_droites-3496/the_colton-brooks-65179"
+    },
+    {
+     "name": "Eisfeld, anhaltend rund 65 Grad, nach rechts zur Gipfelwand (Teilhöhen geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_droites-3496/the_colton-brooks-65179"
+    },
+    {
+     "name": "Querung 60 m nach links, 75 Grad, oft schwarzes brüchiges Eis, und Schlüsselstelle im Couloir (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3650,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_droites-3496/the_colton-brooks-65179"
+    },
+    {
+     "name": "Rampe, 200 m Eis mit 65 bis 80 Grad, dann 100 m Schneegrat und leichtes Mixed zum Kamm (Teilhöhen geschätzt)",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_droites-3496/the_colton-brooks-65179"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/les_droites-3496/the_colton-brooks-65179",
+    "https://www.thebmc.co.uk/second-first-ascents-on-les-droites",
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.gulliver.it/?p=358681",
+    "https://www.ukclimbing.com/logbook/c.php?i=65177"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Abruf https://www.ukclimbing.com/logbook/crags/les_droites-3496/the_colton-brooks-65179",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=65177"
+   ],
+   "offen": "Rockfax (UKC) nennt IV, rund 1000 m, 10 bis 12 Stunden, mit sechs Schritten: Randkluft und Eisschlieren zum zentralen Eisfeld, Eisfeld mit etwa 65 Grad, 60-m-Querung nach links, Schlüsselstelle im Couloir, Rampe von 200 m und Schneegrat. UKC führt IV 5 M mit einer Länge Scottish V. Das BMC nennt 1977 Colin Brooks und Nick Colton, die Eisschlieren rechts neben Cornuau-Davaille, später wurde dieselbe Linie 1980 von einer französischen Mannschaft als Neutour veröffentlicht. Gulliver führt D+ 1000 m TD. Die Teilhöhen sind geschätzt, der Ausstieg liegt am Grat und führt zum Hauptgipfel."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_GINAT",
+   "name": "Ginat, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean Ginat, Gilles Modica, Jean-Pierre Simond und Jean-Marc Troussier, 24. Juli 1978",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5 (Rockfax), ED1 5 (UKC), ED- (Gulliver)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ginat, Mitte, 3250 m (Höhe und Lage geschätzt)",
+     "lat": 45.93464,
+     "lon": 6.989,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ginat, Mitte, 3550 m (Höhe und Lage geschätzt)",
+     "lat": 45.9328,
+     "lon": 6.98907,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ginat, Mitte, 3800 m (Höhe und Lage geschätzt)",
+     "lat": 45.932,
+     "lon": 6.9893,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und Messner-Couloir am rechten Rand der steilen Basis, 60 bis 85 Grad (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites"
+    },
+    {
+     "name": "Steiler Schnee, rund 200 m mit 60 Grad bis zur Wandmitte (Teilhöhen geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites"
+    },
+    {
+     "name": "Eisrinnen und steile Eisverschneidungen mit 85 Grad nach rechts (Teilhöhen geschätzt)",
+     "von_z": 3350,
+     "bis_z": 3650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites"
+    },
+    {
+     "name": "Steile gemischte Stelle, vielleicht die Schlüsselstelle, links ausweichbar (Teilhöhen geschätzt)",
+     "von_z": 3650,
+     "bis_z": 3750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites"
+    },
+    {
+     "name": "Oberes Schneefeld, rund 150 m mit 55 Grad zur Brèche des Droites, dann zum Gipfel (Teilhöhen geschätzt)",
+     "von_z": 3750,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites",
+    "https://www.ukclimbing.com/logbook/c.php?i=65177",
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.gulliver.it/?p=358681",
+    "https://www.ukclimbing.com/logbook/crags/les_droites-3496/the_colton-brooks-65179"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Abruf https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=65177"
+   ],
+   "offen": "Mountain Project nennt Grad IV, rund 900 m, Erstbegehung am 24. Juli 1978 durch J. Ginat, G. Modica, J-P. Simond und J-M. Troussier, Jean Ginat starb beim Abstieg zum Talèfre-Gletscher. Eine Stunde von der Argentière-Hütte zur Randkluft, zehn bis zwölf Stunden bis zur Brèche, Abstieg mit sieben bis acht Abseilen über die Südseite zur Couvercle-Hütte, Steinschlag auf den Abseilstellen. Rockfax gibt IV 5, UKC ED1 5, Gulliver ED- 1300 m (Eintrag vom 12.04.2015). MP schlägt vor, die Ginat mit dem oberen Davaille zu verbinden. Die Teilhöhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_RICHARD_CRANIUM_MEMORIAL",
+   "name": "Richard Cranium Memorial, Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1990,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Mark Twight und Barry Blanchard, 1990",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV (Rockfax), TD+ 5 (UKC)",
+   "grad_uiaa": "VI",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Richard Cranium Memorial, Mitte, 3300 m (Höhe und Lage geschätzt)",
+     "lat": 45.93428,
+     "lon": 6.9845,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Richard Cranium Memorial, Mitte, 3600 m (Höhe und Lage geschätzt)",
+     "lat": 45.9326,
+     "lon": 6.98461,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und Schneecouloir zum Col de l'Aiguille Verte, 45 Grad, wird steiler (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_droites-3496/richard_cranium_memorial-229073"
+    },
+    {
+     "name": "Hang weitet sich, links zu den steilen unteren Längen der Gipfelwand, bis 65 Grad, zwei Eislängen mit 80 Grad (Teilhöhen geschätzt)",
+     "von_z": 3250,
+     "bis_z": 3500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_droites-3496/richard_cranium_memorial-229073"
+    },
+    {
+     "name": "100 m leichteres Eis, dann enge Rinne mit 85 Grad, oft gemischt, rechts hinaus auf die Rampe (Teilhöhen geschätzt)",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_droites-3496/richard_cranium_memorial-229073"
+    },
+    {
+     "name": "Rampe 100 m, dann Kaminsystem links und rechts zum Gipfelgrat, die letzten 40 m locker (Teilhöhen geschätzt)",
+     "von_z": 3700,
+     "bis_z": 4000,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_droites-3496/richard_cranium_memorial-229073"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/les_droites-3496/richard_cranium_memorial-229073",
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.gulliver.it/?p=358681",
+    "https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites",
+    "https://www.ukclimbing.com/logbook/c.php?i=65173"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Abruf https://www.ukclimbing.com/logbook/crags/les_droites-3496/richard_cranium_memorial-229073",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=65173"
+   ],
+   "offen": "Rockfax (UKC) nennt IV, 900 m, zehn bis zwölf Stunden, Nordwestwand, Zustieg von der Argentière-Hütte, fünf Schritte: Schneecouloir zum Col de l'Aiguille Verte, Eislängen, enge Rinne, Rampe und Kaminsystem, die letzten 40 m locker und schwierig oder gefährlich, wenn es trocken ist. Gute Verhältnisse oft von Oktober bis Mai. Wikimedia-Beschriftung: Mark Twight und Barry Blanchard, 1990. UKC führt TD+ 5 mit einem Stern, Gulliver TD+ 1,3 km. Abstieg wie die Ginat über die Südseite oder abseilen an Abalakov-Fädeln. Die Teilhöhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_LES_TALIBANS",
+   "name": "Les Talibans, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2008,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 2008)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Les Talibans, Mitte, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93356,
+     "lon": 6.9902,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Les Talibans, Mitte, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.93227,
+     "lon": 6.9904,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Mixed-Wand der Nordwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.ukclimbing.com/news/item.php?id=60339",
+    "https://www.gulliver.it/?p=358681"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites \"Éperon Tournier\" OR \"Tournier Spur\" first ascent 1950s \"Talibans\" \"Maria Callas\" \"Rhem\" north face Droites route list",
+    "montblanclines Les Droites face nord Talibans Maria Callas Memorium Goulotte Parkin Tristan Éperon Oriental Jackson Rhem Vimal"
+   ],
+   "offen": "Nur der Name ist belegt. Außer dem Namen in daten/routen.json fand sich in keiner gelesenen Quelle etwas zu dieser Route, weder Grad noch Erstbegeher noch Verlauf. Das Jahr 2008 steht nur in den Daten."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_EPERON_ORIENTAL_DES_DROITES",
+   "name": "Éperon oriental des Droites, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1967,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1967)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Éperon oriental, Mitte, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93356,
+     "lon": 6.993,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Éperon oriental, Mitte, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.93227,
+     "lon": 6.9932,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Pfeiler und Grat am Ostrand der Nordwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.ukclimbing.com/logbook/c.php?i=65173",
+    "https://www.gulliver.it/?p=358681"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites \"Éperon Tournier\" OR \"Tournier Spur\" first ascent 1950s \"Talibans\" \"Maria Callas\" \"Rhem\" north face Droites route list",
+    "montblanclines Les Droites face nord Talibans Maria Callas Memorium Goulotte Parkin Tristan Éperon Oriental Jackson Rhem Vimal"
+   ],
+   "offen": "Nur der Name ist belegt. Außer dem Namen in daten/routen.json fand sich in keiner gelesenen Quelle etwas zu dieser Route. Ob sie mit dem Tournier-Sporn gleichzusetzen ist, geht aus den Quellen nicht hervor (der Tournier-Sporn steht hier als eigene Route). Das Jahr 1967 steht nur in den Daten."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_BARNOUDMARSIGNY",
+   "name": "Barnoud-Marsigny, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1993,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Paul Barnoud, Bernard Marsigny und François Marsigny, 31. Dezember 1992 bis 1. Januar 1993",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "VI",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barnoud-Marsigny, Mitte, 3450 m (Höhe und Lage geschätzt)",
+     "lat": 45.9332,
+     "lon": 6.9912,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barnoud-Marsigny, Mitte, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.93227,
+     "lon": 6.9914,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und Wandfuß (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Winterroute der Nordwand, Verlauf nicht belegt (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3800,
+     "baustein": "Raueis und Eispilz",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Obere Wand zum Gipfelgrat (Teilhöhen geschätzt)",
+     "von_z": 3800,
+     "bis_z": 4000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.ukclimbing.com/news/item.php?id=60339",
+    "https://www.gulliver.it/?p=358681"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites \"Éperon Tournier\" OR \"Tournier Spur\" first ascent 1950s \"Talibans\" \"Maria Callas\" \"Rhem\" north face Droites route list",
+    "montblanclines Les Droites face nord Talibans Maria Callas Memorium Goulotte Parkin Tristan Éperon Oriental Jackson Rhem Vimal"
+   ],
+   "offen": "Nur der Name ist belegt. Die Wikimedia-Beschriftung nennt Paul Barnoud, Bernard und François Marsigny vom 31. Dezember 1992 bis 1. Januar 1993 (Nordwand, Nummer 11). Grad, Länge und Verlauf stehen in keiner gelesenen Quelle. Die Beschriftung nennt zwei Jahreszahlen, die Daten haben 1993, hier gilt 1993 als Jahr des Gipfels."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_BOIVINGABARROU",
+   "name": "Boivin-Gabarrou, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean-Marc Boivin und Patrick Gabarrou, 2. bis 3. August 1975",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "VI",
+   "wert_fels": 3,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boivin-Gabarrou, Mitte, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93356,
+     "lon": 6.987,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boivin-Gabarrou, Mitte, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.93227,
+     "lon": 6.9872,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Mixed- und Eisrinne der Nordwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3850,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.gulliver.it/?p=358681",
+    "https://www.ukclimbing.com/news/item.php?id=60339"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites \"Éperon Tournier\" OR \"Tournier Spur\" first ascent 1950s \"Talibans\" \"Maria Callas\" \"Rhem\" north face Droites route list",
+    "montblanclines Les Droites face nord Talibans Maria Callas Memorium Goulotte Parkin Tristan Éperon Oriental Jackson Rhem Vimal"
+   ],
+   "offen": "Nur der Name ist belegt. Die Wikimedia-Beschriftung nennt Jean-Marc Boivin und Patrick Gabarrou vom 2. bis 3. August 1975. Grad, Länge und Verlauf stehen in keiner gelesenen Quelle."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_JACKSON",
+   "name": "Jackson, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "erstbegeher": "S. Shea und D. Jackson, Ende Juli 1978",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jackson, Mitte, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93356,
+     "lon": 6.9882,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jackson, Mitte, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.93227,
+     "lon": 6.9884,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Mixed-Wand der Nordwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3850,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.gulliver.it/?p=358681",
+    "https://www.ukclimbing.com/news/item.php?id=60339"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites \"Éperon Tournier\" OR \"Tournier Spur\" first ascent 1950s \"Talibans\" \"Maria Callas\" \"Rhem\" north face Droites route list",
+    "montblanclines Les Droites face nord Talibans Maria Callas Memorium Goulotte Parkin Tristan Éperon Oriental Jackson Rhem Vimal"
+   ],
+   "offen": "Nur der Name ist belegt. Die Wikimedia-Beschriftung nennt S. Shea und D. Jackson, Ende Juli 1978 (kurz nach der Ginat). Grad, Länge und Verlauf stehen in keiner gelesenen Quelle."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_MARIA_CALLAS_MEMORIUM",
+   "name": "Maria Callas Memorium, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1994)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "VI",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Maria Callas Memorium, Mitte, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93356,
+     "lon": 6.9906,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Maria Callas Memorium, Mitte, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.93227,
+     "lon": 6.9908,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Mixed-Wand der Nordwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.ukclimbing.com/news/item.php?id=60339",
+    "https://www.gulliver.it/?p=358681"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites \"Éperon Tournier\" OR \"Tournier Spur\" first ascent 1950s \"Talibans\" \"Maria Callas\" \"Rhem\" north face Droites route list",
+    "montblanclines Les Droites face nord Talibans Maria Callas Memorium Goulotte Parkin Tristan Éperon Oriental Jackson Rhem Vimal"
+   ],
+   "offen": "Nur der Name ist belegt. Außer dem Namen in daten/routen.json fand sich in keiner gelesenen Quelle etwas zu dieser Route. Das Jahr 1994 steht nur in den Daten."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_RHEMVIMAL",
+   "name": "Rhem-Vimal, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "jahr_genau": "belegt",
+   "erstbegeher": "nicht belegt (Wikimedia-Beschriftung: 1992)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M7/M8 (Berichte)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rhem-Vimal, Mitte, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93356,
+     "lon": 6.992,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rhem-Vimal, Mitte, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.93227,
+     "lon": 6.9922,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und Wandfuß (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/petit-dru-les-droites-grandes-jorasses-class-mountaineering-in-the-mont-blanc-massif.html"
+    },
+    {
+     "name": "Mixed-Wand von rund 1000 m, M7 bis M8 nach neueren Wiederholungen (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3800,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/petit-dru-les-droites-grandes-jorasses-class-mountaineering-in-the-mont-blanc-massif.html"
+    },
+    {
+     "name": "Obere Wand und Gipfelgrat (Teilhöhen geschätzt)",
+     "von_z": 3800,
+     "bis_z": 4000,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/petit-dru-les-droites-grandes-jorasses-class-mountaineering-in-the-mont-blanc-massif.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/petit-dru-les-droites-grandes-jorasses-class-mountaineering-in-the-mont-blanc-massif.html",
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.ukclimbing.com/news/item.php?id=60339",
+    "https://www.gulliver.it/?p=358681"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "montblanclines Les Droites face nord Talibans Maria Callas Memorium Goulotte Parkin Tristan Éperon Oriental Jackson Rhem Vimal",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/petit-dru-les-droites-grandes-jorasses-class-mountaineering-in-the-mont-blanc-massif.html"
+   ],
+   "offen": "Nur der Name ist belegt. Die Wikimedia-Beschriftung nennt Rhem-Vimal, 1992 (Nummer 10). Neuere Berichte nennen 1000 m, M7/M8 (lacrux, nur als Suchergebnis gelesen), eine Winterwiederholung am 15. Februar 2017 durch Max Bonniot, Sébastien Ratel und Pierre Sancier (Planetmountain) und eine zweite Wiederholung 2024 in sieben Stunden. Erstbegeher und Verlauf stehen in keiner gelesenen Quelle. Das Jahr 1992 gilt nach den Daten und der Beschriftung."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_GOULOTTE_PARKIN",
+   "name": "Goulotte Parkin, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1981)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 2,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goulotte Parkin, Mitte, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93356,
+     "lon": 6.986,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goulotte Parkin, Mitte, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.93227,
+     "lon": 6.9862,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Eisrinne der Nordwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3850,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.gulliver.it/?p=358681",
+    "https://www.ukclimbing.com/news/item.php?id=60339"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites \"Éperon Tournier\" OR \"Tournier Spur\" first ascent 1950s \"Talibans\" \"Maria Callas\" \"Rhem\" north face Droites route list",
+    "montblanclines Les Droites face nord Talibans Maria Callas Memorium Goulotte Parkin Tristan Éperon Oriental Jackson Rhem Vimal"
+   ],
+   "offen": "Nur der Name ist belegt. Außer dem Namen in daten/routen.json fand sich in keiner gelesenen Quelle etwas zu dieser Route. Das Jahr 1981 steht nur in den Daten, der Erstbegeher ist nicht belegt."
+  },
+  {
+   "id": "ROUTE_LES_DROITES_NORTH_FACE_GOULOTTE_TRISTAN",
+   "name": "Goulotte Tristan Quintana, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1997,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Joan Quintana i Paredes, Winter 1997",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goulotte Tristan, Mitte, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93356,
+     "lon": 6.9854,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goulotte Tristan, Mitte, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.93227,
+     "lon": 6.9856,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Eisrinne der Nordwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3850,
+     "baustein": "Raueis und Eispilz",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.gulliver.it/?p=358681",
+    "https://www.ukclimbing.com/news/item.php?id=60339"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites \"Éperon Tournier\" OR \"Tournier Spur\" first ascent 1950s \"Talibans\" \"Maria Callas\" \"Rhem\" north face Droites route list",
+    "montblanclines Les Droites face nord Talibans Maria Callas Memorium Goulotte Parkin Tristan Éperon Oriental Jackson Rhem Vimal"
+   ],
+   "offen": "Nur der Name ist belegt. Die Wikimedia-Beschriftung nennt Tristan Quintana (Joan Quintana i Paredes), Winter 1997 (Nummer 13). Grad, Länge und Verlauf stehen in keiner gelesenen Quelle."
+  },
+  {
+   "id": "MM_NEU_LES_DROITES_TOURNIER_SPUR",
+   "name": "Tournier-Sporn (Nordostsporn), Gesamtbegehung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Sylvain Jouty und Claude Deck, 1971 (Gesamtbegehung), Fernand Claret-Tournier und Charles Authenac, 1937 (oberer Teil)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V (Rockfax), ED1 5c (UKC)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tournier-Sporn, Grat, 3300 m (Höhe und Lage geschätzt)",
+     "lat": 45.93428,
+     "lon": 6.9935,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tournier-Sporn, Grat, 3407 m (Höhe und Lage geschätzt)",
+     "lat": 45.93351,
+     "lon": 6.9935,
+     "z": 3407,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sporn-Fuß, Kamin und Platten zum langen Absatz (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=65173"
+    },
+    {
+     "name": "Blockiger Grat mit Überhängen, 5a bis 5c, vier Längen und Ecke (Teilhöhen geschätzt)",
+     "von_z": 3150,
+     "bis_z": 3407,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=65173"
+    },
+    {
+     "name": "Gratkante und Gendarmen von der Bresche zum Gipfel, Mixed und Schnee (Teilhöhen geschätzt)",
+     "von_z": 3407,
+     "bis_z": 3800,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=65173"
+    },
+    {
+     "name": "Schneegrat zum Hauptgipfel (Teilhöhen geschätzt)",
+     "von_z": 3800,
+     "bis_z": 4000,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item.php?id=60339"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=65173",
+    "https://www.wikipedia.com/wiki/File:Les_Droites_-_North_face.jpg",
+    "https://www.ukclimbing.com/logbook/c.php?i=65169",
+    "https://www.ukclimbing.com/news/item.php?id=60339",
+    "https://en.wikipedia.com/wiki/Droites",
+    "https://www.thebmc.co.uk/second-first-ascents-on-les-droites"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites \"Éperon Tournier\" OR \"Tournier Spur\" first ascent 1950s \"Talibans\" \"Maria Callas\" \"Rhem\" north face Droites route list",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=65173"
+   ],
+   "offen": "Rockfax (UKC, Tournier-Sporn direkt, auch Nordostsporn direkt) nennt V, 1200 m, zwei Tage, ein Biwak fast sicher, vielleicht die schwerste Route des Führers (harter Fels und hartes Eis), sieben Schritte von der Argentière-Hütte bis zur Bresche auf 3407 m, danach der Sporn zum Gipfel, Abstieg über die Südwand ins Talèfre-Becken (ein UKC-Eintrag nennt rund zehn Abseilstellen und ein Schneecouloir). Die Wikimedia-Beschriftung nennt Fernand Claret-Tournier und Charles Authenac, 1937, und Sylvain Jouty und Claude Deck, 1971, für die Gesamtbegehung. Wikipedia (englisch) nennt dagegen die Erstbegehung des Nordsporns 1972 durch Nicolas Jaeger, das passt zu keiner der anderen Quellen. Die Route steht nicht in daten/routen.json und kommt nach der Alpenregel dazu (Wand von 1200 m, bekannte Linie). Teilhöhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_LES_DROITES_ARSANDAUX_LAGARDE",
+   "name": "Arsandaux-Lagarde-Couloir, Nordostflanke",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bobi Arsandaux und Jacques Lagarde, 31. Juli 1930",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "IV 3 (Rockfax), D+ bis TD- (UKC)",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.93653,
+     "lon": 6.98903,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arsandaux-Lagarde, Couloir, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93356,
+     "lon": 6.9924,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arsandaux-Lagarde, Couloir, 3650 m (Höhe und Lage geschätzt)",
+     "lat": 45.9324,
+     "lon": 6.99255,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und Zustieg zum Couloir (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3100,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=65169"
+    },
+    {
+     "name": "Zentrales Couloir, rund 300 m Schnee mit 50 Grad (Teilhöhen geschätzt)",
+     "von_z": 3100,
+     "bis_z": 3600,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=65169"
+    },
+    {
+     "name": "Letzte 100 m steiler mit 65 Grad und gemischtem Gelände zum Schneegrat des Tournier-Sporns, dann zum Gipfel (Teilhöhen geschätzt)",
+     "von_z": 3600,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=65169"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=65169",
+    "https://en.wikipedia.com/wiki/Droites",
+    "https://www.ukclimbing.com/news/item.php?id=60339",
+    "https://www.thebmc.co.uk/second-first-ascents-on-les-droites"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites \"Éperon Tournier\" OR \"Tournier Spur\" first ascent 1950s \"Talibans\" \"Maria Callas\" \"Rhem\" north face Droites route list",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=65169"
+   ],
+   "offen": "Rockfax (UKC) nennt IV 3, Zustieg von der Argentière-Hütte zum Fuß des Tournier-Sporns, im Couloir 300 m Schnee mit 50 Grad, die letzten 100 m steiler (rund 65 Grad) mit gemischtem Gelände bis zum Schneegrat des Tournier-Sporns, Abstieg über die Südwand ins Talèfre-Becken. Bobi Arsandaux und Jacques Lagarde, 31. Juli 1930 (UKC, Wikipedia: erste Route am Berg, zentrales Couloir der Nordostflanke). Die Route steht nicht in daten/routen.json und kommt nach der Alpenregel dazu. Die Teilhöhen sind geschätzt, die Länge folgt aus den Höhen. Die Écaille épique von 2011 (1000 m, M6, A1, UKC-Bericht) ist nicht aufgenommen, weil der Verlauf nicht beschrieben ist."
+  },
+  {
+   "id": "MM_NEU_LES_DROITES_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg von Süden",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1876,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Henri Cordier, Thomas Middlemore, John Oakley Maund, Johann Jaun und Andreas Maurer, 7. August 1876",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (Wikipedia), III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.91708,
+     "lon": 6.95514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher unter der Südwand (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.921,
+     "lon": 6.979,
+     "z": 2962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, 3350 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.9258,
+     "lon": 6.989,
+     "z": 3337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler, 3596 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.9278,
+     "lon": 6.989,
+     "z": 3596,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscherrand vom Couvercle (Teilhöhen geschätzt)",
+     "von_z": 2687,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Talèfre-Gletscher mit Spalten zum Fuß der Südwand (Teilhöhen geschätzt)",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Schneehang und schräge Rinne zum Pfeiler, Steinschlag ab dem späten Vormittag (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Gemischter Pfeiler der Südwand, III, meist leichter (Teilhöhen geschätzt)",
+     "von_z": 3350,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Schneegrat zur Gipfelkante, dann leichter Weg nach links zum Hauptgipfel (Teilhöhen geschätzt)",
+     "von_z": 3800,
+     "bis_z": 4000,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=65169"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/south-ridge-normal-route/155934",
+    "https://en.wikipedia.com/wiki/Droites",
+    "https://www.ukclimbing.com/logbook/c.php?i=65169",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites normal route Brèche des Droites east ridge Couvercle Talèfre first ascent 1876 Cordier Kennedy grade AD",
+    "Abruf https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites"
+   ],
+   "offen": "SummitPost (Südgrat, Normalweg) nennt gemischt III, meist leichter, 600 m, dreieinhalb Stunden Kletterzeit, sechs bis sieben Stunden ab der Couvercle-Hütte, Erstbegehung am 7.8.1876 durch Cordier, Middlemore, Maund, Jaun und Maurer. Wikipedia nennt als leichtesten Weg den Ostgrat (Gletscherzustieg, dann Felskletterei, AD), SummitPost warnt vor Steinschlag in der schrägen Rinne am Nachmittag und im großen Hang zur Scharte am späten Vormittag. Der Name Andreas Bühler in daten/routen.json (1876) ist in den Quellen nicht belegt, Andreas Maurer war dabei. Der Daten-Name der Route (Nordostgrat) passt nicht zur Südseiten-Linie der Quellen, die hier beschrieben ist. Teilhöhen und Verlauf der Mitte sind geschätzt.",
+   "gleich_wie": "ROUTE_LES_DROITES_NORMAL_ROUTE_NORTHEAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_LES_DROITES_ABSTIEG",
+   "name": "Üblicher Abstieg, Südwand zum Talèfre-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Normalweg",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (Wikipedia), III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Couvercle (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.91708,
+     "lon": 6.95514,
+     "z": 2687,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talèfre-Gletscher unter der Südwand (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.921,
+     "lon": 6.979,
+     "z": 2962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers, 3350 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.9258,
+     "lon": 6.989,
+     "z": 3337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler, 3596 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.9278,
+     "lon": 6.989,
+     "z": 3596,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Droites (Höhe nach Massivliste und Wikipedia, Lage nach SummitPost)",
+     "lat": 45.9318,
+     "lon": 6.9894,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscherrand vom Couvercle (Teilhöhen geschätzt)",
+     "von_z": 2687,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Talèfre-Gletscher mit Spalten zum Fuß der Südwand (Teilhöhen geschätzt)",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Schneehang und schräge Rinne zum Pfeiler, Steinschlag ab dem späten Vormittag (Teilhöhen geschätzt)",
+     "von_z": 3000,
+     "bis_z": 3350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Gemischter Pfeiler der Südwand, III, meist leichter (Teilhöhen geschätzt)",
+     "von_z": 3350,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge-normal-route/155934"
+    },
+    {
+     "name": "Schneegrat zur Gipfelkante, dann leichter Weg nach links zum Hauptgipfel (Teilhöhen geschätzt)",
+     "von_z": 3800,
+     "bis_z": 4000,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=65169"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/south-ridge-normal-route/155934",
+    "https://en.wikipedia.com/wiki/Droites",
+    "https://www.ukclimbing.com/logbook/c.php?i=65169",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Les Droites north face routes Ginat Messner Colton-Brooks Jackson Boivin-Gabarrou Barnoud-Marsigny Richard Cranium Memorial Rhemvimal first ascent grade length",
+    "Les Droites normal route Brèche des Droites east ridge Couvercle Talèfre first ascent 1876 Cordier Kennedy grade AD",
+    "Abruf https://www.mountainproject.com/route/111425128/the-ginat-north-face-of-les-droites"
+   ],
+   "offen": "Der Abstieg geht nach Rockfax über die Südwand ins Talèfre-Becken (nach den Nordwandrouten meist mit Abseilen von der Brèche, Abalakov-Fädel), zurück zur Couvercle-Hütte. SummitPost (Südgrat, Normalweg) nennt gemischt III, meist leichter, 600 m, dreieinhalb Stunden Kletterzeit, sechs bis sieben Stunden ab der Couvercle-Hütte, Erstbegehung am 7.8.1876 durch Cordier, Middlemore, Maund, Jaun und Maurer. Wikipedia nennt als leichtesten Weg den Ostgrat (Gletscherzustieg, dann Felskletterei, AD), SummitPost warnt vor Steinschlag in der schrägen Rinne am Nachmittag und im großen Hang zur Scharte am späten Vormittag. Der Name Andreas Bühler in daten/routen.json (1876) ist in den Quellen nicht belegt, Andreas Maurer war dabei. Der Daten-Name der Route (Nordostgrat) passt nicht zur Südseiten-Linie der Quellen, die hier beschrieben ist. Teilhöhen und Verlauf der Mitte sind geschätzt.",
+   "gleich_wie": "ROUTE_LES_DROITES_NORMAL_ROUTE_NORTHEAST_RIDGE"
+  }
+ ]
+}

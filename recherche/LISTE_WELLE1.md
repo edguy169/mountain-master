@@ -106,7 +106,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Aiguilles du Diable (4114 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLES_DU_DIABLE.json`
 - [x] Pointe Lachenal (3613 m), 1, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_POINTE_LACHENAL.json`
 - [x] Mont Blanc du Tacul (4248 m), 16, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC_DU_TACUL.json`
-- [ ] Les Droites (4000 m), 15, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_LES_DROITES.json`
+- [x] Les Droites (4000 m), 15, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_LES_DROITES.json`
 - [ ] Les Courtes (3856 m), 6, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_LES_COURTES.json`
 - [ ] Aiguille d'Argentière (3900 m), 4, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_D_ARGENTIERE.json`
 - [x] Mont Maudit (4465 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_MONT_MAUDIT.json`
