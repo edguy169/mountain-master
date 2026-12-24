@@ -926,8 +926,8 @@
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "UIAA X (frei), VIII- A2",
-   "grad_uiaa": "IX",
-   "wert_fels": 9,
+   "grad_uiaa": "X",
+   "wert_fels": 8,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
@@ -983,7 +983,7 @@
      "von_z": 440,
      "bis_z": 560,
      "baustein": "Dach und Überhang",
-     "fels": 9,
+     "fels": 8,
      "eis": 0,
      "steil_grad": 105,
      "griffe": 2,
@@ -1199,113 +1199,6 @@
    "seillaengen": 3
   },
   {
-   "id": "MM_NEU_METEORA_NORDWESTWEG",
-   "name": "Nordwestweg am Heiligen Geist",
-   "art": "ROUTE",
-   "wichtig": "C",
-   "jahr": 1976,
-   "jahr_genau": "belegt",
-   "erstbegeher": "Dietrich Hasse, Heinz Lothar Stutte",
-   "vor_1963": false,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
-   "grad_original": "UIAA V+ A1",
-   "grad_uiaa": "VI",
-   "wert_fels": 6,
-   "wert_eis": 0,
-   "mixed": null,
-   "linie_art": "wand",
-   "wegpunkte": [
-    {
-     "name": "Einstieg Nordwestweg am Heiligen Geist",
-     "lat": 39.7177,
-     "lon": 21.6278,
-     "z": 370,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Nordwestweg am Heiligen Geist Stand 1",
-     "lat": 39.71778,
-     "lon": 21.62783,
-     "z": 447,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Nordwestweg am Heiligen Geist Stand 2",
-     "lat": 39.71786,
-     "lon": 21.62786,
-     "z": 523,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Gipfel Heiliger Geist",
-     "lat": 39.71794,
-     "lon": 21.62789,
-     "z": 600,
-     "genau": "geschätzt"
-    }
-   ],
-   "abschnitte": [
-    {
-     "name": "Untere Längen",
-     "von_z": 370,
-     "bis_z": 447,
-     "baustein": "Riss",
-     "fels": 5,
-     "eis": 0,
-     "steil_grad": 80,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
-    },
-    {
-     "name": "Stelle mit Haken zum Ziehen",
-     "von_z": 447,
-     "bis_z": 523,
-     "baustein": "Steile Wand",
-     "fels": 6,
-     "eis": 0,
-     "steil_grad": 90,
-     "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
-    },
-    {
-     "name": "Gipfelteil",
-     "von_z": 523,
-     "bis_z": 600,
-     "baustein": "Leichter Fels",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 65,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
-    }
-   ],
-   "stufe": "C",
-   "quellen": [
-    "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
-   ],
-   "offen": "Belegt: 11.8.1976, V+ A1, 8 Seillängen, 240 m. Aufbau geschätzt. Verlauf und Höhen geschätzt.",
-   "gesucht": [],
-   "endet_unter_gipfel": false,
-   "laenge_m": 240,
-   "seillaengen": 8
-  },
-  {
    "id": "MM_NEU_METEORA_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Traumpfeiler)",
    "art": "ROUTE",
@@ -1431,7 +1324,7 @@
     "https://www.summitpost.org/holy-ghost-heiliger-geist/943178",
     "https://www.thecrag.com/en/climbing/greece/meteora/heiliger-geist"
    ],
-   "offen": "Gleiche Linie wie der Traumpfeiler. Er ist mit V+ frei die leichteste der 15 bei SummitPost genannten Routen auf den Heiligen Geist. Auf anderen Türmen gibt es leichtere Wege.",
+   "offen": "Gleiche Linie wie der Traumpfeiler. In der Liste bei SummitPost ist er die leichteste Route auf den Heiligen Geist, die ohne Haken zum Ziehen auskommt. Auf anderen Türmen gibt es leichtere Wege.",
    "gesucht": [],
    "endet_unter_gipfel": false,
    "laenge_m": 250,
