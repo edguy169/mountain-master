@@ -29,8 +29,15 @@ Stand 24.12.2026. Fertig, beide Prüfungen sagen ja. Die Karte liegt in `edguy16
 - `verfahren/konfig/massiv_128.json` ist eine Kopie der Konfig, weil die gemeinsame Prüfung sie dort sucht.
 - In der Recherche des Jebel Rum sind Wegpunkte und Höhen auf das Gelände gesetzt, die alten Werte stehen daneben.
 
-## Fragen mit Vorschlag
-1. **Sand als eigener Boden.** Heute steht Sand als Geröll in der Karte. Vorschlag: „Sand“ als zehnten Eintrag hinten an die Liste der Böden hängen. Alte Karten bleiben lesbar. Das Spiel müsste dafür sagen, wie schnell man im Sand geht. Bis dahin bleibt es Geröll.
-2. **Jebel Um Ishrin.** Höhenmodell 1.689 m, Landkarte 1.733 m. Vorschlag: beim Recherchieren dieses Bergs klären, bis dahin gilt das Höhenmodell.
-3. **Granit im Sockel.** Vorschlag: so lassen (überall Sandstein), alle Routen laufen im Sandstein.
-4. **Querwege in der Ostwand.** Wer zwischen den Routen wechselt, kommt mit Schwierigkeit 5 durch, jede ganze Route hat mindestens 7. Vorschlag: so lassen. Alternative wäre, dass die Sperre auch leichte Felder echter Routen vom Nachbarn trennt, das beträfe dann alle Karten.
+## Entschieden am 24.12.2026
+1. **Sand wird ein eigener Boden.** Umgesetzt, siehe unten.
+2. **Jebel Um Ishrin** bleibt bei 1.689 m, bis der Berg recherchiert ist.
+3. **Granit im Sockel** bleibt weg, überall Sandstein.
+4. **Querwege in der Ostwand** bleiben, wie sie sind.
+
+## Nachtrag Sand (Version 2 der Karte, 24.12.2026)
+- 2.030 Felder mit 23,5 km² haben jetzt den Boden Sand. 1.805 davon standen vorher als Geröll, 225 flache Dünenflanken als Fels. 2.533 Felder mit 21,0 km² bleiben Geröll, das sind Schutt am Wandfuß und fester Wüstenboden aus Kies.
+- Kein Neubau. Geändert ist nur der Boden, alle anderen Werte, Feldnummern, Nachbarn und Routen sind genau wie vorher (nachgerechnet).
+- Keine Route läuft über Sand, der Anmarsch in der Ebene schon.
+- Beide Prüfungen sagen wieder ja, Selbsttest 36 von 36. Die 3D-Ansicht zeigt die Karte und nennt „Sand“ beim Anklicken. Das Spiel lädt sie ohne Fehler. Tempo und Energie im Sand kommen mit FIX-4, bis dahin kennt das Spiel für Sand noch keine eigenen Werte.
+- Geschätzt ist die Grenze zwischen Sand und festem Boden.

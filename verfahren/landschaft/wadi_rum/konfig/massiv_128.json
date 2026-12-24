@@ -664,5 +664,11 @@
   "Jabal Rum": "Jebel Rum",
   "7 Pillars of wisdom": "Sieben Säulen der Weisheit"
  },
- "namen_umkreis_m": 350
+ "namen_umkreis_m": 350,
+ "sand": {
+  "rot": 2.45,
+  "schutt_ab": 8,
+  "steil_bis": 32
+ },
+ "version": 2
 }

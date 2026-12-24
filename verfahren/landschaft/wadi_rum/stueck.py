@@ -277,6 +277,20 @@ def routen_verbinden(routen,P,F,raus,verschoben):
     for r in out:
         if r['felder']:seh.setdefault((r['ziel'],frozenset(r['felder'])),[]).append(r['name'])
     print('Gleiche Routen am selben Berg',[v for v in seh.values() if len(v)>1],flush=True);return out,sorted(set(raus)),sorted(set(verschoben))
+def sandboden(F,G,P,z,res,bild,S,B):
+    """Wüste: welche Felder Sand sind. Nur der Boden wird eingetragen, Felder, Werte und Nachbarn bleiben. Loser Sand ist im Satellitenbild deutlich röter (Rot durch Blau ab S.rot)
+    als fester Wüstenboden aus Kies, der bleibt Geröll. Schutt am Wandfuß (unter einer Wand und ab S.schutt_ab Grad) bleibt auch Geröll. Ein Feld ist Sand, wenn mehr als die Hälfte Sand ist.
+    Eine Dünenflanke, die als Fels eingetragen war, wird nur Sand, wenn man dort geht und sie an ein Sandfeld grenzt. Steiler als 34 Grad hält kein Sand"""
+    import cv2
+    ny,nx=z.shape;gy,gx=np.gradient(z,res);steil=np.degrees(np.arctan(np.hypot(gx,gy))).astype('f4');del gx,gy;st=ndi.gaussian_filter(steil,15/res);b=cv2.resize(np.asarray(bild[...,[0,2]],'f4'),(nx,ny),interpolation=cv2.INTER_LINEAR)
+    rot=ndi.gaussian_filter(b[...,0],2)/np.maximum(ndi.gaussian_filter(b[...,1],2),1e-3);k=cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*int(110/res)+1,)*2);oben=cv2.dilate(np.where(steil>58,z,-1e4).astype('f4'),k)
+    schutt=(oben>z+45)&(st>=S['schutt_ab']);m=(rot>S['rot'])&(st<S['steil_bis'])&~schutt;g=G>=0;n=len(F['z']);teil=np.bincount(G[g],m[g],n)/np.maximum(np.bincount(G[g],minlength=n),1);teil[F['wand']>0]=0
+    ge,sd=B.BODEN.index('Geröll'),B.BODEN.index('Sand');geh=(F['art']==1)&(F['steil']<=34);sand=geh&(F['boden']==ge)&(teil>.5);kern=int(sand.sum());kand=geh&(F['boden']==0)&(teil>.5)
+    for _ in range(20):
+        an=np.zeros(n,bool);an[P[sand[P[:,1]],0]]=True;an[P[sand[P[:,0]],1]]=True;neu=kand&an&~sand
+        if not neu.any():break
+        sand|=neu
+    F['boden'][sand]=sd;print('Sand: Felder',int(sand.sum()),'davon vorher Fels',int(sand.sum())-kern,'km²',round(float(F['flaeche'][sand].sum()/1e6),1),'| Geröll bleibt',int((F['boden']==ge).sum()),'km²',round(float(F['flaeche'][F['boden']==ge].sum()/1e6),1),flush=True)
 def zusammen(nr,nur=None):
     """setzt die Einheiten zum Stück zusammen und schreibt es nach FORMAT.md: Geländefelder aller Einheiten zuerst, dann die Wandfelder;
     Nachbarn über die Grenzen der Einheiten; Nebengipfel (P215); Randlinie und Randfelder (P312); Kacheln nur dort, wo das Stück oder sein Streifen liegt."""
@@ -363,7 +377,9 @@ def zusammen(nr,nur=None):
     gr=json.load(open(A+'grenze.json'));json.dump(dict(stueck=st,regel=gr.get('regel'),flaeche_km2=round(float(drin.sum())*res*res/1e6,1),flaeche_liste_km2=SK[st].get('km2'),streifen_km=2,linie=gr['linie'],nachbarn=[dict(stueck=sn,name=SK[sn]['name'],gebaut=False,felder=int((wer==k+1).sum())) for k,sn in enumerate(nb)],felder_ohne_nachbarstueck=int((wer==0).sum()),felder=len(rf),satz=12,hinweis='Solange ein Nachbarstück nicht gebaut ist, steht als Nachbarfeld 4294967295.'),open(O+'rand.json','w'),ensure_ascii=False)
     print('Randfelder',len(rf),'je Nachbarstueck',np.bincount(wer,minlength=len(nb)+1).tolist(),flush=True)
     # 4. Nebengipfel (P215)
-    z=np.load(A+'z.npy');osm=json.load(open(A+'osm.json'));nn_=K.get('namen',{});nam=[(*lok(p['la'],p['lo']),nn_.get(p.get('name:en') or p.get('name'),p.get('name:en') or p.get('name')),p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and (p.get('name') or p.get('name:en'))];nam=[q for q in nam if q[2]];NG.NAME_M=float(K.get('namen_umkreis_m',NG.NAME_M));hp=[(*lok(q['lat'],q['lon']),q['id'],q['name']) for q in K['gipfel']]
+    z=np.load(A+'z.npy');
+    if K.get('wueste'):sandboden(F,G,P,z,res,np.load(A+'bild.npy'),dict(dict(rot=2.45,schutt_ab=8.,steil_bis=32.),**(K.get('sand') or {})),B)
+    osm=json.load(open(A+'osm.json'));nn_=K.get('namen',{});nam=[(*lok(p['la'],p['lo']),nn_.get(p.get('name:en') or p.get('name'),p.get('name:en') or p.get('name')),p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and (p.get('name') or p.get('name:en'))];nam=[q for q in nam if q[2]];NG.NAME_M=float(K.get('namen_umkreis_m',NG.NAME_M));hp=[(*lok(q['lat'],q['lon']),q['id'],q['name']) for q in K['gipfel']]
     NGL=NG.finden(z,res,drin&(G>=0),nam,hp);ng_out=[]
     for r in NGL:
         f=int(G[r['i'],r['j']]);la_,lo_=welt(r['x'],r['y']);orte.append(dict(art='gipfel',name=r['name'],x=round(r['x'],1),y=round(r['y'],1),z=round(r['z']),feld=f,hoehe_echt=round(r['z']),hoehe_modell=round(float(F['zmax'][f])),baujahr=None,lager=None,quelle='Höhengitter, Name OpenStreetMap' if r['benannt'] else 'Höhengitter',herkunft='belegt',nebengipfel_von=r['von'],schartenhoehe=r['schartenhoehe'],hoehe_karte=r['hoehe_karte']))
@@ -394,7 +410,7 @@ def zusammen(nr,nur=None):
     P=np.stack([P.min(1),P.max(1)],1);P,ix=np.unique(P,axis=0,return_index=True);rec=np.zeros(len(P),dtype=[('a','<u4'),('b','<u4'),('l','<u2'),('dz','<i2')]);rec['a']=P[:,0];rec['b']=P[:,1];rec['l']=Pl[ix];dz_=F['z'][P[:,1]].astype('f8')-F['z'][P[:,0]];rec['dz']=np.clip(np.round(dz_),-32768,32767)
     d=PK.nachbarn_packen(rec);open(O+'nachbarn.mmn','wb').write(d);json.dump(dict(n=len(P),satz=12,datei='nachbarn.mmn'),open(O+'nachbarn.json','w'));mb+=len(d)
     json.dump(routen,open(O+'routen.json','w'),ensure_ascii=False);json.dump(orte,open(O+'orte.json','w'),ensure_ascii=False,indent=0);bi=json.load(open(A+'bild.json')) if os.path.exists(A+'bild.json') else {}
-    kopf=dict(format=1,nr=K['nr'],name=K['name'],ordner=K['ordner'],art=K.get('art','Massiv'),version=1,epsg=K['epsg'],ursprung=[aff[2]+.5*aff[0],aff[5]+.5*aff[4]],groesse=[(nx-1)*res,(ny-1)*res],zmin=zmin,zmax=zmax,
+    kopf=dict(format=1,nr=K['nr'],name=K['name'],ordner=K['ordner'],art=K.get('art','Massiv'),version=K.get('version',1),epsg=K['epsg'],ursprung=[aff[2]+.5*aff[0],aff[5]+.5*aff[4]],groesse=[(nx-1)*res,(ny-1)*res],zmin=zmin,zmax=zmax,
         halbkugel=K.get('halbkugel','N'),hauptwind_grad=K.get('hauptwind_grad'),baumgrenze=K.get('baumgrenze'),schneegrenze=K.get('schneegrenze'),raster=dict(res=res,nx=nx,ny=ny),
         pyramide=dict(kachel=KA_,format='MMK2',z0=z0,zschritt=zs,stufen=stufen,vorhanden=vorh,gelaende_stufen=dict(anteil=anteil,je_stufe=stz)),bild=dict(res=float(K.get('bild_res',10)),bis_stufe=bis,quelle='Sentinel-2 L2A',datum=str(bi.get('datum',bi.get('zeit','')))[:80]) if hat_bild else None,
         maske='gelaende/maske.png',maske_ansicht='gelaende/maske_ansicht.png',felsfarbe=felsfarbe,stueck=dict(nr=st,gebiet='gelaende/gebiet.png',rand='rand.json',rand_felder='rand.bin',flaeche_km2=round(float(drin.sum())*res*res/1e6,1),einheiten=len(NE),nebengipfel=len(NGL)),
@@ -404,7 +420,7 @@ def zusammen(nr,nur=None):
         hinweise=[K.get('hoehen_hinweis','Höhen: © swisstopo (swissALTI3D)'),'Bild: enthält veränderte Copernicus-Sentinel-Daten','Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende'])
     json.dump(kopf,open(O+'massiv.json','w'),ensure_ascii=False,indent=1)
     ixf=os.path.join(H,'..','..','..','massive','index.json');I=json.load(open(ixf)) if os.path.exists(ixf) else [];I=[e for e in I if e['nr']!=K['nr']]
-    I.append(dict(nr=K['nr'],ordner=K['ordner'],name=K['name'],art=K.get('art','Massiv'),welle=K.get('welle',1),felder=int(NF),routen=len(routen),mb=round(mb/1e6,1),version=1));I.sort(key=lambda e:e['nr']);json.dump(I,open(ixf,'w'),ensure_ascii=False,indent=1)
+    I.append(dict(nr=K['nr'],ordner=K['ordner'],name=K['name'],art=K.get('art','Massiv'),welle=K.get('welle',1),felder=int(NF),routen=len(routen),mb=round(mb/1e6,1),version=K.get('version',1)));I.sort(key=lambda e:e['nr']);json.dump(I,open(ixf,'w'),ensure_ascii=False,indent=1)
     print('geschrieben',O,'MB',round(mb/1e6,1),'Felder',NF,'davon Gelände',N0,'Paare',len(P),'Wandnetze',len(wk_alle),'Routen',len(routen),'Orte',len(orte),'Warnungen',warn,'Sekunden',round(time.time()-t0),flush=True)
 if __name__=='__main__':
     nr=int(sys.argv[1]);was=sys.argv[2] if len(sys.argv)>2 else 'alle'

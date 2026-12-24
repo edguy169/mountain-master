@@ -12,7 +12,7 @@ L=ctypes.CDLL(os.path.join(H,'kern.so'))
 FP=np.ctypeslib.ndpointer(np.float32,flags='C');IP=np.ctypeslib.ndpointer(np.int32,flags='C')
 L.felder.argtypes=[ctypes.c_int,ctypes.c_int,FP,FP,FP,FP,FP,FP,IP,FP,FP,IP,ctypes.c_int,ctypes.c_float,ctypes.c_int,ctypes.c_int];L.felder.restype=ctypes.c_int
 L.steinschlag.argtypes=[ctypes.c_int,ctypes.c_int,FP,ctypes.c_float,FP,FP,ctypes.c_int,ctypes.c_uint32]
-BODEN=["Fels","Geröll","Wiese","Wald","Firn","Eis","Moräne","Wasser","Weg"]
+BODEN=["Fels","Geröll","Wiese","Wald","Firn","Eis","Moräne","Wasser","Weg","Sand"]
 BAUSTEIN=["Weg und Geröll","Flacher Gletscher","Gletscherbruch","Randkluft","Firnhang","Firngrat","Eiswand","Rinne","Steiles und dünnes Eis","Raueis und Eispilz","Leichter Fels","Felsgrat","Platte","Riss","Kamin","Verschneidung","Steile Wand","Dach und Überhang","Quergang","Fels mit Schnee und Eis"]
 ART=["Wanderweg","Gehgelände","Klettern","Wasser"];FEST=["fest","normal","brüchig","sehr brüchig"];HERK=["gemessen","belegt","berechnet","geschätzt"]
 f32=lambda a:np.ascontiguousarray(a,np.float32)
@@ -100,7 +100,7 @@ class Massiv:
         c=ndi.gaussian_filter(z,8/res)-ndi.gaussian_filter(z,32/res);g=(c>4.5)&(c>=.75*ndi.maximum_filter(c,5))&(bo<7)&(s.steil<50)      # ein Grat faellt nach beiden Seiten ab und man geht oben entlang. Eine steile Pfeilerkante ist kein Grat
         lab,n=ndi.label(g,np.ones((3,3)));cnt=np.bincount(lab.ravel());g&=cnt[lab]>=25;s.grat=ndi.binary_dilation(g,ndi.generate_binary_structure(2,1))&(bo<7)&(s.steil<58)   # rund 12 m breit und zusammenhaengend
     def wuestenboden(s,bo,r,bl):
-        """Wüste (Konfig wueste): kein Wald und keine Wiese. Loser Boden (Sand und Schutt, im Format beides Geröll) ist, was eben und rötlich ist, dazu der Schutt am Fuß der Wände.
+        """Wüste (Konfig wueste): kein Wald und keine Wiese. Loser Boden (Sand und Schutt, beim Bauen der Felder beides Geröll, stueck.py sandboden trägt danach den Sand ein) ist, was eben und rötlich ist, dazu der Schutt am Fuß der Wände.
         Die Sandebene ist im Satellitenbild deutlich röter als der Fels (Rot durch Blau 2,3 bis 3,7 gegen 1,9 bis 2,2 auf dem Plateau)"""
         res=s.res;st=ndi.gaussian_filter(s.steil,15/res);rot=ndi.gaussian_filter(r,2)/np.maximum(ndi.gaussian_filter(bl,2),1e-3);bo[(st<8)&(rot>2.15)]=1;bo[(st<18)&(rot>2.45)]=1
         k=cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*int(110/res)+1,)*2);oben=cv2.dilate(np.where(s.steil>58,s.z,-1e4).astype('f4'),k);unten=cv2.erode(s.z,k);bo[(oben>s.z+45)&(s.steil<36)&(s.z-unten<70)&(st<34)]=1
