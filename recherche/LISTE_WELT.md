@@ -793,7 +793,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 96.1 Cordillera Blanca, Ranrapalca (4 Ziele, 10 Einträge)
 
-- [ ] Ranrapalca (6162 m), 4, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_RANRAPALCA.json`
+- [x] Ranrapalca (6162 m), 4, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_RANRAPALCA.json`
 - [ ] Tocllaraju (6034 m), 2, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_TOCLLARAJU.json`
 - [ ] Vallunaraju (5686 m), 2, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_VALLUNARAJU.json`
 - [ ] Ishinca (5530 m), 2, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_ISHINCA.json`

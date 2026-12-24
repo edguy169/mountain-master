@@ -1,0 +1,2282 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_RANRAPALCA",
+ "name": "Ranrapalca",
+ "hoehe": 6162,
+ "lat": -9.41176,
+ "lon": -77.41685,
+ "gestein": [
+  {
+   "was": "ganzer Berg, nur aus den Granitblöcken beim Basislager geschlossen",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Ranrapalca",
+   "lat": -9.41176,
+   "lon": -77.41685,
+   "z": 6162,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Ishinca",
+   "lat": -9.36875,
+   "lon": -77.42621,
+   "z": 4385,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Ishinca",
+   "lat": -9.36758,
+   "lon": -77.427,
+   "z": 4377,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Vivaque Longoni",
+   "lat": -9.3874,
+   "lon": -77.41674,
+   "z": 5000,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "ort",
+   "name": "Laguna Ishinca",
+   "lat": -9.3914,
+   "lon": -77.41571,
+   "z": 4944,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "scharte",
+   "name": "Ishinca-Sattel",
+   "lat": -9.40116,
+   "lon": -77.41176,
+   "z": 5337,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager am Ishinca-Sattel",
+   "lat": -9.40116,
+   "lon": -77.41176,
+   "z": 5337,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://summitpost.org/northeast-face/164414"
+  }
+ ],
+ "bemerkung_orte": "Baujahre der beiden Hütten nicht gefunden.",
+ "bemerkung_fehlend": "Ohne eigenen Eintrag bleiben die Italiener 1958 (laut Jahrbuch Gipfel auf der Hochfläche, Weg nicht genannt), ein Schneehang beim Nordgrat (Japaner, vermutlich 1965) und eine nur beiläufig erwähnte Westwand. Der Bericht zum Südwandversuch ließ sich nicht öffnen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_RANRAPALCA_NORTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Nordostgrat vom Ishinca-Sattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "erstbegeher": [
+    "Walter Brecht",
+    "Siegfried Rohrer",
+    "Karl Schmid",
+    "Hans Schweizer"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ishinca",
+     "lat": -9.36875,
+     "lon": -77.42621,
+     "z": 4385,
+     "genau": "belegt"
+    },
+    {
+     "name": "Laguna Ishinca",
+     "lat": -9.3914,
+     "lon": -77.41571,
+     "z": 4944,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ishinca-Sattel",
+     "lat": -9.40116,
+     "lon": -77.41176,
+     "z": 5337,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Nordostgrat",
+     "lat": -9.40417,
+     "lon": -77.41374,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordostgrat",
+     "lat": -9.40786,
+     "lon": -77.41615,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeplattform im Norden des Gipfels",
+     "lat": -9.4072,
+     "lon": -77.4171,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Basislager durch das Ishincatal zur Lagune",
+     "von_z": 4385,
+     "bis_z": 4944,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Moräne und flacher Gletscher zum Ishinca-Sattel",
+     "von_z": 4944,
+     "bis_z": 5337,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Gratbeginn am Sattel",
+     "von_z": 5337,
+     "bis_z": 5500,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+    },
+    {
+     "name": "Steiler gemischter Felsgrat",
+     "von_z": 5500,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+    },
+    {
+     "name": "Gipfelplattform, rund 500 m nach Süden zur Spitze",
+     "von_z": 6000,
+     "bis_z": 6162,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html",
+    "https://en.wikipedia.org/wiki/Ranrapalca"
+   ],
+   "offen": "Fels- und Eiswert aus Grad D geschätzt. Rang bis 1962 geschätzt. Linie auf der Karte geschätzt.",
+   "gesucht": [
+    "Ranrapalca north face northeast ridge first ascent 1939 route",
+    "Nevado Ranrapalca cara norte arista noreste ruta primera ascensión",
+    "Ranrapalca first ascents all routes history Cordillera Blanca AAJ"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Nordostflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, Felsband UIAA IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ishinca",
+     "lat": -9.36875,
+     "lon": -77.42621,
+     "z": 4385,
+     "genau": "belegt"
+    },
+    {
+     "name": "Laguna Ishinca",
+     "lat": -9.3914,
+     "lon": -77.41571,
+     "z": 4944,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ishinca-Sattel",
+     "lat": -9.40116,
+     "lon": -77.41176,
+     "z": 5337,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscherhang östlich der Gratecke",
+     "lat": -9.40888,
+     "lon": -77.4118,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seraczone",
+     "lat": -9.40985,
+     "lon": -77.41455,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft rechts in der Flanke",
+     "lat": -9.41004,
+     "lon": -77.41539,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband unter der Gipfelfläche",
+     "lat": -9.40989,
+     "lon": -77.41596,
+     "z": 5980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Basislager durch das Ishincatal zur Lagune",
+     "von_z": 4385,
+     "bis_z": 4944,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Moräne und flacher Gletscher zum Ishinca-Sattel",
+     "von_z": 4944,
+     "bis_z": 5337,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Gletscherhänge um die Gratecke",
+     "von_z": 5337,
+     "bis_z": 5650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Seraczone auf halber Höhe",
+     "von_z": 5650,
+     "bis_z": 5850,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Steilhang an der Randkluft rechts",
+     "von_z": 5850,
+     "bis_z": 5950,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Blockiges Felsband, links davon auch über Schnee und Eis",
+     "von_z": 5950,
+     "bis_z": 6050,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Breite Gipfelfläche nach Süden",
+     "von_z": 6050,
+     "bis_z": 6162,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/northeast-face/164414",
+    "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html",
+    "https://en.wikipedia.org/wiki/Ranrapalca"
+   ],
+   "offen": "Jahr und erste Begeher unbekannt. Das Felsband lässt sich über Schnee und Eis mit etwa 60 Grad umgehen. Linie auf der Karte geschätzt.",
+   "gesucht": [
+    "Ranrapalca north face northeast ridge first ascent 1939 route",
+    "Nevado Ranrapalca cara norte arista noreste ruta primera ascensión"
+   ]
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_ABSTIEG",
+   "name": "Abstieg über die Nordostflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "wie Aufstieg, mit Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ishinca",
+     "lat": -9.36875,
+     "lon": -77.42621,
+     "z": 4385,
+     "genau": "belegt"
+    },
+    {
+     "name": "Laguna Ishinca",
+     "lat": -9.3914,
+     "lon": -77.41571,
+     "z": 4944,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ishinca-Sattel",
+     "lat": -9.40116,
+     "lon": -77.41176,
+     "z": 5337,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscherhang östlich der Gratecke",
+     "lat": -9.40888,
+     "lon": -77.4118,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seraczone",
+     "lat": -9.40985,
+     "lon": -77.41455,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft rechts in der Flanke",
+     "lat": -9.41004,
+     "lon": -77.41539,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband unter der Gipfelfläche",
+     "lat": -9.40989,
+     "lon": -77.41596,
+     "z": 5980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Basislager durch das Ishincatal zur Lagune",
+     "von_z": 4385,
+     "bis_z": 4944,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Moräne und flacher Gletscher zum Ishinca-Sattel",
+     "von_z": 4944,
+     "bis_z": 5337,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Gletscherhänge um die Gratecke",
+     "von_z": 5337,
+     "bis_z": 5650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Seraczone auf halber Höhe",
+     "von_z": 5650,
+     "bis_z": 5850,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Steilhang an der Randkluft rechts",
+     "von_z": 5850,
+     "bis_z": 5950,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    },
+    {
+     "name": "Abseilen am Felsband unter der Gipfelfläche",
+     "von_z": 5950,
+     "bis_z": 6050,
+     "baustein": "Leichter Fels",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414",
+     "abseilen": true,
+     "hoehe_m": 100
+    },
+    {
+     "name": "Breite Gipfelfläche nach Süden",
+     "von_z": 6050,
+     "bis_z": 6162,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-face/164414"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/northeast-face/164414"
+   ],
+   "offen": "Höhe der Abseilstrecke geschätzt, die Quelle nennt nur ein paar Abseillängen vom Grat.",
+   "gesucht": [
+    "Ranrapalca north face northeast ridge first ascent 1939 route"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_RANRAPALCA_NORTHWEST_ISHINCA_FACE_ROUTES",
+   "name": "Nordwestgrat zwischen Nord- und Westwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter dem Nordwestgrat",
+     "lat": -9.4065,
+     "lon": -77.42609,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordwestgrat",
+     "lat": -9.4066,
+     "lon": -77.42432,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Nordwestgrat",
+     "lat": -9.40677,
+     "lon": -77.42247,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": -9.40687,
+     "lon": -77.42101,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherflanke zum Grat",
+     "von_z": 5300,
+     "bis_z": 5550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107063173"
+    },
+    {
+     "name": "Gemischter Grat",
+     "von_z": 5550,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107063173"
+    },
+    {
+     "name": "Gipfelhänge",
+     "von_z": 5950,
+     "bis_z": 6162,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107063173"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/v/107063173",
+    "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+   ],
+   "offen": "Jahr 1960 aus den alten Daten ließ sich mit keiner Quelle belegen. Belegt ist nur, dass es eine Route am Nordwestgrat gibt. Werte und Linie nur geschätzt.",
+   "gesucht": [
+    "Ranrapalca northwest face ridge Ishinca side route 1960 first ascent",
+    "Ranrapalca cara noroeste arista noroeste escalada 1960 primera",
+    "Ranrapalca first ascents all routes history Cordillera Blanca AAJ"
+   ]
+  },
+  {
+   "id": "ROUTE_RANRAPALCA_SOUTHWEST_FACE_DIRECT",
+   "name": "Direkte durch die Mitte der Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": [
+    "Ryszard Kolakowski",
+    "Tomasz Kopys"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V, 45 bis 70 Grad, rund 1000 m",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestwand Mitte",
+     "lat": -9.42034,
+     "lon": -77.42798,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Schneefeld",
+     "lat": -9.4173,
+     "lon": -77.42403,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Schneefeld",
+     "lat": -9.4164,
+     "lon": -77.42266,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Schneefeld",
+     "lat": -9.41563,
+     "lon": -77.42153,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstelle in der oberen Wand",
+     "lat": -9.41495,
+     "lon": -77.42044,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil bis zum ersten Schneefeld",
+     "von_z": 5150,
+     "bis_z": 5400,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-ranrapalca-southwest-face-and-other-climbs/"
+    },
+    {
+     "name": "Schneefelder mit Felsstufen",
+     "von_z": 5400,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-ranrapalca-southwest-face-and-other-climbs/"
+    },
+    {
+     "name": "Schlüsselstelle über dem dritten Schneefeld",
+     "von_z": 5800,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-ranrapalca-southwest-face-and-other-climbs/"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 5950,
+     "bis_z": 6162,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-ranrapalca-southwest-face-and-other-climbs/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-ranrapalca-southwest-face-and-other-climbs/",
+    "https://en.wikipedia.org/wiki/Ranrapalca"
+   ],
+   "offen": "Datum 29. Juni. Die Meldung steht im Jahrbuch 1986, deshalb wahrscheinlich 1985, die alten Daten sagen 1986. Aufteilung der Höhen geschätzt.",
+   "gesucht": [
+    "Ranrapalca southwest face 1986 AAJ new route",
+    "Ranrapalca cara suroeste escalada polacos 1986 británicos 1980",
+    "Ranrapalca first ascents all routes history Cordillera Blanca AAJ"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_RANRAPALCA_SOUTH_FACE_NEW_ROUTE_LINE",
+   "name": "Versuch an neuer Linie in der Südwand",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand Ost",
+     "lat": -9.42218,
+     "lon": -77.41402,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Südwand Ost",
+     "lat": -9.41715,
+     "lon": -77.41539,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrbereich",
+     "lat": -9.41494,
+     "lon": -77.41586,
+     "z": 5650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5150,
+     "bis_z": 5400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ranrapalca"
+    },
+    {
+     "name": "Mittlerer Wandteil",
+     "von_z": 5400,
+     "bis_z": 5650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Ranrapalca"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ranrapalca",
+    "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+   ],
+   "offen": "Versuch, kein Durchstieg belegt. Der Bericht aus den alten Daten ließ sich nicht öffnen. Jahr, Personen und Linie unbekannt, alles geschätzt.",
+   "gesucht": [
+    "Ranrapalca south face 1976 attempt route AAJ",
+    "Ranrapalca cara sur La Paliza Salazar 2009 nueva ruta",
+    "Ranrapalca first ascents all routes history Cordillera Blanca AAJ"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_LA_PALIZA",
+   "name": "La Paliza in der Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": [
+    "Eloy Salazar Obregón",
+    "Octavio Salazar Obregón",
+    "Eric Albino"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 50 bis 95 Grad, 850 m",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Südwand",
+     "lat": -9.43824,
+     "lon": -77.42158,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Randkluft",
+     "lat": -9.42521,
+     "lon": -77.41877,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des ersten Schneeteils",
+     "lat": -9.42017,
+     "lon": -77.41775,
+     "z": 5370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Schlussstufe",
+     "lat": -9.41598,
+     "lon": -77.41715,
+     "z": 5660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir unter dem Grat",
+     "lat": -9.4149,
+     "lon": -77.41702,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat",
+     "lat": -9.41383,
+     "lon": -77.41685,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schlechter Gletscher und zwei Randklüfte",
+     "von_z": 4800,
+     "bis_z": 5150,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-ranrapalca-la-paliza-del-ranrapalca/"
+    },
+    {
+     "name": "Loser Schnee, 240 m gleichzeitig",
+     "von_z": 5150,
+     "bis_z": 5370,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-ranrapalca-la-paliza-del-ranrapalca/"
+    },
+    {
+     "name": "Gemischte Stufe, 40 m",
+     "von_z": 5370,
+     "bis_z": 5410,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-ranrapalca-la-paliza-del-ranrapalca/"
+    },
+    {
+     "name": "Harter Schnee bis ins blanke Eis, 240 m",
+     "von_z": 5410,
+     "bis_z": 5660,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-ranrapalca-la-paliza-del-ranrapalca/"
+    },
+    {
+     "name": "Überhängende Schlussstufe",
+     "von_z": 5660,
+     "bis_z": 5720,
+     "baustein": "Dach und Überhang",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-ranrapalca-la-paliza-del-ranrapalca/"
+    },
+    {
+     "name": "Couloir mit 80 Grad, 120 m",
+     "von_z": 5720,
+     "bis_z": 5850,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-ranrapalca-la-paliza-del-ranrapalca/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 5850,
+     "bis_z": 6162,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-ranrapalca-la-paliza-del-ranrapalca/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/nevado-ranrapalca-la-paliza-del-ranrapalca/",
+    "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+   ],
+   "offen": "Lage in der 6 km breiten Wand, Höhen der Teilstücke und Werte geschätzt. Abstieg über die 55 Grad steile Ostflanke.",
+   "gesucht": [
+    "Ranrapalca cara sur La Paliza Salazar 2009 nueva ruta"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_SCANDINAVIAN_DIRECT",
+   "name": "Skandinavische Direkte in der Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD/MD+, VI+, 60 bis 90 Grad, 900 m",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts vom Mittelcouloir",
+     "lat": -9.39928,
+     "lon": -77.41751,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Schneekegels",
+     "lat": -9.40287,
+     "lon": -77.41732,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband der Nordwand",
+     "lat": -9.4043,
+     "lon": -77.41711,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Felsgruppe",
+     "lat": -9.40565,
+     "lon": -77.41663,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an den Nordsporn",
+     "lat": -9.40898,
+     "lon": -77.4166,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneekegel, rund 150 m",
+     "von_z": 5200,
+     "bis_z": 5350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+    },
+    {
+     "name": "Felsband und Randkluft",
+     "von_z": 5350,
+     "bis_z": 5650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+    },
+    {
+     "name": "Eis zwischen den Felsgruppen mit senkrechten Stellen",
+     "von_z": 5650,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+    },
+    {
+     "name": "Ausstieg am Nordsporn",
+     "von_z": 6000,
+     "bis_z": 6162,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/150961/ranrapalca.html"
+   ],
+   "offen": "Namen der ersten Begeher nicht gefunden. Höhen der Teilstücke und Linie geschätzt.",
+   "gesucht": [
+    "Nevado Ranrapalca cara norte arista noreste ruta primera ascensión"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_NORDWAND_1975",
+   "name": "Nordwandroute von 1975",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg linke Nordwand",
+     "lat": -9.40207,
+     "lon": -77.4144,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte linke Nordwand",
+     "lat": -9.40396,
+     "lon": -77.41503,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere linke Nordwand",
+     "lat": -9.40868,
+     "lon": -77.41619,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198121102"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198121102"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5900,
+     "bis_z": 6162,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198121102"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198121102"
+   ],
+   "offen": "Nur durch eine Wiederholung 1979 belegt. Personen, Grad und Linie unbekannt, alles geschätzt.",
+   "gesucht": [
+    "Ranrapalca first ascents all routes history Cordillera Blanca AAJ"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_MUCHA_BANANA",
+   "name": "Mucha Banana in der Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2022,
+   "erstbegeher": [
+    "Thomas Gianola",
+    "Alessio Miori",
+    "Giovanni Zaccaria"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AI3+, M5, bis 80 Grad, 600 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechte Nordwand",
+     "lat": -9.40346,
+     "lon": -77.41958,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte rechte Nordwand",
+     "lat": -9.40471,
+     "lon": -77.41904,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende rechte Nordwand",
+     "lat": -9.40646,
+     "lon": -77.41829,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 5450,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/new-ranrapalca-route-peru-thomas-gianola-alessio-miori-giovanni-zaccaria.html"
+    },
+    {
+     "name": "Gemischte Schlüsselstellen",
+     "von_z": 5700,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/new-ranrapalca-route-peru-thomas-gianola-alessio-miori-giovanni-zaccaria.html"
+    },
+    {
+     "name": "Gipfelhänge",
+     "von_z": 5950,
+     "bis_z": 6162,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/new-ranrapalca-route-peru-thomas-gianola-alessio-miori-giovanni-zaccaria.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/new-ranrapalca-route-peru-thomas-gianola-alessio-miori-giovanni-zaccaria.html"
+   ],
+   "offen": "Linie innerhalb der Nordwand geschätzt.",
+   "gesucht": [
+    "Ranrapalca north face northeast ridge first ascent 1939 route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_YA_PE_CHOLO",
+   "name": "Ya Pe' Cholo in der Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "erstbegeher": [
+    "Iker Pou",
+    "Eneko Pou",
+    "Micher Quito"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b, 80 Grad, 900 m Wand, 1200 m Kletterei",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwestwand",
+     "lat": -9.40314,
+     "lon": -77.42297,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platten am Wandbeginn",
+     "lat": -9.40401,
+     "lon": -77.42215,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in der Nordwestwand",
+     "lat": -9.40513,
+     "lon": -77.42105,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn links über dem Biwak",
+     "lat": -9.40594,
+     "lon": -77.42129,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussplatten",
+     "lat": -9.40773,
+     "lon": -77.4196,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schlecht zu sichernde Platten",
+     "von_z": 5200,
+     "bis_z": 5350,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216848"
+    },
+    {
+     "name": "Neun Seillängen bis zum Biwak",
+     "von_z": 5350,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216848"
+    },
+    {
+     "name": "Sporn links",
+     "von_z": 5700,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216848"
+    },
+    {
+     "name": "Schlussplatten",
+     "von_z": 5950,
+     "bis_z": 6050,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216848"
+    },
+    {
+     "name": "Gipfelhang mit großen Spalten",
+     "von_z": 6050,
+     "bis_z": 6162,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216848"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216848",
+    "https://explorersweb.com/new-route-in-the-cordillera-blanca/"
+   ],
+   "offen": "Ende August 2023. Verteilung der Schwierigkeiten und Linie geschätzt. Abstieg über die Nordostflanke.",
+   "gesucht": [
+    "Ranrapalca cara noroeste arista noroeste escalada 1960 primera"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_WESTGRAT_1980",
+   "name": "Westgrat vom Sattel zum Ocshapalca",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": [
+    "Erhard Loretan",
+    "Yves-Claude Sonnenwyl",
+    "Pierre Morand"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Aufstieg zum Sattel zum Ocshapalca",
+     "lat": -9.41269,
+     "lon": -77.42766,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Ranrapalca und Ocshapalca",
+     "lat": -9.40901,
+     "lon": -77.42893,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone am Westgrat",
+     "lat": -9.41008,
+     "lon": -77.42487,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senkrechte Stufen",
+     "lat": -9.41111,
+     "lon": -77.42154,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verwickelter Weg zum Sattel",
+     "von_z": 5300,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217503/South-America-Peru-Ranrapalca-Artesonraju-Caraz-I-Palcaraju-1980"
+    },
+    {
+     "name": "Grat mit großen Spalten",
+     "von_z": 5450,
+     "bis_z": 5850,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217503/South-America-Peru-Ranrapalca-Artesonraju-Caraz-I-Palcaraju-1980"
+    },
+    {
+     "name": "Senkrechte Stufen",
+     "von_z": 5850,
+     "bis_z": 5950,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217503/South-America-Peru-Ranrapalca-Artesonraju-Caraz-I-Palcaraju-1980"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5950,
+     "bis_z": 6162,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217503/South-America-Peru-Ranrapalca-Artesonraju-Caraz-I-Palcaraju-1980"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198217503/South-America-Peru-Ranrapalca-Artesonraju-Caraz-I-Palcaraju-1980",
+    "https://snowbrains.com/fleeting-passage-italian-british-duo-secure-historic-first-ski-descent-on-6000m-ranrapalca-peru/"
+   ],
+   "offen": "22. Juni 1980, Biwak im Sattel. Eine spätere Meldung nennt die Linie Südwestgrat. Höhen, Werte und Linie geschätzt. Erste Skiabfahrt 2026.",
+   "gesucht": [
+    "Ranrapalca cara suroeste escalada polacos 1986 británicos 1980"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_SUEDWESTWAND_PORTER",
+   "name": "Südwestwand, Porter und MacIntyre",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": [
+    "John Porter",
+    "Alex MacIntyre"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestwand rechts",
+     "lat": -9.42664,
+     "lon": -77.42741,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Südwestwand rechts",
+     "lat": -9.42195,
+     "lon": -77.42435,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwestwand rechts",
+     "lat": -9.41736,
+     "lon": -77.42128,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil mit Steinschlag",
+     "von_z": 5300,
+     "bis_z": 5550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/peru-1979"
+    },
+    {
+     "name": "Hartes schwarzes Eis unter Seracs",
+     "von_z": 5550,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/peru-1979"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5900,
+     "bis_z": 6162,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/peru-1979"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mef.org.uk/expeditions/peru-1979"
+   ],
+   "offen": "Juli 1980, Abstieg über den Westgrat. Das Jahrbuch nennt 1985 die Polen als erste in dieser Wand, das widerspricht sich. Linie und Werte geschätzt.",
+   "gesucht": [
+    "Ranrapalca cara suroeste escalada polacos 1986 británicos 1980",
+    "Ranrapalca first ascents all routes history Cordillera Blanca AAJ"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_SUEDWESTWAND_LINKS_1971",
+   "name": "Linke Südwestwand und Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestwand links",
+     "lat": -9.4154,
+     "lon": -77.42821,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Wandseite",
+     "lat": -9.41416,
+     "lon": -77.42353,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südwestgrat",
+     "lat": -9.41375,
+     "lon": -77.42184,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südwestgrat",
+     "lat": -9.41365,
+     "lon": -77.42017,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linke Wandseite",
+     "von_z": 5200,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-ranrapalca-southwest-face-and-other-climbs/"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 5750,
+     "bis_z": 6162,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-ranrapalca-southwest-face-and-other-climbs/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-ranrapalca-southwest-face-and-other-climbs/"
+   ],
+   "offen": "Norwegische Gruppe, Namen nicht gefunden. Linie und Werte geschätzt.",
+   "gesucht": [
+    "Ranrapalca southwest face 1986 AAJ new route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_SUEDOSTWAND_JAEGER",
+   "name": "Südostwand, Alleingang Jaeger",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1977,
+   "erstbegeher": [
+    "Nicolas Jaeger"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südostwand",
+     "lat": -9.41826,
+     "lon": -77.40953,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Südostwand",
+     "lat": -9.41488,
+     "lon": -77.41308,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südostwand",
+     "lat": -9.41315,
+     "lon": -77.41483,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5150,
+     "bis_z": 5400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 5400,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5800,
+     "bis_z": 6162,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977",
+    "https://www.nicolas-jaeger.com/nicolas-jaeger-eng.html"
+   ],
+   "offen": "13. Juni 1977 laut Liste, der Text passt zeitlich nicht ganz. Grad unbekannt, Linie geschätzt.",
+   "gesucht": [
+    "Ranrapalca 1977 Jaeger southeast face solo east ridge Bouchard Ghilini route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RANRAPALCA_OSTGRAT",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": [
+    "John Bouchard",
+    "René Ghilini",
+    "Bernard Prud’Homme"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostgrat",
+     "lat": -9.41133,
+     "lon": -77.40428,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "lat": -9.41126,
+     "lon": -77.40958,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Ostgrat",
+     "lat": -9.41117,
+     "lon": -77.41344,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": -9.41091,
+     "lon": -77.41535,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ranrapalca",
+     "lat": -9.41176,
+     "lon": -77.41685,
+     "z": 6162,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Grat",
+     "von_z": 5150,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    },
+    {
+     "name": "Schwieriges Eis am Grat",
+     "von_z": 5350,
+     "bis_z": 5950,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5950,
+     "bis_z": 6162,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977",
+    "https://en.wikipedia.org/wiki/Ranrapalca"
+   ],
+   "offen": "17. und 18. Juni 1977 mit Biwak am Gipfel, Abstieg über die Ostwand. Eiswert und Linie geschätzt.",
+   "gesucht": [
+    "Ranrapalca 1977 Jaeger southeast face solo east ridge Bouchard Ghilini route"
+   ],
+   "jahr_genau": "belegt"
+  }
+ ]
+}
