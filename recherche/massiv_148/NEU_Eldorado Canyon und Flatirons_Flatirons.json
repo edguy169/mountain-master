@@ -51,21 +51,35 @@
      "lat": 39.98738,
      "lon": -105.29196,
      "z": 2070,
-     "genau": "belegt"
+     "genau": false
     },
     {
-     "name": "Ringhaken über der Rinne",
-     "lat": 39.98733,
-     "lon": -105.29245,
-     "z": 2120,
-     "genau": "belegt"
+     "name": "Erster Ringhaken",
+     "lat": 39.98734,
+     "lon": -105.2922,
+     "z": 2092,
+     "genau": false
     },
     {
-     "name": "Oberes Plattenfeld",
+     "name": "Stand beim gemalten C",
      "lat": 39.9873,
-     "lon": -105.2929,
-     "z": 2165,
-     "genau": "belegt"
+     "lon": -105.29278,
+     "z": 2155,
+     "genau": false
+    },
+    {
+     "name": "Oben auf dem großen Wulst",
+     "lat": 39.98728,
+     "lon": -105.293,
+     "z": 2175,
+     "genau": false
+    },
+    {
+     "name": "Band Kiddy Car Ledge",
+     "lat": 39.98729,
+     "lon": -105.29315,
+     "z": 2183,
+     "genau": false
     },
     {
      "name": "Third Flatiron",
@@ -77,27 +91,59 @@
    ],
    "abschnitte": [
     {
-     "name": "Untere Platten und Rinne",
+     "name": "Vom Ostband schräg links über die Rinne zu einem Ringhaken (Seillänge 1)",
      "von_z": 2070,
-     "bis_z": 2120,
-     "baustein": "Platte",
+     "bis_z": 2092,
+     "baustein": "Quergang",
      "fels": 4,
      "eis": 0,
      "steil_grad": 50,
      "griffe": 4,
-     "haken": 0,
+     "haken": 1,
      "fest": "fest",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html"
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406"
     },
     {
-     "name": "Mittlere Platten",
-     "von_z": 2120,
-     "bis_z": 2165,
+     "name": "Freie Linie über die Platten, Ringhaken meist rechts nahe der Rinne, am gemalten C vorbei (Seillängen 2 bis 5)",
+     "von_z": 2092,
+     "bis_z": 2155,
      "baustein": "Platte",
      "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406"
+    },
+    {
+     "name": "Über die Rinne oder links davon auf einen großen Wulst (Seillänge 6)",
+     "von_z": 2155,
+     "bis_z": 2175,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406"
+    },
+    {
+     "name": "Quergang über den tiefen Einschnitt auf das Band Kiddy Car Ledge (Seillänge 7)",
+     "von_z": 2175,
+     "bis_z": 2183,
+     "baustein": "Quergang",
+     "fels": 3,
      "eis": 0,
      "steil_grad": 55,
      "griffe": 4,
@@ -106,11 +152,11 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html"
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406"
     },
     {
-     "name": "Gipfelplatten",
-     "von_z": 2165,
+     "name": "Glattere Platte mit kleineren, weit liegenden Griffen (rund 60 Fuß) zum höchsten Punkt",
+     "von_z": 2183,
      "bis_z": 2199,
      "baustein": "Platte",
      "fels": 4,
@@ -122,28 +168,19 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html"
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html",
-    "https://www.climbing.com/news/10-things-you-didnt-know-about-the-third-flatiron/"
+    "https://www.climbing.com/news/10-things-you-didnt-know-about-the-third-flatiron/",
+    "https://summitpost.org/third-flatiron-standard-east-face/167406",
+    "https://www.mountainproject.com/route/105748047/east-face-standard?print=1"
    ],
-   "offen": "Früheste belegte Kletterei in Colorado. Die Brüder gingen ohne Sicherung hinauf und hinunter. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. 7 bis 8 Seillängen, rund 800 bis 1000 Fuß. Früheste belegte Kletterei in Colorado. Die Brüder gingen ohne Sicherung hinauf und hinunter.",
    "gesucht": [
-    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
-    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
-    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
-    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
-    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
-    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
-    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
-    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
-    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
-    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
-    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
-    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+    "Third Flatiron Standard East Face pitch by pitch lengths eyebolts"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -380,21 +417,35 @@
      "lat": 39.98738,
      "lon": -105.29196,
      "z": 2070,
-     "genau": "belegt"
+     "genau": false
     },
     {
-     "name": "Ringhaken über der Rinne",
-     "lat": 39.98733,
-     "lon": -105.29245,
-     "z": 2120,
-     "genau": "belegt"
+     "name": "Erster Ringhaken",
+     "lat": 39.98734,
+     "lon": -105.2922,
+     "z": 2092,
+     "genau": false
     },
     {
-     "name": "Oberes Plattenfeld",
+     "name": "Stand beim gemalten C",
      "lat": 39.9873,
-     "lon": -105.2929,
-     "z": 2165,
-     "genau": "belegt"
+     "lon": -105.29278,
+     "z": 2155,
+     "genau": false
+    },
+    {
+     "name": "Oben auf dem großen Wulst",
+     "lat": 39.98728,
+     "lon": -105.293,
+     "z": 2175,
+     "genau": false
+    },
+    {
+     "name": "Band Kiddy Car Ledge",
+     "lat": 39.98729,
+     "lon": -105.29315,
+     "z": 2183,
+     "genau": false
     },
     {
      "name": "Third Flatiron",
@@ -406,27 +457,59 @@
    ],
    "abschnitte": [
     {
-     "name": "Untere Platten und Rinne",
+     "name": "Vom Ostband schräg links über die Rinne zu einem Ringhaken (Seillänge 1)",
      "von_z": 2070,
-     "bis_z": 2120,
-     "baustein": "Platte",
+     "bis_z": 2092,
+     "baustein": "Quergang",
      "fels": 4,
      "eis": 0,
      "steil_grad": 50,
      "griffe": 4,
-     "haken": 0,
+     "haken": 1,
      "fest": "fest",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html"
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406"
     },
     {
-     "name": "Mittlere Platten",
-     "von_z": 2120,
-     "bis_z": 2165,
+     "name": "Freie Linie über die Platten, Ringhaken meist rechts nahe der Rinne, am gemalten C vorbei (Seillängen 2 bis 5)",
+     "von_z": 2092,
+     "bis_z": 2155,
      "baustein": "Platte",
      "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406"
+    },
+    {
+     "name": "Über die Rinne oder links davon auf einen großen Wulst (Seillänge 6)",
+     "von_z": 2155,
+     "bis_z": 2175,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406"
+    },
+    {
+     "name": "Quergang über den tiefen Einschnitt auf das Band Kiddy Car Ledge (Seillänge 7)",
+     "von_z": 2175,
+     "bis_z": 2183,
+     "baustein": "Quergang",
+     "fels": 3,
      "eis": 0,
      "steil_grad": 55,
      "griffe": 4,
@@ -435,11 +518,11 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html"
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406"
     },
     {
-     "name": "Gipfelplatten",
-     "von_z": 2165,
+     "name": "Glattere Platte mit kleineren, weit liegenden Griffen (rund 60 Fuß) zum höchsten Punkt",
+     "von_z": 2183,
      "bis_z": 2199,
      "baustein": "Platte",
      "fels": 4,
@@ -451,28 +534,19 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html"
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html",
-    "https://www.climbing.com/news/10-things-you-didnt-know-about-the-third-flatiron/"
+    "https://www.climbing.com/news/10-things-you-didnt-know-about-the-third-flatiron/",
+    "https://summitpost.org/third-flatiron-standard-east-face/167406",
+    "https://www.mountainproject.com/route/105748047/east-face-standard?print=1"
    ],
    "offen": "Gleiche Linie wie Standard East Face. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
    "gesucht": [
-    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
-    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
-    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
-    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
-    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
-    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
-    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
-    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
-    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
-    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
-    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
-    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+    "Third Flatiron Standard East Face pitch by pitch lengths eyebolts"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_FLATIRONS_STANDARD_EAST_FACE"
@@ -498,21 +572,28 @@
      "lat": 39.98715,
      "lon": -105.29395,
      "z": 2150,
-     "genau": "belegt"
+     "genau": false
     },
     {
      "name": "Westbank",
      "lat": 39.98722,
      "lon": -105.2937,
      "z": 2165,
-     "genau": "belegt"
+     "genau": false
     },
     {
      "name": "Absatz Friday's Folly",
      "lat": 39.98725,
      "lon": -105.29345,
      "z": 2182,
-     "genau": "belegt"
+     "genau": false
+    },
+    {
+     "name": "Mulde unter dem höchsten Punkt",
+     "lat": 39.98718,
+     "lon": -105.29332,
+     "z": 2192,
+     "genau": false
     },
     {
      "name": "Third Flatiron",
@@ -524,7 +605,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Pfad vom Wandfuß",
+     "name": "Pfad vom Sattel zur Westbank",
      "von_z": 2150,
      "bis_z": 2165,
      "baustein": "Weg und Geröll",
@@ -537,13 +618,13 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html"
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406"
     },
     {
-     "name": "Zweite Abseillänge",
+     "name": "Letzte Abseilstelle vom Absatz zur Westbank (rund 72 Fuß)",
      "von_z": 2165,
      "bis_z": 2182,
-     "baustein": "Leichter Fels",
+     "baustein": "Steile Wand",
      "fels": 2,
      "eis": 0,
      "steil_grad": 80,
@@ -553,15 +634,15 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html",
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406",
      "abseilen": true,
      "hoehe_m": 22
     },
     {
-     "name": "Erste Abseillänge",
+     "name": "Zweite Abseilstelle durch eine Verschneidung (rund 40 Fuß)",
      "von_z": 2182,
-     "bis_z": 2199,
-     "baustein": "Leichter Fels",
+     "bis_z": 2192,
+     "baustein": "Verschneidung",
      "fels": 2,
      "eis": 0,
      "steil_grad": 70,
@@ -571,7 +652,25 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html",
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406",
+     "abseilen": true,
+     "hoehe_m": 17
+    },
+    {
+     "name": "Erste Abseilstelle vom höchsten Punkt nach Süden in eine Mulde (rund 50 Fuß)",
+     "von_z": 2192,
+     "bis_z": 2199,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/third-flatiron-standard-east-face/167406",
      "abseilen": true,
      "hoehe_m": 17
     }
@@ -579,22 +678,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/route/167406/third-flatiron-standard-east-face.html",
-    "https://www.mountainproject.com/area/105797700/flatirons?print=1"
+    "https://www.mountainproject.com/area/105797700/flatirons?print=1",
+    "https://summitpost.org/third-flatiron-standard-east-face/167406",
+    "https://www.mountainproject.com/area/105744681/third-flatiron",
+    "https://summitpost.org/the-third-flatiron-descent/136603"
    ],
-   "offen": "Vom Gipfel in kurzen Längen auf die Westseite abseilen. Wegpunkte stehen in Aufstiegsrichtung. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Drei Abseilstellen, hier in Aufstiegsrichtung angegeben. Vom Absatz geht auch eine lange freie Abseilfahrt von rund 140 Fuß.",
    "gesucht": [
-    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
-    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
-    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
-    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
-    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
-    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
-    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
-    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
-    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
-    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
-    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
-    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+    "Third Flatiron descent rappels west side lengths Friday's Folly ledge"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
