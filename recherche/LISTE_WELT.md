@@ -623,7 +623,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 132.1 Central Washington Cascades, Mount Stuart (1 Ziele, 5 Einträge)
 
-- [ ] Mount Stuart (2870 m), 5, `recherche/massiv_103/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_STUART.json`
+- [x] Mount Stuart (2870 m), 5, `recherche/massiv_103/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_STUART.json`
 
 ### Stück 133.1 Central Washington Cascades, Mount Index (2 Ziele, 8 Einträge)
 
