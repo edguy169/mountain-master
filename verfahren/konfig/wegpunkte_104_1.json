@@ -1,0 +1,2392 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "ROUTE_MOUNT_KOSCIUSZKO_CHARLOTTE_PASS_SUMMIT_WALK": [
+   {
+    "name": "Charlotte Pass",
+    "lat": -36.431907,
+    "lon": 148.32854,
+    "z": 1838,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.431918,
+    "lon": 148.327536,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.432289,
+    "lon": 148.32665,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.432746,
+    "lon": 148.3261,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.43312,
+    "lon": 148.324879,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.433669,
+    "lon": 148.324108,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.434315,
+    "lon": 148.32278,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.434961,
+    "lon": 148.321452,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.435966,
+    "lon": 148.320242,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.436703,
+    "lon": 148.318804,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.437618,
+    "lon": 148.317592,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.437541,
+    "lon": 148.316364,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.437554,
+    "lon": 148.315137,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.437922,
+    "lon": 148.314474,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.438026,
+    "lon": 148.313248,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.438041,
+    "lon": 148.31191,
+    "z": 1847,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.438954,
+    "lon": 148.310809,
+    "z": 1853,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.438959,
+    "lon": 148.310363,
+    "z": 1851,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.439234,
+    "lon": 148.309921,
+    "z": 1850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.439244,
+    "lon": 148.309029,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.44034,
+    "lon": 148.307709,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.441437,
+    "lon": 148.306388,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.441806,
+    "lon": 148.305613,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.44182,
+    "lon": 148.304275,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.441836,
+    "lon": 148.302825,
+    "z": 1838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.441851,
+    "lon": 148.301486,
+    "z": 1842,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.441867,
+    "lon": 148.300036,
+    "z": 1848,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.442049,
+    "lon": 148.299816,
+    "z": 1845,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Übergang über den Snowy River",
+    "lat": -36.442065,
+    "lon": 148.298366,
+    "z": 1854,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.442069,
+    "lon": 148.298031,
+    "z": 1856,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.442799,
+    "lon": 148.297151,
+    "z": 1882,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.443622,
+    "lon": 148.29616,
+    "z": 1901,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.444269,
+    "lon": 148.294609,
+    "z": 1909,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.445548,
+    "lon": 148.293068,
+    "z": 1919,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.446828,
+    "lon": 148.291416,
+    "z": 1931,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.448107,
+    "lon": 148.289875,
+    "z": 1948,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.449477,
+    "lon": 148.288224,
+    "z": 1962,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.449573,
+    "lon": 148.287667,
+    "z": 1969,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45003,
+    "lon": 148.287117,
+    "z": 1986,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.450217,
+    "lon": 148.286451,
+    "z": 1996,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.450582,
+    "lon": 148.28601,
+    "z": 1999,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.450596,
+    "lon": 148.284783,
+    "z": 2007,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.450609,
+    "lon": 148.283556,
+    "z": 2010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Seaman’s Hut",
+    "lat": -36.450622,
+    "lon": 148.282329,
+    "z": 2022,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.450636,
+    "lon": 148.28099,
+    "z": 2043,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45155,
+    "lon": 148.279889,
+    "z": 2091,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.452463,
+    "lon": 148.278788,
+    "z": 2110,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.453376,
+    "lon": 148.277687,
+    "z": 2115,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.453473,
+    "lon": 148.277019,
+    "z": 2118,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.454478,
+    "lon": 148.275808,
+    "z": 2126,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.455483,
+    "lon": 148.274597,
+    "z": 2130,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.456488,
+    "lon": 148.273275,
+    "z": 2136,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.456862,
+    "lon": 148.272053,
+    "z": 2136,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.457235,
+    "lon": 148.270832,
+    "z": 2136,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.457601,
+    "lon": 148.270391,
+    "z": 2136,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.457609,
+    "lon": 148.26961,
+    "z": 2127,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rawson Pass",
+    "lat": -36.457709,
+    "lon": 148.268719,
+    "z": 2136,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.457537,
+    "lon": 148.267935,
+    "z": 2136,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45674,
+    "lon": 148.266583,
+    "z": 2159,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45675,
+    "lon": 148.265579,
+    "z": 2184,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.456762,
+    "lon": 148.264463,
+    "z": 2211,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Kosciuszko",
+    "lat": -36.456051,
+    "lon": 148.263559,
+    "z": 2228,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_MOUNT_KOSCIUSZKO_HANNEL_S_SPUR": [
+   {
+    "name": "Geehi Flat",
+    "lat": -36.387013,
+    "lon": 148.182946,
+    "z": 425,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.388267,
+    "lon": 148.183745,
+    "z": 429,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.389613,
+    "lon": 148.184323,
+    "z": 430,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.390415,
+    "lon": 148.185339,
+    "z": 430,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.39131,
+    "lon": 148.18591,
+    "z": 432,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.392205,
+    "lon": 148.186593,
+    "z": 432,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.393101,
+    "lon": 148.187164,
+    "z": 430,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.393813,
+    "lon": 148.188067,
+    "z": 433,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.394534,
+    "lon": 148.188078,
+    "z": 458,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.395068,
+    "lon": 148.188755,
+    "z": 474,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.39597,
+    "lon": 148.188769,
+    "z": 490,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.397129,
+    "lon": 148.190013,
+    "z": 488,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.397578,
+    "lon": 148.190243,
+    "z": 496,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.398749,
+    "lon": 148.190261,
+    "z": 517,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.400011,
+    "lon": 148.19028,
+    "z": 547,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.401258,
+    "lon": 148.19186,
+    "z": 595,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.401889,
+    "lon": 148.19187,
+    "z": 561,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.402692,
+    "lon": 148.192662,
+    "z": 587,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.403493,
+    "lon": 148.193678,
+    "z": 641,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.404394,
+    "lon": 148.193692,
+    "z": 696,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.405465,
+    "lon": 148.194824,
+    "z": 738,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.405916,
+    "lon": 148.194831,
+    "z": 718,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.406895,
+    "lon": 148.196072,
+    "z": 673,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.407874,
+    "lon": 148.197314,
+    "z": 634,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.408853,
+    "lon": 148.198556,
+    "z": 691,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.409921,
+    "lon": 148.199911,
+    "z": 619,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.410642,
+    "lon": 148.199922,
+    "z": 606,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.411454,
+    "lon": 148.199934,
+    "z": 600,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.412257,
+    "lon": 148.200727,
+    "z": 625,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.412887,
+    "lon": 148.200849,
+    "z": 609,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.41351,
+    "lon": 148.201639,
+    "z": 613,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.414682,
+    "lon": 148.201657,
+    "z": 659,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.414949,
+    "lon": 148.201996,
+    "z": 675,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.41594,
+    "lon": 148.202011,
+    "z": 641,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.416474,
+    "lon": 148.202688,
+    "z": 666,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.417105,
+    "lon": 148.202698,
+    "z": 697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.418084,
+    "lon": 148.20394,
+    "z": 749,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.419063,
+    "lon": 148.205182,
+    "z": 771,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.420324,
+    "lon": 148.205313,
+    "z": 713,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.421586,
+    "lon": 148.205333,
+    "z": 751,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.422478,
+    "lon": 148.206239,
+    "z": 757,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Moiras Flat",
+    "lat": -36.422749,
+    "lon": 148.206243,
+    "z": 782,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.42374,
+    "lon": 148.206258,
+    "z": 841,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.424452,
+    "lon": 148.207162,
+    "z": 881,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.424715,
+    "lon": 148.207947,
+    "z": 911,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.424976,
+    "lon": 148.208843,
+    "z": 941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.426044,
+    "lon": 148.210198,
+    "z": 981,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.427113,
+    "lon": 148.211442,
+    "z": 1034,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.428182,
+    "lon": 148.212686,
+    "z": 1146,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.42925,
+    "lon": 148.214041,
+    "z": 1180,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.430319,
+    "lon": 148.215285,
+    "z": 1121,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.43077,
+    "lon": 148.215292,
+    "z": 1081,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.430948,
+    "lon": 148.215518,
+    "z": 1077,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.431028,
+    "lon": 148.216523,
+    "z": 1098,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.431289,
+    "lon": 148.217419,
+    "z": 1125,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.431639,
+    "lon": 148.218429,
+    "z": 1152,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.431722,
+    "lon": 148.219211,
+    "z": 1177,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.431893,
+    "lon": 148.220106,
+    "z": 1203,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.431877,
+    "lon": 148.221668,
+    "z": 1256,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.431771,
+    "lon": 148.223228,
+    "z": 1321,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.432395,
+    "lon": 148.223907,
+    "z": 1368,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.433115,
+    "lon": 148.22403,
+    "z": 1421,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.433649,
+    "lon": 148.224708,
+    "z": 1464,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.433906,
+    "lon": 148.225939,
+    "z": 1535,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.434262,
+    "lon": 148.226391,
+    "z": 1576,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.434713,
+    "lon": 148.226398,
+    "z": 1614,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.435692,
+    "lon": 148.22764,
+    "z": 1736,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Sporn nahe der Baumgrenze",
+    "lat": -36.43676,
+    "lon": 148.228996,
+    "z": 1814,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.437649,
+    "lon": 148.230126,
+    "z": 1858,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.438539,
+    "lon": 148.231255,
+    "z": 1901,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.439429,
+    "lon": 148.232385,
+    "z": 1910,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.439425,
+    "lon": 148.232831,
+    "z": 1910,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.440403,
+    "lon": 148.234074,
+    "z": 1910,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.441382,
+    "lon": 148.235317,
+    "z": 1910,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.442361,
+    "lon": 148.23656,
+    "z": 1910,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.442533,
+    "lon": 148.237343,
+    "z": 1910,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.443599,
+    "lon": 148.238811,
+    "z": 1910,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.444756,
+    "lon": 148.24028,
+    "z": 1910,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.444752,
+    "lon": 148.240726,
+    "z": 1910,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.445552,
+    "lon": 148.241743,
+    "z": 1881,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.446353,
+    "lon": 148.24276,
+    "z": 1847,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.446348,
+    "lon": 148.243206,
+    "z": 1841,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.446526,
+    "lon": 148.243432,
+    "z": 1834,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.446517,
+    "lon": 148.244324,
+    "z": 1829,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.446508,
+    "lon": 148.245217,
+    "z": 1842,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.447219,
+    "lon": 148.246121,
+    "z": 1878,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Wilkinsons Creek",
+    "lat": -36.447931,
+    "lon": 148.247025,
+    "z": 1910,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.448643,
+    "lon": 148.247929,
+    "z": 1924,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.449444,
+    "lon": 148.248946,
+    "z": 1932,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.449437,
+    "lon": 148.249616,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.450235,
+    "lon": 148.250856,
+    "z": 1933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.450583,
+    "lon": 148.252089,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.451739,
+    "lon": 148.253558,
+    "z": 1950,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.452356,
+    "lon": 148.254907,
+    "z": 1962,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.452351,
+    "lon": 148.255353,
+    "z": 1967,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.453419,
+    "lon": 148.256709,
+    "z": 1992,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.453408,
+    "lon": 148.257714,
+    "z": 2009,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.453942,
+    "lon": 148.258392,
+    "z": 2028,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.453932,
+    "lon": 148.259284,
+    "z": 2047,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.455,
+    "lon": 148.260641,
+    "z": 2113,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.456067,
+    "lon": 148.261997,
+    "z": 2194,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Kosciuszko",
+    "lat": -36.456051,
+    "lon": 148.263559,
+    "z": 2228,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_MOUNT_KOSCIUSZKO_THREDBO_KOSCIUSZKO_WALK": [
+   {
+    "name": "Bergstation des Kosciuszko Express",
+    "lat": -36.494012,
+    "lon": 148.287956,
+    "z": 1923,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.493023,
+    "lon": 148.287716,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.492132,
+    "lon": 148.286697,
+    "z": 1945,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.491242,
+    "lon": 148.285677,
+    "z": 1949,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.490701,
+    "lon": 148.285668,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.489545,
+    "lon": 148.284198,
+    "z": 1953,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.489184,
+    "lon": 148.284192,
+    "z": 1957,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.488111,
+    "lon": 148.283393,
+    "z": 1968,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.487038,
+    "lon": 148.282594,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.486498,
+    "lon": 148.282473,
+    "z": 1986,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.485335,
+    "lon": 148.281673,
+    "z": 1999,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.484802,
+    "lon": 148.280994,
+    "z": 2009,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.484172,
+    "lon": 148.280872,
+    "z": 2013,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.483103,
+    "lon": 148.279626,
+    "z": 2034,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.481846,
+    "lon": 148.279159,
+    "z": 2045,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kosciuszko Lookout",
+    "lat": -36.481135,
+    "lon": 148.278255,
+    "z": 2058,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.480868,
+    "lon": 148.277915,
+    "z": 2060,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.480061,
+    "lon": 148.277567,
+    "z": 2062,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.479165,
+    "lon": 148.276994,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.478276,
+    "lon": 148.275864,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.477736,
+    "lon": 148.275743,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.476845,
+    "lon": 148.274835,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.475953,
+    "lon": 148.273928,
+    "z": 2059,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.475592,
+    "lon": 148.273922,
+    "z": 2062,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.475235,
+    "lon": 148.273581,
+    "z": 2067,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.474334,
+    "lon": 148.273567,
+    "z": 2077,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.473434,
+    "lon": 148.27344,
+    "z": 2079,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.472277,
+    "lon": 148.272082,
+    "z": 2090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.471031,
+    "lon": 148.270499,
+    "z": 2090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.470045,
+    "lon": 148.270036,
+    "z": 2090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.469778,
+    "lon": 148.269697,
+    "z": 2090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.468786,
+    "lon": 148.269681,
+    "z": 2081,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.467795,
+    "lon": 148.269665,
+    "z": 2075,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberhalb Lake Cootapatamba",
+    "lat": -36.466713,
+    "lon": 148.269647,
+    "z": 2090,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.465542,
+    "lon": 148.269628,
+    "z": 2107,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.46428,
+    "lon": 148.269608,
+    "z": 2108,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.463018,
+    "lon": 148.269587,
+    "z": 2103,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.462395,
+    "lon": 148.268796,
+    "z": 2090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.461224,
+    "lon": 148.268777,
+    "z": 2090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.460052,
+    "lon": 148.268757,
+    "z": 2095,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45888,
+    "lon": 148.268738,
+    "z": 2109,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rawson Pass",
+    "lat": -36.457709,
+    "lon": 148.268719,
+    "z": 2136,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.457537,
+    "lon": 148.267935,
+    "z": 2136,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45674,
+    "lon": 148.266583,
+    "z": 2159,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45675,
+    "lon": 148.265579,
+    "z": 2184,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.456762,
+    "lon": 148.264463,
+    "z": 2211,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Kosciuszko",
+    "lat": -36.456051,
+    "lon": 148.263559,
+    "z": 2228,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_KOSCIUSZKO_LEICHTESTER_WEG": [
+   {
+    "name": "Bergstation des Kosciuszko Express",
+    "lat": -36.494012,
+    "lon": 148.287956,
+    "z": 1923,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.493023,
+    "lon": 148.287716,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.492131,
+    "lon": 148.286809,
+    "z": 1944,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.491242,
+    "lon": 148.285677,
+    "z": 1949,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.490701,
+    "lon": 148.285668,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.489634,
+    "lon": 148.284311,
+    "z": 1952,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.489273,
+    "lon": 148.284305,
+    "z": 1956,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.4882,
+    "lon": 148.283506,
+    "z": 1968,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.487038,
+    "lon": 148.282594,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.486498,
+    "lon": 148.282473,
+    "z": 1986,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.485245,
+    "lon": 148.281671,
+    "z": 1999,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.484711,
+    "lon": 148.280993,
+    "z": 2009,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.484082,
+    "lon": 148.280871,
+    "z": 2014,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.483013,
+    "lon": 148.279625,
+    "z": 2034,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.481846,
+    "lon": 148.279159,
+    "z": 2045,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kosciuszko Lookout",
+    "lat": -36.481135,
+    "lon": 148.278255,
+    "z": 2058,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.47997,
+    "lon": 148.277566,
+    "z": 2061,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.478903,
+    "lon": 148.276209,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.477747,
+    "lon": 148.274739,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.476846,
+    "lon": 148.274724,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.475854,
+    "lon": 148.274708,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.474597,
+    "lon": 148.274241,
+    "z": 2074,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.47325,
+    "lon": 148.273772,
+    "z": 2075,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.471988,
+    "lon": 148.273751,
+    "z": 2061,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.471365,
+    "lon": 148.273072,
+    "z": 2063,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.470651,
+    "lon": 148.27239,
+    "z": 2072,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.46966,
+    "lon": 148.272262,
+    "z": 2072,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.468948,
+    "lon": 148.271469,
+    "z": 2081,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.468147,
+    "lon": 148.270452,
+    "z": 2080,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.467337,
+    "lon": 148.270327,
+    "z": 2081,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberhalb Lake Cootapatamba",
+    "lat": -36.466713,
+    "lon": 148.269647,
+    "z": 2090,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.465452,
+    "lon": 148.269627,
+    "z": 2107,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.46419,
+    "lon": 148.269606,
+    "z": 2107,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.462838,
+    "lon": 148.269584,
+    "z": 2103,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.462215,
+    "lon": 148.268793,
+    "z": 2090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.461134,
+    "lon": 148.268775,
+    "z": 2090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.459962,
+    "lon": 148.268756,
+    "z": 2096,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45888,
+    "lon": 148.268738,
+    "z": 2109,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rawson Pass",
+    "lat": -36.457709,
+    "lon": 148.268719,
+    "z": 2136,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.457537,
+    "lon": 148.267935,
+    "z": 2136,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45674,
+    "lon": 148.266583,
+    "z": 2159,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45675,
+    "lon": 148.265579,
+    "z": 2184,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.456762,
+    "lon": 148.264463,
+    "z": 2211,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Kosciuszko",
+    "lat": -36.456051,
+    "lon": 148.263559,
+    "z": 2228,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_KOSCIUSZKO_ABSTIEG": [
+   {
+    "name": "Bergstation des Kosciuszko Express",
+    "lat": -36.494012,
+    "lon": 148.287956,
+    "z": 1923,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.493023,
+    "lon": 148.287716,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.492131,
+    "lon": 148.286809,
+    "z": 1944,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.491242,
+    "lon": 148.285677,
+    "z": 1949,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.490701,
+    "lon": 148.285668,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.489634,
+    "lon": 148.284311,
+    "z": 1952,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.489273,
+    "lon": 148.284305,
+    "z": 1956,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.4882,
+    "lon": 148.283506,
+    "z": 1968,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.487038,
+    "lon": 148.282594,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.486498,
+    "lon": 148.282473,
+    "z": 1986,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.485245,
+    "lon": 148.281671,
+    "z": 1999,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.484711,
+    "lon": 148.280993,
+    "z": 2009,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.484082,
+    "lon": 148.280871,
+    "z": 2014,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.483013,
+    "lon": 148.279625,
+    "z": 2034,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.481846,
+    "lon": 148.279159,
+    "z": 2045,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kosciuszko Lookout",
+    "lat": -36.481135,
+    "lon": 148.278255,
+    "z": 2058,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.47997,
+    "lon": 148.277566,
+    "z": 2061,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.478903,
+    "lon": 148.276209,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.477747,
+    "lon": 148.274739,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.476846,
+    "lon": 148.274724,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.475854,
+    "lon": 148.274708,
+    "z": 2058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.474597,
+    "lon": 148.274241,
+    "z": 2074,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.47325,
+    "lon": 148.273772,
+    "z": 2075,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.471988,
+    "lon": 148.273751,
+    "z": 2061,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.471365,
+    "lon": 148.273072,
+    "z": 2063,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.470651,
+    "lon": 148.27239,
+    "z": 2072,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.46966,
+    "lon": 148.272262,
+    "z": 2072,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.468948,
+    "lon": 148.271469,
+    "z": 2081,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.468147,
+    "lon": 148.270452,
+    "z": 2080,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.467337,
+    "lon": 148.270327,
+    "z": 2081,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberhalb Lake Cootapatamba",
+    "lat": -36.466713,
+    "lon": 148.269647,
+    "z": 2090,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.465452,
+    "lon": 148.269627,
+    "z": 2107,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.46419,
+    "lon": 148.269606,
+    "z": 2107,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.462838,
+    "lon": 148.269584,
+    "z": 2103,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.462215,
+    "lon": 148.268793,
+    "z": 2090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.461134,
+    "lon": 148.268775,
+    "z": 2090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.459962,
+    "lon": 148.268756,
+    "z": 2096,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45888,
+    "lon": 148.268738,
+    "z": 2109,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rawson Pass",
+    "lat": -36.457709,
+    "lon": 148.268719,
+    "z": 2136,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -36.457537,
+    "lon": 148.267935,
+    "z": 2136,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45674,
+    "lon": 148.266583,
+    "z": 2159,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.45675,
+    "lon": 148.265579,
+    "z": 2184,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -36.456762,
+    "lon": 148.264463,
+    "z": 2211,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Kosciuszko",
+    "lat": -36.456051,
+    "lon": 148.263559,
+    "z": 2228,
+    "genau": "geschätzt"
+   }
+  ]
+ },
+ "orte": {
+  "Mount Kosciuszko|2228": [
+   -36.45587,
+   148.263556
+  ],
+  "Seaman’s Hut|1986": [
+   -36.45003,
+   148.287117
+  ]
+ }
+}

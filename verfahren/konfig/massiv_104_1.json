@@ -1,0 +1,82 @@
+{
+ "nr": 93,
+ "name": "Snowy Mountains",
+ "ordner": "massiv_93_snowy_mountains",
+ "stueck": "104.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  93
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32755,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  12,
+  1,
+  2
+ ],
+ "baumgrenze": 1850,
+ "schneegrenze": 2300,
+ "hauptwind_grad": 266,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Kosciuszko",
+   "lat": -36.456073,
+   "lon": 148.263587,
+   "z": 2228,
+   "id": "OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_MOUNT_KOSCIUSZKO",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 25 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "offen_punkte": [
+  "Geschätzt: Baumgrenze 1850 m, Gestein Granit.",
+  "Im Sommer liegt keine geschlossene Schneedecke, die Karte zeigt den Sommer."
+ ],
+ "orte_dazu": [
+  {
+   "art": "huette",
+   "name": "Cootapatamba Hut",
+   "lat": -36.47753,
+   "lon": 148.25613,
+   "z": 2050,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "OpenStreetMap"
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "orte_korrektur": {
+  "Seaman’s Hut": {
+   "lat": -36.45013,
+   "lon": 148.28273,
+   "z": 2022
+  }
+ },
+ "wegpunkte_grund": "OpenStreetMap"
+}

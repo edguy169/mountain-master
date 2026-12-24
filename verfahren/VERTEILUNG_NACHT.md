@@ -157,7 +157,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 51.1 Neuseeländische Alpen, Mount Whitcombe, 155 km²
 - [x] 52.1 Neuseeländische Alpen, Mount Earnslaw, 113 km²
 - [ ] 53.1 Arthur’s Pass, 160 km²
-- [ ] 104.1 Snowy Mountains, 113 km²
+- [x] 104.1 Snowy Mountains, 113 km²
 - [x] 149.1 Victorian Alps, 113 km²
 - [x] 156.1 Eastern Arthur Range, 113 km²
 - [ ] 159.1 Tasmanien, Cradle Mountain, 113 km²

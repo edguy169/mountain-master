@@ -15,6 +15,7 @@ G3-Chat, begonnen am 24.12.2026 um 22:20 Uhr. Höchstens drei Karten zugleich, j
 | 160.1 Tasmanien, Frenchmans Cap | 54 | 10.853 | 16, dazu 1 | 4,1 | ja, ja | Tahune Hütte und North Col lagen rund 300 m daneben und sind nach OpenStreetMap gesetzt, der Wanderweg folgt der Landkarte. | Höhen nur 30 m, die Ostwand ist deshalb wohl zu flach. Alle Wandrouten sind vom Programm gelegt und im Abstand geschätzt, ebenso Baumgrenze und Gestein. |
 | 287.1 Jayawijaya Mountains, Puncak Trikora | 59 | 12.509 | 3, dazu 2 | 4,3 | ja, ja | Gipfel auf die höchste Stelle gerückt. Zwei Wegpunkte lagen auf der falschen Seite und sind berichtigt. | Höhen nur 30 m. Lager, alle Linien, Baumgrenze und Wiese sind geschätzt, die Landkarte nennt hier fast nichts. Die Grenze schneidet den Kamm im Westen auf 4257 m. |
 | 149.1 Victorian Alps | 163 | 40.565 | 5, dazu 2 | 11,8 | ja, ja | Bungalow Spur, Northwest Spur, Diamantina Spur, Razorback, Federation Hut und MUMC Hut lagen bis 7 km daneben, jetzt nach OpenStreetMap auf den Wegen. | Höhen nur 30 m. Schiefer nach der Recherche, Baumgrenze 1750 m geschätzt. Der Mount Hotham am Südende gehört zur Karte, weil der Razorback dort beginnt. |
+| 104.1 Snowy Mountains | 164 | 17.304 | 3, dazu 2 | 9,0 | ja, ja | Seaman’s Hut um 393 m auf die Lage in OpenStreetMap berichtigt, Kosciuszko 25 m gerückt. Cootapatamba Hut ergänzt. | Baumgrenze 1850 m und Granit geschätzt. Höhen nur 30 m genau. Die Recherche enthält keine Winterroute, die Karte zeigt den Sommer. |
 
 ## Hängt
 
