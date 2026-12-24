@@ -1,0 +1,507 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_PIRIN_SINANITSA",
+ "name": "Sinanitsa",
+ "hoehe": 2516,
+ "lat": 41.72583,
+ "lon": 23.35806,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Marmor",
+   "fest": null,
+   "quelle": "https://peakvisor.com/peak/sinanitsa.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Sinanitsa-Hütte",
+   "lat": 41.732,
+   "lon": 23.3625,
+   "z": 2240,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/sinanitza/469179"
+  },
+  {
+   "art": "gipfel",
+   "name": "Sinanitsa",
+   "lat": 41.72583,
+   "lon": 23.35806,
+   "z": 2516,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Sinanitsa"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_SINANITSA_EAST_WALL",
+   "name": "Nordostwand, klassische Führe (Ostwand der Liste)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "erstbegeher": "Andrey Todorov und Vasil Nastev, Juli 1949",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4c+ (bulgarisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Sinanitsa-Hütte",
+     "lat": 41.732,
+     "lon": 23.3625,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordost",
+     "lat": 41.727,
+     "lon": 23.3595,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 41.7264,
+     "lon": 23.3588,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sinanitsa",
+     "lat": 41.72583,
+     "lon": 23.35806,
+     "z": 2516,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg, lawinengefährdet",
+     "von_z": 2240,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2300,
+     "bis_z": 2400,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    },
+    {
+     "name": "Oberer Wandteil, zwei Seillängen",
+     "von_z": 2400,
+     "bis_z": 2516,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/sinanitza/469179",
+    "https://aroundus.com/p/56411826-sinanitsa",
+    "https://peakvisor.com/peak/sinanitsa.html"
+   ],
+   "offen": "Etwa 230 m, vier Seillängen. Verlauf in der Wand und Bausteine geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/sinanitza/469179 (Nordostwand)",
+    "Seite geöffnet https://aroundus.com/p/56411826-sinanitsa (Erstbegeher)",
+    "Вихрен северна стена маршрут първо изкачване 1934; Синаница източна стена 1949 първо изкачване",
+    "Синаница връх изкачване алпийски маршрут източна стена 1949 категория Пирин алпинисти",
+    "climbingguidebg Синаница масив маршрути Джамджиев ръб Вихрен алпийски маршрут"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SINANITSA_ILINDEN",
+   "name": "Nordostwand, Führe Ilinden",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4a (bulgarisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Sinanitsa-Hütte",
+     "lat": 41.732,
+     "lon": 23.3625,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Ilinden",
+     "lat": 41.7273,
+     "lon": 23.3586,
+     "z": 2310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Ilinden",
+     "lat": 41.7266,
+     "lon": 23.358,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sinanitsa",
+     "lat": 41.72583,
+     "lon": 23.35806,
+     "z": 2516,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2240,
+     "bis_z": 2310,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    },
+    {
+     "name": "Unterer Teil",
+     "von_z": 2310,
+     "bis_z": 2410,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2410,
+     "bis_z": 2516,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/sinanitza/469179"
+   ],
+   "offen": "Nur Name, Grad und vier Seillängen belegt. Linie ganz geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/sinanitza/469179 (Ilinden)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_SINANITSA_OSTGRAT",
+   "name": "Normalweg über den Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sinanitsa-Hütte",
+     "lat": 41.732,
+     "lon": 23.3625,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostsattel",
+     "lat": 41.7262,
+     "lon": 23.3625,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sinanitsa",
+     "lat": 41.72583,
+     "lon": 23.35806,
+     "z": 2516,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Sattel",
+     "von_z": 2240,
+     "bis_z": 2320,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    },
+    {
+     "name": "Schmaler Ostgrat",
+     "von_z": 2320,
+     "bis_z": 2516,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/sinanitza/469179",
+    "https://peakvisor.com/peak/sinanitsa.html"
+   ],
+   "offen": "Im Winter große Wechten nach Norden. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/sinanitza/469179 (Ostgrat)",
+    "Синаница връх изкачване алпийски маршрут източна стена 1949 категория Пирин алпинисти"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_SINANITSA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Üblicher Weg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sinanitsa-Hütte",
+     "lat": 41.732,
+     "lon": 23.3625,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostsattel",
+     "lat": 41.7262,
+     "lon": 23.3625,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sinanitsa",
+     "lat": 41.72583,
+     "lon": 23.35806,
+     "z": 2516,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Sattel",
+     "von_z": 2240,
+     "bis_z": 2320,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    },
+    {
+     "name": "Schmaler Ostgrat",
+     "von_z": 2320,
+     "bis_z": 2516,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/sinanitza/469179"
+   ],
+   "offen": "Etwa 75 Minuten von der Hütte.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/sinanitza/469179 (üblicher Weg)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_SINANITSA_OSTGRAT"
+  },
+  {
+   "id": "MM_NEU_SINANITSA_ABSTIEG",
+   "name": "Abstieg über den Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Üblicher Rückweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sinanitsa-Hütte",
+     "lat": 41.732,
+     "lon": 23.3625,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostsattel",
+     "lat": 41.7262,
+     "lon": 23.3625,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sinanitsa",
+     "lat": 41.72583,
+     "lon": 23.35806,
+     "z": 2516,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Sattel zur Hütte",
+     "von_z": 2240,
+     "bis_z": 2320,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    },
+    {
+     "name": "Ostgrat abklettern",
+     "von_z": 2320,
+     "bis_z": 2516,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sinanitza/469179"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/sinanitza/469179"
+   ],
+   "offen": "Abschnitte in Aufstiegsrichtung. Ein eigener Abstiegsweg aus der Wand ist nicht beschrieben.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/sinanitza/469179 (Abstieg)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
