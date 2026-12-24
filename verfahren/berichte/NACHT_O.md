@@ -4,6 +4,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 
 | Karte | Fläche | Felder | Routen, Verweise | MB | `pruefen.py`, `widerspruch.py` | Falsche Lagen, berichtigt |
 |---|---|---|---|---|---|---|
+| 266.1 Lenin Peak | 413 km² (Liste 113) | 126.118 | 29, 2 | 13,8 | ja, ja | 70 von 92, bis 2,3 km |
 
 ## Höhen der NASA
 
@@ -31,6 +32,7 @@ Die ersten vier brauchen den Schlüssel also nicht und werden zuerst gebaut.
 ## Annahmen je Karte
 
 - Agenten laufen mit Opus 5.6.
+- **266.1.** Größer als in der Liste, weil die belegten Überschreitungen und Südrouten den Platz brauchen. Schneegrenze (4.700 m) und Wiese (4.200 m) geschätzt. Der Normalweg geht vom Lager 3 in den Sattel, nicht über den höchsten Punkt der Rasdelnaja. Der Felsgendarm der Südwestrippe ist im 30-m-Gelände kaum zu sehen und hat nur ein Kletterfeld. Eine Meldung der Lageprüfung (Westrippe des Oktjabrski) ist angesehen und kein Fehler.
 
 ## Hängt
 

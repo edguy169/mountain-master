@@ -362,7 +362,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [ ] 88.1 Transili-Alatau, 299 km²
 - [ ] 245.1 Academy of Sciences Range, 436 km²
 - [ ] 259.1 Shakhdara Range, 155 km²
-- [ ] 266.1 Trans-Alay Range, 113 km²
+- [x] 266.1 Trans-Alay Range, 113 km²
 - [ ] 268.1 Yazgulem Range, 113 km²
 - [ ] 220.1 High Hindu Kush, Baba Tangi, 113 km²
 - [ ] 219.1 High Hindu Kush, Noshaq, 1325 km² (Lagen berichtigt)
