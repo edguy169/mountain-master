@@ -50,22 +50,36 @@
      "name": "Westende am Fuß",
      "lat": 39.949,
      "lon": -105.2877,
-     "z": 2170,
-     "genau": "belegt"
+     "z": 2172,
+     "genau": false
     },
     {
-     "name": "Westgrat",
-     "lat": 39.94897,
-     "lon": -105.2875,
-     "z": 2190,
-     "genau": "belegt"
+     "name": "Schneide des Westgrats",
+     "lat": 39.94898,
+     "lon": -105.28755,
+     "z": 2198,
+     "genau": false
     },
     {
      "name": "Krähennest",
      "lat": 39.94905,
      "lon": -105.28738,
-     "z": 2195,
-     "genau": "belegt"
+     "z": 2192,
+     "genau": false
+    },
+    {
+     "name": "Baum in der Nordwand",
+     "lat": 39.94908,
+     "lon": -105.28728,
+     "z": 2196,
+     "genau": false
+    },
+    {
+     "name": "Nische an der Ostseite",
+     "lat": 39.94902,
+     "lon": -105.28718,
+     "z": 2208,
+     "genau": false
     },
     {
      "name": "The Maiden",
@@ -77,11 +91,11 @@
    ],
    "abschnitte": [
     {
-     "name": "Plattenstufe zum Westgrat",
-     "von_z": 2170,
-     "bis_z": 2190,
+     "name": "Kaum absicherbare Wandstufe auf die Schneide des Westgrats (rund 50 Fuß, 5.4)",
+     "von_z": 2172,
+     "bis_z": 2198,
      "baustein": "Platte",
-     "fels": 5,
+     "fels": 4,
      "eis": 0,
      "steil_grad": 65,
      "griffe": 3,
@@ -93,11 +107,11 @@
      "quelle": "https://summitpost.org/the-maiden-standard-route-north-face/167394"
     },
     {
-     "name": "Abklettern und Quergang",
-     "von_z": 2190,
-     "bis_z": 2195,
-     "baustein": "Quergang",
-     "fels": 4,
+     "name": "Über den ausgesetzten Grat hinunter in das Krähennest (5.0)",
+     "von_z": 2198,
+     "bis_z": 2192,
+     "baustein": "Felsgrat",
+     "fels": 3,
      "eis": 0,
      "steil_grad": 60,
      "griffe": 3,
@@ -109,11 +123,43 @@
      "quelle": "https://summitpost.org/the-maiden-standard-route-north-face/167394"
     },
     {
-     "name": "Nordwand",
-     "von_z": 2195,
-     "bis_z": 2229,
-     "baustein": "Steile Wand",
+     "name": "Bänder hinunter und quer durch die Nordwand, kurze Verschneidung zu einem Baum (5.6, schwerste Stelle)",
+     "von_z": 2192,
+     "bis_z": 2196,
+     "baustein": "Quergang",
      "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-maiden-standard-route-north-face/167394"
+    },
+    {
+     "name": "Leicht fallender Quergang nach links um eine Kante in eine Nische (5.4)",
+     "von_z": 2196,
+     "bis_z": 2208,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-maiden-standard-route-north-face/167394"
+    },
+    {
+     "name": "Durch einen Schlitz auf die flachere Ostwand und zum höchsten Punkt (5.4)",
+     "von_z": 2208,
+     "bis_z": 2229,
+     "baustein": "Kamin",
+     "fels": 4,
      "eis": 0,
      "steil_grad": 75,
      "griffe": 3,
@@ -130,20 +176,9 @@
     "https://summitpost.org/the-maiden-standard-route-north-face/167394",
     "https://www.mountainproject.com/route/105750454"
    ],
-   "offen": "Verwinkelter leichtester Weg auf die schmale Felsnadel. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Fünf Seillängen. Verwinkelter leichtester Weg auf die schmale Felsnadel, zwischendurch geht es runter.",
    "gesucht": [
-    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
-    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
-    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
-    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
-    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
-    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
-    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
-    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
-    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
-    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
-    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
-    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+    "The Maiden Flatirons North Face Crow's Nest rappel pitches"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -271,14 +306,35 @@
      "lat": 39.949,
      "lon": -105.2865,
      "z": 2160,
-     "genau": "belegt"
+     "genau": false
     },
     {
-     "name": "Kopfwand mit Dächern",
+     "name": "Blockiger Stand über dem ersten Riss",
+     "lat": 39.949,
+     "lon": -105.28664,
+     "z": 2180,
+     "genau": false
+    },
+    {
+     "name": "Schräges Band mit zwei Haken",
+     "lat": 39.94899,
+     "lon": -105.28674,
+     "z": 2188,
+     "genau": false
+    },
+    {
+     "name": "Platte über der Kante",
+     "lat": 39.94899,
+     "lon": -105.28682,
+     "z": 2196,
+     "genau": false
+    },
+    {
+     "name": "Sattel im Ostgrat",
      "lat": 39.94898,
-     "lon": -105.2869,
-     "z": 2200,
-     "genau": "belegt"
+     "lon": -105.28698,
+     "z": 2208,
+     "genau": false
     },
     {
      "name": "The Maiden",
@@ -290,15 +346,15 @@
    ],
    "abschnitte": [
     {
-     "name": "Ostplatten",
+     "name": "Steiler, anhaltender Riss links der Nordostkante (rund 60 bis 70 Fuß, 5.10)",
      "von_z": 2160,
-     "bis_z": 2200,
-     "baustein": "Platte",
-     "fels": 5,
+     "bis_z": 2180,
+     "baustein": "Riss",
+     "fels": 7,
      "eis": 0,
      "steil_grad": 60,
      "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
@@ -306,15 +362,63 @@
      "quelle": "https://www.mountainproject.com/route/105753004/east-ridge"
     },
     {
-     "name": "Schmale Ostkante",
-     "von_z": 2200,
-     "bis_z": 2229,
-     "baustein": "Felsgrat",
+     "name": "Lose Schuppe, dann links in die Wand an zwei Bohrhaken (5.7)",
+     "von_z": 2180,
+     "bis_z": 2188,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105753004/east-ridge"
+    },
+    {
+     "name": "Kurze schwere Länge an Haken vorbei um die linke Kante (rund 5.10)",
+     "von_z": 2188,
+     "bis_z": 2196,
+     "baustein": "Steile Wand",
      "fels": 7,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 2,
-     "haken": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105753004/east-ridge"
+    },
+    {
+     "name": "Den Schichten nach links oben in einen Sattel (rund 100 Fuß, 5.4)",
+     "von_z": 2196,
+     "bis_z": 2208,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105753004/east-ridge"
+    },
+    {
+     "name": "Platte, dann rechts in die Nordwand und mit der Nordwandroute zum höchsten Punkt (5.5)",
+     "von_z": 2208,
+     "bis_z": 2229,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
      "fest": "fest",
      "markant": true,
      "gefahr": null,
@@ -327,20 +431,9 @@
     "https://www.mountainproject.com/route/105753004/east-ridge",
     "https://www.mountainproject.com/area/105745076/the-maiden"
    ],
-   "offen": "1953 mit Hilfsmitteln, 1970 frei. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Fünf kurze Seillängen. 1953 mit Hilfsmitteln, 1970 frei.",
    "gesucht": [
-    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
-    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
-    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
-    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
-    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
-    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
-    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
-    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
-    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
-    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
-    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
-    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+    "The Maiden East Ridge 5.10 pitches description"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -374,7 +467,7 @@
      "name": "Krähennest",
      "lat": 39.94905,
      "lon": -105.28738,
-     "z": 2195,
+     "z": 2192,
      "genau": "belegt"
     },
     {
@@ -389,7 +482,7 @@
     {
      "name": "Zustieg zum Band",
      "von_z": 2172,
-     "bis_z": 2195,
+     "bis_z": 2192,
      "baustein": "Leichter Fels",
      "fels": 5,
      "eis": 0,
@@ -404,7 +497,7 @@
     },
     {
      "name": "Großer Westüberhang",
-     "von_z": 2195,
+     "von_z": 2192,
      "bis_z": 2229,
      "baustein": "Dach und Überhang",
      "fels": 8,
@@ -462,22 +555,36 @@
      "name": "Westende am Fuß",
      "lat": 39.949,
      "lon": -105.2877,
-     "z": 2170,
-     "genau": "belegt"
+     "z": 2172,
+     "genau": false
     },
     {
-     "name": "Westgrat",
-     "lat": 39.94897,
-     "lon": -105.2875,
-     "z": 2190,
-     "genau": "belegt"
+     "name": "Schneide des Westgrats",
+     "lat": 39.94898,
+     "lon": -105.28755,
+     "z": 2198,
+     "genau": false
     },
     {
      "name": "Krähennest",
      "lat": 39.94905,
      "lon": -105.28738,
-     "z": 2195,
-     "genau": "belegt"
+     "z": 2192,
+     "genau": false
+    },
+    {
+     "name": "Baum in der Nordwand",
+     "lat": 39.94908,
+     "lon": -105.28728,
+     "z": 2196,
+     "genau": false
+    },
+    {
+     "name": "Nische an der Ostseite",
+     "lat": 39.94902,
+     "lon": -105.28718,
+     "z": 2208,
+     "genau": false
     },
     {
      "name": "The Maiden",
@@ -489,11 +596,11 @@
    ],
    "abschnitte": [
     {
-     "name": "Plattenstufe zum Westgrat",
-     "von_z": 2170,
-     "bis_z": 2190,
+     "name": "Kaum absicherbare Wandstufe auf die Schneide des Westgrats (rund 50 Fuß, 5.4)",
+     "von_z": 2172,
+     "bis_z": 2198,
      "baustein": "Platte",
-     "fels": 5,
+     "fels": 4,
      "eis": 0,
      "steil_grad": 65,
      "griffe": 3,
@@ -505,11 +612,11 @@
      "quelle": "https://summitpost.org/the-maiden-standard-route-north-face/167394"
     },
     {
-     "name": "Abklettern und Quergang",
-     "von_z": 2190,
-     "bis_z": 2195,
-     "baustein": "Quergang",
-     "fels": 4,
+     "name": "Über den ausgesetzten Grat hinunter in das Krähennest (5.0)",
+     "von_z": 2198,
+     "bis_z": 2192,
+     "baustein": "Felsgrat",
+     "fels": 3,
      "eis": 0,
      "steil_grad": 60,
      "griffe": 3,
@@ -521,11 +628,43 @@
      "quelle": "https://summitpost.org/the-maiden-standard-route-north-face/167394"
     },
     {
-     "name": "Nordwand",
-     "von_z": 2195,
-     "bis_z": 2229,
-     "baustein": "Steile Wand",
+     "name": "Bänder hinunter und quer durch die Nordwand, kurze Verschneidung zu einem Baum (5.6, schwerste Stelle)",
+     "von_z": 2192,
+     "bis_z": 2196,
+     "baustein": "Quergang",
      "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-maiden-standard-route-north-face/167394"
+    },
+    {
+     "name": "Leicht fallender Quergang nach links um eine Kante in eine Nische (5.4)",
+     "von_z": 2196,
+     "bis_z": 2208,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-maiden-standard-route-north-face/167394"
+    },
+    {
+     "name": "Durch einen Schlitz auf die flachere Ostwand und zum höchsten Punkt (5.4)",
+     "von_z": 2208,
+     "bis_z": 2229,
+     "baustein": "Kamin",
+     "fels": 4,
      "eis": 0,
      "steil_grad": 75,
      "griffe": 3,
@@ -542,20 +681,9 @@
     "https://summitpost.org/the-maiden-standard-route-north-face/167394",
     "https://www.mountainproject.com/route/105750454"
    ],
-   "offen": "Gleiche Linie wie North Face. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Gleiche Linie wie North Face. Wegpunkte auf dem Höhenraster gesucht und geschätzt. Zwischendurch geht es runter.",
    "gesucht": [
-    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
-    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
-    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
-    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
-    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
-    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
-    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
-    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
-    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
-    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
-    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
-    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+    "The Maiden Flatirons North Face Crow's Nest rappel pitches"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_THE_MAIDEN_NORTH_FACE"
@@ -580,22 +708,22 @@
      "name": "Pfad unter der Nadel",
      "lat": 39.9494,
      "lon": -105.2876,
-     "z": 2160,
-     "genau": "belegt"
+     "z": 2145,
+     "genau": false
     },
     {
      "name": "Fuß unter dem Krähennest",
      "lat": 39.94925,
      "lon": -105.2875,
-     "z": 2172,
-     "genau": "belegt"
+     "z": 2156,
+     "genau": false
     },
     {
      "name": "Krähennest",
      "lat": 39.94905,
      "lon": -105.28738,
-     "z": 2195,
-     "genau": "belegt"
+     "z": 2192,
+     "genau": false
     },
     {
      "name": "The Maiden",
@@ -608,8 +736,8 @@
    "abschnitte": [
     {
      "name": "Weg unter der Wand",
-     "von_z": 2160,
-     "bis_z": 2172,
+     "von_z": 2145,
+     "bis_z": 2156,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -620,14 +748,14 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/area/105745076/the-maiden"
+     "quelle": "https://summitpost.org/the-maiden-standard-route-north-face/167394"
     },
     {
-     "name": "Abstieg vom Krähennest",
-     "von_z": 2172,
-     "bis_z": 2195,
-     "baustein": "Leichter Fels",
-     "fels": 4,
+     "name": "Abseilen vom Krähennest nach Süden (rund 120 Fuß)",
+     "von_z": 2156,
+     "bis_z": 2192,
+     "baustein": "Steile Wand",
+     "fels": 3,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 3,
@@ -636,16 +764,16 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/area/105745076/the-maiden",
+     "quelle": "https://summitpost.org/the-maiden-standard-route-north-face/167394",
      "abseilen": true,
      "hoehe_m": 23
     },
     {
-     "name": "Freies Abseilen über den Überhang",
-     "von_z": 2195,
+     "name": "Frei hängendes Abseilen vom höchsten Punkt über den Westüberhang in das Krähennest (rund 120 Fuß)",
+     "von_z": 2192,
      "bis_z": 2229,
-     "baustein": "Leichter Fels",
-     "fels": 4,
+     "baustein": "Dach und Überhang",
+     "fels": 3,
      "eis": 0,
      "steil_grad": 100,
      "griffe": 3,
@@ -654,29 +782,20 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/area/105745076/the-maiden",
+     "quelle": "https://summitpost.org/the-maiden-standard-route-north-face/167394",
      "abseilen": true,
      "hoehe_m": 34
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/area/105745076/the-maiden"
+    "https://www.mountainproject.com/area/105745076/the-maiden",
+    "https://www.mountainproject.com/route/105753004/east-ridge",
+    "https://summitpost.org/the-maiden-standard-route-north-face/167394"
    ],
-   "offen": "Vom Gipfel frei hängend mit zwei Seilen zum Krähennest, dann weiter abseilen. Wegpunkte stehen in Aufstiegsrichtung. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Zwei Abseilstellen, hier in Aufstiegsrichtung angegeben.",
    "gesucht": [
-    "Redgarden Wall Eldorado Canyon classic routes first ascent Yellow Spur Ruper Rewritten Green Spur Naked Edge year",
-    "Third Flatiron East Face first ascent 1906 Floyd Millard; First Flatiron Direct East Face; Second Flatiron Freeway; The Maiden first ascent 1953",
-    "Bastille Crack first ascent 1954; Wind Tower Calypso; The Wind Ridge Eldorado Canyon first ascent history",
-    "montblanclines Redgarden Wall route list Yellow Spur Ruper Rewritten Bastille Grand Giraffe Swanson Arete first ascent names",
-    "Ruper route Eldorado first ascent Stan Shepard 1956; The Yellow Spur 1959 aid Kor Ray Northcutt free; T2 Kor Roach 1959; Psycho; Grand Giraffe Kor 1961",
-    "The Maiden Boulder first ascent 1953 Dale Johnson Phil Robertson Cary Huston; First Flatiron Direct East Face first ascent; Maiden North Face 5.6 rappel",
-    "The Maiden Flatirons GPS coordinates mountainproject North Face first ascent",
-    "Third Flatiron East Face Left, Friday's Folly, East Face Direct first ascent; First Flatiron North Arete; Second Flatiron",
-    "Wind Tower Wind Ridge first ascent Kor 1959; Calypso first ascent; The Bastille West Buttress Northwest Corner first ascent Kor 1959",
-    "Naked Edge Eldorado first ascent history 1962 Kor Culp 1964 Rick Horn final pitches free 1971",
-    "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
-    "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
+    "The Maiden Flatirons North Face Crow's Nest rappel pitches"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
