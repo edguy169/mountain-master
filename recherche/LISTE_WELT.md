@@ -1495,7 +1495,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 246.1 Cordillera Occidental (3 Ziele, 6 Einträge)
 
-- [ ] Nevado Sajama (6542 m), 2, `recherche/massiv_198/OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA.json`
+- [x] Nevado Sajama (6542 m), 2, `recherche/massiv_198/OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA.json`
 - [ ] Parinacota (6348 m), 2, `recherche/massiv_198/OBJ_ANDES_CORDILLERA_OCCIDENTAL_PARINACOTA.json`
 - [ ] Pomerape (6282 m), 2, `recherche/massiv_198/OBJ_ANDES_CORDILLERA_OCCIDENTAL_POMERAPE.json`
 

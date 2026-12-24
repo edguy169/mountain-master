@@ -1,0 +1,1860 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA",
+ "name": "Nevado Sajama",
+ "hoehe": 6542,
+ "lat": -18.10814,
+ "lon": -68.8832,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Andesit bis Rhyodazit",
+   "fest": "sehr brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Nevado_Sajama"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Aychuta",
+   "lat": -18.1,
+   "lon": -68.93,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager Nordwest",
+   "lat": -18.098,
+   "lon": -68.899,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager Westwand",
+   "lat": -18.1025,
+   "lon": -68.8965,
+   "z": 5650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/"
+  },
+  {
+   "art": "ort",
+   "name": "Dorf Sajama",
+   "lat": -18.135,
+   "lon": -68.975,
+   "z": 4250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NEVADO_SAJAMA_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Nordwestgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": "Emilio de la Motte, T. I. Rees, W. Tienken, Thomas Polhemus",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "AD, Eis über 40 Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Dorf Sajama",
+     "lat": -18.135,
+     "lon": -68.975,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager Aychuta",
+     "lat": -18.1,
+     "lon": -68.93,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": -18.096,
+     "lon": -68.91,
+     "z": 4942,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager Nordwest",
+     "lat": -18.098,
+     "lon": -68.899,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelkuppe",
+     "lat": -18.1045,
+     "lon": -68.8895,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandiger Weg zum Basislager",
+     "von_z": 4250,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Geröll zum Grat",
+     "von_z": 4500,
+     "bis_z": 4942,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Loser Grat zum Hochlager",
+     "von_z": 4942,
+     "bis_z": 5700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Rinne und ausgesetzter Grat",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Firnkuppe",
+     "von_z": 6100,
+     "bis_z": 6542,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste Nordwestgrat",
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/cerro/111/sajama Nordwestgrat",
+    "Seite geöffnet https://www.andeshandbook.org/media/documents/MABoliva.pdf Nordwestgrat",
+    "Sajama northwest ridge first ascent 1946 de la Motte",
+    "Sajama filo noroeste primera ascensión 1939 Prem Ghiglione"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste",
+    "https://www.andeshandbook.org/montanismo/cerro/111/sajama",
+    "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+   ],
+   "offen": "1927 Prem allein bis 6200 m. Im August 1939 Prem und Ghiglione bis rund 150 m unter den höchsten Punkt (nach Neate bis aufs Gipfelplateau). Sicher durchstiegen 1946."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_NORDOSTGRAT_1939",
+   "name": "Nordostgrat (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "erstbegeher": "Josef Prem, Wilfried Kühm",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Nordostseite",
+     "lat": -18.09,
+     "lon": -68.862,
+     "z": 5062,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": -18.096,
+     "lon": -68.87,
+     "z": 5312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat Mitte",
+     "lat": -18.1,
+     "lon": -68.875,
+     "z": 5614,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter Nordost",
+     "lat": -18.104,
+     "lon": -68.88,
+     "z": 6090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zum Grat",
+     "von_z": 5062,
+     "bis_z": 5312,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Unterer Nordostgrat",
+     "von_z": 5312,
+     "bis_z": 5614,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Firngrat",
+     "von_z": 5614,
+     "bis_z": 6090,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Firnkuppe oben",
+     "von_z": 6090,
+     "bis_z": 6542,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/cerro/111/sajama Erstbesteigung",
+    "Seite geöffnet https://www.andeshandbook.org/media/documents/MABoliva.pdf Erstbesteigung",
+    "Sajama primera ascensión 1939 Kühm Prem arista",
+    "Nevado Sajama first ascent 1939 southeast ridge Prem",
+    "Sajama 4 octubre 1939 Kühm ruta"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/cerro/111/sajama",
+    "https://www.andeshandbook.org/media/documents/MABoliva.pdf",
+    "https://es.wikipedia.org/wiki/Nevado_Sajama"
+   ],
+   "offen": "4. Oktober 1939. Andeshandbook nennt den Nordostgrat, Neate den Südostgrat. Ganze Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_NEVADO_SAJAMA_WEST_FACE",
+   "name": "Westwand, Chilenische Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "erstbegeher": "Andrés Zegers",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 60 Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": -18.108,
+     "lon": -68.91,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": -18.108,
+     "lon": -68.899,
+     "z": 5285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand unten",
+     "lat": -18.108,
+     "lon": -68.895,
+     "z": 5491,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand oben",
+     "lat": -18.108,
+     "lon": -68.889,
+     "z": 6181,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zum Wandfuß",
+     "von_z": 4800,
+     "bis_z": 5285,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Eisrinnen unten",
+     "von_z": 5285,
+     "bis_z": 5491,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Steile Eisflanke",
+     "von_z": 5491,
+     "bis_z": 6181,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Firnausstieg",
+     "von_z": 6181,
+     "bis_z": 6542,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/cerro/111/sajama Westwand",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/ Westwand",
+    "Sajama west face Chilean route Zegers solo 2012",
+    "Andrés Zegers Sajama pared oeste solitario",
+    "Sajama cara oeste ruta chilena"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/cerro/111/sajama",
+    "https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/"
+   ],
+   "offen": "Juni 2012 allein, rund 1800 m ab Basislager. Verlauf in der Wand geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_DAYS_TO_REMEMBER",
+   "name": "Days to Remember (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2018,
+   "erstbegeher": "Robert Rauch",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI5+ M4",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": 4,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": -18.108,
+     "lon": -68.91,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager Westwand",
+     "lat": -18.1025,
+     "lon": -68.8965,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfall Days to Remember",
+     "lat": -18.104,
+     "lon": -68.895,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnen über dem Eisfall",
+     "lat": -18.105,
+     "lon": -68.892,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat über der Wand",
+     "lat": -18.1062,
+     "lon": -68.8868,
+     "z": 6368,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vulkanschutt zum Hochlager",
+     "von_z": 4800,
+     "bis_z": 5650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/"
+    },
+    {
+     "name": "Dünner Eisfall",
+     "von_z": 5650,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/"
+    },
+    {
+     "name": "Rinnen mit Eisstufen",
+     "von_z": 5750,
+     "bis_z": 6050,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 6050,
+     "bis_z": 6368,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/"
+    },
+    {
+     "name": "Firnkuppe wie Normalweg",
+     "von_z": 6368,
+     "bis_z": 6542,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/ Days to Remember",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214888.pdf Days to Remember",
+    "Sajama Days to Remember Rauch 2018",
+    "Robert Rauch Sajama west face solo WI5+",
+    "Sajama new route 2018 icefall west face"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/",
+    "https://publications.americanalpineclub.org/articles/13201214888.pdf"
+   ],
+   "offen": "6. August 2018 allein. 100 m Eisfall (WI5+), darüber Rinnen. Lage in der Wand geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_CALDERA_1971",
+   "name": "Ostwand, La Caldera",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Alain Mesili, Antonio Delgado, Joan Opermaher, Carlos Giugliano",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager Ostseite",
+     "lat": -18.11,
+     "lon": -68.855,
+     "z": 5137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": -18.109,
+     "lon": -68.868,
+     "z": 5433,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Caldera Rinne unten",
+     "lat": -18.1088,
+     "lon": -68.873,
+     "z": 5751,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Caldera Rinne oben",
+     "lat": -18.1085,
+     "lon": -68.878,
+     "z": 6169,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zum Wandfuß",
+     "von_z": 5137,
+     "bis_z": 5433,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Rinne unten",
+     "von_z": 5433,
+     "bis_z": 5751,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Rinne oben",
+     "von_z": 5751,
+     "bis_z": 6169,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Ausstieg Ostkuppe",
+     "von_z": 6169,
+     "bis_z": 6542,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/cerro/111/sajama La Caldera",
+    "Sajama La Caldera Mesili 1971 pared este",
+    "Mesili Sajama east face couloir 1971",
+    "Sajama canaleta este 900 m",
+    "Delgado Opermaher Giugliano Sajama"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+   ],
+   "offen": "Rinne von rund 900 m in der Ostwand. Lage und Neigung geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_NORDWAND_1972",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Anselme Baud, Thierry Cardon, Bruno Richard",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nord",
+     "lat": -18.078,
+     "lon": -68.883,
+     "z": 4981,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": -18.09,
+     "lon": -68.883,
+     "z": 5371,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand unten",
+     "lat": -18.095,
+     "lon": -68.883,
+     "z": 5693,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand oben",
+     "lat": -18.102,
+     "lon": -68.883,
+     "z": 6145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll unter die Wand",
+     "von_z": 4981,
+     "bis_z": 5371,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Felsstufen und Firn",
+     "von_z": 5371,
+     "bis_z": 5693,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Firnwand",
+     "von_z": 5693,
+     "bis_z": 6145,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Gipfeleis",
+     "von_z": 6145,
+     "bis_z": 6542,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/cerro/111/sajama Nordwand",
+    "Seite geöffnet https://www.andeshandbook.org/media/documents/MABoliva.pdf Nordwand",
+    "Sajama cara norte 1972 Baud Cardon Richard",
+    "Sajama north face first ascent 1972 French",
+    "Anselme Baud Sajama face nord 1972"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/cerro/111/sajama",
+    "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+   ],
+   "offen": "Belegt sind Jahr, Namen und Wand. Linie und Neigung geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_WESTRIPPE_1975",
+   "name": "Westrippe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": "",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": -18.108,
+     "lon": -68.91,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westrippe",
+     "lat": -18.111,
+     "lon": -68.9,
+     "z": 5212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe Mitte",
+     "lat": -18.1105,
+     "lon": -68.894,
+     "z": 5598,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe oben",
+     "lat": -18.1095,
+     "lon": -68.888,
+     "z": 6255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zur Rippe",
+     "von_z": 4800,
+     "bis_z": 5212,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-bolivia-sajama-3/"
+    },
+    {
+     "name": "Felsrippe",
+     "von_z": 5212,
+     "bis_z": 5598,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-bolivia-sajama-3/"
+    },
+    {
+     "name": "Rippe mit Eis",
+     "von_z": 5598,
+     "bis_z": 6255,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-bolivia-sajama-3/"
+    },
+    {
+     "name": "Firn zum höchsten Punkt",
+     "von_z": 6255,
+     "bis_z": 6542,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-bolivia-sajama-3/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-bolivia-sajama-3/ Westrippe",
+    "Seite geöffnet https://www.andeshandbook.org/media/documents/MABoliva.pdf Westrippe",
+    "Sajama west rib 1975 German ascent",
+    "Sajama Westrippe 1975 deutsche Expedition Erstbegehung",
+    "Sajama arista oeste 1975 alemanes"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-bolivia-sajama-3/",
+    "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+   ],
+   "offen": "Deutsche 1975, Namen nicht gefunden. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_SUEDWESTWAND_1977",
+   "name": "Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Südwest",
+     "lat": -18.125,
+     "lon": -68.91,
+     "z": 5037,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": -18.118,
+     "lon": -68.897,
+     "z": 5427,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand unten",
+     "lat": -18.115,
+     "lon": -68.893,
+     "z": 5771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand oben",
+     "lat": -18.112,
+     "lon": -68.888,
+     "z": 6208,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zur Südwestseite",
+     "von_z": 5037,
+     "bis_z": 5427,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+    },
+    {
+     "name": "Unterer Eishang",
+     "von_z": 5427,
+     "bis_z": 5771,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+    },
+    {
+     "name": "Eisflanke Südwest",
+     "von_z": 5771,
+     "bis_z": 6208,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+    },
+    {
+     "name": "Ausstieg Südwest",
+     "von_z": 6208,
+     "bis_z": 6542,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/media/documents/MABoliva.pdf Südwestwand",
+    "Sajama south west face 1977 first ascent",
+    "Sajama cara suroeste 1977",
+    "Neate Bolivia Sajama 1977 face",
+    "AAJ 1978 Bolivia Sajama new route"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/media/documents/MABoliva.pdf",
+    "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/altodelosarrieros/guias/Guia%20de%20Cerros%20Bolivia.pdf"
+   ],
+   "offen": "Nur Jahr und Wand belegt. Namen nicht gefunden, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_OSTPFEILER_1985",
+   "name": "Ostpfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis fast senkrecht",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": 3,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager Ost",
+     "lat": -18.118,
+     "lon": -68.86,
+     "z": 5154,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": -18.115,
+     "lon": -68.87,
+     "z": 5529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisstufe bei 5850 m",
+     "lat": -18.1125,
+     "lon": -68.8745,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostpfeiler oben",
+     "lat": -18.11,
+     "lon": -68.879,
+     "z": 6247,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Pfeiler",
+     "von_z": 5154,
+     "bis_z": 5529,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+    },
+    {
+     "name": "Pfeiler unten",
+     "von_z": 5529,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+    },
+    {
+     "name": "Fast senkrechtes Eis",
+     "von_z": 5850,
+     "bis_z": 6247,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+    },
+    {
+     "name": "Firn zum höchsten Punkt",
+     "von_z": 6247,
+     "bis_z": 6542,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/media/documents/MABoliva.pdf Ostpfeiler",
+    "Sajama east buttress 1985 vertical ice",
+    "Sajama espolón este 1985 primera",
+    "AAJ 1986 Bolivia Sajama east buttress",
+    "Sajama pilier est 1985"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/media/documents/MABoliva.pdf",
+    "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/altodelosarrieros/guias/Guia%20de%20Cerros%20Bolivia.pdf"
+   ],
+   "offen": "Jahr, Pfeiler und das fast senkrechte Eis auf 5850 m belegt, Abstieg über den Südgrat. Namen nicht gefunden, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_WESTGLETSCHER_SUEDWESTGRAT",
+   "name": "Westgletscher und Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, bis 55 Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Westgletscher",
+     "lat": -18.112,
+     "lon": -68.915,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbeginn West",
+     "lat": -18.114,
+     "lon": -68.9,
+     "z": 5236,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherknick mit Hochlager",
+     "lat": -18.115,
+     "lon": -68.894,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter Südwestgrat",
+     "lat": -18.1135,
+     "lon": -68.89,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zum Gletscher",
+     "von_z": 4800,
+     "bis_z": 5236,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-glacier-southwest-ridge-normal/157546"
+    },
+    {
+     "name": "Westgletscher",
+     "von_z": 5236,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-glacier-southwest-ridge-normal/157546"
+    },
+    {
+     "name": "Steile Gletscherflanke",
+     "von_z": 5800,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-glacier-southwest-ridge-normal/157546"
+    },
+    {
+     "name": "Südwestgrat zum höchsten Punkt",
+     "von_z": 6000,
+     "bis_z": 6542,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-glacier-southwest-ridge-normal/157546"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/west-glacier-southwest-ridge-normal/157546 Südwestgrat",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/ Südwestgrat",
+    "Sajama southwest ridge route first ascent",
+    "Sajama west glacier southwest ridge year",
+    "Sajama arista suroeste primera ascensión"
+   ],
+   "quellen": [
+    "https://summitpost.org/west-glacier-southwest-ridge-normal/157546",
+    "https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/"
+   ],
+   "offen": "Ohne Jahr und Erstbegeher. Verlauf nach SummitPost, Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_VERSUCH_NORDSEITE_1931",
+   "name": "Versuch Nordseite 1931",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1931,
+   "erstbegeher": "Josef Prem, W. Stricker",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Anmarsch von Charaña",
+     "lat": -18.065,
+     "lon": -68.883,
+     "z": 4880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordfuß",
+     "lat": -18.085,
+     "lon": -68.885,
+     "z": 5169,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordseite Mitte",
+     "lat": -18.095,
+     "lon": -68.888,
+     "z": 5436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 1931",
+     "lat": -18.101,
+     "lon": -68.887,
+     "z": 6300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll Nordseite",
+     "von_z": 4880,
+     "bis_z": 5169,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Steiler Schutt Nord",
+     "von_z": 5169,
+     "bis_z": 5436,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    },
+    {
+     "name": "Firnflanke Nord",
+     "von_z": 5436,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/111/sajama"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/cerro/111/sajama Versuch 1931",
+    "Seite geöffnet https://www.andeshandbook.org/media/documents/MABoliva.pdf Versuch 1931",
+    "Sajama 1931 Prem Stricker attempt north"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/cerro/111/sajama",
+    "https://www.andeshandbook.org/media/documents/MABoliva.pdf"
+   ],
+   "offen": "Umkehr bei rund 6300 m (Neate 6200 m). Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "AD",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Dorf Sajama",
+     "lat": -18.135,
+     "lon": -68.975,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager Aychuta",
+     "lat": -18.1,
+     "lon": -68.93,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": -18.096,
+     "lon": -68.91,
+     "z": 4942,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager Nordwest",
+     "lat": -18.098,
+     "lon": -68.899,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelkuppe",
+     "lat": -18.1045,
+     "lon": -68.8895,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandiger Weg zum Basislager",
+     "von_z": 4250,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Geröll zum Grat",
+     "von_z": 4500,
+     "bis_z": 4942,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Loser Grat zum Hochlager",
+     "von_z": 4942,
+     "bis_z": 5700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Rinne und ausgesetzter Grat",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Firnkuppe",
+     "von_z": 6100,
+     "bis_z": 6542,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Sajama easiest route normal northwest",
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste leichtester Weg",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216928.pdf leichtester Weg",
+    "Sajama ruta normal"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste",
+    "https://publications.americanalpineclub.org/articles/13201216928.pdf"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_NEVADO_SAJAMA_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_ABSTIEG",
+   "name": "Abstieg über den Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "AD",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Dorf Sajama",
+     "lat": -18.135,
+     "lon": -68.975,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager Aychuta",
+     "lat": -18.1,
+     "lon": -68.93,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": -18.096,
+     "lon": -68.91,
+     "z": 4942,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager Nordwest",
+     "lat": -18.098,
+     "lon": -68.899,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelkuppe",
+     "lat": -18.1045,
+     "lon": -68.8895,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sajama",
+     "lat": -18.10814,
+     "lon": -68.8832,
+     "z": 6542,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandiger Weg zum Basislager",
+     "von_z": 4250,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Geröll zum Grat",
+     "von_z": 4500,
+     "bis_z": 4942,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Loser Grat zum Hochlager",
+     "von_z": 4942,
+     "bis_z": 5700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Rinne und ausgesetzter Grat",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    },
+    {
+     "name": "Firnkuppe",
+     "von_z": 6100,
+     "bis_z": 6542,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Sajama descent northwest ridge ski",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216928.pdf Abstieg",
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste Abstieg",
+    "Sajama descenso"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/ruta/117/filo_noroeste",
+    "https://publications.americanalpineclub.org/articles/13201216928.pdf"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_NEVADO_SAJAMA_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
