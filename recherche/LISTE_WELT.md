@@ -1247,7 +1247,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 265.1 Rila (2 Ziele, 4 Einträge)
 
 - [x] Malyovitsa (2729 m), 1, `recherche/massiv_213/OBJ_EUROPE_OUTSIDE_ALPS_RILA_MALYOVITSA.json`
-- [ ] Musala (2925 m), 3, `recherche/massiv_213/OBJ_EUROPE_OUTSIDE_ALPS_RILA_MUSALA.json`
+- [x] Musala (2925 m), 3, `recherche/massiv_213/OBJ_EUROPE_OUTSIDE_ALPS_RILA_MUSALA.json`
 
 ## Block M25 Nordamerika und Arktis 1 (Phase 3: 16 Stücke, 30 Ziele, 104 Einträge)
 

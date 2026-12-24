@@ -1,0 +1,918 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_RILA_MUSALA",
+ "name": "Musala",
+ "hoehe": 2925,
+ "lat": 42.17917,
+ "lon": 23.58528,
+ "gestein": [
+  {
+   "was": "Gipfel",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.bdz.bg/en/a/musala"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Musala-Hütte",
+   "lat": 42.196,
+   "lon": 23.588,
+   "z": 2389,
+   "genau": "geschätzt",
+   "baujahr": 1924,
+   "lager": null,
+   "quelle": "https://www.goodreads.com/author_blog_posts/25653547"
+  },
+  {
+   "art": "huette",
+   "name": "Everest 84 am Eissee",
+   "lat": 42.1825,
+   "lon": 23.5872,
+   "z": 2709,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/borovetz-mussala/159904"
+  },
+  {
+   "art": "gipfel",
+   "name": "Musala",
+   "lat": 42.17917,
+   "lon": 23.58528,
+   "z": 2925,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=155169"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MUSALA_BOROVETS_MUSALA_HUT_LEDENO_EZERO_ROUTE",
+   "name": "Borovets, Musala-Hütte, Eissee",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Borovets",
+     "lat": 42.266,
+     "lon": 23.606,
+     "z": 1326,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Velchevo-Brücke",
+     "lat": 42.238,
+     "lon": 23.599,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Musala-Hütte",
+     "lat": 42.196,
+     "lon": 23.588,
+     "z": 2389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hütte am Eissee (Everest 84)",
+     "lat": 42.1825,
+     "lon": 23.5872,
+     "z": 2709,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Musala",
+     "lat": 42.17917,
+     "lon": 23.58528,
+     "z": 2925,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg am Bach",
+     "von_z": 1326,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    },
+    {
+     "name": "Durch Latschen zur Hütte",
+     "von_z": 1800,
+     "bis_z": 2389,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    },
+    {
+     "name": "Steil über Felsstufen zum Eissee",
+     "von_z": 2389,
+     "bis_z": 2709,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    },
+    {
+     "name": "Gipfelrücken, sehr windig",
+     "von_z": 2709,
+     "bis_z": 2925,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/borovetz-mussala/159904",
+    "https://virtualmountains.co.uk/esc/Bulgaria/BG_Info.html",
+    "https://www.summitpost.org/view_object.php?object_id=155169"
+   ],
+   "offen": "Die erste größere Gruppe stand am 26. Juli 1889 mit Fürst Ferdinand oben, ihr Weg ist nicht belegt. Jahr 1920 der alten Liste ist nicht belegt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/borovetz-mussala/159904 (Normalweg)",
+    "Seite geöffnet https://virtualmountains.co.uk/esc/Bulgaria/BG_Info.html (Zeiten)",
+    "връх Мусала изкачване маршрути Боровец хижа Мусала Ледено езеро; от долината на Марица; билен преход Дено - Мусала - Маришки чал; първо изкачване",
+    "Musala peak routes Borovets gondola Yastrebets Musala hut Ledeno Ezero; north wall of Musala climbing first ascent; Deno Musala ridge traverse Maritsa valley route",
+    "Мусала северна стена алпийски маршрут първо изкачване зимно Мусала 1920 1923 туристи изкачване история"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MUSALA_MARITSA_VALLEY_ROUTE",
+   "name": "Aus dem Maritsa-Tal über Zavrachitsa und Marishki Chal",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Maritsa-Hütte",
+     "lat": 42.19,
+     "lon": 23.64,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zavrachitsa",
+     "lat": 42.162,
+     "lon": 23.615,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Marishki Chal",
+     "lat": 42.1543,
+     "lon": 23.5935,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm südlich des Gipfels",
+     "lat": 42.17,
+     "lon": 23.587,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Musala",
+     "lat": 42.17917,
+     "lon": 23.58528,
+     "z": 2925,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg",
+     "von_z": 1760,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bdz.bg/en/a/musala"
+    },
+    {
+     "name": "Aufstieg auf den Hauptkamm",
+     "von_z": 2180,
+     "bis_z": 2765,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bdz.bg/en/a/musala"
+    },
+    {
+     "name": "Kammweg nach Norden",
+     "von_z": 2765,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Marishki_Chal"
+    },
+    {
+     "name": "Südanstieg zum Gipfel",
+     "von_z": 2700,
+     "bis_z": 2925,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Marishki_Chal"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bdz.bg/en/a/musala",
+    "https://en.wikipedia.org/wiki/Marishki_Chal"
+   ],
+   "offen": "Belegt sind nur die Wege zwischen diesen Punkten. Am Ende geht es vom Marishki Chal erst runter. Jahr 1930 der alten Liste nicht belegt. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.bdz.bg/en/a/musala (Maritsa-Tal)",
+    "връх Мусала изкачване маршрути Боровец хижа Мусала Ледено езеро; от долината на Марица; билен преход Дено - Мусала - Маришки чал; първо изкачване",
+    "Musala peak routes Borovets gondola Yastrebets Musala hut Ledeno Ezero; north wall of Musala climbing first ascent; Deno Musala ridge traverse Maritsa valley route"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MUSALA_RILA_HIGH_RIDGE_TRAVERSE_VIA_MUSALA",
+   "name": "Rila-Höhenweg über Musala (von Westen und Süden)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grunchar-Hütte",
+     "lat": 42.14,
+     "lon": 23.57,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat im Süden",
+     "lat": 42.158,
+     "lon": 23.578,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm südlich des Gipfels",
+     "lat": 42.17,
+     "lon": 23.587,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Musala",
+     "lat": 42.17917,
+     "lon": 23.58528,
+     "z": 2925,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Grunchar auf den Kamm",
+     "von_z": 2180,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bdz.bg/en/a/musala"
+    },
+    {
+     "name": "Höhenweg",
+     "von_z": 2600,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/167380/the-rila-traverse.html"
+    },
+    {
+     "name": "Felsiger Südanstieg zum Gipfel",
+     "von_z": 2700,
+     "bis_z": 2925,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bdz.bg/en/a/musala"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/route/167380/the-rila-traverse.html",
+    "https://www.bdz.bg/en/a/musala"
+   ],
+   "offen": "Die Rila-Überschreitung dauert mehrere Tage, hier nur das letzte Stück von Süden. Von der Grunchar-Hütte etwa vier Stunden. Jahr 1930 der alten Liste nicht belegt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.bdz.bg/en/a/musala (Süden)",
+    "Deno Irechek Musala ridge and Rila high ridge traverse Marishki chal Musala route description билен преход Маришки чал Мусала",
+    "връх Мусала изкачване маршрути Боровец хижа Мусала Ледено езеро; от долината на Марица; билен преход Дено - Мусала - Маришки чал; първо изкачване"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MUSALA_DENO_IRECHEK",
+   "name": "Grat über Deno, Irechek und Malka Musala",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I, am Grat II bis III",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Musala-Hütte",
+     "lat": 42.196,
+     "lon": 23.588,
+     "z": 2389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Deno",
+     "lat": 42.1925,
+     "lon": 23.5935,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel mit der Sphinx",
+     "lat": 42.1885,
+     "lon": 23.5935,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Irechek",
+     "lat": 42.1835,
+     "lon": 23.595,
+     "z": 2852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Malka Musala",
+     "lat": 42.18083,
+     "lon": 23.59138,
+     "z": 2902,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Musala",
+     "lat": 42.17917,
+     "lon": 23.58528,
+     "z": 2925,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grüner Weg und Blockwerk zum Deno",
+     "von_z": 2389,
+     "bis_z": 2790,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/deno-ire-269-ek-malka-musala-musala/165646"
+    },
+    {
+     "name": "Hinab zur Sphinx",
+     "von_z": 2790,
+     "bis_z": 2680,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/deno-ire-269-ek-malka-musala-musala/165646"
+    },
+    {
+     "name": "Langer Kamm mit Drahtseil",
+     "von_z": 2680,
+     "bis_z": 2852,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/deno-ire-269-ek-malka-musala-musala/165646"
+    },
+    {
+     "name": "Kraxelei zur Malka Musala",
+     "von_z": 2852,
+     "bis_z": 2902,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/deno-ire-269-ek-malka-musala-musala/165646"
+    },
+    {
+     "name": "Trionite-Grat und Gipfel",
+     "von_z": 2902,
+     "bis_z": 2925,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/deno-ire-269-ek-malka-musala-musala/165646"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/deno-ire-269-ek-malka-musala-musala/165646",
+    "https://www.summitpost.org/view_object.php?object_id=155169"
+   ],
+   "offen": "Vom Deno geht es kurz runter. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/deno-ire-269-ek-malka-musala-musala/165646 (Grat)",
+    "Deno Irechek Musala ridge and Rila high ridge traverse Marishki chal Musala route description билен преход Маришки чал Мусала"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MUSALA_WINTERWEG",
+   "name": "Winterweg über den Nordostrücken",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Yastrebets",
+     "lat": 42.222,
+     "lon": 23.587,
+     "z": 2369,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Musala-Hütte",
+     "lat": 42.196,
+     "lon": 23.588,
+     "z": 2389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hütte am Eissee (Everest 84)",
+     "lat": 42.1825,
+     "lon": 23.5872,
+     "z": 2709,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostrücken mit Seil und Stangen",
+     "lat": 42.1805,
+     "lon": 23.5868,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Musala",
+     "lat": 42.17917,
+     "lon": 23.58528,
+     "z": 2925,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrweg zur Hütte, leicht runter",
+     "von_z": 2369,
+     "bis_z": 2389,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    },
+    {
+     "name": "Winterweg mit Stangen",
+     "von_z": 2389,
+     "bis_z": 2709,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    },
+    {
+     "name": "Rücken mit Drahtseil",
+     "von_z": 2709,
+     "bis_z": 2820,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2820,
+     "bis_z": 2925,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/borovetz-mussala/159904"
+   ],
+   "offen": "Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/borovetz-mussala/159904 (Winter)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MUSALA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: mit der Bahn nach Yastrebets",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Üblicher Weg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Yastrebets",
+     "lat": 42.222,
+     "lon": 23.587,
+     "z": 2369,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Musala-Hütte",
+     "lat": 42.196,
+     "lon": 23.588,
+     "z": 2389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hütte am Eissee (Everest 84)",
+     "lat": 42.1825,
+     "lon": 23.5872,
+     "z": 2709,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Musala",
+     "lat": 42.17917,
+     "lon": 23.58528,
+     "z": 2925,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrweg zur Hütte",
+     "von_z": 2369,
+     "bis_z": 2389,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    },
+    {
+     "name": "Steil zum Eissee",
+     "von_z": 2389,
+     "bis_z": 2709,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    },
+    {
+     "name": "Gipfelrücken",
+     "von_z": 2709,
+     "bis_z": 2925,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bdz.bg/en/a/musala",
+    "https://summitpost.org/borovetz-mussala/159904"
+   ],
+   "offen": "Etwa vier Stunden Aufstieg.",
+   "gesucht": [
+    "Seite geöffnet https://www.bdz.bg/en/a/musala (kürzester Weg)",
+    "Seite geöffnet https://summitpost.org/borovetz-mussala/159904 (Seilbahn)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MUSALA_ABSTIEG",
+   "name": "Abstieg über den Eissee nach Yastrebets",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Üblicher Rückweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bergstation Yastrebets",
+     "lat": 42.222,
+     "lon": 23.587,
+     "z": 2369,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Musala-Hütte",
+     "lat": 42.196,
+     "lon": 23.588,
+     "z": 2389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hütte am Eissee (Everest 84)",
+     "lat": 42.1825,
+     "lon": 23.5872,
+     "z": 2709,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Musala",
+     "lat": 42.17917,
+     "lon": 23.58528,
+     "z": 2925,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Bergstation",
+     "von_z": 2369,
+     "bis_z": 2389,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    },
+    {
+     "name": "Vom Eissee zur Hütte",
+     "von_z": 2389,
+     "bis_z": 2709,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    },
+    {
+     "name": "Vom Gipfel zum Eissee",
+     "von_z": 2709,
+     "bis_z": 2925,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/borovetz-mussala/159904"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/borovetz-mussala/159904"
+   ],
+   "offen": "Abschnitte in Aufstiegsrichtung. Zur Bahn geht es zuletzt leicht bergauf.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/borovetz-mussala/159904 (Abstieg)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
