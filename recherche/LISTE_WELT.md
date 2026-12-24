@@ -164,7 +164,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Nanda Devi (7816 m), 4, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_NANDA_DEVI.json`
 - [x] Changabang (6864 m), 8, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_CHANGABANG.json`
 - [x] Kalanka (6931 m), 4, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_KALANKA.json`
-- [ ] Trisul I (7120 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_TRISUL_I.json`
+- [x] Trisul I (7120 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_TRISUL_I.json`
 - [ ] Dunagiri (7066 m), 3, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_DUNAGIRI.json`
 - [ ] Maiktoli (6803 m), 3, `recherche/massiv_121/OBJ_HIMALAYA_KUMAON_HIMALAYA_MAIKTOLI.json`
 - [ ] Nanda Kot (6861 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_NANDA_KOT.json`
