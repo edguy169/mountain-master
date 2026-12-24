@@ -1,0 +1,80 @@
+using System.Text.Json.Nodes;
+
+namespace MountainMaster.Kern.Welt;
+
+/// <summary>
+/// Die Welt einer Tour (S1): Gelände, Jahr, Wetter und die eigene Karte jedes Kletterers. Einmal gebaut, danach liest und schreibt sie keine Datei.
+/// Gespeichert werden nur Gegend, Jahr, Saat und was jemand über das Wissen der Szene hinaus weiß, alles andere ergibt sich daraus.
+/// </summary>
+public sealed class WeltAmBerg
+{
+    public const string ImStand = "welt";
+
+    public Gelaende Gelaende { get; }
+    public Weltjahr Jahr { get; }
+    public Ausruestung Ausruestung { get; }
+    public Wetter Wetter { get; }
+    public Vorhersage Vorhersage { get; }
+    /// <summary>Wetterzone der Gegend.</summary>
+    public string Zone { get; }
+    public Wissensregeln Regeln { get; }
+    public Szenewissen Szene { get; }
+    public Feldschaetzung Feldschaetzung { get; }
+    public Sicht Sicht { get; }
+    public Lernen Lernen { get; }
+    /// <summary>Was man von den Routen aus sieht und welche Bilder es gibt. Wird erst gerechnet, wenn jemand danach fragt.</summary>
+    public Routensicht Routensicht => _routensicht.Value;
+    /// <summary>Die Wegsuche für den laufenden Rechengang.</summary>
+    public Wegsuche Wegsuche { get; }
+
+    private readonly Lazy<Routensicht> _routensicht;
+    private readonly Dictionary<int, EigeneKarte> _karten = new();
+
+    public WeltAmBerg(Datenbestand daten, Gelaende gelaende, int jahr, long saat)
+    {
+        Gelaende = gelaende;
+        Ausruestung = new Ausruestung(daten["ausruestung"]);
+        Jahr = new Weltjahr(daten, Ausruestung, gelaende, jahr);
+        Wetter = new Wetter(daten["wetter"], saat);
+        Vorhersage = new Vorhersage(Wetter, daten["werte_nach_jahr"]);
+        Zone = Wetter.ZoneVon(gelaende) ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
+        Regeln = new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]);
+        Szene = new Szenewissen(gelaende, Jahr);
+        Feldschaetzung = new Feldschaetzung(gelaende, Regeln);
+        Sicht = new Sicht(gelaende, Regeln);
+        Lernen = new Lernen(gelaende, Sicht, Regeln);
+        Wegsuche = NeueWegsuche();
+        _routensicht = new Lazy<Routensicht>(() => new Routensicht(Gelaende, Sicht));
+    }
+
+    /// <summary>Eine eigene Wegsuche für einen zweiten Rechengang nebenher.</summary>
+    public Wegsuche NeueWegsuche() => new(Gelaende, Feldschaetzung, Regeln);
+
+    /// <summary>Die eigene Karte eines Kletterers, nach seiner Nummer in der Kartei. Wer noch keine hat, fängt mit dem Wissen der Szene an.</summary>
+    public EigeneKarte Karte(int kletterer)
+    {
+        if (!_karten.TryGetValue(kletterer, out var k)) _karten[kletterer] = k = new EigeneKarte(Gelaende.Berg, $"{Wetter.Saat}|{kletterer}", Szene);
+        return k;
+    }
+
+    /// <summary>Wer nicht mehr hier unterwegs ist, braucht keine Karte im Speicher.</summary>
+    public void Vergiss(int kletterer) => _karten.Remove(kletterer);
+    public int Karten => _karten.Count;
+
+    public JsonObject Speichern() => new()
+    {
+        ["gegend"] = Gelaende.Ordner, ["felder"] = Gelaende.N, ["jahr"] = Jahr.Jahr, ["saat"] = Wetter.Saat,
+        ["karten"] = new JsonObject(_karten.OrderBy(p => p.Key).Select(p => KeyValuePair.Create(p.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)p.Value.Speichern()))),
+    };
+
+    /// <summary>Baut die gespeicherte Welt wieder auf. Das Gelände muss das der gespeicherten Gegend sein.</summary>
+    public static WeltAmBerg Laden(JsonObject o, Datenbestand daten, Gelaende gelaende)
+    {
+        // Hat die Karte nach einem Update andere Felder, passen die gespeicherten Nummern nicht mehr
+        if (o["gegend"]!.GetValue<string>() != gelaende.Ordner || o["felder"]!.GetValue<int>() != gelaende.N) throw new SpielstandException("welt.karte_passt_nicht", ("gegend", gelaende.Name));
+        var w = new WeltAmBerg(daten, gelaende, o["jahr"]!.GetValue<int>(), o["saat"]!.GetValue<long>());
+        foreach (var (nr, k) in o["karten"]!.AsObject())
+            w._karten[int.Parse(nr, System.Globalization.CultureInfo.InvariantCulture)] = EigeneKarte.Laden(k!.AsObject(), gelaende.Berg, w.Szene);
+        return w;
+    }
+}

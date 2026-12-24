@@ -1,3 +1,4 @@
+using System.IO.Compression;
 using System.Text;
 using System.Text.Json.Nodes;
 
@@ -246,25 +247,32 @@ public sealed class EigeneKarte
 
     // ---- Spielstand -------------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>Nur was über die Szene hinausgeht. Felder stehen als Läufe (Abstand zum vorigen Lauf, Länge) je Wissen, das hält es klein.</summary>
+    private static string Packen(byte[] roh)
+    {
+        using var m = new MemoryStream();
+        using (var d = new DeflateStream(m, CompressionLevel.Optimal, true)) d.Write(roh);
+        return Convert.ToBase64String(m.GetBuffer(), 0, (int)m.Length);
+    }
+
+    private static byte[] Auspacken(string text, int n)
+    {
+        using var d = new DeflateStream(new MemoryStream(Convert.FromBase64String(text)), CompressionMode.Decompress);
+        var roh = new byte[n];
+        d.ReadExactly(roh);
+        return roh;
+    }
+
+    /// <summary>Nur was über die Szene hinausgeht. Je Feld steht da ein Byte, bei allem anderen null, und das Ganze gepackt. Leere Strecken kosten so fast nichts.</summary>
     public JsonObject Speichern()
     {
         var o = new JsonObject { ["kennung"] = Kennung };
         if (_eigen is not null)
         {
-            var jeWissen = new SortedDictionary<byte, (JsonArray Laeufe, int Ende)>();
-            for (int f = 0; f < Berg.N;)
-            {
-                byte w = _eigen[f];
-                int e = f + 1;
-                if (w == 0 || Wissen.Besser(Szene.Felder[f], w) == Szene.Felder[f]) { f = e; continue; }
-                while (e < Berg.N && _eigen[e] == w && Wissen.Besser(Szene.Felder[e], w) != Szene.Felder[e]) e++;
-                if (!jeWissen.TryGetValue(w, out var l)) l = (new JsonArray(), 0);
-                l.Laeufe.Add(f - l.Ende); l.Laeufe.Add(e - f);
-                jeWissen[w] = (l.Laeufe, e);
-                f = e;
-            }
-            if (jeWissen.Count > 0) o["felder"] = new JsonObject(jeWissen.Select(p => KeyValuePair.Create(p.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)p.Value.Laeufe)));
+            var neu = new byte[Berg.N];
+            bool etwas = false;
+            for (int f = 0; f < neu.Length; f++)
+                if (_eigen[f] != 0 && Wissen.Besser(Szene.Felder[f], _eigen[f]) != Szene.Felder[f]) { neu[f] = _eigen[f]; etwas = true; }
+            if (etwas) o["felder"] = Packen(neu);
         }
         if (_stand.Count > 0) o["stand"] = new JsonObject(_stand.OrderBy(p => p.Key, StringComparer.Ordinal).Select(p => KeyValuePair.Create(p.Key, (JsonNode?)new JsonArray(p.Value.Zustand, p.Value.Tag, p.Value.Von, p.Value.Feld))));
         if (_warnung.Count > 0) o["warnung"] = new JsonArray(_warnung.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value.Zuschlag, p.Value.Bis)).ToArray());
@@ -276,23 +284,7 @@ public sealed class EigeneKarte
     public static EigeneKarte Laden(JsonObject o, Berg berg, Szenewissen szene)
     {
         var k = new EigeneKarte(berg, o["kennung"]!.GetValue<string>(), szene);
-        if (o["felder"] is JsonObject felder)
-        {
-            k._eigen = new byte[berg.N];
-            foreach (var (w, laeufe) in felder)
-            {
-                byte wissen = byte.Parse(w, System.Globalization.CultureInfo.InvariantCulture);
-                var l = laeufe!.AsArray();
-                int f = 0;
-                for (int i = 0; i + 1 < l.Count; i += 2)
-                {
-                    f += l[i]!.GetValue<int>();
-                    int n = l[i + 1]!.GetValue<int>();
-                    Array.Fill(k._eigen, wissen, f, n);
-                    f += n;
-                }
-            }
-        }
+        if (o["felder"] is JsonValue felder) k._eigen = Auspacken(felder.GetValue<string>(), berg.N);
         if (o["stand"] is JsonObject st) foreach (var (d, a) in st) k._stand[d] = new Stand(a![0]!.GetValue<string>(), a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), a[3]!.GetValue<int>());
         if (o["warnung"] is JsonArray wa) foreach (var a in wa) k._warnung[a![0]!.GetValue<int>()] = (a[1]!.GetValue<double>(), a[2]!.GetValue<int>());
         if (o["abgesucht"] is JsonArray ab) foreach (var a in ab) k._abgesucht.Add(a!.GetValue<int>());

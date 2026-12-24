@@ -49,6 +49,8 @@
  "welt.spalte_fehlt": "Die Angabe '{spalte}' ({typ}) je Feld fehlt.",
  "welt.netze_kaputt": "Die Wandnetze lassen sich nicht lesen ({grund}).",
  "welt.hoehen_kaputt": "Die Höhen lassen sich nicht lesen ({grund}).",
+ "welt.karte_passt_nicht": "Die Karte von {gegend} hat sich seit dem Speichern geändert, das Wissen deiner Kletterer passt nicht mehr dazu.",
+ "welt.gegend_fehlt": "Die Karte {gegend} zu diesem Spielstand lässt sich nicht laden ({meldungen} Fehler).",
  "welt.teil_seil": "Seil",
  "welt.teil_steigeisen": "Steigeisen",
  "welt.teil_pickel": "Eispickel",

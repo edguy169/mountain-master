@@ -1,0 +1,45 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern;
+
+/// <summary>Was der Rechenkern über die Welt am Berg hält (S1).</summary>
+public sealed partial class Spielkern
+{
+    /// <summary>Die Welt der laufenden Tour, null solange keine begonnen hat.</summary>
+    public WeltAmBerg? Welt { get; private set; }
+
+    /// <summary>
+    /// Baut die Welt für eine Tour in der betretenen Gegend (<see cref="Betrete(string)"/>). Ohne Saat wird das Wetter dieser Welt ausgewürfelt.
+    /// </summary>
+    public WeltAmBerg BaueWelt(int jahr, long? saat = null)
+    {
+        if (Daten is null || Gelaende is null) throw new InvalidOperationException("Erst eine Gegend betreten");
+        return Welt = new WeltAmBerg(Daten, Gelaende, jahr, saat ?? Wuerfel.RandInt(1, int.MaxValue));
+    }
+
+    private void SpeichereWelt(JsonObject stand)
+    {
+        if (Welt is not null) stand[WeltAmBerg.ImStand] = Welt.Speichern();
+    }
+
+    /// <summary>Stellt die Welt aus dem Spielstand her. Dazu wird die Gegend betreten, wenn sie es nicht schon ist.</summary>
+    private void LadeWelt(JsonObject stand)
+    {
+        if (stand[WeltAmBerg.ImStand] is not JsonObject o) { Welt = null; return; }
+        try { LadeWeltAus(o); }
+        catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or EndOfStreamException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException)
+        { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
+    }
+
+    private void LadeWeltAus(JsonObject o)
+    {
+        string gegend = o["gegend"]!.GetValue<string>();
+        if (Gelaende?.Ordner != gegend)
+        {
+            var b = Betrete(gegend);
+            if (Gelaende is null) throw new SpielstandException("welt.gegend_fehlt", ("gegend", gegend), ("meldungen", b.Meldungen.Count));
+        }
+        Welt = WeltAmBerg.Laden(o, Daten!, Gelaende!);
+    }
+}

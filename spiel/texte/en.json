@@ -49,6 +49,8 @@
  "welt.spalte_fehlt": "The information '{spalte}' ({typ}) for each field is missing.",
  "welt.netze_kaputt": "The wall nets cannot be read ({grund}).",
  "welt.hoehen_kaputt": "The heights cannot be read ({grund}).",
+ "welt.karte_passt_nicht": "The map of {gegend} has changed since this game was saved, so the knowledge of your climbers no longer fits.",
+ "welt.gegend_fehlt": "The map {gegend} of this saved game cannot be loaded ({meldungen} problems).",
  "welt.teil_seil": "Rope",
  "welt.teil_steigeisen": "Crampons",
  "welt.teil_pickel": "Ice axe",

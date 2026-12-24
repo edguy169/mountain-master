@@ -87,6 +87,7 @@ public sealed partial class Spielkern : IDisposable
         Massiv?.Dispose();
         Massiv = null;
         Gelaende = null;
+        Welt = null;
     }
 
     /// <summary>Spielstand aus dem Kern: Würfel und, was die späteren Pakete dazulegen.</summary>
@@ -94,12 +95,14 @@ public sealed partial class Spielkern : IDisposable
     {
         var stand = new System.Text.Json.Nodes.JsonObject();
         SpeichereKletterer(stand);
+        SpeichereWelt(stand);
         return Spielstand.Von(Wuerfel, stand);
     }
 
     public void Uebernehme(Spielstand s)
     {
         var wuerfel = s.WuerfelWiederherstellen();
+        LadeWelt(s.Stand);
         LadeKletterer(s.Stand);
         Wuerfel = wuerfel;
     }
