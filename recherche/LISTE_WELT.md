@@ -172,7 +172,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 105.1 Garhwal Himalaya, Meru Peak (12 Ziele, 57 Einträge)
 
-- [ ] Meru Peak (6660 m), 9, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_MERU_PEAK.json`
+- [x] Meru Peak (6660 m), 9, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_MERU_PEAK.json`
 - [ ] Shivling (6543 m), 7, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_SHIVLING.json`
 - [ ] Bhagirathi III (6454 m), 6, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_III.json`
 - [ ] Thalay Sagar (6904 m), 9, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_THALAY_SAGAR.json`

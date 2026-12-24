@@ -1,0 +1,2018 @@
+{
+ "ziel": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_MERU_PEAK",
+ "name": "Meru Peak",
+ "hoehe": 6660,
+ "lat": 30.86806,
+ "lon": 79.03222,
+ "gestein": [
+  {
+   "was": "Haifischflosse",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/12201204000/The-Sharks-Fin-Redux-Success-at-Last-on-Meru-Centrals-Spectacular-Sharks-Fin-India"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Meru Süd",
+   "lat": 30.86746,
+   "lon": 79.03317,
+   "z": 6660,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Meru_Peak"
+  },
+  {
+   "art": "gipfel",
+   "name": "Meru Central",
+   "lat": 30.87163,
+   "lon": 79.03206,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Meru_Peak"
+  },
+  {
+   "art": "gipfel",
+   "name": "Meru Nord",
+   "lat": 30.87469,
+   "lon": 79.029,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Meru_Peak"
+  },
+  {
+   "art": "lager",
+   "name": "Japanisches Lager 4 am Südsüdostgrat",
+   "lat": 30.86312,
+   "lon": 79.03519,
+   "z": 6370,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Lager 4",
+   "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MERU_PEAK_MERU_SOUTH_SOUTHEAST_RIDGE",
+   "name": "Meru Süd: Südsüdostgrat (Japaner 1980)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Japanische Expedition unter Kenshiro Ohtaki; Takahashi und Ominato 10. Oktober, fünf weitere 11. und 12. Oktober 1980",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; zwei Rinnen, Firngrat, vereiste Felsstufe mit künstlicher Hilfe (rund 60 m), rund 90 m Felswand",
+   "grad_uiaa": "Fels V, A1, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 am Kirti-Bamak",
+     "lat": 30.84896,
+     "lon": 79.04464,
+     "z": 4870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf der Schulter",
+     "lat": 30.85312,
+     "lon": 79.04214,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 30.85646,
+     "lon": 79.03825,
+     "z": 5975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Gratknoten",
+     "lat": 30.86146,
+     "lon": 79.03686,
+     "z": 6180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4",
+     "lat": 30.86312,
+     "lon": 79.03519,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meru Süd",
+     "lat": 30.86746,
+     "lon": 79.03317,
+     "z": 6660,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei Rinnen mit Felsband zum Grat",
+     "von_z": 4870,
+     "bis_z": 5400,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Steiler Firngrat",
+     "von_z": 5400,
+     "bis_z": 5975,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Umgehung eines Vorgipfels und schmale Schneide",
+     "von_z": 5975,
+     "bis_z": 6370,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Vereiste Felswand mit künstlicher Kletterei",
+     "von_z": 6370,
+     "bis_z": 6430,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Zweite Felswand",
+     "von_z": 6430,
+     "bis_z": 6520,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Gipfel-Firngrat",
+     "von_z": 6520,
+     "bis_z": 6660,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198225200",
+    "https://publications.americanalpineclub.org/articles/13201216816.pdf",
+    "https://en.wikipedia.org/wiki/Meru_Peak"
+   ],
+   "offen": "Laut AAJ 2024 die einzige belegte Begehung bis zum höchsten Punkt. Lagerhöhen aus dem Bericht, Koordinaten geschätzt.",
+   "gesucht": [
+    "Meru Peak climbing history routes Meru South southeast ridge 1980 Meru Central Shangri-La 2001 Kundalini Goldfish AAJ",
+    "Abruf https://publications.americanalpineclub.org/articles/12198225200",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216816.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MERU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg zum Hauptgipfel: Südsüdostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Japanische Expedition unter Kenshiro Ohtaki; Takahashi und Ominato 10. Oktober, fünf weitere 11. und 12. Oktober 1980",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; zwei Rinnen, Firngrat, vereiste Felsstufe mit künstlicher Hilfe (rund 60 m), rund 90 m Felswand",
+   "grad_uiaa": "Fels V, A1, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 am Kirti-Bamak",
+     "lat": 30.84896,
+     "lon": 79.04464,
+     "z": 4870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf der Schulter",
+     "lat": 30.85312,
+     "lon": 79.04214,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 30.85646,
+     "lon": 79.03825,
+     "z": 5975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Gratknoten",
+     "lat": 30.86146,
+     "lon": 79.03686,
+     "z": 6180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4",
+     "lat": 30.86312,
+     "lon": 79.03519,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meru Süd",
+     "lat": 30.86746,
+     "lon": 79.03317,
+     "z": 6660,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei Rinnen mit Felsband zum Grat",
+     "von_z": 4870,
+     "bis_z": 5400,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Steiler Firngrat",
+     "von_z": 5400,
+     "bis_z": 5975,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Umgehung eines Vorgipfels und schmale Schneide",
+     "von_z": 5975,
+     "bis_z": 6370,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Vereiste Felswand mit künstlicher Kletterei",
+     "von_z": 6370,
+     "bis_z": 6430,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Zweite Felswand",
+     "von_z": 6430,
+     "bis_z": 6520,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Gipfel-Firngrat",
+     "von_z": 6520,
+     "bis_z": 6660,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198225200",
+    "https://publications.americanalpineclub.org/articles/13201216816.pdf"
+   ],
+   "offen": "Einzige belegte Linie zum höchsten Punkt. Ein indisches Team meldet 2023 eine Besteigung über die Westseite, der AAJ erkennt für den Hauptgipfel nur 1980 an.",
+   "gesucht": [
+    "Meru Peak climbing history routes Meru South southeast ridge 1980 Meru Central Shangri-La 2001 Kundalini Goldfish AAJ",
+    "Abruf https://publications.americanalpineclub.org/articles/12198225200",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216816.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MERU_PEAK_MERU_SOUTH_SOUTHEAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MERU_ABSTIEG",
+   "name": "Üblicher Abstieg: Südsüdostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Japanische Expedition unter Kenshiro Ohtaki; Takahashi und Ominato 10. Oktober, fünf weitere 11. und 12. Oktober 1980",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; zwei Rinnen, Firngrat, vereiste Felsstufe mit künstlicher Hilfe (rund 60 m), rund 90 m Felswand",
+   "grad_uiaa": "Fels V, A1, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 am Kirti-Bamak",
+     "lat": 30.84896,
+     "lon": 79.04464,
+     "z": 4870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf der Schulter",
+     "lat": 30.85312,
+     "lon": 79.04214,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 30.85646,
+     "lon": 79.03825,
+     "z": 5975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Gratknoten",
+     "lat": 30.86146,
+     "lon": 79.03686,
+     "z": 6180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4",
+     "lat": 30.86312,
+     "lon": 79.03519,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meru Süd",
+     "lat": 30.86746,
+     "lon": 79.03317,
+     "z": 6660,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei Rinnen mit Felsband zum Grat",
+     "von_z": 4870,
+     "bis_z": 5400,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Steiler Firngrat",
+     "von_z": 5400,
+     "bis_z": 5975,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Umgehung eines Vorgipfels und schmale Schneide",
+     "von_z": 5975,
+     "bis_z": 6370,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Vereiste Felswand mit künstlicher Kletterei",
+     "von_z": 6370,
+     "bis_z": 6430,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Zweite Felswand",
+     "von_z": 6430,
+     "bis_z": 6520,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    },
+    {
+     "name": "Gipfel-Firngrat",
+     "von_z": 6520,
+     "bis_z": 6660,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198225200"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198225200",
+    "https://publications.americanalpineclub.org/articles/13201216816.pdf",
+    "https://en.wikipedia.org/wiki/Meru_Peak"
+   ],
+   "offen": "Abstieg über die Aufstiegslinie. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Meru Peak climbing history routes Meru South southeast ridge 1980 Meru Central Shangri-La 2001 Kundalini Goldfish AAJ",
+    "Abruf https://publications.americanalpineclub.org/articles/12198225200",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216816.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MERU_PEAK_MERU_SOUTH_SOUTHEAST_RIDGE"
+  },
+  {
+   "id": "ROUTE_MERU_PEAK_MERU_CENTRAL_SHANGRI_LA",
+   "name": "Meru Central: Shangri La (Babanov 2001)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2001,
+   "erstbegeher": "Valery Babanov, allein, 22. September 2001",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 5.9/5.10, A1/A2, M5, 75 Grad",
+   "grad_uiaa": "Fels VI+, A2, M5, 75 Grad",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": "M5",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meru-Gletscher",
+     "lat": 30.89062,
+     "lon": 79.05658,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordost",
+     "lat": 30.87285,
+     "lon": 79.04297,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerampe",
+     "lat": 30.87035,
+     "lon": 79.03853,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Schneefeld",
+     "lat": 30.87229,
+     "lon": 79.03353,
+     "z": 6180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelaufbau",
+     "lat": 30.87201,
+     "lon": 79.03297,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meru Central",
+     "lat": 30.87163,
+     "lon": 79.03206,
+     "z": 6450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4920,
+     "bis_z": 5430,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/58/6/meru-peak-the-gate-to-the-sky"
+    },
+    {
+     "name": "Schnee und Eis rechts der Haifischflosse",
+     "von_z": 5430,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/58/6/meru-peak-the-gate-to-the-sky"
+    },
+    {
+     "name": "Eis und Mixed",
+     "von_z": 5800,
+     "bis_z": 6180,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=4524"
+    },
+    {
+     "name": "Nordwand unter dem Gipfel",
+     "von_z": 6180,
+     "bis_z": 6370,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/58/6/meru-peak-the-gate-to-the-sky"
+    },
+    {
+     "name": "Nordwestgrat zum Gipfel",
+     "von_z": 6370,
+     "bis_z": 6450,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/58/6/meru-peak-the-gate-to-the-sky"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/58/6/meru-peak-the-gate-to-the-sky",
+    "https://thebmc.co.uk/News.aspx?id=4524",
+    "https://en.wikipedia.org/wiki/Meru_Peak"
+   ],
+   "offen": "Gipfel ist Meru Central, je nach Quelle 6310 oder 6450 m. Verlauf und Höhen am Gelände geschätzt.",
+   "gesucht": [
+    "Meru Peak climbing history routes Meru South southeast ridge 1980 Meru Central Shangri-La 2001 Kundalini Goldfish AAJ",
+    "Meru Central northeast face 2006 Koreans OR Czech OR Japanese new route \"Meru\" first ascent Valeri Babanov 2001 Shangri-La grade",
+    "Abruf https://thebmc.co.uk/News.aspx?id=4524"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MERU_PEAK_MERU_CENTRAL_SHARK_S_FIN_NORTHEAST_PILLAR",
+   "name": "Meru Central: Haifischflosse (Nordostpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Conrad Anker, Jimmy Chin, Renan Ozturk, 2. Oktober 2011",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII, 5.10, A4, M6, WI5",
+   "grad_uiaa": "Fels VI, A4, M6, WI5",
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": "M6",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Meru-Gletscher",
+     "lat": 30.89062,
+     "lon": 79.05658,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordost",
+     "lat": 30.87285,
+     "lon": 79.04297,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerampe",
+     "lat": 30.87035,
+     "lon": 79.03853,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Flosse",
+     "lat": 30.87215,
+     "lon": 79.0354,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelaufbau",
+     "lat": 30.87201,
+     "lon": 79.03297,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meru Central",
+     "lat": 30.87163,
+     "lon": 79.03206,
+     "z": 6450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4920,
+     "bis_z": 5430,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201204000/The-Sharks-Fin-Redux-Success-at-Last-on-Meru-Centrals-Spectacular-Sharks-Fin-India"
+    },
+    {
+     "name": "Langer Eishang",
+     "von_z": 5430,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201204000/The-Sharks-Fin-Redux-Success-at-Last-on-Meru-Centrals-Spectacular-Sharks-Fin-India"
+    },
+    {
+     "name": "Schwieriger Felsgrat",
+     "von_z": 5800,
+     "bis_z": 6050,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201204000/The-Sharks-Fin-Redux-Success-at-Last-on-Meru-Centrals-Spectacular-Sharks-Fin-India"
+    },
+    {
+     "name": "Die Flosse, rund 400 m überhängender Granit",
+     "von_z": 6050,
+     "bis_z": 6370,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201204000/The-Sharks-Fin-Redux-Success-at-Last-on-Meru-Centrals-Spectacular-Sharks-Fin-India"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6370,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201204000/The-Sharks-Fin-Redux-Success-at-Last-on-Meru-Centrals-Spectacular-Sharks-Fin-India"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201204000/The-Sharks-Fin-Redux-Success-at-Last-on-Meru-Centrals-Spectacular-Sharks-Fin-India",
+    "https://alpinist.com/newswire/sharks-fin-full-report/",
+    "https://en.wikipedia.org/wiki/Meru_Peak"
+   ],
+   "offen": "Zwölf Tage am Stück. A4 technisch, als 8 eingetragen. Höhen am Gelände geschätzt.",
+   "gesucht": [
+    "Meru Shark's Fin 2011 Anker Chin Ozturk first ascent AAJ grade A4 M6 camps route description",
+    "Meru Central northeast face 2006 Koreans OR Czech OR Japanese new route \"Meru\" first ascent Valeri Babanov 2001 Shangri-La grade",
+    "Abruf https://en.wikipedia.org/wiki/Meru_Peak"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MERU_PEAK_MERU_CENTRAL_NORTHEAST_FACE_VARIATION",
+   "name": "Meru Central: japanische Variante zu Shangri La (2006)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Vier japanische Bergsteiger, 2006",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10a, M5, WI3, 75 Grad",
+   "grad_uiaa": "Fels VI+, M5, WI3",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": "M5",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meru-Gletscher",
+     "lat": 30.89062,
+     "lon": 79.05658,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordost",
+     "lat": 30.87285,
+     "lon": 79.04297,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Variante unten",
+     "lat": 30.8715,
+     "lon": 79.039,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Schneefeld",
+     "lat": 30.87229,
+     "lon": 79.03353,
+     "z": 6180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelaufbau",
+     "lat": 30.87201,
+     "lon": 79.03297,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meru Central",
+     "lat": 30.87163,
+     "lon": 79.03206,
+     "z": 6450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4920,
+     "bis_z": 5430,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/japanese-climb-meru-before-czechs/"
+    },
+    {
+     "name": "Eigene Linie im unteren Teil",
+     "von_z": 5430,
+     "bis_z": 5800,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=4524"
+    },
+    {
+     "name": "Mixedgelände",
+     "von_z": 5800,
+     "bis_z": 6180,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=4524"
+    },
+    {
+     "name": "Gemeinsamer oberer Teil",
+     "von_z": 6180,
+     "bis_z": 6370,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=4524"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6370,
+     "bis_z": 6450,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/58/6/meru-peak-the-gate-to-the-sky"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/japanese-climb-meru-before-czechs/",
+    "https://thebmc.co.uk/News.aspx?id=4524",
+    "https://www.climbing.com/.amp/news/new-route-on-meru-sharks-fin/?scope=anon"
+   ],
+   "offen": "Die Japaner kamen kurz vor den Tschechen. Genaue Linie nur aus der Fotoskizze beschrieben, hier geschätzt.",
+   "gesucht": [
+    "Meru Peak climbing history routes Meru South southeast ridge 1980 Meru Central Shangri-La 2001 Kundalini Goldfish AAJ",
+    "Meru Central northeast face 2006 Koreans OR Czech OR Japanese new route \"Meru\" first ascent Valeri Babanov 2001 Shangri-La grade",
+    "Abruf https://thebmc.co.uk/News.aspx?id=4524"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MERU_FILKUV",
+   "name": "Meru Central: Filkuv nebesky smich (Tschechen 2006)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Marek Holecek, Jan Kreisinger, 6. Oktober 2006",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a, M5, 80 Grad, 2000 m",
+   "grad_uiaa": "Fels VIII, M5, 80 Grad",
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": "M5",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Meru-Gletscher",
+     "lat": 30.89062,
+     "lon": 79.05658,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordost",
+     "lat": 30.87285,
+     "lon": 79.04297,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestsporn",
+     "lat": 30.8733,
+     "lon": 79.037,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Am Fuß der Flosse",
+     "lat": 30.87215,
+     "lon": 79.0354,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelaufbau",
+     "lat": 30.87201,
+     "lon": 79.03297,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meru Central",
+     "lat": 30.87163,
+     "lon": 79.03206,
+     "z": 6450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4920,
+     "bis_z": 5430,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/.amp/news/new-route-on-meru-sharks-fin/?scope=anon"
+    },
+    {
+     "name": "Sporn links der Flosse, unterer Teil",
+     "von_z": 5430,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/.amp/news/new-route-on-meru-sharks-fin/?scope=anon"
+    },
+    {
+     "name": "Sporn bis unter die Flosse",
+     "von_z": 5850,
+     "bis_z": 6050,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/.amp/news/new-route-on-meru-sharks-fin/?scope=anon"
+    },
+    {
+     "name": "Quergang rechts hinauf zur Babanov-Linie",
+     "von_z": 6050,
+     "bis_z": 6370,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/.amp/news/new-route-on-meru-sharks-fin/?scope=anon"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6370,
+     "bis_z": 6450,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/.amp/news/new-route-on-meru-sharks-fin/?scope=anon"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbing.com/.amp/news/new-route-on-meru-sharks-fin/?scope=anon",
+    "https://thebmc.co.uk/News.aspx?id=4524",
+    "https://alpinist.com/newswire/japanese-climb-meru-before-czechs/"
+   ],
+   "offen": "Erreicht rechts unter der Gipfelwand die Linie von 2001. Verlauf geschätzt.",
+   "gesucht": [
+    "Meru Central northeast face 2006 Koreans OR Czech OR Japanese new route \"Meru\" first ascent Valeri Babanov 2001 Shangri-La grade",
+    "Abruf https://www.climbing.com/.amp/news/new-route-on-meru-sharks-fin/?scope=anon"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MERU_PEAK_MERU_SOUTH_NORTHEAST_FACE_DIRECT",
+   "name": "Meru Süd: Nordostwand direkt (Koreaner 2008)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Koreanische Expedition, 2008, bis zum Nordgipfel des Grats von Meru Süd",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII, 5.10, A5; 34 Seillängen fixiert, Gipfelwand rund 510 m",
+   "grad_uiaa": "Fels VI+, A4, A5 in einer Länge",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meru-Gletscher",
+     "lat": 30.89062,
+     "lon": 79.05658,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordost",
+     "lat": 30.87285,
+     "lon": 79.04297,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Schneefeld",
+     "lat": 30.869,
+     "lon": 79.0385,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandbuch",
+     "lat": 30.8685,
+     "lon": 79.036,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meru Süd",
+     "lat": 30.86746,
+     "lon": 79.03317,
+     "z": 6660,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4920,
+     "bis_z": 5430,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/koreans-climb-mega-big-wall-route-in-india"
+    },
+    {
+     "name": "Sporn der Haifischflosse, Anfang",
+     "von_z": 5430,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/koreans-climb-mega-big-wall-route-in-india"
+    },
+    {
+     "name": "Großer Schneehang",
+     "von_z": 5800,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/koreans-climb-mega-big-wall-route-in-india"
+    },
+    {
+     "name": "Gipfelwand, zehn Seillängen, neun Tage",
+     "von_z": 6100,
+     "bis_z": 6600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 4,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/koreans-climb-mega-big-wall-route-in-india"
+    },
+    {
+     "name": "Ausstieg auf den Gipfelgrat",
+     "von_z": 6600,
+     "bis_z": 6660,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/koreans-climb-mega-big-wall-route-in-india"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/koreans-climb-mega-big-wall-route-in-india",
+    "https://publications.americanalpineclub.org/articles/13201216816.pdf",
+    "https://en.wikipedia.org/wiki/Meru_Peak"
+   ],
+   "offen": "Endet am Nordpunkt des langen Gipfelgrats, das GPS zeigte dort 6660 m. Ein Wegpunkt am Südpunkt ist als Kartenpunkt gemeint. Verlauf geschätzt.",
+   "gesucht": [
+    "Meru Peak climbing history routes Meru South southeast ridge 1980 Meru Central Shangri-La 2001 Kundalini Goldfish AAJ",
+    "Meru Central northeast face 2006 Koreans OR Czech OR Japanese new route \"Meru\" first ascent Valeri Babanov 2001 Shangri-La grade",
+    "Abruf https://thebmc.co.uk/koreans-climb-mega-big-wall-route-in-india"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MERU_PEAK_MERU_SOUTH_KUNDALINI_EAST_FACE",
+   "name": "Meru: Kundalini, Ostwand (1994)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "Spanische Expedition, Gipfel am 27. September 1994",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "Fels VI, Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 30.86257,
+     "lon": 79.05242,
+     "z": 5030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand Mitte",
+     "lat": 30.86368,
+     "lon": 79.04158,
+     "z": 5785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand oben",
+     "lat": 30.86535,
+     "lon": 79.03519,
+     "z": 6375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meru Süd",
+     "lat": 30.86746,
+     "lon": 79.03317,
+     "z": 6660,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Ostwand",
+     "von_z": 5030,
+     "bis_z": 5785,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216816.pdf"
+    },
+    {
+     "name": "Felsiger Mittelteil",
+     "von_z": 5785,
+     "bis_z": 6375,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216816.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6375,
+     "bis_z": 6660,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216816.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216816.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1995_files/AJ%201995%20264-268%20India.pdf",
+    "https://en.wikipedia.org/wiki/Meru_Peak"
+   ],
+   "offen": "Belegt sind Name, Jahr und Wandseite (AAJ-Bildtext) sowie eine spanische Besteigung 1994 über die Ostseite (AJ 1995, dort 6450 m). Welcher Gipfel erreicht wurde, ist unklar. Werte geschätzt.",
+   "gesucht": [
+    "Meru Peak climbing history routes Meru South southeast ridge 1980 Meru Central Shangri-La 2001 Kundalini Goldfish AAJ",
+    "Meru Kundalini 1994 first ascent east face OR 1988 \"Aurora\" \"Broken Wing\" Meru Gangotri",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216816.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MERU_PEAK_MERU_SOUTH_GOLDFISH_SOUTHEAST_FACE",
+   "name": "Meru Süd: Goldfish, Südostwand (2023)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2023,
+   "erstbegeher": "Simon Gietl, Mathieu Maynadier, Roger Schäli, 13. Mai 2023 (Berichtsdatum)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M6+, A1, rund 800 m ab Lager 2",
+   "grad_uiaa": "M6, A1",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 am Kirti-Bamak",
+     "lat": 30.84896,
+     "lon": 79.04464,
+     "z": 4870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 unter dem Ostsüdostsporn",
+     "lat": 30.859,
+     "lon": 79.04,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Schneepilz",
+     "lat": 30.864,
+     "lon": 79.037,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Gipfelpunkt",
+     "lat": 30.86746,
+     "lon": 79.03317,
+     "z": 6600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Rinnen zum Lager 2",
+     "von_z": 4870,
+     "bis_z": 5800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216816.pdf"
+    },
+    {
+     "name": "Südostwand",
+     "von_z": 5800,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216816.pdf"
+    },
+    {
+     "name": "Ausstieg zum Gipfelgrat",
+     "von_z": 6400,
+     "bis_z": 6600,
+     "baustein": "Raueis und Eispilz",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216816.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216816.pdf",
+    "https://explorersweb.com/?p=90824",
+    "https://en.wikipedia.org/wiki/Meru_Peak"
+   ],
+   "offen": "Endet an einem vorher unbestiegenen Mittelpunkt des Gipfelgrats (etwa 6600 m). 1985 bis 2019 mehrfach erfolglos versucht.",
+   "gesucht": [
+    "Meru Peak climbing history routes Meru South southeast ridge 1980 Meru Central Shangri-La 2001 Kundalini Goldfish AAJ",
+    "Meru Kundalini 1994 first ascent east face OR 1988 \"Aurora\" \"Broken Wing\" Meru Gangotri",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216816.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MERU_WESTWAND",
+   "name": "Meru Süd: Westwand bis in den Nordwestgrat (2006)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Glenn Singleman, Heather Swan mit Team, 2006 (Absprung bei etwa 6600 m)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 30.86868,
+     "lon": 79.01992,
+     "z": 5530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand oben",
+     "lat": 30.87007,
+     "lon": 79.02769,
+     "z": 6070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat",
+     "lat": 30.87201,
+     "lon": 79.0313,
+     "z": 6460,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westwand, unterer Teil",
+     "von_z": 5530,
+     "bis_z": 6070,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/koreans-climb-mega-big-wall-route-in-india"
+    },
+    {
+     "name": "Mixed zum Grat",
+     "von_z": 6070,
+     "bis_z": 6460,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/koreans-climb-mega-big-wall-route-in-india"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/koreans-climb-mega-big-wall-route-in-india",
+    "https://services.thebmc.co.uk/indias-sharks-fin-finally-climbed",
+    "https://en.wikipedia.org/wiki/Meru_Peak"
+   ],
+   "offen": "Sprungplatz bei etwa 6600 m knapp unter dem Nordpunkt, nicht am Hauptgipfel. Höhe am Gelände 6460. Werte geschätzt.",
+   "gesucht": [
+    "Meru Peak climbing history routes Meru South southeast ridge 1980 Meru Central Shangri-La 2001 Kundalini Goldfish AAJ",
+    "Abruf https://thebmc.co.uk/koreans-climb-mega-big-wall-route-in-india"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MERU_NORD_1980",
+   "name": "Meru Nord: Nordostwand und Nordgrat (1980)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Osamu Shimada, Tamotsu Iwashima (Hida Alpine Club), 1980",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Meru-Gletscher Nord",
+     "lat": 30.89007,
+     "lon": 79.02492,
+     "z": 5425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostwand",
+     "lat": 30.87951,
+     "lon": 79.02936,
+     "z": 6020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": 30.87701,
+     "lon": 79.0288,
+     "z": 6325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meru Nord",
+     "lat": 30.87469,
+     "lon": 79.029,
+     "z": 6450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordostwand",
+     "von_z": 5425,
+     "bis_z": 6020,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216816.pdf"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "von_z": 6020,
+     "bis_z": 6325,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216816.pdf"
+    },
+    {
+     "name": "Gipfelgrat Meru Nord",
+     "von_z": 6325,
+     "bis_z": 6450,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216816.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216816.pdf",
+    "https://publications.americanalpineclub.org/articles/12198225402",
+    "https://explorersweb.com/?p=107219"
+   ],
+   "offen": "Nebengipfel. Die Schweizer wiederholten 1980 bis 1981 die Besteigung (AAJ 1982). Verlauf geschätzt.",
+   "gesucht": [
+    "Meru Peak climbing history routes Meru South southeast ridge 1980 Meru Central Shangri-La 2001 Kundalini Goldfish AAJ",
+    "Abruf https://publications.americanalpineclub.org/articles/12198225402"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ATTEMPT_MERU_PEAK_2004_059",
+   "name": "Versuch an der Haifischflosse (Anker, Chabot, Miller 2003)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2003,
+   "erstbegeher": "Conrad Anker, Doug Chabot, Bruce Miller",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abbruch nach etwa zwei Dritteln",
+   "grad_uiaa": "A2, M5 (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Meru-Gletscher",
+     "lat": 30.89062,
+     "lon": 79.05658,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordost",
+     "lat": 30.87285,
+     "lon": 79.04297,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerampe",
+     "lat": 30.87035,
+     "lon": 79.03853,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt",
+     "lat": 30.87215,
+     "lon": 79.0354,
+     "z": 6050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4920,
+     "bis_z": 5430,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200437804"
+    },
+    {
+     "name": "Eishang",
+     "von_z": 5430,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200437804"
+    },
+    {
+     "name": "Felsgrat bis zum Umkehrpunkt",
+     "von_z": 5800,
+     "bis_z": 6050,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200437804"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200437804",
+    "https://publications.americanalpineclub.org/articles/12201204000/The-Sharks-Fin-Redux-Success-at-Last-on-Meru-Centrals-Spectacular-Sharks-Fin-India",
+    "https://thebmc.co.uk/News.aspx?id=4524"
+   ],
+   "offen": "Im alten Stand 2004, das ist das Erscheinungsjahr des Berichts.",
+   "gesucht": [
+    "Meru Shark's Fin 2011 Anker Chin Ozturk first ascent AAJ grade A4 M6 camps route description",
+    "Meru Central northeast face 2006 Koreans OR Czech OR Japanese new route \"Meru\" first ascent Valeri Babanov 2001 Shangri-La grade",
+    "Abruf https://en.wikipedia.org/wiki/Meru_Peak"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ATTEMPT_MERU_PEAK_2008_060",
+   "name": "Versuch an der Haifischflosse bis kurz unter den Gipfel (2008)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2008,
+   "erstbegeher": "Conrad Anker, Jimmy Chin, Renan Ozturk",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abbruch rund 100 bis 150 m unter dem Gipfel, A4",
+   "grad_uiaa": "Fels VI, A4, M6",
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Meru-Gletscher",
+     "lat": 30.89062,
+     "lon": 79.05658,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordost",
+     "lat": 30.87285,
+     "lon": 79.04297,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerampe",
+     "lat": 30.87035,
+     "lon": 79.03853,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Flosse",
+     "lat": 30.87215,
+     "lon": 79.0354,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 2008",
+     "lat": 30.87201,
+     "lon": 79.03297,
+     "z": 6330,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4920,
+     "bis_z": 5430,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/sharks-fin-full-report/"
+    },
+    {
+     "name": "Eishang",
+     "von_z": 5430,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/sharks-fin-full-report/"
+    },
+    {
+     "name": "Felsgrat",
+     "von_z": 5800,
+     "bis_z": 6050,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/sharks-fin-full-report/"
+    },
+    {
+     "name": "Überhängende Flosse",
+     "von_z": 6050,
+     "bis_z": 6330,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/sharks-fin-full-report/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201204000/The-Sharks-Fin-Redux-Success-at-Last-on-Meru-Centrals-Spectacular-Sharks-Fin-India",
+    "https://alpinist.com/newswire/sharks-fin-full-report/",
+    "https://services.thebmc.co.uk/indias-sharks-fin-finally-climbed"
+   ],
+   "offen": "Nach 18 oder 19 Tagen in der Wand umgekehrt.",
+   "gesucht": [
+    "Meru Shark's Fin 2011 Anker Chin Ozturk first ascent AAJ grade A4 M6 camps route description",
+    "Meru Central northeast face 2006 Koreans OR Czech OR Japanese new route \"Meru\" first ascent Valeri Babanov 2001 Shangri-La grade",
+    "Abruf https://en.wikipedia.org/wiki/Meru_Peak"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
