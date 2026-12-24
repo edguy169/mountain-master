@@ -1,0 +1,212 @@
+{
+ "ziel": "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_LONGITUDINAL_CROSSING",
+ "name": "Greenland Longitudinal Crossing",
+ "start": {
+  "name": "Südrand bei Narsarsuaq",
+  "lat": 61.2,
+  "lon": -45.1
+ },
+ "ende": {
+  "name": "Humboldtgletscher, Nordrand",
+  "lat": 79.4,
+  "lon": -63.8
+ },
+ "laenge_km": 2450.0,
+ "wegpunkte": [
+  {
+   "name": "Südrand bei Narsarsuaq",
+   "lat": 61.2,
+   "lon": -45.1,
+   "z": 700,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Südliches Inlandeis",
+   "lat": 63.5,
+   "lon": -45.8,
+   "z": 2400,
+   "km": 260.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Höhe von DYE-2",
+   "lat": 66.48,
+   "lon": -46.28,
+   "z": 2130,
+   "km": 600.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Zentrales Inlandeis West",
+   "lat": 69.5,
+   "lon": -42.5,
+   "z": 2700,
+   "km": 970.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Scheitel bei Summit",
+   "lat": 72.58,
+   "lon": -38.46,
+   "z": 3210,
+   "km": 1350.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Nördliches Zentralplateau",
+   "lat": 75.5,
+   "lon": -42.5,
+   "z": 2900,
+   "km": 1690.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Nordwestliches Inlandeis",
+   "lat": 77.8,
+   "lon": -55.0,
+   "z": 2200,
+   "km": 2080.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Humboldtgletscher, Nordrand",
+   "lat": 79.4,
+   "lon": -63.8,
+   "z": 200,
+   "km": 2450.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Aufstieg vom Südrand",
+   "von_km": 0.0,
+   "bis_km": 60.0,
+   "boden": "Gletscher",
+   "hoehe_von": 700,
+   "hoehe_bis": 1500,
+   "gefahren": [
+    "Spalten",
+    "Schmelzwasser",
+    "Fallwinde"
+   ]
+  },
+  {
+   "name": "Südliches Inlandeis",
+   "von_km": 60.0,
+   "bis_km": 600.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 1500,
+   "hoehe_bis": 2130,
+   "gefahren": [
+    "Sturm",
+    "Whiteout",
+    "Spalten"
+   ]
+  },
+  {
+   "name": "Weg zum Scheitel",
+   "von_km": 600.0,
+   "bis_km": 1350.0,
+   "boden": "Schnee",
+   "hoehe_von": 2130,
+   "hoehe_bis": 3210,
+   "gefahren": [
+    "strenge Kälte",
+    "Höhe",
+    "tiefer Schnee"
+   ]
+  },
+  {
+   "name": "Nördliches Hochplateau",
+   "von_km": 1350.0,
+   "bis_km": 1690.0,
+   "boden": "Sastrugi",
+   "hoehe_von": 3210,
+   "hoehe_bis": 2900,
+   "gefahren": [
+    "strenge Kälte",
+    "Sastrugi",
+    "Sturm"
+   ]
+  },
+  {
+   "name": "Abstieg nach Nordwesten",
+   "von_km": 1690.0,
+   "bis_km": 2380.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 2900,
+   "hoehe_bis": 700,
+   "gefahren": [
+    "Sastrugi",
+    "Sturm",
+    "Kälte"
+   ]
+  },
+  {
+   "name": "Humboldtgletscher",
+   "von_km": 2380.0,
+   "bis_km": 2450.0,
+   "boden": "Gletscher",
+   "hoehe_von": 700,
+   "hoehe_bis": 200,
+   "gefahren": [
+    "Spalten",
+    "Schmelzwasserbäche"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "April bis August",
+  "temperatur": "geschätzt, minus 40 bis 0 Grad",
+  "wind": "auf dem Plateau oft Südwind und Fallwinde, Stürme über 100 km/h (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1978,
+   "wer": "Naomi Uemura, erster Weg von Nord nach Süd, allein mit Hundeschlitten und Nachschub aus der Luft, 21.5. bis 21.8.",
+   "quelle": "https://americanalpineclub.org/publications/aaj/one-hundred-years-of-crossings-of-greenlands-inland-ice/"
+  },
+  {
+   "art": "allein",
+   "jahr": 1978,
+   "wer": "Naomi Uemura, 93 Tage",
+   "quelle": "https://americanalpineclub.org/publications/aaj/one-hundred-years-of-crossings-of-greenlands-inland-ice/"
+  },
+  {
+   "art": "schnellster",
+   "jahr": 1988,
+   "wer": "Will Steger mit Team, Süd nach Nord, Narsarsuaq bis Humboldtgletscher, 58 Tage mit Hunden, 19.4. bis 16.6.",
+   "quelle": "https://americanalpineclub.org/publications/aaj/one-hundred-years-of-crossings-of-greenlands-inland-ice/"
+  }
+ ],
+ "stand_1963": "Noch nie der Länge nach gegangen. Bis 1962 gab es nur Querungen und im Norden lange Teilreisen, dazu seit 1959 Fahrzeugzüge der Amerikaner mit Victor ab der Luftbasis Thule.",
+ "anreise": {
+  "wie": "Flug nach Narsarsuaq (Flugplatz seit dem Zweiten Weltkrieg), Abholung im Norden mit Flugzeug ab Thule (geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Genehmigung der Regierung in Grönland beziehungsweise Dänemark, im Norden Nationalpark und Militärgebiet Thule (nicht nachgeprüft)"
+ },
+ "stationen": [
+  {
+   "name": "DYE-2 (US Radarstation)",
+   "baujahr": 1960,
+   "lat": 66.48,
+   "lon": -46.28
+  },
+  {
+   "name": "DYE-3 (US Radarstation)",
+   "baujahr": 1960,
+   "lat": 65.18,
+   "lon": -43.82
+  }
+ ],
+ "varianten": "Umgekehrte Richtung (Uemura 1978, Nord nach Süd). Windschlitten Narsaq bis Qaanaaq (Larramendi 2000) und 2002 Süd nach Nord 2.300 km in 33 Tagen mit Segelhilfe.",
+ "quellen": [
+  "https://americanalpineclub.org/publications/aaj/one-hundred-years-of-crossings-of-greenlands-inland-ice/",
+  "https://en.wikipedia.org/wiki/Ram%C3%B3n_Hernando_de_Larramendi",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Koordinaten, Zwischenhöhen, Länge und Klima geschätzt. Die Linie folgt der Richtung von Steger 1988, die Zwischenpunkte sind angenommen. Kein Winterrekord gefunden. Baujahre der DYE Stationen nicht nachgeprüft."
+}
