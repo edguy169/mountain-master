@@ -1,0 +1,897 @@
+{
+ "ziel": "OBJ_KARAKORAM_HISPAR_MUZTAGH_KANJUT_SAR",
+ "name": "Kanjut Sar",
+ "hoehe": 7760,
+ "lat": 36.205,
+ "lon": 75.41833,
+ "gestein": [
+  {
+   "was": "Gipfelwand",
+   "gestein": "Fels, Gesteinsart in den Quellen nicht genannt",
+   "fest": "normal",
+   "quelle": "https://publications.americanalpineclub.org/articles/12198227603"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Khani-Basa-Gletscher 1959",
+   "lat": 36.15135,
+   "lon": 75.407,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KANJUT_SAR_HISTORIC_FIRST_ASCENT_ROUTE",
+   "name": "Südseite und Südgrat (Italiener 1959, Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Camillo Pellissier, Expedition Guido Monzino (19. Juli 1959); Jean Bich kehrte um",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt; Schnee und Eis, Stufen geschlagen",
+   "grad_uiaa": "III (geschätzt), Eis um 55 Grad",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Khani-Basa-Gletscher 1959 (rund 5000 m)",
+     "lat": 36.15135,
+     "lon": 75.407,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III auf dem Südgrat (6110 m)",
+     "lat": 36.184,
+     "lon": 75.428,
+     "z": 6110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV (6340 m)",
+     "lat": 36.187,
+     "lon": 75.4275,
+     "z": 6340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V (6670 m)",
+     "lat": 36.19146,
+     "lon": 75.42683,
+     "z": 6670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager VI (7060 m)",
+     "lat": 36.1958,
+     "lon": 75.424,
+     "z": 7060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide (7450 m)",
+     "lat": 36.201,
+     "lon": 75.421,
+     "z": 7450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kanjut Sar",
+     "lat": 36.2059,
+     "lon": 75.4161,
+     "z": 7760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Khani-Basa-Gletscher zum Grat",
+     "von_z": 5000,
+     "bis_z": 6110,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/"
+    },
+    {
+     "name": "Schnee- und Eisgrat mit Stufenschlagen",
+     "von_z": 6110,
+     "bis_z": 7060,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/"
+    },
+    {
+     "name": "Eishang zum Fuß der Gipfelpyramide",
+     "von_z": 7060,
+     "bis_z": 7450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/"
+    },
+    {
+     "name": "Langes Schnee- und Eiscouloir zum Gipfelgrat",
+     "von_z": 7450,
+     "bis_z": 7700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196016103"
+    },
+    {
+     "name": "Kurzer Gipfelgrat",
+     "von_z": 7700,
+     "bis_z": 7760,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196016103"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196016103",
+    "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/",
+    "https://publications.americanalpineclub.org/articles/12198227603"
+   ],
+   "offen": "Belegt sind Lagerhöhen III bis VI, das Gipfelcouloir und die Südseite (AAJ 1982 sagt Südgrat). Der Verlauf auf der Karte ist geschätzt.",
+   "gesucht": [
+    "Kanjut Sar 1959 Italian Monzino first ascent Pellissier route camps altitudes southern side Khani Basa glacier",
+    "Kanjut Sar Chronik himalaya-info Erstbesteigung 1959 Pellissier Versuche",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196016103 (Bericht 1960)",
+    "Seite geöffnet https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/ (Lager und Höhen)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198227603 (Südgrat)"
+   ]
+  },
+  {
+   "id": "ROUTE_KANJUT_SAR_ALTERNATE_GLACIER_RIDGE_ROUTE",
+   "name": "Westwand (Japaner 1981, zweite Besteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "Teramoto und Sakai am 4. August 1981, bis 6. August fünf weitere Japaner",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; Felsquerung, Eistürme, steile Rinne",
+   "grad_uiaa": "IV (geschätzt), Eis um 60 Grad",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Fuß der Westwand (rund 4900 m)",
+     "lat": 36.18581,
+     "lon": 75.37399,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hahnenkamm in Wandmitte (5450 m)",
+     "lat": 36.192,
+     "lon": 75.39,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (5950 m)",
+     "lat": 36.19541,
+     "lon": 75.39556,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II im Schneefeld (6850 m)",
+     "lat": 36.202,
+     "lon": 75.408,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III in der Gipfelwand (7400 m)",
+     "lat": 36.2045,
+     "lon": 75.413,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat (rund 7650 m)",
+     "lat": 36.205,
+     "lon": 75.4148,
+     "z": 7640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kanjut Sar",
+     "lat": 36.2059,
+     "lon": 75.4161,
+     "z": 7760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneefeld zum Wandfuß",
+     "von_z": 4900,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198227603"
+    },
+    {
+     "name": "Hahnenkamm mit technischer Felsquerung und ausgesetztem Grat",
+     "von_z": 5200,
+     "bis_z": 5950,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198227603"
+    },
+    {
+     "name": "45-Grad-Schneehang zum großen Schneefeld",
+     "von_z": 5950,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198227603"
+    },
+    {
+     "name": "Labyrinth aus Schnee- und Eistürmen",
+     "von_z": 6300,
+     "bis_z": 6850,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198227603"
+    },
+    {
+     "name": "Felsige Gipfelwand",
+     "von_z": 6850,
+     "bis_z": 7400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198227603"
+    },
+    {
+     "name": "Immer steilere Rinne, letzte 100 m steiles Eis",
+     "von_z": 7400,
+     "bis_z": 7640,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198227603"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 7640,
+     "bis_z": 7760,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198227603"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198227603",
+    "https://en.wikipedia.org/wiki/Kanjut_Sar"
+   ],
+   "offen": "Die alte Liste nennt diesen zweiten Weg Gletscher und Grat mit Jahr 1980; belegt ist nur diese Westwandroute vom August 1981 (AAJ 1982). Lagen geschätzt.",
+   "gesucht": [
+    "Kanjut Sar 1980 1981 second ascent expedition northeast ridge OR southwest ridge OR glacier route attempt",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198227603 (Westwand)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Kanjut_Sar (Besteigungen)",
+    "Kanjut Sar Chronik himalaya-info Erstbesteigung 1959 Pellissier Versuche"
+   ]
+  },
+  {
+   "id": "MM_NEU_KANJUT_SUEDWAND_SCHWEIZER_1985",
+   "name": "Südwand im Alpinstil (Schweizer Expedition 1985), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Versuch: Expedition Toni Spirig (mit Ueli Stahel und Richi Ott)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; Eis über 60 Grad",
+   "grad_uiaa": "Eis über 60 Grad",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager (5000 m)",
+     "lat": 36.182,
+     "lon": 75.407,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Eisseillängen (5250 m)",
+     "lat": 36.18619,
+     "lon": 75.409,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I, höchster Punkt (5700 m)",
+     "lat": 36.189,
+     "lon": 75.4105,
+     "z": 5850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 5300,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198628202"
+    },
+    {
+     "name": "Sechs Seillängen hartes Eis",
+     "von_z": 5450,
+     "bis_z": 5550,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198628202"
+    },
+    {
+     "name": "Wand bis Lager I",
+     "von_z": 5550,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198628202"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198628202",
+    "https://en.wikipedia.org/wiki/Kanjut_Sar"
+   ],
+   "offen": "Eine Nassschneelawine riss das entstehende Lager mit. Die Höhen der Quelle (5000, 5250, 5700 m) liegen rund 150 bis 300 m unter dem Geländemodell; Verlauf geschätzt.",
+   "gesucht": [
+    "Kanjut Sar 1980 1981 second ascent expedition northeast ridge OR southwest ridge OR glacier route attempt",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198628202 (AAJ 1986)",
+    "Kanjut Sar 1959 Italian Monzino first ascent Pellissier route camps altitudes southern side Khani Basa glacier"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KANJUT_OSTGRAT_2010",
+   "name": "Ostgrat (russisch-amerikanische Expedition 2010), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2010,
+   "erstbegeher": "Versuch: russisch-amerikanische Expedition, Namen nicht belegt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad bekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ostbecken unter dem Grat",
+     "lat": 36.18,
+     "lon": 75.445,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grathöcker (rund 6800 m)",
+     "lat": 36.201,
+     "lon": 75.428,
+     "z": 6840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angenommener höchster Punkt (7450 m)",
+     "lat": 36.20137,
+     "lon": 75.42039,
+     "z": 7450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Becken zum Ostgrat",
+     "von_z": 5700,
+     "bis_z": 6260,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountain-forecast.com/peaks/Kanjut-Sar/climbing-notes"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6260,
+     "bis_z": 7450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountain-forecast.com/peaks/Kanjut-Sar/climbing-notes"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountain-forecast.com/peaks/Kanjut-Sar/climbing-notes"
+   ],
+   "offen": "Einzige Quelle ist eine Nutzernotiz auf mountain-forecast: bis 7450 m, wegen Wetter umgekehrt. Ganzer Verlauf und Grade geschätzt; nicht gesichert.",
+   "gesucht": [
+    "Kanjut Sar 2010 Russian American expedition east ridge 7450 m attempt AAJ",
+    "Kanjut Sar 1980 1981 second ascent expedition northeast ridge OR southwest ridge OR glacier route attempt",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Kanjut_Sar (kein Eintrag zu 2010)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KANJUT_SAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südseite der Erstbesteiger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Camillo Pellissier, Expedition Guido Monzino (19. Juli 1959); Jean Bich kehrte um",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt; Schnee und Eis, Stufen geschlagen",
+   "grad_uiaa": "III (geschätzt), Eis um 55 Grad",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Khani-Basa-Gletscher 1959 (rund 5000 m)",
+     "lat": 36.15135,
+     "lon": 75.407,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III auf dem Südgrat (6110 m)",
+     "lat": 36.184,
+     "lon": 75.428,
+     "z": 6110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV (6340 m)",
+     "lat": 36.187,
+     "lon": 75.4275,
+     "z": 6340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V (6670 m)",
+     "lat": 36.19146,
+     "lon": 75.42683,
+     "z": 6670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager VI (7060 m)",
+     "lat": 36.1958,
+     "lon": 75.424,
+     "z": 7060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide (7450 m)",
+     "lat": 36.201,
+     "lon": 75.421,
+     "z": 7450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kanjut Sar",
+     "lat": 36.2059,
+     "lon": 75.4161,
+     "z": 7760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Khani-Basa-Gletscher zum Grat",
+     "von_z": 5000,
+     "bis_z": 6110,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/"
+    },
+    {
+     "name": "Schnee- und Eisgrat mit Stufenschlagen",
+     "von_z": 6110,
+     "bis_z": 7060,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/"
+    },
+    {
+     "name": "Eishang zum Fuß der Gipfelpyramide",
+     "von_z": 7060,
+     "bis_z": 7450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/"
+    },
+    {
+     "name": "Langes Schnee- und Eiscouloir zum Gipfelgrat",
+     "von_z": 7450,
+     "bis_z": 7700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196016103"
+    },
+    {
+     "name": "Kurzer Gipfelgrat",
+     "von_z": 7700,
+     "bis_z": 7760,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196016103"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196016103",
+    "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/",
+    "https://publications.americanalpineclub.org/articles/12198227603"
+   ],
+   "offen": "Von zwei belegten Wegen gilt der von 1959 als der leichtere (Einschätzung). Verlauf geschätzt.",
+   "gleich_wie": "ROUTE_KANJUT_SAR_HISTORIC_FIRST_ASCENT_ROUTE",
+   "gesucht": [
+    "Kanjut Sar 1959 Italian Monzino first ascent Pellissier route camps altitudes southern side Khani Basa glacier",
+    "Kanjut Sar 1980 1981 second ascent expedition northeast ridge OR southwest ridge OR glacier route attempt",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Kanjut_Sar (Schnee- und Eisanstieg)"
+   ]
+  },
+  {
+   "id": "MM_NEU_KANJUT_SAR_ABSTIEG",
+   "name": "Abstieg über Couloir und Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Camillo Pellissier, Expedition Guido Monzino (19. Juli 1959); Jean Bich kehrte um",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt; Schnee und Eis, Stufen geschlagen",
+   "grad_uiaa": "III (geschätzt), Eis um 50 Grad, Abseilen",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Khani-Basa-Gletscher 1959 (rund 5000 m)",
+     "lat": 36.15135,
+     "lon": 75.407,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III auf dem Südgrat (6110 m)",
+     "lat": 36.184,
+     "lon": 75.428,
+     "z": 6110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV (6340 m)",
+     "lat": 36.187,
+     "lon": 75.4275,
+     "z": 6340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V (6670 m)",
+     "lat": 36.19146,
+     "lon": 75.42683,
+     "z": 6670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager VI (7060 m)",
+     "lat": 36.1958,
+     "lon": 75.424,
+     "z": 7060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide (7450 m)",
+     "lat": 36.201,
+     "lon": 75.421,
+     "z": 7450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kanjut Sar",
+     "lat": 36.2059,
+     "lon": 75.4161,
+     "z": 7760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Khani-Basa-Gletscher zum Grat",
+     "von_z": 5000,
+     "bis_z": 6110,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/"
+    },
+    {
+     "name": "Schnee- und Eisgrat mit Stufenschlagen",
+     "von_z": 6110,
+     "bis_z": 7060,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/"
+    },
+    {
+     "name": "Eishang zum Fuß der Gipfelpyramide",
+     "von_z": 7060,
+     "bis_z": 7450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/"
+    },
+    {
+     "name": "Abseilen und Abklettern im Gipfelcouloir",
+     "von_z": 7450,
+     "bis_z": 7700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196016103",
+     "abseilen": true,
+     "hoehe_m": 250
+    },
+    {
+     "name": "Kurzer Gipfelgrat",
+     "von_z": 7700,
+     "bis_z": 7760,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196016103"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196016103",
+    "https://www.montagna.tv/26197/kanjut-sar-una-storia-italiana/"
+   ],
+   "offen": "Die Quellen beschreiben den Abstieg nicht; angenommen ist der Aufstiegsweg mit Abseilen im Gipfelcouloir.",
+   "gleich_wie": "ROUTE_KANJUT_SAR_HISTORIC_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
