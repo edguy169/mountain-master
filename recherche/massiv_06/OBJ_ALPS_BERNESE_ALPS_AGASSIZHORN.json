@@ -55,10 +55,10 @@
    "name": "Südostroute über das Agassizjoch (von der Finsteraarhornhütte)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1872,
+   "erstbegeher": "W. A. B. Coolidge mit Ulrich Almer und Christian Inäbnit",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "WS (SAC-Skala nach mountainfieldguide, etwa PD), 3,5 bis 4,5 Stunden, rund 880 m",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -274,9 +274,10 @@
     "https://summitpost.org/finsteraarhorn-hut/266124",
     "https://en.wikipedia.org/wiki/Agassizhorn",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
-    "https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html"
+    "https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%20215-218%20Russell%20100YrsAgo.pdf"
    ],
-   "offen": "Der Eintrag in daten/routen.json (1866, „Rudolf Baumgartner“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Jahr und Begeher der Erstbesteigung stehen in keiner gelesenen Quelle (sechs Suchen; die Datenbank gptkb.org nennt „28. August 1841“ mit der Gruppe um Agassiz, das gilt nicht als Beleg: maschinell erzeugte Seite ohne Quelle, und die Gruppe von 1841 stieg auf die Jungfrau). Belegt ist die Normalroute: die deutsche Wikipedia (gelesen über eine Kopie auf flic.kr) beschreibt von der Finsteraarhornhütte nach Westen hinunter auf den Fieschergletscher, an dessen Ostrand hinauf bis hinter den Grat, der von P. 3406 herabzieht, durch Spaltenhänge nach Nordosten zum Agassizjoch (3747 m) und über den Südostgrat zum Gipfel; mountainfieldguide nennt WS, 3,5 bis 4,5 Stunden, rund 880 m ab der Hütte (3048 m); die Skitour auf PeakVisor kreuzt dasselbe Joch (981 m Anstieg, höchstens 32 Grad). SummitPost führt den Agassizhorn-Aufstieg „from SE, SW flank, WNW ridge“ in der Routenliste der Finsteraarhornhütte, ohne Beschreibung. Die Wegpunkte folgen dem Text nach dem Raster; „P. 3406“ ist im Raster nicht sicher zu finden, die Linie liegt am Ostrand des Gletschers in der Nähe. Der Weg geht zwischendurch runter (Hütte auf den Gletscher). Grad II am Südostgrat und 40 Grad sind aus WS geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 22 m zu niedrig (Raster 3925 m gegen 3947 m).",
+   "offen": "Der Eintrag in daten/routen.json (1866, „Rudolf Baumgartner“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Belegt ist die Normalroute: die deutsche Wikipedia (gelesen über eine Kopie auf flic.kr) beschreibt von der Finsteraarhornhütte nach Westen hinunter auf den Fieschergletscher, an dessen Ostrand hinauf bis hinter den Grat, der von P. 3406 herabzieht, durch Spaltenhänge nach Nordosten zum Agassizjoch (3747 m) und über den Südostgrat zum Gipfel; mountainfieldguide nennt WS, 3,5 bis 4,5 Stunden, rund 880 m ab der Hütte (3048 m); die Skitour auf PeakVisor kreuzt dasselbe Joch (981 m Anstieg, höchstens 32 Grad). SummitPost führt den Agassizhorn-Aufstieg „from SE, SW flank, WNW ridge“ in der Routenliste der Finsteraarhornhütte, ohne Beschreibung. Die Wegpunkte folgen dem Text nach dem Raster; „P. 3406“ ist im Raster nicht sicher zu finden, die Linie liegt am Ostrand des Gletschers in der Nähe. Der Weg geht zwischendurch runter (Hütte auf den Gletscher). Grad II am Südostgrat und 40 Grad sind aus WS geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 22 m zu niedrig (Raster 3925 m gegen 3947 m). Nachtrag 1963. Erstbesteigung 1872 durch Coolidge. Das Alpine Journal 1972 sagt, dass die Gruppe dabei über das Agassizjoch ging, deshalb wahrscheinlich diese Route.",
    "gesucht": [
     "Agassizhorn Nordwand Nordostgrat Südwestgrat Route Erstbesteigung Agassizjoch",
     "Agassizhorn 3946 first ascent 1870 Nordgrat Agassizjoch Hugisattel Finsteraarhorn Schwierigkeit SS",
@@ -290,9 +291,11 @@
     "Abruf https://summitpost.org/finsteraarhorn-hut/266124",
     "Treffer https://en.wikipedia.org/wiki/Agassizhorn",
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
-    "Treffer https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html"
+    "Treffer https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html",
+    "Agassizhorn Erstbesteigung Jahr Agassizjoch erstmals bestiegen",
+    "Coolidge 1872 Agassizhorn first ascent from Agassizjoch route south-east ridge"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {

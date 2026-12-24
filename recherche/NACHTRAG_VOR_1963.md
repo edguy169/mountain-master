@@ -166,7 +166,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Südwand, Felsen am Westrand der Rinne und Südostgrat (`MM_NEU_LAUTERAARHORN_SUEDWAND_FELSEN_WESTRAND_DER_RINNE`)
 - [x] Mittelhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_MITTELHORN.json`
   - Westgrat vom Wettersattel (von der Glecksteinhütte) (`ROUTE_MITTELHORN_NORTHWEST_FLANK_AND_WEST_RIDGE_FROM_WETTERSATTEL`)
-- [ ] Agassizhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_AGASSIZHORN.json`
+- [x] Agassizhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_AGASSIZHORN.json`
   - Südostroute über das Agassizjoch (von der Finsteraarhornhütte) (`ROUTE_AGASSIZHORN_SOUTHEAST_ROUTE_VIA_AGASSIZJOCH`)
 - [ ] Gross Fiescherhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GROSS_FIESCHERHORN.json`
   - Südostgrat über den Fieschersattel (Normalweg, von der Mönchsjochhütte) (`ROUTE_GROSS_FIESCHERHORN_SOUTHEAST_RIDGE`)
