@@ -235,7 +235,7 @@ public sealed class Vorausschau
     /// <summary>Was ihnen droht, wenn sie so lange hierbleiben.</summary>
     public double[] Bleiben(IReadOnlyList<Mitglied> leute, int feld, DateTime wann, double stunden)
     {
-        if (Schnell is { } fern && (Karriere.Fern.Fernblick.Test & 16) == 0) return fern.Bleiben(leute, feld, wann, stunden);
+        if (Schnell is { } fern) return fern.Bleiben(leute, feld, wann, stunden);
         DateOnly tag; double uhr; var g = new Geher[leute.Count]; for (int i = 0; i < g.Length; i++) g[i] = leute[i].Geher;
         IReadOnlyList<EigeneKarte>? karten = leute.All(l => l.Karte is not null) ? leute.Select(l => l.Karte!).ToArray() : null;
         // Ein Meter Weg, damit die Stunden zählen, das Auslösen beim Gehen fällt dabei nicht ins Gewicht

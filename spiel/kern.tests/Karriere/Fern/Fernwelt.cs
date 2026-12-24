@@ -67,4 +67,10 @@ public static class Fernwelt
             aus.WriteLine($"{n} Blätter, je Blatt: auspacken {z[0] / n:0.0} ms, Linien {z[1] / n:0.0}, Gelände {z[2] / n:0.0}, Kern {z[3] / n:0.0}, unterwegs {z[4] / n:0.0}; {(GC.GetTotalMemory(true) - vorher) / 1048576.0 / n:0.0} MB je Kern"); GC.KeepAlive(halt);
         }
     }
+
+    /// <summary>Wie viele Tage im Monat gutes Wetter ist, und wie oft drei Tage am Stück.</summary>
+    public static void Wettertage(TextWriter aus)
+    {
+        using var k = KletterHilfe.Neu(1); foreach (string karte in new[] { "massiv_06_eiger_moench_jungfrau", "massiv_05_mont_blanc", "massiv_09_yosemite", "massiv_01_everest" }) { var w = Vergleich.FuerBlatt(k, Blattregal.Von(k).Hole(karte), 1963, 1).Welt!; aus.WriteLine(karte + ": " + string.Join(", ", new[] { 1, 5, 7, 9 }.Select(m => { int gut = 0, drei = 0, n = 0; for (int j = 1963; j < 1983; j++) for (var t = new DateOnly(j, m, 1); t.Month == m; t = t.AddDays(1)) { bool G(int d) => w.Vorhersage.Tagesphase(w.Zone, t.AddDays(d)) == Kern.Welt.Phase.Gut; n++; if (G(0)) { gut++; if (G(1) && G(2)) drei++; } } return $"Monat {m} {100.0 * gut / n:0} % gut, {100.0 * drei / n:0} % drei am Stück"; }))); }
+    }
 }

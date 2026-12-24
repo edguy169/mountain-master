@@ -11,7 +11,7 @@ public sealed partial class Bergtour
     /// <summary>Sicher ist auf diesem Stück keine Stelle, an der sie mit Haken klettern dürften: Die Punkte des Vorsteigers liegen höchstens zwei unter denen, die im Blick stehen (Seil von oben, Ziehen).</summary>
     private bool OhneHaken(Stueckblick[]? ueblich)
     {
-        if (Fern is null || (Fernblick.Test & 4) != 0 || ueblich is null) return false;
+        if (Fern is null || ueblich is null) return false;
         foreach (var x in ueblich) { double beste = double.NegativeInfinity; bool klettert = false; foreach (var s in x.Summe) if (s is double p) { klettert = true; beste = Math.Max(beste, p); } if (klettert && _u.Regeln.Klappt(beste - (x.Summe.Length > 1 ? 2 : 0)) <= _u.Regeln.Haken.ErlaubtBis) return false; }
         return true;
     }
@@ -22,7 +22,7 @@ public sealed partial class Bergtour
     /// </summary>
     private bool IstKlar(Lagebild b, double[] energie, bool schlecht, bool bleiben)
     {
-        if (Fern is null || (Fernblick.Test & 1) != 0 || schlecht || b.Wahlen.Count == 0 || b.Lage == Lagenart.Umkehrzeit || b.Wahlen[0].Was is not (Was.Weiter or Was.Abstieg or Was.Suchen)) return false; int n = b.Leute.Count, wahl = -1;
+        if (Fern is null || schlecht || b.Wahlen.Count == 0 || b.Lage == Lagenart.Umkehrzeit || b.Wahlen[0].Was is not (Was.Weiter or Was.Abstieg or Was.Suchen)) return false; int n = b.Leute.Count, wahl = -1;
         foreach (var l in b.Leute) if (l.Spieler || !l.Koerper.EntscheidetMit || l.HatLuft && !l.Koerper.Flasche) return false;
         for (int i = 0; i < n; i++)
         {
@@ -35,14 +35,13 @@ public sealed partial class Bergtour
             var hell = V.Hell(g.Jetzt.Hour >= 12 ? g.Jetzt.AddDays(1) : g.Jetzt).Von; if (hell <= g.Jetzt) hell = V.Hell(g.Jetzt.AddDays(1)).Von; double h = Math.Max(1, (hell - g.Jetzt).TotalHours); if (h + Danach(i => NachtBringt(g, b.Leute, i) * Math.Min(1, h / 8)) > ohne) b.OhneBiwak = true;
             var u = Um(g.Feld, g.Jetzt); if (1 + Danach(i => _k.PauseBringt(b.Leute[i].Koerper, 1, u, b.Leute[i].Koerper.Flasche)) > ohne) b.OhnePause = true; if (!b.OhneBiwak || !b.OhnePause) return false;
         }
-        if ((Fernblick.Test & 32) != 0) { KlarTest = (b, wahl); return false; }
         b.Klar = wahl; return true;
     }
 
     /// <summary>Wollen alle dasselbe und nicht nur als Notlösung, ändert auch die Möglichkeit umzukehren daran nichts mehr.</summary>
     private bool SindEinig(Lagebild b)
     {
-        if (Fern is null || (Fernblick.Test & 2) != 0 || b.Wahlen.Count == 0 || b.G.Abwaerts || b.Lage == Lagenart.Umkehrzeit) return false; int wahl = -1;
+        if (Fern is null || b.Wahlen.Count == 0 || b.G.Abwaerts || b.Lage == Lagenart.Umkehrzeit) return false; int wahl = -1;
         foreach (var l in b.Leute) if (l.Spieler || !l.Koerper.EntscheidetMit) return false;
         for (int i = 0; i < b.Leute.Count; i++)
         {
@@ -61,12 +60,11 @@ public sealed partial class Bergtour
 
     // Gab es ab hier schon keinen Umweg, gibt es weiter oben auf derselben Linie am selben Tag auch keinen
     private (Weg?, DateTime) _ohneUmweg;
-    private bool KeinUmweg(Berggruppe g) => (Fernblick.Test & 64) != 0 || Fern is not null && ReferenceEquals(_ohneUmweg.Item1, g.Auf) && _ohneUmweg.Item2 == g.Jetzt.Date;
+    private bool KeinUmweg(Berggruppe g) => Fern is not null && ReferenceEquals(_ohneUmweg.Item1, g.Auf) && _ohneUmweg.Item2 == g.Jetzt.Date;
     private (Weg Weg, int Stelle)? SucheUmweg(Berggruppe g) { var u = Umweg!(g); if (u is null && Fern is not null) _ohneUmweg = (g.Auf, g.Jetzt.Date); return u; }
 
     /// <summary>So viel weniger Kraft könnte der Rest des Wegs höchstens kosten, wenn sie ausgeruht sind.</summary>
     private const double Ausgeruht = .7;
-    private (Lagebild, int) KlarTest; private void PruefeKlar(Lagebild b, int plan) { if (!ReferenceEquals(KlarTest.Item1, b) || KlarTest.Item2 == plan) return; Console.WriteLine($"KLAR {(b.G.Abwaerts ? "ab" : "auf")} {b.Lage} {b.G.Jetzt:HH:mm} klar {b.Wahlen[KlarTest.Item2].Was} wirklich {b.Wahlen[plan].Was}: " + string.Join("; ", Enumerable.Range(0, b.Wahlen.Count).Select(w => $"{b.Wahlen[w].Was} {b.Wahlen[w].Stunden:0.0}h " + string.Join("/", Enumerable.Range(0, b.Leute.Count).Select(i => $"{b.Je[w][i].Stunden:0.00}h {E.Gefahr(b.Personen[i], b.Je[w][i], b.Personen):0.0}<{b.Grenzen[i] - E.Abstand(b.Personen[i]):0}")))) + $" E {string.Join("/", b.Leute.Select(l => l.Koerper.Energie.ToString("0")))}"); }
     private readonly List<(string Teil, Geraet Geraet)> _imEinsatz = new();
     /// <summary>Was ein Stück Weg mit einem macht, wie in <see cref="Trage"/>. Nur wer etwas benutzt, nutzt es ab.</summary>
     private void TrageFern(Berggruppe g, Mitglied m, IReadOnlyList<Mitglied> leute, Stueck s, DateOnly tag, double uhr, Geraet? helm)

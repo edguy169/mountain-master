@@ -206,7 +206,6 @@ public sealed partial class Fernblick
 
     private double _hakenZahl = -1;
     /// <summary>Jemand weiß mehr über den Berg: Alles wird neu geschätzt, wie beim Spieler. Was wo steckt, nur wenn Haken dazukamen.</summary>
-    internal static int Test = int.Parse(Environment.GetEnvironmentVariable("MM_TEST") ?? "0");
     internal void NeuesWissen(double haken) { _epoche++; if (haken != _hakenZahl) { _hakenZahl = haken; NeueHaken(); } }
 
     /// <summary>Was beim Klettern selbst herauskommt, je Person.</summary>
