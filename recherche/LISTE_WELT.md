@@ -1134,7 +1134,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Shingeik Zom (7291 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_SHINGEIK_ZOM.json`
 - [x] Darban Zom (7219 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_DARBAN_ZOM.json`
 - [x] Koh-e-Tez (7015 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_E_TEZ.json`
-- [ ] Koh-i-Hevad (6849 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_HEVAD.json`
+- [x] Koh-i-Hevad (6849 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_HEVAD.json`
 - [ ] Gumbaz-e-Safed (6800 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_GUMBAZ_E_SAFED.json`
 - [ ] Koh-i-Mandaras (6629 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_MANDARAS.json`
 - [ ] Koh-i-Warg (6500 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_WARG.json`

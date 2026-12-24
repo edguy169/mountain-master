@@ -1,0 +1,757 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_HEVAD",
+ "name": "Koh-i-Hevad",
+ "hoehe": 6849,
+ "lat": 36.82903,
+ "lon": 72.42888,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Koh-i-Hevad",
+   "lat": 36.82903,
+   "lon": 72.42888,
+   "z": 6849,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 36.82903,
+   "lon": 72.42888,
+   "z": 6849,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://peakbook.org/peakbook-element/76859/Kohe+Hevad.html"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am linken Rand des Ischmurg-Gletschers",
+   "lat": 36.87,
+   "lon": 72.48694,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+  },
+  {
+   "art": "lager",
+   "name": "Erstes Gletscherbiwak",
+   "lat": 36.865,
+   "lon": 72.465,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+  },
+  {
+   "art": "lager",
+   "name": "Zweites Gletscherbiwak",
+   "lat": 36.84806,
+   "lon": 72.44194,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+  },
+  {
+   "art": "scharte",
+   "name": "Biwak im Sattel",
+   "lat": 36.83611,
+   "lon": 72.42389,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+  },
+  {
+   "art": "markant",
+   "name": "Firngrat unter dem höchsten Punkt",
+   "lat": 36.83194,
+   "lon": 72.42556,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Khandud-Tal",
+   "lat": 36.815,
+   "lon": 72.385,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager auf dem Gletscher",
+   "lat": 36.80111,
+   "lon": 72.41278,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Hevad und Lunkho",
+   "lat": 36.8,
+   "lon": 72.43111,
+   "z": 5240,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+  },
+  {
+   "art": "markant",
+   "name": "Südgrat, unterer Teil",
+   "lat": 36.81389,
+   "lon": 72.42861,
+   "z": 5970,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Vierter Turm, Umkehrpunkt",
+   "lat": 36.82,
+   "lon": 72.42889,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_KOH_I_HEVAD_OSTROUTE_1965",
+   "name": "Von Osten über den Ischmurg-Gletscher (tschechoslowakische Route 1965)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Radovan Kuchař, Miloš Matras, Jozef Psotka (Tschechoslowakei)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager am linken Rand des Ischmurg-Gletschers",
+     "lat": 36.87,
+     "lon": 72.48694,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Gletscherbiwak",
+     "lat": 36.865,
+     "lon": 72.465,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Gletscherbiwak",
+     "lat": 36.84806,
+     "lon": 72.44194,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak im Sattel",
+     "lat": 36.83611,
+     "lon": 72.42389,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat unter dem höchsten Punkt",
+     "lat": 36.83194,
+     "lon": 72.42556,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.82903,
+     "lon": 72.42888,
+     "z": 6849,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ischmurg-Gletscher",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Seitengletscher",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Firnhang zum Sattel",
+     "von_z": 5300,
+     "bis_z": 6050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Grat über dem Sattel",
+     "von_z": 6050,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6500,
+     "bis_z": 6849,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/",
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/",
+    "https://www.hedvabnastezka.cz/vladimir-sedivy/",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "offen": "Belegt sind Anstieg von Osten, zwei Biwaks auf dem Gletscher und eines im Sattel (Wiederholung 1977). Welcher Sattel es ist, alle Punkte, Grad und Werte sind geschätzt. 1968 von Jugoslawen (18.8.) und Österreichern (20. und 21.8.) wiederholt, deren Weg ist nicht beschrieben. Eine Datenbank nennt 1966 als Jahr der Erstbesteigung, die übrigen Quellen 1965.",
+   "gesucht": [
+    "Kohe Hevad 1966 Kuchar Psotka Matras prvovýstup Hindúkuš československá expedícia Išmurg",
+    "Šedivý Na ledovcích Váchánu 1965 Hevad Kuchař Matras Psotka vrchol hřeben sedlo bivak srpen 1965 prvovýstup",
+    "Koh-i-Hevad 1968 Yugoslav Draslar Kunaver Austrian Grimmlinger route Khandud valley second ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (tschechische Route 1977)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/ (von Osten)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_KOH_I_HEVAD_OPEN_SUMMIT_PROJECT_PLAYER_NPC_NEW_ROUTE",
+   "name": "Offenes Projekt: Südgrat (Versuch 1977)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Karol Jakubowski (Leitung), Krakauer Expedition",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Khandud-Tal",
+     "lat": 36.815,
+     "lon": 72.385,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Gletscher",
+     "lat": 36.80111,
+     "lon": 72.41278,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Hevad und Lunkho",
+     "lat": 36.8,
+     "lon": 72.43111,
+     "z": 5240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat, unterer Teil",
+     "lat": 36.81389,
+     "lon": 72.42861,
+     "z": 5970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierter Turm, Umkehrpunkt",
+     "lat": 36.82,
+     "lon": 72.42889,
+     "z": 6500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher aus dem Khandud-Tal",
+     "von_z": 4600,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 5100,
+     "bis_z": 5240,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "von_z": 5240,
+     "bis_z": 5970,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Die Türme",
+     "von_z": 5970,
+     "bis_z": 6500,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/",
+    "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+   ],
+   "offen": "Im Spiel ist diese Route als freies Neutourenprojekt angelegt. Hier auf den 1977 versuchten Südgrat gelegt (Zuordnung von mir, bitte prüfen). Belegt sind Basislager 4600 m, Hochlager 5100 m und Umkehr am vierten Turm auf 6500 m. Punkte, Grad und Werte geschätzt. Der Gipfel wurde über diesen Grat nicht erreicht, spätere Begehungen habe ich nicht gefunden.",
+   "gesucht": [
+    "Kohe Hevad 1977 wyprawa Jakubowski grań południowa dolina Khandud Akademicki Klub Alpinistyczny Kraków Maczka droga czeska od wschodu",
+    "Koh-i-Hevad 1968 Yugoslav Draslar Kunaver Austrian Grimmlinger route Khandud valley second ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (Südgrat 1977)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/ (Sattel zum Südgrat)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/ (1968)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_I_HEVAD_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Von Osten über den Ischmurg-Gletscher (tschechoslowakische Route 1965)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Radovan Kuchař, Miloš Matras, Jozef Psotka (Tschechoslowakei)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager am linken Rand des Ischmurg-Gletschers",
+     "lat": 36.87,
+     "lon": 72.48694,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Gletscherbiwak",
+     "lat": 36.865,
+     "lon": 72.465,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Gletscherbiwak",
+     "lat": 36.84806,
+     "lon": 72.44194,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak im Sattel",
+     "lat": 36.83611,
+     "lon": 72.42389,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat unter dem höchsten Punkt",
+     "lat": 36.83194,
+     "lon": 72.42556,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.82903,
+     "lon": 72.42888,
+     "z": 6849,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ischmurg-Gletscher",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Seitengletscher",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Firnhang zum Sattel",
+     "von_z": 5300,
+     "bis_z": 6050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Grat über dem Sattel",
+     "von_z": 6050,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6500,
+     "bis_z": 6849,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/",
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/",
+    "https://www.hedvabnastezka.cz/vladimir-sedivy/",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt sind Anstieg von Osten, zwei Biwaks auf dem Gletscher und eines im Sattel (Wiederholung 1977). Welcher Sattel es ist, alle Punkte, Grad und Werte sind geschätzt. 1968 von Jugoslawen (18.8.) und Österreichern (20. und 21.8.) wiederholt, deren Weg ist nicht beschrieben. Eine Datenbank nennt 1966 als Jahr der Erstbesteigung, die übrigen Quellen 1965.",
+   "gesucht": [
+    "Kohe Hevad 1966 Kuchar Psotka Matras prvovýstup Hindúkuš československá expedícia Išmurg",
+    "Šedivý Na ledovcích Váchánu 1965 Hevad Kuchař Matras Psotka vrchol hřeben sedlo bivak srpen 1965 prvovýstup",
+    "Koh-i-Hevad 1968 Yugoslav Draslar Kunaver Austrian Grimmlinger route Khandud valley second ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (tschechische Route 1977)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/ (von Osten)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_KOH_I_HEVAD_OSTROUTE_1965"
+  },
+  {
+   "id": "MM_NEU_KOH_I_HEVAD_ABSTIEG",
+   "name": "Üblicher Abstieg: Von Osten über den Ischmurg-Gletscher (tschechoslowakische Route 1965)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Radovan Kuchař, Miloš Matras, Jozef Psotka (Tschechoslowakei)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager am linken Rand des Ischmurg-Gletschers",
+     "lat": 36.87,
+     "lon": 72.48694,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Gletscherbiwak",
+     "lat": 36.865,
+     "lon": 72.465,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Gletscherbiwak",
+     "lat": 36.84806,
+     "lon": 72.44194,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak im Sattel",
+     "lat": 36.83611,
+     "lon": 72.42389,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat unter dem höchsten Punkt",
+     "lat": 36.83194,
+     "lon": 72.42556,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.82903,
+     "lon": 72.42888,
+     "z": 6849,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ischmurg-Gletscher",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Seitengletscher",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Firnhang zum Sattel",
+     "von_z": 5300,
+     "bis_z": 6050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Grat über dem Sattel",
+     "von_z": 6050,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6500,
+     "bis_z": 6849,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/",
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/",
+    "https://www.hedvabnastezka.cz/vladimir-sedivy/",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt sind Anstieg von Osten, zwei Biwaks auf dem Gletscher und eines im Sattel (Wiederholung 1977). Welcher Sattel es ist, alle Punkte, Grad und Werte sind geschätzt. 1968 von Jugoslawen (18.8.) und Österreichern (20. und 21.8.) wiederholt, deren Weg ist nicht beschrieben. Eine Datenbank nennt 1966 als Jahr der Erstbesteigung, die übrigen Quellen 1965.",
+   "gesucht": [
+    "Kohe Hevad 1966 Kuchar Psotka Matras prvovýstup Hindúkuš československá expedícia Išmurg",
+    "Šedivý Na ledovcích Váchánu 1965 Hevad Kuchař Matras Psotka vrchol hřeben sedlo bivak srpen 1965 prvovýstup",
+    "Koh-i-Hevad 1968 Yugoslav Draslar Kunaver Austrian Grimmlinger route Khandud valley second ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (tschechische Route 1977)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968/ (von Osten)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_KOH_I_HEVAD_OSTROUTE_1965"
+  }
+ ]
+}
