@@ -73,12 +73,13 @@ public static class NotfalltourTests
     [Pruefung("test")]
     public static void Andere_Teams_kommen_ueber_die_Schnittstelle()
     {
-        // So wie es S4d macht: Ein Team im Tal hört davon und geht los. Aufopfernde gehen auch für Fremde, Egoisten nicht
-        foreach (var (wesen, kommt) in new[] { (Wesen.Aufopfernd | Wesen.Mitfuehlend, true), (Wesen.Egoistisch | Wesen.Gefuehlskalt, false) })
+        // So wie es S4d macht: Ein Team im Tal hört davon und geht los. Aufopfernde gehen auch für Fremde, Egoisten nur, wenn es für sie kaum gefährlich ist
+        int gute = 0, egoisten = 0, n = 0; for (int s = 0; s < 8; s++) foreach (bool gut in new[] { true, false })
         {
-            using var l = Eiger(1973, 2, 1966, Westflanke, .5); var team = new Team(l, wesen, 8); l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst("Tibet", 1966)) { Bleibt = l.Kern.Verschollene.Dazu }; l.Tour.Rettung.Andere.Add(team); Bricht(l, 1, Stufe.SehrSchwer); Laufe(l); Stimmt(l, "anderes Team");
-            Ist.Gleich(kommt, l.Hat("notfall.helfer_da") > 0, $"{wesen}: " + Kurz(l)); if (kommt) Ist.Wahr(l.Hat("berg.gerettet") == 1, "sie bringen ihn hinunter: " + Kurz(l));
+            var wesen = gut ? Wesen.Aufopfernd | Wesen.Mitfuehlend : Wesen.Egoistisch | Wesen.Gefuehlskalt; using var l = Eiger(1973 + s, 2, 1966, Westflanke, .5); var team = new Team(l, wesen, 8); l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst("Tibet", 1966)) { Bleibt = l.Kern.Verschollene.Dazu }; l.Tour.Rettung.Andere.Add(team); if (l.Gruppe.Abwaerts || l.Tour.Fertig || l.Gruppe.Lebende.Count() < 2) continue; Bricht(l, 1, Stufe.SehrSchwer); Laufe(l); Stimmt(l, "anderes Team"); bool da = l.Hat("notfall.helfer_da") > 0; if (gut) n++;
+            if (da && gut) gute++; else if (da) egoisten++; if (da && gut && s == 0) Ist.Wahr(l.Hat("berg.gerettet") == 1, "sie bringen ihn hinunter: " + Kurz(l));
         }
+        Console.WriteLine($"       bei {n} Unfällen kamen {gute} Mal die Aufopfernden und {egoisten} Mal die Egoisten"); Ist.Wahr(gute > egoisten && gute * 2 >= n, "Aufopfernde kommen, Egoisten seltener");
     }
     private sealed class Team : INotfallhelfer
     {

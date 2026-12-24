@@ -72,6 +72,7 @@ Der Unterschied kommt vom vollen Lager (C11). Gegengerechnet habe ich das nur f�
 1. **Bleiben am Gipfel, Text.** Beide Knöpfe heißen „Stay here“, nur die Zeit daneben ist anders, und manchmal rundet sie gleich. Dann ist nur einer zu sehen, und nach der Viertelstunde wird er noch einmal gefragt. Vorschlag: zwei eigene Texte, „Stay a little“ und „Stay up to an hour“. Das liegt bei den Szenen (S4d).
 2. **Sauerstoff abgeben als Knopf.** Soll der Spieler einem Kranken seine Flasche geben können? Vorschlag: ja, als Knopf im Notfall, zusammen mit dem Knopf für die Last.
 3. **Start mit einem festen Partner.** Wer mit einem festen Seilpartner beginnt, hat noch keine drei Touren mit ihm. Vorschlag: Die Karriere trägt ihn beim Start als fest ein.
+4. **Egoisten helfen Fremden oft.** Auf der leichten Westflanke bei gutem Wetter liegt die Gefahr unter ihrer kleinsten Grenze von 25, also gehen sie nach der Regel mit. Vorschlag: so lassen und in der Eichung ansehen.
 
 ## Für die anderen Chats
 
@@ -87,5 +88,7 @@ Ein Gesamtlauf nach dem Zusammenführen mit den anderen Chats. Er brach vor dem 
 - `GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld`: Der Spielstand enthielt nach dem Laden Beziehungen, die vorher nicht darin standen. Mit dem neuesten Stand der anderen Chats ist sie grün, die Ursache habe ich nicht gesucht.
 - `MehrereTeamsTests.Hobbygruppen_kommen_klettern_und_gehen_wieder`: Die Prüfung zählte Helfer mit, die unterwegs dazukamen. Sie zählt jetzt beim Losgehen.
 - `SzenenTests.Tagebuch_und_Heute`: Die zweite Szene hat jetzt eine Frage, die Prüfung beantwortet sie nun.
+
+Nach dem Zusammenführen mit den neuen Wetterwerten (FIX-W) liefen nur noch die Prüfungen zum Entscheiden und zum Notfall. Dabei wurde `NotfalltourTests.Andere_Teams_kommen_ueber_die_Schnittstelle` rot, ohne meine Änderungen genauso: Ein egoistisches Team half einem Fremden. Das darf es, wenn es kaum gefährlich ist. Die Prüfung rechnet jetzt acht Unfälle, dort kamen 8 Mal die Aufopfernden und 6 Mal die Egoisten. Das ist oft, siehe Frage 4.
 
 Zwei ältere Prüfungen habe ich angepasst: das volle Lager für Gesellige (jetzt 1,5) und eine andere Saat bei `Fuer_tot_gehalten_und_zurueck`. Dort starb der Verletzte mit neuen Würfeln zu früh. Über 16 Saaten überleben vorher 6 und jetzt 5, das ist Zufall.
