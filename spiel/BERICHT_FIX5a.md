@@ -92,3 +92,12 @@ Ein Gesamtlauf nach dem Zusammenführen mit den anderen Chats. Er brach vor dem 
 Nach dem Zusammenführen mit den neuen Wetterwerten (FIX-W) liefen nur noch die Prüfungen zum Entscheiden und zum Notfall. Dabei wurde `NotfalltourTests.Andere_Teams_kommen_ueber_die_Schnittstelle` rot, ohne meine Änderungen genauso: Ein egoistisches Team half einem Fremden. Das darf es, wenn es kaum gefährlich ist. Die Prüfung rechnet jetzt acht Unfälle, dort kamen 8 Mal die Aufopfernden und 6 Mal die Egoisten. Das ist oft, siehe Frage 4.
 
 Zwei ältere Prüfungen habe ich angepasst: das volle Lager für Gesellige (jetzt 1,5) und eine andere Saat bei `Fuer_tot_gehalten_und_zurueck`. Dort starb der Verletzte mit neuen Würfeln zu früh. Über 16 Saaten überleben vorher 6 und jetzt 5, das ist Zufall.
+
+## Abnahme durch den Betreuer (24.12.2026)
+
+Angenommen. Alle 17 Prüfungen sind auch hier grün, die 14 von FIX-5b ebenso. Alle neun Annahmen gelten.
+
+1. Zwei eigene Texte am Gipfel: ja, macht S4d bei den Szenen.
+2. Sauerstoff abgeben als Knopf im Notfall: ja, zusammen mit dem Knopf für die Last.
+3. Fester Partner zum Start gilt von Anfang an als fest: ja, trägt die Karriere ein.
+4. Egoisten helfen auf leichtem Gelände oft: bleibt, kommt nach `spiel/EICHEN.md`.
