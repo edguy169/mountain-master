@@ -713,11 +713,11 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 85.1 White Mountains und Maine, Mount Washington (1 Ziele, 0 Einträge)
 
-- [ ] Mount Washington (1917 m), 0, `recherche/massiv_80/NEU_White Mountains und Maine_Mount Washington.json`
+- [x] Mount Washington (1917 m), 0, `recherche/massiv_80/NEU_White Mountains und Maine_Mount Washington.json`
 
 ### Stück 86.1 White Mountains und Maine, Katahdin (1 Ziele, 0 Einträge)
 
-- [ ] Katahdin (1606 m), 0, `recherche/massiv_80/NEU_White Mountains und Maine_Katahdin.json`
+- [x] Katahdin (1606 m), 0, `recherche/massiv_80/NEU_White Mountains und Maine_Katahdin.json`
 
 ## Block M16 Ozeanien (Phase 2: 14 Stücke, 26 Ziele, 53 Einträge)
 

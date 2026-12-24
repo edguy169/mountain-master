@@ -1,0 +1,2769 @@
+{
+ "ziel": "NEU|White Mountains und Maine|Katahdin",
+ "name": "Katahdin",
+ "hoehe": 1606,
+ "lat": 45.90436,
+ "lon": -68.92127,
+ "offen": "Alle Kletterlinien sind geschätzt, die Wege stammen aus der Karte. Erste belegte Besteigung des Bergs durch Nichtindianer am 13. August 1804 (Charles Turner), der Weg dafür ist nicht gelesen. Nicht eingetragen: Pamola Ice Cliffs, Mini Pinnacle, Dougal's Delight, The Diamond, Criminal Relativity, Hanta Yo und weitere Routen im North Basin.",
+ "gestein": [
+  {
+   "was": "ganzer Kessel",
+   "gestein": "Granit",
+   "fest": "brüchig",
+   "quelle": "https://baxterstatepark.org/wp-content/uploads/2026/03/BSP-33-Rock-Climbing-rev-3-26.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Chimney Pond",
+   "lat": 45.91577,
+   "lon": -68.91186,
+   "z": 893,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://baxterstatepark.org/wp-content/uploads/2026/03/BSP-33-Rock-Climbing-rev-3-26.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Baxter Peak",
+   "lat": 45.90436,
+   "lon": -68.92128,
+   "z": 1605,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pamola",
+   "lat": 45.90612,
+   "lon": -68.90608,
+   "z": 1495,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_KATAHDIN_CILLEY_BARBER",
+   "name": "Cilley Barber Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1973,
+   "erstbegeher": "Dave Cilley, Henry Barber",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "WI4, Grade IV",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Cilley Barber Route, Einstieg",
+     "lat": 45.91351,
+     "lon": -68.91171,
+     "z": 888,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cilley Barber Route, Über dem unteren Eis",
+     "lat": 45.91268,
+     "lon": -68.91181,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cilley Barber Route, Schneerampe",
+     "lat": 45.91145,
+     "lon": -68.91197,
+     "z": 994,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cilley Barber Route, Unter der Schlüsselstelle",
+     "lat": 45.90773,
+     "lon": -68.91244,
+     "z": 1184,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cilley Barber Route, Über dem Wasserfall",
+     "lat": 45.90743,
+     "lon": -68.91248,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cilley Barber Route, Ausstieg",
+     "lat": 45.9033,
+     "lon": -68.913,
+     "z": 1412,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eis, etwa 60 Meter, WI3",
+     "von_z": 888,
+     "bis_z": 930,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cilley-barber-route/259394"
+    },
+    {
+     "name": "Schneerampe",
+     "von_z": 930,
+     "bis_z": 994,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cilley-barber-route/259394"
+    },
+    {
+     "name": "Wechsel aus kurzem Eis und Schnee",
+     "von_z": 994,
+     "bis_z": 1184,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cilley-barber-route/259394"
+    },
+    {
+     "name": "Schmaler Wasserfall, WI4 bis 4+, etwa 23 Meter",
+     "von_z": 1184,
+     "bis_z": 1200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cilley-barber-route/259394"
+    },
+    {
+     "name": "Flaches Eis und Schnee zum Grat",
+     "von_z": 1200,
+     "bis_z": 1412,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cilley-barber-route/259394"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Katahdin winter ice climbs Cilley-Barber route, Waterfall gully, Chimney, Ciley Barber first ascent Pamola South Basin",
+    "Seite geöffnet https://summitpost.org/cilley-barber-route/259394 (Cilley Barber)"
+   ],
+   "quellen": [
+    "https://summitpost.org/cilley-barber-route/259394",
+    "https://www.mountainproject.com/route/106061987/cilley-barber",
+    "https://alpinist.com/features/1973-the-cilley-barber-route/"
+   ],
+   "offen": "Die Längenangaben der Quellen gehen auseinander (1000 bis 2500 Fuß). Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_ARMADILLO",
+   "name": "The Armadillo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "erstbegeher": "Herbert Towle",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "The Armadillo, Einstieg",
+     "lat": 45.9086,
+     "lon": -68.9136,
+     "z": 980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Armadillo, Zweites Band",
+     "lat": 45.90805,
+     "lon": -68.91384,
+     "z": 1031,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Armadillo, Kopf der Schuppe",
+     "lat": 45.90757,
+     "lon": -68.91404,
+     "z": 1075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Armadillo, Über dem Riss",
+     "lat": 45.90686,
+     "lon": -68.91434,
+     "z": 1141,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Armadillo, Unter dem Grat",
+     "lat": 45.90615,
+     "lon": -68.91465,
+     "z": 1207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Armadillo, Ausstieg am Knife Edge",
+     "lat": 45.903,
+     "lon": -68.916,
+     "z": 1500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin hinter der abgelösten Schuppe, 5.5",
+     "von_z": 980,
+     "bis_z": 1031,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106020335/the-armadillo?print=1"
+    },
+    {
+     "name": "Schuppenkante und Wand, 5.7",
+     "von_z": 1031,
+     "bis_z": 1075,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106020335/the-armadillo?print=1"
+    },
+    {
+     "name": "Breiter werdender Riss, 5.7",
+     "von_z": 1075,
+     "bis_z": 1141,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106020335/the-armadillo?print=1"
+    },
+    {
+     "name": "Kurze Verschneidungen, 5.5",
+     "von_z": 1141,
+     "bis_z": 1207,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106020335/the-armadillo?print=1"
+    },
+    {
+     "name": "Grat, meist leicht",
+     "von_z": 1207,
+     "bis_z": 1500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106020335/the-armadillo?print=1"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Katahdin rock climbing Armadillo Flatiron route pitches first ascent Chimney Pond history technical routes",
+    "Katahdin Armadillo, Flatiron, Pamola IV ridge, Wind in the Willows first ascent year climbers history",
+    "Seite geöffnet https://www.mountainproject.com/route/106020335/the-armadillo?print=1 (Armadillo)"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/106020335/the-armadillo?print=1",
+    "https://www.mountainproject.com/area/111173512/chimney-pond-south-basin-summer-rock-routes"
+   ],
+   "offen": "Endet am Knife Edge Weg. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_PAMOLA_IV",
+   "name": "Pamola IV Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "5.5 bis 5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Pamola IV Ridge, Einstieg",
+     "lat": 45.91,
+     "lon": -68.9085,
+     "z": 1173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pamola IV Ridge, Kopf des Felsdreiecks",
+     "lat": 45.90903,
+     "lon": -68.90789,
+     "z": 1249,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pamola IV Ridge, Ausstieg auf Pamola",
+     "lat": 45.90612,
+     "lon": -68.90608,
+     "z": 1476,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsdreieck in drei Seillängen, 5.5",
+     "von_z": 1173,
+     "bis_z": 1249,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pamola-four-iii-5-5/158368"
+    },
+    {
+     "name": "Meist klarer Grat, oben einzelne schwerere Stellen",
+     "von_z": 1249,
+     "bis_z": 1476,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pamola-four-iii-5-5/158368"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Katahdin Armadillo, Flatiron, Pamola IV ridge, Wind in the Willows first ascent year climbers history",
+    "Seite geöffnet https://summitpost.org/pamola-four-iii-5-5/158368 (Pamola IV)"
+   ],
+   "quellen": [
+    "https://summitpost.org/pamola-four-iii-5-5/158368",
+    "https://www.mountainproject.com/area/111173512/chimney-pond-south-basin-summer-rock-routes",
+    "https://www.mountainproject.com/route/108004661/pamola-iv-ridge"
+   ],
+   "offen": "Elf Seillängen. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_THE_CHIMNEY",
+   "name": "The Chimney",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1923,
+   "erstbegeher": "W. Helburn, Chamberain, Holden, Kennedy, M. Helburn, Dow, Whipple",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "5.6 WI2",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "The Chimney, Einstieg",
+     "lat": 45.9095,
+     "lon": -68.9093,
+     "z": 1160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Chimney, Unter dem Ausstieg",
+     "lat": 45.90638,
+     "lon": -68.90738,
+     "z": 1386,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Chimney, Scharte am Knife Edge",
+     "lat": 45.9056,
+     "lon": -68.9069,
+     "z": 1443,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneerinne mit einigen leichten Felsstufen",
+     "von_z": 1160,
+     "bis_z": 1386,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105953421/the-chimney?print=1"
+    },
+    {
+     "name": "Ausstieg auf den Grat, Schlüsselstelle",
+     "von_z": 1386,
+     "bis_z": 1443,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105953421/the-chimney?print=1"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Katahdin winter ice climbs Cilley-Barber route, Waterfall gully, Chimney, Ciley Barber first ascent Pamola South Basin",
+    "Seite geöffnet https://www.mountainproject.com/route/105953421/the-chimney?print=1 (The Chimney)"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/105953421/the-chimney?print=1",
+    "https://www.mountainproject.com/area/105949051/katahdin"
+   ],
+   "offen": "Große Kluft zwischen Pamola und Chimney Peak. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_WATERFALL_GULLY",
+   "name": "Waterfall Gully",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "WI4",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Waterfall Gully, Einstieg",
+     "lat": 45.9093,
+     "lon": -68.9105,
+     "z": 1069,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waterfall Gully, Eisband",
+     "lat": 45.90853,
+     "lon": -68.91033,
+     "z": 1121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waterfall Gully, Unter der Rinne",
+     "lat": 45.907,
+     "lon": -68.91,
+     "z": 1226,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waterfall Gully, Über der Rinne",
+     "lat": 45.90623,
+     "lon": -68.90983,
+     "z": 1278,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waterfall Gully, Ausstieg",
+     "lat": 45.9047,
+     "lon": -68.9095,
+     "z": 1382,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge, WI3",
+     "von_z": 1069,
+     "bis_z": 1121,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110041244/waterfall-gully"
+    },
+    {
+     "name": "Querung über ein Schneefeld",
+     "von_z": 1121,
+     "bis_z": 1226,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110041244/waterfall-gully"
+    },
+    {
+     "name": "45 Meter Eisrinne, WI4",
+     "von_z": 1226,
+     "bis_z": 1278,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110041244/waterfall-gully"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 1278,
+     "bis_z": 1382,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110041244/waterfall-gully"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Katahdin winter ice climbs Cilley-Barber route, Waterfall gully, Chimney, Ciley Barber first ascent Pamola South Basin"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/110041244/waterfall-gully",
+    "https://summitpost.org/waterfall-gully-winter-iv-4-4/164176"
+   ],
+   "offen": "Zwischen The Chimney und Cilley Barber. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_FLATIRON",
+   "name": "Flatiron",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Flatiron, Einstieg",
+     "lat": 45.9083,
+     "lon": -68.9162,
+     "z": 1012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flatiron, Fuß des Flatiron",
+     "lat": 45.90615,
+     "lon": -68.91735,
+     "z": 1256,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flatiron, Kopf des Flatiron",
+     "lat": 45.90543,
+     "lon": -68.91773,
+     "z": 1337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flatiron, Ausstieg",
+     "lat": 45.904,
+     "lon": -68.9185,
+     "z": 1499,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg, Verlauf nicht gelesen",
+     "von_z": 1012,
+     "bis_z": 1256,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/111173512/chimney-pond-south-basin-summer-rock-routes"
+    },
+    {
+     "name": "Zwei Seillängen, 5.8",
+     "von_z": 1256,
+     "bis_z": 1337,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/111173512/chimney-pond-south-basin-summer-rock-routes"
+    },
+    {
+     "name": "Zum oberen Rand",
+     "von_z": 1337,
+     "bis_z": 1499,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/111173512/chimney-pond-south-basin-summer-rock-routes"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Katahdin rock climbing Armadillo Flatiron route pitches first ascent Chimney Pond history technical routes",
+    "Katahdin Armadillo, Flatiron, Pamola IV ridge, Wind in the Willows first ascent year climbers history"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/area/111173512/chimney-pond-south-basin-summer-rock-routes",
+    "https://www.mountainproject.com/area/105949051/katahdin"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_WIND_IN_THE_WILLOWS",
+   "name": "The Wind in the Willows",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "The Wind in the Willows, Einstieg",
+     "lat": 45.90845,
+     "lon": -68.91385,
+     "z": 991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Wind in the Willows, Stand 2",
+     "lat": 45.90738,
+     "lon": -68.91432,
+     "z": 1093,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Wind in the Willows, Stand 4",
+     "lat": 45.90631,
+     "lon": -68.91479,
+     "z": 1195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Wind in the Willows, Ausstieg",
+     "lat": 45.9031,
+     "lon": -68.9162,
+     "z": 1500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linke Variante, Verlauf nicht gelesen",
+     "von_z": 991,
+     "bis_z": 1093,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/111173512/chimney-pond-south-basin-summer-rock-routes"
+    },
+    {
+     "name": "Verlauf nicht gelesen",
+     "von_z": 1093,
+     "bis_z": 1195,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/111173512/chimney-pond-south-basin-summer-rock-routes"
+    },
+    {
+     "name": "Zum Knife Edge",
+     "von_z": 1195,
+     "bis_z": 1500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/111173512/chimney-pond-south-basin-summer-rock-routes"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Katahdin Armadillo, Flatiron, Pamola IV ridge, Wind in the Willows first ascent year climbers history"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/area/111173512/chimney-pond-south-basin-summer-rock-routes",
+    "https://www.mountainproject.com/area/105949051/katahdin"
+   ],
+   "offen": "Vier Seillängen neben dem Armadillo. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_RADIO_NOWHERE",
+   "name": "Radio Nowhere",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Radio Nowhere, Einstieg",
+     "lat": 45.9087,
+     "lon": -68.915,
+     "z": 976,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Radio Nowhere, Gratbeginn",
+     "lat": 45.90735,
+     "lon": -68.91555,
+     "z": 1112,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Radio Nowhere, Ausstieg",
+     "lat": 45.9033,
+     "lon": -68.9172,
+     "z": 1522,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil, Verlauf nicht gelesen",
+     "von_z": 976,
+     "bis_z": 1112,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/112043771/radio-nowhere?print=1"
+    },
+    {
+     "name": "Grat zwischen Armadillo und Flatiron",
+     "von_z": 1112,
+     "bis_z": 1522,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/112043771/radio-nowhere?print=1"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://mountainproject.com/route/112043771/radio-nowhere?print=1"
+   ],
+   "offen": "Jahr, Erstbegeher und Grad nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_PAMOLA_III",
+   "name": "Pamola III (West Ridge)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Pamola III (West Ridge), Einstieg",
+     "lat": 45.9096,
+     "lon": -68.9072,
+     "z": 1267,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pamola III (West Ridge), Gratbogen",
+     "lat": 45.90792,
+     "lon": -68.9066,
+     "z": 1372,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pamola III (West Ridge), Ausstieg",
+     "lat": 45.90625,
+     "lon": -68.906,
+     "z": 1476,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1267,
+     "bis_z": 1372,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111687229/pamola-west-ridgepamola-iii"
+    },
+    {
+     "name": "Flacher gebogener Grat",
+     "von_z": 1372,
+     "bis_z": 1476,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111687229/pamola-west-ridgepamola-iii"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/111687229/pamola-west-ridgepamola-iii"
+   ],
+   "offen": "Fünf Seillängen. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_PAMOLAS_FURY_LEFT",
+   "name": "Pamola's Fury Left",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "WI3",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Pamola's Fury Left, Einstieg",
+     "lat": 45.9112,
+     "lon": -68.9067,
+     "z": 1245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pamola's Fury Left, Unter dem Eis",
+     "lat": 45.90909,
+     "lon": -68.90601,
+     "z": 1359,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pamola's Fury Left, Ausstieg",
+     "lat": 45.9075,
+     "lon": -68.9055,
+     "z": 1444,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Schnee, etwa 200 Meter",
+     "von_z": 1245,
+     "bis_z": 1359,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/111581694"
+    },
+    {
+     "name": "Eisrinne, WI3",
+     "von_z": 1359,
+     "bis_z": 1444,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/111581694"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/v/111581694",
+    "https://www.mountainproject.com/area/105949051/katahdin"
+   ],
+   "offen": "Linke der zwei Rinnen zum Pamola. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_CHIMNEY_FIRE",
+   "name": "Chimney Fire",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Chimney Fire, Einstieg",
+     "lat": 45.9099,
+     "lon": -68.9088,
+     "z": 1147,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chimney Fire, Mitte der Rinne",
+     "lat": 45.90815,
+     "lon": -68.9075,
+     "z": 1314,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chimney Fire, Ausstieg",
+     "lat": 45.9064,
+     "lon": -68.9062,
+     "z": 1480,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne, Verlauf nicht genauer gelesen",
+     "von_z": 1147,
+     "bis_z": 1314,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125744722/chimney-fire-seeley-marjerison"
+    },
+    {
+     "name": "Schnee und Mixed zum Ende des Pamola IV Grats",
+     "von_z": 1314,
+     "bis_z": 1480,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125744722/chimney-fire-seeley-marjerison"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.mountainproject.com/route/125744722/chimney-fire-seeley-marjerison"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gelesen (der Seitenname nennt Seeley und Marjerison). Linie auf der Karte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_KNIFE_EDGE",
+   "name": "Knife Edge über Pamola",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "Wanderweg mit leichter Kletterei",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Knife Edge, Zustieg am Chimney Pond",
+     "lat": 45.91531,
+     "lon": -68.90296,
+     "z": 997,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knife Edge, Pamola",
+     "lat": 45.90612,
+     "lon": -68.90608,
+     "z": 1476,
+     "genau": "belegt"
+    },
+    {
+     "name": "Knife Edge, Chimney Notch",
+     "lat": 45.90565,
+     "lon": -68.90685,
+     "z": 1443,
+     "genau": "belegt"
+    },
+    {
+     "name": "Knife Edge, Chimney Peak",
+     "lat": 45.90532,
+     "lon": -68.90641,
+     "z": 1469,
+     "genau": "belegt"
+    },
+    {
+     "name": "Knife Edge, South Peak",
+     "lat": 45.90204,
+     "lon": -68.9166,
+     "z": 1590,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Baxter Peak",
+     "lat": 45.90436,
+     "lon": -68.92128,
+     "z": 1605,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dudley Trail auf den Pamola",
+     "von_z": 997,
+     "bis_z": 1476,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Hinab in die Chimney Notch",
+     "von_z": 1476,
+     "bis_z": 1443,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Aufschwung auf den Chimney Peak",
+     "von_z": 1443,
+     "bis_z": 1469,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Schmaler Grat zum South Peak",
+     "von_z": 1469,
+     "bis_z": 1590,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Grat zum Baxter Peak",
+     "von_z": 1590,
+     "bis_z": 1605,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/106020335/the-armadillo?print=1 (Knife Edge als Ausstieg)"
+   ],
+   "quellen": [
+    "https://www.openstreetmap.org/#map=15/45.9050/-68.9150",
+    "https://www.mountainproject.com/route/106020335/the-armadillo?print=1"
+   ],
+   "offen": "Zwischen Pamola und Chimney Peak geht es kurz runter. Jahr nicht gelesen. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Saddle Trail)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "weg",
+   "wegpunkte": [
+    {
+     "name": "Leichtester Weg (Saddle Trail), Punkt 1",
+     "lat": 45.91556,
+     "lon": -68.91182,
+     "z": 891,
+     "genau": "belegt"
+    },
+    {
+     "name": "Leichtester Weg (Saddle Trail), Punkt 2",
+     "lat": 45.91648,
+     "lon": -68.91579,
+     "z": 953,
+     "genau": "belegt"
+    },
+    {
+     "name": "Leichtester Weg (Saddle Trail), Punkt 3",
+     "lat": 45.91561,
+     "lon": -68.92135,
+     "z": 1013,
+     "genau": "belegt"
+    },
+    {
+     "name": "Leichtester Weg (Saddle Trail), Punkt 4",
+     "lat": 45.91466,
+     "lon": -68.92631,
+     "z": 1074,
+     "genau": "belegt"
+    },
+    {
+     "name": "Leichtester Weg (Saddle Trail), Punkt 5",
+     "lat": 45.9142,
+     "lon": -68.92854,
+     "z": 1145,
+     "genau": "belegt"
+    },
+    {
+     "name": "Leichtester Weg (Saddle Trail), Punkt 6",
+     "lat": 45.91406,
+     "lon": -68.93017,
+     "z": 1213,
+     "genau": "belegt"
+    },
+    {
+     "name": "Leichtester Weg (Saddle Trail), Punkt 7",
+     "lat": 45.91392,
+     "lon": -68.93167,
+     "z": 1282,
+     "genau": "belegt"
+    },
+    {
+     "name": "Leichtester Weg (Saddle Trail), Punkt 8",
+     "lat": 45.91206,
+     "lon": -68.93158,
+     "z": 1342,
+     "genau": "belegt"
+    },
+    {
+     "name": "Leichtester Weg (Saddle Trail), Punkt 9",
+     "lat": 45.90954,
+     "lon": -68.92935,
+     "z": 1408,
+     "genau": "belegt"
+    },
+    {
+     "name": "Leichtester Weg (Saddle Trail), Punkt 10",
+     "lat": 45.90759,
+     "lon": -68.92719,
+     "z": 1476,
+     "genau": "belegt"
+    },
+    {
+     "name": "Leichtester Weg (Saddle Trail), Punkt 11",
+     "lat": 45.90651,
+     "lon": -68.92533,
+     "z": 1539,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Baxter Peak",
+     "lat": 45.90436,
+     "lon": -68.92128,
+     "z": 1605,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg, Teil 1",
+     "von_z": 891,
+     "bis_z": 953,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 2",
+     "von_z": 953,
+     "bis_z": 1013,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 3",
+     "von_z": 1013,
+     "bis_z": 1074,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 4",
+     "von_z": 1074,
+     "bis_z": 1145,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 5",
+     "von_z": 1145,
+     "bis_z": 1213,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 6",
+     "von_z": 1213,
+     "bis_z": 1282,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 7",
+     "von_z": 1282,
+     "bis_z": 1342,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 8",
+     "von_z": 1342,
+     "bis_z": 1408,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 9",
+     "von_z": 1408,
+     "bis_z": 1476,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 10",
+     "von_z": 1476,
+     "bis_z": 1539,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 11",
+     "von_z": 1539,
+     "bis_z": 1605,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.openstreetmap.org/#map=15/45.9050/-68.9150",
+    "https://www.mountainproject.com/route/106020335/the-armadillo?print=1"
+   ],
+   "offen": "Vom Chimney Pond. Laut Quelle der leichteste Abstieg. Jahr nicht gelesen.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_HUNT_TRAIL",
+   "name": "Hunt Trail",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "weg",
+   "wegpunkte": [
+    {
+     "name": "Hunt Trail, Punkt 1",
+     "lat": 45.88554,
+     "lon": -69.00023,
+     "z": 572,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 2",
+     "lat": 45.89538,
+     "lon": -68.97259,
+     "z": 641,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 3",
+     "lat": 45.89541,
+     "lon": -68.96968,
+     "z": 705,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 4",
+     "lat": 45.89562,
+     "lon": -68.96624,
+     "z": 767,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 5",
+     "lat": 45.89659,
+     "lon": -68.9636,
+     "z": 831,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 6",
+     "lat": 45.8977,
+     "lon": -68.96167,
+     "z": 896,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 7",
+     "lat": 45.89867,
+     "lon": -68.95923,
+     "z": 961,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 8",
+     "lat": 45.89845,
+     "lon": -68.95749,
+     "z": 1022,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 9",
+     "lat": 45.89748,
+     "lon": -68.95624,
+     "z": 1083,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 10",
+     "lat": 45.89789,
+     "lon": -68.95486,
+     "z": 1144,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 11",
+     "lat": 45.89882,
+     "lon": -68.95138,
+     "z": 1208,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 12",
+     "lat": 45.89939,
+     "lon": -68.94984,
+     "z": 1268,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 13",
+     "lat": 45.89977,
+     "lon": -68.94844,
+     "z": 1332,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 14",
+     "lat": 45.89857,
+     "lon": -68.94045,
+     "z": 1392,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 15",
+     "lat": 45.90045,
+     "lon": -68.92908,
+     "z": 1455,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 16",
+     "lat": 45.90273,
+     "lon": -68.92698,
+     "z": 1518,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hunt Trail, Punkt 17",
+     "lat": 45.90414,
+     "lon": -68.92364,
+     "z": 1580,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Baxter Peak",
+     "lat": 45.90436,
+     "lon": -68.92128,
+     "z": 1605,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg, Teil 1",
+     "von_z": 572,
+     "bis_z": 641,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 2",
+     "von_z": 641,
+     "bis_z": 705,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 3",
+     "von_z": 705,
+     "bis_z": 767,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 4",
+     "von_z": 767,
+     "bis_z": 831,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 5",
+     "von_z": 831,
+     "bis_z": 896,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 6",
+     "von_z": 896,
+     "bis_z": 961,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 7",
+     "von_z": 961,
+     "bis_z": 1022,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 8",
+     "von_z": 1022,
+     "bis_z": 1083,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 9",
+     "von_z": 1083,
+     "bis_z": 1144,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 10",
+     "von_z": 1144,
+     "bis_z": 1208,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 11",
+     "von_z": 1208,
+     "bis_z": 1268,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 12",
+     "von_z": 1268,
+     "bis_z": 1332,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 13",
+     "von_z": 1332,
+     "bis_z": 1392,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 14",
+     "von_z": 1392,
+     "bis_z": 1455,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 15",
+     "von_z": 1455,
+     "bis_z": 1518,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 16",
+     "von_z": 1518,
+     "bis_z": 1580,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 17",
+     "von_z": 1580,
+     "bis_z": 1605,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.openstreetmap.org/#map=15/45.9050/-68.9150",
+    "https://www.outdoors.org/resources/amc-outdoors/history/a-history-of-mount-katahdin/"
+   ],
+   "offen": "Wanderweg von Südwesten, nur der Teil im Kartenausschnitt. Jahr nicht gelesen.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_ABOL_TRAIL",
+   "name": "Abol Trail",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "weg",
+   "wegpunkte": [
+    {
+     "name": "Abol Trail, Punkt 1",
+     "lat": 45.87353,
+     "lon": -68.96415,
+     "z": 402,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 2",
+     "lat": 45.87679,
+     "lon": -68.95702,
+     "z": 462,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 3",
+     "lat": 45.88035,
+     "lon": -68.95252,
+     "z": 523,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 4",
+     "lat": 45.88288,
+     "lon": -68.95007,
+     "z": 584,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 5",
+     "lat": 45.88404,
+     "lon": -68.94663,
+     "z": 649,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 6",
+     "lat": 45.88548,
+     "lon": -68.94399,
+     "z": 710,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 7",
+     "lat": 45.88709,
+     "lon": -68.94267,
+     "z": 775,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 8",
+     "lat": 45.88886,
+     "lon": -68.94448,
+     "z": 841,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 9",
+     "lat": 45.89074,
+     "lon": -68.9464,
+     "z": 903,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 10",
+     "lat": 45.89108,
+     "lon": -68.94451,
+     "z": 966,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 11",
+     "lat": 45.89255,
+     "lon": -68.94393,
+     "z": 1029,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 12",
+     "lat": 45.89348,
+     "lon": -68.94313,
+     "z": 1094,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 13",
+     "lat": 45.89422,
+     "lon": -68.94206,
+     "z": 1155,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 14",
+     "lat": 45.89487,
+     "lon": -68.94113,
+     "z": 1223,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 15",
+     "lat": 45.89549,
+     "lon": -68.93931,
+     "z": 1299,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abol Trail, Punkt 16",
+     "lat": 45.89625,
+     "lon": -68.93866,
+     "z": 1383,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Baxter Peak",
+     "lat": 45.90436,
+     "lon": -68.92128,
+     "z": 1605,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg, Teil 1",
+     "von_z": 402,
+     "bis_z": 462,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 2",
+     "von_z": 462,
+     "bis_z": 523,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 3",
+     "von_z": 523,
+     "bis_z": 584,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 4",
+     "von_z": 584,
+     "bis_z": 649,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 5",
+     "von_z": 649,
+     "bis_z": 710,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 6",
+     "von_z": 710,
+     "bis_z": 775,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 7",
+     "von_z": 775,
+     "bis_z": 841,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 8",
+     "von_z": 841,
+     "bis_z": 903,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 9",
+     "von_z": 903,
+     "bis_z": 966,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 10",
+     "von_z": 966,
+     "bis_z": 1029,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 11",
+     "von_z": 1029,
+     "bis_z": 1094,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 12",
+     "von_z": 1094,
+     "bis_z": 1155,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 13",
+     "von_z": 1155,
+     "bis_z": 1223,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 14",
+     "von_z": 1223,
+     "bis_z": 1299,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 15",
+     "von_z": 1299,
+     "bis_z": 1383,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 16",
+     "von_z": 1383,
+     "bis_z": 1605,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.openstreetmap.org/#map=15/45.9050/-68.9150",
+    "https://www.outdoors.org/resources/amc-outdoors/history/a-history-of-mount-katahdin/"
+   ],
+   "offen": "Wanderweg von Süden, nur der Teil im Kartenausschnitt. Jahr nicht gelesen.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KATAHDIN_ABSTIEG",
+   "name": "Abstieg über den Saddle Trail",
+   "art": "ABSTIEG",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "weg",
+   "wegpunkte": [
+    {
+     "name": "Abstieg über den Saddle Trail, Start oben",
+     "lat": 45.90436,
+     "lon": -68.92128,
+     "z": 1605,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg über den Saddle Trail, Punkt 11",
+     "lat": 45.90651,
+     "lon": -68.92533,
+     "z": 1539,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg über den Saddle Trail, Punkt 10",
+     "lat": 45.90759,
+     "lon": -68.92719,
+     "z": 1476,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg über den Saddle Trail, Punkt 9",
+     "lat": 45.90954,
+     "lon": -68.92935,
+     "z": 1408,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg über den Saddle Trail, Punkt 8",
+     "lat": 45.91206,
+     "lon": -68.93158,
+     "z": 1342,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg über den Saddle Trail, Punkt 7",
+     "lat": 45.91392,
+     "lon": -68.93167,
+     "z": 1282,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg über den Saddle Trail, Punkt 6",
+     "lat": 45.91406,
+     "lon": -68.93017,
+     "z": 1213,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg über den Saddle Trail, Punkt 5",
+     "lat": 45.9142,
+     "lon": -68.92854,
+     "z": 1145,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg über den Saddle Trail, Punkt 4",
+     "lat": 45.91466,
+     "lon": -68.92631,
+     "z": 1074,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg über den Saddle Trail, Punkt 3",
+     "lat": 45.91561,
+     "lon": -68.92135,
+     "z": 1013,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg über den Saddle Trail, Punkt 2",
+     "lat": 45.91648,
+     "lon": -68.91579,
+     "z": 953,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg über den Saddle Trail, Punkt 1",
+     "lat": 45.91556,
+     "lon": -68.91182,
+     "z": 891,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg, Teil 11",
+     "von_z": 1605,
+     "bis_z": 1539,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 10",
+     "von_z": 1539,
+     "bis_z": 1476,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 9",
+     "von_z": 1476,
+     "bis_z": 1408,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 8",
+     "von_z": 1408,
+     "bis_z": 1342,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 7",
+     "von_z": 1342,
+     "bis_z": 1282,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 6",
+     "von_z": 1282,
+     "bis_z": 1213,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 5",
+     "von_z": 1213,
+     "bis_z": 1145,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 4",
+     "von_z": 1145,
+     "bis_z": 1074,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 3",
+     "von_z": 1074,
+     "bis_z": 1013,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 2",
+     "von_z": 1013,
+     "bis_z": 953,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    },
+    {
+     "name": "Weg, Teil 1",
+     "von_z": 953,
+     "bis_z": 891,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/#map=15/45.9050/-68.9150"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://www.openstreetmap.org/#map=15/45.9050/-68.9150",
+    "https://www.mountainproject.com/route/106020335/the-armadillo?print=1"
+   ],
+   "offen": "Es geht runter. Üblicher Abstieg.",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
