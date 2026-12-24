@@ -1,0 +1,33 @@
+# Auftrag Karten für das Grundspiel
+
+Stand 24.12.2026. Freigegeben vom Auftraggeber. Von den 47 Karten des Grundspiels (P329) fehlen noch 41. Welche ein Chat baut, steht im Prompt.
+
+| Auftrag | Karten | Muster |
+|---|---|---|
+| G1 | 3.1 Mont Blanc | Eiger |
+| G2 | 3.4 Matterhorn, 3.5 Weissmies | Eiger |
+| G3 | 27.1 Écrins, 3.3 Blüemlisalp, 30.1 Gran Paradiso | Eiger |
+| G4 | 18.2 Großglockner und Zillertal, 18.1 Wildspitze und Stubai | Eiger |
+| G5 | 25.1 Bernina und Bergell, 24.1 Ortler, Adamello, Brenta | Eiger. Die Brenta ist Kalk, siehe unten |
+| G6 | 5.2 Tuolumne und Incredible Hulk, 33.1 Temple Crag, 34.1 Mount Whitney | Yosemite |
+| später | Kalkalpen und Marmolada, wenn die Dolomiten fertig sind. Alaska und Torres del Paine nach Patagonien und Everest. Klettergärten nach der Fränkischen Schweiz. Himalaya und Karakorum baut der Betreuer | |
+
+## Zuerst lesen
+
+`CLAUDE.md`, `REGELN.md`, `STAND.md` (Abschnitt Schritt 4c), `FORMAT.md`, `verfahren/BAUPLAN.md`, dann in `verfahren/AUFTRAG_MUSTERKARTEN.md` die Abschnitte „Eigenes Bauprogramm“, „Bauen“, „Regeln“ und „Fertig heißt“. Sie gelten hier genauso. Danach nur die Recherche der eigenen Karten.
+
+## Was hier anders ist
+
+1. **Karten kommen in das eigene Projekt `edguy169/mountain-master-maps`.** Das gleich am Anfang mit dazuholen (mit Schreibrecht). Gebaut wird wie immer nach `massive/`, die fertige Karte wird dann in das Kartenprojekt kopiert und dort hochgeladen, samt ihrem Eintrag in `index.json`. In `mountain-master` wird **nichts unter `massive/`** hochgeladen, nur Konfig, eigenes Bauprogramm, Bilder, Bericht und `STAND.md`.
+2. **Eine Karte nach der anderen.** Ist eine fertig und oben, sofort mit der nächsten weiter.
+3. **Das Bauprogramm soll reichen.** Es ist an Eiger und Yosemite erprobt. Muss trotzdem etwas geändert werden, dann nur in der eigenen Kopie `verfahren/landschaft/<auftrag>/` mit `AENDERUNGEN.md`. Ohne Änderung keine Kopie anlegen.
+4. **Höhendaten.** In `REGELN.md` Abschnitt Daten stehen die Landesämter. Nimm für jede Seite der Grenze die besten freien Daten, gleiche sie an der Grenze aneinander an und prüf, dass dort keine Stufe entsteht.
+5. **Nummern.** Die Nummer der Karte (`massiv_NN`) kommt aus `massivliste` in `daten/karten.json`. Teilen sich mehrere Stücke eine alte Nummer, bekommt jedes seine eigene Konfig mit Stücknummer im Ordnernamen, zum Beispiel `massiv_07_matterhorn`. Vor dem Bau in `massive/index.json` und im Kartenprojekt nachsehen, dass nichts doppelt ist.
+6. **Nachbarn.** Grenzt die Karte an eine fertige, müssen Rand und Höhen genau zusammenpassen (P312). 3.3 grenzt an den Eiger (3.2).
+7. **Brenta (24.1).** Kalkwände mit Bändern gibt es als Muster erst mit den Dolomiten. Diese Karte deshalb als letzte bauen und vorher nachsehen, ob `verfahren/landschaft/dolomiten/` schon etwas Brauchbares hat.
+8. **Vergleichsrouten.** Die Tabelle im Konzept („Vergleich mit echten Routen“, suche nach „Walkerpfeiler“) nennt Sollwerte für viele berühmte Routen. Liegt eine in der Karte, muss ihre schwerste Stelle stimmen.
+9. **Gefahr gegen die Wirklichkeit.** Berühmte gefährliche Stellen wie das Couloir du Goûter müssen gefährlich sein, beliebte Normalwege und sonnige Granitwände meist nicht.
+
+## Bericht
+
+`verfahren/berichte/<auftrag>.md`, je Karte Felder, Routen, MB, Bauzeit, Ergebnis beider Prüfungen, Annahmen, Fragen mit Vorschlag, dazu drei Bilder in `beispielbilder/<auftrag>/`.

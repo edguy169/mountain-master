@@ -41,6 +41,10 @@ Stand 24.12.2026. Freigegeben vom Auftraggeber. Schritt 4c ist geprüft und ange
 - Fragen mit Vorschlag in den Bericht, dann mit dem Vorschlag weiterarbeiten. Keine Unteragenten, keine GitHub Actions, keine Schlüssel im Repo.
 - Gemeinsame Dateien (`massive/index.json`, `STAND.md`, `daten/karten.json`) nur mit kleinen Einfügungen ändern, vor jedem Hochladen `git pull --rebase`.
 
+## Wohin mit der fertigen Karte
+
+Seit 24.12.2026, 14 Uhr kommen fertige Karten in das eigene Projekt `edguy169/mountain-master-maps` (mit Schreibrecht dazuholen). Ordner der Karte dorthin kopieren und in `index.json` eintragen. In `mountain-master` nichts Neues unter `massive/` hochladen.
+
 ## Fertig heißt
 
 1. `pruefen.py NN` meldet `FERTIG: ja` und `widerspruch.py NN` meldet `WIDERSPRUCHSFREI: ja`.
