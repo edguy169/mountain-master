@@ -1,0 +1,1266 @@
+{
+ "ziel": "OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_NEVADO_TRES_CRUCES_SUR",
+ "name": "Nevado Tres Cruces Sur",
+ "hoehe": 6748,
+ "lat": -27.0988,
+ "lon": -68.7781,
+ "gestein": [
+  {
+   "was": "Gipfelhaube",
+   "gestein": "vulkanische Blöcke",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.summitpost.org/tres-cruces-tres-cumbres-expedition-january-2013/888064"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Hochlager im Sattel am See",
+   "lat": -27.0831,
+   "lon": -68.794,
+   "z": 5896,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/ice-route/178387"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Südwesten",
+   "lat": -27.09378,
+   "lon": -68.82452,
+   "z": 5180,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/tres-cruces-tres-cumbres-expedition-january-2013/888064"
+  },
+  {
+   "art": "markant",
+   "name": "La Puerta",
+   "lat": -27.0971,
+   "lon": -68.7812,
+   "z": 6605,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/normal-route/178053"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Tres Cruces Central",
+   "lat": -27.06877,
+   "lon": -68.78694,
+   "z": 6629,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.andeshandbook.org/en/montanismo/cerro/69/Tres_Cruces"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NEVADO_TRES_CRUCES_SUR_STANDARD_HIGH_ANDES_NORMAL_ROUTE",
+   "name": "Normalweg vom Sattel zum Central",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": "Witold Paryski",
+   "vor_1963": true,
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "keine Seilstellen, loser Blockschutt",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hochlager im Sattel am See",
+     "lat": -27.0831,
+     "lon": -68.794,
+     "z": 5896,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dunkle Felsen auf dem Rücken",
+     "lat": -27.0867,
+     "lon": -68.7879,
+     "z": 6020,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Rand des Schneefelds",
+     "lat": -27.0901,
+     "lon": -68.7872,
+     "z": 6131,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zweites Schneefeld",
+     "lat": -27.0945,
+     "lon": -68.7855,
+     "z": 6328,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Gipfelhaube",
+     "lat": -27.0961,
+     "lon": -68.7836,
+     "z": 6498,
+     "genau": "belegt"
+    },
+    {
+     "name": "La Puerta",
+     "lat": -27.0971,
+     "lon": -68.7812,
+     "z": 6605,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Tres Cruces Sur",
+     "lat": -27.0988,
+     "lon": -68.7781,
+     "z": 6748,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rücken über Geröll",
+     "von_z": 5896,
+     "bis_z": 6020,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Tal nach Westen",
+     "von_z": 6020,
+     "bis_z": 6131,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Schneefelder",
+     "von_z": 6131,
+     "bis_z": 6328,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Felslabyrinth",
+     "von_z": 6328,
+     "bis_z": 6498,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Gipfelhaube zum Tor",
+     "von_z": 6498,
+     "bis_z": 6605,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Gipfellabyrinth aus losen Blöcken",
+     "von_z": 6605,
+     "bis_z": 6748,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/normal-route/178053 Normalweg",
+    "Seite geöffnet https://www.andeshandbook.org/en/montanismo/cerro/69/Tres_Cruces Normalweg",
+    "Seite geöffnet https://www.summitpost.org/tres-cruces-tres-cumbres-expedition-january-2013/888064 Normalweg",
+    "Tres Cruces Sur first ascent 1937 Paryski route"
+   ],
+   "quellen": [
+    "https://summitpost.org/normal-route/178053",
+    "https://www.andeshandbook.org/en/montanismo/cerro/69/Tres_Cruces",
+    "https://www.summitpost.org/tres-cruces-tres-cumbres-expedition-january-2013/888064",
+    "https://summitpost.org/mountain/178030"
+   ],
+   "offen": "24. Februar 1937 Erstbesteigung durch Paryski. Welchen Weg er ging, ist nicht belegt, hier steht der heute beschriebene Normalweg. Wegpunkte nach den GPS Angaben auf SummitPost.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NEVADO_TRES_CRUCES_SUR_HIGH_RIDGE_SUMMIT_TRAVERSE",
+   "name": "Überschreitung von Central nach Sur",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2024,
+   "erstbegeher": "Tyler Andrews, Chris Fisher",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Höchster Punkt des Central",
+     "lat": -27.06877,
+     "lon": -68.78694,
+     "z": 6629,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager im Sattel am See",
+     "lat": -27.0831,
+     "lon": -68.794,
+     "z": 5896,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zweites Schneefeld",
+     "lat": -27.0945,
+     "lon": -68.7855,
+     "z": 6328,
+     "genau": "belegt"
+    },
+    {
+     "name": "La Puerta",
+     "lat": -27.0971,
+     "lon": -68.7812,
+     "z": 6605,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Tres Cruces Sur",
+     "lat": -27.0988,
+     "lon": -68.7781,
+     "z": 6748,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg vom Central in den Sattel",
+     "von_z": 6629,
+     "bis_z": 5896,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fastestknowntime.com/fkt/tyler-andrews-chris-fisher-tres-cruces-traverse-2024-03-11"
+    },
+    {
+     "name": "Vom Sattel zum Schneefeld",
+     "von_z": 5896,
+     "bis_z": 6328,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fastestknowntime.com/fkt/tyler-andrews-chris-fisher-tres-cruces-traverse-2024-03-11"
+    },
+    {
+     "name": "Schneefeld zum Tor",
+     "von_z": 6328,
+     "bis_z": 6605,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fastestknowntime.com/fkt/tyler-andrews-chris-fisher-tres-cruces-traverse-2024-03-11"
+    },
+    {
+     "name": "Gipfellabyrinth",
+     "von_z": 6605,
+     "bis_z": 6748,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fastestknowntime.com/fkt/tyler-andrews-chris-fisher-tres-cruces-traverse-2024-03-11"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/normal-route/178053 Überschreitung",
+    "Tres Cruces Sur 6748 traverse Central to Sur summit ridge first traverse",
+    "Tres Cruces full traverse Andrews Fisher 2024",
+    "Seite geöffnet https://www.summitpost.org/tres-cruces-tres-cumbres-expedition-january-2013/888064 Überschreitung"
+   ],
+   "quellen": [
+    "https://fastestknowntime.com/fkt/tyler-andrews-chris-fisher-tres-cruces-traverse-2024-03-11",
+    "https://summitpost.org/normal-route/178053",
+    "https://www.summitpost.org/tres-cruces-tres-cumbres-expedition-january-2013/888064"
+   ],
+   "offen": "Erster Weg runter vom Central in den Sattel, dann rauf zum Sur. Andrews und Fisher melden am 11. März 2024 die erste vollständige Überschreitung des Massivs (alle Gipfel). Beide Gipfel waren auch vorher schon nacheinander bestiegen worden. Linie geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_NEVADO_TRES_CRUCES_SUR_SUEDWAND_2000",
+   "name": "Südwand von Südwesten",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Grupo Rosarino de Alta Montaña",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand von Südwesten",
+     "lat": -27.115,
+     "lon": -68.793,
+     "z": 5858,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand unten",
+     "lat": -27.108,
+     "lon": -68.787,
+     "z": 6225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand Mitte",
+     "lat": -27.103,
+     "lon": -68.783,
+     "z": 6469,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand oben",
+     "lat": -27.1,
+     "lon": -68.78,
+     "z": 6694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tres Cruces Sur",
+     "lat": -27.0988,
+     "lon": -68.7781,
+     "z": 6748,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Schutt",
+     "von_z": 5858,
+     "bis_z": 6225,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Firnflanke",
+     "von_z": 6225,
+     "bis_z": 6469,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Obere Flanke",
+     "von_z": 6469,
+     "bis_z": 6694,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Gipfelblöcke",
+     "von_z": 6694,
+     "bis_z": 6748,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/ Südwand 2000",
+    "Tres Cruces Sur south face first ascent Grupo Rosarino 2000",
+    "Tres Cruces Sur cara sur Grupo Rosarino 2000",
+    "estiloandino 6500 Tres Cruces Sur cara sur directa",
+    "Tres Cruces Sur south face from southwest route description"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+   ],
+   "offen": "2000 erste Begehung der Südwand, von Südwesten. Verlauf und Schwierigkeit geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_NEVADO_TRES_CRUCES_SUR_SUEDOSTROUTE_2001",
+   "name": "Südostroute",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Jaime Suárez und Gefährten",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Zustieg Südosten",
+     "lat": -27.112,
+     "lon": -68.762,
+     "z": 5747,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südosthang unten",
+     "lat": -27.106,
+     "lon": -68.769,
+     "z": 6067,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südosthang oben",
+     "lat": -27.102,
+     "lon": -68.774,
+     "z": 6493,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfel von Südosten",
+     "lat": -27.0995,
+     "lon": -68.777,
+     "z": 6692,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tres Cruces Sur",
+     "lat": -27.0988,
+     "lon": -68.7781,
+     "z": 6748,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutthang",
+     "von_z": 5747,
+     "bis_z": 6067,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Firnhang",
+     "von_z": 6067,
+     "bis_z": 6493,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Flanke zur Schulter",
+     "von_z": 6493,
+     "bis_z": 6692,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Gipfelblöcke",
+     "von_z": 6692,
+     "bis_z": 6748,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/ Südostroute 2001",
+    "Tres Cruces Sur 2001 Suarez southeast new route",
+    "Tres Cruces Sur ruta sureste Jaime Suarez 2001",
+    "Tres Cruces Sur filo sureste primer ascenso",
+    "Jaime Suarez Mendoza Puna new route Tres Cruces 2001"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+   ],
+   "offen": "2001 neue Route von Südosten (AAJ). Verlauf und Schwierigkeit geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_NEVADO_TRES_CRUCES_SUR_SUED_DIREKT_MAR_DEL_PLATA",
+   "name": "Direkte Südroute der Expeditionen aus Mar del Plata",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Expeditionen aus Mar del Plata",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der direkten Südroute",
+     "lat": -27.118,
+     "lon": -68.778,
+     "z": 5737,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke unten",
+     "lat": -27.11,
+     "lon": -68.778,
+     "z": 6258,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke oben",
+     "lat": -27.104,
+     "lon": -68.778,
+     "z": 6546,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufschwung unter dem höchsten Punkt von Süden",
+     "lat": -27.1005,
+     "lon": -68.778,
+     "z": 6704,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tres Cruces Sur",
+     "lat": -27.0988,
+     "lon": -68.7781,
+     "z": 6748,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 5737,
+     "bis_z": 6258,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Direkte Flanke",
+     "von_z": 6258,
+     "bis_z": 6546,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 6546,
+     "bis_z": 6704,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Gipfelblöcke",
+     "von_z": 6704,
+     "bis_z": 6748,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/ direkte Südroute",
+    "Tres Cruces Sur direct south route Mar del Plata year",
+    "Tres Cruces Sur directa sur expedicion Mar del Plata Almaraz",
+    "Tres Cruces Sur 1998 2005 Almaraz south direct",
+    "Tres Cruces Sur sur directa primer ascenso año"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+   ],
+   "offen": "Zwischen 1998 und 2005, genaues Jahr nicht gefunden. Verlauf geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_NEVADO_TRES_CRUCES_SUR_RUTA_ETXERAT",
+   "name": "Ruta Etxerat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Jabi Txikon, Arkaitz Ibarra",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 70 Grad Eis",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Zustieg Ostgletscher",
+     "lat": -27.096,
+     "lon": -68.762,
+     "z": 5784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgletscher unten",
+     "lat": -27.097,
+     "lon": -68.769,
+     "z": 6249,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Gletscherseite",
+     "lat": -27.098,
+     "lon": -68.7735,
+     "z": 6586,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus dem Eis",
+     "lat": -27.0985,
+     "lon": -68.776,
+     "z": 6694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tres Cruces Sur",
+     "lat": -27.0988,
+     "lon": -68.7781,
+     "z": 6748,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5784,
+     "bis_z": 6249,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Rechte Seite des Gletschers",
+     "von_z": 6249,
+     "bis_z": 6586,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Steile Eisstufe",
+     "von_z": 6586,
+     "bis_z": 6694,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Gipfelblöcke",
+     "von_z": 6694,
+     "bis_z": 6748,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf Ruta Etxerat",
+    "Ruta Etxerat Tres Cruces Txikon Ibarra 2012",
+    "Txikon Ibarra Tres Cruces winter first ascent glacier 70 degrees",
+    "Jabi Txikon Tres Cruces invernal septiembre 2012",
+    "Ruta Etxerat Nevado Tres Cruces glaciar 70"
+   ],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+   ],
+   "offen": "10. September 2012, erste Winterbesteigung. Rechts am Gletscher, bis 70 Grad Eis mit Steinschlag. Auf welcher Bergseite der Gletscher liegt, ist geschätzt (Osten)."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_NEVADO_TRES_CRUCES_SUR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "loser Blockschutt",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hochlager im Sattel am See",
+     "lat": -27.0831,
+     "lon": -68.794,
+     "z": 5896,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dunkle Felsen auf dem Rücken",
+     "lat": -27.0867,
+     "lon": -68.7879,
+     "z": 6020,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Rand des Schneefelds",
+     "lat": -27.0901,
+     "lon": -68.7872,
+     "z": 6131,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zweites Schneefeld",
+     "lat": -27.0945,
+     "lon": -68.7855,
+     "z": 6328,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Gipfelhaube",
+     "lat": -27.0961,
+     "lon": -68.7836,
+     "z": 6498,
+     "genau": "belegt"
+    },
+    {
+     "name": "La Puerta",
+     "lat": -27.0971,
+     "lon": -68.7812,
+     "z": 6605,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Tres Cruces Sur",
+     "lat": -27.0988,
+     "lon": -68.7781,
+     "z": 6748,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rücken über Geröll",
+     "von_z": 5896,
+     "bis_z": 6020,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Tal nach Westen",
+     "von_z": 6020,
+     "bis_z": 6131,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Schneefelder",
+     "von_z": 6131,
+     "bis_z": 6328,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Felslabyrinth",
+     "von_z": 6328,
+     "bis_z": 6498,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Gipfelhaube zum Tor",
+     "von_z": 6498,
+     "bis_z": 6605,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Gipfellabyrinth aus losen Blöcken",
+     "von_z": 6605,
+     "bis_z": 6748,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Tres Cruces Sur easiest route col high camp",
+    "Seite geöffnet https://summitpost.org/mountain/178030 leichtester Weg",
+    "Seite geöffnet https://andes.org.uk/peak-info-6000/tres-cruces-sur-info.asp leichtester Weg",
+    "Tres Cruces Sur ruta normal campamento portezuelo"
+   ],
+   "quellen": [
+    "https://summitpost.org/normal-route/178053",
+    "https://www.summitpost.org/tres-cruces-tres-cumbres-expedition-january-2013/888064",
+    "https://summitpost.org/ice-route/178387"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_NEVADO_TRES_CRUCES_SUR_STANDARD_HIGH_ANDES_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_NEVADO_TRES_CRUCES_SUR_ABSTIEG",
+   "name": "Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "loser Blockschutt",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hochlager im Sattel am See",
+     "lat": -27.0831,
+     "lon": -68.794,
+     "z": 5896,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dunkle Felsen auf dem Rücken",
+     "lat": -27.0867,
+     "lon": -68.7879,
+     "z": 6020,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Rand des Schneefelds",
+     "lat": -27.0901,
+     "lon": -68.7872,
+     "z": 6131,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zweites Schneefeld",
+     "lat": -27.0945,
+     "lon": -68.7855,
+     "z": 6328,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Gipfelhaube",
+     "lat": -27.0961,
+     "lon": -68.7836,
+     "z": 6498,
+     "genau": "belegt"
+    },
+    {
+     "name": "La Puerta",
+     "lat": -27.0971,
+     "lon": -68.7812,
+     "z": 6605,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Tres Cruces Sur",
+     "lat": -27.0988,
+     "lon": -68.7781,
+     "z": 6748,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rücken über Geröll",
+     "von_z": 5896,
+     "bis_z": 6020,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Tal nach Westen",
+     "von_z": 6020,
+     "bis_z": 6131,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Schneefelder",
+     "von_z": 6131,
+     "bis_z": 6328,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Felslabyrinth",
+     "von_z": 6328,
+     "bis_z": 6498,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Gipfelhaube zum Tor",
+     "von_z": 6498,
+     "bis_z": 6605,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    },
+    {
+     "name": "Gipfellabyrinth aus losen Blöcken",
+     "von_z": 6605,
+     "bis_z": 6748,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route/178053"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Tres Cruces Sur descent La Puerta",
+    "Seite geöffnet https://www.summitpost.org/tres-cruces-tres-cumbres-expedition-january-2013/888064 Abstieg",
+    "Seite geöffnet https://summitpost.org/ice-route/178387 Abstieg",
+    "Tres Cruces Sur descenso ruta normal"
+   ],
+   "quellen": [
+    "https://summitpost.org/normal-route/178053",
+    "https://www.summitpost.org/tres-cruces-tres-cumbres-expedition-january-2013/888064",
+    "https://summitpost.org/ice-route/178387"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_NEVADO_TRES_CRUCES_SUR_STANDARD_HIGH_ANDES_NORMAL_ROUTE"
+  }
+ ]
+}
