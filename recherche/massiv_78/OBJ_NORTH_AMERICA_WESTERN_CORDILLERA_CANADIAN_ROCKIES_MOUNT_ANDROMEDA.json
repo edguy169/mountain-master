@@ -1,0 +1,2465 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ANDROMEDA",
+ "name": "Mount Andromeda",
+ "hoehe": 3450,
+ "lat": 52.17786,
+ "lon": -117.2313,
+ "offen": "Noch nicht abgehakt: DTCB (Slawinski und Semple 2006) fehlt, Nordwestgrat ist noch nicht belegt, Asteroid Alley braucht eine eigene Suche. Die drei kurzen Übungsrinnen in der Nordostwand sind nicht eingetragen. Der Berg liegt laut Karte rund 500 m nordöstlich der alten Koordinate.",
+ "gestein": [
+  {
+   "was": "Wände und Rinnen",
+   "gestein": "Kalk",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+  }
+ ],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "AA-Sattel",
+   "lat": 52.17667,
+   "lon": -117.21333,
+   "z": 3050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Andromeda",
+   "lat": 52.17786,
+   "lon": -117.2313,
+   "z": 3450,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_SUEDGRAT",
+   "name": "Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "erstbegeher": "W.R. Hainsworth, J.F. Lehman, M.M. Strumia, N.B. Waffl",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "II, 5 bis 7 Stunden",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Athabasca-Gletscher unter dem Steilaufschwung",
+     "lat": 52.19378,
+     "lon": -117.25646,
+     "z": 2174,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zum Columbia-Eisfeld",
+     "lat": 52.18467,
+     "lon": -117.2712,
+     "z": 2319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Columbia-Eisfeld",
+     "lat": 52.17128,
+     "lon": -117.2808,
+     "z": 2669,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor dem Südgrat",
+     "lat": 52.16945,
+     "lon": -117.24912,
+     "z": 3099,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit dem Westgrat",
+     "lat": 52.17586,
+     "lon": -117.245,
+     "z": 3301,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat vor dem Gipfelaufbau",
+     "lat": 52.17481,
+     "lon": -117.23629,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Athabasca-Gletscher",
+     "von_z": 1975,
+     "bis_z": 2174,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Steilaufschwung, möglichst links halten",
+     "von_z": 2174,
+     "bis_z": 2319,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Rampe aufs Eisfeld",
+     "von_z": 2319,
+     "bis_z": 2669,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Über das Eisfeld zum Sattel",
+     "von_z": 2669,
+     "bis_z": 3099,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Südgrat, mäßig steiler Schnee",
+     "von_z": 3099,
+     "bis_z": 3301,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Grat nach Osten, spät im Jahr etwas Fels",
+     "von_z": 3301,
+     "bis_z": 3375,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Gipfelgrat mit Wechten",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/south-ridge/165472 (South Ridge)",
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (South Ridge)",
+    "Andromeda South Ridge Athabasca Glacier col ascent route trip report summit ridge"
+   ],
+   "quellen": [
+    "https://summitpost.org/south-ridge/165472",
+    "https://www.summitpost.org/mount-andromeda/150407"
+   ],
+   "offen": "Juli 1930, Erstbegehung des Bergs. Linie folgt dem kartierten Weg.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_ANDROMEDA_SKYLADDER",
+   "name": "Skyladder",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "J. Fairly, B. Parks",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "II, AI2, bis 45 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwestschulter",
+     "lat": 52.1855,
+     "lon": -117.2515,
+     "z": 2271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund am Skyladder",
+     "lat": 52.18,
+     "lon": -117.2515,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Skyladder-Wand",
+     "lat": 52.1772,
+     "lon": -117.25,
+     "z": 3045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit dem Westgrat",
+     "lat": 52.17586,
+     "lon": -117.245,
+     "z": 3301,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat vor dem Gipfelaufbau",
+     "lat": 52.17481,
+     "lon": -117.23629,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne und Gletscher",
+     "von_z": 1975,
+     "bis_z": 2271,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Oberer Gletscher mit großen Spalten",
+     "von_z": 2271,
+     "bis_z": 2650,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Bergschrund und Eiswand, unten etwa 45 Grad",
+     "von_z": 2650,
+     "bis_z": 3045,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Auslauf der Wand zum Westgrat",
+     "von_z": 3045,
+     "bis_z": 3301,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3301,
+     "bis_z": 3375,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Gipfelgrat mit Wechten",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/skyladder/162038 (Skyladder)",
+    "Seite geöffnet https://www.onxmaps.com/backcountry/blog/the-fifty-skyladder (Skyladder)",
+    "Mount Andromeda Skyladder route description first ascent north face Columbia Icefield"
+   ],
+   "quellen": [
+    "https://summitpost.org/skyladder/162038",
+    "https://www.summitpost.org/mount-andromeda/150407",
+    "https://www.onxmaps.com/backcountry/blog/the-fifty-skyladder"
+   ],
+   "offen": "Juli 1960. Gilt als übliche Route. Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_NW_SHOULDER_DIRECT",
+   "name": "North West Shoulder Direct",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": "J. Lowe (allein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "III, Eis bis 55 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwestschulter",
+     "lat": 52.1855,
+     "lon": -117.2515,
+     "z": 2271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß östlich des Skyladder",
+     "lat": 52.1792,
+     "lon": -117.2462,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg NW Shoulder Direct",
+     "lat": 52.1762,
+     "lon": -117.2448,
+     "z": 3316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat vor dem Gipfelaufbau",
+     "lat": 52.17481,
+     "lon": -117.23629,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne und Gletscher",
+     "von_z": 1975,
+     "bis_z": 2271,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 2271,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Gemischte Wand, Eis bis 55 Grad",
+     "von_z": 3000,
+     "bis_z": 3316,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3316,
+     "bis_z": 3375,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (North West Shoulder Direct)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-andromeda/150407"
+   ],
+   "offen": "Liegt gleich östlich vom Skyladder. Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_ANDROMEDA_NORTHWEST_RIDGE",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwestschulter",
+     "lat": 52.1855,
+     "lon": -117.2515,
+     "z": 2271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordwestgrat",
+     "lat": 52.1798,
+     "lon": -117.2488,
+     "z": 2971,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestschulter",
+     "lat": 52.1775,
+     "lon": -117.2478,
+     "z": 3162,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit dem Westgrat",
+     "lat": 52.17586,
+     "lon": -117.245,
+     "z": 3301,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat vor dem Gipfelaufbau",
+     "lat": 52.17481,
+     "lon": -117.23629,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1975,
+     "bis_z": 2271,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/119355727/mount-andromeda?print=1"
+    },
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 2271,
+     "bis_z": 2971,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/119355727/mount-andromeda?print=1"
+    },
+    {
+     "name": "Grat zur Schulter",
+     "von_z": 2971,
+     "bis_z": 3162,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/119355727/mount-andromeda?print=1"
+    },
+    {
+     "name": "Schulter zum Westgrat",
+     "von_z": 3162,
+     "bis_z": 3301,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/119355727/mount-andromeda?print=1"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3301,
+     "bis_z": 3375,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/119355727/mount-andromeda?print=1"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/119355727/mount-andromeda?print=1"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Mount Andromeda northwest ridge 1936 first ascent west ridge climb",
+    "\"Andromeda\" \"northwest ridge\" Columbia Icefield climb description",
+    "Mount Andromeda 1936 ascent Canadian Alpine Journal new route ridge Athabasca col",
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (Routenliste ohne Nordwestgrat)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-andromeda/150407",
+    "https://www.mountainproject.com/area/119355727/mount-andromeda?print=1"
+   ],
+   "offen": "In keiner gelesenen Seite als Route beschrieben. Linie, Gelände und Schwierigkeit geschätzt. Das alte Jahr 1936 ist nicht belegt. Noch zu prüfen: AAJ 1937, Ascents Along the Athabaska."
+  },
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_PHOTO_FINISH",
+   "name": "Photo Finish",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1972,
+   "erstbegeher": "D. Hamre, J. Glidden, G. Lowe",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "III, Eis bis 70 Grad, 11 Seillängen",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwestschulter",
+     "lat": 52.1855,
+     "lon": -117.2515,
+     "z": 2271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boden des Nordkessels",
+     "lat": 52.1802,
+     "lon": -117.242,
+     "z": 2792,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß von Photo Finish",
+     "lat": 52.1778,
+     "lon": -117.244,
+     "z": 3102,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Photo Finish",
+     "lat": 52.176,
+     "lon": -117.243,
+     "z": 3297,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat vor dem Gipfelaufbau",
+     "lat": 52.17481,
+     "lon": -117.23629,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne und Gletscher",
+     "von_z": 1975,
+     "bis_z": 2271,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "In den Nordkessel",
+     "von_z": 2271,
+     "bis_z": 2792,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Unterer Teil",
+     "von_z": 2792,
+     "bis_z": 3102,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Steiles Eis bis unter Wechten und Seracs",
+     "von_z": 3102,
+     "bis_z": 3297,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3297,
+     "bis_z": 3375,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (Photo Finish)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-andromeda/150407"
+   ],
+   "offen": "August 1972. Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_NORDWAND",
+   "name": "North Bowl / North Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "erstbegeher": "J. Gow, C. Raymond",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "III, Eis bis 45 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwestschulter",
+     "lat": 52.1855,
+     "lon": -117.2515,
+     "z": 2271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boden des Nordkessels",
+     "lat": 52.1802,
+     "lon": -117.242,
+     "z": 2792,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwand",
+     "lat": 52.1772,
+     "lon": -117.2388,
+     "z": 3057,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand",
+     "lat": 52.1754,
+     "lon": -117.2385,
+     "z": 3289,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat vor dem Gipfelaufbau",
+     "lat": 52.17481,
+     "lon": -117.23629,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne und Gletscher",
+     "von_z": 1975,
+     "bis_z": 2271,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "In den Nordkessel",
+     "von_z": 2271,
+     "bis_z": 2792,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Bergschrund",
+     "von_z": 2792,
+     "bis_z": 3057,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Eiswand",
+     "von_z": 3057,
+     "bis_z": 3289,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3289,
+     "bis_z": 3375,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (North Bowl / North Face)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-andromeda/150407"
+   ],
+   "offen": "Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_NORDKESSEL_1976",
+   "name": "North Bowl (1976)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1976,
+   "erstbegeher": "R. Boisselle, R. Ware",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Eis bis 90 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwestschulter",
+     "lat": 52.1855,
+     "lon": -117.2515,
+     "z": 2271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boden des Nordkessels",
+     "lat": 52.1802,
+     "lon": -117.242,
+     "z": 2792,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den Seracs",
+     "lat": 52.1778,
+     "lon": -117.2415,
+     "z": 2986,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe durch die Seracs",
+     "lat": 52.1761,
+     "lon": -117.2405,
+     "z": 3198,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat vor dem Gipfelaufbau",
+     "lat": 52.17481,
+     "lon": -117.23629,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne und Gletscher",
+     "von_z": 1975,
+     "bis_z": 2271,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "In den Nordkessel",
+     "von_z": 2271,
+     "bis_z": 2792,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Aufschwung zu den Seracs",
+     "von_z": 2792,
+     "bis_z": 2986,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Senkrechtes Eis und Rampe durch die Seracs",
+     "von_z": 2986,
+     "bis_z": 3198,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3198,
+     "bis_z": 3375,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (North Bowl (1976))"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-andromeda/150407"
+   ],
+   "offen": "August 1976. Lage im Kessel geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_ANDROMEDA_SHOOTING_GALLERY",
+   "name": "Shooting Gallery",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": "T. Sorenson, W. Strugatz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "IV 5.9, Eis bis 90 Grad",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordostwand",
+     "lat": 52.1838,
+     "lon": -117.2285,
+     "z": 2757,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Shooting Gallery",
+     "lat": 52.1822,
+     "lon": -117.2335,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Shooting Gallery",
+     "lat": 52.1808,
+     "lon": -117.2322,
+     "z": 3026,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Nordgrat",
+     "lat": 52.1793,
+     "lon": -117.234,
+     "z": 3203,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 1975,
+     "bis_z": 2757,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Zum Einstieg am Fuß des Nordgrats",
+     "von_z": 2757,
+     "bis_z": 2980,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Unteres Eisfeld",
+     "von_z": 2980,
+     "bis_z": 3026,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Rinne mit Eis bis 90 Grad und faulem Fels",
+     "von_z": 3026,
+     "bis_z": 3203,
+     "baustein": "Rinne",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 3203,
+     "bis_z": 3450,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (Shooting Gallery)",
+    "Seite geöffnet https://www.thecrag.com/en/climbing/canada/alberta/area/3157382154 (Shooting Gallery)",
+    "Mount Andromeda Shooting Gallery route first ascent line description Athabasca Glacier"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-andromeda/150407",
+    "https://www.thecrag.com/en/climbing/canada/alberta/area/3157382154"
+   ],
+   "offen": "August 1975. Sehr starker Steinschlag. Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_ASTEROID_ALLEY",
+   "name": "Asteroid Alley",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": "J. Lowe",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "IV 5.9, loser Fels",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordostwand",
+     "lat": 52.1838,
+     "lon": -117.2285,
+     "z": 2757,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Shooting Gallery",
+     "lat": 52.1822,
+     "lon": -117.2335,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des untersten Eisfelds",
+     "lat": 52.1808,
+     "lon": -117.2305,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Asteroid Alley",
+     "lat": 52.1792,
+     "lon": -117.2316,
+     "z": 3287,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 1975,
+     "bis_z": 2757,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Zum Einstieg",
+     "von_z": 2757,
+     "bis_z": 2980,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Unterstes Eisfeld der Shooting Gallery",
+     "von_z": 2980,
+     "bis_z": 3040,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Kamin gerade hinauf, loser Fels",
+     "von_z": 3040,
+     "bis_z": 3287,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3287,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (Asteroid Alley)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-andromeda/150407"
+   ],
+   "offen": "Oktober 1981. theCrag nennt für eine Kaminroute Jeff Lowe 1980. Eigene Suche fehlt noch. Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_ANDROMEDA_ANDROMEDA_STRAIN",
+   "name": "Andromeda Strain",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Barry Blanchard, Dave Cheesmond, Tim Friesen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "vor_1963": false,
+   "grad_original": "V 5.9 A2 W4, frei 5.11a M6",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordostwand",
+     "lat": 52.1838,
+     "lon": -117.2285,
+     "z": 2757,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Andromeda Strain",
+     "lat": 52.1808,
+     "lon": -117.2262,
+     "z": 2844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Hockeyschläger-Riss",
+     "lat": 52.1796,
+     "lon": -117.2262,
+     "z": 2879,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zurück in der Rinne",
+     "lat": 52.1789,
+     "lon": -117.2272,
+     "z": 3019,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswulst am Ausstieg",
+     "lat": 52.178,
+     "lon": -117.2275,
+     "z": 3227,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 1975,
+     "bis_z": 2757,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119356128/andromeda-strain"
+    },
+    {
+     "name": "Bergschrund zum Rinnenbeginn",
+     "von_z": 2757,
+     "bis_z": 2844,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sportiva.com/blog/will-mayo-andromeda-strain"
+    },
+    {
+     "name": "Flacherer Teil der Rinne",
+     "von_z": 2844,
+     "bis_z": 2879,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119356128/andromeda-strain"
+    },
+    {
+     "name": "Quergang rechts, Wandstufe, Quergang zurück",
+     "von_z": 2879,
+     "bis_z": 3019,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119356128/andromeda-strain"
+    },
+    {
+     "name": "Rissverschneidung, Wulst und oberes Couloir",
+     "von_z": 3019,
+     "bis_z": 3227,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119356128/andromeda-strain"
+    },
+    {
+     "name": "Ausstiegseis und Wechte",
+     "von_z": 3227,
+     "bis_z": 3450,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sportiva.com/blog/will-mayo-andromeda-strain"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/119356128/andromeda-strain (Andromeda Strain)",
+    "Seite geöffnet https://www.sportiva.com/blog/will-mayo-andromeda-strain (Andromeda Strain)",
+    "Andromeda Strain 1983 first ascent Blanchard route description pitches traverse gully"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/119356128/andromeda-strain",
+    "https://www.sportiva.com/blog/will-mayo-andromeda-strain",
+    "https://www.thecrag.com/en/climbing/canada/alberta/area/3157382154"
+   ],
+   "offen": "16. und 17. April 1983 mit einem Biwak. Frei 1997 durch Turner und Culberson. Im Sommer starker Steinschlag. Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_OSTGRAT",
+   "name": "Ostgrat vom AA-Sattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1938,
+   "erstbegeher": "ACC-Gruppe mit dem Führer E. Feuz Jr.",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem AA-Sattel",
+     "lat": 52.1815,
+     "lon": -117.217,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "AA-Sattel",
+     "lat": 52.17667,
+     "lon": -117.21333,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "lat": 52.1775,
+     "lon": -117.21833,
+     "z": 3135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Ostgrat",
+     "lat": 52.17722,
+     "lon": -117.22583,
+     "z": 3292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": 52.1775,
+     "lon": -117.22833,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter den Sattel",
+     "von_z": 1975,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Bergschrund und Eiswand zum Sattel",
+     "von_z": 3000,
+     "bis_z": 3050,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Querung auf den Grat",
+     "von_z": 3050,
+     "bis_z": 3135,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Gratstufe, hier wird abgeseilt",
+     "von_z": 3135,
+     "bis_z": 3292,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3292,
+     "bis_z": 3353,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Gipfelgrat nach Westen",
+     "von_z": 3353,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/skyladder/162038 (Abstieg über den Ostgrat)",
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (East Ridge)"
+   ],
+   "quellen": [
+    "https://summitpost.org/skyladder/162038",
+    "https://www.summitpost.org/mount-andromeda/150407"
+   ],
+   "offen": "Heute der übliche Abstieg. Grad in den Seiten nicht genannt. Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_SUEDOSTGRAT",
+   "name": "Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": "G. Boles, L. Kubbernus",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Saskatchewan-Gletscher unter dem Südostgrat",
+     "lat": 52.155,
+     "lon": -117.214,
+     "z": 2805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostschulter",
+     "lat": 52.16101,
+     "lon": -117.21611,
+     "z": 3193,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke im Südostgrat",
+     "lat": 52.17,
+     "lon": -117.2235,
+     "z": 3081,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Ostgrat",
+     "lat": 52.17722,
+     "lon": -117.22583,
+     "z": 3292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": 52.1775,
+     "lon": -117.22833,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gletscher auf die Schulter",
+     "von_z": 2805,
+     "bis_z": 3193,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Grat hinab in die Senke",
+     "von_z": 3193,
+     "bis_z": 3081,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Wieder hinauf zum Ostgrat",
+     "von_z": 3081,
+     "bis_z": 3292,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3292,
+     "bis_z": 3353,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3353,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-andromeda/150407"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-andromeda/150407 (South East Ridge)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-andromeda/150407"
+   ],
+   "offen": "September 1981, hin und zurück rund 13 Stunden. Von der Schulter geht es ein Stück runter. Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "II, 5 bis 7 Stunden",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Athabasca-Gletscher unter dem Steilaufschwung",
+     "lat": 52.19378,
+     "lon": -117.25646,
+     "z": 2174,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zum Columbia-Eisfeld",
+     "lat": 52.18467,
+     "lon": -117.2712,
+     "z": 2319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Columbia-Eisfeld",
+     "lat": 52.17128,
+     "lon": -117.2808,
+     "z": 2669,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor dem Südgrat",
+     "lat": 52.16945,
+     "lon": -117.24912,
+     "z": 3099,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit dem Westgrat",
+     "lat": 52.17586,
+     "lon": -117.245,
+     "z": 3301,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat vor dem Gipfelaufbau",
+     "lat": 52.17481,
+     "lon": -117.23629,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Athabasca-Gletscher",
+     "von_z": 1975,
+     "bis_z": 2174,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Steilaufschwung, möglichst links halten",
+     "von_z": 2174,
+     "bis_z": 2319,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Rampe aufs Eisfeld",
+     "von_z": 2319,
+     "bis_z": 2669,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Über das Eisfeld zum Sattel",
+     "von_z": 2669,
+     "bis_z": 3099,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Südgrat, mäßig steiler Schnee",
+     "von_z": 3099,
+     "bis_z": 3301,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Grat nach Osten, spät im Jahr etwas Fels",
+     "von_z": 3301,
+     "bis_z": 3375,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    },
+    {
+     "name": "Gipfelgrat mit Wechten",
+     "von_z": 3375,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-ridge/165472"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/south-ridge/165472",
+    "https://www.summitpost.org/mount-andromeda/150407"
+   ],
+   "offen": "Wie der Südgrat.",
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_MOUNT_ANDROMEDA_SUEDGRAT"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ANDROMEDA_ABSTIEG",
+   "name": "Abstieg",
+   "art": "ABSTIEG",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem AA-Sattel",
+     "lat": 52.1815,
+     "lon": -117.217,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "AA-Sattel",
+     "lat": 52.17667,
+     "lon": -117.21333,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "lat": 52.1775,
+     "lon": -117.21833,
+     "z": 3135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Ostgrat",
+     "lat": 52.17722,
+     "lon": -117.22583,
+     "z": 3292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": 52.1775,
+     "lon": -117.22833,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Andromeda",
+     "lat": 52.17786,
+     "lon": -117.2313,
+     "z": 3450,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter den Sattel",
+     "von_z": 1975,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Bergschrund und Eiswand zum Sattel",
+     "von_z": 3000,
+     "bis_z": 3050,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Querung auf den Grat",
+     "von_z": 3050,
+     "bis_z": 3135,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Gratstufe, hier wird abgeseilt",
+     "von_z": 3135,
+     "bis_z": 3292,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3292,
+     "bis_z": 3353,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    },
+    {
+     "name": "Gipfelgrat nach Westen",
+     "von_z": 3353,
+     "bis_z": 3450,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/skyladder/162038"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/skyladder/162038",
+    "https://www.summitpost.org/mount-andromeda/150407"
+   ],
+   "offen": "Wie der Ostgrat.",
+   "gleich_wie": "MM_NEU_MOUNT_ANDROMEDA_OSTGRAT"
+  }
+ ]
+}
