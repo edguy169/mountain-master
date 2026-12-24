@@ -126,9 +126,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg am Laubersgrat nach Stand und Unter Rotegg",
+     "name": "Vom Trübsee über den Laubersgrat zum Aussichtspunkt Stand",
      "von_z": 1796,
-     "bis_z": 2650,
+     "bis_z": 2350,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -142,7 +142,23 @@
      "quelle": "https://www.bergwelten.com/t/b/11262"
     },
     {
-     "name": "Gletscher am Rand, heute neben dem Skilift",
+     "name": "Leichte Felsstufen zur Liftstation Unter Rotegg",
+     "von_z": 2350,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/11262"
+    },
+    {
+     "name": "Rand des Titlisgletschers, spät im Sommer vereist, dann neben dem Lift bergauf",
      "von_z": 2650,
      "bis_z": 3030,
      "baustein": "Flacher Gletscher",
@@ -151,24 +167,24 @@
      "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
+     "fest": "normal",
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergwelten.com/t/b/11262"
     },
     {
-     "name": "Westgrat in Kehren, steiles Schlussstück",
+     "name": "Westgrat in Kehren, am steilen Schlussstück heute Drahtseile",
      "von_z": 3030,
      "bis_z": 3238,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 2,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergwelten.com/t/b/11262"
@@ -180,12 +196,9 @@
     "https://www.bergwelten.com/t/b/11262",
     "https://www.ukclimbing.com/logbook/crag.php?id=20359"
    ],
-   "offen": "Erstbesteigung Ende Juli 1744 nach HLS, 1739 durch einen Mönch wird auch genannt. UKC nennt den Weg von Norden über Rotegg. Skilift, Piste und Drahtseil am Gipfel sind neu.",
+   "offen": "Verlauf nach Bergwelten. Erstbesteigung Ende Juli 1744 nach HLS, 1739 durch einen Mönch wird auch genannt. Skilift, Piste und Drahtseile sind neu, früher war der Gletscher grösser. Zwischenhöhen geschätzt.",
    "gesucht": [
-    "Titlis Erstbesteigung Normalroute Klettern Titlis Nordwand Erstbegehung Südwand Route",
-    "Titlis Nordwand Erstbegehung 1936 OR 1950er Titlis Südwand Erstbegehung Nordgrat SAC Route Portal Titlis",
-    "SAC Tourenportal Titlis 3238 Normalroute Trübsee Rotegg; Titlis Südwand Kletterroute 1960er Erstbegehung Wendenalp",
-    "\"Titlis Nordwand\" Erstdurchsteigung Geschichte Alpinklettern Engelberg erste Route durch die Nordwand"
+    "Titlis Normalweg Sommer Trübsee Rotegg Westgrat Bergsteiger Aufstieg zu Fuss Beschreibung Gletscher"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
@@ -251,9 +264,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg am Laubersgrat nach Stand und Unter Rotegg",
+     "name": "Vom Trübsee über den Laubersgrat zum Aussichtspunkt Stand",
      "von_z": 1796,
-     "bis_z": 2650,
+     "bis_z": 2350,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -267,7 +280,23 @@
      "quelle": "https://www.bergwelten.com/t/b/11262"
     },
     {
-     "name": "Gletscher am Rand, heute neben dem Skilift",
+     "name": "Leichte Felsstufen zur Liftstation Unter Rotegg",
+     "von_z": 2350,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/11262"
+    },
+    {
+     "name": "Rand des Titlisgletschers, spät im Sommer vereist, dann neben dem Lift bergauf",
      "von_z": 2650,
      "bis_z": 3030,
      "baustein": "Flacher Gletscher",
@@ -276,24 +305,24 @@
      "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
+     "fest": "normal",
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergwelten.com/t/b/11262"
     },
     {
-     "name": "Westgrat in Kehren, steiles Schlussstück",
+     "name": "Westgrat in Kehren, am steilen Schlussstück heute Drahtseile",
      "von_z": 3030,
      "bis_z": 3238,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 2,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergwelten.com/t/b/11262"
@@ -307,10 +336,7 @@
    ],
    "offen": "Bergwelten: zurück über den Westgrat, heute meist mit der Seilbahn ab Klein Titlis.",
    "gesucht": [
-    "Titlis Erstbesteigung Normalroute Klettern Titlis Nordwand Erstbegehung Südwand Route",
-    "Titlis Nordwand Erstbegehung 1936 OR 1950er Titlis Südwand Erstbegehung Nordgrat SAC Route Portal Titlis",
-    "SAC Tourenportal Titlis 3238 Normalroute Trübsee Rotegg; Titlis Südwand Kletterroute 1960er Erstbegehung Wendenalp",
-    "\"Titlis Nordwand\" Erstdurchsteigung Geschichte Alpinklettern Engelberg erste Route durch die Nordwand"
+    "Titlis Normalweg Sommer Trübsee Rotegg Westgrat Bergsteiger Aufstieg zu Fuss Beschreibung Gletscher"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
@@ -333,16 +359,16 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß der Ostwand",
+     "name": "Fuß der Wand unter dem ersten Aufschwung",
      "lat": 46.7723,
      "lon": 8.4405,
-     "z": 2700,
+     "z": 2650,
      "genau": "geschätzt"
     },
     {
-     "name": "Erster senkrechter Aufschwung",
-     "lat": 46.7717,
-     "lon": 8.4386,
+     "name": "Ende des ersten senkrechten Aufschwungs",
+     "lat": 46.7718,
+     "lon": 8.439,
      "z": 2900,
      "genau": "geschätzt"
     },
@@ -350,11 +376,11 @@
      "name": "Obere Wand",
      "lat": 46.7721,
      "lon": 8.4376,
-     "z": 3050,
+     "z": 3030,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg an der Ostschulter",
+     "name": "Ausstieg",
      "lat": 46.7725,
      "lon": 8.4368,
      "z": 3150,
@@ -363,66 +389,224 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg in die Wand, Seillängen 6c+ und 5c",
-     "von_z": 2700,
-     "bis_z": 2800,
+     "name": "1. Seillänge (6c+)",
+     "von_z": 2650,
+     "bis_z": 2688,
      "baustein": "Steile Wand",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 90,
-     "griffe": 3,
-     "haken": 4,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/bericht.aspx?ID=69"
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
     },
     {
-     "name": "Schlüsselaufschwung, senkrecht bis überhängend (8b, 7b)",
-     "von_z": 2800,
-     "bis_z": 3000,
+     "name": "2. Seillänge (5c)",
+     "von_z": 2688,
+     "bis_z": 2726,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
+    },
+    {
+     "name": "3. Seillänge (6c+)",
+     "von_z": 2726,
+     "bis_z": 2764,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
+    },
+    {
+     "name": "4. Seillänge (8b)",
+     "von_z": 2764,
+     "bis_z": 2802,
      "baustein": "Dach und Überhang",
      "fels": 8,
      "eis": 0,
      "steil_grad": 95,
-     "griffe": 4,
-     "haken": 4,
-     "fest": "fest",
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/bericht.aspx?ID=69"
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
     },
     {
-     "name": "Obere Seillängen 6c bis 7b",
-     "von_z": 3000,
+     "name": "5. Seillänge (7b)",
+     "von_z": 2802,
+     "bis_z": 2840,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
+    },
+    {
+     "name": "6. Seillänge (6c+)",
+     "von_z": 2840,
+     "bis_z": 2878,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
+    },
+    {
+     "name": "7. Seillänge (6c)",
+     "von_z": 2878,
+     "bis_z": 2916,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
+    },
+    {
+     "name": "8. Seillänge (7a)",
+     "von_z": 2916,
+     "bis_z": 2954,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
+    },
+    {
+     "name": "9. Seillänge (7a)",
+     "von_z": 2954,
+     "bis_z": 2992,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
+    },
+    {
+     "name": "10. Seillänge (7b)",
+     "von_z": 2992,
+     "bis_z": 3030,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
+    },
+    {
+     "name": "11. Seillänge (7a)",
+     "von_z": 3030,
+     "bis_z": 3068,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
+    },
+    {
+     "name": "12. Seillänge (6c)",
+     "von_z": 3068,
+     "bis_z": 3106,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
+    },
+    {
+     "name": "13. Seillänge (6c)",
+     "von_z": 3106,
      "bis_z": 3150,
      "baustein": "Steile Wand",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 88,
-     "griffe": 3,
-     "haken": 4,
-     "fest": "fest",
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/bericht.aspx?ID=69"
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.bergsteigen.com/bericht.aspx?ID=69",
     "https://Summitpost.org/titlis/155187",
-    "https://www.ukclimbing.com/logbook/crag.php?id=20359"
+    "https://www.ukclimbing.com/logbook/crag.php?id=20359",
+    "https://www.bergsteigen.com/news/neuigkeiten/letzte-ausfahrt-titlis/"
    ],
-   "offen": "Französisch 8b als X gerechnet. Wandfuß und Höhen geschätzt. Endet laut Quelle mit Abseilen über die Route, nicht am Gipfel.",
+   "offen": "13 Seillängen mit Grad nach bergsteigen.com, 500 m Wandhöhe. Die Quelle nennt Ost- und Südwand, Lage und Höhen sind geschätzt, die Längen gleich verteilt. Franz. 8b als höchste Stufe gerechnet. Rückweg durch Abseilen, endet nicht am Gipfel.",
    "gesucht": [
-    "Titlis Erstbesteigung Normalroute Klettern Titlis Nordwand Erstbegehung Südwand Route",
-    "Titlis Nordwand Erstbegehung 1936 OR 1950er Titlis Südwand Erstbegehung Nordgrat SAC Route Portal Titlis",
-    "SAC Tourenportal Titlis 3238 Normalroute Trübsee Rotegg; Titlis Südwand Kletterroute 1960er Erstbegehung Wendenalp",
-    "\"Titlis Nordwand\" Erstdurchsteigung Geschichte Alpinklettern Engelberg erste Route durch die Nordwand"
+    "Letzte Ausfahrt Titlis Glowacz Ostwand Seillängen Topo"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -505,12 +689,7 @@
     "https://www.thecrag.com/en/climbing/switzerland/alpen/zentralschweiz/area/2754467208/guide"
    ],
    "offen": "Französisch 8b+ als X+ gerechnet. Verlauf, Koordinaten und Höhen geschätzt, theCrag führt 7 Seillängen. Endet weit unter dem Gipfel.",
-   "gesucht": [
-    "Titlis Erstbesteigung Normalroute Klettern Titlis Nordwand Erstbegehung Südwand Route",
-    "Titlis Nordwand Erstbegehung 1936 OR 1950er Titlis Südwand Erstbegehung Nordgrat SAC Route Portal Titlis",
-    "SAC Tourenportal Titlis 3238 Normalroute Trübsee Rotegg; Titlis Südwand Kletterroute 1960er Erstbegehung Wendenalp",
-    "\"Titlis Nordwand\" Erstdurchsteigung Geschichte Alpinklettern Engelberg erste Route durch die Nordwand"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "endet_unter_gipfel": true
   },
@@ -598,12 +777,10 @@
     "https://www.thecrag.com/en/climbing/switzerland/alpen/zentralschweiz/area/2754467208/guide",
     "https://www.ukclimbing.com/logbook/crag.php?id=20359"
    ],
-   "offen": "Nur Name, Grad, Länge und Jahr belegt. Lage an der Nordkante und alle Höhen geschätzt. Endet unter dem Gipfel.",
+   "offen": "Keine Quelle nennt den Verlauf. Belegt sind nur Name, Grad 6a, 17 Seillängen, 660 m und 2015. Lage an der Nordkante und alle Höhen geschätzt. Endet unter dem Gipfel.",
    "gesucht": [
-    "Titlis Erstbesteigung Normalroute Klettern Titlis Nordwand Erstbegehung Südwand Route",
-    "Titlis Nordwand Erstbegehung 1936 OR 1950er Titlis Südwand Erstbegehung Nordgrat SAC Route Portal Titlis",
-    "SAC Tourenportal Titlis 3238 Normalroute Trübsee Rotegg; Titlis Südwand Kletterroute 1960er Erstbegehung Wendenalp",
-    "\"Titlis Nordwand\" Erstdurchsteigung Geschichte Alpinklettern Engelberg erste Route durch die Nordwand"
+    "Titlis Nordkante Via Ruedi 17 Seillängen Kletterroute Topo Tourenbericht",
+    "Titlis Direkte Nordkante Speck Waser Winkelmann 2015 neue Kletterroute 660 m Bericht"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -639,68 +816,68 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Zweites Drittel Südostpfeiler",
+     "name": "Grosses Band",
      "lat": 46.7701,
      "lon": 8.4383,
      "z": 2970,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg Südostpfeiler",
-     "lat": 46.7712,
-     "lon": 8.438,
-     "z": 3200,
-     "genau": "geschätzt"
+     "name": "Gipfel Titlis",
+     "lat": 46.77194,
+     "lon": 8.43778,
+     "z": 3238,
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Verschneidung 1",
+     "name": "Unterer Pfeiler",
      "von_z": 2500,
      "bis_z": 2730,
      "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
      "steil_grad": 80,
-     "griffe": 3,
-     "haken": 2,
+     "griffe": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
     },
     {
-     "name": "Steile Wand 2",
+     "name": "Mittlerer Pfeiler, Fels nicht überall fest",
      "von_z": 2730,
      "bis_z": 2970,
      "baustein": "Steile Wand",
      "fels": 7,
      "eis": 0,
      "steil_grad": 85,
-     "griffe": 3,
-     "haken": 2,
+     "griffe": 0,
+     "haken": 1,
      "fest": "brüchig",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
     },
     {
-     "name": "Felsgrat 3",
+     "name": "Vom grossen Band zum Gipfel (5 bis 6a)",
      "von_z": 2970,
-     "bis_z": 3200,
+     "bis_z": 3238,
      "baustein": "Felsgrat",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 65,
-     "griffe": 3,
-     "haken": 2,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 1,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
     }
    ],
    "stufe": "B",
@@ -708,14 +885,12 @@
     "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/",
     "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
    ],
-   "offen": "Sommer 1960. Fels nicht überall fest. Weniger als zehn Wiederholungen. Verlauf, Koordinaten und Abschnitte geschätzt.",
+   "offen": "Keine Quelle nennt den Verlauf im Einzelnen. Belegt sind 700 m, 6a/A2 und dass über den Pfeiler der Gipfel erreicht wird, vom grossen Band mit Stellen 5 bis 6a (SAC, Die Alpen). Höhen und Abschnitte geschätzt. Sommer 1960, weniger als zehn Wiederholungen.",
    "gesucht": [
-    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
-    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
-    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+    "Titlis Südostpfeiler 1960 Erstbegehung Bögli Zuckschwerdt Seillängen Beschreibung Wendenstöcke"
    ],
    "vor_1963": true,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": false
   },
   {
    "id": "MM_NEU_TITLIS_SUEDWAND_VERSUCH_1958",
@@ -785,11 +960,7 @@
     "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
    ],
    "offen": "Versuch 1958, etwa 150 m links des Südostpfeilers, am kompakten Fels aufgegeben. Grad geschätzt. Verlauf, Koordinaten und Abschnitte geschätzt.",
-   "gesucht": [
-    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
-    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
-    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
-   ],
+   "gesucht": [],
    "vor_1963": true,
    "endet_unter_gipfel": true
   },
@@ -810,66 +981,82 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg Südwand, Handstreich",
+     "name": "Einstieg 150 m links des Südostpfeilers",
      "lat": 46.7678,
-     "lon": 8.435,
+     "lon": 8.437,
      "z": 2500,
      "genau": "geschätzt"
     },
     {
-     "name": "Erstes Drittel Südwand, Handstreich",
+     "name": "Mitte der Südwand",
      "lat": 46.7689,
-     "lon": 8.4355,
-     "z": 2700,
+     "lon": 8.4372,
+     "z": 2750,
      "genau": "geschätzt"
     },
     {
-     "name": "Zweites Drittel Südwand, Handstreich",
+     "name": "Einmündung in den Südostpfeiler",
      "lat": 46.7701,
-     "lon": 8.4359,
-     "z": 2900,
+     "lon": 8.4383,
+     "z": 2970,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg Südwand, Handstreich",
-     "lat": 46.7712,
-     "lon": 8.4364,
-     "z": 3100,
-     "genau": "geschätzt"
+     "name": "Gipfel Titlis",
+     "lat": 46.77194,
+     "lon": 8.43778,
+     "z": 3238,
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Riss 1",
+     "name": "Eigene Linie im unteren Teil",
      "von_z": 2500,
-     "bis_z": 2800,
+     "bis_z": 2750,
      "baustein": "Riss",
      "fels": 7,
      "eis": 0,
      "steil_grad": 80,
-     "griffe": 3,
-     "haken": 2,
-     "fest": "fest",
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
     },
     {
-     "name": "Steile Wand 2",
-     "von_z": 2800,
-     "bis_z": 3100,
+     "name": "Steile Wand bis zum Südostpfeiler",
+     "von_z": 2750,
+     "bis_z": 2970,
      "baustein": "Steile Wand",
      "fels": 7,
      "eis": 0,
      "steil_grad": 85,
-     "griffe": 3,
-     "haken": 2,
+     "griffe": 0,
+     "haken": 1,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Über den Südostpfeiler zum Gipfel",
+     "von_z": 2970,
+     "bis_z": 3238,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
     }
    ],
    "stufe": "B",
@@ -877,14 +1064,12 @@
     "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/",
     "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
    ],
-   "offen": "August 1981, erste direkte Route durch die Wand. Länge geschätzt. Verlauf, Koordinaten und Abschnitte geschätzt.",
+   "offen": "Nach SAC (Die Alpen): 4. und 5. August 1981, Einstieg 150 m links des Südostpfeilers, mündet in ihn und führt so zum Gipfel. 6b/A2 (6c). Seillängen nicht genannt, Höhen und Abschnitte geschätzt.",
    "gesucht": [
-    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
-    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
-    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+    "Titlis Südwand Handstreich Route Howald Neeracher Seillängen Topo"
    ],
    "vor_1963": false,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": false
   },
   {
    "id": "MM_NEU_TITLIS_TRUTH_OF_HUMAN_DESIRE",
@@ -970,11 +1155,7 @@
     "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
    ],
    "offen": "Friends 1 bis 3. Verlauf, Koordinaten und Abschnitte geschätzt.",
-   "gesucht": [
-    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
-    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
-    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "endet_unter_gipfel": true
   },
@@ -1063,11 +1244,7 @@
     "https://www.thecrag.com/en/climbing/switzerland/alpen/zentralschweiz/area/2754467208/guide"
    ],
    "offen": "Friends 1 bis 4. theCrag: Einstieg auf 2540 m. Verlauf, Koordinaten und Abschnitte geschätzt.",
-   "gesucht": [
-    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
-    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
-    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "endet_unter_gipfel": true
   },
@@ -1118,52 +1295,52 @@
    ],
    "abschnitte": [
     {
-     "name": "Platte 1",
+     "name": "Platten im unteren Teil",
      "von_z": 2500,
      "bis_z": 2730,
      "baustein": "Platte",
      "fels": 8,
      "eis": 0,
      "steil_grad": 75,
-     "griffe": 3,
-     "haken": 4,
-     "fest": "fest",
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
     },
     {
-     "name": "Steile Wand 2",
+     "name": "Steile Wand",
      "von_z": 2730,
      "bis_z": 2970,
      "baustein": "Steile Wand",
      "fels": 7,
      "eis": 0,
      "steil_grad": 85,
-     "griffe": 3,
-     "haken": 4,
-     "fest": "fest",
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
     },
     {
-     "name": "Quergang 3",
+     "name": "Ausstieg zum grossen Band",
      "von_z": 2970,
      "bis_z": 3200,
      "baustein": "Quergang",
      "fels": 7,
      "eis": 0,
      "steil_grad": 75,
-     "griffe": 3,
-     "haken": 4,
-     "fest": "fest",
-     "markant": true,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
     }
    ],
    "stufe": "B",
@@ -1171,11 +1348,9 @@
     "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/",
     "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
    ],
-   "offen": " Verlauf, Koordinaten und Abschnitte geschätzt.",
+   "offen": "Keine Quelle nennt den Verlauf im Einzelnen. Belegt sind 700 m, elf Seillängen, 65 Bohrhaken, 6b (7a) und das Ende auf dem grossen Band. Von dort geht es über den Südostpfeiler (5 bis 6a) zum Gipfel, meist wird abgeseilt. Höhen und Abschnitte geschätzt.",
    "gesucht": [
-    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
-    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
-    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+    "Titlis Südwand Tümi Remy Route Seillängen Tourenbericht Wenden"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -1281,11 +1456,7 @@
     "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
    ],
    "offen": "Rückweg über Tümi. Verlauf, Koordinaten und Abschnitte geschätzt.",
-   "gesucht": [
-    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
-    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
-    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "endet_unter_gipfel": true
   }
