@@ -1,0 +1,693 @@
+{
+ "ziel": "NEU|Allgäuer Alpen|Trettachspitze",
+ "name": "Trettachspitze",
+ "hoehe": 2595,
+ "lat": 47.30365,
+ "lon": 10.29568,
+ "gestein": [
+  {
+   "was": "Gipfelnadel",
+   "gestein": "Hauptdolomit",
+   "fest": "brüchig",
+   "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Trettachspitze",
+   "lat": 47.30365,
+   "lon": 10.29568,
+   "z": 2595,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Trettachspitze"
+  },
+  {
+   "art": "huette",
+   "name": "Waltenbergerhaus",
+   "lat": 47.294,
+   "lon": 10.28,
+   "z": 2085,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+  },
+  {
+   "art": "wandfuss",
+   "name": "Ostwand",
+   "lat": 47.3036,
+   "lon": 10.299,
+   "z": 2160,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_TRETTACHSPITZE_LEICHTESTER_WEG",
+   "name": "Nordwestgrat (üblicher Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "II bis III-",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Waltenbergerhaus",
+     "lat": 47.294,
+     "lon": 10.28,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Nordwestgrat",
+     "lat": 47.304,
+     "lon": 10.2945,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grathöhe",
+     "lat": 47.3039,
+     "lon": 10.2952,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trettachspitze",
+     "lat": 47.30365,
+     "lon": 10.29568,
+     "z": 2595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter der Westseite",
+     "von_z": 2085,
+     "bis_z": 2360,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2360,
+     "bis_z": 2470,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat",
+     "von_z": 2470,
+     "bis_z": 2595,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 52,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergzeit.de/magazin/trettachspitze-ostwand/",
+    "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+   ],
+   "offen": "Erste Begehung des Grates nicht belegt. Punkte geschätzt.",
+   "gesucht": [
+    "Trettachspitze Erstbesteigung Routen Nordostgrat Nordwestgrat Südwand Westwand Erstbegehung",
+    "Trettachspitze Westwand Kletterroute Erstbegehung Heimhuber Schwarzer Riss Ostwand Orientexpress Südwand",
+    "Trettachspitze Geschichte 1855 Jochum Nordostgrat Nordwestgrat Hermann von Barth Erstbegehung Südwand Nordwand"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_TRETTACHSPITZE_ABSTIEG",
+   "name": "Abstieg über den Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "II bis III-",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Waltenbergerhaus",
+     "lat": 47.294,
+     "lon": 10.28,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Nordwestgrat",
+     "lat": 47.304,
+     "lon": 10.2945,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grathöhe",
+     "lat": 47.3039,
+     "lon": 10.2952,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trettachspitze",
+     "lat": 47.30365,
+     "lon": 10.29568,
+     "z": 2595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter der Westseite",
+     "von_z": 2085,
+     "bis_z": 2360,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2360,
+     "bis_z": 2470,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat",
+     "von_z": 2470,
+     "bis_z": 2595,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 52,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergzeit.de/magazin/trettachspitze-ostwand/",
+    "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+   ],
+   "offen": "Gleich dem üblichen Weg.",
+   "gesucht": [
+    "Trettachspitze Erstbesteigung Routen Nordostgrat Nordwestgrat Südwand Westwand Erstbegehung",
+    "Trettachspitze Westwand Kletterroute Erstbegehung Heimhuber Schwarzer Riss Ostwand Orientexpress Südwand",
+    "Trettachspitze Geschichte 1855 Jochum Nordostgrat Nordwestgrat Hermann von Barth Erstbegehung Südwand Nordwand"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_TRETTACHSPITZE_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_TRETTACHSPITZE_NORDOSTGRAT",
+   "name": "Nordostgrat (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1855,
+   "erstbegeher": "Urban, Alois und Mathias Jochum",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 47.305,
+     "lon": 10.2957,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band in der Nordwand",
+     "lat": 47.3043,
+     "lon": 10.296,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trettachspitze",
+     "lat": 47.30365,
+     "lon": 10.29568,
+     "z": 2595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Band in die Nordwand",
+     "von_z": 2330,
+     "bis_z": 2440,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    },
+    {
+     "name": "Grat zum Gipfel, III",
+     "von_z": 2440,
+     "bis_z": 2595,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/39968"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergzeit.de/magazin/trettachspitze-ostwand/",
+    "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf",
+    "https://www.bergwelten.com/t/b/39968"
+   ],
+   "offen": "August 1855. Ob der genaue Weg von damals der heutige Grat ist, ist nicht sicher. Bergzeit nennt zwei Brüder, alpen-guide drei.",
+   "gesucht": [
+    "Trettachspitze Erstbesteigung Routen Nordostgrat Nordwestgrat Südwand Westwand Erstbegehung",
+    "Trettachspitze Westwand Kletterroute Erstbegehung Heimhuber Schwarzer Riss Ostwand Orientexpress Südwand",
+    "Trettachspitze Geschichte 1855 Jochum Nordostgrat Nordwestgrat Hermann von Barth Erstbegehung Südwand Nordwand"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_TRETTACHSPITZE_OSTWAND_LOBENHOFFER",
+   "name": "Ostwand (Lobenhoffer)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "erstbegeher": "Franz Lobenhoffer, Xaver Dusch",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "höchste Schwierigkeit der Zeit, Grad nicht genannt",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostwand",
+     "lat": 47.3036,
+     "lon": 10.299,
+     "z": 2160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 47.3037,
+     "lon": 10.2975,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trettachspitze",
+     "lat": 47.30365,
+     "lon": 10.29568,
+     "z": 2595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2160,
+     "bis_z": 2380,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2380,
+     "bis_z": 2595,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergzeit.de/magazin/trettachspitze-ostwand/",
+    "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+   ],
+   "offen": "Etwa 400 m, 15 Seillängen, nur 16 Haken. UIAA VI ist aus der Beschreibung geschätzt.",
+   "gesucht": [
+    "Trettachspitze Erstbesteigung Routen Nordostgrat Nordwestgrat Südwand Westwand Erstbegehung",
+    "Trettachspitze Westwand Kletterroute Erstbegehung Heimhuber Schwarzer Riss Ostwand Orientexpress Südwand",
+    "Trettachspitze Geschichte 1855 Jochum Nordostgrat Nordwestgrat Hermann von Barth Erstbegehung Südwand Nordwand"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_TRETTACHSPITZE_ORIENTEXPRESS",
+   "name": "Orientexpress (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "erstbegeher": "Walter Hölzler, Klaus Noichl, Martin Hehle",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "8- oder 6+ A1",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Orientexpress",
+     "lat": 47.3031,
+     "lon": 10.2986,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Orientexpress",
+     "lat": 47.3033,
+     "lon": 10.2972,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trettachspitze",
+     "lat": 47.30365,
+     "lon": 10.29568,
+     "z": 2595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 2180,
+     "bis_z": 2390,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    },
+    {
+     "name": "Obere Seillängen",
+     "von_z": 2390,
+     "bis_z": 2595,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+   ],
+   "offen": "440 m, 12 Seillängen, Bohrhaken mit weiten Abständen. Lage in der Wand geschätzt.",
+   "gesucht": [
+    "Trettachspitze Erstbesteigung Routen Nordostgrat Nordwestgrat Südwand Westwand Erstbegehung",
+    "Trettachspitze Westwand Kletterroute Erstbegehung Heimhuber Schwarzer Riss Ostwand Orientexpress Südwand",
+    "Trettachspitze Geschichte 1855 Jochum Nordostgrat Nordwestgrat Hermann von Barth Erstbegehung Südwand Nordwand"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_TRETTACHSPITZE_SCHWARZER_RISS",
+   "name": "Schwarzer Riss (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "5+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Schwarzer Riss (Westwand)",
+     "lat": 47.303700000000006,
+     "lon": 10.2925,
+     "z": 2233,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Schwarzer Riss (Westwand)",
+     "lat": 47.303700000000006,
+     "lon": 10.2942,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trettachspitze",
+     "lat": 47.30365,
+     "lon": 10.29568,
+     "z": 2595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2233,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2400,
+     "bis_z": 2595,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+   ],
+   "offen": "Nur Name und Grad bekannt, Verlauf und Punkte geschätzt.",
+   "gesucht": [
+    "Trettachspitze Erstbesteigung Routen Nordostgrat Nordwestgrat Südwand Westwand Erstbegehung",
+    "Trettachspitze Westwand Kletterroute Erstbegehung Heimhuber Schwarzer Riss Ostwand Orientexpress Südwand",
+    "Trettachspitze Geschichte 1855 Jochum Nordostgrat Nordwestgrat Hermann von Barth Erstbegehung Südwand Nordwand"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_TRETTACHSPITZE_SHOW_MUST_GO_ON",
+   "name": "The Show must go on (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "6-/6",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Show must go on (Westwand)",
+     "lat": 47.303200000000004,
+     "lon": 10.2925,
+     "z": 2233,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte The Show must go on (Westwand)",
+     "lat": 47.303200000000004,
+     "lon": 10.2942,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Trettachspitze",
+     "lat": 47.30365,
+     "lon": 10.29568,
+     "z": 2595,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2233,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2400,
+     "bis_z": 2595,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+   ],
+   "offen": "Nur Name und Grad bekannt, Verlauf und Punkte geschätzt.",
+   "gesucht": [
+    "Trettachspitze Erstbesteigung Routen Nordostgrat Nordwestgrat Südwand Westwand Erstbegehung",
+    "Trettachspitze Westwand Kletterroute Erstbegehung Heimhuber Schwarzer Riss Ostwand Orientexpress Südwand",
+    "Trettachspitze Geschichte 1855 Jochum Nordostgrat Nordwestgrat Hermann von Barth Erstbegehung Südwand Nordwand"
+   ],
+   "vor_1963": false
+  }
+ ],
+ "bemerkung_fehlend": "Weitere Westwandrouten werden erwähnt, aber nicht benannt."
+}
