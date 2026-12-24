@@ -8,11 +8,11 @@ public static class DatenTests
     [Pruefung("gegend")]
     public static void Daten_und_Yosemite_laden_in_hoechstens_fuenf_Sekunden()
     {
-        var (daten, massiv, bericht) = DatenLader.LadeGegend(Ort.Wurzel());
+        var (daten, massiv, bericht) = DatenLader.LadeGegend(Ort.Wurzel(), Ort.Yosemite);
         using (daten) using (massiv)
         {
             Ist.Wahr(bericht.Ok, "Laden meldet Fehler: " + bericht);
-            Ist.Gleich(84, daten.Anzahl, "Zahl der Dateien in daten (84 json)");
+            Ist.Gleich(Datenbestand.Pflicht().Count, daten.Anzahl, "Zahl der Dateien in daten");
             Ist.Wahr(massiv is not null, "Massiv geladen");
             Ist.Gleich(69056, massiv!.N, "Felder");
             Ist.Gleich(71, massiv.Routenzahl, "Routen");
@@ -26,7 +26,7 @@ public static class DatenTests
     [Pruefung]
     public static void Felder_lassen_sich_spaltenweise_lesen()
     {
-        var (daten, massiv, bericht) = DatenLader.LadeGegend(Ort.Wurzel());
+        var (daten, massiv, bericht) = DatenLader.LadeGegend(Ort.Wurzel(), Ort.Yosemite);
         using (daten) using (massiv!)
         {
             var z = massiv!.F4("z");
@@ -56,7 +56,8 @@ public static class DatenTests
 
     private static LadeBericht Laden(string wurzel)
     {
-        var (d, m, b) = DatenLader.LadeGegend(wurzel);
+        var (d, m, b) = DatenLader.LadeGegend(wurzel, Ort.Yosemite);
+        DatenLader.LadeGegenden(wurzel, b);
         d.Dispose(); m?.Dispose();
         return b;
     }
@@ -118,7 +119,7 @@ public static class DatenTests
         try
         {
             File.WriteAllText(Path.Combine(t, "daten", "ganz_neu.json"), "{\"a\":1}");
-            var (d, m, b) = DatenLader.LadeGegend(t);
+            var (d, m, b) = DatenLader.LadeGegend(t, Ort.Yosemite);
             using (d) using (m)
             {
                 Ist.Wahr(b.Ok, "neue Datei ist kein Fehler: " + b);

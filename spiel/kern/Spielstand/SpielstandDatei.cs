@@ -42,6 +42,7 @@ public static class SpielstandDatei
         string? ordner = Path.GetDirectoryName(Path.GetFullPath(pfad));
         if (!string.IsNullOrEmpty(ordner)) Directory.CreateDirectory(ordner);
         string tmp = pfad + ".neu";
+        Dateizugriff.ZaehleSchreiben();
         using (var f = new FileStream(tmp, FileMode.Create, FileAccess.Write, FileShare.None))
         {
             f.Write(System.Text.Encoding.UTF8.GetBytes(json));
@@ -57,7 +58,7 @@ public static class SpielstandDatei
         int ziel = aktuelleVersion ?? Spielstand.AktuelleVersion;
         if (!File.Exists(pfad)) throw new SpielstandException("spielstand.fehlt", ("datei", Path.GetFileName(pfad)));
         byte[] roh;
-        try { roh = File.ReadAllBytes(pfad); }
+        try { roh = Dateizugriff.LiesAlles(pfad); }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { throw new SpielstandException(e, "spielstand.nicht_lesbar", ("grund", e.Message)); }
 
         JsonObject wurzel;

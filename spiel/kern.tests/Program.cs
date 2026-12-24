@@ -18,7 +18,7 @@ try
         case "protokoll-absturz": return ProtokollTests.StuerzeAb(Option("--pfad")!);   // Hilfe für ProtokollTests, stürzt mit Absicht ab
         case "bruecke-liste": Console.Write(new Spielkern(Ort.Wurzel(Option("--repo")), 1).Bruecke.Beschreibung()); return 0;
         default:
-            Console.WriteLine("Befehle: tests [--filter TEXT] | proben [--python PFAD] | alles | bruecke-stdio | bruecke-liste   (dazu --repo PFAD)");
+            Console.WriteLine("Befehle: tests [--filter TEXT] | proben [--filter TEXT] [--python PFAD] | alles | bruecke-stdio | bruecke-liste   (dazu --repo PFAD)");
             return 2;
     }
 }
@@ -44,7 +44,7 @@ int Proben()
     string wurzel = Ort.Wurzel(Option("--repo"));
     var tempo = new Tempo();
     Console.WriteLine("Probenvergleich Python gegen C#");
-    var erg = Probenvergleich.Alle(wurzel, Option("--python"), Console.Out, tempo);
+    var erg = Probenvergleich.Alle(wurzel, Option("--python"), Console.Out, tempo, Option("--filter"));
     Console.WriteLine();
     Console.WriteLine("Zeiten");
     foreach (var m in tempo.Messungen) Console.WriteLine("  " + m);
@@ -57,7 +57,7 @@ int Proben()
 int BrueckeStdio()
 {
     using var kern = new Spielkern(Ort.Wurzel(Option("--repo")), 1, null, Option("--einstellungen"));
-    kern.Starte();
+    kern.Starte(Option("--gegend") ?? Ort.Yosemite);
     kern.Bruecke.AnOberflaeche += t => Console.Out.WriteLine(t);
     string? zeile;
     while ((zeile = Console.In.ReadLine()) is not null)

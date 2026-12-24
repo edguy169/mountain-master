@@ -38,13 +38,13 @@ public static class BrueckeTests
     public static void Start_fragen_meldet_was_geladen_wurde()
     {
         var (kern, antw) = Neu();
-        kern.Starte();
+        kern.Starte(Ort.Yosemite);
         kern.Bruecke.VonOberflaeche(Auswahl("leer", "start_fragen"));
         Ist.Folge(new[] { "texte", "kern_bereit" }, antw.Select(a => a["art"]!.GetValue<string>()).ToList(), "erst die Texte, dann die Meldung");
         var d = antw.Single(a => a["art"]!.GetValue<string>() == "kern_bereit")["daten"]!;
         Ist.Wahr(d["daten_ok"]!.GetValue<bool>(), "Daten in Ordnung: " + kern.Bericht);
         Ist.Gleich(kern.Bericht.DateienGelesen, d["dateien"]!.GetValue<int>(), "Zahl der gelesenen Dateien");
-        Ist.Gleich(84, kern.Daten!.Anzahl, "Dateien aus daten");
+        Ist.Gleich(Datenbestand.Pflicht().Count, kern.Daten!.Anzahl, "Dateien aus daten");
         Ist.Gleich(69056, d["felder"]!.GetValue<int>(), "Felder von Yosemite");
         Ist.Wahr(d["massiv"]!.GetValue<string>().Contains("Yosemite"), "Name des Massivs");
         Ist.Gleich(0, d["meldungen"]!.AsArray().Count, "keine Meldungen");

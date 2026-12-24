@@ -1,8 +1,13 @@
+using MountainMaster.Kern;
+
 namespace MountainMaster.Tests;
 
 /// <summary>Findet den Hauptordner des Repos (mit daten und massive) und die Ordner darin.</summary>
 public static class Ort
 {
+    public const string Yosemite = "massiv_09_yosemite";
+    public const string Eiger = "massiv_06_eiger_moench_jungfrau";
+
     public static string Wurzel(string? vorgabe = null)
     {
         if (vorgabe is not null)
@@ -33,8 +38,12 @@ public static class Ort
         string quelle = Path.Combine(wurzel, "massive", "massiv_09_yosemite");
         string z2 = Path.Combine(ziel, "massive", "massiv_09_yosemite");
         Directory.CreateDirectory(z2);
-        foreach (string n in new[] { "massiv.json", "felder.json", "felder.bin", "nachbarn.json", "nachbarn.bin", "routen.json", "orte.json" })
+        foreach (string n in new[] { "massiv.json", "felder.json", "felder.bin", "nachbarn.json", "nachbarn.bin", "routen.json", "orte.json", "waende/netze.mmw" }
+                     .Concat(Directory.GetFiles(Path.Combine(quelle, "gelaende"), Massiv.HoehenStufe + "_*.mmk").Select(f => Path.Combine("gelaende", Path.GetFileName(f)))))
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(Path.Combine(z2, n))!);
             File.Copy(Path.Combine(quelle, n), Path.Combine(z2, n));
+        }
         string texte = Path.Combine(ziel, "spiel", "texte");
         Directory.CreateDirectory(texte);
         foreach (string f in Directory.GetFiles(Path.Combine(wurzel, "spiel", "texte"), "*.json"))

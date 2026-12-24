@@ -1,0 +1,92 @@
+namespace MountainMaster.Kern;
+
+/// <summary>Ein Abschnitt einer Route. Seine Felder sind die Glieder <see cref="FelderVon"/> bis <see cref="FelderBis"/> der Kette (-1 heißt, er hat kein eigenes).</summary>
+public sealed record Abschnitt(string Name, double Von, double Bis, string Baustein, int Fels, int Eis, int Haken, bool Markant, int FelderVon, int FelderBis, bool Abseilen, double HoeheM);
+
+/// <summary>Eine echte Route oder ein Versuch aus routen.json, so weit das Spiel sie braucht. Quellen und Bemerkungen bleiben in der Datei.</summary>
+public sealed class Route
+{
+    public required int Nr { get; init; }
+    public required string Id { get; init; }
+    public required string Ziel { get; init; }
+    public required string Name { get; init; }
+    /// <summary>Jahr der ersten Begehung, null wenn die Recherche keins hat.</summary>
+    public required int? Jahr { get; init; }
+    /// <summary>Gab es sie schon vor 1963? null heißt, die Karte sagt nichts dazu.</summary>
+    public required bool? Vor1963 { get; init; }
+    public required string? Erstbegeher { get; init; }
+    public required bool Versuch { get; init; }
+    public required string? Grad { get; init; }
+    public required int WertFels { get; init; }
+    public required int WertEis { get; init; }
+    public required string Stufe { get; init; }
+    public required string? Wand { get; init; }
+    public required double LaengeM { get; init; }
+    public required double Hoehenmeter { get; init; }
+    /// <summary>Nur der Name ist belegt, einen Verlauf gibt es nicht.</summary>
+    public required bool OhneLinie { get; init; }
+    /// <summary>Kennung der Route, deren Felder dieser Eintrag teilt.</summary>
+    public required string? GleichWie { get; init; }
+    public required int? RangBis1962 { get; init; }
+    public required bool? FreiBis1962 { get; init; }
+    /// <summary>Die Kette der Felder vom Einstieg bis zum Ende.</summary>
+    public required int[] Felder { get; init; }
+    public required Abschnitt[] Abschnitte { get; init; }
+    /// <summary>Der genaue Weg, je Punkt x, y, z in Metern.</summary>
+    public required (double X, double Y, double Z)[] Linie { get; init; }
+}
+
+/// <summary>Gipfel, Scharte, Hütte, Lagerplatz, markante Stelle oder anderer Ort aus orte.json.</summary>
+public sealed record Bergort(int Nr, string Art, string Name, double X, double Y, double Z, int Feld, int? Baujahr, int? Lager, string? Dienst, string? Unterkunft, string? NebengipfelVon);
+
+/// <summary>
+/// Ein Wandnetz, also eine steile Wand als Raster von vorn. Zeile 0 ist unten, Säule 0 links. Im Speicher bleibt die Feldnummer je Punkt
+/// (-1 heißt, dort ist keine Wand). Lage und Steilheit je Punkt braucht nur die Ansicht, die sie selbst aus der Datei liest.
+/// </summary>
+public sealed class Wandnetz
+{
+    public required int Nr { get; init; }
+    public required string Kurz { get; init; }
+    public required string Name { get; init; }
+    public required int Saeulen { get; init; }
+    public required int Zeilen { get; init; }
+    /// <summary>Abstand der Säulen entlang des Wandfußes in Metern.</summary>
+    public required double SchrittS { get; init; }
+    /// <summary>Abstand der Zeilen in Metern Höhe.</summary>
+    public required double SchrittH { get; init; }
+    public required double H0 { get; init; }
+    public required double S0 { get; init; }
+    public required int FelderVon { get; init; }
+    public required int Felder { get; init; }
+    /// <summary>Hat das Verfahren die Wand selbst gefunden (sonst ist sie von Hand mit Fußlinie gesetzt)?</summary>
+    public required bool Selbst { get; init; }
+    public required int[] FeldJePunkt { get; init; }
+
+    /// <summary>Feld an der Stelle s (Meter entlang des Wandfußes) und h (Höhe über dem Meer), -1 wenn dort keine Wand ist.</summary>
+    public int FeldAn(double s, double h)
+    {
+        int i = (int)Math.Round((s - S0) / SchrittS), j = (int)Math.Round((h - H0) / SchrittH);
+        return i < 0 || j < 0 || i >= Saeulen || j >= Zeilen ? -1 : FeldJePunkt[j * Saeulen + i];
+    }
+}
+
+/// <summary>
+/// Höhen des Geländes als Gitter, für die Frage, was man von wo sieht (P104). Eine mittlere Stufe der Karte reicht dafür.
+/// Punkt (i, j) liegt bei x = i mal Res, y = j mal Res. Außerhalb ist die Höhe 0, dort verdeckt also nichts.
+/// </summary>
+public sealed class Hoehengitter
+{
+    public double Res { get; }
+    public int Nx { get; }
+    public int Ny { get; }
+    public float[] Z { get; }
+
+    public Hoehengitter(double res, int nx, int ny, float[] z) { Res = res; Nx = nx; Ny = ny; Z = z; }
+
+    public float An(double x, double y)
+    {
+        double a = Math.Round(x / Res), b = Math.Round(y / Res);     // halbe Schritte zur geraden Zahl, wie numpy
+        int i = a <= 0 ? 0 : a >= int.MaxValue ? int.MaxValue : (int)a, j = b <= 0 ? 0 : b >= int.MaxValue ? int.MaxValue : (int)b;
+        return i >= Nx || j >= Ny ? 0f : Z[j * Nx + i];
+    }
+}

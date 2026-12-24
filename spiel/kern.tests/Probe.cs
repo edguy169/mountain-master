@@ -17,6 +17,8 @@ public interface IProbe
     /// <summary>Datei in referenz/ mit dem Python-Ergebnis (--voll), falls Python nicht da ist.</summary>
     string Referenz { get; }
     JsonObject Lauf(bool voll);
+    /// <summary>Braucht das Python-Gegenstück numpy und scipy? Fehlen sie, gilt die Referenzdatei.</summary>
+    bool BrauchtNumpy => false;
 }
 
 public sealed record ProbenErgebnis(string Name, bool Gleich, bool PythonVerglichen, string PythonQuelle, double PythonSekunden, double CSharpSekunden, string Grenze, IReadOnlyList<string> Unterschiede)
@@ -29,19 +31,22 @@ public sealed record ProbenErgebnis(string Name, bool Gleich, bool PythonVerglic
 /// <summary>Lässt eine Probe in Python und in C# laufen und vergleicht Ergebnis und Zeit (S0.6, P313, P324).</summary>
 public static class Probenvergleich
 {
-    public static readonly IReadOnlyList<IProbe> Proben = new IProbe[] { new ZufallProbe(), new EigenschaftenProbe() };
+    /// <summary>Alle Proben, die es im Projekt gibt (jede Klasse mit <see cref="IProbe"/>), nach Namen sortiert.</summary>
+    public static readonly IReadOnlyList<IProbe> Proben = typeof(IProbe).Assembly.GetTypes()
+        .Where(t => t is { IsClass: true, IsAbstract: false } && typeof(IProbe).IsAssignableFrom(t)).Select(t => (IProbe)Activator.CreateInstance(t)!)
+        .OrderBy(p => p.Name, StringComparer.Ordinal).ToList();
 
-    public static List<ProbenErgebnis> Alle(string wurzel, string? python, TextWriter aus, Tempo tempo)
+    public static List<ProbenErgebnis> Alle(string wurzel, string? python, TextWriter aus, Tempo tempo, string? filter = null)
     {
         var r = new List<ProbenErgebnis>();
-        foreach (var p in Proben) r.Add(Eine(p, wurzel, python, aus, tempo));
+        foreach (var p in Proben.Where(p => filter is null || p.Name.Contains(filter, StringComparison.OrdinalIgnoreCase))) r.Add(Eine(p, wurzel, python, aus, tempo));
         return r;
     }
 
     public static ProbenErgebnis Eine(IProbe p, string wurzel, string? python, TextWriter aus, Tempo tempo)
     {
         string? exe = python ?? PythonFinden();
-        bool live = exe is not null && File.Exists(Path.Combine(wurzel, p.PythonSkript));
+        bool live = exe is not null && File.Exists(Path.Combine(wurzel, p.PythonSkript)) && (!p.BrauchtNumpy || HatNumpy(exe));
         // Mit Python läuft die kurze Fassung. Ohne Python wird gegen die Datei in referenz/ verglichen, die Python mit --voll geschrieben hat.
         bool voll = !live;
 
@@ -76,6 +81,15 @@ public static class Probenvergleich
         foreach (string u in unterschiede.Take(10)) aus.WriteLine("     " + u);
         if (unterschiede.Count > 10) aus.WriteLine($"     ... und {unterschiede.Count - 10} weitere Unterschiede");
         return erg;
+    }
+
+    private static bool HatNumpy(string exe)
+    {
+        var psi = new ProcessStartInfo(exe) { RedirectStandardOutput = true, RedirectStandardError = true, UseShellExecute = false };
+        if (exe == "py") psi.ArgumentList.Add("-3");
+        psi.ArgumentList.Add("-c"); psi.ArgumentList.Add("import numpy, scipy.sparse.csgraph");
+        using var p = Process.Start(psi);
+        return p is not null && p.WaitForExit(60000) && p.ExitCode == 0;
     }
 
     public static string? PythonFinden()

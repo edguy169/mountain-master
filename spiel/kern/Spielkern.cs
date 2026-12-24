@@ -1,5 +1,6 @@
 using System.Security.Cryptography;
 using MountainMaster.Kern.Seiten;
+using MountainMaster.Kern.Welt;
 
 namespace MountainMaster.Kern;
 
@@ -16,6 +17,10 @@ public sealed partial class Spielkern : IDisposable
     public Zufall Wuerfel { get; private set; }
     public Datenbestand? Daten { get; private set; }
     public Massiv? Massiv { get; private set; }
+    /// <summary>Die Gegenden, die man auswählen kann (massive/index.json).</summary>
+    public IReadOnlyList<Gegend> Gegenden { get; private set; } = Array.Empty<Gegend>();
+    /// <summary>Das Gelände der betretenen Gegend, null solange keine ausgewählt ist (S1.1).</summary>
+    public Gelaende? Gelaende { get; private set; }
     public LadeBericht Bericht { get; private set; } = new();
     public LeereSeite Leer { get; }
     public EinstellungenSeite EinstellungenSeite { get; }
@@ -43,16 +48,45 @@ public sealed partial class Spielkern : IDisposable
 
     private static long NeueStartzahl() => RandomNumberGenerator.GetInt32(int.MaxValue) * 2147483648L + RandomNumberGenerator.GetInt32(int.MaxValue);
 
-    /// <summary>Liest daten/ und das Massiv. Fehler stehen im <see cref="Bericht"/>, der Kern läuft trotzdem und meldet sie der Oberfläche.</summary>
-    public LadeBericht Starte(string? massivOrdner = null)
+    /// <summary>
+    /// Liest daten/ und die Liste der Gegenden, dazu die Gegend, wenn eine ausgewählt ist (Ordner aus <see cref="Gegenden"/>).
+    /// Fehler stehen im <see cref="Bericht"/>, der Kern läuft trotzdem und meldet sie der Oberfläche.
+    /// </summary>
+    public LadeBericht Starte(string? gegend = null)
     {
         Daten?.Dispose();
-        Massiv?.Dispose();
-        (Daten, Massiv, Bericht) = DatenLader.LadeGegend(Wurzel, massivOrdner);
+        Verlasse();
+        (Daten, _, Bericht) = DatenLader.LadeGegend(Wurzel);
+        Gegenden = DatenLader.LadeGegenden(Wurzel, Bericht);
+        if (gegend is not null) Bericht.Sekunden += Betrete(gegend, Bericht);
         Texte = Texte.Lade(_texteOrdner, Bericht);
         Einstellungen = Einstellungen.Lade(_einstellungenOrdner, Bericht);
         Texte.WaehleSprache(Einstellungen.Sprache);
         return Bericht;
+    }
+
+    /// <summary>Betritt die ausgewählte Gegend: Hier, und nur hier, werden ihre Dateien gelesen. Gibt den Bericht über das Laden.</summary>
+    public LadeBericht Betrete(string gegend)
+    {
+        var b = new LadeBericht();
+        b.Sekunden = Betrete(gegend, b);
+        return b;
+    }
+
+    private double Betrete(string gegend, LadeBericht bericht)
+    {
+        var uhr = System.Diagnostics.Stopwatch.StartNew();
+        Verlasse();
+        Massiv = DatenLader.LadeMassiv(Wurzel, gegend, bericht);
+        if (Massiv is not null && bericht.Ok) Gelaende = new Gelaende(Massiv);
+        return uhr.Elapsed.TotalSeconds;
+    }
+
+    private void Verlasse()
+    {
+        Massiv?.Dispose();
+        Massiv = null;
+        Gelaende = null;
     }
 
     /// <summary>Spielstand aus dem Kern: Würfel und, was die späteren Pakete dazulegen.</summary>

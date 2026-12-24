@@ -1,0 +1,210 @@
+namespace MountainMaster.Kern.Welt;
+
+/// <summary>
+/// Das Gelände einer Gegend (S1.1, P109, P312), fertig nachgeschlagen im Speicher: Angaben je Feld, Nachbarn, Routen, Orte, Wandnetze.
+/// Keine Frage hier sucht in einer langen Liste, und keine liest eine Datei. Gebaut wird es einmal beim Betreten der Gegend.
+/// </summary>
+public sealed class Gelaende
+{
+    private static readonly int[] Keine = Array.Empty<int>();
+
+    public string Name { get; }
+    public string Ordner { get; }
+    public string Stueck { get; }
+    public int Version { get; }
+    public int N { get; }
+    public bool Suedhalbkugel { get; }
+    public double HauptwindGrad { get; }
+    public double Baumgrenze { get; }
+    public double Schneegrenze { get; }
+
+    /// <summary>Felder, Nachbarn, Schwierigkeit und Gefahr für die Wegsuche.</summary>
+    public Berg Berg { get; }
+    /// <summary>Höhenunterschied je Schritt in Metern, an derselben Stelle wie <see cref="Berg.Nachbar"/>.</summary>
+    public short[] SchrittHoehe { get; }
+    public IReadOnlyList<Route> Routen { get; }
+    public IReadOnlyList<Bergort> Orte { get; }
+    public IReadOnlyList<Wandnetz> Wandnetze { get; }
+    public Hoehengitter? Hoehen { get; }
+
+    // ---- Angaben je Feld, Bedeutung in FORMAT.md ------------------------------------------------------------------------------
+
+    public float[] X { get; }
+    public float[] Y { get; }
+    public float[] Z { get; }
+    public float[] ZMin { get; }
+    public float[] ZMax { get; }
+    public float[] Flaeche { get; }
+    public byte[] Steil { get; }
+    public byte[] SteilLeicht { get; }
+    public byte[] SteilSchwer { get; }
+    /// <summary>Himmelsrichtung in Schritten von 2 Grad (0 Nord, 45 Ost), 255 flach.</summary>
+    public byte[] Richtung { get; }
+    public byte[] Art { get; }
+    public byte[] Baustein { get; }
+    public byte[] Boden { get; }
+    public byte[] Gletscher { get; }
+    public byte[] Gestein { get; }
+    public byte[] Griffe { get; }
+    public byte[] Fest { get; }
+    public byte[] Fels { get; }
+    public byte[] Eis { get; }
+    public byte[] Haken { get; }
+    public byte[] AnteilEis { get; }
+    public byte[] Lager { get; }
+    public byte[] Grat { get; }
+    public uint[] LawinenHang { get; }
+    public ushort[][] Lawinen { get; }
+    public byte[] LawinenRichtung { get; }
+    public byte[] LawinenWand { get; }
+    public float[] Serac { get; }
+    public float[] Stein { get; }
+    public byte[] Spalten { get; }
+    public byte[] SpaltenRichtung { get; }
+    public byte[] Randkluft { get; }
+    public byte[] Wechte { get; }
+    public byte[] WechteRichtung { get; }
+    public byte[] WechteMittel { get; }
+    public byte[] WechteGross { get; }
+    /// <summary>Stufe 0 bis 3 für die Anzeige, je Lawine, Steinschlag und Serac.</summary>
+    public byte[] StufeLawine { get; }
+    public byte[] StufeStein { get; }
+    public byte[] StufeSerac { get; }
+    /// <summary>0 Gelände, sonst Nummer des Wandnetzes plus 1.</summary>
+    public ushort[] Wand { get; }
+
+    public IReadOnlyList<string> Bausteine { get; }
+    public IReadOnlyList<string> Boeden { get; }
+    public IReadOnlyList<string> Gesteine { get; }
+
+    public const byte Wanderweg = 0, Gehgelaende = 1, Klettern = 2, Wasser = 3;
+
+    private readonly Dictionary<string, Route> _routeNachId;
+    private readonly Dictionary<string, int[]> _routenAmZiel;
+    private readonly Dictionary<int, int[]> _routenAmFeld;
+    private readonly Dictionary<int, int>[] _platzInRoute;
+    private readonly int[][] _abschnittJeGlied;
+    private readonly Dictionary<int, int[]> _orteAmFeld;
+    private readonly Dictionary<string, Wandnetz> _wandNachKurz;
+    private readonly Umkreis _felderNah, _orteNah;
+    private readonly int[] _gipfel;
+
+    /// <summary>Schlägt alles einmal nach. Die Nachbarpaare des Massivs werden danach freigegeben.</summary>
+    public Gelaende(Massiv m)
+    {
+        Name = m.Name; Ordner = Path.GetFileName(m.Ordner.TrimEnd('/', '\\')); Stueck = m.Stueck; Version = m.Version; N = m.N;
+        Suedhalbkugel = m.Suedhalbkugel; HauptwindGrad = m.HauptwindGrad; Baumgrenze = m.Baumgrenze; Schneegrenze = m.Schneegrenze;
+        Routen = m.Routen; Orte = m.Orte; Wandnetze = m.Wandnetze; Hoehen = m.Hoehen;
+        X = m.F4("x"); Y = m.F4("y"); Z = m.F4("z"); ZMin = m.F4("zmin"); ZMax = m.F4("zmax"); Flaeche = m.F4("flaeche");
+        Steil = m.U1("steil"); SteilLeicht = m.U1("steil_leicht"); SteilSchwer = m.U1("steil_schwer"); Richtung = m.U1("richtung");
+        Art = m.U1("art"); Baustein = m.U1("baustein"); Boden = m.U1("boden"); Gletscher = m.U1("gletscher"); Gestein = m.U1("gestein");
+        Griffe = m.U1("griffe"); Fest = m.U1("fest"); Fels = m.U1("fels"); Eis = m.U1("eis"); Haken = m.U1("haken"); AnteilEis = m.U1("anteil_eis");
+        Lager = m.U1("lager"); Grat = m.U1("grat");
+        LawinenHang = m.U4("law_hang"); Lawinen = new[] { m.U2("law_1"), m.U2("law_2"), m.U2("law_3"), m.U2("law_4") };
+        LawinenRichtung = m.U1("law_richtung"); LawinenWand = m.U1("law_wand"); Serac = m.F4("serac"); Stein = m.F4("stein");
+        Spalten = m.U1("spalten"); SpaltenRichtung = m.U1("spalten_richtung"); Randkluft = m.U1("randkluft");
+        Wechte = m.U1("wechte"); WechteRichtung = m.U1("wechte_richtung"); WechteMittel = m.U1("wechte_mittel"); WechteGross = m.U1("wechte_gross");
+        StufeLawine = m.U1("gefahr_law"); StufeStein = m.U1("gefahr_stein"); StufeSerac = m.U1("gefahr_serac"); Wand = m.U2("wand");
+        string[] Liste(string n) => m.Verzeichnis.TryGetValue(n, out var l) ? l : Array.Empty<string>();
+        Bausteine = Liste("baustein"); Boeden = Liste("boden"); Gesteine = Liste("gestein");
+
+        (Berg, SchrittHoehe) = BaueBerg(m.Nachbarn);
+        m.PaareFreigeben();
+
+        _routeNachId = new Dictionary<string, Route>(StringComparer.Ordinal);
+        foreach (var r in Routen) _routeNachId.TryAdd(r.Id, r);
+        _routenAmZiel = Routen.GroupBy(r => r.Ziel, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.Select(r => r.Nr).ToArray(), StringComparer.Ordinal);
+        var amFeld = new Dictionary<int, List<int>>();
+        _platzInRoute = new Dictionary<int, int>[Routen.Count];
+        _abschnittJeGlied = new int[Routen.Count][];
+        foreach (var r in Routen)
+        {
+            var platz = _platzInRoute[r.Nr] = new Dictionary<int, int>(r.Felder.Length);
+            for (int i = 0; i < r.Felder.Length; i++)
+                if (platz.TryAdd(r.Felder[i], i))
+                {
+                    if (!amFeld.TryGetValue(r.Felder[i], out var l)) amFeld[r.Felder[i]] = l = new List<int>();
+                    l.Add(r.Nr);
+                }
+            var glied = _abschnittJeGlied[r.Nr] = new int[r.Felder.Length];
+            Array.Fill(glied, -1);
+            for (int a = 0; a < r.Abschnitte.Length; a++)
+                for (int i = Math.Max(0, r.Abschnitte[a].FelderVon); i <= Math.Min(r.Abschnitte[a].FelderBis, glied.Length - 1); i++) glied[i] = a;
+        }
+        _routenAmFeld = amFeld.ToDictionary(p => p.Key, p => p.Value.ToArray());
+        _orteAmFeld = Orte.Where(o => o.Feld >= 0).GroupBy(o => o.Feld).ToDictionary(g => g.Key, g => g.Select(o => o.Nr).ToArray());
+        _wandNachKurz = new Dictionary<string, Wandnetz>(StringComparer.Ordinal);
+        foreach (var w in Wandnetze) _wandNachKurz.TryAdd(w.Kurz, w);
+        _felderNah = new Umkreis(X, Y, 100);
+        _orteNah = new Umkreis(Orte.Select(o => (float)o.X).ToArray(), Orte.Select(o => (float)o.Y).ToArray(), 1000);
+        _gipfel = Orte.Where(o => o.Art == "gipfel").Select(o => o.Nr).ToArray();
+    }
+
+    private (Berg, short[]) BaueBerg(NachbarPaar[] paare)
+    {
+        // Stunden wie in karte.py: 3,5 km oder 350 m hinauf oder 900 m hinunter je Stunde
+        var jeMeter = new double[65536];
+        for (int l = 0; l < jeMeter.Length; l++) jeMeter[l] = l / 3500.0;
+        static double Hoehe(int dz) => dz > 0 ? dz / 350.0 : -dz / 900.0;
+        var ab = new int[N + 1];
+        foreach (var p in paare) { ab[p.A + 1]++; ab[p.B + 1]++; }
+        for (int i = 0; i < N; i++) ab[i + 1] += ab[i];
+        var frei = (int[])ab.Clone();
+        int k = paare.Length * 2;
+        var ziel = new int[k]; var std = new double[k]; var lang = new float[k]; var hoch = new short[k];
+        foreach (var p in paare)
+        {
+            int a = frei[p.A]++;
+            ziel[a] = (int)p.B; hoch[a] = p.Dz; std[a] = jeMeter[p.L] + Hoehe(p.Dz); lang[a] = Math.Max((ushort)1, p.L);
+        }
+        foreach (var p in paare)
+        {
+            int b = frei[p.B]++;
+            ziel[b] = (int)p.A; hoch[b] = (short)-p.Dz; std[b] = jeMeter[p.L] + Hoehe(-p.Dz); lang[b] = Math.Max((ushort)1, p.L);
+        }
+        var schwer = new byte[N]; var gefahr = new float[N]; var platz = new bool[N];
+        for (int i = 0; i < N; i++)
+        {
+            schwer[i] = Art[i] == Wasser ? (byte)10 : Math.Max((byte)1, Math.Max(Fels[i], Eis[i]));
+            gefahr[i] = Math.Min(8f, 2f * StufeLawine[i] + 1.5f * StufeStein[i] + 2.5f * StufeSerac[i]);
+            platz[i] = Lager[i] >= 2;
+        }
+        return (new Berg(ab, ziel, std, lang, schwer, gefahr, Z, platz), hoch);
+    }
+
+    // ---- Fragen ------------------------------------------------------------------------------------------------------------------
+
+    public ReadOnlySpan<int> Nachbarn(int feld) => Berg.NachbarnVon(feld);
+    public bool SindNachbarn(int a, int b) => Berg.Schritt(a, b) >= 0;
+
+    public Route? Route(string id) => _routeNachId.GetValueOrDefault(id);
+    /// <summary>Nummern der Routen an einem Berg (Kennung OBJ_...).</summary>
+    public IReadOnlyList<int> RoutenAmZiel(string ziel) => _routenAmZiel.GetValueOrDefault(ziel) ?? Keine;
+    /// <summary>Die Berge, zu denen es in dieser Gegend Routen gibt.</summary>
+    public IReadOnlyCollection<string> Ziele => _routenAmZiel.Keys;
+    /// <summary>Nummern der Routen, die über dieses Feld gehen.</summary>
+    public IReadOnlyList<int> RoutenAmFeld(int feld) => _routenAmFeld.GetValueOrDefault(feld) ?? Keine;
+    /// <summary>Das wievielte Glied der Route das Feld ist, -1 wenn die Route dort nicht läuft.</summary>
+    public int PlatzInRoute(int route, int feld) => _platzInRoute[route].GetValueOrDefault(feld, -1);
+    /// <summary>Der Abschnitt, zu dem ein Glied der Route gehört, null wenn keiner.</summary>
+    public Abschnitt? AbschnittAn(int route, int glied) => _abschnittJeGlied[route][glied] is int a and >= 0 ? Routen[route].Abschnitte[a] : null;
+
+    /// <summary>Nummern der Orte (Gipfel, Hütten, Lager ...) auf diesem Feld.</summary>
+    public IReadOnlyList<int> OrteAmFeld(int feld) => _orteAmFeld.GetValueOrDefault(feld) ?? Keine;
+    /// <summary>Nummern der Orte höchstens so viele Meter entfernt (Luftlinie auf der Karte), der nächste zuerst.</summary>
+    public IReadOnlyList<int> OrteInDerNaehe(double x, double y, double meter)
+    {
+        var l = _orteNah.Suche(x, y, meter);
+        double Weit(int i) { double dx = Orte[i].X - x, dy = Orte[i].Y - y; return dx * dx + dy * dy; }
+        l.Sort((a, b) => Weit(a) is var u && Weit(b) is var v && u != v ? u.CompareTo(v) : a.CompareTo(b));
+        return l;
+    }
+    /// <summary>Nummern aller Gipfel samt Nebengipfeln.</summary>
+    public IReadOnlyList<int> Gipfel => _gipfel;
+    /// <summary>Felder, deren Mitte höchstens so viele Meter entfernt liegt (auf der Karte gemessen), nach Nummer sortiert.</summary>
+    public List<int> FelderInDerNaehe(double x, double y, double meter) => _felderNah.Suche(x, y, meter);
+
+    /// <summary>Das Wandnetz, zu dem ein Feld gehört, null wenn es Gelände von oben ist.</summary>
+    public Wandnetz? WandVon(int feld) => Wand[feld] is var w and > 0 && w <= Wandnetze.Count ? Wandnetze[w - 1] : null;
+    public Wandnetz? WandNachKurz(string kurz) => _wandNachKurz.GetValueOrDefault(kurz);
+}

@@ -25,6 +25,14 @@ public sealed class LadeBericht
     public void Hinweis(string datei, string schluessel, params (string Name, object Wert)[] werte) =>
         _meldungen.Add(new LadeMeldung(Schwere.Hinweis, datei, TextRef.Von(schluessel, werte)));
 
+    /// <summary>Hängt an, was ein Teil beim Laden nebenher gemeldet hat.</summary>
+    internal void Uebernimm(LadeBericht teil)
+    {
+        _meldungen.AddRange(teil._meldungen);
+        DateienGelesen += teil.DateienGelesen;
+        BytesGelesen += teil.BytesGelesen;
+    }
+
     /// <summary>Kurzfassung für Protokolle und Tests (Schlüssel statt Text).</summary>
     public override string ToString() =>
         $"{DateienGelesen} Dateien, {BytesGelesen / 1048576.0:0.0} MB, {Sekunden:0.00} s, {(Ok ? "alles in Ordnung" : "FEHLER")}"

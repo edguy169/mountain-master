@@ -3,43 +3,46 @@ using System.Text.Json;
 
 namespace MountainMaster.Kern;
 
-/// <summary>Liest beim Start alle JSON aus daten/ und ein Massiv aus massive/. Fehlende oder kaputte Dateien werden klar gemeldet (S0.4, P313, P324).</summary>
+/// <summary>Liest beim Start alle JSON aus daten/ und die ausgewählte Gegend aus massive/. Fehlende oder kaputte Dateien werden klar gemeldet (S0.4, P313, P324).</summary>
 public static class DatenLader
 {
-    /// <summary>Alles, was der Start braucht: daten/ und ein Massiv (Nummer in massive/index.json, null heißt das erste der Liste).</summary>
+    /// <summary>daten/ und, wenn eine ausgewählt ist, eine Gegend (Ordner in massive/). Ohne Auswahl wird keine geladen.</summary>
     public static (Datenbestand Daten, Massiv? Massiv, LadeBericht Bericht) LadeGegend(string wurzel, string? massivOrdner = null)
     {
         var uhr = Stopwatch.StartNew();
         var bericht = new LadeBericht();
         var daten = LadeDaten(wurzel, bericht);
-        Massiv? massiv = null;
-        string? ordner = massivOrdner ?? ErstesMassiv(wurzel, bericht);
-        if (ordner is not null) massiv = Massiv.Lade(Path.Combine(wurzel, "massive", ordner), bericht);
+        var massiv = massivOrdner is null ? null : LadeMassiv(wurzel, massivOrdner, bericht);
         uhr.Stop();
         bericht.Sekunden = uhr.Elapsed.TotalSeconds;
         return (daten, massiv, bericht);
     }
 
-    private static string? ErstesMassiv(string wurzel, LadeBericht bericht)
+    /// <summary>Lädt die ausgewählte Gegend. Die Auswahl entscheidet, nicht die Reihenfolge in massive/index.json.</summary>
+    public static Massiv? LadeMassiv(string wurzel, string massivOrdner, LadeBericht bericht) => Massiv.Lade(Path.Combine(wurzel, "massive", massivOrdner), bericht);
+
+    /// <summary>Welche Gegenden es gibt (massive/index.json). Fehlt der Ordner einer Gegend auf diesem Rechner, ist sie nur nicht auswählbar.</summary>
+    public static IReadOnlyList<Gegend> LadeGegenden(string wurzel, LadeBericht bericht)
     {
+        const string anzeige = "massive/index.json";
         string datei = Path.Combine(wurzel, "massive", "index.json");
-        if (!File.Exists(datei)) { bericht.Fehler("massive/index.json", "laden.index_fehlt"); return null; }
+        var liste = new List<Gegend>();
+        if (!File.Exists(datei)) { bericht.Fehler(anzeige, "laden.index_fehlt"); return liste; }
         try
         {
-            using var doc = JsonDocument.Parse(File.ReadAllBytes(datei));
+            using var doc = JsonDocument.Parse(Dateizugriff.LiesAlles(datei));
             bericht.DateienGelesen++;
-            if (doc.RootElement.ValueKind != JsonValueKind.Array || doc.RootElement.GetArrayLength() == 0)
-            { bericht.Fehler("massive/index.json", "laden.index_leer"); return null; }
-            var erstes = doc.RootElement[0];
-            if (!erstes.TryGetProperty("ordner", out var o) || o.ValueKind != JsonValueKind.String)
-            { bericht.Fehler("massive/index.json", "laden.index_ohne_ordner"); return null; }
-            return o.GetString();
+            if (doc.RootElement.ValueKind != JsonValueKind.Array || doc.RootElement.GetArrayLength() == 0) { bericht.Fehler(anzeige, "laden.index_leer"); return liste; }
+            foreach (var e in doc.RootElement.EnumerateArray())
+            {
+                string T(string n) => e.TryGetProperty(n, out var v) && v.ValueKind == JsonValueKind.String ? v.GetString()! : "";
+                int Z(string n) => e.TryGetProperty(n, out var v) && v.ValueKind == JsonValueKind.Number && v.TryGetInt32(out int i) ? i : 0;
+                if (e.ValueKind != JsonValueKind.Object || T("ordner").Length == 0) { bericht.Fehler(anzeige, "laden.index_ohne_ordner"); continue; }
+                liste.Add(new Gegend(Z("nr"), T("ordner"), T("name"), T("art"), Z("felder"), Z("routen"), Z("version"), Directory.Exists(Path.Combine(wurzel, "massive", T("ordner")))));
+            }
         }
-        catch (JsonException e)
-        {
-            Kaputt(bericht, "massive/index.json", e);
-            return null;
-        }
+        catch (JsonException e) { Kaputt(bericht, anzeige, e); }
+        return liste;
     }
 
     public static Datenbestand LadeDaten(string wurzel, LadeBericht bericht)
@@ -71,7 +74,7 @@ public static class DatenLader
         string pfad = Path.Combine(ordner, name + ".json");
         if (!File.Exists(pfad)) { bericht.Fehler(anzeige, "laden.fehlt"); return; }
         byte[] roh;
-        try { roh = File.ReadAllBytes(pfad); }
+        try { roh = Dateizugriff.LiesAlles(pfad); }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { bericht.Fehler(anzeige, "laden.nicht_lesbar", ("grund", e.Message)); return; }
         bericht.BytesGelesen += roh.Length;
         if (roh.Length == 0) { bericht.Fehler(anzeige, "laden.leer"); return; }
