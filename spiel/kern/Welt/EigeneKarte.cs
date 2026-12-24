@@ -94,9 +94,11 @@ public sealed class EigeneKarte
     public void SzeneLernt(Szenewissen neu)
     {
         if (!ReferenceEquals(neu.Berg, Berg)) throw new ArgumentException("Das Wissen der Szene gehört zu einem anderen Berg", nameof(neu));
-        Szene = neu; _veraltet = true;
+        Szene = neu; _veraltet = true; Fassung++;
     }
 
+    /// <summary>Zählt weiter, sobald er etwas Neues über Schwierigkeit oder Gefahr weiß. Wer seine Karte schon eingelesen hat, sieht daran, ob das noch gilt.</summary>
+    internal int Fassung { get; private set; }
     internal byte Roh(int feld) => _eigen is null ? Szene.Felder[feld] : Wissen.Besser(Szene.Felder[feld], _eigen[feld]);
     public Wissensstufe Schwierigkeit(int feld) => (Wissensstufe)Wissen.Schwer(Roh(feld));
     public Wissensstufe Gefahr(int feld) => (Wissensstufe)Wissen.Gefahr(Roh(feld));
@@ -111,7 +113,8 @@ public sealed class EigeneKarte
     private void Warne(int feld, double zuschlag, int bis)
     {
         var alt = _warnung.GetValueOrDefault(feld) ?? Array.Empty<(double Zuschlag, int Bis)>();
-        if (!alt.Any(w => w.Zuschlag >= zuschlag && w.Bis >= bis)) _warnung[feld] = alt.Where(w => w.Zuschlag > zuschlag || w.Bis > bis).Append((zuschlag, bis)).OrderByDescending(w => w.Item1).ToArray();
+        if (alt.Any(w => w.Zuschlag >= zuschlag && w.Bis >= bis)) return;
+        Fassung++; _warnung[feld] = alt.Where(w => w.Zuschlag > zuschlag || w.Bis > bis).Append((zuschlag, bis)).OrderByDescending(w => w.Item1).ToArray();
     }
     public ISet<int> Abgesucht => _abgesucht;
 
@@ -123,7 +126,7 @@ public sealed class EigeneKarte
         byte alt = _eigen[feld], jetzt = Wissen.Besser(alt, neu);
         if (alt == jetzt) return;
         _eigen[feld] = jetzt;
-        _veraltet = true;
+        _veraltet = true; Fassung++;
     }
 
     /// <summary>Er kennt diese Felder jetzt mindestens so gut. Ohne eigene Angabe gilt die Stufe auch für die Gefahr. Verlernt wird nichts.</summary>
@@ -190,11 +193,10 @@ public sealed class EigeneKarte
             _irrSchwer = new double[_bekannt.Length]; _irrGefahr = new double[_bekannt.Length];
             var r = new Zufall((long)Pruefzahl(Encoding.UTF8.GetBytes(Kennung)));
             foreach (var ziel in new[] { _irrSchwer, _irrGefahr })
-                for (int f = 0, i = 0; f < Berg.N; f++)
-                {
-                    double x = r.Random();
-                    if (i < _bekannt.Length && _bekannt[i] == f) ziel[i++] = -1.0 + 2.0 * x;
-                }
+            {
+                int ab = 0; for (int i = 0; i < _bekannt.Length; i++) { r.Ueberspringe(_bekannt[i] - ab); ab = _bekannt[i] + 1; ziel[i] = -1.0 + 2.0 * r.Random(); }
+                r.Ueberspringe(Berg.N - ab);
+            }
         }
         _veraltet = false;
     }

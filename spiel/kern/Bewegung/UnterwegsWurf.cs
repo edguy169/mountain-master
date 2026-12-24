@@ -98,7 +98,7 @@ public sealed partial class Unterwegs
             var g = st.Glieder[k]; int f = g.Feld; double h = st.LaengeM > 0 ? stunden * g.LaengeM / st.LaengeM : stunden / st.Glieder.Length, m = g.LaengeM / 100;
             a.Puffer.Clear();
             Gefahren.Einschlaege(f, a.Tag, a.Uhr + ab, h, a.Nummern, a.Puffer);
-            foreach (var (nach, was, wen) in a.Puffer) { Einschlag(a, f, was, wen, ab + nach, wie, frei, st); if (a.Halt is not null) return; }
+            foreach (var (nach, was, wen) in a.Puffer) { Einschlag(a, f, was, wen, ab + nach, wie, frei, st, was == G_.Stein ? Gefahren.SteinVon(f, a.Tag, a.Uhr + ab, nach, wen, a.Nummern) : null); if (a.Halt is not null) return; }
             if (vorn >= 0) Tritt(a, st, wie, f, k, m, ab + h * a.Wurf.Random(), vorn, spur?[k] == Spurstand.Gut, ohneSeil);
             ab += h;
         }
@@ -148,7 +148,7 @@ public sealed partial class Unterwegs
         a.Stopp(nach, f);
     }
 
-    private void Einschlag(Lauf a, int f, Einschlag was, int wen, double nach, Vorgehen wie, bool ohneSeilInDerWand, Stelle? st)
+    private void Einschlag(Lauf a, int f, Einschlag was, int wen, double nach, Vorgehen wie, bool ohneSeilInDerWand, Stelle? st, int? von = null)
     {
         var da = Enumerable.Range(0, a.Leute.Count).Where(i => !a.Tot[i] && (wen < 0 || a.Nummern[i] == wen)).ToArray();
         if (da.Length == 0) return;
@@ -166,7 +166,7 @@ public sealed partial class Unterwegs
                     break;
                 default: { var t = Treffer.WechteVonOben(_g.Steil[f], was == G_.WechteGross); folge = Treffer.Wirf(t.Tot, t.Schwer, t.Leicht, a.Wurf); break; }
             }
-            a.Neu(i, new Unfall(ursache, folge, 0, false, nach, stufe));
+            a.Neu(i, new Unfall(ursache, folge, 0, false, nach, stufe, Von: von));
             // Ohne Seil wirft einen ein schwerer Treffer immer aus der Wand, ein leichter in der Hälfte der Fälle
             if (ohneSeilInDerWand && folge != Unfallfolge.Tot && (folge == Unfallfolge.Schwer || a.Wurf.Random() < Gefahren.R.SteinLeichtFaellt)) Faellt(a, i, Sicherung.FaelltOhneSeil(a.Leute[i], st!, f, 1000, a.Tag, a.Uhr + nach), 100, nach);
         }

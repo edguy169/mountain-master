@@ -1794,7 +1794,10 @@
   "1": {"person": "er", "spricht": true, "text": "It was loose already. That would have come down anyway."},
   "2": {"person": "er", "spricht": true, "text": "What are you looking at me for?"},
   "3": {"person": "er", "spricht": true, "eigenschaft": ["proud", "confident"], "text": "I don't make mistakes like that. Check the rope."},
-  "4": {"person": "er", "spricht": true, "eigenschaft": ["irresponsible"], "text": "These things happen. No use crying about it."}
+  "4": {"person": "er", "spricht": true, "eigenschaft": ["irresponsible"], "text": "These things happen. No use crying about it."},
+  "5": {"person": "du", "text": "It was you, and you know it. You say it was loose already."},
+  "6": {"person": "du", "text": "They look up at you. You look up too, as if there were somebody above you."},
+  "7": {"person": "du", "text": "You kicked it loose. Out loud, you blame the mountain, and it does not object."}
  },
  "berg.rennt_davon": {
   "1": {"person": "du", "text": "You are far ahead. When you stop to wait, nobody comes for a long time."},

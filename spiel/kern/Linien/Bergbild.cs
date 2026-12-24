@@ -58,11 +58,16 @@ public sealed class Bergbild
         _vor = new int[n]; _runde = new int[n]; _haufen = new int[n]; _platz = new int[n]; _sperre = new int[n]; _ziel = new int[n];
     }
 
-    /// <summary>Liest seine Karte ein. Danach beziehen sich alle Fragen auf ihn und diesen Tag.</summary>
+    private (int Fassung, int Tag)? _gelesen;
+    /// <summary>So oft wurde wirklich eine Karte eingelesen.</summary>
+    public int Eingelesen { get; private set; }
+
+    /// <summary>Liest seine Karte ein. Danach beziehen sich alle Fragen auf ihn und diesen Tag. Ist sie eben erst gelesen und weiß er seitdem nichts Neues, bleibt alles, wie es ist, denn das Einlesen kostet am meisten.</summary>
     public Bergbild Lies(EigeneKarte karte, in Plankopf wer, int tag = 0)
     {
         if (!ReferenceEquals(karte.Berg, _b)) throw new ArgumentException("Die Karte gehört zu einem anderen Berg", nameof(karte));
-        Wer = wer; Karte = karte;
+        if (_gelesen == (karte.Fassung, tag) && ReferenceEquals(Karte, karte) && Wer == wer) return this;
+        _gelesen = null; Wer = wer; Karte = karte; Eingelesen++;
         karte.Schaetze(wer.Blick, _w, tag, _schwer, _gefahr, _feld);
         double gew = _w.GewichtGefahr(wer.Blick);
         for (int f = 0; f < _g.N; f++)
@@ -82,6 +87,7 @@ public sealed class Bergbild
             }
             _zu[f] = zu; _mitHaken[f] = haken; _mal[f] = m + gew * _gefahr[f];
         }
+        _gelesen = (karte.Fassung, tag);
         return this;
     }
 

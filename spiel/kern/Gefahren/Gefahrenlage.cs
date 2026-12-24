@@ -184,6 +184,17 @@ public sealed class Gefahrenlage
         ziel.Sort((a, b) => a.Nach != b.Nach ? a.Nach.CompareTo(b.Nach) : a.Was.CompareTo(b.Was));
     }
 
+    /// <summary>
+    /// Wer diesen Stein losgetreten hat, null wenn er von selbst kam. Klettert jemand darüber, kommen doppelt so viele Steine, und genau die zusätzlichen sind von ihm. ANNAHME: Sind es mehrere am Seil, war es jeder gleich oft.
+    /// </summary>
+    /// <param name="uhr">Anfang der Zeit, die in <see cref="Einschlaege"/> gerechnet wurde, und <paramref name="nach"/> von dort.</param>
+    public int? SteinVon(int f, DateOnly tag, double uhr, double nach, int wen, IReadOnlyList<int> kletterer)
+    {
+        if (wen < 0) return null; double beginn = Kletternde.Zeit(tag, uhr), t = uhr + nach, voll = Math.Floor(t); var (d, h) = Verhaeltnisse.Zeit(tag, voll); long stelle = (((long)f * 8 + (int)Einschlag.Stein) << 20) + Wetter.TagNr(d) * 24L + (int)h;
+        if (new FesterWurfZu(_wurf, wen)[stelle] < Echt(f, tag, Math.Max(uhr, voll), Array.Empty<int>(), beginn, false).Von(Einschlag.Stein) || Kletternde.WerUeber(f, tag, t, kletterer, beginn) is not { Count: > 0 } wer) return null;
+        return wer[Math.Min(wer.Count - 1, (int)(new FesterWurfZu(_wann, wer[0])[stelle] * wer.Count))];
+    }
+
     /// <summary>So viele Stunden dürfen beim Rechnen mit Uhrzeiten verrutschen.</summary>
     private const double Knapp = 1e-9, Rand = 1e-6;
 

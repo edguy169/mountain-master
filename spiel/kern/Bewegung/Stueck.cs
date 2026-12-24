@@ -50,7 +50,8 @@ public enum Hergang : byte { Normal, WechteBricht, FixseilReisst, HakenReisst }
 /// <param name="InDerSpalte">Er liegt in einer Spalte und muss erst heraus (P113).</param>
 /// <param name="Lage">Wie er nach einer Lawine liegt (P72), sonst null.</param>
 /// <param name="Retter">Wer ihn aus der Lawine gegraben hat, null wenn niemand graben musste oder konnte.</param>
-public sealed record Unfall(Unfallursache Ursache, Unfallfolge Folge, double HoeheM, bool Gehalten, double Stunde = 0, int? Stufe = null, bool InDerSpalte = false, Hergang Hergang = Hergang.Normal, Gefahren.Verschuettung? Lage = null, int? Retter = null);
+/// <param name="Von">Wer den Stein losgetreten hat, null wenn er von selbst kam.</param>
+public sealed record Unfall(Unfallursache Ursache, Unfallfolge Folge, double HoeheM, bool Gehalten, double Stunde = 0, int? Stufe = null, bool InDerSpalte = false, Hergang Hergang = Hergang.Normal, Gefahren.Verschuettung? Lage = null, int? Retter = null, int? Von = null);
 
 /// <summary>
 /// Das Ergebnis einer Bewegung für einen Kletterer (Auftrag S3). S3a füllt es, S3b macht daraus Energie, Kälte und Verletzung.

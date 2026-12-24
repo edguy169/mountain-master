@@ -96,6 +96,6 @@ public static class MehrereTeamsTests
         using var k = TeamHilfe.Kern(); var tag = GuterTag(k, Juli);
         double Tag(int teams) { k.BeendeTour(); var x = k.BeginneMitAnderen(tag, false); for (int i = 0; i < teams; i++) k.LegeTeamAn(Leute(k, 2, 5 + i % 4), new[] { Nordwand, Westflanke, Mittellegi }[i % 3], tag, beginn: Um(tag, 3 + i % 6 * .5)); var uhr = Stopwatch.StartNew(); Bis(k, Um(tag, 24)); double s = uhr.Elapsed.TotalSeconds; Console.WriteLine($"       {teams * 2} Leute {s:0.00} s, {x.Umwegsuchen} Umwege gesucht, {x.Getroffen} Begegnungen, {x.Gewartet} mal gewartet, {x.Zusammen.Count} mal zusammen, {x.Geholfen} mal geholfen"); k.BeendeMitAnderen(); return s; }
         Tag(3); long gelesen = Dateizugriff.Gelesen, geschrieben = Dateizugriff.Geschrieben; double a = Tag(10), b = Math.Min(Tag(50), Tag(50)); Ist.Gleich(gelesen, Dateizugriff.Gelesen, "keine Datei gelesen"); Ist.Gleich(geschrieben, Dateizugriff.Geschrieben, "keine Datei geschrieben");
-        Ist.Wahr(b < 5, $"100 Leute unter 5 s ({b:0.0})"); Ist.Wahr(b < a * 5 * 2 + .3, "die Zeit wächst nur mit der Zahl der Leute");
+        Ist.Wahr(b < 3, $"100 Leute unter 3 s ({b:0.0})"); Ist.Wahr(b < a * 5 * 2 + .3, "die Zeit wächst nur mit der Zahl der Leute");
     }
 }

@@ -43,11 +43,13 @@ public sealed class Kletternde
     /// <summary>Klettert gerade jemand über diesem Feld? Darüber heißt höher und in der Falllinie.</summary>
     /// <param name="ausser">Die eigenen Leute zählen nicht.</param>
     /// <param name="beginn">Seit wann man selbst an dieser Stelle ist. Dann zählt nur, wer schon vorher oben war. Sonst käme es darauf an, welche von zwei gleichzeitigen Seilschaften zuerst gerechnet wird.</param>
-    public bool Ueber(int feld, DateOnly tag, double uhr, IReadOnlyList<int>? ausser, double? beginn = null)
+    public bool Ueber(int feld, DateOnly tag, double uhr, IReadOnlyList<int>? ausser, double? beginn = null) => WerUeber(feld, tag, uhr, ausser, beginn) is not null;
+    /// <summary>Wer dort klettert, null wenn niemand.</summary>
+    public IReadOnlyList<int>? WerUeber(int feld, DateOnly tag, double uhr, IReadOnlyList<int>? ausser, double? beginn = null)
     {
         lock (_schloss)
         {
-            if (_je.Count == 0) return false;
+            if (_je.Count == 0) return null;
             double t = Zeit(tag, uhr); var (zx, zy) = Zelle(feld); int r = _g.Richtung[feld];
             double w = r * 2 * Math.PI / 180, bergabX = Math.Sin(w), bergabY = -Math.Cos(w);       // y läuft in der Karte nach Süden
             for (int i = -1; i <= 1; i++)
@@ -59,9 +61,9 @@ public sealed class Kletternde
                             double hoch = _g.Z[f] - _g.Z[feld];
                             if (hoch <= 0 || hoch > _r.ObenM) continue;
                             double dx = _g.X[f] - _g.X[feld], dy = _g.Y[f] - _g.Y[feld], seit = r == 255 ? Math.Sqrt(dx * dx + dy * dy) : Math.Abs(dx * bergabY - dy * bergabX);
-                            if (seit <= _r.ObenSeitlichM + _r.ObenSeitlichJeM * hoch) return true;
+                            if (seit <= _r.ObenSeitlichM + _r.ObenSeitlichJeM * hoch) return e.Leute;
                         }
-            return false;
+            return null;
         }
     }
 

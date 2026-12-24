@@ -29,6 +29,11 @@
   "besuch_m": 1000,
   "_besuch": "ANNAHME: so weit auseinander stehen Basislager, deren Leute sich besuchen (P119)"
  },
+ "steine": {
+  "_": "Wer Steine lostritt, gibt es zu oder redet sich heraus (P49, Nachtrag S4.6b). Verantwortungslose und Stolze reden sich heraus",
+  "stolz_gibt_zu_ab_sympathie": 68,
+  "_stolz": "P297, Stolze entschuldigen sich nur bei engen Freunden"
+ },
  "fern": {
   "ab_m": 5000,
   "_ab_m": "ANNAHME: in einem Stück der Karte zählt als weit weg, wer so weit vom Spieler ist und nicht an demselben Berg"

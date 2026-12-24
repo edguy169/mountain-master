@@ -306,6 +306,8 @@ public static class Bergereignisse
         new("berg.fixseile_weg", Ereignisgruppe.Gefahr, false, Keine, Keine, "Fixseile sind weg oder begraben (P99, P69, P102)"),
         new("berg.zelte_flachgelegt", Ereignisgruppe.Lager, false, Keine, new[] { "ort" }, "Man legt die Zelte flach, bevor man das Lager verlässt oder ein Sturm kommt (P118)"),
         new("berg.entschuldigung_abgelehnt", Ereignisgruppe.Entscheidung, false, new[] { "wer", "wen" }, Keine, "Jemand entschuldigt sich, und der andere nimmt es nicht an (P119)"),
+        new("berg.steine_losgetreten", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, Keine, "Jemand hat Steine losgetreten und gibt es zu (P49)"),
+        new("berg.ausrede", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, Keine, "Jemand hat Steine losgetreten und redet sich heraus (P49)"),
         new("berg.dank", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, Keine, "Jemand bedankt sich, weil man ihm geholfen hat (P49)"),
         new("berg.treffpunkt", Ereignisgruppe.Entscheidung, false, Keine, Keine, "Man macht Treffpunkt und Uhrzeit aus (P170)"),
         new("berg.erkundung_zurueck", Ereignisgruppe.Leiten, false, Keine, Keine, "Die Erkundungstour ist zurück und erzählt, was sie gesehen hat (P171)"),

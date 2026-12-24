@@ -35,7 +35,7 @@ public sealed partial class Spielkern
     /// <summary>
     /// Bereitet eine Tour in der gebauten Welt vor. Danach kommen die Gruppen mit <see cref="Entscheiden.Bergtour.Beginne"/> dazu, und mit <see cref="Entscheiden.Bergtour.Schritt"/> geht es voran.
     /// </summary>
-    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), Speichert = () => NachEntscheidung(), SchautErst = SchautErst, SchwererTag = SchwererTag, TagZusammen = TagZusammen, Gedacht = Gedacht, AndereWegeHinunter = AndereWegeHinunter };
+    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), SteinVon = SteinVon, Speichert = () => NachEntscheidung(), SchautErst = SchautErst, SchwererTag = SchwererTag, TagZusammen = TagZusammen, Gedacht = Gedacht, AndereWegeHinunter = AndereWegeHinunter };
 
     /// <summary>So schwer hat er sich jede Stelle hinauf vorgestellt, die Mitte seiner Schätzung mal zehn (P110). 0, wo er etwas nicht kennt.</summary>
     private int[]? Gedacht(Berggruppe g)
@@ -87,7 +87,7 @@ public sealed partial class Spielkern
     private void LadeTour(System.Text.Json.Nodes.JsonObject stand, Zufall wuerfel)
     {
         Bergtour = null; if (stand[BergtourImStand] is not System.Text.Json.Nodes.JsonObject o) return;
-        try { Bergtour = Entscheiden.Bergtour.Laden(o, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, wuerfel, (nr, a) => Geher(nr, a), Eigenschaften); (Bergtour.Umweg, Bergtour.InDerWand, Bergtour.Eintragen, Bergtour.Nutzt, Bergtour.NutztNachts, Bergtour.Speichert, Bergtour.SchautErst, Bergtour.SchwererTag, Bergtour.TagZusammen, Bergtour.Gedacht, Bergtour.AndereWegeHinunter) = (Umweg, InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, () => NachEntscheidung(), SchautErst, SchwererTag, TagZusammen, Gedacht, AndereWegeHinunter); Beziehungen.Verbinde(Bergtour.Gruppen.SelectMany(g => g.Leute).ToArray()); }
+        try { Bergtour = Entscheiden.Bergtour.Laden(o, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, wuerfel, (nr, a) => Geher(nr, a), Eigenschaften); (Bergtour.Umweg, Bergtour.InDerWand, Bergtour.Eintragen, Bergtour.Nutzt, Bergtour.NutztNachts, Bergtour.Speichert, Bergtour.SchautErst, Bergtour.SchwererTag, Bergtour.TagZusammen, Bergtour.Gedacht, Bergtour.AndereWegeHinunter, Bergtour.SteinVon) = (Umweg, InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, () => NachEntscheidung(), SchautErst, SchwererTag, TagZusammen, Gedacht, AndereWegeHinunter, SteinVon); Beziehungen.Verbinde(Bergtour.Gruppen.SelectMany(g => g.Leute).ToArray()); }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
     }

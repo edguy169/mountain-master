@@ -134,30 +134,29 @@ public sealed class Zufall
 
     private uint Naechste32()
     {
-        if (_pos >= N)
-        {
-            int kk;
-            uint y;
-            for (kk = 0; kk < N - M; kk++)
-            {
-                y = (_mt[kk] & Oben) | (_mt[kk + 1] & Unten);
-                _mt[kk] = _mt[kk + M] ^ (y >> 1) ^ ((y & 1U) != 0 ? MatrixA : 0U);
-            }
-            for (; kk < N - 1; kk++)
-            {
-                y = (_mt[kk] & Oben) | (_mt[kk + 1] & Unten);
-                _mt[kk] = _mt[kk + (M - N)] ^ (y >> 1) ^ ((y & 1U) != 0 ? MatrixA : 0U);
-            }
-            y = (_mt[N - 1] & Oben) | (_mt[0] & Unten);
-            _mt[N - 1] = _mt[M - 1] ^ (y >> 1) ^ ((y & 1U) != 0 ? MatrixA : 0U);
-            _pos = 0;
-        }
+        if (_pos >= N) Drehe();
         uint r = _mt[_pos++];
         r ^= r >> 11;
         r ^= (r << 7) & 0x9d2c5680U;
         r ^= (r << 15) & 0xefc60000U;
         r ^= r >> 18;
         return r;
+    }
+
+    /// <summary>Die nächsten 624 Zahlen. Ohne Verzweigung, das ist bei Zufallsbits viel schneller.</summary>
+    private void Drehe()
+    {
+        var z = _mt; uint y; int kk;
+        for (kk = 0; kk < N - M; kk++) { y = (z[kk] & Oben) | (z[kk + 1] & Unten); z[kk] = z[kk + M] ^ (y >> 1) ^ (unchecked(0U - (y & 1U)) & MatrixA); }
+        for (; kk < N - 1; kk++) { y = (z[kk] & Oben) | (z[kk + 1] & Unten); z[kk] = z[kk + (M - N)] ^ (y >> 1) ^ (unchecked(0U - (y & 1U)) & MatrixA); }
+        y = (z[N - 1] & Oben) | (z[0] & Unten); z[N - 1] = z[M - 1] ^ (y >> 1) ^ (unchecked(0U - (y & 1U)) & MatrixA); _pos = 0;
+    }
+
+    /// <summary>Lässt so viele Kommazahlen aus. Danach geht es genauso weiter, als wären sie mit <see cref="Random"/> gezogen worden, nur viel schneller.</summary>
+    public void Ueberspringe(int zahlen)
+    {
+        ArgumentOutOfRangeException.ThrowIfNegative(zahlen);
+        for (long n = 2L * zahlen; n > 0;) { if (_pos >= N) Drehe(); int s = (int)Math.Min(N - _pos, n); _pos += s; n -= s; }
     }
 
     /// <summary>Kommazahl von 0 (eingeschlossen) bis 1 (ausgeschlossen), 53 Bit.</summary>

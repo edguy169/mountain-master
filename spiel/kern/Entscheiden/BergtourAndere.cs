@@ -11,6 +11,9 @@ public sealed partial class Bergtour
     /// <summary>Wer das Fixseil an dieser Stelle gelegt hat.</summary>
     public Func<Berggruppe, Stelle, Fixseilherkunft>? SeilVon { get; set; }
 
+    /// <summary>Ein anderer hat einen Stein losgetreten, der bei diesem hier herunterkam: Tour, Gruppe, wen es traf oder fast traf, und wer es war.</summary>
+    public Action<Bergtour, Berggruppe, Mitglied, int>? SteinVon { get; set; }
+
     /// <summary>Wann es in dieser Tour als Nächstes weitergeht, null wenn niemand mehr unterwegs ist.</summary>
     public DateTime? Uhrzeit { get { DateTime? t = null; foreach (var g in Gruppen) if (g.Stand == Gruppenstand.Unterwegs && (t is null || g.Jetzt < t)) t = g.Jetzt; return t; } }
 
