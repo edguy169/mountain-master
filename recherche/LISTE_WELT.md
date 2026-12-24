@@ -1432,7 +1432,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 217.1 Lord Howe Island (1 Ziele, 2 Einträge)
 
-- [ ] Ball's Pyramid (562 m), 2, `recherche/massiv_177/OBJ_EAST_ASIA_OCEANIA_LORD_HOWE_ISLAND_BALLS_PYRAMID.json`
+- [x] Ball's Pyramid (562 m), 2, `recherche/massiv_177/OBJ_EAST_ASIA_OCEANIA_LORD_HOWE_ISLAND_BALLS_PYRAMID.json`
 
 ## Block M27 Südamerika (Phase 3: 14 Stücke, 25 Ziele, 82 Einträge)
 

@@ -1,0 +1,1051 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_LORD_HOWE_ISLAND_BALLS_PYRAMID",
+ "name": "Ball's Pyramid",
+ "hoehe": 562,
+ "lat": -31.75417,
+ "lon": 159.25167,
+ "gestein": [
+  {
+   "was": "ganze Felsnadel",
+   "gestein": "Basalt",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Ball%27s_Pyramid"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": -31.75417,
+   "lon": 159.25167,
+   "z": 562,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ball%27s_Pyramid"
+  },
+  {
+   "art": "lager",
+   "name": "Lagerplatz in den Felsen am Meer",
+   "lat": -31.7569,
+   "lon": 159.2555,
+   "z": 5,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.brydenallen.com/first-ascent-of-balls-pyramid/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_BALLS_PYRAMID_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südostgrat (Route der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Bryden Allen, John Davis, Jack Pettigrew, David Witham",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "australisch 15 laut Allen, thecrag nennt 18",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz im Südosten",
+     "lat": -31.7569,
+     "lon": 159.2555,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle über dem Meer",
+     "lat": -31.7563,
+     "lon": 159.2545,
+     "z": 100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Winklestein-Nadel",
+     "lat": -31.7554,
+     "lon": 159.2533,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": -31.7547,
+     "lon": 159.2523,
+     "z": 470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -31.75417,
+     "lon": 159.25167,
+     "z": 562,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsen über der Brandung",
+     "von_z": 5,
+     "bis_z": 100,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.brydenallen.com/first-ascent-of-balls-pyramid/"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "von_z": 100,
+     "bis_z": 330,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/lhi-group/route/1204675770"
+    },
+    {
+     "name": "Um die Nadel",
+     "von_z": 330,
+     "bis_z": 470,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.brydenallen.com/first-ascent-of-balls-pyramid/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 470,
+     "bis_z": 562,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/lhi-group/route/1204675770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.brydenallen.com/first-ascent-of-balls-pyramid/",
+    "https://www.thecrag.com/en/climbing/australia/lhi-group/route/1204675770",
+    "https://en.wikipedia.org/wiki/Ball%27s_Pyramid"
+   ],
+   "offen": "14. Februar 1965, vier Tage am Berg, fest angebrachte Hanfseile. thecrag zählt 25 Längen und 950 m. Das Geländemodell zeigt die Felsnadel nicht, alle Punkte geschätzt.",
+   "gesucht": [
+    "Ball's Pyramid climbing routes history 1965 south ridge Bryden Allen new routes 1968 1979 1981 2008 ascent",
+    "Ball's Pyramid SE ridge first ascent account Winkelstein pillar Gannet Green pitches Bryden Allen description",
+    "Seite geöffnet: https://www.brydenallen.com/first-ascent-of-balls-pyramid/ (Bryden Allen)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Ball%27s_Pyramid (Wikipedia)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ATTEMPT_BALLS_PYRAMID_1964_015",
+   "name": "Versuch 1964 bis zur Winklestein-Nadel",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "Mannschaft aus Sydney",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz im Südosten",
+     "lat": -31.7569,
+     "lon": 159.2555,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle über dem Meer",
+     "lat": -31.7563,
+     "lon": 159.2545,
+     "z": 100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Winklestein-Nadel",
+     "lat": -31.7554,
+     "lon": 159.2533,
+     "z": 330,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsen über der Brandung",
+     "von_z": 5,
+     "bis_z": 100,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.brydenallen.com/first-ascent-of-balls-pyramid/"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "von_z": 100,
+     "bis_z": 330,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/lhi-group/route/1204675770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.brydenallen.com/first-ascent-of-balls-pyramid/",
+    "https://en.wikipedia.org/wiki/Ball%27s_Pyramid"
+   ],
+   "offen": "Oktober 1964. Am fünften Tag umgekehrt, Wasser und Essen gingen aus. Höchster Punkt laut Allen die Nadel. Schwierigkeit und Punkte geschätzt.",
+   "gesucht": [
+    "Ball's Pyramid climbing routes history 1965 south ridge Bryden Allen new routes 1968 1979 1981 2008 ascent",
+    "Ball's Pyramid SE ridge first ascent account Winkelstein pillar Gannet Green pitches Bryden Allen description",
+    "Ball's Pyramid ascent Smith Worrall Ward 1979 Mortimer Bell 1972 traverse new route north ridge climbers 1970s",
+    "Seite geöffnet: https://www.brydenallen.com/first-ascent-of-balls-pyramid/ (Bryden Allen)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Ball%27s_Pyramid (Wikipedia)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BALLS_PYRAMID_WESTGRAT",
+   "name": "Westgrat (Bicentennial Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Keith Bell, John Worrall, Howard Bevan, Ray Lassman, Hughie Ward, Keith Royce",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz im Westen",
+     "lat": -31.7533,
+     "lon": 159.247,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grotte mit Basislager",
+     "lat": -31.7535,
+     "lon": 159.2477,
+     "z": 75,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rote Höhle",
+     "lat": -31.7537,
+     "lon": 159.2489,
+     "z": 200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte mit dem Grabstein-Zacken",
+     "lat": -31.7539,
+     "lon": 159.2497,
+     "z": 290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Pelorus-Nadel",
+     "lat": -31.754,
+     "lon": 159.2506,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bewachsenes Band auf der Nordseite",
+     "lat": -31.7538,
+     "lon": 159.2509,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": -31.754,
+     "lon": 159.2513,
+     "z": 470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -31.75417,
+     "lon": 159.25167,
+     "z": 562,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Landung durch die Brandung",
+     "von_z": 5,
+     "bis_z": 75,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/"
+    },
+    {
+     "name": "Steilwand zur Roten Höhle",
+     "von_z": 75,
+     "bis_z": 200,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/"
+    },
+    {
+     "name": "Gratstück",
+     "von_z": 200,
+     "bis_z": 290,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/"
+    },
+    {
+     "name": "Zur Pelorus-Nadel",
+     "von_z": 290,
+     "bis_z": 420,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/"
+    },
+    {
+     "name": "Abseilen an den Zacken vorbei",
+     "von_z": 420,
+     "bis_z": 400,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/",
+     "abseilen": true,
+     "hoehe_m": 20
+    },
+    {
+     "name": "Quergang auf der Nordseite",
+     "von_z": 400,
+     "bis_z": 470,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/"
+    },
+    {
+     "name": "Schmaler Gipfelpfeiler",
+     "von_z": 470,
+     "bis_z": 562,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://rockofageskb.blogspot.com/",
+    "https://www.commonclimber.com/the-bells-line.html",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 233-238 Australasia.pdf"
+   ],
+   "offen": "Gipfel am 16. März 1970, mit festen Seilen belagert. Kurz vor dem Gipfelturm geht es per Abseilen runter auf ein Band. Schwierigkeit und Punkte geschätzt.",
+   "gesucht": [
+    "Ball's Pyramid North Arete 1970 first ascent Ward Bell Lassman Worrall West Ridge route description",
+    "rockofageskb First Ascent West Ridge Balls Pyramid 1970 Bicentennial Ridge climb account gendarmes summit pyramid",
+    "Seite geöffnet: https://rockofageskb.blogspot.com/ (Keith Bell)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BALLS_PYRAMID_SUEDWAND_VERSUCH_1971",
+   "name": "Versuch in der Südwand 1971",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand",
+     "lat": -31.7557,
+     "lon": 159.251,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Südwand",
+     "lat": -31.7552,
+     "lon": 159.2512,
+     "z": 150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt",
+     "lat": -31.7548,
+     "lon": 159.2513,
+     "z": 300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5,
+     "bis_z": 150,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 150,
+     "bis_z": 300,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://rockofageskb.blogspot.com/"
+   ],
+   "offen": "Knapp 1000 Fuß erreicht, dann Rückzug. Linie und Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Ball's Pyramid south face OR south-west face OR north-east face first ascent climbed 1970s Queensland climbers",
+    "rockofageskb First Ascent West Ridge Balls Pyramid 1970 Bicentennial Ridge climb account gendarmes summit pyramid",
+    "Seite geöffnet: https://rockofageskb.blogspot.com/ (Keith Bell)",
+    "Ball's Pyramid climbing routes history 1965 south ridge Bryden Allen new routes 1968 1979 1981 2008 ascent",
+    "Ball's Pyramid ascent Smith Worrall Ward 1979 Mortimer Bell 1972 traverse new route north ridge climbers 1970s"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BALLS_PYRAMID_UEBERSCHREITUNG",
+   "name": "Überschreitung von Südost nach West",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "Keith Bell, Greg Mortimer",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz im Südosten",
+     "lat": -31.7569,
+     "lon": 159.2555,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle über dem Meer",
+     "lat": -31.7563,
+     "lon": 159.2545,
+     "z": 100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Winklestein-Nadel",
+     "lat": -31.7554,
+     "lon": 159.2533,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": -31.7547,
+     "lon": 159.2523,
+     "z": 470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -31.75417,
+     "lon": 159.25167,
+     "z": 562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unten am Turm",
+     "lat": -31.754,
+     "lon": 159.2513,
+     "z": 470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordband im Abstieg",
+     "lat": -31.7538,
+     "lon": 159.2509,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grabstein-Scharte im Abstieg",
+     "lat": -31.7539,
+     "lon": 159.2497,
+     "z": 290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westufer",
+     "lat": -31.7533,
+     "lon": 159.247,
+     "z": 5,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsen über der Brandung",
+     "von_z": 5,
+     "bis_z": 100,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/the-bells-line.html"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "von_z": 100,
+     "bis_z": 330,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/the-bells-line.html"
+    },
+    {
+     "name": "Um die Nadel",
+     "von_z": 330,
+     "bis_z": 470,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/the-bells-line.html"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 470,
+     "bis_z": 562,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/the-bells-line.html"
+    },
+    {
+     "name": "Abseilen vom Turm",
+     "von_z": 562,
+     "bis_z": 470,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/",
+     "abseilen": true,
+     "hoehe_m": 90
+    },
+    {
+     "name": "Band",
+     "von_z": 470,
+     "bis_z": 400,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/"
+    },
+    {
+     "name": "Westgrat abwärts",
+     "von_z": 400,
+     "bis_z": 290,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/"
+    },
+    {
+     "name": "Abseilen zum Meer",
+     "von_z": 290,
+     "bis_z": 5,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockofageskb.blogspot.com/",
+     "abseilen": true,
+     "hoehe_m": 280
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.commonclimber.com/the-bells-line.html",
+    "https://rockofageskb.blogspot.com/"
+   ],
+   "offen": "Gipfel am 27. Februar 1973, Zyklon Kirsty. Der Weg geht über den Gipfel wieder runter. Ob der Westgrat ganz abgestiegen wurde, sagen die Quellen nicht eindeutig. Punkte geschätzt.",
+   "gesucht": [
+    "Ball's Pyramid ascent Smith Worrall Ward 1979 Mortimer Bell 1972 traverse new route north ridge climbers 1970s",
+    "rockofageskb First Ascent West Ridge Balls Pyramid 1970 Bicentennial Ridge climb account gendarmes summit pyramid",
+    "Seite geöffnet: https://rockofageskb.blogspot.com/ (Keith Bell)"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_BALLS_PYRAMID_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Bryden Allen, John Davis, Jack Pettigrew, David Witham",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "australisch 15 laut Allen, thecrag nennt 18",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz im Südosten",
+     "lat": -31.7569,
+     "lon": 159.2555,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle über dem Meer",
+     "lat": -31.7563,
+     "lon": 159.2545,
+     "z": 100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Winklestein-Nadel",
+     "lat": -31.7554,
+     "lon": 159.2533,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": -31.7547,
+     "lon": 159.2523,
+     "z": 470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -31.75417,
+     "lon": 159.25167,
+     "z": 562,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsen über der Brandung",
+     "von_z": 5,
+     "bis_z": 100,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.brydenallen.com/first-ascent-of-balls-pyramid/"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "von_z": 100,
+     "bis_z": 330,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/lhi-group/route/1204675770"
+    },
+    {
+     "name": "Um die Nadel",
+     "von_z": 330,
+     "bis_z": 470,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.brydenallen.com/first-ascent-of-balls-pyramid/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 470,
+     "bis_z": 562,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/lhi-group/route/1204675770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.brydenallen.com/first-ascent-of-balls-pyramid/",
+    "https://www.thecrag.com/en/climbing/australia/lhi-group/route/1204675770",
+    "https://en.wikipedia.org/wiki/Ball%27s_Pyramid"
+   ],
+   "offen": "Gleich wie der Südostgrat.",
+   "gesucht": [
+    "Ball's Pyramid SE ridge first ascent account Winkelstein pillar Gannet Green pitches Bryden Allen description",
+    "Ball's Pyramid climbing routes history 1965 south ridge Bryden Allen new routes 1968 1979 1981 2008 ascent",
+    "chockstone Balls Pyramid south east ridge route pitches Black Tower Cheval ridge grade"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_BALLS_PYRAMID_SOUTH_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_BALLS_PYRAMID_ABSTIEG",
+   "name": "Abseilen über den Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Bryden Allen, John Davis, Jack Pettigrew, David Witham",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "australisch 15 laut Allen, thecrag nennt 18",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz im Südosten",
+     "lat": -31.7569,
+     "lon": 159.2555,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle über dem Meer",
+     "lat": -31.7563,
+     "lon": 159.2545,
+     "z": 100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Winklestein-Nadel",
+     "lat": -31.7554,
+     "lon": 159.2533,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": -31.7547,
+     "lon": 159.2523,
+     "z": 470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": -31.75417,
+     "lon": 159.25167,
+     "z": 562,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsen über der Brandung",
+     "von_z": 5,
+     "bis_z": 100,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.brydenallen.com/first-ascent-of-balls-pyramid/"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "von_z": 100,
+     "bis_z": 330,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/lhi-group/route/1204675770"
+    },
+    {
+     "name": "Um die Nadel",
+     "von_z": 330,
+     "bis_z": 470,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.brydenallen.com/first-ascent-of-balls-pyramid/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 470,
+     "bis_z": 562,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/lhi-group/route/1204675770"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.brydenallen.com/first-ascent-of-balls-pyramid/",
+    "https://www.thecrag.com/en/climbing/australia/lhi-group/route/1204675770",
+    "https://en.wikipedia.org/wiki/Ball%27s_Pyramid"
+   ],
+   "offen": "Abstieg auf derselben Linie, meist abseilend.",
+   "gesucht": [
+    "chockstone Balls Pyramid south east ridge route pitches Black Tower Cheval ridge grade",
+    "Ball's Pyramid SE ridge first ascent account Winkelstein pillar Gannet Green pitches Bryden Allen description",
+    "Ball's Pyramid ascent Smith Worrall Ward 1979 Mortimer Bell 1972 traverse new route north ridge climbers 1970s"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_BALLS_PYRAMID_SOUTH_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
