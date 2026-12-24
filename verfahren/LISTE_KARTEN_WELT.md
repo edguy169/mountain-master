@@ -291,7 +291,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 43.2 Ogawayama, Yaneiwa | 1 | Felsen | Copernicus 30 m |
 | [ ] | 170.1 Mount Piddington | 1 | Felsen | Copernicus 30 m |
 | [ ] | 176.1 Arapiles und Grampians, Mount Arapiles | 1 | Felsen | Copernicus 30 m |
-| [ ] | 177.1 Arapiles und Grampians, Taipan Wall | 1 | Felsen | Copernicus 30 m |
+| [x] | 177.1 Arapiles und Grampians, Taipan Wall | 1 | Felsen | Copernicus 30 m |
 | [ ] | 163.1 Tasman Peninsula | 1 | Felsen | Copernicus 30 m |
 
 ## W14 Neuseeland, Australien, Neuguinea

@@ -8,6 +8,7 @@
   python3 kletter.py KARTE wege NAME=LON,LAT|LON,LAT ...      sucht die Verbindungswege zwischen den Felsen (BRouter) und trägt sie ein. „wege auto“ verbindet alle Felsen selbst
   python3 kletter.py KARTE stoert                             nach dem Bauen: welche Felder sind zu schmal, welche Randpunkte der Netze liegen neben dem Gelände
   python3 kletter.py KARTE routen ORDNER                      nach dem Bauen: jede Wand von vorn mit Routen, dazu jede Route einzeln
+  python3 kletter.py KARTE bilder ORDNER [FELS]               Übersicht und Hauptwand (von vorn, von der Seite mit Feldern), mehr braucht der Abschluss nicht
   python3 kletter.py KARTE foto aus.jpg "ORT|zielX,zielY|vonX,vonY|vonHoehe|zielHoehe[|1]" ...     3D-Bilder als Blatt. ORT ist ein Gipfel der Karte, Meter nach Osten und Norden vom Ort, Höhen gegen den Ort, 1 zeigt die Schwierigkeit"""
 import sys,os,json,glob,math,types,subprocess,time,numpy as np,cv2
 import laden
@@ -219,5 +220,9 @@ if __name__=='__main__':
     elif b=='wege':wege(konfig(k),a)
     elif b=='stoert':stoert(k)
     elif b=='routen':routen(k,a[0])
+    elif b=='bilder':      # die zwei Bilder für den Abschluss: ORDNER [FELS]
+        import subprocess as sp;K=konfig(k);os.makedirs(a[0],exist_ok=True);sp.run([sys.executable,os.path.join(H,'bilder.py'),k,'uebersicht',os.path.join(a[0],'uebersicht.jpg')]);e,f=fels(K,a[1]) if len(a)>1 else max(((i+1,q) for i,q in enumerate(K['felsen'])),key=lambda q:sum(isinstance(l,dict) and str(l.get('wand')).split(':')[0]==q[1]['kurz'] for l in K['linien'].values()))
+        import klettergarten as KG;w=(f.get('teile') or [f])[0];F_,O_=np.array(w['fuss'],float),np.array(w['oben'],float);n_=np.array(w.get('nullpunkt',f['nullpunkt']),float);O=json.load(open(os.path.join(laden.MASSIVE,K['ordner'],'orte.json'),encoding='utf8'));O=O if isinstance(O,list) else O['orte'];T=Transformer.from_crs(4326,K['epsg'],always_xy=True);G=[(math.hypot(*(np.array(T.transform(g['lon'],g['lat']))-n_)),g) for g in K['gipfel']];g=min(G,key=lambda v:v[0])[1];gp=np.array(T.transform(g['lon'],g['lat']))
+        m=len(F_)//2;c=F_[m]+n_-gp;v=(F_-O_).mean(0) if not w.get('rund') else F_[m]-F_.mean(0);v=v/max(np.hypot(*v),1e-6);b=max(35,min(170,.9*float(np.hypot(*np.ptp(F_,axis=0)))));q=lambda d,z,far,s:'%s|%.0f,%.0f|%.0f,%.0f|%.0f|%.0f|%d'%(g['name'],*(c-v*3),*(c+d*far),z,-b*.12,s);s_=np.array([v[1],-v[0]]);foto(k,os.path.join(a[0],'wand_hauptwand.jpg'),[q(v,b*.25,b,0),q((v+s_)/1.41,b*.35,b,1)])
     elif b=='foto':foto(k,a[0],a[1:])
     else:raise SystemExit(__doc__)
