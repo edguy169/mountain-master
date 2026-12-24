@@ -1,0 +1,880 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_MACKENZIE_MOUNTAINS_LOTUS_FLOWER_TOWER",
+ "name": "Lotus Flower Tower",
+ "hoehe": 2570,
+ "lat": 62.1143,
+ "lon": -127.697,
+ "gestein": [
+  "Granit"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Tathagata Tower",
+   "lat": 62.11765,
+   "lon": -127.69967,
+   "z": 2530,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://gibell.net/cirque/guide_unabridged.html"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mount Sir James MacBrien",
+   "lat": 62.12329,
+   "lon": -127.68022,
+   "z": 2762,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lotus_Flower_Tower"
+  },
+  {
+   "art": "lager",
+   "name": "Fairy Meadows",
+   "lat": 62.11,
+   "lon": -127.689,
+   "z": 1950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LOTUS_FLOWER_TOWER_SOUTHEAST_FACE",
+   "name": "Südostwand (McCarthy, Frost, Bill)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "James P. McCarthy",
+    "Tom Frost",
+    "Harthon Bill"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.10+",
+   "grad_uiaa": "7",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fairy Meadows",
+     "lat": 62.11,
+     "lon": -127.689,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostwand",
+     "lat": 62.11323,
+     "lon": -127.69585,
+     "z": 2000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Großes Band mit Biwakplatz",
+     "lat": 62.1136,
+     "lon": -127.6964,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dach in der Kopfwand",
+     "lat": 62.114,
+     "lon": -127.6968,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lotus Flower Tower",
+     "lat": 62.1143,
+     "lon": -127.697,
+     "z": 2570,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wiese und Schutt zum Einstieg",
+     "von_z": 1950,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105905655/southeast-face"
+    },
+    {
+     "name": "Verschneidung und langer Kamin bis zum Band",
+     "von_z": 2000,
+     "bis_z": 2280,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105905655/southeast-face"
+    },
+    {
+     "name": "Große Verschneidung und parallele Risse",
+     "von_z": 2280,
+     "bis_z": 2460,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105905655/southeast-face"
+    },
+    {
+     "name": "Dach und breite Risse zum Gipfel",
+     "von_z": 2460,
+     "bis_z": 2570,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105905655/southeast-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105905655/southeast-face",
+    "https://en.wikipedia.org/wiki/Lotus_Flower_Tower",
+    "https://gibell.net/cirque/guide_unabridged.html"
+   ],
+   "gesucht": [
+    "Lotus Flower Tower southeast face 1968 McCarthy Frost Bill first ascent other routes Cirque of the Unclimbables",
+    "Lotus Flower Tower variation \"Lotus Flower Tower\" new line 5.11 OR 5.12 first free ascent climbers AAJ north ridge southwest face",
+    "Seite geöffnet https://www.mountainproject.com/route/105905655/southeast-face (Südostwand)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Lotus_Flower_Tower (Wikipedia)",
+    "Seite geöffnet https://gibell.net/cirque/guide_unabridged.html (Führer Cirque)"
+   ],
+   "offen": "Belegt: 1968, etwa 600 m, 18 Seillängen, V 5.10 (damals mit Haken, A1), 1977 frei durch Steve Levin, Mark Robinson und Sandy Stewart. Die Höhen der Zwischenpunkte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_LOTUS_FLOWER_TOWER_ORIGINAL_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Grat von Tathagata (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "William J. Buckingham",
+    "Hoadley",
+    "Krebs"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "5",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fairy Meadows",
+     "lat": 62.11,
+     "lon": -127.689,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Parrot Beak",
+     "lat": 62.1185,
+     "lon": -127.691,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Parrot Beak und Tathagata",
+     "lat": 62.1182,
+     "lon": -127.698,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tathagata Tower",
+     "lat": 62.11765,
+     "lon": -127.69967,
+     "z": 2530,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte vor dem Lotus Flower Tower",
+     "lat": 62.116,
+     "lon": -127.6985,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lotus Flower Tower",
+     "lat": 62.1143,
+     "lon": -127.697,
+     "z": 2570,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seitenmoräne und Gletscher",
+     "von_z": 1950,
+     "bis_z": 2150,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/"
+    },
+    {
+     "name": "Moosige Rinne mit Klemmblöcken und Bänder",
+     "von_z": 2150,
+     "bis_z": 2420,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/"
+    },
+    {
+     "name": "Nordgrat des Tathagata mit Riss und langer Wandlänge",
+     "von_z": 2420,
+     "bis_z": 2530,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/"
+    },
+    {
+     "name": "Südseite abwärts und abseilen",
+     "von_z": 2530,
+     "bis_z": 2480,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/",
+     "abseilen": true,
+     "hoehe_m": 40
+    },
+    {
+     "name": "Ausgesetzter Grat mit Wechten und steilem Schnee",
+     "von_z": 2480,
+     "bis_z": 2570,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/",
+    "https://en.wikipedia.org/wiki/Lotus_Flower_Tower",
+    "https://gibell.net/cirque/guide_unabridged.html"
+   ],
+   "gesucht": [
+    "Lotus Flower Tower 1960 first ascent Buckingham Tathagata Tower traverse Surdam Macomber American Alpine Journal",
+    "Lotus Flower Tower southeast face 1968 McCarthy Frost Bill first ascent other routes Cirque of the Unclimbables",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/ (Logan Mountains 1960)",
+    "Seite geöffnet https://gibell.net/cirque/guide_unabridged.html (Führer Cirque)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Lotus_Flower_Tower (Wikipedia)"
+   ],
+   "offen": "Belegt: 16. Juli 1960, von der Scharte über den Nordgrat des Tathagata Tower, Abseilen in die Scharte und über einen Grat mit Wechten zum Gipfel. Ein Grad ist nicht genannt; Punkte und Höhen geschätzt. Vom Tathagata geht es runter. Die Spielliste nennt William Buckner, richtig ist William J. Buckingham. Bei Hoadley und Krebs fehlt in der Quelle der Vorname."
+  },
+  {
+   "id": "MM_NEU_LOTUS_FLOWER_TOWER_SE_FACE_LEFT",
+   "name": "Südostwand links (Japanerweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Masakazu Fujiwara",
+    "Atsushi Saito",
+    "Eisaku Nozu"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.10 A2",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fairy Meadows",
+     "lat": 62.11,
+     "lon": -127.689,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostwand",
+     "lat": 62.11323,
+     "lon": -127.69585,
+     "z": 2000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Linker Riss unter dem Band",
+     "lat": 62.11335,
+     "lon": -127.6968,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band mit Biwakplatz",
+     "lat": 62.1136,
+     "lon": -127.6964,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Kopfwand",
+     "lat": 62.11385,
+     "lon": -127.6971,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lotus Flower Tower",
+     "lat": 62.1143,
+     "lon": -127.697,
+     "z": 2570,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Einstieg",
+     "von_z": 1950,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-logan-mountains-lotus-flower-tower/"
+    },
+    {
+     "name": "Eigene Seillängen links der Normallinie",
+     "von_z": 2000,
+     "bis_z": 2200,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-logan-mountains-lotus-flower-tower/"
+    },
+    {
+     "name": "Gemeinsam mit der Südostwand am Band",
+     "von_z": 2200,
+     "bis_z": 2280,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-logan-mountains-lotus-flower-tower/"
+    },
+    {
+     "name": "Linker Riss in der Kopfwand",
+     "von_z": 2280,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-logan-mountains-lotus-flower-tower/"
+    },
+    {
+     "name": "Gipfelausstieg",
+     "von_z": 2450,
+     "bis_z": 2570,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-logan-mountains-lotus-flower-tower/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-logan-mountains-lotus-flower-tower/",
+    "https://gibell.net/cirque/guide_unabridged.html"
+   ],
+   "gesucht": [
+    "Lotus Flower Tower new route west face OR east face first ascent American Alpine Journal Cirque of the Unclimbables",
+    "Lotus Flower Tower variation \"Lotus Flower Tower\" new line 5.11 OR 5.12 first free ascent climbers AAJ north ridge southwest face",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-logan-mountains-lotus-flower-tower/ (neue Route)",
+    "Seite geöffnet https://gibell.net/cirque/guide_unabridged.html (Führer Cirque)",
+    "Lotus Flower Tower East Buttress Collaer Lorenzi Warzee 1977 Belgian first ascent Cirque of Unclimbables"
+   ],
+   "offen": "Belegt: Juli, links vom Weg von 1968, ab der 10. Seillänge kurz gemeinsam, ab der 11. wieder im linken Riss, 20 Seillängen, VI 5.10 A2. Das Jahr 1990 steht im Führer von George Bell. Lage der Zwischenpunkte geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_LOTUS_FLOWER_TOWER_EAST_BUTTRESS",
+   "name": "Ostpfeiler, Südostwand (Belgierweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Jacques Collaer",
+    "Renzo Lorenzi",
+    "Francis Warzée"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V, A2",
+   "grad_uiaa": "6",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fairy Meadows",
+     "lat": 62.11,
+     "lon": -127.689,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": 62.114,
+     "lon": -127.694,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Ostpfeilers",
+     "lat": 62.1145,
+     "lon": -127.6948,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostzacken neben dem Hauptgipfel",
+     "lat": 62.1147,
+     "lon": -127.6962,
+     "z": 2500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Einstieg",
+     "von_z": 1950,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-northwest-territories-logan-mountains-bustle-tower-southeast-face-mount-sir-harrison-smith-north-buttress-tathagata-tower-east-face-crescent-peak-south-ridge-lo/"
+    },
+    {
+     "name": "Untere Pfeilerwand",
+     "von_z": 2050,
+     "bis_z": 2250,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-northwest-territories-logan-mountains-bustle-tower-southeast-face-mount-sir-harrison-smith-north-buttress-tathagata-tower-east-face-crescent-peak-south-ridge-lo/"
+    },
+    {
+     "name": "Obere Pfeilerwand zum Zacken",
+     "von_z": 2250,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-northwest-territories-logan-mountains-bustle-tower-southeast-face-mount-sir-harrison-smith-north-buttress-tathagata-tower-east-face-crescent-peak-south-ridge-lo/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-northwest-territories-logan-mountains-bustle-tower-southeast-face-mount-sir-harrison-smith-north-buttress-tathagata-tower-east-face-crescent-peak-south-ridge-lo/",
+    "https://gibell.net/cirque/guide_unabridged.html",
+    "https://gibell.net/cirque/LFTEastButtress.html"
+   ],
+   "gesucht": [
+    "Lotus Flower Tower East Buttress Collaer Lorenzi Warzee 1977 Belgian first ascent Cirque of Unclimbables",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-northwest-territories-logan-mountains-bustle-tower-southeast-face-mount-sir-harrison-smith-north-buttress-tathagata-tower-east-face-crescent-peak-south-ridge-lo/ (Belgier 1977)",
+    "Seite geöffnet https://gibell.net/cirque/LFTEastButtress.html (Ostpfeiler)",
+    "Seite geöffnet https://gibell.net/cirque/guide_unabridged.html (Führer Cirque)",
+    "Lotus Flower Tower new route west face OR east face first ascent American Alpine Journal Cirque of the Unclimbables"
+   ],
+   "offen": "Belegt: 18. und 19. Juli 1977, UIAA V und A2 (Führer: V 5.6 A2), neuer Einstieg 2003 durch Kevin Jones und Bryan Palmintier. Die Route endet auf dem Zacken östlich des Hauptgipfels. Das American Alpine Journal nennt sie Ostwand des Tathagata; laut George Bell ist es der Ostpfeiler des Lotus Flower Tower. Verlauf geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LOTUS_FLOWER_TOWER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Grat vom Tathagata)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "William J. Buckingham",
+    "Hoadley",
+    "Krebs"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "5",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fairy Meadows",
+     "lat": 62.11,
+     "lon": -127.689,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Parrot Beak",
+     "lat": 62.1185,
+     "lon": -127.691,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Parrot Beak und Tathagata",
+     "lat": 62.1182,
+     "lon": -127.698,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tathagata Tower",
+     "lat": 62.11765,
+     "lon": -127.69967,
+     "z": 2530,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte vor dem Lotus Flower Tower",
+     "lat": 62.116,
+     "lon": -127.6985,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lotus Flower Tower",
+     "lat": 62.1143,
+     "lon": -127.697,
+     "z": 2570,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seitenmoräne und Gletscher",
+     "von_z": 1950,
+     "bis_z": 2150,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/"
+    },
+    {
+     "name": "Moosige Rinne mit Klemmblöcken und Bänder",
+     "von_z": 2150,
+     "bis_z": 2420,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/"
+    },
+    {
+     "name": "Nordgrat des Tathagata mit Riss und langer Wandlänge",
+     "von_z": 2420,
+     "bis_z": 2530,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/"
+    },
+    {
+     "name": "Südseite abwärts und abseilen",
+     "von_z": 2530,
+     "bis_z": 2480,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/",
+     "abseilen": true,
+     "hoehe_m": 40
+    },
+    {
+     "name": "Ausgesetzter Grat mit Wechten und steilem Schnee",
+     "von_z": 2480,
+     "bis_z": 2570,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/",
+    "https://en.wikipedia.org/wiki/Lotus_Flower_Tower",
+    "https://gibell.net/cirque/guide_unabridged.html"
+   ],
+   "gesucht": [
+    "Lotus Flower Tower 1960 first ascent Buckingham Tathagata Tower traverse Surdam Macomber American Alpine Journal",
+    "Lotus Flower Tower southeast face 1968 McCarthy Frost Bill first ascent other routes Cirque of the Unclimbables",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-logan-mountains-1960/ (Logan Mountains 1960)",
+    "Seite geöffnet https://gibell.net/cirque/guide_unabridged.html (Führer Cirque)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Lotus_Flower_Tower (Wikipedia)"
+   ],
+   "offen": "Gewählt ist der Weg der Erstbesteigung, weil er leichter eingeschätzt wird als die steilen Wände. Das ist eine Einschätzung. Vom Tathagata geht es runter.",
+   "gleich_wie": "ROUTE_LOTUS_FLOWER_TOWER_ORIGINAL_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LOTUS_FLOWER_TOWER_ABSTIEG",
+   "name": "Üblicher Abstieg (Abseilen über die Südostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fairy Meadows",
+     "lat": 62.11,
+     "lon": -127.689,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostwand",
+     "lat": 62.11323,
+     "lon": -127.69585,
+     "z": 2000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Lotus Flower Tower",
+     "lat": 62.1143,
+     "lon": -127.697,
+     "z": 2570,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wiese und Schutt zum Einstieg",
+     "von_z": 1950,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105905655/southeast-face"
+    },
+    {
+     "name": "Etwa 15 Abseilstellen über die Südostwand",
+     "von_z": 2000,
+     "bis_z": 2570,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105905655/southeast-face",
+     "abseilen": true,
+     "hoehe_m": 570
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105905655/southeast-face"
+   ],
+   "gesucht": [
+    "Lotus Flower Tower southeast face 1968 McCarthy Frost Bill first ascent other routes Cirque of the Unclimbables",
+    "Seite geöffnet https://www.mountainproject.com/route/105905655/southeast-face (Südostwand)",
+    "Lotus Flower Tower new route west face OR east face first ascent American Alpine Journal Cirque of the Unclimbables"
+   ],
+   "offen": "Belegt: abseilen über den Aufstieg, oben an festen Ständen; unter dem großen Band weicht die Abseilpiste in die Wand aus, damit die Seile nicht im Kamin hängen. Gesamthöhe geschätzt."
+  }
+ ]
+}

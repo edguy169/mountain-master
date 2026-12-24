@@ -1305,7 +1305,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 218.1 Mackenzie Mountains (1 Ziele, 2 Einträge)
 
-- [ ] Lotus Flower Tower (2570 m), 2, `recherche/massiv_178/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_MACKENZIE_MOUNTAINS_LOTUS_FLOWER_TOWER.json`
+- [x] Lotus Flower Tower (2570 m), 2, `recherche/massiv_178/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_MACKENZIE_MOUNTAINS_LOTUS_FLOWER_TOWER.json`
 
 ### Stück 278.1 Zion Canyon (2 Ziele, 3 Einträge)
 
