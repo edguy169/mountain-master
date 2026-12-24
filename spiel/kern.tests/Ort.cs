@@ -8,7 +8,7 @@ public static class Ort
     public const string Yosemite = "massiv_09_yosemite";
     public const string Eiger = "massiv_06_eiger_moench_jungfrau";
     /// <summary>Liegt nur im Kartenprojekt.</summary>
-    public const string WadiRum = "massiv_128_wadi_rum";
+    public const string WadiRum = "massiv_128_wadi_rum", Fraenkische = "massiv_48_fraenkische_schweiz";
 
     /// <summary>
     /// Der Hauptordner, unter dem diese Karte liegt: hier im Projekt oder im Kartenprojekt mountain-master-maps, wenn es daneben liegt oder MM_KARTEN dorthin zeigt. null, wenn sie fehlt.
@@ -54,7 +54,7 @@ public static class Ort
         // seit Schritt 4c gepackt (.mmf, .mmn), die Höhen einer Stufe brauchen auch die Stufen darüber
         foreach (string n in new[] { "massiv.json", "felder.json", "felder.bin", "felder.mmf", "nachbarn.json", "nachbarn.bin", "nachbarn.mmn", "routen.json", "orte.json", "waende/netze.mmw" }
                      .Where(n => File.Exists(Path.Combine(quelle, n)))
-                     .Concat(Directory.GetFiles(Path.Combine(quelle, "gelaende"), "*.mmk").Where(f => Path.GetFileName(f)[0] - '0' <= Massiv.HoehenStufe).Select(f => Path.Combine("gelaende", Path.GetFileName(f)))))
+                     .Concat(Directory.GetFiles(Path.Combine(quelle, "gelaende"), "*.mmk").Where(f => Path.GetFileName(f)[0] - '0' <= 2).Select(f => Path.Combine("gelaende", Path.GetFileName(f)))))
         {
             Directory.CreateDirectory(Path.GetDirectoryName(Path.Combine(z2, n))!);
             File.Copy(Path.Combine(quelle, n), Path.Combine(z2, n));

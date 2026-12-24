@@ -12,8 +12,13 @@ W = WL.W
 def summe(a, art='<i4'): return hashlib.sha256(np.asarray(a, art).tobytes()).hexdigest()
 def z(x): return '%.9f' % x
 
+def stufe_im_spiel(ordner):
+    """Die Stufe der Höhen, die das Spiel nimmt (S4.5c): die gröbste mit höchstens 20 m je Punkt, im Klettergarten die feinste"""
+    M = json.load(open(os.path.join(ordner, 'massiv.json'), encoding='utf8')); R = [s['res'] for s in M['pyramide']['stufen']]
+    return len(R) - 1 if M.get('art') == 'Klettergarten' else next((i for i, r in enumerate(R) if r <= 20), len(R) - 1)
+
 def lauf():
-    O = os.path.join(WURZEL, 'massive', 'massiv_09_yosemite'); si = WL.Sicht(O); r = Zufall(5); nR = len(si.linien); R = {}
+    O = os.path.join(WURZEL, 'massive', 'massiv_09_yosemite'); si = WL.Sicht(O, stufe_im_spiel(O)); r = Zufall(5); nR = len(si.linien); R = {}
     R['sicht'] = dict(routen=nR, felder=[len(si.felder), summe(si.felder)], zahl=summe(si.zahl), neben=summe(si.neben, 'u1'), linien=summe(np.concatenate(si.linien)), stein=int(si.stein.sum()),
                       seite=summe(si.seite), reihe=[int(q) for q in si.reihe], bilder=[[int(q), z(si.bilder[q][0]), int(si.bilder[q][1].sum())] for q in si.reihe])
     R['vergleich'] = {}

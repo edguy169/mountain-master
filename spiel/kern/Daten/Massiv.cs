@@ -26,8 +26,8 @@ public sealed record SpaltenInfo(string Name, string Typ, int Von);
 /// </summary>
 public sealed class Massiv : IDisposable
 {
-    /// <summary>Stufe der Höhen, mit der gerechnet wird, was man von wo sieht (dieselbe wie in verfahren/spiel/wissen_lernen.py).</summary>
-    public const int HoehenStufe = 2;
+    /// <summary>So fein müssen die Höhen mindestens sein, mit denen gerechnet wird, was man von wo sieht, in Metern je Punkt. Siehe <see cref="HoehenStufe"/>.</summary>
+    public const double HoehenRes = 20;
 
     private readonly Dictionary<string, Array> _spalten = new(StringComparer.Ordinal);
 
@@ -381,46 +381,50 @@ public sealed class Massiv : IDisposable
         const int kachel = 512;
         string gel = Path.Combine(ordner, "gelaende");
         if (!kopf.TryGetProperty("pyramide", out var py) || !py.TryGetProperty("stufen", out var stufen) || stufen.ValueKind != JsonValueKind.Array || stufen.GetArrayLength() == 0) return;
-        int stufe = Math.Min(HoehenStufe, stufen.GetArrayLength() - 1);
-        double res = stufen[stufe].GetProperty("res").GetDouble();
-        string anfang = stufe.ToString(CultureInfo.InvariantCulture) + "_";
-        var kacheln = new List<(string Datei, int X, int Y)>();
-        if (py.TryGetProperty("vorhanden", out var da) && da.TryGetProperty(stufe.ToString(CultureInfo.InvariantCulture), out var liste))
-            foreach (var k in liste.EnumerateArray()) kacheln.Add(($"gelaende/{anfang}{k[0].GetInt32()}_{k[1].GetInt32()}.mmk", k[0].GetInt32(), k[1].GetInt32()));
-        if (kacheln.Count == 0) return;
-        int nx = kacheln.Max(k => k.X + 1) * kachel + 1, ny = kacheln.Max(k => k.Y + 1) * kachel + 1;
-        var z = new float[checked(nx * ny)];
+        var res = stufen.EnumerateArray().Select(x => x.GetProperty("res").GetDouble()).ToArray(); bool garten = Text(kopf, "art") == "Klettergarten"; int grob = HoehenStufe(res, false), stufe = HoehenStufe(res, garten);
+        List<(string Datei, int X, int Y)> Kacheln(int st)
+        {
+            var l = new List<(string, int, int)>(); string s = st.ToString(CultureInfo.InvariantCulture);
+            if (py.TryGetProperty("vorhanden", out var da) && da.TryGetProperty(s, out var liste)) foreach (var k in liste.EnumerateArray()) { int x = k[0].GetInt32(), y = k[1].GetInt32(); l.Add(($"gelaende/{s}_{x}_{y}.mmk", x, y)); }
+            return l;
+        }
+        if (Kacheln(stufe).Count == 0) return;
         // Seit Schritt 4c (MMK2) steht in einer Kachel nur, was zur Kachel der Stufe darüber dazukommt. Deshalb Stufe für Stufe von oben.
-        var fertig = new Dictionary<(int X, int Y), int[]>();
+        var fertig = new Dictionary<(int X, int Y), int[]>(); Hoehengitter? gitter = null; bool mmk2 = Text(py, "format") == "MMK2";
         for (int st = 0; st <= stufe; st++)
         {
-            var hier = new List<(string Datei, int X, int Y)>();
-            if (st == stufe) hier = kacheln;
-            else if (py.TryGetProperty("vorhanden", out var vh) && vh.TryGetProperty(st.ToString(CultureInfo.InvariantCulture), out var l2) && Text(py, "format") == "MMK2")
-                foreach (var k in l2.EnumerateArray()) hier.Add(($"gelaende/{st.ToString(CultureInfo.InvariantCulture)}_{k[0].GetInt32()}_{k[1].GetInt32()}.mmk", k[0].GetInt32(), k[1].GetInt32()));
-            var berichte = hier.Select(_ => new LadeBericht()).ToArray();
-            var q = new int[hier.Count][];
-            var eltern = fertig;
-            int stJetzt = st;
+            bool lesen = st == stufe || garten && st >= grob; if (!lesen && !mmk2) continue;
+            var hier = Kacheln(st); int spalten = hier.Count == 0 ? 0 : hier.Max(k => k.X + 1), zeilen = hier.Count == 0 ? 0 : hier.Max(k => k.Y + 1), nx = spalten * kachel + 1;
+            // Ein ganzes Massiv ist ein einziges Gitter. Im Klettergarten wäre das bei 2 m je Punkt viel zu groß, dort bleibt es bei den Kacheln, die es gibt
+            var z = lesen && !garten ? new float[checked(nx * (zeilen * kachel + 1))] : null; var einzeln = lesen && garten ? new float[]?[spalten * zeilen] : null;
+            var berichte = hier.Select(_ => new LadeBericht()).ToArray(); var q = new int[hier.Count][]; var eltern = fertig;
             Parallel.For(0, hier.Count, i =>
             {
-                byte[]? gepackt = LeseBytes(ordner, kurz, hier[i].Datei, berichte[i]);
+                var (datei, X, Y) = hier[i]; byte[]? gepackt = LeseBytes(ordner, kurz, datei, berichte[i]);
                 if (gepackt is null) return;
                 try
                 {
-                    var (hoehen, grund, schritt) = Packung.KachelHoehen(gepackt, kachel + 1, eltern.GetValueOrDefault((hier[i].X / 2, hier[i].Y / 2)), hier[i].X, hier[i].Y);
+                    var (hoehen, grund, schritt) = Packung.KachelHoehen(gepackt, kachel + 1, eltern.GetValueOrDefault((X / 2, Y / 2)), X, Y);
                     q[i] = hoehen;
-                    if (stJetzt < stufe) return;
-                    for (int j = 0; j <= kachel; j++)
-                        for (int k = 0, von = (hier[i].Y * kachel + j) * nx + hier[i].X * kachel; k <= kachel; k++) z[von + k] = (float)(grund + hoehen[j * (kachel + 1) + k] * schritt);
+                    if (z is not null) for (int j = 0; j <= kachel; j++) for (int k = 0, von = (Y * kachel + j) * nx + X * kachel; k <= kachel; k++) z[von + k] = (float)(grund + hoehen[j * (kachel + 1) + k] * schritt);
+                    if (einzeln is not null) { var f = new float[hoehen.Length]; for (int k = 0; k < f.Length; k++) f[k] = (float)(grund + hoehen[k] * schritt); einzeln[Y * spalten + X] = f; }
                 }
-                catch (Exception e) when (e is InvalidDataException or EndOfStreamException) { berichte[i].Fehler(kurz + "/" + hier[i].Datei, "welt.hoehen_kaputt", ("grund", e.Message)); }
+                catch (Exception e) when (e is InvalidDataException or EndOfStreamException) { berichte[i].Fehler(kurz + "/" + datei, "welt.hoehen_kaputt", ("grund", e.Message)); }
             });
             foreach (var x in berichte) b.Uebernimm(x);
+            if (z is not null) gitter = new Hoehengitter(res[st], nx, zeilen * kachel + 1, z); else if (einzeln is { Length: > 0 }) gitter = new Hoehengitter(res[st], kachel, spalten, einzeln, gitter);
             fertig = new Dictionary<(int X, int Y), int[]>();
             for (int i = 0; i < hier.Count; i++) if (q[i] is not null) fertig[(hier[i].X, hier[i].Y)] = q[i];
         }
-        Hoehen = new Hoehengitter(res, nx, ny, z);
+        Hoehen = gitter;
+    }
+
+    /// <summary>Welche Stufe das Spiel nimmt: die gröbste mit höchstens 20 m je Punkt, im Klettergarten die feinste. Gibt es keine so feine, die feinste.</summary>
+    /// <param name="res">Meter je Punkt, die gröbste Stufe zuerst.</param>
+    public static int HoehenStufe(IReadOnlyList<double> res, bool klettergarten)
+    {
+        if (!klettergarten) for (int i = 0; i < res.Count; i++) if (res[i] <= HoehenRes) return i;
+        return res.Count - 1;
     }
 
     /// <summary>Hat eine Angabe eine ganz andere Form als in FORMAT.md, wird das gemeldet und das Spiel bricht nicht ab.</summary>

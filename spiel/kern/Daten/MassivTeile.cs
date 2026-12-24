@@ -97,8 +97,9 @@ public sealed class Wandnetz
 }
 
 /// <summary>
-/// Höhen des Geländes als Gitter, für die Frage, was man von wo sieht (P104). Eine mittlere Stufe der Karte reicht dafür.
+/// Höhen des Geländes als Gitter, für die Frage, was man von wo sieht (P104). Dafür reicht die gröbste Stufe der Karte mit höchstens 20 m je Punkt, in einem Klettergarten braucht es die feinste (S4.5c).
 /// Punkt (i, j) liegt bei x = i mal Res, y = j mal Res. Außerhalb ist die Höhe 0, dort verdeckt also nichts.
+/// Die feinste Stufe gibt es nur, wo es auf Einzelheiten ankommt. Dort liegt sie in Kacheln, und wo eine fehlt, gilt die nächstgröbere Stufe.
 /// </summary>
 public sealed class Hoehengitter
 {
@@ -109,10 +110,25 @@ public sealed class Hoehengitter
 
     public Hoehengitter(double res, int nx, int ny, float[] z) { Res = res; Nx = nx; Ny = ny; Z = z; }
 
+    private readonly float[]?[]? _kacheln; private readonly int _kachel, _spalten, _zeilen; private readonly Hoehengitter? _grob;
+    /// <summary>Nur einzelne Kacheln, je kachel mal kachel Zellen mit einem Punkt mehr am Rand.</summary>
+    /// <param name="grob">Gilt, wo eine Kachel fehlt.</param>
+    public Hoehengitter(double res, int kachel, int spalten, float[]?[] kacheln, Hoehengitter? grob)
+    {
+        Res = res; Z = Array.Empty<float>(); _kachel = kachel; _spalten = spalten; _zeilen = kacheln.Length / Math.Max(1, spalten); _kacheln = kacheln; _grob = grob;
+        int Weit(int kachelnHier, int? n) => Math.Max(kachelnHier * kachel, n is int x ? (int)Math.Round((x - 1) * grob!.Res / res) : 0) + 1; Nx = Weit(_spalten, grob?.Nx); Ny = Weit(_zeilen, grob?.Ny);
+    }
+
     public float An(double x, double y)
     {
         double a = Math.Round(x / Res), b = Math.Round(y / Res);     // halbe Schritte zur geraden Zahl, wie numpy
         int i = a <= 0 ? 0 : a >= int.MaxValue ? int.MaxValue : (int)a, j = b <= 0 ? 0 : b >= int.MaxValue ? int.MaxValue : (int)b;
+        if (_kacheln is not null)
+        {
+            // Der letzte Punkt einer Kachel gehört auch der nächsten, am Rand gilt die davor
+            int kx = i / _kachel, ky = j / _kachel; if (kx == _spalten && i == kx * _kachel) kx--; if (ky == _zeilen && j == ky * _kachel) ky--;
+            return kx < _spalten && ky < _zeilen && _kacheln[ky * _spalten + kx] is { } k ? k[(j - ky * _kachel) * (_kachel + 1) + i - kx * _kachel] : _grob?.An(x, y) ?? 0f;
+        }
         return i >= Nx || j >= Ny ? 0f : Z[j * Nx + i];
     }
 }
