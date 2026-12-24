@@ -1,0 +1,89 @@
+{
+ "nr": 98,
+ "name": "Principal Cordillera, Cerro Mercedario",
+ "ordner": "massiv_98_principal_cordillera_cerro_mercedario",
+ "stueck": "122.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  98
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32719,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 2200,
+ "schneegrenze": 4950,
+ "hauptwind_grad": 282,
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Cerro Mercedario",
+   "lat": -31.97927,
+   "lon": -70.11309,
+   "z": 6720,
+   "id": "OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_MERCEDARIO",
+   "suche_m": 150
+  },
+  {
+   "name": "Cerro Ramada",
+   "lat": -32.08309,
+   "lon": -70.01809,
+   "z": 6384,
+   "id": "OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_RAMADA",
+   "suche_m": 150
+  },
+  {
+   "name": "Cerro La Mesa",
+   "lat": -32.06395,
+   "lon": -70.11421,
+   "z": 6200,
+   "id": "OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_LA_MESA",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 3700,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "grob_rand": [
+  0.15,
+  0.2,
+  0.15,
+  0.2
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Alle Linien hat das Programm selbst gelegt (rechnen), 17 von 22 Routen sind geschätzt. Von Hand wurde nichts berichtigt, die Lageprüfung meldet nichts Falsches.",
+  "Versuch am Südgrat der Mesa 1957. Die Lageprüfung meldet Prüfen, die Linie liegt eher auf der Südwestseite (gemessen 211 bis 250 Grad statt 180). Nicht berichtigt.",
+  "Südwand Mercedario, japanische Route 1968. Die Südwandbasis liegt im Gelände auf 4557 m statt 4400 m.",
+  "Gestein Andesit, brüchig, geschätzt nach der Recherche (brüchiger Fels, viel Schutt). Der Vorschlag des Programms war Gneis.",
+  "Schneegrenze 4950 m ist der Vorschlag des Programms. Baumgrenze 2200 m und Gras bis 3700 m sind geschätzt, im Stück wächst kein Wald.",
+  "Satellitenbild aus dem Südsommer (Januar bis März).",
+  "Gipfelhöhen in den 30 m Höhen etwas zu niedrig (Mercedario 8 m, Ramada 10 m, La Mesa 29 m), das Programm hat sie angehoben.",
+  "Die Grenze ist ein Ring um alle Routen und Lager (599 km² statt 328 km² der Liste). Ohne Ring lief die Karte bis ins Tiefland (1129 km²)."
+ ]
+}
