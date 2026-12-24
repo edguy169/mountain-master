@@ -80,7 +80,7 @@ public sealed partial class Gemeinschaft
     /// <summary>Haben sie denselben Weg vor sich? Dann zählt, was die Führer davon halten.</summary>
     private void ZusammenWeiter(Team t, Berggruppe g, Team o, Berggruppe b)
     {
-        if (g.Abwaerts != b.Abwaerts || g.Weg.Route?.Id is not { } route && g.Weg.Stellen[0].Linie is null || g.Umgekehrt != b.Umgekehrt || g.Weg.Stellen.Count != b.Weg.Stellen.Count || g.Naechste.FeldVon != b.Naechste.FeldVon || g.Weg.Stellen[^1].FeldBis != b.Weg.Stellen[^1].FeldBis || g.Stelle >= g.Weg.Stellen.Count) return;
+        if (g.Stelle >= g.Weg.Stellen.Count || b.Stelle >= b.Weg.Stellen.Count || g.Abwaerts != b.Abwaerts || g.Weg.Route?.Id is not { } route && g.Weg.Stellen[0].Linie is null || g.Umgekehrt != b.Umgekehrt || g.Weg.Stellen.Count != b.Weg.Stellen.Count || g.Naechste.FeldVon != b.Naechste.FeldVon || g.Weg.Stellen[^1].FeldBis != b.Weg.Stellen[^1].FeldBis) return;
         if (!_gefragt.Add(Paar(g, b))) return; var a1 = t.Sprecher(g); var b1 = o.Sprecher(b); if (Lohnt(t, g, a1, o, b, b1) is not { } s1 || Lohnt(o, b, b1, t, g, a1) is not { } s2) return;
         bool namenlos = t.Art == Teamart.Hobby || o.Art == Teamart.Hobby, land = a1.Wer.Land == b1.Wer.Land, not = s1.A.GefahrAllein > s1.A.Grenze || s2.A.GefahrAllein > s2.A.Grenze; var p1 = a1.Jetzt(g.Jetzt); var p2 = b1.Jetzt(b.Jetzt); bool ja, jb;
         var wie = R.Konkurrenz.TunSichZusammen(t.Will, o.Will, R.Konkurrenz.Punkte(p1.Wesen, a1.Ziel, p1.Sympathie(p2), Lage(s1, s2)), R.Konkurrenz.Punkte(p2.Wesen, b1.Ziel, p2.Sympathie(p1), Lage(s2, s1)), land);
@@ -92,25 +92,27 @@ public sealed partial class Gemeinschaft
         Verbinde(t, g, o, b, !namenlos && (s1.Seil || s2.Seil));
     }
 
-    private readonly record struct Sicht(Entscheidung.Anschluss A, bool Seil, double Stunden);
+    private readonly record struct Sicht(Entscheidung.Anschluss A, bool Seil, double Stunden, bool ZuSchwer);
     private static Konkurrenz.Lage Lage(Sicht ich, Sicht er)
     {
-        var l = Konkurrenz.Lage.Keine; if (ich.A.GefahrAllein > ich.A.Grenze || ich.Seil) l |= Konkurrenz.Lage.AlleinZuSchwer; if (er.Stunden <= .8 * ich.Stunden) l |= Konkurrenz.Lage.AndererSchneller; if (ich.Stunden <= .8 * er.Stunden) l |= Konkurrenz.Lage.SelbstSchneller; return l;
+        var l = Konkurrenz.Lage.Keine; if (ich.ZuSchwer || ich.Seil) l |= Konkurrenz.Lage.AlleinZuSchwer; if (er.Stunden <= .8 * ich.Stunden) l |= Konkurrenz.Lage.AndererSchneller; if (ich.Stunden <= .8 * er.Stunden) l |= Konkurrenz.Lage.SelbstSchneller; return l;
     }
 
-    /// <summary>Wie gefährlich das nächste Stück dem Führer allein vorkommt und wie gefährlich zusammen. Zusammen steigt am Seil der Beste von allen vor, und jeder weiß, was der andere weiß.</summary>
+    /// <summary>Wie gefährlich die schwerste Stelle vor ihnen dem Führer allein vorkommt und wie gefährlich zusammen (P170). Zusammen steigt am Seil der Beste von allen vor, und jeder weiß, was der andere weiß.</summary>
     private Sicht? Lohnt(Team t, Berggruppe g, Mitglied chef, Team o, Berggruppe b, Mitglied anderer)
     {
         var leute = g.Lebende.ToArray(); var alle = leute.Select(l => l.Jetzt(g.Jetzt)).ToArray(); var ich = alle[Array.IndexOf(leute, chef)]; double grenze = E.Grenze(ich, new Zielumstand(chef.Ziel, g.Neuland, g.Geschafft > .5 && !g.Abwaerts));
+        int schwer = g.Stelle; for (int i = g.Stelle + 1; i < g.Weg.Stellen.Count; i++) if (g.Weg.Stellen[i].Wert > g.Weg.Stellen[schwer].Wert) schwer = i;
         Mitglied[] Seil(IEnumerable<Mitglied> wer) => wer.Distinct().Take(3).ToArray(); double Ende(Berggruppe x) => x.Plan.StundenAb[x.Stelle]; double rest = Math.Max(.01, g.Plan.Energie(chef.Nummer, g.Stelle, g.Weg.Stellen.Count));
-        double Gefahr(Mitglied[] seil, out Stueckblick? x) { x = V.Stueck(seil, g.Weg, g.Stelle, Technik.Ueblich, g.Jetzt, g.Abwaerts, g.Zelt); if (x is null) return 100; int i = Array.IndexOf(seil, chef); return E.Gefahr(ich, new Moeglichkeit(Was.Weiter) { Stunden = x.Stunden, Chance = x.Schlimm[i], Summe = x.Summe[i], Wetter = x.Wetter, Nacht = x.ImDunkeln, Rueckweg = Math.Min(9, chef.Koerper.Energie / rest) }, alle); }
-        double allein = Gefahr(Seil(leute.Prepend(chef)), out _); var bester = b.Lebende.MaxBy(l => g.Naechste.Wert >= 3 ? Math.Max(l.Koerper.Koennen(Faehigkeit.Fels), l.Koerper.Koennen(Faehigkeit.Eis)) : l.Koerper.Koennen(Faehigkeit.Ausdauer)); if (bester is null) return null;
-        double zusammen = Gefahr(Seil(new[] { chef, bester }.Concat(leute)), out _), schwach = 0; var sie = V.Stueck(b.Lebende.Take(3).ToArray(), b.Weg, b.Stelle, Technik.Ueblich, g.Jetzt, b.Abwaerts, b.Zelt); if (sie is not null) foreach (var s in sie.Summe) if (s is { } y) schwach = Math.Min(schwach, y);
-        double ihr = Math.Max(.01, Ende(b)), mein = Math.Max(.01, Ende(g)); return new(new(allein, Math.Min(allein, zusammen), grenze, mein / ihr, schwach, chef.Naehe(anderer.Nummer) is var n && chef.Steht is null ? Entscheiden.Naehe.Fremder : n, chef.Ziel), zusammen < allein - 1, mein);
+        double Gefahr(Mitglied[] seil, out Stueckblick? x) { x = V.Stueck(seil, g.Weg, schwer, Technik.Ueblich, g.Jetzt, g.Abwaerts, g.Zelt); if (x is null) return 100; int i = Array.IndexOf(seil, chef); return E.Gefahr(ich, new Moeglichkeit(Was.Weiter) { Stunden = x.Stunden, Chance = x.Schlimm[i], Summe = x.Summe[i], Wetter = x.Wetter, Nacht = x.ImDunkeln, Rueckweg = Math.Min(9, chef.Koerper.Energie / rest) }, alle); }
+        double allein = Gefahr(Seil(leute.Prepend(chef)), out _); var bester = b.Lebende.MaxBy(l => g.Weg.Stellen[schwer].Klettern ? Math.Max(l.Koerper.Koennen(Faehigkeit.Fels), l.Koerper.Koennen(Faehigkeit.Eis)) : l.Koerper.Koennen(Faehigkeit.Ausdauer)); if (bester is null) return null;
+        double zusammen = Gefahr(Seil(new[] { chef, bester }.Concat(leute)), out _), schwach = 0; var sie = V.Stueck(b.Lebende.Take(3).ToArray(), g.Weg, schwer, Technik.Ueblich, g.Jetzt, b.Abwaerts, b.Zelt); if (sie is not null) foreach (var s in sie.Summe) if (s is { } y) schwach = Math.Min(schwach, y);
+        double ihr = Math.Max(.01, Ende(b)), mein = Math.Max(.01, Ende(g)); return new(new(allein, Math.Min(allein, zusammen), g.Abwaerts ? grenze : 101, mein / ihr, schwach, chef.Naehe(anderer.Nummer) is var n && chef.Steht is null ? Entscheiden.Naehe.Fremder : n, chef.Ziel), zusammen < allein - 1, mein, allein > grenze);          // hinauf können sie immer noch umkehren, Hilfe brauchen sie erst, wenn sie allein nicht mehr hinunterkommen
     }
 
     private void Verbinde(Team t, Berggruppe g, Team o, Berggruppe b, bool fest)
     {
+        Zusammen.RemoveAll(w => !w.Fest && (w.A == g && w.B == b || w.A == b && w.B == g));
         // Fest zusammen gehen sie in der Tour des Spielers weiter, sonst bei dem, dessen Wort mehr zählt
         if (o == Spieler || t != Spieler && fest && Gewicht(o, b) > Gewicht(t, g)) (t, g, o, b) = (o, b, t, g);
         t.Tour!.Melde(g, "berg.zusammengeschlossen"); o.Tour!.Melde(b, "berg.zusammengeschlossen"); _erlaubt[(t.Nr, o.Nr)] = _erlaubt[(o.Nr, t.Nr)] = true; V.Vergiss();
@@ -129,14 +131,23 @@ public sealed partial class Gemeinschaft
     /// <summary>Zusammen geht man bis zum nächsten Lager, zur nächsten Hütte oder bis ins Tal, oder bis sich einer weigert. Wer hilft, bleibt dabei, bis sie unten sind.</summary>
     private void PruefeVerbund(Team t, Berggruppe g, Weg weg, int stelle)
     {
-        for (int i = Zusammen.Count - 1; i >= 0; i--)
+        foreach (var v in Zusammen.ToArray())
         {
-            var v = Zusammen[i]; if (v.A != g && v.B != g && !(v.Fest && v.TeamA == t)) continue;
+            if (v.A != g && v.B != g && !(v.Fest && v.TeamA == t)) continue;
             if (v.KommtUm is not null) { if (v.TeamA.Tour!.Gruppen.Any(x => x.Leute.Any(v.Gaeste.Contains))) { v.KommtUm = null; v.TeamB.Vertreter = v.TeamB.Sprecher(v.B); Bergtour.GehtMit(v.B); } else { if (v.A.Not is null || v.A.Stand != Gruppenstand.Unterwegs) Trenne(v); continue; } }
             bool platz = !v.Hilft && ReferenceEquals(weg, g.Weg) && g.Stelle > stelle && g.Stelle <= weg.Stellen.Count && weg.Stellen[g.Stelle - 1].Ort is >= 0 and var o && _g.Orte[o].Art is "huette" or "lager", vorbei = v.A.Stand != Gruppenstand.Unterwegs || !v.Fest && v.B.Stand != Gruppenstand.Unterwegs;
-            if (!v.Fest) { if (platz || vorbei || v.A.Abwaerts != v.B.Abwaerts || v.A.Umgekehrt != v.B.Umgekehrt || Abstand(v.A.Feld, v.B.Feld) > 2 * R.RufweiteM) Trenne(v); continue; }
+            if (!v.Fest) { if (platz || vorbei || v.A.Abwaerts != v.B.Abwaerts || v.A.Umgekehrt != v.B.Umgekehrt || Abstand(v.A.Feld, v.B.Feld) > 2 * R.RufweiteM) Trenne(v); else AnsSeil(v); continue; }
             var bei = v.TeamA.Tour!.Gruppen.Where(x => x.Leute.Any(v.Gaeste.Contains)).ToArray(); if (platz && v.A == g || bei.Length != 1 || bei[0] != v.A || vorbei) Trenne(v);
         }
+    }
+
+    /// <summary>Fest wird es erst, wenn man zusammen am Seil geht (P170). Kommen lose verbundene Gruppen an eine Kletterstelle, an der das für einen besser ist, überlegen beide Führer noch einmal.</summary>
+    private void AnsSeil(Verbund v)
+    {
+        var (a, b) = (v.A, v.B); if (v.Geklaert || v.TeamA.Art == Teamart.Hobby || v.TeamB.Art == Teamart.Hobby || a.Stelle != b.Stelle || a.Stelle == v.GeprueftAn || a.Stelle >= a.Weg.Stellen.Count || b.Stelle >= b.Weg.Stellen.Count || !a.Naechste.Klettern || a.Naechste.FeldVon != b.Naechste.FeldVon) return;
+        v.GeprueftAn = a.Stelle; var a1 = v.TeamA.Sprecher(a); var b1 = v.TeamB.Sprecher(b); if (Lohnt(v.TeamA, a, a1, v.TeamB, b, b1) is not { } s1 || Lohnt(v.TeamB, b, b1, v.TeamA, a, a1) is not { } s2 || !s1.Seil && !s2.Seil) return;
+        var (ja, jb) = E.Zusammen(a1.Jetzt(a.Jetzt), b1.Jetzt(b.Jetzt), s1.A, s2.A); if (FragtIhn(a) ? !jb : !ja || !jb) return; v.Geklaert = true;
+        if (FragtIhn(a)) { v.TeamA.Tour!.Melde(a, "berg.zusammen_frage", new[] { b1.Nummer }); _fragen.Add(new(Teamfragenart.Zusammen, a, v.TeamB, b, true)); } else Verbinde(v.TeamA, a, v.TeamB, b, true);
     }
 
     private void Trenne(Verbund v)

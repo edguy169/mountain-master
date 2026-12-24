@@ -74,5 +74,7 @@ public sealed class Verbund
     public bool Hilft { get; init; } public DateTime? KommtUm { get; internal set; }
     /// <summary>Wer aus B gerade bei A mitgeht.</summary>
     internal List<Mitglied> Gaeste { get; init; } = new();
+    /// <summary>Gehen sie nur lose zusammen: An dieser Stelle haben sie zuletzt überlegt, ob ein gemeinsames Seil besser ist. Sind sie sich darüber einig geworden, fragen sie nicht noch einmal.</summary>
+    internal int GeprueftAn = -1; internal bool Geklaert;
     internal int Stuecke, Gipfel, Vorfaelle, Rasten;       // ab hier gehört, was A aufschreibt, auch zu B
 }

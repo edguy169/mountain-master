@@ -26,7 +26,7 @@ public sealed partial class Gemeinschaft
     {
         if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); _fragen.RemoveAt(0);
         if (f.Gruppe.Stand != Gruppenstand.Unterwegs || f.Ihre.Stand != Gruppenstand.Unterwegs) return; var t = Spieler!;
-        if (f.Art == Teamfragenart.Zusammen) { if (ja) Verbinde(t, f.Gruppe, f.Andere, f.Ihre, f.Seil); else { t.Tour!.Melde(f.Gruppe, "berg.getrennt_weiter"); f.Andere.Tour!.Melde(f.Ihre, "berg.getrennt_weiter"); } return; }
+        if (f.Art == Teamfragenart.Zusammen) { if (ja) Verbinde(t, f.Gruppe, f.Andere, f.Ihre, f.Seil); else if (!SindZusammen(f.Gruppe, f.Ihre)) { t.Tour!.Melde(f.Gruppe, "berg.getrennt_weiter"); f.Andere.Tour!.Melde(f.Ihre, "berg.getrennt_weiter"); } return; }
         if (f.Ihre.Not is null) return; if (!ja) { f.Andere.Tour!.Melde(f.Ihre, "berg.hilfe_verweigert", new[] { t.Sprecher(f.Gruppe).Nummer }); return; }
         f.Andere.Tour!.RuftAndere(f.Ihre, Kraeftig(t, f.Gruppe).ToArray(), f.Da, true); Aufbruch(f.Andere, f.Ihre, _ => f.Kraft);
     }

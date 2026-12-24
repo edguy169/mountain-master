@@ -65,6 +65,8 @@ public sealed partial class Gemeinschaft
     private static JsonArray J<T>(IEnumerable<T> x) => new(x.Select(y => (JsonNode?)JsonValue.Create(y)).ToArray());
     internal JsonObject Speichern()
     {
+        // Immer in derselben Reihenfolge, damit derselbe Stand auch dieselbe Datei ergibt
+        int Rang(Berggruppe? g) { if (g is null) return int.MaxValue; for (int i = 0; i < Teams.Count; i++) if (Teams[i].Tour is { } t && t.Gruppen.IndexOf(g) is >= 0 and var n) return i * 1000 + n; return int.MaxValue - 1; }
         JsonArray Wo(Berggruppe g) { for (int i = 0; i < Teams.Count; i++) if (Teams[i].Tour is { } t && t.Gruppen.IndexOf(g) is >= 0 and var n) return new JsonArray(i, n); return new JsonArray(-1, -1); }
         JsonNode B(Belegung b) => new JsonObject { ["g"] = b.Gruppe is null ? null : Wo(b.Gruppe), ["von"] = b.Von, ["bis"] = b.Bis, ["f"] = J(b.Felder), ["k"] = b.Klettert, ["ab"] = b.Abwaerts, ["je"] = b.StundenJe100 };
         return new()
@@ -76,12 +78,12 @@ public sealed partial class Gemeinschaft
                 if (t.Art != Teamart.Spieler && t.Tour is { } tour) { o["tour"] = tour.Speichern(); }
                 if (t.Expedition is { } x) { var e = x.Speichern(Bergtour.Speichern); e["stellen"] = J(t.Karte!.Lager[1..^1]); o["expedition"] = e; } return (JsonNode?)o;
             }).ToArray()),
-            ["zusammen"] = new JsonArray(Zusammen.Select(v => (JsonNode?)new JsonObject { ["a"] = Wo(v.A), ["b"] = Wo(v.B), ["fest"] = v.Fest, ["hilft"] = v.Hilft, ["kommt"] = v.KommtUm is { } um ? JsonValue.Create(um) : null, ["gaeste"] = J(v.Gaeste.Select(l => l.Nummer)), ["ab"] = new JsonArray(v.Stuecke, v.Gipfel, v.Vorfaelle, v.Rasten) }).ToArray()),
-            ["firmen"] = new JsonArray(Firmen.Select(f => (JsonNode?)f.Speichern()).ToArray()), ["belegt"] = new JsonArray(_wo.Values.Concat(_firmen).Select(B).ToArray()), ["vor"] = new JsonArray(_laesstVor.Select(p => (JsonNode?)new JsonArray(Wo(p.Key), p.Value)).ToArray()),
-            ["seile"] = new JsonArray(_seile.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value)).ToArray()), ["erlaubt"] = new JsonArray(_erlaubt.Select(p => (JsonNode?)new JsonArray(p.Key.Von, p.Key.Wer, p.Value ? 1 : 0)).ToArray()),
-            ["getroffen"] = new JsonArray(_getroffen.Select(p => (JsonNode?)new JsonArray(p.Key.Item1, p.Key.Item2, p.Value.DayNumber)).ToArray()), ["gesehen"] = new JsonArray(_gesehen.Select(p => (JsonNode?)new JsonArray(p.Item1, p.Item2)).ToArray()), ["gefragt"] = new JsonArray(_gefragt.Select(p => (JsonNode?)new JsonArray(p.Item1, p.Item2)).ToArray()),
+            ["zusammen"] = new JsonArray(Zusammen.Select(v => (JsonNode?)new JsonObject { ["a"] = Wo(v.A), ["b"] = Wo(v.B), ["fest"] = v.Fest, ["seil"] = new JsonArray(v.GeprueftAn, v.Geklaert ? 1 : 0), ["hilft"] = v.Hilft, ["kommt"] = v.KommtUm is { } um ? JsonValue.Create(um) : null, ["gaeste"] = J(v.Gaeste.Select(l => l.Nummer)), ["ab"] = new JsonArray(v.Stuecke, v.Gipfel, v.Vorfaelle, v.Rasten) }).ToArray()),
+            ["firmen"] = new JsonArray(Firmen.Select(f => (JsonNode?)f.Speichern()).ToArray()), ["belegt"] = new JsonArray(_wo.Values.OrderBy(b => Rang(b.Gruppe)).Concat(_firmen).Select(B).ToArray()), ["vor"] = new JsonArray(_laesstVor.OrderBy(p => Rang(p.Key)).Select(p => (JsonNode?)new JsonArray(Wo(p.Key), p.Value)).ToArray()),
+            ["seile"] = new JsonArray(_seile.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value)).ToArray()), ["erlaubt"] = new JsonArray(_erlaubt.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key.Von, p.Key.Wer, p.Value ? 1 : 0)).ToArray()),
+            ["getroffen"] = new JsonArray(_getroffen.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key.Item1, p.Key.Item2, p.Value.DayNumber)).ToArray()), ["gesehen"] = new JsonArray(_gesehen.Order().Select(p => (JsonNode?)new JsonArray(p.Item1, p.Item2)).ToArray()), ["gefragt"] = new JsonArray(_gefragt.Order().Select(p => (JsonNode?)new JsonArray(p.Item1, p.Item2)).ToArray()),
             ["fragen"] = new JsonArray(_fragen.Select(f => (JsonNode?)new JsonObject { ["art"] = (int)f.Art, ["g"] = Wo(f.Gruppe), ["b"] = Wo(f.Ihre), ["seil"] = f.Seil, ["wer"] = f.Opfer, ["da"] = f.Da, ["kraft"] = f.Kraft }).ToArray()),
-            ["gerufen"] = new JsonArray(_gerufen.Select(p => (JsonNode?)new JsonArray(p.Wer, p.Opfer)).ToArray()),
+            ["gerufen"] = new JsonArray(_gerufen.Order().Select(p => (JsonNode?)new JsonArray(p.Wer, p.Opfer)).ToArray()),
         };
     }
 
@@ -101,7 +103,7 @@ public sealed partial class Gemeinschaft
             var a = G(x!["a"])!; var b = G(x["b"])!; var ab = Z(x["ab"]); var tb = T(x["b"]); var nummern = Z(x["gaeste"]);
             // Wer noch auf dem Weg zu ihnen ist, steht in seiner eigenen Gruppe, die anderen sind schon dort
             foreach (int nr in nummern) _teamVon[nr] = tb;
-            Zusammen.Add(new Verbund { TeamA = T(x["a"]), A = a, TeamB = tb, B = b, Fest = x["fest"]!.GetValue<bool>(), Hilft = x["hilft"]!.GetValue<bool>(), KommtUm = x["kommt"]?.GetValue<DateTime>(), Gaeste = nummern.Select(nr => (x["kommt"] is null ? T(x["a"]).Leute : b.Leute).First(l => l.Nummer == nr)).ToList(), Stuecke = ab[0], Gipfel = ab[1], Vorfaelle = ab[2], Rasten = ab[3] });
+            Zusammen.Add(new Verbund { TeamA = T(x["a"]), A = a, TeamB = tb, B = b, Fest = x["fest"]!.GetValue<bool>(), GeprueftAn = Z(x["seil"])[0], Geklaert = Z(x["seil"])[1] != 0, Hilft = x["hilft"]!.GetValue<bool>(), KommtUm = x["kommt"]?.GetValue<DateTime>(), Gaeste = nummern.Select(nr => (x["kommt"] is null ? T(x["a"]).Leute : b.Leute).First(l => l.Nummer == nr)).ToList(), Stuecke = ab[0], Gipfel = ab[1], Vorfaelle = ab[2], Rasten = ab[3] });
         }
         for (int i = 0; i < Teams.Count; i++) if (o["teams"]![i]!["spricht"]!.GetValue<int>() is not 0 and var spricht) Teams[i].Vertreter = Finde(spricht);
         foreach (var x in o["firmen"]!.AsArray()) Firmen.Add(Firmenteam.Laden(x!.AsObject()));
