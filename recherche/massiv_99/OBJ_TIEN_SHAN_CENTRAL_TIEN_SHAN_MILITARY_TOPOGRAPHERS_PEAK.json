@@ -173,11 +173,11 @@
     "https://publications.americanalpineclub.org/articles/13201216071",
     "https://risk.ru/blog/208324"
    ],
-   "offen": "Erste Besteigung des Hauptgipfels. Verlauf im Einzelnen geschätzt.",
+   "offen": "Keine gelesene Quelle beschreibt die Stücke des Nordwestgrats. 2021 und 2022 wurde über ihn abgestiegen, mit Lagern bei rund 6800, 6058 und 5311 m.",
    "gesucht": [
+    "Пик Военных Топографов северо-западный гребень 1965 Водохлебов Вододохов описание маршрута",
     "пик Военных Топографов 6873 маршруты первовосхождение 1965, южное ребро 2006, южная стена 2021, северо-восточный маршрут 2003",
-    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ",
-    "пик Военных топографов по северо-западному гребню категория описание маршрута Южный Иныльчек; Коренев 2003 СВ гребень"
+    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ"
    ]
   },
   {
@@ -309,13 +309,14 @@
    "stufe": "B",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201216071",
-    "https://summitx.info/en/articles/64804407"
+    "https://summitx.info/en/articles/64804407",
+    "https://summitx.info/ja/routes/58852509/about"
    ],
-   "offen": "Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Eine Kurzbeschreibung nennt für den Weg von Nordosten 2570 Höhenmeter, 15 km, bis 35 bis 40 Grad, sie nennt aber weder Führer noch Jahr. Genaue Abschnitte fehlen.",
    "gesucht": [
+    "Пик Военных Топографов северо-восточный гребень 5А Коренев 2003 описание участки",
     "пик Военных Топографов 6873 маршруты первовосхождение 1965, южное ребро 2006, южная стена 2021, северо-восточный маршрут 2003",
-    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ",
-    "пик Военных топографов по северо-западному гребню категория описание маршрута Южный Иныльчек; Коренев 2003 СВ гребень"
+    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ"
    ]
   },
   {
@@ -330,8 +331,8 @@
    "frei_bis_1962": null,
    "grad_original": "5B (russisch)",
    "grad_uiaa": "V",
-   "wert_fels": 5,
-   "wert_eis": 4,
+   "wert_fels": 7,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -343,39 +344,32 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Oberer Swjosdotschka-Gletscher (4900 m)",
+     "name": "Plateau unter der Ostwand (4400 m)",
      "lat": 42.055,
      "lon": 80.175,
-     "z": 4900,
-     "genau": "geschätzt"
+     "z": 4400,
+     "genau": false
     },
     {
-     "name": "Tschonteren-Pass (5500 m)",
-     "lat": 42.04611,
-     "lon": 80.21333,
-     "z": 5500,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Südseite am Gratfuß (4900 m)",
-     "lat": 42.03722,
-     "lon": 80.245,
-     "z": 4900,
-     "genau": "geschätzt"
+     "name": "Südgrat auf 5100 m",
+     "lat": 42.04556,
+     "lon": 80.25056,
+     "z": 5100,
+     "genau": false
     },
     {
      "name": "Südgrat auf 5800 m",
      "lat": 42.04556,
      "lon": 80.25056,
      "z": 5800,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Südgrat auf 6500 m",
      "lat": 42.05,
      "lon": 80.25111,
      "z": 6500,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Gipfel Pik Topografen",
@@ -387,112 +381,145 @@
    ],
    "abschnitte": [
     {
-     "name": "Langer Gletschermarsch zum oberen Becken",
+     "name": "Gletscher und Geröll bis zum Plateau unter der Ostwand (4400 m)",
      "von_z": 4000,
-     "bis_z": 4900,
-     "baustein": "Flacher Gletscher",
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
      "fels": 0,
-     "eis": 2,
-     "steil_grad": 20,
+     "eis": 1,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountain.ru/legacy-material.php?article_id=1831"
+     "quelle": "https://summitx.info/en/articles/64804407"
     },
     {
-     "name": "Eisbruch zum Tschonteren-Pass",
-     "von_z": 4900,
-     "bis_z": 5500,
-     "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://www.mountain.ru/legacy-material.php?article_id=1831"
-    },
-    {
-     "name": "Abstieg vom Pass auf die Südseite",
-     "von_z": 5500,
-     "bis_z": 4900,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://www.mountain.ru/legacy-material.php?article_id=1831"
-    },
-    {
-     "name": "Unterer Südgrat",
-     "von_z": 4900,
-     "bis_z": 5800,
+     "name": "Plattenbuckel und verschneiter Fels (R1 bis R3), rund 800 m, 3+ bis 4+",
+     "von_z": 4400,
+     "bis_z": 5000,
      "baustein": "Felsgrat",
      "fels": 5,
      "eis": 3,
-     "steil_grad": 55,
+     "steil_grad": 45,
      "griffe": 3,
-     "haken": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountain.ru/legacy-material.php?article_id=1831"
+     "quelle": "https://summitx.info/en/articles/64804407"
     },
     {
-     "name": "Felsiger Mittelteil",
-     "von_z": 5800,
-     "bis_z": 6500,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
+     "name": "Schmaler Felsgrat mit Türmen und Wechten (R4 bis R6), 4 bis 5+, Wandstufen bis 80 Grad",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Felsgrat",
+     "fels": 6,
      "eis": 4,
      "steil_grad": 55,
-     "griffe": 3,
-     "haken": 2,
+     "griffe": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": true,
-     "gefahr": null,
+     "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.mountain.ru/legacy-material.php?article_id=1831"
+     "quelle": "https://summitx.info/en/articles/64804407"
     },
     {
-     "name": "Gipfelfirn",
-     "von_z": 6500,
-     "bis_z": 6873,
-     "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
+     "name": "Wechtengrat und Fels mit Eis (R7 bis R15), bis 70 Grad, Rinne mit 10 m Wand bei 80 Grad",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.mountain.ru/legacy-material.php?article_id=1831"
+     "quelle": "https://summitx.info/en/articles/64804407"
+    },
+    {
+     "name": "Langer Wechtengrat zum Hängegletscher (R16), 600 m, Biwak bei 5800 m",
+     "von_z": 5800,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64804407"
+    },
+    {
+     "name": "Felswände und Türme (R17 bis R20), 70 bis 90 Grad, bis 5+ und 6",
+     "von_z": 6100,
+     "bis_z": 6400,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64804407"
+    },
+    {
+     "name": "Schneehang und Eishang mit Felsstufen (R21 bis R23), 30 bis 50 Grad",
+     "von_z": 6400,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64804407"
+    },
+    {
+     "name": "Marmorband (R24) und Felsgrat mit Rinne (R25) zum Gipfel",
+     "von_z": 6700,
+     "bis_z": 6873,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64804407"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://www.mountain.ru/legacy-material.php?article_id=1831",
-    "https://publications.americanalpineclub.org/articles/13201216071"
+    "https://publications.americanalpineclub.org/articles/13201216071",
+    "https://summitx.info/en/articles/64804407"
    ],
-   "offen": "Erste Route von China aus. Geht hinter dem Pass runter auf die Südseite. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Bericht von 2006: 25 Stücke, 4930 m Länge, 4130 m Fixseil, 2473 Höhenmeter. Höhen der einzelnen Stücke nennt er nur bei 5100 und 5800 m, die übrigen sind aus den Längen geschätzt. Der Zustieg führt laut Bericht vom Tschonteren-Gletscher aus, nicht über den Pass.",
    "gesucht": [
+    "пик Военных Топографов по южному гребню 5Б 2006 Джулий отчет участки R",
     "пик Военных Топографов 6873 маршруты первовосхождение 1965, южное ребро 2006, южная стена 2021, северо-восточный маршрут 2003",
-    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ",
-    "пик Военных топографов по северо-западному гребню категория описание маршрута Южный Иныльчек; Коренев 2003 СВ гребень"
+    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ"
    ]
   },
   {
@@ -534,25 +561,39 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Südwand (4900 m)",
+     "name": "Lager in einer Spalte unter der Südwand (4840 m)",
      "lat": 42.03694,
      "lon": 80.23194,
-     "z": 4900,
-     "genau": "geschätzt"
+     "z": 4840,
+     "genau": false
     },
     {
-     "name": "Südwand auf 5800 m",
+     "name": "Schneeterrasse (5468 m)",
      "lat": 42.04611,
      "lon": 80.24333,
-     "z": 5800,
-     "genau": "geschätzt"
+     "z": 5468,
+     "genau": false
     },
     {
-     "name": "Südwand auf 6500 m",
+     "name": "Lager in der Wand (6056 m)",
      "lat": 42.05083,
      "lon": 80.245,
-     "z": 6500,
-     "genau": "geschätzt"
+     "z": 6056,
+     "genau": false
+    },
+    {
+     "name": "Große Spalte (6382 m)",
+     "lat": 42.05083,
+     "lon": 80.245,
+     "z": 6382,
+     "genau": false
+    },
+    {
+     "name": "Lager unter einem Überhang (6657 m)",
+     "lat": 42.05083,
+     "lon": 80.245,
+     "z": 6657,
+     "genau": false
     },
     {
      "name": "Gipfel Pik Topografen",
@@ -577,7 +618,7 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216071"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-voennyh-topografov-south-face-impromptu/"
     },
     {
      "name": "Eisbruch zum Tschonteren-Pass",
@@ -591,85 +632,118 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216071"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-voennyh-topografov-south-face-impromptu/"
     },
     {
-     "name": "Abstieg vom Pass zum Wandfuß",
+     "name": "Vier Abseilstellen vom Pass und Querung unter die Wand, Lager in einer Spalte bei 4840 m",
      "von_z": 5500,
-     "bis_z": 4900,
-     "baustein": "Firnhang",
+     "bis_z": 4840,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216071"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-voennyh-topografov-south-face-impromptu/"
     },
     {
-     "name": "Untere Wand",
-     "von_z": 4900,
-     "bis_z": 5800,
+     "name": "Unterer Wandteil, 13 Seillängen bis zur Schneeterrasse bei 5468 m",
+     "von_z": 4840,
+     "bis_z": 5468,
      "baustein": "Eiswand",
      "fels": 2,
      "eis": 5,
-     "steil_grad": 65,
+     "steil_grad": 55,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitx.info/fr/routes/58872472/about"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-voennyh-topografov-south-face-impromptu/"
     },
     {
-     "name": "Mittlere Wand",
-     "von_z": 5800,
-     "bis_z": 6500,
+     "name": "18 Seillängen bis 6056 m",
+     "von_z": 5468,
+     "bis_z": 6056,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
      "eis": 5,
-     "steil_grad": 60,
+     "steil_grad": 56,
      "griffe": 3,
-     "haken": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitx.info/fr/routes/58872472/about"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-voennyh-topografov-south-face-impromptu/"
     },
     {
-     "name": "Obere Wand zum Gipfel",
-     "von_z": 6500,
-     "bis_z": 6873,
-     "baustein": "Rinne",
-     "fels": 4,
-     "eis": 4,
-     "steil_grad": 55,
+     "name": "9 Seillängen bis zur großen Spalte bei 6382 m",
+     "von_z": 6056,
+     "bis_z": 6382,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 56,
      "griffe": 3,
-     "haken": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": "wetter",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216071"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-voennyh-topografov-south-face-impromptu/"
+    },
+    {
+     "name": "12 Seillängen bis unter einen überhängenden Fels bei 6657 m",
+     "von_z": 6382,
+     "bis_z": 6657,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 56,
+     "griffe": 3,
+     "haken": "wenige",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-voennyh-topografov-south-face-impromptu/"
+    },
+    {
+     "name": "Fixierte Längen und drei weitere zum Gipfel",
+     "von_z": 6657,
+     "bis_z": 6873,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-voennyh-topografov-south-face-impromptu/"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201216071",
-    "https://summitx.info/fr/routes/58872472/about"
+    "https://summitx.info/fr/routes/58872472/about",
+    "https://americanalpineclub.org/publications/aaj/pik-voennyh-topografov-south-face-impromptu/"
    ],
-   "offen": "Links vom Südgrat. Abstieg über den Westrücken zum Pass. Geht hinter dem Pass runter. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem AAJ: 5B, AI3, gut 2000 Höhenmeter, rund 3000 m Kletterstrecke, 20. bis 27.8.2021. Am Pass geht es kurz runter. Grade der einzelnen Längen nennt die Quelle nicht.",
    "gesucht": [
+    "Головченко Григорьев Нилов 2021 пик Военных Топографов южная стена Экспромт отчет веревки",
     "пик Военных Топографов 6873 маршруты первовосхождение 1965, южное ребро 2006, южная стена 2021, северо-восточный маршрут 2003",
-    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ",
-    "пик Военных топографов по северо-западному гребню категория описание маршрута Южный Иныльчек; Коренев 2003 СВ гребень"
+    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ"
    ]
   },
   {
@@ -684,7 +758,7 @@
    "frei_bis_1962": null,
    "grad_original": "kein Grad gelesen, rund 1925 Höhenmeter",
    "grad_uiaa": "geschätzt VI, AI4",
-   "wert_fels": 6,
+   "wert_fels": 8,
    "wert_eis": 5,
    "mixed": null,
    "linie_art": "wand",
@@ -711,25 +785,32 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Südwestwand (5000 m)",
+     "name": "Einstieg der Südwestwand (4950 m)",
      "lat": 42.04028,
      "lon": 80.22444,
-     "z": 5000,
-     "genau": "geschätzt"
+     "z": 4950,
+     "genau": false
     },
     {
-     "name": "Südwestwand auf 5900 m",
+     "name": "Südwestwand auf 5600 m",
      "lat": 42.04833,
      "lon": 80.23806,
-     "z": 5900,
-     "genau": "geschätzt"
+     "z": 5600,
+     "genau": false
     },
     {
-     "name": "Südwestwand auf 6500 m",
+     "name": "Großes Band in der Wand (5900 m)",
      "lat": 42.05111,
      "lon": 80.24306,
-     "z": 6500,
-     "genau": "geschätzt"
+     "z": 5900,
+     "genau": false
+    },
+    {
+     "name": "Nordwestgrat (6700 m)",
+     "lat": 42.05111,
+     "lon": 80.24306,
+     "z": 6700,
+     "genau": false
     },
     {
      "name": "Gipfel Pik Topografen",
@@ -754,7 +835,7 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216824"
+     "quelle": "https://americanalpineclub.org/publications/aaj/voennyh-topografov-southwest-face-the-lost-world/"
     },
     {
      "name": "Eisbruch zum Tschonteren-Pass",
@@ -768,15 +849,15 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216824"
+     "quelle": "https://americanalpineclub.org/publications/aaj/voennyh-topografov-southwest-face-the-lost-world/"
     },
     {
-     "name": "Abstieg zum Einstieg",
+     "name": "Abstieg zum Einstieg bei 4950 m",
      "von_z": 5500,
-     "bis_z": 5000,
-     "baustein": "Firnhang",
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
      "steil_grad": 30,
@@ -786,67 +867,115 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216824"
+     "quelle": "https://americanalpineclub.org/publications/aaj/voennyh-topografov-southwest-face-the-lost-world/"
     },
     {
-     "name": "Unterer Eishang von 300 m",
-     "von_z": 5000,
-     "bis_z": 5900,
+     "name": "300 m Eis am Wandfuß",
+     "von_z": 4950,
+     "bis_z": 5250,
      "baustein": "Eiswand",
-     "fels": 3,
+     "fels": 0,
      "eis": 5,
-     "steil_grad": 65,
-     "griffe": 3,
-     "haken": 2,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216824"
+     "quelle": "https://americanalpineclub.org/publications/aaj/voennyh-topografov-southwest-face-the-lost-world/"
     },
     {
-     "name": "Steile Hauptwand",
-     "von_z": 5900,
-     "bis_z": 6500,
+     "name": "240 m schwerer Fels und 120 m in freier und technischer Kletterei",
+     "von_z": 5250,
+     "bis_z": 5600,
      "baustein": "Steile Wand",
-     "fels": 6,
-     "eis": 5,
-     "steil_grad": 70,
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
      "griffe": 2,
-     "haken": 3,
+     "haken": "wenige",
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216824"
+     "quelle": "https://americanalpineclub.org/publications/aaj/voennyh-topografov-southwest-face-the-lost-world/"
     },
     {
-     "name": "Ausstieg auf den Westrücken",
-     "von_z": 6500,
-     "bis_z": 6873,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
+     "name": "Glatte senkrechte Wand und Dachzone, technisch bis A4",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
      "eis": 4,
-     "steil_grad": 50,
-     "griffe": 3,
-     "haken": 2,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/voennyh-topografov-southwest-face-the-lost-world/"
+    },
+    {
+     "name": "Großes Band und dünne Risse, fünf Seillängen und mehr, Band zum Südgrat",
+     "von_z": 5900,
+     "bis_z": 6400,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/new-route-central-tien-shan/"
+     "quelle": "https://americanalpineclub.org/publications/aaj/voennyh-topografov-southwest-face-the-lost-world/"
+    },
+    {
+     "name": "300 m Südgrat mit Schnee, Eis und Fels bis zum Nordwestgrat bei 6700 m",
+     "von_z": 6400,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/voennyh-topografov-southwest-face-the-lost-world/"
+    },
+    {
+     "name": "Nordwestgrat zum Gipfel",
+     "von_z": 6700,
+     "bis_z": 6873,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/voennyh-topografov-southwest-face-the-lost-world/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201216824",
-    "https://explorersweb.com/new-route-central-tien-shan/"
+    "https://explorersweb.com/new-route-central-tien-shan/",
+    "https://americanalpineclub.org/publications/aaj/voennyh-topografov-southwest-face-the-lost-world/"
    ],
-   "offen": "Abstieg über den Nordwestgrat. Geht hinter dem Pass runter.",
+   "offen": "Nach dem AAJ: 6b (russisch), 6c A4 M4, Wand rund 1150 m, 1925 Höhenmeter, 2. bis 7.8. Höhen nur beim Einstieg, bei 6700 m und am Gipfel belegt, der Rest ist geschätzt. Am Pass geht es kurz runter.",
    "gesucht": [
-    "пик Военных Топографов 6873 маршруты первовосхождение 1965, южное ребро 2006, южная стена 2021, северо-восточный маршрут 2003",
-    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ",
-    "пик Военных топографов по северо-западному гребню категория описание маршрута Южный Иныльчек; Коренев 2003 СВ гребень"
+    "Peak of Military Topographers southwest face Lost World 2022 Mukhametzyanov route pitches",
+    "Voennyh Topografov southwest face Lost World explorersweb"
    ]
   },
   {
@@ -997,11 +1126,9 @@
     "https://kantengri.kz/ru/tours/alpinizm/pik-voennykh-topografov",
     "https://summitx.info/fr/routes/58872472/about"
    ],
-   "offen": "Gilt als technisch leichter Zugang. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Keine gelesene Quelle beschreibt die Stücke. Der Bericht von 2006 nennt nur Kirikow, Tomsk, 5.8.2005, vom Tschonteren-Pass, 5A.",
    "gesucht": [
-    "пик Военных Топографов 6873 маршруты первовосхождение 1965, южное ребро 2006, южная стена 2021, северо-восточный маршрут 2003",
-    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ",
-    "пик Военных топографов по северо-западному гребню категория описание маршрута Южный Иныльчек; Коренев 2003 СВ гребень"
+    "пик Военных Топографов западный гребень с перевала Чонтерен 2005 Кириков 5А описание"
    ]
   },
   {
@@ -1154,9 +1281,7 @@
    ],
    "offen": "Üblicher Weg. Russische Gesamtnote, UIAA geschätzt.",
    "gesucht": [
-    "пик Военных Топографов 6873 маршруты первовосхождение 1965, южное ребро 2006, южная стена 2021, северо-восточный маршрут 2003",
-    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ",
-    "пик Военных топографов по северо-западному гребню категория описание маршрута Южный Иныльчек; Коренев 2003 СВ гребень"
+    "пик Военных Топографов западный гребень с перевала Чонтерен 2005 Кириков 5А описание"
    ],
    "gleich_wie": "MM_NEU_TOPOGRAFEN_WESTRUECKEN_TSCHONTEREN"
   },
@@ -1311,9 +1436,9 @@
    ],
    "offen": "Abseilhöhe geschätzt.",
    "gesucht": [
+    "Пик Военных Топографов северо-западный гребень 1965 Водохлебов Вододохов описание маршрута",
     "пик Военных Топографов 6873 маршруты первовосхождение 1965, южное ребро 2006, южная стена 2021, северо-восточный маршрут 2003",
-    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ",
-    "пик Военных топографов по северо-западному гребню категория описание маршрута Южный Иныльчек; Коренев 2003 СВ гребень"
+    "Military Topographers Peak 2021 new route west wall Impromptu; 2003 Korenev northeast ridge; 2023 Sukharev southwest face AAJ"
    ]
   }
  ]
