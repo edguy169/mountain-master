@@ -15,8 +15,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 |---|---|---|---|---|
 | 14 | Bermuda Dunes | 5.11c A4+ | Schneider, Barbella, 1984 | climbing-history.org/climb/6548/bermuda-dunes, nur Name und Grad gelesen |
 | 17 | Pacemaker | 5.9 A4 | Bosque, Corbett, Barnett, Siler, 06/1982 | eine Suche ohne Fund |
-| 21 | Cardiac Arrest | 5.8 A3 | O. Tippett, 10/2025 | climbing-history.org/climb/6259 |
-| 22 | Verano Magico | 5.10 A4 | J.L. und J.C. Gallego, 1985 | |
 | 29 | Dorn Direct | 5.9 A4 | Yaniro, Olevsky, 06/1977 | |
 | 30 | Quo Vadis | 5.9 A4+ | J. Czyż, 11/2002 | MP 106683500/quo-vadis |
 | 33 | False Shield | 5.9 A4 | Cole, 1984 | |
@@ -75,3 +73,10 @@ Bermuda Dunes: vor dem Ear der Salathé (Länge 18) Quergang nach links dorthin 
 Nightmare on California Street: climbing-history 6700 nennt nur ein Topo, kein Verlauf. Plastic Surgery Disaster, Get Whacked, Pressure Cooker: eine Suche ohne Verlauf.
 New Jersey Turnpike: die oberen 8 Längen sind wie bei der Atlantic Ocean Wall (Jahrbuch 1985 und Heavy Metal), der untere Teil ist noch nicht beschrieben.
 Kaos: rockclimbing.com nennt Südostwand, 16 Längen, dünnes Nageln, keinen Verlauf.
+
+Funde vom 24.12. mittags (nur Suchtreffer):
+Highway to Hell: MP 107968002/native-son nennt Native Son zwischen Highway to Hell und El Cap Tree.
+Surgeon General: AAJ 12200220000 nennt Slacker's Toil als Variante an Surgeon General und Lunar Eclipse.
+New Jersey Turnpike: rechts von Heavy Metal (dessen Längen ziehen nach rechts dorthin), Einstiegsbereich Footstool (AAJ 12199901800), obere 8 Längen wie Atlantic Ocean Wall. Nach dem Lesen der Heavy-Metal-Seite mit geschätzter Linie eintragbar.
+Martyr's Brigade: Alpinist-Artikel von Beyer und Supertopo nennen abgeschlagene Haken an der Wall of Early Morning Light. Lage suchen.
+Dorn Direct: eine gezielte Suche ohne Verlauf.

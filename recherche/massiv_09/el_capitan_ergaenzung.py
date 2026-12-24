@@ -397,3 +397,6 @@ R('TEMPEST','Tempest',1993,'Hornibrook, Lloyd, Jarrett','VI 5.8 A4+, 20 Seillän
   ['https://planetmountain.com/en/news/alpinism/el-cap-tempest-repeated.html',MP+'120817875/neptune'],
   'Belegt: zwischen Pacific Ocean Wall und Mescalito, 20 Längen an der rund 95 Grad steilen glatten Wand, Neptune nutzt Gelände um Länge 9 und die letzten Längen. Der Verlauf dazwischen ist geschätzt.',
   ['AAJ 1993 El Capitan Tempest Hornibrook Lloyd Jarrett new route Pacific Ocean Wall Mescalito','Seite geöffnet: '+MP+'120817875/neptune (Neptune)'],stufe='C')
+
+F('Verano Magico','VI 5.10 A4, Gallego 1985','nicht beschrieben, laut climbing-history undokumentiert und nie wiederholt')
+F('Cardiac Arrest','VI 5.8 A3, Tippett 2025','bekannt ist nur, dass sie teilweise wie Verano Magico verläuft')
