@@ -118,3 +118,10 @@ Zehn neue Prüfungen für das Pendeln, alle grün. Kartenprüfungen für Yosemit
 - **zwei Prüfungen angepasst**, weil sie die alte Linie der Nose erwartet haben (Felder einer Route dürfen an einem Pendel getrennt liegen, und die Packliste braucht zwei Fixseile weniger). Einzeln nachgeprüft, jetzt grün.
 - **eine rot wegen Frage 1:** Das Spiel hält die Nose jetzt für gefährlicher und schickt Leute mit Können 6 statt 5. Mit guten Rissen stimmt sie bei der Nose wieder. Zwei andere Routen darin waren schon vorher rot.
 - **acht rot, nicht von diesem Auftrag:** zwei bei den Abenteuern (Südpol, Packeis, bekannt seit FIX-W), ein fehlender Satz (`berg.zelt_freunde`), Fernglas, brüchiger Fels (das passende Wetter kommt in der Prüfung nicht vor), einzeln über die Lücke queren, Fixseile altern, und eine Textprüfung, die zwei Dateinamen aus den Etappenblättern (WM-E) für Texte hält.
+
+## Entscheidungen des Betreuers (25.12.2026)
+
+1. **Ja, gute Risse** auf den Feldern 49124, 49168, 49238 und 49411. In echt ist das Stück 5.9 mit Haken C1 bis C2, die eigene Recherche nennt „Riss, gute Haken“, und die Karte widerspricht ihr. Der Riss im Gelände fehlt uns nur, weil die Höhendaten ihn nicht zeigen.
+2. bis 5. gelten wie eingebaut.
+
+Die Pendel auf anderen Karten, die Grape Race und Mediterraneo stehen in `verfahren/SCHLUSSPRUEFUNG_KARTEN.md`.
